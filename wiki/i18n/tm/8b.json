@@ -1,0 +1,1500 @@
+{
+"8b01e5e422": {
+"src": "⟦1⟧Sardine⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Cooking",
+"Dyeing",
+"Fish"
+]
+},
+"8b047be78e": {
+"src": "It can be purchased for ⟦1/⟧ from the ticket booth outside the Movie Theater. Once the Movie Theater has been built, there is also a chance to find one in the ⟦2⟧JojaMart Garbage Can⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Movie Ticket"
+]
+},
+"8b06cdc408": {
+"src": "Fixed farmhands who disconnected while in the building placement view being invisible on rejoin.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8b0a70bf92": {
+"src": "Stands outside of her cottage.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"8b0b226925": {
+"src": "Leaves home to head to the ⟦1⟧Carpenter's Shop⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Lewis"
+]
+},
+"8b0d929ecd": {
+"src": "⟦1⟧Alex⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who lives in the house southeast of ⟦3⟧Pierre's General Store⟦/3⟧. He's one of the twelve characters available to ⟦4⟧marry⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Alex"
+]
+},
+"8b0eef5005": {
+"src": "Nine Hearts",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 3,
+"pages": [
+"Leo",
+"Pam",
+"Willy"
+]
+},
+"8b1169c80c": {
+"src": "Can now be used in ⟦1⟧Tailoring⟦/1⟧. ⟦2⟧Willy⟦/2⟧ is now neutral towards Dish O' The Sea.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Dish O' The Sea"
+]
+},
+"8b12729d2f": {
+"src": "1 Omni Geode can be traded to the ⟦1⟧Desert Trader⟦/1⟧ for 3 ⟦2⟧Hay⟦/2⟧ on Mondays.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Omni Geode"
+]
+},
+"8b1386234d": {
+"src": "Can now be used in ⟦1⟧Tailoring⟦/1⟧. Can be requested in ⟦2⟧Fish Pond quests⟦/2⟧. Can be produced by ⟦3⟧Fish Pond⟦/3⟧s.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Amethyst",
+"Bat Wing",
+"Frozen Geode"
+]
+},
+"8b15bbc2fc": {
+"src": "The ⟦1⟧Mystic Rug⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Furniture Catalogue⟦/3⟧ for ⟦4/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mystic Rug"
+]
+},
+"8b1658370f": {
+"src": "Fixed potential event crash if a custom NPC name contains 'farmer'.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8b174952e9": {
+"src": "All experience now contributes to mastery experience at a 50% rate.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Mastery Cave",
+"Skills"
+]
+},
+"8b1949be90": {
+"src": "Super Meal is not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Super Meal"
+]
+},
+"8b1add40cc": {
+"src": "Unlike most other festivals, the map does not change for this event, so a ⟦1⟧Chest⟦/1⟧ placed at the beach prior to or during the event can effectively extend the player's ⟦2⟧inventory⟦/2⟧ space and won't be removed after the festival ends.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"SquidFest"
+]
+},
+"8b1beaa990": {
+"src": "⟦1/⟧⟦2/⟧⟦3⟧Blueberry Seeds⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"8b1c10af19": {
+"src": "Then, one more mushroom is added for each ⟦1⟧mature⟦/1⟧ tree. If the tree is an ⟦2⟧Oak Tree⟦/2⟧ then the mushroom added will always be a ⟦3⟧Morel⟦/3⟧. The same goes for ⟦4⟧Pine Tree⟦/4⟧ with ⟦5⟧Chanterelle⟦/5⟧, and for ⟦6⟧Mystic Tree⟦/6⟧ with ⟦7⟧Purple Mushroom⟦/7⟧. ⟦8⟧Maple Trees⟦/8⟧ have a 10% chance to give a ⟦9⟧Purple Mushroom⟦/9⟧ and a 90% chance to give a ⟦10⟧Red Mushroom⟦/10⟧. If the mature tree is none of these types, the same distribution as in step 1 is used.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mushroom Log"
+]
+},
+"8b1f0dd372": {
+"src": "Fixed players hidden from view when local player uses a return scepter",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8b2005139e": {
+"src": "Walks home.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"8b22c65e9d": {
+"src": "Haley says she wants to get everyone together for a charity cake-walk in town on the next sunny day, and explains that it's kind of like ⟦1/⟧ but everyone gets cake. She asks the player to bring a ⟦2⟧Chocolate Cake⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"8b263ef133": {
+"src": "Here are the possible Titles:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Skills"
+]
+},
+"8b2641246c": {
+"src": "If the player is not ⟦1⟧married⟦/1⟧, Krobus will move into the ⟦2⟧farmhouse⟦/2⟧ three days after accepting a ⟦3⟧Void Ghost Pendant⟦/3⟧. Like the marriage candidates, he will add his own room on the right of the bedroom. He will not set up an area in the space behind the farmhouse.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Krobus"
+]
+},
+"8b268610d2": {
+"src": "⟦1/⟧ (⟦2⟧Secret Woods⟦/2⟧ • ⟦3⟧Forest Farm⟦/3⟧)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Red Mushroom"
+]
+},
+"8b27f2e4c0": {
+"src": "⟦1⟧Note:⟦/1⟧ After ⟦2⟧\"The Giant Stump\"⟦/2⟧ quest, the rest isn't a true \"quest\" as it is not one of the journaled ⟦3⟧quests⟦/3⟧ but rather a series of interactable requests, similar to those requests given by the ⟦4⟧Trash Bear⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Giant Stump"
+]
+},
+"8b2900ec86": {
+"src": "⟦1⟧The Player⟦/1⟧ can complete ⟦2⟧Bundles⟦/2⟧ for the Junimos by collecting and offering various items found in the Valley. When a bundle is completed, a Junimo will come and collect it, then stash it away in the hut in the main room of the Community Center. Completing a bundle will reward the player with an item.  Completing all bundles in a room will reward the player with an improvement to the valley, and a star toward Community Center completion.  After placing a star, a Junimo will follow the player around until the player leaves the Community Center.  After all stars have been placed, the Community Center will be repaired, and the Junimos will return to the forest.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Junimos"
+]
+},
+"8b2995e54e": {
+"src": "⟦1⟧'Physics 101'⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Secret Woods"
+]
+},
+"8b2c4838e4": {
+"src": "⟦1⟧Raccoon Wife's Shop⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox.source",
+"n": 3,
+"pages": [
+"Magic Rock Candy",
+"Raccoon Hat",
+"Raccoon Journal"
+]
+},
+"8b2e006369": {
+"src": "⟦1/⟧ ⟦2⟧Poppy⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"8b2f74fedb": {
+"src": "⟦1⟧Mixed Cane⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Night Market"
+]
+},
+"8b32a584dc": {
+"src": "Entering the Summit for the first time causes a special cutscene to play. The player will sit on the left side of the bench at the top of the summit, and the player's ⟦1⟧spouse⟦/1⟧ will occupy the right side. If the player is not married, the spot will be occupied by ⟦2⟧Lewis⟦/2⟧ if the ⟦3⟧Community Center⟦/3⟧ was restored or ⟦4⟧Morris⟦/4⟧ if the ⟦5⟧Joja Warehouse⟦/5⟧ was built. (Having ⟦6⟧Krobus⟦/6⟧ as a roommate will not count as being married.) The player will then chat with them.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Summit"
+]
+},
+"8b33037afc": {
+"src": "1 ⟦1⟧Mudstone⟦/1⟧, 1 ⟦2⟧Snail⟦/2⟧, or 5 ⟦3⟧Wild Bait⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Bullhead",
+"Fish Pond",
+"Largemouth Bass"
+]
+},
+"8b338224f9": {
+"src": "Fixed disappearing weapon when ⟦1⟧unforging⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"8b3696edc7": {
+"src": "Stardew Valley 1.3.37 on Xbox One was released on 08 November 2019, and reflects ⟦1/⟧. (There are no official release notes; these were created based on the equivalent PC releases.)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History"
+]
+},
+"8b369c695a": {
+"src": "⟦1⟧Sam⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Flower Dance"
+]
+},
+"8b3804d954": {
+"src": "⟦1⟧Foraging⟦/1⟧ in ⟦2⟧The Mines⟦/2⟧, ⟦3⟧Summer⟦/3⟧ or ⟦4⟧Fall⟦/4⟧ ⟦5⟧Foraging⟦/5⟧ in the ⟦6⟧Secret Woods⟦/6⟧, ⟦7⟧The Farm Cave⟦/7⟧ (mushroom option), ⟦8⟧Tapping⟦/8⟧ a ⟦9⟧Mushroom Tree⟦/9⟧, ⟦10⟧Forest Farm Map⟦/10⟧ in ⟦11⟧Fall⟦/11⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Bundles"
+]
+},
+"8b38b2e3e6": {
+"src": "⟦1⟧Crafting⟦/1⟧ with ⟦2/⟧ ⟦3⟧Combat⟦/3⟧ Level 1",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Rings"
+]
+},
+"8b38fc441e": {
+"src": "One Pizza may be requested by ⟦1⟧Blobfish⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 3 to 5.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Pizza"
+]
+},
+"8b3c2e80b2": {
+"src": "Little [child] is going to have such a great childhood here.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"8b3ea099c1": {
+"src": "⟦1⟧If Joja has closed⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Jodi"
+]
+},
+"8b3f004e82": {
+"src": "Mines (Crystal Bells)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"8b40c84a9b": {
+"src": "Tiger, dangerous and prismatic slimes introduced, Secret Woods slimes now drop Mahogany Seeds, diamond drop conditions for white slimes changed. Refined quartz added to white slime drops.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Slimes"
+]
+},
+"8b414dcd1b": {
+"src": "There are five fish in the game classified as \"legendary\". These fish are caught in specific places and have a high difficulty. These fish are shown wearing a crown during the fishing minigame. Legendary fish can only be caught once per save file, or once per player in ⟦1⟧Multiplayer⟦/1⟧. (Note that if the player uses ⟦2⟧Challenge Bait⟦/2⟧, it's possible to catch up to 3 of each legendary fish at one time.)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fish"
+]
+},
+"8b456b5ae1": {
+"src": "You can now play Elliott's piano.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8b478f88e5": {
+"src": "Buffs will pause while the game is paused, but they will not pause otherwise even if time is paused (⟦1⟧e.g.,⟦/1⟧ playing the fishing minigame in singleplayer mode will still result in any buff durations continuing even though time is paused).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Buffs"
+]
+},
+"8b4978c19b": {
+"src": "<Player>,⟦1/⟧Found your lost item.⟦2/⟧⟦3/⟧Be more careful next time!⟦4/⟧ -Marlon",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"8b4c3b4710": {
+"src": "⟦1⟧Artisan Goods:⟦/1⟧ ⟦2⟧Pickles⟦/2⟧⟦3/⟧⟦4⟧⟦5⟧All Cooking⟦/5⟧⟦/4⟧ except ⟦6⟧Bread⟦/6⟧, ⟦7⟧Fried Egg⟦/7⟧, ⟦8⟧Poi⟦/8⟧, ⟦9⟧Mango Sticky Rice⟦/9⟧, ⟦10⟧Strange Bun⟦/10⟧, ⟦11⟧Seafoam Pudding⟦/11⟧, ⟦12/⟧ ⟦13⟧Triple Shot Espresso⟦/13⟧⟦14/⟧⟦15⟧Misc:⟦/15⟧ ⟦16⟧Life Elixir⟦/16⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"8b4d0776f8": {
+"src": "Mayonnaise is now edible. Mayonnaise Machines that are ready-to-harvest now show the quality star of the Mayonnaise.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Mayonnaise Machine"
+]
+},
+"8b4d4006ae": {
+"src": "Eggs definitely have a place in the well-balanced diet. Oops... I should take off my Doctor's hat for the time being.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Harvey"
+]
+},
+"8b4dd3e34d": {
+"src": "2 × Base ⟦1⟧Fruit⟦/1⟧ Price + 50",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Preserves Jar"
+]
+},
+"8b4e29aef0": {
+"src": "The Pickaxe may be upgraded at the ⟦1⟧Blacksmith⟦/1⟧. The cost and resource requirements for each upgrade are shown in the table below.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Pickaxes"
+]
+},
+"8b4ed7b447": {
+"src": "Fixed being unable to donate to special orders on high resolution",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"8b4f2f6817": {
+"src": "Leaves the saloon to return home for the night.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Elliott"
+]
+},
+"8b53055fae": {
+"src": "The main event of the Feast of the Winter Star is secret gift-giving. A random ⟦1⟧villager⟦/1⟧ will be selected to give the player a gift, and the player is assigned a random villager to give a gift to. A week beforehand, on the 18th, ⟦2⟧Mayor Lewis⟦/2⟧ will send a letter telling the player who their gift recipient is. The player finds out who is giving them a gift at the festival.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Feast of the Winter Star"
+]
+},
+"8b5444c11b": {
+"src": "Special sounds now play when players walk by Flute Blocks while holding certain items over their heads. Add C5 note.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Flute Block"
+]
+},
+"8b556d517f": {
+"src": "Salad is available for purchase daily at ⟦1⟧The Stardrop Saloon⟦/1⟧ for ⟦2/⟧ and may randomly appear in ⟦3⟧Krobus⟦/3⟧' shop on ⟦4⟧Saturdays⟦/4⟧. ⟦5⟧Leah⟦/5⟧ sells Salad for ⟦6/⟧ ⟦7⟧Calico Egg⟦/7⟧s in her ⟦8⟧shop⟦/8⟧ at the ⟦9⟧Desert Festival⟦/9⟧. One Salad may be received from opening a ⟦10⟧Mystery Box⟦/10⟧. The ⟦11⟧Statue Of Endless Fortune⟦/11⟧ produces one Salad per year on ⟦12⟧Leah⟦/12⟧'s birthday, ⟦13⟧Winter 23⟦/13⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Salad"
+]
+},
+"8b569b9fab": {
+"src": "Hey, honey... look, it's you!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"8b57d21e3a": {
+"src": "The collections tab now shows artifacts, gems, and minerals once they're donated to the museum (not as soon as you find it).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8b57d6d9b1": {
+"src": "You and (baby's name) are the most important parts of my life.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Harvey"
+]
+},
+"8b580062b8": {
+"src": "During this festival, the player can dance with one of the ⟦1⟧bachelors or bachelorettes⟦/1⟧. The player must talk to them until the \"Ask <name> to be your dance partner?\" dialogue pops up (normally 2x), but they will refuse unless the player has at least four hearts of ⟦2⟧friendship⟦/2⟧ with them. The player can talk to the other villagers and they will have event-related dialogue.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Flower Dance"
+]
+},
+"8b5844649c": {
+"src": "Once married, Sam will move into the ⟦1⟧farmhouse⟦/1⟧. Like other marriage candidates, he will add his own room to the right of the bedroom. He'll also set up a half-pipe behind the farmhouse where he'll sometimes go to practice his skateboarding tricks.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"8b5a83448e": {
+"src": "Slay Monsters",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Quests/Mechanics"
+]
+},
+"8b5b4345b7": {
+"src": "Poi is not used in any recipes.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Poi"
+]
+},
+"8b5b779d69": {
+"src": "Nations",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Setting"
+]
+},
+"8b5d6666e8": {
+"src": "⟦1⟧(Summer 10 / Day Before)⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"8b5ee74211": {
+"src": "The ⟦1⟧Cowboy Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"A Complete Collection\" ⟦5⟧Achievement⟦/5⟧ (complete the ⟦6⟧museum⟦/6⟧ collection). It can also be obtained from ⟦7⟧Emily's outfit services⟦/7⟧ at the ⟦8⟧Desert Festival⟦/8⟧. There is a ≈2% chance⟦9/⟧ to receive the gender-neutral outfit with the Cowboy Hat.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Cowboy Hat"
+]
+},
+"8b5ee871cd": {
+"src": "⟦1⟧Foraging⟦/1⟧: 7 ⟦2⟧Foraging⟦/2⟧ XP",
+"vi": "",
+"status": "",
+"kind": "param:infobox.xp",
+"n": 1,
+"pages": [
+"Cactus Fruit"
+]
+},
+"8b5f05805d": {
+"src": "Introductory quest",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"8b62d9fa2a": {
+"src": "⟦1/⟧ Fall Foraging Bundle",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Bundles",
+"Remixed Bundles"
+]
+},
+"8b62dc42c7": {
+"src": "⟦1/⟧ ⟦2⟧Dwarf⟦/2⟧ at ⟦3⟧0 ⟦/3⟧⟦4/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"8b65e28e83": {
+"src": "The sweet friction of pen and paper is the music of my soul. That's why I chose this beach as my home, so that I could have peace and quiet to do my work.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"8b6605691a": {
+"src": "extra space at the bottom of tooltips for edible items that don't grant any health;",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8b66dbf98f": {
+"src": "I may keep to myself a lot, and I may seem unhappy sometimes... but I do appreciate all the work you do. I'm a lucky guy.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Shane"
+]
+},
+"8b6a2b3e12": {
+"src": "Once the house is built, entering town from the ⟦1⟧Bus Stop⟦/1⟧, ⟦2⟧Cindersap Forest⟦/2⟧, or ⟦3⟧The Mountain⟦/3⟧ will trigger a cutscene during which the player can choose to tell Pam who paid for the home or to remain anonymous.  Regardless of the choice, friendship with Pam will increase by 4 hearts.⟦4/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Trailer"
+]
+},
+"8b6a636eeb": {
+"src": "⟦1⟧The Calico Desert⟦/1⟧ is an exterior map region located far to the northwest of ⟦2⟧Pelican Town⟦/2⟧. The ⟦3⟧weather⟦/3⟧ here is always sunny and the seasons are all the same.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Desert"
+]
+},
+"8b6c32493d": {
+"src": "You display your painting as well, which is less than flattering.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"8b6d0213f1": {
+"src": "Crab pots have three stages, which can be distinguished visually:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Crab Pot"
+]
+},
+"8b6d701049": {
+"src": "⟦1⟧Pine Cone⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Dyeing"
+]
+},
+"8b717253d0": {
+"src": "⟦1⟧Ancient seed⟦/1⟧ packets can no longer be sold at the ⟦2⟧traveling cart⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8b737a5428": {
+"src": "The ⟦1⟧Periodic Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that can be purchased for ⟦3/⟧ ⟦4⟧Calico Egg⟦/4⟧s from ⟦5⟧Demetrius⟦/5⟧' ⟦6⟧shop⟦/6⟧ at the ⟦7⟧Desert Festival⟦/7⟧. It may be placed indoors on a wall.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Periodic Table"
+]
+},
+"8b737d084b": {
+"src": "Reach Floor 80 of ⟦1⟧the Mines⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Adventurer's Guild"
+]
+},
+"8b7422a61a": {
+"src": "⟦1⟧Decorative Wizard Door⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Wizard Catalogue"
+]
+},
+"8b75c388b6": {
+"src": "Iron Bars may occasionally be found in ⟦1⟧Garbage Can⟦/1⟧s after receiving the ⟦2⟧Furnace⟦/2⟧ blueprints from ⟦3⟧Clint⟦/3⟧.  An Iron Bar may also drop from a ⟦4⟧Shadow Brute⟦/4⟧ (2% chance) or ⟦5⟧Shadow Shaman⟦/5⟧ (2% chance) when slain.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Iron Bar"
+]
+},
+"8b79c491ac": {
+"src": "Ugh...that's such a stupid gift.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"8b79e46ebe": {
+"src": "The mushroom cave now comes with a free Dehydrator.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8b7c37fd90": {
+"src": "⟦1⟧Green Bottle⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Trash Catalogue"
+]
+},
+"8b7ca28081": {
+"src": "Digging ⟦1⟧Artifact Spot⟦/1⟧s at the ⟦2⟧west side of Ginger Island⟦/2⟧ (10%)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Island Field Office"
+]
+},
+"8b7e9c6aa7": {
+"src": "⟦1⟧Inventory Slot #8⟦/1⟧ ⟦2/⟧ Set the keybind for selecting the eighth slot in the inventory and toolbar. ⟦3⟧Default 8⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Options"
+]
+},
+"8b7fa36063": {
+"src": "\"Let's be reasonable.\"",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Community Center"
+]
+},
+"8b839d0fbf": {
+"src": "⟦1/⟧ ⟦2⟧Crayfish⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Preserves Jar Productivity - Artisan",
+"Preserves Jar Productivity - Tiller"
+]
+},
+"8b8cd45dd9": {
+"src": "Mining Skill is increased by breaking rocks, ⟦1⟧panning⟦/1⟧, or by reading ⟦2⟧Mining Monthly⟦/2⟧ or the ⟦3⟧Book Of Stars⟦/3⟧. Each level adds +1 to ⟦4⟧Pickaxe⟦/4⟧ ⟦5⟧proficiency⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mining"
+]
+},
+"8b8f786e21": {
+"src": "⟦1⟧Bixite⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Magma Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.  It can also be dropped by ⟦5⟧Black Slimes⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Bixite"
+]
+},
+"8b90ae25e1": {
+"src": "At ⟦1⟧the Saloon⟦/1⟧, standing by red sofa in arcade.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Sebastian"
+]
+},
+"8b9244f1cd": {
+"src": "Spouses no longer stand around looking at rug-type furniture items. This fixes a case where a spouse might stare at a floor divider, which could cause them to block the player's way through a narrow hallway.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8b943b5d08": {
+"src": "Placing the Statue anywhere outdoors in ⟦1⟧Pelican Town⟦/1⟧ results in an additional secret.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Solid Gold Lewis"
+]
+},
+"8b94e4c594": {
+"src": "Must be between ⟦1⟧Fall⟦/1⟧ 21 and ⟦2⟧Winter⟦/2⟧ 20",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Fishing"
+]
+},
+"8b96c2c3a2": {
+"src": "Stardew Valley 1.37 for iOS was released on 27 November 2019.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"8b97ba460c": {
+"src": "Clicks",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Flute Block"
+]
+},
+"8b99392af7": {
+"src": "6am - 7am, 8:30am - 5pm",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Shop Schedules"
+]
+},
+"8b9b71cea1": {
+"src": "The type of honey is established the moment it is harvested. If a Bee House has produced flower honey, but the flower is harvested before the honey, the honey will become wild honey. Similarly, if a Bee House has produced flowerless wild honey, but the honey is harvested after a flower bloomed in range, the harvested honey will be flower honey.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Bee House"
+]
+},
+"8b9b9abc33": {
+"src": "The ⟦1⟧Chef Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"Gourmet Chef\" ⟦5⟧Achievement⟦/5⟧ (⟦6⟧cook⟦/6⟧ every recipe).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Chef Hat"
+]
+},
+"8b9dba1e36": {
+"src": "Grades of Hoe",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Hoes"
+]
+},
+"8ba3143e8a": {
+"src": "⟦1/⟧ ⟦2⟧Mariner⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Fishing/Skill"
+]
+},
+"8ba331320c": {
+"src": "The game now resends most missed achievements. For PlayStation/Xbox players, ⟦1/⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Achievements"
+]
+},
+"8ba39b0d13": {
+"src": "Added new enemies which appear in the difficult mines:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8ba5bd2f63": {
+"src": "Fairy Box",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Anvil"
+]
+},
+"8ba742b4d4": {
+"src": "Five Bone Fragments can be turned into ⟦1⟧Quality Fertilizer⟦/1⟧, ⟦2⟧Speed-Gro⟦/2⟧, ⟦3⟧Deluxe Speed-Gro⟦/3⟧, or ⟦4⟧Tree Fertilizer⟦/4⟧ in the ⟦5⟧Bone Mill⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Bone Fragment"
+]
+},
+"8ba9ad8adb": {
+"src": "Monsters, crates, and barrels in the Quarry Mine may randomly drop the same special items that can be found in the ⟦1⟧Skull Cavern⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Quarry Mine"
+]
+},
+"8bab31f526": {
+"src": "Announces 1.3 beta and explains how multiplayer works in Stardew Valley. ⟦1⟧(posted by Tom Coxon)⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"8bac3f464e": {
+"src": "Glacierfish can be placed in a ⟦1⟧Fish Pond⟦/1⟧. The pond capacity is 1 fish and this cannot be increased. The only possible output is Glacierfish ⟦2⟧Roe⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Glacierfish"
+]
+},
+"8bac9ed438": {
+"src": "Bombs can be ⟦1⟧crafted⟦/1⟧, or purchased from ⟦2⟧Dwarf⟦/2⟧:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Skull Cavern"
+]
+},
+"8bb1d41866": {
+"src": "Added slider to adjust toolbar size",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"8bb1f66527": {
+"src": "⟦1⟧Warp Totem: Desert⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 6,
+"pages": [
+"Crafting",
+"Deconstructor",
+"Desert Trader"
+]
+},
+"8bb23d231d": {
+"src": "⟦1⟧Blueberry Tart⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Dyeing",
+"Harvey",
+"Linus"
+]
+},
+"8bb4fb6d11": {
+"src": "Why do humans enjoy spicy food? It's counter-intuitive from a biological perspective.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Demetrius"
+]
+},
+"8bb5b31d60": {
+"src": "The Tomato may be randomly requested in ⟦1⟧Summer⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points. It will never be requested before the 8th day of the season.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Tomato"
+]
+},
+"8bb800eedb": {
+"src": "Walleye can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 3 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is yellow Walleye ⟦2⟧Roe⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Walleye"
+]
+},
+"8bb961f790": {
+"src": "Shown below are Evelyn's schedules prioritized highest to lowest. For example, if it is raining, that schedule overrides all others below it.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Evelyn"
+]
+},
+"8bbbb3f405": {
+"src": "Increased purchase price of wood, stone, ores, and coal in the year 2+. The gold received for selling them is unchanged.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History",
+"Version History"
+]
+},
+"8bbcaa32c8": {
+"src": "Is it just me, or does Abigail have an unhealthy interest in doom and gloom? Maybe I'm just too old to understand.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Caroline"
+]
+},
+"8bc0567721": {
+"src": "I hope Vincent’s not too lonely now that I’m gone… I kinda felt responsible for the little guy. But, life’s all about change… right? Kids need to learn that, eventually… Or else adulthood will destroy them.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"8bc354619e": {
+"src": "Fixed pathfinding issue with the secret fishing spot on the ⟦1⟧beach farm⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"8bc47e8555": {
+"src": "Petting a farm animal, ⟦1⟧milking⟦/1⟧ a ⟦2⟧cow⟦/2⟧ or ⟦3⟧goat⟦/3⟧, ⟦4⟧shearing⟦/4⟧ a ⟦5⟧sheep⟦/5⟧, or picking up an animal product inside a ⟦6⟧coop⟦/6⟧ gives 5 experience points each.  (Picking up ⟦7⟧Truffle⟦/7⟧s gives ⟦8⟧Foraging⟦/8⟧ experience rather than Farming experience.)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Farming"
+]
+},
+"8bc7481082": {
+"src": "Removing a Crystalarium that isn't ready for harvest will now drop the gem that was placed in it.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Crystalarium"
+]
+},
+"8bc8a06a76": {
+"src": "September 4, 2012",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"8bc909c79e": {
+"src": "Find every ⟦1⟧stardrop⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Achievements"
+]
+},
+"8bc9cac63b": {
+"src": "Maybe I should learn to play the ukelele. Abby on the congas and Sebastian on the steel drums... 'The Pelicans of Paradise'... What's the matter, you look worried.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"8bcce73b7c": {
+"src": "Rugs",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Furniture"
+]
+},
+"8bccfe51a0": {
+"src": "On Tuesdays and Thursdays I work at Harvey's clinic. He says he likes having me around in case his medical equipment goes haywire! Being a farmer must be pretty easy, huh?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Maru"
+]
+},
+"8bcd420cc3": {
+"src": "Fixed some events fading in after a scene change before they're fully ready, which caused issues like NPCs visibly warping into place or mid-fade flashes.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8bce359696": {
+"src": "Floor 10",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Volcano Dungeon"
+]
+},
+"8bd1048783": {
+"src": "Foraged in ⟦1⟧Desert⟦/1⟧; Indoor-only ⟦2⟧Crops⟦/2⟧, seeds purchased at ⟦3⟧Oasis⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Remixed Bundles"
+]
+},
+"8bd267c763": {
+"src": "⟦1/⟧⟦2/⟧⟦3⟧Note: Holds up to 240 pieces of ⟦4⟧Hay⟦/4⟧⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Copper Bar"
+]
+},
+"8bd3f5b08e": {
+"src": "⟦1⟧Ginger Island⟦/1⟧ Jungle",
+"vi": "",
+"status": "",
+"kind": "param:infobox.source",
+"n": 1,
+"pages": [
+"Mummified Frog"
+]
+},
+"8bd4b06fc1": {
+"src": "Survival Burger is not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Survival Burger"
+]
+},
+"8bd5e6b44e": {
+"src": "⟦1⟧See ⟦2⟧Multiplayer/Emotes⟦/2⟧⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Multiplayer"
+]
+},
+"8bd8b9e8da": {
+"src": "⟦1/⟧ ⟦2⟧\"Community Cleanup\"⟦/2⟧ Special Order",
+"vi": "",
+"status": "",
+"kind": "param:infobox seed.recipe",
+"n": 1,
+"pages": [
+"Fiber Seeds"
+]
+},
+"8bddfda5fe": {
+"src": "Radioactive Ore is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Turtleneck Sweater⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a green dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Radioactive Ore"
+]
+},
+"8be5096308": {
+"src": "Stardew Valley 1.4.5.144 for iOS was released on 9 March 2020.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"8be6040ab3": {
+"src": "The ⟦1⟧Retro Fireplace⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Retro Catalogue⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Retro Fireplace"
+]
+},
+"8be628202f": {
+"src": "Lewis: \"I'm proud of you, Leah! Events like this really breathe life into our little town!\"",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"8bea8f4de1": {
+"src": "≈0.012% chance from a ⟦1⟧Fishing Treasure Chest⟦/1⟧ after reaching ⟦2⟧fishing level 6⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Prismatic Shard"
+]
+},
+"8bf130808e": {
+"src": "Added ⟦1⟧Desert Festival⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, and ⟦3⟧SquidFest⟦/3⟧. Festivals have new dialogue and layouts on even years. ⟦4⟧Prize Ticket⟦/4⟧s can now be purchased or won from some festivals.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Festivals"
+]
+},
+"8bf1e3ef06": {
+"src": "⟦1⟧Cave Fly⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Combat"
+]
+},
+"8bf2f65423": {
+"src": "I guess... if I had some pants I might've gone outside today... but, nah.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Shane"
+]
+},
+"8bf4a5e61e": {
+"src": "Might want to do some fishing or mining today, huh?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"8bf8218292": {
+"src": "⟦1⟧Winter⟦/1⟧ is the fourth ⟦2⟧season⟦/2⟧ in ⟦3⟧Stardew Valley⟦/3⟧. It is followed by ⟦4⟧Spring⟦/4⟧ and preceded by ⟦5⟧Fall⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Winter"
+]
+},
+"8bf859ecea": {
+"src": "Fixed issue where ⟦1⟧the harder Mines⟦/1⟧ could become permanently enabled and unable to change back.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8bfc2c1da1": {
+"src": "To start a new world specifically for multiplayer:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Multiplayer"
+]
+}
+}

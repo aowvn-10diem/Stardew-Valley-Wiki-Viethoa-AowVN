@@ -1,0 +1,1663 @@
+{
+"2800a37070": {
+"src": "Added a new quest for Meadowlands farm, and The Giant Stump quest. Quantities requested are increased and more varied for Slay Monster quests. Added a rare Help Wanted quest from ⟦1⟧Emily⟦/1⟧ called \"Saying 'Hello'\". Help Wanted quests now show a tracker for progress. Added a small checkmark icon on special orders you've completed before (only on town special orders board). Any color ⟦2⟧slimes⟦/2⟧ may now be killed for the \"Initiation\" quest (not just green slimes). Introduced bug preventing ⟦3⟧Son of Crimsonfish⟦/3⟧ from being caught during the ⟦4⟧Night Market⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Quests"
+]
+},
+"2800fc61b4": {
+"src": "Instructions for installing the 1.2 Beta version on Steam and providing feedback. ⟦1⟧(posted by Molly Carroll)⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"2802fd0c22": {
+"src": "If the player is male, she responds, \"...Oh, <player name>. I thought you did, but I wasn't sure. ...I'll always remember this night.\" You kiss and the cutscene ends.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"2806f12f54": {
+"src": "Purchase from the ⟦1⟧Magic Shop Boat⟦/1⟧ at the ⟦2⟧Night Market⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Hats"
+]
+},
+"28076d3f66": {
+"src": "0.16% (in ⟦1⟧Summer⟦/1⟧)⟦2/⟧0.05% (in ⟦3⟧Winter⟦/3⟧)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Mystery Box"
+]
+},
+"28083e3f9b": {
+"src": "Enter Elliott's cabin when he's there.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.trigger",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"2809d2dc63": {
+"src": "Strawberry is not used in any recipes.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Strawberry"
+]
+},
+"2809e5ce7c": {
+"src": "Players that could have missed increases to their max health, crafting recipes due to skipping combat skill levels will now earn them on level load.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"280b8be77d": {
+"src": "The ⟦1⟧Wizard Study⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Wizard Study"
+]
+},
+"280cb48d0a": {
+"src": "⟦1/⟧⟦2/⟧ (other)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Red Mushroom"
+]
+},
+"280cfd1a5b": {
+"src": "Parents",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"280e3d8852": {
+"src": "Player Limit",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Multiplayer"
+]
+},
+"2810c10567": {
+"src": "Wow, this is great! I'm really starting to enjoy life on the farm, [Player]. This is the life I've always dreamed of.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"2813b810ce": {
+"src": "The ⟦1⟧Island Trader⟦/1⟧ sells 1 ⟦2⟧'Volcano' Photo⟦/2⟧ for 5 ⟦3⟧Mango⟦/3⟧es.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Days of the Week"
+]
+},
+"2814d9a460": {
+"src": "Golden Eggs can be used to make the following ⟦1⟧Artisan Goods⟦/1⟧. Note that golden eggs always produce three gold-quality ⟦2⟧Mayonnaise⟦/2⟧ when processed, regardless of the input quality.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Golden Egg"
+]
+},
+"2815b62327": {
+"src": "⟦1⟧8+ hearts⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Sebastian"
+]
+},
+"28160da7d0": {
+"src": "Mead can be placed inside a ⟦1⟧Cask⟦/1⟧ to age from normal quality to silver, gold, and eventually iridium quality. Iridium quality doubles the base sell price of Mead.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mead"
+]
+},
+"2816890cb3": {
+"src": "Jodi's to blame... she should've known better",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Kent"
+]
+},
+"281697dbfc": {
+"src": "8:00am to 6:00pm",
+"vi": "",
+"status": "",
+"kind": "param:infobox location.openhours",
+"n": 1,
+"pages": [
+"Museum"
+]
+},
+"2819467348": {
+"src": "A hint about how to obtain the Galaxy Sword can be found by reading the ⟦1⟧Dwarvish headstone⟦/1⟧ in the ⟦2⟧Graveyard⟦/2⟧. The hint will be in Dwarvish until the player obtains the ⟦3⟧Dwarvish Translation Guide⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Galaxy Sword"
+]
+},
+"281981bacd": {
+"src": "Stands by one of the villager shops.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Lewis"
+]
+},
+"282492e0ac": {
+"src": "After reaching 3 hearts with Krobus, he will send you a recipe in the mail.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Krobus"
+]
+},
+"2827cb067b": {
+"src": "In Crab Pots",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Targeted Bait"
+]
+},
+"2828b0bb9e": {
+"src": "⟦1⟧The Alleyway Buffet⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Books",
+"Dyeing",
+"Linus"
+]
+},
+"282a55ddcf": {
+"src": "⟦1/⟧⟦2/⟧Linus thanks the player and adds that he was worried the player would ask him to move on to ⟦3⟧the Farm⟦/3⟧. He says that he appreciates the player's respect for his chosen way of life.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Linus"
+]
+},
+"282a658ef0": {
+"src": "It's old and faded...",
+"vi": "",
+"status": "",
+"kind": "param:quote.1",
+"n": 1,
+"pages": [
+"Graveyard"
+]
+},
+"282edea92d": {
+"src": "Fixed bug where an entire stack of Duck Mayonnaise would be consumed when interacting with the purple box.  Added Korean display name to data files.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"??Pinky Lemon??"
+]
+},
+"283101a537": {
+"src": "The ⟦1⟧Flower Dance⟦/1⟧ increases friendship by 250 points (one heart) with the player's dance partner.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"283170a12e": {
+"src": "5 of Any ⟦1/⟧ (except ⟦2⟧Red Mushroom⟦/2⟧)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Dehydrator"
+]
+},
+"2831d36ebb": {
+"src": "The ⟦1⟧Luau⟦/1⟧ can increase or decrease friendship points with all villagers except ⟦2⟧Sandy⟦/2⟧, the ⟦3⟧Wizard⟦/3⟧, ⟦4⟧Krobus⟦/4⟧, and the ⟦5⟧Dwarf⟦/5⟧. This depends on the ingredient that was added to the soup.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"2832cc1287": {
+"src": "The Prize Machine now consumes the ⟦1⟧Prize Ticket⟦/1⟧ when the reward is obtained, rather than when the button is pressed.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Mayor's Manor"
+]
+},
+"2833c70602": {
+"src": "She can usually be found in her home's kitchen or tending to the gardens in the center of town.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Evelyn"
+]
+},
+"2836df7355": {
+"src": "Fixed toolbar drawn behind the time/money box.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"2837afdb3a": {
+"src": "Placing a single Mini-Obelisk on the farm is permitted, but no transportation is enabled without a second one.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mini-Obelisk"
+]
+},
+"28380ff5aa": {
+"src": "Fixed bug where Leah's Cottage music would continue playing after leaving the building.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Leah's Cottage"
+]
+},
+"2839f77f20": {
+"src": "Fixed ⟦1⟧tea saplings⟦/1⟧ not being placeable on certain tiles on the farm.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"283c13b582": {
+"src": "Dwarvish Safety Manual is not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Dwarvish Safety Manual"
+]
+},
+"283c921aaa": {
+"src": "Fixed bug allowing ⟦1⟧Legendary Fish⟦/1⟧ to be hooked with the ⟦2⟧Training Rod⟦/2⟧. Legendary Fish ⟦3⟧Roe⟦/3⟧ now obtainable by the power from the ⟦4⟧Jewels Of The Sea⟦/4⟧ book. Can now obtain multiple Crimsonfish per player using ⟦5⟧Challenge Bait⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Crimsonfish"
+]
+},
+"2841b22958": {
+"src": "Fixed inability to cancel moving a building",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"28426babbf": {
+"src": "To open the Community Center, the player must enter Pelican Town from the ⟦1⟧Bus Stop⟦/1⟧ on a day when it is not raining, from Spring 5th onward, between 8:00 am and 1:00 pm.  Entering town from another direction, at another time, or on a rainy day, will not trigger the cutscene. In multiplayer, the host must trigger the cutscene.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Community Center"
+]
+},
+"2842c28318": {
+"src": "Omni Geode is not used in any ⟦1⟧bundles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Omni Geode"
+]
+},
+"2844b6c8aa": {
+"src": "⟦1/⟧ ⟦2⟧Gus⟦/2⟧ 5-Heart Event",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Crafting"
+]
+},
+"2844caaf08": {
+"src": "26 ⟦1⟧Farming XP⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox.xp",
+"n": 1,
+"pages": [
+"Rhubarb"
+]
+},
+"2846b99de7": {
+"src": "⟦1⟧\"Saying 'Hello'\"⟦/1⟧: A rare quest that appears on the \"Help Wanted\" board after completing the ⟦2⟧\"Introductions\"⟦/2⟧ quest. Emily will ask you to say 'Hi' to everyone in town. (This excludes the ⟦3⟧Dwarf⟦/3⟧, ⟦4⟧Kent⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Leo⟦/6⟧, ⟦7⟧Sandy⟦/7⟧, and the ⟦8⟧Wizard⟦/8⟧.) The reward is 100 ⟦9⟧friendship⟦/9⟧ points with everyone.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Emily"
+]
+},
+"2846cb48e9": {
+"src": "The Anchovy can be found in the ocean.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Anchovy"
+]
+},
+"2847403459": {
+"src": "The crane is positioned using 2 movements.  The first movement is horizontal, and places the crane (right-arrow on keyboard).  The second movement is vertical, and drops the crane (down-arrow on keyboard).  Once the down-arrow button is released, the crane will drop to the position of its shadow.  When the crane reaches its shadow, it will stop and grab any prize at that location.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Movie Theater"
+]
+},
+"28488155ee": {
+"src": "⟦1⟧If the player marries Emily⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"2849071296": {
+"src": "⟦1⟧The first time a ⟦2⟧melon⟦/2⟧ is ready to harvest⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Lewis"
+]
+},
+"28490f67bd": {
+"src": "White Gi",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"284af3e888": {
+"src": "Weather",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 12,
+"pages": [
+"Cooking",
+"Fall",
+"Fish"
+]
+},
+"284def4406": {
+"src": "The ⟦1⟧Greenhouse⟦/1⟧ is a building present on the farm from the start. It is initially in a state of disrepair, making it unusable. It can be repaired by completing the ⟦2⟧Pantry Bundles⟦/2⟧ for the ⟦3⟧Community Center⟦/3⟧ or by purchasing \"Greenhouse\" from the ⟦4⟧Joja Community Development Form⟦/4⟧ for ⟦5/⟧. Once repaired, it can be moved by talking to ⟦6⟧Robin⟦/6⟧ at the ⟦7⟧Carpenter's Shop⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Greenhouse"
+]
+},
+"2850dc6033": {
+"src": "⟦1⟧Sundays when the townsfolk are using the altar room⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Caroline"
+]
+},
+"28526990d4": {
+"src": "2 ⟦1⟧Green Algae⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Carp",
+"Fish Pond"
+]
+},
+"2852b0247b": {
+"src": "Fixed map tilesheet crash in some cases when playing split-screen mode with mods.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"285468e436": {
+"src": "I felt like I had no direction in life before I met you. Now I have exactly what I want.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"2857cb9ac1": {
+"src": "I actually like the cold weather. It just gives me an excuse to get cozy!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"28582e70f2": {
+"src": "⟦1⟧Darts⟦/1⟧ is a minigame available in the ⟦2⟧Pirate Cove⟦/2⟧ when Pirates are present, which is during even, non-rainy days after 8 PM. A ⟦3⟧Golden Walnut⟦/3⟧ is awarded for winning the game the first 3 times. Winning the game for the 4th time and beyond grants no reward. The pirate who challenges the player to darts can be found near the top right corner of the Pirate Cove.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Darts"
+]
+},
+"2858cac376": {
+"src": "A star-shaped shortbread cookie with rainbow sprinkles.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Movie Theater"
+]
+},
+"285a52b1c6": {
+"src": "If you're depressed, everything seems stupid. But if you're feeling positive, then even the most mundane things will make you happy. How do you stay positive long term? I have no idea. ...Maybe I'll figure it out some day.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"285a989007": {
+"src": "Fried Egg Shirt",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"285af71971": {
+"src": "\"To Pelican Town!\"",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"285c9d66e2": {
+"src": "The ⟦1⟧Statue Of True Perfection⟦/1⟧ is a piece of ⟦2⟧Furniture⟦/2⟧ obtained by interacting with the ⟦3⟧Perfection Tracker⟦/3⟧ inside ⟦4⟧Qi's Walnut Room⟦/4⟧ on ⟦5⟧Ginger Island⟦/5⟧ after reaching 100% ⟦6⟧Perfection⟦/6⟧. It produces one ⟦7⟧Prismatic Shard⟦/7⟧ every day.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Statue Of True Perfection"
+]
+},
+"285d68a66b": {
+"src": "Removed ability to change pet appearance; instead, pets are removed via ⟦1⟧Butterfly Powder⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"The Shrine of Illusions"
+]
+},
+"285e2a817b": {
+"src": "A random one of the first 56 flooring types is sold at ⟦1⟧Pierre's General Store⟦/1⟧ for ⟦2/⟧.⟦3/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Flooring"
+]
+},
+"285ec850c1": {
+"src": "Troubleshooting",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Saves"
+]
+},
+"285f239b47": {
+"src": "It's speckled with rainbow flecks!",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"2860649de6": {
+"src": "⟦1⟧Fireworks⟦/1⟧ may refer to:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fireworks"
+]
+},
+"2860938ecb": {
+"src": "Prize Tickets",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"286170e946": {
+"src": "Shrimp + Uncomfortably Hot Sauce",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Fishing",
+"Speed"
+]
+},
+"2862058616": {
+"src": "There is a ⟦1⟧Lost Book⟦/1⟧ about this game titled ⟦2⟧⟦3⟧Journey of the Prairie King -- The Smash Hit Video Game!⟦/3⟧⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Journey of the Prairie King"
+]
+},
+"28623e71ee": {
+"src": "The special requirements necessary to hook a Glacierfish are:⟦1/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Glacierfish"
+]
+},
+"2862e0f72a": {
+"src": "⟦1/⟧ ⟦2⟧Fall⟦/2⟧, Y1",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Movie Theater"
+]
+},
+"2862fc5407": {
+"src": "Heads home from the Saloon to sleep.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Demetrius"
+]
+},
+"28637c3eb4": {
+"src": "⟦1⟧Dust Sprite⟦/1⟧s",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"28659c2263": {
+"src": "Returns home for the night.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Alex"
+]
+},
+"28662d5d0d": {
+"src": "Miner's Treat is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧. It can also serve as a red dye color at the dye pots at ⟦3⟧Emily⟦/3⟧'s and ⟦4⟧Haley⟦/4⟧'s house, ⟦5⟧2 Willow Lane⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Miner's Treat"
+]
+},
+"28688d5e12": {
+"src": "The ⟦1⟧Big Red Cane⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ that can be purchased from the Decoration Boat at the ⟦3⟧Night Market⟦/3⟧ for ⟦4/⟧. It can also be won from the Crane Game inside the ⟦5⟧Movie Theater⟦/5⟧, during ⟦6/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Big Red Cane"
+]
+},
+"286b25ad69": {
+"src": "Maru likes gems. She uses them in her inventions. So how are you and Maru getting along?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Robin"
+]
+},
+"286e721a18": {
+"src": "Trivia",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 187,
+"pages": [
+"'Red Eagle'",
+"'Wumbus'",
+"Abby's Planchette"
+]
+},
+"287026e0f7": {
+"src": "Added new ⟦1⟧quest items⟦/1⟧:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"2871e38c1d": {
+"src": "December 2, 2019",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"287428083c": {
+"src": "I'm thankful for my guitar and my skateboard. Oh, and my family I guess.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"28747e98dc": {
+"src": "⟦1/⟧ Apple Slices⟦2/⟧⟦3/⟧ Cappuccino Mousse Cake⟦4/⟧⟦5/⟧ Chocolate Popcorn⟦6/⟧⟦7/⟧ Cotton Candy⟦8/⟧⟦9/⟧ Ice Cream Sandwich⟦10/⟧⟦11/⟧ Jawbreaker⟦12/⟧⟦13/⟧ Personal Pizza⟦14/⟧⟦15/⟧ Rock Candy⟦16/⟧⟦17/⟧ Salmon Burger⟦18/⟧⟦19/⟧ Star Cookie",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Jas"
+]
+},
+"2874888116": {
+"src": "At any ⟦1⟧friendship⟦/1⟧ level greater than zero friendship points, you may receive a gift in the mail from Kent.  The chance of receiving a gift in the mail increases as your friendship with Kent increases.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Kent"
+]
+},
+"2875f545e5": {
+"src": "Do you ever wonder what it's like to be a different person?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"2876292d83": {
+"src": "⟦1⟧Iron Edge⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Defense",
+"Speed",
+"Weapons"
+]
+},
+"2879858f4e": {
+"src": "It's not a good time of year for a diet...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Jodi"
+]
+},
+"287de2c726": {
+"src": "Up to 5 Golden Walnuts can be obtained by breaking rocks.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Golden Walnut",
+"Volcano Dungeon"
+]
+},
+"287dfab08b": {
+"src": "⟦1/⟧⟦2⟧Although Evelyn does not attend the Feast, she has dialogue scripted in underlying data files.⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Evelyn"
+]
+},
+"28817751ca": {
+"src": "⟦1⟧(asked to be dance partner, married.)⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Emily",
+"Harvey"
+]
+},
+"2882c46711": {
+"src": "⟦1⟧Secret Woods⟦/1⟧ (⟦2⟧Spring⟦/2⟧ ⟦3/⟧ ⟦4⟧Fall⟦/4⟧)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Cave"
+]
+},
+"2883f7b601": {
+"src": "Added custom gift reactions. Added winter portraits.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Clint",
+"George",
+"Jodi"
+]
+},
+"28856ba726": {
+"src": "Genie Pants",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"288581e4f2": {
+"src": "⟦1⟧Walleye⟦/1⟧...... 12:00pm-2:00am, rainy days, river, lake",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Fishing Information Broadcasting Service"
+]
+},
+"2885d5c698": {
+"src": "Purple shorts no longer show a chat message when placed into the Luau soup.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"2887095376": {
+"src": "Fixed flying monsters not being draw above things on the farm & volcano.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"288ccf5f5b": {
+"src": "A ⟦1⟧Pressure Nozzle⟦/1⟧ is a sprinkler upgrade that increases the watering range of ⟦2⟧Sprinklers⟦/2⟧.  The range is increased to:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Pressure Nozzle"
+]
+},
+"288db76493": {
+"src": "⟦1⟧Quartz⟦/1⟧ is a ⟦2⟧Mineral⟦/2⟧ that can be found by foraging in ⟦3⟧The Mines⟦/3⟧ or ⟦4⟧Quarry Mine⟦/4⟧ and in ⟦5⟧Skull Cavern⟦/5⟧. It can also occasionally be found in ⟦6⟧Garbage Can⟦/6⟧s.  ⟦7⟧Stone Golem⟦/7⟧s have a 10% chance to drop Quartz when slain.  A ⟦8⟧Ghostfish⟦/8⟧ ⟦9⟧Fish Pond⟦/9⟧ may produce 1 Quartz when the population reaches 3, and 3 Quartz when the population reaches 9.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Quartz"
+]
+},
+"288e7fc116": {
+"src": "Special Order quest added. Can now be caught on ⟦1⟧Ginger Island⟦/1⟧ during any season on Island West (ocean), South, Southeast, and in the ⟦2⟧Pirate Cove⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Flounder"
+]
+},
+"288fcf6a07": {
+"src": "Kill 200 ⟦1⟧Bats⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Adventurer's Guild"
+]
+},
+"2890539e90": {
+"src": "I already gave [child] and [child] their chocolate cereal. They were screaming!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"289536be72": {
+"src": "⟦1/⟧ ⟦2⟧Lumberjack⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Foraging/Skill"
+]
+},
+"2896e4fff7": {
+"src": "Make sure and diversify your harvests this fall, my dear. Or just grow cranberries... It's really up to you. What do I know?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Harvey"
+]
+},
+"28971dbc6b": {
+"src": "⟦1/⟧ ⟦2⟧Diamond⟦/2⟧ Node",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quarry"
+]
+},
+"289867ba8c": {
+"src": "⟦1⟧After purchasing all ⟦2⟧Vault Bundles⟦/2⟧:⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Garbage Can"
+]
+},
+"2898ce14de": {
+"src": "Grapes use a trellis, and continue to produce after maturity.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"289922cce7": {
+"src": "Note that all Hoes use the same energy (2 points at Farming Level 0, and 1 point at Farming Level 10), whether powered-up or used to till one tile of soil.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Skills"
+]
+},
+"289a338a41": {
+"src": "While you cannot typically place tea bushes outside the farm, you can place ⟦1⟧Garden Pot⟦/1⟧s and then place tea bushes into them. They will grow and bear leaves as usual, and of course don't need watering.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Tea Bush"
+]
+},
+"289dc51dfc": {
+"src": "The ⟦1⟧Snowy Rug⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Furniture Catalogue⟦/3⟧ for ⟦4/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Snowy Rug"
+]
+},
+"289e768859": {
+"src": "⟦1⟧The Mines⟦/1⟧ floor 80 chest reward (remixed mine rewards only)⟦2/⟧⟦3⟧The Mines⟦/3⟧ (Floors 61-79, 101-119)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Weapons"
+]
+},
+"289ed661ab": {
+"src": "Irrigated: ⟦1/⟧⟦2/⟧⟦3/⟧Unirrigated: ⟦4/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Spring"
+]
+},
+"28a0992af8": {
+"src": "Weeds spawned by green rain do so non-destructively and disappear the next day.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Weather"
+]
+},
+"28a0db0733": {
+"src": "The ⟦1⟧Modern Lamp⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that provides light at night.  It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Modern Lamp"
+]
+},
+"28a8ade85c": {
+"src": "Reduced sell price from ⟦1/⟧ to ⟦2/⟧. Added as possible prize from ⟦3⟧Mystery Box⟦/3⟧es and ⟦4⟧Golden Mystery Box⟦/4⟧es.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Life Elixir"
+]
+},
+"28ac167b5a": {
+"src": "⟦1/⟧ River Fish Bundle",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Bundles",
+"Remixed Bundles"
+]
+},
+"28ae0a2b29": {
+"src": "Wilderness Golems can also spawn on other farm layouts provided the player has given a ⟦1⟧Strange Bun⟦/1⟧ to the Dark Shrine of Night Terrors in the ⟦2⟧Witch's Hut⟦/2⟧, or chosen the ⟦3⟧Advanced Option⟦/3⟧ \"Spawn monsters on the farm\" at new game creation.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Wilderness Golem"
+]
+},
+"28aedf6f1b": {
+"src": "It's simpler to be friends with the trees. They don't have much to say.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"28b014d093": {
+"src": "Price reduced from ⟦1/⟧ to ⟦2/⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Workbench"
+]
+},
+"28b196ed85": {
+"src": "Wheat Flour is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧ ⟦3⟧Warm Flannel Shirt⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Wheat Flour"
+]
+},
+"28b5e92419": {
+"src": "No Profession",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Animal Products Profitability",
+"Fish",
+"Quality Fertilizer"
+]
+},
+"28b620aa73": {
+"src": "\"I'm just happy you're still here.\"",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Shane"
+]
+},
+"28b625c4c7": {
+"src": "Stingrays can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 4 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing two quests. The primary output is dark brown Stingray ⟦2⟧Roe⟦/2⟧, but more valuable items are possible starting at population 4.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Stingray"
+]
+},
+"28b7787ee4": {
+"src": "Wow, thanks for the [item]!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Fish Pond"
+]
+},
+"28bb36fa63": {
+"src": "\"I don't really want this in the house\"",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"28bc7de833": {
+"src": "Fixed farmers who are knocked out while holding an item not properly showing the knocked-out animation.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"28bcfe8507": {
+"src": "The ⟦1⟧Radioactive Carp⟦/1⟧ is one of the five ⟦2⟧Legendary Fish⟦/2⟧ that must be caught for ⟦3⟧Mr. Qi⟦/3⟧'s ⟦4⟧Extended Family Quest⟦/4⟧.  It has the same sell price, healing effect, location, and chance of hooking as the ⟦5⟧Mutant Carp⟦/5⟧. It can only be caught when the quest is active, but more than one can be caught per quest.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Radioactive Carp"
+]
+},
+"28c1e7c678": {
+"src": "1 hidden tillable tile near the Parrot Express",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Ginger Island"
+]
+},
+"28c1e8830a": {
+"src": "Complete Breakfast! Last week I taught you how to make ⟦1⟧hashbrowns⟦/1⟧. This week I'll show you how to combine them with other ingredients to create a hearty complete breakfast. This meal will really fill you up and give you the energy you need to get in a hard day's work.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Queen of Sauce"
+]
+},
+"28c3be2037": {
+"src": "Each can be affected in a variety of ways.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Speed"
+]
+},
+"28c51d723f": {
+"src": "Tex: Gordy, tell me your best fisherman's story.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Lost Books"
+]
+},
+"28ca719d84": {
+"src": "When bubbles spawn in an awkward location, it is sometimes necessary to angle the cast to get the bobber to land in them. Some bubble spots are completely unreachable.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fishing"
+]
+},
+"28cb1f3030": {
+"src": "Community Upgrades",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Carpenter's Shop"
+]
+},
+"28ce468ea3": {
+"src": "Can now be found in ⟦1⟧artifact spots⟦/1⟧ on ⟦2⟧Ginger Island⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Wild Bait"
+]
+},
+"28ce90abdb": {
+"src": "The ⟦1⟧Quarry Mine⟦/1⟧ cave entrance is located on the west edge of the ⟦2⟧Quarry⟦/2⟧, north of the bridge, outside and not located in ⟦3⟧The Mines⟦/3⟧. Inside the cave is a ladder that goes down to the mine. The mine itself consists of one long floor.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Quarry Mine"
+]
+},
+"28cf1f0f18": {
+"src": "⟦1⟧Sugar⟦/1⟧ is a ⟦2⟧cooking⟦/2⟧ ingredient that can be used in a variety of recipes. It can be purchased year round from ⟦3⟧Pierre's General Store⟦/3⟧ for ⟦4/⟧ or from ⟦5⟧JojaMart⟦/5⟧ for ⟦6/⟧. 4-7 Sugar may occasionally be found in ⟦7⟧Supply Crate⟦/7⟧s on the ⟦8⟧Beach Farm⟦/8⟧ provided the player has upgraded the ⟦9⟧Farmhouse⟦/9⟧ at least once.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Sugar"
+]
+},
+"28d6411277": {
+"src": "Dark Striped Shirt",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"28d98db9ad": {
+"src": "December 13, 2019",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"28da0bdbc5": {
+"src": "The region of the lake near the large submerged log meets this requirement, as suggested in ⟦1⟧⟦2⟧Secrets of the Legendary Fish⟦/2⟧⟦/1⟧. However, there are other locations in the lake that also work.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Legend"
+]
+},
+"28dd400296": {
+"src": "The ⟦1⟧Prehistoric Skull⟦/1⟧ is an ⟦2⟧Artifact⟦/2⟧ that can be found by digging up an ⟦3⟧Artifact Spot⟦/3⟧ in ⟦4⟧the Mountain⟦/4⟧s, mining a ⟦5⟧Bone Node⟦/5⟧, or defeating a ⟦6⟧Haunted Skull⟦/6⟧. It can also be gifted by a ⟦7⟧pet⟦/7⟧ dog with max ⟦8⟧friendship⟦/8⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Prehistoric Skull"
+]
+},
+"28ddf9c798": {
+"src": "⟦1/⟧ ⟦2⟧Salmon⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Preserves Jar Productivity"
+]
+},
+"28de3a9b7d": {
+"src": "Cauliflower is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ with ⟦2⟧Cloth⟦/2⟧ in the feed to create a dyeable ⟦3/⟧. It is a white dye when used in the spool of the Sewing Machine with a dyeable clothing item in the feed.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Cauliflower"
+]
+},
+"28e0828406": {
+"src": "All ⟦1⟧Fruit⟦/1⟧ ⟦2⟧(except ⟦3⟧Spice Berry⟦/3⟧)⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"List of All Gifts"
+]
+},
+"28e24801ee": {
+"src": "The Magic Quiver is a random type when dropped, and it can be changed to any of four possible types if re-forged on an ⟦1⟧Anvil⟦/1⟧. The generation rates listed below are the chances to obtain each particular type.⟦2/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Magic Quiver"
+]
+},
+"28e2597738": {
+"src": "⟦1⟧Approximate g/day⟦/1⟧ = ⟦2/⟧ ⟦3⟧⟦4/⟧]⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 6,
+"pages": [
+"Keg Productivity",
+"Keg Productivity - Artisan",
+"Keg Productivity - Tiller"
+]
+},
+"28e4d486d9": {
+"src": "Recipes for cooking and crafting are obtained individually, though of course players can help each other out.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Multiplayer"
+]
+},
+"28e5d250a4": {
+"src": "⟦1/⟧ ⟦2/⟧ ⟦3⟧Warp Totem: Farm⟦/3⟧<p>⟦4/⟧ ⟦5⟧Tent Kit⟦/5⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Foraging/Skill"
+]
+},
+"28e60d1ee1": {
+"src": "In the ⟦1⟧Options⟦/1⟧ menu, checking the box next to \"Show Advanced Crafting Information\" will show how many items the player has crafted.  Alternatively, users with access to their ⟦2⟧saved game files⟦/2⟧ may find the \"Stardew Checkup\" utility helpful for tracking their Crafting achievement progress.  The utility is located at:  ⟦3/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Crafting"
+]
+},
+"28e8d8d2ae": {
+"src": "⟦1⟧After catching the ⟦2⟧Glacierfish⟦/2⟧⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Willy"
+]
+},
+"28e9532b40": {
+"src": "⟦1⟧'Little Buddies'⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Junimo Catalogue"
+]
+},
+"28eb20c9b4": {
+"src": "⟦1⟧Skeletal Tail⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Artifacts",
+"Dyeing"
+]
+},
+"28ec11653e": {
+"src": "⟦1⟧Prize Ticket⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Dyeing",
+"Stardew Valley Fair"
+]
+},
+"28ee81d2a6": {
+"src": "Fixed some things being less random than intended.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Version History"
+]
+},
+"28eec095c4": {
+"src": "An ⟦1⟧Ice Pip⟦/1⟧ or ⟦2⟧Stonefish⟦/2⟧ ⟦3⟧Fish Pond⟦/3⟧ may produce a Diamond when the population of the pond reaches 9.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Diamond"
+]
+},
+"28f148e130": {
+"src": "10 from ⟦1⟧Mystery Box⟦/1⟧es (≈5.9% chance)⟦2/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mixed Flower Seeds"
+]
+},
+"28f28dde20": {
+"src": "I seek an extremely rare and powerful goop, known as 'ectoplasm'. It can be found in the remains of slain ghosts. -M. Rasmodius",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"28f2d5f3df": {
+"src": "Unlike Secret Notes, Journal Scraps are always found in order (⟦1⟧i.e.,⟦/1⟧ the first journal scrap found will always be Journal Scrap #1, the second Journal Scrap #2, etc.).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Journal Scraps"
+]
+},
+"28f4af7b2f": {
+"src": "⟦1/⟧ Farming Skill",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Farming"
+]
+},
+"28f4fe52cf": {
+"src": "Increases invincibility time after taking damage by 0.4 seconds.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Rings"
+]
+},
+"28f6ef3b77": {
+"src": "⟦1⟧Forageable⟦/1⟧ items that had not been picked up disappear overnight between Saturday and Sunday, and new forageables spawn at triple the normal rate.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Days of the Week"
+]
+},
+"28f9ed8352": {
+"src": "The Auto-Petter will prevent animals from losing ⟦1⟧Friendship⟦/1⟧ or Mood due to lack of petting and animals will gain approximately the same Mood boost compared to manually petting. However, they will only gain 8 Friendship points (just over half of the normal amount of Friendship points) from petting this way. They will gain 15 Friendship points if they are also manually petted, exactly the same as the normal amount of Friendship points. Mood gains from an autopetter stacks with manual.⟦2/⟧ Mood gain from an autopetter is not affected by the ⟦3⟧Coopmaster or Shepherd Professions⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Auto-Petter"
+]
+},
+"28fe024784": {
+"src": "Wakes up for the day.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Vincent"
+]
+},
+"28fe6be766": {
+"src": "Daily Luck Effects",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Luck"
+]
+},
+"28ff574224": {
+"src": "⟦1⟧Jewels Of The Sea⟦/1⟧ is a power ⟦2⟧book⟦/2⟧ that can be obtained from ⟦3⟧Fishing Treasure Chests⟦/3⟧ after reaching ⟦4⟧Fishing level 5⟦/4⟧. The chance for a treasure chest to contain the book starts at 2% and increases by 0.1% for each treasure chest opened until it is obtained. Then the chance stays at 2.1% permanently. It cannot appear until the player has opened at least 3 fishing treasure chests.⟦5/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Jewels Of The Sea"
+]
+},
+"28ff9d0502": {
+"src": "Kissing your spouse will remove ⟦1⟧exhaustion⟦/1⟧ from your energy bar.  This works only with the first kiss of the day, when a heart appears over your heads.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Marriage"
+]
+}
+}

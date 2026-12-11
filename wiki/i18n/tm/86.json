@@ -1,0 +1,1383 @@
+{
+"860006b4a4": {
+"src": "It's also possible to completely fill the cellar with Casks. This requires 189 casks, made of 156 ⟦1⟧Hardwood⟦/1⟧ and 3120 ⟦2⟧Wood⟦/2⟧. In order to use all 189 casks, the player must fill the casks all at once, placing additional casks while moving towards the exit. In order to harvest the finished product, the player must reverse the process, removing empty casks while carving a path to the furthest ones. This can be time-consuming, so it may be a desirable option for only the most valuable products (⟦3⟧e.g.,⟦/3⟧ ⟦4⟧Starfruit⟦/4⟧ or ⟦5⟧Ancient Fruit⟦/5⟧ wine).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Cask"
+]
+},
+"86009cf9dd": {
+"src": "Leaves home to walk to his old room.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"86018a6795": {
+"src": "Depends on ammo used",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Weapons"
+]
+},
+"86051239f9": {
+"src": "Quotes⟦1/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Telephone"
+]
+},
+"860689d16a": {
+"src": "1 ⟦1⟧Trash⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Fish Pond"
+]
+},
+"860803387a": {
+"src": "Fixed inedible ingredients being poisonous after turning into ⟦1⟧jelly or pickles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"860844d28b": {
+"src": "⟦1⟧Large Egg⟦/1⟧⟦2/⟧⟦3⟧Large Brown Egg⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Chicken"
+]
+},
+"860a943e28": {
+"src": "Found above his bed.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Yoba"
+]
+},
+"860b412b3a": {
+"src": "Fixed various cases where values weren't correctly synced between players.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"860e3f74ae": {
+"src": "Do you want something in return?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"George"
+]
+},
+"861061dd3d": {
+"src": "Obtained from chopping ⟦1⟧trees⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Books"
+]
+},
+"86106d521e": {
+"src": "Brown Earth, ⟦1⟧Weeds⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"The Mines"
+]
+},
+"8611c7120c": {
+"src": "At ⟦1⟧home⟦/1⟧, standing in front of the sink in his kitchen.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Demetrius"
+]
+},
+"86133fb618": {
+"src": "I feel inspired today... I think I'll do some writing.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"86144ce85d": {
+"src": "I love the way everything looks when it's covered with fresh snow.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"861803ece7": {
+"src": "I'm glad you're feeling hopeful",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Pam"
+]
+},
+"8619aa631d": {
+"src": "You've reached Clint's answering machine. I'm not available right now... My business hours are from 9AM to 4PM. *beep*",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Telephone"
+]
+},
+"8619eef96e": {
+"src": "Item Spotlight: ⟦1⟧Recycling Machine⟦/1⟧. Have you been catching a lot of junk while fishing? It's all too common in this day and age. Well, with a recycling machine you can turn those items into something useful. Just place your trash items into the machine and let it do its thing. Each type of trash produces different kinds of items.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Livin' Off The Land"
+]
+},
+"861ef3f13a": {
+"src": "Two Monster Compendiums can be traded to the ⟦1⟧Bookseller⟦/1⟧ for either 1 ⟦2⟧Slime Egg-Press⟦/2⟧ or 1 ⟦3⟧Slime Incubator⟦/3⟧, provided the player has already obtained the power from this book.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Monster Compendium"
+]
+},
+"861fb9a548": {
+"src": "Hotbar (quick-access items)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Inventory"
+]
+},
+"862d618395": {
+"src": "For long days in the fields.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"862ee3ba64": {
+"src": "Abby's always had a strange interest in the occult. I'm not sure where she gets it from...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Caroline"
+]
+},
+"863630e01f": {
+"src": "The special requirements necessary to hook a Legend are:⟦1/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Legend"
+]
+},
+"86376f0f18": {
+"src": "The immovable dressers found in Farmhands’ cabins have been removed.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"863a6987d7": {
+"src": "Attack the Magma Duggy once when it appears from behind, then keep moving. This prevents it from appearing directly under you and dealing unavoidable damage. Standing on the edge of a dirt patch and quickly stepping into the dirt and back to bait a duggy out is another good strategy to kill them. Damage can be negated by blocking with a sword.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Magma Duggy"
+]
+},
+"863e676970": {
+"src": "+ Late to Bed Penalty",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Energy"
+]
+},
+"863eb836f2": {
+"src": "Added the possibility to be found in the chest on floor 10 of the Mines with \"remixed\" mine rewards.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Work Boots"
+]
+},
+"86404918a8": {
+"src": "25 new hats.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"8640bbd01e": {
+"src": "⟦1⟧Bone Fragment⟦/1⟧ added. Skeletons now have a 4% chance of dropping ⟦2⟧Bone Sword⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Skeleton"
+]
+},
+"86457b258c": {
+"src": "<Player>,⟦1/⟧I am pleased to announce that you've been chosen as \"Neighbor of the year\"! That comes with a 10,000g prize! Congratulations! Everyone in town wants to say 'thanks' for all you've done. ⟦2/⟧ -Mayor",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"8648834bea": {
+"src": "⟦1⟧Qi's Walnut Room⟦/1⟧ (⟦2⟧Island⟦/2⟧)",
+"vi": "",
+"status": "",
+"kind": "param:infobox villager.address",
+"n": 1,
+"pages": [
+"Mr. Qi"
+]
+},
+"864960a2a2": {
+"src": "⟦1⟧For Truffle/Truffle Oil profitability, see also: ⟦2⟧Animal Products Profitability⟦/2⟧⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Oil Maker"
+]
+},
+"864a768e32": {
+"src": "⟦1⟧Squid Kid⟦/1⟧ or ⟦2⟧Blue Squid⟦/2⟧ drop, ⟦3⟧Fish Pond⟦/3⟧ containing ⟦4⟧Squid⟦/4⟧ or ⟦5⟧Midnight Squid⟦/5⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Cooking"
+]
+},
+"864b732d0e": {
+"src": "⟦1⟧Survival Burger⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Dyeing",
+"Emily",
+"Leah"
+]
+},
+"864c8f4b63": {
+"src": "Thank you! I'm feeling a positive energy from this gift.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Emily"
+]
+},
+"864e5da93e": {
+"src": "In a dialogue that occurs on Fridays, ⟦1⟧Sam⟦/1⟧ reveals that Kent used to be a garbage man when they lived in Zuzu City.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Kent"
+]
+},
+"864ffe5dbf": {
+"src": "Can be placed inside your house.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Broken Glasses",
+"Giant Stump"
+]
+},
+"865263d26a": {
+"src": "56 Days",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 10,
+"pages": [
+"Cask Productivity"
+]
+},
+"8652725611": {
+"src": "The dish Penny cooks during her six heart event can be seen briefly when you eat it. It appears to be a ⟦1⟧Vegetable Medley⟦/1⟧, sharing the same sprite and restoring the same amount of energy as one.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"8654304c79": {
+"src": "Stardew Valley 1.13 for Android was released on 26 March 2019.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"8654752a0c": {
+"src": "⟦1⟧Tools⟦/1⟧ help you get things done in the world. You can carry them with you in your ⟦2⟧backpack⟦/2⟧ for ready use, or store them in a ⟦3⟧chest⟦/3⟧ when not immediately needed.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Tools"
+]
+},
+"8655b93a33": {
+"src": "⟦1⟧Shadow Snipers⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in ⟦3⟧the Mines⟦/3⟧ after activating the ⟦4⟧Shrine of Challenge⟦/4⟧ or during the ⟦5⟧Danger In The Deep⟦/5⟧ quest. 150 void spirits (any type) need to be killed for the ⟦6⟧Monster Eradication Goal⟦/6⟧ at the ⟦7⟧Adventurer's Guild⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Shadow Sniper"
+]
+},
+"8656d3fb72": {
+"src": "Experience points are collected and grouped as a single quantity regardless of the skill type associated with the experience, and may be used to claim any mastery. A mastery can be claimed at a pillar only when a sufficient number of mastery points has been accumulated. The player may pick which masteries to claim in any order. Each mastery claimed costs progressively more mastery points than the previous one, defining five levels of costs. The player can track the current progress towards the next level in the Skills tab.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mastery Cave"
+]
+},
+"8657e87b87": {
+"src": "Fixed new songs on Jukebox showing wrong names",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"865e93da52": {
+"src": "Users with access to their ⟦1⟧saved game files⟦/1⟧ may find the \"Forage Finder\" utility helpful for showing the location of all forageable items for the next game day.  The utility is located at:  ⟦2/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Foraging"
+]
+},
+"8660bffb2b": {
+"src": "A city in the sea.",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"8665ee41a7": {
+"src": "10:40 AM",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 23,
+"pages": [
+"Caroline",
+"Evelyn",
+"Haley"
+]
+},
+"86678a15ec": {
+"src": "Fixed Lewis skipping his final dialogue at the ⟦1⟧Festival of Ice⟦/1⟧ on subsequent player wins.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"86698cf3e5": {
+"src": "⟦1⟧Lewis⟦/1⟧ is the mayor of Pelican Town and has been for over 20 years; he comments that he has not had competition for the role since first becoming mayor.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Pelican Town"
+]
+},
+"866c794086": {
+"src": "⟦1⟧Island Trader⟦/1⟧ on Wednesdays in exchange for 30 ⟦2⟧Taro Root⟦/2⟧s.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Hats"
+]
+},
+"866cdd69a2": {
+"src": "I try to help out in the shop on most days. Business has been pretty bad since the Joja Mart opened, though.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"8673cfc7c3": {
+"src": "⟦1/⟧ Brewer's Bundle",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Remixed Bundles"
+]
+},
+"8673d0e13f": {
+"src": "The ⟦1⟧Smallmouth Bass⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the river in ⟦3⟧Pelican Town⟦/3⟧ and in the pond in ⟦4⟧Cindersap Forest⟦/4⟧ during ⟦5⟧Spring⟦/5⟧ and ⟦6⟧Fall⟦/6⟧. It may also randomly appear at the ⟦7⟧Traveling Cart⟦/7⟧ for ⟦8/⟧ or in ⟦9⟧Garbage Can⟦/9⟧s during Spring or Fall.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Smallmouth Bass"
+]
+},
+"867584845c": {
+"src": "Leaves her cottage to draw at the beach.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"86758a122a": {
+"src": "Gift Taste",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"86764c4ed8": {
+"src": "⟦1⟧Red Cabbage⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Cooking",
+"Crop Growth Calendars",
+"Dyeing"
+]
+},
+"867774a214": {
+"src": "For dessert, I'll check the ⟦1⟧Mullners'⟦/1⟧ can for ⟦2⟧cookie⟦/2⟧s.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Secret Notes"
+]
+},
+"867825eeaa": {
+"src": "⟦1⟧\"Ooo... that sounds nice. Make sure to give me a taste.\"⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Emily"
+]
+},
+"86784035b0": {
+"src": "Heh... Well... now the real work begins. I'll be studying these bones for years to come!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Professor Snail"
+]
+},
+"8678b74c93": {
+"src": "⟦1⟧Quest: Initiation⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"867c84194a": {
+"src": "⟦1⟧Cooking:⟦/1⟧ ⟦2⟧Seafoam Pudding⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"867f69388d": {
+"src": "Makes the player's fishing bar \"cling\" to the fish, automatically going up or down to try to stay on the middle of the fish. It will only try to move when the bar is actually on the fish. The player can still manually control the bar but it's rather difficult, especially with slower fish. The more the fish darts up and down, the easier it is to move the fishing bar manually and the less effective the Barbed Hook is.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tackle"
+]
+},
+"867f8cd86e": {
+"src": "8 Spring, Year 2",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Livin' Off The Land"
+]
+},
+"86804b9800": {
+"src": "Doctor Harvey? I'm worried about Vincent's height. Isn't he a little short for his age?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Jodi"
+]
+},
+"8680626828": {
+"src": "While it was intended for Fairy Roses to increase the chance for the ⟦1⟧Crop Fairy event⟦/1⟧, with code appearing to check for having at least one mature Fairy Roses on the farm by the end of a day to increase the chance by 70% (from 1% to 1.7%), this does not actually happen in game as that check is not valid.⟦2/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fairy Rose"
+]
+},
+"8685e56c96": {
+"src": "the huge stone frog",
+"vi": "",
+"status": "",
+"kind": "param:for.1",
+"n": 1,
+"pages": [
+"Stone Frog"
+]
+},
+"868a0202df": {
+"src": "Note: Once a ⟦1⟧Slime Hutch⟦/1⟧ has been built on ⟦2⟧The Farm⟦/2⟧, any Green, Blue, Red, Purple, or Tiger slimes encountered anywhere may drop a ⟦3⟧Slime Egg⟦/3⟧. ⟦4/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Slimes"
+]
+},
+"868bd8d31c": {
+"src": "There are no character traits in ⟦1⟧Stardew Valley⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Player"
+]
+},
+"868d571b2e": {
+"src": "In her bedroom in the ⟦1⟧Trailer⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Penny"
+]
+},
+"868f78be6c": {
+"src": "The Blacksmith profession now affects ⟦1⟧Radioactive Bar⟦/1⟧s.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Mining"
+]
+},
+"868f9ef94f": {
+"src": "Leaves ⟦1⟧her shop⟦/1⟧ and walks to the ⟦2⟧Community Center⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Robin"
+]
+},
+"8690d243b1": {
+"src": "The ⟦1⟧Small Junimo Plush⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ that can be won in the Crane Game inside the ⟦3⟧Movie Theater⟦/3⟧, during any season. There are four differently colored versions with small differences in positioning of limbs.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Small Junimo Plush"
+]
+},
+"8692c7c0fd": {
+"src": "The Shrine of Challenge is unlocked after unlocking ⟦1⟧Qi's Walnut Room⟦/1⟧ and completing the \"⟦2⟧Danger In The Deep⟦/2⟧\" quest. It is located on floor 120 of the Mines and acts as a toggle switch, alternating the strengths of enemies between normal variants and \"dangerous\" variants. ⟦3⟧The toggle does not change monster variants until the following day.⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Mines"
+]
+},
+"86937b55b7": {
+"src": "Throughout ⟦1⟧Ginger Island⟦/1⟧, dropped by Tiger Slimes",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Cooking"
+]
+},
+"8696176dc5": {
+"src": "Patch notes for the 1.4.1 bug-fix update on PC.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"8697d7137e": {
+"src": "⟦1⟧Jungle Torch⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Cinder Shard",
+"Island Trader"
+]
+},
+"8697f43205": {
+"src": "Silver",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 6,
+"pages": [
+"Fishing",
+"Friendship",
+"Luau"
+]
+},
+"869dac8e7f": {
+"src": "On the ⟦1⟧Hilltop Farm⟦/1⟧:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Farm Pond"
+]
+},
+"86a3ce20e6": {
+"src": "Example: Cranberries",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"86a5314d8e": {
+"src": "Players on the ⟦1⟧standard map⟦/1⟧ start with a ⟦2⟧Budget TV⟦/2⟧ and players on non-standard maps start with a ⟦3⟧Floor TV⟦/3⟧. Additional televisions can be purchased at the ⟦4⟧Carpenter's Shop⟦/4⟧. After the first farmhouse upgrade, the larger ⟦5⟧Plasma TV⟦/5⟧ becomes available. The ⟦6⟧Tropical TV⟦/6⟧ can be purchased from the ⟦7⟧Island Trader⟦/7⟧ for 30 ⟦8⟧Taro Root⟦/8⟧s. The ⟦9⟧Retro TV⟦/9⟧ can be purchased from George's shop at the ⟦10⟧Desert Festival⟦/10⟧ for ⟦11/⟧ ⟦12⟧Calico Egg⟦/12⟧s.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Television"
+]
+},
+"86a6667bd2": {
+"src": "We don't have a school here but I'm doing my best to give ⟦1⟧Vincent⟦/1⟧ and ⟦2⟧Jas⟦/2⟧ a proper education. Every child deserves a chance to be successful. ⟦3⟧Jas⟦/3⟧ is very good at math and reading. ⟦4⟧Vincent⟦/4⟧ is good at... well, he has an active imagination.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"86a6a65325": {
+"src": "Exits tent, stands under tree west of his tent.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Linus"
+]
+},
+"86ac80e6b9": {
+"src": "Though it cannot be cooked, its underlying category in the game's data files is \"Cooking\", so Magic Rock Candy shows up on the \"Cooked Items\" tab of the Gift Log on the Social tab in-game after giving it as a gift.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Magic Rock Candy"
+]
+},
+"86afd4dbf2": {
+"src": "The cost of seeds, ⟦1⟧Grass Starter⟦/1⟧, ⟦2⟧Sugar⟦/2⟧, ⟦3⟧Wheat Flour⟦/3⟧, and ⟦4⟧Rice⟦/4⟧ at JojaMart are higher than at ⟦5⟧Pierre's General Store⟦/5⟧, with one exception: ⟦6⟧Sunflower Seeds⟦/6⟧ are ⟦7/⟧ at JojaMart, and ⟦8/⟧ at Pierre's. After the player purchases a Joja membership, prices are the same as at Pierre's (with the exception of Sunflower Seeds, which sell for ⟦9/⟧ at Joja).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"JojaMart"
+]
+},
+"86b52651a6": {
+"src": "⟦1⟧Foraging⟦/1⟧ - ⟦2⟧The Desert⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 6,
+"pages": [
+"Lewis",
+"Linus",
+"Pam"
+]
+},
+"86b5d0ea2f": {
+"src": "|class=\"no-wrap\"|⟦1/⟧ ⟦2⟧Combat Mastery⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Dragon Tooth"
+]
+},
+"86b8139709": {
+"src": "⟦1⟧Stone Parrot⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Night Market"
+]
+},
+"86ba132505": {
+"src": "Wizard studies the spirit world from his tower in cindersap forest. He is fluent in many elemental languages.",
+"vi": "",
+"status": "",
+"kind": "param:quote.1",
+"n": 1,
+"pages": [
+"Wizard"
+]
+},
+"86bb2cc169": {
+"src": "The sun is angry today... My skin is a bit too delicate, I'm afraid.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"86bb36514e": {
+"src": "If a Rain Totem is used during ⟦1⟧Winter⟦/1⟧ on the day before a snowy day, it will cause it to rain and snow simultaneously the following day.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Rain Totem"
+]
+},
+"86bcb53e6e": {
+"src": "Penny then says she would like to redecorate the bedroom with her hand-made decor.  She asks what style you prefer.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"86be83b3ba": {
+"src": "Salmon Dinner is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create a ⟦2⟧Shirt⟦/2⟧. ⟦3/⟧ It can also be used as a red dye in the dye pots, located in ⟦4⟧Haley⟦/4⟧'s and ⟦5⟧Emily⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Salmon Dinner"
+]
+},
+"86c012998a": {
+"src": "Fixed a German localisation issue with '%Farm' appearing in text instead of the farm's name.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History"
+]
+},
+"86c64360fa": {
+"src": "⟦1/⟧⟦2⟧Willy Difficulties cutscene (after at least 29 in-game days)⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"86c71aac81": {
+"src": "⟦1⟧Fall 2⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Abigail",
+"Haley",
+"Leah"
+]
+},
+"86c7f42ad7": {
+"src": "The ⟦1⟧Neolithic Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Neolithic Table"
+]
+},
+"86c94e9087": {
+"src": "[Player], I had a feeling that you would show up. Perhaps we're connected by an other-worldly thread",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"86ca417701": {
+"src": "Fixed furniture duplication bug",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"86cc0a0ec1": {
+"src": "⟦1⟧Junimo Bundle⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Junimo Catalogue"
+]
+},
+"86ccf1a426": {
+"src": "Shift + right-click to select half a stack of inventory/⟦1⟧chest⟦/1⟧ items.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Controls"
+]
+},
+"86ccfa730a": {
+"src": "Fixed inability to use rod / slingshot in festival minigames.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History",
+"Version History"
+]
+},
+"86cd4c7415": {
+"src": "If the player stays, the dealer's hidden card is displayed.  The dealer will then take additional cards (normally valued between 1 and 9, but can be higher if the player has a total of 18 or greater) until they either bust, or have a total of 18 or higher that is at least as high as the player's total.  If the dealer busts, the player wins; if the dealer has a higher total than the player but no greater than 21, the player loses; if the player and dealer have the same total, the game is a draw.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"CalicoJack"
+]
+},
+"86cd82c2a5": {
+"src": "⟦1⟧Egg Festival⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 8,
+"pages": [
+"Furniture",
+"Soundtrack"
+]
+},
+"86cdc2f730": {
+"src": "Good news!⟦1/⟧⟦2/⟧The ol' boat is seaworthy once again, thanks to you!⟦3/⟧⟦4/⟧Stop by the back room whenever you want a ride.⟦5/⟧⟦6/⟧My shop is now open at 8AM every day, so you can get an early start.⟦7/⟧⟦8/⟧-Willy",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"86cfdc0102": {
+"src": "I meant to let the parrot go free, but his wing never fully healed. He seems content, though. I give him lots of attention. He told me that he's happy here.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Emily"
+]
+},
+"86d140f91a": {
+"src": "Fixed a crash that sometimes occurred overnight that was dependent on your friendship levels with the NPCs.",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"86d1d4344c": {
+"src": "⟦1⟧Copper Pan⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox mousehat.source",
+"n": 2,
+"pages": [
+"Copper Pan (hat)",
+"Fish Shop"
+]
+},
+"86d3f1c228": {
+"src": "The ⟦1⟧Red Couch⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Red Couch"
+]
+},
+"86d53810e8": {
+"src": "Stardew Valley was selected as IndieDB's Editor's Choice Upcoming Indie Game of the Year.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"86d66f09c8": {
+"src": "Alright, alright... I'm done giving you the cold shoulder. Just promise me you'll never, ever lie to me again.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"86d7648f57": {
+"src": "⟦1⟧\"When dark clouds cry, begin your quest⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Ginger Island"
+]
+},
+"86d7e64a93": {
+"src": "Once unlocked, the Raccoon's wife near the ⟦1⟧Giant Stump⟦/1⟧ will trade for Cave Carrots.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Cave Carrot"
+]
+},
+"86d87fa969": {
+"src": "Fake Muscles Shirt",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"86d8d86feb": {
+"src": "Get an extra life. Can be purchased again at the next vendor.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Journey of the Prairie King"
+]
+},
+"86d9aa185e": {
+"src": "3.3 hours",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Cooking"
+]
+},
+"86dd452e88": {
+"src": "The ⟦1⟧Cask⟦/1⟧ is a type of ⟦2⟧Artisan Equipment⟦/2⟧ used to age ⟦3⟧Artisan Goods⟦/3⟧. It takes ⟦4⟧Beer⟦/4⟧, ⟦5⟧Cheese⟦/5⟧, ⟦6⟧Goat Cheese⟦/6⟧, ⟦7⟧Mead⟦/7⟧, ⟦8⟧Pale Ale⟦/8⟧, and ⟦9⟧Wine⟦/9⟧, and ages them to increase their quality and value.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Cask"
+]
+},
+"86dd71affe": {
+"src": "⟦1⟧Vinegar⟦/1⟧ (2)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Keg",
+"Rice"
+]
+},
+"86dd951b1c": {
+"src": "Fish⟦1/⟧Tank⟦2/⟧Reward",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Bundles",
+"Remixed Bundles"
+]
+},
+"86ddc3e9a0": {
+"src": "I wonder if anyone would be up for a volleyball tournament. Don't worry, I'll go easy!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Alex"
+]
+},
+"86df17e9f7": {
+"src": "⟦1/⟧ Agriculturist",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 51,
+"pages": [
+"Crop Growth Calendars"
+]
+},
+"86e0db6ec1": {
+"src": "March 13, 2019",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"86e4c1e8a2": {
+"src": "Bring the ⟦1⟧Wizard⟦/1⟧ a ⟦2⟧Void Essence⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"86e6c76730": {
+"src": "Ah, a book... Yes, perhaps the prose within these pages will offer a new insight. Thank you.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"86e760bb2c": {
+"src": "⟦1⟧After starting the ⟦2⟧Community Center⟦/2⟧⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Lewis"
+]
+},
+"86e8c552c7": {
+"src": "7 Fall, Year 2",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Queen of Sauce"
+]
+},
+"86ea5b93af": {
+"src": "Although it is called \"House Plant\" in the game's UI, it is also referred to as \"Fancy House Plant\" in the game's code.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fancy House Plant"
+]
+},
+"86eb6b2a99": {
+"src": "The cutscene ends as Linus runs off to pick berries.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Linus"
+]
+},
+"86ed0a5702": {
+"src": "level  > 16: Farmgirl/Farmboy",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Skills"
+]
+},
+"86ef199919": {
+"src": "The ⟦1⟧Exotic Palace⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that can be purchased for ⟦3/⟧ ⟦4⟧Calico Egg⟦/4⟧s from Caroline's shop at the ⟦5⟧Desert Festival⟦/5⟧. It may be placed indoors on a wall.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Exotic Palace"
+]
+},
+"86ef204f74": {
+"src": "Ah... to brew!",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Lost Books"
+]
+},
+"86f0c16b8e": {
+"src": "Fixed a data entry issue that caused some fish ponds to use incorrect data.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"86f2b23fec": {
+"src": "The ⟦1⟧Void Ghost Pendant⟦/1⟧ is an item that can be purchased from the ⟦2⟧Desert Trader⟦/2⟧ for 200 ⟦3⟧Void Essence⟦/3⟧ after the player has obtained all ten hearts with ⟦4⟧Krobus⟦/4⟧. It can also be dropped by ⟦5⟧monsters⟦/5⟧ in the ⟦6⟧Skull Cavern⟦/6⟧ and ⟦7⟧Quarry Mine⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Void Ghost Pendant"
+]
+},
+"86f3db4301": {
+"src": "Improved sprinklers:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"86f52d69c7": {
+"src": "Other possible items are:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 8,
+"pages": [
+"Backwoods",
+"Bus Stop",
+"Cindersap Forest"
+]
+},
+"86f5eb1437": {
+"src": "⟦1/⟧ for the hull",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fish Shop"
+]
+},
+"86fe33ade0": {
+"src": "The Golden Joja Parrot can be paid gold to find all remaining Golden Walnuts the player has not found. It is located to the west of the volcano. It costs ⟦1/⟧ per unfound nut. The player is warned that doing this will prevent the player from having the true Ginger Island Experience.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Golden Walnut"
+]
+}
+}

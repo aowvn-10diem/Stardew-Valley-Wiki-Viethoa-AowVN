@@ -1,0 +1,1380 @@
+{
+"5a01a2ab22": {
+"src": "⟦1⟧Deluxe Bait⟦/1⟧ increases the quality of Crab Pot fish to silver and, if the player does not have the Mariner profession, decreases the chance of junk (from 38% to 30% in most areas).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Crab Pot"
+]
+},
+"5a04fa813a": {
+"src": "Added Walnut Room and quests on Ginger Island. Relationship with the player's Grandpa is now revealed in the summit cutscene.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Mr. Qi"
+]
+},
+"5a09557742": {
+"src": "⟦1⟧Crops⟦/1⟧ - ⟦2⟧Summer⟦/2⟧, ⟦3⟧Fall⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Pierre"
+]
+},
+"5a0ac1f08d": {
+"src": "⟦1⟧The Farm⟦/1⟧ • Entrance to ⟦2⟧Secret Woods⟦/2⟧ • ⟦3⟧The Dangerous Mines⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox.source",
+"n": 1,
+"pages": [
+"Large Log"
+]
+},
+"5a0b05d7d7": {
+"src": "Fixed objects on the farm sometimes skipping their daily updates, which could cause issues like crops surviving a day into Winter or batches of crops not maturing at the same rate.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a0bbbd45c": {
+"src": "⟦1⟧Dark Talisman⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Mutant Bug Lair",
+"Special Items & Powers",
+"Witch's Hut"
+]
+},
+"5a0be2b8d0": {
+"src": "The Crocus may be randomly requested in ⟦1⟧Winter⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Crocus"
+]
+},
+"5a0c502945": {
+"src": "|rowspan=\"2\"| Complete a ⟦1⟧quest⟦/1⟧ or ⟦2⟧special order⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Achievements"
+]
+},
+"5a0ca7c5cc": {
+"src": "Winter's here, and that means crystal fruit is in season. It has such a unique flavor, don't you think?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"5a0fe4adb0": {
+"src": "⟦1⟧See: ⟦2⟧Volcano Dungeon⟦/2⟧⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mining"
+]
+},
+"5a11b6e480": {
+"src": "Jinxed",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Buffs",
+"Defense"
+]
+},
+"5a13502785": {
+"src": "Fixed dyeing menu.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"5a13c714d5": {
+"src": "Sold by ⟦1⟧Maru⟦/1⟧ for ⟦2/⟧ Calico Eggs during the ⟦3⟧Desert Festival⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Weapons"
+]
+},
+"5a153531f9": {
+"src": "⟦1⟧Tea Set⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Feast of the Winter Star",
+"Traveling Cart"
+]
+},
+"5a15ac91fe": {
+"src": "1.3.10 beta (9 May 2018)",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a17f2b3bf": {
+"src": "Monster Musk has a duration of 10 minutes. If any player has the ⟦1⟧Monster Musk buff⟦/1⟧, the number of enemies on a given floor of ⟦2⟧the Mines⟦/2⟧ or ⟦3⟧Skull Cavern⟦/3⟧ when entering the floor is doubled.⟦4/⟧ It doesn't have an effect in areas resetting at the end of the day like the ⟦5⟧Volcano Dungeon⟦/5⟧, the ⟦6⟧Quarry Mine⟦/6⟧ or the ⟦7⟧Mutant Bug Lair⟦/7⟧. However, it will still affect the number of off map spawns.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Monster Musk"
+]
+},
+"5a193c11ea": {
+"src": "Defeating ⟦1⟧Dwarvish Sentries⟦/1⟧ (10% chance).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Ruby"
+]
+},
+"5a1b2ef7ed": {
+"src": "⟦1⟧Bug Meat⟦/1⟧ is a ⟦2⟧Monster Loot⟦/2⟧ item which is dropped from any type of ⟦3⟧insect⟦/3⟧, including ⟦4⟧Armored Bug⟦/4⟧s and ⟦5⟧Dangerous Armored Bugs⟦/5⟧ if the player has forged their weapon with a ⟦6⟧Bug Killer enchantment⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Bug Meat"
+]
+},
+"5a1c8fde4e": {
+"src": "A slightly less popular farming classic.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"5a1de5b5f6": {
+"src": "Fixed various item duplication and stacking issues.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a205de467": {
+"src": "Imp",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Journey of the Prairie King"
+]
+},
+"5a217cff20": {
+"src": "Qi's Hungry Challenge",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Quests",
+"Skull Cavern"
+]
+},
+"5a2229fe0c": {
+"src": "Fixed a duplication bug with the \"lost and found\" chests.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a2679ae66": {
+"src": "Added winter portraits, more beach portraits, and more regular portraits. Added ⟦1⟧Haley Portrait⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Haley"
+]
+},
+"5a2a85fcd7": {
+"src": "Bread! Breadmaking can be a very complex form of art, but I'll make it simple for you. The most important ingredient is ⟦1⟧flour⟦/1⟧, of course. But before we create the dough we'll need to activate our yeast. They prefer warm water and a little something to feed on. I use plain sugar, but honey or maple syrup will do!",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Queen of Sauce"
+]
+},
+"5a2b973d54": {
+"src": "Tilapia can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is dark gray Tilapia ⟦2⟧Roe⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Tilapia"
+]
+},
+"5a2c2716d1": {
+"src": "⟦1⟧All ⟦2⟧Fish⟦/2⟧⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Pierre"
+]
+},
+"5a2e96d123": {
+"src": "⟦1/⟧⟦2/⟧⟦3⟧Hops Starter⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"5a337cc237": {
+"src": "December 20, 2019",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"5a33baa037": {
+"src": "Mature wild crops no longer disappear on day of load.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a36274869": {
+"src": "All level-ups (including levels 5 and 10) now restore 100% energy.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Energy"
+]
+},
+"5a37631f63": {
+"src": "An Iridium Bar can be ⟦1⟧shipped⟦/1⟧ or sold to ⟦2⟧Clint⟦/2⟧ at the ⟦3⟧Blacksmith⟦/3⟧ Shop for ⟦4/⟧, or ⟦5/⟧ with the ⟦6⟧Blacksmith Profession⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Iridium Bar"
+]
+},
+"5a3a874671": {
+"src": "Hello, farmer. I've been gone so long... I feel like a stranger.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Kent"
+]
+},
+"5a3be2d4aa": {
+"src": "The Mango is not used in any ⟦1⟧bundles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mango"
+]
+},
+"5a3ca529cc": {
+"src": "The Aquamarine Ring increases ⟦1⟧critical strike⟦/1⟧ chance by 10%. For example, the ⟦2⟧Wicked Kris⟦/2⟧ has a critical hit rate of 6%. With two Aquamarine Rings equipped, this increases to 7.2% (=⟦3/⟧6%⟦4/⟧×⟦5/⟧120%).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Aquamarine Ring"
+]
+},
+"5a3ce55068": {
+"src": "Fixed ducks not selling for the appropriate price.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a3da015aa": {
+"src": "⟦1⟧Trout Soup⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Dyeing",
+"Evelyn",
+"Fish Shop"
+]
+},
+"5a3eafed21": {
+"src": "I've been reading a book about the ocean. It accounts for most of the area of the world, and yet we hardly know anything about it!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"5a409b4fab": {
+"src": "Wizard's Letter",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Wizard Catalogue"
+]
+},
+"5a4494d917": {
+"src": "The ⟦1⟧Red Cushion⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that is available from the ⟦3⟧Furniture Catalogue⟦/3⟧ for ⟦4/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Red Cushion"
+]
+},
+"5a44fbd5a3": {
+"src": "Console-specific optimizations.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History"
+]
+},
+"5a469213a8": {
+"src": "⟦1⟧(asked to be dance partner, accepted request, married to player.)⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Shane"
+]
+},
+"5a46954225": {
+"src": "Added ⟦1⟧Statue Of Uncertainty⟦/1⟧ to change professions.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History",
+"Version History"
+]
+},
+"5a49dac8e0": {
+"src": "The ⟦1⟧Purple Mushroom⟦/1⟧ can be found:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Purple Mushroom"
+]
+},
+"5a4b66c6d8": {
+"src": "Dandelion is used in the ⟦1/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Dandelion"
+]
+},
+"5a5022923c": {
+"src": "Also appears at the Desert Festival (Spring 15-17) and the Night Market (Winter 15-17)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Shop Schedules"
+]
+},
+"5a50cacc31": {
+"src": "Fixed crash when chopping trees inside greenhouse.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"5a52c76be6": {
+"src": "Honey is an option for the ⟦1/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Honey"
+]
+},
+"5a54a279dd": {
+"src": "Each crop harvested on the Ginger Island farm, either by hand or with an ⟦1⟧Iridium Scythe⟦/1⟧, have a 5% chance of yielding a Golden Walnut, up to a total of 5. Only crops that do not regrow and do not require a Scythe to harvest will give Golden Walnuts.⟦2/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Golden Walnut"
+]
+},
+"5a5a69df34": {
+"src": "I thought it would be fun to write you a note.⟦1/⟧",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"5a5acce199": {
+"src": "Krobus sits on the docks at the Beach watching Moonlight Jellies swim, when ⟦1⟧a sea monster⟦/1⟧ appears. The sea monster raises its tentacles, and Krobus hops on for a ride. A heart dialogue bubble appears over Krobus' head, indicating he enjoyed the ride.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Krobus"
+]
+},
+"5a6001cd79": {
+"src": "The player can be re-evaluated at any time by placing a ⟦1⟧Diamond⟦/1⟧ into ⟦2⟧Grandpa's Shrine⟦/2⟧ (Grandpa will show up on the following day, after a game load or the first day of the following season in some cases). This means that the opportunity to obtain all four candles is extended beyond the initial two year evaluation.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Grandpa"
+]
+},
+"5a62199b6b": {
+"src": "The ⟦1⟧Fossilized Skull⟦/1⟧ is an item that can be obtained by breaking ⟦2⟧Golden Coconut⟦/2⟧s. The first Golden Coconut always produces a ⟦3⟧Golden Walnut⟦/3⟧; thereafter there is a 14% chance to obtain a Fossilized Skull.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fossilized Skull"
+]
+},
+"5a6280f64c": {
+"src": "Soil with Quality Fertilizer",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Farming"
+]
+},
+"5a63488681": {
+"src": "Nautilus Shell is not used in any recipes.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Nautilus Shell"
+]
+},
+"5a654fe175": {
+"src": "⟦1⟧The Farm⟦/1⟧ (9%)",
+"vi": "",
+"status": "",
+"kind": "param:infobox artifact.as",
+"n": 1,
+"pages": [
+"Chicken Statue"
+]
+},
+"5a66ee71b4": {
+"src": "Fixed double cursor in the Stardew Valley Fair slingshot minigame, and disabled drawing of it when playing with controller.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a66f2b074": {
+"src": "Fixed visual glitches caused by triggering a shared event simultaneously with the return scepter.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a672dcdcf": {
+"src": "Added a few extra spouse reactions when interacting with them without dialogue.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a680a962f": {
+"src": "Leaves ⟦1⟧his bedroom⟦/1⟧ and walks to ⟦2⟧the beach⟦/2⟧ by the firepit with his brother ⟦3⟧Vincent⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"5a6ab852ce": {
+"src": "loading a save with unknown locations or farm type, NPCs with no sprite texture, or null world objects.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a6bcfa7fb": {
+"src": "I was just wondering...If I lived here, instead of Stardew Valley, would my art look different?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"5a6cda0397": {
+"src": "Current Funds -- total ⟦1⟧Gold⟦/1⟧ currently available to spend",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Inventory"
+]
+},
+"5a6d1a7d04": {
+"src": "⟦1⟧Green Slime⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Combat"
+]
+},
+"5a6dd552c3": {
+"src": "⟦1⟧Retro Cabinet⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Retro Catalogue"
+]
+},
+"5a701a4368": {
+"src": "our ancestors came from the sky but made a new home beneath stone",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Secrets"
+]
+},
+"5a71f86f92": {
+"src": "They can be purchased  at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 16, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. They can also be obtained by using the ⟦5⟧Seed Maker⟦/5⟧ or by planting ⟦6⟧Mixed Flower Seeds⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 2,
+"pages": [
+"Poppy Seeds",
+"Spangle Seeds"
+]
+},
+"5a72d66452": {
+"src": "After ⟦1⟧Trash Bear⟦/1⟧'s requests are completed, the dog pen will get a big upgrade. The cardboard box is replaced by a proper wood doghouse with a green tiled roof and a decorative chimney. Along with the bowl of dog food, there is now a brown bowl of water, and an orange tennis ball. There are also stepping stones added to the pen, and the dog sign is removed.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Dog Pen"
+]
+},
+"5a7318b53b": {
+"src": "⟦1⟧The Beach⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 2,
+"pages": [
+"Fishing Strategy"
+]
+},
+"5a786d858a": {
+"src": "⟦1/⟧ ⟦2⟧Alex⟦/2⟧ at ⟦3⟧8 ⟦/3⟧⟦4/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"5a792f3542": {
+"src": "Will you grow any giant pumpkins this year?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"5a7998b21f": {
+"src": "Why do you torment me? Can't you see you've shattered all my hopes and dreams?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"5a7a6ed131": {
+"src": "You don't need to get me anything, you've already given me the greatest gift of all...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"5a838be9ac": {
+"src": "A player requires ⟦1⟧Energy⟦/1⟧ to use ⟦2⟧tools⟦/2⟧, with the exception of ⟦3⟧scythe⟦/3⟧s, ⟦4⟧weapons⟦/4⟧, and ⟦5⟧pans⟦/5⟧. Picking up or moving a chest with your empty hands also requires energy. Currently available energy is indicated on the player's energy bar, which reflects the decreases as a day progresses.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Energy"
+]
+},
+"5a86604dac": {
+"src": "⟦1⟧Mill⟦/1⟧ product from ⟦2⟧Wheat⟦/2⟧, purchase from ⟦3⟧Pierre's General Store⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Remixed Bundles"
+]
+},
+"5a8841cdf3": {
+"src": "Hey.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Pam"
+]
+},
+"5a8abbeec3": {
+"src": "Goes back to ⟦1⟧Manor⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Lewis"
+]
+},
+"5a8bf75f38": {
+"src": "Bombs now affect terrain features (like trees and crops) within the round explosion radius rather than a square area.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a8e6c5567": {
+"src": "I really hate dancing in front of everyone... It's so embarrassing. Mom makes me do it.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"5a93956db2": {
+"src": "⟦1/⟧ Fries⟦2/⟧⟦3/⟧ Stardrop Sorbet",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Clint"
+]
+},
+"5a94091232": {
+"src": "Mayoral Suspenders",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"5a95656d49": {
+"src": "dark purple",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 6,
+"pages": [
+"Dyeing"
+]
+},
+"5a964dbf05": {
+"src": "Enter town on a sunny day. Cannot be triggered in ⟦1⟧winter⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Emily"
+]
+},
+"5a9790c012": {
+"src": "Journal Scrap #2",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Journal Scraps"
+]
+},
+"5a986d6d8a": {
+"src": "The Prehistoric Tibia is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Prehistoric Tibia"
+]
+},
+"5a995e5a6c": {
+"src": "This tab keeps track of the type and number of ⟦1⟧Fish⟦/1⟧ caught with either a ⟦2⟧fishing pole⟦/2⟧ or a ⟦3⟧Crab Pot⟦/3⟧. Entries are added upon catching the fish. The fish does not need to be shipped to count towards the collection.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Collections"
+]
+},
+"5a9ad5a90a": {
+"src": "⟦1⟧Spring 17⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Desert Festival"
+]
+},
+"5a9d46b9e9": {
+"src": "Inventory tooltips for food that gives a buff now shows the buff duration in the tooltip.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5a9db612b2": {
+"src": "The ⟦1⟧Mango⟦/1⟧ is a ⟦2⟧fruit⟦/2⟧ produced each day by a ⟦3⟧Mango Tree⟦/3⟧ during its harvest season. A Mango Tree on ⟦4⟧the Farm⟦/4⟧ in Stardew Valley produces fruit during ⟦5⟧Summer⟦/5⟧. On ⟦6⟧Ginger Island⟦/6⟧ or in the ⟦7⟧Greenhouse⟦/7⟧, it produces fruit year-round.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mango"
+]
+},
+"5a9f507c20": {
+"src": "Up to 6",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Aquatic Sanctuary"
+]
+},
+"5aa1f4878a": {
+"src": "All methods, other than trading at the Raccoon Wife's Shop and using the Seed Maker, only yield Broccoli Seeds between ⟦1⟧Summer⟦/1⟧ 21 and ⟦2⟧Fall⟦/2⟧ 20.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Broccoli Seeds"
+]
+},
+"5aa7f0a63a": {
+"src": "The Sprinkler is not used in any ⟦1⟧bundles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Sprinkler"
+]
+},
+"5aaa787ea8": {
+"src": "⟦1/⟧ ⟦2⟧Pierre⟦/2⟧'s stand at ⟦3⟧Flower Dance⟦/3⟧ (⟦4/⟧)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 6,
+"pages": [
+"Crafting",
+"Jazz Seeds",
+"Poppy Seeds"
+]
+},
+"5aab5d30e7": {
+"src": "⟦1/⟧ Night Fishing Bundle",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Bundles",
+"Remixed Bundles"
+]
+},
+"5aafda8cef": {
+"src": "18 Purple Starfish",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 1,
+"pages": [
+"Island Field Office"
+]
+},
+"5ab1e6ee6e": {
+"src": "The ⟦1⟧mini-jukebox⟦/1⟧ can now be used on the ⟦2⟧Ginger Island⟦/2⟧ farm.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5ab50d612e": {
+"src": "You can now choose to color your ⟦1⟧chest⟦/1⟧s with one of 20 color options.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5ab57fa6d5": {
+"src": "Can be found in the mountain lake and river during all seasons, any time",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Bundles"
+]
+},
+"5ab668930d": {
+"src": "New Shortcuts Community Upgrade allows access to the tide pool area without repairing the bridge.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"The Beach"
+]
+},
+"5ab69a1d6a": {
+"src": "⟦1⟧Truffle Oil⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Dyeing",
+"Harvey",
+"Oil Maker"
+]
+},
+"5ab7b0cb21": {
+"src": "14 Spring, Year 2",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Queen of Sauce"
+]
+},
+"5abd0afbbb": {
+"src": "0.9 seconds",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Magic Quiver"
+]
+},
+"5abd9fee6c": {
+"src": "⟦1⟧Joja Cola⟦/1⟧ from \"JOJA可乐\" to \"乔家可乐\".",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5abeae1f26": {
+"src": "10am to 6pm",
+"vi": "",
+"status": "",
+"kind": "param:infobox location.openhours",
+"n": 2,
+"pages": [
+"Elliott's Cabin",
+"Leah's Cottage"
+]
+},
+"5ac3721c84": {
+"src": "There are two forms of gambling available, ⟦1⟧slot machine⟦/1⟧s and a variant of BlackJack, ⟦2⟧CalicoJack⟦/2⟧. There are two tables for CalicoJack, low stakes (⟦3/⟧) to the left and high stakes (⟦4/⟧) to the right.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Casino"
+]
+},
+"5ac39e4365": {
+"src": "This is an incredible gift! Thanks!!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Marnie"
+]
+},
+"5ac4831f6b": {
+"src": "⟦1/⟧ Chocolate Popcorn⟦2/⟧⟦3/⟧ Fries⟦4/⟧⟦5/⟧ Ice Cream Sandwich⟦6/⟧⟦7/⟧ Nachos⟦8/⟧⟦9/⟧ Personal Pizza⟦10/⟧⟦11/⟧ Popcorn⟦12/⟧⟦13/⟧ Salmon Burger⟦14/⟧⟦15/⟧ Salted Peanuts⟦16/⟧⟦17/⟧ Star Cookie",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Gus"
+]
+},
+"5ac5f76492": {
+"src": "⟦1/⟧ ⟦2⟧Gemologist⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Mining/Skill"
+]
+},
+"5ac799b4cc": {
+"src": "⟦1⟧Fishing⟦/1⟧ in the ⟦2⟧Witch's Swamp⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Bundles"
+]
+},
+"5ac909a904": {
+"src": "Placing a ⟦1⟧Spice Berry⟦/1⟧ in a ⟦2⟧Seed Maker⟦/2⟧ (yield: 1-3 Summer Seeds)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Summer Seeds"
+]
+},
+"5acb64161d": {
+"src": "The B button can now be used to close Grandpa’s letter.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History"
+]
+},
+"5acbdcb4f7": {
+"src": "⟦1/⟧, or ⟦2/⟧ with the ⟦3⟧Gemologist Profession⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Deconstructor"
+]
+},
+"5acece0935": {
+"src": "The ⟦1⟧Mahogany Dresser⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mahogany Dresser"
+]
+},
+"5ad055d431": {
+"src": "Available from 5pm to 2am. Famous Painter Lupini sells a different painting each day of the Night Market for ⟦1/⟧. The paintings rotate over a 3-year schedule, for a total of 9 paintings.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Night Market"
+]
+},
+"5ad6389846": {
+"src": "\"Ask Harvey why he's all flustered.\"",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Harvey"
+]
+},
+"5ad6719590": {
+"src": "5 ⟦1⟧Cave Carrot⟦/1⟧s",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Ghostfish"
+]
+},
+"5ad7172b69": {
+"src": "Red Snapper can be caught regardless of weather, time, or season using ⟦1⟧Magic Bait⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Red Snapper"
+]
+},
+"5ad90c180c": {
+"src": "Added a new bobber machine in Willy's shop, with 39 bobber styles to choose from. New styles unlock by catching new kinds of fish.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"5ae0fa5ea9": {
+"src": "40 mixed",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Fish"
+]
+},
+"5ae1fe6ae5": {
+"src": "Collect at least 9 eggs",
+"vi": "",
+"status": "",
+"kind": "param:infobox mousehat.requires",
+"n": 1,
+"pages": [
+"Straw Hat"
+]
+},
+"5ae423461b": {
+"src": "The difficulty of Octopus can be halved by having the ⟦1⟧Blessing Of Waters⟦/1⟧ Buff active, which decreases the difficulty of the Octopus by 50%, making its difficulty lower than the normal difficulty of the ⟦2⟧Largemouth Bass⟦/2⟧. However, the buff is only active for the first three fish hooked (even if they escape).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Octopus"
+]
+},
+"5ae44271eb": {
+"src": "Shift + left-click an inventory item/stack to move it to the top row.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Controls"
+]
+},
+"5ae5cf4248": {
+"src": "Claiming ⟦1/⟧ ⟦2⟧Fishing Mastery⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Fishing"
+]
+},
+"5aea12fd28": {
+"src": "Causes",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Attack"
+]
+},
+"5aebd4f064": {
+"src": "The ⟦1⟧Pink Bow⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Dwarf Shop⟦/3⟧ in the ⟦4⟧Volcano Dungeon⟦/4⟧ for ⟦5/⟧.⟦6/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Pink Bow"
+]
+},
+"5af388bc4f": {
+"src": "The Quality Sprinkler is not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Quality Sprinkler"
+]
+},
+"5af4793324": {
+"src": "Can now be obtained from ⟦1⟧Golden Fishing Treasure Chests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Fish Stew",
+"Fish Taco",
+"Qi Bean"
+]
+},
+"5af487e8c3": {
+"src": "1 ⟦1⟧Warp Totem: Farm⟦/1⟧, ⟦2⟧Warp Totem: Mountains⟦/2⟧, or ⟦3⟧Warp Totem: Beach⟦/3⟧: up to 3% chance, starting Summer of year 1",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Beach"
+]
+},
+"5af4a61806": {
+"src": "⟦1⟧2+ Hearts, Friday:⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"5af812bc94": {
+"src": "Galaxy Souls can be purchased at ⟦1⟧Qi's Walnut Room⟦/1⟧ for ⟦2/⟧ each.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Galaxy Soul"
+]
+},
+"5af8fac480": {
+"src": "5 Slime may be requested by ⟦1⟧Bullhead⟦/1⟧ or ⟦2⟧Largemouth Bass⟦/2⟧ in a ⟦3⟧Fish Pond quest⟦/3⟧ to increase the capacity of the pond from 3 to 5.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Slime"
+]
+},
+"5afabe68fa": {
+"src": "Stardew Valley Overture",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"5afacf4c2c": {
+"src": "You smell like grass.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Jas"
+]
+},
+"5afb037bdd": {
+"src": "⟦1⟧Starfruit Seeds⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Oasis",
+"Skull Cavern"
+]
+},
+"5aff65db3c": {
+"src": "Added the possibility to be found in the chest on floor 80 of the Mines with \"remixed\" mine rewards.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Dark Boots"
+]
+},
+"5affd012c7": {
+"src": "The date of Spring 17 refers to ⟦1⟧St. Patrick's Day⟦/1⟧, a holiday celebrated on March 17.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Leprechaun Hat"
+]
+}
+}

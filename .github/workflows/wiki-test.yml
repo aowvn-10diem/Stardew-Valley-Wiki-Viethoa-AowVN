@@ -1,0 +1,28 @@
+name: Wiki - kiem thu tach/ghep
+
+# Chay mien phi tren GitHub Actions: tach moi trang, dich gia, ghep lai, doi chieu markup (0 token).
+on:
+  push:
+    paths: ["wiki/tools/**", "wiki/raw/**", ".github/workflows/wiki-test.yml"]
+  pull_request:
+    paths: ["wiki/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  roundtrip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kiem SHA256 ban xuat
+        working-directory: wiki/raw
+        run: sha256sum -c SHA256SUMS.txt
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r wiki/tools/requirements.txt
+      - name: Round-trip toan bo trang
+        run: python3 -I wiki/tools/roundtrip_test.py wiki/raw/Stardew_Valley_Wiki-20261209.xml wiki/tools/translatable_params.json

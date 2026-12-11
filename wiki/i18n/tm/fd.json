@@ -1,0 +1,1545 @@
+{
+"fd016b035a": {
+"src": "Walking to Carpenter's Shop.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Maru"
+]
+},
+"fd020f10ae": {
+"src": "Fixed a crash that could occur when clicking in the scrollbar region of a shop menu when there are less than four items available.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fd04918f00": {
+"src": "Added option for bigger tooltip fonts",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"fd054e8c29": {
+"src": "⟦1/⟧ ⟦2⟧Red Cabbage⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"fd0a1ec3fb": {
+"src": "'⟦1⟧Blue City'⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ on Saturdays or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"'Blue City'"
+]
+},
+"fd0f123e20": {
+"src": "Tip: Due to the wide blast area it is often a challenge to use the Mega Bomb without taking damage. Ensure ample healing supplies are available when using this. If a player has read the ⟦1⟧Dwarvish Safety Manual⟦/1⟧, they will take 25% less damage from a Mega Bomb.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mega Bomb"
+]
+},
+"fd1106de4f": {
+"src": "A gray vest over a white shirt.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"fd1377c048": {
+"src": "⟦1/⟧ ⟦2⟧Dance of the Moonlight Jellies⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Summer"
+]
+},
+"fd14706521": {
+"src": "\"Hi-Energy dance music.\"",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"fd15df7ce5": {
+"src": "Hi honey, if I knew more about farm work I'd help you out more. Sorry! I'll be thinking of you.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"fd16d136ca": {
+"src": "The '⟦1⟧Binary'⟦/1⟧ painting is a ⟦2⟧furniture⟦/2⟧ item available from the ⟦3⟧Retro Catalogue⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"'Binary'"
+]
+},
+"fd18c2c607": {
+"src": "Fixed crab pots positioned/rendered over tiles they should be being drawn behind.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fd196030ab": {
+"src": "⟦1/⟧⟦2⟧Friday and Saturday⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 2,
+"pages": [
+"Leah"
+]
+},
+"fd1a855bbd": {
+"src": "All six large stumps in the Secret Woods respawn.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Large Stump"
+]
+},
+"fd1ad9bb93": {
+"src": "⟦1⟧Deluxe Fertilizer⟦/1⟧ is a ⟦2⟧Fertilizer⟦/2⟧ that improves the chance to grow a ⟦3⟧quality crop⟦/3⟧. It can be placed on tilled soil before or after planting a seed, or at any stage of crop growth. Use of Deluxe Fertilizer allows for the chance to gain iridium quality crops on harvest. Using this fertilizer is the only way to grow an iridium quality crop.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Deluxe Fertilizer"
+]
+},
+"fd1b7d5409": {
+"src": "|⟦1⟧Woodcutter's Weekly⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Desert Festival"
+]
+},
+"fd1d1d1cd3": {
+"src": "Added ⟦1⟧Crabshell Ring⟦/1⟧ and ⟦2⟧Napalm Ring⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Rings"
+]
+},
+"fd1f3c8add": {
+"src": "⟦1⟧Chicken⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox.source",
+"n": 4,
+"pages": [
+"Egg",
+"Large Egg",
+"Marnie's Ranch"
+]
+},
+"fd1fa81527": {
+"src": "You start with one.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tools"
+]
+},
+"fd217cd551": {
+"src": "Fixed slime egg incubators letting you reclaim the egg before it hatches.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fd2401f743": {
+"src": "Fixed the Simplified Chinese localization incorrectly showing ⟦1⟧sunflower seeds⟦/1⟧ as a Fall only crop.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fd25135d1d": {
+"src": "All tables available in the ⟦1⟧Furniture Catalogue⟦/1⟧ can also be purchased from the ⟦2⟧Traveling Cart⟦/2⟧ for ⟦3/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Furniture"
+]
+},
+"fd2598e955": {
+"src": "⟦1⟧Crates and barrels⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 7,
+"pages": [
+"Trinkets"
+]
+},
+"fd276e92b5": {
+"src": "⟦1⟧Move Right⟦/1⟧ ⟦2/⟧ Set the keybind for moving the character right. ⟦3⟧Default D⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Options"
+]
+},
+"fd292d4566": {
+"src": "In the ⟦1⟧Secret Woods⟦/1⟧ during ⟦2⟧Spring⟦/2⟧ and Fall.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Common Mushroom"
+]
+},
+"fd293250bf": {
+"src": "4.7 seconds",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Fairy Box"
+]
+},
+"fd2b6dc913": {
+"src": "I bet this place looks pretty cool in the rain.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"fd2db0f040": {
+"src": "⟦1⟧Large Book Pile⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Wizard Catalogue"
+]
+},
+"fd2f8eb21d": {
+"src": "Artisan",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Achievements",
+"Hats"
+]
+},
+"fd3393ce35": {
+"src": "⟦1/⟧ ⟦2⟧Octopus⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Preserves Jar Productivity"
+]
+},
+"fd363a7cfb": {
+"src": "I mean, I do have over 1,000 skirts.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"fd377e2409": {
+"src": "Adjusted ⟦1⟧Junimo Kart⟦/1⟧:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fd37e4d3f2": {
+"src": "How did I become Mayor in the first place? It's a long story. We're both too busy for stories right now.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Lewis"
+]
+},
+"fd392d0c22": {
+"src": "The ⟦1⟧Dwarf Scroll II⟦/1⟧ is an ⟦2⟧Artifact⟦/2⟧ that can be found by ⟦3⟧tilling⟦/3⟧ soil in ⟦4⟧The Mines⟦/4⟧ (floors 1-39, 0.1% chance), as a drop from a ⟦5⟧Frost Bat⟦/5⟧ (floors 40-79), as a drop from a ⟦6⟧Dust Sprite⟦/6⟧ (floors 40-79), or as a drop from Blue ⟦7⟧Slimes⟦/7⟧ or ⟦8⟧Ghost⟦/8⟧s.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Dwarf Scroll II"
+]
+},
+"fd39cfbb9f": {
+"src": "Lost Books are automatically added to the bookcase shelves in the ⟦1⟧Museum⟦/1⟧, and can be read by examining individual tiles of the bookcases. They often provide information related to ⟦2/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Lost Books"
+]
+},
+"fd3b6b2f20": {
+"src": "Third Request",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 2,
+"pages": [
+"Giant Stump"
+]
+},
+"fd3c450b7b": {
+"src": "The Old Mariner will refer to the pendant as an \"old amulet\".",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mermaid's Pendant"
+]
+},
+"fd3ca38581": {
+"src": "⟦1/⟧... what time is it? I think I slept too much last night.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"fd4132830a": {
+"src": "Seeds and fertilizer are placed on a tilled tile individually by using the ⟦1/⟧ control, or on multiple tiles by continuously holding on to the ⟦2/⟧ or ⟦3/⟧ control and moving the cursor and/or player. Since planting and fertilizing require no tool use, those activities consume none of the player's energy.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"fd43f9a24c": {
+"src": "Standard letters",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"fd44a855ac": {
+"src": "White Algae can also be dropped by several ⟦1⟧Monsters⟦/1⟧:  ⟦2⟧Grub⟦/2⟧s, ⟦3⟧Mutant Grub⟦/3⟧s, ⟦4⟧Flies⟦/4⟧, ⟦5⟧Mutant Flies⟦/5⟧, ⟦6⟧Bug⟦/6⟧s, and Red, Purple, Copper, and Iron ⟦7⟧Slimes⟦/7⟧.  A ⟦8⟧Ghostfish⟦/8⟧ ⟦9⟧Fish Pond⟦/9⟧ may produce 5 White Algae when the population of the pond reaches 9.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"White Algae"
+]
+},
+"fd44a910cc": {
+"src": "Each morning, the Auto-Grabber will automatically harvest all products in the Barn or Coop where it is placed. The player does not gain any ⟦1⟧Farming⟦/1⟧ experience points or ⟦2⟧Mastery points⟦/2⟧ for products harvested by an Auto-Grabber.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Auto-Grabber"
+]
+},
+"fd45e52436": {
+"src": "I'm really looking forward to having rhubarb pie in the spring. Oh... that tang, that zest!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Maru"
+]
+},
+"fd4710e9d5": {
+"src": "Level 95 in the Mines has tillable soil near the entrance to the floor. The player can repeatedly revisit Floor 95 via the elevator to till the soil and farm for Dwarf Scrolls I and IV.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Dwarf Scroll IV"
+]
+},
+"fd4a6e4510": {
+"src": "⟦1⟧Abigail⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Flower Dance"
+]
+},
+"fd4aee5e30": {
+"src": "Banana Pudding is not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Banana Pudding"
+]
+},
+"fd4b4ccc5a": {
+"src": "The ⟦1⟧Junimo Plaque⟦/1⟧ is a piece of furniture available from the ⟦2⟧Junimo Catalogue⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Junimo Plaque"
+]
+},
+"fd4c7df594": {
+"src": "A ⟦1⟧marriage candidate⟦/1⟧ has 10+ ⟦2/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"fd4ce3c7b9": {
+"src": "There are two types of treasure chests that can spawn randomly, common and rare. The chance for a chest to be rare is significantly higher on the 9th floor and is also affected by ⟦1⟧Luck⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Volcano Dungeon"
+]
+},
+"fd4ecf2977": {
+"src": "The Pearl is not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Pearl"
+]
+},
+"fd50bcd21b": {
+"src": "Female Dancer",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Flower Dance"
+]
+},
+"fd50d735ab": {
+"src": "The ⟦1⟧secret enemy⟦/1⟧ in the basement of the ⟦2⟧Mayor's Manor⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Frog Egg"
+]
+},
+"fd522de106": {
+"src": "Three Magma Geodes may be requested by the Raccoon at the ⟦1⟧Giant Stump⟦/1⟧ as part of his fifth request, or as part of any request starting with the sixth.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Magma Geode"
+]
+},
+"fd563e6106": {
+"src": "⟦1⟧Pepper Rex⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Combat",
+"Skull Cavern"
+]
+},
+"fd56632ce1": {
+"src": "Any ⟦1⟧Vegetable⟦/1⟧ or ⟦2⟧Ginger⟦/2⟧ (1)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"fd56a33a7a": {
+"src": "Changed recipe from 1 ⟦1⟧Gold Bar⟦/1⟧ to 2 ⟦2⟧Copper Bar⟦/2⟧s. Charcoal Kilns can now be stacked in a player's ⟦3⟧inventory⟦/3⟧ and in ⟦4⟧chest⟦/4⟧s.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Charcoal Kiln"
+]
+},
+"fd5bbeadc5": {
+"src": "Dancing with an NPC will increase friendship with that NPC by 1 heart (250 points). In a ⟦1⟧multiplayer⟦/1⟧ game, players may also dance with each other. If the player is divorced, their ex will refuse their dance proposal and respond with angry dialogue instead.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Flower Dance"
+]
+},
+"fd5c01f92a": {
+"src": "It's not necessary to have 9 ⟦1⟧Starfruit⟦/1⟧ of the same quality to build a Junimo Hut.  The game counts the total number of Starfruit in inventory.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Junimo Hut"
+]
+},
+"fd61be6aa9": {
+"src": "Being hit by a ⟦1⟧Slime⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Buffs",
+"Speed"
+]
+},
+"fd62543268": {
+"src": "Willy spends most of his time fishing just outside his shop when not operating the sale counters at his ⟦1⟧shop⟦/1⟧. He's often seen at ⟦2⟧the saloon⟦/2⟧ in the evenings, especially during the ⟦3⟧winter⟦/3⟧, when he sits with ⟦4⟧Clint⟦/4⟧. He lives close to ⟦5⟧Elliott⟦/5⟧; the two of them are the only residents of ⟦6⟧the beach⟦/6⟧. He is also friends with ⟦7⟧Elliott⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Willy"
+]
+},
+"fd653749e3": {
+"src": "Switch 2: 25 December 2025 (North America); 6 March 2026 (Europe)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Stardew Valley"
+]
+},
+"fd6611615b": {
+"src": "⟦1⟧Nintendo Switch:⟦/1⟧ Use the ⟦2⟧Y⟦/2⟧ button to pick up and place furniture, the ⟦3⟧A⟦/3⟧ button to rotate furniture, and the ⟦4⟧R Stick⟦/4⟧ to choose where to place furniture.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Furniture"
+]
+},
+"fd67b8fff0": {
+"src": "Players have more real-time available before the end of the day, and should be able to descend deeper than otherwise.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Skull Cavern"
+]
+},
+"fd69052e51": {
+"src": "⟦1⟧WARNING:⟦/1⟧ if you choose this option, ⟦2⟧you can never see Leah's 8-Heart event.⟦/2⟧ Because you were creepy and missed the chance to make a suggestion for her art career, it will not be possible to trigger either version of her 8-Heart event in the future.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"fd690ae564": {
+"src": "Fixed infinite ingredient use exploit when cooking in the kitchen",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fd6a1f3b6a": {
+"src": "Mountain (0.6%)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Artifacts"
+]
+},
+"fd6c69aeda": {
+"src": "Animal Catalogue is not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Animal Catalogue"
+]
+},
+"fd6cf0579f": {
+"src": "Candles Lit",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Grandpa"
+]
+},
+"fd6e9ad3d9": {
+"src": "A wearable shirt.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 98,
+"pages": [
+"Tailoring"
+]
+},
+"fd71e62105": {
+"src": "⟦1⟧Wizard Stool⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Wizard Catalogue"
+]
+},
+"fd7610492a": {
+"src": "Where does all the time go? *sigh* I remember when Sam was a little baby wearing diapers. He was such a cute little kid. Don't tell him I said that. You must really like talking to me, huh?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Jodi"
+]
+},
+"fd7a5ab64d": {
+"src": "Fixed lack of proper fish in underground lakes.",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fd7ba3de47": {
+"src": "|class=\"no-wrap\"|⟦1/⟧ ⟦2⟧Farming⟦/2⟧ Level 8",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Oak Resin"
+]
+},
+"fd7c3484b0": {
+"src": "A ⟦1⟧stump⟦/1⟧ is left behind after a mature tree is chopped down.  Removing the stump with an ⟦2⟧Axe⟦/2⟧ yields:⟦3/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Trees"
+]
+},
+"fd7dd28ad9": {
+"src": "Complete Breakfast is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ with ⟦2⟧Cloth⟦/2⟧ in the feed to create a ⟦3/⟧. It is a yellow dye when used in the spool of the Sewing Machine with a dyeable clothing item in the feed. It can be placed in the yellow dye pot at ⟦4⟧Emily⟦/4⟧'s and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧, for use in ⟦7⟧dyeing⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Complete Breakfast"
+]
+},
+"fd7f7c68e6": {
+"src": "⟦1⟧Radish Seeds⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"JojaMart",
+"Night Market",
+"Pierre's General Store"
+]
+},
+"fd8195c0e3": {
+"src": "The ⟦1⟧Artifact Spot⟦/1⟧ spawning and removal procedure is run three times (as though 3 days have passed), so artifact spots are more likely to be seen in new positions.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Days of the Week"
+]
+},
+"fd8268305b": {
+"src": "Fixed NPCs sometimes appearing stuck in scenery.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"fd839d7f5e": {
+"src": "Jelly can also be used as a red dye color at the dye pots in ⟦1⟧Emily⟦/1⟧'s and ⟦2⟧Haley⟦/2⟧'s house, located at ⟦3⟧2 Willow Lane⟦/3⟧, and Pickles can be used as a green dye.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Jellies and Pickles"
+]
+},
+"fd856aa22a": {
+"src": "The ⟦1⟧Cheese Press⟦/1⟧ is a type of ⟦2⟧Artisan Equipment⟦/2⟧ used to make ⟦3⟧Artisan Goods⟦/3⟧. It takes ⟦4⟧Milk⟦/4⟧ and turns it into ⟦5⟧Cheese⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Cheese Press"
+]
+},
+"fd862a7469": {
+"src": "Played when interacting with the ⟦1⟧Singing Stone⟦/1⟧, doing the ⟦2⟧crystal puzzle⟦/2⟧ on ⟦3⟧Ginger Island⟦/3⟧, breaking crystals in ⟦4⟧the Mines⟦/4⟧, and using the elevator in the Mines.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Flute Block"
+]
+},
+"fd87dd67e4": {
+"src": "The shadow that appears on the left side of the Greenhouse's building can be placed over tilled land, but it cannot be tilled.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Greenhouse"
+]
+},
+"fd8ab07f06": {
+"src": "*pant*... *pant*... ahhhh, I can't wait for a bowl of piping hot soup...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Harvey"
+]
+},
+"fd8ab476f4": {
+"src": "A green, belted shirt.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"fd8b3d024e": {
+"src": "Hey. Your name is [Player], right?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"fd8b5a040c": {
+"src": "Up the north steps of the dig site and west across the bridge, there is a walnut plant.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Golden Walnut"
+]
+},
+"fd90178ba7": {
+"src": "Health can be replenished either by consuming ⟦1⟧food⟦/1⟧, sleeping, or using the ⟦2⟧Spa⟦/2⟧. In a ⟦3⟧multiplayer⟦/3⟧ game, health (and ⟦4⟧energy⟦/4⟧) can be replenished by standing in bed without going to sleep for the day.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Health"
+]
+},
+"fd914a6d35": {
+"src": "⟦1⟧Dev Update #26⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"fd915fe004": {
+"src": "The Rusty Spur is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Cowboy Poncho⟦/2⟧. ⟦3/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Rusty Spur"
+]
+},
+"fd9188e7c9": {
+"src": "As of ⟦1⟧version 1.5⟦/1⟧, the name \"Indoor Palm\" is a misnomer - it can be placed indoors or outdoors.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Indoor Palm"
+]
+},
+"fd93444863": {
+"src": "The chance of finding Radioactive Nodes in either location increases as one goes deeper into the mine, and also with daily ⟦1⟧luck⟦/1⟧ and luck ⟦2⟧buffs⟦/2⟧.  It is most strongly affected by Daily Luck, and only slightly affected by depth in the mine and Luck Buffs.⟦3/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Radioactive Ore"
+]
+},
+"fd9619f411": {
+"src": "Hi there, [Player]! How're you doing today? If you see ⟦1⟧Marnie⟦/1⟧, tell her I say 'hi'.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Lewis"
+]
+},
+"fd966674e8": {
+"src": "There's a ⟦1⟧goblin⟦/1⟧ blocking the path to the ⟦2⟧Witch's Hut⟦/2⟧. There must be some way to get him to move... Perhaps I should seek out more information on Goblins.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"fd96ccd2fb": {
+"src": "⟦1⟧Junimo Table⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Junimo Catalogue"
+]
+},
+"fd9b334152": {
+"src": "Resource clump * ⟦1/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Secret Notes"
+]
+},
+"fd9bfa6c1c": {
+"src": "Temporary Stock",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"The Stardrop Saloon"
+]
+},
+"fda061f9f6": {
+"src": "⟦1⟧Fireworks⟦/1⟧ -- ⟦2⟧Red⟦/2⟧, ⟦3⟧Green⟦/3⟧, and ⟦4⟧Purple⟦/4⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"fda17e153a": {
+"src": "Perfection system",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Perfection"
+]
+},
+"fda17e90a1": {
+"src": "A shirt with prismatic sprinkles.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"fda1c4d8f6": {
+"src": "7:00AM",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Shane"
+]
+},
+"fda3047891": {
+"src": "*Sigh*... Hey, kid. You're too young to be moping around in a place like this.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Pam"
+]
+},
+"fda3c950e7": {
+"src": "1 Spring, Year 2",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Livin' Off The Land"
+]
+},
+"fda613ae65": {
+"src": "⟦1⟧Bookseller⟦/1⟧ shop",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Pelican Town"
+]
+},
+"fda70a9e39": {
+"src": "It's crunchy and healthy.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Movie Theater"
+]
+},
+"fda8651e39": {
+"src": "⟦1⟧Use Tool⟦/1⟧ ⟦2/⟧ Set the keybind for using tools, or picking up forage and loot. With ⟦3⟧Item Stowing⟦/3⟧ on, this keybind also stows held items. ⟦4⟧Default Left-Click, C⟦/4⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Options"
+]
+},
+"fdaa4841c5": {
+"src": "Uh... I'm not used to opening up like that...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Alex"
+]
+},
+"fdabcc4d29": {
+"src": "Yes! This is exactly what I've been looking for!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Clint"
+]
+},
+"fdac890697": {
+"src": "Random ⟦1⟧shirt⟦/1⟧ (165 possible options)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Mines"
+]
+},
+"fdacdef940": {
+"src": "Fixed ⟦1⟧watering can⟦/1⟧'s water left and capacity resetting on right-click into chest.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fdad9ca16e": {
+"src": "⟦1⟧Festival of Ice⟦/1⟧ Stall",
+"vi": "",
+"status": "",
+"kind": "param:infobox furniture.os",
+"n": 1,
+"pages": [
+"'Frozen Dreams'"
+]
+},
+"fdb16dc792": {
+"src": "Additional external controller support",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"fdb24c7f0a": {
+"src": "Press ⟦1/⟧ to quickly jump to the ⟦2⟧Add to Existing Stacks⟦/2⟧ icon. (This will automatically pull any items from your inventory which already have a stack in the chest’s storage.)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Controls"
+]
+},
+"fdb87d58b5": {
+"src": "⟦1⟧Purple Slime Egg⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Dyeing",
+"Skull Cavern"
+]
+},
+"fdb96dcbc5": {
+"src": "1, 3, or 10 Omni Geodes can be produced by an ⟦1⟧Octopus⟦/1⟧ ⟦2⟧Fish Pond⟦/2⟧ when the population reaches 9.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Omni Geode"
+]
+},
+"fdbc8c23df": {
+"src": "⟦1⟧Magic Bait⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Bait"
+]
+},
+"fdbcae8149": {
+"src": "⟦1⟧Children⟦/1⟧ (of toddler age), ⟦2⟧horses⟦/2⟧, ⟦3⟧cats, and dogs⟦/3⟧. They can be removed by holding another hat and clicking on them again; that will pop off the old hat, but won't place the new hat unless you do it again.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Secrets"
+]
+},
+"fdbd92c4ef": {
+"src": "⟦1⟧Fishing Pole⟦/1⟧ • ⟦2⟧JojaMart⟦/2⟧ • ⟦3⟧Vending Machine⟦/3⟧ • ⟦4⟧Soda Machine⟦/4⟧ • ⟦5⟧Cat⟦/5⟧ • ⟦6⟧Garbage Can⟦/6⟧s",
+"vi": "",
+"status": "",
+"kind": "param:infobox.source",
+"n": 1,
+"pages": [
+"Joja Cola"
+]
+},
+"fdc09d77f8": {
+"src": "Patch notes for the 1.5.4.2 bug-fix update on PlayStation.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"fdc1e8e5dc": {
+"src": "⟦1⟧Abigail⟦/1⟧, ⟦2⟧Alex⟦/2⟧, ⟦3⟧Clint⟦/3⟧, ⟦4⟧Demetrius⟦/4⟧, ⟦5⟧Emily⟦/5⟧, ⟦6⟧George⟦/6⟧, ⟦7⟧Harvey⟦/7⟧, ⟦8⟧Kent⟦/8⟧, ⟦9⟧Krobus⟦/9⟧, ⟦10⟧Leah⟦/10⟧, ⟦11⟧Leo⟦/11⟧, ⟦12⟧Lewis⟦/12⟧, ⟦13⟧Linus⟦/13⟧, ⟦14⟧Maru⟦/14⟧, ⟦15⟧Pam⟦/15⟧, ⟦16⟧Penny⟦/16⟧, ⟦17⟧Pierre⟦/17⟧, ⟦18⟧Robin⟦/18⟧, ⟦19⟧Sandy⟦/19⟧, ⟦20⟧Sebastian⟦/20⟧, ⟦21⟧Willy⟦/21⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Movie Theater"
+]
+},
+"fdc3156a5f": {
+"src": "Fairies",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Setting"
+]
+},
+"fdc40c32d5": {
+"src": "⟦1⟧See also: ⟦2⟧Fireworks (Purple)⟦/2⟧, ⟦3⟧Fireworks (Green)⟦/3⟧.⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fireworks (Red)"
+]
+},
+"fdc46056c6": {
+"src": "The Deluxe Coop features an Autofeed System; ⟦1⟧hay⟦/1⟧ from your ⟦2⟧silo⟦/2⟧s will be automatically distributed. (You can still let the animals feed on ⟦3⟧grass⟦/3⟧ outside, and the hay will not be eaten.)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Coop"
+]
+},
+"fdc493ba2c": {
+"src": "⟦1/⟧ ⟦2⟧Aged: 17 Days⟦3/⟧Total: 34 Days⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Pale Ale"
+]
+},
+"fdc52dabbd": {
+"src": "Sunflower is one of the options for the ⟦1/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Sunflower"
+]
+},
+"fdc646f2c7": {
+"src": "⟦1⟧Master Slingshot⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Adventurer's Guild",
+"Weapons"
+]
+},
+"fdc69c06d9": {
+"src": "'⟦1⟧Primal Motion'⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall.  It can rotate into stock at the ⟦3⟧Traveling Cart⟦/3⟧ for between ⟦4/⟧.  It can also be purchased in the ⟦5⟧Casino⟦/5⟧ for ⟦6/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"'Primal Motion'"
+]
+},
+"fdc705082d": {
+"src": "Blackberry is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create a ⟦2/⟧ ⟦3⟧Shirt⟦/3⟧. It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a blue dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Blackberry"
+]
+},
+"fdc732dc35": {
+"src": "Now visible as a power in the Special Items & Powers tab.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Forest Magic"
+]
+},
+"fdce846992": {
+"src": "Hey [Player]. Check out my cactus. I'm trying to think of a name for him.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"fdced19eb2": {
+"src": "Bug Meat is not used in any ⟦1⟧bundles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Bug Meat"
+]
+},
+"fdd1fae749": {
+"src": "Use care with tap to move near the edges of the play surface. It is very easy to accidentally change the selected tool, resulting in unexpected gifting or bomb usage.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mobile Controls"
+]
+},
+"fdd345a719": {
+"src": "⟦1⟧Apple⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Cooking",
+"Dyeing",
+"Fruits"
+]
+},
+"fdd6ada3dd": {
+"src": "Hmm, now that the basement is unoccupied, I might have to expand the laboratory...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Demetrius"
+]
+},
+"fdd7a8d517": {
+"src": "Dropped by a ⟦1⟧Pepper Rex⟦/1⟧ (30%).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 2,
+"pages": [
+"Prehistoric Tibia",
+"Prehistoric Vertebra"
+]
+},
+"fdd833d8aa": {
+"src": "I'm hungry... where's Mom?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Vincent"
+]
+},
+"fddb161d61": {
+"src": "⟦1⟧Tiller:⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Farming/Skill"
+]
+},
+"fddf8e3b32": {
+"src": "⟦1⟧Craft⟦/1⟧ every item.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Achievements",
+"Gnome's Cap"
+]
+},
+"fde090ca9c": {
+"src": "Hey honey, do you mind standing a little to the left? Thanks, the sun was making it a little bit hard to read!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 2,
+"pages": [
+"Penny"
+]
+},
+"fde3555ec4": {
+"src": "You can no longer give gifts to NPC's during ⟦1⟧green rain⟦/1⟧ year 1 (prevents incongruous attitudes). This also prevents a portrait issue with ⟦2⟧Demetrius⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fde3ea9a96": {
+"src": "Fixed compatibility with newer Windows systems when using some older GPUs.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fde4021bac": {
+"src": "ten rugs:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fde5a99468": {
+"src": "Stardew Valley 1.31 for Android was released on 18 July 2019.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"fde6254536": {
+"src": "Now this is the life... Huh, kid? Sweet wine, a babbling brook, warm air... Did I mention wine?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Pam"
+]
+},
+"fdeb0328ab": {
+"src": "Extra items are found on the beach on summer 12-14. Some of the bonus items are standard forageables because their spawning rate is slightly higher than usual (1.4/night instead of 1.1/night).⟦1/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Beach"
+]
+},
+"fdec22735c": {
+"src": "Removed ⟦1⟧Maru⟦/1⟧'s glasses from all beach portraits for consistency.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fdecbac8be": {
+"src": "An ⟦1⟧Iridium Bar⟦/1⟧ is created primarily by smelting 5 ⟦2/⟧ and 1 ⟦3/⟧ in a ⟦4⟧Furnace⟦/4⟧. It can also be obtained in a ⟦5/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Iridium Bar"
+]
+},
+"fded3d88d7": {
+"src": "Caroline exercises with the Aerobics class in her living room.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Caroline"
+]
+},
+"fdefe4b751": {
+"src": "I'm still getting used to cooking and doing laundry...It's not exactly my favorite, but I knew what I was getting into when I married you.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Alex"
+]
+},
+"fdf65b6ee8": {
+"src": "Fixed issues regarding the fishing minigame.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Stardew Valley Fair"
+]
+},
+"fdf6df3b9d": {
+"src": "⟦1/⟧ ⟦2⟧Tiller⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Farming/Skill"
+]
+},
+"fdf7a86e49": {
+"src": "You can now use tokenizable strings in event scripts and dialogue text.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"fdfa9c859a": {
+"src": "Rebuilt for touch-screen gameplay (new UI, menu systems, and controls).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"fdfd4fef99": {
+"src": "Can now be purchased from Calico Egg Merchant at the Desert Festival.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Pumpkin Soup"
+]
+}
+}

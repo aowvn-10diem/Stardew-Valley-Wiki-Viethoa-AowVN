@@ -1,0 +1,1346 @@
+{
+"ed0186dff9": {
+"src": "Winter (Ancient)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"ed024d9672": {
+"src": "⟦1⟧Wood Lamp-post⟦/1⟧ Recipe",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Carpenter's Shop"
+]
+},
+"ed03e5fc41": {
+"src": "⟦1⟧Stir Fry⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Stir Fry"
+]
+},
+"ed04900b1e": {
+"src": "Um... It's actually kind of disgusting. I think I'll pass on the soup this year.",
+"vi": "",
+"status": "",
+"kind": "param:quote.1",
+"n": 1,
+"pages": [
+"Luau"
+]
+},
+"ed05c8674d": {
+"src": "Summer 20 and 21",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Willy"
+]
+},
+"ed06abf657": {
+"src": "Can now be used in ⟦1⟧Forging⟦/1⟧. Also used in ⟦2⟧Gem Birds puzzle⟦/2⟧. Is now an option in the Treasure Hunter's Bundle.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Aquamarine"
+]
+},
+"ed081ef657": {
+"src": "⟦1⟧See: ⟦2⟧Skull Cavern⟦/2⟧⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mining"
+]
+},
+"ed083b5197": {
+"src": "Leaves ⟦1⟧Marnie's Ranch⟦/1⟧ and heads to ⟦2⟧the Stardrop Saloon⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 8,
+"pages": [
+"Shane"
+]
+},
+"ed087c9301": {
+"src": "⟦1⟧Mountain Lake⟦/1⟧ • ⟦2⟧Forest Pond⟦/2⟧ • ⟦3⟧Ginger Island North⟦/3⟧ & ⟦4⟧West⟦/4⟧ (freshwater)",
+"vi": "",
+"status": "",
+"kind": "param:infobox fish.location",
+"n": 1,
+"pages": [
+"Midnight Carp"
+]
+},
+"ed0dfa00f2": {
+"src": "Leo is shown adjusting well to life in Stardew Valley. He is seen cooking a bean hotpot with Linus on the campfire. In the next scene, he is at school at the library/museum with Penny, Vincent and Jas answering a question correctly. Another scene shows him fishing with Willy. The scene after has him watching Jas from the bushes in the playground, and running away when she notices. He arrives home at the treehouse and talks to his parrot friend about how good his day was, but he still misses Ginger Island.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Leo"
+]
+},
+"ed0f96a4a9": {
+"src": "The game will begin checking what quality to create by first seeing if the ⟦1⟧whole score⟦/1⟧ is above 0.95. If it is, the ⟦2⟧score divided by 2⟦/2⟧ will be compared against a random number between 0-1. If the ⟦3⟧score divided by 2⟦/3⟧ is greater than the random number, the item will be Iridium quality. If the score is below 0.95 or the check fails, the ⟦4⟧score divided by 2⟦/4⟧ will then be compared against a random number between 0-1. If the ⟦5⟧score divided by 2⟦/5⟧ is greater than the random number, the item will be Gold quality. If that check also fails, the ⟦6⟧whole score⟦/6⟧ will then be compared against a random number between 0-1. If it is greater than the random number, the item will be Silver quality. Finally, if that check also fails, the item will be normal quality (though in the example above, the score is higher than 1, so a check for silver quality will always succeed if the two prior fail).",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Farming"
+]
+},
+"ed108a9cb7": {
+"src": "Difficulty Levels",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 2,
+"pages": [
+"Skull Cavern",
+"The Mines"
+]
+},
+"ed11903b90": {
+"src": "*yawn*... I'm ready to call it a night pretty soon.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"ed146e641b": {
+"src": "Fixed issue where holding 'up' while taking the bus back from the desert would cause the camera to pan during the cutscene.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"ed156f3c1e": {
+"src": "<td>⟦1⟧Vegetable Stew⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Caroline"
+]
+},
+"ed16b876d3": {
+"src": "Can now be obtained from ⟦1⟧Iridium Golem⟦/1⟧s.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Living Hat"
+]
+},
+"ed1b41a04a": {
+"src": "4 Summer, Year 1",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Livin' Off The Land"
+]
+},
+"ed1cf08541": {
+"src": "Secrets of the ⟦1⟧Legendary Fish⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Lost Books"
+]
+},
+"ed1db2886a": {
+"src": "Preventing Negative Buffs",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Buffs"
+]
+},
+"ed272596a9": {
+"src": "I'm sorry, but I can't let you pass... I'd lose my job.",
+"vi": "",
+"status": "",
+"kind": "param:quote.1",
+"n": 1,
+"pages": [
+"Henchman"
+]
+},
+"ed272f791f": {
+"src": "Zuzu City",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Setting"
+]
+},
+"ed2ae6a444": {
+"src": "It's a red shirt with dyeable sleeves.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"ed2d39b8ea": {
+"src": "Feeding Bench",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 6,
+"pages": [
+"Barn",
+"Coop"
+]
+},
+"ed2eef24f3": {
+"src": "Jack Be Nimble, Jack Be Thick is not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Jack Be Nimble, Jack Be Thick"
+]
+},
+"ed2f0b52e9": {
+"src": "⟦1⟧The Mines⟦/1⟧ floor 90 chest reward (remixed mine rewards only)⟦2/⟧⟦3⟧Mystery Box⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Weapons"
+]
+},
+"ed30df7687": {
+"src": "Cinder Shard is not used in any ⟦1⟧bundles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Cinder Shard"
+]
+},
+"ed340f2c77": {
+"src": "If I wasn't so busy I'd help you dig around in that cave by the lake. I bet there are some powerful crystals inside there.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Emily"
+]
+},
+"ed3515d4b3": {
+"src": "Iridium Bars can be used for upgrading tools, crafting, building and trading. 3 Iridium Bars are used to re-forge ⟦1⟧Trinkets⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Iridium Bar"
+]
+},
+"ed3741264b": {
+"src": "You both drink and he starts dancing where he is. Then the cutscene ends, and you are transported outside the door of ⟦1⟧the Stardrop Saloon⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"ed3807bf41": {
+"src": "Any floor after reaching the bottom of ⟦1⟧the Mines⟦/1⟧; floor 40+ otherwise",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Mining"
+]
+},
+"ed39a4d34c": {
+"src": "March 19, 2024",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"ed3a54837c": {
+"src": "When all of these requirements are met, each cast has a 10% chance of hooking a Legend (20% if using a ⟦1⟧Curiosity Lure⟦/1⟧). Contrary to the information provided by ⟦2⟧⟦3⟧The Fisherman, Act II⟦/3⟧⟦/2⟧, none of the other Legendary Fish need to be caught first.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Legend"
+]
+},
+"ed3aa0832b": {
+"src": "If ⟦1⟧Perfection⟦/1⟧ is achieved the day before ⟦2⟧Grandpa⟦/2⟧'s Evaluation, interacting with the Perfection Tracker does not give the Statue Of True Perfection. After viewing Grandpa's Evaluation the next day, the Perfection Tracker will give the Statue.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Statue Of True Perfection"
+]
+},
+"ed3d506d57": {
+"src": "Amethyst Ring can be used in ⟦1⟧dyeing⟦/1⟧, serving as a purple dye at the dye pots, located in ⟦2⟧Emily⟦/2⟧'s and ⟦3⟧Haley⟦/3⟧'s house, ⟦4⟧2 Willow Lane⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Amethyst Ring"
+]
+},
+"ed3e963896": {
+"src": "Chopping down a fruit tree now yields the appropriate fruit sapling. If the tree is mature (i.e. the fruit quality is > basic), it will yield a sapling with the same quality as its fruit. The higher the quality, the faster the sapling will mature.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"ed3edbc2ce": {
+"src": "⟦1⟧Before, if won last year⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"ed4008d173": {
+"src": "The ⟦1⟧Desert Flags⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that can be purchased on ⟦3⟧Spring 17⟦/3⟧ for ⟦4/⟧ ⟦5⟧Calico Egg⟦/5⟧s from the ⟦6⟧Calico Egg Merchant⟦/6⟧ at the ⟦7⟧Desert Festival⟦/7⟧. It may be placed indoors on a wall.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Desert Flags"
+]
+},
+"ed43954506": {
+"src": "Fixed intro cutscene position not adjusted when the farmhouse is moved by a mod.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"ed43e2f50d": {
+"src": "⟦1⟧Fishing⟦/1⟧ at the ⟦2⟧west side of Ginger Island⟦/2⟧ (10%)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Island Field Office"
+]
+},
+"ed453a09b4": {
+"src": "⟦1/⟧ ⟦2⟧Robin⟦/2⟧ loves ⟦3⟧Woody's Secret⟦/3⟧, likes ⟦4⟧Woodcutter's Weekly⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"ed47f09811": {
+"src": "Levels",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 4,
+"pages": [
+"Fairy Box",
+"Journey of the Prairie King",
+"Junimo Kart"
+]
+},
+"ed48795fef": {
+"src": "⟦1⟧Marnie's Kitchen⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Marnie"
+]
+},
+"ed4aca838c": {
+"src": "Added new fertilizers:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"ed4b368327": {
+"src": "7:20 PM",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 11,
+"pages": [
+"Demetrius",
+"Robin",
+"Sebastian"
+]
+},
+"ed4dd4aaae": {
+"src": "Calling a merchant does not affect ⟦1⟧friendship⟦/1⟧ points and does not count as talking to that villager for the day.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Telephone"
+]
+},
+"ed4ea285d6": {
+"src": "At any ⟦1⟧friendship⟦/1⟧ level greater than zero friendship points, you may receive a gift in the mail from Marnie.  The chance of receiving a gift in the mail increases as your friendship with Marnie increases.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Marnie"
+]
+},
+"ed4f79edb7": {
+"src": "Used as an ingredient to the ⟦1⟧Deluxe Fertilizer⟦/1⟧, ⟦2⟧Fiber Seeds⟦/2⟧, and ⟦3⟧Quality Bobber⟦/3⟧ recipes. Is now used in the Sticky Bundle.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Sap"
+]
+},
+"ed4fa25d45": {
+"src": "Stands at the table in her house.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 8,
+"pages": [
+"Leah"
+]
+},
+"ed4fb51676": {
+"src": "Returns to the ⟦1⟧Manor⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Lewis"
+]
+},
+"ed522da026": {
+"src": "A new fish quest is initiated when population growth is prevented by the pond capacity. This is indicated by an exclamation point appearing in the center of the pond. A quest is not triggered if the player throws fish into a pond to reach capacity. Instead, the player must wait 1-5 days for the fish quest to start.  (Adding fish to the pond does not reset the fish spawning clock, so the next quest will start ⟦1⟧Spawn_Frequency⟦/1⟧ days after the last spawning event or completed quest). Also, removing fish from a pond with an active quest disables the quest and removes the quest exclamation point, but it does not reset the quest -- as soon as the pond returns to capacity, the quest resumes with the same item requested again.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fish Pond"
+]
+},
+"ed53ae1b78": {
+"src": "The Nautilus Fossil can be turned into ⟦1⟧Quality Fertilizer⟦/1⟧, ⟦2⟧Speed-Gro⟦/2⟧, ⟦3⟧Deluxe Speed-Gro⟦/3⟧ or ⟦4⟧Tree Fertilizer⟦/4⟧ in the ⟦5⟧Bone Mill⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Nautilus Fossil"
+]
+},
+"ed55408f39": {
+"src": "Fixed interacting with objects so that objects behind the character are longer interacted when the character is facing upwards.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"ed55bf3228": {
+"src": "⟦1⟧Fishing Chest⟦/1⟧ (≈0.14%)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Artifacts"
+]
+},
+"ed55ed3166": {
+"src": "Did you see the snowman I built?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Maru"
+]
+},
+"ed578ac208": {
+"src": "Adjusted ⟦1⟧Desert⟦/1⟧ map so that ⟦2⟧crab pots⟦/2⟧ placed in the water no longer render incorrectly, and objects can no longer be placed on top of the ⟦3⟧Desert Trader⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"ed59aa4b56": {
+"src": "Wow, look at that color! It matches perfectly with my outfit.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Emily"
+]
+},
+"ed59bb5c07": {
+"src": "⟦1⟧Squid Ink⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Cooking",
+"Dyeing",
+"Elliott"
+]
+},
+"ed5a5911b6": {
+"src": "Secret Note #5",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Secret Notes"
+]
+},
+"ed5b31787a": {
+"src": "Increases shooting speed.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Journey of the Prairie King"
+]
+},
+"ed5c0e47db": {
+"src": "⟦1/⟧ ⟦2⟧Abigail⟦/2⟧, ⟦3⟧Clint⟦/3⟧, ⟦4⟧Dwarf⟦/4⟧, ⟦5⟧Emily⟦/5⟧ (Loved Gift)⟦6/⟧⟦7⟧Forge⟦/7⟧ weapons",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Minerals"
+]
+},
+"ed5cefe801": {
+"src": "Processing Time",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 6,
+"pages": [
+"Artisan Goods",
+"Dehydrator",
+"Fish Smoker"
+]
+},
+"ed5ea3e3f6": {
+"src": "Fixed Prehistoric Tibia and Amphibian Fossil not appearing in the forest (or anywhere) while playing in Spanish.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"ed5f4fb834": {
+"src": "Fixed the ⟦1⟧catalogue⟦/1⟧ and ⟦2⟧furniture catalogue⟦/2⟧ selling items from themed catalogues like ⟦3⟧Retro Catalogue⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"ed5f987642": {
+"src": "⟦1⟧Upgrade⟦/1⟧ your house.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Achievements"
+]
+},
+"ed5f9e21e0": {
+"src": "Note that unopened Geodes are NOT considered to be minerals themselves, so they cannot be donated to the ⟦1⟧Museum⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Minerals"
+]
+},
+"ed612b65c6": {
+"src": "September 22, 2023",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"ed61c33229": {
+"src": "Can be obtained by trading ⟦1⟧Golden Mystery Box⟦/1⟧es at the ⟦2⟧Giant Stump⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Magic Rock Candy"
+]
+},
+"ed655f59c3": {
+"src": "The Feast of the Winter Star is supposed to be a time to show gratitude for all the good things in life.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"ed721daa35": {
+"src": "The ⟦1⟧Deluxe Worm Bin⟦/1⟧ is a ⟦2⟧craftable item⟦/2⟧ that can be used to create ⟦3⟧Deluxe Bait⟦/3⟧ for ⟦4⟧fishing⟦/4⟧. The ⟦5⟧crafting⟦/5⟧ recipe is unlocked at ⟦6⟧Fishing level 8⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Deluxe Worm Bin"
+]
+},
+"ed738b4ce9": {
+"src": "Upon reading the book, players will earn 250 ⟦1⟧Combat⟦/1⟧ ⟦2⟧XP⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Combat Quarterly"
+]
+},
+"ed76d9c7d2": {
+"src": "The Copper Bar may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points.  A Copper Bar will never be requested until you have the ⟦5⟧Furnace⟦/5⟧ blueprints.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Copper Bar"
+]
+},
+"ed782475da": {
+"src": "Reach Floor 70 of ⟦1⟧the Mines⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Adventurer's Guild"
+]
+},
+"ed7b44e094": {
+"src": "⟦1⟧Pierre⟦/1⟧, ⟦2⟧Sam⟦/2⟧, ⟦3⟧Shane⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Movie Theater"
+]
+},
+"ed7bdbe041": {
+"src": "Wall Hangings",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Furniture"
+]
+},
+"ed7f647f55": {
+"src": "In Winter, Crystal Fruit and Powdermelon are twice as likely to be chosen as Cactus Fruit or Coconut, which are equally likely. In Spring, Summer, and Fall, all fruits are equally likely to be chosen.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Giant Stump"
+]
+},
+"ed8374d563": {
+"src": "December 11, 2018",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"ed851677e8": {
+"src": "⟦1⟧Secret Woods⟦/1⟧ (100%)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Foraging"
+]
+},
+"ed8e5fb593": {
+"src": "Is now considered a ⟦1⟧fish⟦/1⟧, so it can now placed in a ⟦2⟧Fish Pond⟦/2⟧, gift tastes now match the same pattern as all other fish, and now benefit from Fish profession bonuses. Description changed. No longer used to craft ⟦3⟧Speed-Gro⟦/3⟧. Can now be requested by the ⟦4⟧Raccoon⟦/4⟧. Can now be gifted by a ⟦5⟧pet⟦/5⟧ turtle with max ⟦6⟧friendship⟦/6⟧. Now liked by ⟦7⟧Evelyn⟦/7⟧. Now sometimes sold at the ⟦8⟧Feast of the Winter Star⟦/8⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Clam"
+]
+},
+"ed900f3f45": {
+"src": "A gentle little sunbeam woke me up this morning. I've never felt so refreshed. I'm sorry if that isn't very interesting to you.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"ed90af76c5": {
+"src": "Pierre's General Store! Oh, hello, [Player]! Yes, I'm open until 5pm today. Please come by for great deals on seeds and produce! Goodbye. *click*",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Telephone"
+]
+},
+"ed928cd4b3": {
+"src": "Slate is not used in any ⟦1⟧bundles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Slate"
+]
+},
+"ed92cf1e3a": {
+"src": "⟦1/⟧ ⟦2⟧Summer Squash⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"ed9325239a": {
+"src": "Fixed fishing rod cast sound affected by other players' casts.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"ed959c6855": {
+"src": "Lighting system video.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"ed9a83a515": {
+"src": "⟦1⟧Auto-Grabber⟦/1⟧s will ⟦2⟧not⟦/2⟧ be destroyed, whether empty or containing items.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Bomb"
+]
+},
+"ed9ae80ea8": {
+"src": "The chance of hooking a ⟦1⟧Crimsonfish⟦/1⟧ increases to 25% from 18% when using a Curiosity Lure. This increase also applies to the ⟦2⟧Son of Crimsonfish⟦/2⟧.⟦3/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Curiosity Lure"
+]
+},
+"ed9b6f4b07": {
+"src": "Versions ⟦1/⟧ through ⟦2/⟧ were developed by ConcernedApe and Arthur Lee (⟦3⟧a.k.a.⟦/3⟧ Mr. Podunkian).",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Stardew Valley"
+]
+},
+"ed9c7c296a": {
+"src": "Vincent got up early to go play in the rain. I just hope they're right about it being completely harmless!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Jodi"
+]
+},
+"ed9f85d153": {
+"src": "Lightning strikes now have a unique effect on fruit trees.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"eda1803eb7": {
+"src": "Geodes",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Minerals"
+]
+},
+"eda5f96304": {
+"src": "Adrenaline Rush",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Buffs",
+"Speed"
+]
+},
+"eda63e1d56": {
+"src": "Progress can now be saved and resumed, so it can be completed in multiple sessions.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"eda7f1074f": {
+"src": "⟦1⟧Foraging⟦/1⟧ • ⟦2⟧Farming⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox.source",
+"n": 1,
+"pages": [
+"Grape"
+]
+},
+"edaa3a942c": {
+"src": "Survival Burger may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧.  5 Survival Burgers may occasionally be found in a ⟦3⟧treasure room⟦/3⟧ in the Skull Cavern.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Survival Burger"
+]
+},
+"edb05eabeb": {
+"src": "I'll still come by every night to collect your produce, even in the snow. You still need to make money in the winter!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Lewis"
+]
+},
+"edb1e6516c": {
+"src": "Fixed some languages having inconsistent hat hair behavior.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"edb2d8ed50": {
+"src": "⟦1⟧Joja Table⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Joja Furniture Catalogue"
+]
+},
+"edb33d5ce8": {
+"src": "Placed dressers will no longer be removed during 14 heart event.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Penny"
+]
+},
+"edb5e5e9c7": {
+"src": "⟦1/⟧⟦2⟧Complete Breakfast⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Secret Notes"
+]
+},
+"edb71527d2": {
+"src": "Rhubarb can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Green Buttoned Vest⟦/2⟧.  ⟦3/⟧ It can also be used as a red dye in the dye pots, located in ⟦4⟧Haley⟦/4⟧'s and ⟦5⟧Emily⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Rhubarb"
+]
+},
+"edbaadcf23": {
+"src": "Fixed crash when a farmhand passes out while warping between locations.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Version History"
+]
+},
+"edbe87011d": {
+"src": "...You want to get more serious? I feel the same way.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 2,
+"pages": [
+"Alex",
+"Sebastian"
+]
+},
+"edbe876a80": {
+"src": "Havin' a local farm is good for our town.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Pam"
+]
+},
+"edc1f03e3b": {
+"src": "⟦1⟧All ⟦2⟧Universal Hates⟦/2⟧⟦/1⟧ ⟦3⟧(except  ⟦4⟧Dragon Tooth⟦/4⟧ ⟦5/⟧ ⟦6⟧Sea Urchin⟦/6⟧)⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Leo"
+]
+},
+"edc3753f72": {
+"src": "A dyeable shirt with white polka dots.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"edca8d5a54": {
+"src": "⟦1⟧stingray⟦/1⟧;",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"edcabba628": {
+"src": "On the day you give a bouquet, doing so before you have any other interaction with the villager immediately unfreezes any friendship levels that may already exist. You are then free to proceed with normal talking and gift-giving, which then maximizes the friendship points you gain under the combined circumstances.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Bouquet"
+]
+},
+"edcc0ec920": {
+"src": "⟦1⟧At the Saloon⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Marnie",
+"Sam"
+]
+},
+"edcd240304": {
+"src": "⟦1⟧Trinket⟦/1⟧ ⟦2/⟧ Independent drop. All trinkets that can be dropped have an equal chance of being chosen⟦3/⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Mines"
+]
+},
+"edcda91507": {
+"src": "Pine trees now drop one extra wood when chopped down.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"edcec3fe8c": {
+"src": "⟦1⟧Sandstone⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Sandstone"
+]
+},
+"edcfac647c": {
+"src": "Chickens who eat every day mature after 3 nights have passed. A mature and fed chicken produces a white or brown ⟦1⟧Egg⟦/1⟧ every day, which can be placed in an ⟦2⟧Incubator⟦/2⟧ to hatch another chicken, or sold for ⟦3/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Getting Started"
+]
+},
+"edd1401bfe": {
+"src": "18 Fall, Year 1",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Livin' Off The Land"
+]
+},
+"edd325e560": {
+"src": "Access to Raccoon quests",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"edd5998945": {
+"src": "Mature ⟦1⟧Maple Tree⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Farm"
+]
+},
+"edd5b03b0d": {
+"src": "Although the Legend cannot be hooked again after it is caught, it is still possible to obtain multiple Legends in singleplayer. The player can catch up to 3 by using ⟦1⟧Challenge Bait⟦/1⟧, or an infinite number by ⟦2⟧Panning⟦/2⟧ in the correct ⟦3/⟧ with the ⟦4⟧Fisher enchantment⟦/4⟧ (so long as the player has not already caught the Legend normally).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Legend"
+]
+},
+"edda13bfb4": {
+"src": "\"To our friendship!\"",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"eddc4a76fd": {
+"src": "⟦1/⟧ for the anchor",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fish Shop"
+]
+},
+"eddd098e61": {
+"src": "The ⟦1⟧Dark Velvet Bow⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Calico Egg Merchant⟦/3⟧ at the ⟦4⟧Desert Festival⟦/4⟧ for ⟦5/⟧ ⟦6⟧Calico Egg⟦/6⟧s.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Dark Velvet Bow"
+]
+},
+"edde8fef2b": {
+"src": "⟦1⟧Riverland farmhouse⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox furniture.os",
+"n": 1,
+"pages": [
+"Walnut Table"
+]
+},
+"ede3fedf7e": {
+"src": "Stardew Valley 1.2.33 was a small bugfix patch released on 10 July 2017.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"ede5c7af52": {
+"src": "As a drink, its ⟦1⟧buff⟦/1⟧ stacks with any food buffs (including Speed), but replaces any other drink buffs (⟦2⟧i.e.,⟦/2⟧ from ⟦3⟧Coffee⟦/3⟧, ⟦4⟧Ginger Ale⟦/4⟧ or ⟦5⟧Green Tea⟦/5⟧).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Triple Shot Espresso"
+]
+},
+"ede5dd3a83": {
+"src": "50 sinker",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Fish"
+]
+},
+"ede71e7c41": {
+"src": "I want to live inside a big egg!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Vincent"
+]
+},
+"ede77ae01f": {
+"src": "Have you ever noticed all the interesting birds that live here? If you listen closely, they might tell you something.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leo"
+]
+},
+"ede819297c": {
+"src": "⟦1⟧Void Chicken⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Leah",
+"Sebastian"
+]
+},
+"edeae8a34c": {
+"src": "Walks to Linus’ tent and stands outside the entrance.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Leo"
+]
+},
+"edee2417cd": {
+"src": "Alters ⟦1/⟧ ⟦2⟧magnetic radius⟦/2⟧ by an amount dependent on what was consumed.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Buffs"
+]
+},
+"edef86bf47": {
+"src": "⟦1⟧Summer Foraging⟦/1⟧ • Summer Seeds • ⟦2⟧Farming⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Summer Seeds"
+]
+},
+"edf21a527b": {
+"src": "Now this is just absolutely despicable.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Pam"
+]
+},
+"edf56444bf": {
+"src": "Unified when night tiles get applied to fix inconsistencies when windows change from light to dark.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"edfbe49463": {
+"src": "\"It's best to be honest with kids.\"",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"edfeddc712": {
+"src": "The iron lamp-post influences a radius of approximately 7 tiles, with most of the illumination within the closest few tiles. The lamp can be placed indoors or outdoors, or in places like ⟦1⟧the Mines⟦/1⟧. It can be removed by striking it with a ⟦2⟧Hoe⟦/2⟧, a ⟦3⟧Pickaxe⟦/3⟧, or an ⟦4⟧Axe⟦/4⟧. Unlike the braziers, which can toggle on and off, the ⟦5⟧Wood⟦/5⟧ and Iron Lamp-posts are always on. They provide more light than any other craftable lighting.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Iron Lamp-post"
+]
+}
+}

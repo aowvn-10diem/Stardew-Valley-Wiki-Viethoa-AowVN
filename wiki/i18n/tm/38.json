@@ -1,0 +1,1419 @@
+{
+"38034cdf19": {
+"src": "The game now recovers most saves automatically if they're broken, corrupted, or missing the SaveGameInfo file.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"380623d379": {
+"src": "⟦1⟧Truffle⟦/1⟧s",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Foraging"
+]
+},
+"380711d44e": {
+"src": "Reading Secret Note #23 adds the ⟦1⟧\"Strange Note\" quest⟦/1⟧ to the journal.  To fulfill the quest, go to the ⟦2⟧Secret Woods⟦/2⟧ between 6am and 7pm with ⟦3⟧Maple Syrup⟦/3⟧ in inventory to trigger a cutscene in which a Bear shares his special knowledge of berries.  This permanently increases the sell price of ⟦4⟧Blackberries⟦/4⟧ and ⟦5⟧Salmonberries⟦/5⟧ by 3x.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Secret Notes"
+]
+},
+"38076a2709": {
+"src": "Note: Only occurs if your ⟦1⟧friendship⟦/1⟧ with ⟦2⟧Pam⟦/2⟧ is at 2 hearts or more.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.trigger",
+"n": 1,
+"pages": [
+"Gus"
+]
+},
+"380a9dce18": {
+"src": "Value Increase⟦1/⟧(Reg. to Iridium)⟦2/⟧(Artisan Prof.)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Cask Productivity"
+]
+},
+"380b4af0f4": {
+"src": "Hey, [Player]. Nice to see you back on the island, just like old times. This is fun! You know, I was scared when you first arrived... I knew my life was about to change.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leo"
+]
+},
+"380c69798a": {
+"src": "Added 19 new hats. Hats can now be placed on ⟦1⟧sea urchins⟦/1⟧ in ⟦2⟧fish tanks⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Hats"
+]
+},
+"380d9ea440": {
+"src": "Peach can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Relaxed Fit Shorts⟦/2⟧. ⟦3/⟧ It also can be used as a red dye color in the Dye Pots, found inside ⟦4⟧Emily⟦/4⟧'s and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Peach"
+]
+},
+"38156b6f6b": {
+"src": "⟦1⟧Spring⟦/1⟧ / ⟦2⟧Summer⟦/2⟧ / ⟦3⟧Fall⟦/3⟧ ⟦4⟧Crops⟦/4⟧; seed obtained from ⟦5⟧Ancient Seed artifact⟦/5⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Remixed Bundles"
+]
+},
+"38172a2adc": {
+"src": "Unghh.. one... Unghhh.. two... It feels great to lift weights outdoors!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Alex"
+]
+},
+"381962702c": {
+"src": "Although Truffle Crabs only move around once the player draws near, they can be differentiated at a distance from normal ⟦1⟧Truffle⟦/1⟧s by moving the cursor over them. If the green \"+\" symbol (⟦2/⟧) indicating a ⟦3⟧forageable item⟦/3⟧ does not appear, then it is a Truffle Crab.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Truffle Crab"
+]
+},
+"381965e1c0": {
+"src": "The ⟦1⟧Wooden Brazier⟦/1⟧ is a ⟦2⟧crafted lighting item⟦/2⟧ that can be placed indoors or outdoors.  Right-clicking on the brazier toggles the fire on and off. When toggled on, the brazier influences a radius of approximately 7 tiles with a moderate amount of light.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Wooden Brazier"
+]
+},
+"381e7aee22": {
+"src": "Wakes up and stands in the middle of ⟦1⟧his bedroom⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Sam"
+]
+},
+"381f448eb7": {
+"src": "Universal Likes exceptions",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"381fe57361": {
+"src": "Excuse me, but there are special matters I can only attend to on this day.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Wizard"
+]
+},
+"3820597f39": {
+"src": "Finally, it then goes through a list of possibilties in order, stopping as soon as it generates an item. The list below shows the chance for each item at that step. The actual chance to obtain that item will depend on the chances of the items available before it.⟦1/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Artifact Spot"
+]
+},
+"382376b1e3": {
+"src": "⟦1⟧Pierre's⟦/1⟧ for ⟦2/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Artisan Goods",
+"Crafting",
+"Grass Starter"
+]
+},
+"3829c0f206": {
+"src": "May be accessed after 11pm and during festivals through the ⟦1⟧Witch's Hut⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Shop Schedules"
+]
+},
+"382bdef5b6": {
+"src": "Salmonberry has the lowest sell value of any foraged item, making it one of the few fruits that is worth more as a ⟦1⟧Jelly⟦/1⟧ than a ⟦2⟧Wine⟦/2⟧. With ⟦3⟧Bear's Knowledge⟦/3⟧, processing Salmonberries into Wine may even result in a loss of money.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Salmonberry"
+]
+},
+"382c11db37": {
+"src": "Have you tried the pecan pie? It's my favorite.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Harvey"
+]
+},
+"382e81bfbd": {
+"src": "Value of most animal products increased.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"38307f9f91": {
+"src": "May 14, 2024",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"383305da1b": {
+"src": "Leaves ⟦1⟧the Stardrop Saloon⟦/1⟧ and walks ⟦2⟧home⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Sam"
+]
+},
+"383503b7d3": {
+"src": "⟦1/⟧ ⟦2⟧Obsidian Vase⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Museum"
+]
+},
+"383531030d": {
+"src": "This house was left in our care by my parents. They've been traveling the world for the last two years. We have no idea when they'll be back. I enjoy living here, though. It's a beautiful area and the town is nice.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Emily"
+]
+},
+"3836202ac6": {
+"src": "Fixed triggered actions being logged twice.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3836edcab3": {
+"src": "A ⟦1⟧Deconstructor⟦/1⟧ can be used to salvage some of the material of a crafted item. It can be purchased for ⟦2/⟧ ⟦3⟧Qi Gem⟦/3⟧s at ⟦4⟧Qi's Walnut Room⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Deconstructor"
+]
+},
+"3836fca4bf": {
+"src": "Added a prize machine in ⟦1⟧Lewis⟦/1⟧' house. You can collect prize tickets as a reward for completing quests and special orders, and from repeated egg/ice festival wins.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"38370403d0": {
+"src": "All ⟦1⟧Qi Fruit⟦/1⟧ and Qi Beans despawn when the quest is over (⟦2⟧i.e.,⟦/2⟧ the day after the player ships them or the quest timer ends), including growing crops, all players' inventories, ⟦3⟧Chest⟦/3⟧s, ⟦4⟧Preserves Jar⟦/4⟧s, ⟦5⟧Keg⟦/5⟧s, and ⟦6⟧Marlon⟦/6⟧'s ⟦7⟧Item Recovery Service⟦/7⟧ list. ⟦8⟧Giant Qi Fruit⟦/8⟧ will not disappear.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Qi Bean"
+]
+},
+"38381f84e1": {
+"src": "⟦1⟧Gamepad Mode⟦/1⟧ ⟦2/⟧ Toggle mode gamepad if you are using Xbox Series X/S, PS5, Switch, and other controllers. Drop-down options are: Auto-detect; Force On; Force Off. ⟦3⟧Default Auto-detect.⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Options"
+]
+},
+"383a242d7f": {
+"src": "It can also be acquired from a ⟦1⟧Midnight Carp⟦/1⟧ ⟦2⟧Fish Pond⟦/2⟧ with a population of at least 7. The ⟦3⟧Bookseller⟦/3⟧ may trade 3 River Jelly for 1 ⟦4⟧Jewels Of The Sea⟦/4⟧ each, provided the player has already earned the power from that book. It can also be gifted by a ⟦5⟧pet⟦/5⟧ cat with max ⟦6⟧friendship⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"River Jelly"
+]
+},
+"383b988a78": {
+"src": "I'll definitely be going to the saloon tonight. What else is there to do?",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Shane"
+]
+},
+"383c4c66c6": {
+"src": "Can now be used in the ⟦1⟧remixed Spring Crops Bundle⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Kale"
+]
+},
+"383d42b5f4": {
+"src": "Added a new ⟦1⟧farmhouse⟦/1⟧ upgrade which adds a ⟦2⟧cellar⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"383dc35f17": {
+"src": "Used to delete items from the inventory menu.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Trash Cans"
+]
+},
+"383fdaba2f": {
+"src": "The ⟦1⟧Amethyst Crystal Ball⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Amethyst Crystal Ball"
+]
+},
+"3840b56108": {
+"src": "⟦1/⟧ Animal Bundle",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Bundles",
+"Remixed Bundles"
+]
+},
+"384291770c": {
+"src": "4th request completed",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Giant Stump"
+]
+},
+"3843174096": {
+"src": "|⟦1⟧Mega Bomb⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Desert Festival"
+]
+},
+"3843a162f8": {
+"src": "Moonlight Jellies'... I wonder how they taste? I would never try it, of course!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Gus"
+]
+},
+"38448a3170": {
+"src": "⟦1⟧'Hut'⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Junimo Catalogue"
+]
+},
+"3845cca710": {
+"src": "The ⟦1⟧Ruby Crystal Ball⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Ruby Crystal Ball"
+]
+},
+"384a3ec8d2": {
+"src": "One Bone Rug is obtained when the ⟦1⟧Bedroom⟦/1⟧ is redecorated by ⟦2⟧Penny⟦/2⟧ in her ⟦3⟧14-Heart⟦/3⟧ event, choosing Pirate Theme.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Bone Rug"
+]
+},
+"384a48abd2": {
+"src": "The ⟦1⟧Deluxe Pirate Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be obtained from ⟦3⟧rare chests⟦/3⟧ in the ⟦4⟧Volcano Dungeon⟦/4⟧ (≈11.11% chance)⟦5/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Deluxe Pirate Hat"
+]
+},
+"384a56c6c6": {
+"src": "November 15, 2014",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"384ed1587b": {
+"src": "Silver Quality⟦1/⟧(x 1.25)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 6,
+"pages": [
+"Beer",
+"Cheese",
+"Goat Cheese"
+]
+},
+"385458a6c7": {
+"src": "⟦1⟧Backwoods⟦/1⟧ • ⟦2⟧Bus Stop⟦/2⟧ • ⟦3⟧Cindersap Forest⟦/3⟧ • ⟦4⟧Farm⟦/4⟧ • ⟦5⟧Mountain⟦/5⟧ • ⟦6⟧Pelican Town⟦/6⟧ (before 12 PM)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 9,
+"pages": [
+"Soundtrack"
+]
+},
+"3855ff71cf": {
+"src": "|⟦1⟧Mummy Mask⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Desert Festival"
+]
+},
+"38579ed5ee": {
+"src": "Flower Dance",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 2,
+"pages": [
+"Festivals",
+"Soundtrack"
+]
+},
+"3857d8e3a9": {
+"src": "Fixed the issue causing dialogue to be obscured by the cursor (when playing with a gamepad)",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"38581738fe": {
+"src": "Some of the produce in our grange display came from my little greenhouse. We've been carefully growing this stuff all year!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Caroline"
+]
+},
+"38584d5ef5": {
+"src": "Shaking/Chopping ⟦1⟧Maple Tree⟦/1⟧s",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Remixed Bundles"
+]
+},
+"38589c54d0": {
+"src": "Reduced tea sapling sell price (500g → 250g).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"385a52f84e": {
+"src": "⟦1⟧Tempered Broadsword⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Defense",
+"Speed",
+"Weapons"
+]
+},
+"385cb1d4ae": {
+"src": "The ⟦1⟧Insect Head⟦/1⟧ is a ⟦2⟧sword weapon⟦/2⟧ that can be obtained as a ⟦3⟧Monster Eradication⟦/3⟧ reward for killing 80 cave insects. After this, another Insect Head can be purchased from ⟦4⟧Marlon⟦/4⟧ for ⟦5/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Insect Head"
+]
+},
+"385ebdccf2": {
+"src": "Added ⟦1⟧Sonar Bobber⟦/1⟧. ⟦2⟧Advanced Iridium Rod⟦/2⟧ introduced which allows two tackles to be equipped at once. Added secret.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Tackle"
+]
+},
+"3860a8218b": {
+"src": "⟦1⟧Bait Maker⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Coral",
+"Crafting",
+"Deconstructor"
+]
+},
+"3860f0aaa4": {
+"src": "Slingshots can now be put in the inventory trash bin on computer and console (Mobile already had this ability).",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Master Slingshot",
+"Slingshot"
+]
+},
+"38621d4c3f": {
+"src": "⟦1⟧See also: ⟦2⟧Animal Products Profitability⟦/2⟧⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 21,
+"pages": [
+"Artisan Goods",
+"Cheese Press",
+"Dinosaur Egg"
+]
+},
+"386460819b": {
+"src": "⟦1⟧Spook Fish⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Dyeing",
+"Fish",
+"Fish Pond"
+]
+},
+"3868912bdd": {
+"src": "Smallmouth Bass is not used in any bundles.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Smallmouth Bass"
+]
+},
+"386903130c": {
+"src": "Fruit Trees cannot be planted on top of decorations in the ⟦1⟧Greenhouse⟦/1⟧ border, or in the corners of the Greenhouse.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History"
+]
+},
+"386a3a70e7": {
+"src": "Harvey's clinic",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Yoba"
+]
+},
+"386cd8f500": {
+"src": "Stardew Valley 1.5.2 was ⟦1⟧released⟦/1⟧ on 8 January 2021.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"386d3a74a8": {
+"src": "Fixed not adapting for notch on newer iPhone models.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"38709ed759": {
+"src": "Occasionally the player will enter an infested floor filled with ⟦1⟧slimes⟦/1⟧ or a mix of ⟦2⟧monsters⟦/2⟧. Unlike normal floors, there are no rocks and in slime-infested floors, the walls and ground are covered in green slime rather than the normal themes. ⟦3⟧Forageable⟦/3⟧ items such as ⟦4⟧Quartz⟦/4⟧ or Mushrooms can still be found.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Mines"
+]
+},
+"387142fdb9": {
+"src": "Note that each coffee plant produces 4 ⟦1⟧Coffee Bean⟦/1⟧s at harvest.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Spring"
+]
+},
+"387158c240": {
+"src": "Fisherman: I came all the way from Grampleton for this.⟦1/⟧ Fisherman: I'm not leaving without a bag full of trout!",
+"vi": "",
+"status": "",
+"kind": "param:quote.1",
+"n": 1,
+"pages": [
+"Trout Derby"
+]
+},
+"3872e99871": {
+"src": "Note that ⟦1⟧Garlic Seeds⟦/1⟧, ⟦2⟧Red Cabbage Seeds⟦/2⟧, and ⟦3⟧Artichoke Seeds⟦/3⟧ are not available until Year 2. Note also that the price of the ⟦4⟧Cone Hat⟦/4⟧ changes over the 3 days of the Night Market, with the lowest price occurring on Day 2. The ⟦5⟧Grave Stone⟦/5⟧ sold on Day 1 costs ⟦6/⟧ less at the Night Market than it does at the ⟦7⟧Spirit's Eve⟦/7⟧ Festival. The ⟦8⟧Log Section⟦/8⟧ sold on Day 3 costs ⟦9/⟧ less at the Night Market than it does at the ⟦10⟧Carpenter's Shop⟦/10⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Night Market"
+]
+},
+"3875351595": {
+"src": "Jodi visits Yoba's altar each Sunday morning.  She has no special dialogue related to Yoba while she's visiting the altar.  Kent attends services with her after Year 1.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Yoba"
+]
+},
+"38766f1289": {
+"src": "Inventory items can be selected and dragged outside the inventory menu, then released to be dropped. If done near a body of water, the item may be permanently lost.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Inventory"
+]
+},
+"387b88b6bc": {
+"src": "Despite the description calling it a combination of summer fruit, ⟦1⟧Apricot Tree⟦/1⟧s only produce Apricots in the spring.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fruit Salad"
+]
+},
+"387d6400d4": {
+"src": "The Farmer no longer blinks while charging a tool. This was causing a minor visual issue.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"387edbfa8e": {
+"src": "⟦1/⟧ for ⟦2/⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox furniture.os",
+"n": 14,
+"pages": [
+"'Volcano' Photo",
+"Butterfly Powder",
+"Clay"
+]
+},
+"3883bdf7ea": {
+"src": "⟦1⟧Fall⟦/1⟧ 05",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"List of All Gifts"
+]
+},
+"3883bf1d47": {
+"src": "⟦1⟧Void Chicken⟦/1⟧⟦2/⟧Krobus' shop",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Krobus"
+]
+},
+"38843374e4": {
+"src": "1.51% (in ⟦1⟧Spring⟦/1⟧)⟦2/⟧0.5% (in ⟦3⟧Winter⟦/3⟧)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Mystery Box"
+]
+},
+"3885665a0c": {
+"src": "The ⟦1⟧Retro End Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Retro Catalogue⟦/3⟧ for ⟦4/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Retro End Table"
+]
+},
+"38859d1b2a": {
+"src": "A few gamepad tweaks, ⟦1⟧e.g.,⟦/1⟧ cursor acceleration, which were made for console versions",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3885b7e24c": {
+"src": "You know what? I admit it... I really like flowers!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"38860e401c": {
+"src": "Shrimp can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Sailor Shirt⟦/2⟧.  ⟦3/⟧ It can also be used as a red dye in the dye pots, located at ⟦4⟧Emily⟦/4⟧'s and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Shrimp"
+]
+},
+"388aec5029": {
+"src": "During the ⟦1⟧Night Market⟦/1⟧, the corner shop in the Desert is closed and no purchases are possible. Instead, the Desert Trader can be spoken to at the Night Market for one free cup of ⟦2⟧Coffee⟦/2⟧ per night.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Desert Trader"
+]
+},
+"388b8b2229": {
+"src": "Most of the villagers are gathered in the town square, with Jas, Vincent, Pam, Emily, Caroline, Marnie, Jodi, and Clint participating in the cakewalk. After the player delivers the chocolate cake to Haley, she stops the cakewalk and begins to distribute the prizes, with Pam receiving the player's cake.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"388c82f27f": {
+"src": "Stardew Valley 1.01 for Android was released on 14 March 2019.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"388d95b555": {
+"src": "Cactus Fruit is one of the options for the ⟦1/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Cactus Fruit"
+]
+},
+"38925f6b1c": {
+"src": "The Time reaches 02:00 am and a player still has their inventory or any menu open. (They will pass out once the opened inventory or menu is closed.)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Multiplayer"
+]
+},
+"389313f330": {
+"src": "Doubled the ⟦1⟧Iridium Golem⟦/1⟧'s chance to drop ⟦2⟧iridium⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"389364600f": {
+"src": "Tap anywhere on the left half of the screen, this becomes the center of the joystick. Drag your thumb up/down/left/right to move the farmer in that direction.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 2,
+"pages": [
+"Mobile Controls"
+]
+},
+"389710b137": {
+"src": "⟦1⟧Son of Crimsonfish⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"389951c1ab": {
+"src": "Fixed ⟦1⟧timesReachedMineBottom⟦/1⟧ flag never updated. This enables previously-inactive features once the player reaches the mine bottom:",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"389e5155a9": {
+"src": "Grows in ⟦1⟧Fall⟦/1⟧. Seeds can be found for sale at the ⟦2⟧Traveling Cart⟦/2⟧ during ⟦3⟧Spring⟦/3⟧ and ⟦4⟧Summer⟦/4⟧, and rarely during ⟦5⟧Fall⟦/5⟧ and ⟦6⟧Winter⟦/6⟧. Can be gifted to ⟦7⟧Old Master Cannoli⟦/7⟧ in the ⟦8⟧Secret Woods⟦/8⟧ in exchange for a ⟦9⟧Stardrop⟦/9⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"38a138bdb2": {
+"src": "Backpack Shirt",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"38a4890b43": {
+"src": "22 Summer, Year 2",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Livin' Off The Land"
+]
+},
+"38a4f7da61": {
+"src": "Fall 26",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"38a634353f": {
+"src": "The ⟦1⟧Generous⟦/1⟧ enchantment gives a 50% chance of a double item from an artifact spot, but does not apply to all possible items.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Artifact Spot"
+]
+},
+"38a7c5a06f": {
+"src": "Can now be made into Juice, and is no longer the only \"Forage\" item that can be pickled.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Ginger"
+]
+},
+"38abc60a8f": {
+"src": "⟦1⟧Special ⟦2⟧Summit Cutscene⟦/2⟧ Dialogue⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 12,
+"pages": [
+"Abigail",
+"Alex",
+"Elliott"
+]
+},
+"38ad8517f1": {
+"src": "Restrictions",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Multiplayer"
+]
+},
+"38ae28df6f": {
+"src": "⟦1⟧Ancient Seeds⟦/1⟧ are no longer sold. Added Krobus Portrait.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Traveling Cart"
+]
+},
+"38af20a99c": {
+"src": "Oil Stained Shirt",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"38b31ce13e": {
+"src": "Fixed inability to select any option other than the first during the Solarion Chronicles game in Sebastian's event.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History"
+]
+},
+"38b5549b7c": {
+"src": "An Iridium Bar is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ with ⟦2⟧Cloth⟦/2⟧ in the feed to create an ⟦3/⟧. It is an iridium dye when used in the spool of the Sewing Machine with a dyeable clothing item in the feed. It can be placed in the purple dye pot at Emily's and Haley's house for use in ⟦4⟧dyeing⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Iridium Bar"
+]
+},
+"38b5caf965": {
+"src": "It *is* kind of awkward that you're both still living in this tiny town, though.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"38b75117d0": {
+"src": "On ⟦1⟧Ginger Island⟦/1⟧, mature Spring Seeds may destroy the tilled soil (and fertilizer), leaving untilled soil in their place after harvest.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Spring Seeds"
+]
+},
+"38b9765d52": {
+"src": "⟦1⟧Lightning Rod⟦/1⟧, purchase from ⟦2⟧Traveling Cart⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Remixed Bundles"
+]
+},
+"38ba27b37e": {
+"src": "Crafting changes:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"38bd9d8c18": {
+"src": "⟦1⟧Sea Cucumber or Super Cucumber⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"38bde723ad": {
+"src": "⟦1/⟧ Mysterium",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 34,
+"pages": [
+"Abigail",
+"Alex",
+"Caroline"
+]
+},
+"38c01f1aa9": {
+"src": "The products produced always sell for more than the raw input items (except in the case of iridium ⟦1⟧Blackberries⟦/1⟧ with the Tiller profession, after learning the ⟦2⟧Bear's Knowledge⟦/2⟧), so using a Preserves Jar is almost always profitable.  Jellies and Pickles are always regular quality, so the profit made from processing items is lowest when using iridium quality and highest when using regular quality items.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Preserves Jar Productivity - Artisan"
+]
+},
+"38c1fd0125": {
+"src": "⟦1⟧\"Yeah, I guess so. If I'm still having fun, why stop?\"⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"38c39253d1": {
+"src": "The sink inside an upgraded ⟦1⟧Farmhouse⟦/1⟧ counts as a water source. However, the sinks inside villager houses do not.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Watering Cans"
+]
+},
+"38c42cd879": {
+"src": "Changed game randomization so discernable flower patterns no longer appear.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Flowers"
+]
+},
+"38c50d0a73": {
+"src": "⟦1/⟧ ⟦2⟧Player Speed⟦/2⟧ refers to how fast the player moves.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Speed"
+]
+},
+"38c56a2a95": {
+"src": "⟦1⟧Peach Tree⟦/1⟧ (⟦2⟧Summer⟦/2⟧)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Cave"
+]
+},
+"38c5fadbc2": {
+"src": "⟦1/⟧ ⟦2⟧Cursed Mannequin (M)⟦/2⟧ (0.43%)",
+"vi": "",
+"status": "",
+"kind": "param:infobox monster.drops",
+"n": 1,
+"pages": [
+"Haunted Skull"
+]
+},
+"38c698232c": {
+"src": "After their third year of being on the farm and his initial evaluation, if the player got less than four candles, his shrine will still be active.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Farm"
+]
+},
+"38caa6aa9b": {
+"src": "Improved dinosaur sleep sprites.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"38cd2fa66b": {
+"src": "...There are only a few 'older' bachelors in town, and none of them are perfect! ⟦1⟧Harvey⟦/1⟧ is really anxious and weak, but I know he would make a loyal and devoted husband. He likes ⟦2⟧coffee⟦/2⟧ and ⟦3⟧pickles⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Secret Notes"
+]
+},
+"38ce59686e": {
+"src": "Cannot be sold",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Diamond",
+"Moss",
+"Weapons"
+]
+},
+"38cfdc24db": {
+"src": "The ⟦1⟧Fallen Red Book⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fallen Red Book"
+]
+},
+"38cfedd8c4": {
+"src": "⟦1⟧(Note that the 0.333 bonus to the score by the Coopmaster and Shepherd professions is applied to the whole score, not the halved score.)⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Farming"
+]
+},
+"38d79fb729": {
+"src": "⟦1⟧All ⟦2⟧Vegetables⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Hops⟦/4⟧, ⟦5⟧Tea Leaves⟦/5⟧, ⟦6/⟧ ⟦7⟧Wheat⟦/7⟧)⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Haley",
+"Sam",
+"Vincent"
+]
+},
+"38dbc6a65e": {
+"src": "Umm... I know I'm pretty big on eggs... But this isn't what I meant... Oh well... Down the hatch! *gulp*",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Alex"
+]
+},
+"38dccd95e8": {
+"src": "Midnight Carp can be caught regardless of time of day or season using ⟦1⟧Magic Bait⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Midnight Carp"
+]
+},
+"38e5fe7825": {
+"src": "Emerald Node",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Mining"
+]
+},
+"38e661412b": {
+"src": "The Coop takes three days to construct. During this time, ⟦1⟧Robin⟦/1⟧ is unreachable for ⟦2⟧dialogue or gifting⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Coop"
+]
+},
+"38e6d1c81e": {
+"src": "⟦1⟧Mushroom Cap⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Hats"
+]
+},
+"38ed70b869": {
+"src": "Moves slowly. Spawns in large hordes.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Journey of the Prairie King"
+]
+},
+"38efdda3d4": {
+"src": "⟦1⟧Fishing⟦/1⟧ fixes:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"38f30eae9b": {
+"src": "Random ⟦1⟧Bubble Spots⟦/1⟧ are enabled on this map, unlike for all other Farm Maps.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Farm Maps"
+]
+},
+"38f3779d39": {
+"src": "Clicking the emoji menu toggle button on gamepad no longer shows the onscreen keyboard.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"38f4055be3": {
+"src": "Well, I just wanted to introduce myself... I'll see you around.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Kent"
+]
+},
+"38f4f639e0": {
+"src": "Void Mayonnaise is not used in any ⟦1⟧bundles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Void Mayonnaise"
+]
+},
+"38f5e897e8": {
+"src": "2 ⟦1⟧Treasure Hunter⟦/1⟧s: Along with also preventing the fish from escaping when collecting treasures, treasure chance is increased by 10%, double the chance as with 1 Treasure Hunter.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Tackle"
+]
+},
+"38f74ae7af": {
+"src": "Sometimes I wonder if humans and shadow people could really ever co-exist... It's a lovely idea, but is it realistic? I hope so...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Krobus"
+]
+},
+"38f78907c1": {
+"src": "⟦1/⟧ ⟦2⟧Clint⟦/2⟧ likes ⟦3⟧Mining Monthly⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"38f817d198": {
+"src": "Can be grown in Summer or Fall.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"38f9e64786": {
+"src": "The ⟦1⟧Desert Trader⟦/1⟧ now only sells one Magic Rock Candy each Thursday.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Magic Rock Candy"
+]
+},
+"38ffbf5f64": {
+"src": "⟦1⟧Bait⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Bait",
+"Dyeing",
+"Fish Shop"
+]
+}
+}

@@ -1,0 +1,1266 @@
+{
+"3b00bb0dc5": {
+"src": "Crafted flooring/paths no longer prevent pigs from producing truffles.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Pig"
+]
+},
+"3b02b81173": {
+"src": "This is a farming task.⟦1/⟧ The Gourmand Frog asks the player to grow three crops, one crop at a time: first ⟦2⟧Melon⟦/2⟧, then ⟦3⟧Wheat⟦/3⟧, then ⟦4⟧Garlic⟦/4⟧. For each crop, grow at least one plant on the Island Farm until it is mature, but do not harvest it. Interact with the frog and tell it the crop is ready. That triggers a cutscene in which the frog gives the player 5 Golden Walnuts but does not take the crop. The crops can be grown at any time, including all at once, but each plant, before it is harvested, must be presented to the frog individually in the order of the requests.",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 1,
+"pages": [
+"Ginger Island"
+]
+},
+"3b02d8839e": {
+"src": "Red > 200, Green > 180, Blue < 50",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Slimes"
+]
+},
+"3b03a5a1a1": {
+"src": "-Your friend, Gus",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Gus"
+]
+},
+"3b048cf592": {
+"src": "Go to ⟦1⟧The Mountain⟦/1⟧ between 8pm and midnight.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.trigger",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"3b09a541a2": {
+"src": "Basalt is not used in any recipes.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Basalt"
+]
+},
+"3b0a61bc5c": {
+"src": "Befriend ⟦1⟧coop animals⟦/1⟧ quicker. Incubation time (for ⟦2⟧Incubator⟦/2⟧, ⟦3⟧Ostrich Incubator⟦/3⟧, and ⟦4⟧Slime Incubator⟦/4⟧) cut in half.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Farming/Skill"
+]
+},
+"3b0bb4c377": {
+"src": "Black Slime",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Slimes"
+]
+},
+"3b13f60889": {
+"src": "Ducks are unique in that if they swim on water, such as on the ⟦1⟧Farm Pond⟦/1⟧, ⟦2⟧Riverland or Beach Farms⟦/2⟧, they do not need to eat ⟦3⟧hay⟦/3⟧ or ⟦4⟧grass⟦/4⟧ to be fed overnight. This is indicated by a pecking animation while the duck floats on the surface.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Duck"
+]
+},
+"3b1bc54140": {
+"src": "Overnight, after the player goes to bed on the day a skill level increases, a popup announces the increase, and additionally awards knowledge of any applicable crafting or cooking recipes. At level 5 and level 10, players also select which one of two available Professions to specialize in. Each profession has its own set of benefits, such as sell price bonuses for related items. It should be noted that awards of recipe knowledge or profession benefits do not take place until seen in the popup overnight, and are not available until the first thing the following morning. In particular, items sold or shipped the day of the skill level increase do not receive the new price bonuses. Like recipes, profession benefits are only available beginning the following day.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Skills"
+]
+},
+"3b1e17d22b": {
+"src": "When exiting a Junimo bundle menu, the cursor highlights the bundle that was exited.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3b20a1f980": {
+"src": "Is now used in a remixed bundle. Special Order quest added.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Largemouth Bass"
+]
+},
+"3b2386897f": {
+"src": "I'm glad that Sebastian found a way out of the basement...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Maru"
+]
+},
+"3b298db59d": {
+"src": "<Player>,⟦1/⟧Let's go camping! ⟦2/⟧⟦3/⟧ Meet me in the secret woods after 10pm.⟦4/⟧⟦5/⟧ Love, Emily",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"3b2a8858c6": {
+"src": "Kill 100 ⟦1⟧Mummies⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Adventurer's Guild"
+]
+},
+"3b2bd12407": {
+"src": "Note that the ⟦1⟧Coffee Bean⟦/1⟧ and ⟦2⟧Rare Seed⟦/2⟧ may also be sold during any season as Standard Stock.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Traveling Cart"
+]
+},
+"3b2bf1046a": {
+"src": "You feel solid... sometimes I wish I had bones, too...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Krobus"
+]
+},
+"3b2c3fdb3a": {
+"src": "Gifts",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 38,
+"pages": [
+"Abigail",
+"Alex",
+"Caroline"
+]
+},
+"3b2d7734fc": {
+"src": "now sorts names in alphabetical instead of reverse alphabetical order.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3b2eb51310": {
+"src": "Every day",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 6,
+"pages": [
+"Volcano Dungeon"
+]
+},
+"3b315cb9f6": {
+"src": "Delete ⟦1⟧SaveGameInfo⟦/1⟧ and the file that looks like ⟦2⟧FarmName_123456789⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Saves"
+]
+},
+"3b31c1d820": {
+"src": "Back at ⟦1⟧home⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"3b32a43b1e": {
+"src": "Reward for eradicating 60 ⟦1⟧Rock Crab⟦/1⟧s at the ⟦2⟧Adventurer's Guild⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Rings"
+]
+},
+"3b34848e09": {
+"src": "Brazier recipes can now be bought from the ⟦1⟧Carpenter's Shop⟦/1⟧ in any order (previously they could only be purchased one at a time in order of ascending price).",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Barrel Brazier",
+"Carved Brazier",
+"Gold Brazier"
+]
+},
+"3b3e098004": {
+"src": "The ⟦1⟧Training Rod⟦/1⟧ is a special ⟦2⟧tool⟦/2⟧ used to catch ⟦3⟧fish⟦/3⟧. It can be purchased for ⟦4/⟧ from ⟦5⟧Willy's Fish Shop⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Training Rod"
+]
+},
+"3b41763d07": {
+"src": "⟦1⟧Pleated Skirt⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Oasis"
+]
+},
+"3b43bfadad": {
+"src": "George, dear... Is this the end? It's been a good life, but I'd like to see Alex find his way before departing...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Evelyn"
+]
+},
+"3b45141e7c": {
+"src": "The Art O' Crabbing is not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Art O' Crabbing"
+]
+},
+"3b474043f4": {
+"src": "3 ⟦1⟧Cactus Fruit⟦/1⟧ or 3 ⟦2⟧Coconut⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Fish Pond"
+]
+},
+"3b4837e0e6": {
+"src": "Added chance to catch during ⟦1⟧Night Market⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Octopus",
+"Seaweed"
+]
+},
+"3b497a4e37": {
+"src": "Discusses the upcoming host transfer of the wiki from Chucklefish to ConcernedApe.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"3b4b3b84a8": {
+"src": "⟦1⟧Singing Stone⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Secret Woods"
+]
+},
+"3b4b5ea177": {
+"src": "A stunning purple blouse.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"3b4ca461bf": {
+"src": "The ⟦1⟧Big Chest⟦/1⟧ is a storage item that holds up to 70 different types of items, which is nearly double that of the regular ⟦2⟧chest⟦/2⟧ which holds 36 different items. Using it on a regular ⟦3⟧chest⟦/3⟧ or ⟦4⟧stone chest⟦/4⟧ replaces it, keeping the contents inside and dropping the old chest.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Big Chest"
+]
+},
+"3b4e37dd60": {
+"src": "⟦1/⟧ ⟦2⟧Spring⟦/2⟧, Y2",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Movie Theater"
+]
+},
+"3b4f40b320": {
+"src": "Five White Algae are one of the options in the ⟦1/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"White Algae"
+]
+},
+"3b4fd6eeec": {
+"src": "Secret Notes can be gifted, but they are all ⟦1⟧universally hated⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Secret Notes"
+]
+},
+"3b50ac69dc": {
+"src": "Fixed ⟦1⟧magic bait⟦/1⟧ not working to catch ⟦2⟧Night Market⟦/2⟧ fish in the southwest corner of the beach.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3b51eccd7f": {
+"src": "I don't know you well enough to trust you. Sorry.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Linus"
+]
+},
+"3b5a3f43d6": {
+"src": "I wonder what kind of things you could forage out here. I think I saw some tasty looking walnuts growing on a bush nearby.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"3b5da2fa25": {
+"src": "On ⟦1⟧Ginger Island⟦/1⟧, mature Fall Seeds may destroy the tilled soil (and fertilizer), leaving untilled soil in their place after harvest.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fall Seeds"
+]
+},
+"3b62adbb39": {
+"src": "Monster defense is subtracted from the damage roll. Damage is always at least 1, even after defense reduction.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Combat/Mechanics"
+]
+},
+"3b66aa7911": {
+"src": "Emotes are short actions that the player character can act out, which will also show the emote over the players head in a thought bubble.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Multiplayer/Emotes"
+]
+},
+"3b6974272b": {
+"src": "Are you friends with Linus? He lives in a tent up in the mountains.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"3b6abb86f4": {
+"src": "⟦1⟧Tomato Seeds⟦/1⟧ are a type of seed. Mature plants yield ⟦2⟧Tomato⟦/2⟧es.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Tomato Seeds"
+]
+},
+"3b6ae22369": {
+"src": "Placing quality ⟦1⟧Wool⟦/1⟧ into a Loom gives a chance to produce 2 Cloth.  Silver gives a 10% chance, gold gives a 50% chance, and iridium gives a 100% chance. This makes cloth one of the only artisan goods in the game that is actually affected by the quality level of its input.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Loom"
+]
+},
+"3b72672c33": {
+"src": "Details on fruit trees and several new or updated game areas.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"3b72c97e80": {
+"src": "The ⟦1⟧Dining Chair⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 2,
+"pages": [
+"Dining Chair (red)",
+"Dining Chair (yellow)"
+]
+},
+"3b7413b36c": {
+"src": "Boulders in the Mines",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Boulder"
+]
+},
+"3b74459c43": {
+"src": "⟦1⟧\"I wasn't able to sleep well last night...\"⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Marriage"
+]
+},
+"3b7472abb0": {
+"src": "The sound of rain used to bother me, when I lived in that old metal trailer. But it's quite soothing here.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"3b7598f069": {
+"src": "⟦1⟧Sign Of The Vessel⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Krobus"
+]
+},
+"3b7931077f": {
+"src": "Increasing Crit. Power",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Crit. Power"
+]
+},
+"3b7bd47592": {
+"src": "All fish caught with a ⟦1⟧Fishing Rod⟦/1⟧ or a ⟦2⟧Crab Pot⟦/2⟧, including ⟦3⟧Legendary Fish⟦/3⟧ and ⟦4⟧Legendary Fish II⟦/4⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fish Pond"
+]
+},
+"3b7e9aa824": {
+"src": "Stardew Valley 1.5.4.1 was ⟦1⟧released⟦/1⟧ on 15 February 2021, and matches ⟦2/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History"
+]
+},
+"3b7f2e5a91": {
+"src": "| Visit floor 120 of ⟦1⟧the mines⟦/1⟧ while the ⟦2⟧Shrine of Challenge⟦/2⟧ is active.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Achievements"
+]
+},
+"3b7f5ca7c4": {
+"src": "⟦1⟧Bouquet⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Dyeing",
+"Pierre's General Store"
+]
+},
+"3b8011372c": {
+"src": "On PC",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Multiplayer"
+]
+},
+"3b823a3351": {
+"src": "Fixed crash when failing to play/resume/pause/stop sound effects.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Version History"
+]
+},
+"3b842b9472": {
+"src": "⟦1⟧Special Item⟦/1⟧ drops on Floors 41-79 of ⟦2⟧The Mines⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Footwear"
+]
+},
+"3b88871b1c": {
+"src": "An equipped ⟦1⟧Fairy Box⟦/1⟧ can allow steady regeneration of health while in combat even with the ⟦2⟧Nauseated debuff⟦/2⟧ applied. Alternatively, wearing a ⟦3⟧Basilisk Paw⟦/3⟧ prevents the debuff entirely.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Putrid Ghost"
+]
+},
+"3b8b4978a0": {
+"src": "Fixed furniture able to be used to complete bundles",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3b8b8f6b8c": {
+"src": "17 new flooring options;",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3b8f2daed8": {
+"src": "Move One Item / Use Item (bait, etc.)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Controls"
+]
+},
+"3b900f354f": {
+"src": "The farm will be such a lovely place to write. I'm really looking forward to this.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"3b93853a29": {
+"src": "In ⟦1⟧Multiplayer⟦/1⟧ games, the Perfection Tracker will show a single perfection score shared across all players. The percentage breakdown for each category (with the exception of \"Golden Walnuts Found\", since ⟦2⟧Golden Walnut⟦/2⟧s are shared among all players) will show the highest score any of the players in the game have completed. For example, this means that only one person needs to catch every fish for the score to show 100% for that category. Similarly, only one Gold Clock needs to be built to get a value of \"Yes\" for \"Golden Clock on Farm.\" However, the scores cannot be split amongst players. For example, if one player completes half of the ⟦3⟧Monster Eradication Goals⟦/3⟧ and another player completes the other half, the value for \"Monster Slayer Hero\" will be \"No\" as no player in the game has actually completed all of them.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Perfection"
+]
+},
+"3b9991cb12": {
+"src": "4:00 PM",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 146,
+"pages": [
+"Abigail",
+"Alex",
+"Caroline"
+]
+},
+"3b9ac37607": {
+"src": "⟦1/⟧ ⟦2⟧Mini-Obelisk⟦/2⟧ recipe",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"3b9dbe9093": {
+"src": "Hey, thank you. I'll drink this when the sky gets dark.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"3ba026d5dd": {
+"src": "Vanilla ice cream sandwiched between two chocolate cookies.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Movie Theater"
+]
+},
+"3ba050048d": {
+"src": "Fixed placing a garden pot on ⟦1⟧Ginger Island⟦/1⟧ on a rainy day not watering its dirt.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3ba218a5cc": {
+"src": "⟦1⟧Grass Starter⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Crafting",
+"Deconstructor",
+"Fiber"
+]
+},
+"3ba25ca35d": {
+"src": "The first time entering the Museum with an ⟦1⟧artifact⟦/1⟧ or ⟦2⟧mineral⟦/2⟧ in ⟦3⟧inventory⟦/3⟧ will trigger a cutscene where Gunther explains that the previous curator made off with the Museum's entire collection. He asks the player to consider donating any artifacts or minerals they find to the Museum.  This triggers the ⟦4⟧\"Archaeology\" Quest⟦/4⟧, to donate an item to the museum.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Gunther"
+]
+},
+"3ba37bcc61": {
+"src": "Krobus leaves the Farmhouse only on rainy days, when he will stand on the front porch. (In ⟦1⟧multiplayer⟦/1⟧, Krobus stays inside the ⟦2⟧Cabin⟦/2⟧ on rainy days instead.) At 13 hearts, he will give the player a ⟦3⟧Stardrop⟦/3⟧, like a spouse, and may change ⟦4⟧Wallpaper⟦/4⟧ or ⟦5⟧Flooring⟦/5⟧ or add ⟦6⟧Furniture⟦/6⟧ like a spouse.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Krobus"
+]
+},
+"3ba801987a": {
+"src": "Purple Starfish",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Island Field Office"
+]
+},
+"3ba86f9408": {
+"src": "...Come back when you've got something to show me, kid.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Gil"
+]
+},
+"3ba9aaac79": {
+"src": "Heads to bed",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Jodi"
+]
+},
+"3baa6e6347": {
+"src": "Hmm... I might have to buy a few cases of pumpkin ale to celebrate the season...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Shane"
+]
+},
+"3badc38be8": {
+"src": "Five Hops are one of the options in the ⟦1/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Hops"
+]
+},
+"3bade34ecb": {
+"src": "Length",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"3bb04af7c2": {
+"src": "⟦1/⟧⟦2⟧Bookseller⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Pelican Town"
+]
+},
+"3bb33ff842": {
+"src": "Just imagine the protein...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Alex"
+]
+},
+"3bb68f1729": {
+"src": "The Warrior Ring has a chance of giving the ⟦1/⟧ ⟦2⟧Warrior Energy⟦/2⟧ buff after slaying a ⟦3⟧Monster⟦/3⟧. This buff increases ⟦4⟧Attack⟦/4⟧ by 10 for 5 seconds, and can stack with other Attack buffs from food or other Attack boosting rings.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Warrior Ring"
+]
+},
+"3bb7aca5b0": {
+"src": "The ⟦1⟧Lead Rod⟦/1⟧ is a ⟦2⟧club weapon⟦/2⟧ that can be obtained by ⟦3⟧breaking boxes and barrels⟦/3⟧, or as a ⟦4⟧special monster drop⟦/4⟧, on levels 40-120 in ⟦5⟧The Mines⟦/5⟧ and on levels 1-39 in the ⟦6⟧Skull Cavern⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Lead Rod"
+]
+},
+"3bb8e05ee8": {
+"src": "It can be won from the Crane Game inside the ⟦1⟧Movie Theater⟦/1⟧, during any season.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Lg. Futan Bear"
+]
+},
+"3bb8f6d8b4": {
+"src": "Leaves Pierre's to go to work at ⟦1⟧the Stardrop Saloon⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Emily"
+]
+},
+"3bb9da1387": {
+"src": "⟦1⟧Pyrite⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 4,
+"pages": [
+"Crystalarium",
+"Dyeing",
+"Frozen Geode"
+]
+},
+"3bbc6faa99": {
+"src": "Fix for bundle pages not being closeable via the close button",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3bbde6cd3a": {
+"src": "Basic Fertilizer must be placed on tilled soil ⟦1⟧before⟦/1⟧ a seed has sprouted.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Basic Fertilizer"
+]
+},
+"3bbe1a9cc8": {
+"src": "March 13, 2013",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"3bc0903e4e": {
+"src": "Total Experience",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Skills"
+]
+},
+"3bc12c9dc1": {
+"src": "Using the ⟦1⟧return scepter⟦/1⟧ now returns farmhands to their cabin's front door instead of the host's farmhouse.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3bc2b11a2d": {
+"src": "Marriage Candidates",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Marriage"
+]
+},
+"3bc41437d6": {
+"src": "Removed the numeric hotkey displays along the top of the inventory screen menu when playing on a controller.",
+"vi": "",
+"status": "",
+"kind": "param:version history hotfixes.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3bc5066801": {
+"src": "⟦1⟧Winter⟦/1⟧ ⟦2⟧Beach⟦/2⟧ ⟦3⟧Foraging⟦/3⟧, ⟦4⟧Beach Farm Map⟦/4⟧ ⟦5⟧Foraging⟦/5⟧ during any season, Random gift from ⟦6⟧Demetrius⟦/6⟧ ⟦7/⟧⟦8⟧(Note: NOT the ⟦9⟧Nautilus Fossil⟦/9⟧ artifact)⟦/8⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Bundles"
+]
+},
+"3bc5f68c14": {
+"src": "On Summer 20th and 21st during the ⟦1⟧Trout Derby⟦/1⟧ festival, Rainbow Trout can be caught in the Cindersap Forest during the entire day and regardless of weather. The fish can also be caught during Trout Derby without the normal restrictions in ⟦2⟧Farm Maps⟦/2⟧ with Cindersap Forest fish, such as the Riverland, Hilltop, Forest, and Meadowlands farms.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Rainbow Trout"
+]
+},
+"3bc83a1738": {
+"src": "Trilobite is not used in any recipes.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Trilobite"
+]
+},
+"3bcb809d66": {
+"src": "Maple trees that are not in ⟦1⟧Pelican Town⟦/1⟧ or the ⟦2⟧Greenhouse⟦/2⟧ may turn into ⟦3⟧Green Rain Trees⟦/3⟧ in ⟦4⟧Fall⟦/4⟧ and will not return to normal until the next ⟦5⟧Spring⟦/5⟧. If a tapper is placed on the tree, this change will not occur. ⟦6/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Trees"
+]
+},
+"3bcbfcbc53": {
+"src": "Dust Sprites are small creatures which often travel in packs. They bounce in place and chirp while inactive. If they spot the player, dust sprites will bound after them, causing damage upon collision.  Occasionally, they will break a rock that is in their way.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Dust Sprite"
+]
+},
+"3bce35c4b3": {
+"src": "Mayo can now be consumed.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Mayonnaise"
+]
+},
+"3bd0223df7": {
+"src": "Outgoing Calls",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Telephone"
+]
+},
+"3bd2a213a0": {
+"src": "⟦1⟧Frogs⟦/1⟧ will no longer try to eat Truffle Crabs.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Truffle Crab"
+]
+},
+"3bd3c6f45f": {
+"src": "⟦1/⟧ 1-2 ⟦2⟧Bat Wing⟦/2⟧s (94%)⟦3/⟧⟦4/⟧⟦5/⟧⟦6/⟧⟦7/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Bats"
+]
+},
+"3bd3c707ca": {
+"src": "Can now be used in ⟦1⟧Tailoring⟦/1⟧. Can be requested in ⟦2⟧Fish Pond quests⟦/2⟧. Can be produced by Fish Ponds. Can be added to Fish Ponds.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Sea Urchin"
+]
+},
+"3bd3de3edc": {
+"src": "Obtained as a prize from the ⟦1⟧Prize Machine⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Iridium Bar"
+]
+},
+"3bd73e0cbd": {
+"src": "Phew... feels good to have a cold drink... Or maybe a few...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Shane"
+]
+},
+"3bd8c9710b": {
+"src": "Significantly increases fire rate.  Lasts about 12 seconds.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Journey of the Prairie King"
+]
+},
+"3bde8fc46c": {
+"src": "Rainbow Trout can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Fish Shirt⟦/2⟧.  ⟦3/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Rainbow Trout"
+]
+},
+"3bdf3f949a": {
+"src": "⟦1⟧Morris⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who works at ⟦3⟧JojaMart⟦/3⟧ in ⟦4⟧Pelican Town⟦/4⟧. He's the manager and also acts as the customer service representative. He'll offer to sell the player a ⟦5⟧JojaMart⟦/5⟧ membership for ⟦6/⟧. If the player chooses to purchase this membership a ⟦7⟧Joja Warehouse⟦/7⟧ will replace the abandoned ⟦8⟧Community Center⟦/8⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Morris"
+]
+},
+"3bdf970b25": {
+"src": "Go back to Home on File Manager+ and go to Main Storage -> Android -> data -> com.chucklefish.stardewvalley -> files -> Saves. Your save should have the format JonSnow_123456789",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Saves"
+]
+},
+"3be4258a7c": {
+"src": "purchasing a snack for them at the Movie Theater (+50 if loved, +25 if liked) (⟦1⟧see ⟦2⟧Movie Theater⟦/2⟧⟦/1⟧)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"3be5a67b2b": {
+"src": "I'm sure ⟦1⟧Mom⟦/1⟧'s at the saloon right now... But I don't feel so bad about it anymore. It's out of my hands.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"3be5dc7eb1": {
+"src": "Stone is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧ ⟦3⟧Work Shirt⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Stone"
+]
+},
+"3be78486f9": {
+"src": "Cooking ingredients: ⟦1⟧Oil⟦/1⟧, and ⟦2⟧Vinegar⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"JojaMart"
+]
+},
+"3be8c20f3b": {
+"src": "⟦1⟧Lock Toolbar⟦/1⟧ ⟦2/⟧ Toggle whether the toolbar moves to the top of the screen when the player is near the bottom edge of any map. If locked, the toolbar loses opacity.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Options"
+]
+},
+"3be8f51fe0": {
+"src": "\"No.\"",
+"vi": "",
+"status": "",
+"kind": "param:choice.1",
+"n": 2,
+"pages": [
+"Abigail",
+"Haley"
+]
+},
+"3be908a5e0": {
+"src": "All televisions available in the ⟦1⟧Furniture Catalogue⟦/1⟧ can also be purchased from the ⟦2⟧Traveling Cart⟦/2⟧ for ⟦3/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Furniture"
+]
+},
+"3bef23caa8": {
+"src": "The ⟦1⟧Joja Bookcase⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Joja Furniture Catalogue⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Joja Bookcase"
+]
+},
+"3bf03736bb": {
+"src": "Secret Note #18",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Secret Notes"
+]
+},
+"3bf03b98ce": {
+"src": "⟦1⟧Emily's Magic Boots⟦/1⟧ are a ⟦2⟧footwear⟦/2⟧ item that can be obtained only from ⟦3⟧Emily⟦/3⟧'s ⟦4⟧14-heart event⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Emily's Magic Boots"
+]
+},
+"3bf27e5381": {
+"src": "6:00am to 8:00pm ⟦1⟧Friday⟦/1⟧ and ⟦2⟧Sunday⟦/2⟧ ⟦3/⟧5:00pm to 2:00am during ⟦4⟧Night Market⟦/4⟧ ⟦5/⟧12:00pm to 2:00am during ⟦6⟧Desert Festival⟦/6⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox location.openhours",
+"n": 1,
+"pages": [
+"Traveling Cart"
+]
+},
+"3bf502547f": {
+"src": "For hoe: charge speed is 33% faster. ⟦1/⟧ For all: default swing speed is 33% faster.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Forge"
+]
+},
+"3bf57d47d4": {
+"src": "Pressing back while placing an item now returns to the inventory instead of closing the whole UI.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3bf64278fd": {
+"src": "No matter how much we clean, the house keeps getting dirty again. I guess farms are kind of dirty.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"3bf6b45b4b": {
+"src": "⟦1⟧Artifact Spot⟦/1⟧ in ⟦2⟧The Mountain⟦/2⟧s/⟦3⟧Quarry⟦/3⟧ (0.6%)",
+"vi": "",
+"status": "",
+"kind": "param:infobox.source",
+"n": 1,
+"pages": [
+"Dinosaur Egg"
+]
+}
+}

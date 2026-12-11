@@ -1,0 +1,1610 @@
+{
+"3600146a5c": {
+"src": "Added a more difficult version of ⟦1⟧the mines⟦/1⟧ and the ⟦2⟧Skull Cavern⟦/2⟧, which includes new and more powerful monsters along with better drops. These can be accessed late-game, and can optionally be toggled permanently using the ⟦3⟧Shrine of Challenge⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"360031458a": {
+"src": "Studded Vest",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"36011e6ee7": {
+"src": "The Beach Resort on ⟦1⟧Ginger Island⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Jas",
+"Leo",
+"Penny"
+]
+},
+"360186a624": {
+"src": "The VIEW button can now be used to advance the “Level Up” dialog.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History"
+]
+},
+"36065eb057": {
+"src": "It's fun to be a parent. I want to make sure [child] grows up to have a love for the outdoors.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"3606d4b65e": {
+"src": "A ⟦1⟧Palm Tree⟦/1⟧ is a type of ⟦2⟧Tree⟦/2⟧ found in the ⟦3⟧Calico Desert⟦/3⟧ and on ⟦4⟧Ginger Island⟦/4⟧. It does not drop any seeds, so it cannot be planted elsewhere. It can be chopped down, and may drop a ⟦5⟧Coconut⟦/5⟧ when shaken or chopped down (but only after the player has reached ⟦6⟧Foraging⟦/6⟧ level 1). Palm Trees on Ginger Island can also drop ⟦7⟧Golden Coconut⟦/7⟧s. After being chopped down, a Palm Tree has approximately a 20% chance to grow to the next stage each day.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Palm Tree"
+]
+},
+"3607a15d70": {
+"src": "Mahogany Trees may spawn on ⟦1⟧floors 41-69⟦/1⟧ of ⟦2⟧The Mines⟦/2⟧ when either the ⟦3⟧\"Danger in the Deep\" Quest⟦/3⟧ is active or the ⟦4⟧Shrine of Challenge⟦/4⟧ is toggled on.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mahogany Tree"
+]
+},
+"3608d11a0e": {
+"src": "Mom's been complaining ever since JojaMart closed down. I think it's good for her, though. Maybe she'll drink less Joja Cola now.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"36091e2304": {
+"src": "Abigail: \"Stop trying to make me feel guilty. I appreciate that you and Dad are helping me out, but expecting me to dress the way you want is ridiculous. I'm not a little girl anymore, Mom.\"",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Caroline"
+]
+},
+"360e603fed": {
+"src": "Tapping on an NPC, farm animal, or pet will move you next to them and interact with them. If they move, the player character will follow them, within limits. The player character may stop and/or interact with a different NPC, farm animal, or pet, or get to the correct place, but forget to interact.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mobile Controls"
+]
+},
+"36114d3d69": {
+"src": "Bee houses can be placed inside the ⟦1⟧Greenhouse⟦/1⟧, but will not produce honey.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Artisan Goods"
+]
+},
+"3613f83b67": {
+"src": "⟦1⟧The Mines⟦/1⟧⟦2/⟧(Floors 1-29),⟦3/⟧⟦4⟧Secret Woods⟦/4⟧,⟦5/⟧⟦6⟧The Farm⟦/6⟧⟦7/⟧(Combat Level 0-3)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Slimes"
+]
+},
+"36155d48f4": {
+"src": "Equipment",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 35,
+"pages": [
+"Beet",
+"Broken CD",
+"Broken Glasses"
+]
+},
+"3615d360ea": {
+"src": "You can now put ⟦1⟧Fire Quartz⟦/1⟧ in the ⟦2⟧Furnace⟦/2⟧ to produce ⟦3⟧Refined Quartz⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Console Version History"
+]
+},
+"3618724de9": {
+"src": "Fixed the case where you could permanently miss the ancient seed recipe if you grabbed the ancient seed packet but not the associated recipe, and then closed the museum rewards menu. Missing recipes will also be restored upon loading a file.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"361876e4ec": {
+"src": "If you dig in the dirt you can find some interesting things. One time I found a really old piece of pottery. I brought it to Gunther and he said it was over a thousand years old.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"3618812847": {
+"src": "Added custom gift reactions. Added winter portraits and more beach portraits. Six heart event now skippable.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Robin"
+]
+},
+"3619d50a34": {
+"src": "Farmhouse lighting on rainy days is now slightly moody, and lights stay on all day.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"361ec1179e": {
+"src": "⟦1⟧Auto Run⟦/1⟧ ⟦2/⟧ Toggles whether the player will auto-run. The \"Run\" keybind can be held to perform the opposite. ⟦3⟧Default checked.⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Options"
+]
+},
+"361fe25ac3": {
+"src": "Wild Seeds (Any) (2)⟦1/⟧⟦2/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Crafting",
+"Deconstructor"
+]
+},
+"362307de0b": {
+"src": "This is my all-time favorite! Thank you!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Pierre"
+]
+},
+"3624bb890f": {
+"src": "⟦1⟧Beach Farm⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Fishing Strategy",
+"Getting Started",
+"Supply Crate"
+]
+},
+"3626730a6d": {
+"src": "Banana and Mango Trees will grow and produce fruit year-round on ⟦1⟧Ginger Island⟦/1⟧. In the valley, they produce fruit only in Summer.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fruit Trees"
+]
+},
+"3629bd5ded": {
+"src": "In the ⟦1⟧Secret Woods⟦/1⟧ during ⟦2⟧Summer⟦/2⟧ and (more rarely) ⟦3⟧Fall⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Red Mushroom"
+]
+},
+"362a3a9773": {
+"src": "I wonder what Sam's up to? We used to be really good friends.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"362b9bd8ae": {
+"src": "Chance of getting a second item (in addition to ore) from panning.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Luck"
+]
+},
+"362dd37eb8": {
+"src": "Desert Gumbo",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Fishing",
+"Speed"
+]
+},
+"363133fc74": {
+"src": "The ⟦1⟧Sardine⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the ocean at ⟦3⟧The Beach⟦/3⟧ or on the ⟦4⟧Beach Farm⟦/4⟧ during ⟦5⟧Spring⟦/5⟧, ⟦6⟧Fall⟦/6⟧, and ⟦7⟧Winter⟦/7⟧. It can also randomly be found in ⟦8⟧Garbage Can⟦/8⟧s during Spring, Fall, or Winter or at the ⟦9⟧Traveling Cart⟦/9⟧ for ⟦10/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Sardine"
+]
+},
+"36317123ed": {
+"src": "On Ginger Island",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 2,
+"pages": [
+"Artifact Spot",
+"Artifact Spot/Chances"
+]
+},
+"3640a4a29e": {
+"src": "Players who select a ⟦1⟧Wilderness farm map⟦/1⟧ during character creation will have one inside their ⟦2⟧house⟦/2⟧ when the game begins.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Boarded Window"
+]
+},
+"36412ce8de": {
+"src": "By offering a Strange Bun to the Dark Shrine of Night Terrors in the ⟦1⟧Witch's Hut⟦/1⟧, players can toggle ⟦2⟧monster spawning⟦/2⟧ on or off on their farm.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Strange Bun"
+]
+},
+"364229fd4e": {
+"src": "Create the new save folder:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Saves"
+]
+},
+"36438b9104": {
+"src": "Purchased from ⟦1⟧Adventurer's Guild⟦/1⟧ after reaching Floor 110 in ⟦2⟧The Mines⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Footwear"
+]
+},
+"364452681c": {
+"src": "⟦1⟧Inventory Slot #7⟦/1⟧ ⟦2/⟧ Set the keybind for selecting the seventh slot in the inventory and toolbar. ⟦3⟧Default 7⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Options"
+]
+},
+"3644ea6998": {
+"src": "Unlike most weapons, using a Master Slingshot on a villager or ⟦1⟧children⟦/1⟧ at any stage will decrease ⟦2⟧friendship⟦/2⟧ with them by 30 points. Using a master slingshot on the ⟦3⟧cat or dog⟦/3⟧ will produce a \"hate\" dialogue bubble, but will not decrease friendship.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Master Slingshot"
+]
+},
+"364532cc00": {
+"src": "⟦1⟧Carpenter's Shop⟦/1⟧ for ⟦2/⟧⟦3/⟧⟦4⟧Night Market⟦/4⟧ for ⟦5/⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox furniture.os",
+"n": 1,
+"pages": [
+"Log Section"
+]
+},
+"36463598a8": {
+"src": "Added more pathstones to various maps.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"36473039d5": {
+"src": "Destroying various barrels and boxes in ⟦1⟧The Mines⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Magnetism",
+"Rings"
+]
+},
+"36477e4163": {
+"src": "Beds are now moveable and accessible from the Furniture Catalogue. Added new beds, new rugs, ⟦1⟧Floor Divider⟦/1⟧s, ⟦2⟧Wall Sconce⟦/2⟧s, fish tanks, ⟦3⟧Decorative Trash Can⟦/3⟧, new wall hangings, ⟦4⟧'Jade Hills Extended'⟦/4⟧, ⟦5⟧Clouds Banner⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Furniture Catalogue"
+]
+},
+"36494002f7": {
+"src": "Added ⟦1⟧secret notes⟦/1⟧ and related quests.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3649bd3b45": {
+"src": "The door to the Wizard's Tower is locked until the day the player receives in the mail an invitation from the Wizard to visit him there. This day is the first non-holiday after the player enters the ⟦1⟧Community Center⟦/1⟧ and reads the golden scroll in the Crafts Room, or else purchases a ⟦2⟧JojaMart⟦/2⟧ Membership. The visit unlocks the player's ability to read the ⟦3⟧Junimo⟦/3⟧ language, which in turn enables bundles to be donated to the Community Center.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Wizard's Tower"
+]
+},
+"364abbe493": {
+"src": "⟦1⟧The Mac Multiplayer Issue Is Now Fixed⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"364f589966": {
+"src": "If the player completes the Community Center, the local JojaMart goes out of business and Morris leaves town.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Morris"
+]
+},
+"3650ee32d3": {
+"src": "The Quarry itself can be home to every ore and gem in the game. However, stones containing valuable items like ⟦1⟧Iridium Ore⟦/1⟧ or ⟦2⟧Prismatic Shard⟦/2⟧s are much rarer and the player may have to wait several seasons for new ones to spawn.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Quarry"
+]
+},
+"3651421165": {
+"src": "On ⟦1⟧Ginger Island⟦/1⟧, there are wild ⟦2⟧Mahogany Tree⟦/2⟧s that will regrow after being chopped for Hardwood. Hardwood is also readily available from various trees, stumps, and logs (using the appropriate ⟦3⟧axes⟦/3⟧) on Floors 41-69 of ⟦4⟧the Dangerous Mines⟦/4⟧. All ⟦5⟧trees⟦/5⟧ have a chance of dropping Hardwood with the ⟦6⟧Lumberjack Profession⟦/6⟧; this can be done with any axe or any ⟦7⟧bombs⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Hardwood"
+]
+},
+"3655b3a3a6": {
+"src": "Wilderness",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Cabin/Cabin Locations"
+]
+},
+"3656872141": {
+"src": "Rabbit's Foot is used in the ⟦1/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Rabbit's Foot"
+]
+},
+"365760d465": {
+"src": "⟦1⟧The Stardew Valley 1.4 Content Update is Now Available on Steam & GOG⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"3659ae037e": {
+"src": "⟦1⟧Sea Jelly⟦/1⟧ is an item that can be caught using a ⟦2⟧Fishing Pole⟦/2⟧ during all seasons at ⟦3⟧the Beach⟦/3⟧, on the ⟦4⟧Beach Farm⟦/4⟧, the submarine ride at the ⟦5⟧Night Market⟦/5⟧, and at ⟦6⟧Ginger Island⟦/6⟧ West (ocean), South, Southeast, and the ⟦7⟧Pirate Cove⟦/7⟧. Each level of ⟦8⟧Luck Buff⟦/8⟧ applied significantly increases the chance of catching it. ⟦9⟧Daily Luck⟦/9⟧ has no effect.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Sea Jelly"
+]
+},
+"365a0fb92c": {
+"src": "Depending on your response in this conversation and the two-heart event, she'll either thank you for listening or briefly get angry. She tells you that she's been thinking about the art show or is saving for a computer, depending on your choice in the previous event.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"365a9ecbff": {
+"src": "⟦1⟧Wizard Cushion⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Wizard Catalogue"
+]
+},
+"365b488604": {
+"src": "⟦1/⟧⟦2/⟧ ⟦3⟧Penny⟦/3⟧ at ⟦4⟧10 ⟦/4⟧⟦5/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"365c3df8f0": {
+"src": "An empty stone chest can be picked up and returned to inventory by hitting it with any tool, or hitting repeatedly with an empty hand. Stone chests with any items inside cannot be picked up until emptied; however if a filled chest is hit repeatedly with any tool, or with an empty hand, it will be pushed one tile away from the player. If that tile is not valid for item placement, the chest can jump to the nearest acceptable tile, such as behind the player, to a diagonally adjacent tile, or over other items to a valid one.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Stone Chest"
+]
+},
+"365cbf0227": {
+"src": "You found another note written by '⟦1⟧Mr. Qi⟦/1⟧'. The request is even more unusual this time.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"365cd26686": {
+"src": "Overall, with plant growth stopped, Winter can become a challenging season for farmers, leaving only ⟦1⟧animal⟦/1⟧ produce and the ⟦2⟧Greenhouse⟦/2⟧ as the mainstay of farm produce. However, the reduced intensity of farming makes it an excellent season for other activities, including ⟦3⟧foraging⟦/3⟧, ⟦4⟧The Mines⟦/4⟧/⟦5⟧Skull Cavern⟦/5⟧ exploration, ⟦6⟧fishing⟦/6⟧, digging at ⟦7⟧artifact spots⟦/7⟧, and gift-giving - with nine birthdays, Winter is tied with ⟦8⟧Summer⟦/8⟧ for most birthdays in a season. It also makes it easier to obtain ⟦9⟧Farm⟦/9⟧ and ⟦10⟧Tool⟦/10⟧ upgrades without impacting normal routines.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Winter"
+]
+},
+"36605407c8": {
+"src": "⟦1⟧Squid Ink⟦/1⟧ is an item which is dropped from ⟦2⟧Squid Kid⟦/2⟧s in ⟦3⟧the Mines⟦/3⟧ and ⟦4⟧Blue Squid⟦/4⟧s in ⟦5⟧the Dangerous Mines⟦/5⟧. It can also be produced by ⟦6⟧Squid⟦/6⟧s and ⟦7⟧Midnight Squid⟦/7⟧s in ⟦8⟧Fish Pond⟦/8⟧s. ⟦9⟧Elliott⟦/9⟧ sells five Squid Inks in his ⟦10⟧shop⟦/10⟧ at the ⟦11⟧Desert Festival⟦/11⟧ for ⟦12/⟧ ⟦13⟧Calico Egg⟦/13⟧s each. It's used as an ingredient in ⟦14⟧clothing dye⟦/14⟧ and ⟦15⟧tailoring⟦/15⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Squid Ink"
+]
+},
+"3661381757": {
+"src": "Shown below are Robin's schedules prioritized highest to lowest. For example, if it is raining, that schedule overrides all others below it.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Robin"
+]
+},
+"36620f40e9": {
+"src": "Upgrading a house with crafted flooring should no longer cause a mess.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3663f9d47e": {
+"src": "Ten Maple Seeds may be chosen as one of the options for the ⟦1/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Maple Seed"
+]
+},
+"36672c8acc": {
+"src": "Fish Pond",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 73,
+"pages": [
+"Albacore",
+"Anchovy",
+"Angler"
+]
+},
+"3667eded18": {
+"src": "Catfish can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Fish Shirt⟦/2⟧.  ⟦3/⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Catfish"
+]
+},
+"3669709216": {
+"src": "Finally, you're up! I was getting so hungry... *rumble*",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Maru"
+]
+},
+"366a056415": {
+"src": "⟦1⟧Winter⟦/1⟧'s almost here. Make sure you're prepared to feed your ⟦2⟧animals⟦/2⟧ ⟦3⟧hay⟦/3⟧ over the winter, because they don't like going outside in the cold. Also, your ⟦4⟧grass⟦/4⟧ won't keep growing after that first frost. Each ⟦5⟧silo⟦/5⟧ can hold 240 pieces of hay, so make sure to do the math and figure out if you need to build any more!",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Livin' Off The Land"
+]
+},
+"366b6f0300": {
+"src": "All ⟦1⟧Fruit⟦/1⟧ ⟦2⟧(except ⟦3⟧Fruit Tree Fruit⟦/3⟧, ⟦4⟧Salmonberry⟦/4⟧ ⟦5/⟧ ⟦6⟧Spice Berry⟦/6⟧)⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"List of All Gifts"
+]
+},
+"36728fe1ec": {
+"src": "Added ability to make coffee using ⟦1⟧Coffee Bean⟦/1⟧s in a ⟦2⟧Keg⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Coffee"
+]
+},
+"3673a91def": {
+"src": "⟦1⟧Legendary Fish⟦/1⟧ are not listed. The information on how to catch those fish is instead provided in the Lost Book ⟦2⟧⟦3⟧Secrets of the Legendary Fish⟦/3⟧⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fishing Information Broadcasting Service"
+]
+},
+"367594380d": {
+"src": "Brute: +15% damage",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Combat/Mechanics"
+]
+},
+"3675a91bd9": {
+"src": "Fixed issue where player animations weren't properly looping during events.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"3677866ef8": {
+"src": "Gold quality ⟦1⟧Summer⟦/1⟧ ⟦2⟧Crops⟦/2⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Bundles",
+"Remixed Bundles"
+]
+},
+"36781ac032": {
+"src": "I'm going in to town today, just so you know. I need to stretch these legs a bit.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"367a0b6ce7": {
+"src": "While passed out, the player will lose ⟦1⟧gold⟦/1⟧ and may lose up to three ⟦2⟧inventory⟦/2⟧ items. One lost item can be retrieved through the \"Item Recovery Service\" at the ⟦3⟧Adventurer's Guild⟦/3⟧. The amount of gold lost is determined by the player's currently available gold, up to ⟦4/⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Health"
+]
+},
+"367a6444f9": {
+"src": "The Spook Fish can be found in the submarine ride at the Night Market (Winter 15-17).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Spook Fish"
+]
+},
+"367cd0b377": {
+"src": "Don't you have work to do? You should be thankful that you have a job rather than moping around town all the time.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Pam"
+]
+},
+"367f2162df": {
+"src": "Save names are now based on the farm name instead of the player name. (Saves originally created before 1.5 will continue using the player name.)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"367fbdc142": {
+"src": "Leaves the museum to stands to the east of his treehouse.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Leo"
+]
+},
+"36800d5f81": {
+"src": "Duck Egg can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2/⟧ ⟦3⟧Green Jacket Shirt⟦/3⟧. It can be used as a white ⟦4⟧dye⟦/4⟧ when used in the spool of the ⟦5⟧Sewing Machine⟦/5⟧ with a dyeable clothing item in the feed.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Duck Egg"
+]
+},
+"3680f8c542": {
+"src": "Chests can be moved by repeatedly hitting them with an empty hand. A duplication glitch involving chest organization was fixed.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Chest"
+]
+},
+"368280d505": {
+"src": "Psst..I'm selling eggs for cash! Hehe... Don't tell Lewis...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Pierre"
+]
+},
+"368566bf93": {
+"src": "⟦1⟧Watering Can⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Skills"
+]
+},
+"36865c5abf": {
+"src": "⟦1⟧Joja Membership⟦/1⟧ cannot be purchased until after the ⟦2⟧Community Center⟦/2⟧ is unlocked.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"JojaMart"
+]
+},
+"3686eb0c31": {
+"src": "Fruit Salad! Here's a healthy and delicious treat to brighten up your day. The most important thing to remember is that you need ripe fruit. Forget the bland stuff they sell at the supermarket... I'm talking fresh-picked, juicy, bursting-with-flavor fruit. Okay, now watch closely...",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Queen of Sauce"
+]
+},
+"368b5a8bee": {
+"src": "Fixed backup save resetting horse and deleting its hat.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"368ca8416a": {
+"src": "⟦1⟧Marlon⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who lives in the ⟦3⟧Adventurer's Guild⟦/3⟧ north of ⟦4⟧Pelican Town⟦/4⟧. He will buy any monster drops you get in ⟦5⟧the Mines⟦/5⟧ at the counter inside ⟦6⟧the guild⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Marlon"
+]
+},
+"368d4263ab": {
+"src": "Fixed issue where viewing a letter with multiple pages and positioning the cursor directly above the skip button could cause the next viewed event to be skipped when the ⟦1⟧A⟦/1⟧ button is pressed to progress text.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"368f73ced0": {
+"src": "All River Fish can be found in the ⟦1⟧Riverlands Farm⟦/1⟧, ⟦2⟧Hill-Top Farm⟦/2⟧, or ⟦3⟧Forest Farm⟦/3⟧.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Bundles"
+]
+},
+"3694a6d1ed": {
+"src": "Mushroom Trees hit by lightning will be reduced to a stump and leave mushrooms behind, in the same way as common trees leave wood/sap behind.  If the stump is left alone, the following Spring, it will regrow.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Trees"
+]
+},
+"3698da2343": {
+"src": "The Golden Mask is not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Golden Mask"
+]
+},
+"369ad484ec": {
+"src": "Targeted Bait cannot be used with the ⟦1⟧Training Rod⟦/1⟧ or the ⟦2⟧Bamboo Pole⟦/2⟧. Only the ⟦3⟧Fiberglass Rod⟦/3⟧, the ⟦4⟧Iridium Rod⟦/4⟧, and the ⟦5⟧Advanced Iridium Rod⟦/5⟧ can use bait.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Targeted Bait"
+]
+},
+"369b2d6ca9": {
+"src": "Normal Days",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Statue Of Endless Fortune"
+]
+},
+"369b89202c": {
+"src": "Fixed strange lighting behavior when holding torches.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"369cf8b850": {
+"src": "Fixed crops harvested with a ⟦1⟧scythe⟦/1⟧ not giving XP",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"369d121d0b": {
+"src": "Lobster Bisque is not used in any ⟦1⟧bundles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Lobster Bisque"
+]
+},
+"36a1e3523a": {
+"src": "9 Days",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Cooking"
+]
+},
+"36a26e4400": {
+"src": "⟦1⟧Savage Ring⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Adventurer's Guild",
+"Dyeing",
+"Rings"
+]
+},
+"36a42360a1": {
+"src": "The ⟦1⟧Bone Flute⟦/1⟧ is an ⟦2⟧Artifact⟦/2⟧ that can be found by digging up an ⟦3⟧Artifact Spot⟦/3⟧ in ⟦4⟧the Mountain⟦/4⟧s, ⟦5⟧Cindersap Forest⟦/5⟧, or ⟦6⟧Pelican Town⟦/6⟧, or from ⟦7⟧Fishing Treasure Chests⟦/7⟧ or ⟦8⟧Artifact Trove⟦/8⟧s.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Bone Flute"
+]
+},
+"36a4f12fbe": {
+"src": "Stardew Valley 1.02 for iOS was ⟦1⟧released on 26 October 2018⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"36a7e23cc4": {
+"src": "Fluorapatite is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Bandana Shirt⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a purple dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fluorapatite"
+]
+},
+"36aa403058": {
+"src": "I'm having a hard time finding fresh food to eat. I've been eating a lot of bread.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"36aab91ec5": {
+"src": "I have a backlog of house chores I want to complete today. I've got plenty to keep me busy!",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Harvey"
+]
+},
+"36ab4dc20e": {
+"src": "Dish O' The Sea is not used in any ⟦1⟧bundles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Dish O' The Sea"
+]
+},
+"36ac3e21f9": {
+"src": "Island East⟦1/⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Golden Walnut"
+]
+},
+"36ac8cbead": {
+"src": "You can now dismiss the level-up menu by pressing the ESC key.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"36ad596b9c": {
+"src": "⟦1⟧Summer, Wednesday⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Alex"
+]
+},
+"36ada1c94c": {
+"src": "September 16, 2015",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"36adb18633": {
+"src": "⟦1⟧Special Order⟦/1⟧ quest added.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Halibut"
+]
+},
+"36b1081ffb": {
+"src": "|⟦1⟧Coffee⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Speed"
+]
+},
+"36b11e54d9": {
+"src": "Enter the ⟦1⟧Backwoods⟦/1⟧ between 6:10am and 5pm.",
+"vi": "",
+"status": "",
+"kind": "param:heart event.trigger",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"36b1a2c336": {
+"src": "Crops Harvested",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 4,
+"pages": [
+"Fall Seeds",
+"Spring Seeds",
+"Summer Seeds"
+]
+},
+"36b8413597": {
+"src": "⟦1/⟧ (+⟦2/⟧ if the player doesn't have the Blacksmith profession, results in a loss with Blacksmith)",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 3,
+"pages": [
+"Tackle"
+]
+},
+"36bac2b8d7": {
+"src": "The above list shows changes compared to the previous 1.2.33 stable release. Here are the changes in individual beta builds:",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"36bba79535": {
+"src": "Prehistoric Vertebra is not used in any recipes.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Prehistoric Vertebra"
+]
+},
+"36bdaea317": {
+"src": "I've got some soul-searching to do...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Harvey"
+]
+},
+"36bf7521e7": {
+"src": "If it is raining, exercise class is canceled and both shops are open for normal business hours.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Days of the Week"
+]
+},
+"36c0b4ea75": {
+"src": "Pike can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Fishing Vest⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a yellow dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Pike"
+]
+},
+"36c2623c71": {
+"src": "Obtained as an Iridium Tier reward on either day of the ⟦1⟧SquidFest⟦/1⟧ if the player hasn't received it from the festival before",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Books"
+]
+},
+"36c530f711": {
+"src": "All items marked with an asterisk (⟦1/⟧) are only obtainable after the player has opened more than 10 Mystery Boxes and/or Golden Mystery Boxes. If the player has opened 10 or fewer boxes, then all items without asterisks have increased chances (ranging from +0.02% to +1.11%).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mystery Box"
+]
+},
+"36c6647db8": {
+"src": "⟦1/⟧ (only if ⟦2⟧Silo⟦/2⟧ exists)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"The Farm"
+]
+},
+"36c725e311": {
+"src": "Fish (Any)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Cooking"
+]
+},
+"36c8932a42": {
+"src": "⟦1⟧Check/Do Action⟦/1⟧ ⟦2/⟧ Set the keybind for checking or doing some action such as: interacting with NPCs, Calendar, Help Wanted, doors, ladders and elevators; picking up an item from the bag slot; picking up forage and loot. ⟦3⟧Default Right-Click, X⟦/3⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Options"
+]
+},
+"36c956f9e6": {
+"src": "⟦1⟧See also: ⟦2⟧Fishing Strategy⟦/2⟧⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Sewers"
+]
+},
+"36c9676207": {
+"src": "Fixed controller navigation of dropdown lists in the options screen.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"36c9e6c0ed": {
+"src": "Fixed host seeing spouse dialogue for farmhand spouses.",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"36ce2a8b00": {
+"src": "Sorry, I'm feeling morose today. I wish there was more certainty about the future. I don't want to grow old as a lonely hermit on this beach...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"36ceba3bdf": {
+"src": "Garden Pots can be used in parts of the farm and Ginger Island farm where flowers can't be planted.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Bee House"
+]
+},
+"36d2756721": {
+"src": "Mystic Syrup is not used in any ⟦1⟧bundles⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mystic Syrup"
+]
+},
+"36d59fd655": {
+"src": "Smoked fish benefit from the ⟦1⟧Fisher⟦/1⟧ and ⟦2⟧Angler⟦/2⟧ professions, as well as the ⟦3⟧Artisan⟦/3⟧ profession. Thus, if the player does not have the Artisan profession, the Smoked Fish will always sell for 2 times as much as the original fish. If the player has the Artisan profession, the Smoked Fish will always sell for 2.8 times as much as the original fish.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Smoked Fish"
+]
+},
+"36d5c88d4a": {
+"src": "I've heard the flowers are in bloom and the air smells great...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Pierre"
+]
+},
+"36d5f2e847": {
+"src": "Nothing bad to report, Doc. I feel as healthy as ever.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Robin"
+]
+},
+"36d6270de9": {
+"src": "Quartz can be used along with 1 ⟦1⟧coal⟦/1⟧ in a ⟦2⟧furnace⟦/2⟧ to produce ⟦3⟧Refined Quartz⟦/3⟧, taking 1.5 in-game hours to smelt.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Quartz"
+]
+},
+"36d6d87265": {
+"src": "Cactus Fruit is used to construct ⟦1⟧Desert Obelisk⟦/1⟧s purchased from the ⟦2⟧Wizard's Tower⟦/2⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Cactus Fruit"
+]
+},
+"36d85dd5d9": {
+"src": "Oh... Hello! I'm Penny...",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"36d94ed898": {
+"src": "Fixed farmhands being able to retrieve the last item shipped after it has been sold",
+"vi": "",
+"status": "",
+"kind": "param:collapse.content",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"36da090709": {
+"src": "Each NPC can only be married by one player. If multiple players want the same spouse, the first to propose will win their hand.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Multiplayer"
+]
+},
+"36dcee1ecb": {
+"src": "⟦1⟧Journal Scrap #4⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Golden Walnut"
+]
+},
+"36dd104a63": {
+"src": "⟦1⟧\"Crop Order\"⟦/1⟧ Special Order",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"36dd718790": {
+"src": "Unmilled Rice can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Shirt And Belt⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as an orange dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Unmilled Rice"
+]
+},
+"36ddf0a5c6": {
+"src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Willy⟦/2⟧ may randomly request 1-4 chubs during any season at the ⟦3⟧\"Help Wanted\" board⟦/3⟧ outside ⟦4⟧Pierre's General Store⟦/4⟧ for a reward of ⟦5/⟧ per fish.  (You get to keep the fish).",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Chub"
+]
+},
+"36e00db5a0": {
+"src": "⟦1⟧Aged: 9 Days⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Cask"
+]
+},
+"36e18ef2c1": {
+"src": "Spring 21, Y2",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"36e195a9db": {
+"src": "May 5th, 2013",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"36e1a3fec4": {
+"src": "A message appears the morning after Perfection is achieved, saying ⟦1⟧\"A rumbling sound was heard in the distance...\"⟦/1⟧. This unlocks access to ⟦2⟧the Summit⟦/2⟧. The player can view a ⟦3⟧special cutscene⟦/3⟧ the first time they visit.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Perfection"
+]
+},
+"36e200f0da": {
+"src": "MarILDA interrupts: \"Excuse me... I am sorry, Maru. But I do not want to be your servant... In the time since you activated me, I have been pondering the nature of my existence with the 'self-awareness' module you installed in my neural cortex. I am sorry to disappoint you all, but I must ask for my freedom. I've decided to explore the galaxy in search of other synthetic life-forms.\"",
+"vi": "",
+"status": "",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Maru"
+]
+},
+"36e3437187": {
+"src": "The ⟦1⟧Heavy Furnace⟦/1⟧ is an improved version of the ⟦2⟧Furnace⟦/2⟧. It can be ⟦3⟧crafted⟦/3⟧ after claiming ⟦4⟧Mining Mastery⟦/4⟧. It takes 25 ores (or 5 quartz or fire quartz) and 3 ⟦5⟧Coal⟦/5⟧ to run.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Heavy Furnace"
+]
+},
+"36e570c2c7": {
+"src": "The wedding event now replays if you exit & reload the day.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"36e7315d13": {
+"src": "Mr. Qi can always be found both at the ⟦1⟧Casino⟦/1⟧ during the ⟦2⟧Oasis⟦/2⟧' open hours and in ⟦3⟧Qi's Walnut Room⟦/3⟧ on ⟦4⟧Ginger Island⟦/4⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mr. Qi"
+]
+},
+"36e7915fb8": {
+"src": "Sitting on bench east of the Community Center.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Maru"
+]
+},
+"36e7b673da": {
+"src": "It's early but the air is already quite warm. Summer is nice for an old guy like me hehe.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Lewis"
+]
+},
+"36e827a19f": {
+"src": "One Void Egg may be requested by ⟦1⟧Void Salmon⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 5 to 7.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Void Egg"
+]
+},
+"36e8b01191": {
+"src": "Secret Note #10",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Secret Notes"
+]
+},
+"36ea2cc54d": {
+"src": "Menus now a more comfortable size",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"36f2f6c075": {
+"src": "⟦1/⟧ 25,000 Bundle",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Bundles",
+"Remixed Bundles"
+]
+},
+"36f4200c51": {
+"src": "⟦1⟧magma cap⟦/1⟧;",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"36f6fd7da7": {
+"src": "Leaves her room and stands in the living room.",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Haley"
+]
+},
+"36f72f1bfd": {
+"src": "The player will pass out when health reaches zero. The only exception is if the player has a ⟦1⟧Phoenix Ring⟦/1⟧ and is using the ring's ability for the first time on that day. One of the villagers will awaken the player. Depending on which one it is, the player may wake up in the entry room of ⟦2⟧The Mines⟦/2⟧, in the bedroom of the ⟦3⟧Farmhouse⟦/3⟧, or in ⟦4⟧Harvey's Clinic⟦/4⟧. If the player passes out inside the ⟦5⟧Skull Cavern⟦/5⟧, they will be awakened inside ⟦6⟧Harvey's Clinic⟦/6⟧.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 1,
+"pages": [
+"Health"
+]
+},
+"36f780fdbd": {
+"src": "PC",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Stardew Valley"
+]
+},
+"36f9faa0df": {
+"src": "Weapon Level and Sell Price",
+"vi": "",
+"status": "",
+"kind": "heading",
+"n": 1,
+"pages": [
+"Weapons"
+]
+},
+"36fac51349": {
+"src": "Mushroom Cave on ⟦1⟧Island North⟦/1⟧",
+"vi": "",
+"status": "",
+"kind": "param:infobox villager.address",
+"n": 1,
+"pages": [
+"Fizz"
+]
+},
+"36fd02a034": {
+"src": "Want my old broken skateboard? I guess you could use it for decoration or something.",
+"vi": "",
+"status": "",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"36fdb7d906": {
+"src": "⟦1⟧Fish Smoker⟦/1⟧ (Recipe)",
+"vi": "",
+"status": "",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Fish Shop"
+]
+}
+}

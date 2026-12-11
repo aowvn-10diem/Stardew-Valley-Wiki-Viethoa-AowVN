@@ -1,0 +1,32 @@
+name: Wiki - render thu bang MediaWiki
+
+# Dung MediaWiki 1.43.12 (sqlite) rieng trong runner, nhap ban xuat XML, render 2.005 bai,
+# fail neu co loi Lua / thieu template. HTML ra la artifact (khong commit). 0 token.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ["wiki/tools/render_*", "wiki/tools/LocalSettings.append.php", ".github/workflows/wiki-render.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          extensions: intl, mbstring, xml, sqlite3, curl, pdo_sqlite
+      - run: wiki/tools/render_wiki.sh wiki/raw/Stardew_Valley_Wiki-20261209.xml "$RUNNER_TEMP/mw" "$RUNNER_TEMP/html"
+      - name: Nen HTML
+        if: always()
+        run: test -d "$RUNNER_TEMP/html" && tar czf "$RUNNER_TEMP/html.tar.gz" -C "$RUNNER_TEMP" html || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wiki-html
+          path: ${{ runner.temp }}/html.tar.gz
+          retention-days: 7

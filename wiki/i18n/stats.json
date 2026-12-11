@@ -1,0 +1,27 @@
+{
+ "unique_segments": 30560,
+ "total_occurrences": 71758,
+ "unique_words": 513904,
+ "by_kind": {
+  "body": {
+   "unique": 12215,
+   "words": 345810,
+   "occurrences": 13842
+  },
+  "cell": {
+   "unique": 11243,
+   "words": 77914,
+   "occurrences": 41138
+  },
+  "heading": {
+   "unique": 1279,
+   "words": 2498,
+   "occurrences": 8988
+  },
+  "param": {
+   "unique": 5823,
+   "words": 87682,
+   "occurrences": 7790
+  }
+ }
+}
