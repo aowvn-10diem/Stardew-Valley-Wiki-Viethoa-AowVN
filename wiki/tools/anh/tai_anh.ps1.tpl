@@ -23,7 +23,17 @@ $paths = @($sr.ReadToEnd().Split("`n") | Where-Object { $_.Trim() } | ForEach-Ob
 if ($env:SDV_LIMIT) { $paths = $paths[0..([int]$env:SDV_LIMIT - 1)] }
 Write-Host ("Danh sach: {0} anh. Thu muc luu: {1}" -f $paths.Count, $Out)
 
-function Get-Dst($p) { Join-Path $Out ([Uri]::UnescapeDataString($p).Replace('/', [string][IO.Path]::DirectorySeparatorChar)) }
+function Get-SafeName($p) {
+  # Windows cam " * : < > ? | \ trong ten file: ma hoa thanh %XX (nhan lai bang cach giai ma %XX khi dung)
+  $n = [Uri]::UnescapeDataString($p)
+  $sb = New-Object Text.StringBuilder
+  foreach ($ch in $n.ToCharArray()) {
+    if ('"*:<>?|\'.IndexOf($ch) -ge 0) { [void]$sb.Append('%' + ([int]$ch).ToString('X2')) } else { [void]$sb.Append($ch) }
+  }
+  return $sb.ToString().Replace('/', [string][IO.Path]::DirectorySeparatorChar)
+}
+function Get-Dst($p) { Join-Path $Out (Get-SafeName $p) }
+function Test-Have($d) { $f = New-Object IO.FileInfo($d); return ($f.Exists -and $f.Length -gt 0) }
 
 function New-Client($ua, $cookie) {
   $h = New-Object Net.Http.HttpClientHandler
@@ -35,13 +45,16 @@ function New-Client($ua, $cookie) {
   return $c
 }
 
+$script:lastDiag = ''
 function Test-Access($client) {
+  $script:lastDiag = ''
   foreach ($p in ($paths | Select-Object -First 3)) {
     try {
       $r = $client.GetAsync($Base + $p).GetAwaiter().GetResult()
       $ct = $r.Content.Headers.ContentType
       if ($r.IsSuccessStatusCode -and $ct -and $ct.MediaType -like 'image/*') { return $true }
-    } catch {}
+      $script:lastDiag = ('HTTP {0} {1}' -f [int]$r.StatusCode, $(if ($ct) { $ct.MediaType } else { '' }))
+    } catch { $script:lastDiag = $_.Exception.Message }
   }
   return $false
 }
@@ -94,7 +107,7 @@ function Get-BrowserAuth {
     $site = $ck.result.cookies | Where-Object { $_.domain -like ('*' + $Site) }
     $cookie = ($site | ForEach-Object { $_.name + '=' + $_.value }) -join '; '
     $auth = @{ ua = $ua.result.result.value; cookie = $cookie }
-    Write-Host ("Da lay {0} cookie tu trinh duyet." -f @($site).Count)
+    Write-Host ("Da lay {0} cookie va thong tin trinh duyet." -f @($site).Count)
   } catch {
     Write-Host ('Khong doc duoc cookie: ' + $_.Exception.Message) -ForegroundColor Red
   }
@@ -113,9 +126,12 @@ $worker = {
   if ($cookie) { [void]$c.DefaultRequestHeaders.TryAddWithoutValidation('Cookie', $cookie) }
   $p = $null
   while (-not $st.stop -and $q.TryDequeue([ref]$p)) {
-    $dst = Join-Path $Out ([Uri]::UnescapeDataString($p).Replace('/', [string][IO.Path]::DirectorySeparatorChar))
+    $n = [Uri]::UnescapeDataString($p)
+    $sb = New-Object Text.StringBuilder
+    foreach ($ch in $n.ToCharArray()) { if ('"*:<>?|\'.IndexOf($ch) -ge 0) { [void]$sb.Append('%' + ([int]$ch).ToString('X2')) } else { [void]$sb.Append($ch) } }
+    $dst = Join-Path $Out ($sb.ToString().Replace('/', [string][IO.Path]::DirectorySeparatorChar))
     $dir = Split-Path $dst
-    if (-not (Test-Path $dir)) { [void](New-Item -ItemType Directory -Force -Path $dir) }
+    [void][IO.Directory]::CreateDirectory($dir)
     $done = $false; $err = ''
     for ($t = 0; $t -lt 3 -and -not $done; $t++) {
       try {
@@ -142,7 +158,7 @@ $worker = {
 
 function Start-Download($ua, $cookie) {
   $q = New-Object 'System.Collections.Concurrent.ConcurrentQueue[string]'
-  foreach ($p in $paths) { $d = Get-Dst $p; if (-not ((Test-Path $d) -and ((Get-Item $d).Length -gt 0))) { $q.Enqueue($p) } }
+  foreach ($p in $paths) { if (-not (Test-Have (Get-Dst $p))) { $q.Enqueue($p) } }
   $total = $q.Count
   $st = [hashtable]::Synchronized(@{ ok = 0; chan = 0; stop = $false; errs = (New-Object System.Collections.ArrayList) })
   if ($total -eq 0) { return $st }
@@ -167,9 +183,13 @@ $ua = 'AowVN-wiki-viet-hoa (phi loi nhuan)'; $cookie = $null; $st = $null
 for ($round = 0; $round -lt 4; $round++) {
   $client = New-Client $ua $cookie
   if (-not (Test-Access $client)) {
+    Write-Host ('Truy cap bi tu choi: ' + $lastDiag) -ForegroundColor Yellow
     $a = Get-BrowserAuth
-    if (-not $a -or -not $a.cookie) { Write-Host 'Khong co cookie xac thuc, dung.' -ForegroundColor Red; break }
+    if (-not $a -or -not $a.ua) { Write-Host 'Khong lay duoc thong tin trinh duyet, dung.' -ForegroundColor Red; break }
     $ua = $a.ua; $cookie = $a.cookie
+    if (-not (Test-Access (New-Client $ua $cookie))) {
+      Write-Host ('Van bi tu choi sau khi xac thuc: ' + $lastDiag + ' -> chup man hinh nay gui Claude.') -ForegroundColor Red; break
+    }
     continue
   }
   $st = Start-Download $ua $cookie
@@ -178,14 +198,14 @@ for ($round = 0; $round -lt 4; $round++) {
   $ua = 'AowVN-wiki-viet-hoa (phi loi nhuan)'; $cookie = $null
 }
 
-$have = @($paths | Where-Object { $d = Get-Dst $_; (Test-Path $d) -and ((Get-Item $d).Length -gt 0) }).Count
+$have = @($paths | Where-Object { Test-Have (Get-Dst $_) }).Count
 Write-Host ("`nCo {0}/{1} anh trong {2}" -f $have, $paths.Count, $Out)
 if ($st -and $st.errs.Count) { $st.errs | Set-Content -Encoding UTF8 (Join-Path $Root 'anh_loi.txt'); Write-Host ("{0} anh loi/khong ton tai, chi tiet: {1}" -f $st.errs.Count, (Join-Path $Root 'anh_loi.txt')) }
 if ($have -eq $paths.Count -or $have -ge ($paths.Count - 50)) {
   Write-Host 'Dang nen zip...'
   $zip = Join-Path $Root 'stardew-anh.zip'
-  if (Test-Path $zip) { Remove-Item $zip -Force }
-  Compress-Archive -Path (Join-Path $Out '*') -DestinationPath $zip -CompressionLevel NoCompression
+  if ([IO.File]::Exists($zip)) { Remove-Item -LiteralPath $zip -Force }
+  Compress-Archive -LiteralPath @(Get-ChildItem -LiteralPath $Out -Directory | ForEach-Object { $_.FullName }) -DestinationPath $zip -CompressionLevel NoCompression
   Write-Host ("XONG. File zip: {0} ({1:N0} MB). Gui file nay cho Claude." -f $zip, ((Get-Item $zip).Length / 1MB)) -ForegroundColor Green
   if (-not $env:SDV_NOOPEN) { Start-Process explorer.exe $Root }
 } else {
