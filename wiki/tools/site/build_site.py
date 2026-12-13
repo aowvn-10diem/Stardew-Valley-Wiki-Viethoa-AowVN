@@ -2,6 +2,11 @@
 """Dung site tinh tu HTML MediaWiki da render (ban dich) -> thu muc dist/.
 Dung: python3 -I build_site.py <vi.xml> <thu_muc_html> <i18n_dir> <site_dir> <dist_dir>
   <site_dir> chua: assets/ (css, js), site.config.json
+Ban dich them trong <i18n_dir> (neu co):
+  labels.json   {chu EN: chu Viet}: ap cho ca o/khoi va tung nut chu (hop thong tin, khung dieu huong, mo ta, cau mau);
+                khoi co lien ket thi giu nguyen lien ket (tim chu Viet cua tung lien ket trong cau moi), khong khop thi bo qua.
+  titles.json   {tieu de EN: tieu de Viet}: H1 (kem ten EN nho), the <title>, trang Tat ca bai viet, tim kiem. Ten tep giu EN.
+  sua_cau.json  {chu dang hien: chu moi}: sua ca cau dich do (vd mau 'For X, see Y').
 Bien moi truong: IMG_BASE (mac dinh lay tu site.config.json: image_base)."""
 import sys, os, re, json, html, hashlib, shutil, collections, urllib.parse
 import xml.etree.ElementTree as ET
@@ -45,8 +50,11 @@ def fold(s):
 
 
 class Site:
-    def __init__(self, titles, labels, cfg):
+    def __init__(self, titles, labels, cfg, vtitles=None, fixes=None):
         self.titles = set(titles)
+        self.vtitles = vtitles or {}  # tieu de bai: {ten EN: ten Viet} (titles.json, goi G2)
+        self.fixes = fixes or {}  # sua ca cau: {chu dang hien: chu moi} (sua_cau.json, goi G6)
+        self.stat = collections.Counter()
         self.tnorm = {t.replace(" ", "_"): t for t in titles}
         self.labels = labels
         self.cfg = cfg
@@ -165,7 +173,145 @@ class Site:
         # bang
         for tb in root.xpath("//table"):
             self.table(tb)
+        self.apply_text(root)
         return root
+
+    # ---- nhan / cau sua (labels.json, sua_cau.json) tren nut chu va ca khoi ----
+    BLOCKS = ("p", "li", "td", "th", "dd", "dt", "caption", "div", "blockquote", "span")
+    INLINE = ("a", "b", "i", "span", "small", "sup", "sub", "em", "strong", "abbr", "font", "br", "code")
+
+    @staticmethod
+    def _ws(s):
+        return re.sub(r"\s+", " ", s).strip()
+
+    def _swap(self, s, table):
+        k = self._ws(s)
+        v = table.get(k) if k else None
+        if v is None or v == k:
+            return None
+        lead = s[:len(s) - len(s.lstrip())]
+        trail = s[len(s.rstrip()):]
+        return lead + v + trail
+
+    def apply_text(self, root):
+        # 1) ca khoi: khop chu cua ca phan tu (gom chu cac the con dang dong)
+        for el in list(root.iter()):
+            if not isinstance(el.tag, str) or el.tag not in self.BLOCKS or el.get("data-tx"):
+                continue
+            if any(isinstance(c.tag, str) and c.tag not in self.INLINE for c in el.iter() if c is not el):
+                continue
+            if el.xpath("ancestor::*[@data-tx]"):
+                continue
+            full = self._ws(el.text_content())
+            if not full:
+                continue
+            vi = self.fixes.get(full) or self.labels.get(full)
+            if not vi or vi == full:
+                continue
+            kids = [c for c in el if isinstance(c.tag, str)]
+            if not kids:
+                el.text = vi; el.set("data-tx", "1"); self.stat["khoi"] += 1
+                continue
+            if self.relink(el, kids, vi) or self.relink_rest(el, full, vi):
+                self.stat["khoi_giu_lien_ket"] += 1
+            else:
+                self.stat["khoi_bo_qua_lien_ket"] += 1
+        # 2) tung nut chu
+        for el in root.iter():
+            if not isinstance(el.tag, str) or el.tag in ("script", "style"):
+                continue
+            if el.get("data-tx") or el.xpath("ancestor::*[@data-tx]"):
+                continue
+            if el.text:
+                v = self._swap(el.text, self.labels)
+                if v is not None:
+                    el.text = v; self.stat["nut"] += 1
+            if el.tail and el.getparent() is not None and not el.getparent().get("data-tx"):
+                v = self._swap(el.tail, self.labels)
+                if v is not None:
+                    el.tail = v; self.stat["nut"] += 1
+        for el in root.xpath("//*[@data-tx]"):
+            del el.attrib["data-tx"]
+
+    def relink_rest(self, el, full, vi):
+        """Khoi co phan dau giong nhau (vd '↑ 2.0 2.1 ' cua chu thich): dich phan con lai trong the con chua no."""
+        n = 0
+        while n < min(len(full), len(vi)) and full[n] == vi[n]:
+            n += 1
+        n = full.rfind(" ", 0, n + 1) + 1 if n < len(full) else n
+        rest_en, rest_vi = full[n:].strip(), vi[n:].strip()
+        if not rest_en or not rest_vi:
+            return False
+        for d in el.iter():
+            if d is el or not isinstance(d.tag, str) or self._ws(d.text_content()) != rest_en:
+                continue
+            kids = [c for c in d if isinstance(c.tag, str)]
+            if not kids:
+                d.text = rest_vi
+            elif not self.relink(d, kids, rest_vi):
+                return False
+            el.set("data-tx", "1")
+            return True
+        return False
+
+    def relink(self, el, kids, vi):
+        """Thay chu ca khoi nhung giu cac the con (lien ket...): tim chu Viet cua tung the con trong cau moi.
+        Lam tren ban sao, chi ghi vao khi khop het (khong bao gio lam mat lien ket)."""
+        import copy
+        cp = copy.deepcopy(el)
+        if not self._relink(cp, [c for c in cp if isinstance(c.tag, str)], vi):
+            return False
+        for c in list(el):
+            el.remove(c)
+        el.text = cp.text
+        for c in list(cp):
+            el.append(c)
+        el.set("data-tx", "1")
+        return True
+
+    def _cands(self, c, vi, pos):
+        en = self._ws(c.text_content())
+        cands = [x for x in (self.vtitles.get(en), self.labels.get(en), self.fixes.get(en), en) if x]
+        if c.tag == "a" and "w/" in c.get("href", ""):
+            t = urllib.parse.unquote(c.get("href").split("w/", 1)[1].split(".html")[0]).replace("_", " ")
+            t = re.sub(r"~([0-9a-f]{2})", lambda m: chr(int(m.group(1), 16)), t)
+            tv = self.vtitles.get(t)
+            if tv:
+                if "#" in en:
+                    m = re.compile(re.escape(tv) + r"#[^.,;:!?)]*", re.I).search(vi, pos)
+                    if m:
+                        cands.insert(0, m.group(0).rstrip())
+                cands.append(tv)
+        return cands
+
+    def _relink(self, el, kids, vi):
+        pos, parts = 0, []
+        for c in kids:
+            if c.tag == "br":
+                return False
+            hit = None
+            vl = vi.lower()
+            for x in self._cands(c, vi, pos):
+                i = vi.find(x, pos)
+                if i < 0 and len(x.lower()) == len(x):
+                    i = vl.find(x.lower(), pos)  # khong phan biet hoa thuong, lay dung chu trong cau moi
+                    x = vi[i:i + len(x)] if i >= 0 else x
+                if i >= 0 and (hit is None or i < hit[0] or (i == hit[0] and len(x) > len(hit[1]))):
+                    hit = (i, x)
+            if hit is None:
+                return False
+            parts.append((hit[0], hit[1], c)); pos = hit[0] + len(hit[1])
+        el.text = vi[:parts[0][0]]
+        for n, (i, x, c) in enumerate(parts):
+            sub = [g for g in c if isinstance(g.tag, str)]
+            if sub:
+                if not self._relink(c, sub, x):
+                    return False
+            else:
+                c.text = x
+            end = parts[n + 1][0] if n + 1 < len(parts) else len(vi)
+            c.tail = vi[i + len(x):end]
+        return True
 
     def unwrap(self, a):
         par = a.getparent()
@@ -249,7 +395,9 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
         cfg["image_base"] = os.environ["IMG_BASE"]
     labels = json.load(open(os.path.join(i18n, "labels.json"), encoding="utf-8"))
     titles = load_titles(xml)
-    site = Site(titles, labels, cfg)
+    opt = lambda n: json.load(open(os.path.join(i18n, n), encoding="utf-8")) if os.path.exists(os.path.join(i18n, n)) else {}
+    vt = opt("titles.json")
+    site = Site(titles, labels, cfg, vt, opt("sua_cau.json"))
     if os.path.exists(dist):
         shutil.rmtree(dist)
     os.makedirs(os.path.join(dist, "w"))
@@ -281,10 +429,15 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
                 '<li class="l%d"><a href="#%s">%s</a></li>' % (lv, html.escape(i, quote=True), html.escape(x)) for lv, i, x in toc) + "</ol></nav>"
         plain = re.sub(r"\s+", " ", root.text_content()).strip()
         wc.update(w.lower() for w in re.findall(r"[^\W\d_]+", plain))
-        index.append({"t": t, "u": "w/%s.html" % s, "x": plain[:160]})
+        tv = vt.get(t) or t
+        ent = {"t": tv, "u": "w/%s.html" % s, "x": plain[:160]}
+        if tv != t:
+            ent["e"] = t
+        index.append(ent)
         orig = ORIG + urllib.parse.quote(t.replace(" ", "_"))
-        body = '<h1 class="pg-title" data-pagefind-meta="title">%s</h1>\n%s' % (html.escape(t), body)
-        page = (shell.replace("{{PFATTR}}", "data-pagefind-body").replace("{{TITLE}}", html.escape(t)).replace("{{BODY}}", body).replace("{{TOC}}", tochtml)
+        h1 = html.escape(tv) + ((' <small class="pg-en" lang="en">%s</small>' % html.escape(t)) if tv != t else "")
+        body = '<h1 class="pg-title" data-pagefind-meta="title">%s</h1>\n%s' % (h1, body)
+        page = (shell.replace("{{PFATTR}}", "data-pagefind-body").replace("{{TITLE}}", html.escape(tv if tv == t else "%s (%s)" % (tv, t))).replace("{{BODY}}", body).replace("{{TOC}}", tochtml)
                 .replace("{{ORIG}}", orig).replace("{{PAGEKIND}}", "article"))
         page = page.replace("{{ROOT}}", "../")
         outpages[s + ".html"] = page
@@ -302,16 +455,17 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
         page = re.sub(r'href="\.\./w/([^"#]+\.html)#([^"]+)"', fixlink, page)
         open(os.path.join(dist, "w", fn), "w", encoding="utf-8").write(page)
     print("lien ket neo lien bai", fixed[0], "-> ve dau trang", fixed[1])
+    print("nhan/cau sua da ap:", dict(site.stat), "tieu de Viet:", sum(1 for t in seen.values() if vt.get(t)))
     # A-Z
     by = collections.defaultdict(list)
-    for t in sorted(seen.values(), key=lambda x: fold(x).lower()):
-        c = fold(t[0]).upper()
+    for t in sorted(seen.values(), key=lambda x: fold(vt.get(x) or x).lower()):
+        c = fold((vt.get(t) or t)[0]).upper()
         by[c if c.isalpha() else "#"].append(t)
-    az = ['<h1 class="pg-title">Tất cả bài viết</h1><p class="lead">%d bài, xếp theo tên trang (tên trang giữ nguyên tiếng Anh để liên kết không gãy).</p>' % len(seen)]
+    az = ['<h1 class="pg-title">Tất cả bài viết</h1><p class="lead">%d bài, xếp theo tên tiếng Việt; tên tiếng Anh ghi kèm để dễ tra (đường dẫn trang giữ nguyên tiếng Anh nên liên kết không gãy).</p>' % len(seen)]
     az.append('<nav class="azbar">' + "".join('<a href="#az-%s">%s</a>' % (k, k) for k in sorted(by)) + "</nav>")
     for k in sorted(by):
         az.append('<h2 id="az-%s">%s</h2><ul class="azlist">' % (k, k) + "".join(
-            '<li><a href="w/%s.html">%s</a></li>' % (slug(t), html.escape(t)) for t in by[k]) + "</ul>")
+            '<li><a href="w/%s.html">%s</a>%s</li>' % (slug(t), html.escape(vt.get(t) or t), (' <small lang="en">%s</small>' % html.escape(t)) if vt.get(t) and vt[t] != t else "") for t in by[k]) + "</ul>")
     write_simple(dist, "tat-ca.html", "Tất cả bài viết", "\n".join(az), shell, "")
     # trang chu
     home = open(os.path.join(sitedir, "home.html"), encoding="utf-8").read()

@@ -45,7 +45,7 @@ var q=document.getElementById('q');
 if(q){
   var pages=null,pf=null,params=new URLSearchParams(location.search),timer=null,seq=0;
   q.value=params.get('q')||'';
-  var P1=fetch(ROOT+'assets/pages.json').then(function(r){return r.json()}).then(function(j){pages=j.map(function(p){p.f=fold(p.t);return p})});
+  var P1=fetch(ROOT+'assets/pages.json').then(function(r){return r.json()}).then(function(j){pages=j.map(function(p){p.f=fold(p.t+(p.e?" "+p.e:""));return p})});
   var vocab=null,PV=fetch(ROOT+'assets/vocab.json').then(function(r){return r.json()}).then(function(v){vocab=v}).catch(function(){vocab={}});
   function expand(term){return PV.then(function(){
     var ws=term.toLowerCase().split(/\s+/).filter(Boolean);
