@@ -96,6 +96,7 @@ function Get-BrowserAuth {
   Write-Host ''
   Write-Host '>>> Web yeu cau xac thuc. Dang mo cua so trinh duyet.' -ForegroundColor Yellow
   Write-Host '>>> Hay xac thuc (tick "toi la nguoi that"...) cho toi khi THAY HINH ANH hien ra, roi quay lai day.' -ForegroundColor Yellow
+  Write-Host '>>> KHONG dong cua so trinh duyet nay trong luc dang tai.' -ForegroundColor Yellow
   $proc = Start-Process -FilePath $exe -ArgumentList $args2 -PassThru
   if ($env:SDV_AUTOCONT) { Start-Sleep -Seconds ([int]$env:SDV_AUTOCONT) } else { [void](Read-Host 'Xac thuc xong va thay hinh -> bam ENTER o day') }
   $auth = $null
@@ -106,13 +107,71 @@ function Get-BrowserAuth {
     $ua = Invoke-Cdp $pg.webSocketDebuggerUrl 'Runtime.evaluate' @{ expression = 'navigator.userAgent' }
     $site = $ck.result.cookies | Where-Object { $_.domain -like ('*' + $Site) }
     $cookie = ($site | ForEach-Object { $_.name + '=' + $_.value }) -join '; '
-    $auth = @{ ua = $ua.result.result.value; cookie = $cookie }
+    $auth = @{ ua = $ua.result.result.value; cookie = $cookie; ws = $pg.webSocketDebuggerUrl; proc = $proc }
     Write-Host ("Da lay {0} cookie va thong tin trinh duyet." -f @($site).Count)
   } catch {
-    Write-Host ('Khong doc duoc cookie: ' + $_.Exception.Message) -ForegroundColor Red
+    Write-Host ('Khong doc duoc thong tin trinh duyet: ' + $_.Exception.Message) -ForegroundColor Red
   }
-  try { Stop-Process -Id $proc.Id -Force -ErrorAction SilentlyContinue } catch {}
   return $auth
+}
+
+function Cdp-Eval($ws, $expr) {
+  $r = Invoke-Cdp $ws 'Runtime.evaluate' @{ expression = $expr; awaitPromise = $true; returnByValue = $true }
+  if ($r.result.exceptionDetails) { throw ('Loi JS trong trinh duyet: ' + $r.result.exceptionDetails.text) }
+  return $r.result.result.value
+}
+
+$jsFetch = @'
+(async()=>{const base=__B__;const ps=__P__;window.__res={};let i=0;
+async function w(){while(i<ps.length){const k=i++;let o={s:0};
+try{const r=await fetch(base+ps[k],{signal:AbortSignal.timeout(60000)});const ct=r.headers.get('content-type')||'';
+if(!r.ok||ct.indexOf('image/')!==0){o.s=r.status}else{const b=new Uint8Array(await r.arrayBuffer());let bin='';for(let j=0;j<b.length;j+=32768)bin+=String.fromCharCode.apply(null,b.subarray(j,j+32768));o.s=200;o.d=btoa(bin)}}
+catch(e){o.s=0;o.e=String(e).slice(0,80)}
+window.__res[k]=o}}
+await Promise.all([w(),w(),w(),w()]);
+let budget=900000;const out=[];
+for(let k=0;k<ps.length;k++){const o=window.__res[k];const m={k:k,s:o.s};if(o.e)m.e=o.e;if(o.d){m.n=o.d.length;if(m.n<=budget){m.d=o.d;budget-=m.n}}out.push(m)}
+return out})()
+'@
+
+function Download-ViaBrowser($auth) {
+  $ws = $auth.ws
+  $first = Cdp-Eval $ws ("fetch({0}).then(r=>r.status+' '+(r.headers.get('content-type')||''))" -f (ConvertTo-Json -InputObject ($Base + $paths[0]) -Compress))
+  $where = Cdp-Eval $ws "location.href + ' | ' + document.title"
+  Write-Host ('Thu tai bang trinh duyet: ' + $first + '   (trang: ' + $where + ')')
+  if ($first -notlike '200 image/*') {
+    Write-Host 'Trinh duyet cung khong tai duoc anh -> web chan han. Chup man hinh nay gui Claude.' -ForegroundColor Red
+    return @{ ok = 0; stop = $true; errs = (New-Object System.Collections.ArrayList) }
+  }
+  $todo = New-Object System.Collections.ArrayList
+  foreach ($p in $paths) { if (-not (Test-Have (Get-Dst $p))) { [void]$todo.Add($p) } }
+  $st = @{ ok = 0; stop = $false; errs = (New-Object System.Collections.ArrayList) }
+  $total = $todo.Count; $bad = 0; $pos = 0; $CH = 24
+  while ($pos -lt $total -and -not $st.stop) {
+    $chunk = @($todo[$pos..([Math]::Min($pos + $CH, $total) - 1)])
+    $js = $jsFetch.Replace('__B__', (ConvertTo-Json -InputObject $Base -Compress)).Replace('__P__', (ConvertTo-Json -InputObject @($chunk) -Compress))
+    $res = Cdp-Eval $ws $js
+    foreach ($m in @($res)) {
+      $p = $chunk[[int]$m.k]
+      if ([int]$m.s -eq 200) {
+        $d = $m.d
+        if (-not $d) {
+          $sb = New-Object Text.StringBuilder; $off = 0
+          while ($off -lt [int]$m.n) { [void]$sb.Append((Cdp-Eval $ws ("window.__res[{0}].d.substr({1},900000)" -f [int]$m.k, $off))); $off += 900000 }
+          $d = $sb.ToString()
+        }
+        $dst = Get-Dst $p
+        [void][IO.Directory]::CreateDirectory((Split-Path $dst))
+        [IO.File]::WriteAllBytes($dst, [Convert]::FromBase64String($d))
+        $st.ok++; $bad = 0
+      } elseif ([int]$m.s -eq 404) { [void]$st.errs.Add("$p # 404") }
+      else { [void]$st.errs.Add("$p # $($m.s) $($m.e)"); $bad++; if ($bad -ge 12) { $st.stop = $true } }
+    }
+    $pos += $CH
+    Write-Host ("`rDa tai {0}/{1}  loi {2}   " -f $st.ok, $total, $st.errs.Count) -NoNewline
+  }
+  Write-Host ''
+  return $st
 }
 
 $worker = {
@@ -179,24 +238,17 @@ function Start-Download($ua, $cookie) {
   return $st
 }
 
-$ua = 'AowVN-wiki-viet-hoa (phi loi nhuan)'; $cookie = $null; $st = $null
-for ($round = 0; $round -lt 4; $round++) {
-  $client = New-Client $ua $cookie
-  if (-not (Test-Access $client)) {
-    Write-Host ('Truy cap bi tu choi: ' + $lastDiag) -ForegroundColor Yellow
-    $a = Get-BrowserAuth
-    if (-not $a -or -not $a.ua) { Write-Host 'Khong lay duoc thong tin trinh duyet, dung.' -ForegroundColor Red; break }
-    $ua = $a.ua; $cookie = $a.cookie
-    if (-not (Test-Access (New-Client $ua $cookie))) {
-      Write-Host ('Van bi tu choi sau khi xac thuc: ' + $lastDiag + ' -> chup man hinh nay gui Claude.') -ForegroundColor Red; break
-    }
-    continue
-  }
-  $st = Start-Download $ua $cookie
-  if (-not $st.stop) { break }
-  Write-Host 'Bi chan giua chung, can xac thuc lai.' -ForegroundColor Yellow
-  $ua = 'AowVN-wiki-viet-hoa (phi loi nhuan)'; $cookie = $null
+$ua = 'AowVN-wiki-viet-hoa (phi loi nhuan)'; $cookie = $null; $st = $null; $mode = 'http'; $auth = $null
+if (-not (Test-Access (New-Client $ua $cookie))) {
+  Write-Host ('Truy cap truc tiep bi tu choi: ' + $lastDiag) -ForegroundColor Yellow
+  $auth = Get-BrowserAuth
+  if (-not $auth -or -not $auth.ua) { Write-Host 'Khong lay duoc thong tin trinh duyet, dung.' -ForegroundColor Red; $mode = 'none' }
+  elseif (Test-Access (New-Client $auth.ua $auth.cookie)) { $ua = $auth.ua; $cookie = $auth.cookie }
+  else { $mode = 'browser'; Write-Host 'Web chan ca khi dung cookie -> chuyen sang tai THONG QUA trinh duyet.' -ForegroundColor Yellow }
 }
+if ($mode -eq 'http') { $st = Start-Download $ua $cookie; if ($st.stop) { Write-Host 'Bi chan giua chung. Chay lai file .bat de xac thuc va tai tiep.' -ForegroundColor Yellow } }
+elseif ($mode -eq 'browser') { $st = Download-ViaBrowser $auth }
+if ($auth -and $auth.proc) { try { Stop-Process -Id $auth.proc.Id -Force -ErrorAction SilentlyContinue } catch {} }
 
 $have = @($paths | Where-Object { Test-Have (Get-Dst $_) }).Count
 Write-Host ("`nCo {0}/{1} anh trong {2}" -f $have, $paths.Count, $Out)
