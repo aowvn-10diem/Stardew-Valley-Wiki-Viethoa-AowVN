@@ -81,7 +81,7 @@
 },
 "2f1158d510": {
 "src": "⟦1/⟧ Rancher",
-"vi": "⟦1/⟧ Chủ trang trại",
+"vi": "⟦1/⟧ Nhà Chăn Nuôi",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 88,
@@ -121,7 +121,7 @@
 },
 "2f18c306f6": {
 "src": "Despite all the technology we have, a rainy day is still the best tool for watering crops.",
-"vi": "Dù cho công nghệ có hiện đại đến đâu đi nữa, thì một cơn mưa vẫn là công cụ tưới nước tuyệt vời nhất.",
+"vi": "Công nghệ có tân tiến đến đâu, cơn mưa rào vẫn là cách tưới cây hiệu quả nhất.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -301,8 +301,8 @@
 },
 "2f323ee11e": {
 "src": "Have you built a furnace yet? You can use them to turn raw material like ores into more useful products.",
-"vi": "Anh/Chị đã chế tạo lò nung chưa? Anh/Chị có thể dùng nó để biến nguyên liệu thô như quặng thành những sản phẩm hữu ích hơn nhiều.",
-"status": "DA_DICH",
+"vi": "Anh/Chị dựng lò nung chưa? Anh/Chị có thể dùng nó để luyện nguyên liệu thô như quặng thành thứ hữu ích hơn đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -579,8 +579,8 @@
 },
 "2f5ef86f1b": {
 "src": "Hey, look! All my friends are in here!⟦1/⟧Wait a minute, is that me?",
-"vi": "Này, nhìn kìa! Tất cả bạn bè của tôi đều ở trong này!⟦1/⟧Khoan đã, đó là tôi sao?",
-"status": "DA_DICH",
+"vi": "Nhìn này! Tất cả bạn bè của tôi đều ở đây!⟦1/⟧Khoan đã, đó là tôi sao...?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -719,8 +719,8 @@
 },
 "2f6dded593": {
 "src": "You can learn to survive in the wild. I have. I think we all have a hidden urge to return to nature. It's just a little scary to make the leap.",
-"vi": "Cháu có thể học cách sinh tồn nơi hoang dã. Chú đã làm được. Chú nghĩ tất cả chúng ta đều có một thôi thúc ẩn sâu muốn trở về với thiên nhiên. Chỉ là bước ra khỏi vùng an toàn hơi đáng sợ một chút thôi.",
-"status": "DA_DICH",
+"vi": "Cháu có thể học cách sinh tồn ở nơi hoang dã. Như chú đã từng. Chú nghĩ ai cũng có một thôi thúc thầm kín được trở về với thiên nhiên. Chỉ là bước ra thì hơi đáng sợ thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
 "pages": [
@@ -762,7 +762,7 @@
 },
 "2f739ff931": {
 "src": "I'm not much of a talker. Especially not to strangers, if you don't mind me saying.",
-"vi": "Ta không phải người lắm chuyện. Đặc biệt là với người lạ, mong cậu/cô không để tâm khi ta nói thế.",
+"vi": "Ta không phải người thích nói nhiều. Nhất là với người lạ, cháu đừng có phật ý khi ta nói thẳng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -978,8 +978,8 @@
 },
 "2f97a0ff58": {
 "src": "Hello hello, sweetie! I'm so glad that the bus is back in service. It was starting to get lonely out here. ...I almost went out of business. Hey, but now you're here to buy a whole bunch of seeds... right, sweetie?",
-"vi": "Chào em, cưng ơi! Chị mừng lắm vì xe buýt đã chạy lại rồi. Ở ngoài này bắt đầu thấy cô đơn quá. ...Chị suýt nữa thì phá sản luôn ấy. Này, nhưng giờ em đã đến để mua cả đống hạt giống rồi... đúng không nào, cưng?",
-"status": "DA_DICH",
+"vi": "Chào chào cưng! Chị mừng quá là xe buýt chạy lại rồi. Ở đây bắt đầu cô đơn lắm luôn. ...Suýt nữa là chị phá sản. Nhưng giờ có em đến đây mua cả mớ hạt giống rồi... đúng không, cưng?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1019,7 +1019,7 @@
 },
 "2f9ea2245e": {
 "src": "I really do appreciate your business, [Mr./Mrs.] [Player]. I've been having a harder and harder time turning a decent profit.",
-"vi": "Chú thực sự rất cảm kích vì cháu đã ủng hộ cửa hàng, [ông/bà chủ] [Player]. Dạo này chú ngày càng khó kiếm được khoản lãi kha khá.",
+"vi": "Cảm ơn cậu/cô [Tên người chơi] luôn ghé ủng hộ tiệm nhé. Dạo này xoay xở kiếm chút lãi kha khá ngày càng chật vật.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1071,8 +1071,8 @@
 },
 "2fa1db70c4": {
 "src": "Hey, it's farm girl. Did you get new pants? You're doing something right. Oh, I almost forgot! It's my day for doing push-ups! Every time I do push-ups I try to do one more than last time. Pretty cool strategy, huh?",
-"vi": "Chào cô gái nông trại. Em mới mua quần mới à? Trông chuẩn chỉnh lắm đấy. À, anh suýt quên! Hôm nay là ngày anh tập hít đất! Cứ mỗi lần tập là anh cố làm nhiều hơn lần trước một cái. Chiến thuật ngầu phết nhỉ?",
-"status": "DA_DICH",
+"vi": "Ơ, cô chủ nông trại đây rồi. Mới sắm quần mới à? Trông chuẩn dáng phết đấy. À, suýt quên! Hôm nay tới lịch tớ tập hít đất! Mỗi đợt tập tớ đều ráng đẩy nhiều hơn lần trước một cái. Chiến thuật đỉnh chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -1131,7 +1131,7 @@
 },
 "2fb3ed0b84": {
 "src": "Last night, I dreamt that my left hand had turned into a gigantic [random object]... Does that mean anything?",
-"vi": "Đêm qua em mơ thấy tay trái mình biến thành một cái [đồ vật ngẫu nhiên] khổng lồ... Có điềm gì không nhỉ?",
+"vi": "Đêm qua em mơ thấy bàn tay trái mình biến thành một [đồ vật ngẫu nhiên] khổng lồ. Không biết có phải điềm gì không nhỉ?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1161,8 +1161,8 @@
 },
 "2fb5d1689b": {
 "src": "Seeing family is nice, but it’s also kind of depressing in a weird way. Like… our lives are totally separate now, and everything feels more formal than it used to.",
-"vi": "Gặp lại gia đình thì vui thật, nhưng theo một cách kỳ lạ nào đó nó cũng hơi chạnh lòng. Kiểu như… cuộc sống của tụi em/anh giờ tách biệt hẳn rồi, mọi thứ cứ có cảm giác khách sáo hơn trước.",
-"status": "DA_DICH",
+"vi": "Về thăm nhà cũng vui, nhưng sao cứ thấy hụt hẫng kiểu gì ấy. Kiểu... cuộc sống của em/anh giờ tách biệt hẳn rồi, mọi thứ cũng khách sáo hơn trước.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1223,8 +1223,8 @@
 },
 "2fbd07961d": {
 "src": "<Player>!⟦1/⟧Flip this letter over for instructions on how to make a super-healthy meal!⟦2/⟧You'll feel energized. See you soon. ⟦3/⟧ -Emily",
-"vi": "<Người chơi>!⟦1/⟧Lật mặt sau bức thư này để xem hướng dẫn làm một bữa ăn siêu bổ dưỡng nhé!⟦2/⟧Em sẽ thấy tràn đầy năng lượng ngay. Hẹn sớm gặp em. ⟦3/⟧ -Emily",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]!⟦1/⟧Lật mặt sau tờ thư này để xem hướng dẫn làm một món ăn siêu lành mạnh nhé!⟦2/⟧Anh/Chị sẽ thấy tràn đầy năng lượng luôn. Hẹn gặp lại sớm nhé. ⟦3/⟧ -Emily",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1295,7 +1295,7 @@
 },
 "2fd0f074c5": {
 "src": "Maybe I should get some off-road wheels for my skateboard. Mayor Lewis can’t touch me out here.",
-"vi": "Chắc em/anh nên gắn bánh xe địa hình cho ván trượt. Ngoài này Thị trưởng Lewis không chạm được tới em/anh đâu.",
+"vi": "Hay em/anh độ thêm bánh xe địa hình cho tấm ván trượt nhỉ. Ra tới đây thì Thị trưởng Lewis chịu, không bắt bẻ được em/anh nữa đâu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1325,7 +1325,7 @@
 },
 "2fd1c4630d": {
 "src": "I swept the whole house, washed the windows, dusted, and cleaned the fridge. It was a very productive day!",
-"vi": "Em/Chị đã quét khắp nhà, lau hết cửa sổ, phủi bụi, và lau tủ lạnh. Quả là một ngày rất năng suất!",
+"vi": "Em đã quét sạch cả nhà, lau hết cửa sổ, phủi bụi rồi dọn cả tủ lạnh. Đúng là một ngày siêu năng suất!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

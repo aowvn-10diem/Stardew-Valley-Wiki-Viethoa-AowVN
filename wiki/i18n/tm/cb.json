@@ -62,7 +62,7 @@
 },
 "cb0969d789": {
 "src": "The warm, soothing energy of this stone helps us re-center our thoughts... It's actually just what I needed on a day like this. Thanks!",
-"vi": "Nguồn năng lượng ấm áp, dịu dàng của viên đá này giúp mình tĩnh tâm lại... Đúng thứ chị cần trong một ngày thế này. Cảm ơn em!",
+"vi": "Nguồn năng lượng ấm áp, dịu êm từ viên đá này giúp tâm trí mình lắng lại... Đúng thứ em đang cần hôm nay. Cảm ơn anh/chị nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -146,7 +146,7 @@
 },
 "cb11b74ffc": {
 "src": "Hey! I'm just debating what I should do today. I'm not used to having this much freedom!",
-"vi": "Ừm... Em/Chị đang phân vân hôm nay nên làm gì đây. Vẫn chưa quen được tự do thế này!",
+"vi": "Này! Em đang phân vân hôm nay nên làm gì đây. Vẫn chưa quen được tự do thế này!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -198,7 +198,7 @@
 },
 "cb19731b64": {
 "src": "Well, this is a season I'll never forget!",
-"vi": "Chà, đây đúng là một mùa mà em sẽ chẳng bao giờ quên được!",
+"vi": "Chà, mùa này em/anh sẽ chẳng bao giờ quên!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -409,8 +409,8 @@
 },
 "cb3d4eca46": {
 "src": "Dear <player>,⟦1/⟧Someone dropped your tools into the lost and found bin last night.⟦2/⟧⟦3/⟧Stop by the mayor's office to pick them up. ⟦4/⟧⟦5/⟧-Mayor Lewis",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Đêm qua có ai đó đã bỏ công cụ của cháu vào thùng đồ thất lạc.⟦2/⟧⟦3/⟧Ghé văn phòng thị trưởng để nhận lại nhé. ⟦4/⟧⟦5/⟧-Thị trưởng Lewis",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Có ai đó đã bỏ dụng cụ của cháu vào thùng đồ thất lạc tối qua.⟦2/⟧⟦3/⟧Ghé qua văn phòng thị trưởng để lấy lại nhé. ⟦4/⟧⟦5/⟧-Thị trưởng Lewis",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -691,7 +691,7 @@
 },
 "cb6ea2db19": {
 "src": "It's going to be clear tonight... I wonder if the [random noun] constellation will be visible?",
-"vi": "Tối nay trời sẽ quang mây đấy... Không biết chòm sao [danh từ ngẫu nhiên] có hiện lên rõ không nhỉ?",
+"vi": "Đêm nay trời quang... không biết chòm sao [danh từ ngẫu nhiên] có hiện ra không nhỉ?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1378,7 +1378,7 @@
 },
 "cbe4f59a7b": {
 "src": "Ooh, it's jade! This is supposed to attract wealth... And who couldn't do with a few extra coins in the pocket?",
-"vi": "Ồ, ngọc bích! Người ta bảo nó chiêu tài lộc... Mà ai chẳng thích rủng rỉnh thêm vài đồng nhỉ?",
+"vi": "Ồ, ngọc bích đẹp quá! Nghe bảo nó hút tài lộc lắm... Mà ai chẳng thích túi tiền rủng rỉnh thêm chút nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1398,8 +1398,8 @@
 },
 "cbf1726c8e": {
 "src": "Your feminine allure is irresistible today. I can't keep my eyes off you.",
-"vi": "Nét quyến rũ nữ tính của em hôm nay thật không thể cưỡng nổi. Anh chẳng thể rời mắt khỏi em được.",
-"status": "DA_DICH",
+"vi": "Nét duyên dáng dịu dàng nơi em lúc này thật khó cưỡng. Anh chẳng thể rời mắt nổi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1458,8 +1458,8 @@
 },
 "cbfafa6f35": {
 "src": "Dear <player> and spouse,⟦1/⟧Congratulations! Your adoption application has been approved.⟦2/⟧We're working hard to choose the perfect baby to match your profile.⟦3/⟧Your new family member will arrive in 2 weeks.⟦4/⟧⟦5/⟧-Ferngill Adoption Agency",
-"vi": "Kính gửi <người chơi> và bạn đời,⟦1/⟧Xin chúc mừng! Đơn xin nhận con nuôi của anh/chị đã được phê duyệt.⟦2/⟧Chúng tôi đang nỗ lực tìm kiếm em bé phù hợp nhất với hồ sơ của anh/chị.⟦3/⟧Thành viên mới của gia đình sẽ đến trong 2 tuần nữa.⟦4/⟧⟦5/⟧-Cơ quan Nhận nuôi Ferngill",
-"status": "DA_DICH",
+"vi": "Kính gửi [Tên người chơi] và người bạn đời,⟦1/⟧Xin chúc mừng! Đơn xin nhận con nuôi của quý vị đã được chấp thuận.⟦2/⟧Chúng tôi đang nỗ lực lựa chọn em bé phù hợp nhất với hồ sơ của quý vị.⟦3/⟧Thành viên mới trong gia đình sẽ đến trong 2 tuần nữa.⟦4/⟧⟦5/⟧-Cơ Quan Nhận Con Nuôi Ferngill",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [

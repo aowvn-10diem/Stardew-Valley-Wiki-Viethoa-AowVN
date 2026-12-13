@@ -404,8 +404,8 @@
 },
 "a762ce14a6": {
 "src": "<Player>,⟦1/⟧I have great news... my novel is finished!! I'm giving a public reading this afternoon at the library. Hope to see you there! ⟦2/⟧ -Elliott",
-"vi": "<Người chơi>,⟦1/⟧Anh có tin tuyệt vời đây... tiểu thuyết của anh đã hoàn thành rồi!! Chiều nay anh sẽ có buổi đọc sách trước công chúng tại thư viện. Mong sẽ thấy em ở đó! ⟦2/⟧ -Elliott",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Anh có tin vui... tiểu thuyết của anh đã hoàn thành!! Chiều nay anh sẽ có buổi đọc sách công khai tại thư viện. Mong được gặp em ở đó! ⟦2/⟧ -Elliott",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -624,8 +624,8 @@
 },
 "a78a4b2105": {
 "src": "When you become a parent, you have to leave your old lifestyle behind. Maybe that's not entirely true... but if you're not careful, it will happen.",
-"vi": "Khi đã làm cha mẹ, mình phải gác lại lối sống cũ. Có lẽ không hoàn toàn đúng đâu... nhưng nếu không để ý thì chuyện đó sẽ xảy ra thật đấy.",
-"status": "DA_DICH",
+"vi": "Khi làm cha làm mẹ rồi, cháu sẽ phải gác lại nếp sống cũ phía sau. Có lẽ cũng không hẳn lúc nào cũng thế... nhưng không khéo là thành ra vậy thật đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -923,7 +923,7 @@
 },
 "a7c301090c": {
 "src": "⟦1⟧Son of Crimsonfish⟦/1⟧",
-"vi": "⟦1⟧Con trai của Cá Đỏ Thẫm⟦/1⟧",
+"vi": "⟦1⟧Con Trai Của Cá Đỏ Thẫm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -964,7 +964,7 @@
 },
 "a7c6799dfd": {
 "src": "You place the receiver to your ear, and are met with a roiling, abrasive static. But wait... beneath it all, you can make out something else... an otherworldly voice... 'Y-O-U H-A-V-E F-O-R-S-A-K-E-N U-S'",
-"vi": "Bạn đặt điện thoại lên tai và được chào đón bởi tiếng nhiễu sóng xè xè, đục ngầu. Nhưng khoan... Ẩn sâu bên dưới lớp điện tĩnh nhảy múa lộn xộn từ đầu dây bên kia, bạn nghe thấy thứ gì đó... một giọng nói rùng rợn, sởn gai ốc... 'N-G-Ư-Ơ-I-Đ-Ã-V-Ứ-T-B-Ỏ-C-H-Ú-NG-TA'",
+"vi": "Bạn đặt điện thoại lên tai và được chào đón bởi tiếng nhiễu sóng xè xè, đục ngầu. Nhưng khoan... Ẩn sâu bên dưới lớp điện tĩnh nhảy múa lộn xộn từ đầu dây bên kia, bạn nghe thấy thứ gì đó... một giọng nói rùng rợn, sởn gai ốc... 'N-G-Ư-Ơ-I Đ-Ã R-U-Ồ-N-G B-Ỏ C-H-Ú-N-G T-A'",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -985,8 +985,8 @@
 },
 "a7caae2a72": {
 "src": "A Glimpse of the Other World (Wizard's Theme)",
-"vi": "",
-"status": "GIU_NGUYEN",
+"vi": "Thoáng Nhìn Thế Giới Khác (Nhạc Chủ Đề Phù Thủy)",
+"status": "DA_DICH",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1231,8 +1231,8 @@
 },
 "a7f3860c8a": {
 "src": "Whenever you catch a fish, take a moment to thank it for its sacrifice. Even if you don't believe in the spirit of the fish, it's a good mental exercise. We need to be aware of our effect on the environment",
-"vi": "Mỗi khi câu được một con cá, hãy dành một khoảnh khắc để cảm ơn sự hy sinh của nó. Kể cả khi cháu không tin vào linh hồn của loài cá, đó vẫn là một bài tập tinh thần rất tốt. Chúng ta cần ý thức về tác động của mình lên môi trường.",
-"status": "DA_DICH",
+"vi": "Mỗi khi bắt được một con cá, hãy dành một khoảnh khắc để cảm ơn nó đã hi sinh thân mình. Kể cả khi cháu không tin vào linh hồn của loài cá, đó cũng là một bài tập tinh thần tốt. Chúng ta cần phải nhận thức được tác động của mình lên môi trường.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

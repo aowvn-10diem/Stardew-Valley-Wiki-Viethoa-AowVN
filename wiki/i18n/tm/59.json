@@ -123,7 +123,7 @@
 },
 "591220ab6c": {
 "src": "Hey, this is my favorite magazine! My Dad won't let me have a subscription, so I have to get it on the black market like this...",
-"vi": "Ồ, đây là tạp chí yêu thích của em! Bố không cho em đăng ký, nên em phải mua nó trên chợ đen thế này...",
+"vi": "Ồ, tạp chí ruột của em đây rồi! Bố chẳng cho em đặt dài hạn, nên em toàn phải kiếm hàng \"chợ đen\" thế này...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -565,8 +565,8 @@
 },
 "5953fc3409": {
 "src": "Okay, I've got it! I'm coming in, so don't be alarmed!",
-"vi": "Được rồi, chị hiểu ý rồi! Chị bước vào đây, đừng giật mình nhé!",
-"status": "DA_DICH",
+"vi": "Xong, em có ý tưởng rồi! Em vào đây, anh/chị đừng giật mình nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -625,7 +625,7 @@
 },
 "596599ede2": {
 "src": "Everyone's indoors during the winter, so I can play guitar as loud as I want.",
-"vi": "Mọi người đều ở trong nhà vào mùa đông, vậy nên tớ có thể chơi ghi-ta to tùy thích.",
+"vi": "Mùa đông ai cũng đóng cửa ở trong nhà hết, nên tớ tha hồ vặn ghi-ta hết cỡ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -735,8 +735,8 @@
 },
 "597a6dc93d": {
 "src": "I'll be baking cookies today. I like to make flower shapes in the spring. Maybe I'll tell you my recipe one of these days.",
-"vi": "Hôm nay bà sẽ nướng bánh quy. Mùa xuân bà thích nặn bánh hình bông hoa lắm. Biết đâu một ngày nào đó bà sẽ chỉ cho cháu công thức của bà.",
-"status": "DA_DICH",
+"vi": "Hôm nay bà định nướng bánh quy. Mùa xuân bà hay nặn hình bông hoa lắm. Hôm nào rảnh bà sẽ truyền lại công thức cho cháu nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -825,7 +825,7 @@
 },
 "598bd1ed6c": {
 "src": "I had a great time.",
-"vi": "Em vui lắm.",
+"vi": "Mình đã có khoảng thời gian thật tuyệt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -997,8 +997,8 @@
 },
 "59a578e30e": {
 "src": "Hello there, dear,I hope your farm is doing well.⟦1/⟧ I'm sending you a little something from my kitchen... I hope it didn't crumble in the mail.⟦2/⟧ -Evelyn",
-"vi": "Chào cháu yêu, bà mong nông trại của cháu vẫn phát triển tốt.⟦1/⟧ Bà gửi cháu chút quà nhỏ từ gian bếp của bà... mong là nó không bị vỡ vụn trên đường gửi thư.⟦2/⟧ -Evelyn",
-"status": "DA_DICH",
+"vi": "Chào cháu yêu, bà mong nông trại của cháu vẫn ổn.⟦1/⟧ Bà gửi cho cháu chút gì đó từ bếp của bà... mong là nó chưa bị vỡ vụn khi gửi đi.⟦2/⟧ -Evelyn",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1230,8 +1230,8 @@
 },
 "59d4be0ac3": {
 "src": "It's hard to do good science without Maru's help... But her happiness is much more important than my experiment!",
-"vi": "Thật khó để làm tốt công tác khoa học nếu thiếu sự giúp sức của Maru... Nhưng hạnh phúc của con bé quan trọng hơn thí nghiệm của chú rất nhiều!",
-"status": "DA_DICH",
+"vi": "Thật khó để làm khoa học khi không có sự giúp đỡ của Maru... Nhưng hạnh phúc của nó quan trọng hơn những thí nghiệm của bố nhiều!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1250,8 +1250,8 @@
 },
 "59d5e0a48a": {
 "src": "You've lost some respect with me, [Player]... but I'm willing to forgive you.",
-"vi": "Anh/Chị đã đánh mất chút sự tôn trọng trong mắt em rồi đấy, [Người chơi]... nhưng em sẵn lòng tha thứ cho anh/chị.",
-"status": "DA_DICH",
+"vi": "Anh/Chị đã đánh mất lòng tin của em, [Tên người chơi]... nhưng em sẵn lòng tha thứ cho anh/chị.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1290,7 +1290,7 @@
 },
 "59d7c88c71": {
 "src": "The tip-tappa-tip of the rain takes me to a different time... a different place.",
-"vi": "Tiếng tí-tách của mưa đưa em/anh về một thời khác... một nơi khác.",
+"vi": "Tiếng mưa rơi tí tách cứ đưa em/anh về một khoảng thời gian khác... một nơi chốn khác.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1370,8 +1370,8 @@
 },
 "59deb9f4fc": {
 "src": "To our beloved girls:⟦1/⟧We miss you and hope that you are doing okay on your own. We just left the Fern Islands last night, after staying for two months.⟦2/⟧It was a wonderful experience... highly recommended.⟦3/⟧Make sure you eat healthy and don't forget to pay the electricity bill!⟦4/⟧⟦5/⟧Love, Mom & Dad",
-"vi": "Gửi hai cô con gái yêu quý của bố mẹ:⟦1/⟧Bố mẹ nhớ hai con và mong hai con tự chăm sóc nhau thật tốt. Bố mẹ vừa rời Quần Đảo Dương Xỉ đêm qua, sau hai tháng lưu lại ở đó.⟦2/⟧Đó là một trải nghiệm tuyệt vời... rất đáng đi đấy.⟦3/⟧Nhớ ăn uống lành mạnh và đừng quên đóng tiền điện nhé!⟦4/⟧⟦5/⟧Yêu hai con, Bố & Mẹ",
-"status": "DA_DICH",
+"vi": "Gửi hai cô công chúa yêu quý:⟦1/⟧Bố mẹ nhớ các con lắm, mong ở nhà hai chị em vẫn xoay xở tốt. Đêm qua bố mẹ vừa rời Quần Đảo Dương Xỉ sau hai tháng lưu lại.⟦2/⟧Đúng là trải nghiệm đáng nhớ... rất nên thử một lần.⟦3/⟧Nhớ ăn uống lành mạnh và đừng quên đóng tiền điện đấy nhé!⟦4/⟧⟦5/⟧Thương yêu, Bố Mẹ",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1400,8 +1400,8 @@
 },
 "59e3c85785": {
 "src": "That should be easy for you...",
-"vi": "Chuyện đó chắc dễ ợt với anh/em mà...",
-"status": "DA_DICH",
+"vi": "Điều đó chắc dễ với cậu thôi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

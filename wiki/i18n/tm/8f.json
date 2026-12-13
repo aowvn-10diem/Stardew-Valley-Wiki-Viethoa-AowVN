@@ -63,8 +63,8 @@
 },
 "8f1100fff1": {
 "src": "It's awful cold. A visit to the saloon should warm me up, don't you think? Heh heh. Why don't you swing by the saloon later for a taste o' the Oh-Be-Joyful?",
-"vi": "Trời lạnh kinh khủng. Ghé qua quán rượu làm ấm người chút chắc hợp lý đấy, cháu thấy sao? Hè hè. Tí nữa sao cháu không tạt qua quán rượu nếm thử chút men say cho vui?",
-"status": "DA_DICH",
+"vi": "Lạnh thấu xương. Tạt vào quán rượu làm vài ly chắc ấm người hẳn, cháu thấy sao? Hề hề. Lát nữa ghé quán nếm thử chút men Oh-Be-Joyful không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -165,8 +165,8 @@
 },
 "8f213d9039": {
 "src": "That was some strange-looking purple lettuce in your grange display! I swear, It looked just like Mayor Lewis' special und... Oh!... heh... nevermind!",
-"vi": "Trong gian trưng bày của cháu có cây xà lách tím trông lạ ghê! Bác thề là nó trông y hệt cái quần lót đặc biệt của Thị trưởng Lewis... Ôi!... hì... thôi bỏ qua đi!",
-"status": "DA_DICH",
+"vi": "Mớ rau diếp tím trong gian trưng bày của cháu trông lạ quá ha! Bác thề đấy, nó giống hệt chiếc quần lót đặc biệt của Thị trưởng Lewis... Ôi!... hề hề... không có gì đâu!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -207,8 +207,8 @@
 },
 "8f2a596a12": {
 "src": "...Yeah? You're a fine lookin' young man. Why're you wastin' your time talkin' to an old girl like me?",
-"vi": "...Hả? Cậu là một chàng trai trẻ bảnh bao đấy. Sao lại phí thời gian nói chuyện với một bà già như cô thế?",
-"status": "DA_DICH",
+"vi": "...Gì đấy? Trông khôi ngô tuấn tú thế kia, phí hơi đứng tán gẫu với bà già như cô làm gì?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -337,7 +337,7 @@
 },
 "8f3f031f53": {
 "src": "Hmm? Sorry, sometimes I get so lost in thought that I don't even realize what I'm doing.",
-"vi": "Hửm? Xin lỗi, đôi khi em/chị mải nghĩ đến nỗi không nhận ra mình đang làm gì.",
+"vi": "Hửm? Xin lỗi nhé, đôi khi em mải suy nghĩ quá đến mức chẳng để ý mình đang làm gì luôn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -452,7 +452,7 @@
 },
 "8f4c58d636": {
 "src": "Erm... Doctor Harvey? This is completely confidential, right?",
-"vi": "Erm... Bác sĩ Harvey? Việc này được tuyệt đối giữ bí mật, đúng chứ?",
+"vi": "Ừm... Bác sĩ Harvey này? Chuyện này được giữ kín tuyệt đối chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -612,7 +612,7 @@
 },
 "8f611b20a1": {
 "src": "I'll stay out here for just a bit, but we've got to be careful... if anyone approaches I'll need to hide!",
-"vi": "Tôi sẽ ở ngoài đây một xíu thôi, nhưng phải cẩn thận đấy... nếu như có ai đến thì tôi sẽ trốn đi!",
+"vi": "Tôi chỉ đứng ngoài này một lát thôi, nhưng phải dè chừng đấy... hễ có ai lại gần là tôi phải trốn ngay!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -783,7 +783,7 @@
 },
 "8f7e6be7f3": {
 "src": "Yeah... *hic* ... Sure, honey. Whatever you say... *hic*",
-"vi": "Ừ được... *hịc* ... tất nhiên rồi, cưng. Anh/Em nói gì cũng được... *hịc*",
+"vi": "Ừ thì... *hịc*... tất nhiên rồi, cưng. Anh/Em nói gì chả đúng... *hịc*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1085,8 +1085,8 @@
 },
 "8fb542753b": {
 "src": "Hey, [Player]. Are you enjoying the married lifestyle?",
-"vi": "Chào cháu, [Player]. Cháu có đang tận hưởng cuộc sống hôn nhân không?",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Con thấy cuộc sống vợ chồng thế nào rồi?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1145,7 +1145,7 @@
 },
 "8fc44d01dd": {
 "src": "⟦1/⟧ The Missing Bundle",
-"vi": "⟦1/⟧ Gói Bị Thất Lạc",
+"vi": "⟦1/⟧ Gói Mất Tích",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1155,7 +1155,7 @@
 },
 "8fc59000dc": {
 "src": "I used to find rain depressing when I lived in the city. But here in Stardew Valley it's beautiful.",
-"vi": "Hồi còn ở thành phố em/chị thường thấy buồn chán khi trời mưa. Nhưng Thung Lũng này thật đẹp đẽ khi đắm chìm trong cơn mưa.",
+"vi": "Hồi còn ở thành phố, trời mưa làm em thấy ủ dột lắm. Nhưng ở Thung lũng Stardew thì mưa lại đẹp đến lạ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -213,8 +213,8 @@
 },
 "1b24d49a81": {
 "src": "Yes... but I'll keep it a secret.",
-"vi": "Có... nhưng cháu sẽ giữ bí mật.",
-"status": "DA_DICH",
+"vi": "Đúng... nhưng tôi sẽ giữ kín.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 2,
 "pages": [
@@ -224,7 +224,7 @@
 },
 "1b2813b3a6": {
 "src": "Ah, an amethyst! This will protect me on those late nights working at the Saloon.",
-"vi": "A, thạch anh tím! Nó sẽ che chở cho chị trong những đêm khuya làm ở Quán rượu.",
+"vi": "A, thạch anh tím! Viên đá này sẽ che chở cho em trong những đêm khuya làm ở Quán Rượu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -324,8 +324,8 @@
 },
 "1b3baed2b5": {
 "src": "*sigh*... Sometimes I dream about life on my own... without a family to look after. Is that horrible? Don't tell anyone.",
-"vi": "*thở dài*... Đôi khi cô mơ về cuộc sống tự do một mình... không phải chăm lo cho cả gia đình. Nghĩ vậy có tệ lắm không cháu? Đừng nói với ai nhé.",
-"status": "DA_DICH",
+"vi": "*thở dài*... Đôi khi cô mơ về cuộc sống chỉ một mình... không có gia đình để chăm sóc. Điều đó có kinh khủng không? Đừng nói với ai nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -526,8 +526,8 @@
 },
 "1b63295b74": {
 "src": "I'll never grow tired of the rain...especially out here on the countryside.",
-"vi": "Em/Anh sẽ chẳng bao giờ chán trời mưa đâu... nhất là ở vùng quê này.",
-"status": "DA_DICH",
+"vi": "Em/Anh sẽ chẳng bao giờ chán mưa... nhất là ở vùng quê thế này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -648,8 +648,8 @@
 },
 "1b6ffc6c7f": {
 "src": "\"Hi [Player]. Hmm.. I wonder if I could grow a cactus in my room?",
-"vi": "\"Chào [Người chơi]. Hừm... không biết tớ có trồng nổi một cây xương rồng trong phòng không nhỉ?",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Hừm... Liệu tớ có thể trồng xương rồng trong phòng không nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -788,8 +788,8 @@
 },
 "1b99459544": {
 "src": "<Player>,⟦1/⟧I have a surprise for you. Meet me by the railroad tracks. ⟦2/⟧ -Harvey",
-"vi": "<Người chơi>,⟦1/⟧Anh có một bất ngờ dành cho em. Gặp anh bên đường ray xe lửa nhé. ⟦2/⟧ -Harvey",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Anh có một bất ngờ dành cho em. Gặp anh ở đường ray xe lửa nhé. ⟦2/⟧ -Harvey",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -890,7 +890,7 @@
 },
 "1bb456392e": {
 "src": "Some fish come and go with the seasons. Others only come out at night or in the rain.",
-"vi": "Một số loài cá chỉ xuất hiện theo mùa. Số khác chỉ ra ngoài và ban đêm hoặc khi trời mưa.",
+"vi": "Một số loài cá chỉ xuất hiện theo mùa. Số khác lại chỉ ngoi ra vào ban đêm hoặc những hôm trời mưa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -900,8 +900,8 @@
 },
 "1bb6ca4cb3": {
 "src": "<Player>-⟦1/⟧I'd like to buy a pumpkin from you. My daughter and I want to carve a jack-o-lantern for the upcoming Spirit's Eve festival. ⟦2/⟧ -Caroline",
-"vi": "<Người chơi>-⟦1/⟧Cô muốn mua của cháu một quả Bí Ngô. Hai mẹ con cô muốn khắc Đèn Lồng Bí Ngô cho Đêm hội Linh hồn sắp tới. ⟦2/⟧ -Caroline",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]-⟦1/⟧Cô muốn mua một quả bí ngô từ cháu. Cô và con gái muốn khắc đèn bí ngô cho lễ hội Đêm Hồn Ma sắp tới. ⟦2/⟧ -Caroline",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -960,7 +960,7 @@
 },
 "1bbf14e5d3": {
 "src": "Do you think you'll ever have a pony on your farm?",
-"vi": "Anh/Chị có bao giờ nghĩ sẽ nuôi một con ngựa pony trong nông trại nhà mình không?",
+"vi": "Anh/Chị có tính sau này sẽ nuôi một chú ngựa pony ở nông trại không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -970,8 +970,8 @@
 },
 "1bbf8313b9": {
 "src": "*sniff*... what is this? It smells awful... Mommmm!!!!",
-"vi": "*hít*... cái gì thế này ạ? Mùi kinh quá đi mất... Mẹ ơiiii!!!!",
-"status": "DA_DICH",
+"vi": "*Khụt khịt*... cái gì đây? Mùi ghê quá... Mẹ ơi!!!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1375,8 +1375,8 @@
 },
 "1bedf09261": {
 "src": "Sometimes I'll hide an egg too well and no one finds it... Well, until summer rolls around. Then the hot air starts to bring out the rotten smell... Hehe.",
-"vi": "Đôi khi lão giấu trứng kỹ quá đến nỗi chẳng ai tìm thấy... Ừ thì, cho đến khi mùa hè tới. Lúc đó trời nóng lên mới bắt đầu bốc mùi thối... Hề hề.",
-"status": "DA_DICH",
+"vi": "Đôi khi chú giấu trứng quá kỹ nên chẳng ai tìm được cả... Ồ, cho tới khi hè sang. Trời nóng bắt đầu đưa mùi trứng thôi đi khắp nơi... Hehe.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1459,7 +1459,7 @@
 },
 "1bfcd77664": {
 "src": "Ew, it's boiled beet night again...",
-"vi": "Èo, tối nay lại là củ cải luộc rồi...",
+"vi": "Èo, tối nay lại phải ăn củ dền luộc nữa rồi...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1479,7 +1479,7 @@
 },
 "1bfed40470": {
 "src": "Hey. Take this... I put a bit too much in the microwave. Sorry if it's squishy.",
-"vi": "Này. Cầm lấy đi... Em/anh lỡ quay hơi nhiều trong lò vi sóng. Xin lỗi nếu nó hơi bị nhũn nhé.",
+"vi": "Cầm lấy nè... Em/Anh hâm trong lò vi sóng hơi nhiều mất rồi. Xin lỗi nếu nó hơi mềm nhũn.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,

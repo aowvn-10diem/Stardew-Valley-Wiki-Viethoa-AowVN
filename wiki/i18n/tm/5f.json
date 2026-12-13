@@ -11,7 +11,7 @@
 },
 "5f047ffcd7": {
 "src": "I'm going to take a walk today. I need some time to myself. I'll see you in the evening.",
-"vi": "Hôm nay em/anh đi dạo một chút. Em/Anh cần thời gian cho riêng mình. Tối gặp lại nhé.",
+"vi": "Hôm nay em/anh ra ngoài đi dạo. Cần chút không gian riêng. Tối gặp lại nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -183,8 +183,8 @@
 },
 "5f282c208b": {
 "src": "Hey, [Player]. I'm ready to head home whenever you are.",
-"vi": "Này, [Người chơi]. Khi nào anh/em muốn về nhà thì em/chị sẵn sàng ngay nhé.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], em sẵn sàng về nhà bất cứ khi nào anh/chị muốn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -235,7 +235,7 @@
 },
 "5f2c9d7093": {
 "src": "I think I might do some writing today. Will you be okay without my help?",
-"vi": "Em/Anh nghĩ hôm nay mình sẽ viết lách một chút. Không có em/anh phụ giúp, anh/em có xoay xở ổn không?",
+"vi": "Em/Anh nghĩ hôm nay sẽ ngồi viết vài trang. Không có em/anh phụ, mình xoay xở ổn chứ?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -295,8 +295,8 @@
 },
 "5f315c5cb0": {
 "src": "By activating this item, the user hereby agrees not to hold Joja Co. responsible for any damage to life or property resulting from the use of Joja THRIVE Furniture.",
-"vi": "Bằng việc kích hoạt vật phẩm này, người dùng đồng ý không quy trách nhiệm cho Công ty Joja đối với bất kỳ thiệt hại nào về tính mạng hoặc tài sản phát sinh từ việc sử dụng Nội thất Joja THRIVE.",
-"status": "DA_DICH",
+"vi": "Bằng việc kích hoạt vật phẩm này, người dùng đồng ý miễn trừ mọi trách nhiệm cho Joja Co. trước bất kỳ thiệt hại nào về tính mạng hay tài sản phát sinh từ việc sử dụng Nội Thất Joja THRIVE.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -335,8 +335,8 @@
 },
 "5f34e1dc80": {
 "src": "So, the old Community Center is gone... I guess times change, and good things come and go... Yet I can't help but feel a sense of loss. I just hope this doesn't mar my record as Mayor.",
-"vi": "Vậy là Nhà Văn Hóa cũ đã không còn nữa... Chắc thời thế đổi thay, những điều tốt đẹp rồi cũng đến và đi... Vậy mà ta vẫn không khỏi cảm thấy hụt hẫng. Ta chỉ mong chuyện này không làm ảnh hưởng đến thành tích làm Thị trưởng của mình.",
-"status": "DA_DICH",
+"vi": "Vậy là Nhà Văn Hóa cũ không còn nữa... Thời thế đổi thay, những điều tốt đẹp đến rồi đi... Nhưng lòng ta vẫn không khỏi hụt hẫng. Ta chỉ mong chuyện này không làm ảnh hưởng tới uy tín Thị trưởng của mình.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -395,7 +395,7 @@
 },
 "5f431d8cce": {
 "src": "So... you got my letter, huh? Nice to meet ya.⟦1/⟧I'm Fizz. Joja Special Services Division.⟦2/⟧You haven't heard of us? That's okay, most people haven't...⟦3/⟧We're not really advertised like other Joja products. We're more of a 'specialty service' for elite clients.⟦4/⟧What do we do? Heh... well, let's just say... we specialize in 'legally complex' matters... catch my drift?⟦5/⟧But enough chit chat. Let's get to business.⟦6/⟧I've heard you're trying to achieve 'perfection'. A noble goal! ... but difficult. Very difficult.⟦7/⟧All that cooking, crafting, monster slaying, all those complicated friendships... *groan*. I can see how stressed you are.⟦8/⟧But here's the thing... you don't need to stress another minute! We've got you covered.⟦9/⟧See these papers here? They're called 'perfection waivers'.⟦10/⟧Each one of these beautiful pages are worth 1% toward perfection. They've even got Mr. Qi's signature on it... completely legit!⟦11/⟧Do I look like someone who would lie to you??⟦12/⟧...⟦13/⟧Don't answer that.⟦14/⟧...⟦15/⟧Anyway, I'm selling these for a sweet, sweet price... just 500,000g a pop. A steal!⟦16/⟧Well, no pressure. Just think about it! I'll be waiting...",
-"vi": "Vậy... anh/chị nhận được thư của tôi rồi hả? Vui được gặp anh/chị.⟦1/⟧Tôi là Fizz. Bộ Phận Dịch Vụ Đặc Biệt của Joja.⟦2/⟧Anh/Chị chưa nghe về chúng tôi? Không sao, hầu hết mọi người cũng chưa nghe...⟦3/⟧Chúng tôi không được quảng cáo như các sản phẩm Joja khác. Chúng tôi giống như 'dịch vụ đặc biệt' cho khách hàng thượng lưu hơn.⟦4/⟧Chúng tôi làm gì ư? Hì... thì, cứ nói là... chúng tôi chuyên về các vấn đề 'hơi rối rắm về mặt pháp lý'... hiểu ý tôi chứ?⟦5/⟧Nhưng thôi, đủ chuyện phiếm rồi. Vào việc chính nào.⟦6/⟧Tôi nghe nói anh/chị đang cố đạt 'sự hoàn hảo'. Mục tiêu cao cả đấy! ... nhưng khó lắm. Rất khó.⟦7/⟧Nấu ăn, chế tác, giết quái, rồi bao nhiêu mối quan hệ phức tạp... *rên rỉ*. Tôi thấy anh/chị căng thẳng thế nào rồi.⟦8/⟧Nhưng đây, anh/chị không cần phải căng thẳng thêm một phút nào nữa! Chúng tôi lo hết cho anh/chị.⟦9/⟧Thấy mấy tờ giấy này không? Chúng được gọi là 'giấy miễn trừ hoàn hảo'.⟦10/⟧Mỗi trang đẹp đẽ này đáng giá 1% hướng tới sự hoàn hảo. Còn có cả chữ ký của Ngài Qi nữa... hoàn toàn hợp pháp!⟦11/⟧Tôi trông có giống người sẽ nói dối anh/chị không??⟦12/⟧...⟦13/⟧Đừng trả lời câu đó.⟦14/⟧...⟦15/⟧Thôi, tôi đang bán mấy thứ này với giá cực kỳ hời... chỉ 500,000g một tờ. Hời quá đi chứ!⟦16/⟧Thôi, không ép đâu. Cứ suy nghĩ đi! Tôi sẽ chờ...",
+"vi": "Vậy... anh/chị nhận được thư của tôi rồi hả? Rất hân hạnh được gặp.⟦1/⟧Tôi là Fizz, bên Bộ Phận Dịch Vụ Đặc Biệt của Joja.⟦2/⟧Chắc anh/chị chưa nghe tên bao giờ nhỉ? Chuyện thường thôi, mấy ai biết đâu...⟦3/⟧Bên tôi không quảng cáo rầm rộ như mấy mặt hàng Joja khác. Đây là gói 'chăm sóc riêng' dành cho khách hàng thượng lưu.⟦4/⟧Bên tôi làm gì ư? Hì... cứ hiểu là chúng tôi chuyên gỡ mấy ca 'lắt léo về mặt pháp lý'... nắm ý rồi chứ?⟦5/⟧Thôi, dẹp chuyện phiếm sang một bên. Vào việc chính nào.⟦6/⟧Nghe nói anh/chị đang theo đuổi 'sự hoàn hảo'. Mục tiêu cao cả đấy... mỗi tội gian nan. Quá gian nan.⟦7/⟧Nào là nấu nướng, chế tác, săn quái, rồi trăm mối quan hệ rắc rối... *thở dài*. Nhìn là biết anh/chị căng thẳng cỡ nào rồi.⟦8/⟧Nhưng này... anh/chị chẳng cần phải đau đầu thêm phút nào nữa! Cứ để bên tôi lo tất.⟦9/⟧Thấy xấp giấy này không? Gọi là 'Giấy Miễn Trừ Hoàn Hảo' đấy.⟦10/⟧Mỗi tờ xịn sò thế này ăn ngay 1% tiến độ hoàn hảo. Có hẳn chữ ký của Ngài Qi luôn... chuẩn chỉnh hợp pháp!⟦11/⟧Nhìn mặt tôi có giống kẻ lừa đảo không cơ chứ?⟦12/⟧...⟦13/⟧Thôi đừng trả lời.⟦14/⟧...⟦15/⟧Dù sao thì tôi đang để lại với mức giá cực hời... chỉ 500.000g một tờ. Rẻ như cho!⟦16/⟧Không ép đâu nhé. Cứ thong thả suy nghĩ đi! Tôi chờ tin...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -557,7 +557,7 @@
 },
 "5f691c45ea": {
 "src": "If I didn't have to work I'd suggest we go on a nice picnic!",
-"vi": "Nếu không phải làm việc chị nhất định sẽ rủ em đi dã ngoại!",
+"vi": "Nếu không phải đi làm, em nhất định sẽ rủ anh/chị đi dã ngoại một chuyến!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -607,8 +607,8 @@
 },
 "5f6e8de316": {
 "src": "\"I'm staying out of this.\"",
-"vi": "\"Cháu không xen vào chuyện này đâu.\"",
-"status": "DA_DICH",
+"vi": "Tôi không muốn dính vào chuyện này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -617,8 +617,8 @@
 },
 "5f77c4e242": {
 "src": "\"I'm sorry... I don't feel that way about you.\"",
-"vi": "\"Anh/chị xin lỗi... anh/chị không có tình cảm đó với em.\"",
-"status": "DA_DICH",
+"vi": "\"Xin lỗi... tôi không có cảm giác đó với cậu.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -697,7 +697,7 @@
 },
 "5f8425c414": {
 "src": "I think I'll take a little walk today. I need to unwind.",
-"vi": "Em/Anh nghĩ hôm nay sẽ đi dạo một chút. Em/Anh cần thả lỏng.",
+"vi": "Hôm nay chắc em/anh ra ngoài tản bộ cho khuây khỏa. Cần thư giãn đầu óc.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -729,7 +729,7 @@
 },
 "5f89264b85": {
 "src": "I'm glad I owned a heavy pair of boots before moving in. It's hard to imagine tip-toeing around the mud in sneakers.",
-"vi": "May là em/chị có sẵn đôi ủng nặng từ trước khi dọn về. Không tưởng nổi cảnh nhón chân lầy lội trong đôi giày thể thao.",
+"vi": "May là em có sẵn đôi ủng dày từ trước khi dọn về. Không tưởng nổi cảnh nhón chân lội bùn bằng giày thể thao.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -749,7 +749,7 @@
 },
 "5f8a8bc77b": {
 "src": "Howdy, kid. Stayin' dry?",
-"vi": "Chào, nhóc. Đang tránh bị ướt à?",
+"vi": "Chào nhóc. Chưa bị ướt sũng đấy chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -779,8 +779,8 @@
 },
 "5f8dc7b7a9": {
 "src": "Hens lay the eggs, but roosters play an important role, too... they protect the hens and prevent them from fighting with each other! That means happier hens and better eggs...",
-"vi": "Gà mái đẻ trứng, nhưng gà trống cũng đóng vai trò quan trọng lắm... chúng bảo vệ đàn gà mái và ngăn không cho chúng đánh nhau! Nhờ vậy gà mái vui vẻ hơn và trứng cũng ngon hơn...",
-"status": "DA_DICH",
+"vi": "Gà mái đẻ trứng, nhưng gà trống cũng đóng một vai trò quan trọng... chúng bảo vệ gà mái và ngăn đám gà trống khác đến dòm ngó! Nghĩa là gà mái càng hạnh phúc thì sẽ càng cho ra những quả trứng ngon...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1023,7 +1023,7 @@
 },
 "5fae50e792": {
 "src": "Hey! Tell me about your day. Did anything exciting happen?",
-"vi": "Về rồi à! Kể em/chị nghe ngày của anh/em đi. Có chuyện gì hào hứng không?",
+"vi": "Về rồi à! Kể em nghe hôm nay của anh/chị đi. Có chuyện gì hay ho không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1135,7 +1135,7 @@
 },
 "5fbc024a07": {
 "src": "Nah... I'm gonna ask someone else. Good luck.",
-"vi": "Thôi... Em mời người khác vậy. Chúc anh/chị may mắn.",
+"vi": "Thôi... Tớ rủ người khác vậy. Chúc cậu may mắn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1308,7 +1308,7 @@
 },
 "5fd463f91d": {
 "src": "Hey, farmer guy. You look a little burnt. The more I practice this summer, the easier it'll be for me to go pro. Then you'd be able to say you knew me once. Cool, huh?",
-"vi": "Chào anh bạn nông dân. Trông anh hơi bị cháy nắng rồi đấy. Hè này em càng chăm chỉ luyện tập thì càng dễ lên chuyên nghiệp. Lúc đó anh sẽ tha hồ khoe là từng quen biết em. Ngầu chưa?",
+"vi": "Chào anh bạn nông dân. Trông cậu hơi cháy nắng rồi đấy. Hè này tớ càng tập nặng thì cửa lên chuyên nghiệp càng rộng. Lúc ấy cậu tha hồ khoe là từng quen biết tớ. Oách chứ?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1538,8 +1538,8 @@
 },
 "5ffa52e48e": {
 "src": "You look a little soggy, [hun/dear]. Why don't you warm yourself by the fire?",
-"vi": "Trông anh/em hơi ướt sũng rồi đấy, anh/em yêu. Sao không lại gần lò sưởi sưởi ấm một chút đi?",
-"status": "DA_DICH",
+"vi": "Người em ẩm ướt hết mất rồi, em yêu. Lại gần lò sưởi hơ cho đỡ lạnh nhé?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

@@ -51,7 +51,7 @@
 },
 "d105bdb478": {
 "src": "You're an interesting [guy/lady], ⟦1/⟧. I'm glad you moved here.",
-"vi": "Anh/chị là một [chàng trai/cô gái] thú vị đấy, ⟦1/⟧. Em mừng là anh/chị đã chuyển đến đây.",
+"vi": "Anh/Chị là một [chàng trai/cô gái] thú vị đấy, ⟦1/⟧. Em mừng vì anh/chị đã chuyển đến đây.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -251,8 +251,8 @@
 },
 "d11fe992fc": {
 "src": "The sound of the rain reminds me of the sewers... it's comforting. The sewers were my refuge... I felt safe there. But don't worry... I feel the same way about my new home, too.",
-"vi": "Tiếng mưa làm tôi nhớ đến Cống Ngầm... cảm giác thật yên bình. Cống Ngầm từng là nơi trú ẩn của tôi... tôi thấy an toàn ở đó. Nhưng đừng lo... tôi cũng cảm thấy y hệt như vậy về ngôi nhà mới của mình.",
-"status": "DA_DICH",
+"vi": "Tiếng mưa làm tôi nhớ tới Cống Ngầm... nghe êm tai lắm. Chốn đó từng là nơi trú ẩn giúp tôi thấy an toàn. Nhưng đừng lo... ở ngôi nhà mới này tôi cũng thấy yên bình hệt vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -476,8 +476,8 @@
 },
 "d15514cac0": {
 "src": "The idea of an egg hunt is a little bit weird... but I guess the eggs don't belong to any of my family members... Oh well, I'll join in anyway!",
-"vi": "Ý tưởng đi săn trứng nghe hơi kỳ lạ một chút... nhưng em đoán mấy quả trứng đó không phải của thành viên nào trong gia đình em đâu... Thôi kệ, em cứ tham gia vậy!",
-"status": "DA_DICH",
+"vi": "Ý tưởng về cuộc thi săn trứng hơi kì lạ... Chắc là đám trứng không thuộc về gia đình của ai cả... Mà thôi, em tham gia!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -663,8 +663,8 @@
 },
 "d16e3b45e8": {
 "src": "You came all the way through the snow to see me? I guess that makes sense.",
-"vi": "Anh/chị lặn lội qua cả trời tuyết chỉ để gặp em à? Cũng hợp lý thôi mà.",
-"status": "DA_DICH",
+"vi": "Cậu lặn lội qua lớp tuyết dày kia chỉ để tới gặp tớ á? Cũng dễ hiểu thôi mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -733,8 +733,8 @@
 },
 "d178903f9b": {
 "src": "Everyone seems a little happier on the weekends, don't you think? I'm on the job seven days a week, though.",
-"vi": "Cuối tuần trông ai cũng vui vẻ hơn một chút, cháu có thấy thế không? Cơ mà ta thì vẫn làm việc đủ bảy ngày một tuần đấy.",
-"status": "DA_DICH",
+"vi": "Dường như ai cũng vui vẻ hơn vào cuối tuần, cháu có nghĩ thế không? Nhưng ta thì làm việc bảy ngày một tuần luôn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1058,8 +1058,8 @@
 },
 "d1a3c3185c": {
 "src": "Hey, it's [Player]! I'm glad to see you, kid. I was starting to think you'd never come back!",
-"vi": "Ôi, là [Player] kìa! Chị mừng quá khi thấy em đó, nhóc ạ. Chị cứ tưởng em sẽ chẳng bao giờ quay lại nữa chứ!",
-"status": "DA_DICH",
+"vi": "Kìa, là [Tên người chơi]! Gặp em là chị tươi tỉnh hẳn lên đấy, nhóc. Chị cứ tưởng em sẽ không bao giờ quay lại nữa chứ!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1118,8 +1118,8 @@
 },
 "d1ace0345e": {
 "src": "There's more to this world than meets the eye, kid. Some day, you might understand. For now, just keep striving for excellence in everything you do.",
-"vi": "Thế giới này còn nhiều điều hơn những gì mắt thường nhìn thấy, nhóc ạ. Một ngày nào đó, có lẽ cháu sẽ hiểu. Còn hiện tại, cứ tiếp tục phấn đấu vì sự xuất sắc trong mọi việc cháu làm.",
-"status": "DA_DICH",
+"vi": "Trên thế giới này vẫn có vô số thứ nằm ngoài tầm mắt của chúng ta lắm, cháu ạ. Rồi sẽ có lúc cháu hiểu ra thôi. Lúc này thì, cháu hãy dùng hành động của mình để chứng minh bằng những thành quả tốt nhất đi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1158,7 +1158,7 @@
 },
 "d1b1961a04": {
 "src": "⟦1⟧Cherry Tree⟦/1⟧",
-"vi": "⟦1⟧Cây Anh đào⟦/1⟧",
+"vi": "⟦1⟧Cây Anh Đào⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 3,
@@ -1170,8 +1170,8 @@
 },
 "d1b2dff79b": {
 "src": "Aren't you cold? They don't make sweaters like they used to",
-"vi": "Cháu không thấy lạnh à? Áo len bây giờ làm chẳng còn ấm như ngày xưa nữa.",
-"status": "DA_DICH",
+"vi": "Cháu không thấy lạnh à? Bây giờ người ta đan áo len chẳng dày dặn như ngày xưa nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1253,7 +1253,7 @@
 },
 "d1c81456ef": {
 "src": "I love fall for the mushroom hunting opportunities. It comes and goes pretty fast.",
-"vi": "Em/Chị yêu mùa thu vì đó là lúc dễ hái nấm nhất. Mùa nấm đến rồi đi rất nhanh.",
+"vi": "Em thích mùa thu vì dễ đi hái nấm nhất. Mùa nấm đến rồi đi nhanh lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

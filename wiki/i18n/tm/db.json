@@ -218,8 +218,8 @@
 },
 "db2aa3ded6": {
 "src": "Aw...I was gonna do some jogging outside. But I can't really do it in this weather.",
-"vi": "Tiếc quá... Em/anh định ra ngoài chạy bộ một chút. Nhưng thời tiết thế này thì chịu rồi.",
-"status": "DA_DICH",
+"vi": "Tiếc ghê... Em/Anh định ra ngoài chạy bộ cơ. Mà trời thế này thì chịu rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -384,8 +384,8 @@
 },
 "db526255c5": {
 "src": "I think we've both found what we were looking for in this place. I wouldn't want to be anywhere else, but here with you.",
-"vi": "Em/Chị nghĩ cả hai chúng ta đều đã tìm thấy điều mình hằng kiếm tìm ở nơi này. Em/Chị chẳng muốn ở bất cứ đâu khác, ngoài ở ngay đây bên anh/em.",
-"status": "DA_DICH",
+"vi": "Em/Chị nghĩ rằng chúng ta đã tìm được những gì mà ta muốn tại nơi này. Em/Chị không muốn ở nơi nào mà không có anh/em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -445,7 +445,7 @@
 },
 "db59b0ed43": {
 "src": "The splendor of Fall... A verdant banquet for all the senses to enjoy... has inspired some of the greatest poetry of all time.",
-"vi": "Vẻ huy hoàng của mùa thu... một bữa tiệc xanh tươi cho mọi giác quan... đã khơi nguồn cho những bài thơ vĩ đại nhất mọi thời đại.",
+"vi": "Vẻ huy hoàng của mùa thu... một yến tiệc trù phú đánh thức mọi giác quan... đã khơi nguồn cho bao tuyệt tác thi ca bất hủ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -567,7 +567,7 @@
 },
 "db72ec71f5": {
 "src": "Finally, we're here!",
-"vi": "Cuối cùng, chúng ta đã tới nơi!",
+"vi": "Cuối cùng cũng tới nơi rồi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -598,8 +598,8 @@
 },
 "db7ec04c39": {
 "src": "\"Warrior. I like a direct approach.\"",
-"vi": "\"Chiến binh. Tôi thích lối đánh trực diện.\"",
-"status": "DA_DICH",
+"vi": "Chiến Binh. Tôi thích cách tiếp cận trực diện.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1016,8 +1016,8 @@
 },
 "dbca212c84": {
 "src": "Bummer... Willy says we have to stay on the beach... And I brought my sword and everything...",
-"vi": "Tiếc ghê... Chú Willy bảo mọi người chỉ được ở trên bãi biển thôi... Thế mà em đã mang theo cả kiếm rồi đủ thứ...",
-"status": "DA_DICH",
+"vi": "Chán ghê... Chú Willy bảo tụi mình chỉ được ở bãi biển thôi... Vậy mà em còn vác cả kiếm theo nữa chứ...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1066,8 +1066,8 @@
 },
 "dbcc207ff0": {
 "src": "\"He’ll be fine.\"",
-"vi": "\"Nó sẽ ổn thôi mà.\"",
-"status": "DA_DICH",
+"vi": "Nó sẽ ổn thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1106,7 +1106,7 @@
 },
 "dbd0e3d989": {
 "src": "Ah, what do we have here? A rare and potent elixir, it seems. Yes, this will make a fine addition to my reagent chest.",
-"vi": "À, ta có gì ở đây đây? Có vẻ là một thứ linh dược quý hiếm và mạnh mẽ. Phải, thứ này sẽ là một bổ sung tuyệt vời cho rương thuốc của ta.",
+"vi": "À, thứ gì đây? Dường như là một loại linh dược hiếm có và ẩn chứa năng lượng dồi dào. Phải, rất xứng đáng bổ sung vào rương thảo dược của ta.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1199,7 +1199,7 @@
 },
 "dbef5f4cc5": {
 "src": "<Player>,⟦1/⟧Here's a food from my home, that me and my family enjoy. Hope you like it. ⟦2/⟧⟦3/⟧-Leo⟦4/⟧⟦5/⟧P.S. Willy helped me write this.",
-"vi": "<Người chơi>,⟦1/⟧Đây là một món ăn ở quê em mà em cùng gia đình rất thích. Mong anh/chị cũng thích nó. ⟦2/⟧⟦3/⟧-Leo⟦4/⟧⟦5/⟧T.B. Chú Willy giúp em viết thư này.",
+"vi": "[Tên người chơi],⟦1/⟧Đây là một món ăn ở quê em mà em cùng gia đình rất thích. Mong anh/chị cũng thích nó. ⟦2/⟧⟦3/⟧-Leo⟦4/⟧⟦5/⟧P.S. Chú Willy đã giúp em viết bức thư này.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

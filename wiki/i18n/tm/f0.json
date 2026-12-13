@@ -217,8 +217,8 @@
 },
 "f01eb31eb5": {
 "src": "Hi. Need something? I might be getting some different kinds of animals in the future. Although, I'll need to make sure there's a market for them, so you'll have to prove your skill with animals first. Just keep treating your animals with respect and good things will happen.",
-"vi": "Chào cháu. Cháu cần mua gì à? Trong tương lai bác có thể sẽ nhập thêm vài loài vật nuôi mới. Tuy nhiên, bác phải chắc chắn là có người mua đã, nên cháu phải chứng tỏ tay nghề chăm sóc vật nuôi của mình trước nhé. Cứ tiếp tục đối xử tử tế với đàn vật nuôi rồi điều tốt đẹp sẽ đến.",
-"status": "DA_DICH",
+"vi": "Chào cháu. Cần mua gì à? Mai mốt chắc bác sẽ nhập thêm vài giống gia súc mới. Cơ mà phải xem thị trường có chuộng không đã, nên trước hết cháu cứ chứng tỏ tay nghề chăn nuôi đi nhé. Cứ hết lòng thương yêu đàn vật nuôi, rồi quả ngọt sẽ tới thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -261,7 +261,7 @@
 },
 "f02b216753": {
 "src": "I saw that Pierre had fresh [item] in the shop the other day! Marvelous. It smelled just perfect... and firm, too!",
-"vi": "Hôm nọ anh thấy Pierre bày bán [vật phẩm] tươi ngon trong cửa hàng! Tuyệt diệu thật. Hương thơm vừa vặn hoàn hảo... lại còn rất chắc tay nữa!",
+"vi": "Hôm trước anh thấy chú Pierre có [vật phẩm] tươi bán ở cửa hàng! Thật hoàn mỹ. Mùi vị rất tuyệt... vừa giòn vừa rắn nữa!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -463,7 +463,7 @@
 },
 "f041105da5": {
 "src": "Thank you for tuning in to F.I.B.S., the Fishing Information Broadcast Service. Despite our unfortunate name, you can rest assured that we provide only the most trustworthy information about this season's fishing opportunities.",
-"vi": "Cảm ơn quý vị đã theo dõi kênh F.I.B.S., kênh truyền hình dịch vụ chuyên cung cấp thông tin câu cá. Dù tên chúng tôi có hơi lại, nhưng quý vị có thể yên tâm rằng chúng tôi luôn cung cấp những thông tin xác thực nhất về chuyện đi câu của mùa này.",
+"vi": "Cảm ơn quý vị đã đón xem F.I.B.S. — Kênh Phát Sóng Thông Tin Câu Cá. Dù tên gọi nghe hơi nhạy cảm một chút, xin hãy yên tâm rằng chúng tôi chỉ mang đến những nguồn tin đáng tin cậy nhất về mùa câu này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -567,8 +567,8 @@
 },
 "f0501c5df5": {
 "src": "Please don't destroy my tent. It's happened before.",
-"vi": "Làm ơn đừng phá lều của chú. Chuyện đó từng xảy ra rồi.",
-"status": "DA_DICH",
+"vi": "Xin đừng phá lều của chú. Chuyện đó có lần xảy ra rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -820,7 +820,7 @@
 },
 "f073161f28": {
 "src": "I've been working on the town flower beds for weeks, so don't step on them!",
-"vi": "Bà đã chăm sóc thảm hoa được nhiều tuần rồi, đừng giẫm lên chúng đấy nhé!",
+"vi": "Bà vun xới cả mấy tuần nay rồi đấy, cháu nhớ đừng giẫm lên nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1054,8 +1054,8 @@
 },
 "f0a3bddfa1": {
 "src": "By coming this far, you'll have proven that you possess the skill and wisdom to make good use of these powerful secrets.",
-"vi": "Đi được đến tận đây, cháu đã chứng minh rằng mình có đủ kỹ năng và sự khôn ngoan để tận dụng tốt những bí mật quyền năng này.",
-"status": "DA_DICH",
+"vi": "Đi được tới chặng đường này, cháu đã chứng tỏ mình đủ tài năng lẫn trí tuệ để phát huy trọn vẹn những bí mật ấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1185,8 +1185,8 @@
 },
 "f0bb39a045": {
 "src": "Well, I'll be darned... I never expected to get a gift like this. You made my day, kid!",
-"vi": "Chà, không thể tin nổi... Cô chưa từng nghĩ sẽ nhận được món quà thế này đâu. Cháu làm hôm nay của cô vui hẳn lên đấy, nhóc!",
-"status": "DA_DICH",
+"vi": "Ôi trời đất ơi... Cô không ngờ lại nhận được món quà như thế này. Cháu làm cô vui cả ngày rồi, nhóc con!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1305,7 +1305,7 @@
 },
 "f0d19e8441": {
 "src": "Oh, I'm glad you're back. It's so cold in here by myself... Are you almost ready to shut off the lights?",
-"vi": "A, vui là anh/em về rồi. Ở nhà một mình lạnh quá... Anh/Em sắp tắt đèn chưa?",
+"vi": "Ôi, mừng quá anh/chị về rồi. Ở nhà một mình lạnh lắm... Anh/Chị sắp tắt đèn đi ngủ chưa?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

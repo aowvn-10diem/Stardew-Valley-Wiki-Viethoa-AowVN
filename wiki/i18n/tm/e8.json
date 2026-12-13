@@ -1,7 +1,7 @@
 {
 "e802ac32a1": {
 "src": "Journey of the Prairie King",
-"vi": "Journey of the Prairie King",
+"vi": "Hành Trình Của Vua Đồng Cỏ",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 2,
@@ -74,8 +74,8 @@
 },
 "e813cc052d": {
 "src": "Sam is probably my only friend in this town. Well, Abby is nice too, but...Umm.. nevermind.",
-"vi": "Sam có lẽ là người bạn duy nhất của tớ ở thị trấn này. À thì, Abby cũng tốt, nhưng... Ờm... thôi bỏ đi.",
-"status": "DA_DICH",
+"vi": "Có lẽ Sam là người bạn duy nhất của tớ trong thị trấn này. À, Abby cũng rất tốt, nhưng... Ừmm... đừng bận tâm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -164,8 +164,8 @@
 },
 "e82eaa61e4": {
 "src": "It takes years of study to understand the language of the elementals. To actually speak their language requires a lifetime of devoted effort. Now, if you'll excuse me...",
-"vi": "Phải mất nhiều năm nghiên cứu mới hiểu được ngôn ngữ của các tinh linh nguyên tố. Còn để thực sự nói được ngôn ngữ của chúng thì đòi hỏi cả một đời tận tụy. Giờ thì, xin thứ lỗi cho ta...",
-"status": "DA_DICH",
+"vi": "Phải tốn bao năm đèn sách mới mong lĩnh hội được ngôn ngữ của các tinh linh nguyên tố. Còn để thực sự trò chuyện cùng chúng đòi hỏi nỗ lực trọn một đời người. Giờ thì, nếu cháu không phiền...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -589,7 +589,7 @@
 },
 "e86c65f632": {
 "src": "Some things transcend time and space, kid. It's a unique feeling in the heart... a whisper of things beyond.",
-"vi": "Có những thứ vượt xuyên cả thời gian và không gian đấy, cháu ạ. Đó là một cảm giác khác lạ trong tim... một lời thì thầm về những thứ bên kia.",
+"vi": "Trên đời có những điều vượt thoát cả không gian lẫn thời gian, nhóc ạ. Đó là rung động kỳ lạ nơi con tim... tựa lời thì thầm vọng về từ cõi bên kia.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -691,8 +691,8 @@
 },
 "e87e53676a": {
 "src": "Look sharp! The governor's here for his annual visit. If you brought something for the potluck make sure and add it to the soup cauldron.",
-"vi": "Chỉnh tề lên nào! Thống đốc đã tới dự chuyến thăm thường niên rồi. Nếu cháu có mang theo gì cho bữa tiệc chung thì nhớ bỏ vào nồi súp lớn nhé.",
-"status": "DA_DICH",
+"vi": "Nghiêm chỉnh vào! Ngài thủ hiến tới đây cho chuyến thăm thường niên. Nếu cháu có mang thứ gì đến đóng góp thì hãy bỏ nó vào nồi súp nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -721,8 +721,8 @@
 },
 "e885e1296d": {
 "src": "Congratulations, [Player]. This is a big step forward for you and [Name]. You've really grown some roots in this town!",
-"vi": "Chúc mừng cháu, [Player]. Đây là một bước tiến lớn đối với cháu và [Tên]. Cháu đã thực sự bén rễ ở thị trấn này rồi đấy!",
-"status": "DA_DICH",
+"vi": "Chúc mừng cháu, [Tên người chơi]. Đây là một bước tiến lớn cho cháu và [tên bạn đời]. Cháu đã thực sự bén rễ ở thị trấn này rồi đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -933,7 +933,7 @@
 },
 "e8a631fe86": {
 "src": "Hey Kid, are you friends with Gus? He's a pretty good guy.",
-"vi": "Này nhóc, cháu có thân với Gus không? Ông ấy là người tốt lắm đấy.",
+"vi": "Này nhóc, cháu có thân với Gus không? Lão ấy tốt tính lắm.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -963,7 +963,7 @@
 },
 "e8aebda5b1": {
 "src": "Have you planned for winter at all? It's good to have a stockpile of hay.",
-"vi": "Anh/Em đã lo liệu gì cho mùa đông chưa? Nên dự trữ sẵn một kho cỏ khô đấy.",
+"vi": "Anh/Chị đã tính chuyện cho mùa đông chưa? Nên dự trữ sẵn một kho cỏ khô đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1083,8 +1083,8 @@
 },
 "e8bf1cfa3d": {
 "src": "It's the big day! I've got all me equipment tuned to catch Trout... Good luck out there!",
-"vi": "Ngày trọng đại đến rồi! Lão đã chuẩn bị sẵn hết đồ nghề để săn Cá Hồi... Chúc cậu/cô ngoài đó may mắn nhé!",
-"status": "DA_DICH",
+"vi": "Hôm nay là ngày hội lớn rồi! Lão đã chỉnh trang hết đồ nghề để săn Cá Hồi Vân... Chúc cậu ra sông gặp may nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1295,8 +1295,8 @@
 },
 "e8e5435b53": {
 "src": "These lumps of snow won't form into balls…",
-"vi": "Mấy cục tuyết này vo mãi chẳng thành viên tròn được…",
-"status": "DA_DICH",
+"vi": "Mấy cục tuyết này chẳng thể nặn thành bóng được...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1335,8 +1335,8 @@
 },
 "e8ee78e6cb": {
 "src": "When you get as old as me it's a lot harder to adjust to new things. One day you'll know what I mean. Go on, enjoy yourself while you're still young.",
-"vi": "Khi cháu già như ta rồi thì khó mà thích nghi với mấy thứ mới mẻ lắm. Một ngày nào đó cháu sẽ hiểu ý ta thôi. Thôi đi đi, cứ tận hưởng đi khi cháu vẫn còn trẻ.",
-"status": "DA_DICH",
+"vi": "Tới tuổi như ông rồi, tập quen với cái mới khó khăn lắm. Sau này lớn lên cháu sẽ hiểu. Thôi đi chơi đi, tranh thủ tận hưởng lúc còn trẻ trung.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

@@ -111,8 +111,8 @@
 },
 "081ce6fe2d": {
 "src": "Have you met the wild man that lives behind our house? I guess I don't really mind, as long as he doesn't bother us.",
-"vi": "Cháu đã gặp người đàn ông sống hoang dã ở phía sau nhà cô chưa? Cô nghĩ mình cũng không phiền đâu, miễn là ông ấy đừng làm phiền nhà cô là được.",
-"status": "DA_DICH",
+"vi": "Cháu gặp người đàn ông sống hoang dã sau nhà cô chưa? Cô cũng không để tâm lắm, miễn là ông ấy không làm phiền nhà cô.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -315,8 +315,8 @@
 },
 "0857cdf76d": {
 "src": "When it rains I have a good excuse to work on my gadgets all day. It must be kind of boring for you, though.",
-"vi": "Trời mưa là em có cái cớ tuyệt vời để ở nhà mày mò mấy món đồ chế tạo cả ngày. Cơ mà với anh/chị chắc lại hơi chán nhỉ.",
-"status": "DA_DICH",
+"vi": "Trời mưa là em có cớ ngồi mày mò chế tạo cả ngày. Nhưng với anh/chị chắc hơi chán nhỉ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -415,8 +415,8 @@
 },
 "08699464c1": {
 "src": "<Player>-⟦1/⟧How are you doing? Hope the winter hasn't been too hard on you.⟦2/⟧Anyway, I'm writing to ask you for some hardwood. I need about ten pieces, if you've got it.⟦3/⟧If not, no worries. Take Care!⟦4/⟧-Robin",
-"vi": "<Người chơi>-⟦1/⟧Cháu dạo này thế nào? Mong là mùa đông không quá khắc nghiệt với cháu.⟦2/⟧Tiện thể, cô viết thư để hỏi xin cháu ít Gỗ cứng. Cô cần khoảng mười khúc, nếu cháu có sẵn.⟦3/⟧Nếu không có cũng không sao đâu. Giữ gìn sức khỏe nhé!⟦4/⟧-Robin",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]-⟦1/⟧Cháu khỏe không? Cô mong mùa đông không quá khắc nghiệt với cháu.⟦2/⟧Dù sao thì, cô viết thư này để xin cháu ít gỗ cứng. Cô cần khoảng mười tấm, nếu cháu có. Nếu không có cũng không sao.⟦3/⟧Giữ gìn sức khỏe nhé!⟦4/⟧-Robin",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -457,8 +457,8 @@
 },
 "086e9c762a": {
 "src": "I want to play catch with you!",
-"vi": "Em muốn chơi ném bóng cùng anh!",
-"status": "DA_DICH",
+"vi": "Tớ muốn chơi ném bóng với cậu!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 2,
 "pages": [
@@ -567,7 +567,7 @@
 },
 "087cd6c7af": {
 "src": "Level 6",
-"vi": "Cấp 6",
+"vi": "Màn 6",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -731,8 +731,8 @@
 },
 "08a7913e76": {
 "src": "Oh... tomorrow's the flower dance, isn't it? I better do some extra push-ups tonight. Those jumpsuits are pretty tight... and everyone's going to be watching closely.",
-"vi": "Ồ... ngày mai là Vũ hội Hoa rồi nhỉ? Tối nay em/anh phải hít đất thêm vài hiệp mới được. Bộ đồ nhảy đó bó sát lắm... mà ai cũng sẽ nhìn chằm chằm vào mình nữa.",
-"status": "DA_DICH",
+"vi": "Ồ... mai là Vũ Hội Hoa rồi nhỉ? Tối nay em/anh phải hít đất bù thêm mới được. Mấy bộ đồ đó bó sát lắm... mà ai cũng nhìn chằm chằm nữa chứ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -981,7 +981,7 @@
 },
 "08d4849acf": {
 "src": "I'm happy that Shane's in such a good place. I've never seen him smile so much!",
-"vi": "Em mừng vì Shane đang ở một nơi tốt đẹp. Chưa bao giờ em thấy cậu ấy cười nhiều thế!",
+"vi": "Em mừng vì Shane đã tìm lại được niềm vui. Trước giờ em chưa thấy anh ấy cười nhiều đến thế!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1001,8 +1001,8 @@
 },
 "08d7c6882f": {
 "src": "This is my favorite spot for a morning meditation. I visualize the energy from this crystal garden flowing through my body.",
-"vi": "Đây là góc yêu thích nhất của em/chị để thiền buổi sáng. Em/Chị hình dung nguồn năng lượng từ khu vườn pha lê này đang chảy tràn khắp cơ thể mình.",
-"status": "DA_DICH",
+"vi": "Đây là góc yêu thích để em ngồi thiền mỗi sáng. Em hình dung dòng năng lượng từ khu vườn pha lê này đang lan tỏa khắp cơ thể mình.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1102,8 +1102,8 @@
 },
 "08e6d568cc": {
 "src": "Hey Farmer girl. You've got a nice tan going. The more I practice this summer, the easier it'll be for me to go pro. Then you'd be able to say you knew me once. Cool, huh?",
-"vi": "Chào cô gái nông trại. Da em rám nắng đẹp lắm đấy. Hè này anh càng chăm chỉ luyện tập thì càng dễ lên chuyên nghiệp. Lúc đó em sẽ tha hồ khoe là từng quen biết anh. Ngầu chưa?",
-"status": "DA_DICH",
+"vi": "Chào cô chủ nông trại. Da cậu rám nắng khỏe khoắn phết. Hè này tớ càng tập nặng thì cửa lên chuyên nghiệp càng rộng. Lúc ấy cậu tha hồ khoe là từng quen biết tớ. Oách chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

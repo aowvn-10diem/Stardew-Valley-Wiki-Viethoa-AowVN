@@ -151,8 +151,8 @@
 },
 "c815b33327": {
 "src": "Oh, a stranger! My name's Vincent. Momma says not to talk to strangers... But you seem okay.",
-"vi": "Ồ, người lạ kìa! Cháu tên là Vincent. Mẹ bảo không được nói chuyện với người lạ... Nhưng trông chú/cô có vẻ tốt.",
-"status": "DA_DICH",
+"vi": "Ô, khách lạ kìa! Cháu tên là Vincent. Mẹ dặn không được bắt chuyện với người lạ... Nhưng trông chú/cô hiền lắm chắc không sao đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -191,8 +191,8 @@
 },
 "c81c1b7e17": {
 "src": "Hello? Oh, hey, [Player]. Yup, I'm open for business until 4PM. Er... Okay. Goodbye. *click*",
-"vi": "Alô? Ồ, chào cậu, [Player]. Ừ, tôi mở cửa làm việc đến 4:00 chiều. Ờ... Được rồi. Tạm biệt. *cạch*",
-"status": "DA_DICH",
+"vi": "Alo? Ồ, chào [Tên người chơi]. Ừ, tiệm tôi/anh mở cửa đến 4 giờ chiều. Ờ... vậy nhé. Tạm biệt. *cách*",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -385,7 +385,7 @@
 },
 "c83db93df2": {
 "src": "So far, I really like being a father!",
-"vi": "Đến giờ, em/anh thấy mình mê làm bố ghê!",
+"vi": "Đến lúc này, em/anh rất thích cảm giác được làm bố!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -445,8 +445,8 @@
 },
 "c845911427": {
 "src": "\"That was amazing!\"",
-"vi": "\"Tuyệt vời quá đi mất!\"",
-"status": "DA_DICH",
+"vi": "\"Tuyệt lắm!\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -455,8 +455,8 @@
 },
 "c847c6320c": {
 "src": "Hi, [Player]. How's Abigail doing? The shop hasn't been the same without her...",
-"vi": "Chào, [Player]. Abigail dạo này thế nào rồi? Thiếu con bé, cửa hàng chẳng còn như trước nữa...",
-"status": "DA_DICH",
+"vi": "Chào con [Tên người chơi]. Abigail thế nào rồi? Cửa hàng chẳng còn như xưa khi thiếu nó...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -566,8 +566,8 @@
 },
 "c852bd74a0": {
 "src": "I hope things are going well on [farm name] farm. I'd hate to see it all dried up.",
-"vi": "Ta mong mọi chuyện ở Nông Trại [tên nông trại] đang tiến triển tốt đẹp. Ta chẳng muốn thấy nơi đó bị bỏ khô héo đâu.",
-"status": "DA_DICH",
+"vi": "Ta hy vọng mọi việc ở nông trại [tên nông trại] sẽ tiến triển tốt đẹp. Ta ghét thấy nó bị bỏ hoang.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -668,8 +668,8 @@
 },
 "c86559def2": {
 "src": "Maybe [child] will grow up to become a pilot, like I never could?",
-"vi": "Biết đâu lớn lên [tên con] sẽ trở thành phi công, điều mà em/anh chưa bao giờ làm được nhỉ?",
-"status": "DA_DICH",
+"vi": "Biết đâu [tên con thứ hai] lớn lên sẽ thành phi công, điều mà em/anh chẳng bao giờ làm được?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -900,8 +900,8 @@
 },
 "c8887332d7": {
 "src": "My Grandma told me I should spend more time studying. Maybe she's right...",
-"vi": "Bà nội bảo em nên dành nhiều thời gian học hành hơn. Có lẽ bà nói đúng...",
-"status": "DA_DICH",
+"vi": "Bà bảo tớ nên dành thêm thời gian học hành. Biết đâu bà nói đúng thật...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -982,8 +982,8 @@
 },
 "c8934aeeec": {
 "src": "I was just admiring my wedding amulet. The shell is flawless. It must have cost you a fortune!",
-"vi": "Em/Chị vừa ngắm chiếc mặt dây chuyền cưới của mình. Vỏ sò hoàn hảo không tì vết. Chắc anh/em đã phải tốn cả gia tài nhỉ!",
-"status": "DA_DICH",
+"vi": "Em/Anh vừa ngắm mặt dây chuyền nàng tiên cá... vỏ sò lấp lánh như ánh trăng tan trong nước, chẳng một vết xước. Chắc phải tốn cả một gia tài mới có được thứ đẹp đến thế!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -992,8 +992,8 @@
 },
 "c8949b94a6": {
 "src": "Mmm... I smell a barbecue. Damn I could go for a burger.",
-"vi": "Ưmm... Ngửi thấy mùi đồ nướng đâu đây. Chết tiệt, thèm một cái bánh mì kẹp thịt quá đi mất.",
-"status": "DA_DICH",
+"vi": "Ưm... tớ ngửi thấy mùi thịt nướng. Chết tiệt, giờ mà có cái bánh mì kẹp thịt thì đã biết mấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1164,7 +1164,7 @@
 },
 "c8b00d1a18": {
 "src": "Now that we live together, it's hard to imagine being alone again.",
-"vi": "Từ khi sống chung, em/chị không tưởng tượng nổi cảnh lại phải một mình nữa.",
+"vi": "Từ khi sống chung với nhau, em chẳng tưởng tượng nổi cảnh lại phải ở một mình nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1315,8 +1315,8 @@
 },
 "c8c5f16ad0": {
 "src": "This means a lot to me, (Name). I'll save it for a quiet day in the tent. Thank you!",
-"vi": "Món quà này có ý nghĩa rất lớn với chú, (Name). Chú sẽ để dành cho một ngày yên tĩnh trong lều. Cảm ơn cháu!",
-"status": "DA_DICH",
+"vi": "Món quà này có ý nghĩa lớn đối với chú, [Tên người chơi]. Chú sẽ giữ nó cho một ngày yên tĩnh trong lều. Cảm ơn cháu!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1649,8 +1649,8 @@
 },
 "c8fd343c3b": {
 "src": "The flowing water keeps my house a little bit cooler in summer. I can't tolerate heat very well.",
-"vi": "Dòng nước chảy giúp nhà em mát mẻ hơn một chút vào mùa hè. Em chịu nóng kém lắm.",
-"status": "DA_DICH",
+"vi": "Dòng nước chảy giữ cho nhà em mát hơn chút vào mùa hè. Em chịu nóng dở lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

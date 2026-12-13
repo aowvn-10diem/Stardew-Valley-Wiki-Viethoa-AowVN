@@ -382,8 +382,8 @@
 },
 "8b3c2e80b2": {
 "src": "Little [child] is going to have such a great childhood here.",
-"vi": "Bé [tên con] sẽ có một tuổi thơ thật tuyệt vời ở đây.",
-"status": "DA_DICH",
+"vi": "Bé [tên con đầu] rồi sẽ có một tuổi thơ thật êm đềm ở chốn này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -452,8 +452,8 @@
 },
 "8b4978c19b": {
 "src": "<Player>,⟦1/⟧Found your lost item.⟦2/⟧⟦3/⟧Be more careful next time!⟦4/⟧ -Marlon",
-"vi": "<Người chơi>,⟦1/⟧Ta đã tìm thấy món đồ bị mất của cháu.⟦2/⟧⟦3/⟧Lần sau cẩn thận hơn nhé!⟦4/⟧ -Marlon",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Tôi tìm thấy đồ thất lạc của cậu/cô.⟦2/⟧⟦3/⟧Lần sau hãy cẩn thận hơn đấy!⟦4/⟧ -Marlon",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -482,8 +482,8 @@
 },
 "8b4d4006ae": {
 "src": "Eggs definitely have a place in the well-balanced diet. Oops... I should take off my Doctor's hat for the time being.",
-"vi": "Trứng chắc chắn có vai trò quan trọng trong một chế độ ăn cân bằng. Ấy chết... tạm thời anh nên cất vai bác sĩ sang một bên mới phải.",
-"status": "DA_DICH",
+"vi": "Trứng nhất định có một vị trí trong thực đơn cân bằng dinh dưỡng. Ối... Anh nên tạm cất cái mũ Bác sĩ đi mới được.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -703,8 +703,8 @@
 },
 "8b65e28e83": {
 "src": "The sweet friction of pen and paper is the music of my soul. That's why I chose this beach as my home, so that I could have peace and quiet to do my work.",
-"vi": "Tiếng bút lướt êm ái trên trang giấy chính là bản nhạc của tâm hồn anh. Đó là lý do anh chọn bãi biển này làm nơi trú ngụ, để có được sự yên bình và tĩnh lặng cho công việc sáng tác.",
-"status": "DA_DICH",
+"vi": "Tiếng ngòi bút lướt êm trên trang giấy chính là bản nhạc của tâm hồn anh. Đó là lý do anh chọn bờ biển này làm chốn dừng chân, để giữ trọn sự tĩnh lặng mà sáng tác.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -723,7 +723,7 @@
 },
 "8b66dbf98f": {
 "src": "I may keep to myself a lot, and I may seem unhappy sometimes... but I do appreciate all the work you do. I'm a lucky guy.",
-"vi": "Em/Anh có thể ít nói, đôi khi trông có vẻ không vui... nhưng em/anh biết ơn tất cả những gì anh/em làm. Em/Anh là thằng may mắn đấy.",
+"vi": "Em/Anh hay thu mình, đôi khi trông cứ ủ dột... nhưng em/anh luôn trân trọng mọi công sức của anh/em. Em/Anh đúng là gã may mắn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1199,8 +1199,8 @@
 },
 "8bbcaa32c8": {
 "src": "Is it just me, or does Abigail have an unhealthy interest in doom and gloom? Maybe I'm just too old to understand.",
-"vi": "Không biết là do cô nghĩ nhiều hay sao, chứ Abigail cứ mê mẩn mấy thứ u ám kỳ dị đến mức không ổn chút nào ấy. Chắc cô già rồi nên không hiểu nổi.",
-"status": "DA_DICH",
+"vi": "Chỉ có cô thấy vậy, hay đúng là Abigail hơi mê quá đà mấy thứ u ám rùng rợn nhỉ? Chắc cô già quá rồi nên không hiểu nổi nó nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1209,8 +1209,8 @@
 },
 "8bc0567721": {
 "src": "I hope Vincent’s not too lonely now that I’m gone… I kinda felt responsible for the little guy. But, life’s all about change… right? Kids need to learn that, eventually… Or else adulthood will destroy them.",
-"vi": "Hy vọng Vincent không thấy quá cô đơn từ khi em/anh dọn đi… Em/Anh luôn thấy mình có trách nhiệm với thằng bé. Nhưng cuộc sống vốn dĩ là sự đổi thay… đúng không? Trẻ con rồi cũng phải học cách chấp nhận điều đó… Nếu không tuổi trưởng thành sẽ nghiền nát chúng mất.",
-"status": "DA_DICH",
+"vi": "Mong là Vincent không thấy cô đơn quá từ hồi em/anh dọn đi... Em/Anh cứ thấy mình phải lo cho thằng bé. Cơ mà cuộc đời luôn đổi thay... đúng không? Trẻ con sớm muộn cũng phải tập quen thôi... không thì lúc lớn lên sẽ bị vùi dập mất.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1269,8 +1269,8 @@
 },
 "8bc9cac63b": {
 "src": "Maybe I should learn to play the ukelele. Abby on the congas and Sebastian on the steel drums... 'The Pelicans of Paradise'... What's the matter, you look worried.",
-"vi": "Hay là tớ tập chơi đàn ukulele nhỉ. Abby đánh trống conga còn Sebastian gõ trống thép... lấy tên là 'Bồ Nông Thiên Đường'... Sao thế, trông cậu lo lắng vậy.",
-"status": "DA_DICH",
+"vi": "Hay tớ học chơi ukulele nhỉ. Abby quất trống conga, Sebastian gõ trống thép... 'Bồ Nông Miền Thiên Đường'... Sao thế, trông cậu lo lắng vậy?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1289,8 +1289,8 @@
 },
 "8bccfe51a0": {
 "src": "On Tuesdays and Thursdays I work at Harvey's clinic. He says he likes having me around in case his medical equipment goes haywire! Being a farmer must be pretty easy, huh?",
-"vi": "Thứ Ba và Thứ Năm em làm việc ở Trạm Xá của Harvey. Anh ấy bảo thích có em ở đó phòng khi mấy thiết bị y tế dở chứng! Làm nông dân chắc cũng nhàn lắm nhỉ?",
-"status": "DA_DICH",
+"vi": "Thứ Ba và thứ Năm em làm ở trạm xá của bác sĩ Harvey. Anh ấy bảo thích có em ở đó phòng khi máy móc y tế dở chứng! Làm nông chắc nhàn lắm nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

@@ -41,8 +41,8 @@
 },
 "290a089227": {
 "src": "It gets pretty cold in my little cabin. I just snuggle up under a huge blanket, and I'm okay.",
-"vi": "Trong căn nhà gỗ nhỏ của em trời trở lạnh nhanh lắm. Em chỉ việc cuộn tròn trong một chiếc chăn thật dày là ổn ngay.",
-"status": "DA_DICH",
+"vi": "Căn nhà nhỏ của em bây giờ khá lạnh. Em cứ rúc vào một cái chăn to, thế là xong.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -71,7 +71,7 @@
 },
 "290d4a3b84": {
 "src": "It was our destiny to be together... I believe that with all my heart!",
-"vi": "Định mệnh của chúng ta là phải ở bên nhau... Em/Chị tin vào số phận ấy bằng cả trái tim mình!",
+"vi": "Ở bên nhau đúng là định mệnh của hai đứa mình... Em tin điều đó bằng cả trái tim!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -259,8 +259,8 @@
 },
 "293ae92a13": {
 "src": "TOP SECRET:⟦1/⟧Here's the recipe for my famous blueberry tart.⟦2/⟧Don't tell anyone! I'm giving it to you because we are such good friends. ⟦3/⟧ -Pierre",
-"vi": "TUYỆT MẬT:⟦1/⟧Đây là công thức món Bánh Tart Việt Quất trứ danh của chú.⟦2/⟧Đừng kể với ai nhé! Chú tặng cháu vì chúng ta là bạn thân đấy. ⟦3/⟧ -Pierre",
-"status": "DA_DICH",
+"vi": "TỐI MẬT:⟦1/⟧Đây là công thức bánh tart việt quất nổi tiếng của chú.⟦2/⟧Đừng nói với ai đấy! Chú đưa cho cháu vì tụi mình là bạn tốt của nhau mà. ⟦3/⟧ -Pierre",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -290,8 +290,8 @@
 },
 "2941aca411": {
 "src": "<Player>, ⟦1/⟧You're lucky I found you last night! You were unconscious, and someone was searching your pockets. I have no idea how much money they took... they ran away as soon as I approached. Be more careful!⟦2/⟧⟦3/⟧-Linus",
-"vi": "<Người chơi>, ⟦1/⟧May là đêm qua chú tìm thấy cháu! Cháu nằm bất tỉnh, còn có kẻ đang lục túi cháu. Chú không rõ họ đã lấy bao nhiêu tiền... vừa thấy chú lại gần là họ bỏ chạy ngay. Cẩn thận hơn nhé!⟦2/⟧⟦3/⟧-Linus",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], ⟦1/⟧Cháu may mắn là chú đã tìm thấy cháu tối qua đấy! Cháu bất tỉnh, và có ai đó đang lục túi cháu. Chú không biết họ lấy đi bao nhiêu tiền... họ bỏ chạy ngay khi chú đến gần. Cẩn thận hơn nhé!⟦2/⟧⟦3/⟧-Linus",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -351,7 +351,7 @@
 },
 "294779668b": {
 "src": "I hope Dad's doing okay... he can get depressed in winter, when there's less opportunity for field research.",
-"vi": "Em/Chị mong bố vẫn ổn... mùa đông ông hay buồn vì ít có cơ hội nghiên cứu thực địa.",
+"vi": "Em mong bố vẫn ổn... mùa đông bố hay buồn vì ít có cơ hội đi nghiên cứu thực địa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -443,7 +443,7 @@
 },
 "294e792599": {
 "src": "It's a special occasion, kid... I'm ordering something unique. Make it a double!",
-"vi": "Dịp đặc biệt mà, nhóc... cô sẽ gọi một món đặc biệt. Làm phần đôi luôn!",
+"vi": "Dịp hiếm có mà, nhóc... cô phải gọi món gì thật lạ miệng mới được. Cho hẳn phần đôi luôn!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -473,8 +473,8 @@
 },
 "29559dabce": {
 "src": "I have trouble sleeping, so please excuse me if I seem tired. I'm sure you can understand.",
-"vi": "Chú hay bị khó ngủ, nên mong cháu thông cảm nếu thấy chú có vẻ mệt mỏi. Chú chắc là cháu hiểu mà.",
-"status": "DA_DICH",
+"vi": "Chú bị khó ngủ, nên nếu chú có tỏ ra mệt mỏi thì cháu bỏ qua nhé. Chắc là cháu hiểu mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -585,8 +585,8 @@
 },
 "29746d0187": {
 "src": "Ah... Fall. The warm sun drifts low in the sky, casting long shadows over waving fields of gold. It's a beautiful time of year, don't you think?",
-"vi": "À... Mùa Thu. Vầng thái dương ấm áp trôi thấp trên bầu trời, trải những vệt bóng dài lên cánh đồng vàng rượi rập rờn trong gió. Quả là một mùa tuyệt đẹp trong năm, anh/em thấy đúng không?",
-"status": "DA_DICH",
+"vi": "A... Mùa thu. Vầng dương ấm áp trôi thấp trên trời, đổ bóng dài trên những cánh đồng vàng rực sóng sánh. Đẹp nhất năm rồi, anh/em có thấy không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -655,8 +655,8 @@
 },
 "297b18dce4": {
 "src": "⟦1/⟧... It's hard to get fresh food in the winter. I bet your farm is pretty well stocked with food, huh?",
-"vi": "⟦1/⟧... Mùa đông kiếm đồ ăn tươi khó quá. Em cá là nông trại của anh/chị dự trữ nhiều lương thực lắm nhỉ?",
-"status": "DA_DICH",
+"vi": "⟦1/⟧... Mùa đông khó kiếm đồ tươi quá. Em cá nông trại anh/chị dự trữ sẵn nhiều đồ ăn lắm nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -968,8 +968,8 @@
 },
 "29aa2ed9b5": {
 "src": "Smell that clean air? It's lovely, isn't it? I just fear that the Joja Co.'s of the world will take this away from us",
-"vi": "Ngửi thấy bầu không khí trong lành này không? Dễ chịu quá phải không? Chị chỉ sợ những tập đoàn kiểu Joja trên thế giới này sẽ cướp mất nó khỏi tay chúng ta.",
-"status": "DA_DICH",
+"vi": "Anh/Chị có ngửi thấy bầu không khí trong lành này không? Dễ chịu ghê nhỉ? Em chỉ sợ mấy tập đoàn kiểu Joja sẽ cướp mất điều này khỏi tay chúng ta thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1120,7 +1120,7 @@
 },
 "29c371ca10": {
 "src": "You know, I should probably start exercising more... this youthful metabolism won't last forever.",
-"vi": "Anh/Chị biết không, chắc em nên tập thể dục nhiều hơn... cái trạng thái trẻ trung này đâu giữ được mãi.",
+"vi": "Anh/Chị biết không, chắc em nên chăm tập thể dục hơn... chứ sức trẻ này đâu giữ được mãi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1302,7 +1302,7 @@
 },
 "29ebc0e48c": {
 "src": "I just saw a songbird flying due west. In Stardew Valley that's a very good omen.",
-"vi": "Em/Chị vừa thấy một con chim hót bay thẳng về hướng tây. Ở Thung lũng Stardew thì đó là điềm lành đấy.",
+"vi": "Em vừa thấy một chú chim hót bay thẳng về hướng tây. Ở Thung lũng Stardew thì đó là điềm lành lắm đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1362,7 +1362,7 @@
 },
 "29f7d02721": {
 "src": "The view is breathtaking! Deep blue as far as the eye can see...",
-"vi": "Khung cảnh thật ngoạn mục! Biển xanh xa và sâu ngoài tầm mắt của ta...",
+"vi": "Khung cảnh thật ngoạn mục! Biển xanh thẳm trải dài tít tắp đến tận chân trời...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1382,7 +1382,7 @@
 },
 "29f999ad1c": {
 "src": "Another failed marriage? Well, it happens. Guess I'll be seeing you at the Saloon more often...",
-"vi": "Lại một cuộc hôn nhân đổ vỡ nữa à? Chà, chuyện đó cũng hay xảy ra thôi. Chắc chú sẽ gặp cháu ở Saloon thường xuyên hơn đấy...",
+"vi": "Lại một cuộc hôn nhân đổ vỡ nữa à? Chà, đời mà, chuyện đó cũng hay xảy ra thôi. Chắc sắp tới chú sẽ gặp cháu ở quán rượu thường xuyên hơn đấy...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

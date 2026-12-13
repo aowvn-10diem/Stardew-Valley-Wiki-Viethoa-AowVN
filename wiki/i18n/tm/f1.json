@@ -71,8 +71,8 @@
 },
 "f10b62c2d4": {
 "src": "I shouldn't complain so much about chores...some people in the world are really struggling, and here I am complaining about doing dishes...",
-"vi": "Em không nên than phiền về việc nhà nhiều thế... ngoài kia còn bao nhiêu người đang thực sự chật vật, vậy mà em lại ngồi than chuyện rửa bát...",
-"status": "DA_DICH",
+"vi": "Em không nên than vãn chuyện việc nhà nhiều thế... ngoài kia bao người còn khổ, vậy mà em ngồi đây kêu ca chuyện rửa bát...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -213,8 +213,8 @@
 },
 "f125922427": {
 "src": "If you smell something good, it's the coconut oil I rubbed all over my skin. I'm going 'all in' with the desert feeling!",
-"vi": "Nếu anh/chị ngửi thấy mùi gì thơm thơm thì là dầu dừa em thoa khắp người đấy. Em đang 'chơi tới bến' với phong cách sa mạc luôn!",
-"status": "DA_DICH",
+"vi": "Nếu anh/chị ngửi thấy mùi gì đó thơm thơm, đó là dầu dừa em thoa khắp người đó. Em đang tận hưởng hết mình không khí sa mạc!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -263,8 +263,8 @@
 },
 "f132c19368": {
 "src": "Hello there,⟦1/⟧Just got back from a fishing trip. You should come down to the beach some time.⟦2/⟧I've got something for ya.⟦3/⟧-Willy",
-"vi": "Chào cháu,⟦1/⟧Chú vừa đi đánh cá về. Lúc nào rảnh ghé xuống bãi biển nhé.⟦2/⟧Chú có thứ này muốn tặng cháu.⟦3/⟧-Willy",
-"status": "DA_DICH",
+"vi": "Chào cháu,⟦1/⟧Lão vừa đi câu cá về. Bữa nào cháu nên ghé xuống bãi biển chơi.⟦2/⟧Lão có thứ này cho cháu đây.⟦3/⟧-Willy",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -283,8 +283,8 @@
 },
 "f1388de7a0": {
 "src": "You're giving this... to me? I don't think I deserve it, but... thank you.",
-"vi": "Cậu tặng thứ này... cho tôi sao? Tôi không nghĩ mình xứng đáng nhận nó, nhưng... cảm ơn cậu.",
-"status": "DA_DICH",
+"vi": "Cậu tặng cái này... cho tôi sao? Tôi không nghĩ mình xứng đáng, nhưng... cảm ơn cậu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -464,8 +464,8 @@
 },
 "f1492e6140": {
 "src": "I'm trying my best...",
-"vi": "Anh/Em đang cố hết sức đây...",
-"status": "DA_DICH",
+"vi": "Tôi đang cố gắng hết sức...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -484,7 +484,7 @@
 },
 "f15226cdb7": {
 "src": "Could you check his lungs? He's been wheezing lately.",
-"vi": "Cậu kiểm tra phổi ông ấy được không? Gần đây ông ấy cứ khò khè.",
+"vi": "Cậu kiểm tra phổi cho ông nhà bà được không? Dạo này ông ấy cứ thở khò khè mãi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -674,8 +674,8 @@
 },
 "f1739a7535": {
 "src": "\"Oh... with me? Yes, of course!⟦1/⟧...Will you take the lead, though? I'm nervous...",
-"vi": "\"Ồ... nhảy với em ạ? Vâng, tất nhiên rồi!⟦1/⟧...Nhưng anh/chị dẫn bước nhé? Em hồi hộp lắm...",
-"status": "DA_DICH",
+"vi": "Ồ... nhảy với mình sao? Có chứ, tất nhiên rồi!⟦1/⟧...Nhưng bạn dẫn nhịp nhé? Mình hơi hồi hộp...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -734,8 +734,8 @@
 },
 "f17ddd3117": {
 "src": "Land of Green and Gold (Leah's Theme)",
-"vi": "",
-"status": "GIU_NGUYEN",
+"vi": "Miền Đất Xanh Và Vàng (Nhạc Chủ Đề Của Leah)",
+"status": "DA_DICH",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -804,8 +804,8 @@
 },
 "f189bb9003": {
 "src": "Hey [Player], did you get a taste of my carp roe pie? ...What? It is the 'egg' festival, isn't it?",
-"vi": "Này [Player], cháu đã nếm thử món bánh trứng cá chép của chú chưa? ...Sao cơ? Đây là lễ hội \"trứng\" còn gì?",
-"status": "DA_DICH",
+"vi": "Này [Tên người chơi], cháu đã ăn thử món trứng cá chép của chú chưa? ...Cái gì? Chẳng phải nó là lễ hội 'trứng' sao?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -914,8 +914,8 @@
 },
 "f19c2bf4d1": {
 "src": "Ohh... It's so cold. When you're young the cold doesn't bite as hard.",
-"vi": "Ôi trời... Lạnh quá đi mất. Lúc còn trẻ cái lạnh đâu có cắt da cắt thịt đến thế này.",
-"status": "DA_DICH",
+"vi": "Ôii... Lạnh quá. Khi ta còn trẻ thì cái lạnh không cắt da cắt thịt thế này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -976,7 +976,7 @@
 },
 "f1a361e0e3": {
 "src": "You don't have any rewards available right now. Keep catching more squid!",
-"vi": "Bạn không có phần thưởng nào sẵn có lúc này. Hãy tiếp tục bắt thêm mực!",
+"vi": "Lúc này chưa có phần thưởng nào sẵn sàng. Cứ câu thêm mực nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -1208,8 +1208,8 @@
 },
 "f1c89bfb5b": {
 "src": "Be glad you're a farmer, [Player]. It's nicer to work outdoors than by a hot furnace all day. I'm only a blacksmith because my father pushed me into it.",
-"vi": "Cậu nên thấy mừng vì mình làm nông dân đấy, [Player]. Làm việc ngoài trời vẫn thích hơn là đứng cạnh cái lò nung nóng rực cả ngày. Tôi làm thợ rèn chẳng qua là bị bố ép theo nghề thôi.",
-"status": "DA_DICH",
+"vi": "Cậu nên mừng vì làm nông dân đấy, [Tên người chơi]. Làm ngoài trời sướng hơn đứng cạnh cái lò rực lửa cả ngày nhiều. Tôi làm thợ rèn cũng chỉ vì bị cha ép thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1321,8 +1321,8 @@
 },
 "f1d6d8d38b": {
 "src": "There's forests, beaches, and mountains.",
-"vi": "Có rừng cây, bãi biển và những ngọn núi.",
-"status": "DA_DICH",
+"vi": "Có rừng, biển và núi",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1453,8 +1453,8 @@
 },
 "f1f11991b6": {
 "src": "You can't grow any crops during winter... so I have no seeds to offer you. It's really going to cut into our profits.",
-"vi": "Mùa đông không trồng trọt được gì cả... nên chú chẳng có hạt giống nào bán cho cháu. Điều này thực sự làm giảm mạnh lợi nhuận của nhà chú.",
-"status": "DA_DICH",
+"vi": "Mùa đông chẳng trồng được cây gì... nên chú chẳng có hạt giống nào để bán cho cháu cả. Lợi nhuận sẽ giảm mạnh đây.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1534,7 +1534,7 @@
 },
 "f1f8ebceb8": {
 "src": "When I was younger I'd run out to the railroad whenever I heard a train coming. Whatever happened to those days...?",
-"vi": "Hồi nhỏ mỗi lần nghe tiếng tàu đến là tớ lại chạy ù ra đường ray. Những ngày đó đâu hết rồi nhỉ...?",
+"vi": "Hồi nhỏ cứ nghe tiếng tàu sắp tới là tớ lại chạy ù ra đường ray. Những ngày ấy đâu mất rồi nhỉ...?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1574,7 +1574,7 @@
 },
 "f1fc26f1f1": {
 "src": "I guess we must really live in the middle of nowhere.",
-"vi": "Có lẽ chúng ta thực sự đang sống ở nơi xa xôi hẻo lánh thật rồi.",
+"vi": "Chắc chỗ tụi mình ở đúng kiểu khỉ ho cò gáy thật rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

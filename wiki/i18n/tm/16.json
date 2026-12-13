@@ -51,7 +51,7 @@
 },
 "1609b0a130": {
 "src": "I was just admiring the mermaid's pendant you gave me... I'll proudly wear this to my grave.",
-"vi": "Em/Chị đang ngắm mặt dây chuyền nàng tiên cá anh/em tặng... ánh bạc lấp lánh như thể mang theo cả biển sâu huyền bí. Em/Chị sẽ tự hào đeo nó bên tim mình đến tận lúc nhắm mắt luôn.",
+"vi": "Em đang ngắm mặt dây chuyền nàng tiên cá anh/chị tặng... Em sẽ tự hào đeo nó tới tận lúc xuống mồ luôn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -203,8 +203,8 @@
 },
 "162e5b0b56": {
 "src": "Dear <player>,⟦1/⟧⟦2/⟧Thank you for purchasing a coop upgrade! In addition to doubling the capacity of your coop, I've taken the liberty of installing an incubator. ⟦3/⟧To use the incubator, simply place an egg inside. If you have space left in your coop, the egg will hatch in several days!⟦4/⟧⟦5/⟧As always, thanks for your business.⟦6/⟧-Robin",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧⟦2/⟧Cảm ơn cháu đã mua gói nâng cấp Chuồng Gà! Ngoài việc tăng gấp đôi sức chứa chuồng gà, cô còn lắp thêm sẵn một máy ấp trứng cho cháu. ⟦3/⟧Để dùng máy ấp, chỉ cần đặt một quả trứng vào trong. Nếu chuồng gà vẫn còn chỗ trống, trứng sẽ nở sau vài ngày!⟦4/⟧⟦5/⟧Như mọi khi, cảm ơn cháu đã ủng hộ.⟦6/⟧-Robin",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧⟦2/⟧Cảm ơn cháu đã nâng cấp chuồng gà! Ngoài việc tăng gấp đôi sức chứa chuồng, cô còn tự ý lắp thêm cho cháu một máy ấp trứng. ⟦3/⟧Để dùng máy ấp trứng, cháu chỉ cần đặt một quả trứng vào trong. Nếu chuồng còn chỗ trống, trứng sẽ nở sau vài ngày!⟦4/⟧⟦5/⟧Như thường lệ, cảm ơn cháu đã ủng hộ cô.⟦6/⟧-Robin",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -243,8 +243,8 @@
 },
 "1637be1bbd": {
 "src": "I went to the beach last night, after dark... Sometimes you can see strange lights bobbing over the sea. Or maybe that was just a dream I had... It doesn't feel real anymore.",
-"vi": "Đêm qua trời tối rồi em có ra bãi biển... Đôi khi có thể thấy những đốm sáng kỳ lạ nhấp nhô trên mặt biển. Hoặc có lẽ đó chỉ là giấc mơ của em thôi... Giờ nhớ lại cứ thấy không có thật nữa.",
-"status": "DA_DICH",
+"vi": "Tối qua trời tối mịt em có ra biển... Đôi khi nhìn ra mặt biển thấy mấy đốm sáng lạ bập bềnh đấy. Hay chỉ là em nằm mơ nhỉ... Giờ nghĩ lại cứ thấy chẳng thật chút nào.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -365,8 +365,8 @@
 },
 "1647f29c33": {
 "src": "Greetings from Calico Desert!⟦1/⟧Come visit me soon, I'm really bored out here :(. I've included a gift from the desert. You can come and thank me in person! ⟦2/⟧ -Sandy",
-"vi": "Lời chào từ Sa mạc Calico!⟦1/⟧Nhớ sớm sang thăm chị nhé, ở ngoài này chị chán lắm luôn :(. Chị có gửi kèm một món quà từ sa mạc. Em có thể sang cảm ơn chị trực tiếp đấy! ⟦2/⟧ -Sandy",
-"status": "DA_DICH",
+"vi": "Lời chào từ Sa mạc Calico!⟦1/⟧Ghé thăm chị sớm nhé, ở đây chị buồn muốn chết :(. Chị gửi kèm một món quà từ sa mạc. Em có thể ghé qua cảm ơn chị trực tiếp cũng được! ⟦2/⟧ -Sandy",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -603,8 +603,8 @@
 },
 "1679f24e4a": {
 "src": "\"The decision is your own. Just know that I'm here for you.\"",
-"vi": "\"Quyết định là ở anh. Chỉ cần biết rằng em luôn ở đây vì anh.\"",
-"status": "DA_DICH",
+"vi": "Quyết định là của bạn. Chỉ cần biết rằng tôi luôn ở đây vì bạn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -704,7 +704,7 @@
 },
 "16897eb14b": {
 "src": "I'm so happy you moved here, and that you two get along so well!",
-"vi": "Bác rất vui vì cháu đã chuyển đến đây, và hai đứa hòa hợp với nhau đến vậy!",
+"vi": "Bác mừng quá khi cháu chuyển về đây, lại còn hợp tính với nó nữa!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -714,8 +714,8 @@
 },
 "168a7eb26f": {
 "src": "Another year is almost over. It goes by so fast, doesn't it?",
-"vi": "Lại sắp hết một năm nữa rồi. Thời gian trôi nhanh quá, anh/chị nhỉ?",
-"status": "DA_DICH",
+"vi": "Lại một năm nữa sắp qua. Thời gian trôi nhanh quá nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -867,7 +867,7 @@
 },
 "16a5a59d58": {
 "src": "What do you want? You sound like my step-dad. Go away.",
-"vi": "Anh/Em muốn gì? Nghe như cha dượng của em/anh ấy. Đi đi.",
+"vi": "Anh/Em muốn gì? Nói năng y như bố dượng em/anh ấy. Đi chỗ khác đi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1092,7 +1092,7 @@
 },
 "16d58d173c": {
 "src": "Mmmm... Why are tropical fruits so good?",
-"vi": "Mmmm... Sao trái cây nhiệt đới lại ngon thế nhỉ?",
+"vi": "Ưmmm... Sao trái cây nhiệt đới lại ngon thế nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1174,7 +1174,7 @@
 },
 "16e41c1b14": {
 "src": "Penny's the only one I've got, so you best treat her kindly.",
-"vi": "Penny là thứ duy nhất cô còn lại, nên tốt nhất là cháu hãy đối xử tốt với nó.",
+"vi": "Penny là người duy nhất cô có trên đời này, nên cháu liệu mà đối xử tử tế với nó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -1184,8 +1184,8 @@
 },
 "16e598e108": {
 "src": "Hungry? Thirsty? I've got just the thing!",
-"vi": "Đói bụng à? Khát nước à? Chú có đúng thứ cháu cần đây!",
-"status": "DA_DICH",
+"vi": "Đói? Khát? Chú có đúng thứ cháu cần đây.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [

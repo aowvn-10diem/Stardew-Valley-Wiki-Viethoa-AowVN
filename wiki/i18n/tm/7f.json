@@ -186,8 +186,8 @@
 },
 "7f23ba9a9e": {
 "src": "I've been daydreaming a lot lately... Oh! You want to know what it's about? Well... ...It's a secret.",
-"vi": "Dạo gần đây em hay mơ mộng vẩn vơ lắm... Ồ! Anh/chị muốn biết em mơ về gì à? À thì... ...Bí mật nhé.",
-"status": "DA_DICH",
+"vi": "Dạo này em hay mơ mộng quá... Hả! Anh/Chị muốn biết là về cái gì á? Ừm... ...Đó là một bí mật.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -307,8 +307,8 @@
 },
 "7f3eb01258": {
 "src": "\"Fun... Pelican Town seems really boring in comparison.\"",
-"vi": "\"Vui lắm... Thị trấn Pelican so với đây đúng là chán ngắt.\"",
-"status": "DA_DICH",
+"vi": "Vui đấy... Pelican Town có vẻ chán hơn nhiều so với chỗ này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -317,8 +317,8 @@
 },
 "7f3fdb9a0b": {
 "src": "Aren't you hot in that outfit? C'mon, man... It's the beach!",
-"vi": "Mặc bộ đó anh không thấy nóng à? Thôi nào ông bạn... Đang ở bãi biển đấy!",
-"status": "DA_DICH",
+"vi": "Mặc kín thế cậu không thấy nóng à? Thôi nào ông bạn... Ra biển rồi đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -430,7 +430,7 @@
 },
 "7f5541eb3e": {
 "src": "The Mines",
-"vi": "Hầm mỏ",
+"vi": "Hầm Mỏ",
 "status": "DA_DICH",
 "kind": "param:infobox monster.location",
 "n": 18,
@@ -839,8 +839,8 @@
 },
 "7faa0a1dfd": {
 "src": "Oh, [Player]! I was hoping you'd show up. It's always a pleasure to see you.",
-"vi": "Ồ, [Người chơi]! Anh vẫn mong em sẽ ghé qua. Gặp em lúc nào cũng là niềm vinh hạnh đối với anh.",
-"status": "DA_DICH",
+"vi": "Ồ, [Tên người chơi]! Anh vẫn đang mong em ghé qua đây. Lúc nào được gặp em cũng thật vui lòng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -941,7 +941,7 @@
 },
 "7fb6d20cf0": {
 "src": "Heard you caught some kind of rare fish?",
-"vi": "Nghe nói anh/chị bắt được loại cá hiếm nào đó hả?",
+"vi": "Nghe đồn cậu vừa câu được con cá hiếm nào đó hả?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -993,7 +993,7 @@
 },
 "7fbde672df": {
 "src": "I can't believe I'm a \"mom\"... life is weird.",
-"vi": "Em/Chị vẫn chưa tin nổi mình đã làm \"mẹ\"... đời kỳ lạ thật.",
+"vi": "Em vẫn chưa tin nổi mình đã làm \"mẹ\"... đời kỳ lạ thật.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1223,8 +1223,8 @@
 },
 "7ff021b483": {
 "src": "Hmmph... It's irritating to have to meet all these new people, huh? Name's George, by the way. Now buzz off... Hmmph.",
-"vi": "Hừm... Phiền phức ghê khi cứ phải làm quen với bao nhiêu người mới thế này, hả? Nhân tiện, tên ta là George. Giờ thì biến đi cho khuất mắt... Hừm.",
-"status": "DA_DICH",
+"vi": "Hừm... Cứ phải gặp mặt hết đám người mới tới này thật bực mình. Nhân tiện, ta tên George. Giờ thì biến đi... Hừm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

@@ -11,8 +11,8 @@
 },
 "1e03196fa4": {
 "src": "...I found you unconscious in the mines. You're lucky I happened to pass by! Be a little more careful next time, okay?",
-"vi": "...Chú thấy cháu nằm bất tỉnh dưới hầm mỏ. May cho cháu là chú tình cờ đi ngang qua đấy! Lần sau cẩn thận hơn một chút nhé, được không?",
-"status": "DA_DICH",
+"vi": "...Ông tìm thấy cháu nằm bất tỉnh trong mỏ. Cháu may mắn khi ông tình cờ đi qua đấy! Lần sau nhớ cẩn thận hơn một chút, được chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -41,8 +41,8 @@
 },
 "1e07211650": {
 "src": "Today I'm baking cookies. They're shaped like little pumpkins. Maybe I'll tell you my recipe one of these days.",
-"vi": "Hôm nay bà đang nướng bánh quy. Bánh nặn hình những quả bí ngô nhỏ xíu đấy. Biết đâu một ngày nào đó bà sẽ chỉ cho cháu công thức của bà.",
-"status": "DA_DICH",
+"vi": "Hôm nay bà định nướng bánh quy hình mấy quả bí ngô bé xíu. Hôm nào rảnh bà sẽ truyền lại công thức cho cháu nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -291,7 +291,7 @@
 },
 "1e318b37aa": {
 "src": "Hmm... I wonder, if I put this under my pillow, will it hatch? Hehe... only one way to find out.",
-"vi": "Hmm... Tớ tự hỏi, nếu để nó dưới gối thì có nở không nhỉ? Hề hề... chỉ có một cách để biết thôi.",
+"vi": "Hừm... Chẳng biết nhét dưới gối nó có nở không nhỉ? Hề... thử mới biết được.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -301,7 +301,7 @@
 },
 "1e32dd8084": {
 "src": "Are you excited for tomorrow's festival? I guess it'll be good to load up on the free eggs.",
-"vi": "Anh/Em có háo hức cho lễ hội ngày mai không? Được hốt chỗ trứng miễn phí chắc cũng vui.",
+"vi": "Anh/Em có háo hức lễ hội ngày mai không? Tới đó hốt mớ trứng miễn phí chắc cũng vui phết.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -455,8 +455,8 @@
 },
 "1e5007db12": {
 "src": "That should be very easy for you",
-"vi": "Chuyện đó chắc dễ ợt với em thôi",
-"status": "DA_DICH",
+"vi": "Với em thì chuyện đó dễ thôi mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -495,8 +495,8 @@
 },
 "1e58045fa6": {
 "src": "Hey [player]. Having a good time? The slingshot tent is pretty fun, and if you get good at it, you can really rack up the star tokens.",
-"vi": "Này [người chơi]. Cậu chơi vui chứ? Gian hàng bắn ná vui phết đấy, cậu mà bắn quen tay là gom được cả đống xu sao luôn.",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Đi chơi vui chứ? Trò bắn ná khá vui, và nếu cậu giỏi trò đó thì có thể kiếm được kha khá thẻ sao đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -577,8 +577,8 @@
 },
 "1e61d0ca8b": {
 "src": "Nothing. We just cease to exist.",
-"vi": "Chẳng có gì cả. Chúng ta chỉ ngừng tồn tại thôi.",
-"status": "DA_DICH",
+"vi": "Chẳng gì cả. Tan biến là hết.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -667,7 +667,7 @@
 },
 "1e6ea8479d": {
 "src": "I'm taking a night off from the saloon for Jas' sake...",
-"vi": "Anh đang bỏ không tới quán rượu một hôm vì Jas...",
+"vi": "Tối nay tớ nghỉ ra quán rượu một hôm vì Jas...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -717,8 +717,8 @@
 },
 "1e773d1a07": {
 "src": "Uncle Linus says I should 'cook' my fish before eating it... I'm having a hard time getting used to it... so dry...",
-"vi": "Chú Linus bảo em nên \"nấu chín\" cá trước khi ăn... Em thấy khó mà quen nổi... khô quá trời...",
-"status": "DA_DICH",
+"vi": "Bác Linus nói rằng em nên 'nướng' con cá trước khi ăn nó... Em không quen ăn món này lắm... khô quá...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -829,8 +829,8 @@
 },
 "1e85a41185": {
 "src": "\"A cold, dark abyss.\"",
-"vi": "\"Một vực thẳm tối tăm, lạnh lẽo.\"",
-"status": "DA_DICH",
+"vi": "Một vực thẳm lạnh lẽo, tối tăm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1174,8 +1174,8 @@
 },
 "1ec116f18a": {
 "src": "Good morning! I was wondering when you'd finally roll out of bed! It's okay, [Player]... you deserve a good night of rest.",
-"vi": "Chào buổi sáng! Em/Chị cứ tự hỏi bao giờ anh/em mới chịu lăn ra khỏi giường đây! Không sao đâu, [Người chơi]... anh/em xứng đáng có một giấc ngủ thật ngon mà.",
-"status": "DA_DICH",
+"vi": "Chào buổi sáng! Em cứ tự hỏi bao giờ anh/chị mới chịu lăn ra khỏi giường! Không sao đâu, [Tên người chơi]... Anh/Chị xứng đáng có một giấc ngủ thật ngon mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1284,7 +1284,7 @@
 },
 "1ed6245e98": {
 "src": "I got up early and made coffee. I find that a cup of this exquisite brew makes the early morning a lot more pleasant.",
-"vi": "Em/Anh đã dậy sớm pha cà phê. Em/Anh thấy một tách cà phê tinh túy thế này khiến buổi sáng sớm trở nên dễ chịu hơn nhiều.",
+"vi": "Em/Anh dậy sớm pha cà phê rồi đây. Em/Anh thấy nhấp một ngụm thức uống hảo hạng này làm buổi sớm thêm phần thi vị.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1334,8 +1334,8 @@
 },
 "1ede712ee4": {
 "src": "I came here because I liked the small-town atmosphere, and the potential for a holistic approach to patient care. I've grown to really love it.",
-"vi": "Anh chuyển đến đây vì thích bầu không khí của thị trấn nhỏ, và cơ hội được chăm sóc bệnh nhân một cách toàn diện. Càng ở đây anh lại càng thêm yêu nơi này.",
-"status": "DA_DICH",
+"vi": "Anh đến đây vì thích không khí thị trấn nhỏ, và vì có thể chăm sóc bệnh nhân chu đáo hơn. Rồi anh yêu nơi này lúc nào không hay.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1517,7 +1517,7 @@
 },
 "1ef8b3a815": {
 "src": "You know... I used to live in the city and I have to admit, this place is much nicer in the summer.",
-"vi": "Cậu biết không... tớ từng sống ở thành phố và tớ phải thừa nhận, nơi này tuyệt hơn nhiều vào mùa hè.",
+"vi": "Cậu biết không... từng sống ở phố rồi mới thấy, mùa hè ở đây dễ chịu hơn hẳn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

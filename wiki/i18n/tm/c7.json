@@ -116,8 +116,8 @@
 },
 "c711a5a8fd": {
 "src": "I bet there's some cool stuff deeper on the island. Willy said we have to stay here, though... some kind of liability issues or something.",
-"vi": "Tớ cá là đi sâu vào trong đảo có khối thứ hay ho đấy. Nhưng chú Willy bảo tụi mình phải ở yên đây... nghe đâu vướng chuyện trách nhiệm pháp lý gì đó.",
-"status": "DA_DICH",
+"vi": "Tớ cá sâu trong đảo còn nhiều thứ hay ho. Mà chú Willy dặn là phải ở yên đây... kiểu trách nhiệm pháp lý gì đó.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -227,8 +227,8 @@
 },
 "c7236d630a": {
 "src": "I'm glad to have a job at the clinic...I feel like I'm helping people in town.",
-"vi": "Em rất vui vì có công việc ở trạm xá... Em cảm thấy mình đang giúp ích cho mọi người trong thị trấn.",
-"status": "DA_DICH",
+"vi": "Em mừng vì có việc ở trạm xá... cảm giác như mình đang giúp được bà con trong thị trấn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -411,8 +411,8 @@
 },
 "c740a5814e": {
 "src": "Oh, (Name)... you're spoiling me! I love it!",
-"vi": "Ôi, (Name)... cháu chiều cô quá đi mất! Cô thích lắm!",
-"status": "DA_DICH",
+"vi": "Ôi, [Tên người chơi]... cháu làm cô thấy được cưng chiều quá! Cô thích lắm!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -869,8 +869,8 @@
 },
 "c794259ea3": {
 "src": "Dear <player>,⟦1/⟧You're such a good neighbor I thought I'd send over some animal feed to make your job easier. Keep it up! ⟦2/⟧ -Marnie",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Cháu là người hàng xóm tốt bụng quá nên bác nghĩ gửi sang ít thức ăn gia súc để việc của cháu đỡ vất vả hơn. Cố gắng lên nhé! ⟦2/⟧ -Marnie",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Cháu là một người hàng xóm tốt quá nên bác gửi cho cháu ít thức ăn chăn nuôi để công việc đỡ vất vả hơn. Cố lên nhé! ⟦2/⟧ -Marnie",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1311,8 +1311,8 @@
 },
 "c7d339afc3": {
 "src": "Aren't you hot in that outfit? You gotta get some ocean breeze goin'!",
-"vi": "Mặc bộ đó em không thấy nóng à? Phải để gió biển thổi mát một chút chứ!",
-"status": "DA_DICH",
+"vi": "Mặc kín thế cậu không thấy nóng à? Ra biển là phải để gió thổi mát rượi chứ!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1513,7 +1513,7 @@
 },
 "c7f2648561": {
 "src": "Oh man... I've been pushing off my homework all weekend. Looks like I'll be pulling another all-nighter...",
-"vi": "Ôi trời... Em nấn ná mãi chưa làm bài tập suốt cả tuần. Kiểu này lại thức trắng đêm nữa rồi...",
+"vi": "Ôi trời... Em cứ lần lữa chưa chịu làm bài tập suốt cả cuối tuần. Kiểu này lại thức trắng đêm nữa rồi...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1573,8 +1573,8 @@
 },
 "c7fd339409": {
 "src": "Starting tomorrow, a traveling merchant fleet will dock at Pelican Town for the yearly night market.",
-"vi": "Bắt đầu từ ngày mai, một đoàn thuyền thương buôn du hành sẽ cập bến Thị trấn Pelican cho dịp Chợ Đêm thường niên.",
-"status": "DA_DICH",
+"vi": "Bắt đầu từ ngày mai, một đoàn thương thuyền lưu động sẽ cập bến Thị trấn Pelican cho Chợ Đêm thường niên.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [

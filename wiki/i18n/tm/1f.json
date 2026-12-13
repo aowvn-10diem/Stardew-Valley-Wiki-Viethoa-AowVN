@@ -191,8 +191,8 @@
 },
 "1f21252fdc": {
 "src": "It's very relaxing.",
-"vi": "Ở đây thư giãn thật đấy ạ.",
-"status": "DA_DICH",
+"vi": "Thư giãn thật đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -567,8 +567,8 @@
 },
 "1f570d5f4c": {
 "src": "I’m afraid to say I’m quite puzzled on this one.",
-"vi": "Anh e là mình cũng hoàn toàn bó tay với vụ này.",
-"status": "DA_DICH",
+"vi": "Anh e rằng mình khá bối rối về vấn đề này...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -649,8 +649,8 @@
 },
 "1f641e790d": {
 "src": "Oh... tomorrow's the flower dance, isn't it? I thought I could get out of that now that we're married. Whatever. I guess it’s funny in a weird way.",
-"vi": "Ồ... ngày mai là Vũ hội Hoa rồi nhỉ? Em/Anh cứ tưởng cưới nhau rồi thì trốn được vụ đó chứ. Sao cũng được. Nghĩ lại thấy cũng hài hài.",
-"status": "DA_DICH",
+"vi": "Ồ... mai là Vũ Hội Hoa nhỉ? Em/Anh tưởng cưới rồi thì khỏi phải đi chứ. Thôi kệ. Nghĩ lại thì nó cũng buồn cười theo cách riêng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -749,8 +749,8 @@
 },
 "1f81866d40": {
 "src": "Is it just me or did it suddenly get really hot? I guess it's just me.",
-"vi": "Có phải chỉ mình em thấy tự dưng nóng hẳn lên không nhỉ? Chắc chỉ có mỗi em thôi.",
-"status": "DA_DICH",
+"vi": "Hay do em tưởng tượng chứ sao trời bỗng oi bức thế nhỉ? Chắc tại mỗi mình em thấy nóng thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -759,8 +759,8 @@
 },
 "1f81f680b1": {
 "src": "Maybe I drank too much coffee... I don't feel very tired. I'm still trying to adjust to the farm schedule. I used to stay up until 5 am and sleep in until 2pm, sometimes.",
-"vi": "Chắc em/anh uống nhiều cà phê quá rồi... chẳng thấy buồn ngủ gì cả. Em/Anh vẫn đang tập làm quen với giờ giấc nông trại. Hồi trước có khi em/anh thức tới 5 giờ sáng rồi ngủ đến tận 2 giờ chiều.",
-"status": "DA_DICH",
+"vi": "Chắc em/anh lỡ uống hơi nhiều cà phê... tỉnh như sáo luôn. Em/Anh vẫn đang tập quen với nếp sinh hoạt nông trại. Hồi trước có bữa thức đến 5 giờ sáng rồi ngủ tít tận 2 giờ chiều.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -789,8 +789,8 @@
 },
 "1f87c9018b": {
 "src": "Ah, yes. I have seen many things about your future, young [Player]. If I were to tell you, there could be grave consequences.",
-"vi": "À, phải rồi. Ta đã nhìn thấy rất nhiều điều về tương lai của cháu, [Player] trẻ tuổi. Nếu ta tiết lộ cho cháu, hậu quả khôn lường có thể sẽ xảy ra.",
-"status": "DA_DICH",
+"vi": "À, phải rồi. Ta đã nhìn thấy nhiều điềm báo về tương lai của cháu, [Tên người chơi] trẻ tuổi. Nếu ta tiết lộ cho cháu, hậu quả e sẽ khôn lường.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -909,8 +909,8 @@
 },
 "1f9c45147d": {
 "src": "Mmm, I bet the trees around here would make for an interesting medium to work with. Though Willy probably wouldn't be happy with me if I dragged a bunch of logs onto his ship!",
-"vi": "Ưm, em cá là cây cối quanh đây sẽ là chất liệu sáng tác thú vị lắm đây. Cơ mà chắc chú Willy sẽ chẳng vui vẻ gì nếu em vác cả đống khúc gỗ lên tàu của chú ấy đâu!",
-"status": "DA_DICH",
+"vi": "Ừm, em cá là gỗ của những cây quanh đây sẽ là chất liệu điêu khắc thú vị đấy. Nhưng chắc chú Willy chẳng vui đâu nếu em kéo cả đống gỗ lên thuyền của chú ấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -969,8 +969,8 @@
 },
 "1fa6a3b1c2": {
 "src": "Hey, I guess we're brother and sister now!",
-"vi": "Này, chắc giờ chúng ta thành anh em trong nhà rồi nhỉ!",
-"status": "DA_DICH",
+"vi": "Thế là từ nay tụi mình thành anh em một nhà rồi nhỉ!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1220,7 +1220,7 @@
 },
 "1fdc009cd3": {
 "src": "Oh, I already fed the kids their organic quinoa puffs with goat milk. You just focus on the farm!",
-"vi": "Ồ, em/chị đã cho bọn trẻ ăn hạt diêm mạch phồng hữu cơ cùng với sữa dê rồi. Anh/Em cứ tập trung vào việc ở nông trại đi!",
+"vi": "Ồ, em đã cho bọn trẻ ăn hạt diêm mạch phồng hữu cơ với sữa dê rồi. Anh/Chị cứ yên tâm lo việc nông trại đi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1250,7 +1250,7 @@
 },
 "1fe1b353b1": {
 "src": "Dishes, dishes, dishes. Ugh... If my mother wasn't always nursing a headache from her late nights at the saloon, maybe she could help around the house a little.",
-"vi": "Đĩa, đĩa, đĩa. Hừ... Giá mà mẹ đừng đêm nào cũng say xỉn ở quán rượu, sáng ra lại ôm đầu, thì em đã đỡ đần được chút việc nhà.",
+"vi": "Hết chồng bát lại tới chồng đĩa. Haiz... Giá mà mẹ đừng đêm nào cũng ở quán rượu để sáng ra ôm đầu nhức mỏi, thì chắc mẹ đã phụ mình được chút việc nhà rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1320,8 +1320,8 @@
 },
 "1ff01b907a": {
 "src": "I hope <child's name> and [child] are nice to each other. Maru and I always fought as kids. If I think back on it, it was mostly my fault...",
-"vi": "Em/Anh mong <tên con> và [tên con thứ hai] sẽ hòa thuận với nhau. Hồi nhỏ em/anh với Maru lúc nào cũng cãi nhau. Nghĩ lại thì phần lớn là do lỗi của em/anh...",
-"status": "DA_DICH",
+"vi": "Mong là [tên con đầu] và [tên con thứ hai] thương nhau. Maru với em/anh hồi nhỏ lúc nào cũng cãi nhau. Nghĩ lại thì, phần lớn là lỗi của em/anh...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

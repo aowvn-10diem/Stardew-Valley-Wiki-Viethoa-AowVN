@@ -21,8 +21,8 @@
 },
 "0004cab39a": {
 "src": "What? *giggle* ...hi.",
-"vi": "Dạ? *khúc khích* ...cháu chào chú/cô ạ.",
-"status": "DA_DICH",
+"vi": "Gì cơ? *khúc khích* ...chào.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -141,7 +141,7 @@
 },
 "00171be8fd": {
 "src": "Ah, 'Bait And Bobber'... Every angler ought to have a subscription, but it costs a pretty penny. Taught me a lot of good fishin' tips over the years. Thanks!",
-"vi": "À, 'Mồi Và Phao'... Ngư dân nào cũng nên đăng ký cuốn này, nhưng nó khá đắt. Nó dạy lão nhiều mẹo câu cá hay ho trong nhiều năm qua. Cảm ơn cậu!",
+"vi": "À, 'Mồi Và Phao'... Tay câu nào cũng nên đặt mua cuốn này, mỗi tội giá hơi chát. Bao năm qua lão học được khối mẹo câu hay từ nó đấy. Cảm ơn cậu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -161,8 +161,8 @@
 },
 "00183bf309": {
 "src": "The ol' Man was a fisherman, you know. I grew up sailing between the fern islands, living from catch to catch. The fishing life is tough, but there's something about it that keeps you goin'.",
-"vi": "Cậu/cô biết đấy, ông già lão xưa cũng là ngư dân. Lão lớn lên lênh đênh giữa Quần Đảo Dương Xỉ, sống qua ngày nhờ từng mẻ cá. Nghề câu vất vả thật đấy, nhưng nó có cái duyên lạ kỳ khiến người ta cứ gắn bó mãi không thôi.",
-"status": "DA_DICH",
+"vi": "Ông già lão ngày trước cũng theo nghề chài lưới đấy. Lão lớn lên trên sóng nước Quần Đảo Dương Xỉ, sống bám vào từng mẻ cá. Nghiệp biển bạc lắm, nhưng chẳng hiểu sao nó cứ níu chân người ta đi mãi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -322,8 +322,8 @@
 },
 "0027d446e1": {
 "src": "Um, Hello... ⟦1/⟧Thanks for helping me clear out those monsters.⟦2/⟧⟦3/⟧I'm not scared at all! ...But it should make the mines safer for everyone else... right?⟦4/⟧⟦5/⟧Take this blueprint. (Hope it doesn't make me obsolete...)⟦6/⟧⟦7/⟧ -Clint, the blacksmith",
-"vi": "Ờm, chào cậu... ⟦1/⟧Cảm ơn đã giúp tôi dọn sạch lũ quái vật đó.⟦2/⟧⟦3/⟧Tôi chẳng sợ chút nào đâu! ...Nhưng làm vậy sẽ giúp hầm mỏ an toàn hơn cho mọi người... đúng không?⟦4/⟧⟦5/⟧Nhận lấy bản thiết kế này nhé. (Hy vọng nó không khiến tôi thất nghiệp...)⟦6/⟧⟦7/⟧ -Clint, thợ rèn",
-"status": "DA_DICH",
+"vi": "Ừm, xin chào... ⟦1/⟧Cảm ơn cậu/em đã giúp tôi/anh xử lý đống quái vật đó.⟦2/⟧⟦3/⟧Tôi/Anh không có sợ đâu nhá! ...Nhưng chí ít nó sẽ khiến cho khu mỏ trở nên an toàn hơn cho những người khác nhỉ?⟦4/⟧⟦5/⟧Hãy nhận lấy bản thiết kế này. (Mong là nó sẽ không đá chén cơm của tôi/anh...)⟦6/⟧⟦7/⟧ -Thợ Rèn Clint",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -372,8 +372,8 @@
 },
 "0030a85270": {
 "src": "Emily's friend had this swimsuit shipped to me from all the way out in Zuzu City. City fashion is on a whole different level, isn't it?",
-"vi": "Bạn của Emily gửi bộ đồ bơi này cho em từ tận Thành Phố Zuzu đấy. Thời trang thành phố đúng là ở một đẳng cấp khác hẳn, đúng không?",
-"status": "DA_DICH",
+"vi": "Bạn của Emily cất công gửi bộ đồ bơi này từ tận Thành phố Zuzu về cho em đấy. Thời trang chốn thị thành đúng là đẳng cấp khác hẳn nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -632,8 +632,8 @@
 },
 "005dd0cbd0": {
 "src": "<Player>, my love,⟦1/⟧⟦2/⟧I've just arrived in Grampleton, to start the tour. I've forgotten how hectic the city is! The streets are packed with people... they either seem in a mad hurry, or lost in a daze, unaware of their surroundings. I miss Pelican Town already!⟦3/⟧⟦4/⟧I begin the tour this evening, at a local bookstore. I must admit, I'm becoming a bit nervous at the thought of public speaking... my stomach feels as if it's been twisted into a soft pretzel and doused with spicy cheese dip. Wish me luck!⟦5/⟧⟦6/⟧-Love, Elliott⟦7/⟧⟦8/⟧P.S. I hope you had a peaceful night, and weren't too scared all alone in that big house!",
-"vi": "<Người chơi>, tình yêu của anh,⟦1/⟧⟦2/⟧Anh vừa đặt chân tới Grampleton để bắt đầu chuyến lưu diễn. Anh quên mất thành phố này xô bồ đến mức nào! Đường phố đông nghịt người... họ hoặc vội vã cuống cuồng, hoặc bước đi thẫn thờ chẳng màng xung quanh. Anh đã thấy nhớ Thị trấn Pelican rồi!⟦3/⟧⟦4/⟧Tối nay anh sẽ mở màn chuyến lưu diễn tại một hiệu sách địa phương. Phải thú nhận là anh hơi hồi hộp khi nghĩ đến việc phát biểu trước đám đông... bụng anh cứ cuộn lên như chiếc bánh quy xoắn mềm nhúng sốt phô mai cay vậy. Chúc anh may mắn nhé!⟦5/⟧⟦6/⟧-Yêu em, Elliott⟦7/⟧⟦8/⟧T.B. Mong em đã có một đêm yên giấc và không thấy quá sợ khi ngủ một mình trong căn nhà rộng lớn đó!",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] yêu dấu của anh,⟦1/⟧⟦2/⟧Anh đã đến Grampleton để bắt đầu chuyến đi. Thành phố này đông nghịt đến điên cuồng! Đường xá thì chật kín người... Trông họ cứ như đang vội về ăn nhà ăn đám vậy. Chưa gì mà anh đã nhớ Thị trấn Pelican rồi!⟦3/⟧⟦4/⟧Anh sẽ bắt đầu buổi tour vào tối nay, tại một tiệm sách địa phương. Anh phải thừa nhận rằng anh đang lo lắng khi nghĩ đến việc nói chuyện trước đám đông... Bụng anh như thắt chặt lại và xoắn quẩy thành một chiếc pretzel và chấm nước sốt làm từ ớt ma vậy. Em ở nhà mạnh khỏe!⟦5/⟧⟦6/⟧-Yêu Em, Elliott⟦7/⟧⟦8/⟧P.S. Anh chúc em có một buổi tối yên bình và không quá sợ khi phải ở một mình trong căn nhà rộng lớn ấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -742,7 +742,7 @@
 },
 "00678c49f0": {
 "src": "In fact, it is a day of great joy for many living things.",
-"vi": "Thực tế, đây là một ngày tràn ngập niềm vui cho nhiều sinh vật.",
+"vi": "Thật ra, đây lại là ngày đại hỷ đối với biết bao sinh linh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -752,8 +752,8 @@
 },
 "006b38338b": {
 "src": "Sweet peas are in bloom right now. They've got such a wonderful fragrance, haven't they?",
-"vi": "Hoa đậu thơm đang nở rộ rồi đấy. Hương thơm của chúng thật tuyệt diệu, phải không cháu?",
-"status": "DA_DICH",
+"vi": "Đậu hoa đang nở rồi. Chúng có hương thơm thật kỳ diệu, phải không nào?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1306,8 +1306,8 @@
 },
 "00cbe777ae": {
 "src": "Hello, [Player]. It's a nice day, isn't it? Stop by my cabin if you ever need someone to talk to.",
-"vi": "Chào [Người chơi]. Hôm nay trời đẹp quá, phải không? Lúc nào cần người trò chuyện thì cứ ghé căn nhà gỗ của em nhé.",
-"status": "DA_DICH",
+"vi": "Chào anh/chị, [Tên người chơi]. Một ngày đẹp trời, đúng không? Cứ ghé qua nhà em nếu anh/chị cần ai đó để tâm sự nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1438,8 +1438,8 @@
 },
 "00dcd3d357": {
 "src": "[Player], you've trudged through the snow to visit me? I'm honored!",
-"vi": "[Người chơi], em đã lội tuyết đến thăm anh sao? Anh thật lấy làm vinh hạnh!",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], em lội tuyết đến thăm anh sao? Thật vinh hạnh!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1541,7 +1541,7 @@
 },
 "00eb396117": {
 "src": "This is so fun to live together! I always thought I'd be single my whole life.",
-"vi": "Thật quá vui khi được sống cùng nhau thế này! Em/Chị luôn nghĩ mình sẽ sống độc thân cả đời cơ đấy.",
+"vi": "Sống chung với nhau vui quá đi mất! Em cứ tưởng mình sẽ độc thân cả đời cơ đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1551,7 +1551,7 @@
 },
 "00ecf6015b": {
 "src": "Oh... um... I usually like eggs, but this one looks evil.",
-"vi": "Ồ... ưm... Bình thường em thích trứng, nhưng quả này nhìn tà ma quá.",
+"vi": "Ồ... ừm... Bình thường tớ khoái trứng lắm, nhưng quả này trông cứ tà tà sao ấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

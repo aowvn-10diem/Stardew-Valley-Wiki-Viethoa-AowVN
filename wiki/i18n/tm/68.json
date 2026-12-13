@@ -147,8 +147,8 @@
 },
 "6811676695": {
 "src": "If I ever make a lot of money, I'll make sure all my friends and family are taken care of. That means you, too.",
-"vi": "Nếu sau này em kiếm được thật nhiều tiền, em sẽ lo chu toàn cho tất cả bạn bè và gia đình mình. Cả anh/chị nữa đấy.",
-"status": "DA_DICH",
+"vi": "Sau này mà kiếm được thật nhiều tiền, tớ nhất định sẽ lo cho tất cả bạn bè với gia đình tớ thật chu đáo. Có cả cậu trong đó đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -197,8 +197,8 @@
 },
 "6818de13d9": {
 "src": "<Player>,⟦1/⟧I've heard you've been giving some people a hand around town! Everyone seems really thankful. I'm awarding you this month's \"Best Neighbor\" award (with a small cash prize). Keep it up! ⟦2/⟧ -Mayor",
-"vi": "<Người chơi>,⟦1/⟧Ta nghe nói cháu đã giúp đỡ rất nhiều người trong thị trấn! Ai cũng tỏ ra vô cùng biết ơn. Ta xin trao cho cháu danh hiệu \"Hàng Xóm Tốt Nhất\" tháng này (kèm một khoản tiền thưởng nhỏ). Cứ phát huy nhé! ⟦2/⟧ -Thị trưởng",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Ta nghe nói cháu đã giúp đỡ vài người quanh thị trấn! Mọi người đều rất biết ơn. Ta trao cho cháu giải \"Hàng Xóm Tốt Nhất\" tháng này (kèm chút tiền thưởng). Cứ phát huy nhé! ⟦2/⟧ -Thị trưởng",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -293,7 +293,7 @@
 },
 "681f83fc2b": {
 "src": "Who does Demetrius think he is, telling me what to do? He's not even my real father.",
-"vi": "Demetrius tưởng ông ta là ai chứ, còn bảo tớ phải làm gì nữa? Ông ta còn chẳng phải cha ruột tớ.",
+"vi": "Demetrius tưởng mình là ai mà dám sai bảo tớ? Lão còn chẳng phải cha ruột tớ nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -384,8 +384,8 @@
 },
 "6830cbeb74": {
 "src": "I never had much success growing plants in my old beach house. Hopefully I can pick up a thing or two by watching you.  In this respect, you are the master and I only a humble apprentice.",
-"vi": "Hồi còn ở căn nhà ven biển cũ, em/anh chẳng mấy khi trồng cây thành công. Hy vọng có thể học lỏm được vài chiêu từ việc quan sát anh/em. Về khoản này, anh/em là bậc thầy còn em/anh chỉ là kẻ học việc khiêm nhường thôi.",
-"status": "DA_DICH",
+"vi": "Hồi ở căn nhà biển cũ, em/anh trồng gì cũng chẳng lên. Mong là sẽ học được đôi điều khi nhìn anh/em làm. Khoản này thì anh/em là bậc thầy, còn em/anh chỉ là học trò khiêm tốn thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -435,8 +435,8 @@
 },
 "68366084f7": {
 "src": "Wow, look at these structures! I can tell they were made by a master builder. I'm really impressed!",
-"vi": "Uao, nhìn những công trình này xem! Cô nhìn là biết ngay chúng do một bậc thầy xây dựng tạo nên. Cô ấn tượng thật sự đấy!",
-"status": "DA_DICH",
+"vi": "Woa, nhìn thử kiến trúc nơi đây này! Cô chắc rằng nơi này được xây nên bởi một nghệ nhân bậc thầy. Thật ấn tượng quá!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -525,7 +525,7 @@
 },
 "683dede1bb": {
 "src": "It's going to be a special day, I can sense it.",
-"vi": "Đây sẽ là một ngày đặc biệt, em/chị linh cảm thế.",
+"vi": "Hôm nay sẽ là một ngày đặc biệt, em linh cảm thế.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -565,8 +565,8 @@
 },
 "68440b26b7": {
 "src": "Are we doing okay on money? I don't want to have to go back to working at Joja.",
-"vi": "Tiền nong của chúng ta vẫn ổn chứ? Em/anh không muốn phải quay lại làm việc ở Joja đâu.",
-"status": "DA_DICH",
+"vi": "Tiền nong của mình vẫn ổn chứ? Em/Anh không muốn phải quay lại làm Joja đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -687,7 +687,7 @@
 },
 "685d536e7c": {
 "src": "I can hear the plants talking to each other... they're so happy after today's rain!",
-"vi": "Em/Chị có thể nghe cây cối trò chuyện với nhau... chúng đang rất vui sau trận mưa hôm nay!",
+"vi": "Em nghe thấy cây cối đang trò chuyện với nhau đấy... chúng vui lắm sau cơn mưa hôm nay!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1172,8 +1172,8 @@
 },
 "68c37a29a0": {
 "src": "It's really cool to have our own place. I can do whatever I feel like and not have people nagging at me all the time. I'm sure Maru's happy that I'm gone.",
-"vi": "Có không gian riêng của hai đứa mình thật tuyệt. Em/Anh có thể làm bất cứ gì mình thích mà chẳng bị ai cằn nhằn suốt ngày. Chắc Maru cũng mừng lắm khi em/anh dọn đi rồi.",
-"status": "DA_DICH",
+"vi": "Có nhà riêng thích thật. Muốn làm gì cũng được, chẳng ai càm ràm. Chắc Maru cũng mừng vì em/anh dọn đi rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1262,8 +1262,8 @@
 },
 "68d0e4989c": {
 "src": "Meet me at the docks on a sunny morning. I've got something in mind. ⟦1/⟧ -Elliott",
-"vi": "Gặp anh ở bến tàu vào một buổi sáng nắng đẹp nhé. Anh có dự định này hay lắm. ⟦1/⟧ -Elliott",
-"status": "DA_DICH",
+"vi": "Gặp anh ở bến tàu vào một buổi sáng nắng đẹp nhé. Anh có một ý tưởng trong đầu. ⟦1/⟧ -Elliott",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1403,7 +1403,7 @@
 },
 "68e489e586": {
 "src": "What you did for my family is so generous. Thank you!",
-"vi": "Anh/Chị giúp gia đình em nhiều quá. Em cảm ơn!",
+"vi": "Những gì bạn làm cho gia đình mình thật quá hào phóng. Cảm ơn bạn nhiều lắm!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

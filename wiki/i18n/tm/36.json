@@ -43,8 +43,8 @@
 },
 "36065eb057": {
 "src": "It's fun to be a parent. I want to make sure [child] grows up to have a love for the outdoors.",
-"vi": "Làm cha mẹ vui thật đấy. Em/Chị muốn chắc chắn rằng lớn lên [tên con] sẽ thật yêu thích thiên nhiên ngoài trời.",
-"status": "DA_DICH",
+"vi": "Làm cha mẹ vui thật đấy. Em muốn [tên con đầu] lớn lên sẽ thật yêu thiên nhiên.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -155,8 +155,8 @@
 },
 "361876e4ec": {
 "src": "If you dig in the dirt you can find some interesting things. One time I found a really old piece of pottery. I brought it to Gunther and he said it was over a thousand years old.",
-"vi": "Nếu đào dưới đất lên, anh/chị có thể tìm thấy nhiều thứ thú vị lắm. Có lần em nhặt được một mảnh gốm rất cũ. Em mang đến cho chú Gunther và chú ấy bảo nó đã hơn một nghìn năm tuổi rồi.",
-"status": "DA_DICH",
+"vi": "Nếu chịu khó đào xới dưới đất, bạn sẽ tìm thấy nhiều thứ thú vị lắm đấy. Hồi trước mình từng nhặt được một mảnh gốm cổ lắm. Đem sang hỏi chú Gunther, chú bảo nó đã hơn nghìn năm tuổi rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -461,7 +461,7 @@
 },
 "3655b3a3a6": {
 "src": "Wilderness",
-"vi": "Hoang dã",
+"vi": "Hoang Dã",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -623,7 +623,7 @@
 },
 "3669709216": {
 "src": "Finally, you're up! I was getting so hungry... *rumble*",
-"vi": "Cuối cùng anh/em cũng dậy! Em/Chị đói lắm rồi đây này... *ùng ục*",
+"vi": "Cuối cùng anh/chị cũng dậy rồi! Em đói meo cả bụng rồi đây này... *ùng ục*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -704,7 +704,7 @@
 },
 "36781ac032": {
 "src": "I'm going in to town today, just so you know. I need to stretch these legs a bit.",
-"vi": "Hôm nay em/chị vào thị trấn một chuyến nhé. Cần duỗi chân duỗi cẳng một chút.",
+"vi": "Hôm nay em vào thị trấn một chuyến nhé. Cần đi lại cho giãn gân cốt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -734,8 +734,8 @@
 },
 "367cd0b377": {
 "src": "Don't you have work to do? You should be thankful that you have a job rather than moping around town all the time.",
-"vi": "Cháu không có việc gì để làm à? Cháu nên thấy biết ơn vì mình có công việc để làm, thay vì cứ lêu lổng khắp thị trấn suốt ngày như thế.",
-"status": "DA_DICH",
+"vi": "Cháu không có việc gì làm à? Còn có công ăn việc làm thì nên thấy may đi, đừng có đi thơ thẩn khắp thị trấn cả ngày thế.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -986,8 +986,8 @@
 },
 "36aa403058": {
 "src": "I'm having a hard time finding fresh food to eat. I've been eating a lot of bread.",
-"vi": "Dạo này em khó kiếm được đồ ăn tươi quá. Toàn phải ăn bánh mì suốt thôi.",
-"status": "DA_DICH",
+"vi": "Em chẳng kiếm được mấy đồ tươi để ăn. Dạo này toàn ăn bánh mì.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -996,7 +996,7 @@
 },
 "36aab91ec5": {
 "src": "I have a backlog of house chores I want to complete today. I've got plenty to keep me busy!",
-"vi": "Em/Anh có đống việc nhà tồn đọng định xử lý hôm nay. Đủ việc để bận cả ngày đấy!",
+"vi": "Hôm nay em/anh có kha khá việc nhà cần dọn dẹp cho xong. Đủ thứ để bận rộn cả ngày rồi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1238,8 +1238,8 @@
 },
 "36ce2a8b00": {
 "src": "Sorry, I'm feeling morose today. I wish there was more certainty about the future. I don't want to grow old as a lonely hermit on this beach...",
-"vi": "Xin lỗi em, hôm nay anh thấy lòng hơi u sầu. Giá mà tương lai có thêm chút gì đó chắc chắn hơn. Anh không muốn già đi như một ẩn sĩ cô độc trên bãi biển này...",
-"status": "DA_DICH",
+"vi": "Xin lỗi em, hôm nay lòng anh hơi u uất. Anh ước gì tương lai có đôi phần chắc chắn hơn. Anh không muốn già đi như một ẩn sĩ cô độc bên bờ biển này đâu...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1278,7 +1278,7 @@
 },
 "36d5c88d4a": {
 "src": "I've heard the flowers are in bloom and the air smells great...",
-"vi": "Chú nghe nói ngoài kia hoa đang nở và không khí thơm lắm...",
+"vi": "Nghe nói ngoài kia hoa đang nở rộ, không khí thơm mát lắm...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1318,7 +1318,7 @@
 },
 "36d85dd5d9": {
 "src": "Oh... Hello! I'm Penny...",
-"vi": "Ồ... Chào! Em là Penny...",
+"vi": "Ồ... Xin chào! Mình là Penny...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1478,7 +1478,7 @@
 },
 "36e7b673da": {
 "src": "It's early but the air is already quite warm. Summer is nice for an old guy like me hehe.",
-"vi": "Mới sớm mà trời đã ấm rồi. Mùa hè tốt cho một ông già như ta lắm hehe.",
+"vi": "Mới sáng sớm mà trời đã ấm áp rồi. Mùa hè thật dễ chịu với ông già như ta, hề hề.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1589,7 +1589,7 @@
 },
 "36fd02a034": {
 "src": "Want my old broken skateboard? I guess you could use it for decoration or something.",
-"vi": "Cậu có muốn lấy cái ván trượt cũ hỏng của tớ không? Tớ nghĩ cậu có thể dùng nó để trang trí hoặc gì đó.",
+"vi": "Cậu lấy cái ván trượt cũ bị gãy của tớ không? Chắc mang về trang trí hay làm gì đấy cũng hay ho phết.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

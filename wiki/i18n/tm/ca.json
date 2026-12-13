@@ -1,8 +1,8 @@
 {
 "ca014abb78": {
 "src": "In the Deep Woods",
-"vi": "",
-"status": "GIU_NGUYEN",
+"vi": "Trong Rừng Sâu",
+"status": "DA_DICH",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -330,8 +330,8 @@
 },
 "ca40b21c6e": {
 "src": "You catch fish? I just hope you treat the poor things humanely. Every critter deserves our respect, even the slimy ones.",
-"vi": "Em đi câu cá à? Chị chỉ mong em đối xử nhân đạo với mấy sinh vật tội nghiệp ấy. Mọi sinh linh đều xứng đáng được tôn trọng, kể cả mấy con trơn tuột.",
-"status": "DA_DICH",
+"vi": "Anh/Chị có đi câu cá à? Em chỉ mong anh/chị đối xử nhẹ nhàng với chúng. Sinh vật nào cũng đáng được tôn trọng, kể cả mấy con trơn tuột.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -423,7 +423,7 @@
 },
 "ca5600e90a": {
 "src": "Is that... coconut? I love this!",
-"vi": "Cái đó là... dừa á? Em mê lắm!",
+"vi": "Cái này là... dừa á? Em mê tít!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -473,7 +473,7 @@
 },
 "ca59610059": {
 "src": "I think I'll visit my parents today. I haven't seen them in a while.",
-"vi": "Em/Chị nghĩ hôm nay sẽ về thăm bố mẹ. Lâu rồi chưa gặp hai người.",
+"vi": "Em tính hôm nay về thăm bố mẹ một chuyến. Lâu rồi chưa gặp hai người.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -504,8 +504,8 @@
 },
 "ca5b8ab306": {
 "src": "Looks like there's a lot of good tips in here. Thanks, (Name).",
-"vi": "Trông có vẻ nhiều mẹo hay trong này đấy. Cảm ơn nhé, (Name).",
-"status": "DA_DICH",
+"vi": "Có vẻ như có rất nhiều mẹo hay trong này. Cảm ơn cậu, [Tên người chơi].",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -574,7 +574,7 @@
 },
 "ca6bceb1ba": {
 "src": "You beat me to it! I was about to ask you...",
-"vi": "Em đã nhanh chân hơn anh! Anh cũng định hỏi em đấy chứ...",
+"vi": "Nhanh tay hơn tớ/anh một bước rồi đấy! Tớ/Anh cũng đang định rủ cậu/em đây...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -664,8 +664,8 @@
 },
 "ca7963c8ea": {
 "src": "I'm very happy. This was always my secret wish.",
-"vi": "Anh rất hạnh phúc. Đây luôn là mong ước thầm kín của anh.",
-"status": "DA_DICH",
+"vi": "Anh hạnh phúc quá. Đây vẫn luôn là ước mơ thầm kín của anh.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -694,8 +694,8 @@
 },
 "ca7a2b73c0": {
 "src": "Hey, you! Don't be snoopin' around the trailer when I'm out. Got it? Sorry, but I gotta be cautious with strangers.",
-"vi": "Này, cháu kia! Đừng có lảng vảng rình mò quanh xe kéo lúc cô vắng nhà nhé. Rõ chưa? Xin lỗi, nhưng với người lạ thì cô phải cẩn thận.",
-"status": "DA_DICH",
+"vi": "Nhóc à, đừng có lảng vảng quanh nhà khi cô đi vắng. Rõ chưa? Xin lỗi nhé, nhưng cô phải cẩn thận với người lạ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -726,8 +726,8 @@
 },
 "ca7dc06e30": {
 "src": "It's good to push yourself to the limit, doesn't it? You really feel that you earned your place in the soft bed tonight.",
-"vi": "Đẩy bản thân tới giới hạn cảm giác tuyệt lắm đúng không? Tối nay nằm lên chiếc giường êm ái mới thấy mình hoàn toàn xứng đáng.",
-"status": "DA_DICH",
+"vi": "Vắt sức tới giọt cuối cùng thấy đã thật, đúng không? Tối nay anh/em xứng đáng được ngả lưng trên chiếc giường êm lắm đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -766,8 +766,8 @@
 },
 "ca84d1897a": {
 "src": "I know you're hurting... but don't blame your wife.",
-"vi": "Cháu biết chú đang đau lòng... nhưng đừng trách vợ chú.",
-"status": "DA_DICH",
+"vi": "Tôi biết anh đang đau lòng... nhưng đừng đổ lỗi cho vợ anh.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1023,8 +1023,8 @@
 },
 "cab3d2eb08": {
 "src": "If you want me to upgrade your tools you'll have to give me the correct ore. And you'll have to pay me a fee, of course.",
-"vi": "Nếu cậu muốn tôi nâng cấp công cụ thì cậu phải đưa đúng loại quặng cho tôi. Và tất nhiên là phải trả thêm tiền công nữa.",
-"status": "DA_DICH",
+"vi": "Muốn nâng cấp nông cụ thì cậu phải mang đúng loại quặng tới đây. Và tất nhiên, trả tiền công nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1075,7 +1075,7 @@
 },
 "caba63a348": {
 "src": "Do you know my Dad, Demetrius? He's a scientist. I have a lot of fun helping him out in the laboratory.",
-"vi": "Anh/Chị biết bố em không, bác Demetrius ấy? Bố là nhà khoa học. Phụ bố trong phòng thí nghiệm vui lắm.",
+"vi": "Anh/Chị biết bố em, Demetrius, chưa? Bố là nhà khoa học đấy. Phụ bố trong phòng thí nghiệm vui lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1085,7 +1085,7 @@
 },
 "cabaa2f56b": {
 "src": "I had a good day, today. There's always something interesting going on around here, if you look close enough.",
-"vi": "Hôm nay em/chị thấy vui lắm. Quanh đây lúc nào cũng có chuyện thú vị, chỉ cần anh/em để ý kỹ một chút thôi.",
+"vi": "Hôm nay em thấy vui lắm. Quanh đây lúc nào cũng có chuyện hay ho, chỉ cần chịu khó để ý kỹ thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1270,7 +1270,7 @@
 },
 "cada0871a8": {
 "src": "If you ever wanted to go swimming... I guess I'd do it.",
-"vi": "Nếu cậu có muốn đi bơi... Chắc tớ sẽ đi cùng.",
+"vi": "Nếu em muốn đi bơi... chắc anh cũng đi cùng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1446,7 +1446,7 @@
 },
 "cafcd9ee6d": {
 "src": "Well, it's a good time of year to catch up on all the sleep I've missed.",
-"vi": "Đây là khoảng thời gian tốt để tớ ngủ bù.",
+"vi": "Mùa này là chuẩn bài để tớ ngủ bù cho cả năm rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

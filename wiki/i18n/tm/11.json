@@ -71,8 +71,8 @@
 },
 "11088a73ef": {
 "src": "Don't worry, I'll feed <child name> today. You can just focus on running the farm.",
-"vi": "Đừng lo, hôm nay em/chị sẽ cho <tên con> ăn. Anh/Em cứ tập trung lo việc nông trại đi.",
-"status": "DA_DICH",
+"vi": "Đừng lo, hôm nay em/anh sẽ chăm [tên con đầu] cho. Mình cứ yên tâm lo việc đồng áng nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -608,8 +608,8 @@
 },
 "116d10e176": {
 "src": "\"I would've put her to work on the farm.\"",
-"vi": "\"Lẽ ra anh/chị đã lôi nó về làm việc ở nông trại rồi.\"",
-"status": "DA_DICH",
+"vi": "Tôi sẽ bắt nó đi làm việc ở nông trại.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -618,8 +618,8 @@
 },
 "116d2df3b8": {
 "src": "It seems like we always have more visitors when I start baking cookies. My mother taught me the recipe.",
-"vi": "Hình như mỗi lần bà bắt đầu nướng bánh quy là nhà lại có nhiều khách ghé chơi hơn hẳn. Mẹ bà đã dạy bà công thức này đấy.",
-"status": "DA_DICH",
+"vi": "Mỗi khi bà bắt đầu làm bánh thì lại có khách đến thăm, trùng hợp thật đấy. Mẹ bà dạy cho bà cách làm đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -689,7 +689,7 @@
 },
 "11810ce227": {
 "src": "Spring is probably my favorite season. There's a certain freshness in the air that fills me with hope.",
-"vi": "Xuân có lẽ là mùa em/chị thích nhất. Có một sự tươi mới trong không khí khiến em/chị tràn hy vọng.",
+"vi": "Xuân có lẽ là mùa em thích nhất. Không khí có một nét tươi mới khiến lòng em tràn đầy hy vọng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -772,7 +772,7 @@
 },
 "119c9265be": {
 "src": "I have to remember to water my plants today. And not with sea water this time!",
-"vi": "Hôm nay anh phải nhớ tưới mấy cái cây mới được. Và lần này không phải bằng nước biển nữa!",
+"vi": "Hôm nay anh phải nhớ tưới mấy chậu cây mới được. Và lần này tuyệt đối không dùng nước biển nữa!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -782,8 +782,8 @@
 },
 "119ec0b74e": {
 "src": "You're part of the family now... and I couldn't be more proud.",
-"vi": "Giờ cháu đã là người một nhà rồi... và ta chẳng thể nào tự hào hơn thế được nữa.",
-"status": "DA_DICH",
+"vi": "Giờ cháu đã là người một nhà... và ta chẳng thể tự hào hơn được nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -943,7 +943,7 @@
 },
 "11b9b17da9": {
 "src": "Studying is for nerds, anyway.",
-"vi": "Với lại học hành là chuyện của dân mọt sách.",
+"vi": "Mà chữ nghĩa là chuyện của đám mọt sách thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -31,8 +31,8 @@
 },
 "5e07474516": {
 "src": "There's some weird people living in this town. ...like that guy Sebastian. Why does he wear black all the time? I don't get it.",
-"vi": "Ở thị trấn này có mấy người kỳ quặc thật đấy. ...như gã Sebastian kia kìa. Sao lúc nào cậu ta cũng mặc đồ đen thế nhỉ? Em chẳng hiểu nổi.",
-"status": "DA_DICH",
+"vi": "Thị trấn này có vài người kỳ quặc thật. ...như gã Sebastian ấy. Sao cậu ta suốt ngày mặc đồ đen thế nhỉ? Tớ chịu, chẳng hiểu nổi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -121,8 +121,8 @@
 },
 "5e208f4e1a": {
 "src": "Dear <player>,⟦1/⟧Tomorrow we're all gathering in front of Marnie's house for the Festival of Ice.⟦2/⟧⟦3/⟧It's a celebration of winter... there'll be snowmen, ice sculptures, and an ice fishing competition!⟦4/⟧Arrive between 9 AM and 2 PM if you'd like to participate.⟦5/⟧-Mayor Lewis",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Ngày mai mọi người sẽ tập trung trước nhà Marnie để dự Lễ hội Băng.⟦2/⟧⟦3/⟧Đây là dịp ăn mừng mùa đông... sẽ có người tuyết, tượng điêu khắc băng và cuộc thi câu cá trên băng!⟦4/⟧Hãy đến trong khoảng từ 9:00 đến 14:00 nếu cháu muốn tham gia nhé.⟦5/⟧-Thị trưởng Lewis",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Ngày mai tất cả chúng ta sẽ tụ họp trước nhà Marnie cho Lễ Hội Băng Giá.⟦2/⟧⟦3/⟧Đây là lễ hội mừng mùa đông... sẽ có người tuyết, tượng băng, và cuộc thi câu cá trên băng!⟦4/⟧Đến trong khoảng từ 9 giờ sáng đến 2 giờ chiều nếu cháu muốn tham gia.⟦5/⟧-Thị trưởng Lewis",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -181,8 +181,8 @@
 },
 "5e297ab3c1": {
 "src": "Wow, you look really handsome today! Did you shave? Your jawline is perfect.",
-"vi": "Chà, hôm nay anh trông bảnh trai quá! Anh mới cạo râu à? Đường quai hàm của anh thật hoàn hảo.",
-"status": "DA_DICH",
+"vi": "Chà, hôm nay anh bảnh trai quá! Mới cạo râu à? Đường quai hàm sắc nét thật đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -402,8 +402,8 @@
 },
 "5e5451c348": {
 "src": "What's everyone so happy about? Hmmph... Eggs... why eggs?",
-"vi": "Mọi người vui mừng cái quái gì thế không biết? Hừm... Trứng... sao lại là trứng cơ chứ?",
-"status": "DA_DICH",
+"vi": "Mọi người vui vì cái quái gì nhỉ? Hừmmm... Trứng à... sao lại là trứng?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -557,7 +557,7 @@
 },
 "5e6d341634": {
 "src": "Are you still happy, living with me?",
-"vi": "Cậu/Cô vẫn còn thích sống với tôi chứ hả?",
+"vi": "Cậu/Cô vẫn thấy vui khi sống chung với tôi chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -739,7 +739,7 @@
 },
 "5e880bffe2": {
 "src": "You've been so cold to me lately... What's wrong with you? You're acting like a bog spirit...",
-"vi": "Dạo này anh/em lạnh nhạt với em/chị quá... Có chuyện gì thế? Cư xử như ma đầm lầy vậy...",
+"vi": "Dạo này anh/chị lạnh nhạt với em quá... Có chuyện gì thế? Cư xử như ma đầm lầy vậy...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -801,8 +801,8 @@
 },
 "5e8d89ca5f": {
 "src": "Sorry about what happened at my place yesterday... My mom can get into bad moods sometimes.⟦1/⟧Please just forget it happened.⟦2/⟧ -Penny",
-"vi": "Xin lỗi về chuyện xảy ra ở nhà mình hôm qua nhé... Đôi lúc tâm trạng mẹ mình hơi tệ.⟦1/⟧Bạn cứ quên chuyện đó đi nhé.⟦2/⟧ -Penny",
-"status": "DA_DICH",
+"vi": "Xin lỗi về chuyện xảy ra ở nhà mình hôm qua nhé... Đôi khi mẹ mình hay nổi cáu vậy đó.⟦1/⟧Mong bạn quên chuyện đó đi giúp mình.⟦2/⟧ -Penny",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -962,8 +962,8 @@
 },
 "5eb3a8e581": {
 "src": "Please, don't be alarmed. I am different than the others. I've spent a lot of time observing humans. I know you like to shop. Care to see my wares?",
-"vi": "Xin đừng hoảng sợ. Tôi khác với những kẻ khác. Tôi đã dành rất nhiều thời gian để quan sát loài người. Tôi biết cậu/cô thích mua sắm. Cậu/cô có muốn xem qua hàng hóa của tôi không?",
-"status": "DA_DICH",
+"vi": "Xin đừng hoảng sợ. Tôi khác với đồng loại của mình. Tôi đã bỏ nhiều công quan sát loài người. Biết cậu/cô thích mua sắm lắm. Có muốn xem qua hàng hóa của tôi không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -1012,8 +1012,8 @@
 },
 "5ebae456fc": {
 "src": "Dear <player>,⟦1/⟧here is an old recipe that my grandma passed down to me. Enjoy! ⟦2/⟧ -Robin",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧đây là một công thức cổ truyền mà bà ngoại cô truyền lại cho cô. Chúc cháu ngon miệng! ⟦2/⟧ -Robin",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧đây là công thức cũ mà bà của cô truyền lại cho cô. Chúc ngon miệng! ⟦2/⟧ -Robin",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1062,7 +1062,7 @@
 },
 "5ec154eed6": {
 "src": "Come here. *squeeze*... Mmhmm. You're firming up from all that farm work.",
-"vi": "Lại đây nào. *bóp*... Ừm hừm. Nhờ việc đồng áng mà người anh/em săn chắc hẳn lên rồi.",
+"vi": "Lại đây xem nào. *bóp*... Ừm hừm. Chăm làm đồng áng có khác, người anh/em săn chắc hẳn lên rồi đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1112,8 +1112,8 @@
 },
 "5ec73d8cd8": {
 "src": "Hi. It's good to see you. I spent the day skimming through some medical journals.",
-"vi": "Chào anh/em. Gặp anh/em vui quá. Hôm nay em/anh dành cả ngày để đọc lướt mấy tạp chí y khoa.",
-"status": "DA_DICH",
+"vi": "Chào em. Thật tốt khi lại thấy em. Anh dành cả ngày hôm nay ngồi đọc tập san y tế.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1122,7 +1122,7 @@
 },
 "5ec78f822c": {
 "src": "I wonder if I could see your home from the top of the volcano?",
-"vi": "Em tự hỏi liệu em có thể nhìn thấy nhà cậu từ đỉnh núi lửa không nhỉ?",
+"vi": "Em tự hỏi liệu em có nhìn thấy nhà anh/chị từ đỉnh núi lửa không nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1354,8 +1354,8 @@
 },
 "5eeea0cd8d": {
 "src": "Hi [Player]. You look like you're soaked...you poor thing!",
-"vi": "Chào [Player]. Trông cháu ướt sũng rồi kìa... tội nghiệp quá!",
-"status": "DA_DICH",
+"vi": "Chào cháu [Tên người chơi]. Cháu ướt như chuột lột rồi kìa... tội nghiệp quá!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

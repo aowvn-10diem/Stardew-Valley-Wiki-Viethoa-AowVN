@@ -310,7 +310,7 @@
 },
 "be33c0e5ef": {
 "src": "You know what? I think I've lost some weight since moving in with you.",
-"vi": "Anh/Em biết không? Em/Anh nghĩ từ hồi dọn về sống chung em/anh nhẹ đi được chút.",
+"vi": "Anh/Em biết không? Hình như từ hồi dọn về ở chung em/anh gầy đi được chút đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -724,8 +724,8 @@
 },
 "be6da8a3da": {
 "src": "My old friend, the glimmering boulder, has moved on. It may not seem like an important event, but to me its a big change. I'm happy for the old rock to see more of the world, though.",
-"vi": "Người bạn cũ của chú, tảng đá lấp lánh, đã rời đi rồi. Có thể trông không giống một sự kiện quan trọng, nhưng với chú đó là một thay đổi lớn. Dù sao chú cũng mừng vì tảng đá già ấy được đi ngắm nhìn thế giới rộng lớn hơn.",
-"status": "DA_DICH",
+"vi": "Người bạn già của chú—tảng đá lấp lánh ấy—đã rời đi rồi. Với người ngoài chắc chẳng đáng bận tâm, nhưng với chú lại là đổi thay lớn lắm. Dẫu vậy, chú vẫn mừng vì khối đá già được đi đây đi đó ngắm nhìn thế gian.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -764,8 +764,8 @@
 },
 "be74bc58c8": {
 "src": "I always seem to end up at the saloon at some point. It's too close to my house. It ain't healthy.",
-"vi": "Kiểu gì rồi cô cũng lại mò ra quán rượu vào lúc nào đó. Nó ở gần nhà cô quá mà. Như vậy chẳng tốt cho sức khỏe chút nào.",
-"status": "DA_DICH",
+"vi": "Dường như kiểu gì rồi cô cũng dừng chân ở quán rượu vậy. Nó quá gần nhà cô. Không tốt cho sức khỏe chút nào.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1013,8 +1013,8 @@
 },
 "be98cf31f5": {
 "src": "I'm starting to like the smell of dirt. Isn't that weird? I think it's because you're around all the time.",
-"vi": "Em bắt đầu thích mùi đất rồi đấy. Nghe kỳ lạ ghê không? Chắc là tại anh/chị cứ ở quanh đây suốt.",
-"status": "DA_DICH",
+"vi": "Em bắt đầu thấy thích mùi đất rồi đấy. Nghe lạ không? Chắc tại anh/chị cứ lượn lờ quanh đây suốt đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1153,8 +1153,8 @@
 },
 "bead6a354d": {
 "src": "⟦1⟧Make an excuse and leave.⟦/1⟧",
-"vi": "⟦1⟧Tìm cớ rồi rời đi.⟦/1⟧",
-"status": "DA_DICH",
+"vi": "⟦1⟧Kiếm cớ rời đi.⟦/1⟧",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1323,7 +1323,7 @@
 },
 "becbd6e139": {
 "src": "Hey, remember that [item] you sold me the other day? I ended up serving it to the family for a special dinner. I can't say it was a hit... ... well,... back to business, huh?",
-"vi": "Này, cháu còn nhớ [vật phẩm] mà cháu bán cho chú hôm nọ không? Chú đã mang ra đãi cả nhà một bữa tối đặc biệt đấy. Không thể nói là mọi người thích mê được... ... thôi,... quay lại chuyện làm ăn nào, nhỉ?",
+"vi": "Còn nhớ chỗ [vật phẩm] cháu bán cho chú hôm trước chứ? Cuối cùng chú lại đem chúng đi nấu một bữa tối đặc biệt cho cả nhà. Chuyện sau đó không được suôn sẻ lắm... ... thôi,... quay lại công việc chính nhé?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1373,7 +1373,7 @@
 },
 "bed8b5240c": {
 "src": "Oh... No, thanks.",
-"vi": "Ồ... Không, cảm ơn nhé.",
+"vi": "Ồ... Thôi, cảm ơn bạn nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1433,7 +1433,7 @@
 },
 "bee7296f54": {
 "src": "I painted my toenails blue to match the sea. What do you think? *wiggle* *wiggle*",
-"vi": "Em sơn móng chân màu xanh cho hợp với biển. Anh/Chị thấy sao? *ngoe nguẩy* *ngoe nguẩy*",
+"vi": "Em sơn móng chân màu xanh cho hợp màu biển. Anh/Chị thấy sao? *lắc lư* *ngoe nguẩy*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1506,7 +1506,7 @@
 },
 "bef04aabf5": {
 "src": "I was thinking about dyeing my hair again... what do you think?",
-"vi": "Em đang tính chuyện nhuộm lại tóc... anh/chị nghĩ sao?",
+"vi": "Em đang tính nhuộm lại tóc... Anh/Chị nghĩ sao?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

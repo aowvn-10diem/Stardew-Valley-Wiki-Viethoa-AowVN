@@ -11,7 +11,7 @@
 },
 "ba0341f263": {
 "src": "Dammit... I almost forgot. I have to go see Doctor Harvey today.",
-"vi": "Chết tiệt... suýt nữa thì quên. Hôm nay tớ phải tới gặp Bác sỹ.",
+"vi": "Chết tiệt... suýt nữa thì quên mất. Hôm nay tớ phải đi gặp Bác sĩ Harvey.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -42,7 +42,7 @@
 },
 "ba0b796318": {
 "src": "I wonder if Mr. Lewis gets lonely in that big house of his... It seems so empty in there, doesn't it?",
-"vi": "Liệu ông Lewis có cảm thấy cô đơn trong cái nhà to đùng ấy không nhỉ... Trong đó dường như rất trống trải, đúng không?",
+"vi": "Không biết ông Lewis sống một mình trong căn nhà to đùng đó có thấy cô đơn không nhỉ... Trong ấy trông cứ trống trải thế nào ấy, phải không cháu?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -72,8 +72,8 @@
 },
 "ba1123c55b": {
 "src": "<Player>-⟦1/⟧I'm really craving a fresh apricot. I haven't been able to find one at the store, so I'm asking you. I'll pay you well for it!⟦2/⟧ -Emily",
-"vi": "<Người chơi>-⟦1/⟧Chị đang thèm một quả Mơ tươi quá. Chị tìm ở cửa hàng mãi không thấy nên mới hỏi em. Chị sẽ trả em giá hậu hĩnh!⟦2/⟧ -Emily",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]-⟦1/⟧Em đang rất thèm một quả mơ tươi. Em không tìm được ở cửa hàng nào cả, nên em nhờ đến đây. Em sẽ trả công hậu hĩnh!⟦2/⟧ -Emily",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -182,8 +182,8 @@
 },
 "ba22822b21": {
 "src": "I bet you're growing some interesting crops right now. Dad says a lot of exotic plants grow in the valley this time of year.",
-"vi": "Em cá là dạo này anh/chị đang trồng vài loại cây thú vị lắm đây. Bố bảo tầm này trong năm ở thung lũng có nhiều loài thực vật kỳ lạ mọc lắm.",
-"status": "DA_DICH",
+"vi": "Em cá là lúc này anh/chị đang trồng loại cây gì đó thú vị lắm. Bố bảo tầm này trong năm có nhiều loài thực vật kỳ lạ mọc trong thung lũng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -202,7 +202,7 @@
 },
 "ba273a6b2f": {
 "src": "I found some wild mushrooms over the weekend! I had a huge plate of wild mushrooms and eggs for breakfast today... I'm still full. Keep your nose to the ground and you'll find some mushrooms yourself... I'm sure of it.",
-"vi": "Cuối tuần rồi em hái được ít nấm dại đấy! Sáng nay em vừa chén một đĩa to nấm dại xào trứng... giờ vẫn còn no căng. Cứ chịu khó để mắt xuống mặt đất là anh/chị cũng sẽ tự tìm được nấm thôi... em chắc chắn đấy.",
+"vi": "Cuối tuần rồi em hái được một mớ nấm dại! Sáng nay em làm hẳn đĩa nấm xào trứng bự chảng... giờ vẫn còn no. Chịu khó dòm xuống đất là anh/chị cũng tự tìm được nấm thôi... Em đảm bảo.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -434,7 +434,7 @@
 },
 "ba57d07b3a": {
 "src": "Can you feel it? The ocean has a profound healing energy.",
-"vi": "Em có cảm nhận được không? Đại dương mang một nguồn năng lượng chữa lành sâu thẳm.",
+"vi": "Anh/Chị có cảm nhận được không? Đại dương mang một nguồn năng lượng chữa lành sâu thẳm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -565,7 +565,7 @@
 },
 "ba6f02a736": {
 "src": "One thing I've learned living here... everyone stares at you if you look different.",
-"vi": "Có một điều em học được khi sống ở đây... ai cũng soi mói anh/chị nếu anh/chị tỏ ra khác biệt.",
+"vi": "Có một điều em nhận ra khi sống ở đây... cứ hơi khác người một chút là ai cũng nhìn chằm chằm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -597,7 +597,7 @@
 },
 "ba73ba50b6": {
 "src": "I'm not sure what this is, yet... but it's fun to turn the old wrench now and then.",
-"vi": "Chưa biết cái này sẽ thành cái gì... nhưng thỉnh thoảng vặn mỏ lết một chút cũng vui.",
+"vi": "Chưa biết món này sẽ ra hình thù gì... nhưng lâu lâu cầm mỏ lết vặn vẹo cũng vui tay lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -657,7 +657,7 @@
 },
 "ba7d04a4d5": {
 "src": "Tip-tappa-tip-tappa-tip... I'm starting to feel thirsty.",
-"vi": "Tí-tách tí-tách... Em/Anh bắt đầu thấy khát rồi đấy.",
+"vi": "Lộp độp... tí tách... Nghe mưa rơi tự dưng em/anh thấy khô cổ rồi đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1125,8 +1125,8 @@
 },
 "bad669c9cf": {
 "src": "My sources tell me you've been poking around inside the old community center.⟦1/⟧Why don't you pay me a visit?⟦2/⟧My chambers are west of the forest lake, in the stone tower. I may have information concerning your... 'rat problem'.⟦3/⟧ -M. Rasmodius, Wizard",
-"vi": "Nguồn tin của ta cho biết cháu đang lục lọi bên trong Nhà Văn Hóa cũ.⟦1/⟧Sao không ghé qua thăm ta một chuyến?⟦2/⟧Phòng của ta nằm ở phía tây hồ trong rừng, trong tòa tháp đá. Ta có thể có thông tin liên quan đến... 'vấn đề lũ chuột' của cháu đấy.⟦3/⟧ -M. Rasmodius, Pháp sư",
-"status": "DA_DICH",
+"vi": "Nguồn tin của ta cho biết cháu đã lục lọi bên trong Nhà Văn Hóa cũ.⟦1/⟧Sao cháu không ghé thăm ta một chuyến?⟦2/⟧Nơi ở của ta nằm ở phía tây hồ trong rừng, trong tòa tháp đá. Ta có thể có thông tin liên quan đến... 'vấn đề chuột bọ' của cháu đấy.⟦3/⟧ -M. Rasmodius, Phù Thủy",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1228,8 +1228,8 @@
 },
 "bae9fe2201": {
 "src": "Hopefully a crab hasn't snuck onto my clothes again. Imagine crawling out of a pocket and finding yourself on a beach hundreds of miles from home! Hmmm... Perhaps this could make for an interesting novel...",
-"vi": "Hy vọng là không có chú cua nào lại chui vào quần áo anh nữa. Thử tưởng tượng bò ra khỏi túi áo và thấy mình đang ở một bãi biển cách nhà hàng trăm dặm xem! Hừm... Biết đâu chuyện này lại thành một cuốn tiểu thuyết thú vị đấy...",
-"status": "DA_DICH",
+"vi": "Mong là không có con cua nào lẻn vào quần áo anh nữa. Tưởng tượng cảnh nó chui ra khỏi túi áo và thấy mình trên một bãi biển cách nhà hàng trăm dặm! Hmmm... Biết đâu đây lại là chất liệu cho một cuốn tiểu thuyết thú vị...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

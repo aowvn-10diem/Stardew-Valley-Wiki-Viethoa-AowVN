@@ -145,7 +145,7 @@
 },
 "642525ed7e": {
 "src": "If you have anything to sell, just place it in this box here. I'll come by during the night to collect it.",
-"vi": "Nếu cháu có thứ gì muốn bán, cứ bỏ vào chiếc thùng này. Ta sẽ ghé qua vào ban đêm để thu gom.",
+"vi": "Nếu cháu có gì muốn bán, chỉ cần đặt vào cái hộp này đây. Ta sẽ ghé qua vào ban đêm để lấy nó.",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -199,8 +199,8 @@
 },
 "642e5fb639": {
 "src": "You don't need to get me anything, you've already given me the greatest gift of all.",
-"vi": "Anh/Em không cần phải tặng em/anh thứ gì đâu, anh/em vốn đã trao cho em/anh món quà tuyệt vời nhất trên đời rồi.",
-"status": "DA_DICH",
+"vi": "Em không cần tặng anh gì cả, em đã cho anh món quà tuyệt vời nhất rồi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -229,8 +229,8 @@
 },
 "6432bc27b2": {
 "src": "Most humans fear the unknown... that's why I've hidden my shop here. Your mining skills prove you're trustworthy.",
-"vi": "Hầu hết loài người đều sợ những điều chưa biết... đó là lý do tôi giấu cửa hàng của mình ở đây. Kỹ năng khai khoáng của cậu/cô chứng tỏ cậu/cô đáng tin cậy.",
-"status": "DA_DICH",
+"vi": "Đa số loài người đều sợ những gì họ chưa biết... nên tôi mới giấu tiệm hàng dưới này. Tay nghề đào mỏ của cậu/cô chứng tỏ cậu/cô đáng tin đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -774,7 +774,7 @@
 },
 "64b490ee44": {
 "src": "I still like clothes, though. I mean, what's wrong with expressing yourself a little?",
-"vi": "Nhưng em vẫn thích ăn diện. Ý em là, có gì sai với việc bộc lộ bản thân một chút đâu?",
+"vi": "Nhưng em vẫn thích ăn diện. Thì có gì sai khi muốn thể hiện cá tính của mình đâu chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -824,7 +824,7 @@
 },
 "64bb6b6be9": {
 "src": "Now that's what I call an egg! Imagine the size of the omelet...",
-"vi": "Đấy mới gọi là trứng chứ! Tưởng tượng cái trứng ốp lết to cỡ nào...",
+"vi": "Đấy mới đáng mặt quả trứng chứ! Tưởng tượng làm trứng ốp lết thì to cỡ nào...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -854,8 +854,8 @@
 },
 "64bf80ecfc": {
 "src": "He doesn't look very happy... I guess Mayor Lewis had to cut costs with a budget clown this year",
-"vi": "Trông anh ta chẳng vui vẻ gì cả... Cô đoán năm nay Thị trưởng Lewis phải cắt giảm ngân sách nên thuê chú hề giá rẻ rồi.",
-"status": "DA_DICH",
+"vi": "Trông anh ta không được vui lắm... Cô đoán năm nay Thị trưởng Lewis đã phải cắt giảm chi phí bằng anh hề rẻ tiền này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -864,8 +864,8 @@
 },
 "64c158797e": {
 "src": "Hi, I'm glad to see you. I want to take my mind off things for a while... how is your day going?",
-"vi": "Chào anh/chị, gặp anh/chị vui quá. Em đang muốn khuây khỏa đầu óc một chút... hôm nay của anh/chị thế nào?",
-"status": "DA_DICH",
+"vi": "Chào, gặp anh/chị em vui ghê. Em đang muốn khuây khỏa đầu óc cho đỡ ngán... Hôm nay anh/chị thế nào?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -904,7 +904,7 @@
 },
 "64c7b242e7": {
 "src": "I guess it's interesting that some people are totally different than us, you know?",
-"vi": "Em thấy thật thú vị khi có một số người khác biệt hoàn toàn với chúng ta, anh/chị biết không?",
+"vi": "Tớ thấy hay phết khi có những người khác hẳn tụi mình, cậu thấy không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -924,7 +924,7 @@
 },
 "64ce8915ff": {
 "src": "Crumble Cavern",
-"vi": "Hang Động Đổ Nát",
+"vi": "Hang Động Sụp Đổ",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -944,8 +944,8 @@
 },
 "64d394417b": {
 "src": "In summer, the ants become very active. I could watch them for hours. They have a pretty complex civilization from the looks of it!",
-"vi": "Vào mùa hè, lũ kiến hoạt động rất tích cực. Em/Chị có thể ngồi ngắm chúng hàng giờ liền. Nhìn cách chúng sống trông như một nền văn minh phức tạp vậy!",
-"status": "DA_DICH",
+"vi": "Sang hè là đàn kiến hoạt động rộn ràng hẳn. Em có thể ngồi ngắm chúng hàng giờ... trông chúng có cả một nền văn minh phức tạp đấy chứ!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1058,8 +1058,8 @@
 },
 "64e3f3608b": {
 "src": "Why hello there! If you see my friend Emily in town, could you tell her I said 'Hi'? Thanks!",
-"vi": "Ôi xin chào em! Nếu em có gặp cô bạn Emily của chị ở thị trấn thì nhắn giúp chị lời chào nhé? Cảm ơn em!",
-"status": "DA_DICH",
+"vi": "Kìa chào em! Nếu em gặp bạn Emily của chị trong thị trấn, gửi lời chào giúp chị nhé? Cảm ơn em!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1068,8 +1068,8 @@
 },
 "64e507a748": {
 "src": "Hey! You look like you've been hard at work. Can I help you relax?",
-"vi": "Này! Trông anh/em có vẻ đã làm việc vất vả lắm. Để em/chị giúp anh/em thư giãn nhé?",
-"status": "DA_DICH",
+"vi": "Này! Trông anh hôm nay vất vả rồi đấy. Để em giúp anh xả hơi nhé?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1098,8 +1098,8 @@
 },
 "64ec284222": {
 "src": "Hmm... Maybe I should experiment with a new recipe. You liked the last recipe I made, didn't you, honey? What was it called... 'Chili de [Player]?'",
-"vi": "Hừm... Hay là em/chị thử nghiệm một công thức mới nhỉ. Lần trước anh/em thích món em/chị nấu mà, đúng không anh/em yêu? Tên nó là gì ấy nhỉ... 'Chili de [Player]' phải không?",
-"status": "DA_DICH",
+"vi": "Hừm... hay là em thử một công thức mới nhỉ. Anh/Chị thích món lần trước em nấu mà, đúng không anh/chị? Tên nó là gì nhỉ... 'Món ớt của [Tên người chơi]'?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

@@ -353,8 +353,8 @@
 },
 "215d1fdca6": {
 "src": "Thats odd... It's just a dead end up ahead.",
-"vi": "Lạ thật... Phía trước chỉ là ngõ cụt thôi à.",
-"status": "DA_DICH",
+"vi": "Lạ thật... Phía trước chỉ là đường cụt.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -458,7 +458,7 @@
 },
 "2168a9022b": {
 "src": "Good morning, dear. Another day of farm chores, huh? I'll be thinking of you.",
-"vi": "Chào buổi sáng, anh/em yêu. Lại một ngày bận rộn ngoài nông trại nhỉ? Em/chị sẽ nghĩ về anh/em đấy.",
+"vi": "Chào buổi sáng, cưng. Lại một ngày việc đồng áng nữa nhỉ? Em sẽ nghĩ về anh/chị đấy.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -530,7 +530,7 @@
 },
 "2170345e4b": {
 "src": "The temperature only starts to get comfortable at night. It always seems to stay a little cooler by the lake.",
-"vi": "Nhiệt độ chỉ bắt đầu dễ chịu khi về đêm. Ở gần hồ lúc nào cũng mát hơn một chút.",
+"vi": "Tới đêm nhiệt độ mới bắt đầu dễ chịu thôi. Cạnh hồ hình như lúc nào cũng mát hơn chút.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -674,8 +674,8 @@
 },
 "218a49f895": {
 "src": "Your prize: a home version of Junimo Kart!",
-"vi": "Phần thưởng của anh/chị: một phiên bản Junimo Kart chơi tại nhà!",
-"status": "DA_DICH",
+"vi": "Phần thưởng của bạn: một phiên bản Junimo Kart để chơi tại nhà!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -736,7 +736,7 @@
 },
 "219b1544be": {
 "src": "Thank you! I'm almost finished with a book right now, but I'll read this one next!",
-"vi": "Cảm ơn anh/chị! Em gần xong một cuốn sách rồi, nhưng em sẽ đọc cuốn này tiếp theo!",
+"vi": "Cảm ơn bạn! Mình sắp đọc xong cuốn đang dở rồi, đọc xong sẽ đọc ngay cuốn này!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -796,8 +796,8 @@
 },
 "21a23c4a4f": {
 "src": "Are you doing your best on the farm, [Player]? You'll have to accomplish things in many areas if you want to become a well-rounded citizen.",
-"vi": "Cháu có đang cố gắng hết mình ngoài nông trại không, [Player]? Cháu sẽ phải đạt thành tựu ở nhiều lĩnh vực nếu muốn trở thành một công dân toàn diện đấy.",
-"status": "DA_DICH",
+"vi": "Cháu đã nỗ lực hết mình ở nông trại chưa, [Tên người chơi]? Cháu sẽ phải làm đủ thứ việc trên nhiều lĩnh vực nếu muốn trở thành một công dân toàn diện.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -806,8 +806,8 @@
 },
 "21a2c1380e": {
 "src": "Make sure you don't get a heat stroke, my love. Drink plenty of water and don't overwork yourself.",
-"vi": "Đừng để bị say nắng nhé, người yêu của em/chị. Nhớ uống nhiều nước và đừng làm việc quá sức đấy.",
-"status": "DA_DICH",
+"vi": "Đừng để say nắng nhé, cưng. Uống nhiều nước vào và đừng làm quá sức.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -918,8 +918,8 @@
 },
 "21bd3e9fea": {
 "src": "You translate the dwarvish:⟦1/⟧⟦2/⟧Stand between the pillars three⟦3/⟧With gift as precious as the sky:⟦4/⟧A rainbow forged from land, not sea⟦5/⟧Then galaxies will heed your cry",
-"vi": "Anh/chị dịch dòng chữ Người Lùn:⟦1/⟧⟦2/⟧Đứng giữa ba cột trụ kia⟦3/⟧Cùng lễ vật quý tựa trời xanh:⟦4/⟧Cầu vồng rèn từ đất, chẳng từ biển khơi⟦5/⟧Rồi dải ngân hà sẽ đáp lời kêu gọi",
-"status": "DA_DICH",
+"vi": "Bạn dịch được dòng chữ người lùn:⟦1/⟧⟦2/⟧Đứng giữa ba cây cột đá⟦3/⟧Cùng lễ vật quý như bầu trời:⟦4/⟧Cầu vồng rèn từ đất, chẳng phải biển khơi⟦5/⟧Rồi các dải ngân hà sẽ đáp lời ngươi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1112,8 +1112,8 @@
 },
 "21e10c04be": {
 "src": "⟦1/⟧ To live in a world of endless potential, we can never know if we've made the right choices. Sorry to trouble you, my dear. I sometimes get carried away by thoughts...",
-"vi": "⟦1/⟧ Sống trong một thế giới đầy ắp khả năng vô tận, ta chẳng bao giờ biết được mình đã đưa ra lựa chọn đúng đắn hay chưa. Xin lỗi đã làm phiền cháu, cháu yêu. Đôi khi ta cứ hay bị cuốn theo dòng suy nghĩ...",
-"status": "DA_DICH",
+"vi": "⟦1/⟧ Sống trong một thế giới với những khả năng vô tận, chúng ta không bao giờ biết liệu mình có đưa ra lựa chọn đúng hay không. Xin lỗi vì đã làm phiền. Đôi lúc ta lại trở nên sâu lắng như thế đấy...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1132,8 +1132,8 @@
 },
 "21e4f6698c": {
 "src": "Hey, look at those puffy clouds in the sky, honey! I'm going to watch those for a while, if you don't mind.",
-"vi": "Này, nhìn mấy đám mây bông xốp trên trời kìa, cưng ơi! Em/Anh định ngắm chúng một lúc, nếu anh/em không phiền.",
-"status": "DA_DICH",
+"vi": "Ê, nhìn mấy đám mây bồng bềnh kia kìa, cưng! Em/Anh định ngắm chúng một lúc, mình không phiền chứ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1282,8 +1282,8 @@
 },
 "21f32eca1e": {
 "src": "The market starts at 5pm, and will be in port for the next three days.",
-"vi": "Chợ bắt đầu lúc 5:00 chiều và sẽ neo đậu tại bến trong ba ngày tới.",
-"status": "DA_DICH",
+"vi": "Chợ bắt đầu lúc 5 giờ chiều, và sẽ cập bến trong ba ngày tới.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1292,8 +1292,8 @@
 },
 "21f36bafdb": {
 "src": "This will be perfect for powering my latest project! Thanks, (Name)!",
-"vi": "Thứ này sẽ cực kỳ hoàn hảo để cấp nguồn cho dự án mới nhất của em! Cảm ơn anh/chị nhé, (Tên)!",
-"status": "DA_DICH",
+"vi": "Cái này quá chuẩn để cấp nguồn cho dự án mới nhất của em luôn! Cảm ơn anh/chị, [Tên người chơi]!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

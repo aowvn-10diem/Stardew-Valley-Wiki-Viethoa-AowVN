@@ -204,8 +204,8 @@
 },
 "c62c886ab4": {
 "src": "No thanks. That sounds stupid.",
-"vi": "Thôi khỏi. Nghe ngớ ngẩn lắm.",
-"status": "DA_DICH",
+"vi": "Thôi khỏi. Nghe ngu ngốc thật.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -254,8 +254,8 @@
 },
 "c63993d925": {
 "src": "Dye it black.",
-"vi": "Nhuộm màu đen đi.",
-"status": "DA_DICH",
+"vi": "Nhuộm đen đi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -435,7 +435,7 @@
 },
 "c6537b752b": {
 "src": "Hill-top",
-"vi": "Đỉnh đồi",
+"vi": "Đỉnh Đồi",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -445,7 +445,7 @@
 },
 "c654dfe0c5": {
 "src": "*grumble*... Doctor know-it-all... *grumble*",
-"vi": "*lầm bầm*... đồ Bác sĩ biết tuốt... *lầm bầm*",
+"vi": "*càu nhàu*... Đúng là gã bác sĩ biết tuốt... *lầm bầm*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -566,7 +566,7 @@
 },
 "c6784da053": {
 "src": "Fall always reminds me of going out woodcutting with my mom... It might be that smell of freshly cut wood and sap.",
-"vi": "Mùa thu lúc nào cũng gợi em/chị nhớ hồi đi chặt gỗ với mẹ... chắc tại cái mùi gỗ mới chặt và nhựa cây.",
+"vi": "Mùa thu lúc nào cũng gợi em nhớ hồi đi đốn gỗ cùng mẹ... chắc tại cái mùi gỗ mới xẻ quyện với nhựa cây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -586,8 +586,8 @@
 },
 "c67afb16cb": {
 "src": "Oh, hello [Player]! You must be getting very good at farming by now, huh?",
-"vi": "Ồ, chào [Người chơi]! Chắc giờ em đã giỏi nghề nông lắm rồi nhỉ?",
-"status": "DA_DICH",
+"vi": "Ồ, chào [Tên người chơi]! Giờ chắc anh/chị thạo việc đồng áng lắm rồi nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -629,7 +629,7 @@
 },
 "c680aa242f": {
 "src": "Have faith... every day you're taking one more step on the path of your destiny.",
-"vi": "Cứ vững tin đi... mỗi ngày em lại tiến thêm một bước trên con đường số phận của mình đấy.",
+"vi": "Cứ vững tin nhé... mỗi ngày anh/chị đều đang bước thêm một bước trên con đường định mệnh của mình đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1054,7 +1054,7 @@
 },
 "c6c789a8bb": {
 "src": "I'm going to hang out here all day. My grandparents aren't getting any younger...",
-"vi": "Em/Anh sẽ ở đây cả ngày. Ông bà chẳng thể trẻ lại được...",
+"vi": "Em/Anh sẽ ở lại đây cả ngày. Ông bà ngày càng có tuổi rồi...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

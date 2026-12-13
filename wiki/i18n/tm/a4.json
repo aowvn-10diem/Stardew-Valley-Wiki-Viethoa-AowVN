@@ -74,8 +74,8 @@
 },
 "a4101803bf": {
 "src": "[Player], have I told you that George and I have lived in our house for 30 years? I hope you stay here for a while.",
-"vi": "[Player] à, bà đã kể với cháu chuyện ông George và bà đã sống trong ngôi nhà này 30 năm rồi chưa nhỉ? Bà mong cháu sẽ ở lại đây thật lâu.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] à, bà đã kể với cháu là ông bà gắn bó với ngôi nhà này suốt 30 năm chưa nhỉ? Bà mong cháu sẽ ở lại đây thật lâu nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -146,8 +146,8 @@
 },
 "a417df1e0a": {
 "src": "Hey. Don't tell anyone about this place, okay? I want to keep it... exclusive. You'd keep a secret for your friend Mr. Qi, wouldn't you?",
-"vi": "Này. Đừng kể cho ai về nơi này, được chứ? Ta muốn giữ nơi này... thật bí mật. Cháu sẽ giữ bí mật giúp người bạn Mr. Qi của cháu chứ?",
-"status": "DA_DICH",
+"vi": "Ê. Đừng nói với ai về nơi này, được chứ? Ta muốn giữ nó... kín đáo. Cháu sẽ giữ một bí mật cho người bạn Ngài Qi này chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -588,8 +588,8 @@
 },
 "a4795a30bf": {
 "src": "Hi!~ Stay as long as you like. The air conditioning sure feels nice, doesn't it?",
-"vi": "Chào em!~ Cứ ở lại bao lâu tùy thích nhé. Điều hòa mát lạnh thích quá phải không?",
-"status": "DA_DICH",
+"vi": "Chào em!~ Cứ ở chơi bao lâu tùy thích nhé. Điều hòa ở đây mát đã, phải không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -671,7 +671,7 @@
 },
 "a481961bf0": {
 "src": "No, thank you. I have no desire for money... In fact, I think it's cursed.",
-"vi": "Không, cảm ơn cháu. Chú không có ham muốn tiền bạc... Thật ra, chú nghĩ tiền bạc bị nguyền rủa rồi.",
+"vi": "Không, chú cảm ơn. Chú không màng tiền bạc đâu... Thật ra, chú nghĩ nó mang theo lời nguyền đấy.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -811,7 +811,7 @@
 },
 "a4be328fb7": {
 "src": "I'm thinking about donating a bunch of clothes... I must have a hundred pairs of shoes.",
-"vi": "Em đang nghĩ đến việc đem tặng một đống quần áo... Em phải có tới một trăm đôi giày.",
+"vi": "Em đang tính quyên góp bớt một đống quần áo... Riêng giày thôi em cũng phải có cả trăm đôi rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -871,7 +871,7 @@
 },
 "a4cf5c05e5": {
 "src": "What's that? You haven't lost anything in the mines? Okay. Sounds like you don't need my help, then. Take care. *click*",
-"vi": "Sao thế? Cháu không bị mất thứ gì trong hầm mỏ à? Ok. Có vẻ như cháu không cần ta giúp gì hết. Giữ sức khỏe nhé. *cách*",
+"vi": "Gì cơ? Cháu chưa đánh rơi thứ gì dưới hầm mỏ à? Được rồi. Thế thì chắc chưa cần ta ra tay đâu. Giữ mình cẩn thận nhé. *cách*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -911,7 +911,7 @@
 },
 "a4d44a0e01": {
 "src": "Dear Mr./Ms. <player>,⟦1/⟧Last night, a Joja team member found you incapacitated. A medical team was dispatched to bring you home safely.⟦2/⟧We're glad you're okay!⟦3/⟧⟦4/⟧(You've been billed ⟦5/⟧1-1000 for this service)⟦6/⟧⟦7/⟧-Morris⟦8/⟧Joja Customer Satisfaction Representative",
-"vi": "Kính gửi Ông/Bà <người chơi>,⟦1/⟧Đêm qua, một nhân viên Joja đã phát hiện anh/chị bất tỉnh. Một đội y tế đã được điều động để đưa anh/chị về nhà an toàn.⟦2/⟧Chúng tôi rất mừng vì anh/chị đã bình an!⟦3/⟧⟦4/⟧(Anh/chị đã bị tính phí ⟦5/⟧1-1000 cho dịch vụ này)⟦6/⟧⟦7/⟧-Morris⟦8/⟧Đại diện Chăm sóc Khách hàng Joja",
+"vi": "Kính gửi Ông/Bà [Tên người chơi],⟦1/⟧Tối qua, một nhân viên của Joja đã phát hiện anh/chị trong tình trạng bất tỉnh. Một đội y tế đã được cử đến để đưa anh/chị về nhà an toàn.⟦2/⟧Chúng tôi rất mừng vì anh/chị vẫn ổn!⟦3/⟧⟦4/⟧(Anh/chị đã bị tính phí ⟦5/⟧1-1000 cho dịch vụ này)⟦6/⟧⟦7/⟧-Morris⟦8/⟧Đại Diện Chăm Sóc Khách Hàng Joja",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -941,8 +941,8 @@
 },
 "a4da024bef": {
 "src": "When I go pro, I'll vacation on islands all around the world. But for now, this place will do just fine!",
-"vi": "Khi nào lên chuyên nghiệp, em sẽ đi nghỉ dưỡng ở đủ các hòn đảo khắp thế giới. Nhưng hiện tại thì chỗ này quá ổn rồi!",
-"status": "DA_DICH",
+"vi": "Bao giờ lên chuyên nghiệp, tớ sẽ đi nghỉ dưỡng ở mấy hòn đảo khắp thế giới. Còn giờ thì chỗ này là quá ổn rồi!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -961,7 +961,7 @@
 },
 "a4dbc0452d": {
 "src": "If you really want to get the fish biting, make sure you put some bait on your hook.",
-"vi": "Nếu cậu thực sự muốn bọn cá cắn câu, hãy nhớ gắn mồi vào lưỡi câu.",
+"vi": "Nếu cậu thực sự muốn lũ cá đớp mồi, nhớ móc mồi vào lưỡi câu nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -1,7 +1,7 @@
 {
 "3d0037ec38": {
 "src": "Ahh... the farm smells great, it reminds me of the mountains near my parent's house.",
-"vi": "A... nông trại thơm quá, làm em/chị nhớ những ngọn núi gần nhà bố mẹ.",
+"vi": "A... không khí nông trại thơm quá, làm em nhớ những ngọn núi gần nhà bố mẹ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -64,8 +64,8 @@
 },
 "3d119c71dc": {
 "src": "\"It was like chewing on a hockey puck\"",
-"vi": "\"Ăn cứ như nhai đĩa khúc côn cầu vậy\"",
-"status": "DA_DICH",
+"vi": "\"Nó như đang nhai một miếng cao su vậy\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -74,7 +74,7 @@
 },
 "3d1217d6aa": {
 "src": "The cold air makes my hair gel freeze. It's not very pleasant.",
-"vi": "Trời lạnh làm gel tóc của em/anh đông cứng luôn. Khó chịu ghê.",
+"vi": "Trời lạnh cóng làm keo vuốt tóc của em/anh đóng băng luôn rồi. Khó chịu ghê.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -104,7 +104,7 @@
 },
 "3d1559907c": {
 "src": "I liked the boat ride. At one point you couldn't see any land at all..",
-"vi": "Tớ thích chuyến đi bằng thuyền. Có một lúc mà cậu không thể thấy đất liền trong tầm mắt.",
+"vi": "Tớ thích chuyến đi thuyền vừa rồi. Có lúc nhìn quanh chẳng thấy bóng dáng đất liền đâu cả...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -244,8 +244,8 @@
 },
 "3d29b77e0d": {
 "src": "Hey, did you hear about the ol' bus? Yep... I'm back on the saddle, kid... hehe. Feels nice.",
-"vi": "Này, cháu nghe tin gì về chiếc xe buýt cũ chưa? Ừ đấy... cô lại được cầm vô lăng rồi, nhóc ạ... hì hì. Cảm giác đã thật.",
-"status": "DA_DICH",
+"vi": "Này nhóc, cháu nghe nói về tuyến xe buýt cũ chưa? Phải... cô trở lại rồi đây... hehe. Cảm giác tuyệt lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -288,7 +288,7 @@
 },
 "3d2ec6ef6d": {
 "src": "I think I'll remain indoors today, my dear. The rain causes my hair to go limp.",
-"vi": "Hôm nay em/anh sẽ ở trong nhà thôi, cưng. Mưa làm tóc em/anh xẹp hết.",
+"vi": "Hôm nay chắc em/anh chỉ ở trong nhà thôi, anh yêu/em yêu ạ. Trời mưa làm mái tóc em/anh mất hết độ bồng bềnh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -318,8 +318,8 @@
 },
 "3d3928ccfd": {
 "src": "Well, I guess this makes you my 'brother-in-law', huh? That's funny to think about.",
-"vi": "Chà, vậy là giờ anh thành 'anh rể' của em rồi nhỉ? Nghĩ lại thấy buồn cười ghê.",
-"status": "DA_DICH",
+"vi": "Chà, thế là anh thành 'anh rể' em rồi nhỉ? Nghĩ cũng buồn cười thật.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -408,7 +408,7 @@
 },
 "3d496c1f4e": {
 "src": "Hey! You can't just barge into a private appointment!",
-"vi": "Này! Đừng tự tiện xông vào một cuộc gặp riêng tư như thế!",
+"vi": "Ơ kìa! Sao cháu lại tự tiện xông vào lúc cô đang khám riêng thế này!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -581,7 +581,7 @@
 },
 "3d66c64bd4": {
 "src": "Well... my nose has been a little runny, Doctor. But otherwise I'm doing fine!",
-"vi": "Thưa bác sĩ... Mũi của em hơi khó chịu. Nhưng ngoài ra thì ổn cả!",
+"vi": "Ừm... dạo này em hơi bị sổ mũi, bác sĩ ạ. Còn lại thì vẫn ổn cả!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -661,7 +661,7 @@
 },
 "3d793ab999": {
 "src": "I think my hair is frozen solid...",
-"vi": "Chị nghĩ tóc chị đóng băng luôn rồi...",
+"vi": "Em thấy tóc em sắp đóng băng cứng ngắc rồi đây này...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -751,7 +751,7 @@
 },
 "3d87368e6d": {
 "src": "Things didn't work out between you and Emily, huh? Well... It happens.",
-"vi": "Mọi chuyện giữa anh/chị và Emily không suôn sẻ hả? À... Chuyện này vẫn xảy ra mà.",
+"vi": "Chuyện giữa anh/chị với Emily không thành hả? À... Đời vẫn thế mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -942,8 +942,8 @@
 },
 "3da14208e9": {
 "src": "There's a lot of good places to walk around here. It feels good to stretch your legs.",
-"vi": "Quanh đây có nhiều chỗ tản bộ tuyệt lắm. Ra ngoài duỗi gân cốt một chút thật dễ chịu.",
-"status": "DA_DICH",
+"vi": "Quanh đây có nhiều lối đi dạo đẹp lắm. Đi cho giãn gân giãn cốt thấy khoan khoái hẳn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1087,8 +1087,8 @@
 },
 "3db3b2631c": {
 "src": "Hi!⟦1/⟧How are you doing? I hope you enjoy the gift I've sent you... Well, goodbye! + ⟦2/⟧ -Emily",
-"vi": "Chào em!⟦1/⟧Em dạo này thế nào? Chị mong em sẽ thích món quà chị gửi... Thôi, tạm biệt nhé! + ⟦2/⟧ -Emily",
-"status": "DA_DICH",
+"vi": "Chào!⟦1/⟧anh/chị khỏe không? Em mong anh/chị sẽ thích món quà em gửi... Thôi, tạm biệt nhé! + ⟦2/⟧ -Emily",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1167,8 +1167,8 @@
 },
 "3dcce4b0b7": {
 "src": "\"It's just a different part of life.\"",
-"vi": "\"Đó chỉ là một giai đoạn khác của cuộc đời thôi.\"",
-"status": "DA_DICH",
+"vi": "Đó chỉ là một giai đoạn khác của cuộc đời.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1310,8 +1310,8 @@
 },
 "3de6a872c6": {
 "src": "I'd like to invite Linus to live on the farm with me...",
-"vi": "Cháu muốn mời chú Linus về sống cùng trên nông trại...",
-"status": "DA_DICH",
+"vi": "Tôi muốn mời Linus về sống cùng ở nông trại của tôi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1340,7 +1340,7 @@
 },
 "3de8002459": {
 "src": "I've been setting aside a few scraps for Dusty. He deserves a treat now and then.",
-"vi": "Em/Anh đang để ra chút thức ăn thừa cho Dusty. Thi thoảng nó cũng xứng đáng được chiều một chút.",
+"vi": "Em/Anh để dành mấy miếng đồ thừa cho Dusty. Thi thoảng cũng phải thưởng cho nó chứ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

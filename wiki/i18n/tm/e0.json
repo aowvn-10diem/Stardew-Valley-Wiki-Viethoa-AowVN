@@ -41,8 +41,8 @@
 },
 "e009810b62": {
 "src": "Another year is almost over... But this was a really good year, don't you think?",
-"vi": "Lại sắp hết một năm nữa rồi... Nhưng năm nay thực sự là một năm tuyệt vời, anh/chị thấy thế không?",
-"status": "DA_DICH",
+"vi": "Lại một năm nữa sắp qua rồi... Nhưng năm nay là một năm tuyệt vời thật đấy, anh/chị có thấy vậy không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -91,7 +91,7 @@
 },
 "e015843907": {
 "src": "I feel more relaxed at night... I might even buy a trinket.",
-"vi": "Tớ cảm thấy thư thái hơn vào ban đêm... có lẽ tớ sẽ mua cái gì đó.",
+"vi": "Ban đêm tớ thấy dễ chịu hơn hẳn... khéo lại mua lấy món đồ nhỏ nào đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -111,7 +111,7 @@
 },
 "e017837911": {
 "src": "Ugh... clean, clean, clean. Sweep, sweep, sweep. Bathe. Cook. Make the bed... Oh, well. Life's alright.",
-"vi": "Hừ... lau dọn, lau dọn. Quét, quét, quét. Tắm. Nấu ăn. Dọn giường... Thôi kệ. Đời vẫn ổn mà.",
+"vi": "Hừ... dọn dẹp, lau chùi. Quét nhà, quét sân. Tắm rửa. Nấu nướng. Gấp chăn... Thôi kệ. Đời thế là ổn rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -131,8 +131,8 @@
 },
 "e017e63fa0": {
 "src": "I've been looking forward to it all afternoon! You look radiant in the fresh spring air, my dear.",
-"vi": "Em/anh đã mong chờ buổi chiều nay mãi đấy! Trông anh/em rạng rỡ lắm giữa bầu không khí mùa xuân trong lành, người thương của em/anh.",
-"status": "DA_DICH",
+"vi": "Anh đã mong chờ khoảnh khắc này cả buổi chiều rồi! Trong nắng xuân, em trông thật rạng rỡ, em yêu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -201,7 +201,7 @@
 },
 "e021b7c07e": {
 "src": "Heading to the mines? Hey... if you find something tasty, remember to bring me a piece!",
-"vi": "Định xuống mỏ à? À mà... nếu kiếm được món gì ngon, nhớ mang về cho em/chị một phần đấy nhé!",
+"vi": "Định xuống mỏ à? À mà... nếu kiếm được món gì ngon, nhớ mang về cho em một miếng đấy nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -301,8 +301,8 @@
 },
 "e03e2f494a": {
 "src": "You look really handsome today.",
-"vi": "Hôm nay trông anh đẹp trai lắm đấy.",
-"status": "DA_DICH",
+"vi": "Hôm nay trông anh bảnh trai thế.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -321,8 +321,8 @@
 },
 "e0414c7691": {
 "src": "I can see that bold look in your eye. How about a challenge?",
-"vi": "Ta thấy ánh mắt gan dạ của cháu rồi. Làm một thử thách chứ?",
-"status": "DA_DICH",
+"vi": "Chú thấy một ánh nhìn táo bạo trong mắt cháu. Sao không thử một thử thách nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -493,8 +493,8 @@
 },
 "e058c5689d": {
 "src": "I think I might start reading books. I don't want to become stagnant now that I'm a married guy.",
-"vi": "Em/anh nghĩ chắc mình sẽ bắt đầu đọc sách đây. Đã là người có gia đình rồi, em/anh không muốn mình cứ giậm chân tại chỗ đâu.",
-"status": "DA_DICH",
+"vi": "Chắc em/anh phải tập đọc sách thôi. Có gia đình rồi, em/anh không muốn để đầu óc ỉ ra đâu!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -503,7 +503,7 @@
 },
 "e05a3fad20": {
 "src": "My mother is a carpenter and my dad is a scientist. I guess it makes sense that I'm into building gadgets.",
-"vi": "Mẹ em là thợ mộc, bố em là nhà khoa học. Chắc vì thế mà em đâm ra mê chế đồ công nghệ.",
+"vi": "Mẹ làm thợ mộc, còn bố theo ngành khoa học. Chắc thừa hưởng cả hai nên em đâm mê chế tạo máy móc.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -513,7 +513,7 @@
 },
 "e05b26063e": {
 "src": "Buhh... I don't feel like being productive today.",
-"vi": "Bực... hôm nay em/anh chẳng muốn làm gì ra hồn cả.",
+"vi": "Hự... hôm nay em/anh chẳng có hứng làm việc gì ra hồn cả.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -636,8 +636,8 @@
 },
 "e06809c532": {
 "src": "Hi (spouse name). How was your day, soggy? This weather gives me gadget ideas. Maybe if I funnel the rainwater I could power a mill?",
-"vi": "Chào (tên bạn đời). Hôm nay của anh/em thế nào, ướt sũng rồi à? Thời tiết này làm em/chị nảy ra đầy ý tưởng chế tạo luôn. Biết đâu nếu gom nước mưa lại em/chị có thể chạy được cả một cái cối xay nhỉ?",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Hôm nay của anh/chị thế nào... ướt sũng hả? Trời thế này làm em nảy ra ý tưởng chế tạo mới... nếu dẫn nước mưa qua phễu, biết đâu chạy được cả cối xay nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -656,8 +656,8 @@
 },
 "e069bb7033": {
 "src": "Hey, remember when we played that duet by the lake? This weather reminds me of that day. You really surprised me with that mini-harp... I never expected that. I guess that's why I like you so much.",
-"vi": "Này, nhớ lần chúng ta song tấu bên bờ hồ không? Thời tiết này làm em/chị nhớ đến hôm đó. Anh/Em làm em/chị bất ngờ thật sự với cây đàn hạc mini đó... Em/Chị chẳng ngờ tới luôn. Chắc vì thế mà em/chị thích anh/em nhiều đến vậy.",
-"status": "DA_DICH",
+"vi": "Này, anh/chị nhớ hôm tụi mình song tấu bên hồ không? Trời kiểu này làm em nhớ hôm đó quá. Anh/Chị làm em bất ngờ thật đấy với cây đàn hạc mini... chẳng ngờ nổi luôn. Chắc vì thế mà em mê anh/chị đến vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -676,8 +676,8 @@
 },
 "e06b517010": {
 "src": "What in the world am I going to make for dinner? *sigh*...",
-"vi": "Trời ơi tối nay biết nấu món gì ăn đây? *thở dài*...",
-"status": "DA_DICH",
+"vi": "Không biết tối nay nên nấu món gì đây? *thở dài*...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -696,7 +696,7 @@
 },
 "e06b80f090": {
 "src": "Ahoy there! It's nice to see young folk movin' in to the valley. It's not very common these days.",
-"vi": "Ồ! Thật đáng mừng khi có những người trẻ mới đến với thung lũng. Không thường gặp trong thời buổi này đâu.",
+"vi": "A-hôi! Thật đáng mừng khi thấy lớp trẻ chuyển về thung lũng định cư. Thời buổi này hiếm gặp lắm đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -962,7 +962,7 @@
 },
 "e09fc49ef6": {
 "src": "Everything went well, and now little (baby's name) is part of the family. We're very fortunate.",
-"vi": "Mọi chuyện đều suôn sẻ, và giờ bé (tên em bé) đã trở thành một phần của gia đình mình. Chúng mình thật quá may mắn.",
+"vi": "Mọi chuyện đều tốt đẹp, và giờ thì bé [tên con] đã là một phần của gia đình. Chúng ta thật có phúc.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1052,8 +1052,8 @@
 },
 "e0adc97778": {
 "src": "(angry) What's that supposed to mean?",
-"vi": "(tức giận) Ý anh nói thế là sao hả?",
-"status": "DA_DICH",
+"vi": "(giận dữ) Nói thế là có ý gì?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 2,
 "pages": [
@@ -1092,8 +1092,8 @@
 },
 "e0b21103e1": {
 "src": "\"It would be a sin.\"",
-"vi": "\"Làm vậy là phạm tội đấy.\"",
-"status": "DA_DICH",
+"vi": "Đó sẽ là một tội lỗi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1292,8 +1292,8 @@
 },
 "e0dcc3b2b4": {
 "src": "Farming, mining and chopping wood.",
-"vi": "Làm nông, khai khoáng và chặt gỗ.",
-"status": "DA_DICH",
+"vi": "Làm nông, đào mỏ với đốn củi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1312,8 +1312,8 @@
 },
 "e0e50638b2": {
 "src": "But from this day forward, [Player] is going to be as much a part of this town as any of us!",
-"vi": "Nhưng kể từ ngày hôm nay trở đi, [Player] sẽ trở thành một phần gắn bó của thị trấn này như bất kỳ ai trong chúng ta!",
-"status": "DA_DICH",
+"vi": "Nhưng từ hôm nay trở đi, [Tên người chơi] sẽ là một thành viên thực thụ của thị trấn như tất cả chúng ta!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

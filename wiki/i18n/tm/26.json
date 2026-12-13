@@ -480,8 +480,8 @@
 },
 "2641652940": {
 "src": "\"Just scoop it off the floor. He won't know the difference.\"",
-"vi": "\"Cứ hốt từ dưới sàn lên đi. Ông ấy không nhận ra khác biệt đâu.\"",
-"status": "DA_DICH",
+"vi": "Cứ hớt nó lên từ sàn thôi. Anh ấy sẽ không biết đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -968,7 +968,7 @@
 },
 "26b0b3dc3e": {
 "src": "I wonder if the wizard knows about... this? I hope he can keep a secret.",
-"vi": "Không biết ngài phù thủy có biết về... chuyện này không ta? Mong rằng ông ấy có thể giữ bí mật.",
+"vi": "Không biết ngài Phù Thủy có hay về... chuyện này không? Mong là ông ấy sẽ giữ kín bí mật.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -998,8 +998,8 @@
 },
 "26b8fdfc05": {
 "src": "Wow, you look really handsome today! Did you shave?",
-"vi": "Chà, hôm nay trông anh đẹp trai quá! Anh mới cạo râu à?",
-"status": "DA_DICH",
+"vi": "Chà, hôm nay anh bảnh trai quá! Mới cạo râu à?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -1295,7 +1295,7 @@
 },
 "26f3531e78": {
 "src": "My friends, the plants, have come back to life. I feel content.",
-"vi": "Bạn của em/chị, những cái cây, đã hồi sinh lại rồi. Em/Chị cảm thấy toại nguyện.",
+"vi": "Những người bạn cây cỏ của em đã bừng tỉnh trở lại rồi. Em thấy lòng bình yên lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

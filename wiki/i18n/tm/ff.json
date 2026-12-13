@@ -448,8 +448,8 @@
 },
 "ff63e12212": {
 "src": "For a while there I was considering building a robotic [husband/wife]. But you're a lot more fun!",
-"vi": "Có một dạo em/chị từng tính chế tạo một người [chồng/vợ] rô-bốt đấy. Nhưng mà anh/em thú vị hơn nhiều!",
-"status": "DA_DICH",
+"vi": "Có hồi em còn tính chế tạo một người chồng/người vợ robot cơ đấy. Nhưng anh/chị thú vị hơn nhiều!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -488,8 +488,8 @@
 },
 "ff6b06bbb2": {
 "src": "<Player>,⟦1/⟧⟦2/⟧I've unlocked the back room of the shop.⟦3/⟧Come by when you have a chance.⟦4/⟧There's something I want to show you.⟦5/⟧⟦6/⟧-Willy",
-"vi": "<Người chơi>,⟦1/⟧⟦2/⟧Chú đã mở khóa căn phòng phía sau cửa hàng rồi.⟦3/⟧Lúc nào tiện thì ghé qua nhé.⟦4/⟧Chú có thứ muốn cho cháu xem.⟦5/⟧⟦6/⟧-Willy",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧⟦2/⟧Chú vừa mở khóa nhà kho của cửa hàng.⟦3/⟧Nếu rảnh thì cháu hãy đến nhé.⟦4/⟧Chú có thứ muốn cho cháu xem.⟦5/⟧⟦6/⟧-Willy",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -539,8 +539,8 @@
 },
 "ff7575b102": {
 "src": "A stranger?... Hello. Don't mind me. I just live out here alone.",
-"vi": "Người lạ sao?... Chào cháu. Đừng bận tâm đến chú. Chú chỉ sống một mình ở ngoài này thôi.",
-"status": "DA_DICH",
+"vi": "Một người lạ mặt...? Xin chào. Đừng để ý đến chú. Chú sống một mình ngoài này thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -609,7 +609,7 @@
 },
 "ff7a8791a6": {
 "src": "Umm... I'm not supposed to drink this. Isn't it for adults?",
-"vi": "Ưm... Cháu không được uống cái này. Cái này là dành cho người lớn mà, phải không ạ?",
+"vi": "Ưm... Cháu không được phép uống thứ này đâu. Đây là đồ của người lớn mà, phải không ạ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -639,8 +639,8 @@
 },
 "ff7ef6e98e": {
 "src": "You've outdone yourself, [Player]. This is one of the most pristine specimens I've ever seen. Thank you!",
-"vi": "Cháu đã làm quá xuất sắc, [Player]. Đây là một trong những mẫu vật nguyên vẹn nhất mà ta từng thấy. Cảm ơn cháu!",
-"status": "DA_DICH",
+"vi": "Cháu đã vất vả rồi, [Tên người chơi]. Đây là một trong những mẫu vật nguyên trạng nhất mà ta từng thấy. Cảm ơn cháu!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -844,8 +844,8 @@
 },
 "ffb06c0073": {
 "src": "Oooh! Ooh! I saw another one! I'm counting squirrels.",
-"vi": "Ồ! Ôi! Em/Chị vừa thấy thêm một con nữa kìa! Em/Chị đang đếm sóc đấy.",
-"status": "DA_DICH",
+"vi": "Ồ! Ồ! Em vừa thấy thêm một con nữa! Em đang đếm sóc đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1145,7 +1145,7 @@
 },
 "ffea294ca0": {
 "src": "It's awful lonely at home all by myself...",
-"vi": "Mẹ ở một mình trong cái nhà lưu động đó thật cô đơn quá...",
+"vi": "Ở nhà một mình thế này cô đơn quá con ạ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1226,8 +1226,8 @@
 },
 "fff36f7490": {
 "src": "Aren't you cold? Are you sure don't you want my jacket?",
-"vi": "Anh/Em không lạnh à? Anh/Em chắc là không muốn mặc áo khoác của em/anh chứ?",
-"status": "DA_DICH",
+"vi": "Em lạnh không? Em chắc không muốn mượn áo khoác của anh chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1268,8 +1268,8 @@
 },
 "fffbc53776": {
 "src": "Going into the caves can be really dangerous. I hope there are no accidents, but still...I’ll be here all day just in case.",
-"vi": "Đi vào hang động có thể rất nguy hiểm đấy. Anh mong sẽ không có tai nạn nào xảy ra, nhưng dù sao... anh cũng sẽ túc trực ở đây cả ngày để phòng hờ.",
-"status": "DA_DICH",
+"vi": "Vào hang nguy hiểm lắm đấy. Anh mong chẳng có tai nạn nào xảy ra, nhưng dù sao... anh vẫn trực ở đây cả ngày để phòng hờ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

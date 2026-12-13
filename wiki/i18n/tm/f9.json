@@ -61,8 +61,8 @@
 },
 "f90d081f8f": {
 "src": "Hi. Do you get tired of people asking about your farm all the time? I think I would.",
-"vi": "Chào cháu. Cháu có thấy mệt khi mọi người cứ hỏi thăm về nông trại của cháu suốt không? Nếu là cô thì chắc cô mệt lắm.",
-"status": "DA_DICH",
+"vi": "Chào. Cháu có thấy mệt khi mọi người cứ hỏi thăm về nông trại suốt không? Nếu là cô thì có đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -151,8 +151,8 @@
 },
 "f91f5a28b5": {
 "src": "\"Not really... why?\"",
-"vi": "\"Cũng không rõ lắm... sao thế?\"",
-"status": "DA_DICH",
+"vi": "\"Không hẳn... sao vậy?\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -231,8 +231,8 @@
 },
 "f92b41439f": {
 "src": "Those melons have been looking real good over at [farm name] farm! You know, that was one of your grandpa's favorite crops back in the day.",
-"vi": "Mấy quả dưa lưới bên Nông Trại [tên nông trại] trông ngon lành quá! Cháu biết không, ngày xưa đó từng là một trong những loại cây trồng yêu thích của ông nội cháu đấy.",
-"status": "DA_DICH",
+"vi": "Đám dưa ở nông trại [tên nông trại] trông thật đẹp! Cháu biết không, hồi xưa đó là một trong những loại cây ông của cháu thích trồng nhất đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -274,8 +274,8 @@
 },
 "f931b131f0": {
 "src": "I think I've already been this way... no, wait... I'm lost...",
-"vi": "Hình như em đi qua lối này rồi... khoan đã... em bị lạc rồi...",
-"status": "DA_DICH",
+"vi": "Em nghĩ mình đã đi qua chỗ này rồi... không, đợi đã... Em bị lạc rồi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -284,8 +284,8 @@
 },
 "f9365fd940": {
 "src": "This open field... it makes me nervous. *whisper* Happy thoughts, Kent. Happy Thoughts.",
-"vi": "Bãi đất trống trải này... làm chú thấy bồn chồn quá. *thì thầm* Nghĩ chuyện vui đi, Kent. Nghĩ chuyện vui đi.",
-"status": "DA_DICH",
+"vi": "Không gian trống trải này... nó khiến chú căng thẳng. *nói thầm* Ý nghĩ vui vẻ nào, Kent. Ý nghĩ Vui vẻ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -629,8 +629,8 @@
 },
 "f97ac5d4f3": {
 "src": "Fall seeds are here! Crops don't grow in winter so this is your last shot until spring. Better go all out, huh?",
-"vi": "Hạt Giống Mùa Thu đã có hàng rồi đây! Mùa đông cây cối không trồng được nên đây là cơ hội cuối cùng cho đến tận mùa xuân đấy. Nên đầu tư hết mình đi thôi, cháu nhỉ?",
-"status": "DA_DICH",
+"vi": "Hạt giống mùa thu về rồi đây! Cây không lớn nổi vào mùa đông đâu, nên đây là cơ hội cuối của cháu tới tận xuân đấy. Chơi lớn luôn nhé?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -853,8 +853,8 @@
 },
 "f9a80b86a2": {
 "src": "Dear <player>,⟦1/⟧nothing is more satisfying than cooking with fresh vegetables from your own garden! I've enclosed a recipe to help you out. Take care, ⟦2/⟧ -Caroline",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧chẳng gì tuyệt bằng việc nấu ăn với rau tươi từ chính khu vườn của mình! Cô gửi kèm một công thức cho cháu đây. Giữ gìn sức khỏe nhé, ⟦2/⟧ -Caroline",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Không gì thỏa mãn hơn việc nấu ăn với rau củ tươi từ chính khu vườn của mình! Cô gửi kèm một công thức để giúp cháu. Giữ gìn sức khỏe nhé, ⟦2/⟧ -Caroline",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1006,8 +1006,8 @@
 },
 "f9c764e4f0": {
 "src": "Standing on this beach... I feel a rare sense of peace. The ocean is a very special thing.",
-"vi": "Đứng trên bãi biển này... chú cảm nhận được một sự bình yên hiếm có. Đại dương thực sự là một điều rất đặc biệt.",
-"status": "DA_DICH",
+"vi": "Đứng trên bờ biển này... chú cảm nhận được một thoáng bình yên hiếm hoi. Đại dương quả thực là một điều đặc biệt.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1070,7 +1070,7 @@
 },
 "f9e1d324a9": {
 "src": "I thought working a furnace would have prepared me for this heat, but I'm sweating in places I didn't know I could. I hope no one noticed...",
-"vi": "Tôi cứ tưởng làm việc bên lò rèn đã giúp tôi quen với cái nóng này rồi, ai ngờ mồ hôi cứ túa ra ở những chỗ tôi còn chẳng biết là có thể đổ mồ hôi. Hy vọng không ai để ý thấy...",
+"vi": "Cứ tưởng đứng lò rèn mãi rồi thì nắng gió này ăn thua gì, ai dè mồ hôi túa ra ở cả những chỗ tôi chẳng ngờ tới. Hy vọng không ai để ý thấy...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1090,8 +1090,8 @@
 },
 "f9e2e284cd": {
 "src": "It's like here, but colder.",
-"vi": "Cũng giống ở đây, nhưng lạnh hơn.",
-"status": "DA_DICH",
+"vi": "Giống ở đây, nhưng lạnh hơn",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1293,8 +1293,8 @@
 },
 "f9fc08bd73": {
 "src": "Linus feels uncomfortable about joining in, so I'm going to keep him company. We'll have our own little feast... mashed winter root and spice berry fish!",
-"vi": "Chú Linus cảm thấy không thoải mái khi tham gia cùng mọi người, nên em sẽ ở lại bầu bạn với chú ấy. Tụi em sẽ tự mở bữa tiệc nhỏ của riêng mình... Củ Mùa Đông nghiền và cá ướp Quả Gia Vị!",
-"status": "DA_DICH",
+"vi": "Chú Linus có vẻ không muốn tham gia, nên em sẽ đi bầu bạn với chú ấy. Bọn em sẽ có bữa tiệc nhỏ của riêng mình... rễ cây mùa đông nghiền và cá quả mọng tẩm gia vị!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

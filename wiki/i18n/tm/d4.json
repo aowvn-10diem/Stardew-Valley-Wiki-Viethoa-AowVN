@@ -301,7 +301,7 @@
 },
 "d43f07935e": {
 "src": "I was just admiring my wedding amulet... The shell is flawless. This is a very rare specimen!",
-"vi": "Em/Chị đang ngắm mặt dây chuyền cưới... vỏ sò hoàn hảo không tì vết, đẹp như một công trình nghệ thuật của tự nhiên. Mẫu vật hiếm đấy, cũng như tình yêu này của chúng ta vậy!",
+"vi": "Em đang ngắm mặt dây chuyền cưới... Vỏ sò hoàn hảo không tì vết. Đúng là một mẫu vật cực hiếm!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -311,7 +311,7 @@
 },
 "d44052fb2c": {
 "src": "What's on the agenda today, dear?",
-"vi": "Hôm nay định làm gì đây, anh/em yêu?",
+"vi": "Hôm nay có kế hoạch gì nào, anh/chị yêu?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -774,8 +774,8 @@
 },
 "d48b68a14d": {
 "src": "Oh! Hi, [Player]. Do you... have any medical questions?",
-"vi": "Ồ! Chào em, [Player]. Em có... thắc mắc gì về sức khỏe không?",
-"status": "DA_DICH",
+"vi": "Ồ! Chào [Tên người chơi]. Em có... vấn đề gì về y tế à?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1008,7 +1008,7 @@
 },
 "d4a59434d2": {
 "src": "And that means you can hang out with me more often!",
-"vi": "Cũng đồng nghĩa với việc anh/chị có thể đi chơi cùng em nhiều hơn nữa!",
+"vi": "Thế là anh/chị có thêm thời gian đi chơi với em rồi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1119,8 +1119,8 @@
 },
 "d4b4634c40": {
 "src": "Hi. If you're ever bored, you can always hang out in my room. As long as I'm not changing, of course!",
-"vi": "Chào anh/chị. Lúc nào chán thì cứ ghé phòng em chơi nhé. Tất nhiên là trừ lúc em đang thay đồ ra!",
-"status": "DA_DICH",
+"vi": "Chào. Lúc nào chán cứ ghé phòng em chơi nhé. Tất nhiên là trừ lúc em đang thay đồ ra!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1221,7 +1221,7 @@
 },
 "d4cb37db13": {
 "src": "⟦1⟧Bait And Bobber⟦/1⟧",
-"vi": "⟦1⟧Mồi và Phao⟦/1⟧",
+"vi": "⟦1⟧Mồi Và Phao⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -1365,7 +1365,7 @@
 },
 "d4e31c6ddd": {
 "src": "Hey, I made you some instant pancakes. Enjoy. What? I never learned to cook… mom always did that.",
-"vi": "Này, em/anh làm cho anh/em ít bánh kếp ăn liền này. Ăn ngon nhé. Sao thế? Em/Anh chưa từng học nấu ăn… hồi xưa toàn mẹ nấu mà.",
+"vi": "Ê, em/anh làm bánh kếp ăn liền cho anh/em rồi nè. Ăn đi nhé. Sao thế? Em/Anh có biết nấu nướng gì đâu... hồi trước toàn mẹ nấu cả.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,

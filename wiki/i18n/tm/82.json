@@ -83,8 +83,8 @@
 },
 "821268359a": {
 "src": "\"Tell Harvey it was an accident.\"",
-"vi": "\"Hãy nói thật với Harvey đó là tai nạn.\"",
-"status": "DA_DICH",
+"vi": "Nói với anh Harvey đó là một tai nạn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -164,7 +164,7 @@
 },
 "822047ea55": {
 "src": "Oh, [Player]... This is embarrassing. I threw one of your [items] you sold us into my compost bin. Now the whole thing smells horrendous. Where did you find that thing again?",
-"vi": "Ôi, [Player]... Ngại quá đi mất. Cô lỡ quẳng một trong mấy món [vật phẩm] cháu bán cho nhà cô vào thùng ủ phân. Giờ cả cái thùng bốc mùi kinh khủng luôn. Cháu kiếm đâu ra thứ đó thế?",
+"vi": "Ồ, [Tên người chơi] à... Thật ngại quá. Cô đã bỏ một phần [vật phẩm] cháu bán cho cửa hàng nhà cô vào thùng ủ phân. Giờ thì cả thùng bốc mùi ghê quá. Cháu bảo tìm được thứ đó ở đâu ấy nhỉ?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -319,8 +319,8 @@
 },
 "823128e5dc": {
 "src": "If... If only... ah, I was just thinking back on the glory days, when I played gridball on the varsity team. Now I'm old and weak, though...",
-"vi": "Giá mà... giá như... à, em/anh chỉ đang hồi tưởng lại thời hoàng kim hồi còn chơi gridball trong đội tuyển trường thôi. Nhưng giờ em/anh già yếu rồi...",
-"status": "DA_DICH",
+"vi": "Giá như... à, em/anh vừa nhớ lại những ngày hoàng kim, hồi còn chơi gridball trong đội tuyển của trường. Giờ thì già và yếu rồi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -839,7 +839,7 @@
 },
 "8293aa7c40": {
 "src": "Your farm looks really pretty right now.",
-"vi": "Nông trại của anh/chị lúc này đẹp thật đấy.",
+"vi": "Nông trại của bạn lúc này trông đẹp thật đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -849,7 +849,7 @@
 },
 "8293b68d3f": {
 "src": "If you're enjoying life, who cares if it's a little repetitive? That's what I say.",
-"vi": "Miễn là đang tận hưởng cuộc sống, lặp đi lặp lại một chút thì sao chứ? Em/Anh nghĩ vậy đấy.",
+"vi": "Miễn là mình tận hưởng cuộc sống, có hơi lặp đi lặp lại cũng có sao đâu? Em/Anh luôn nghĩ vậy đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -859,8 +859,8 @@
 },
 "8296778c9d": {
 "src": "\"George should follow Dr. Harvey's advice.\"",
-"vi": "\"Ông George nên làm theo lời khuyên của bác sĩ Harvey.\"",
-"status": "DA_DICH",
+"vi": "\"George nên nghe theo lời khuyên của bác sĩ Harvey.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1029,7 +1029,7 @@
 },
 "82b385a272": {
 "src": "A true angler has respect for the water... don't you forget that.",
-"vi": "Một tay câu đích thực là phải biết tôn trọng vùng nước... cậu đừng quên điều đó.",
+"vi": "Một tay câu chân chính phải biết kính trọng mặt nước... cậu đừng bao giờ quên điều ấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
@@ -1071,8 +1071,8 @@
 },
 "82b7bcba00": {
 "src": "Hello! You must be [Player], the new farmer. I'm Caroline. My ⟦1⟧husband⟦/1⟧ runs the general store here. And have you met my daughter, ⟦2⟧Abigail⟦/2⟧? She's the pale one with the purple hair.",
-"vi": "Xin chào! Chắc cháu là [Player], người nông dân mới đến nhỉ. Cô là Caroline. ⟦1⟧Chồng cô⟦/1⟧ là chủ cửa hàng bách hóa ở đây. Mà cháu đã gặp con gái cô, ⟦2⟧Abigail⟦/2⟧ chưa? Con bé da trắng với mái tóc màu tím ấy.",
-"status": "DA_DICH",
+"vi": "Xin chào! Hẳn cháu là [Tên người chơi], người nông dân mới đây. Cô là Caroline. ⟦1⟧Chồng cô⟦/1⟧ mở cửa hàng tạp hóa ở đây. Còn cháu đã gặp con gái ⟦2⟧Abigail⟦/2⟧ của cô chưa? Nó là đứa da hơi tái, tóc màu tím đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1133,8 +1133,8 @@
 },
 "82c153cc46": {
 "src": "It's okay. I know we can't have a honeymoon, since your farm needs to be taken care of. I'm a farmer now, too!",
-"vi": "Không sao đâu. Em/chị biết mình không thể đi tuần trăng mật được, vì còn phải chăm lo cho nông trại nữa. Giờ em/chị cũng là nông dân rồi mà!",
-"status": "DA_DICH",
+"vi": "Không sao đâu. Em biết chúng ta không thể đi tuần trăng mật, vì nông trại vẫn cần người trông nom. Nhưng giờ, em cũng là nông dân rồi đấy nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

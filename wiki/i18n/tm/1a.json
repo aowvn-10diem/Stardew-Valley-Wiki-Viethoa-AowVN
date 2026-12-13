@@ -1,7 +1,7 @@
 {
 "1a00001f3c": {
 "src": "Let's not get in a tizzy, now... Gus! I propose a round of drinks to settle the nerves!",
-"vi": "Nào, đừng hoảng loạn vội... Gus! Tôi đề nghị rót một lượt đồ uống cho tất cả mọi người để trấn tĩnh tinh thần!",
+"vi": "Nào, đừng hoảng loạn thế chứ... Gus à! Tôi đề nghị nâng một chầu rượu để trấn tĩnh tinh thần mọi người nào!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -141,8 +141,8 @@
 },
 "1a18f02192": {
 "src": "\"I get scared too.\"",
-"vi": "\"Anh/chị cũng sợ nữa mà.\"",
-"status": "DA_DICH",
+"vi": "\"Anh/Chị cũng sợ như vậy.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -293,8 +293,8 @@
 },
 "1a30b62ecb": {
 "src": "I need a new hobby other than shopping. I've decided to expand my horizons. Maybe I should learn to play the mini-harp?",
-"vi": "Em cần một sở thích mới ngoài việc mua sắm. Em quyết định sẽ mở rộng tầm mắt rồi. Hay là em thử học chơi đàn hạc mini nhỉ?",
-"status": "DA_DICH",
+"vi": "Em cần tìm một sở thích nào khác ngoài mua sắm mới được. Em quyết định sẽ mở mang tầm mắt thêm. Hay là em đi học đàn hạc mini nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -345,8 +345,8 @@
 },
 "1a371fcf37": {
 "src": "I'm going to get a bunch of exercise done. Haha! I love living on a farm!",
-"vi": "Em/anh chuẩn bị tập một bài thể dục thật đã đây. Haha! Em/anh thích sống ở nông trại lắm!",
-"status": "DA_DICH",
+"vi": "Hôm nay em/anh sẽ vận động thật nhiều! Haha! Sống ở nông trại thích thật.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -535,8 +535,8 @@
 },
 "1a5f7eaebf": {
 "src": "I felt like a stranger here, at first. But I've made a lot of friends! For once, I feel like I belong...",
-"vi": "Lúc mới tới em cứ thấy mình như người xa lạ vậy. Nhưng em đã kết bạn được với rất nhiều người! Lần đầu tiên em cảm thấy mình thực sự thuộc về nơi này...",
-"status": "DA_DICH",
+"vi": "Mới đầu tới đây, em thấy mình cứ như người xa lạ. Giờ thì có bao nhiêu bạn bè rồi! Lần đầu tiên em có cảm giác mình thực sự thuộc về nơi này...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -605,8 +605,8 @@
 },
 "1a69e6a021": {
 "src": "\"To your doom!\"",
-"vi": "\"Vì ngày tàn của anh!\"",
-"status": "DA_DICH",
+"vi": "\"Vì sự diệt vong của cậu!\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -655,7 +655,7 @@
 },
 "1a6ef9248f": {
 "src": "That man is insane! Why does he have to go out there? We have no idea if this rain is dangerous!",
-"vi": "Ông ấy điên thật rồi! Tại sao cứ nhất quyết phải ra ngoài đó làm gì cơ chứ? Chúng ta có biết cơn mưa này có nguy hiểm hay không đâu!",
+"vi": "Lão nhà cô đúng là liều mạng! Việc quái gì cứ phải lao ra ngoài đó chứ? Đã ai biết cơn mưa này có độc hại gì không đâu!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -850,7 +850,7 @@
 },
 "1a8a1b2aae": {
 "src": "I just remembered I need to change the strings on my guitar.",
-"vi": "Tớ vừa nhớ ra tớ cần phải thay dây cho cây đàn ghi-ta.",
+"vi": "Tớ mới sực nhớ phải thay bộ dây mới cho cây ghi-ta.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1085,8 +1085,8 @@
 },
 "1abe897157": {
 "src": "\"You're safe with me.\"",
-"vi": "\"Ở bên anh/chị, em sẽ an toàn.\"",
-"status": "DA_DICH",
+"vi": "\"Em an toàn khi có anh/chị ở đây.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1105,8 +1105,8 @@
 },
 "1ac5fdecad": {
 "src": "Glad to see you, [Player]. What's a little toxic rain when you have seeds to buy? I'm just kidding. The rain seems to be completely harmless.",
-"vi": "Gặp cháu mừng quá, [Player]. Chút mưa độc thì có là gì khi cháu đang cần mua hạt giống chứ? Chú đùa thôi. Cơn mưa này có vẻ hoàn toàn vô hại.",
-"status": "DA_DICH",
+"vi": "Mừng được gặp cháu, [Tên người chơi]. Chút mưa độc thì nhằm nhò gì khi cháu còn cần mua hạt giống chứ? Chú đùa thôi. Cơn mưa này có vẻ hoàn toàn vô hại mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1358,8 +1358,8 @@
 },
 "1aecb246ca": {
 "src": "I hope everyone's enjoying the food... I've been cooking for days to get everything ready. Fried eggs, boiled eggs, poached eggs, deviled eggs, scrambled eggs, chocolate eggs... you name it!",
-"vi": "Chú hy vọng mọi người đều thích đồ ăn... Chú đã nấu suốt mấy ngày liền để chuẩn bị mọi thứ đấy. Trứng ốp la, trứng luộc, trứng chần, trứng nhồi, trứng bác, trứng sô-cô-la... món gì cũng có!",
-"status": "DA_DICH",
+"vi": "Chú hy vọng mọi người thích đồ ăn ở đây... chú đã nấu nướng trong nhiều ngày để chuẩn bị sẵn sàng mọi thứ đấy. Trứng rán, trứng luộc, trứng chần, trứng cay, trứng bác, trứng sô-cô-la... gì cũng có!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1378,8 +1378,8 @@
 },
 "1af1a59b14": {
 "src": "Maintaining a household is difficult work... but somebody has to do it. Yes?",
-"vi": "Chăm lo chuyện nhà cửa vất vả thật đấy... nhưng cũng phải có người làm thôi. Phải không cháu?",
-"status": "DA_DICH",
+"vi": "Chăm lo cho cả một gia đình thật chẳng dễ dàng gì... nhưng vẫn phải có người gánh vác chứ. Cháu tìm cô có việc gì à?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1490,8 +1490,8 @@
 },
 "1aff31522e": {
 "src": "You know what? I should take the children on a field trip some time. Maybe to the forest. A guest speaker would be nice... maybe someone familiar with nature? Sorry, I'm just thinking out loud.",
-"vi": "Anh/chị biết không? Hôm nào đó em nên đưa mấy đứa nhỏ đi dã ngoại. Có thể là vào rừng. Nếu có một diễn giả khách mời thì hay biết mấy... kiểu ai đó am hiểu về thiên nhiên chẳng hạn? Xin lỗi, em chỉ đang lẩm bẩm một mình thôi.",
-"status": "DA_DICH",
+"vi": "Bạn biết không? Lúc nào đó mình nên đưa bọn trẻ đi dã ngoại. Chắc là vào rừng. Có một vị khách mời đến trò chuyện với tụi nhỏ thì hay... một người am hiểu thiên nhiên chẳng hạn? Xin lỗi nhé, mình lại nghĩ vẩn vơ thành tiếng rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

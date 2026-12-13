@@ -51,8 +51,8 @@
 },
 "6508a780ca": {
 "src": "\"George knows what's best for his own body.\"",
-"vi": "\"Ông George biết rõ điều gì tốt nhất cho cơ thể mình mà.\"",
-"status": "DA_DICH",
+"vi": "\"George biết rõ điều gì tốt nhất cho cơ thể mình.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -275,8 +275,8 @@
 },
 "6531daef09": {
 "src": "\"I'm just taking a walk, minding my own business.\"",
-"vi": "\"Tôi chỉ đang đi dạo, không để ý chuyện người khác đâu.\"",
-"status": "DA_DICH",
+"vi": "Tôi chỉ đi dạo thôi, không để tâm chuyện người khác.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -285,7 +285,7 @@
 },
 "6532b8fe59": {
 "src": "I'm kind of nervous. Aren't you?",
-"vi": "Em đã quá lo lắng quá, phải không?",
+"vi": "Tôi hơi hồi hộp đấy, bạn có thế không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -476,7 +476,7 @@
 },
 "65607f93fb": {
 "src": "Gardening is a hobby of mine, so I'm excited for this warm weather.",
-"vi": "Làm vườn là một sở thích của ta, nên ta rất thích thời tiết ấm thế này.",
+"vi": "Ta vốn mê làm vườn, nên trời ấm áp thế này ta phấn khởi lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -596,8 +596,8 @@
 },
 "6575c7d674": {
 "src": "<Player>,⟦1/⟧I have this crazy new idea that I want to involve you in... It's called \"Clothing Therapy\".⟦2/⟧⟦3/⟧Please come to the Mayor's house today to see what it's all about.⟦4/⟧⟦5/⟧ Love, Emily",
-"vi": "<Người chơi>,⟦1/⟧Chị vừa nảy ra một ý tưởng mới cực kỳ táo bạo và muốn rủ em tham gia... Gọi là \"Liệu Pháp Trang Phục\".⟦2/⟧⟦3/⟧Hôm nay nhớ đến nhà Thị trưởng xem nó là gì nhé.⟦4/⟧⟦5/⟧ Thương em, Emily",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Mình có một ý tưởng mới điên rồ muốn rủ bạn tham gia... Nó tên là \"Trị Liệu Bằng Trang Phục\".⟦2/⟧⟦3/⟧Hôm nay hãy đến nhà Thị trưởng để xem nó là gì nhé.⟦4/⟧⟦5/⟧ Thương mến, Emily",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -678,7 +678,7 @@
 },
 "657c753c70": {
 "src": "Whoaa... It's so heavy I could use it for bicep curls. I'll be slurping on this for a week! Hah hah!",
-"vi": "Chà chà... Nặng thế này em đem tập tay trước được luôn. Em húp cả tuần mới hết! Ha ha!",
+"vi": "Chà chà... Nặng thế này tớ đem tập tay trước luôn cũng được. Húp quả này cả tuần mới hết! Ha ha!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -718,7 +718,7 @@
 },
 "6586b38201": {
 "src": "Remember when we played 'Prairie King' together in my room, so long ago? Those were good times.",
-"vi": "Anh/Em còn nhớ hồi hai đứa cùng chơi 'Vua Thảo Nguyên' trong phòng em chứ? Quãng thời gian đó thật đẹp.",
+"vi": "Anh/Chị còn nhớ hồi hai đứa cùng chơi 'Vua Đồng Cỏ' trong phòng em không? Quãng thời gian đó vui thật đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -748,7 +748,7 @@
 },
 "65887808c6": {
 "src": "The Cave",
-"vi": "Hang động",
+"vi": "Hang Động",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -768,8 +768,8 @@
 },
 "658b9bcbf2": {
 "src": "NOTICE⟦1/⟧Does anybody have one of them battery packs? My TV remote died, and it's a real hassle getting off the couch to change the station.⟦2/⟧-Pam",
-"vi": "THÔNG BÁO⟦1/⟧Có ai còn dư Cục Pin nào không? Cái điều khiển TV của cô hết pin rồi, cứ phải đứng dậy khỏi ghế sô-pha để chuyển kênh phiền phức quá.⟦2/⟧-Pam",
-"status": "DA_DICH",
+"vi": "THÔNG BÁO⟦1/⟧Có ai có Cục Pin nào không? Điều khiển TV của cô hết pin rồi, mà đứng dậy khỏi ghế để đổi kênh thì phiền lắm.⟦2/⟧-Pam",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -799,7 +799,7 @@
 },
 "659154802e": {
 "src": "I'm taking a break from house chores today. I'm taking the day off. If I don't spend any time outside, I'll go crazy! Plus I don't want my legs to turn soft.",
-"vi": "Hôm nay cô tạm nghỉ làm việc nhà một bữa. Cô tự cho mình nghỉ xả hơi đấy. Không ra ngoài hít thở chút thì cô phát điên mất! Với lại cô cũng không muốn chân mình bị nhão đâu.",
+"vi": "Hôm nay cô đang trốn việc nhà. Cô nghỉ cả ngày luôn. Nếu không dành chút thời gian ở ngoài, cô sẽ phát điên mất! Nữa là cô không muốn chân mình yếu đi.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -962,7 +962,7 @@
 },
 "65a6488612": {
 "src": "I spilled a whole bucket of milk on the floor today, it was horrible. And such a waste of my poor Belinda's hard work.",
-"vi": "Hôm nay bác làm đổ hết một xô sữa ra sàn nhà, thật kinh khủng. Và còn lãng phí công sức của Belinda tội nghiệp nữa chứ.",
+"vi": "Hôm nay bác lỡ làm đổ nguyên xô sữa ra sàn, tiếc đứt ruột. Uổng hết cả công của cô bò Belinda tội nghiệp.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -982,7 +982,7 @@
 },
 "65a7ecdc28": {
 "src": "Hey, it's Robin. I'll be busy for the next few days working on a project. *beep* *beep*",
-"vi": "Chào, Robin đây. Vài ngày tới cô sẽ bận làm một công trình. *bíp* *bíp*",
+"vi": "Xin chào, đây là Robin. Trong vòng vài ngày tới cô sẽ bận làm một dự án. *bíp* *bíp*",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1032,8 +1032,8 @@
 },
 "65b0af463d": {
 "src": "When Sun is angry, it feels good in the jungle. Sun can't find us beneath the leaves. We trick him! Haha...",
-"vi": "Khi Mặt Trời nổi giận, trong rừng rậm thấy mát lắm. Mặt Trời không tìm thấy tụi em dưới tán lá đâu. Tụi em lừa được ông ấy rồi! Haha...",
-"status": "DA_DICH",
+"vi": "Khi Ông Mặt Trời nổi giận, chui vào rừng là sướng nhất. Lão chẳng tìm nổi tụi mình dưới tán lá đâu. Mình lừa được lão rồi! Haha...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1267,8 +1267,8 @@
 },
 "65e05881f0": {
 "src": "Welcome to 'Livin' Off The Land'. We're back again with another tip for y'all. Now listen up:",
-"vi": "Chào mừng đến với 'Sống Dựa Vào Đất'. Chúng tôi đã trở lại với một mẹo mới cho bà con đây. Hãy lắng nghe nhé:",
-"status": "DA_DICH",
+"vi": "Chào mừng đến với \"Sống Nhờ Đất Mẹ\". Chúng tôi lại quay lại với một mẹo nữa cho bà con đây. Nghe kỹ nhé:",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1359,7 +1359,7 @@
 },
 "65f80ccd11": {
 "src": "What does that matter to a bird?",
-"vi": "Điều đó thì có liên quan gì tới một chú chim chứ?",
+"vi": "Điều đó thì có ý nghĩa gì với một con chim chứ?",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,

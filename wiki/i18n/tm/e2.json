@@ -81,7 +81,7 @@
 },
 "e212ee0c40": {
 "src": "Do you know how to cook 'Bean Hotpot'? I like that dish quite a bit. It's hard to get fresh ingredients in the winter, huh?",
-"vi": "Em có biết nấu món 'Lẩu Đậu' không? Chị thích món đó lắm đấy. Mùa đông kiếm nguyên liệu tươi khó thật em nhỉ?",
+"vi": "Anh/Chị biết nấu món 'Lẩu Đậu' không? Em thích món đó lắm đấy. Mùa đông khó kiếm nguyên liệu tươi nhỉ?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -111,8 +111,8 @@
 },
 "e21d9ac487": {
 "src": "It would be nice if the townspeople could accept me for who I am. I like living out here in the open air. That's what they don't understand.",
-"vi": "Giá mà người dân trong thị trấn có thể chấp nhận con người thật của chú. Chú thích sống ngoài trời thoáng đãng thế này. Đó là điều họ không hiểu được.",
-"status": "DA_DICH",
+"vi": "Giá mà bà con trong thị trấn chấp nhận con người thật của chú thì hay biết mấy. Chú thích sống giữa trời đất thế này. Đó là điều họ chẳng thể hiểu được.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -181,8 +181,8 @@
 },
 "e23317efdb": {
 "src": "It looks very fashionable.",
-"vi": "Trông rất thời thượng đấy.",
-"status": "DA_DICH",
+"vi": "Trông rất thời thượng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -231,7 +231,7 @@
 },
 "e23d79ff64": {
 "src": "Hey... something smells good, like pizza.",
-"vi": "Ừ, có gì thơm quá, giống mùi pizza.",
+"vi": "Ê... có mùi gì thơm lừng thế, giống mùi pizza.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -461,8 +461,8 @@
 },
 "e26a958a4e": {
 "src": "When I woke up I heard dripping from somewhere... I think the roof might be leaking. In the old days, George would've scampered right up and fixed it... *sigh*",
-"vi": "Lúc bà thức dậy có nghe thấy tiếng nước nhỏ giọt ở đâu đó... Bà nghĩ mái nhà chắc bị dột rồi. Hồi xưa là ông George đã thoăn thoắt trèo lên sửa ngay rồi đấy... *thở dài*",
-"status": "DA_DICH",
+"vi": "Lúc tỉnh dậy bà nghe thấy tiếng nước nhỏ giọt... Chắc mái nhà bị dột rồi. Ngày trước, ông George đã thoăn thoắt trèo lên mái sửa ngay rồi... *thở dài*",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -512,7 +512,7 @@
 },
 "e26f2ec71a": {
 "src": "Vincent hates going to the doctor more than anything, but he'll just have to deal with it.",
-"vi": "Vincent ghét đến gặp bác sĩ hơn bất cứ điều gì, nhưng nó sẽ phải chấp nhận thôi.",
+"vi": "Vincent sợ đi khám bác sĩ nhất trên đời, nhưng đành phải chịu thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -572,8 +572,8 @@
 },
 "e27b4a5b88": {
 "src": "I came here once when I was a kid...The only thing I remember is getting sick on the bus ride.",
-"vi": "Hồi nhỏ tôi từng tới đây một lần... Điều duy nhất tôi còn nhớ là mình bị say xe buýt nôn thốc nôn tháo.",
-"status": "DA_DICH",
+"vi": "Anh từng đến đây một lần hồi còn bé... Thứ duy nhất anh nhớ là bị say xe buýt.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -785,7 +785,7 @@
 },
 "e299c9ca9b": {
 "src": "I loved playing in the snow when I was a kid. The great thing about being a mother is that I get to enjoy it again.",
-"vi": "Cô thích nghịch tuyết khi còn bé. Một điều tuyệt vời khi làm mẹ là cô có thể làm thế một lần nữa.",
+"vi": "Hồi bé cô mê nghịch tuyết lắm. Làm mẹ rồi thích nhất là lại được cùng con tận hưởng niềm vui ấy thêm lần nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -945,7 +945,7 @@
 },
 "e2bf9357c7": {
 "src": "Our vibrational energies are perfectly in tune. Can't you feel it?",
-"vi": "Năng lượng rung động của chúng ta hoàn toàn đồng điệu. Anh/Em không cảm thấy thế sao?",
+"vi": "Tần số năng lượng của hai đứa mình hòa nhịp hoàn hảo luôn. Anh/Chị có cảm nhận được không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1025,8 +1025,8 @@
 },
 "e2cc9dfa73": {
 "src": "Hi <player>,⟦1/⟧⟦2/⟧Lewis told me that you've been shipping a lot of ingredients from the island! It's great to have access to new produce... it really opens a whole new world of culinary possibilities!⟦3/⟧I'm including a gift for you... some blueprints you might find useful.⟦4/⟧⟦5/⟧-Caroline",
-"vi": "Chào <người chơi>,⟦1/⟧⟦2/⟧Lewis kể với cô rằng cháu đang gửi bán rất nhiều nguyên liệu từ ngoài đảo! Có thêm nông sản mới thật tuyệt... mở ra cả một thế giới ẩm thực hoàn toàn mới luôn!⟦3/⟧Cô gửi kèm một món quà cho cháu... vài bản thiết kế có thể cháu sẽ thấy hữu ích.⟦4/⟧⟦5/⟧-Caroline",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Lewis nói rằng cháu hiện đang vận chuyển rất nhiều nguyên liệu từ hòn đảo! Được tiếp xúc với sản phẩm mới quả là thú vị biết bao... và nó thật sự mở ra một chân trời mới cho việc nấu nướng!⟦3/⟧Cô sẽ tặng cháu vài bản thiết kế, có thể chúng sẽ hữu dụng.⟦4/⟧⟦5/⟧-Caroline",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1262,8 +1262,8 @@
 },
 "e2f2b0a423": {
 "src": "Today, I'm going to continue writing my new novel. What better place than our wonderful farm? This is perfect.",
-"vi": "Hôm nay em/anh sẽ tiếp tục viết cuốn tiểu thuyết mới. Còn nơi nào tuyệt hơn nông trại xinh đẹp của chúng ta cơ chứ? Nơi này thật hoàn hảo.",
-"status": "DA_DICH",
+"vi": "Hôm nay em/anh sẽ viết tiếp cuốn tiểu thuyết mới. Còn nơi nào tuyệt hơn nông trại của mình chứ? Hoàn hảo.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

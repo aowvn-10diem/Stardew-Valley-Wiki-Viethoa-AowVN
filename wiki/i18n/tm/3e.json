@@ -53,8 +53,8 @@
 },
 "3e0ad8627c": {
 "src": "Dear <player>,⟦1/⟧Here's a vegetable from the little garden I keep out back. You probably have more veggies than you know what to do with, but oh well. ⟦2/⟧ -Caroline",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Đây là ít rau từ khu vườn nhỏ sau nhà cô. Chắc cháu còn có nhiều rau hơn cả mức dùng hết, nhưng kệ đi ha. ⟦2/⟧ -Caroline",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Đây là rau từ mảnh vườn nhỏ cô trồng phía sau nhà. Chắc cháu cũng có thừa rau rồi, nhưng thôi kệ. ⟦2/⟧ -Caroline",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -588,8 +588,8 @@
 },
 "3e5e8afe25": {
 "src": "You found the legendary Dwarvish Forge? Incredible... I've never seen it, myself. The machinery is so old, none of my people understand how it works. But it's definitely Dwarvish technology.",
-"vi": "Cậu/cô đã tìm thấy Lò Rèn Người Lùn huyền thoại sao? Thật không thể tin nổi... chính tôi cũng chưa từng thấy nó bao giờ. Cỗ máy đó cổ xưa đến mức chẳng ai trong tộc tôi hiểu nó hoạt động ra sao. Nhưng chắc chắn đó là công nghệ của Người Lùn.",
-"status": "DA_DICH",
+"vi": "Cậu/Cô tìm thấy Lò Rèn Người Lùn huyền thoại rồi ư? Không thể tin nổi... Chính tôi còn chưa từng tận mắt thấy. Cỗ máy cổ xưa đến mức cả tộc tôi chẳng ai hiểu nguyên lý vận hành. Nhưng chắc chắn là công nghệ của tổ tiên tôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -668,8 +668,8 @@
 },
 "3e68636431": {
 "src": "In the future, I'd appreciate it very much if you refrained from placing my PRIVATE belongings in town for all to see!",
-"vi": "Sau này, ta sẽ rất cảm kích nếu cháu đừng đem đồ dùng RIÊNG TƯ của ta đặt giữa thị trấn cho bàn dân thiên hạ ngắm nữa!",
-"status": "DA_DICH",
+"vi": "Sau này, chú sẽ rất cảm kích nếu cháu đừng đem đồ đạc RIÊNG TƯ của chú ra bày khắp thị trấn cho ai cũng thấy như vậy nữa!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
 "pages": [
@@ -679,7 +679,7 @@
 },
 "3e6b0101f9": {
 "src": "Find your save files",
-"vi": "Tìm tệp lưu của anh/chị",
+"vi": "Tìm tệp lưu của bạn",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -833,7 +833,7 @@
 },
 "3e8330dd1f": {
 "src": "Do you ever feel like the whole world is scrutinizing you like some disgusting insect?",
-"vi": "Có bao giờ cậu/em thấy cả thế giới đang soi mình như một con côn trùng ghê tởm không?",
+"vi": "Có bao giờ cậu/em thấy cả thế giới đang soi mói mình như một con bọ gớm ghiếc không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -843,8 +843,8 @@
 },
 "3e84e4a2f2": {
 "src": "We're very lucky to have a library in such a small town. When you're lost in a book, it's easy to forget the realities of your life. ...Maybe that's why I like reading so much. ...Sorry. I got carried away there.",
-"vi": "Thị trấn nhỏ thế này mà có thư viện là may mắn lắm rồi. Khi đắm chìm vào một cuốn sách, người ta dễ quên đi thực tại cuộc sống. ...Có lẽ vì thế em thích đọc sách đến vậy. ...Xin lỗi, em lại nói lan man rồi.",
-"status": "DA_DICH",
+"vi": "Thị trấn nhỏ thế này mà có thư viện, thật may mắn quá. Lạc vào trang sách rồi thì dễ quên hết thực tại lắm. ...Có lẽ vì thế mà mình mê đọc sách đến vậy. ...Xin lỗi, mình lại nói hơi nhiều rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -863,8 +863,8 @@
 },
 "3e875bbec3": {
 "src": "Good evening. Did you have a productive day, my dear?",
-"vi": "Chào buổi tối. Hôm nay anh/em có một ngày làm việc hiệu quả chứ, người yêu dấu?",
-"status": "DA_DICH",
+"vi": "Tối an lành nhé, em yêu. Cả ngày dài của em suôn sẻ chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1013,8 +1013,8 @@
 },
 "3e9e416293": {
 "src": "\"Haley, why not have this be your one weekly job?\"",
-"vi": "\"Haley, sao em không nhận đây làm việc duy nhất phải làm mỗi tuần đi?\"",
-"status": "DA_DICH",
+"vi": "\"Haley này, sao không để đây thành việc hàng tuần của cậu luôn?\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1023,8 +1023,8 @@
 },
 "3e9e525928": {
 "src": "Dear <player>,⟦1/⟧It's been so long since I heard from you, dear. Things are the same as ever back home. I miss you very much. ⟦2/⟧Love, Mom ⟦3/⟧ P.S. Found an envelope with some money Grandpa left for you.",
-"vi": "Con <người chơi> yêu quý,⟦1/⟧Lâu lắm rồi mẹ không nghe tin con. Ở nhà mọi thứ vẫn như xưa thôi. Mẹ nhớ con nhiều lắm. ⟦2/⟧Yêu con, Mẹ ⟦3/⟧ T.B. Mẹ tìm thấy một phong bì đựng ít tiền Ông Nội để lại cho con.",
-"status": "DA_DICH",
+"vi": "Con yêu [Tên người chơi],⟦1/⟧Đã lâu lắm rồi mẹ không nhận được tin tức gì từ con. Mọi thứ ở nhà vẫn như thường lệ. Mẹ nhớ con nhiều lắm. ⟦2/⟧Yêu con, Mẹ ⟦3/⟧ Tái bút: Mẹ tìm thấy một phong bì có chút tiền ông nội để lại cho con.",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1154,8 +1154,8 @@
 },
 "3ebdd07461": {
 "src": "[Player]. Um... I just wanted to say... You look nice today.",
-"vi": "[Người chơi]. Ừm... Tớ chỉ muốn nói là... Hôm nay cậu trông xinh/đẹp lắm.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] này. Ừm... tớ chỉ muốn bảo là... trông cậu bữa nay xinh lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1164,8 +1164,8 @@
 },
 "3ebf02c35b": {
 "src": "Igloo-building's an art I picked up from the tundra dwellers who live beyond the frozen sea. That was many years ago. An Igloo makes a nice home, but it's easier to just stay in my tent year-round.",
-"vi": "Xây lều tuyết là một nghệ thuật mà chú học được từ những cư dân vùng lãnh nguyên sống bên kia biển băng. Chuyện đó đã nhiều năm trước rồi. Lều tuyết làm nhà ở thì tuyệt đấy, nhưng cứ ở trong lều vải quanh năm vẫn tiện hơn.",
-"status": "DA_DICH",
+"vi": "Xây lều tuyết là một nghệ thuật chú học được từ những cư dân vùng lãnh nguyên sống ở tận bên kia băng hải. Từ nhiều năm trước rồi. Một căn lều tuyết để ở cũng tốt, nhưng cứ ở trong lều của chú quanh năm sẽ dễ dàng hơn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1234,7 +1234,7 @@
 },
 "3ecb3a9869": {
 "src": "Thank ye! This'll be perfect winter reading. Ah, and it even smells of the sea...",
-"vi": "Cảm ơn cậu! Cuốn này sẽ là sách đọc mùa đông tuyệt vời đây. À, nó còn có mùi biển nữa chứ...",
+"vi": "Đa tạ cậu! Quyển này để dành mùa đông ngồi đọc thì hết ý. À, còn thoang thoảng mùi biển cả nữa chứ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1496,8 +1496,8 @@
 },
 "3efd8e898e": {
 "src": "It's been a great year, <spouse name>. I'm looking forward to next year! Now, come closer.",
-"vi": "Thật là một năm tuyệt vời, [Tên bạn đời]. Em/anh rất mong chờ năm mới tới! Nào, lại gần đây chút đi.",
-"status": "DA_DICH",
+"vi": "Năm vừa rồi thật đáng nhớ, [Tên người chơi]. Em/Anh nóng lòng đón năm mới lắm rồi! Nào, xích lại gần đây...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

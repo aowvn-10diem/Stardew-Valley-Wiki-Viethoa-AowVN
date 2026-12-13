@@ -31,8 +31,8 @@
 },
 "bd087aeebe": {
 "src": "Oh, hi! Do you ever hang out at the cemetery? It's a peaceful place to spend some time alone.",
-"vi": "Ồ, chào anh/chị! Anh/chị có hay ra nghĩa trang chơi không? Ở đó yên tĩnh lắm, rất hợp để ở một mình.",
-"status": "DA_DICH",
+"vi": "Ồ, chào! Anh/Chị có hay ra nghĩa địa ngồi không? Chỗ đó yên tĩnh, hợp để ở một mình lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -148,7 +148,7 @@
 },
 "bd1eec6d09": {
 "src": "If my brother wasn't such a hermit I'd invite him over for dinner sometime.",
-"vi": "Nếu anh trai em/chị không sống ẩn dật vậy thì em/chị đã mời cậu ấy qua ăn tối rồi.",
+"vi": "Nếu anh trai em không sống khép kín như ẩn sĩ thế thì em đã mời anh ấy sang ăn tối rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -406,7 +406,7 @@
 },
 "bd5b2ef5a4": {
 "src": "Ahh... It feels great to be outside. I could spend all day right here, observing every little thing.",
-"vi": "A... ra ngoài trời thích thật. Em/Chị có thể ngồi đây cả ngày, quan sát từng thứ nhỏ nhặt nhất.",
+"vi": "A... ra ngoài trời thích thật. Em có thể ngồi đây cả ngày, ngắm nhìn từng điều nhỏ bé xung quanh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -466,8 +466,8 @@
 },
 "bd6d692c0e": {
 "src": "Don't mind me, [Player]. I'm just collecting some samples. This may be a once-in-a-lifetime opportunity! Erm... If you see my wife, can you tell her I'm okay?",
-"vi": "Đừng để ý đến chú, [Player]. Chú chỉ đang thu thập vài mẫu vật thôi. Đây có thể là cơ hội ngàn năm có một đấy! Ừm... Nếu cháu gặp vợ chú, cháu nhắn giúp là chú vẫn ổn nhé?",
-"status": "DA_DICH",
+"vi": "Đừng để ý tới chú, [Tên người chơi]. Chú chỉ đang thu thập vài mẫu vật thôi. Đây có thể là cơ hội ngàn năm có một! Ừm... nếu cháu gặp vợ chú, nhắn giúp là chú vẫn ổn nhé?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -526,8 +526,8 @@
 },
 "bd74870e4a": {
 "src": "If you'd like, you can set up a grange display for the event. Just bring up to 9 items that best showcase your talents. You'll be judged on the quality and diversity of your display.",
-"vi": "Nếu muốn, cháu có thể bày một gian hàng trưng bày nông sản cho sự kiện. Chỉ cần mang tối đa 9 vật phẩm thể hiện rõ nhất tài năng của mình. Ban giám khảo sẽ chấm điểm dựa trên chất lượng và sự đa dạng của gian hàng.",
-"status": "DA_DICH",
+"vi": "Nếu muốn, cháu có thể chuẩn bị một gian trưng bày nông sản cho sự kiện. Chỉ cần mang tối đa 9 món đồ thể hiện tốt nhất tài năng của cháu. Cháu sẽ được chấm điểm dựa trên chất lượng và sự đa dạng của gian trưng bày.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -656,8 +656,8 @@
 },
 "bd89f915b6": {
 "src": "You know, I shouldn't get too depressed about my legs. I should just be happy that I'm alive.",
-"vi": "Cháu biết không, ta không nên quá chán nản về đôi chân của mình nữa. Ta nên thấy vui vì mình vẫn còn sống.",
-"status": "DA_DICH",
+"vi": "Cháu biết không, nhẽ ra ông không nên quá u sầu về đôi chân của mình. Ông nên vui vì mình còn sống mới đúng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -676,7 +676,7 @@
 },
 "bd8a4d798f": {
 "src": "I'll see you out there.",
-"vi": "Hẹn gặp em ở ngoài đó nhé.",
+"vi": "Hẹn gặp ở sân nhảy nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1113,8 +1113,8 @@
 },
 "bdc8fe6e3f": {
 "src": "I don't know what to do with myself now that I'm back. I'm used to having more structure in my day.",
-"vi": "Giờ trở về rồi chú chẳng biết phải làm gì với bản thân nữa. Chú đã quen với việc mỗi ngày đều có kỷ luật và lịch trình rõ ràng.",
-"status": "DA_DICH",
+"vi": "Từ ngày trở về, chú vẫn chưa biết phải làm gì với bản thân mình nữa. Chú quen với nhịp sống có giờ giấc, kỷ luật hơn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1253,7 +1253,7 @@
 },
 "bdef363a51": {
 "src": "Heh... thanks. Tastes just like beer.",
-"vi": "Hì hì... cảm ơn. Vị y chang bia.",
+"vi": "Hề... cảm ơn. Vị y chang bia.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1273,8 +1273,8 @@
 },
 "bdf0c00667": {
 "src": "If you're reading this note, you've found the secret room I've prepared for you.",
-"vi": "Nếu cháu đang đọc những dòng này, nghĩa là cháu đã tìm thấy căn phòng bí mật mà ông chuẩn bị sẵn cho cháu.",
-"status": "DA_DICH",
+"vi": "Nếu cháu đang đọc những dòng này, hẳn cháu đã tìm thấy căn phòng bí mật ông chuẩn bị riêng cho cháu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [

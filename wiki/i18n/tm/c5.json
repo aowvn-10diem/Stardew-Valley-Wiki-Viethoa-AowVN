@@ -31,7 +31,7 @@
 },
 "c50e50b8fd": {
 "src": "Hmm... I'm thinking maybe a salad of fresh foraged greens for dinner tonight?",
-"vi": "Hừm... Em/Chị đang nghĩ có lẽ tối nay chúng ta sẽ làm món sa-lát từ chỗ rau xanh mới hái được?",
+"vi": "Hừm... Em đang nghĩ tối nay tụi mình làm món salad rau rừng tươi hái ăn nhé?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -101,7 +101,7 @@
 },
 "c516e282fb": {
 "src": "Red Hot Rollercoaster",
-"vi": "Tàu Lượn Rực Lửa",
+"vi": "Tàu Lượn Đỏ Rực",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -363,7 +363,7 @@
 },
 "c53ffa332a": {
 "src": "Look at us, with our little farm. We make a cute couple. Hey. Maybe it's the golden light, but you look beautiful today.",
-"vi": "Nhìn hai đứa mình với nông trại nhỏ này xem. Đúng là một cặp đôi dễ thương nhỉ. Này, chẳng biết có phải do ánh nắng vàng không, nhưng hôm nay trông anh/em đẹp lắm đấy.",
+"vi": "Nhìn hai đứa mình với cái nông trại nhỏ này xem. Đúng là một cặp dễ thương phết nhỉ. Này. Chắc tại ánh nắng vàng rọi xuống, nhưng hôm nay trông em xinh lắm.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -465,7 +465,7 @@
 },
 "c54a7deb68": {
 "src": "You know, I really have been a grumpy old man to everyone. But now I feel like I'm softening up like an old ripe fruit. Hehe! Take care, [son / hun].",
-"vi": "Cháu biết đấy, trước giờ ta đúng là một ông già khó tính với tất cả mọi người. Nhưng giờ ta thấy mình đang mềm mỏng lại như một quả chín nẫu vậy. Hì hì! Bảo trọng nhé, [cháu trai/cháu gái].",
+"vi": "Cháu biết không, trước giờ ông đúng là một ông già cộc cằn với tất thảy mọi người. Nhưng giờ ông thấy mình mềm tính đi như trái chín cây rồi. Hì hì! Bảo trọng nhé, [chàng trai/cháu gái].",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -475,8 +475,8 @@
 },
 "c54aa63660": {
 "src": "Hi there, [Player]. If you're ever thirsty, the Saloon is the place to be.",
-"vi": "Chào cháu, [Player]. Hễ nào thấy khát thì cứ ghé Quán rượu nhé.",
-"status": "DA_DICH",
+"vi": "Chào, [Tên người chơi]. Nếu có lúc cháu thấy khát, quán này chính là nơi cháu cần đến.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -545,8 +545,8 @@
 },
 "c55adae7ae": {
 "src": "I finally have the family life that I missed out on as a kid...thank you.",
-"vi": "Cuối cùng em/anh cũng có được cuộc sống gia đình mà mình từng khao khát suốt thời thơ ấu... cảm ơn anh/em.",
-"status": "DA_DICH",
+"vi": "Cuối cùng em/anh cũng có được mái ấm gia đình mà hồi nhỏ mình chưa từng có... cảm ơn anh/em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -575,7 +575,7 @@
 },
 "c567be939e": {
 "src": "Hi, honey! I'm just doing some shopping.",
-"vi": "Chào anh yêu/cưng! Em đang mua sắm ít đồ.",
+"vi": "Chào anh/chị yêu! Em đang mua sắm ít đồ thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -725,8 +725,8 @@
 },
 "c5800356bd": {
 "src": "Hmm. I just remembered that I was supposed to do something... But I forgot.",
-"vi": "Hừm. Tớ vừa nhớ ra mình có việc phải làm... Nhưng lại quên khuấy mất rồi.",
-"status": "DA_DICH",
+"vi": "Hừm. Tớ nhớ là mình phải làm gì đó... Nhưng không nhớ ra là việc gì.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -795,8 +795,8 @@
 },
 "c58d04d98b": {
 "src": "Dear Farmer <player>,⟦1/⟧I'd like to give my wife a starfruit for our anniversary. Are you growing any on your farm? If you brought me one, I'd be very grateful.⟦2/⟧ -Kent",
-"vi": "Gửi nông dân <người chơi>,⟦1/⟧Chú muốn tặng vợ một quả Khế Sao nhân dịp kỷ niệm ngày cưới. Cháu có trồng loại này trên nông trại không? Nếu cháu mang cho chú một quả, chú sẽ rất biết ơn.⟦2/⟧ -Kent",
-"status": "DA_DICH",
+"vi": "Nông dân [Tên người chơi] thân mến,⟦1/⟧Chú muốn tặng vợ chú một trái Sao cho ngày kỷ niệm của hai người. Cháu có trồng loại đó trên nông trại không? Nếu cháu mang cho chú một trái, chú sẽ rất biết ơn.⟦2/⟧ -Kent",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -805,8 +805,8 @@
 },
 "c58d4179e1": {
 "src": "Don't overwork yourself, dear. Make sure and take a break every now and then, or get something to eat.",
-"vi": "Đừng làm việc quá sức đấy, anh/em yêu. Nhớ thỉnh thoảng nghỉ ngơi một chút, hoặc ăn gì đó cho lại sức nhé.",
-"status": "DA_DICH",
+"vi": "Đừng làm quá sức nhé, mình ơi. Nhớ thỉnh thoảng nghỉ tay, kiếm gì lót dạ đi nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -895,7 +895,7 @@
 },
 "c59c6f5905": {
 "src": "If the local fishing scene got a bit more lively, I might expand the shop's stock.",
-"vi": "Nếu hoạt động câu cá ở đây sôi nổi hơn một chút, có thể lão sẽ mở rộng thêm cửa hàng.",
+"vi": "Phong trào câu cá ở đây mà sôi nổi hơn, chắc lão sẽ nhập thêm đồ mở rộng tiệm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -965,7 +965,7 @@
 },
 "c5a960b9e2": {
 "src": "I bet you can't guess what my great-grandfather was...",
-"vi": "Tôi cá là cậu không đoán nổi cụ tôi làm nghề gì đâu...",
+"vi": "Đố cậu đoán được cụ tôi làm nghề gì...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1195,8 +1195,8 @@
 },
 "c5cb2ce416": {
 "src": "My grand-pap was a farmer. It's a respectable profession. If I wasn't so darned old I'd come to your farm and show you a thing or two...",
-"vi": "Ông nội ta từng là nông dân. Đó là một nghề đáng kính. Nếu ta không già khú đế thế này thì đã qua nông trại của cháu chỉ bảo cho vài đường rồi...",
-"status": "DA_DICH",
+"vi": "Ông nội ta ngày xưa cũng làm nông. Nghề ấy đáng trọng lắm. Giá mà không già yếu thế này, ông đã sang nông trại chỉ cho cháu vài đường cơ bản rồi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
 "pages": [
@@ -1225,8 +1225,8 @@
 },
 "c5d5a6287e": {
 "src": "I'm practicing my dance moves... It needs to be perfect. I've been flower queen for the past 5 years and I'm not ready to step off the throne just yet!",
-"vi": "Em đang tập lại mấy bước nhảy... Phải thật hoàn hảo mới được. Em giữ danh hiệu Nữ hoàng Hoa suốt 5 năm qua rồi và chưa sẵn sàng nhường ngôi đâu nhé!",
-"status": "DA_DICH",
+"vi": "Em đang dợt lại mấy bước nhảy... Chúng cần phải hoàn hảo. Em đã là nữ hoàng hoa trong suốt 5 năm qua rồi và em chưa sẵn sàng từ bỏ ngôi báu đâu!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

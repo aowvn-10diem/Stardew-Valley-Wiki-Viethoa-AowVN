@@ -71,7 +71,7 @@
 },
 "4304e985e3": {
 "src": "This morning I accidentally stepped on a bug. Sometimes I think it's impossible to live without destroying nature in some way.",
-"vi": "Sáng nay em lỡ giẫm chết một con bọ. Đôi khi em thấy con người ta chẳng thể nào sống mà không vô tình phá hủy thiên nhiên theo một cách nào đó.",
+"vi": "Sáng nay em lỡ giẫm phải một con bọ. Đôi khi em nghĩ sống mà không làm tổn thương thiên nhiên là chuyện bất khả thi.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -285,8 +285,8 @@
 },
 "433bb02a37": {
 "src": "I'm really excited. I'm going to be your wife. Hehe.",
-"vi": "Em/Chị hào hứng quá đi mất. Sắp được làm vợ của anh/em rồi. Hì hì.",
-"status": "DA_DICH",
+"vi": "Em thấy háo hức lắm. Em sắp là vợ của anh/chị rồi đấy. Hehe.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -355,8 +355,8 @@
 },
 "43469a18da": {
 "src": "How's my grandson doing? I imagine he's quite happy living on the farm... He deserves to be happy... he's a good boy.",
-"vi": "Cháu trai của bà dạo này thế nào rồi? Bà đoán thằng bé sống trên nông trại hẳn là vui lắm... Nó xứng đáng được hạnh phúc... nó là một đứa trẻ tốt.",
-"status": "DA_DICH",
+"vi": "Thằng cháu bà dạo này thế nào rồi? Sống ở nông trại chắc nó vui lắm nhỉ. Nó xứng đáng được hạnh phúc... thằng bé ngoan lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -405,8 +405,8 @@
 },
 "434caab484": {
 "src": "I'm happy here, in the house. I like to spend all my time in a good spot... I don't need to \"get out\" like humans do. But I understand that you need to! Please don't feel like you have to stay here with me.",
-"vi": "Tôi thấy hạnh phúc khi ở đây, trong ngôi nhà này. Tôi thích dành trọn thời gian ở một góc thật êm ái... Tôi không cần phải \"ra ngoài\" như loài người. Nhưng tôi hiểu là cậu/cô cần! Xin đừng cảm thấy mình phải ở nhà cùng tôi nhé.",
-"status": "DA_DICH",
+"vi": "Tôi hạnh phúc ở đây, trong căn nhà này. Tôi thích dành cả ngày ở một chỗ đẹp... Tôi không cần \"ra ngoài\" như con người. Nhưng tôi hiểu cậu/cô thì cần chứ! Đừng nghĩ là cậu/cô phải ở nhà với tôi nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -506,8 +506,8 @@
 },
 "43559c11d3": {
 "src": "I heard you built Pam a house... That's really generous... You know, I could use a hundred thousand gold myself... *ahem* ...ah ...Just kidding. ...Heh.",
-"vi": "Tôi nghe bảo cậu/cô xây nhà cho Pam à... Hào phóng thật đấy... Biết không, chính tôi cũng đang cần một trăm nghìn đồng đây... *khụ* ...à ...Đùa thôi. ...Hì.",
-"status": "DA_DICH",
+"vi": "Nghe nói cậu/em xây cho cô Pam cả căn nhà... Xộp thật đấy... Mà này, anh cũng đang thiếu một trăm nghìn đồng đây... *e hèm*... à... Đùa thôi... Hì.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -566,7 +566,7 @@
 },
 "436306bb5a": {
 "src": "I try to stay indoors as much as possible during the winter. I hate being cold.",
-"vi": "Mùa đông em cố ru rú trong nhà nhiều nhất có thể. Em sợ lạnh lắm.",
+"vi": "Mùa đông mình cố ở trong nhà nhiều nhất có thể. Mình sợ lạnh lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -649,8 +649,8 @@
 },
 "436fd1da04": {
 "src": "Ah...the sands of time, the sands of time...",
-"vi": "À... dòng cát thời gian, dòng cát thời gian...",
-"status": "DA_DICH",
+"vi": "À... dòng cát thời gian, cứ lặng lẽ trôi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -721,7 +721,7 @@
 },
 "437f86b9dd": {
 "src": "I remember the first time Penny told me she had feelings for you...",
-"vi": "Em nhớ lần đầu Penny kể với em là cậu ấy có tình cảm với anh/chị...",
+"vi": "Em vẫn nhớ lần đầu Penny tâm sự là cậu ấy có tình cảm với anh/chị...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1227,8 +1227,8 @@
 },
 "43d41f9cd3": {
 "src": "So, how was your first night in the old cottage? Your grandpa used to complain about the rickety old bed. But I think, deep down, he actually loved that house.",
-"vi": "Thế nào, đêm đầu tiên trong ngôi nhà gỗ cũ ra sao? Ông nội cháu trước đây hay phàn nàn về chiếc giường cũ kêu cót két. Nhưng ta nghĩ sâu thẳm trong lòng, ông ấy thực sự rất yêu ngôi nhà đó.",
-"status": "DA_DICH",
+"vi": "Đêm đầu tiên cháu ngủ trong ngôi nhà gỗ cũ thế nào? Ông nội cháu hồi xưa hay càm ràm cái giường ọp ẹp lắm. Nhưng ta tin sâu thẳm trong lòng, cụ vẫn thương chốn này lắm đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1341,8 +1341,8 @@
 },
 "43dc13d854": {
 "src": "Hmm. What brand is your shirt? Oh. Um, nevermind.",
-"vi": "Hừm. Áo anh/chị hiệu gì thế? À. Ờm, thôi bỏ đi.",
-"status": "DA_DICH",
+"vi": "Hừm. Sơ-mi của anh/chị hiệu gì thế? Ờ. Ừm, thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

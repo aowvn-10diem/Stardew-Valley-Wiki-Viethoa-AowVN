@@ -11,7 +11,7 @@
 },
 "b202551523": {
 "src": "Gus seems to have problems organizing everything without me around.",
-"vi": "Dường như chú Gus gặp vấn đề trong việc sắp xếp mọi thứ khi không có em/chị ở đây.",
+"vi": "Chú Gus xem ra cứ loay hoay sắp xếp mọi thứ khi không có em ở quán.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -51,8 +51,8 @@
 },
 "b207e52af7": {
 "src": "<Player>-⟦1/⟧This is embarrassing... I lost my lucky purple shorts. I'm telling you because I think I can trust you.⟦2/⟧If you find them, bring them back to me DISCREETLY. I'll pay well.⟦3/⟧Thanks.⟦4/⟧ -Mayor Lewis",
-"vi": "<Người chơi>-⟦1/⟧Chuyện này thật ngại quá... Ta làm mất chiếc Quần Đùi Tím May Mắn rồi. Ta nói với cháu vì ta nghĩ có thể tin tưởng cháu.⟦2/⟧Nếu cháu tìm thấy, hãy mang trả cho ta thật KÍN ĐÁO nhé. Ta sẽ hậu tạ xứng đáng.⟦3/⟧Cảm ơn cháu.⟦4/⟧ -Thị trưởng Lewis",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]-⟦1/⟧Chuyện này hơi ngại ngùng... chú làm mất chiếc quần đùi tím may mắn của mình rồi. Chú kể cho cháu vì chú nghĩ có thể tin tưởng cháu.⟦2/⟧Nếu cháu tìm thấy, hãy mang trả lại cho chú một cách KÍN ĐÁO nhé. Chú sẽ trả công hậu hĩnh.⟦3/⟧Cảm ơn cháu.⟦4/⟧ -Thị trưởng Lewis",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -121,8 +121,8 @@
 },
 "b213e64cb4": {
 "src": "I woke up late, stepped out of the door and found myself in the middle of all this hubbub! I forgot that today was the Luau.",
-"vi": "Anh ngủ dậy muộn, vừa bước ra khỏi cửa đã thấy mình lọt thỏm giữa chốn náo nhiệt này! Anh quên khuấy mất hôm nay là tiệc Luau.",
-"status": "DA_DICH",
+"vi": "Anh dậy muộn, bước ra khỏi cửa và thấy mình đang ở giữa chốn ồn ào này! Anh quên mất hôm nay là tiệc Luau.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -323,8 +323,8 @@
 },
 "b231cfb7fe": {
 "src": "Good morning! Did you sleep well? I think I might break out the old camera today... the lighting is just perfect.",
-"vi": "Chào buổi sáng! Anh/em ngủ có ngon không? Hôm nay chắc em/chị sẽ lôi chiếc máy ảnh cũ ra chụp... ánh sáng đẹp tuyệt luôn.",
-"status": "DA_DICH",
+"vi": "Chào buổi sáng! Anh/Chị ngủ ngon chứ? Chắc hôm nay em lôi cái máy ảnh cũ ra chụp... ánh sáng đẹp hoàn hảo luôn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -413,7 +413,7 @@
 },
 "b247665d9a": {
 "src": "This is a lot more peaceful than my old spot in town. I'm very happy here.",
-"vi": "Nơi này yên bình hơn hẳn chỗ cũ của em/chị trong thị trấn. Em/Chị hạnh phúc ở đây lắm.",
+"vi": "Nơi này yên bình hơn hẳn góc cũ của em trong thị trấn. Ở đây em thấy hạnh phúc lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -486,7 +486,7 @@
 },
 "b24da81c10": {
 "src": "Good morning, [Player]! I made us some coffee. My morning just wouldn't be complete without a hot cup of coffee.",
-"vi": "Chào buổi sáng, [Người chơi]! Em/Chị pha cà phê cho hai đứa mình rồi đây. Buổi sáng của em/chị sẽ chẳng thể trọn vẹn nếu thiếu một tách cà phê nóng hổi.",
+"vi": "Chào buổi sáng, [Tên người chơi]! Em pha cà phê cho hai đứa mình rồi đây. Buổi sáng mà thiếu một tách nóng hổi thì cứ thấy thiêu thiếu sao ấy.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -741,8 +741,8 @@
 },
 "b266efc219": {
 "src": "\"(Lie) Mmm! That was delicious!\"",
-"vi": "\"(Nói dối) Ưmm! Ngon lắm!\"",
-"status": "DA_DICH",
+"vi": "(Nói dối) Mmm! Ngon quá đi!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -851,7 +851,7 @@
 },
 "b273e031d9": {
 "src": "Hi! Do you have fun working on the farm?",
-"vi": "Chào anh/chị! Làm việc ở nông trại có vui không?",
+"vi": "Chào anh/chị! Anh/Chị làm việc ở nông trại có vui không?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1012,8 +1012,8 @@
 },
 "b29795007b": {
 "src": "Thanks for not shunning me, [Player]. It takes a lot of wisdom to override your base instincts. I'm a human like everyone else. I just have a different lifestyle.",
-"vi": "Cảm ơn cháu đã không xa lánh chú, [Player]. Cần rất nhiều trí tuệ mới vượt qua được bản năng nguyên thủy của mình đấy. Chú cũng là con người như bao người khác thôi. Chỉ là chú có một lối sống khác biệt.",
-"status": "DA_DICH",
+"vi": "Cảm ơn cháu đã không xa lánh chú, [Tên người chơi]. Phải có sự thấu hiểu sâu sắc lắm mới vượt qua được định kiến bản năng. Chú cũng là con người như bao người khác thôi. Chỉ là chú chọn một lối sống khác.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1092,8 +1092,8 @@
 },
 "b2a0cc7bfe": {
 "src": "Dear <player>,⟦1/⟧Tomorrow we're all gathering at the beach for the annual Pelican Town Luau.⟦2/⟧⟦3/⟧The highlight of the event is the communal potluck. Make sure you bring something good to contribute!⟦4/⟧The governor himself is attending the event, so make sure you're on your best behavior.⟦5/⟧Come to the beach sometime between 9 AM and 2 PM.⟦6/⟧ -Mayor Lewis",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Ngày mai mọi người sẽ tập trung ở bãi biển để dự tiệc Luau thường niên của Thị trấn Pelican.⟦2/⟧⟦3/⟧Điểm nhấn của sự kiện là nồi súp chung. Hãy nhớ mang theo thứ gì đó thật ngon để góp vào nhé!⟦4/⟧Chính Ngài Thống đốc cũng sẽ đến dự, nên hãy cư xử thật chừng mực.⟦5/⟧Hãy đến bãi biển trong khoảng từ 9:00 đến 14:00 nhé.⟦6/⟧ -Thị trưởng Lewis",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Ngày mai tất cả chúng ta sẽ tụ họp tại bãi biển cho tiệc Luau thường niên của Thị trấn Pelican.⟦2/⟧⟦3/⟧Điểm nhấn của sự kiện là bữa tiệc chung góp món. Nhớ mang theo món gì đó thật ngon để đóng góp nhé!⟦4/⟧Ngài Thủ Hiến sẽ đích thân tham dự sự kiện này, vậy nên hãy nhớ cư xử cho thật đúng mực.⟦5/⟧Đến bãi biển trong khoảng từ 9 giờ sáng đến 2 giờ chiều nhé.⟦6/⟧ -Thị trưởng Lewis",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1142,8 +1142,8 @@
 },
 "b2a5f04c17": {
 "src": "This thing can milk your cows and goats, shear your sheep, gather eggs, and pluck your wooly rabbits... all on its own!",
-"vi": "Thứ này có thể tự vắt sữa bò và dê, xén lông cừu, thu hoạch trứng và nhặt lông thỏ... hoàn toàn tự động!",
-"status": "DA_DICH",
+"vi": "Cái này có thể vắt sữa bò và dê, xén lông cừu, nhặt trứng, và nhổ lông thỏ... tất cả tự động!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1325,7 +1325,7 @@
 },
 "b2d08ee33c": {
 "src": "Oh, it's about woodcutting! Hahaha... Oh yeah, I'm going to love this. Thanks!",
-"vi": "Ồ, là sách về chặt gỗ! Hahaha... Ồ vâng, cô sẽ thích lắm đây. Cảm ơn cháu!",
+"vi": "Ồ, sách về đốn gỗ! Hahaha... Ôi trời, cô mê tít cuốn này cho xem. Cảm ơn cháu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1385,8 +1385,8 @@
 },
 "b2e3bee05b": {
 "src": "Ub… spring… my doze… allergies.",
-"vi": "Ừm… mùa xuân… mũi em/anh… dị ứng rồi.",
-"status": "DA_DICH",
+"vi": "Ực... mùa xuân... mũi em/anh... lại dị ứng rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

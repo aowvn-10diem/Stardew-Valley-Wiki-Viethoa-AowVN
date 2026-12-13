@@ -31,8 +31,8 @@
 },
 "6c0477c895": {
 "src": "You know, I could actually see myself becoming a farmer some day... But how would that ever happen? ⟦1/⟧",
-"vi": "Anh/chị biết không, em thực sự có thể hình dung một ngày nào đó mình sẽ trở thành nông dân... Nhưng làm sao chuyện đó xảy ra được nhỉ? ⟦1/⟧",
-"status": "DA_DICH",
+"vi": "Anh/Chị biết không, biết đâu sau này em cũng thành nông dân đấy... Nhưng làm sao mà thành được nhỉ? ⟦1/⟧",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -91,7 +91,7 @@
 },
 "6c0b8c11c4": {
 "src": "You hear a squeaky voice on the other end: Heyo poke! Me sell gud hats. Please come, n' bring coines, poke. Me like coines. *click*",
-"vi": "Bạn nghe thấy tiếng chút chít ở đầu dây bên kia: Xin chào, nhớ! Tui bán mũ. Đến đây, và mang theo tiền, nhớ. Tui thích tiền. *cách*",
+"vi": "Bạn nghe thấy tiếng chíu chít ở đầu dây bên kia: Chào bồ! Tui bán mũ xịn lắm. Ghé chơi nhớ mang xu theo nha bồ. Tui khoái xu lắm. *cách*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -202,8 +202,8 @@
 },
 "6c21a9ba60": {
 "src": "Um… Maybe I’ll help out on the farm some other day. I feel lazy today. You’re not mad?\"",
-"vi": "Ừm… Chắc để hôm khác em/anh ra phụ việc nông trại nhé. Hôm nay em/anh thấy lười quá. Anh/Em không giận chứ?\"",
-"status": "DA_DICH",
+"vi": "Ừm... hôm khác em/anh sẽ phụ việc nông trại. Hôm nay em/anh lười quá. Anh/Em không giận chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -393,7 +393,7 @@
 },
 "6c3bed5b9c": {
 "src": "Oh no... Mom's making lentil soup tonight.",
-"vi": "Ôi không... Mẹ đang làm súp lentil cho bữa tối.",
+"vi": "Ôi không... Bữa tối mẹ nấu súp đậu lăng mất rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -494,8 +494,8 @@
 },
 "6c537af837": {
 "src": "Hi, [Player]. Have you had a productive fall? It's starting to get quite cold... crops won't hold out for much longer.",
-"vi": "Chào cháu, [Player]. Mùa thu này cháu thu hoạch bội thu chứ? Trời bắt đầu trở lạnh lắm rồi... cây trồng chắc chẳng trụ được bao lâu nữa đâu.",
-"status": "DA_DICH",
+"vi": "Chào cháu, [Tên người chơi]. Mùa thu vừa rồi năng suất tốt chứ? Trời bắt đầu trở lạnh rồi đấy... nông sản sẽ không trụ được lâu nữa đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -516,8 +516,8 @@
 },
 "6c56001374": {
 "src": "Are you having fun, [Player]? You need to remember to take breaks now and then too!",
-"vi": "Cháu chơi có vui không, [Player]? Cháu cũng phải nhớ thi thoảng nghỉ ngơi nữa đấy nhé!",
-"status": "DA_DICH",
+"vi": "Cháu có vui không, [Tên người chơi]? Cháu cũng nhớ thỉnh thoảng nghỉ ngơi đấy nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -567,7 +567,7 @@
 },
 "6c5e59b82e": {
 "src": "It's so cold, I wish we had a hot cup of cocoa to share.",
-"vi": "Lạnh quá, ước gì chúng ta có một cốc ca-cao nóng để chia nhau nhỉ.",
+"vi": "Lạnh quá, giá mà hai đứa mình có cốc ca-cao nóng uống chung nhỉ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -763,7 +763,7 @@
 },
 "6c7c618087": {
 "src": "⟦1/⟧ ⟦2⟧Wizard⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Pháp sư⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Phù Thủy⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -917,8 +917,8 @@
 },
 "6c9772926a": {
 "src": "Ah, spring. The season of pastels. I actually prefer jewel tones, myself. Oh, excuse me! I was mumbling about fashion again, wasn't I?",
-"vi": "À, mùa xuân. Mùa của những gam màu pastel dịu nhẹ. Thực ra chị lại thích tông màu đá quý rực rỡ hơn. Ôi, xin lỗi nhé! Chị lại lẩm bẩm về thời trang nữa rồi, đúng không?",
-"status": "DA_DICH",
+"vi": "A, mùa xuân. Mùa của những gam màu phấn dịu. Riêng em thì mê tông màu đá quý hơn. Ơ, xin lỗi anh/chị nhé! Em lại lảm nhảm chuyện thời trang nữa rồi phải không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -977,8 +977,8 @@
 },
 "6cac7c2b34": {
 "src": "What do you think... will [child] grow up to be a farmer? Or an engineer?",
-"vi": "Anh/Em nghĩ sao... lớn lên [tên con] sẽ làm nông dân? Hay là làm kỹ sư nhỉ?",
-"status": "DA_DICH",
+"vi": "Anh/Chị đoán xem... lớn lên [tên con đầu] sẽ thành nông dân, hay là kỹ sư nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1080,8 +1080,8 @@
 },
 "6cc620c980": {
 "src": "I'm considering spending my day all balled up and wedged in the corner... What? You mean you don't do that?",
-"vi": "Tôi đang tính dành cả ngày hôm nay cuộn tròn lại rồi chui rúc vào một góc tường... Sao cơ? Ý cậu/cô là cậu/cô không làm thế à?",
-"status": "DA_DICH",
+"vi": "Tôi đang tính cuộn tròn người kẹt vào góc nhà cả ngày... Sao? Ý cậu/cô là cậu/cô không làm thế à?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1252,8 +1252,8 @@
 },
 "6cede6d191": {
 "src": "Are you enjoying the season? It's been so warm this year.",
-"vi": "Anh/Chị có thích mùa này không? Năm nay trời ấm áp ghê.",
-"status": "DA_DICH",
+"vi": "Anh/Chị thích mùa này không? Năm nay ấm thật.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1272,7 +1272,7 @@
 },
 "6cf005a5bc": {
 "src": "Good morning, (name)! I made us a pot of coffee. I find myself craving this robust flavour nearly every morning.",
-"vi": "Chào buổi sáng, (tên)! Em/Anh vừa pha một bình cà phê cho hai ta. Gần như sáng nào em/anh cũng thấy thèm hương vị đậm đà này.",
+"vi": "Chào buổi sáng, [Tên người chơi]! Em/Anh pha sẵn một ấm cà phê rồi đây. Gần như sáng nào em/anh cũng thèm cái vị đậm đà này.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,

@@ -117,7 +117,7 @@
 },
 "cc0f765822": {
 "src": "Dear, I'm pregnant. Isn't it wonderful?",
-"vi": "Mình ơi, em/chị có bầu rồi. Tuyệt vời quá phải không?",
+"vi": "Mình ơi, em đang mang thai rồi. Tuyệt vời quá phải không?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -270,8 +270,8 @@
 },
 "cc3330bdbe": {
 "src": "Tomorrow's the fair, are we going to go? I don't care one way or another.",
-"vi": "Ngày mai là hội chợ rồi, hai đứa mình có đi không? Em/anh thì sao cũng được.",
-"status": "DA_DICH",
+"vi": "Ngày mai là hội chợ rồi, chúng ta sẽ tới đó chứ? Sao cũng được, em/anh không câu nệ đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -432,8 +432,8 @@
 },
 "cc4cad3bb1": {
 "src": "I'd like to get to know you better, [Player]. Let's put aside our doctor-patient relationship.",
-"vi": "Anh muốn tìm hiểu về em nhiều hơn, [Player]. Hãy tạm gác mối quan hệ bác sĩ - bệnh nhân sang một bên nhé.",
-"status": "DA_DICH",
+"vi": "Anh muốn hiểu em nhiều hơn, [Tên người chơi]. Mình gác chuyện bác sĩ - bệnh nhân sang một bên đi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -534,7 +534,7 @@
 },
 "cc5f9e3cb5": {
 "src": "Hi, honey! I did some shopping this morning and got this for you. I thought you could really use one of the those.",
-"vi": "Chào anh/em yêu! Sáng nay em/chị đi mua sắm và mua cái này cho anh/em. Em/Chị nghĩ anh/em sẽ rất cần dùng đến nó.",
+"vi": "Chào anh/chị yêu! Sáng nay em đi chợ mua được món này cho anh/chị nè. Em nghĩ anh/chị sẽ cần đến nó đấy.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -574,7 +574,7 @@
 },
 "cc6413025d": {
 "src": "Do I hear a leak in the roof? I'll have to check it out. I know a thing or two about carpentry from watching my mother.",
-"vi": "Hình như mái nhà dột thì phải? Em/Chị phải kiểm tra mới được. Nhìn mẹ làm việc nên em/chị cũng biết đôi chút về mộc.",
+"vi": "Hình như mái nhà dột thì phải? Để em kiểm tra mới được. Nhìn mẹ làm hoài nên em cũng rành đôi chút về nghề mộc.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -634,8 +634,8 @@
 },
 "cc74977895": {
 "src": "Hey, it's a perfect time of year to gather wood. Maybe you can collect enough to upgrade your house!",
-"vi": "Này, đây là thời điểm tuyệt vời trong năm để đi đốn gỗ đấy. Biết đâu cháu gom đủ để nâng cấp nhà luôn thì sao!",
-"status": "DA_DICH",
+"vi": "Chào cháu, giờ là khoảng thời gian hoàn hảo để đi thu thập gỗ. Có lẽ cháu sẽ kiếm được đủ để nâng cấp ngôi nhà đó!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -644,8 +644,8 @@
 },
 "cc7559f852": {
 "src": "Dear <player>,⟦1/⟧You've come a long way since you first arrived. As a result, I've decided to start selling pigs at my shop. These pigs are trained at finding gourmet truffles! ⟦2/⟧ -Marnie",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Cháu đã tiến bộ rất nhiều kể từ ngày mới đến đây. Vì vậy bác quyết định bắt đầu bán lợn tại cửa hàng. Lũ lợn này được huấn luyện để tìm nấm truffle thượng hạng đấy! ⟦2/⟧ -Marnie",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Cháu đã tiến bộ rất nhiều kể từ ngày mới đến đây. Vì vậy, bác quyết định bắt đầu bán lợn ở cửa hàng. Mấy con lợn này được huấn luyện để tìm nấm truffle thượng hạng đấy! ⟦2/⟧ -Marnie",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -696,8 +696,8 @@
 },
 "cc7baefda6": {
 "src": "You've come to visit me in the cold? I could do with a respite from my lonely labors.",
-"vi": "Em đội gió rét đến thăm anh sao? Anh cũng đang rất cần một khoảng nghỉ khỏi công việc cô độc này.",
-"status": "DA_DICH",
+"vi": "Em lặn lội tới thăm anh giữa trời giá rét này sao? Anh cũng đang mong có phút nghỉ ngơi giữa những giờ viết lách cô độc.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -837,8 +837,8 @@
 },
 "cc8e5edc00": {
 "src": "It's nice to have an opportunity to relax now and then. The trouble is actually letting go of your worries...",
-"vi": "Thỉnh thoảng có dịp thư giãn thế này thật dễ chịu. Chỉ khó ở chỗ làm sao thực sự gạt bỏ hết mọi lo âu thôi...",
-"status": "DA_DICH",
+"vi": "Thỉnh thoảng có dịp thư giãn thế này cũng tuyệt. Cái khó là buông được mấy nỗi lo xuống...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1007,8 +1007,8 @@
 },
 "ccab6fa9aa": {
 "src": "Hi [Player]. I'm always glad when you come for a visit. It's nice to have some company after all this lonely lab-work.",
-"vi": "Chào [Player]. Chú luôn thấy vui mỗi khi cháu ghé thăm. Có người trò chuyện sau ngần ấy thời gian làm việc một mình trong phòng thí nghiệm thật thích.",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Chú luôn thấy vui mỗi khi cháu ghé qua chơi. Thật tuyệt khi có bạn cùng chuyện trò sau những giờ làm việc một mình trong phòng thí nghiệm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1177,8 +1177,8 @@
 },
 "ccc437090a": {
 "src": "Part of me is wondering if this isn't all some elaborate prank. I can't believe you'd actually want to marry someone like me.",
-"vi": "Một phần trong anh cứ tự hỏi liệu đây có phải một trò chơi khăm công phu nào không. Anh không thể tin được là em lại thực sự muốn cưới một người như anh.",
-"status": "DA_DICH",
+"vi": "Một phần trong anh vẫn đang thắc mắc liệu đây có phải một trò đùa quá trớn không nữa. Anh không thể tin em thực sự muốn cưới một người như anh.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1379,8 +1379,8 @@
 },
 "cce14107c3": {
 "src": "Um... d...do you want something? I'm not supposed to talk to strangers.",
-"vi": "Ừm... chú/cô... chú/cô cần gì ạ? Cháu không được phép nói chuyện với người lạ.",
-"status": "DA_DICH",
+"vi": "Ừm... m...muốn gì ạ? Cháu không được nói chuyện với người lạ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1450,8 +1450,8 @@
 },
 "ccefea1795": {
 "src": "Hey, another rainy day... perfect. You look cold...here, come closer.",
-"vi": "Này, lại một ngày mưa nữa... tuyệt vời. Trông anh/em lạnh kìa... lại gần đây nào.",
-"status": "DA_DICH",
+"vi": "Này, lại mưa nữa rồi... tuyệt thật. Trông anh/em có vẻ lạnh đấy... lại gần đây nào.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

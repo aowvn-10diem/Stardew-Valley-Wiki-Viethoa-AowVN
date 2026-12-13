@@ -161,8 +161,8 @@
 },
 "501b42f7ae": {
 "src": "\"Pretend like everything's normal.\"",
-"vi": "\"Giả vờ như mọi thứ đều bình thường.\"",
-"status": "DA_DICH",
+"vi": "\"Giả vờ như mọi thứ vẫn bình thường.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -394,8 +394,8 @@
 },
 "5055e57d98": {
 "src": "ADVERTISEMENT:⟦1/⟧\"I keep finding cool stuff, but my backpack is full!\"⟦2/⟧⟦3/⟧Does this sound like you? Well, Pierre's got you covered!⟦4/⟧⟦5/⟧Stop by Pierre's General Store TODAY and check out our affordable size 24 backpack!⟦6/⟧ See you soon!",
-"vi": "QUẢNG CÁO:⟦1/⟧\"Tôi cứ tìm thấy đủ thứ hay ho, nhưng ba lô đầy mất rồi!\"⟦2/⟧⟦3/⟧Nghe quen không? Đừng lo, Pierre đã có giải pháp cho anh/chị!⟦4/⟧⟦5/⟧Ghé Cửa Hàng Bách Hóa Pierre NGAY HÔM NAY để xem mẫu ba lô 24 ô với giá cực phải chăng!⟦6/⟧ Hẹn sớm gặp lại!",
-"status": "DA_DICH",
+"vi": "QUẢNG CÁO:⟦1/⟧\"Tôi cứ tìm được đồ hay ho, nhưng ba lô lúc nào cũng đầy!\"⟦2/⟧⟦3/⟧Nghe giống bạn không? Đừng lo, Pierre lo hết cho bạn!⟦4/⟧⟦5/⟧Ghé Cửa Hàng Tạp Hóa Pierre NGAY HÔM NAY và xem chiếc ba lô cỡ 24 ô với giá phải chăng của chúng tôi!⟦6/⟧ Hẹn sớm gặp lại!",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -476,8 +476,8 @@
 },
 "5061033fb7": {
 "src": "Hello? Yes, yes, I'm open until 4pm. Gotta go. *click*",
-"vi": "Alô? Vâng, vâng, tôi mở cửa đến 4:00 chiều. Tôi cúp máy đây. *cạch*",
-"status": "DA_DICH",
+"vi": "Alô? Vâng, vâng, tiệm mở cửa đến 4 giờ chiều. Tôi cúp máy đây. *tách*",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -596,8 +596,8 @@
 },
 "5073e6ad6a": {
 "src": "Hey, I overheard someone saying that you got your first chicken the other day. Man... I wish Grandma had chickens. I'd eat a dozen raw eggs for breakfast each morning!",
-"vi": "Này, em tình cờ nghe có người bảo hôm nọ anh/chị mới mua con gà đầu tiên. Chà... ước gì bà nội cũng nuôi gà. Sáng nào em cũng sẽ chén một tá trứng sống cho bữa sáng luôn!",
-"status": "DA_DICH",
+"vi": "Ê, tớ nghe loáng thoáng ai bảo hôm trước cậu mới tậu con gà đầu tiên. Trời ơi... Ước gì bà tớ cũng nuôi gà. Sáng nào tớ cũng làm cả tá trứng sống lót dạ!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -626,8 +626,8 @@
 },
 "507c6ba8ac": {
 "src": "Have you been going into the mines, [Player]? It's a dangerous place. I recommend against it.",
-"vi": "Em có vào hầm mỏ không, [Player]? Trong đó nguy hiểm lắm. Anh khuyên là không nên vào đâu.",
-"status": "DA_DICH",
+"vi": "Em có hay xuống hầm mỏ không, [Tên người chơi]? Nơi đó nguy hiểm lắm. Anh thật lòng khuyên em không nên vào đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -880,8 +880,8 @@
 },
 "50ad8f0638": {
 "src": "Good evening... did you finish everything you needed to do today? Don't worry about me. I'm very self-sufficient. If you have more work to do go right ahead.",
-"vi": "Chào buổi tối... hôm nay anh/em đã xong hết việc cần làm chưa? Đừng lo cho em/anh nhé. Em/anh tự lo cho mình tốt lắm. Nếu anh/em còn việc phải làm thì cứ tiếp tục đi.",
-"status": "DA_DICH",
+"vi": "Chào buổi tối... hôm nay anh/em xong hết việc cần làm chưa? Đừng lo cho em/anh. Em/Anh tự lo được. Còn việc thì cứ tiếp tục đi nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -910,8 +910,8 @@
 },
 "50b1757042": {
 "src": "You've met my son Sebastian, right? He lives downstairs. He's a little shy, but I'm sure he'll warm up to you if you're nice to him.",
-"vi": "Cháu đã gặp con trai cô là Sebastian chưa? Nó sống ở tầng hầm ấy. Thằng bé hơi nhút nhát một chút, nhưng cô chắc nó sẽ cởi mở hơn nếu cháu đối xử tốt với nó.",
-"status": "DA_DICH",
+"vi": "Cháu gặp Sebastian con trai cô rồi đúng không? Nó ở tầng dưới. Nó hơi nhát, nhưng cô dám chắc nó sẽ cởi mở hơn nếu cháu đối tốt với nó.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1024,8 +1024,8 @@
 },
 "50c62092ef": {
 "src": "The Spirit's eve festival is tomorrow. I really hope they have those skeletons on display again this year. I almost feel like they're my friends at this point.",
-"vi": "Ngày mai là Đêm hội Linh hồn rồi. Tớ mong năm nay họ lại trưng bày mấy bộ xương đó. Đến giờ tớ gần như coi chúng là bạn luôn rồi.",
-"status": "DA_DICH",
+"vi": "Mai là Đêm Hội Linh Hồn rồi. Mong là năm nay họ lại trưng bày mấy bộ xương đó. Giờ này tớ coi chúng như bạn mình rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

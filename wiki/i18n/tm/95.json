@@ -21,7 +21,7 @@
 },
 "9504c184ac": {
 "src": "Stormy days are the only time I can commune with certain elementals.",
-"vi": "Những ngày mưa bão là thời gian duy nhất ta có thể giao tiếp với một vài nguyên tố nhất định.",
+"vi": "Những ngày mưa bão là thời khắc duy nhất ta có thể cảm thông cùng một số tinh linh nguyên tố nhất định.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -181,7 +181,7 @@
 },
 "9518f5258d": {
 "src": "By the stem o' me pipe... You actually caught 'the Legend'. I never thought I'd see the day... Well, [lad/miss], you've done it... You're the best [fisherman/angler] this valley's seen in a long time...",
-"vi": "Trời đất ơi... Cậu/cô thực sự câu được 'Cá Huyền Thoại' rồi sao. Lão chưa từng nghĩ mình sẽ được chứng kiến ngày này... Chà, [chàng trai/cô gái], cậu/cô làm được thật rồi... Cậu/cô là tay câu cừ khôi nhất mà thung lũng này từng thấy trong suốt thời gian dài đấy...",
+"vi": "Thề có cái tẩu thuốc của lão... Cậu câu được 'Cá Huyền Thoại' thật rồi sao! Lão chẳng ngờ có ngày được tận mắt chứng kiến... Khá lắm, [chàng trai/cô gái], cậu làm nên chuyện rồi... Lâu lắm rồi thung lũng này mới lại thấy tay câu cừ khôi đến thế...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -211,7 +211,7 @@
 },
 "951e97cbf2": {
 "src": "I hope you'll still like me when I grow old and my hair turns to a dull, faded steel.",
-"vi": "Mong là khi em/chị già đi, tóc bạc thành màu thép xỉn phai mờ, anh/em vẫn thương em/chị như vậy.",
+"vi": "Mong là khi em già đi, mái tóc chuyển sang màu thép xỉn phai mờ, anh/chị vẫn thương em như bây giờ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -321,8 +321,8 @@
 },
 "9529a4c699": {
 "src": "\"Tell Harvey it was my fault.\"",
-"vi": "\"Cứ bảo với Harvey là lỗi của anh/chị.\"",
-"status": "DA_DICH",
+"vi": "Nói với anh Harvey là lỗi của em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -351,8 +351,8 @@
 },
 "952c264b01": {
 "src": "That music! It's too loud. Can't I have a little peace and quiet to enjoy the ocean?",
-"vi": "Cái nhạc đó! Ồn ào quá mức. Không cho ta chút yên tĩnh để ngắm biển được hay sao?",
-"status": "DA_DICH",
+"vi": "Tiếng nhạc! Chúng ồn quá. Ta không thể có một chút yên tĩnh để chiêm ngưỡng đại dương sao?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -361,8 +361,8 @@
 },
 "952d7728b6": {
 "src": "Are you going in town today? Why? What are you up to?",
-"vi": "Hôm nay anh/em vào thị trấn à? Sao thế? Anh/Em định làm gì?",
-"status": "DA_DICH",
+"vi": "Hôm nay anh/em vào thị trấn à? Sao thế, có việc gì?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -383,7 +383,7 @@
 },
 "9531251880": {
 "src": "It's a squid fishing challenge! If you can hit our daily catch targets, you'll win prizes. Check the sign to the left. We also put special bait in the water so the squid are active all day!",
-"vi": "Đây là thử thách câu mực! Nếu bạn đạt được mục tiêu đánh bắt hàng ngày của chúng tôi, bạn sẽ thắng giải. Kiểm tra tấm biển bên trái. Chúng tôi cũng đã thả mồi đặc biệt xuống nước để mực hoạt động suốt cả ngày!",
+"vi": "Đây là thử thách câu mực! Chỉ cần đạt đủ chỉ tiêu mỗi ngày là bạn sẽ có thưởng — xem chi tiết trên tấm biển bên trái nhé. Ban tổ chức cũng rải mồi đặc biệt xuống nước rồi, nên mực cắn câu suốt cả ngày đấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -403,8 +403,8 @@
 },
 "9531d4676d": {
 "src": "Hi <player>,⟦1/⟧⟦2/⟧Thanks for all the bones. I've got a lot to sort through here! To think, each fragment belonged to a living, breathing body from the past. Fascinating.⟦3/⟧⟦4/⟧Please accept this unique crafting recipe as a thank-you gift!⟦5/⟧⟦6/⟧-Gunther",
-"vi": "Chào <người chơi>,⟦1/⟧⟦2/⟧Cảm ơn cháu vì tất cả đống xương. Ta có khối việc để phân loại đây! Nghĩ mà xem, mỗi mảnh xương đều từng thuộc về một cơ thể sống biết hít thở từ quá khứ. Thật kỳ diệu.⟦3/⟧⟦4/⟧Hãy nhận công thức chế tạo độc đáo này như một món quà cảm ơn nhé!⟦5/⟧⟦6/⟧-Gunther",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn vì đống xương nhé. Tôi đang lắp ghép chúng ở đây, nghĩ đến việc chúng đã từng thuộc về một sinh vật sống là khiến cả người tôi hào hứng cả lên.⟦3/⟧⟦4/⟧Thật vi diệu. Hãy nhận công thức chế tạo này như một món quà cảm ơn nhé!⟦5/⟧⟦6/⟧-Gunther",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -463,8 +463,8 @@
 },
 "954674d4e8": {
 "src": "I wouldn't mind trying my hand at farming. The quiet atmosphere of a farm might be a good source of literary inspiration, don't you think?",
-"vi": "Anh cũng không ngại thử sức với việc làm nông đâu. Bầu không khí yên tĩnh của một nông trại biết đâu lại là nguồn cảm hứng văn chương tuyệt vời, em thấy đúng không?",
-"status": "DA_DICH",
+"vi": "Anh không ngại thử bắt tay vào làm nông nghiệp đâu. Không khí tĩnh lặng ở nông trại có thể là một nguồn cảm hứng văn học dồi dào, em có nghĩ thế không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -493,8 +493,8 @@
 },
 "954e2c9a7e": {
 "src": "Um... sure. / I'd better stop eating...",
-"vi": "Ừm... được thôi. / Tôi nên ngừng ăn thì hơn...",
-"status": "DA_DICH",
+"vi": "Ừm... được thôi. Chắc anh phải dừng ăn lại mới được...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -647,8 +647,8 @@
 },
 "956946d64f": {
 "src": "How's the farming business going? It's corn season, isn't it? I can imagine it being pretty peaceful, working outdoors with plants all day.",
-"vi": "Công việc nông trại thế nào rồi cháu? Đang là mùa ngô phải không? Chú hình dung việc làm ngoài trời cùng cây cối cả ngày chắc yên bình lắm.",
-"status": "DA_DICH",
+"vi": "Chuyện đồng áng dạo này sao rồi? Đang mùa ngô nhỉ? Chú hình dung cảnh cả ngày ở ngoài trời chăm sóc cây cỏ chắc thanh bình lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -900,7 +900,7 @@
 },
 "959339c202": {
 "src": "Ooohh... this is nice. I'll save it for a quiet day in the sunroom.",
-"vi": "Ôi chà... Cái này hay quá. Cô sẽ dành nó cho một ngày yên tĩnh trong phòng nắng.",
+"vi": "Ôi chà... thứ này quý quá. Cô sẽ để dành cho một ngày yên tĩnh trong phòng tắm nắng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -962,8 +962,8 @@
 },
 "95a1e64c54": {
 "src": "We've lived here for over 30 years. We've seen a lot of people come and go. Your grandfather, for one. Bless him... *sigh*",
-"vi": "Ông bà đã sống ở đây hơn 30 năm rồi. Chứng kiến biết bao người đến rồi lại đi. Ông nội cháu cũng vậy. Cầu chúc cho ông ấy... *thở dài*",
-"status": "DA_DICH",
+"vi": "Ông bà đã sống ở đây hơn 30 năm rồi. Chứng kiến biết bao người đến rồi lại đi. Như ông nội cháu đấy. Cầu Yoba phù hộ cho ông ấy... *thở dài*",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1053,8 +1053,8 @@
 },
 "95b03b3883": {
 "src": "Hello, [Player]. Do you ever get lonely on that big farm? Stop by my cabin if you ever need someone to talk to.",
-"vi": "Chào [Người chơi]. Ở một mình trên nông trại rộng lớn thế kia anh/chị có thấy cô đơn không? Khi nào cần người tâm sự cứ ghé nhà gỗ của em nhé.",
-"status": "DA_DICH",
+"vi": "Chào, [Tên người chơi]. Có khi nào anh/chị thấy cô đơn trong cái nông trại rộng lớn đó không? Cứ ghé qua nhà em nếu anh/chị cần ai đó để tâm sự.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1240,7 +1240,7 @@
 },
 "95cf27ef2a": {
 "src": "I don't know if I can trust you anymore, but I'm willing to give you a chance.",
-"vi": "Em không chắc có thể tin tưởng anh/chị nữa không, nhưng em sẵn lòng cho anh/chị một cơ hội.",
+"vi": "Tớ không chắc còn tin cậu được nữa không, nhưng tớ sẵn sàng cho cậu một cơ hội.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -103,8 +103,8 @@
 },
 "77237309a3": {
 "src": "Hi, [Player]. Are you finding any time to relax from your farming duties this winter?",
-"vi": "Chào [Player]. Mùa đông này cháu có tranh thủ được chút thời gian nào để nghỉ ngơi sau việc đồng áng không?",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Mùa đông này cháu có tìm được chút thời gian nào để nghỉ ngơi sau việc đồng áng không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -113,8 +113,8 @@
 },
 "77248777b2": {
 "src": "I should save up and buy a computer.",
-"vi": "Tôi nên tiết kiệm tiền mua một chiếc máy tính mới được.",
-"status": "DA_DICH",
+"vi": "Tôi nên để dành tiền mua một cái máy tính...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -336,8 +336,8 @@
 },
 "7749c7eae9": {
 "src": "Bye, I've got something to do.",
-"vi": "Tạm biệt nhé, tớ có việc phải làm rồi.",
-"status": "DA_DICH",
+"vi": "Thôi bye nhé, tớ có việc chạy chút...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -439,8 +439,8 @@
 },
 "7758779681": {
 "src": "\"Yeah, but it's natural to care about yourself first.\"",
-"vi": "\"Ừ, nhưng lo cho bản thân trước cũng là lẽ tự nhiên thôi.\"",
-"status": "DA_DICH",
+"vi": "\"Có, nhưng nghĩ cho bản thân trước là điều tự nhiên thôi.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -469,7 +469,7 @@
 },
 "7761d2658f": {
 "src": "It's pretty cool that we have a cave on our property. It's something I always dreamed about.",
-"vi": "Nhà mình lại có hẳn một cái hang, ngầu thật. Đó là thứ em/chị luôn mơ ước đấy.",
+"vi": "Nhà mình có hẳn một cái hang, ngầu thật. Đó là thứ em luôn mơ ước đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -499,7 +499,7 @@
 },
 "77644cc95d": {
 "src": "My skin feels so dry in this weather.",
-"vi": "Thời tiết này da em/chị khô quá.",
+"vi": "Trời thế này da em khô quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -579,8 +579,8 @@
 },
 "77702bba87": {
 "src": "You're always welcome to visit us, even if you aren't in the market for a building upgrade! It can get pretty lonely up here in the mountains.",
-"vi": "Cháu lúc nào cũng được chào đón ghé chơi, kể cả khi cháu không định nâng cấp công trình nào đâu nhé! Ở trên núi này nhiều lúc cũng buồn lắm.",
-"status": "DA_DICH",
+"vi": "Cháu luôn được chào đón khi đến nhà cô, ngay cả khi cháu không cần nâng cấp công trình nào đi nữa! Sống ở vùng núi này đôi lúc cũng cô đơn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -815,8 +815,8 @@
 },
 "778fdf2313": {
 "src": "\"For us to grow old together\"",
-"vi": "\"Hai ta sẽ cùng nhau già đi\"",
-"status": "DA_DICH",
+"vi": "Được già đi cùng nhau",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -857,8 +857,8 @@
 },
 "779f33c5cf": {
 "src": "Just look at our little family...We've come a long way, haven't we?",
-"vi": "Nhìn gia đình nhỏ của chúng ta mà xem... Hai đứa mình đã đi được một chặng đường dài rồi nhỉ?",
-"status": "DA_DICH",
+"vi": "Xem gia đình nhỏ của chúng ta kìa... Chúng ta đã đi được một quãng đường dài rồi nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1048,8 +1048,8 @@
 },
 "77bd01a62d": {
 "src": "Tell me about your day. It's good to get everything off your chest now and then.",
-"vi": "Kể cho em/anh nghe hôm nay của anh/em đi. Thỉnh thoảng trút hết bầu tâm sự ra cũng tốt lắm đấy.",
-"status": "DA_DICH",
+"vi": "Kể cho em/anh về ngày hôm nay của anh/em đi. Thỉnh thoảng trút hết ra cho nhẹ người cũng tốt mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1129,8 +1129,8 @@
 },
 "77cbfee599": {
 "src": "We have it good here. We should always try and remember those less fortunate than us. I'm just grateful for what we have.",
-"vi": "Cuộc sống của chúng mình ở đây tốt quá. Mình nên luôn nhớ đến những người kém may mắn hơn. Em/Chị chỉ thấy thật biết ơn những gì mình đang có.",
-"status": "DA_DICH",
+"vi": "Cuộc sống của mình ở đây tốt đẹp quá. Mình nên luôn nhớ tới những người kém may mắn hơn. Em luôn thấy biết ơn những gì hai đứa đang có.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1239,8 +1239,8 @@
 },
 "77d8d830cf": {
 "src": "\"It's okay, it doesn't even hurt.\"",
-"vi": "\"Không sao đâu, thậm chí còn chẳng đau.\"",
-"status": "DA_DICH",
+"vi": "Không sao đâu, còn chẳng đau tí nào.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1299,7 +1299,7 @@
 },
 "77e24e6018": {
 "src": "My horoscope for the day isn't too good... but I'm going to make the best of it, as always. Let's get to work!",
-"vi": "Tử vi hôm nay của em/chị không tốt lắm... nhưng em/chị sẽ cố hết sức, như thường lệ. Bắt tay vào việc thôi!",
+"vi": "Tử vi hôm nay của em không tốt lắm... nhưng em vẫn sẽ tận hưởng trọn vẹn ngày hôm nay như mọi khi. Bắt tay vào việc thôi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1320,8 +1320,8 @@
 },
 "77e444df5f": {
 "src": "I think it's good to be realistic.",
-"vi": "Tôi nghĩ nhìn nhận thực tế cũng tốt.",
-"status": "DA_DICH",
+"vi": "Sống thực tế cũng tốt mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1340,8 +1340,8 @@
 },
 "77e7682acf": {
 "src": "It's a pleasure to meet you. I'm Harvey, the local doctor. I perform regular check-ups and medical procedures for all the residents of Pelican Town. It's rewarding work. I hope you'll find your own work equally rewarding, in time.",
-"vi": "Rất hân hạnh được gặp em. Anh là Harvey, bác sĩ tại địa phương. Anh phụ trách khám định kỳ và chăm sóc y tế cho toàn bộ cư dân Thị trấn Pelican. Công việc này rất ý nghĩa. Anh mong rồi em cũng sẽ thấy công việc của mình ý nghĩa như thế.",
-"status": "DA_DICH",
+"vi": "Rất hân hạnh được gặp em. Anh là Harvey, bác sĩ ở đây. Anh phụ trách khám định kỳ và chăm sóc y tế cho bà con Thị Trấn Pelican. Nghề này mang lại nhiều niềm vui lắm. Hy vọng rồi em cũng tìm thấy ý nghĩa như thế trong công việc của mình.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1372,8 +1372,8 @@
 },
 "77ea0b7896": {
 "src": "Every day is the same old routine... Do you ever have that problem, farmer?",
-"vi": "Ngày nào cũng lặp đi lặp lại mấy việc cũ rích... Cháu có bao giờ bị vậy không, bác nông dân?",
-"status": "DA_DICH",
+"vi": "Ngày nào cũng lặp đi lặp lại cái nếp cũ rích... Cháu có bao giờ thấy thế không, nhóc?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1422,8 +1422,8 @@
 },
 "77ed4b3337": {
 "src": "You should be more realistic",
-"vi": "Em nên thực tế hơn một chút",
-"status": "DA_DICH",
+"vi": "Em nên thực tế hơn đi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1444,7 +1444,7 @@
 },
 "77ee99a30d": {
 "src": "Sorry if I'm wet to the touch... I was sweating all night in the heat.",
-"vi": "Chạm vào em/chị lúc này sẽ thấy ướt nhẹp đó... Em/Chị đã đổ mồ hôi cả đêm trong cái nóng này.",
+"vi": "Xin lỗi nếu chạm vào em thấy hơi ướt nhé... Trời nóng quá làm em đổ mồ hôi cả đêm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1464,7 +1464,7 @@
 },
 "77f1ce094b": {
 "src": "Can you feel it? There's a stillness in the rain...",
-"vi": "Anh/Em cảm nhận được không? Có một sự tĩnh lặng trong tiếng mưa...",
+"vi": "Anh/Chị cảm nhận được không? Trong tiếng mưa có một sự tĩnh lặng lạ lắm...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1494,8 +1494,8 @@
 },
 "77f47172b3": {
 "src": "Ugh, I stepped in something gross earlier. And I just bought these shoes.",
-"vi": "Eo ôi, lúc nãy tớ giẫm phải thứ gì kinh khủng lắm. Mà đôi giày này tớ mới mua xong đấy.",
-"status": "DA_DICH",
+"vi": "Eo ôi, nãy tớ lỡ giẫm phải thứ gì kinh khủng lắm... mà đôi giày này tớ vừa mới tậu nữa chứ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

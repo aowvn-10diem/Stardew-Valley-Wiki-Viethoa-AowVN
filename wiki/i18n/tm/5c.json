@@ -333,7 +333,7 @@
 },
 "5c310b21f9": {
 "src": "A cool old house, a couple kids, and an amazing farm. I never thought I'd come this far... but, hey! Our lives are just getting started.",
-"vi": "Một ngôi nhà cũ thú vị, hai đứa trẻ, và một nông trại tuyệt vời. Em chưa từng nghĩ mình sẽ đi xa đến vậy... thế nhưng cuộc sống của chúng ta mới chỉ bắt đầu thôi!",
+"vi": "Một ngôi nhà cổ rõ chất, hai đứa nhóc, thêm cả nông trại xịn sò nữa. Em chẳng ngờ mình lại đi xa đến thế... mà này, cuộc đời tụi mình mới chỉ bắt đầu thôi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -453,7 +453,7 @@
 },
 "5c40348e87": {
 "src": "The parrots want me to thank you for all the golden walnuts you've found. They're really enjoying them.",
-"vi": "Đàn vẹt muốn gửi lời cảm ơn cậu vì đã tìm được tất cả óc chó vàng. Chúng mê lắm.",
+"vi": "Đàn vẹt muốn gửi lời cảm ơn anh/chị vì đã tìm được tất cả óc chó vàng. Chúng mê lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -523,8 +523,8 @@
 },
 "5c49f72694": {
 "src": "\"Let's nurse him back to health!\"",
-"vi": "\"Hãy chăm sóc cho nó khỏe lại đi!\"",
-"status": "DA_DICH",
+"vi": "Cùng chăm cho nó khỏe lại đi!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -594,8 +594,8 @@
 },
 "5c5cbc8028": {
 "src": "On the 25th we'll be having the Feast of the Winter Star. It's one of my favorite events. It's supposed to be a time to show gratitude for all the good things in your life... but for most people it's just a time to relax and exchange gifts.",
-"vi": "Vào ngày 25 chúng ta sẽ có Lễ Hội Ngôi Sao Mùa Đông. Đó là một trong những dịp em thích nhất. Lẽ ra đây là lúc để bày tỏ lòng biết ơn với những điều tốt đẹp trong cuộc sống... nhưng với hầu hết mọi người thì chỉ là dịp nghỉ ngơi và trao đổi quà thôi.",
-"status": "DA_DICH",
+"vi": "Ngày 25 tới là Lễ Hội Ngôi Sao Mùa Đông rồi. Đó là một trong những dịp mình thích nhất năm đấy. Lẽ ra đây là lúc bày tỏ lòng biết ơn với những điều tốt đẹp trong đời... nhưng với đa phần mọi người, nó chỉ đơn giản là dịp nghỉ ngơi và trao quà thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -704,7 +704,7 @@
 },
 "5c744a3bff": {
 "src": "When I stop and think about it... I'm in a good place. My life is pretty nice.",
-"vi": "Nghĩ lại thì... em/anh đang ở một nơi tốt đẹp. Đời em/anh cũng khá đấy.",
+"vi": "Dừng lại nghĩ kỹ thì... giờ em/anh đang ổn lắm. Cuộc sống của em/anh cũng ra gì phết đấy chứ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -848,7 +848,7 @@
 },
 "5c90221adb": {
 "src": "Oh, hi... It's nice of you to visit me like this.",
-"vi": "Ồ, chào... Em ghé thăm chị thế này quý quá.",
+"vi": "Ồ, chào anh/chị... Anh/Chị ghé thăm em thế này quý quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -868,8 +868,8 @@
 },
 "5c963e0971": {
 "src": "\"I'll always be here for you if you get lonely.\"",
-"vi": "\"Anh/chị sẽ luôn ở bên nếu em thấy cô đơn.\"",
-"status": "DA_DICH",
+"vi": "\"Tôi sẽ luôn ở đây nếu cậu cảm thấy cô đơn.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1174,7 +1174,7 @@
 },
 "5cc5567d57": {
 "src": "Wow, the tech on this thing is amazing!",
-"vi": "Uao, công nghệ làm ra thứ này thật đáng kinh ngạc!",
+"vi": "Chà, công nghệ trên thứ này tài tình thật đấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1204,7 +1204,7 @@
 },
 "5ccb7e58d0": {
 "src": "I said I'm not in a good mood... what do you want?",
-"vi": "Em bảo là em đang không vui mà... anh/chị muốn gì?",
+"vi": "Đã bảo là đang bực mình rồi mà... Anh/Chị muốn gì?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1254,8 +1254,8 @@
 },
 "5cd2c8340a": {
 "src": "Are you growing pumpkins on your farm this year? Save one for me!",
-"vi": "Năm nay anh/chị có trồng bí ngô trên nông trại không? Để dành cho em một quả nhé!",
-"status": "DA_DICH",
+"vi": "Năm nay anh/chị có trồng bí ngô ngoài nông trại không? Để dành cho em một quả nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1386,8 +1386,8 @@
 },
 "5ce02339f2": {
 "src": "I want to make tons of money.",
-"vi": "Anh/Chị muốn kiếm thật nhiều tiền.",
-"status": "DA_DICH",
+"vi": "Muốn kiếm thật nhiều tiền.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

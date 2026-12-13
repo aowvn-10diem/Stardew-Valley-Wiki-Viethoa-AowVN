@@ -1,8 +1,8 @@
 {
 "a60224f269": {
 "src": "Just place anything you want to sell in the shipping box next to your house. I'll be interested in seeing what kinds of things you put in there.",
-"vi": "Cháu cứ bỏ bất cứ thứ gì muốn bán vào thùng vận chuyển cạnh nhà nhé. Ta rất tò mò muốn xem cháu sẽ bỏ những thứ gì vào đó.",
-"status": "DA_DICH",
+"vi": "Có món nào muốn bán, cháu cứ bỏ hết vào thùng hàng cạnh nhà. Ta cũng tò mò muốn xem nông trại cháu làm ra được những gì đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -21,7 +21,7 @@
 },
 "a6044121a3": {
 "src": "It's nice of you to show up! It's a little more lively now.",
-"vi": "Thật tốt cháu đã tới! Nơi này sôi động thêm một chút rồi.",
+"vi": "Cháu ghé qua vui quá! Quán xá rộn ràng hẳn lên rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -173,8 +173,8 @@
 },
 "a616e69099": {
 "src": "I'm kind of new to this town myself, but I really feel at home. I moved here only a year before you.",
-"vi": "Chính anh cũng khá mới ở thị trấn này, nhưng anh thực sự cảm thấy như ở nhà. Anh mới chuyển tới đây trước em đúng một năm thôi.",
-"status": "DA_DICH",
+"vi": "Anh cũng là người mới ở thị trấn này thôi, nhưng anh thực sự thấy như ở nhà. Anh chỉ chuyển đến trước em có một năm thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -203,7 +203,7 @@
 },
 "a61dfcdc1a": {
 "src": "I'm going to go inside, I just wanted a quiet moment.",
-"vi": "Mình sẽ vào trong, mình chỉ muốn được yên tĩnh một chút thôi.",
+"vi": "Mình vào trong ngay đây, chỉ muốn đứng yên tĩnh một lát thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1002,8 +1002,8 @@
 },
 "a69fea44b2": {
 "src": "My name's not really Sandy, you know. It's just good for business. But everyone calls me Sandy anyway, so I've just gotten used to it.",
-"vi": "Thật ra tên thật của chị không phải là Sandy đâu, em biết không. Chỉ là cái tên đó hợp để buôn bán thôi. Nhưng đằng nào ai cũng gọi chị là Sandy rồi, nên chị cũng quen luôn.",
-"status": "DA_DICH",
+"vi": "Em cũng biết rồi nhỉ, thật ra tên chị không phải Sandy. Chị đặt tên như thế để tiện cho việc kinh doanh. Nhưng rồi ai cũng gọi chị là Sandy, nên chị cũng quen rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1355,7 +1355,7 @@
 },
 "a6e5c4a2e6": {
 "src": "Ah, my feet feel great in these new shoes. They're a little crisp, but they'll break in. Especially after I run through the haunted maze this weekend.",
-"vi": "A, chân tớ cảm thấy thật tuyệt trong đôi giày mới này. Nó hơi cứng, nhưng rồi sẽ vừa thôi. Nhất là sau khi tớ chạy qua cái mê cung ma ám cuối tuần này.",
+"vi": "À, xỏ đôi giày mới này vào sướng chân ghê. Mới đầu hơi cứng chút, nhưng chạy vài bữa là êm ngay. Nhất là sau khi tớ lao qua cái mê cung ma ám cuối tuần này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1416,7 +1416,7 @@
 },
 "a6ebde2548": {
 "src": "Fisherman: My wife sent me off with a thermos of hot coffee. What a gal!",
-"vi": "Ngư dân: Vợ tôi đã chuẩn bị cho tôi một bình cà phê nóng hổi mang theo. Đúng là một người phụ nữ tuyệt vời!",
+"vi": "Ngư dân: Bà xã chuẩn bị sẵn cho tôi bình cà phê nóng mang theo. Đúng là số một!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -1548,8 +1548,8 @@
 },
 "a6fe3e0ea0": {
 "src": "This... This is outrageous! I've never been so insulted in all my life!",
-"vi": "Chuyện này... Chuyện này thật quá đáng! Cả đời ta chưa từng bị xúc phạm đến mức này!",
-"status": "DA_DICH",
+"vi": "Đây... Đây thật là quá đáng! Ta chưa từng bị xúc phạm như vậy trong đời!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [

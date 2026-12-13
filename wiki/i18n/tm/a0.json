@@ -21,8 +21,8 @@
 },
 "a002d732c9": {
 "src": "I'm just pleased that Linus is doing well...",
-"vi": "Cháu chỉ mừng là chú Linus vẫn sống tốt thôi...",
-"status": "DA_DICH",
+"vi": "Tôi chỉ mừng vì Linus đang sống ổn thôi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -131,8 +131,8 @@
 },
 "a02b036247": {
 "src": "Not even 10,000 bars, no.",
-"vi": "10.000 thỏi cũng không nốt.",
-"status": "DA_LAY_TU_GAME",
+"vi": "10.000 thỏi càng không nhé.",
+"status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -141,8 +141,8 @@
 },
 "a02b2ac90f": {
 "src": "You could ask your little brother for help!",
-"vi": "Anh/Em có thể nhờ cậu em trai giúp một tay mà!",
-"status": "DA_DICH",
+"vi": "Cậu có thể nhờ em trai cậu giúp!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -211,8 +211,8 @@
 },
 "a030b96c7f": {
 "src": "It must be satisfying to follow your crop from seed to harvest. It's as if your essence is infused into the fruit.",
-"vi": "Chắc hẳn thật mãn nguyện khi dõi theo cây trồng của em từ lúc gieo hạt đến khi thu hoạch. Cứ như thể tinh hoa của em đã hòa quyện vào từng trái ngọt vậy.",
-"status": "DA_DICH",
+"vi": "Được dõi theo mầm cây từ lúc gieo hạt đến ngày hái quả hẳn mãn nguyện lắm nhỉ. Cứ như em đã gửi trọn tâm huyết vào từng trái chín vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -436,8 +436,8 @@
 },
 "a0568aa362": {
 "src": "I wanted to escape my old life",
-"vi": "Anh/Chị muốn trốn chạy khỏi cuộc sống cũ",
-"status": "DA_DICH",
+"vi": "Muốn rời xa cuộc sống cũ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -650,8 +650,8 @@
 },
 "a06e0cba7e": {
 "src": "It's rare that Willy ever loses though.",
-"vi": "Dù vậy, hiếm khi nào Willy chịu thua lắm.",
-"status": "DA_DICH",
+"vi": "Nhưng khó có chuyện chú Willy thua lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -670,8 +670,8 @@
 },
 "a070ccd577": {
 "src": "Mines (The Lava Dwellers)",
-"vi": "",
-"status": "GIU_NGUYEN",
+"vi": "Hầm Mỏ (Người Sống Dưới Dung Nham)",
+"status": "DA_DICH",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -952,8 +952,8 @@
 },
 "a0a5a1b275": {
 "src": "I was thinking... people are like stones skipping over the water. Eventually we're going to sink.",
-"vi": "Tớ đang nghĩ... con người giống như những viên đá ném lia thia trên mặt nước vậy. Rồi cuối cùng chúng ta cũng sẽ chìm thôi.",
-"status": "DA_DICH",
+"vi": "Tớ đang nghĩ... con người giống những viên sỏi nảy trên mặt nước vậy. Rồi chúng ta cũng chìm thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1064,8 +1064,8 @@
 },
 "a0bbf2e7ea": {
 "src": "Let's see... If compounds in the rhizosphere contain sufficient levels of Carbon-13, then... Oh! Sorry. I was pondering some data and I didn't notice you there. Do you need anything?",
-"vi": "Để xem nào... Nếu các hợp chất trong vùng rễ chứa đủ hàm lượng Carbon-13, thì... Ồ! Xin lỗi cháu. Chú đang mải suy ngẫm về một số dữ liệu nên không để ý thấy cháu ở đó. Cháu có cần gì không?",
-"status": "DA_DICH",
+"vi": "Xem nào... Nếu hợp chất trong rễ chứa đủ hàm lượng Carbon-13, thì... Ồ! Xin lỗi. Chú đang xem xét ít dữ liệu nên không để ý cháu tới. Cháu cần gì không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1355,8 +1355,8 @@
 },
 "a0f24e759c": {
 "src": "Dear <player>,⟦1/⟧You've proven your ability to raise cows, so I'm now selling sheep at my shop! ⟦2/⟧ -Marnie",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Cháu đã chứng minh được khả năng nuôi bò của mình, nên giờ bác bắt đầu bán cừu tại cửa hàng! ⟦2/⟧ -Marnie",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Cháu đã chứng minh được khả năng nuôi bò, nên giờ bác bắt đầu bán cừu ở cửa hàng rồi đấy! ⟦2/⟧ -Marnie",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [

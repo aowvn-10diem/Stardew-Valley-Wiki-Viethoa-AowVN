@@ -121,8 +121,8 @@
 },
 "2810c10567": {
 "src": "Wow, this is great! I'm really starting to enjoy life on the farm, [Player]. This is the life I've always dreamed of.",
-"vi": "Chà, tuyệt quá đi mất! Em/Chị thực sự bắt đầu tận hưởng cuộc sống ở nông trại rồi đấy, [Người chơi]. Đây đúng là cuộc đời mà em/chị hằng mơ ước.",
-"status": "DA_DICH",
+"vi": "Chà, thích thật đấy! Em/Chị bắt đầu mê nếp sống nhà nông rồi, [Tên người chơi]. Đây đúng là cuộc đời em/chị hằng mơ ước.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -171,8 +171,8 @@
 },
 "2816890cb3": {
 "src": "Jodi's to blame... she should've known better",
-"vi": "Lỗi là tại cô Jodi... cô ấy đáng lẽ phải tinh ý hơn",
-"status": "DA_DICH",
+"vi": "Lỗi của Jodi... cô ấy lẽ ra phải biết rõ hơn!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -546,7 +546,7 @@
 },
 "285468e436": {
 "src": "I felt like I had no direction in life before I met you. Now I have exactly what I want.",
-"vi": "Trước khi gặp anh/em, em/chị cứ thấy đời mình như một tấm ảnh chưa lấy nét, mờ nhạt và vô định. Giờ thì mọi thứ đã rõ ràng, đẹp đẽ, và em/chị có đúng người mình muốn bên cạnh rồi.",
+"vi": "Trước khi gặp anh/chị, em thấy đời mình chẳng có phương hướng gì cả. Giờ thì em có đúng tất cả những gì mình muốn rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -556,7 +556,7 @@
 },
 "2857cb9ac1": {
 "src": "I actually like the cold weather. It just gives me an excuse to get cozy!",
-"vi": "Thực ra em/chị mê thời tiết lạnh. Có cớ để cuộn tròn trong chăn cho ấm!",
+"vi": "Thực ra em thích trời lạnh lắm. Có cớ để cuộn tròn trong chăn cho ấm!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -586,8 +586,8 @@
 },
 "285a52b1c6": {
 "src": "If you're depressed, everything seems stupid. But if you're feeling positive, then even the most mundane things will make you happy. How do you stay positive long term? I have no idea. ...Maybe I'll figure it out some day.",
-"vi": "Khi cậu chán nản, mọi thứ trông đều thật ngớ ngẩn. Nhưng khi thấy tích cực, ngay cả những chuyện tầm thường nhất cũng làm cậu vui. Làm sao để giữ tinh thần tích cực lâu dài được nhỉ? Tớ chịu. ...Biết đâu một ngày nào đó tớ sẽ tìm ra.",
-"status": "DA_DICH",
+"vi": "Lúc tụt dốc thì nhìn đâu cũng thấy chán ngắt. Còn khi tinh thần phấn chấn, mấy chuyện vặt vãnh nhất cũng làm mình vui. Làm sao giữ được tâm trạng lạc quan dài lâu? Tớ chịu. ...Biết đâu có ngày tớ sẽ ngộ ra.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -777,7 +777,7 @@
 },
 "286b25ad69": {
 "src": "Maru likes gems. She uses them in her inventions. So how are you and Maru getting along?",
-"vi": "Maru thích đá quý lắm. Con bé hay dùng chúng cho các phát minh của mình. Thế dạo này cháu với Maru thân thiết nhau thế nào rồi?",
+"vi": "Maru mê đá quý lắm. Con bé hay lấy chế vào mấy món phát minh. Dạo này cháu với Maru thân thiết hơn chưa?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1035,8 +1035,8 @@
 },
 "2896e4fff7": {
 "src": "Make sure and diversify your harvests this fall, my dear. Or just grow cranberries... It's really up to you. What do I know?",
-"vi": "Mùa thu này nhớ trồng đa dạng các loại nông sản nhé, người thương của em/anh. Hoặc cứ trồng toàn nam việt quất cũng được... Tùy anh/em quyết định thôi. Em/anh thì biết gì đâu chứ?",
-"status": "DA_DICH",
+"vi": "Mùa thu này nhớ trồng đa dạng hoa màu nhé, mình ơi. Hoặc cứ trồng nam việt quất thôi cũng được... Tùy anh/em quyết định đấy. Em/Anh thì biết gì về nông nghiệp đâu!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1218,8 +1218,8 @@
 },
 "28b620aa73": {
 "src": "\"I'm just happy you're still here.\"",
-"vi": "\"Em chỉ vui vì anh vẫn còn ở đây thôi.\"",
-"status": "DA_DICH",
+"vi": "Tôi chỉ mừng vì bạn vẫn còn ở đây.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1248,8 +1248,8 @@
 },
 "28bb36fa63": {
 "src": "\"I don't really want this in the house\"",
-"vi": "\"Tôi không muốn để thứ này trong nhà đâu\"",
-"status": "DA_DICH",
+"vi": "Tôi không thật sự muốn cái này trong nhà",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

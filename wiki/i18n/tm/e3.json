@@ -81,8 +81,8 @@
 },
 "e30d5dc920": {
 "src": "Hey [Player], want to build a sand castle with me? Actually, a sand dungeon might be cooler!",
-"vi": "Này [Player], xây lâu đài cát với em không? Thật ra xây một hầm ngục cát chắc ngầu hơn đấy!",
-"status": "DA_DICH",
+"vi": "Ê [Tên người chơi], xây lâu đài cát với em không? Mà khoan, xây hầm ngục cát chắc ngầu hơn nhiều!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -161,8 +161,8 @@
 },
 "e319dfee34": {
 "src": "Hey there, [Player]. I was just daydreaming about some new carpentry projects. Are you doing OK at your place? How's the woodwork in your cottage holding up?",
-"vi": "Chào cháu nhé, [Player]. Cô đang mải mơ mộng về mấy dự án mộc mới đây. Ở chỗ cháu mọi thứ vẫn ổn chứ? Đồ gỗ trong căn nhà của cháu vẫn chắc chắn cả chứ?",
-"status": "DA_DICH",
+"vi": "Chào cháu, [Tên người chơi]. Cô đang mơ mộng về vài dự án làm mộc mới. Mọi việc ở chỗ cháu vẫn ổn đấy chứ? Rường cột trong nhà thế nào?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -181,7 +181,7 @@
 },
 "e31c4bfc1f": {
 "src": "I don't have any huge plans for life. I prefer not to stress about the future.",
-"vi": "Chị chẳng có kế hoạch lớn lao gì cho đời cả. Chị thà đừng căng thẳng về tương lai còn hơn.",
+"vi": "Em chẳng đặt ra kế hoạch lớn lao gì cho đời cả. Em thích sống nhẹ nhàng hơn là cứ lo âu về tương lai.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -242,8 +242,8 @@
 },
 "e32a0fbd0d": {
 "src": "Set your eyes on the furthest star, and let that be your goal. It's always within your power to go one step further than you used to believe.",
-"vi": "Hãy hướng tầm mắt về ngôi sao xa nhất, và lấy đó làm mục tiêu. Cháu luôn có đủ khả năng để tiến thêm một bước xa hơn những gì mình từng tin tưởng.",
-"status": "DA_DICH",
+"vi": "Phóng tầm mắt đến ngôi sao xa nhất, và lấy đó làm mục tiêu của cháu. Cháu luôn có sức mạnh để bước xa hơn một bước so với những gì mình từng tin.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -382,8 +382,8 @@
 },
 "e3428a9f0f": {
 "src": "Dear <player>,⟦1/⟧One week from today, we are holding the Stardew Valley Fair in the town square!⟦2/⟧It's the biggest event of the year, drawing people from all across the country to our humble town.⟦3/⟧If you'd like, you can set up a grange display for the event. Just bring up to 9 items that best showcase your talents. You'll be judged on the quality and diversity of your display.⟦4/⟧The fair starts at 9 AM... don't miss it!⟦5/⟧ -Mayor Lewis",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Một tuần nữa kể từ hôm nay, chúng ta sẽ tổ chức Hội chợ Thung lũng Stardew tại Quảng Trường thị trấn!⟦2/⟧Đây là sự kiện lớn nhất trong năm, thu hút người dân từ khắp cả nước đến với thị trấn nhỏ bé của chúng ta.⟦3/⟧Nếu muốn, cháu có thể bày một gian hàng trưng bày nông sản cho sự kiện. Chỉ cần mang tối đa 9 vật phẩm thể hiện rõ nhất tài năng của cháu. Gian hàng sẽ được chấm điểm dựa trên chất lượng và sự đa dạng.⟦4/⟧Hội chợ bắt đầu lúc 9:00... đừng bỏ lỡ nhé!⟦5/⟧ -Thị trưởng Lewis",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Một tuần nữa kể từ hôm nay, chúng ta sẽ tổ chức Hội Chợ Stardew Valley tại quảng trường thị trấn!⟦2/⟧Đây là sự kiện lớn nhất trong năm, thu hút mọi người từ khắp cả nước đến thị trấn nhỏ bé của chúng ta.⟦3/⟧Nếu muốn, cháu có thể chuẩn bị một gian trưng bày nông sản cho sự kiện. Chỉ cần mang tối đa 9 món đồ thể hiện tốt nhất tài năng của cháu. Cháu sẽ được chấm điểm dựa trên chất lượng và sự đa dạng của gian trưng bày.⟦4/⟧Hội chợ bắt đầu lúc 9 giờ sáng... đừng bỏ lỡ nhé!⟦5/⟧ -Thị trưởng Lewis",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -392,8 +392,8 @@
 },
 "e342b9b022": {
 "src": "Wood is a wonderful substance... it's versatile, cheap, strong, and each piece has it's own unique character!",
-"vi": "Gỗ là một vật liệu thật kỳ diệu... vừa đa năng, vừa rẻ, lại bền chắc, mà mỗi khúc gỗ lại mang một nét độc đáo riêng nữa chứ!",
-"status": "DA_DICH",
+"vi": "Gỗ là thứ vật chất kỳ diệu... nó có nhiều tác dụng, rẻ, chắc, và mỗi miếng lại có cá tính riêng biệt!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -402,8 +402,8 @@
 },
 "e343887d3f": {
 "src": "Hey. When I stand here and look out over our land...I'm really proud. You've done great work..",
-"vi": "Này. Mỗi lần đứng đây ngắm nhìn mảnh đất của hai đứa mình... em/anh tự hào lắm. Anh/em đã làm quá tuyệt vời rồi...",
-"status": "DA_DICH",
+"vi": "Này. Mỗi lần đứng đây phóng tầm mắt ra mảnh đất của hai đứa, em/anh thấy tự hào lắm. Anh/Em giỏi thật đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -614,8 +614,8 @@
 },
 "e3714b5d5b": {
 "src": "I saw you catch that salmon. If you happen to make a 'salmon dinner' out of it, let me have a bite!",
-"vi": "Em thấy anh/chị câu được con cá hồi đó rồi nhé. Nếu anh/chị có nấu món \"Bữa Tối Cá Hồi\" từ nó thì cho em nếm một miếng với nhé!",
-"status": "DA_DICH",
+"vi": "Tớ thấy cậu vừa câu được con cá hồi kìa. Bao giờ làm món 'Bữa Tối Cá Hồi' thì chừa tớ một miếng nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -774,8 +774,8 @@
 },
 "e39357342d": {
 "src": "I've never been married. I have no family. All I live for is to be Mayor. Is it worth it? ...*sigh*...",
-"vi": "Ta chưa từng kết hôn. Ta chẳng có gia đình. Tất cả những gì ta sống vì nó là chức Thị trưởng. Liệu có đáng không? ...*thở dài*...",
-"status": "DA_DICH",
+"vi": "Ta chưa từng kết hôn. Ta không có gia đình. Cả đời ta chỉ dành trọn cho vai trò Thị trưởng. Liệu có đáng không? ...*thở dài*...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -814,8 +814,8 @@
 },
 "e3972ee853": {
 "src": "⟦1⟧Haley⟦/1⟧ takes pictures between two potted palm trees.",
-"vi": "",
-"status": "",
+"vi": "⟦1⟧Haley⟦/1⟧ chụp ảnh giữa hai chậu cây cọ.",
+"status": "DA_DICH",
 "kind": "body",
 "n": 0,
 "pages": [
@@ -834,8 +834,8 @@
 },
 "e39894603a": {
 "src": "It's more \"real\" than living in the city.",
-"vi": "Cuộc sống ở đây \"thật\" hơn so với ở thành phố.",
-"status": "DA_DICH",
+"vi": "Cảm giác 'thật' hơn sống ở thành phố.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -896,7 +896,7 @@
 },
 "e3a1d3025d": {
 "src": "...!! I'll accept this. Thank you.",
-"vi": "...!! Em sẽ nhận nó, cảm ơn anh.",
+"vi": "...!! Nhận chứ, cảm ơn nhiều lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -1007,7 +1007,7 @@
 },
 "e3b3bcf005": {
 "src": "Did you hear that? Sometimes I'm convinced this house is haunted.",
-"vi": "Anh/Em nghe thấy không? Đôi khi em/chị tin chắc căn nhà này bị ám rồi.",
+"vi": "Anh/Chị nghe thấy không? Lắm lúc em tin chắc căn nhà này bị ma ám rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1057,7 +1057,7 @@
 },
 "e3bba20fc4": {
 "src": "Tomorrow is the annual Trout Derby... Aye, it's a freshwater enthusiast's dream! Anglers from all over the world will be here to catch our beautiful Rainbow Trout... [I'd better see you out there, lad!/I hope to see you out there!] For the next two days, I'll only be manning the shop for one hour, starting at 9am. So if you really need somethin', you can come by then.",
-"vi": "Ngày mai là giải Trout Derby thường niên... Ừ, đúng là giấc mơ của dân mê câu cá nước ngọt! Các cần thủ từ khắp nơi trên thế giới sẽ đổ về đây để câu những con Cá Hồi Vân tuyệt đẹp của chúng ta... [Lão nhất định phải thấy mặt cậu ngoài đó đấy nhé, chàng trai!/Lão mong sẽ thấy cô ngoài đó nhé!] Trong hai ngày tới, lão sẽ chỉ mở cửa hàng đúng một tiếng, bắt đầu từ 9 giờ sáng. Nên nếu thực sự cần mua gì thì cậu/cô nhớ ghé lúc đó.",
+"vi": "Ngày mai là Hội thi Câu Cá Hồi thường niên rồi... Chà, đúng giấc mơ của dân mê câu nước ngọt! Cần thủ bốn phương sẽ tụ về đây săn loài Cá Hồi Vân tuyệt đẹp của vùng mình... [Lão nhất định phải thấy mặt cậu ngoài đó đấy, chàng trai!/Lão mong sẽ gặp cậu ngoài bờ sông đấy!] Hai hôm tới lão chỉ mở tiệm đúng một tiếng từ 9 giờ sáng thôi. Cần mua gấp gì thì cậu tranh thủ ghé nhé.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1127,8 +1127,8 @@
 },
 "e3c4272809": {
 "src": "(Name), this is a beautiful gift! Thank you!",
-"vi": "(Tên), đây quả là một món quà tuyệt đẹp! Cảm ơn em!",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], đây là một món quà tuyệt đẹp! Cảm ơn em!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1485,7 +1485,7 @@
 },
 "e3ef249006": {
 "src": "You know, this 'journal of tendon dynamics' is actually bearable when I'm reading out here.",
-"vi": "Biết không, cái 'tạp chí động lực học gân' này ra ngoài này đọc cũng chịu được đấy.",
+"vi": "Anh/Em biết không, cuốn 'tạp chí động lực học gân' này mang ra ngoài hiên đọc lại thấy dễ vào hẳn đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1557,8 +1557,8 @@
 },
 "e3f2dd6aaa": {
 "src": "Today is going to be a fantastic day... I can feel it! I get this special feeling in my nose...",
-"vi": "Hôm nay sẽ là một ngày tuyệt diệu... em/anh cảm nhận được điều đó! Sống mũi em/anh có một linh cảm rất đặc biệt...",
-"status": "DA_DICH",
+"vi": "Hôm nay sẽ là một ngày tuyệt diệu... Em/Anh cảm nhận được! Em/Anh có một linh cảm rất lạ ngay nơi chóp mũi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

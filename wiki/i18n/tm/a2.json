@@ -133,7 +133,7 @@
 },
 "a21949ac48": {
 "src": "The other day I bought an [item] at ⟦1⟧Pierre's⟦/1⟧. It was perfect on a bed of greens and a dash of my 'special' vinaigrette.",
-"vi": "Hôm nọ em có mua một [vật phẩm] ở ⟦1⟧Cửa hàng Pierre⟦/1⟧. Bày lên một lớp rau xanh rồi rưới chút sốt dầu giấm 'đặc biệt' của em lên thì ngon tuyệt cú mèo.",
+"vi": "Hôm trước chị có mua [vật phẩm] ở ⟦1⟧quán Pierre⟦/1⟧. Sau đó chị cho thêm một chút lát rau và dầu giấm 'bí mật' của mình, một sự kết hợp rất chi là hoàn hảo.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -268,7 +268,7 @@
 },
 "a22b66edab": {
 "src": "Oh, wow... Thank you! This color perfectly captures my mood today.",
-"vi": "Ồ, chà... Cảm ơn em! Màu này bắt đúng tâm trạng của chị hôm nay luôn.",
+"vi": "Ồ, chà... Cảm ơn anh/chị! Sắc màu này khớp đúng tâm trạng em hôm nay luôn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -528,7 +528,7 @@
 },
 "a254a0da0d": {
 "src": "Aw, yeah... I've been looking for this one. It's supposed to be full of tips for bulking up. Rule number one... Eat a ton of eggs! Hah, no problem! Thanks!",
-"vi": "Ồ, tuyệt... Em đang tìm cuốn này. Nghe nói đầy mẹo tăng cơ. Quy tắc số một... Ăn thật nhiều trứng! Ha, dễ ợt! Cảm ơn nhé!",
+"vi": "Ôi, quá ngon... Tớ đang săn cuốn này mãi. Nghe nói toàn bí kíp tăng cơ xịn. Luật số một... Ăn thật nhiều trứng! Ha, chuyện nhỏ! Cảm ơn nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -619,8 +619,8 @@
 },
 "a2628f1fe3": {
 "src": "⟦1⟧Alex⟦/1⟧ lifts weights.",
-"vi": "",
-"status": "",
+"vi": "⟦1⟧Alex⟦/1⟧ nâng tạ.",
+"status": "DA_DICH",
 "kind": "body",
 "n": 0,
 "pages": [
@@ -770,8 +770,8 @@
 },
 "a2804c117f": {
 "src": "All good things must come to an end, including the joyful days of Summer. The key to happiness is to accept change without judgement.",
-"vi": "Mọi điều tốt đẹp rồi cũng đến hồi kết, kể cả những ngày hè rộn rã niềm vui. Chìa khóa của hạnh phúc là đón nhận sự đổi thay mà không phán xét.",
-"status": "DA_DICH",
+"vi": "Mọi điều tốt đẹp rồi cũng đến lúc khép lại, kể cả những ngày hạ rộn ràng. Chìa khóa của hạnh phúc là đón nhận mọi đổi thay bằng tấm lòng rộng mở.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -823,8 +823,8 @@
 },
 "a289deba03": {
 "src": "\"I haven't really thought about it.\"",
-"vi": "\"Tôi chưa thực sự nghĩ đến chuyện đó.\"",
-"status": "DA_DICH",
+"vi": "Tôi chưa thực sự nghĩ tới chuyện đó.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1249,8 +1249,8 @@
 },
 "a2c5497527": {
 "src": "This is tiring, honey. Are you ready to visit the buffet soon? ⟦1/⟧",
-"vi": "Mệt thật đấy, em yêu. Em sẵn sàng ra quầy tiệc tự chọn chưa? ⟦1/⟧",
-"status": "DA_DICH",
+"vi": "Việc này mệt quá, bà xã. Em đã sẵn sàng để qua bàn tiệc chưa? ⟦1/⟧",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1279,8 +1279,8 @@
 },
 "a2cd1cd6a7": {
 "src": "I'm still getting used to being a father. Don't worry, I'll take good care of <child's name>! It's just... something new.",
-"vi": "Em/Anh vẫn đang tập làm quen với việc làm bố. Đừng lo, em/anh sẽ chăm sóc <tên con> thật tốt! Chỉ là... chuyện này mới mẻ quá.",
-"status": "DA_DICH",
+"vi": "Em/Anh vẫn đang quen dần với việc làm bố. Đừng lo, em/anh sẽ chăm [tên con đầu] thật tốt! Chỉ là... mọi thứ còn mới quá.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1436,7 +1436,7 @@
 },
 "a2f598f6ae": {
 "src": "Call me a silly old fool... but I think I have an idea who paid for Pam's new house... *wink*",
-"vi": "Cứ gọi bà là một mụ già lẩm cẩm đi... nhưng bà nghĩ bà biết ai chi tiền cho căn nhà mới của Pam đấy nhé... *nháy mắt*",
+"vi": "Cứ gọi bà là bà lão lẩm cẩm đi... nhưng bà đoán ra ai đã bỏ tiền xây căn nhà mới cho Pam rồi đấy nhé... *nháy mắt*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

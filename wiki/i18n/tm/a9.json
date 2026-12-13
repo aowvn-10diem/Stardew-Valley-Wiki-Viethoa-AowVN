@@ -240,8 +240,8 @@
 },
 "a93103156c": {
 "src": "Hi there. Do you have everything you need for the farm? If not, we might be able to help you out. We carry a variety of useful items.",
-"vi": "Chào cháu nhé. Cháu đã sắm sửa đủ mọi thứ cho nông trại chưa? Nếu chưa thì nhà cô có thể giúp đấy. Cửa hàng có đủ loại vật dụng hữu ích lắm.",
-"status": "DA_DICH",
+"vi": "Chào cháu. Cháu đã có mọi thứ cần thiết cho nông trại chưa? Nếu chưa, cửa hàng nhà cô có thể giúp được đấy. Ở đó có nhiều mặt hàng hữu dụng lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -250,7 +250,7 @@
 },
 "a9317a2c53": {
 "src": "I guess everyone in town was scared of that strange rain? I had no idea... I just thought it was incredible!",
-"vi": "Cả thị trấn sợ cơn mưa lạ đó hả? Em chẳng biết gì... Em chỉ thấy nó tuyệt vời thôi!",
+"vi": "Cả thị trấn hoảng sợ trận mưa kỳ lạ đó hả? Em chẳng hay biết gì... Em chỉ thấy cảnh tượng ấy đẹp đến khó tin!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -260,8 +260,8 @@
 },
 "a9319479a1": {
 "src": "\"Experimental noise rock.\"",
-"vi": "\"Nhạc noise rock thể nghiệm.\"",
-"status": "DA_DICH",
+"vi": "Nhạc rock nhiễu thử nghiệm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -270,8 +270,8 @@
 },
 "a93351d1d7": {
 "src": "\"Noisy... It makes me appreciate how peaceful it is back home.\"",
-"vi": "\"Ồn ào quá... Nó khiến em càng trân trọng sự yên bình ở quê nhà.\"",
-"status": "DA_DICH",
+"vi": "Ồn quá... Nó làm tôi thấy quý sự yên bình ở nhà hơn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -727,8 +727,8 @@
 },
 "a986c168fb": {
 "src": "*gasp*... It's a solar eclipse! Oh... nevermind. It's just your body blocking the sun.",
-"vi": "*hít một hơi*... Nhật thực kìa! À... thôi bỏ đi. Hóa ra chỉ là anh/chị đang đứng chắn nắng thôi.",
-"status": "DA_DICH",
+"vi": "*há hốc*... Nhật thực kìa! Ồ... không có gì. Chỉ là người anh/chị che mất mặt trời thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -961,7 +961,7 @@
 },
 "a9aa999c04": {
 "src": "You came here to see me?",
-"vi": "Cậu tới tận đây để gặp tớ?",
+"vi": "Em tới tận đây chỉ để gặp anh à?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

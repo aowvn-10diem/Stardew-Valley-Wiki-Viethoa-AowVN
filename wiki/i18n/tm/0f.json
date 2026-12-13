@@ -146,8 +146,8 @@
 },
 "0f1df520cc": {
 "src": "Getting the perfect tan is an artform... It's kind of like toasting a marshmallow... you have to rotate the body just right.",
-"vi": "Phơi nắng sao cho rám đẹp là cả một nghệ thuật đấy... Hơi giống nướng kẹo dẻo marshmallow vậy... phải xoay người cho thật đều.",
-"status": "DA_DICH",
+"vi": "Có được làn da rám nắng hoàn hảo cả là một nghệ thuật đấy... Giống như nướng kẹo dẻo vậy... phải xoay người cho thật đều tay.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -292,7 +292,7 @@
 },
 "0f2fd49098": {
 "src": "I think I might do some writing this winter. There's not much else to do, anyway.",
-"vi": "Đông này chắc em/anh sẽ viết một chút. Dù sao cũng chẳng có nhiều việc khác để làm.",
+"vi": "Đông này chắc em/anh sẽ ngồi viết lách. Dù sao cũng chẳng có mấy việc khác để làm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -363,8 +363,8 @@
 },
 "0f3da34810": {
 "src": "Dear <player>,⟦1/⟧Have you settled into your new life yet? I can't believe you're all grown up now... Time sure flies. Now that you're gone I have all this extra money laying around, so I included a little gift.⟦2/⟧Love, Dad.",
-"vi": "Con <người chơi> thân mến,⟦1/⟧Con đã quen với cuộc sống mới chưa? Bố không thể tin con giờ đã trưởng thành rồi... Thời gian trôi nhanh thật. Giờ con ra ở riêng rồi bố dư ra ít tiền nên gửi kèm cho con một món quà nhỏ.⟦2/⟧Yêu con, Bố.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] yêu quý,⟦1/⟧Con đã ổn định với cuộc sống mới chưa? Bố không thể tin con đã trưởng thành thế này rồi... Thời gian trôi nhanh thật. Giờ con đi rồi nên bố dư ra một khoản tiền, nên bố gửi kèm một món quà nhỏ.⟦2/⟧Yêu con, Bố.",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -467,7 +467,7 @@
 },
 "0f57b4bea8": {
 "src": "Hey, can you go find Haley and tell her I said 'hi'?",
-"vi": "Anh/Chị đi tìm Haley và gửi lời chào giúp em được không?",
+"vi": "Ê, cậu đi tìm Haley rồi nhắn giúp tớ một câu 'chào' được không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -538,8 +538,8 @@
 },
 "0f6207b29b": {
 "src": "Colorful, retro pop-art",
-"vi": "Pop-art hoài cổ rực rỡ sắc màu",
-"status": "DA_DICH",
+"vi": "Pop-art hoài cổ đầy màu sắc",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -558,8 +558,8 @@
 },
 "0f64e03af7": {
 "src": "\"[Player]? I just want to say that I appreciate all the hard work you do for our household.",
-"vi": "[Tên người chơi] này? Em/anh chỉ muốn nói rằng em/anh rất trân trọng tất cả công sức vất vả mà anh/em bỏ ra cho gia đình mình.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]? Em/Anh chỉ muốn nói... cảm ơn mình, vì tất cả những vất vả mình lặng lẽ gánh vác cho tổ ấm này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -759,8 +759,8 @@
 },
 "0f8f89abb4": {
 "src": "No, not even 100,000 bars!",
-"vi": "Không, 100.000 thỏi cũng không!",
-"status": "DA_LAY_TU_GAME",
+"vi": "Không, 100.000 thỏi cũng dứt khoát không!",
+"status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -859,7 +859,7 @@
 },
 "0f9f218f5d": {
 "src": "For some reason, the snowy weather gives me cravings for pink cake...",
-"vi": "Không hiểu sao, trời tuyết làm em/chị thèm bánh kem hồng ghê...",
+"vi": "Không hiểu sao, cứ trời tuyết là em lại thèm bánh kem hồng ghê...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -951,7 +951,7 @@
 },
 "0fadd75065": {
 "src": "The horror! ...What kind of monster is this?",
-"vi": "Kinh khủng quá! ...Đây là loại quái vật gì vậy?",
+"vi": "Trời đất quỷ thần ơi!... Đây là thứ quái vật gì thế này?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -971,8 +971,8 @@
 },
 "0fb519eea2": {
 "src": "Are you setting up a grange display, [Player]? It's your chance to show off all the good produce from [farm name]!",
-"vi": "Cậu/cô có bày gian hàng trưng bày không, [Player]? Đây là dịp để khoe hết những nông sản xịn nhất từ [tên nông trại] đấy!",
-"status": "DA_DICH",
+"vi": "Cháu đang bố trí gian trưng bày à, [Tên người chơi]? Đây là cơ hội để cháu khoe hết những sản phẩm tốt của [tên nông trại] đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1071,7 +1071,7 @@
 },
 "0fc04308aa": {
 "src": "Can you feel it? The forest is singing! The trees are dancing with joy!",
-"vi": "Em có cảm nhận được không? Khu rừng đang hát! Cây cối đang nhảy múa tưng bừng!",
+"vi": "Anh/Chị có cảm nhận được không? Khu rừng đang ngân vang! Cây cối đang nhảy múa trong niềm hân hoan!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1111,8 +1111,8 @@
 },
 "0fc5b8638c": {
 "src": "(Lie) Blame me... I asked for popcorn.",
-"vi": "(Nói dối) Chú cứ trách cháu đi... cháu đòi ăn bỏng ngô mà.",
-"status": "DA_DICH",
+"vi": "(Nói dối) Đổ lỗi cho tôi đi... tôi đã xin làm bỏng ngô",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1193,8 +1193,8 @@
 },
 "0fd7b23ce2": {
 "src": "Relax and read a magazine",
-"vi": "Thư giãn và đọc tạp chí",
-"status": "DA_DICH",
+"vi": "Thư giãn đọc tạp chí",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1343,8 +1343,8 @@
 },
 "0ff2b41146": {
 "src": "Looks Like a good day to play catch, huh.",
-"vi": "Hôm nay đúng là một ngày đẹp trời để chơi ném bóng nhỉ.",
-"status": "DA_DICH",
+"vi": "Trời đẹp thế này mà đi tập ném bóng thì hết ý nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

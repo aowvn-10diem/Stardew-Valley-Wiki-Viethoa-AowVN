@@ -72,8 +72,8 @@
 },
 "0b11ee4577": {
 "src": "Oh, [Player]! Is there anything you want to talk to me about?",
-"vi": "Ồ, [Người chơi]! Có chuyện gì anh/chị muốn nói với em sao?",
-"status": "DA_DICH",
+"vi": "Ồ, [Tên người chơi]! Anh/Chị có chuyện gì muốn nói với em không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -212,8 +212,8 @@
 },
 "0b2ad1f2a5": {
 "src": "Earlier, I listened to our live recording from that show we played. Remember that? Man, was that sloppy. It made me a little nervous that you were there, I didn’t want to mess up and have you think I was a loser!",
-"vi": "Lúc nãy em/anh có nghe lại bản thu trực tiếp buổi diễn hồi đó của tụi em/anh. Anh/Em nhớ chứ? Trời ơi, đánh lộn xộn thật đấy. Có anh/em ở dưới làm em/anh hơi run, em/anh không muốn đánh hỏng để rồi anh/em nghĩ em/anh là đồ thất bại đâu!",
-"status": "DA_DICH",
+"vi": "Nãy em/anh nghe lại bản thu trực tiếp của show mình diễn hôm đó. Nhớ không? Trời, chơi ẩu kinh khủng. Có anh/em ở đó làm em/anh hồi hộp lắm, sợ diễn hỏng rồi anh/em tưởng em/anh là thằng thất bại!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -262,8 +262,8 @@
 },
 "0b31e311d0": {
 "src": "My legs are stiff from sitting at my writing desk all night. Sometimes I envy you, [Player].",
-"vi": "Chân anh tê cứng cả lên vì ngồi bên bàn viết suốt cả đêm. Đôi khi anh thấy ghen tị với em đấy, [Người chơi].",
-"status": "DA_DICH",
+"vi": "Chân anh tê cứng cả vì ngồi bên bàn viết suốt đêm qua. Đôi lúc anh cũng thấy ghen tị với em lắm, [Tên người chơi] ạ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -466,8 +466,8 @@
 },
 "0b4d0353c5": {
 "src": "Hello [Player]. Make sure and take breaks from your work now and then.",
-"vi": "Chào [Người chơi]. Nhớ thỉnh thoảng nghỉ ngơi giữa lúc làm việc nhé.",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Thi thoảng nhớ nghỉ tay đôi chút kẻo lao lực nhé em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -569,7 +569,7 @@
 },
 "0b5b28ddc7": {
 "src": "I found an ashtray in Sebastian's room, and it smelled really weird. Should I be worried about this?",
-"vi": "Cô tìm thấy một cái gạt tàn trong phòng Sebastian, nó có mùi lạ lắm. Cô có nên lo lắng về thứ này không nhỉ?",
+"vi": "Cô thấy cái gạt tàn trong phòng Sebastian, mùi khét lạ lắm. Có đáng lo không cháu nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -683,8 +683,8 @@
 },
 "0b70056b1c": {
 "src": "Hmm... If strigolactone levels could be increased, would it have a proportional effect on mycorhizal growth? Oh! Sorry. I was pondering some data and I didn't notice you there. Do you need anything?",
-"vi": "Hừm... Nếu có thể tăng nồng độ strigolactone, liệu nó có tạo ra tác động tỷ lệ thuận lên sự phát triển của nấm rễ cộng sinh không nhỉ? Ồ! Xin lỗi cháu. Chú đang mải suy ngẫm về một số dữ liệu nên không để ý thấy cháu ở đó. Cháu có cần gì không?",
-"status": "DA_DICH",
+"vi": "Hừm... Nếu tăng được hàm lượng strigolactone lên, liệu nó có tác động tương xứng tới sự phát triển cộng sinh không nhỉ? Ồ! Xin lỗi. Chú đang xem xét ít dữ liệu nên không để ý cháu tới. Cháu cần gì không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -703,7 +703,7 @@
 },
 "0b712e35a6": {
 "src": "Bleh... I don't feel like working tomorrow.",
-"vi": "Xì... Em chẳng muốn đi làm vào ngày mai tí nào.",
+"vi": "Xì... Mai em chẳng muốn đi làm tí nào.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -938,8 +938,8 @@
 },
 "0b88d31360": {
 "src": "The weather's starting to cool off. It feels great. Should we go to the festival tomorrow night? It's actually a tradition I kind of enjoy.",
-"vi": "Trời bắt đầu mát dần rồi. Dễ chịu thật đấy. Tối mai mình đi lễ hội nhé? Thật ra đó là một truyền thống mà em/anh khá thích.",
-"status": "DA_DICH",
+"vi": "Trời bắt đầu mát rồi. Thích thật. Tối mai mình đi lễ hội chứ? Đó là một truyền thống em/anh cũng khá thích.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1059,8 +1059,8 @@
 },
 "0b9fb12a04": {
 "src": "<Player>,⟦1/⟧the show was a rockin' success! I wanted to say thanks again for all your help in creating this amazing band. We couldn't have done it without you! ⟦2/⟧ -Sam",
-"vi": "<Người chơi>,⟦1/⟧buổi diễn thành công vang dội luôn! Tớ muốn cảm ơn cậu một lần nữa vì đã hết lòng giúp lập nên ban nhạc cực chất này. Không có cậu thì bọn tớ chẳng làm nổi đâu! ⟦2/⟧ -Sam",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧buổi biểu diễn thành công rực rỡ luôn! Tớ muốn cảm ơn cậu lần nữa vì đã giúp tạo nên ban nhạc tuyệt vời này. Không có cậu thì tụi tớ chẳng làm được đâu! ⟦2/⟧ -Sam",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1109,7 +1109,7 @@
 },
 "0ba4eb282a": {
 "src": "I got up a little before you and fed David Jr. He's very active this morning. I hope you don't mind the guinea pig smell.",
-"vi": "Em/Chị dậy trước anh/em một chút và cho David Jr. ăn rồi. Sáng nay nó hiếu động lắm. Hy vọng anh/em không phiền mùi chuột lang nhé.",
+"vi": "Em/Chị dậy sớm hơn mình tí, cho David Jr ăn rồi. Sáng nay nó quậy lắm. Mong mình không phiền mùi chuột lang nhé.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1189,8 +1189,8 @@
 },
 "0bb5078739": {
 "src": "Are you alright? We've never seen anything like this before... I wish my husband was here. He'd know exactly what to do.",
-"vi": "Cháu có ổn không? Chúng ta chưa từng thấy chuyện gì như thế này bao giờ... Ước gì chồng cô có mặt ở đây. Chú ấy sẽ biết chính xác phải làm gì.",
-"status": "DA_DICH",
+"vi": "Cháu có ổn không? Chúng ta chưa bao giờ thấy cảnh tượng nào như thế này cả... Cô ước chồng cô ở đây. Anh ấy sẽ biết chính xác phải làm gì.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1249,7 +1249,7 @@
 },
 "0bc927d02a": {
 "src": "I wish you two all the best!",
-"vi": "Chúc hai người trăm năm hạnh phúc!",
+"vi": "Chúc hai người mãi hạnh phúc nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1289,7 +1289,7 @@
 },
 "0bd37394bc": {
 "src": "When we first moved to Pelican Town I would take secret walks to the ⟦1⟧Wizard's Tower⟦/1⟧. Don't tell Pierre, he has jealousy issues. Abigail was born about a year after we moved to Pelican Town. I wonder if she'll ever experience life outside the valley?",
-"vi": "Hồi mới chuyển đến Thị trấn Pelican, cô hay lén đi dạo tới ⟦1⟧Tháp Phù Thủy⟦/1⟧ lắm. Đừng kể với Pierre nhé, chú ấy hay ghen lắm đấy. Abigail ra đời khoảng một năm sau khi nhà cô chuyển tới Thị trấn Pelican. Không biết sau này con bé có dịp trải nghiệm cuộc sống bên ngoài thung lũng không nhỉ?",
+"vi": "Hồi mới đến Thị trấn Pelican cô thường bí mật đi dạo tới ⟦1⟧Tháp Phù Thủy⟦/1⟧. Đừng nói với Pierre nhé, chú ấy có tính hay ghen lắm. Abigail ra đời khoảng một năm sau khi nhà cô chuyển đến đây. Cô cũng chẳng biết liệu con bé có cơ hội trải nghiệm cuộc sống bên ngoài thung lũng hay không nữa.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1450,8 +1450,8 @@
 },
 "0bf34abdd1": {
 "src": "Have you met the others like you? I don't talk to them much. I feel safer with my own kind...",
-"vi": "Anh/chị có gặp những người giống anh/chị chưa? Em ít nói chuyện với họ lắm. Em thấy an toàn hơn khi ở cạnh đồng loại của mình...",
-"status": "DA_DICH",
+"vi": "Anh/Chị đã gặp những người khác giống anh/chị chưa? Em không nói chuyện với họ nhiều. Em thấy an toàn hơn khi ở với đồng loại của mình...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

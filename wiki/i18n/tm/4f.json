@@ -43,7 +43,7 @@
 },
 "4f0a823454": {
 "src": "I'm Maru. I've been looking forward to meeting you!",
-"vi": "Em là Maru. Em đang mong được gặp anh/chị đấy!",
+"vi": "Em là Maru. Em mong được gặp anh/chị lắm đấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -103,7 +103,7 @@
 },
 "4f19fc1c4c": {
 "src": "Oohh... Fine purple silk. You can't find that at JojaMart!",
-"vi": "Ố ồ... Lụa tím hảo hạng. Cháu không thể tìm được thứ này ở JojaMart đâu!",
+"vi": "Ối chà... Lụa tím hảo hạng này. Ở Siêu Thị Joja làm gì có thứ này chứ!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -185,8 +185,8 @@
 },
 "4f2297ecb9": {
 "src": "The fresh mountain air is nice on a day like this. I wonder if the frogs will make an appearance soon.",
-"vi": "Không khí trong lành trên núi vào một ngày như hôm nay thật dễ chịu. Không biết lũ ếch có sắp xuất hiện không nhỉ.",
-"status": "DA_DICH",
+"vi": "Không khí núi trong lành thế này thích thật. Không biết mấy chú ếch sắp ló mặt chưa nhỉ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -360,8 +360,8 @@
 },
 "4f3cd2b6e9": {
 "src": "[Player]... I'm ready to give you a second chance. I still have faith that there's a good person inside of you.",
-"vi": "[Người chơi]... Chị sẵn sàng cho em một cơ hội thứ hai. Chị vẫn tin rằng sâu thẳm bên trong em là một người tốt.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]... Em sẵn sàng cho anh/chị cơ hội thứ hai. Em vẫn tin sâu thẳm bên trong anh/chị là một người tốt.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -412,8 +412,8 @@
 },
 "4f44e5faf9": {
 "src": "I know you're strong, but sometimes I worry that you might get eaten by slimes...or worse. Just be careful.",
-"vi": "Em/anh biết anh/em rất mạnh mẽ, nhưng đôi lúc em/anh vẫn lo anh/em bị lũ slime ăn thịt... hay gặp chuyện còn tệ hơn. Nhớ cẩn thận nhé.",
-"status": "DA_DICH",
+"vi": "Em/Anh biết anh/em khỏe, nhưng thi thoảng vẫn lo anh/em bị lũ slime nuốt chửng... hay tệ hơn. Nhớ cẩn thận đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -442,7 +442,7 @@
 },
 "4f4cc50255": {
 "src": "...I think I might be gaining weight.",
-"vi": "...Anh nghĩ hình như anh đang tăng cân.",
+"vi": "...Hình như anh đang béo lên thì phải.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -472,8 +472,8 @@
 },
 "4f5096c214": {
 "src": "I would love to live in an old farmhouse like you. The creak of a floorboard, the slow plumes of dust whispering through the rafters... There's something special about an old building, isn't there?",
-"vi": "Em rất muốn sống trong một căn nhà nông trại cũ như của anh/chị. Tiếng ván sàn kẽo kẹt, những dải bụi chậm rãi lơ lửng qua kèo nhà... Những ngôi nhà cũ luôn có nét gì đó đặc biệt, đúng không?",
-"status": "DA_DICH",
+"vi": "Em thích sống trong một căn nhà cổ giống như anh/chị. Tiếng kẽo kẹt của sàn gỗ, những làn bụi khẽ trôi qua xà nhà... Mấy ngôi nhà cũ luôn có nét gì đó đặc biệt, phải không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -952,8 +952,8 @@
 },
 "4fa3e0b50c": {
 "src": "There's good people in this town who just can't seem to find happiness. It makes me sad. Working in the saloon, I hear first-hand about everyone's problems.",
-"vi": "Ở thị trấn này có những người rất tốt bụng nhưng dường như chẳng thể tìm thấy hạnh phúc. Chuyện đó làm chị buồn lắm. Làm việc ở quán rượu nên chị được nghe trực tiếp đủ mọi nỗi niềm của mọi người.",
-"status": "DA_DICH",
+"vi": "Trong thị trấn này có nhiều người tốt mà mãi chẳng tìm thấy hạnh phúc. Nghĩ mà em buồn lắm. Làm ở quán rượu nên nỗi niềm của ai em cũng được nghe tận tai.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1105,8 +1105,8 @@
 },
 "4fbe9045c9": {
 "src": "I'm sure Jas and Vincent thought I was weird, at first. I accidentally squawked at the school table a few times... that didn't help. It was a big change for everyone. But we're good friends now!",
-"vi": "Em chắc lúc đầu Jas và Vincent thấy em kỳ quặc lắm. Em lỡ kêu quang quác ở bàn học mấy lần liền... thế là càng khó xử hơn. Đó là một thay đổi lớn đối với tất cả mọi người. Nhưng giờ tụi em là bạn thân rồi!",
-"status": "DA_DICH",
+"vi": "Em chắc là lúc đầu Jas và Vincent thấy em kỳ cục lắm. Em lỡ kêu quang quác ở bàn học vài lần... chuyện đó chẳng giúp gì. Đó là một thay đổi lớn với mọi người. Nhưng giờ bọn em là bạn tốt rồi!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1206,7 +1206,7 @@
 },
 "4fd889bf31": {
 "src": "I'm ready to hop into bed whenever you are. The sound of rain will put us right to sleep.",
-"vi": "Em sẵn sàng lên giường bất cứ lúc nào anh/em sẵn sàng. Tiếng mưa sẽ ru cả hai ngủ ngay thôi.",
+"vi": "Lúc nào anh/em muốn đi ngủ thì gọi nhé, em/chị chui chăn ngay. Nghe tiếng mưa thế này dễ ngủ lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1389,8 +1389,8 @@
 },
 "4ffe1f29fb": {
 "src": "Do you ever think about the texture of fabric, [Player]? Each texture has a distinct personality... feel my dress... see?",
-"vi": "Em có bao giờ để ý đến chất liệu vải không, [Người chơi]? Mỗi chất vải đều có một cá tính riêng biệt đấy... sờ thử váy chị xem... thấy không?",
-"status": "DA_DICH",
+"vi": "Anh/Chị có hay để ý đến bề mặt vải không, [Tên người chơi]? Mỗi chất liệu đều mang một cá tính riêng đấy... sờ thử váy em xem... thấy chưa?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

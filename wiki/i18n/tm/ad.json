@@ -196,7 +196,7 @@
 },
 "ad2341d21b": {
 "src": "It must be so cold to live in a tent this time of year.",
-"vi": "Mùa này mà ở lều thì lạnh lắm.",
+"vi": "Mùa này mà ở trong lều chắc rét buốt lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -206,8 +206,8 @@
 },
 "ad26a9db43": {
 "src": "Explore the caves",
-"vi": "Thám hiểm hang động",
-"status": "DA_DICH",
+"vi": "Khám phá hang động",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -286,7 +286,7 @@
 },
 "ad32466986": {
 "src": "Shane seems a lot more positive and hopeful, lately.",
-"vi": "Dạo này Shane trông tích cực và tràn đầy hy vọng hơn hẳn.",
+"vi": "Dạo này Shane trông tươi tỉnh và có sức sống hẳn lên.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -306,8 +306,8 @@
 },
 "ad33c1eee9": {
 "src": "One week from today, we are holding the Stardew Valley Fair in the town square!",
-"vi": "Một tuần nữa tính từ hôm nay, chúng ta sẽ tổ chức Hội chợ Thung lũng Stardew tại Quảng Trường!",
-"status": "DA_DICH",
+"vi": "Một tuần nữa kể từ hôm nay, chúng ta sẽ tổ chức Hội Chợ Stardew Valley tại quảng trường thị trấn!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -396,8 +396,8 @@
 },
 "ad46c090cb": {
 "src": "We've come a long way, [Player]. Look at our family. To be honest, I never really thought I'd end up in this situation. Now that I'm here, I like it...",
-"vi": "Chúng mình đã đi một chặng đường dài rồi đấy, [Player]. Nhìn gia đình mình xem. Nói thật là em/anh chưa từng nghĩ mình sẽ có được ngày hôm nay. Nhưng giờ ở đây rồi, em/anh thích lắm...",
-"status": "DA_DICH",
+"vi": "Tụi mình đã đi một chặng đường dài rồi đấy, [Tên người chơi]. Nhìn gia đình nhỏ này xem. Thú thật, em/anh chưa từng nghĩ đời mình sẽ có ngày này. Nhưng giờ có rồi, em/anh thấy thích lắm...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -812,8 +812,8 @@
 },
 "ad8d205faf": {
 "src": "\"I don't think he's going to make it\"",
-"vi": "\"Tôi không nghĩ nó qua khỏi đâu\"",
-"status": "DA_DICH",
+"vi": "Tôi không nghĩ nó sống nổi đâu",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -832,8 +832,8 @@
 },
 "ad8f6e70a8": {
 "src": "If you need any buildings on your farm upgraded, just ask me! You'll need to provide enough lumber and stone for the project. And it costs money, too. But I'm sure you'll be pleased with the results!",
-"vi": "Nếu cháu cần nâng cấp bất kỳ công trình nào trên nông trại thì cứ bảo cô nhé! Cháu sẽ cần chuẩn bị đủ gỗ và đá cho công trình. À, và tốn cả tiền nữa. Nhưng cô chắc chắn cháu sẽ hài lòng với thành quả thôi!",
-"status": "DA_DICH",
+"vi": "Nếu cháu cần nâng cấp bất cứ công trình nào ở nông trại, cứ bảo cô! Mỗi dự án sẽ cần rất nhiều đá và nhiều gỗ, và tiền nữa. Nhưng cô đảm bảo cháu sẽ hài lòng với kết quả đạt được!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -902,7 +902,7 @@
 },
 "ad99a323c4": {
 "src": "Good morning! I got up early and did some mushroom hunting. Here, take one. Searching for mushrooms is like going on a treasure hunt. It's a lot of fun.",
-"vi": "Chào buổi sáng! Em/Chị dậy sớm đi hái nấm một chút. Này, anh/em cầm lấy một cây đi. Đi tìm nấm cứ như đi săn kho báu vậy. Vui lắm.",
+"vi": "Chào buổi sáng! Em dậy sớm đi tìm nấm đây. Này, anh/chị cầm một cây đi. Đi hái nấm cứ như đi săn kho báu vậy. Vui lắm.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -932,8 +932,8 @@
 },
 "ada1ecce9e": {
 "src": "Hi. Your hair looks cool today... did you do something different?",
-"vi": "Chào anh/chị. Hôm nay tóc anh/chị trông ngầu ghê... anh/chị mới làm kiểu khác à?",
-"status": "DA_DICH",
+"vi": "Chào. Hôm nay tóc anh/chị ngầu ghê... Anh/Chị đổi kiểu à?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1064,7 +1064,7 @@
 },
 "adb5a2d7ea": {
 "src": "Okay, this sand is piping hot. I regret not wearing shoes.",
-"vi": "Được rồi, bãi cát nóng bỏng cả chân. Anh thấy hối hận khi không mang giày rồi.",
+"vi": "Thôi rồi, cát nóng bỏng cả chân. Anh hối hận vì không mang giày rồi đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1154,8 +1154,8 @@
 },
 "adbdd933ce": {
 "src": "\"That's crazy. You're a genius!\"",
-"vi": "\"Vớ vẩn nào. Em là thiên tài đấy!\"",
-"status": "DA_DICH",
+"vi": "\"Vớ vẩn. Cậu là thiên tài đấy chứ!\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1280,8 +1280,8 @@
 },
 "add08febfc": {
 "src": "Sorry my room is so messy. It's just hard to always remember to clean. I'm trying to get better, though.",
-"vi": "Xin lỗi vì phòng em bừa bộn quá. Chỉ là em cứ hay quên dọn dẹp hoài. Nhưng em đang cố gắng cải thiện rồi đấy.",
-"status": "DA_DICH",
+"vi": "Xin lỗi phòng tớ bừa bộn quá. Cứ hay quên dọn dẹp hoài. Cơ mà tớ đang cố sửa dần rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1625,7 +1625,7 @@
 },
 "adffe00e56": {
 "src": "I miss my Sebby... he was always a little misunderstood, but I believed in him.",
-"vi": "Mẹ nhớ Sebby quá... nó lúc nào cũng bị hiểu lầm một chút, nhưng mẹ tin vào nó.",
+"vi": "Mẹ nhớ Sebby quá... nó lúc nào cũng hay bị người ta hiểu lầm, nhưng mẹ luôn tin nó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

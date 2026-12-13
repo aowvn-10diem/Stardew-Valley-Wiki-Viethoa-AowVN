@@ -71,8 +71,8 @@
 },
 "0407d6d49d": {
 "src": "\"I feel the same way.\"",
-"vi": "\"Anh/chị cũng có cùng cảm giác đó.\"",
-"status": "DA_DICH",
+"vi": "\"Tôi cũng cảm thấy như vậy.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -91,8 +91,8 @@
 },
 "040b38e007": {
 "src": "Even though it's cold, I still check on the public garden beds every now and then. I just want to make sure they aren't damaged too much before spring returns.",
-"vi": "Dù trời lạnh nhưng thi thoảng cô vẫn ra kiểm tra mấy luống hoa công cộng. Cô chỉ muốn chắc chắn chúng không bị hư hại quá nặng trước khi mùa xuân quay lại.",
-"status": "DA_DICH",
+"vi": "Dù trời lạnh, cô vẫn kiểm tra vườn hoa công cộng thường xuyên. Cô muốn đảm bảo rằng chúng không bị hư hại quá nặng trước khi mùa xuân về.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -131,8 +131,8 @@
 },
 "04101b3d5e": {
 "src": "\"Why do you like frogs so much, anyway?\"",
-"vi": "\"Mà sao anh thích ếch đến vậy?\"",
-"status": "DA_DICH",
+"vi": "Rốt cuộc sao cậu lại thích ếch đến vậy?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -161,8 +161,8 @@
 },
 "0415081e3f": {
 "src": "<Player>,⟦1/⟧⟦2/⟧In the future, I'd appreciate it very much if you refrained from placing my PRIVATE belongings in town for all to see!⟦3/⟧⟦4/⟧I'm very displeased!⟦5/⟧⟦6/⟧Take this money and never speak of my 'project' to anyone.",
-"vi": "<Người chơi>,⟦1/⟧⟦2/⟧Sau này, ta sẽ rất cảm kích nếu cháu đừng đem đồ đạc RIÊNG TƯ của ta đặt giữa thị trấn cho bàn dân thiên hạ xem như vậy nữa!⟦3/⟧⟦4/⟧Ta rất không hài lòng!⟦5/⟧⟦6/⟧Cầm lấy chỗ tiền này và đừng bao giờ hé răng với ai về 'dự án' của ta.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧⟦2/⟧Sau này, chú sẽ rất cảm kích nếu cháu đừng đem đồ đạc RIÊNG TƯ của chú ra bày khắp thị trấn cho ai cũng thấy như vậy nữa!⟦3/⟧⟦4/⟧Chú rất không hài lòng!⟦5/⟧⟦6/⟧Cầm lấy số tiền này và đừng bao giờ nhắc đến 'dự án' của chú với bất kỳ ai.",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -211,7 +211,7 @@
 },
 "0418381fee": {
 "src": "Elliott whispers a sweet secret into your ear.",
-"vi": "Elliott thì thầm một bí mật ngọt ngào vào tai anh/chị.",
+"vi": "Elliott thì thầm một bí mật ngọt ngào vào tai bạn.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -522,8 +522,8 @@
 },
 "04567db043": {
 "src": "The good Mayor put me in charge of the town's public gardens. I've been working on the town flower beds for months, so don't step on them!",
-"vi": "Ngài Thị trưởng tốt bụng đã giao cho bà phụ trách các khu vườn công cộng của thị trấn. Bà đã bỏ công chăm chút mấy luống hoa suốt nhiều tháng trời rồi, nên cháu đừng giẫm lên chúng nhé!",
-"status": "DA_DICH",
+"vi": "Ngài Thị trưởng tốt bụng đã giao cho bà phụ trách vườn hoa công cộng của thị trấn này. Bà đã chăm sóc mấy luống hoa cả mấy tháng nay rồi, cháu nhớ đừng giẫm lên nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -603,8 +603,8 @@
 },
 "0462de3b58": {
 "src": "It's so much lovelier here at night than the garish glow of the city. Everything worked out perfectly for me. I'm very lucky.",
-"vi": "Ban đêm ở đây dịu dàng hơn hẳn thứ ánh đèn chói mắt nơi thành thị. Mọi thứ với em/chị đều đã an bài thật hoàn hảo. Em/Chị thấy mình may mắn lắm.",
-"status": "DA_DICH",
+"vi": "Màn đêm ở đây dịu dàng hơn hẳn thứ ánh đèn lòe loẹt trên thành phố. Mọi chuyện với em đều trọn vẹn quá. Em may mắn quá đi thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -764,8 +764,8 @@
 },
 "0489f9a11d": {
 "src": "\"Stop whining and just clean it!\"",
-"vi": "\"Đừng cằn nhằn nữa, dọn luôn đi!\"",
-"status": "DA_DICH",
+"vi": "\"Đừng rên rỉ nữa, dọn dẹp đi!\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -854,8 +854,8 @@
 },
 "04988e330e": {
 "src": "...!!!...I accept!!...I'll set everything up. We'll have the ceremony in 3 days, okay?",
-"vi": "...!!!... Em đồng ý!!... Em sẽ chuẩn bị mọi thứ. Mình sẽ tổ chức hôn lễ sau 3 ngày nữa, được chứ?",
-"status": "DA_DICH",
+"vi": "...!!! Đồng ý!! ... Tôi sẽ lo liệu mọi thứ. Chúng ta sẽ tổ chức lễ cưới sau 3 ngày nữa nhé?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1259,8 +1259,8 @@
 },
 "04e9977eb1": {
 "src": "Stardew Valley is nice, but I wish I knew more people. I'm glad that we've become friends.",
-"vi": "Thung lũng Stardew thật tuyệt, chỉ tiếc là cô ước mình quen biết nhiều người hơn. Cô rất vui vì chúng ta đã trở thành bạn bè.",
-"status": "DA_DICH",
+"vi": "Thung lũng Stardew rất đẹp, nhưng cô ước gì được biết thêm nhiều người nữa. Cô mừng chúng ta đã trở thành bạn của nhau.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1269,7 +1269,7 @@
 },
 "04ec8d2507": {
 "src": "Make sure to keep things tidy around your Grandpa's shrine. There's something special about it, I can feel it.",
-"vi": "Nhớ giữ gọn gàng quanh bàn thờ của ông mình nhé. Em/Chị cảm nhận được nơi đó có gì đó rất đặc biệt.",
+"vi": "Nhớ giữ gọn gàng quanh bàn thờ của ông nhé. Em cảm nhận được chỗ đó có gì đó rất đặc biệt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1289,8 +1289,8 @@
 },
 "04eed6a817": {
 "src": "You look like you could use a good massage tonight. Doctor's orders... It's good for the circulation!",
-"vi": "Trông anh/em có vẻ cần được mát-xa thật đã vào tối nay đấy. Y lệnh của bác sĩ... Tốt cho tuần hoàn máu lắm!",
-"status": "DA_DICH",
+"vi": "Có lẽ em cần được mát-xa tối nay. Đây là lệnh của bác sĩ... Nó tốt cho lưu thông máu lắm nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1339,8 +1339,8 @@
 },
 "04f8201bd5": {
 "src": "\"What does it do?\"",
-"vi": "\"Nó dùng để làm gì vậy?\"",
-"status": "DA_DICH",
+"vi": "\"Nó dùng để làm gì?\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1349,8 +1349,8 @@
 },
 "04fb0091b1": {
 "src": "\"I've seen better.\"",
-"vi": "\"Tôi từng thấy chỗ đẹp hơn rồi.\"",
-"status": "DA_DICH",
+"vi": "\"Tôi từng thấy đẹp hơn.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

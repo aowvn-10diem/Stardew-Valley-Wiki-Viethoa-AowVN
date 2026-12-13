@@ -1,8 +1,8 @@
 {
 "e6009cea9d": {
 "src": "Last night, I saw a group of bats flying around near the lake. I guess maybe they are feeding on the mosquitoes this time of year?",
-"vi": "Đêm qua tớ thấy một đàn dơi bay quanh hồ. Chắc tầm này trong năm chúng đang săn muỗi nhỉ?",
-"status": "DA_DICH",
+"vi": "Đêm qua tớ thấy một đàn dơi bay quanh gần hồ. Chắc mùa này chúng ăn muỗi hay sao ấy?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -11,7 +11,7 @@
 },
 "e6026f4a38": {
 "src": "Uh... I don't really know you.",
-"vi": "Uh... Chúng ta không thật sự quen nhau.",
+"vi": "Ừm... Tớ chẳng quen cậu lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -72,8 +72,8 @@
 },
 "e60bddd671": {
 "src": "Oh, hello there. It's nice of you to talk to me. Spring is almost over... what a shame.",
-"vi": "Ồ, chào cháu. Thật vui khi cháu đến trò chuyện với chú. Mùa xuân sắp hết rồi... tiếc quá.",
-"status": "DA_DICH",
+"vi": "Ồ, xin chào. Cháu thật tốt khi bắt chuyện với chú. Mùa xuân sắp qua rồi... tiếc thật.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -556,7 +556,7 @@
 },
 "e6657320ce": {
 "src": "Damn it, I'm too old to do anything exciting anymore. All I have to look forward to is years and years of sweaty, hot furnace-work.",
-"vi": "Đáng ghét, tôi quá già để làm chuyện gì thú vị rồi. Mọi thứ đợi tôi phía trước chỉ là làm việc năm này qua năm khác bên lò lửa mà thôi.",
+"vi": "Chết tiệt, tôi già quá rồi, chẳng còn làm được chuyện gì thú vị nữa. Trước mắt chỉ toàn là chuỗi ngày mồ hôi nhễ nhại bên lò rèn năm này qua năm khác.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -686,8 +686,8 @@
 },
 "e684c2e0f4": {
 "src": "It's just too cold to go outside much. But I do enjoy building a snowgoon.",
-"vi": "Trời lạnh quá không ra ngoài nhiều được. Nhưng em vẫn thích đắp quái vật tuyết lắm.",
-"status": "DA_DICH",
+"vi": "Lạnh thế này thì ngại ra ngoài lắm. Nhưng em khoái đắp người tuyết.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -776,7 +776,7 @@
 },
 "e6a0d3545b": {
 "src": "That was a beautiful wedding. I know Maru will make you very happy, she's a great person.",
-"vi": "Đó là một đám cưới tuyệt đẹp. Em biết Maru sẽ khiến anh/chị rất hạnh phúc, cô ấy là một người tuyệt vời.",
+"vi": "Đám cưới hôm ấy đẹp lắm. Mình tin Maru sẽ mang lại thật nhiều hạnh phúc cho bạn, cậu ấy tốt tính lắm mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -898,8 +898,8 @@
 },
 "e6b29bf673": {
 "src": "...I found you unconscious in the mines. I was hunting for minerals and I almost stepped on your head! Be a little more careful next time, okay?",
-"vi": "...Em thấy anh/chị bất tỉnh dưới hầm mỏ đấy. Lúc đó em đang đi tìm khoáng sản và suýt nữa thì giẫm lên đầu anh/chị rồi! Lần sau nhớ cẩn thận hơn chút nhé, được không?",
-"status": "DA_DICH",
+"vi": "...Em tìm thấy anh/chị nằm bất tỉnh trong mỏ. Em đang đi tìm quặng và chút nữa đã giẫm phải anh/chị rồi! Lần sau nhớ cẩn thận hơn một chút, được chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -978,7 +978,7 @@
 },
 "e6c816e062": {
 "src": "Doesn't a steaming hot cup of cocoa sound good right now?",
-"vi": "Bây giờ có một cốc ca-cao nóng bốc khói nghi ngút chẳng tuyệt lắm sao?",
+"vi": "Giờ mà có cốc ca-cao nóng bốc khói nghi ngút thì hết sảy nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1088,8 +1088,8 @@
 },
 "e6dfc360ec": {
 "src": "Hey, [Player]. I'm just catching up with Sam. Go ahead and have some fun.",
-"vi": "Chào, [Player]. Em/Anh đang hàn huyên với Sam chút. Anh/Em cứ đi chơi cho vui đi nhé.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] này. Anh hàn huyên với Sam một chút. Em cứ đi vui vẻ một chút đi nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1098,8 +1098,8 @@
 },
 "e6e468a2c7": {
 "src": "Hey. Look at me. Never forget that I love you... you're everything to me. Now go make us some money.",
-"vi": "Này. Nhìn em/anh đi. Đừng bao giờ quên rằng em/anh yêu anh/em... anh/em là tất cả đối với em/anh. Giờ thì đi kiếm tiền cho nhà mình nào.",
-"status": "DA_DICH",
+"vi": "Này. Nhìn em/anh đây. Đừng bao giờ quên em/anh yêu anh/em... Anh/Em là tất cả với em/anh. Giờ thì đi kiếm tiền về cho hai đứa đi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1180,7 +1180,7 @@
 },
 "e6f72c68d2": {
 "src": "Of course, my love. I've been looking forward to this!",
-"vi": "Tất nhiên rồi, anh/em yêu. Em/Chị mong khoảnh khắc này lâu lắm rồi!",
+"vi": "Tất nhiên rồi, anh/chị yêu. Em mong khoảnh khắc này lâu lắm rồi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1190,7 +1190,7 @@
 },
 "e6f7928ab3": {
 "src": "Agh, it's still wriggling! Get that abomination away from me!",
-"vi": "Ặc, nó vẫn còn đang ngọ nguậy kìa! Đem thứ gớm ghiếc đó ra xa anh ngay!",
+"vi": "Trời ơi, nó vẫn còn ngọ nguậy kìa! Mau đem thứ kinh dị đó tránh xa anh ra!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,

@@ -395,7 +395,7 @@
 },
 "134460ffea": {
 "src": "Hello. Did you have a good summer?",
-"vi": "Chào. Mùa hè của em thế nào?",
+"vi": "Chào anh/chị. Mùa hè của anh/chị thế nào?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -496,8 +496,8 @@
 },
 "135cb7869b": {
 "src": "Congratulations on the marriage. I guess that means Sebastian won't be moving to the city like he always talked about.",
-"vi": "Chúc mừng anh/chị kết hôn nhé. Vậy chắc là Sebastian sẽ không chuyển lên thành phố như cậu ấy vẫn hay nói nữa rồi.",
-"status": "DA_DICH",
+"vi": "Chúc mừng anh/chị lên xe hoa nhé. Thế là Sebastian hết đòi lên thành phố như mọi khi rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -608,8 +608,8 @@
 },
 "1373b839c6": {
 "src": "I wish Gus would include a vegetarian option. Some zucchinni skewers, maybe?",
-"vi": "Bà ước gì Gus có thêm món chay trong thực đơn. Vài xiên bí ngòi nướng chẳng hạn?",
-"status": "DA_DICH",
+"vi": "Giá mà Gus có cả lựa chọn cho người ăn chay. Bí xanh nướng chẳng hạn?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -851,7 +851,7 @@
 },
 "139db76aa0": {
 "src": "The divorce paperwork is all squared away. Sorry that things didn't work out...",
-"vi": "Giấy tờ ly hôn đã hoàn tất rồi. Chú rất tiếc vì mọi chuyện không suôn sẻ...",
+"vi": "Giấy tờ ly hôn xong xuôi cả rồi. Ta lấy làm tiếc vì hai đứa không đi cùng nhau được nữa...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1379,8 +1379,8 @@
 },
 "13e13537f7": {
 "src": "The rain makes me think of my old life by the ocean. Change is part of life. That's okay.",
-"vi": "Cơn mưa khiến em/anh nhớ về cuộc sống cũ bên bờ biển. Đổi thay là một phần của cuộc đời. Như vậy cũng tốt thôi.",
-"status": "DA_DICH",
+"vi": "Trời mưa khiến anh nhớ lại những ngày cũ lúc sống bên bờ biển. Thay đổi là một phần của cuộc sống mà. Không có gì đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1512,8 +1512,8 @@
 },
 "13f0a8be21": {
 "src": "I like the orc with the battleaxe.",
-"vi": "Tôi thích tên chằn tinh cầm rìu chiến.",
-"status": "DA_DICH",
+"vi": "Thích bức orc vác rìu chiến.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

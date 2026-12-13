@@ -31,8 +31,8 @@
 },
 "66059538bf": {
 "src": "Wanted: 1 Fresh Lobster for a marvelous bisque I'm creating.⟦1/⟧Who: Gus, proprietor of the Stardrop Saloon⟦2/⟧Reward: 800g",
-"vi": "Cần mua: 1 con Tôm Hùm tươi cho món súp kem tuyệt hảo chú đang chế biến.⟦1/⟧Người cần: Gus, chủ Quán rượu Stardrop⟦2/⟧Phần thưởng: 800đ",
-"status": "DA_DICH",
+"vi": "Cần Tìm: 1 con Tôm Hùm tươi cho món súp bisque tuyệt hảo tôi đang chế biến.⟦1/⟧Ai cần: Gus, chủ quán rượu Stardrop⟦2/⟧Phần thưởng: 800g",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -141,8 +141,8 @@
 },
 "66202c0c24": {
 "src": "Oh goodness! Are you sure?",
-"vi": "Ôi trời ơi! Cháu chắc chắn chứ?",
-"status": "DA_DICH",
+"vi": "Ôi chúa ơi! Cháu chắc chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -151,8 +151,8 @@
 },
 "66206414f0": {
 "src": "It's rumored that long ago, a great civilization of dwarves lived on this very island. Have you been inside the volcano? It's filled with the ruins of their strange machines...",
-"vi": "Người ta đồn rằng từ rất lâu trước đây, một nền văn minh vĩ đại của Người Lùn từng sinh sống trên chính hòn đảo này. Cháu đã vào bên trong ngọn núi lửa chưa? Bên trong đầy rẫy tàn tích từ những cỗ máy kỳ lạ của họ...",
-"status": "DA_DICH",
+"vi": "Từ lâu về trước có một lời đồn rằng, một nền văn minh vĩ đại của người lùn đã từng sống trên hòn đảo này. Cháu đã vào bên trong miệng núi lửa chưa? Trong đó chứa đầy những cỗ máy kì lạ của họ đấy...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -201,8 +201,8 @@
 },
 "6628b0a59f": {
 "src": "Oh wow...your shoes are a little dirty... but that's fine, too! Different people have different tastes I guess.",
-"vi": "Ồ chà... giày của anh/chị hơi bẩn một chút... nhưng thế cũng chẳng sao! Mỗi người một gu mà nhỉ.",
-"status": "DA_DICH",
+"vi": "Ui chà... giày cậu hơi lấm bẩn kìa... nhưng thế cũng chẳng sao! Mỗi người một gu thôi mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -382,8 +382,8 @@
 },
 "6651f2f9e8": {
 "src": "Just think of how happy you'll make the children!",
-"vi": "Nghĩ xem lũ trẻ sẽ vui đến mức nào đi!",
-"status": "DA_DICH",
+"vi": "Cứ nghĩ xem cậu sẽ làm các em nhỏ vui đến thế nào!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -412,7 +412,7 @@
 },
 "6654d0c563": {
 "src": "I'm ready to get back home.",
-"vi": "Tớ đã sẵn sàng để về nhà rồi.",
+"vi": "Tớ muốn về nhà lắm rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -784,8 +784,8 @@
 },
 "669d6fe54c": {
 "src": "Thanks for joining me last night... I had a great time.⟦1/⟧I'm actually glad that bear showed up!⟦2/⟧⟦3/⟧See you soon⟦4/⟧⟦5/⟧Love, Emily",
-"vi": "Cảm ơn em tối qua đã đi cùng chị... Chị đã có khoảng thời gian tuyệt vời.⟦1/⟧Thật ra chị thấy may mà con gấu đó xuất hiện đấy!⟦2/⟧⟦3/⟧Hẹn sớm gặp em⟦4/⟧⟦5/⟧Thương em, Emily",
-"status": "DA_DICH",
+"vi": "Cảm ơn đã đi cùng em tối qua... em đã có khoảng thời gian thật tuyệt.⟦1/⟧Thật ra em còn thấy vui vì con gấu đó xuất hiện nữa!⟦2/⟧⟦3/⟧Hẹn sớm gặp lại⟦4/⟧⟦5/⟧Yêu, Emily",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -794,8 +794,8 @@
 },
 "669dd10eb3": {
 "src": "Gus, I'll order a round for everyone! *hic*... Oh... I don't have the G. Heh heh... Never mind!",
-"vi": "Gus, cho tôi mời cả quán một chầu! *nấc*... Ồ... tôi không mang đủ tiền. Hê hê... Thôi bỏ qua nhé!",
-"status": "DA_DICH",
+"vi": "Gus à, tôi mời cả quán mỗi người một ly! *hịc*... Ồ... Tôi chẳng mang theo đồng nào. Hê hê... Thôi bỏ qua nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

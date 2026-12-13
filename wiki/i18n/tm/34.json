@@ -1,8 +1,8 @@
 {
 "34001eeee4": {
 "src": "Hiya, [Player]. You're welcome to join our family table if you need company.",
-"vi": "Chào cháu, [Player]. Cháu cứ tự nhiên ngồi chung bàn với gia đình cô nếu muốn có người bầu bạn nhé.",
-"status": "DA_DICH",
+"vi": "Kìa [Tên người chơi]. Cháu cứ việc ngồi cùng gia đình cô nếu cần có bạn nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -197,7 +197,7 @@
 },
 "34203a3f14": {
 "src": "I think I might be the luckiest guy in the world...",
-"vi": "Anh nghĩ anh có lẽ là chàng trai may mắn nhất thế giới này...",
+"vi": "Anh thấy mình chắc là gã may mắn nhất trên đời này mất...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -239,7 +239,7 @@
 },
 "342b982cce": {
 "src": "Fertile soil beneath my feet, fresh air to fill my lungs, and the sun's warmth to delight my skin... Life is going well.",
-"vi": "Đất màu mỡ dưới chân, không khí trong lành đầy phổi, và nắng ấm vuốt ve làn da... Đời đang rất ổn.",
+"vi": "Đất đai trù phú dưới chân, khí trời trong lành căng tràn lồng ngực, và nắng ấm dịu dàng vuốt ve làn da... Cuộc sống thật viên mãn biết bao.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -289,7 +289,7 @@
 },
 "3436df696b": {
 "src": "Business has been really good tonight. I'm pleased.",
-"vi": "Hàng họ tối nay khá thật. Chú rất hài lòng.",
+"vi": "Tối nay quán đông khách hẳn. Chú ưng cái bụng lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -319,7 +319,7 @@
 },
 "343f68e1ba": {
 "src": "Even though I prefer summer, fall might be the best season to take pictures. Those long, low shadows...",
-"vi": "Dù em/chị thích hè hơn, thu có lẽ là mùa đẹp nhất để chụp ảnh. Những cái bóng dài thấp thoáng kia...",
+"vi": "Dù em thích hè hơn, mùa thu có lẽ mới là mùa chụp ảnh đẹp nhất. Những vệt nắng xiên đổ bóng dài kia...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -553,8 +553,8 @@
 },
 "345d0f7a99": {
 "src": "A sarcastic jerk.",
-"vi": "Một tên mỉa mai đáng ghét.",
-"status": "DA_DICH",
+"vi": "Một tên chuyên mỉa mai.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -645,8 +645,8 @@
 },
 "346d2f1b3a": {
 "src": "Oh, hi [Player]. Sorry If I look a little messy. I've been working at the furnace all morning. So, did you need anything, or do you just want to visit?",
-"vi": "Ồ, chào [Player]. Xin lỗi nếu trông tôi hơi lôi thôi. Cả sáng nay tôi đứng làm việc bên lò rèn. Thế cậu cần gì à, hay chỉ ghé qua chơi thôi?",
-"status": "DA_DICH",
+"vi": "Ồ, chào [Tên người chơi]. Xin lỗi nếu trông tôi hơi nhếch nhác. Tôi làm việc cạnh lò suốt buổi sáng. Vậy, cậu cần thứ gì không, hay chỉ ghé qua chơi thôi?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -857,8 +857,8 @@
 },
 "3497022c8c": {
 "src": "Sometimes I daydream about our retirement... relaxing on the sunny beaches of the Fern Islands! Do you ever think about the future, [Player]?",
-"vi": "Đôi khi em/chị hay mơ mộng về lúc về hưu của hai đứa... nằm thư giãn trên những bãi biển đầy nắng ở Quần Đảo Dương Xỉ! Anh/em có bao giờ nghĩ về tương lai không, [Player]?",
-"status": "DA_DICH",
+"vi": "Đôi khi em mơ mộng về ngày tụi mình nghỉ hưu... nằm thư thái trên mấy bãi biển đầy nắng ở Quần đảo Fern! Anh/Chị có bao giờ nghĩ về tương lai không, [Tên người chơi]?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -867,8 +867,8 @@
 },
 "34982f442e": {
 "src": "Dear <player>,⟦1/⟧I'd like to give my cows a special treat. They're such good girls and hungry, too. Could you bring me one bunch of amaranth? They love the stuff. ⟦2/⟧Thanks, Dear.⟦3/⟧ -Marnie",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Bác muốn cho lũ bò một bữa ăn đặc biệt. Chúng ngoan lắm mà lại hay đói nữa. Cháu có thể mang cho bác một bó Dền được không? Chúng mê món đó lắm. ⟦2/⟧Cảm ơn cháu yêu.⟦3/⟧ -Marnie",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Bác muốn cho mấy con bò của bác một món quà đặc biệt. Chúng ngoan lắm mà cũng đói bụng nữa. Cháu mang cho bác một bó rau dền được không? Chúng thích món đó lắm. ⟦2/⟧Cảm ơn cháu nhé.⟦3/⟧ -Marnie",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1078,8 +1078,8 @@
 },
 "34af23d042": {
 "src": "Two beautiful children...We've come a long way, haven't we?",
-"vi": "Hai đứa trẻ đáng yêu... Hai đứa mình đã đi được một chặng đường dài rồi nhỉ?",
-"status": "DA_DICH",
+"vi": "Hai đứa trẻ xinh xắn... Chúng ta đã đi được một quãng đường dài rồi nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -1199,8 +1199,8 @@
 },
 "34c44020d5": {
 "src": "\"I believe in you!\"",
-"vi": "\"Anh/chị tin ở em!\"",
-"status": "DA_DICH",
+"vi": "\"Tôi tin cậu sẽ làm được!\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1441,8 +1441,8 @@
 },
 "34f7115d21": {
 "src": "I'm engaged to a farmer. Wow! Our lives are going to be a lot different from now on.",
-"vi": "Em đã đính hôn với một người nông dân rồi. Chà! Cuộc sống của chúng ta từ giờ sẽ khác đi nhiều lắm đây.",
-"status": "DA_DICH",
+"vi": "Được đính hôn với một nông dân. Uao! Cuộc sống của chúng ta từ giờ hẳn sẽ thay đổi nhiều lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1481,8 +1481,8 @@
 },
 "34ffef5fdd": {
 "src": "Don't mind that ol' dog next to the house. He might look at you cross, but he'll never get up from that box in a hunderd years. The old boy's name? It's Dusty.",
-"vi": "Đừng để ý đến con chó già cạnh nhà nhé. Trông nó lườm cháu thế thôi chứ cả trăm năm nữa nó cũng chẳng thèm nhấc mông khỏi cái chuồng đó đâu. Tên lão già đó à? Là Dusty đấy.",
-"status": "DA_DICH",
+"vi": "Đừng bận tâm con chó già cạnh nhà cô. Nó có thể lườm cháu một cái, nhưng trăm năm nữa cũng chẳng buồn nhổm dậy khỏi cái thùng đó đâu. Tên nó á? Dusty.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

@@ -51,8 +51,8 @@
 },
 "61060b79fa": {
 "src": "Hi, [Player]. Need any seeds or fruit tree saplings?",
-"vi": "Chào cháu, [Player]. Cháu cần mua hạt giống hay cây giống ăn quả nào không?",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Cháu cần hạt giống hay cây con?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -81,7 +81,7 @@
 },
 "6108f8fae2": {
 "src": "You always seemed far too healthy to be at the clinic so often... Now it's all starting to make sense...",
-"vi": "Trông anh/chị lúc nào cũng quá khỏe mạnh để phải tới phòng khám thường xuyên như thế... Giờ thì mọi chuyện bắt đầu hợp lý rồi đấy...",
+"vi": "Trông anh/chị lúc nào cũng khỏe re mà cứ ghé trạm xá suốt... Giờ thì mọi thứ đều sáng tỏ rồi đấy...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -131,8 +131,8 @@
 },
 "610f5fb3d6": {
 "src": "You musn't tell anyone... but I have reason to believe that one of the locals is actually my daughter... I could be mistaken... It's rare, but it does happen.",
-"vi": "Cháu tuyệt đối không được kể cho ai biết... nhưng ta có lý do để tin rằng một trong những người dân ở đây thực sự là con gái của ta... Cũng có thể ta đã nhầm... Hiếm khi lắm, nhưng chuyện đó vẫn có thể xảy ra.",
-"status": "DA_DICH",
+"vi": "Tuyệt đối đừng hé lộ với ai... nhưng ta có cơ sở để tin rằng một cư dân nơi đây chính là con gái ruột của ta... Cũng có thể ta lầm... Hiếm khi lắm, nhưng vẫn có khả năng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -272,8 +272,8 @@
 },
 "6128bee504": {
 "src": "Mmm... excellent sauce. *slurp* Ah, this green stuff is spicy! *munch* *crunch* ...ow.",
-"vi": "Ưmm... nước sốt xuất sắc thật. *xì xụp* Á, cái thứ màu xanh này cay quá! *nhai rốp rốp* ...ối.",
-"status": "DA_DICH",
+"vi": "Măm... nước sốt ngon thật. *sụp* A, rau này cay quá! *tóp tép* *rắc* ...ớ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -675,8 +675,8 @@
 },
 "615d6b920e": {
 "src": "Hey, [Player]. As you can see, I'm fulfilling my family obligations...",
-"vi": "Chào, [Player]. Như anh/em thấy đấy, em/anh đang làm tròn nghĩa vụ gia đình...",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Em thấy đấy, anh đang thực hiện nghĩa vụ với gia đình...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -685,8 +685,8 @@
 },
 "615dbbfd37": {
 "src": "I've seen edible mushrooms in the forest. Foraging can be a fun way to earn some cash. Or you can use what you find as gifts or food.",
-"vi": "Cô có thấy nấm ăn được mọc trong rừng đấy. Hái lượm cũng là một cách thú vị để kiếm thêm ít tiền. Hoặc cháu có thể dùng thứ tìm được để làm quà tặng hay nấu ăn cũng được.",
-"status": "DA_DICH",
+"vi": "Cô mới thấy mấy bụi nấm ăn được mọc trong rừng. Đi hái lượm vừa vui lại kiếm thêm chút tiền. Cháu còn dùng làm quà hay chế biến món ngon nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -735,8 +735,8 @@
 },
 "6166aeb067": {
 "src": "I always knew something important would happen between us... I just never thought it would be this! The parrot is excited too.",
-"vi": "Em/Chị luôn biết sẽ có điều gì đó quan trọng xảy ra giữa hai đứa mình... chỉ là chưa bao giờ ngờ lại là chuyện này! Chú vẹt cũng đang phấn khích lắm đấy.",
-"status": "DA_DICH",
+"vi": "Em luôn biết giữa chúng ta sẽ có chuyện gì đó sẽ xảy ra... Nhưng em chưa từng nghĩ tới điều này! Đến con vẹt cũng phấn khích nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -895,7 +895,7 @@
 },
 "6184eef7a5": {
 "src": "I'm ordering a banana shake with two scoops of protein powder.",
-"vi": "Em gọi một ly sinh tố chuối kèm hai thìa bột protein.",
+"vi": "Tớ gọi một ly sinh tố chuối thêm hai muỗng bột protein.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -915,8 +915,8 @@
 },
 "61876f1c4e": {
 "src": "Ah, the special rain is back! This year, I'm going to make the most of it! This calls for a cup of green tea!",
-"vi": "À, cơn mưa đặc biệt lại quay trở lại rồi! Năm nay cô nhất định phải tận hưởng nó cho trọn vẹn! Phải pha ngay một tách trà xanh mới được!",
-"status": "DA_DICH",
+"vi": "À, cơn mưa đặc biệt đã trở lại! Năm nay, cô sẽ tận dụng tối đa nó! Cái này thì phải có một tách trà xanh rồi!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -935,8 +935,8 @@
 },
 "61898e1792": {
 "src": "If I wasn't so busy I'd come help you on the farm! But Gus would be upset if I had another job...",
-"vi": "Nếu không bận quá thì chị đã sang nông trại phụ em một tay rồi! Nhưng chú Gus sẽ buồn lắm nếu chị nhận thêm việc khác...",
-"status": "DA_DICH",
+"vi": "Nếu không bận quá thì em đã sang phụ anh/chị ở nông trại rồi! Nhưng chắc chú Gus sẽ buồn nếu em làm thêm việc khác...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -945,8 +945,8 @@
 },
 "618d31eab5": {
 "src": "It looks like some kind of fungal growth.",
-"vi": "Trông cứ như một loại nấm gì đó đang mọc vậy.",
-"status": "DA_DICH",
+"vi": "Trông như đám nấm mọc trên đầu ấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1057,8 +1057,8 @@
 },
 "619e4e2a53": {
 "src": "\"It's the same with people.\"",
-"vi": "\"Với con người cũng thế thôi.\"",
-"status": "DA_DICH",
+"vi": "\"Con người cũng vậy.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1077,8 +1077,8 @@
 },
 "61a4e7b467": {
 "src": "If you stay in the sun a lot it'll make your hair lighter. It's a good thing to know!",
-"vi": "Nếu ở ngoài nắng nhiều thì tóc sẽ sáng màu hơn đấy. Biết mẹo này hay lắm nha!",
-"status": "DA_DICH",
+"vi": "Ra nắng nhiều sẽ làm tóc anh/chị sáng màu hơn đấy. Biết thêm cũng hay mà!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1473,7 +1473,7 @@
 },
 "61fc5d419e": {
 "src": "I suppose there are other horizons to set my eyes upon...",
-"vi": "Chắc là còn những chân trời khác để anh hướng tới...",
+"vi": "Có lẽ vẫn còn những chân trời khác đang chờ anh hướng mắt tới...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

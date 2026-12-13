@@ -43,8 +43,8 @@
 },
 "a8071b46df": {
 "src": "So you're a farmer, huh? Interesting. I've never met a farmer before. Maybe some day you can teach me how to grow vegetables.",
-"vi": "Vậy cháu là nông dân à? Thú vị thật đấy. Trước giờ cô chưa từng gặp người nông dân nào cả. Biết đâu một ngày nào đó cháu có thể dạy cô cách trồng rau nhỉ.",
-"status": "DA_DICH",
+"vi": "Hóa ra cháu làm nông à? Thú vị thật đấy. Trước giờ cô chưa quen bác nông dân nào cả. Biết đâu hôm nào cháu chỉ cho cô cách trồng rau nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -359,7 +359,7 @@
 },
 "a838750a77": {
 "src": "The Gem Sea Giant",
-"vi": "Quái Vật Biển Đá Quý",
+"vi": "Cá Voi Biển Đá Quý",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -369,7 +369,7 @@
 },
 "a838ead52a": {
 "src": "I don't have to work tomorrow! I've never been so happy.",
-"vi": "Mai tớ không phải làm việc rồi! Tớ chưa từng vui thế này.",
+"vi": "Mai tớ được nghỉ làm rồi! Đời chưa bao giờ sướng thế này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -419,7 +419,7 @@
 },
 "a83ef623dd": {
 "src": "Hey. I just hung out around the house, today. Nothing interesting... The view from our house is perfect. You can see the sun setting over Pelican Town from the front porch.",
-"vi": "Chào. Hôm nay em/anh chỉ loanh quanh trong nhà thôi. Chẳng có gì đặc biệt... Khung cảnh từ nhà mình đẹp tuyệt. Đứng từ hiên trước có thể ngắm mặt trời lặn trên Thị trấn Pelican luôn.",
+"vi": "Hôm nay em/anh chỉ lông nhông quanh nhà thôi. Chẳng có gì thú vị... Tầm nhìn từ nhà mình tuyệt thật. Từ hiên trước có thể thấy mặt trời lặn xuống Thị trấn Pelican.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -439,7 +439,7 @@
 },
 "a83f920d64": {
 "src": "The trees have been begging for this rain... I'm happy for them.",
-"vi": "Cây cối đang khẩn cầu cơn mưa này... Em/Chị thấy vui cho chúng.",
+"vi": "Cây cối mong cơn mưa này lắm rồi... Em thấy mừng cho chúng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -736,7 +736,7 @@
 },
 "a8711aeee6": {
 "src": "I wonder if we'll live here our entire lives? I might get bored.",
-"vi": "Liệu chúng ta có sống ở đây cả đời không nhỉ? Không khéo em/chị lại thấy chán mất.",
+"vi": "Liệu tụi mình có sống ở đây cả đời không nhỉ? Không khéo em lại thấy chán mất.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -847,7 +847,7 @@
 },
 "a8961c6e8d": {
 "src": "Hmm... skirt or pants tomorrow? Oh, who am I kidding... I always go with the skirt.",
-"vi": "Hừm... mai mặc váy hay quần nhỉ? Thôi, em/chị tự hỏi làm gì... lúc nào em/chị cũng chọn váy mà.",
+"vi": "Hừm... mai mặc váy hay quần nhỉ? Ôi, em tự hỏi làm gì chứ... lúc nào em chẳng chọn váy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1081,8 +1081,8 @@
 },
 "a8bfc50940": {
 "src": "\"No, The world's crowded enough already.\"",
-"vi": "\"Không, thế giới này vốn đã quá đông rồi.\"",
-"status": "DA_DICH",
+"vi": "Không, thế giới này đã đủ đông đúc rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1111,8 +1111,8 @@
 },
 "a8c1b59176": {
 "src": "It's sad, but there was no other option.",
-"vi": "Thật buồn, nhưng không còn lựa chọn nào khác.",
-"status": "DA_DICH",
+"vi": "Thật đáng buồn, nhưng không còn lựa chọn nào khác.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1141,7 +1141,7 @@
 },
 "a8c6f0e66d": {
 "src": "I've always wanted to travel beyond Pelican Town.",
-"vi": "Em mừng là anh/chị đã sửa xe buýt! Vui ghê đó anh/chị.",
+"vi": "Em luôn muốn được đi xa hơn Thị Trấn Pelican.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1445,7 +1445,7 @@
 },
 "a8f05e3b80": {
 "src": "Eating healthy is very important to me. I want to live a long and active life.",
-"vi": "Ăn uống lành mạnh rất quan trọng đối với chị. Chị muốn sống một cuộc đời dài và năng động.",
+"vi": "Ăn uống lành mạnh với em rất quan trọng. Em muốn sống thật khỏe mạnh, trường thọ và tràn đầy năng lượng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -174,8 +174,8 @@
 },
 "e124f116dd": {
 "src": "\"No, it had to be done.\"",
-"vi": "\"Không, đó là điều buộc phải làm.\"",
-"status": "DA_DICH",
+"vi": "\"Không, chuyện đó buộc phải làm thôi.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -365,8 +365,8 @@
 },
 "e14810d46f": {
 "src": "I'm happy by myself, you know. I don't need new friends.",
-"vi": "Chú sống một mình rất vui, cháu biết đấy. Chú không cần thêm bạn mới đâu.",
-"status": "DA_DICH",
+"vi": "Chú ở một mình là vui rồi. Chú không cần thêm bạn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -527,8 +527,8 @@
 },
 "e15def42e3": {
 "src": "Hi, ⟦1/⟧! If I knew more about farm work I’d help you out more. Sorry! I’ll try and help you with encouraging thoughts.",
-"vi": "Chào ⟦1/⟧! Giá mà em/anh rành việc đồng áng hơn thì đã phụ giúp anh/em nhiều hơn rồi. Xin lỗi nhé! Em/Anh sẽ cố cổ vũ anh/em bằng những suy nghĩ tích cực vậy.",
-"status": "DA_DICH",
+"vi": "Chào ⟦1/⟧! Giá mà em/anh rành việc đồng áng hơn để phụ anh/em một tay. Xin lỗi nhé! Thôi để em/anh tiếp sức cho anh/em bằng mấy lời cổ vũ vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -557,8 +557,8 @@
 },
 "e16588eba2": {
 "src": "Hello, [Player]. I'm just enjoying the fresh air for a while. I was starting to get cabin fever at home.",
-"vi": "Chào [Người chơi]. Em/Chị ra ngoài hít thở không khí trong lành một lát. Ở trong nhà mãi bắt đầu thấy bí bách rồi.",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Em ra ngoài hít thở chút khí trời thôi. Ở nhà mãi bắt đầu thấy bí bách rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -919,8 +919,8 @@
 },
 "e199dcda75": {
 "src": "Remember to cover your mouth when you sneeze. Then make sure to wash your hands.",
-"vi": "Nhớ che miệng khi hắt hơi nhé. Và sau đó nhất định phải rửa tay đấy.",
-"status": "DA_DICH",
+"vi": "Khi hắt hơi em nhớ che miệng lại nhé. Rồi nhớ rửa tay thật sạch đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -929,8 +929,8 @@
 },
 "e19a37df31": {
 "src": "I built a snowgoon but Demetrius made me get rid of it. What's his problem?",
-"vi": "Tớ đắp một con quái vật tuyết nhưng Demetrius bắt tớ dẹp đi. Ông ta bị sao vậy không biết?",
-"status": "DA_DICH",
+"vi": "Tớ đắp một tay du côn tuyết nhưng Demetrius bắt tớ đập nó đi rồi. Ông ta bị gì vậy chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -949,8 +949,8 @@
 },
 "e1a2779d74": {
 "src": "It looks like chicken scratch",
-"vi": "Trông cứ như gà bới vậy",
-"status": "DA_DICH",
+"vi": "Trông như gà bới ấy",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -959,8 +959,8 @@
 },
 "e1a56f0252": {
 "src": "The only good thing about winter is that I get to sleep more. I like at least 10 hours of sleep every night.",
-"vi": "Điểm tốt duy nhất của mùa đông là em được ngủ nhiều hơn. Mỗi đêm em thích ngủ ít nhất 10 tiếng cơ.",
-"status": "DA_DICH",
+"vi": "Điều tốt duy nhất của mùa đông là em được ngủ nhiều hơn. Em thích ngủ ít nhất 10 tiếng mỗi đêm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1039,8 +1039,8 @@
 },
 "e1b18be8b2": {
 "src": "You've won a Prairie King Arcade System of your very own!",
-"vi": "Anh/chị đã trúng một chiếc Máy Chơi Game Prairie King của riêng mình!",
-"status": "DA_DICH",
+"vi": "Bạn đã thắng một Máy Chơi Game Thùng Prairie King của riêng mình!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1513,8 +1513,8 @@
 },
 "e1f5c1c1ce": {
 "src": "Why not blonde?",
-"vi": "Sao không thử màu vàng óng?",
-"status": "DA_DICH",
+"vi": "Sao không thử màu vàng hoe?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1543,8 +1543,8 @@
 },
 "e1f932a39f": {
 "src": "What should I do on such a warm, lazy day? *sigh* Any ideas?",
-"vi": "Nên làm gì vào một ngày ấm áp, lười biếng thế này nhỉ? *thở dài* Anh/Chị có gợi ý gì không?",
-"status": "DA_DICH",
+"vi": "Một ngày ấm áp, uể oải thế này thì nên làm gì đây? *thở dài* Anh/Chị có ý tưởng gì không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1553,7 +1553,7 @@
 },
 "e1fa830d88": {
 "src": "It's been a great year, [Player]. We should celebrate a little.  I'm sure next year will be even better.",
-"vi": "Một năm tuyệt vời đấy, [Player]. Mình nên ăn mừng một chút. Em/Anh chắc năm sau sẽ còn tuyệt hơn nữa.",
+"vi": "Một năm quá ổn đấy, [Tên người chơi]. Làm vài ly ăn mừng đi. Em/Anh chắc năm sau còn tuyệt hơn nữa.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1563,7 +1563,7 @@
 },
 "e1fcf08806": {
 "src": "I never thought I’d become such a family man, but I’m really satisfied with what we’ve built here. Life is going great.",
-"vi": "Em/Anh chưa từng nghĩ mình lại thành người đàn ông gia đình thế này, nhưng em/anh thực sự mãn nguyện với những gì mình đã dựng lên ở đây. Đời đang rất ổn.",
+"vi": "Em/Anh chưa bao giờ nghĩ có ngày mình lại thành người đàn ông của gia đình thế này, nhưng nhìn những gì hai đứa dựng nên ở đây, em/anh thấy mãn nguyện vô cùng. Cuộc sống quá ổn luôn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1573,7 +1573,7 @@
 },
 "e1ff6ea25c": {
 "src": "The air's starting to warm up... I'm feeling pumped.",
-"vi": "Không khí bắt đầu ấm lên rồi... Em thấy hăng máu ghê.",
+"vi": "Trời bắt đầu ấm lên rồi... Tớ thấy hừng hực khí thế quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

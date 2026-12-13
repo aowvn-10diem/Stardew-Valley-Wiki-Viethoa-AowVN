@@ -53,7 +53,7 @@
 },
 "2e10c6f911": {
 "src": "I know you pride yourself on your work, but don't overdo it today. Okay, honey?",
-"vi": "Em/Chị biết anh/em tự hào về công việc của mình, nhưng hôm nay đừng làm quá sức nhé. Được chứ?",
+"vi": "Em biết mình/Chị biết em tự hào về công việc của mình, nhưng hôm nay đừng làm quá sức nhé. Được chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -93,7 +93,7 @@
 },
 "2e19479a60": {
 "src": "Hey, don't forget to pick up our free cactus before the festival ends.",
-"vi": "Em/cậu đừng quên lấy xương rồng miễn phí của chúng ta trước khi lễ hội kết thúc nha.",
+"vi": "Anh/Em đừng quên lấy xương rồng miễn phí của chúng ta trước khi lễ hội kết thúc nha.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -362,8 +362,8 @@
 },
 "2e36ecb4ba": {
 "src": "Maybe when <child's name> is a little older, I'll get a sidecar for the bike and we can all go for a ride.",
-"vi": "Chắc khi nào <tên con> lớn hơn chút, em/anh sẽ lắp thêm thùng xe bên cạnh cho chiếc mô-tô để cả nhà cùng đi dạo.",
-"status": "DA_DICH",
+"vi": "Khi nào [tên con đầu] lớn hơn chút, em/anh sẽ gắn thùng bên cho xe máy để cả nhà cùng đi dạo.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -413,8 +413,8 @@
 },
 "2e42f95376": {
 "src": "I'm so glad you're trying to improve that old farm. Once you've got everything in order, it's going to add a lot to our community! It's going to be a lot of work for you, though. Bye.",
-"vi": "Cô rất mừng khi thấy cháu đang cố gắng cải tạo lại nông trại cũ đó. Một khi cháu sắp xếp mọi thứ đâu vào đấy, nơi đó sẽ đóng góp rất nhiều cho cộng đồng của chúng ta đấy! Dù rằng cháu sẽ phải vất vả lắm. Tạm biệt nhé.",
-"status": "DA_DICH",
+"vi": "Cô rất mừng khi thấy cháu đang cố cải thiện nông trại cũ đó. Một khi mọi việc bên đó ổn định, nó sẽ đóng góp không nhỏ cho cộng đồng chúng ta đâu! Nhưng sẽ có nhiều việc chờ cháu phía trước lắm đấy. Tạm biệt.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -473,8 +473,8 @@
 },
 "2e4c299521": {
 "src": "Hey there, it's good to see ya! Feel free to visit us any time you please.",
-"vi": "Chào cháu, gặp cháu vui quá! Cháu cứ tự nhiên ghé chơi bất cứ lúc nào thích nhé.",
-"status": "DA_DICH",
+"vi": "Kìa, thật vui gặp được cháu! Lúc nào tiện cứ ghé nhà bác chơi nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1307,8 +1307,8 @@
 },
 "2ecd8d6a46": {
 "src": "One, two, three... one, two, three... Oh, hi. I'm a little busy",
-"vi": "Một, hai, ba... một, hai, ba... Ồ, chào anh/chị. Em đang hơi bận chút",
-"status": "DA_DICH",
+"vi": "Một, hai, ba... một, hai, ba... Ồ, chào anh/chị. Em hơi bận một chút.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1487,7 +1487,7 @@
 },
 "2eea5ab27e": {
 "src": "It's lovely to see economic development in the valley!",
-"vi": "Thật tuyệt vời khi thấy nền kinh tế trong thung lũng đang phát triển!",
+"vi": "Thật tuyệt khi thấy thị trấn này phát triển thương mại!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1539,7 +1539,7 @@
 },
 "2ef6f5c75c": {
 "src": "Thanks for joining me last night... I had a great time.⟦1/⟧I'm actually glad that bear showed up!⟦2/⟧⟦3/⟧See you soon⟦4/⟧⟦5/⟧  Love, Emily",
-"vi": "Cảm ơn em đã đi cùng chị tối qua... Chị đã có khoảng thời gian tuyệt vời.⟦1/⟧Thật lòng mà nói chị lại thấy may khi con gấu đó xuất hiện đấy!⟦2/⟧⟦3/⟧Hẹn sớm gặp lại em nhé⟦4/⟧⟦5/⟧ Thân ái, Emily",
+"vi": "Cảm ơn đã đi cùng em tối qua... em đã có khoảng thời gian thật tuyệt.⟦1/⟧Thật ra em còn thấy vui vì con gấu đó xuất hiện nữa!⟦2/⟧⟦3/⟧Hẹn sớm gặp lại⟦4/⟧⟦5/⟧ Yêu, Emily",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1580,8 +1580,8 @@
 },
 "2efbb2f3a2": {
 "src": "I just hope Penny has a good life ahead of her. If you ever have kids you'll know how I feel. ...It's so dry in winter. My skin feels like old parchment.",
-"vi": "Cô chỉ mong Penny có một cuộc sống tốt đẹp phía trước. Sau này cháu có con rồi cháu sẽ hiểu cảm giác của cô. ...Mùa đông hanh khô quá. Da cô cứ như tờ giấy da cũ vậy.",
-"status": "DA_DICH",
+"vi": "Cô chỉ mong Penny có một đời tươi đẹp phía trước. Khi nào cháu có con sẽ hiểu cảm giác của cô. ...Mùa đông khô quá. Da cô cứ như giấy da cổ ấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

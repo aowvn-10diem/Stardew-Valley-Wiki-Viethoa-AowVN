@@ -93,8 +93,8 @@
 },
 "e41f7bd4f5": {
 "src": "If I didn't have this shop to run I would be outside right now... The leaves look great and the mushrooms are sprouting.",
-"vi": "Nếu không phải trông cái cửa hàng này thì giờ chú đã ra ngoài rồi... Lá cây trông đẹp quá mà nấm cũng đang mọc rộ nữa.",
-"status": "DA_DICH",
+"vi": "Nếu chú không phải trông cửa hàng này thì chú đã ra ngoài ngay rồi... Lá mùa thu nhìn thật đẹp còn bọn nấm thì đang sinh sôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -763,8 +763,8 @@
 },
 "e49730a299": {
 "src": "I'll probably get another tool set this year... ⟦1/⟧",
-"vi": "Chắc năm nay chú lại được tặng thêm một bộ dụng cụ nữa thôi... ⟦1/⟧",
-"status": "DA_DICH",
+"vi": "Có lẽ năm nay chú sẽ kiếm một bộ công cụ mới... ⟦1/⟧",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -883,8 +883,8 @@
 },
 "e4aa271c19": {
 "src": "Um, if you see Alex could you tell him I'm busy today? Thanks.",
-"vi": "Ờm, nếu anh/chị gặp Alex thì nhắn giúp là hôm nay em bận nhé? Cảm ơn.",
-"status": "DA_DICH",
+"vi": "Ừm, nếu gặp Alex thì anh/chị nhắn giúp là hôm nay em bận nhé? Cảm ơn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -893,8 +893,8 @@
 },
 "e4ab804f24": {
 "src": "Do you ever think of that night we snuck into my room? I do, often…",
-"vi": "Anh/Em có hay nhớ về cái đêm hai đứa mình lén vào phòng em/anh không? Em/Anh thì nhớ suốt đấy…",
-"status": "DA_DICH",
+"vi": "Anh/Em có hay nhớ lại đêm hai đứa mình lẻn vào phòng em/anh không? Em/Anh thì nhớ hoài luôn...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -973,7 +973,7 @@
 },
 "e4c0629de3": {
 "src": "I want to go collect samples with my dad, but my Mom is insisting we stay here...",
-"vi": "Em muốn đi thu thập mẫu với Bố, nhưng Mẹ cứ khăng khăng đòi mình ở lại đây...",
+"vi": "Em muốn đi thu thập mẫu với bố, nhưng mẹ cứ khăng khăng bắt ở lại đây...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1184,8 +1184,8 @@
 },
 "e4eda51a61": {
 "src": "Dear <player>,⟦1/⟧Tomorrow we're holding the Egg Festival in the town square. ⟦2/⟧⟦3/⟧You should arrive between 9 AM and 2 PM if you'd like to attend.⟦4/⟧You wouldn't want to miss the annual egg hunt!⟦5/⟧-Mayor Lewis",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Ngày mai chúng ta sẽ tổ chức Lễ hội Trứng tại Quảng Trường thị trấn. ⟦2/⟧⟦3/⟧Cháu hãy đến trong khoảng từ 9:00 đến 14:00 nếu muốn tham dự nhé.⟦4/⟧Chắc cháu sẽ không muốn bỏ lỡ cuộc săn trứng thường niên đâu!⟦5/⟧-Thị trưởng Lewis",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Ngày mai chúng ta sẽ tổ chức Lễ Hội Trứng tại quảng trường thị trấn. ⟦2/⟧⟦3/⟧Cháu nên đến trong khoảng từ 9 giờ sáng đến 2 giờ chiều nếu muốn tham dự.⟦4/⟧Đừng bỏ lỡ cuộc săn trứng thường niên nhé!⟦5/⟧-Thị trưởng Lewis",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [

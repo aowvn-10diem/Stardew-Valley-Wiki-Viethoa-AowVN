@@ -93,8 +93,8 @@
 },
 "9811a55555": {
 "src": "I'm impressed, [Player]. You've really fixed up the place!",
-"vi": "Ta rất ấn tượng đấy, [Player]. Cháu đã thực sự tu sửa lại nơi này tuyệt vời lắm!",
-"status": "DA_DICH",
+"vi": "Ta ấn tượng đấy, [Tên người chơi]. Cháu đã cải tạo chỗ này tuyệt thật!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -185,8 +185,8 @@
 },
 "9820dd1946": {
 "src": "Winter’s just around the corner. We need to double-check the heating system, turn off the valves, and check all the insulation in the house. Don’t worry, I’ll take care of it all.",
-"vi": "Mùa đông sắp đến rồi. Mình phải kiểm tra lại hệ thống sưởi, khóa van nước và xem lại lớp cách nhiệt trong nhà. Đừng lo, em/anh sẽ lo hết.",
-"status": "DA_DICH",
+"vi": "Mùa đông sắp đến rồi. Mình phải kiểm tra lại hệ thống sưởi, khoá van nước và xem lại lớp cách nhiệt trong nhà. Đừng lo, em/anh sẽ lo hết.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -215,8 +215,8 @@
 },
 "982b67088c": {
 "src": "Have you spent any time with [child] today? Kids need playtime in order reach their full potential.",
-"vi": "Hôm nay anh/em có dành thời gian chơi với [tên con] không? Trẻ con cần được vui chơi thì mới phát triển hết tiềm năng được.",
-"status": "DA_DICH",
+"vi": "Hôm nay anh/chị có chơi với [tên con đầu] không? Trẻ con cần được vui chơi mới phát triển hết tiềm năng đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -562,8 +562,8 @@
 },
 "9867bd85cb": {
 "src": "⟦1⟧Mom's⟦/1⟧ probably pretty lonely now that I'm gone. I just hope she doesn't visit the saloon more to make up for it. You shouldn't feel bad! Mom has to solve her own problems.",
-"vi": "Chắc giờ em/chị dọn đi rồi ⟦1⟧mẹ⟦/1⟧ cô đơn lắm. Em/Chị chỉ mong mẹ đừng ra quán rượu nhiều hơn để khuây khỏa. Anh/Em đừng thấy áy náy nhé! Mẹ phải tự giải quyết vấn đề của mình thôi.",
-"status": "DA_DICH",
+"vi": "Em dọn đi rồi chắc ⟦1⟧mẹ⟦/1⟧ cô đơn lắm. Chỉ mong mẹ đừng vì thế mà ghé quán rượu nhiều hơn. Anh/Chị đừng áy náy nhé! Mẹ phải tự lo chuyện của mẹ thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -724,8 +724,8 @@
 },
 "988520c22d": {
 "src": "In a couple days I'm going to be living on a farm. I can't believe it. I'm happy, though.",
-"vi": "Vài ngày nữa là tớ sẽ chuyển sang sống ở nông trại rồi. Không thể tin nổi. Nhưng tớ vui lắm.",
-"status": "DA_DICH",
+"vi": "Vài ngày nữa thôi là anh sẽ chuyển tới sống trong một nông trại. Thật không thể tin được. Nhưng anh hạnh phúc lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -754,7 +754,7 @@
 },
 "988f8238ce": {
 "src": "Oh, I like this place! It's full of parrots!",
-"vi": "Ồ, chị thích chỗ này! Ở đây toàn là vẹt này!",
+"vi": "Ồ, em thích chỗ này quá! Khắp nơi toàn là vẹt này!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -764,8 +764,8 @@
 },
 "98922e6b50": {
 "src": "I guess I've grown attached to Marnie and Jas. We're a ragtag bunch but it kind of feels like a weird family. I never really had much of a family as a kid.",
-"vi": "Tôi nghĩ mình đã thực sự gắn bó với Marnie và Jas rồi. Chúng tôi tuy là một nhóm chắp vá nhưng lại cho cảm giác như một gia đình kỳ lạ vậy. Hồi nhỏ tôi vốn chẳng thực sự có một gia đình đúng nghĩa.",
-"status": "DA_DICH",
+"vi": "Chắc anh gắn bó với bác Marnie và Jas thật rồi. Mấy người chắp vá lại mà lại thấy ấm áp như một mái nhà kỳ lạ. Hồi bé anh có biết mùi gia đình là gì đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -854,7 +854,7 @@
 },
 "989f885883": {
 "src": "So why did you become a farmer?",
-"vi": "Vậy sao anh/chị lại chọn làm nông dân?",
+"vi": "Sao anh/chị lại chọn nghề làm nông thế?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1228,8 +1228,8 @@
 },
 "98df547a30": {
 "src": "Pam comes into the saloon almost every night and drinks way too much beer. Ah well, I shouldn't pass judgement on my customers.",
-"vi": "Pam hầu như tối nào cũng đến quán rượu và uống quá nhiều bia. À thôi, chú không nên phán xét khách hàng của mình.",
-"status": "DA_DICH",
+"vi": "Pam đến quán gần như mỗi tối và uống quá nhiều bia. Mà kệ, chú không nên đánh giá khách hàng của mình mới phải.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1288,8 +1288,8 @@
 },
 "98ea5cfed7": {
 "src": "Let's see... if seasonal nitrogen levels could be modeled by a piecewise function... Oh! Sorry. I was analyzing data and I didn't notice you there. Do you need anything?",
-"vi": "Để xem nào... nếu nồng độ nitơ theo mùa có thể được mô hình hóa bằng một hàm từng khúc... Ồ! Xin lỗi cháu. Chú đang mải phân tích dữ liệu nên không để ý thấy cháu ở đó. Cháu có cần gì không?",
-"status": "DA_DICH",
+"vi": "Xem nào... nếu mức ni-tơ theo mùa có thể được mô hình hóa bằng một hàm từng khúc... Ồ! Xin lỗi. Chú đang phân tích dữ liệu nên không để ý cháu tới. Cháu cần gì không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1420,8 +1420,8 @@
 },
 "98fefb9c56": {
 "src": "I can't wait to see some pumpkins this year. The spirit's eve festival happens at the end of the season. It's pretty low-key compared to what you'd see in Zuzu City, but for a small town like this it's a lot of fun.",
-"vi": "Em nóng lòng muốn thấy mấy quả bí ngô năm nay quá. Lễ hội Đêm hội Linh hồn diễn ra vào cuối mùa. So với ở Thành phố Zuzu thì khá nhỏ, nhưng với một thị trấn bé thế này thì vui lắm đấy.",
-"status": "DA_DICH",
+"vi": "Em nóng lòng ngắm bí ngô năm nay quá. Đêm Hội Linh Hồn diễn ra vào cuối mùa. So với Thành phố Zuzu thì cũng bình dân thôi, nhưng với thị trấn nhỏ thế này là vui lắm rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

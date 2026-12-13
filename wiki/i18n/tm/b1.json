@@ -21,8 +21,8 @@
 },
 "b103e6a572": {
 "src": "I'm going to into town today. I'll see you tonight.",
-"vi": "Hôm nay em/anh vào thị trấn một chút. Tối gặp lại anh/em nhé.",
-"status": "DA_DICH",
+"vi": "Hôm nay em/anh vào thị trấn một chuyến. Tối gặp lại nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -245,7 +245,7 @@
 },
 "b129ccc7fd": {
 "src": "Aw yeah... Pizza time!",
-"vi": "Ôi chà... Đến giờ ăn pizza rồi!",
+"vi": "Quá đã... Tới giờ pizza rồi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -498,8 +498,8 @@
 },
 "b16df3a57e": {
 "src": "I don't really need friends. You're the only person I need in my life. Is that weird? I guess I'm not like most people.",
-"vi": "Em/Anh chẳng cần bạn bè gì đâu. Anh/Em là người duy nhất em/anh cần trong đời. Nghe có kỳ cục không? Chắc em/anh không giống đa số mọi người.",
-"status": "DA_DICH",
+"vi": "Em/Anh không thực sự cần bạn bè. Anh/Em là người duy nhất em/anh cần trong đời. Kỳ lạ không? Chắc em/anh không giống đa số người ta.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -580,8 +580,8 @@
 },
 "b1767a2fb1": {
 "src": "Hey, you're the new girl, huh? I think we're going to get along great. I'm Alex. I'll see you around.",
-"vi": "Chào em, em là cô gái mới chuyển tới à? Anh nghĩ hai đứa mình sẽ hợp cạ lắm đây. Anh là Alex. Hẹn gặp lại em nhé.",
-"status": "DA_DICH",
+"vi": "Ê, cậu là cô nàng mới chuyển tới đúng không? Chắc tụi mình sẽ hợp cạ lắm đây. Tớ là Alex. Gặp lại sau nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -652,7 +652,7 @@
 },
 "b17e0ab62b": {
 "src": "Hi... did you sell [item] to the general store the other day? I think I bought it... It was pretty high-quality stuff. As soon as I smelled it I was back in Granny's old cottage...",
-"vi": "Chào cháu... hôm nọ cháu có bán [vật phẩm] cho cửa hàng bách hóa không? Hình như cô đã mua nó đấy... Đồ chất lượng tốt lắm. Vừa ngửi thấy mùi là cô như thấy mình quay về ngôi nhà nhỏ xưa kia của bà ngoại vậy...",
+"vi": "Chào... có phải hôm trước cháu bán [vật phẩm] cho cửa hàng tạp hóa không? Cô nghĩ cô đã mua nó... Hàng chất lượng cao thật. Vừa ngửi thấy mùi dậy lên là cô thấy như được trở về căn lều cũ của bà...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -792,8 +792,8 @@
 },
 "b1956a044d": {
 "src": "I took it easy today... spent some time reading books, fiddled with my radio, and worked on a model airplane. It's important to take a day off now and then to relax... stress is unhealthy.",
-"vi": "Hôm nay em/anh nghỉ ngơi thong thả một chút... dành thời gian đọc sách, nghịch đài vô tuyến và lắp mô hình máy bay. Thỉnh thoảng nghỉ một ngày để thư giãn rất quan trọng... căng thẳng không tốt cho sức khỏe đâu.",
-"status": "DA_DICH",
+"vi": "Hôm nay em/anh thảnh thơi cả ngày... đọc vài cuốn sách, vọc đài radio, rồi lắp máy bay mô hình. Thỉnh thoảng tự cho mình nghỉ ngơi cũng quan trọng lắm... căng thẳng hại sức khỏe lắm đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -872,8 +872,8 @@
 },
 "b1a2faa280": {
 "src": "<Player>, ⟦1/⟧⟦2/⟧Found you face-down in the mud during my 3:00 AM sweep.⟦3/⟧⟦4/⟧You should try to make it home a little earlier next time!⟦5/⟧⟦6/⟧ -Marlon",
-"vi": "<Người chơi>, ⟦1/⟧⟦2/⟧Ta thấy cháu nằm úp mặt xuống bùn trong chuyến tuần tra lúc 3:00 sáng của ta.⟦3/⟧⟦4/⟧Lần sau cố gắng về nhà sớm hơn một chút nhé!⟦5/⟧⟦6/⟧ -Marlon",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], ⟦1/⟧⟦2/⟧Tôi tìm thấy cậu/cô nằm úp mặt lên vũng bùn trong khi tôi đang quét dọn vào lúc 3 giờ sáng.⟦3/⟧⟦4/⟧Lần tới hãy học cách sắp xếp lịch trình mà về sớm hơn đi đấy!⟦5/⟧⟦6/⟧ -Marlon",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1086,7 +1086,7 @@
 },
 "b1d6c6a9a8": {
 "src": "*grumble*... I just woke up and I'm hungry for some protein.",
-"vi": "*ục ục*... Em/Anh vừa dậy và đang thèm chút đạm đây.",
+"vi": "*ục ục*... Em/Anh mới ngủ dậy đã thèm nạp chút đạm rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1208,7 +1208,7 @@
 },
 "b1e6a1a1f8": {
 "src": "Hey, here's to another great year at [farm name] farm! Let's have some fun tonight! Next year is going to be great, I can feel it.",
-"vi": "Nào, nâng ly chúc mừng thêm một năm tuyệt vời nữa tại nông trại [tên nông trại]! Tối nay vui hết mình nhé! Em/Chị có linh cảm năm tới sẽ tuyệt vời lắm đây.",
+"vi": "Nào, nâng ly mừng thêm một năm trọn vẹn ở nông trại [tên nông trại]! Tối nay mình vui hết mình nhé! Năm mới chắc chắn sẽ tuyệt vời lắm đây, em cảm nhận được mà.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
