@@ -91,7 +91,7 @@
 },
 "ab111ee74b": {
 "src": "I'm looking forward to making a snow man tomorrow.",
-"vi": "Em đang chờ ngày mai để được làm người tuyết.",
+"vi": "Em háo hức chờ tới mai để đắp người tuyết quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -374,7 +374,7 @@
 },
 "ab45a1d8a8": {
 "src": "What do you want? You sound like Marnie on one of her bad days. Go away.",
-"vi": "Anh/Em muốn gì? Nghe giống bác Marnie vào ngày tâm trạng xấu ấy. Đi đi.",
+"vi": "Anh/Em muốn gì? Nói năng y như bác Marnie hôm trái gió trở trời ấy. Đi chỗ khác đi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -779,7 +779,7 @@
 },
 "ab8c9da1ba": {
 "src": "Everything went well, and now little <child's name> is part of the family. We're very fortunate.",
-"vi": "Mọi chuyện đều suôn sẻ, và giờ bé [tên con] đã là một phần của gia đình mình. Chúng ta thật quá may mắn.",
+"vi": "Mọi chuyện đều tốt đẹp, và giờ thì bé [tên con] đã là một phần của gia đình. Chúng ta thật có phúc.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 3,
@@ -932,7 +932,7 @@
 },
 "abaf013397": {
 "src": "People don't get sick much during the summer. That's nice, but it also means less business for me.",
-"vi": "Mùa hè dân tình ít ốm hẳn. Cũng mừng, nhưng thế nghĩa là anh cũng ít việc hơn.",
+"vi": "Mùa hè bà con ít ốm đau hẳn. Cũng mừng lắm, nhưng thế nghĩa là phòng khám của anh lại vắng khách hơn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -982,8 +982,8 @@
 },
 "abb2d9e866": {
 "src": "How's the fishing life going for ya? I try to fish as often as possible, but it's not easy when you've got a shop to run.",
-"vi": "Chuyện câu kéo dạo này sao rồi hả? Lão cũng cố đi câu thường xuyên nhất có thể, nhưng đâu có dễ khi còn phải trông coi cửa hàng.",
-"status": "DA_DICH",
+"vi": "Dạo này chuyện câu kéo của cậu sao rồi? Lão lúc nào cũng muốn vác cần ra bờ nhiều nhất có thể, cơ mà trông cả cái tiệm thế này đâu có dễ dứt ra được.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1054,7 +1054,7 @@
 },
 "abc28c16b0": {
 "src": "The smell of fall reminds me of the smell of books... weird, isn't it?",
-"vi": "Mùi mùa thu gợi em/chị nhớ mùi sách... lạ ghê phải không?",
+"vi": "Hương mùa thu gợi em nhớ tới mùi giấy sách... lạ ghê phải không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1074,8 +1074,8 @@
 },
 "abc68251ce": {
 "src": "ADVERTISEMENT:⟦1/⟧⟦2/⟧Pierre's General Store is now open 7 days a week!",
-"vi": "QUẢNG CÁO:⟦1/⟧⟦2/⟧Cửa Hàng Bách Hóa Pierre nay mở cửa 7 ngày trong tuần!",
-"status": "DA_DICH",
+"vi": "QUẢNG CÁO:⟦1/⟧⟦2/⟧Cửa hàng Tạp hóa của Pierre nay đã mở cửa 7 ngày một tuần!",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1430,8 +1430,8 @@
 },
 "abfd56b32d": {
 "src": "\"Relax, I'll just buy you a new one!\"",
-"vi": "\"Bình tĩnh nào, để tôi mua cho em cái mới!\"",
-"status": "DA_DICH",
+"vi": "\"Thôi nào, để tôi mua cho bạn cái mới!\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

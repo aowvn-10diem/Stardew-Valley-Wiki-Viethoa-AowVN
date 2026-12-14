@@ -95,8 +95,8 @@
 },
 "dd1107d148": {
 "src": "I don't want to scare you or make you upset. I just don't want you to be shocked when I get back.",
-"vi": "Anh không muốn làm em sợ hay buồn lòng. Anh chỉ không muốn em bị sốc khi anh trở về thôi.",
-"status": "DA_DICH",
+"vi": "Anh không muốn làm em sợ hay buồn lòng, chỉ là không muốn em bị sốc lúc anh trở về.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -199,8 +199,8 @@
 },
 "dd1e4442da": {
 "src": "\"Why don't you have an art show in town?\"",
-"vi": "\"Sao em không tổ chức một buổi triển lãm nghệ thuật trong thị trấn?\"",
-"status": "DA_DICH",
+"vi": "\"Sao cậu không mở một buổi trưng bày nghệ thuật ở thị trấn?\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -970,7 +970,7 @@
 },
 "ddb4f6b171": {
 "src": "...I lost a lot of friends in battle. What's sad is that I can't even remember their faces.",
-"vi": "...Chú đã mất rất nhiều đồng đội trên chiến trường. Điều đáng buồn là chú thậm chí không còn nhớ nổi khuôn mặt của họ nữa.",
+"vi": "...Chú đã mất nhiều chiến hữu trên chiến trường. Điều đáng buồn là chú chẳng thể nhớ được gương mặt của họ.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1090,7 +1090,7 @@
 },
 "ddc69dae40": {
 "src": "This is a great place to bond with the family. I really appreciate you fixing it up.",
-"vi": "Đây là một nơi tuyệt vời để gắn kết với gia đình. Chú mừng vì cháu đã sửa sang lại nơi này.",
+"vi": "Nơi này thật lý tưởng để cả nhà quây quần. Chú rất cảm kích vì cháu đã sửa sang lại chỗ này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1150,7 +1150,7 @@
 },
 "ddd10a228e": {
 "src": "I'm going to visit town today, and later on I'm going to help out at the saloon. Have a nice day.",
-"vi": "Hôm nay em/chị sẽ vào thị trấn, rồi sẽ qua phụ việc ở quán rượu một chút. Chúc anh/em một ngày tốt lành.",
+"vi": "Hôm nay em vào thị trấn chơi, rồi lát qua phụ quán rượu một chút. Chúc anh/chị ngày mới vui vẻ nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1340,7 +1340,7 @@
 },
 "ddf98bc74a": {
 "src": "Good morning! Can you smell the sweet scent of these dew-lilies?",
-"vi": "Chào buổi sáng! Cháu có ngửi thấy mùi ngọt ngào từ chỗ hoa loa kèn này không?",
+"vi": "Chào buổi sáng! Cháu có ngửi thấy hương thơm ngọt ngào từ mấy bông loa kèn này không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

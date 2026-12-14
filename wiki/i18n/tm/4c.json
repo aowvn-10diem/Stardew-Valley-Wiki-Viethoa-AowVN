@@ -74,7 +74,7 @@
 },
 "4c0f653200": {
 "src": "Hi <player>,⟦1/⟧⟦2/⟧Last night, I found you slumbering in the dark.⟦3/⟧It wasn't a very safe place, so the bird friends air-lifted you to your bed.⟦4/⟧Please be careful from now on.⟦5/⟧⟦6/⟧-Leo⟦7/⟧⟦8/⟧P.S. Willy helped me write this.",
-"vi": "Chào anh/chị <người chơi>,⟦1/⟧⟦2/⟧Đêm qua, em thấy anh/chị ngủ gục trong bóng tối.⟦3/⟧Chỗ đó không an toàn lắm, nên các bạn chim đã khiêng anh/chị bay về giường.⟦4/⟧Từ giờ anh/chị nhớ cẩn thận nhé.⟦5/⟧⟦6/⟧-Leo⟦7/⟧⟦8/⟧T.B. Chú Willy giúp em viết thư này.",
+"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Đêm qua em thấy anh/chị nằm ngủ ở một nơi rất tối.⟦3/⟧Nó không phải là một nơi an toàn nên những người bạn chim đã đưa anh/chị về.⟦4/⟧Lần tới hãy cẩn thận hơn nhé.⟦5/⟧⟦6/⟧-Leo⟦7/⟧⟦8/⟧P.S. Chú Willy đã giúp em viết bức thư này.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -84,8 +84,8 @@
 },
 "4c0f6c408a": {
 "src": "<Player>!⟦1/⟧I made you a little treat this morning in the saloon. Dig in! ⟦2/⟧ -Your friend, Gus",
-"vi": "<Người chơi>!⟦1/⟧Sáng nay chú có làm cho cháu chút đồ ăn ngon ở quán rượu. Thưởng thức đi nhé! ⟦2/⟧ -Người bạn của cháu, Gus",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]!⟦1/⟧Sáng nay chú làm cho cháu chút món ngon ở quán rượu đấy. Ăn đi! ⟦2/⟧ -Bạn của cháu, Gus",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -157,8 +157,8 @@
 },
 "4c1994e6be": {
 "src": "Thanks to the ectoplasm you delivered to me, I've made a major breakthrough in the field of arcane engineering.⟦1/⟧⟦2/⟧Enclosed, you'll find blueprints for a most useful machine...⟦3/⟧⟦4/⟧ -M. Rasmodius, Wizard",
-"vi": "Nhờ lượng Chất Ngoại Bì cháu mang đến cho ta, ta đã đạt được một bước đột phá lớn trong lĩnh vực kỹ thuật huyền bí.⟦1/⟧⟦2/⟧Kèm theo đây là bản thiết kế của một cỗ máy vô cùng hữu ích...⟦3/⟧⟦4/⟧ -M. Rasmodius, Pháp sư",
-"status": "DA_DICH",
+"vi": "Nhờ có ngoại chất mà cháu đã cung cấp cho ta, lĩnh vực kỹ thuật bí ẩn đã có bước đột phá mới.⟦1/⟧⟦2/⟧Quà kèm theo, bản thiết kế của cỗ máy hữu ích nhất...⟦3/⟧⟦4/⟧ -M. Rasmodius, Wizard",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -217,8 +217,8 @@
 },
 "4c294f89f8": {
 "src": "Thanks for stopping by. I was actually feeling a little lonely this morning. So, have you discovered anything interesting in the mines?",
-"vi": "Cảm ơn cháu đã ghé qua. Sáng nay thật ra chú cũng đang thấy hơi cô đơn. Thế cháu có khám phá ra điều gì thú vị dưới hầm mỏ không?",
-"status": "DA_DICH",
+"vi": "Cảm ơn cháu đã ghé qua. Sáng nay thực ra chú cũng cảm thấy hơi cô đơn. Vậy, cháu có khám phá được gì hấp dẫn từ trong hầm mỏ không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -943,8 +943,8 @@
 },
 "4cb00c94de": {
 "src": "Oh, Emily! I was hoping you'd show up! I was actually feeling a little lonely this morning. But I'm glad you're here!",
-"vi": "Ôi, Emily! Mình cứ mong cậu sẽ đến! Thật ra sáng nay mình thấy hơi cô đơn một chút. Nhưng mừng quá vì cậu đã ở đây!",
-"status": "DA_DICH",
+"vi": "Ồ, Emily! Chị cứ mong em sẽ tới mãi! Sáng nay chị thấy hơi trống trải một tí. Mà giờ có em ở đây rồi, chị vui quá!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1013,8 +1013,8 @@
 },
 "4cbc3da133": {
 "src": "Oh no... If this weather keeps up I'll get so pale!",
-"vi": "Ôi không... Trời cứ thế này mãi thì da em/chị trắng bệch mất thôi!",
-"status": "DA_DICH",
+"vi": "Ôi không... trời cứ thế này da em sẽ nhợt nhạt mất.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1095,8 +1095,8 @@
 },
 "4cc8d4115a": {
 "src": "Dear <player>,⟦1/⟧I now have rabbits in the animal shop! They will provide you with fluffy wool ...and more! ⟦2/⟧ -Marnie",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Bác hiện đã có thỏ tại cửa hàng vật nuôi! Chúng sẽ mang lại cho cháu lớp lông mềm mượt... và nhiều hơn thế nữa! ⟦2/⟧ -Marnie",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Giờ cửa hàng thú nuôi của bác đã có thỏ rồi! Chúng sẽ cho cháu len mềm mịn... và nhiều thứ khác nữa! ⟦2/⟧ -Marnie",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [

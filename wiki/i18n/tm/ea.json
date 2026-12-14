@@ -51,8 +51,8 @@
 },
 "ea0e070595": {
 "src": "If I didn't have this shop to run I would be outside right now. It would be fun to throw a snowball.",
-"vi": "Nếu không phải trông cái cửa hàng này thì giờ chú đã ra ngoài rồi. Ném bóng tuyết chắc vui lắm đây.",
-"status": "DA_DICH",
+"vi": "Nếu chú không phải trông cửa hàng này thì chú đã ra ngoài ngay rồi. Ném bóng tuyết chắc sẽ vui lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -101,7 +101,7 @@
 },
 "ea16d3d79b": {
 "src": "Ughh... *gurgle*... I ate too many bran muffins for breakfast.",
-"vi": "Ợợ... *ọc ạch*... em/chị ăn quá nhiều bánh nướng cám trong bữa sáng rồi.",
+"vi": "Ui da... *ọc ạch*... bữa sáng em lỡ ăn hơi nhiều bánh nướng cám rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -141,8 +141,8 @@
 },
 "ea1edec628": {
 "src": "Did you know I was an all-star quarterback in high school? It's true. See this little star on my jacket here? That proves it.",
-"vi": "Anh/chị có biết hồi cấp ba em từng là tiền vệ chính xuất sắc nhất đội không? Thật đấy. Thấy ngôi sao nhỏ trên áo khoác em không? Bằng chứng rành rành đấy.",
-"status": "DA_DICH",
+"vi": "Cậu biết hồi cấp ba tớ từng là tiền vệ siêu sao không? Thật trăm phần trăm đấy. Thấy ngôi sao nhỏ đính trên áo khoác của tớ không? Bằng chứng sống luôn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -151,8 +151,8 @@
 },
 "ea1f04ccee": {
 "src": "I don't have many responsiblities, so I spend my time thinking. You have to understand your thoughts before you can control them.",
-"vi": "Chú không có nhiều trách nhiệm ràng buộc, nên chú dành thời gian để suy ngẫm. Cháu phải hiểu rõ suy nghĩ của mình trước khi có thể làm chủ chúng.",
-"status": "DA_DICH",
+"vi": "Chú không có nhiều trách nhiệm phải lo, nên chú dành nhiều thời gian để suy nghĩ. Cháu phải thấu hiểu những ý nghĩ của mình trước khi có thể kiểm soát chúng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -201,8 +201,8 @@
 },
 "ea30882524": {
 "src": "⟦1⟧Sebastian⟦/1⟧ works on his bike.",
-"vi": "",
-"status": "",
+"vi": "⟦1⟧Sebastian⟦/1⟧ sửa xe mô tô.",
+"status": "DA_DICH",
 "kind": "body",
 "n": 0,
 "pages": [
@@ -314,8 +314,8 @@
 },
 "ea416e829b": {
 "src": "\"You're crying like a little baby. Stop.\"",
-"vi": "\"Em khóc như trẻ con ấy. Thôi đi.\"",
-"status": "DA_DICH",
+"vi": "\"Em khóc như trẻ con vậy. Thôi đi.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -436,7 +436,7 @@
 },
 "ea5c49412a": {
 "src": "Level 2",
-"vi": "Cấp 2",
+"vi": "Màn 2",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -478,7 +478,7 @@
 },
 "ea66527dca": {
 "src": "Aye... I hope these weird rains don't bother the fish... It could ruin me life!",
-"vi": "Ài... Lão mong những cơn mưa kỳ lạ này không làm phiền lũ cá... Nó có thể hủy hoại cuộc đời lão mất!",
+"vi": "Ài... Lão chỉ mong mấy trận mưa quái đản này đừng làm kinh động lũ cá... Không thì tiêu đời lão mất!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -508,7 +508,7 @@
 },
 "ea6a0d1158": {
 "src": "I don't expect you to understand.",
-"vi": "Ta không mong cháu sẽ hiểu.",
+"vi": "Ta không trông mong cháu hiểu được đâu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -744,7 +744,7 @@
 },
 "ea960a9ba8": {
 "src": "Can you keep a secret, [miss/mister]? I wanna marry Miss Penny when I grow up. Just don't tell her, okay?",
-"vi": "[Cô/Chú] có giữ bí mật được không ạ? Lớn lên cháu muốn cưới cô Penny. Đừng nói với cô ấy nhé, được không ạ?",
+"vi": "[Cô/Chú] hứa đừng kể ai nhé? Lớn lên cháu muốn cưới cô Penny cơ. Đừng mách cô ấy nhé, hứa đấy?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -834,8 +834,8 @@
 },
 "eaa22a3785": {
 "src": "... I'm a little nervous. But happy.",
-"vi": "... Em/Chị hơi hồi hộp một chút. Nhưng hạnh phúc lắm.",
-"status": "DA_DICH",
+"vi": "... Em có hơi căng thẳng. Nhưng vui.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -914,7 +914,7 @@
 },
 "eab259c986": {
 "src": "The dark... the rain... it gets me excited.",
-"vi": "Bóng tối... mưa gió... làm em/chị hứng khởi lạ thường.",
+"vi": "Bóng tối... mưa gió... làm em thấy phấn khích lạ thường.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1126,7 +1126,7 @@
 },
 "ead7886e9e": {
 "src": "Hey. We had one of those [items] you sold at the shop for dinner last night... I guess it was starting to go bad and my Dad couldn't bear to throw it out. It was still pretty good, though.",
-"vi": "Này. Tối qua nhà em ăn một trong mấy món [vật phẩm] anh/chị bán ở cửa hàng đấy... Chắc nó bắt đầu hỏng rồi mà bố em tiếc không nỡ vứt. Nhưng ăn vẫn khá ngon đấy.",
+"vi": "Ừm, tối qua nhà em ăn một trong số những [vật phẩm] mà anh/chị bán ở cửa hàng... Chắc là nó bắt đầu hư mà bố em lại không nỡ vứt đi. Nhưng nó vẫn khá ngon đấy.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1136,7 +1136,7 @@
 },
 "ead7cc5d6e": {
 "src": "Everything went well, and now little [child name] is part of the family. We're very fortunate.",
-"vi": "Mọi chuyện đều suôn sẻ cả, và giờ bé [tên con] đã là một thành viên của gia đình mình rồi. Chúng ta thật may mắn.",
+"vi": "Mọi chuyện đều tốt đẹp, và giờ thì bé [tên con] đã là một phần của gia đình. Chúng ta thật có phúc.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1238,8 +1238,8 @@
 },
 "eae4a0d9c5": {
 "src": "Oh yeah? … Alright, I will.",
-"vi": "Thật à? … Được thôi, tớ sẽ làm thế.",
-"status": "DA_DICH",
+"vi": "Thế à?... Được thôi, anh nhảy cùng em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1418,7 +1418,7 @@
 },
 "eafacf6687": {
 "src": "May Yoba bless you on this lovely day.",
-"vi": "Mong Yoba phù hộ cho anh/em trong một ngày tươi đẹp thế này.",
+"vi": "Cầu Yoba ban phước cho anh/chị trong một ngày tươi đẹp thế này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -71,8 +71,8 @@
 },
 "730ac06fc4": {
 "src": "Um, Hello... ⟦1/⟧Thanks for helping me clear out more monsters.⟦2/⟧⟦3/⟧Maybe next time, I'll take care of them myself... if I have time!⟦4/⟧⟦5/⟧Take this item. I found it in the back room...⟦6/⟧⟦7/⟧ -Clint, the blacksmith",
-"vi": "Ờm, chào cậu... ⟦1/⟧Cảm ơn vì lại giúp tôi dọn thêm lũ quái vật nữa.⟦2/⟧⟦3/⟧Biết đâu lần sau tôi sẽ tự xử lý chúng... nếu có thời gian!⟦4/⟧⟦5/⟧Nhận lấy món đồ này nhé. Tôi tìm thấy nó ở phòng sau...⟦6/⟧⟦7/⟧ -Clint, thợ rèn",
-"status": "DA_DICH",
+"vi": "Ừm, xin chào... ⟦1/⟧Cảm ơn cậu/em đã giúp tôi/anh xử lý đống quái vật đó.⟦2/⟧⟦3/⟧Có lẽ lần tới tôi/anh sẽ tự lo liệu... Nếu tôi/anh có thời gian!⟦4/⟧⟦5/⟧Hãy nhận lấy thứ này. Tôi/Anh tìm thấy nó ở nhà kho...⟦6/⟧⟦7/⟧ -Thợ Rèn Clint",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -151,8 +151,8 @@
 },
 "731bca36ce": {
 "src": "Wow, look at how the sunlight sparkles on the horizon! I bet the sunsets here would make for an amazing photo. I have to remember to bring my camera next time.",
-"vi": "Chà, nhìn ánh nắng lấp lánh trên đường chân trời kìa! Em cá là hoàng hôn ở đây chụp lên sẽ đẹp mê ly luôn. Lần sau em phải nhớ mang máy ảnh mới được.",
-"status": "DA_DICH",
+"vi": "Oa, nhìn nắng lấp lánh ngoài đường chân trời kìa! Em cá hoàng hôn ở đây chụp lên ảnh phải đẹp mê hồn. Lần tới phải nhớ mang máy ảnh theo mới được.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -201,7 +201,7 @@
 },
 "731e4e291b": {
 "src": "Dance? Hoo-boy. Okay... let me chug a few more of these first...",
-"vi": "Nhảy à? Ôi trời ơi. Được thôi... để anh uống hết mấy chai này đã...",
+"vi": "Nhảy à? Khổ rồi đây. Được thôi... để anh tu thêm vài chai này đã...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -291,8 +291,8 @@
 },
 "7330f5d277": {
 "src": "I always forget to put some snacks in my pocket. ⟦1/⟧",
-"vi": "Em/Chị toàn quên bỏ đồ ăn vặt vào túi. ⟦1/⟧",
-"status": "DA_DICH",
+"vi": "Lúc nào em cũng quên nhét ít đồ ăn vặt vào túi. ⟦1/⟧",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -301,7 +301,7 @@
 },
 "733158b97f": {
 "src": "I wonder if I could've done better... I was very good friends with Sebastian before we met. He was probably the one...",
-"vi": "Em/Chị tự hỏi lẽ ra mình có thể chọn người tốt hơn không... Hồi trước khi gặp anh/em, em/chị rất thân với Sebastian. Có lẽ cậu ấy mới là người dành cho em/chị...",
+"vi": "Em tự hỏi lẽ ra mình có thể chọn người tốt hơn không... Trước khi gặp anh/chị, em rất thân với Sebastian. Có lẽ cậu ấy mới là người hợp với em...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -381,8 +381,8 @@
 },
 "73365d5f3b": {
 "src": "Congratulations on your marriage, [Player]. Maru's already informed me that she'll continue to work at the clinic, which is a relief!",
-"vi": "Chúc mừng đám cưới của em nhé, [Player]. Maru đã báo với anh rằng cô ấy sẽ vẫn tiếp tục làm việc ở trạm xá, nghe thế anh cũng nhẹ cả lòng!",
-"status": "DA_DICH",
+"vi": "Chúc mừng em nhé, [Tên người chơi]. Maru nói với anh là cô ấy vẫn tiếp tục làm ở phòng khám, anh thở phào nhẹ nhõm!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -444,8 +444,8 @@
 },
 "733fc1f7fe": {
 "src": "*Squish* *squish* … Ewww! Can I have it? Can I have it? Yaaay!",
-"vi": "*Bẹp* *bẹp* … Ghê quá! Cháu lấy được không ạ? Cháu lấy được không ạ? Hoan hô!",
-"status": "DA_DICH",
+"vi": "*Nhầy nhụa*... Eo ôi! Cho cháu nhé? Cho cháu thật nha? Hoan hô!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -486,8 +486,8 @@
 },
 "7346df4c86": {
 "src": "Dear <player>,⟦1/⟧ Your angling skills surpass even my ol' Pappy's... I'm impressed. ⟦2/⟧ This stardrop's been passed down from Willy Sr. to Willy Jr. for... oh, heck. Prob'ly a thousand years.⟦3/⟧Seein' as I don't have any kids... I want you to have it.⟦4/⟧⟦5/⟧ -Willy ⟦6/⟧",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧ Kỹ năng câu cá của cháu còn vượt qua cả bố già nhà chú ngày xưa nữa... chú ấn tượng lắm đấy. ⟦2/⟧ Quả Stardrop này đã được truyền từ đời Willy cha sang Willy con suốt... ôi chao, chắc cũng cả nghìn năm rồi.⟦3/⟧Vì chú chẳng có con cái gì... chú muốn trao lại nó cho cháu.⟦4/⟧⟦5/⟧ -Willy ⟦6/⟧",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧ Tài câu cá của cháu còn giỏi hơn cả ông già của lão hồi xưa... lão phục thật đấy. ⟦2/⟧ Cái Sao Sa này được truyền từ đời Willy cha sang Willy con qua... ôi trời, chắc cỡ cả ngàn năm rồi.⟦3/⟧Vì lão chẳng có đứa con nào... nên lão muốn cháu giữ lấy nó.⟦4/⟧⟦5/⟧ -Willy ⟦6/⟧",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -577,8 +577,8 @@
 },
 "735caea56d": {
 "src": "Dear <player>,⟦1/⟧You've been such a help around town since you moved here... everyone keeps telling me all the wonderful things you've done for them! Please accept this thank-you prize. ⟦2/⟧ -Mayor",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Cháu đã giúp ích rất nhiều cho thị trấn kể từ khi chuyển đến đây... mọi người cứ kể mãi với ta về những việc tuyệt vời cháu làm cho họ! Hãy nhận phần thưởng tri ân này nhé. ⟦2/⟧ -Thị trưởng",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Cháu đã giúp đỡ mọi người trong thị trấn rất nhiều kể từ khi chuyển đến đây... ai cũng kể cho chú nghe những điều tuyệt vời cháu đã làm cho họ! Xin hãy nhận món quà cảm ơn này. ⟦2/⟧ -Ngài Thị trưởng",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -647,7 +647,7 @@
 },
 "73652707d6": {
 "src": "We've got a wonderful farm and a full family. Our new life has really turned out well, hasn't it?",
-"vi": "Chúng ta có một nông trại tuyệt vời và một gia đình đủ đầy. Cuộc sống mới của mình thật sự viên mãn, phải không anh/em?",
+"vi": "Mình có một nông trại tuyệt đẹp và một gia đình đủ đầy. Cuộc sống mới viên mãn quá rồi, phải không anh/chị?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -657,8 +657,8 @@
 },
 "7367165e91": {
 "src": "I'm impressed. Your arms must be stronger than they look! *pinch*...not bad!",
-"vi": "Ấn tượng thật đấy. Cánh tay anh/chị chắc khỏe hơn vẻ bề ngoài nhiều nhỉ! *véo nhẹ*... khá lắm!",
-"status": "DA_DICH",
+"vi": "Nể đấy. Tay cậu chắc khỏe hơn vẻ ngoài nhiều! *bóp thử*... không tệ chút nào!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -667,7 +667,7 @@
 },
 "736842b26d": {
 "src": "Gus made me a dark purple refresher, to match my hair. It tastes great!",
-"vi": "Chú Gus có làm cho em một món giải khát màu tím đậm trùng màu với tóc em này. Vị ngon quá!",
+"vi": "Chú Gus pha riêng cho em ly nước màu tím đậm tiệp màu tóc luôn. Ngon hết sảy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -717,7 +717,7 @@
 },
 "737193691f": {
 "src": "This is a special moment... I've always known I would be standing here with you, someday. I've always felt it in my heart. Now, it's all come true. The world is a mysterious and special place...",
-"vi": "Đây quả là một khoảnh khắc đặc biệt... Em/Chị luôn biết một ngày nào đó mình sẽ đứng ở đây bên anh/em. Em/Chị luôn cảm nhận được điều ấy trong trái tim mình. Giờ thì tất cả đã thành hiện thực. Thế giới này thật kỳ diệu và đặc biệt biết bao...",
+"vi": "Đây là một khoảnh khắc đặc biệt... Em vẫn luôn biết rằng một ngày nào đó, em sẽ đứng ở đây cùng anh/chị. Em vẫn luôn cảm nhận được điều đó trong tim mình. Và giờ, tất cả đã trở thành sự thật. Thế giới này thật bí ẩn và đặc biệt...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -829,7 +829,7 @@
 },
 "73874d473e": {
 "src": "Sometimes those spring petals that float around make my nose drip.",
-"vi": "Đôi khi những cánh hoa mùa xuân lơ lửng quanh đây khiến tớ chảy nước mũi.",
+"vi": "Mấy cánh hoa bay lơ lửng mùa xuân hay làm mũi tớ sụt sịt lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1011,7 +1011,7 @@
 },
 "73ad18c669": {
 "src": "I still want to go pro, but it's not the most important thing in the world.",
-"vi": "Em vẫn muốn thi đấu chuyên nghiệp, nhưng đó không còn là thứ quan trọng nhất thế gian nữa rồi.",
+"vi": "Tớ vẫn muốn lên chuyên nghiệp, chỉ là không còn coi nó là tất cả nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1083,7 +1083,7 @@
 },
 "73b435d738": {
 "src": "By the stem o' me pipe...  a cup o' Stardrop Tea! And here I thought it was only the stuff of mermaid legend. Thank you kindly.",
-"vi": "Bởi cái tẩu của lão... một tách Trà Stardrop! Lão cứ tưởng nó chỉ là thứ trong truyền thuyết tiên cá thôi chứ. Cảm ơn cậu nhiều nhé.",
+"vi": "Thề có cái tẩu của lão... một tách Trà Stardrop sao! Lão cứ tưởng thứ này chỉ có trong truyền thuyết tiên cá thôi chứ. Cảm ơn cậu nhiều lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1217,8 +1217,8 @@
 },
 "73cb103ecc": {
 "src": "My dear <player>,⟦1/⟧⟦2/⟧I won't bore you with any more details about my readings. They are mostly the same.⟦3/⟧⟦4/⟧I'm sure your time has been much more exciting! I can't wait to return and see what progress has been made.⟦5/⟧⟦6/⟧On these long travels between towns, I amuse myself by closing my eyes and envisioning the farm... I see kegs pulsing with sweet wine, a furnace ablaze with precious ore, and our little kitchen with the smell of cinnamon and nutmeg. There's a lot to enjoy!⟦7/⟧⟦8/⟧Just don't stay out too late in the mines, my love. It's dangerous in there! If you must go... bring plenty of food.⟦9/⟧⟦10/⟧-Love, Elliott",
-"vi": "<Người chơi> yêu dấu của anh,⟦1/⟧⟦2/⟧Anh sẽ không làm em chán ngán với thêm chi tiết về mấy buổi đọc sách nữa. Chúng hầu như giống nhau cả thôi.⟦3/⟧⟦4/⟧Anh chắc chắn quãng thời gian của em thú vị hơn nhiều! Anh nóng lòng muốn trở về xem mọi thứ đã tiến triển thế nào.⟦5/⟧⟦6/⟧Trên những chặng đường dài giữa các thị trấn, anh tự giải khuây bằng cách nhắm mắt lại và hình dung về nông trại... Anh thấy những thùng ủ căng đầy rượu ngọt, lò nung rực lửa với quặng quý, và căn bếp nhỏ của chúng ta thơm lừng mùi quế cùng nhục đậu khấu. Thật nhiều điều đáng tận hưởng!⟦7/⟧⟦8/⟧Chỉ đừng ở trong hầm mỏ quá khuya nhé, tình yêu của anh. Trong đó nguy hiểm lắm! Nếu buộc phải đi... nhớ mang theo thật nhiều đồ ăn.⟦9/⟧⟦10/⟧-Yêu em, Elliott",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] yêu dấu của anh,⟦1/⟧⟦2/⟧Anh sẽ không nói về những buổi diễn thuyết của anh nữa. Bởi chúng hầu hết đều giống hệt nhau.⟦3/⟧⟦4/⟧Anh chắc rằng quãng thời gian qua của em thú vị hơn anh rất nhiều! Anh rất nóng lòng trở về để gặp em.⟦5/⟧⟦6/⟧Trong những chuyến đi dài giữa các thị trấn, anh tự giải trí bằng cách nhắm mắt lại và tưởng tượng ra nông trại... Anh thấy những thùng rượu ngọt sôi sùng sục, một lò xử lý quặng hiếm, và căn bếp nhỏ của chúng ta thi thoảng phảng phất mùi của quế. Có rất nhiều niềm vui!⟦7/⟧⟦8/⟧Nhưng hãy nhớ đừng ở trong những khu mỏ qua lâu nhé. Bên trong nguy hiểm lắm! Nếu em nhất định phải đi... Thì hãy nhớ mang nhiều thức ăn vào.⟦9/⟧⟦10/⟧-Yêu Em, Elliott",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1297,7 +1297,7 @@
 },
 "73d8b3a5a8": {
 "src": "Hehe... Keep giving me these every day, and I'll be able to retire at thirty!",
-"vi": "Hề hề... Cứ cho em cái này mỗi ngày là ba mươi tuổi em nghỉ hưu được luôn!",
+"vi": "Hề hề... Cứ tặng tớ cái này mỗi ngày là ba mươi tuổi tớ nghỉ hưu ngon ơ!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1461,8 +1461,8 @@
 },
 "73f1555260": {
 "src": "Animals are so innocent, so sweet. And If I don't look after them, who will? I just hope my chickens aren't too upset when I take their eggs.",
-"vi": "Động vật thật ngây thơ và đáng yêu. Nếu bác không chăm sóc chúng thì ai lo đây? Bác chỉ mong mấy cô gà không quá buồn mỗi khi bác nhặt trứng của chúng.",
-"status": "DA_DICH",
+"vi": "Động vật thật trong sáng, thật đáng yêu. Và nếu bác không chăm sóc cho chúng, thì ai sẽ làm đây? Bác chỉ hy vọng bọn gà không quá buồn khi bác lấy trứng của chúng đi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
 "pages": [

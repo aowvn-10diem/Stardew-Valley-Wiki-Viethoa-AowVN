@@ -153,8 +153,8 @@
 },
 "3c18942b7f": {
 "src": "<Player>,⟦1/⟧Someone dropped you off at the clinic last night. You'd passed out from exhaustion!⟦2/⟧You've got to take better care of yourself and go to bed at a reasonable hour.⟦3/⟧Since you have no money, I provided your medical care free of charge.⟦4/⟧⟦5/⟧-Dr. Harvey",
-"vi": "<Người chơi>,⟦1/⟧Đêm qua có người đã đưa em đến trạm xá. Em đã ngất xỉu vì kiệt sức đấy!⟦2/⟧Em cần chăm sóc bản thân tốt hơn và đi ngủ đúng giờ nhé.⟦3/⟧Vì em không có tiền nên anh đã chăm sóc y tế miễn phí cho em.⟦4/⟧⟦5/⟧-Bác sĩ Harvey",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Có ai đó đã đưa em đến phòng khám tối qua. Em đã ngất xỉu vì kiệt sức!⟦2/⟧Em cần chăm sóc bản thân tốt hơn và đi ngủ đúng giờ giấc.⟦3/⟧Vì em không có tiền, anh đã khám chữa miễn phí cho em.⟦4/⟧⟦5/⟧-Bác sĩ Harvey",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -243,8 +243,8 @@
 },
 "3c22e1a521": {
 "src": "I'm so glad to have a day off from work.",
-"vi": "Chú mừng quá vì có được một ngày nghỉ làm.",
-"status": "DA_DICH",
+"vi": "Có được một ngày nghỉ việc sướng thật đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -273,8 +273,8 @@
 },
 "3c27b22bde": {
 "src": "I may fight with my parents a lot, but I know they're just looking out for me. They're doing what they think is best. I dunno why I'm saying this to you. Don't tell anyone.",
-"vi": "Em hay cãi nhau với bố mẹ thật, nhưng em biết họ chỉ lo cho em thôi. Họ đang làm điều họ nghĩ là tốt nhất. Chẳng hiểu sao em lại kể chuyện này với anh/chị nữa. Đừng nói với ai nhé.",
-"status": "DA_DICH",
+"vi": "Em hay cãi nhau với bố mẹ thật, nhưng em biết hai người chỉ lo cho em thôi. Bố mẹ chỉ làm điều họ nghĩ là tốt nhất. Chẳng hiểu sao em lại kể chuyện này với anh/chị nữa. Đừng nói với ai nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -547,8 +547,8 @@
 },
 "3c68cd2bd3": {
 "src": "I guess living in the country isn't so bad. If I lived in the city I might start to miss all the trees. [Player], I think I've been hanging out with you too much.",
-"vi": "Xem ra sống ở vùng quê cũng không tệ lắm. Nếu sống ở thành phố có khi em lại thấy nhớ hết thảy cây cối ở đây mất. [Player], chắc tại em đi chơi với anh/chị nhiều quá rồi đấy.",
-"status": "DA_DICH",
+"vi": "Có lẽ sống ở nông thôn cũng không tệ lắm. Nếu sống ở thành phố em sẽ bắt đầu nhớ mấy cái cây này mất. [Tên người chơi], em nghĩ em đi chơi với anh/chị nhiều quá rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -979,8 +979,8 @@
 },
 "3cbac062dc": {
 "src": "The Stardew Valley Fair is a little crowded for my tastes... but I'll just hang out with Sam. It'll be good to catch up with him. You should play some carnival games, though! Don't worry about me.",
-"vi": "Hội chợ Thung lũng Stardew hơi đông so với gu của em/anh... nhưng em/anh cứ đi chơi với Sam thôi. Gặp lại trò chuyện với cậu ấy cũng vui. Còn anh/em nhớ chơi mấy trò hội chợ nhé! Đừng lo cho em/anh.",
-"status": "DA_DICH",
+"vi": "Hội Chợ Thung Lũng Stardew hơi đông đúc quá gu của em/anh... thôi kệ, em/anh ra ngồi tán gẫu với Sam vậy. Cũng lâu rồi chưa hàn huyên với nó. Còn anh/em cứ đi chơi mấy gian trò chơi đi nhé! Đừng bận tâm em/anh.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1226,8 +1226,8 @@
 },
 "3cf62a3d72": {
 "src": "What? I didn't hear you... I'm busy thinking about something. What do you want?",
-"vi": "Gì cơ? Tớ không nghe thấy... Tớ đang mải nghĩ chút chuyện. Cậu cần gì?",
-"status": "DA_DICH",
+"vi": "Gì? Tớ không nghe thấy cậu... Tớ đang bận suy nghĩ chuyện khác. Cậu muốn gì?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

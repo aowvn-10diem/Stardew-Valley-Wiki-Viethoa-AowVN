@@ -1,8 +1,8 @@
 {
 "b40074f611": {
 "src": "We go to heaven.",
-"vi": "Chúng ta sẽ lên thiên đường.",
-"status": "DA_DICH",
+"vi": "Lên Thiên Đàng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -11,7 +11,7 @@
 },
 "b4012ea379": {
 "src": "Thank you for calling Pierre's General Store. We're closed at the moment, but our hours are 9AM to 5PM. See you then! *beep*",
-"vi": "Xin cảm ơn vì đã gọi cho Cửa hàng Bách hóa Pierre. Hiện tại chúng tôi đã đóng cửa, chúng tôi mở cửa từ 9 giờ sáng đến 5 giờ chiều. Hẹn gặp lại quý khách sau. *bíp*",
+"vi": "Cảm ơn quý khách đã gọi tới Cửa Hàng Bách Hóa Pierre. Hiện cửa hàng đã đóng cửa, giờ phục vụ từ 9 giờ sáng đến 5 giờ chiều. Hẹn gặp lại! *bíp*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -518,7 +518,7 @@
 },
 "b46d07e1dc": {
 "src": "Hmm... What sort of gadget should I tinker with this summer?",
-"vi": "Hmm... Hè này mò mẫm chế món gì bây giờ nhỉ?",
+"vi": "Hừm... Hè này mày mò chế tạo món gì bây giờ nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -598,7 +598,7 @@
 },
 "b4836b6aa7": {
 "src": "I've been working hard all week. I deserve a little relaxation on a Friday night.",
-"vi": "Chú làm việc vất vả cả tuần rồi. Chú xứng đáng được thư thả một chút vào tối thứ Sáu.",
+"vi": "Chú làm việc vất vả cả tuần rồi. Tối thứ Sáu cũng phải tự thưởng cho mình phút thư giãn chứ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -618,8 +618,8 @@
 },
 "b486d31acd": {
 "src": "\"I'm not exactly sure.\"",
-"vi": "\"Anh/chị cũng không chắc lắm.\"",
-"status": "DA_DICH",
+"vi": "Anh/Chị không chắc lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -638,7 +638,7 @@
 },
 "b489b07be9": {
 "src": "It's so smooth! When I hold it... I can feel the energy of all the mermaids in the sea. Thank you!",
-"vi": "Mịn ghê! Khi chị cầm nó... chị cảm nhận được năng lượng của tất cả nàng tiên cá dưới biển. Cảm ơn em!",
+"vi": "Mịn quá đi! Cầm trên tay mà em cảm nhận được nguồn năng lượng của bao nàng tiên cá ngoài khơi. Cảm ơn anh/chị!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -860,8 +860,8 @@
 },
 "b4a187505d": {
 "src": "The flowers here are nice, but they aren't as colorful as back home! I wonder if I'll ever have to get up there and dance...",
-"vi": "Hoa ở đây đẹp thật đấy, nhưng không rực rỡ sắc màu bằng ở quê nhà của em đâu! Không biết có khi nào em phải lên đó nhảy múa không nhỉ...",
-"status": "DA_DICH",
+"vi": "Những bông hoa ở đây rất đẹp, nhưng chúng không đẹp bằng ở quê được! Không biết em có phải lên đó nhảy không nữa...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1010,7 +1010,7 @@
 },
 "b4c01a0558": {
 "src": "⟦1⟧See also: ⟦2⟧SquidFest⟦/2⟧.⟦/1⟧",
-"vi": "⟦1⟧Xem thêm: ⟦2⟧SquidFest⟦/2⟧.⟦/1⟧",
+"vi": "⟦1⟧Xem thêm: ⟦2⟧Lễ hội Mực⟦/2⟧.⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1020,8 +1020,8 @@
 },
 "b4c187fde7": {
 "src": "Hey. ⟦1/⟧I found this in a drawer somewhere. Thought you could use it. ⟦2/⟧ -Pam",
-"vi": "Này. ⟦1/⟧Cô lục ngăn kéo ở đâu đó thấy cái này. Nghĩ chắc nhóc dùng được. ⟦2/⟧ -Pam",
-"status": "DA_DICH",
+"vi": "Nhóc à, ⟦1/⟧Cô tìm thấy cái này trong ngăn kéo nào đó. Nghĩ là cháu dùng được. ⟦2/⟧ -Pam",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1082,8 +1082,8 @@
 },
 "b4c78d98e8": {
 "src": "Hey, I guess we're kind of like sisters now!",
-"vi": "Này, vậy là giờ mình cũng như chị em một nhà rồi đấy!",
-"status": "DA_DICH",
+"vi": "Haha, giờ hai đứa mình coi như chị em một nhà rồi nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1153,8 +1153,8 @@
 },
 "b4d6e957a5": {
 "src": "Hi there, honey. Yep, it's just me, alone in this big old shop. Hmmm... Well, except for that creepy guy in the back. But he never moves a muscle, so I often forget about him.",
-"vi": "Chào em, cưng ơi. Đúng vậy, chỉ có mỗi mình chị lẻ loi trong cái cửa hàng rộng thênh thang này thôi. Hừm... À, trừ cái gã kỳ quặc đứng đằng sau ra. Nhưng hắn chẳng bao giờ nhúc nhích lấy một cái nên chị toàn quên béng mất sự tồn tại của hắn.",
-"status": "DA_DICH",
+"vi": "Chào cưng. Ừ, chỉ có mình chị lủi thủi trong cái tiệm rộng thênh thang này thôi. Hừm... À, trừ gã kỳ quái đứng phía sau. Cơ mà gã cứ đứng trơ như tượng, nên chị toàn quên khuấy mất.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1407,8 +1407,8 @@
 },
 "b4fecf2407": {
 "src": "Well, winter is here! That means the townspeople will be spending most of their days indoors. At least you'll know where to find them!",
-"vi": "Chà, mùa đông tới rồi! Nghĩa là người dân trong thị trấn sẽ ở trong nhà gần như suốt cả ngày. Ít nhất thì cháu sẽ biết phải tìm họ ở đâu!",
-"status": "DA_DICH",
+"vi": "Mùa đông tới rồi! Từ giờ bà con trong thị trấn chủ yếu sẽ ở lì trong nhà thôi. Ít ra cháu cũng dễ biết đường mà tìm họ!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

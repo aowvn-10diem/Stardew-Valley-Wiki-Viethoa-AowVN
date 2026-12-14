@@ -1,8 +1,8 @@
 {
 "2b007410e6": {
 "src": "There's a town full of people.",
-"vi": "Có một thị trấn đông đúc người sinh sống.",
-"status": "DA_DICH",
+"vi": "Có một thị trấn đầy người",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -21,8 +21,8 @@
 },
 "2b082211b8": {
 "src": "I can't believe someone bought me a house! I wonder if it's some kind of scam? Sorry, I'm not used to people being so nice...",
-"vi": "Cô không thể tin nổi có người lại mua nhà cho cô! Không biết có phải trò lừa đảo gì không nữa? Xin lỗi, cô không quen được người khác đối xử tốt đến thế...",
-"status": "DA_DICH",
+"vi": "Không thể tin nổi có ai đó mua tặng cô cả căn nhà! Liệu có phải bẫy lừa đảo gì không đấy? Xin lỗi, cô chẳng quen được người đời đối xử tốt đến thế...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -207,7 +207,7 @@
 },
 "2b203276aa": {
 "src": "Hey, I grabbed some random stuff out of my closet. Want any of it?",
-"vi": "Chào anh/chị, em lấy ít đồ linh tinh từ tủ quần áo ra này. Anh/Chị có muốn lấy cái nào không?",
+"vi": "Chào anh/chị, em lôi ít đồ linh tinh trong tủ ra này. Xem có ưng món nào không nhé?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -299,8 +299,8 @@
 },
 "2b2b3ebab1": {
 "src": "The saloon isn't doing well, financially",
-"vi": "Quán rượu đang gặp khó khăn về tài chính đấy",
-"status": "DA_DICH",
+"vi": "Quán rượu đang gặp khó khăn về tài chính",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -309,8 +309,8 @@
 },
 "2b2e936a4b": {
 "src": "Hmm... seems like a good night to microwave a few pizza rolls. Some people like to cook them in the oven, but it just takes too long for me. Plus I like that squishy texture.",
-"vi": "Hừm... đêm nay có vẻ hợp để quay vài cuộn pizza bằng lò vi sóng đấy. Vài người thích nướng trong lò, nhưng với em/anh thế thì lâu quá. Với lại em/anh thích cái kiểu mềm nhũn của nó hơn.",
-"status": "DA_DICH",
+"vi": "Hừm... tối nay hợp để hâm mấy cái bánh pizza cuộn trong lò vi sóng. Có người thích nướng bằng lò, nhưng lâu quá. Với lại em/anh khoái cái độ mềm xệ đó.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -592,7 +592,7 @@
 },
 "2b619554f3": {
 "src": "4 Prismatic Shards are requested in ⟦1⟧Mr. Qi⟦/1⟧'s ⟦2⟧Four Precious Stones⟦/2⟧ quest.",
-"vi": "Nhiệm vụ ⟦2⟧Bốn Viên Đá Quý⟦/2⟧ của ⟦1⟧Mr. Qi⟦/1⟧ yêu cầu 4 Mảnh Tán Sắc.",
+"vi": "Nhiệm vụ ⟦2⟧Bốn Viên Đá Quý⟦/2⟧ của ⟦1⟧Kỳ Tiên Sinh⟦/1⟧ yêu cầu 4 Mảnh Tán Sắc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -906,7 +906,7 @@
 },
 "2b90ee6d6a": {
 "src": "Hi... Oh, did you want something?",
-"vi": "Chào... Ơ, anh/chị cần gì ạ?",
+"vi": "Chào bạn... À, bạn cần gì sao?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1027,8 +1027,8 @@
 },
 "2ba7b103ac": {
 "src": "Oh... you want to dance with *me* do you?",
-"vi": "Ồ... anh/chị muốn nhảy với *em* sao?",
-"status": "DA_DICH",
+"vi": "Ồ... anh muốn mời *em* khiêu vũ cơ à?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1091,8 +1091,8 @@
 },
 "2bb10e58c3": {
 "src": "Picked up this recipe overseas. Enjoy.⟦1/⟧Want to say thanks for making me feel welcome. ⟦2/⟧⟦3/⟧ -Kent",
-"vi": "Chú học được công thức này hồi ở nước ngoài. Thưởng thức nhé.⟦1/⟧Chú muốn cảm ơn cháu vì đã khiến chú cảm thấy được chào đón. ⟦2/⟧⟦3/⟧ -Kent",
-"status": "DA_DICH",
+"vi": "Chú học được công thức này khi ở nước ngoài. Chúc ngon miệng.⟦1/⟧Chú muốn cảm ơn cháu vì đã khiến chú cảm thấy được chào đón. ⟦2/⟧⟦3/⟧ -Kent",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1142,8 +1142,8 @@
 },
 "2bc64510d6": {
 "src": "The specimen you delivered offered great insight into the machinations of the fell beings we call 'monsters'.⟦1/⟧⟦2/⟧I've formulated a pungent tincture that these beings find intoxicating. Use it with caution...⟦3/⟧⟦4/⟧ -M. Rasmodius, Wizard",
-"vi": "Mẫu vật cháu mang đến đã mang lại hiểu biết sâu sắc về bản chất của những sinh vật hung dữ mà chúng ta gọi là 'quái vật'.⟦1/⟧⟦2/⟧Ta đã điều chế một loại dung dịch có mùi nồng khiến chúng mê mẩn. Hãy sử dụng thật cẩn trọng...⟦3/⟧⟦4/⟧ -M. Rasmodius, Pháp sư",
-"status": "DA_DICH",
+"vi": "Mẫu vật mà cháu cung cấp đã cho chúng ta cái nhìn sâu sắc hơn về những sinh vật sa ngã mà mọi người gọi là 'quái vật'.⟦1/⟧⟦2/⟧Ta đã pha chế một loại thuốc đưa những sinh vật đó vào cơn mê. Cẩn thận khi sử dụng nhé...⟦3/⟧⟦4/⟧ -M. Rasmodius, Wizard",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1202,8 +1202,8 @@
 },
 "2bcb0c2eb5": {
 "src": "You know, I actually wouldn't mind being a farmer... it seems a lot like playing sports, in a way. I like being outdoors and doing things with my hands.",
-"vi": "Anh/chị biết không, thật ra em cũng chẳng ngại làm nông dân đâu... theo một cách nào đó thì nó cũng giống chơi thể thao lắm. Em thích được ở ngoài trời và tự tay làm mọi thứ.",
-"status": "DA_DICH",
+"vi": "Cậu biết không, thật ra tớ cũng chẳng ngại làm nông đâu... nghĩ kỹ thì nó cũng hao hao chơi thể thao phết. Tớ thích ở ngoài trời rồi tự tay làm đủ thứ việc.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1424,7 +1424,7 @@
 },
 "2bf40c19ea": {
 "src": "I'm going to socialize in town for a bit today.",
-"vi": "Hôm nay em/chị vào thị trấn giao lưu một chút.",
+"vi": "Hôm nay em vào thị trấn tụ tập với mọi người tí nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

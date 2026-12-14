@@ -51,7 +51,7 @@
 },
 "7906b6ab50": {
 "src": "The path in the back leads to the ⟦1⟧Casino⟦/1⟧, run by ⟦2⟧Mr. Qi⟦/2⟧, which is accessible after completion of ⟦3⟧\"The Mysterious Qi\" quest⟦/3⟧.",
-"vi": "Lối đi phía sau dẫn tới ⟦1⟧Sòng Bạc⟦/1⟧ do ⟦2⟧Mr. Qi⟦/2⟧ điều hành, có thể vào sau khi hoàn thành ⟦3⟧nhiệm vụ \"Kỳ Bí\"⟦/3⟧.",
+"vi": "Lối đi phía sau dẫn tới ⟦1⟧Sòng Bạc⟦/1⟧ do ⟦2⟧Kỳ Tiên Sinh⟦/2⟧ điều hành, có thể vào sau khi hoàn thành ⟦3⟧nhiệm vụ \"Kỳ Bí\"⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -312,8 +312,8 @@
 },
 "793169bcce": {
 "src": "\"You needed a serious wake-up call.\"",
-"vi": "\"Anh cần một cú thức tỉnh nghiêm túc đấy.\"",
-"status": "DA_DICH",
+"vi": "Bạn cần một cú sốc tỉnh ngộ thật sự.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -322,7 +322,7 @@
 },
 "7932d27924": {
 "src": "Now I'm excited... This is going to be a lot of fun!",
-"vi": "Giờ thì chị háo hức rồi đấy... Chắc chắn sẽ vui lắm!",
+"vi": "Giờ em thấy háo hức rồi đấy... Chắc chắn sẽ vui lắm!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -413,8 +413,8 @@
 },
 "79412690ca": {
 "src": "Snoop around in your room",
-"vi": "Lén lục lọi phòng em",
-"status": "DA_DICH",
+"vi": "Lén vào phòng em lục lọi",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -604,7 +604,7 @@
 },
 "7965ed4ed4": {
 "src": "We've been friends for a long time. You'd better be good to him, or you'll see my bad side!",
-"vi": "Chúng em làm bạn lâu rồi. Anh/Chị liệu mà đối xử tốt với cậu ấy, không thì anh/chị sẽ thấy mặt xấu của em đấy!",
+"vi": "Bọn em chơi thân với nhau lâu rồi. Anh/Chị liệu mà đối xử tử tế, không thì biết tay em đấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -674,8 +674,8 @@
 },
 "7975f9ee95": {
 "src": "Hello, dear...⟦1/⟧⟦2/⟧I know you're just getting started as a gardener, so I wanted to give you a little tip.⟦3/⟧⟦4/⟧Most crops only grow in one season. When summer arrives, your spring crops will all die out. So plan ahead!⟦5/⟧⟦6/⟧-Granny Evelyn",
-"vi": "Chào cháu yêu...⟦1/⟧⟦2/⟧Bà biết cháu mới bắt đầu làm vườn, nên bà muốn chia sẻ một mẹo nhỏ.⟦3/⟧⟦4/⟧Hầu hết cây trồng chỉ sống trong một mùa. Khi mùa hè đến, toàn bộ cây trồng mùa xuân của cháu sẽ héo chết hết. Vì vậy hãy lên kế hoạch trước nhé!⟦5/⟧⟦6/⟧-Bà Evelyn",
-"status": "DA_DICH",
+"vi": "Chào cháu yêu...⟦1/⟧⟦2/⟧Bà biết cháu mới bắt đầu làm vườn, nên bà muốn cho cháu một mẹo nhỏ.⟦3/⟧⟦4/⟧Hầu hết cây trồng chỉ phát triển trong một mùa thôi. Khi mùa hè đến, cây trồng mùa xuân của cháu sẽ chết hết đấy. Vậy nên hãy lên kế hoạch trước nhé!⟦5/⟧⟦6/⟧-Bà Evelyn",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -888,8 +888,8 @@
 },
 "7999c55900": {
 "src": "Miss Penny makes me read a new book every week. At least she lets me pick them, sometimes!",
-"vi": "Cô Penny bắt cháu mỗi tuần phải đọc một cuốn sách mới. Ít ra thỉnh thoảng cô cũng cho cháu tự chọn sách!",
-"status": "DA_DICH",
+"vi": "Cô giáo bắt cháu đọc một quyển sách mới mỗi tuần. Ít ra đôi khi Cô cũng để cháu tự chọn!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1418,7 +1418,7 @@
 },
 "79f1725f16": {
 "src": "⟦1⟧Hay⟦/1⟧",
-"vi": "⟦1⟧Cỏ khô⟦/1⟧",
+"vi": "⟦1⟧Cỏ Khô⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,

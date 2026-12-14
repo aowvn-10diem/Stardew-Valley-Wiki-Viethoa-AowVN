@@ -11,7 +11,7 @@
 },
 "c1090ace7e": {
 "src": "Oh, a little dolly! She's kind of dirty, but I'll give her a bath. Thanks!",
-"vi": "Ôi, một cô búp bê nhỏ! Cô ấy hơi bẩn một chút nhưng cháu sẽ tắm cho cô ấy. Cảm ơn chú cô ạ!",
+"vi": "Ôi, một em búp bê nhỏ! Trông hơi bẩn nhưng cháu sẽ tắm sạch cho em ấy. Cảm ơn chú/cô ạ!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -261,8 +261,8 @@
 },
 "c12fe69f7e": {
 "src": "I saw the weather report last night. It really gave me a scare! Are there monsters out there? What's happening?",
-"vi": "Đêm qua chú xem dự báo thời tiết mà phát hoảng luôn! Ngoài kia có quái vật thật không? Chuyện gì đang xảy ra thế này?",
-"status": "DA_DICH",
+"vi": "Tối qua chú xem dự báo thời tiết. Nó làm chú sợ muốn chết! Có quái vật bên ngoài không? Chuyện gì đang xảy ra vậy?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -281,7 +281,7 @@
 },
 "c1340c408b": {
 "src": "I made these two drawings. What do you think?",
-"vi": "Em vẽ hai bức này. Anh/Chị thấy sao?",
+"vi": "Em mới vẽ hai bức này. Anh/Chị thấy sao?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -371,7 +371,7 @@
 },
 "c13d7abc62": {
 "src": "It's awful cold, isn't it? What a rotten day.",
-"vi": "Lạnh quá nhỉ? Một ngày khó chịu.",
+"vi": "Lạnh thấu xương nhỉ? Đúng là một ngày chán ốm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -501,7 +501,7 @@
 },
 "c14db48e05": {
 "src": "I know you're tough, but I still worry about you, sometimes. Don't ever go monster hunting without a life elixir and some sturdy boots, okay?",
-"vi": "Em/Anh biết anh/em mạnh mẽ, nhưng đôi khi em/anh vẫn lo. Đừng bao giờ đi săn quái mà không mang Thần Dược Sự Sống và đôi ủng chắc chắn nhé, được chứ?",
+"vi": "Em/Anh biết anh/em cứng cỏi, nhưng thỉnh thoảng em/anh vẫn lo. Đừng bao giờ đi săn quái mà quên mang Thuốc Trường Sinh với đôi ủng chắc chắn đấy, nhớ chưa?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -603,8 +603,8 @@
 },
 "c161e7895e": {
 "src": "[Player], I know you have faith in my abilities as a writer. That means a lot to me.",
-"vi": "[Người chơi], anh biết em tin tưởng vào năng lực viết lách của anh. Điều đó có ý nghĩa vô cùng lớn với anh.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], anh biết em có niềm tin vào khả năng viết lách của anh. Điều đó rất có ý nghĩa với anh.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -785,8 +785,8 @@
 },
 "c184dc5947": {
 "src": "<Player>,⟦1/⟧I found this recipe in a magazine and I thought it sounded interesting. Feel free to give me a taste if you make it. hehe. ⟦2/⟧ -Shane",
-"vi": "<Người chơi>,⟦1/⟧tôi thấy công thức này trên tạp chí và nghe có vẻ hay ho. Nếu cậu có nấu thì cứ thoải mái cho tôi nếm thử nhé. hì hì. ⟦2/⟧ -Shane",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧tớ tìm thấy công thức này trong một tạp chí và thấy nó có vẻ hay hay. Nếu cậu làm thì nhớ cho tớ nếm thử nhé. hehe. ⟦2/⟧ -Shane",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -857,8 +857,8 @@
 },
 "c18e9939ef": {
 "src": "I'm going to do a ton of sit-ups tonight. You have to work really hard if you want to achieve your maximum potential.",
-"vi": "Tối nay em sẽ gập bụng thật nhiều. Phải tập luyện cực kỳ chăm chỉ mới phát huy hết tiềm năng tối đa của bản thân được.",
-"status": "DA_DICH",
+"vi": "Tối nay tớ sẽ gập bụng cho đã đời luôn. Phải tập thật chăm mới chạm tới đỉnh cao phong độ được.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -977,8 +977,8 @@
 },
 "c1a9ddecf3": {
 "src": "<Player>,⟦1/⟧I thought it would be fun to write you a note.⟦2/⟧ I had so much fun with the cows yesterday... I'm starting to understand why you chose the farmer's life! Hope to see you soon.⟦3/⟧ -Haley",
-"vi": "<Người chơi>,⟦1/⟧Em nghĩ viết cho anh/chị một lá thư sẽ vui lắm.⟦2/⟧ Hôm qua chơi với lũ bò vui ghê... em bắt đầu hiểu vì sao anh/chị lại chọn cuộc sống làm nông rồi! Mong sớm gặp lại anh/chị.⟦3/⟧ -Haley",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Tớ nghĩ viết thư cho cậu chắc vui đấy.⟦2/⟧ Hôm qua tớ chơi với mấy con bò vui ơi là vui... Tớ bắt đầu hiểu tại sao cậu lại chọn cuộc sống nông dân rồi! Mong sớm gặp lại cậu.⟦3/⟧ -Haley",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1027,8 +1027,8 @@
 },
 "c1abec2f86": {
 "src": "<Player>-⟦1/⟧I am researching the forgotten art of shadow divination. I require an item known as 'Void Essence'. Bring it to me and you will be rewarded.⟦2/⟧ -M. Rasmodius, Wizard",
-"vi": "<Người chơi>-⟦1/⟧Ta đang nghiên cứu cổ thuật chiêm bốc bóng tối đã thất truyền. Ta cần một vật phẩm gọi là 'Tinh Chất Hư Không'. Mang nó đến cho ta và cháu sẽ được thưởng hậu hĩnh.⟦2/⟧ -M. Rasmodius, Pháp sư",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]-⟦1/⟧Ta đang nghiên cứu môn nghệ thuật bói bóng tối đã bị lãng quên. Ta cần một vật phẩm gọi là 'Tinh Chất Hư Vô'. Mang nó đến cho ta và cháu sẽ được ban thưởng.⟦2/⟧ -M. Rasmodius, Phù Thủy",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1047,8 +1047,8 @@
 },
 "c1ae82da2b": {
 "src": "The good Mayor put me in charge of the town's public gardens. The fall flowers are delicate, so don't go stomping on them! I know how you kids like to do.",
-"vi": "Ngài Thị trưởng tốt bụng đã giao cho bà phụ trách các khu vườn công cộng của thị trấn. Hoa mùa thu mỏng manh lắm, nên đừng có giẫm đạp lên chúng nhé! Bà biết lũ trẻ các cháu hay thế lắm.",
-"status": "DA_DICH",
+"vi": "Ngài Thị trưởng tốt bụng đã giao cho bà phụ trách vườn hoa công cộng của thị trấn này. Những loài hoa mùa thu mong manh lắm, nên đừng có giẫm lên chúng nhé! Bà biết bọn trẻ các cháu thích làm gì mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1148,8 +1148,8 @@
 },
 "c1c13759aa": {
 "src": "You're probably growing a lot of interesting plants on your farm, huh? Maybe I'll stop by your place some day and check it out.",
-"vi": "Chắc cháu đang trồng nhiều loài cây thú vị trên nông trại lắm nhỉ? Biết đâu một ngày nào đó chú sẽ ghé qua chỗ cháu xem thử.",
-"status": "DA_DICH",
+"vi": "Cháu đã trồng được không ít cây cỏ thú vị trong nông trại của mình rồi nhỉ? Hôm nào đó chú sẽ ghé qua xem thử.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1258,8 +1258,8 @@
 },
 "c1ca316d7b": {
 "src": "Hi [Player]! I bet your farm did great this past summer, huh? You're an excellent farmer.",
-"vi": "Chào [Người chơi]! Chị cá là mùa hè vừa rồi nông trại của em bội thu lắm nhỉ? Em đúng là một nông dân cừ khôi.",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]! Em cá là nông trại của anh/chị mùa hè vừa rồi bội thu lắm nhỉ? Anh/Chị đúng là một nông dân cừ khôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1460,8 +1460,8 @@
 },
 "c1e6f7ba08": {
 "src": "I usually feel lonely this time of year, but not anymore. [Player], what are your plans for the future?",
-"vi": "Tầm này hàng năm em thường thấy cô đơn, nhưng giờ thì không nữa. [Player], anh/chị có dự định gì cho tương lai không?",
-"status": "DA_DICH",
+"vi": "Em thường cảm thấy cô đơn quãng thời gian này trong năm, nhưng hết rồi. [Tên người chơi] này, anh/chị có dự định gì cho tương lai chưa?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1520,8 +1520,8 @@
 },
 "c1ed5fb5bc": {
 "src": "I want to be a good housemate for you, but I never know if I'm doing well... *groan* I have a hard time understanding human expression. B... but... you're happy living with me? Okay!",
-"vi": "Tôi muốn làm một người bạn cùng nhà tốt cho cậu/cô, nhưng tôi chẳng bao giờ biết mình có đang làm tốt không... *rên rỉ* Tôi rất khó hiểu được biểu cảm của loài người. Nh... nhưng... cậu/cô thấy vui khi sống cùng tôi à? Vậy thì tốt quá!",
-"status": "DA_DICH",
+"vi": "Tôi muốn làm một người bạn cùng nhà tốt, nhưng chẳng bao giờ biết mình có làm được không... *rên rỉ* Tôi khó hiểu biểu cảm của con người lắm. N... nhưng mà cậu/cô thấy vui khi sống với tôi chứ? Được rồi!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1560,7 +1560,7 @@
 },
 "c1f529ec83": {
 "src": "...Now, if I were a tropical frog, where would I hide...",
-"vi": "...Giờ, nếu mình là một chú ếch nhiệt đới, mình sẽ trốn ở đâu đây...",
+"vi": "...Xem nào, nếu mình là một con ếch nhiệt đới, mình sẽ trốn ở đâu nhỉ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1592,8 +1592,8 @@
 },
 "c1f6e92155": {
 "src": "And would you look at that! With this donation, we've got another full set piece completed. I've got a little something waiting for you behind the counter, when you're ready for it!",
-"vi": "Cháu nhìn xem kìa! Với lần đóng góp này, chúng ta lại hoàn thành thêm một bộ mẫu vật trọn vẹn nữa rồi. Ta có chút quà đang chờ cháu phía sau quầy đấy, khi nào sẵn sàng thì cứ tới nhận nhé!",
-"status": "DA_DICH",
+"vi": "Chà, xem kìa! Nhờ phần đóng góp này mà chúng ta vừa hoàn thiện thêm một bộ mẫu vật nữa. Tôi có chút quà đợi sẵn sau quầy cho cậu/cô đấy, lúc nào tiện thì qua lấy nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1652,8 +1652,8 @@
 },
 "c1fd40aecb": {
 "src": "[Player], you broke my heart... I just can't talk to you anymore...⟦1/⟧Please, let me try to heal...",
-"vi": "[Người chơi], anh/em đã làm tan nát trái tim em/chị... Em/Chị chẳng thể nói chuyện với anh/em được nữa...⟦1/⟧Làm ơn, hãy để em/chị tự chữa lành...",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]... Anh/Chị đã làm tan vỡ trái tim tôi... Tôi không thể nói chuyện với anh/chị được nữa.⟦1/⟧Làm ơn, hãy để tôi có thời gian hàn gắn...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

@@ -174,8 +174,8 @@
 },
 "5d20de41df": {
 "src": "\"I feel the same way about you.\"",
-"vi": "\"Anh/chị cũng có cùng cảm giác với em.\"",
-"status": "DA_DICH",
+"vi": "Anh/Chị cũng cảm thấy như vậy với em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -431,8 +431,8 @@
 },
 "5d556deed6": {
 "src": "A great idea can pass through your head when you least expect it... but if your mind is too busy you might miss it. Well, I really must get back to my work.",
-"vi": "Một ý tưởng tuyệt vời có thể thoáng qua tâm trí vào lúc ta ít ngờ tới nhất... nhưng nếu đầu óc quá bộn bề thì em có thể sẽ bỏ lỡ nó đấy. Thôi, anh thực sự phải quay lại làm việc đây.",
-"status": "DA_DICH",
+"vi": "Một ý tưởng tuyệt diệu thường chợt thoáng qua vào lúc ta ít ngờ tới nhất... nhưng nếu tâm trí quá bề bộn, ta rất dễ để vụt mất. Thôi, anh phải quay lại với trang viết của mình đây.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -643,8 +643,8 @@
 },
 "5d773148ef": {
 "src": "How was your day? Did you slay any monsters? It feels good to take out your aggression now and then, doesn't it.",
-"vi": "Hôm nay của anh/em thế nào? Có diệt con quái vật nào không? Thỉnh thoảng xả hết bực dọc ra cũng thấy đã thật đấy nhỉ.",
-"status": "DA_DICH",
+"vi": "Ngày của anh/em thế nào? Có hạ được con quái nào không? Thỉnh thoảng xả hết bực tức ra cũng đã, phải không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -885,8 +885,8 @@
 },
 "5db413aaec": {
 "src": "...You want to get more serious? I feel the same way",
-"vi": "...Em muốn tiến xa hơn với anh sao? Anh cũng có chung cảm xúc đó",
-"status": "DA_DICH",
+"vi": "...Bạn muốn tiến xa hơn sao? Tôi cũng nghĩ vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -905,7 +905,7 @@
 },
 "5db7f7c543": {
 "src": "Hmmm... these strange little mushrooms have been popping up in my wood chips. I wonder what kind they are?",
-"vi": "Hừmm... có mấy cây nấm kỳ lạ mọc ra từ đống dăm gỗ này. Không biết chúng là loại gì nhỉ?",
+"vi": "Hừm... có mấy cây nấm lạ mọc lên từ đống dăm gỗ này. Không biết là nấm gì nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -915,8 +915,8 @@
 },
 "5dbd4c932a": {
 "src": "\"It looks great!\"",
-"vi": "\"Trông tuyệt lắm!\"",
-"status": "DA_DICH",
+"vi": "\"Nhìn tuyệt lắm!\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1133,8 +1133,8 @@
 },
 "5de2ffb7d2": {
 "src": "Make sure to water your plants every day. Although, if you're using water retaining soil you don't need to worry about watering as often. It's pretty convenient.",
-"vi": "Nhớ tưới nước cho cây mỗi ngày nhé. Tuy nhiên, nếu cháu dùng đất giữ ẩm thì không cần phải lo tưới thường xuyên nữa. Khá là tiện lợi đấy.",
-"status": "DA_DICH",
+"vi": "Nhớ tưới cây mỗi ngày nhé. Tuy vậy, nếu có sử dụng đất giữ nước thì cháu không cần lo việc tưới quá thường xuyên nữa. Khá tiện lợi đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1153,8 +1153,8 @@
 },
 "5de7ed09f2": {
 "src": "Sorry there's no food. Just wait until the Feast of the Winter Star. You'll be stuffed for days.",
-"vi": "Tiếc quá hôm nay không có đồ ăn. Cứ chờ đến Lễ Hội Ngôi Sao Mùa Đông nhé. Cháu sẽ được ăn no căng bụng mấy ngày liền luôn.",
-"status": "DA_DICH",
+"vi": "Xin lỗi vì hôm nay không có đồ ăn. Đợi đến Tiệc Ngôi Sao Mùa Đông nhé. Cháu sẽ được căng bụng vài ngày liền.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1238,7 +1238,7 @@
 },
 "5df82993e8": {
 "src": "The ⟦1⟧Joja Cola Painting⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It is available from the ⟦3⟧Joja Furniture Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Tranh Joja Cola⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường, có sẵn trong ⟦3⟧Danh Mục Nội Thất Joja⟦/3⟧.",
+"vi": "⟦1⟧Tranh Nước Ngọt Joja⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường, có sẵn trong ⟦3⟧Danh Mục Nội Thất Joja⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

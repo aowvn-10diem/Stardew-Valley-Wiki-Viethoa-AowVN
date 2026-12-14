@@ -162,7 +162,7 @@
 },
 "911fbb6533": {
 "src": "Beach",
-"vi": "Bãi biển",
+"vi": "Bãi Biển",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 8,
@@ -355,8 +355,8 @@
 },
 "9141ca646d": {
 "src": "Heh… maybe this festival isn't so bad.",
-"vi": "Hì… có lẽ lễ hội này cũng không tệ lắm.",
-"status": "DA_DICH",
+"vi": "Hì... chắc lễ hội này cũng không tệ lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -445,7 +445,7 @@
 },
 "91510bd755": {
 "src": "Received as a guaranteed gold tier reward on the 12th of Winter for the ⟦1⟧SquidFest⟦/1⟧ festival.",
-"vi": "Nhận chắc chắn làm phần thưởng hạng vàng vào Mùa Đông thứ 12 trong lễ hội ⟦1⟧SquidFest⟦/1⟧.",
+"vi": "Nhận chắc chắn làm phần thưởng hạng vàng vào Mùa Đông thứ 12 trong lễ hội ⟦1⟧Lễ hội Mực⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -575,7 +575,7 @@
 },
 "9167788d60": {
 "src": "Always remember to keep your eyes peeled for wild food! There's lots out there.",
-"vi": "Nhớ luôn để mắt tới những loại thực phẩm dại nhé! Ở ngoài đó nhiều lắm.",
+"vi": "Nhớ luôn để mắt tìm đồ ăn dại nhé! Ngoài kia có nhiều thứ hay lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -597,8 +597,8 @@
 },
 "916e4459d4": {
 "src": "Hey, kid...you takin' the day off? It's nice to kick back every once in a while, isn't it?",
-"vi": "Này, nhóc... cháu nghỉ xả hơi một bữa à? Thi thoảng thư giãn chút cũng thích phết nhỉ?",
-"status": "DA_DICH",
+"vi": "Này nhóc... Đang nghỉ xả hơi à? Thỉnh thoảng thư giãn chút cũng sướng mà, phải không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -649,7 +649,7 @@
 },
 "9176c71a52": {
 "src": "She was all shy about it, but I knew right away it was serious... she wouldn't say something like that if she didn't mean it!",
-"vi": "Cậu ấy ngại lắm, nhưng em biết ngay là nghiêm túc... Penny mà đã nói thế thì là thật lòng!",
+"vi": "Lúc đó trông đỏ mặt ngượng nghịu lắm, nhưng em biết ngay là thật lòng... Penny không bao giờ nói chơi chuyện này đâu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -700,7 +700,7 @@
 },
 "917cef3cb6": {
 "src": "Everything went well, and now little <child name> is part of the family. We're very fortunate.",
-"vi": "Mọi chuyện đều suôn sẻ, và giờ bé <tên con> đã là thành viên của gia đình mình rồi. Chúng ta thật may mắn.",
+"vi": "Mọi chuyện đều tốt đẹp, và giờ thì bé [tên con] đã là một phần của gia đình. Chúng ta thật có phúc.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -720,7 +720,7 @@
 },
 "917f000d46": {
 "src": "Hey, I tossed a couple frozen pizzas into the oven. Here’s yours.",
-"vi": "Này, em/anh vừa nướng mấy cái pizza đông lạnh trong lò. Phần của anh/em đây.",
+"vi": "Em/Anh bỏ vài cái pizza đông lạnh vào lò rồi đó. Phần của anh/em đây.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -730,8 +730,8 @@
 },
 "917fac938d": {
 "src": "I always feel best when I'm outside, breathing fresh air... Don't get me wrong, your grandpa's old cottage is very nice! But nothing beats this beautiful landscape.",
-"vi": "Em/chị luôn thấy dễ chịu nhất khi ở ngoài trời, hít thở không khí trong lành... Đừng hiểu lầm nhé, ngôi nhà gỗ cũ của ông anh/em rất đẹp! Nhưng chẳng gì sánh bằng khung cảnh tuyệt mỹ này đâu.",
-"status": "DA_DICH",
+"vi": "Em lúc nào cũng thấy dễ chịu nhất khi ra ngoài hít thở khí trời. Đừng hiểu lầm nhé, căn nhà gỗ cũ của ông anh/chị đẹp lắm! Nhưng chẳng gì sánh bằng phong cảnh tuyệt đẹp này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1045,7 +1045,7 @@
 },
 "91b68296e4": {
 "src": "Did I ever tell you... when you first moved here I had a dream that we'd be together someday.",
-"vi": "Em/Chị đã kể chưa nhỉ... hồi anh/em mới chuyển đến, em/chị đã mơ thấy một ngày nào đó hai đứa sẽ ở bên nhau.",
+"vi": "Em đã kể chưa nhỉ... hồi anh/chị mới chuyển đến, em từng mơ thấy một ngày nào đó hai đứa mình sẽ ở bên nhau.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1401,8 +1401,8 @@
 },
 "91e42058b6": {
 "src": "I made a little wood sculpture today, but it was so ugly I threw it into the fire. I think to become a great artist, you have to be critical of your own work.",
-"vi": "Hôm nay em/chị tạc một bức tượng gỗ nhỏ, nhưng trông nó xấu quá nên em/chị ném thẳng vào lò sưởi rồi. Em/Chị nghĩ muốn trở thành nghệ sĩ lớn thì phải biết khắt khe với chính tác phẩm của mình.",
-"status": "DA_DICH",
+"vi": "Hôm nay em tạc một bức tượng gỗ nhỏ, nhưng xấu quá nên em ném vào lò sưởi rồi. Em nghĩ muốn trở thành nghệ sĩ thực thụ, mình phải biết khắt khe với chính tác phẩm của mình.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1491,8 +1491,8 @@
 },
 "91eb0a2b9a": {
 "src": "Penny sure does like old books. I think she's a heck of a lot smarter than I ever was. I'm glad.",
-"vi": "Penny mê mấy cuốn sách cũ lắm. Cô thấy con bé thông minh hơn cô gấp mấy lần. Cô mừng lắm.",
-"status": "DA_DICH",
+"vi": "Con bé Penny mê sách cũ lắm. Nó sáng dạ hơn cô hồi xưa gấp bội. Nghĩ vậy cô cũng mát lòng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1611,8 +1611,8 @@
 },
 "91fe2cf852": {
 "src": "Robin has a hot temper. It's better to stay on her good side. ...now if I could only quantify her mood levels, perhaps I could model the fluctuations using a sinusoidal curve...",
-"vi": "Robin hơi nóng tính một chút. Tốt hơn hết là nên làm cô ấy vui lòng. ...giá mà chú có thể định lượng mức độ tâm trạng của cô ấy, có lẽ chú có thể mô hình hóa sự biến động đó bằng một đường cong hình sin...",
-"status": "DA_DICH",
+"vi": "Robin nóng tính lắm. Tốt nhất là đừng chọc giận cô ấy. ...Giá mà định lượng được mức độ tâm trạng của bà xã, chắc chú sẽ lập mô hình biến thiên theo đường cong hình sin luôn...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

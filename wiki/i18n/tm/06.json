@@ -1,8 +1,8 @@
 {
 "060281c630": {
 "src": "I'm really starting to love this old house. It's so cozy at night. Mom's done a great job improving the place.",
-"vi": "Em/Chị thực sự bắt đầu yêu ngôi nhà cũ này rồi đấy. Ban đêm ấm cúng ghê. Mẹ đã tu sửa nơi này tuyệt thật.",
-"status": "DA_DICH",
+"vi": "Em càng ngày càng mê căn nhà cũ này rồi đấy. Đêm xuống ấm cúng ghê. Mẹ em sửa sang lại khéo tay thật.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -134,7 +134,7 @@
 },
 "061ce4aa9b": {
 "src": "...And a ramekin of cave carrot brulee to sweeten the night.",
-"vi": "...Thêm một chén cà rốt hang brulee cho bữa tối ngọt ngào.",
+"vi": "...Thêm một chén kem cháy vị đó nữa cho đêm thêm ngọt ngào.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -165,8 +165,8 @@
 },
 "06269bc449": {
 "src": "Did you have to kill him?",
-"vi": "Em có nhất thiết phải giết nó không?",
-"status": "DA_DICH",
+"vi": "Bạn có phải giết nó không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -288,8 +288,8 @@
 },
 "063a143663": {
 "src": "An island this big has got to be hiding some buried treasure. Quick, get me a shovel! Relax, I'm just kidding.",
-"vi": "Hòn đảo lớn thế này kiểu gì chẳng có kho báu chôn giấu. Nhanh lên, đưa em cái xẻng! Bình tĩnh nào, em đùa thôi mà.",
-"status": "DA_DICH",
+"vi": "Đảo to thế này chắc chắn phải có kho báu chôn đâu đó. Lẹ lên, kiếm cho em cái xẻng! Đừng căng thẳng, em đùa thôi mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -402,7 +402,7 @@
 },
 "064c64a2e5": {
 "src": "⟦1⟧SquidFest⟦/1⟧ festival: 50% chance to obtain 10 Winter Seeds as a silver tier reward on the 12th, and 50% chance to obtain 15 Winter Seeds as a silver tier reward on the 13th",
-"vi": "Lễ hội ⟦1⟧SquidFest⟦/1⟧: 50% cơ hội nhận 10 Hạt Giống Mùa Đông làm phần thưởng hạng bạc vào ngày 12, và 50% cơ hội nhận 15 Hạt Giống Mùa Đông làm phần thưởng hạng bạc vào ngày 13",
+"vi": "Lễ hội ⟦1⟧Lễ hội Mực⟦/1⟧: 50% cơ hội nhận 10 Hạt Giống Mùa Đông làm phần thưởng hạng bạc vào ngày 12, và 50% cơ hội nhận 15 Hạt Giống Mùa Đông làm phần thưởng hạng bạc vào ngày 13",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -424,7 +424,7 @@
 },
 "064e75ab2c": {
 "src": "This house is a lot nicer than my old cabin! I don't miss it.",
-"vi": "Ngôi nhà này đẹp hơn căn nhà gỗ của em/chị nhiều! Em/Chị chẳng nhớ nó đâu.",
+"vi": "Căn nhà này đẹp hơn ngôi nhà gỗ cũ của em nhiều! Em chẳng thấy nhớ nó đâu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -434,8 +434,8 @@
 },
 "064f58f927": {
 "src": "It's situations like this where a person's true character is put to the test. I'll keep Em... I mean, I'll keep everyone safe from the toxic rain!",
-"vi": "Chính những tình huống thế này mới là lúc bản chất thực sự của một người được thử thách. Tôi sẽ bảo vệ Em... ý tôi là, tôi sẽ bảo vệ mọi người khỏi cơn mưa độc này!",
-"status": "DA_DICH",
+"vi": "Chính những lúc thế này mới thử thách bản lĩnh con người. Tôi sẽ bảo vệ Em... à không, bảo vệ tất cả mọi người khỏi cơn mưa độc này!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -536,8 +536,8 @@
 },
 "065b7f4973": {
 "src": "You've been here a while, now... how's your farm doing? Taking care of animals is easy as long as you don't forget about them!",
-"vi": "Cháu cũng ở đây được một thời gian rồi nhỉ... nông trại của cháu dạo này sao rồi? Chăm sóc vật nuôi dễ lắm, miễn là cháu đừng quên mất chúng!",
-"status": "DA_DICH",
+"vi": "Cháu đã ở đây được một thời gian rồi đấy nhỉ... nông trại bên cháu thế nào rồi? Chăm sóc vật nuôi là công việc dễ dàng chừng nào cháu đừng quên hẳn chúng!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -697,8 +697,8 @@
 },
 "067d17aa55": {
 "src": "Normally I provide the food for all the town festivals. But not today! It’s nice to be able to relax.",
-"vi": "Thường thì chú lo đồ ăn cho tất cả các lễ hội trong thị trấn. Nhưng hôm nay thì không! Được thư giãn thế này thật tuyệt.",
-"status": "DA_DICH",
+"vi": "Bình thường thì tôi sẽ cung cấp tất cả đồ ăn cho các lễ hội của thị trấn. Nhưng không phải hôm nay! Thật tuyệt khi được thư giãn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1077,7 +1077,7 @@
 },
 "06d2d8e01f": {
 "src": "Oh, don't worry! I know you're an animal lover!",
-"vi": "Ồ, đừng lo! Em biết anh/chị là người yêu động vật mà!",
+"vi": "À, đừng lo! Em biết anh/chị quý động vật lắm mà!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1097,7 +1097,7 @@
 },
 "06d4e3cf54": {
 "src": "Sorry about the smell... I was sweating all night in the heat.",
-"vi": "Xin lỗi vì cái mùi này... trời nóng quá, em/chị đổ mồ hôi suốt đêm.",
+"vi": "Xin lỗi vì cái mùi này... trời nóng quá, em đổ mồ hôi suốt đêm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1137,7 +1137,7 @@
 },
 "06e1a182b3": {
 "src": "Why am I grinning? I guess I've been unusually happy lately...",
-"vi": "Sao em lại cười tủm tỉm thế à? Chắc dạo này em đang vui lạ thường...",
+"vi": "Sao anh lại cười tủm tỉm à? Chắc dạo này anh vui lạ thường...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1277,8 +1277,8 @@
 },
 "06f80c87d5": {
 "src": "Hi. Do you feel like everything seems unreal lately? Not in a bad way, though.",
-"vi": "Chào anh/chị. Dạo này anh/chị có thấy mọi thứ cứ như mơ không? Nhưng không phải theo nghĩa xấu đâu nhé.",
-"status": "DA_DICH",
+"vi": "Chào. Dạo này anh/chị có thấy mọi thứ cứ như không có thật không? Nhưng không phải theo nghĩa xấu đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

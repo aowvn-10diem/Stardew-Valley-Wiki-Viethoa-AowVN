@@ -144,8 +144,8 @@
 },
 "dc1f4596af": {
 "src": "Dear <player>,⟦1/⟧I'd like to surprise my husband with a gift. He's a big fan of leeks. Could you bring me one?⟦2/⟧ -Granny Evelyn",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Bà muốn tặng ông một món quà bất ngờ. Ông rất thích Hành Ba-rô. Cháu có thể mang cho bà một cây được không?⟦2/⟧ -Bà Evelyn",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Bà muốn tặng ông nhà một món quà bất ngờ. Ông ấy rất thích hành ba-rô. Cháu mang cho bà một cây được không?⟦2/⟧ -Bà Evelyn",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -154,8 +154,8 @@
 },
 "dc262a557d": {
 "src": "I think these rains are a show of force... a warning. You could say it's from nature, from Yoba, whatever you like... but that's what I think. What I mean is, we can't get too cocky. Or else, instead of a green rain, maybe we'll have a blood-red rain... See what I mean?",
-"vi": "Cô nghĩ mấy cơn mưa này là lời thị uy... một lời cảnh cáo. Cháu muốn bảo là từ thiên nhiên, từ Yoba hay gì cũng được... nhưng cô nghĩ thế đấy. Ý cô là, chúng ta không được tự mãn quá đâu. Nếu không thì thay vì mưa xanh, biết đâu lại có một trận mưa đỏ như máu ấy chứ... Cháu hiểu ý cô không?",
-"status": "DA_DICH",
+"vi": "Cô thấy mấy cơn mưa này giống màn thị uy... một lời răn đe thì đúng hơn. Cháu muốn bảo do thiên nhiên hay do Yoba cũng được... nhưng cô cứ linh cảm thế đấy. Ý là tụi mình đừng có tự đắc quá. Kẻo có ngày chẳng phải mưa xanh, mà đổ xuống trận mưa đỏ như máu... Cháu hiểu ý cô rồi chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -204,8 +204,8 @@
 },
 "dc2e7d1775": {
 "src": "The raindrops are really loud on the metal roof of our trailer. ...It's soothing, though.",
-"vi": "Tiếng hạt mưa rơi trên mái tôn xe kéo nhà em ồn lắm. ...Nhưng nghe lại thấy êm dịu lạ thường.",
-"status": "DA_DICH",
+"vi": "Tiếng mưa gõ lên mái tôn nhà xe ồn thật. ...Nhưng nghe lại thấy dịu êm lạ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -275,7 +275,7 @@
 },
 "dc3b959d82": {
 "src": "Make sure you stay warm this winter. I worry about your delicate skin.",
-"vi": "Anh/Em nhớ giữ ấm vào mùa đông này đấy. Em/Anh lo cho làn da mong manh của anh/em.",
+"vi": "Mùa đông này anh/em nhớ giữ ấm nhé. Em/Anh lo cho làn da mỏng manh của anh/em lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -429,8 +429,8 @@
 },
 "dc5acd0f28": {
 "src": "\"You shouldn't dwell in the past.\"",
-"vi": "\"Em đừng mãi đắm chìm trong quá khứ nữa.\"",
-"status": "DA_DICH",
+"vi": "\"Cậu không nên mãi chìm đắm trong quá khứ.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -439,8 +439,8 @@
 },
 "dc5baff1bc": {
 "src": "It's good to take a break from work every now and then. I guess that's kind of difficult when you live on a farm, though. Hey, at least in the winter you don't have to worry about crops.",
-"vi": "Thi thoảng tạm nghỉ làm việc một chút cũng rất tốt. Dù chú đoán khi sống trên nông trại thì điều đó hơi khó. Này, ít nhất vào mùa đông cháu không phải lo chuyện mùa màng.",
-"status": "DA_DICH",
+"vi": "Thi thoảng nghỉ tay khỏi công việc cũng tốt. Nhưng chú đoán làm nông trại như cháu thì khó mà rảnh tay được. Dù sao mùa đông cháu cũng đỡ phải lo chuyện cây cối.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -479,8 +479,8 @@
 },
 "dc5f7b8244": {
 "src": "I tried my best, but my display is pretty weak compared to Pierre's. Well, maybe the judges will give me bonus points for the massive cheese wheel.",
-"vi": "Bác đã cố hết sức rồi, nhưng gian trưng bày của bác vẫn khá lép vế so với Pierre. Thôi, biết đâu ban giám khảo sẽ cộng điểm thưởng cho bác nhờ bánh phô mai khổng lồ này.",
-"status": "DA_DICH",
+"vi": "Bác cố hết sức rồi, nhưng gian trưng bày của bác khá kém nếu so với của Pierre. Thôi, biết đâu ban giám khảo lại tặng bác điểm thưởng cho miếng pho-mát khổng lồ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -489,7 +489,7 @@
 },
 "dc60779e94": {
 "src": "Should I let Sam win for once? ...nah.",
-"vi": "Mình có nên để Sam thắng một lần không nhỉ? ...không.",
+"vi": "Có nên nhường Sam thắng một lần không nhỉ?... Thôi khỏi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -569,8 +569,8 @@
 },
 "dc739a1c6c": {
 "src": "Oh, good, it’s still warm… Poor thing, where’s it’s [sic] mother? *Whisper* ...I’ll be your mother, don’t worry… Poor baby.",
-"vi": "Ồ, tốt quá, nó vẫn còn ấm… Tội nghiệp quá, mẹ con đâu rồi? *Thì thầm* ...Chị sẽ làm mẹ của con nhé, đừng lo… Bé con tội nghiệp.",
-"status": "DA_DICH",
+"vi": "Ôi may quá, vẫn còn ấm... Tội nghiệp, mẹ bé đâu mất rồi? *Thì thầm* Đừng sợ, ta sẽ làm mẹ của bé nhé... Thương quá đi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -589,8 +589,8 @@
 },
 "dc7853b90b": {
 "src": "If you have any suggestions for the town, just drop a note into my suggestion box. Oh, that's right... I don't have a suggestion box.",
-"vi": "Nếu cháu có góp ý gì cho thị trấn, cứ bỏ thư vào hòm thư góp ý của ta nhé. À, đúng rồi... ta làm gì có hòm thư góp ý đâu.",
-"status": "DA_DICH",
+"vi": "Nếu có góp ý gì cho thị trấn, cháu cứ viết giấy bỏ vào hòm thư của ta. Ờ, quên mất... ta làm gì có cái hòm nào đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -629,8 +629,8 @@
 },
 "dc7f217c6c": {
 "src": "The trees go to sleep during the winter. It makes it a bit lonely out here. But I wouldn't deny them their beauty sleep.",
-"vi": "Cây cối chìm vào giấc ngủ suốt mùa đông. Điều đó khiến ngoài này hơi cô quạnh một chút. Nhưng chú sẽ không đánh thức giấc ngủ dưỡng sức của chúng đâu.",
-"status": "DA_DICH",
+"vi": "Mùa đông đến, cây cối đều chìm vào giấc ngủ. Ngoài này đâm ra có phần hiu quạnh. Nhưng chú nào nỡ phá quấy lúc chúng đang dưỡng sức.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -893,8 +893,8 @@
 },
 "dcb4051d1e": {
 "src": "\"Wow, you're really arrogant.\"",
-"vi": "\"Chà, em tự cao thật đấy.\"",
-"status": "DA_DICH",
+"vi": "\"Trời, cậu tự tin quá đấy.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -945,8 +945,8 @@
 },
 "dcbaeed09e": {
 "src": "From the brightest winter star, to the shimmer of an iridium vein... nothing can compare to my wonderful man.",
-"vi": "Từ ngôi sao mùa đông sáng rực nhất, cho đến ánh lấp lánh của một mạch iridium... chẳng gì có thể sánh bằng người đàn ông tuyệt vời của em.",
-"status": "DA_DICH",
+"vi": "Dẫu là ngôi sao đông sáng nhất hay mạch Iridium lấp lánh... cũng chẳng sánh nổi người đàn ông trước mắt em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1231,7 +1231,7 @@
 },
 "dcfff9beeb": {
 "src": "If I could come help you, I would... but I'll do my best to keep the house in order.",
-"vi": "Nếu như tôi có thể đi ra ngoài giúp cậu/cô thì tôi sẽ làm liền luôn... Nhưng mà... Tôi sẽ cố gắng hết sức để giữ nhà cửa gọn gàng.",
+"vi": "Giá mà ra ngoài phụ cậu/cô một tay được thì hay biết mấy... thôi thì tôi sẽ cố giữ nhà cửa thật ngăn nắp.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

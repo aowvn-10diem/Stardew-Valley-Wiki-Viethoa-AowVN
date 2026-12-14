@@ -82,8 +82,8 @@
 },
 "ce08afb5b4": {
 "src": "It must be so cold for the poor fish. I wonder if any fish hibernate? Maybe I should ask Demetrius.",
-"vi": "Lũ cá tội nghiệp chắc lạnh cóng mất thôi. Không biết có loài cá nào ngủ đông không nhỉ? Chắc chị nên hỏi chú Demetrius mới được.",
-"status": "DA_DICH",
+"vi": "Trời thế này chắc mấy chú cá tội nghiệp lạnh lắm. Không biết có loài cá nào ngủ đông không nhỉ? Có lẽ em nên hỏi chú Demetrius.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -112,7 +112,7 @@
 },
 "ce0aa4e1f3": {
 "src": "Level 3",
-"vi": "Cấp 3",
+"vi": "Màn 3",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -124,8 +124,8 @@
 },
 "ce0dca1cec": {
 "src": "...I'm sad today. You go on... have fun. Let me be sad.",
-"vi": "...Hôm nay em buồn lắm. Anh/chị cứ đi chơi vui vẻ đi... Cứ để em buồn một mình.",
-"status": "DA_DICH",
+"vi": "...Hôm nay lòng em chùng xuống. Anh/Chị cứ đi chơi vui vẻ đi nhé. Để em ngồi buồn một mình thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -164,8 +164,8 @@
 },
 "ce191d3333": {
 "src": "I'm happy to buy whatever you produce on the farm. Yes, I do resell it for a profit... but that's the benefit of being an established shop owner. Don't get any ideas...",
-"vi": "Chú rất vui lòng thu mua mọi thứ cháu sản xuất ra trên nông trại. Đúng là chú có bán lại để kiếm lời... nhưng đó là đặc quyền của một chủ cửa hàng có uy tín mà. Đừng có nảy ra ý đồ gì đấy nhé...",
-"status": "DA_DICH",
+"vi": "Chú sẵn lòng thu mua bất kỳ nông sản nào từ trang trại của cháu. Phải, chú bán lại để kiếm lời... nhưng đó là đặc quyền của một chủ tiệm lâu năm mà. Đừng có nảy ra ý định gì đấy nhé...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -580,8 +580,8 @@
 },
 "ce50656535": {
 "src": "\"I'm going to do a lot of reading this winter.",
-"vi": "\"Mùa đông này em/chị sẽ đọc thật nhiều sách.",
-"status": "DA_DICH",
+"vi": "Đông này em định đọc thật nhiều sách.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -680,8 +680,8 @@
 },
 "ce6463da05": {
 "src": "Hi [Player]. Your farmhouse must be pretty easy to clean, huh?",
-"vi": "Chào [Player]. Nhà nông trại của anh/chị chắc dễ dọn dẹp lắm nhỉ?",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Nhà anh/chị chắc dọn dẹp cũng nhanh nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -690,7 +690,7 @@
 },
 "ce64a938e6": {
 "src": "I knew you'd end up here someday. Of course, I had to make it a little difficult so you'd have an incentive to achieve excellence.",
-"vi": "Ta biết rồi sẽ có ngày cháu đến được đây. Tất nhiên, ta phải làm nó hơi khó một chút cho cháu có thêm động lực để đạt tới sự ưu tú.",
+"vi": "Ta biết rồi sẽ có ngày cháu tìm tới đây. Đương nhiên ta phải nâng độ khó lên đôi chút để cháu có động lực vươn tới đỉnh cao chứ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -813,7 +813,7 @@
 },
 "ce85544c51": {
 "src": "I have to go into the clinic today. Have a nice day, okay?",
-"vi": "Hôm nay anh phải ra bệnh xá, chờ anh về nhé, em yêu.",
+"vi": "Hôm nay em/anh phải ra trạm xá. Chúc mình một ngày thật vui vẻ nhé?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -967,8 +967,8 @@
 },
 "cea0a99b1f": {
 "src": "It's nice of you to take the time to visit George and I. Without young people around, we'd age much faster.",
-"vi": "Cháu thật tốt bụng khi dành thời gian ghé thăm ông George và bà. Không có lớp trẻ ở quanh thì tụi bà già đi nhanh lắm.",
-"status": "DA_DICH",
+"vi": "Cháu thật chu đáo khi dành thời gian tới thăm ông George và bà. Không có lớp trẻ bên cạnh, ông bà già đi nhanh lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -987,8 +987,8 @@
 },
 "ceaa804261": {
 "src": "... You want to get more serious? I feel the same way.",
-"vi": "... Anh/chị muốn tiến xa hơn sao? Em cũng có cùng cảm giác đó.",
-"status": "DA_DICH",
+"vi": "...Bạn muốn tiến xa hơn sao? Tôi cũng nghĩ vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1027,7 +1027,7 @@
 },
 "ceaccfff33": {
 "src": "⟦1⟧See also: ⟦2⟧List of All Gifts⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧Xem thêm: ⟦2⟧Danh sách toàn bộ quà tặng⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧Xem thêm: ⟦2⟧Danh sách tất cả quà tặng⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1130,8 +1130,8 @@
 },
 "cebafb56f9": {
 "src": "Well, now that you have dual incomes, I expect you'll be purchasing twice as many seeds, right? Haha... I'm only joking... *ahem*...",
-"vi": "Chà, giờ hai vợ chồng cháu có hai nguồn thu nhập rồi, chú mong là cháu sẽ mua lượng hạt giống gấp đôi trước đây chứ nhỉ? Haha... chú đùa thôi... *khụ khụ*...",
-"status": "DA_DICH",
+"vi": "À, giờ cháu có hai nguồn thu nhập rồi, chú tin là cháu sẽ mua hạt giống gấp đôi trước nhỉ? Haha... Chú đùa thôi mà... *khụ khụ*...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1381,7 +1381,7 @@
 },
 "cef5521677": {
 "src": "*phew*... I need to eat more melon to combat this heat!",
-"vi": "*phù*... em/chị phải ăn thêm dưa để chống lại cái nóng này!",
+"vi": "*phù*... em phải ăn thêm dưa lưới để chống chọi cái nóng này mới được!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

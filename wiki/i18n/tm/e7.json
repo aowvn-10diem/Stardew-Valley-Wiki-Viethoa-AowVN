@@ -163,8 +163,8 @@
 },
 "e7311559c8": {
 "src": "\"No, I don't think I'd be good at it.\"",
-"vi": "\"Không, tôi không nghĩ mình sẽ làm tốt vai trò đó đâu.\"",
-"status": "DA_DICH",
+"vi": "Không, tôi nghĩ mình sẽ không giỏi chuyện đó đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -568,7 +568,7 @@
 },
 "e77c49f1d8": {
 "src": "I had a nice, relaxing time today. How did your day go?",
-"vi": "Hôm nay em/chị thư giãn tuyệt lắm. Ngày của anh/em thế nào?",
+"vi": "Hôm nay em đi dạo thư giãn thích lắm. Một ngày của anh/chị thế nào?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -648,8 +648,8 @@
 },
 "e78ef1a7dd": {
 "src": "Might be a good day to sit back and jam on the guitar… Hey, you can relax too if you want.",
-"vi": "Hôm nay đúng là ngày đẹp để ngồi thư thả gảy vài điệu ghi-ta… Này, anh/em cũng có thể nghỉ ngơi cùng nếu muốn đấy.",
-"status": "DA_DICH",
+"vi": "Trời này hợp ngồi chill gảy vài điệu ghi-ta ghê... Này, anh/em thích thì cũng nghỉ xả hơi đi nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -758,7 +758,7 @@
 },
 "e79f209ff7": {
 "src": "On nights like this, I like to turn the light down low and just listen...",
-"vi": "Vào những đêm thế này, em/chị thích vặn đèn thật nhỏ rồi ngồi nghe...",
+"vi": "Mấy đêm thế này, em thích vặn đèn thật nhỏ rồi ngồi nghe tiếng mưa...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -808,7 +808,7 @@
 },
 "e7a997a1a3": {
 "src": "I tried my best to make human food... You can eat it later, don't worry about it...",
-"vi": "Tôi đã cố hết sức để nấu đồ ăn của loài người... Cậu/cô có thể ăn sau cũng được, đừng ngại nhé...",
+"vi": "Tôi đã cố hết sức để nấu đồ ăn của con người... Cậu/Cô cứ để lát nữa ăn cũng được, đừng lo...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -828,8 +828,8 @@
 },
 "e7ad6dacc4": {
 "src": "You know, I'm sure Gus would understand if I wanted to leave the Saloon someday. There's so much out there, I can't stay a barmaid forever.",
-"vi": "Em biết không, chị chắc chắn chú Gus sẽ thông cảm nếu một ngày nào đó chị muốn rời Quán rượu. Thế giới ngoài kia rộng lớn lắm, chị không thể làm nhân viên quán rượu mãi được.",
-"status": "DA_DICH",
+"vi": "Anh/Chị biết không, em tin chú Gus sẽ hiểu nếu ngày nào đó em muốn thôi việc ở quán rượu. Ngoài kia còn bao nhiêu điều thú vị, em không thể đứng quầy mãi được.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -942,8 +942,8 @@
 },
 "e7c8f04ff3": {
 "src": "Dad's coming back soon! I hope he brings me some toys.",
-"vi": "Bố cháu sắp về rồi ạ! Cháu mong bố sẽ mang nhiều đồ chơi về cho cháu.",
-"status": "DA_DICH",
+"vi": "Bố cháu sắp về rồi! Cháu mong bố sẽ mang đồ chơi về cho cháu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1072,8 +1072,8 @@
 },
 "e7da2dfe77": {
 "src": "I never dreamed this would happen. I’m so lucky. I can’t wait till the wedding.",
-"vi": "Tớ chưa từng mơ chuyện này lại thành sự thật. Tớ may mắn quá. Tớ nóng lòng đến ngày cưới lắm rồi.",
-"status": "DA_DICH",
+"vi": "Anh chưa từng nghĩ chuyện này sẽ xảy ra. Anh thật may mắn. Anh không thể đợi đến lễ cưới được nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1112,7 +1112,7 @@
 },
 "e7e04358e5": {
 "src": "Having a good weekend? ...nice.",
-"vi": "Cuối tuần vui vẻ chứ? ...tuyệt.",
+"vi": "Cuối tuần ổn chứ?... thế là tốt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1154,7 +1154,7 @@
 },
 "e7e58b8717": {
 "src": "So you're a farmer, huh? At least it's honest work.",
-"vi": "Vậy cậu/cô là nông dân hả? Ít ra đó cũng là một công việc lương thiện.",
+"vi": "Vậy cháu là nông dân hả? Ít ra đó cũng là nghề lương thiện.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1258,8 +1258,8 @@
 },
 "e7eece7c6f": {
 "src": "Hey, [Player]. You were sleeping like a baby so I slipped out of bed and went for a morning walk around the farm. Everything looks fine.",
-"vi": "Chào [Tên người chơi]. Anh/em ngủ say như em bé nên em/anh rón rén ra khỏi giường đi dạo buổi sáng quanh nông trại. Mọi thứ đều ổn cả.",
-"status": "DA_DICH",
+"vi": "Ơ, [Tên người chơi]. Anh/Em ngủ say quá nên em/anh lẻn ra khỏi giường đi dạo quanh nông trại buổi sáng. Mọi thứ vẫn ổn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

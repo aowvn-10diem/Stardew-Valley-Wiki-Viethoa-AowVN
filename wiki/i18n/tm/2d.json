@@ -201,8 +201,8 @@
 },
 "2d204679da": {
 "src": "Make sure you don't get sunburnt, dear! It's very dangerous for your skin. As your husband and doctor, I consider your health and safety my top priority!",
-"vi": "Nhớ đừng để bị cháy nắng nhé, anh/em yêu! Rất hại cho da đấy. Với tư cách vừa là chồng vừa là bác sĩ của anh/em, em/anh luôn đặt sức khỏe và sự an toàn của anh/em lên hàng đầu!",
-"status": "DA_DICH",
+"vi": "Đừng để bị cháy nắng nhé, anh yêu/em yêu! Hại da lắm đấy. Với tư cách vừa là chồng vừa là bác sĩ của anh/em, sức khỏe và sự an toàn của anh/em luôn là ưu tiên hàng đầu của em/anh!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -413,8 +413,8 @@
 },
 "2d400f45fc": {
 "src": "Isn't this the perfect place to raise children? I would've been so happy growing up on a farm.",
-"vi": "Nơi này chẳng phải là chỗ hoàn hảo để nuôi dạy con cái sao? Hồi nhỏ mà được lớn lên trên một nông trại chắc em/chị đã hạnh phúc lắm.",
-"status": "DA_DICH",
+"vi": "Đây chẳng phải nơi hoàn hảo để nuôi dạy con cái sao? Giá mà hồi nhỏ em được lớn lên trên một nông trại thì hạnh phúc biết bao.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -435,8 +435,8 @@
 },
 "2d43a000a2": {
 "src": "It was around this time of year when I first became Mayor, over twenty years ago. That makes me feel really old.",
-"vi": "Chính vào tầm này trong năm, hơn hai mươi năm trước, ta lần đầu tiên trở thành Thị trưởng. Nghĩ lại thấy mình già thật rồi.",
-"status": "DA_DICH",
+"vi": "Lần đầu ta nhậm chức Thị trưởng cũng vào khoảng thời gian này, hơn hai mươi năm trước. Nghĩ tới đó khiến ta thấy mình già thật rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -465,8 +465,8 @@
 },
 "2d4cc7f03f": {
 "src": "I remember seeing the jellies once, as a little girl. Oh, how I jumped with joy when they arrived! But that was long ago... I'm a lot less energetic now.",
-"vi": "Bà nhớ hồi còn là cô bé, bà từng được ngắm đàn sứa một lần. Ôi, lúc chúng bơi đến bà đã nhảy cẫng lên vì sung sướng! Nhưng chuyện đó lâu lắm rồi... giờ bà không còn sung sức như xưa nữa.",
-"status": "DA_DICH",
+"vi": "Bà nhớ đã thấy đàn sứa một lần, khi còn là một bé gái. Ôi, bà đã nhảy cẫng lên vui sướng khi chúng xuất hiện! Nhưng chuyện đó lâu rồi... giờ bà không còn sôi nổi như thế nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -495,8 +495,8 @@
 },
 "2d559de67e": {
 "src": "Oh, it's a nice day, isn't it?",
-"vi": "Ồ, hôm nay trời đẹp thật đấy, nhỉ?",
-"status": "DA_DICH",
+"vi": "Ồ, một ngày đẹp trời... phải không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -546,8 +546,8 @@
 },
 "2d6528d14e": {
 "src": "... I... I see... *sniff* ... W... We can just be friends, then.",
-"vi": "... Em... Em hiểu rồi... *sụt sịt* ... V... Vậy mình cứ làm bạn thôi nhé.",
-"status": "DA_DICH",
+"vi": "... Em... em hiểu rồi... *hức hức*... V... Vậy mình làm bạn thôi nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -606,8 +606,8 @@
 },
 "2d6f1c4c05": {
 "src": "Hey, [Player]! Glad you're here. I'm gonna be serving up some good stuff from behind the bar.",
-"vi": "Chào cháu, [Player]! Mừng là cháu đã đến. Chú sắp pha mấy món ngon lành sau quầy bar đây.",
-"status": "DA_DICH",
+"vi": "Ơ, [Tên người chơi]! Chào mừng cháu. Chú đang chuẩn bị đem lên đây mấy món cực kỳ ngon đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -854,7 +854,7 @@
 },
 "2d9c284084": {
 "src": "Mmm... it's so fragrant. I'm going to love this.",
-"vi": "Mmm... thơm quá. Chắc em sẽ thích nó lắm đây.",
+"vi": "Mmm... thơm quá. Chắc mình sẽ mê món này lắm đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -864,7 +864,7 @@
 },
 "2d9ff35c96": {
 "src": "The Desert",
-"vi": "Sa mạc",
+"vi": "Sa Mạc",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -935,8 +935,8 @@
 },
 "2dae994b5e": {
 "src": "<Player>,⟦1/⟧I'm going to give you this advice because I like you and I want you to stay in Pelican Town. If there comes a day that you want to ask for someone's hand in marriage, you'll need to give them a 'Mermaid's Pendant'. Don't worry, everyone in Pelican Town understands the significance of the amulet. It's an ancient tradition in this region. Good luck! ⟦2/⟧ -Lewis",
-"vi": "<Người chơi>,⟦1/⟧Ta cho cháu lời khuyên này vì ta quý cháu và muốn cháu gắn bó với Thị trấn Pelican. Nếu một ngày nào đó cháu muốn cầu hôn ai, cháu sẽ cần tặng họ một chiếc 'Mặt Dây Chuyền Nàng Tiên Cá'. Đừng lo, ai ở Thị trấn Pelican cũng hiểu ý nghĩa của chiếc bùa này. Đó là một truyền thống lâu đời ở vùng này. Chúc cháu may mắn! ⟦2/⟧ -Lewis",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Chú sẽ cho cháu lời khuyên này vì chú quý cháu và muốn cháu ở lại Thị trấn Pelican. Nếu có ngày cháu muốn cầu hôn ai đó, cháu sẽ cần tặng họ một 'Vòng Cổ Nàng Tiên Cá'. Đừng lo, ai ở Thị trấn Pelican cũng hiểu ý nghĩa của chiếc bùa này. Đó là truyền thống lâu đời của vùng này. Chúc may mắn! ⟦2/⟧ -Lewis",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1336,7 +1336,7 @@
 },
 "2dfa66079d": {
 "src": "Standard",
-"vi": "Tiêu chuẩn",
+"vi": "Tiêu Chuẩn",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

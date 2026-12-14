@@ -51,8 +51,8 @@
 },
 "6f0cb936e2": {
 "src": "Dear <player>,⟦1/⟧I'd like to share an ol' cooking recipe my pappy used to make. It's important the fish is FRESH.⟦2/⟧ -Willy",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Chú muốn chia sẻ một công thức nấu ăn cũ mà bố chú ngày xưa hay làm. Quan trọng nhất là cá phải thật TƯƠI.⟦2/⟧ -Willy",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Lão muốn chia sẻ công thức nấu ăn cũ mà bố lão hay làm hồi xưa. Quan trọng là cá phải thật TƯƠI.⟦2/⟧ -Willy",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -194,8 +194,8 @@
 },
 "6f2a76f18d": {
 "src": "You look so pretty today!",
-"vi": "Hôm nay trông chị xinh quá trời luôn!",
-"status": "DA_DICH",
+"vi": "Hôm nay chị xinh ghê!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -226,8 +226,8 @@
 },
 "6f2d1954b7": {
 "src": "Um... Yes? I didn't hear you, I'm thinking about something else.",
-"vi": "Ờm... Gì thế? Em không nghe rõ, em đang mải nghĩ chuyện khác.",
-"status": "DA_DICH",
+"vi": "Ừm... Gì thế? Em không nghe thấy, đang mải nghĩ chuyện khác.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -478,8 +478,8 @@
 },
 "6f5e075d61": {
 "src": "It's so nice to live by the river. I fall asleep to the soothing sound of water every night.",
-"vi": "Sống cạnh bờ sông thích thật đấy. Đêm nào em cũng chìm vào giấc ngủ trong tiếng nước chảy êm đềm.",
-"status": "DA_DICH",
+"vi": "Sống bên bờ sông thích thật. Đêm nào em cũng chìm vào giấc ngủ trong tiếng nước chảy êm đềm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -558,7 +558,7 @@
 },
 "6f67dbf152": {
 "src": "It's a little too rusty to use, but I'll add it to my collection.",
-"vi": "Hơi rỉ sét, không dùng được nữa, nhưng em sẽ thêm vào bộ sưu tập của mình.",
+"vi": "Hơi rỉ sét nên không dùng được nữa, nhưng em sẽ cho vào bộ sưu tập.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -660,8 +660,8 @@
 },
 "6f7ee7eee5": {
 "src": "[Player], I heard what you did for ⟦1⟧Pam⟦/1⟧ and ⟦2⟧Penny⟦/2⟧... now *that's* the kind of community support I love to see in Pelican Town!",
-"vi": "[Player], ta đã nghe chuyện cháu làm cho ⟦1⟧Pam⟦/1⟧ và ⟦2⟧Penny⟦/2⟧... *đó* mới chính là tinh thần tương trợ cộng đồng mà ta luôn muốn thấy ở Thị trấn Pelican!",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], ta nghe chuyện cháu làm cho mẹ con ⟦1⟧Pam⟦/1⟧ và ⟦2⟧Penny⟦/2⟧ rồi... *đó* mới chính là tinh thần tương thân tương ái mà ta hằng mong thấy ở Thị Trấn Pelican!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -731,7 +731,7 @@
 },
 "6f87db942d": {
 "src": "I... wasn't really expecting this, after all I've put you through...",
-"vi": "Anh... thật sự không ngờ lại có ngày này, sau tất cả những gì anh đã bắt cậu/em chịu đựng...",
+"vi": "Anh... không ngờ lại có ngày này, sau bao nhiêu chuyện anh đã làm cậu/em khó chịu...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -803,7 +803,7 @@
 },
 "6f955e9b4c": {
 "src": "Welcome to KOZU 5... your number one source for weather, news, and entertainment. And now, the weather forecast for tomorrow...",
-"vi": "Chào mừng đến với kênh KOZU 5... nguồn tin thời tiết, tin tức và giải trí số một của quý vị. Và sau đây là bản tin dự báo thời tiết cho ngày mai...",
+"vi": "Chào mừng quý vị đến với KOZU 5... kênh truyền hình số một về khí tượng, tin tức và giải trí. Sau đây là bản tin dự báo thời tiết cho ngày mai...",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -853,8 +853,8 @@
 },
 "6fa021b180": {
 "src": "I accept your gift.",
-"vi": "Mình nhận món quà của bạn.",
-"status": "DA_LAY_TU_GAME",
+"vi": "Em nhận món quà của anh/chị.",
+"status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -934,7 +934,7 @@
 },
 "6fae17cff8": {
 "src": "I've been feeling especially optimistic lately...",
-"vi": "Dạo gần đây lúc nào em cũng cảm thấy đặc biệt lạc quan...",
+"vi": "Dạo này em cứ thấy lạc quan lạ thường...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1064,7 +1064,7 @@
 },
 "6fcad081d1": {
 "src": "Have I told you Haley and I are sisters? Strange, isn't it?",
-"vi": "Chị kể em nghe chưa nhỉ, chị với Haley là chị em ruột đấy. Lạ nhỉ?",
+"vi": "Em kể anh/chị nghe chưa nhỉ, em với Haley là chị em ruột đấy. Lạ ghê đúng không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

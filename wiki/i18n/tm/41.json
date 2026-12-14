@@ -21,7 +21,7 @@
 },
 "41056e4a53": {
 "src": "⟦1/⟧ Artisan",
-"vi": "⟦1/⟧ Thợ thủ công",
+"vi": "⟦1/⟧ Thợ Thủ Công",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 88,
@@ -111,8 +111,8 @@
 },
 "411a916279": {
 "src": "What am I going to do today? Probably nothing.",
-"vi": "Hôm nay tớ định làm gì à? Chắc là chẳng làm gì cả.",
-"status": "DA_DICH",
+"vi": "Hôm nay tớ sẽ làm gì nhỉ? Có lẽ là không gì cả.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -161,8 +161,8 @@
 },
 "41280b5633": {
 "src": "Found some good quality stone. ⟦1/⟧Maybe you can build with it or something.⟦2/⟧ -George",
-"vi": "Tìm thấy ít đá chất lượng tốt. ⟦1/⟧Biết đâu cháu dùng để xây dựng hay làm gì đó được.⟦2/⟧ -George",
-"status": "DA_DICH",
+"vi": "Nhặt được ít đá chất lượng tốt. ⟦1/⟧Có khi cháu dùng để xây gì đó được đấy.⟦2/⟧ -George",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -251,8 +251,8 @@
 },
 "412fb5ed60": {
 "src": "Do you have any bee houses on your farm? If you place them near flowers you can get different types of honey.",
-"vi": "Nông trại cháu có đặt nhà nuôi ong nào không? Nếu đặt chúng gần hoa, cháu sẽ thu được nhiều loại mật ong khác nhau đấy.",
-"status": "DA_DICH",
+"vi": "Trên nông trại cháu đã đặt nhà ong chưa? Xếp chúng gần luống hoa thì thu được đủ loại mật thơm khác nhau đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -311,7 +311,7 @@
 },
 "4138c60088": {
 "src": "If you need company, you're always welcome at the Saloon.",
-"vi": "Nếu cháu cần người bầu bạn, cháu luôn được chào đón ở Quán rượu.",
+"vi": "Lúc nào cần người tâm sự, quán rượu luôn rộng cửa đón cháu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -342,8 +342,8 @@
 },
 "413b917e24": {
 "src": "I knew it from the moment you stepped off that bus, [Player]... you were destined to be a town hero!",
-"vi": "Cô biết ngay từ giây phút cháu bước xuống chiếc xe buýt đó mà, [Player]... cháu sinh ra là để trở thành người hùng của thị trấn này!",
-"status": "DA_DICH",
+"vi": "Cô biết ngay từ khoảnh khắc cháu bước xuống khỏi xe buýt mà, [Tên người chơi]... số mệnh của cháu là trở thành một người hùng của thị trấn này!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -392,8 +392,8 @@
 },
 "4143d1741f": {
 "src": "Dear <player>,⟦1/⟧I read an article about you in the local paper! I'm so impressed with your progress on the farm! Keep this up and dear old Dad might be retiring in a fern islands luxury bungalow after all ;).⟦2/⟧Love, Dad",
-"vi": "Con <người chơi> thân mến,⟦1/⟧Bố vừa đọc bài báo viết về con trên báo địa phương! Bố ấn tượng với bước tiến của con trên nông trại lắm! Cứ đà này có khi ông bố già của con lại được nghỉ hưu trong một căn nhà gỗ sang trọng ngoài Quần Đảo Dương Xỉ thật đấy ;).⟦2/⟧Yêu con, Bố",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] yêu quý,⟦1/⟧Bố đọc được bài báo về con trên tờ báo địa phương đấy! Bố ấn tượng lắm với những tiến bộ của con trên nông trại! Cứ giữ đà này thì biết đâu bố già đây sẽ được nghỉ hưu ở một biệt thự sang trọng trên đảo dương xỉ nào đó ;).⟦2/⟧Yêu con, Bố",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -797,8 +797,8 @@
 },
 "419860da0f": {
 "src": "Hi, [Player]. Are you enjoying the married life? I hope so!",
-"vi": "Chào [Player] nhé. Cháu tận hưởng cuộc sống hôn nhân chứ? Cô mong là vậy!",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Hai con hài lòng với cuộc sống hôn nhân chứ? Mẹ mong là vậy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1039,7 +1039,7 @@
 },
 "41c82a52eb": {
 "src": "The shop is closed on all festival days, with exception of ⟦1⟧Desert Festival⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧ and ⟦4⟧Night Market⟦/4⟧, as well as ⟦5⟧Dance of the Moonlight Jellies⟦/5⟧.",
-"vi": "Cửa hàng đóng cửa vào mọi ngày lễ hội, ngoại trừ ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧, ⟦4⟧Chợ Đêm⟦/4⟧ và ⟦5⟧Vũ điệu của Đàn sứa Ánh trăng⟦/5⟧.",
+"vi": "Cửa hàng đóng cửa vào mọi ngày lễ hội, ngoại trừ ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Lễ hội Đua Cá Hồi⟦/2⟧, ⟦3⟧Lễ hội Mực⟦/3⟧, ⟦4⟧Chợ Đêm⟦/4⟧ và ⟦5⟧Vũ điệu của Đàn sứa Ánh trăng⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -1080,7 +1080,7 @@
 },
 "41d6eeada7": {
 "src": "I think this boat's my favorite. It's so unique!",
-"vi": "Chị thích cái thuyền đó rồi đấy. Nó đúng là độc nhất vô nhị!",
+"vi": "Em mê nhất chiếc thuyền này luôn. Độc đáo chẳng đâu có được!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1344,8 +1344,8 @@
 },
 "41f8d9d8da": {
 "src": "Are you entering the fishing contest this year, [Player]? My mom's pretty serious about winning.",
-"vi": "Năm nay anh/chị có tham gia cuộc thi câu cá không, [Player]? Mẹ em quyết tâm thắng lắm đấy.",
-"status": "DA_DICH",
+"vi": "Anh/Chị có tham gia cuộc thi câu cá năm nay không, [Tên người chơi]? Mẹ em khá nghiêm túc trong việc giành chiến thắng đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

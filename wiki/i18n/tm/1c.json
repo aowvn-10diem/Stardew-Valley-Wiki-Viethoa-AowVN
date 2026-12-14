@@ -134,8 +134,8 @@
 },
 "1c17d7f1a0": {
 "src": "<Player>,⟦1/⟧how are you doing? I've enclosed some instructions on how to make one of my favorite fish recipes. ⟦2/⟧ -Linus",
-"vi": "<Người chơi>,⟦1/⟧cháu dạo này thế nào? Chú gửi kèm hướng dẫn làm một trong những món cá chú thích nhất. ⟦2/⟧ -Linus",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧cháu khỏe không? Chú gửi kèm hướng dẫn làm một trong những món cá chú yêu thích. ⟦2/⟧ -Linus",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -375,8 +375,8 @@
 },
 "1c48952892": {
 "src": "Oh, my... you look beautiful today.",
-"vi": "Ôi trời ơi... hôm nay trông em xinh đẹp quá.",
-"status": "DA_DICH",
+"vi": "Ôi chao... lúc này trông em rạng rỡ quá đi mất.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -445,7 +445,7 @@
 },
 "1c4eb0a470": {
 "src": "Maru was crying through the night... We're all devastated...",
-"vi": "Con bé Maru đã khóc suốt đêm qua... Tất cả chúng ta đều rất đau lòng...",
+"vi": "Con bé Maru khóc suốt đêm qua... Cả nhà cô ai cũng đau lòng lắm...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -527,7 +527,7 @@
 },
 "1c69aabf82": {
 "src": "Welp... got my year's supply of Vitamin D. Now I can play video games with the blinds shut the rest of the year.",
-"vi": "Chà... nạp đủ vitamin D cho cả năm rồi. Giờ anh có thể kéo rèm chơi game trong nhà suốt phần đời còn lại.",
+"vi": "Thôi... nạp đủ vitamin D cho cả năm rồi. Giờ anh có thể kéo rèm cày game trong nhà suốt phần còn lại của năm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -852,8 +852,8 @@
 },
 "1ca501c254": {
 "src": "It's kind of embarrassing to be the only family in town who lives in a trailer. I wish I could live in a nice house, someday.",
-"vi": "Là gia đình duy nhất trong thị trấn sống trong xe kéo cũng hơi ngại thật. Em ước một ngày nào đó mình được sống trong một ngôi nhà tử tế.",
-"status": "DA_DICH",
+"vi": "Mình cũng hơi ngại khi nhà mình là hộ duy nhất trong thị trấn sống trong xe lưu động. Ước gì ngày nào đó mình được ở trong một căn nhà tử tế.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -892,8 +892,8 @@
 },
 "1ca9d7ece3": {
 "src": "Oh dear! Some seaweed has tangled itself in my hair. That's the trouble with relaxing on the beach.",
-"vi": "Ôi trời ơi! Có mấy cọng rong biển quấn vào tóc anh rồi. Thư giãn trên bãi biển phiền toái là ở chỗ đó đấy.",
-"status": "DA_DICH",
+"vi": "Ôi trời! Rong biển quấn vào tóc anh mất rồi. Nằm thư giãn trên bãi biển phiền phức là vậy đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1016,8 +1016,8 @@
 },
 "1cc8b818b1": {
 "src": "How's the derby treatin' ya so far? I've found plenty o' Golden Tags, meself... but it's not over yet!",
-"vi": "Giải câu cá nãy giờ sao rồi? Lão đây cũng kiếm được kha khá Thẻ Vàng rồi đấy... nhưng cuộc chơi vẫn chưa kết thúc đâu!",
-"status": "DA_DICH",
+"vi": "Hội thi câu cá bữa giờ thế nào rồi cậu? Lão cũng vớ được kha khá Thẻ Vàng rồi đấy... nhưng cuộc vui còn chưa tàn đâu!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1108,8 +1108,8 @@
 },
 "1ce78b9060": {
 "src": "Yes! I can feel it, your inner self and outer self are now in perfect alignment! I can't wait for you to see the new 'you'!",
-"vi": "Đúng rồi! Chị cảm nhận được rồi, nội tâm và vẻ ngoài của em giờ đã hòa hợp hoàn hảo! Chị nóng lòng muốn em ngắm nhìn phiên bản 'mới toanh' của mình quá!",
-"status": "DA_DICH",
+"vi": "Chuẩn luôn! Em cảm nhận rõ rệt, nội tâm và diện mạo của anh/chị giờ đã hòa làm một rồi! Em nóng lòng muốn anh/chị ngắm nhìn phiên bản mới của mình quá!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1179,7 +1179,7 @@
 },
 "1cf71d0107": {
 "src": "Maximum health capacity starts at 100 points. Each increase in ⟦1⟧Combat⟦/1⟧ Level adds 5 points to the player's health meter, with the exceptions of levels 5 and 10. Health points are only increased when levelling up to levels 5 or 10 if the Fighter and Defender professions are chosen. Finding ⟦2⟧Secret Note #10⟦/2⟧ and then meeting ⟦3⟧Mr. Qi⟦/3⟧ at floor 100 of the ⟦4⟧Skull Cavern⟦/4⟧ will award the player with a cutscene in which Mr. Qi gives the player \"Iridium snake milk\", which will increase maximum health by 25 points.",
-"vi": "Máu tối đa khởi điểm là 100 điểm. Mỗi cấp ⟦1⟧Chiến Đấu⟦/1⟧ cộng thêm 5 điểm vào thanh máu, ngoại trừ cấp 5 và cấp 10. Lên cấp 5 hoặc 10 chỉ tăng máu nếu chọn nghề Chiến Binh và Hộ Vệ. Tìm được ⟦2⟧Ghi Chú Bí Mật #10⟦/2⟧ rồi gặp ⟦3⟧Mr. Qi⟦/3⟧ tại tầng 100 của ⟦4⟧Hang Đầu lâu⟦/4⟧ sẽ mở ra đoạn cắt cảnh Mr. Qi tặng \"Sữa rắn Iridium\", giúp tăng vĩnh viễn 25 điểm máu tối đa.",
+"vi": "Máu tối đa khởi điểm là 100 điểm. Mỗi cấp ⟦1⟧Chiến Đấu⟦/1⟧ cộng thêm 5 điểm vào thanh máu, ngoại trừ cấp 5 và cấp 10. Lên cấp 5 hoặc 10 chỉ tăng máu nếu chọn nghề Chiến Binh và Hộ Vệ. Tìm được ⟦2⟧Ghi Chú Bí Mật #10⟦/2⟧ rồi gặp ⟦3⟧Kỳ Tiên Sinh⟦/3⟧ tại tầng 100 của ⟦4⟧Hang Đầu lâu⟦/4⟧ sẽ mở ra đoạn cắt cảnh Kỳ Tiên Sinh tặng \"Sữa rắn Iridium\", giúp tăng vĩnh viễn 25 điểm máu tối đa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1189,8 +1189,8 @@
 },
 "1cf8903299": {
 "src": "The weekend is no different than any other time, for me. That's how it is when you're retired.",
-"vi": "Với ta thì cuối tuần cũng chẳng khác gì mấy ngày bình thường. Nghỉ hưu rồi thì nó thế đấy.",
-"status": "DA_DICH",
+"vi": "Với ta thì cuối tuần cũng chả khác gì ngày thường. Nghỉ hưu rồi nó vậy đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

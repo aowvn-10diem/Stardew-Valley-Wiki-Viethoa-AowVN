@@ -340,8 +340,8 @@
 },
 "e955ecfcff": {
 "src": "You know, I've been thinking... I wish I had a hobby. Something to do other than hanging around at that saloon every night. You got any ideas? ...Ehh. Maybe I'll play checkers against myself.",
-"vi": "Biết không, cô đang nghĩ... ước gì mình có một thú vui gì đó. Việc gì đó để làm ngoài chuyện tối nào cũng la cà ở quán rượu. Cháu có ý tưởng nào không? ...Thôi kệ. Chắc cô tự chơi cờ đam một mình vậy.",
-"status": "DA_DICH",
+"vi": "Cháu biết không, cô cũng đang nghĩ... giá mà cô có thú vui gì đó. Việc gì khác ngoài chuyện tối nào cũng lê la ngoài quán rượu. Cháu có gợi ý gì không? ...Ờ. Chắc cô tự đánh cờ đam một mình vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -421,7 +421,7 @@
 },
 "e9619a9f07": {
 "src": "I kind of wish I had a cat. Unfortunately, my Dad is allergic to pretty much everything.",
-"vi": "Em cũng ước có một con mèo. Nhưng xui là Bố em dị ứng với đủ thứ.",
+"vi": "Em cũng ước có một con mèo. Xui cái là bố em dị ứng với đủ thứ trên đời.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -492,8 +492,8 @@
 },
 "e96d61653e": {
 "src": "Something smells earthy... Oh, right. You work on a farm.",
-"vi": "Có mùi đất ẩm... À, đúng rồi. Anh/chị làm việc ở nông trại mà.",
-"status": "DA_DICH",
+"vi": "Có mùi gì như mùi đất ấy... À, đúng rồi. Anh/Chị làm nông mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -675,7 +675,7 @@
 },
 "e99e62e380": {
 "src": "It's my liver, isn't it Doctor? I can see it on your face. *Sigh*... I really need to cut back on that sweet, delicious Stardew Valley wine.",
-"vi": "Gan của tôi có vấn đề phải không bác sĩ? Tôi thấy nó trên mặt anh mà. *Thở dài*... Tôi thực sự cần phải cai loại rượu Stardew ngon ngọt đó thôi.",
+"vi": "Gan tôi có vấn đề rồi phải không bác sĩ? Nhìn nét mặt anh là tôi biết ngay. *Thở dài*... Chắc tôi phải bớt uống thứ rượu vang Thung lũng Stardew ngon ngọt ấy lại thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -852,8 +852,8 @@
 },
 "e9bc611f09": {
 "src": "Good evening, [Player]. Hope you can find some time to relax before the harvest season.",
-"vi": "Chào buổi tối, [Player]. Hy vọng cháu có thể dành chút thời gian thư giãn trước mùa thu hoạch.",
-"status": "DA_DICH",
+"vi": "Chào buổi tối, [Tên người chơi]. Hy vọng cháu có thể tìm được chút thời gian để thư giãn trước khi vào vụ thu hoạch.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -957,7 +957,7 @@
 },
 "e9c809d635": {
 "src": "There are some truly wonderful people in the world...",
-"vi": "Thế giới này có những con người thực sự tuyệt vời...",
+"vi": "Trên đời này vẫn còn những tấm lòng thật đáng quý...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -987,8 +987,8 @@
 },
 "e9ceb030d5": {
 "src": "\"Your wife deserves to know about this.\"",
-"vi": "\"Vợ chú xứng đáng được biết chuyện này.\"",
-"status": "DA_DICH",
+"vi": "Vợ ông xứng đáng được biết chuyện này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

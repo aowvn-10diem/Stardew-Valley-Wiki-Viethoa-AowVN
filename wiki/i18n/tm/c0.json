@@ -297,8 +297,8 @@
 },
 "c03267f2dc": {
 "src": "\"Your secret is safe with me.\"",
-"vi": "\"Bí mật của chú sẽ được giữ kín.\"",
-"status": "DA_DICH",
+"vi": "Bí mật của ông an toàn với tôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -594,8 +594,8 @@
 },
 "c065265f98": {
 "src": "It's the biggest event of the year, drawing people from all across the country to our humble town.",
-"vi": "Đây là sự kiện lớn nhất trong năm, thu hút người dân từ khắp mọi miền đất nước đến với thị trấn nhỏ bé của chúng ta.",
-"status": "DA_DICH",
+"vi": "Đây là sự kiện lớn nhất trong năm, thu hút mọi người từ khắp cả nước đến thị trấn nhỏ bé của chúng ta.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -770,8 +770,8 @@
 },
 "c08c023019": {
 "src": "Hey [Player], you think you could build a raft? I saw a few cool islands on the way here I want to visit.",
-"vi": "Này [Player], anh/chị nghĩ mình có đóng nổi một chiếc bè không? Trên đường ra đây em thấy mấy hòn đảo hay ho lắm, muốn ghé thăm thử.",
-"status": "DA_DICH",
+"vi": "Ê [Tên người chơi], anh/chị đóng được cái bè không? Em thấy mấy hòn đảo hay ho trên đường tới đây, muốn ghé quá.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -790,8 +790,8 @@
 },
 "c08eacf843": {
 "src": "My skin gets burnt really easily. So I'm just gonna stay under this umbrella for a while. I like it in the shade. Too much sun makes me dizzy.",
-"vi": "Da em dễ bị cháy nắng lắm. Nên em cứ ngồi dưới chiếc ô này một lúc thôi. Em thích ở trong bóng râm. Nắng quá làm em chóng mặt.",
-"status": "DA_DICH",
+"vi": "Da em dễ cháy nắng lắm. Nên em cứ núp dưới cái dù này một lúc đã. Em thích chỗ râm mát. Nắng nhiều là em chóng mặt.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -932,7 +932,7 @@
 },
 "c0a2e41827": {
 "src": "Uhhh... Reading? Yeah, um... I guess I can give it a try.",
-"vi": "Ừm... Đọc sách á? Ừ, ưm... Chắc em thử xem sao.",
+"vi": "Ừm... Đọc sách á? Ờ thì... chắc tớ thử xem sao.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1132,7 +1132,7 @@
 },
 "c0bce31d5a": {
 "src": "The old guitar... I just don't have the drive to play it anymore. That's fine. What's on your agenda today?",
-"vi": "Cây đàn ghi-ta cũ... Em/Anh chẳng còn hứng thú chơi nó nữa rồi. Cũng không sao. Hôm nay anh/em có lịch trình gì thế?",
+"vi": "Cây ghi-ta cũ... giờ em/anh chẳng còn hứng chơi nó nữa. Thôi cũng được. Hôm nay mình định làm gì?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1182,8 +1182,8 @@
 },
 "c0c076e551": {
 "src": "\"I'm a little nervous...\"",
-"vi": "\"Tôi hơi hồi hộp một chút...\"",
-"status": "DA_DICH",
+"vi": "\"Em... em thấy hơi hồi hộp...\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1322,7 +1322,7 @@
 },
 "c0de002db1": {
 "src": "MISSING:⟦1/⟧I lost my favorite Axe! If you find it, please return ASAP. I'm having a tough time without it. There's 250g in it for whoever finds the thing.⟦2/⟧ -Robin",
-"vi": "TÌM ĐỒ THẤT LẠC:⟦1/⟧Cô làm mất cây Rìu yêu thích rồi! Nếu cháu tìm thấy, làm ơn trả lại sớm nhất có thể nhé. Không có nó cô xoay xở vất vả quá. Cô xin hậu tạ 250đ cho ai tìm thấy nó.⟦2/⟧ -Robin",
+"vi": "TÌM ĐỒ THẤT LẠC:⟦1/⟧Cô bị mất chiếc rìu yêu thích rồi! Nếu cháu tìm thấy, làm ơn trả lại càng sớm càng tốt. Không có nó cô gặp khó khăn lắm. Ai tìm được sẽ nhận 250g.⟦2/⟧ -Robin",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1444,8 +1444,8 @@
 },
 "c0ee0612ed": {
 "src": "Someone's been complainin' about my yard... sayin' it's a mess. Was it you? Hmmm...",
-"vi": "Có ai đó cứ phàn nàn về sân nhà cô... bảo là nó bừa bộn lắm. Có phải cháu không đấy? Hừm...",
-"status": "DA_DICH",
+"vi": "Có đứa phàn nàn sân nhà cô... bảo là bãi rác bừa bộn. Có phải cháu không đấy? Hừm...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

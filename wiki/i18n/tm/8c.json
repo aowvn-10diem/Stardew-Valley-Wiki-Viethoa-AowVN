@@ -31,8 +31,8 @@
 },
 "8c02a86e8e": {
 "src": "I've learned a lot from my parrot family... I'm sure there's a lot more out there I don't know.",
-"vi": "Em đã học được rất nhiều điều từ gia đình vẹt của em... Em chắc ngoài kia vẫn còn nhiều thứ lắm mà em chưa biết.",
-"status": "DA_DICH",
+"vi": "Em học được rất nhiều điều từ bầy vẹt của mình... Nhưng em biết chắc rằng thế giới ngoài kia vẫn có vô vàn điều mà mình không biết.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -143,8 +143,8 @@
 },
 "8c0f147c1e": {
 "src": "I know you only think of me as a friend.",
-"vi": "Tôi biết em chỉ coi tôi như một người bạn.",
-"status": "DA_DICH",
+"vi": "Anh biết em chỉ xem anh là bạn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -285,7 +285,7 @@
 },
 "8c2661a87a": {
 "src": "The exceptions to this rule are the ⟦1⟧Desert Festival⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧, and ⟦4⟧Night Market⟦/4⟧, where homes and shops are open, and time continues to pass during the festivals.",
-"vi": "Ngoại lệ của quy tắc này là ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧ và ⟦4⟧Chợ Đêm⟦/4⟧, khi nhà dân và cửa hàng vẫn mở cửa và thời gian vẫn tiếp tục trôi trong suốt lễ hội.",
+"vi": "Ngoại lệ của quy tắc này là ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Lễ hội Đua Cá Hồi⟦/2⟧, ⟦3⟧Lễ hội Mực⟦/3⟧ và ⟦4⟧Chợ Đêm⟦/4⟧, khi nhà dân và cửa hàng vẫn mở cửa và thời gian vẫn tiếp tục trôi trong suốt lễ hội.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -366,8 +366,8 @@
 },
 "8c37a3a9c1": {
 "src": "<Player>,⟦1/⟧It seems like you're starting to get close with some of the townspeople. If you want to show someone that you're romantically interested, you've got to give them one of my beautiful flower bouquets. I'm selling them now, for a very fair price! If you want to start a family someday, this is the first step! ⟦2/⟧ -Pierre",
-"vi": "<Người chơi>,⟦1/⟧Có vẻ cháu bắt đầu thân thiết với vài người trong thị trấn rồi nhỉ. Nếu cháu muốn bày tỏ tình cảm với ai đó, cháu cần tặng họ một trong những bó hoa tuyệt đẹp của chú. Chú hiện đang bán chúng với giá cực kỳ phải chăng! Nếu một ngày cháu muốn lập gia đình, đây chính là bước đầu tiên đấy! ⟦2/⟧ -Pierre",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Có vẻ như cháu đang bắt đầu thân thiết với một vài người trong thị trấn. Nếu cháu muốn tỏ tình cảm lãng mạn với ai đó, cháu cần tặng họ một trong những bó hoa xinh đẹp của chú. Chú đang bán chúng với giá rất phải chăng đấy! Nếu sau này cháu muốn lập gia đình, đây chính là bước đầu tiên! ⟦2/⟧ -Pierre",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -416,8 +416,8 @@
 },
 "8c448db6c4": {
 "src": "People have scraped a living off the sea for thousands of years. I just go to the grocery store.",
-"vi": "Con người đã mưu sinh từ biển cả suốt hàng nghìn năm nay. Còn anh thì chỉ việc ra cửa hàng tạp hóa thôi.",
-"status": "DA_DICH",
+"vi": "Con người đã mưu sinh nhờ biển cả hàng nghìn năm rồi. Còn anh thì cứ ra hàng tạp hóa thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -588,7 +588,7 @@
 },
 "8c67b67d43": {
 "src": "The year's already half-way over. Can you believe it?",
-"vi": "Năm đã trôi qua hơn một nửa rồi. Anh/Em có tin được không?",
+"vi": "Một năm đã trôi qua quá nửa rồi. Anh/Chị có tin nổi không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -658,7 +658,7 @@
 },
 "8c728ba66e": {
 "src": "I have a doctor's appointment tomorrow... Maybe the mermaid show will calm my nerves? But what if they think I'm ogling... *gulp*",
-"vi": "Mai tôi/anh có lịch hẹn với bác sĩ... Biết đâu tiết mục của các nàng tiên cá sẽ giúp tôi/anh trấn tĩnh lại? Nhưng nếu họ nghĩ tôi/anh liếc mắt đưa tình thì... *ực*",
+"vi": "Mai tôi/anh có lịch khám bác sĩ... Biết đâu xem tiên cá biểu diễn sẽ giúp tôi/anh đỡ căng thẳng? Nhưng nhỡ họ tưởng tôi/anh đang nhìn chằm chằm khiếm nhã thì... *ực*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -772,7 +772,7 @@
 },
 "8c7f168661": {
 "src": "We're going to have a lot of fun together, I just know it.",
-"vi": "Rồi chúng mình sẽ có thật nhiều niềm vui bên nhau, chị biết mà.",
+"vi": "Rồi tụi mình sẽ có thật nhiều niềm vui bên nhau, em biết chắc mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -872,8 +872,8 @@
 },
 "8c8ba09978": {
 "src": "Hi there, [Player]. Taking a breather? To tell you the truth, I'd rather be fishing right now.",
-"vi": "Chào cậu/cô, [Player]. Đang nghỉ xả hơi chút à? Nói thật lòng thì giờ lão chỉ muốn đi câu cá thôi.",
-"status": "DA_DICH",
+"vi": "Chào cháu, [Tên người chơi]. Đi xả hơi à? Nói thật với cháu, chú thà đi câu ngay bây giờ còn hơn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -892,8 +892,8 @@
 },
 "8c8c54383d": {
 "src": "I feel most comfortable underground. The deeper underground the better.",
-"vi": "Tôi thấy thoải mái nhất khi ở dưới lòng đất. Càng sâu dưới lòng đất càng tốt.",
-"status": "DA_DICH",
+"vi": "Tôi cảm thấy thoải mái nhất khi ở dưới lòng đất. Càng sâu càng tốt.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -952,7 +952,7 @@
 },
 "8c97193bbc": {
 "src": "I can't help but think of all the poor, frozen squirrels out there right now.",
-"vi": "Em/Chị không thể không nghĩ tới những con sóc tội nghiệp đang lạnh cóng ngoài đó ngay lúc này được.",
+"vi": "Em cứ nghĩ mãi đến mấy chú sóc tội nghiệp đang lạnh cóng ngoài kia lúc này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -995,8 +995,8 @@
 },
 "8c9c3c4436": {
 "src": "We're going to have a little farm family, soon. I'm so glad you feel this way about me.",
-"vi": "Chúng ta sắp có một gia đình nhỏ trên nông trại rồi. Em vui lắm vì anh/chị có tình cảm này với em.",
-"status": "DA_DICH",
+"vi": "Chúng ta sắp có một gia đình nông trại nho nhỏ rồi đấy. Em rất vui vì anh/chị cũng có tình cảm như vậy với em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1106,7 +1106,7 @@
 },
 "8ca41892c7": {
 "src": "Demetrius has been all wound up because of the wedding, it's been pretty tense around the house.",
-"vi": "Ông Demetrius cứ căng thẳng vì đám cưới, không khí trong nhà nặng nề hẳn.",
+"vi": "Demetrius cứ cuống cả lên vì đám cưới, làm không khí trong nhà căng như dây đàn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1170,8 +1170,8 @@
 },
 "8caa6e22a2": {
 "src": "Have I told you that I built our house from the ground up? It's definitely been the highlight of my career so far.",
-"vi": "Cô đã kể cho cháu nghe chuyện cô tự tay xây ngôi nhà này từ móng lên chưa nhỉ? Đó chắc chắn là dấu ấn tự hào nhất trong sự nghiệp của cô cho đến giờ đấy.",
-"status": "DA_DICH",
+"vi": "Cô đã kể với cháu là cô tự tay xây ngôi nhà này từ đầu chưa? Chắc chắn đó là đỉnh cao sự nghiệp của cô tính đến giờ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1220,8 +1220,8 @@
 },
 "8cb2101c77": {
 "src": "Can you believe we're about to move in together? I've never lived with anyone but my family. It's... exciting.",
-"vi": "Anh/Em có tin nổi là chúng ta sắp dọn về ở chung không? Em/Chị chưa từng sống cùng ai ngoài gia đình mình cả. Thật... hồi hộp quá đi.",
-"status": "DA_DICH",
+"vi": "Anh/Chị có tin nổi là tụi mình sắp dọn vào ở chung không? Em chưa từng sống chung với ai ngoài gia đình cả. Nó... thật sự rất thú vị.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1310,8 +1310,8 @@
 },
 "8cca5cf5e9": {
 "src": "Dear <player>,⟦1/⟧I was so bored out here in the desert that I wrote you a letter. There's a recipe for a delicious soup enclosed. Come visit me soon! ⟦2/⟧ -Sandy",
-"vi": "<Người chơi> yêu quý,⟦1/⟧Ở ngoài sa mạc này chị chán quá nên viết thư cho em đây. Chị gửi kèm công thức một món súp cực ngon. Nhớ sớm qua thăm chị nhé! ⟦2/⟧ -Sandy",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Chị buồn chán quá ở sa mạc này nên viết thư cho em đây. Chị gửi kèm công thức một món súp ngon lắm. Ghé thăm chị sớm nhé! ⟦2/⟧ -Sandy",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1582,8 +1582,8 @@
 },
 "8cdffe7c71": {
 "src": "Only Sci-fi and Fantasy",
-"vi": "Chỉ đọc Khoa học viễn tưởng và Kỳ ảo thôi",
-"status": "DA_DICH",
+"vi": "Chỉ đọc khoa học viễn tưởng với giả tưởng thôi",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1634,8 +1634,8 @@
 },
 "8ced15c604": {
 "src": "I'm glad you have less work to do in the winter. It must be nice to have a break, huh",
-"vi": "Mừng là mùa đông anh/chị ít việc hơn. Được nghỉ ngơi chút chắc thích lắm nhỉ",
-"status": "DA_DICH",
+"vi": "Mùa đông anh/chị đỡ bận việc hơn, em mừng lắm. Có thời gian nghỉ ngơi cũng thích nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

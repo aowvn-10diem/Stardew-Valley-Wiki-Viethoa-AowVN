@@ -1,7 +1,7 @@
 {
 "eb00514645": {
 "src": "How’d you sleep? The sound of rain really makes me zonk.",
-"vi": "Đêm qua anh/em ngủ ngon chứ? Tiếng mưa làm em/anh ngủ gục luôn đấy.",
+"vi": "Đêm qua anh/em ngủ ngon không? Tiếng mưa cứ làm em/anh muốn đánh một giấc say khướt luôn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -175,8 +175,8 @@
 },
 "eb196c666b": {
 "src": "I'm looking forward to seeing what your farm looks like in the spring. It's going to be so fresh and beautiful.",
-"vi": "Em rất mong được nhìn thấy nông trại của anh/chị vào mùa xuân. Chắc sẽ tươi mới và đẹp lắm.",
-"status": "DA_DICH",
+"vi": "Mình mong tới lúc được thấy nông trại của bạn vào mùa xuân lắm. Chắc sẽ tươi mới và đẹp lắm đây.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -185,8 +185,8 @@
 },
 "eb197b7ff9": {
 "src": "My arms feel a little restless... How about a nice, deep massage?",
-"vi": "Hai cánh tay em/anh hơi mỏi nhừ rồi... Một buổi mát-xa thật sâu thì sao nhỉ?",
-"status": "DA_DICH",
+"vi": "Tay em cứ bồn chồn... Để em mát-xa thật sâu cho anh nhé?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -275,7 +275,7 @@
 },
 "eb24e82002": {
 "src": "My back has been hurting, doctor... you know, with all the hunching over to write my novel.",
-"vi": "Lưng tôi đau quá bác sĩ ạ... anh biết đấy, vì cứ phải khom lưng viết tiểu thuyết.",
+"vi": "Lưng tôi dạo này đau quá bác sĩ ạ... cứ phải khom lưng viết tiểu thuyết suốt mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -405,7 +405,7 @@
 },
 "eb3baa93e7": {
 "src": "That's a good find! I'm always happy when eating wild food. Thank you.",
-"vi": "Đó là một phát hiện tốt đấy! Chú luôn vui khi được ăn đồ ăn hoang dã. Cảm ơn cháu.",
+"vi": "Cháu tìm được món hay đấy! Chú lúc nào cũng vui khi được thưởng thức sản vật tự nhiên. Cảm ơn cháu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -425,7 +425,7 @@
 },
 "eb3d0a852b": {
 "src": "The ⟦1⟧Mushroom Tree Seed⟦/1⟧ is a seed that grows into a ⟦2⟧Mushroom Tree⟦/2⟧.  It's purchasable from ⟦3⟧Mr. Qi⟦/3⟧'s shop in  ⟦4⟧Qi's Walnut Room⟦/4⟧, for ⟦5/⟧ ⟦6⟧Qi Gems⟦/6⟧. They can also be obtained from the natural seed spread near a Mushroom Tree. They ⟦7⟧cannot⟦/7⟧ be obtained by shaking Mushroom Trees.",
-"vi": "⟦1⟧Hạt Cây Nấm⟦/1⟧ là loại hạt giống mọc thành ⟦2⟧Cây Nấm⟦/2⟧. Có thể mua tại cửa hàng của ⟦3⟧Mr. Qi⟦/3⟧ trong ⟦4⟧Phòng Hạt óc chó của Qi⟦/4⟧ với giá ⟦5/⟧ ⟦6⟧Đá Quý Qi⟦/6⟧, hoặc thu thập từ hạt rụng tự nhiên xung quanh Cây Nấm. ⟦7⟧Không thể⟦/7⟧ lấy hạt bằng cách rung Cây Nấm.",
+"vi": "⟦1⟧Hạt Cây Nấm⟦/1⟧ là loại hạt giống mọc thành ⟦2⟧Cây Nấm⟦/2⟧. Có thể mua tại cửa hàng của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧ trong ⟦4⟧Phòng Hạt óc chó của Qi⟦/4⟧ với giá ⟦5/⟧ ⟦6⟧Đá Quý Qi⟦/6⟧, hoặc thu thập từ hạt rụng tự nhiên xung quanh Cây Nấm. ⟦7⟧Không thể⟦/7⟧ lấy hạt bằng cách rung Cây Nấm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -578,8 +578,8 @@
 },
 "eb6091bab9": {
 "src": "\"No... I can't stand kids.\"",
-"vi": "\"Không... Tôi không chịu nổi trẻ con.\"",
-"status": "DA_DICH",
+"vi": "Không... tôi không chịu nổi bọn trẻ con.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -609,8 +609,8 @@
 },
 "eb67c50ad5": {
 "src": "Well, I guess the end-times haven't come just yet, kid... Ah well, back to the ol' nine to five...",
-"vi": "Chà, xem ra ngày tận thế vẫn chưa tới đâu, nhóc ạ... Thôi thì lại quay về với công việc hành chính thường ngày vậy...",
-"status": "DA_DICH",
+"vi": "Chà, cô đoán là ngày tận thế vẫn chưa đến đâu, nhóc con à... À thôi, lại quay về công việc thường ngày thôi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -789,7 +789,7 @@
 },
 "eb9383de66": {
 "src": "Good evening. My day was fine, thanks! How was yours? Jas and Vincent weren't behaving very well today. I'm still all wound up...",
-"vi": "Chào buổi tối. Hôm nay của em/chị ổn lắm, cảm ơn anh/em! Hôm nay anh/em thế nào? Jas và Vincent hôm nay hơi nghịch ngợm. Em/Chị vẫn còn thấy hơi căng thẳng đây...",
+"vi": "Chào buổi tối. Một ngày của em/chị êm xuôi cả, cảm ơn anh/em hỏi thăm! Còn anh/em thì sao? Hôm nay Jas với Vincent hơi nghịch. Giờ em/chị vẫn còn hơi căng thẳng...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -809,7 +809,7 @@
 },
 "eb95d588ae": {
 "src": "Jodi tells me you've really become a part of this community. I'm glad to hear it.",
-"vi": "Jodi kể với chú cháu đã thực sự trở thành một phần của cộng đồng này. Chú rất vui khi nghe chuyện đó.",
+"vi": "Jodi kể với chú là cháu đã hòa nhập với bà con ở đây rồi. Nghe vậy chú mừng lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -829,7 +829,7 @@
 },
 "eb986e3472": {
 "src": "It's too cold to get out of bed.",
-"vi": "Trời quá lạnh để bước ra khỏi giường.",
+"vi": "Trời lạnh thế này sao mà chui ra khỏi giường nổi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -939,8 +939,8 @@
 },
 "eba8a699c4": {
 "src": "I wish the season lasted a little longer. When the wind really picks up, I almost feel like a kid again.",
-"vi": "Ước gì mùa này kéo dài thêm chút nữa. Mỗi khi gió nổi lên mạnh, em lại có cảm giác như mình bé lại vậy.",
-"status": "DA_DICH",
+"vi": "Ước gì mùa này dài thêm chút nữa. Mỗi lúc gió thổi mạnh lên, em cứ thấy như mình bé lại vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1182,8 +1182,8 @@
 },
 "ebd4354b4e": {
 "src": "Did you sleep okay? You were snoring a little. I've got some chores to do in here. Have a good day.",
-"vi": "Anh/em ngủ có ngon không? Anh/em ngáy hơi nhỏ đấy nhé. Em/chị có mấy việc nhà cần làm trong này. Chúc một ngày tốt lành nhé.",
-"status": "DA_DICH",
+"vi": "Anh/Chị ngủ ngon không? Đêm qua anh/chị hơi ngáy đấy nhé. Em có mấy việc cần làm trong nhà. Chúc anh/chị một ngày tốt lành.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1292,8 +1292,8 @@
 },
 "ebe1ff3206": {
 "src": "I'm glad you showed up. I was starting to get bored. Now I feel a lot more energetic, believe it or not.",
-"vi": "Mừng là cậu ghé qua. Tớ đang bắt đầu thấy chán rồi đây. Tin hay không thì tùy, giờ tớ thấy có năng lượng hơn hẳn.",
-"status": "DA_DICH",
+"vi": "May mà cậu ghé qua. Tớ đang bắt đầu thấy chán đây. Giờ tự dưng thấy có sức hẳn ra, tin hay không tùy cậu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1322,8 +1322,8 @@
 },
 "ebe9b40163": {
 "src": "Dear <player>,⟦1/⟧I usually don't give out my recipes... but since you've been such a sweetheart to George and I, I've written this one down for you. ⟦2/⟧ -Evelyn",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Bà thường không chia sẻ công thức của mình đâu... nhưng vì cháu luôn tốt bụng với bà và George nên bà đã chép lại công thức này cho cháu đấy. ⟦2/⟧ -Evelyn",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Bà thường không đưa công thức của mình cho ai đâu... nhưng vì cháu đối xử ngọt ngào với ông George và bà quá, nên bà viết công thức này ra cho cháu. ⟦2/⟧ -Evelyn",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [

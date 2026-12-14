@@ -123,8 +123,8 @@
 },
 "aa1e1544c1": {
 "src": "Hey [Player]. We're just chewing the fat over here. I don't see these guys very often, even though we're neighbors!",
-"vi": "Chào [Player]. Bọn cô đang ngồi tán gẫu chút thôi. Cô ít khi gặp mấy ông bạn này lắm, dù cả bọn đều là hàng xóm của nhau!",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Bọn cô đang tán gẫu ở đây thôi. Cô không thường xuyên gặp mấy người này, dù chúng ta là hàng xóm!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -165,8 +165,8 @@
 },
 "aa28b020d1": {
 "src": "When you eat certain foods you'll perform better. Eating a 'Farmer's Lunch' will give you the nutrition you need to water and harvest crops better!",
-"vi": "Khi ăn một số món nhất định, em sẽ làm việc hiệu quả hơn đấy. Ăn một phần 'Bữa Trưa Nông Dân' sẽ cung cấp đủ dinh dưỡng giúp em tưới tiêu và thu hoạch cây trồng tốt hơn!",
-"status": "DA_DICH",
+"vi": "Ăn đúng món thì em sẽ làm việc hiệu quả hơn. Một suất 'Bữa trưa của Nông dân' sẽ cho em đủ dinh dưỡng để tưới nước và thu hoạch tốt hơn!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -345,7 +345,7 @@
 },
 "aa41481136": {
 "src": "I already miss summer...",
-"vi": "Em/Chị đã nhớ mùa hè rồi đấy...",
+"vi": "Em đã nhớ mùa hè rồi đấy...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -528,8 +528,8 @@
 },
 "aa5ad71e8b": {
 "src": "I was reading the newspaper this morning but then I got depressed. It's a rotten world, kid. Keep your head screwed on right and you'll make it through in one piece... That's what my Pappy always used to say. Heh heh heh.",
-"vi": "Sáng nay đọc báo mà thấy chán nản quá. Thế giới này mục ruỗng rồi, nhóc ạ. Giữ cái đầu tỉnh táo thì mới sống sót nguyên vẹn được... Bố cô ngày xưa lúc nào cũng nói thế. Hề hề hề.",
-"status": "DA_DICH",
+"vi": "Sáng nay mở tờ báo ra đọc mà chán hẳn. Đời này mục nát quá, nhóc ạ. Cứ giữ cái đầu tỉnh táo là cháu sẽ bình an vô sự vượt qua tất... Ông già cô hồi xưa toàn dặn thế. Hề hề.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
 "pages": [
@@ -671,8 +671,8 @@
 },
 "aa7911c3e9": {
 "src": "I think there might be a new species of fungus growing behind my mini-fridge. Ah well, 'tis the season, right?",
-"vi": "Em/anh nghĩ có khi có một loài nấm mới đang mọc sau chiếc tủ lạnh mini của em/anh đấy. Thôi kệ, đúng mùa nấm rồi còn gì?",
-"status": "DA_DICH",
+"vi": "Em/Anh nghĩ sau cái tủ lạnh mini đang mọc một loài nấm mới. Thôi kệ, đúng mùa của nó mà, nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -804,7 +804,7 @@
 },
 "aa8d5ed88d": {
 "src": "We're so physically different that it's a challenge to live together, isn't it?",
-"vi": "Khác biệt về thể chất khiến việc sống chung chẳng dễ dàng gì, đúng không?",
+"vi": "Hai ta khác biệt về thể chất thế này, ở chung một nhà quả là thử thách, phải không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -834,8 +834,8 @@
 },
 "aa9a85dca6": {
 "src": "I've never felt such an overwhelming pride in our community. You've done Pelican Town a great service, [Player].",
-"vi": "Ta chưa bao giờ cảm thấy niềm tự hào lớn lao đến thế về cộng đồng của chúng ta. Cháu đã lập một công lớn cho Thị trấn Pelican đấy, [Player].",
-"status": "DA_DICH",
+"vi": "Ta chưa từng cảm thấy tự hào đến thế về cộng đồng của mình. Cháu đã làm một việc có ích lớn cho Thị Trấn Pelican đấy, [Tên người chơi].",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1015,8 +1015,8 @@
 },
 "aab057e013": {
 "src": "I don't actually drink very much myself. I'm mainly doing this to make a living. Although I do enjoy a taste of the Stardew Valley vintage from time to time.",
-"vi": "Thực ra chú cũng không uống nhiều lắm đâu. Chú làm nghề này chủ yếu để kiếm sống thôi. Dù vậy thỉnh thoảng chú cũng thích nhấm nháp chút rượu vang hảo hạng của Thung lũng Stardew.",
-"status": "DA_DICH",
+"vi": "Thực ra chú không uống được nhiều lắm. Chú làm việc này chủ yếu để kiếm sống thôi. Dù vậy đôi lúc chú cũng thích nhấp một ly vang của Thung lũng Stardew.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1067,8 +1067,8 @@
 },
 "aab6fe3e6e": {
 "src": "I feel a sensation in my body... is this... 'platonic love'? ... Oh, wait... I'm just shedding my skin.",
-"vi": "Tôi cảm thấy một cảm giác lạ trong cơ thể... đây có phải là... 'tình yêu thuần khiết' không? ... Ồ, khoan đã... tôi chỉ đang lột da thôi.",
-"status": "DA_DICH",
+"vi": "Tôi thấy có cảm giác gì đó trong người... đây là... 'tình cảm thuần bạn bè' sao? ... Ồ, khoan... Tôi chỉ đang lột da thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1169,7 +1169,7 @@
 },
 "aac98d7ff0": {
 "src": "This is so mysterious... I love it!",
-"vi": "Thứ này thật bí ẩn... Em thích nó!",
+"vi": "Chỗ này bí ẩn ghê... Em mê tít luôn!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1229,7 +1229,7 @@
 },
 "aad03ee865": {
 "src": "You've plucked Pelican Town's finest flower... Now, you must care for it with all your heart.",
-"vi": "Em đã hái được đóa hoa đẹp nhất Thị trấn Pelican... Giờ đây, em phải chăm sóc nó bằng cả trái tim.",
+"vi": "Em đã hái được đóa hoa rực rỡ nhất Thị Trấn Pelican rồi đấy... Giờ thì hãy nâng niu đóa hoa ấy bằng cả trái tim em nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1289,7 +1289,7 @@
 },
 "aadcc51435": {
 "src": "Hi. Do you need something from me?",
-"vi": "Chào. Anh/Chị cần gì từ em à?",
+"vi": "Chào. Anh/Chị có việc gì cần em à?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1299,8 +1299,8 @@
 },
 "aadccf4457": {
 "src": "Let's see... perhaps the nitrogen fixation level is affected by nematode secretions... Oh! Sorry. I was pondering some data and I didn't notice you there. Do you need anything?",
-"vi": "Để xem nào... có lẽ mức độ cố định đạm bị ảnh hưởng bởi chất tiết của tuyến trùng... Ồ! Xin lỗi cháu. Chú đang mải suy ngẫm về một số dữ liệu nên không để ý thấy cháu ở đó. Cháu có cần gì không?",
-"status": "DA_DICH",
+"vi": "Xem nào... có lẽ mức ni-tơ cố định bị ảnh hưởng bởi tuyến bài tiết của giun tròn... Ồ! Xin lỗi. Chú đang xem xét ít dữ liệu nên không để ý cháu tới. Cháu cần gì không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1359,8 +1359,8 @@
 },
 "aae4221fd5": {
 "src": "I got all this stuff from the surface. I just take it from your people during the night. Hmm? What is this concept you call \"private property\"?",
-"vi": "Tôi lấy tất cả những thứ này từ trên mặt đất đấy. Tôi chỉ việc lấy chúng từ người của cậu/cô vào ban đêm thôi. Hửm? Cái khái niệm mà cậu/cô gọi là \"tài sản riêng\" là gì thế?",
-"status": "DA_DICH",
+"vi": "Đống đồ này tôi lấy hết từ trên mặt đất đấy. Ban đêm tôi cứ lẻn lên lấy của loài người thôi. Hửm? Cái khái niệm mà các vị gọi là \"tài sản riêng\" là cái gì thế?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1369,8 +1369,8 @@
 },
 "aae614adbb": {
 "src": "Dear <player>,⟦1/⟧How are you doing, sweety? I've missed you so much since you left. I hope the farming life is everything you hoped for. ⟦2/⟧ Love, Mom. ⟦3/⟧ P.S. I sent your favorite cookies",
-"vi": "Con <người chơi> yêu quý,⟦1/⟧Con dạo này thế nào rồi, con yêu? Mẹ nhớ con lắm từ ngày con đi. Mẹ mong cuộc sống làm nông đúng như những gì con hằng mơ ước. ⟦2/⟧ Yêu con, Mẹ. ⟦3/⟧ T.B. Mẹ có gửi kèm món bánh quy con thích nhất",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] yêu quý,⟦1/⟧Con khỏe không? Mẹ nhớ con lắm kể từ khi con đi. Mẹ mong cuộc sống làm nông sẽ đúng như những gì con hằng mong ước. ⟦2/⟧ Yêu con, Mẹ. ⟦3/⟧ Tái bút: Mẹ gửi bánh quy con thích nhất đây",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1459,8 +1459,8 @@
 },
 "aaf307470c": {
 "src": "This is so much nicer than being cooped up in the clinic all day. I love watching you on the farm... hehe",
-"vi": "Thế này dễ chịu hơn nhiều so với việc cứ giam mình trong trạm xá cả ngày. Em/anh thích ngắm nhìn anh/em ngoài nông trại lắm... hì hì",
-"status": "DA_DICH",
+"vi": "Thế này đã hơn hẳn việc chôn chân trong phòng khám cả ngày. Em/Anh thích ngắm anh/em làm việc quanh nông trại... hì hì",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

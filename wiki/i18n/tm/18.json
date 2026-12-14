@@ -145,7 +145,7 @@
 },
 "1813b7338a": {
 "src": "⟦1⟧Night Market⟦/1⟧ • ⟦2⟧Golden Fishing Treasure Chests⟦/2⟧ • ⟦3⟧SquidFest⟦/3⟧ • ⟦4⟧Artifact Trove⟦/4⟧ • ⟦5⟧Blobfish⟦/5⟧ ⟦6⟧Fish Pond⟦/6⟧ • ⟦7⟧Mystery Box⟦/7⟧ • ⟦8⟧Golden Mystery Box⟦/8⟧",
-"vi": "⟦1⟧Chợ Đêm⟦/1⟧ • ⟦2⟧Rương Báu Câu Cá Vàng⟦/2⟧ • ⟦3⟧SquidFest⟦/3⟧ • ⟦4⟧Kho Báu Cổ Vật⟦/4⟧ • ⟦6⟧Ao Cá⟦/6⟧ ⟦5⟧Cá Blob⟦/5⟧ • ⟦7⟧Hộp Bí Ẩn⟦/7⟧ • ⟦8⟧Hộp Bí Ẩn Vàng⟦/8⟧",
+"vi": "⟦1⟧Chợ Đêm⟦/1⟧ • ⟦2⟧Rương Báu Câu Cá Vàng⟦/2⟧ • ⟦3⟧Lễ hội Mực⟦/3⟧ • ⟦4⟧Kho Báu Cổ Vật⟦/4⟧ • ⟦6⟧Ao Cá⟦/6⟧ ⟦5⟧Cá Blob⟦/5⟧ • ⟦7⟧Hộp Bí Ẩn⟦/7⟧ • ⟦8⟧Hộp Bí Ẩn Vàng⟦/8⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -358,7 +358,7 @@
 },
 "183163dd52": {
 "src": "Ah, the new farmer we've all been expecting... and whose arrival has sparked many a conversation!",
-"vi": "A, chàng nông dân mới mà cả thị trấn đang mong chờ... người vừa đến đã khơi nên biết bao câu chuyện!",
+"vi": "À, chàng/nàng nông dân mới mà cả thị trấn đang mong đợi... người vừa đặt chân đến đã khơi nguồn biết bao câu chuyện!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -794,8 +794,8 @@
 },
 "188b3eda3a": {
 "src": "I like winter but I do feel bad for all the cold animals out there. I guess they're used to it, though... like me.",
-"vi": "Tớ thích mùa đông nhưng cũng thấy thương mấy con vật ngoài kia phải chịu lạnh. Cơ mà chắc chúng quen rồi... giống tớ vậy.",
-"status": "DA_DICH",
+"vi": "Tớ thích mùa đông, chỉ thấy tội mấy con vật chịu lạnh ngoài kia. Nhưng chắc chúng cũng quen rồi... giống tớ thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -950,7 +950,7 @@
 },
 "18a25584f4": {
 "src": "If the player manages to access the Summit before achieving Perfection via the ⟦1⟧sword swing glitch⟦/1⟧, the normal summit background will be replaced with a blank screen full of glitched sprites and a cutscene with ⟦2⟧Mr. Qi⟦/2⟧ will play instead.",
-"vi": "Nếu anh/chị tìm cách vào Đỉnh Núi trước khi đạt Hoàn Hảo thông qua ⟦1⟧lỗi vung kiếm⟦/1⟧, phông nền đỉnh núi bình thường sẽ bị thay bằng một màn hình trống đầy hình ảnh bị lỗi và một đoạn cắt cảnh với ⟦2⟧Mr. Qi⟦/2⟧ sẽ phát thay thế.",
+"vi": "Nếu anh/chị tìm cách vào Đỉnh Núi trước khi đạt Hoàn Hảo thông qua ⟦1⟧lỗi vung kiếm⟦/1⟧, phông nền đỉnh núi bình thường sẽ bị thay bằng một màn hình trống đầy hình ảnh bị lỗi và một đoạn cắt cảnh với ⟦2⟧Kỳ Tiên Sinh⟦/2⟧ sẽ phát thay thế.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -960,8 +960,8 @@
 },
 "18a84758cf": {
 "src": "What do I do for fun? Hmm... That'a a good question. I like sleeping.",
-"vi": "Cô làm gì để giải trí à? Hừm... Câu hỏi hay đấy. Cô thích ngủ.",
-"status": "DA_DICH",
+"vi": "Cô làm gì để giải trí à? Hừm... Câu hỏi hay đấy. Cô thích ngủ nướng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1030,7 +1030,7 @@
 },
 "18b2a4fca6": {
 "src": "You did good work today! You deserve to relax the rest of the evening.",
-"vi": "Hôm nay anh/em làm việc tốt lắm! Xứng đáng được thư giãn nốt buổi tối.",
+"vi": "Hôm nay anh/chị làm tốt lắm! Xứng đáng được nghỉ ngơi thoải mái nốt buổi tối.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1090,7 +1090,7 @@
 },
 "18b87710b9": {
 "src": "This is a great place to raise children. I would've loved growing up in a place like this. So much room to run around!",
-"vi": "Đây đúng là nơi tuyệt vời để nuôi con. Giá mà em/anh cũng được lớn lên ở một nơi thế này. Tha hồ mà chạy nhảy!",
+"vi": "Chỗ này nuôi con thì hết sảy. Giá hồi nhỏ em/anh cũng được lớn lên ở đây. Rộng rãi tha hồ chạy nhảy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1100,7 +1100,7 @@
 },
 "18baa21988": {
 "src": "You know, with a small town like this, a new face can really alter the community dynamic. It's exciting!",
-"vi": "Ở một thị trấn nhỏ thế này, một gương mặt mới thực sự có thể thay đổi sức sống của cả cộng đồng. Thật hào hứng!",
+"vi": "Ở một thị trấn nhỏ thế này, một gương mặt mới thực sự có thể làm thay đổi cả nhịp sống cộng đồng. Thú vị thật!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1251,7 +1251,7 @@
 },
 "18db78ba26": {
 "src": "⟦1⟧Marnie's Ranch⟦/1⟧ and ⟦2⟧Carpenter's Shop⟦/2⟧. In those, ⟦3⟧Country Shop⟦/3⟧ triggers on entering only if no music was previously playing.",
-"vi": "⟦1⟧Trang trại của Marnie⟦/1⟧ và ⟦2⟧Cửa Hàng Mộc⟦/2⟧. Tại đây, bản ⟦3⟧Country Shop⟦/3⟧ chỉ kích hoạt khi bước vào nếu trước đó không có nhạc đang phát.",
+"vi": "⟦1⟧Trang trại của Marnie⟦/1⟧ và ⟦2⟧Cửa Hàng Mộc⟦/2⟧. Tại đây, bản ⟦3⟧Cửa Hàng Nông Thôn⟦/3⟧ chỉ kích hoạt khi bước vào nếu trước đó không có nhạc đang phát.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1331,7 +1331,7 @@
 },
 "18e705eabf": {
 "src": "It would be fun if we could go sledding, wouldn't it?",
-"vi": "Nếu chúng ta có thể đi trượt tuyết chắc sẽ vui lắm nhỉ?",
+"vi": "Giá mà tụi mình rủ nhau đi trượt tuyết được thì vui biết mấy nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1401,7 +1401,7 @@
 },
 "18ef4053b6": {
 "src": "Have you met my mother? She's the town's carpenter.",
-"vi": "Anh/Chị gặp mẹ em chưa? Mẹ em là thợ mộc của thị trấn này.",
+"vi": "Anh/Chị đã gặp mẹ em chưa? Mẹ là thợ mộc của cả thị trấn đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

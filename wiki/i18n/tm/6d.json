@@ -262,7 +262,7 @@
 },
 "6d25152014": {
 "src": "Thirty Deluxe Bait are the reward for completing the ⟦1/⟧. The ⟦2⟧Bookseller⟦/2⟧ trades 30 Deluxe Bait for 1 ⟦3⟧Bait And Bobber⟦/3⟧. Twenty Deluxe Bait can be rewarded as a prize during the ⟦4⟧Trout Derby⟦/4⟧ festival. Twenty Deluxe Bait is the copper tier reward on the 12th for the ⟦5⟧SquidFest⟦/5⟧ festival.",
-"vi": "30 Mồi Cao Cấp là phần thưởng khi hoàn thành ⟦1/⟧. ⟦2⟧Người Bán Sách⟦/2⟧ đổi 30 Mồi Cao Cấp lấy 1 cuốn ⟦3⟧Mồi và Phao⟦/3⟧. Có thể nhận 20 Mồi Cao Cấp làm giải thưởng trong lễ hội ⟦4⟧Trout Derby⟦/4⟧, và 20 Mồi Cao Cấp cũng là phần thưởng bậc đồng vào Mùa Đông thứ 12 trong lễ hội ⟦5⟧SquidFest⟦/5⟧.",
+"vi": "30 Mồi Cao Cấp là phần thưởng khi hoàn thành ⟦1/⟧. ⟦2⟧Người Bán Sách⟦/2⟧ đổi 30 Mồi Cao Cấp lấy 1 cuốn ⟦3⟧Mồi và Phao⟦/3⟧. Có thể nhận 20 Mồi Cao Cấp làm giải thưởng trong lễ hội ⟦4⟧Lễ hội Đua Cá Hồi⟦/4⟧, và 20 Mồi Cao Cấp cũng là phần thưởng bậc đồng vào Mùa Đông thứ 12 trong lễ hội ⟦5⟧Lễ hội Mực⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -292,8 +292,8 @@
 },
 "6d2e568cb4": {
 "src": "I hate to be blunt, but if we don't treat nature with respect, our grandchildren will be doomed. Don't you think so?",
-"vi": "Em ngại nói thẳng, nhưng nếu chúng ta không biết tôn trọng thiên nhiên thì thế hệ con cháu sau này sẽ lãnh đủ mất. Anh/Chị có nghĩ vậy không?",
-"status": "DA_DICH",
+"vi": "Em chẳng muốn nói thẳng đâu, nhưng không biết tôn trọng thiên nhiên thì đời con cháu mình lãnh đủ. Anh/Chị thấy có đúng không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -415,8 +415,8 @@
 },
 "6d3e8f13db": {
 "src": "\"You're right, sir. Sam should respect private property.\"",
-"vi": "\"Chú nói đúng ạ. Sam nên tôn trọng tài sản riêng của người khác.\"",
-"status": "DA_DICH",
+"vi": "Ông nói đúng. Sam nên tôn trọng đất tư nhân.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -546,8 +546,8 @@
 },
 "6d5294e5b2": {
 "src": "<Player>,⟦1/⟧meet me at the saloon tonight after dark. ⟦2/⟧ -Alex",
-"vi": "<Người chơi>,⟦1/⟧tối nay trời tối gặp em ở quán rượu nhé. ⟦2/⟧ -Alex",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧tối nay gặp anh ở quán rượu sau khi trời tối nhé. ⟦2/⟧ -Alex",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1390,7 +1390,7 @@
 },
 "6dcb002bd6": {
 "src": "A big house, two kids and a parrot... I have my hands full!",
-"vi": "Một căn nhà lớn, hai đứa trẻ và một con vẹt... Em/Chị bận tối mặt rồi!",
+"vi": "Một căn nhà lớn, hai đứa trẻ và một chú vẹt... Em bận rộn suốt cả ngày luôn!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1462,8 +1462,8 @@
 },
 "6dde13e592": {
 "src": "\"You'd better be. This hurts like crazy!\"",
-"vi": "\"Em nên xin lỗi đi. Đau điếng người luôn đây này!\"",
-"status": "DA_DICH",
+"vi": "Tốt nhất là nên vậy. Đau kinh khủng luôn đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

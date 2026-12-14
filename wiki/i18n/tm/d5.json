@@ -83,7 +83,7 @@
 },
 "d50a1393e6": {
 "src": "Hmm... Should I wear something special to the aerobics meet-up today?",
-"vi": "Hừm... Cô có nên mặc thứ gì đặc biệt cho buổi tập aerobic hôm nay không nhỉ?",
+"vi": "Hừm... Hôm nay đi tập aerobic, cô có nên mặc bộ nào đặc biệt chút không nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -297,8 +297,8 @@
 },
 "d53500a4e3": {
 "src": "The Library and Museum",
-"vi": "",
-"status": "GIU_NGUYEN",
+"vi": "Thư Viện Và Bảo Tàng",
+"status": "DA_DICH",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -347,8 +347,8 @@
 },
 "d54041496e": {
 "src": "Hmmm... Well it's not bad, but it's missing something... Did everyone in town contribute an ingredient to the soup? I feel like it's missing someone's unique voice.",
-"vi": "Hừm... À thì cũng không tệ, nhưng cứ thiếu thiếu thứ gì đó... Mọi người trong thị trấn đều đã góp nguyên liệu vào nồi súp chưa? Ta có cảm giác thiếu mất dấu ấn riêng của ai đó.",
-"status": "DA_DICH",
+"vi": "Hừm... À thì không tệ, nhưng còn thiếu gì đó... Có phải mọi người trong thị trấn đều đã góp nguyên liệu vào nồi súp không? Ta cảm thấy như thiếu vị đặc trưng của ai đó.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -417,7 +417,7 @@
 },
 "d54fd169ce": {
 "src": "I sometimes find inspiration in the most unlikely of places.",
-"vi": "Đôi khi em/chị tìm được cảm hứng từ những nơi không ngờ nhất.",
+"vi": "Đôi khi em tìm thấy cảm hứng từ những nơi chẳng ngờ tới nhất.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -507,8 +507,8 @@
 },
 "d55f4cb86a": {
 "src": "Hehe... I put something nice into the punch. Shhh... that's just between you and me, kid.",
-"vi": "Hì hì... Cô vừa pha thêm chút đồ hay ho vào bình nước trái cây đấy. Suỵt... chuyện này chỉ hai cô cháu mình biết thôi nhé, nhóc.",
-"status": "DA_DICH",
+"vi": "Hehe... Cô đã bỏ vài thứ rất tuyệt vào rượu pân. Suỵt... chỉ hai chúng ta biết thôi nhé, nhóc.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -557,8 +557,8 @@
 },
 "d569e158c0": {
 "src": "I get sunburnt very easily, so I need to be careful this time of year. I hope you like me pale!",
-"vi": "Em/Chị rất dễ bị cháy nắng, nên tầm này trong năm phải cẩn thận lắm. Hy vọng anh/em thích làn da trắng nhợt của em/chị!",
-"status": "DA_DICH",
+"vi": "Em dễ bị cháy nắng lắm, nên mùa này phải cẩn thận. Mong là anh/chị thích em da trắng trẻo thế này!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -577,8 +577,8 @@
 },
 "d570b6a0c6": {
 "src": "Hey,⟦1/⟧I thought it would be fun to send you a letter. I don't really know what to write, though.⟦2/⟧ Here, I've enclosed a treat for you. Don't tell anyone, but I snagged this from the back room of JojaMart ages ago.⟦3/⟧Okay, see you soon. ⟦4/⟧ -Shane",
-"vi": "Này,⟦1/⟧tôi nghĩ viết thư cho cậu chắc cũng vui. Cơ mà tôi lại chẳng biết viết gì cả.⟦2/⟧ Đây, tôi gửi kèm chút đồ ăn cho cậu. Đừng nói với ai nhé, nhưng tôi chôm thứ này từ kho sau của Siêu thị Joja từ lâu lắm rồi.⟦3/⟧Thôi, hẹn sớm gặp lại. ⟦4/⟧ -Shane",
-"status": "DA_DICH",
+"vi": "Ừ,⟦1/⟧Tớ nghĩ gửi thư cho cậu chắc cũng vui. Nhưng thật ra tớ chẳng biết viết gì cả.⟦2/⟧ Đây, tớ gửi kèm cho cậu chút đồ ăn vặt. Đừng nói với ai nhé, tớ \"chôm\" cái này từ kho sau của Siêu Thị Joja từ đời nào rồi.⟦3/⟧Thôi, hẹn gặp lại sau. ⟦4/⟧ -Shane",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -637,7 +637,7 @@
 },
 "d57512f41a": {
 "src": "What is she mumbling about? I'm here for the spicy food tent!",
-"vi": "Con bé đó lẩm bẩm cái gì vậy? Ông ở đây là vì lều đồ ăn cay!",
+"vi": "Bà ấy đang lẩm bẩm cái gì vậy? Ông ra đây là vì lều đồ ăn cay kia kìa!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -798,8 +798,8 @@
 },
 "d587ca594a": {
 "src": "Fishing Pro: Shhh... I don't want to scare the squid.⟦1/⟧ Fishing Pro: I came over here to get away from the crowd. Squid can be shy.⟦2/⟧ Fishing Pro: You can fish here if you want, though. Just try to be quiet.",
-"vi": "Cao Thủ Câu Cá: Suỵt... Tôi không muốn làm lũ Mực Ống hoảng sợ.⟦1/⟧ Cao Thủ Câu Cá: Tôi ra đây để tránh đám đông. Mực Ống nhát lắm.⟦2/⟧ Cao Thủ Câu Cá: Tuy nhiên bạn cứ câu ở đây nếu muốn. Chỉ cần cố gắng giữ yên lặng thôi.",
-"status": "DA_DICH",
+"vi": "Cao thủ câu cá: Suỵt... Kẻo làm lũ mực hoảng đấy.⟦1/⟧ Cao thủ câu cá: Tôi ra góc này tránh đám đông. Lũ mực nhát lắm.⟦2/⟧ Cao thủ câu cá: Bạn muốn câu chung ở đây cũng được. Nhớ giữ yên lặng chút nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -808,8 +808,8 @@
 },
 "d587f795cb": {
 "src": "Hey. Summer is definitely the best time of year. Right now is great because we've got the whole season to look forward to. Catch you later.",
-"vi": "Chào. Mùa Hè chắc chắn là khoảng thời gian tuyệt nhất trong năm. Ngay lúc này thật tuyệt vì chúng ta vẫn còn cả một mùa dài phía trước. Gặp lại sau nhé.",
-"status": "DA_DICH",
+"vi": "Chào. Mùa hè đúng là khoảng thời gian đỉnh nhất năm rồi. Thích nhất là lúc này, cả một mùa dài vẫn còn ở phía trước. Gặp lại sau nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1185,8 +1185,8 @@
 },
 "d5d0deed5f": {
 "src": "How about bubblegum pink?",
-"vi": "Màu hồng kẹo cao su thì sao?",
-"status": "DA_DICH",
+"vi": "Hồng kẹo cao su thì sao?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1346,8 +1346,8 @@
 },
 "d5fd360783": {
 "src": "Thanks for stopping by. I need to think about something other than legumes for a while. So, what have you been doing lately? That sounds interesting.",
-"vi": "Cảm ơn cháu đã ghé chơi. Chú cần tạm nghĩ về thứ gì khác ngoài các loài cây họ đậu một lúc. Thế dạo này cháu làm những gì rồi? Nghe thú vị đấy.",
-"status": "DA_DICH",
+"vi": "Cảm ơn cháu đã ghé qua. Chú đang cần nghĩ về thứ gì đó ngoài cây đậu một lúc. Vậy, dạo này cháu làm ăn thế nào? Nghe thú vị đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

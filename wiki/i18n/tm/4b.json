@@ -21,8 +21,8 @@
 },
 "4b0620e63d": {
 "src": "Hmm... tax collection... *mumble* ...spring festivities expenses... *mumble*... Yes?",
-"vi": "Hừm... thu thuế... *lẩm bẩm* ...chi phí lễ hội mùa xuân... *lẩm bẩm*... Có chuyện gì thế?",
-"status": "DA_DICH",
+"vi": "Hừm... thu thuế... *lẩm bẩm*... kinh phí lễ hội mùa xuân... *lầu bầu*... Cháu tìm ta có việc gì à?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -41,8 +41,8 @@
 },
 "4b062e525b": {
 "src": "You should come visit me at the clinic tomorrow. I work from 10 a.m.to 4 p.m.",
-"vi": "Ngày mai anh/chị ghé trạm xá thăm em đi. Em làm việc từ 10 giờ sáng đến 4 giờ chiều.",
-"status": "DA_DICH",
+"vi": "Anh/Chị mai ghé trạm xá thăm em đi. Em làm từ 10 giờ sáng tới 4 giờ chiều.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -62,7 +62,7 @@
 },
 "4b082213d9": {
 "src": "There's a lot of strategy to planning and running a farm. It's more intellectually stimulating than I thought!",
-"vi": "Điều hành nông trại cần nhiều chiến lược lắm. Kích thích tư duy hơn em/chị tưởng nhiều!",
+"vi": "Lên kế hoạch và vận hành nông trại đòi hỏi nhiều chiến lược phết đấy. Kích thích tư duy hơn em tưởng nhiều!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -82,8 +82,8 @@
 },
 "4b0ae4f25d": {
 "src": "\"You did the right thing. Kids should have hope.\"",
-"vi": "\"Cậu làm đúng rồi. Trẻ con cần có hy vọng.\"",
-"status": "DA_DICH",
+"vi": "Bạn làm đúng rồi đấy. Trẻ con nên có hy vọng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -184,7 +184,7 @@
 },
 "4b1c5d5597": {
 "src": "⟦1⟧Joja Cola Tea Table⟦/1⟧",
-"vi": "⟦1⟧Bàn Trà Joja Cola⟦/1⟧",
+"vi": "⟦1⟧Bàn Trà Nước Ngọt Joja⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -244,8 +244,8 @@
 },
 "4b2c86ff0d": {
 "src": "How was your day, [Player]? You look a little soggy.",
-"vi": "Hôm nay của anh/em thế nào, [Người chơi]? Trông anh/em hơi ướt sũng rồi đấy.",
-"status": "DA_DICH",
+"vi": "Hôm nay của anh/chị thế nào, [Tên người chơi]? Trông ướt nhẹp cả rồi kìa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -296,8 +296,8 @@
 },
 "4b3101b8d5": {
 "src": "*sniff*... Ah. Exquisite cuisine. You know what I like, (Name).",
-"vi": "*hít hà*... À. Mỹ vị nhân gian. Cháu biết rõ chú thích gì đấy, (Name).",
-"status": "DA_DICH",
+"vi": "*Khịt mũi*... À. Món ăn hảo hạng. Cháu biết chú thích gì mà, [Tên người chơi].",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 3,
 "pages": [
@@ -658,7 +658,7 @@
 },
 "4b674ab9b6": {
 "src": "This is going to be a great season for stargazing.",
-"vi": "Đây sẽ là một mùa tuyệt vời để ngắm sao.",
+"vi": "Mùa hè này ngắm sao thì hết ý luôn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1175,8 +1175,8 @@
 },
 "4bcdd6867c": {
 "src": "Maybe I'll boot up Journey Of The Prairie King today... one of these days I swear I'll beat it on my own.",
-"vi": "Có khi hôm nay em/chị bật Hành Trình Của Vua Thảo Nguyên lên chơi... Thề là một ngày nào đó em/chị sẽ tự mình phá đảo nó.",
-"status": "DA_DICH",
+"vi": "Chắc hôm nay em bật Hành Trình Của Vua Đồng Cỏ lên cày lại... em thề có ngày em sẽ tự phá đảo trò này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1197,8 +1197,8 @@
 },
 "4bd79f82f9": {
 "src": "I always look forward to those gatherings... It makes the valley feel like a real community.",
-"vi": "Em lúc nào cũng mong chờ những buổi tụ họp như thế này... Nó khiến cả thung lũng giống như một cộng đồng thực sự vậy.",
-"status": "DA_DICH",
+"vi": "Em luôn mong chờ những buổi tụ tập như thế này... chúng khiến thung lũng giống như một cộng đồng thực sự vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1237,7 +1237,7 @@
 },
 "4bde1a7207": {
 "src": "I've been putting raisins in George's oatmeal... but he hasn't said a word. I wonder if he even notices these things?",
-"vi": "Bà đã bỏ nho khô vào cháo yến mạch của ông George... nhưng ông ấy chẳng nói gì cả. Không biết ông ấy có nhận ra những thứ đó không nữa?",
+"vi": "Bà lén cho thêm nho khô vào cháo yến mạch của ông George... mà chẳng thấy ông ấy kêu ca gì. Không biết có nhận ra không nữa?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1354,7 +1354,7 @@
 },
 "4bf83b187d": {
 "src": "Oh!... Heheh... I know exactly why you gave me this stone today. Very interesting...",
-"vi": "Ôi!... Hề hề... Chị biết chính xác vì sao hôm nay em tặng chị viên đá này. Thú vị thật...",
+"vi": "Ôi!... Hì hì... Em biết chính xác vì sao hôm nay anh/chị tặng em viên đá này. Thú vị thật...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1404,8 +1404,8 @@
 },
 "4bffe937d9": {
 "src": "I'll wait here for a bit, and see if any bugs come my way. I haven't had breakfast yet!",
-"vi": "Tôi sẽ đợi ở đây một lát, xem có con bọ nào bò ngang qua không. Tôi vẫn chưa ăn sáng!",
-"status": "DA_DICH",
+"vi": "Tôi sẽ đứng đây chờ một lát xem có con côn trùng nào bay ngang qua không. Hôm nay tôi vẫn chưa dùng bữa sáng!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

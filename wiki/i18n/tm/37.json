@@ -42,8 +42,8 @@
 },
 "370d392399": {
 "src": "I had hopes and dreams like you, once... But look at me now. Life doesn't always turn out like you expect. Ah well. There's no sense dwellin' on what you don't have.",
-"vi": "Hồi xưa cô cũng từng có hy vọng và ước mơ giống cháu đấy... Thế mà nhìn cô bây giờ xem. Đời đâu phải lúc nào cũng như mình mong đợi. Mà thôi. Có tiếc nuối những thứ mình không có cũng chẳng ích gì.",
-"status": "DA_DICH",
+"vi": "Cô cũng từng ấp ủ biết bao ước mơ hoài bão như cháu vậy... Vậy mà nhìn cô bây giờ xem. Cuộc đời đâu phải lúc nào cũng như ý muốn. Mà thôi. Ngồi tiếc nuối mấy thứ mình chẳng có thì được ích gì.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -186,8 +186,8 @@
 },
 "3725277ded": {
 "src": "Oh, wow... (Name)! Are you sure you want to give this to me? It's so rare!",
-"vi": "Ôi trời ơi... (Name)! Anh/chị chắc chắn muốn tặng em cái này chứ? Nó hiếm lắm đấy!",
-"status": "DA_DICH",
+"vi": "Ôi, chà... [Tên người chơi]! Anh/Chị chắc là muốn tặng món này cho em thật hả? Hiếm lắm đó!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -306,8 +306,8 @@
 },
 "37414bf681": {
 "src": "\"I can't promise that.\"",
-"vi": "\"Tôi không dám hứa trước đâu.\"",
-"status": "DA_DICH",
+"vi": "\"Tôi không dám hứa trước điều đó.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -448,8 +448,8 @@
 },
 "3755927a5c": {
 "src": "I've had this dream that [child] grew wings and flew into the night sky. What does it mean?",
-"vi": "Em/Chị mơ thấy [tên con] mọc cánh rồi bay lên bầu trời đêm. Giấc mơ đó có ý nghĩa gì nhỉ?",
-"status": "DA_DICH",
+"vi": "Em cứ mơ thấy [tên con thứ hai] mọc cánh bay lên bầu trời đêm. Không biết giấc mơ đó có ý nghĩa gì nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -754,8 +754,8 @@
 },
 "37831ea837": {
 "src": "Hoo... Feels good to rest these hams. If anyone needs me, I'll just be sitting here, marinating.",
-"vi": "Phù... Cho cặp giò này nghỉ ngơi đúng là sướng thật. Ai cần tìm tôi thì tôi cứ ngồi đây ướp nắng thôi nhé.",
-"status": "DA_DICH",
+"vi": "Phù... Duỗi được đôi giò này ra sướng thật. Ai cần thì cứ tới đây tìm, anh nằm ướp nắng ngay chỗ này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -874,8 +874,8 @@
 },
 "3795b8432e": {
 "src": "Dear <player>,⟦1/⟧How is the country life going for you? It's been lonely here without you, but I'm proud of what you're doing.⟦2/⟧Love, Dad⟦3/⟧P.S. Found an envelope with some money Grandpa left for you.",
-"vi": "Con <người chơi> thân mến,⟦1/⟧Cuộc sống ở vùng quê của con thế nào rồi? Ở nhà vắng con cũng thấy buồn, nhưng bố rất tự hào về những gì con đang làm.⟦2/⟧Yêu con, Bố⟦3/⟧T.B. Bố tìm thấy một phong bì đựng ít tiền Ông Nội để lại cho con.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] yêu quý,⟦1/⟧Cuộc sống miền quê của con thế nào rồi? Ở đây thiếu con buồn lắm, nhưng bố tự hào về những gì con đang làm.⟦2/⟧Yêu con, Bố⟦3/⟧Tái bút: Bố tìm thấy một phong bì có ít tiền ông nội để lại cho con.",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -954,8 +954,8 @@
 },
 "37afc28037": {
 "src": "\"I'm out of breath from working on the farm.\"",
-"vi": "\"Tôi hơi hụt hơi do làm việc ngoài nông trại.\"",
-"status": "DA_DICH",
+"vi": "\"Em hụt hơi vì làm việc ở nông trại.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -984,8 +984,8 @@
 },
 "37b4a07b78": {
 "src": "Is it just me, or does Abigail look a little pale? Maybe I'm just worrying about her too much.",
-"vi": "Không biết là do cô nhìn nhầm không, chứ trông Abigail dạo này hơi xanh xao thì phải? Hay là tại cô lo cho con bé quá mức nhỉ.",
-"status": "DA_DICH",
+"vi": "Chỉ cô thấy vậy, hay đúng là Abigail nhợt nhạt quá nhỉ? Có lẽ do cô lo lắng cho nó nhiều quá.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1004,8 +1004,8 @@
 },
 "37b8e64efb": {
 "src": "I don't think I've ever set foot in this place. It's actually kind of cozy! Oh, I'm not worried about the rain. I'm sure it'll pass.",
-"vi": "Em không nghĩ mình từng đặt chân vào chỗ này đâu. Hóa ra cũng ấm cúng phết! Ồ, em không lo trời mưa đâu. Chắc rồi sẽ tạnh thôi.",
-"status": "DA_DICH",
+"vi": "Chắc em chưa từng đặt chân tới chỗ này. Thực ra cũng ấm cúng phết đấy chứ! Ồ, em chẳng lo về cơn mưa đâu. Kiểu gì rồi cũng tạnh thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1024,7 +1024,7 @@
 },
 "37bca4e9b0": {
 "src": "3 Omni Geodes are one of the prizes from the ⟦1⟧Trout Derby⟦/1⟧.",
-"vi": "3 Hốc Tinh Vạn Năng là một trong các phần thưởng từ lễ hội ⟦1⟧Trout Derby⟦/1⟧.",
+"vi": "3 Hốc Tinh Vạn Năng là một trong các phần thưởng từ lễ hội ⟦1⟧Lễ hội Đua Cá Hồi⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1034,8 +1034,8 @@
 },
 "37bd9869ba": {
 "src": "Keep it up, kid. I think you're gonna be a star. Just ask me if you need anything.",
-"vi": "Cứ phát huy nhé, nhóc. Ta nghĩ cháu sẽ trở thành một ngôi sao đấy. Cứ hỏi ta nếu cháu cần bất cứ thứ gì.",
-"status": "DA_DICH",
+"vi": "Cố gắng nhé, nhóc. Ta nghĩ cháu rồi sẽ trở thành một ngôi sao đấy. Nếu cháu cần hỏi gì thì cứ tìm ta.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1157,7 +1157,7 @@
 },
 "37d2603574": {
 "src": "The ⟦1⟧Bucket Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be obtained as one of the prizes from the ⟦3⟧Trout Derby⟦/3⟧ festival.",
-"vi": "⟦1⟧Mũ Tai Bèo⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể nhận được làm một trong các phần thưởng tại lễ hội ⟦3⟧Trout Derby⟦/3⟧.",
+"vi": "⟦1⟧Mũ Tai Bèo⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể nhận được làm một trong các phần thưởng tại lễ hội ⟦3⟧Lễ hội Đua Cá Hồi⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1198,7 +1198,7 @@
 },
 "37d5c8f66a": {
 "src": "Maybe I should cook something new and exciting today. Something spicy.",
-"vi": "Có lẽ hôm nay chị nên nấu món gì đó mới và thú vị. Món gì đó thật cay.",
+"vi": "Hôm nay trời mưa, hay em thử nấu món gì mới mẻ cho ấm bụng nhỉ. Phải thật cay mới đã.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

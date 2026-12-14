@@ -123,3 +123,7 @@ body.k-home .bar .search{display:none}
 @media print{.bar,.tabs-m,.side,.foot{display:none}body{background:#fff}.content{box-shadow:none}}
 
 .content img:not([src]){visibility:hidden}
+
+/* tieu de Viet + ten goc tieng Anh (titles.json) */
+.pg-title .pg-en{display:block;font-size:.5em;font-weight:400;opacity:.7;margin-top:.15em}
+.azlist small{opacity:.65;margin-left:.35em}

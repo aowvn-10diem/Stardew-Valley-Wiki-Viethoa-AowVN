@@ -152,8 +152,8 @@
 },
 "e51752676f": {
 "src": "NOTICE⟦1/⟧Pierre here... I really, really want a plate of sashimi. I'll pay top coin to whoever brings me some.⟦2/⟧ -Pierre",
-"vi": "THÔNG BÁO⟦1/⟧Pierre đây... Chú đang cực kỳ, cực kỳ thèm một đĩa Sashimi. Chú sẽ trả giá thật cao cho ai mang đến cho chú một đĩa.⟦2/⟧ -Pierre",
-"status": "DA_DICH",
+"vi": "THÔNG BÁO⟦1/⟧Pierre đây... chú thực sự, thực sự rất thèm một đĩa sashimi. Chú sẽ trả giá cao nhất cho ai mang đến cho chú.⟦2/⟧ -Pierre",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -382,8 +382,8 @@
 },
 "e54191179e": {
 "src": "The project was concieved as a way to provide important construction services to the beloved communities we hold so dear...*sniff*... all while generating substantial revenue!",
-"vi": "Dự án được khởi xướng nhằm cung cấp các dịch vụ xây dựng thiết yếu cho những cộng đồng thân yêu mà chúng tôi hằng trân quý... *sụt sịt*... đồng thời mang lại nguồn doanh thu đáng kể!",
-"status": "DA_DICH",
+"vi": "Dự án được hình thành như một cách để cung cấp các dịch vụ xây dựng quan trọng cho những cộng đồng thân yêu mà chúng ta trân trọng...*sụt sịt*... đồng thời tạo ra doanh thu đáng kể!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -434,7 +434,7 @@
 },
 "e557746480": {
 "src": "Hi, honey! I'm mostly just here to visit Emily.",
-"vi": "Chào anh yêu! Em/chị! Em chỉ tới đây để thăm chị Emily thôi.",
+"vi": "Chào anh/chị yêu! Em ghé đây chủ yếu để thăm chị Emily thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -567,8 +567,8 @@
 },
 "e57607a903": {
 "src": "Hey, I've got a little challenge for you:⟦1/⟧Catch me a squid.⟦2/⟧You can fish them from the ocean at night. They only show up in the winter, though.⟦3/⟧ -Willy",
-"vi": "Này, chú có một thử thách nhỏ cho cháu:⟦1/⟧Hãy câu cho chú một con Mực Ống.⟦2/⟧Cháu có thể câu chúng ngoài biển vào ban đêm. Nhưng chúng chỉ xuất hiện vào mùa đông thôi đấy.⟦3/⟧ -Willy",
-"status": "DA_DICH",
+"vi": "Ê, lão có một thử thách nhỏ cho cháu đây:⟦1/⟧Câu cho lão một con mực ống.⟦2/⟧Cháu có thể câu chúng từ đại dương vào ban đêm. Nhưng chúng chỉ xuất hiện vào mùa đông thôi.⟦3/⟧ -Willy",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -647,8 +647,8 @@
 },
 "e588c5f00e": {
 "src": "Hi there, [Player]. Taking a break? I hope the river doesn't overflow...",
-"vi": "Chào cháu, [Player]. Đang nghỉ ngơi chút à? Ta mong con sông đừng dâng nước tràn bờ...",
-"status": "DA_DICH",
+"vi": "Chào cháu, [Tên người chơi]. Đang nghỉ giải lao à? Ta hy vọng nước sông sẽ không dâng lên...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -707,7 +707,7 @@
 },
 "e59226e5ec": {
 "src": "I was hoping this weather would come back. It makes me appreciate the summer a little more.",
-"vi": "Tớ cứ mong thời tiết này quay lại. Nó khiến tớ trân trọng mùa hè hơn một chút.",
+"vi": "Tớ cứ mong kiểu thời tiết này quay lại. Có nó tớ mới đỡ ngán mùa hè.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -882,8 +882,8 @@
 },
 "e5b3c3c00d": {
 "src": "What's this... 'Woody's Secret'? ... Um, what kind of book is this, (Name)?",
-"vi": "Cái gì đây... 'Bí Mật Của Woody' à? ... Ừm, đây là loại sách gì thế, (Name)?",
-"status": "DA_DICH",
+"vi": "Cái gì đây... 'Bí mật của Woody' á?... Ừm, sách gì thế này, [Tên người chơi]?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -903,8 +903,8 @@
 },
 "e5b46c38e4": {
 "src": "We're so far removed from civilization out here. Imagine the stars you could see at night. Who knows, maybe we'd even see a flying saucer or two!",
-"vi": "Ở ngoài này tách biệt hẳn với nền văn minh luôn nhỉ. Hãy tưởng tượng bầu trời sao ban đêm ở đây xem. Biết đâu chúng ta còn thấy được một hai chiếc đĩa bay nữa ấy chứ!",
-"status": "DA_DICH",
+"vi": "Ngoài này mình xa nền văn minh quá nhỉ. Anh/Chị thử tưởng tượng ban đêm sẽ thấy bao nhiêu là sao. Biết đâu còn thấy được một hai cái đĩa bay ấy chứ!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -976,8 +976,8 @@
 },
 "e5c540e94f": {
 "src": "Come to old old old haus, poke. Bring coines.",
-"vi": "Tới căn nhà cũ cũ cũ nha, bồ tèo. Mang theo xu nhé.",
-"status": "DA_DICH",
+"vi": "Đến nhà cũ cũ cũ đi, poke. Mang tiền theo.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1088,8 +1088,8 @@
 },
 "e5d1008d57": {
 "src": "Pam and Clint come into the saloon almost every night. I'd probably go out of business if they stopped coming. So make sure you don't drive them away!",
-"vi": "Pam và Clint hầu như tối nào cũng ghé quán rượu. Chú có lẽ sẽ phá sản mất nếu hai người họ không đến nữa. Nên nhớ đừng làm họ bỏ đi nhé!",
-"status": "DA_DICH",
+"vi": "Pam và Clint hầu như tối nào cũng đến quán. Nếu họ không đến nữa có khi chú sập tiệm mất. Vậy nên cháu nhớ đừng đuổi hai người đó đi đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1329,7 +1329,7 @@
 },
 "e5f7e198cc": {
 "src": "Be careful an icicle doesn't fall on your head! I wouldn't want you to get hurt!",
-"vi": "Cẩn thận đừng để cục băng rơi vào đầu nhé! Chị không muốn thấy em bị đau!",
+"vi": "Cẩn thận đừng để cục băng rơi trúng đầu nhé! Em không muốn thấy anh/chị bị thương đâu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

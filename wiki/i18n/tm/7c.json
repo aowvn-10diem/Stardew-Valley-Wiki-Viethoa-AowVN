@@ -95,7 +95,7 @@
 },
 "7c0d4d53a2": {
 "src": "Do you have baby bunnies on your farm? Bunnies are SO cute!",
-"vi": "Nông trại anh/chị có thỏ con không? Mấy bé thỏ cưng XỈU luôn ấy!",
+"vi": "Anh/Chị có nuôi thỏ con trong nông trại không? Thỏ dễ thương LẮM ý!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -165,7 +165,7 @@
 },
 "7c15542f81": {
 "src": "*gulp* Oh... Yeah, okay... I guess I should've seen this coming.",
-"vi": "*nuốt nước bọt* Ồ... Ừ... Anh đoán rằng mình nên biết trước điều này.",
+"vi": "*nuốt khan* Ồ... Ừ, được thôi... Đáng ra anh phải lường trước chuyện này rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -307,8 +307,8 @@
 },
 "7c44f6db39": {
 "src": "I heard there's a rare weather event in the valley. I wish it rained here sometimes...",
-"vi": "Chị nghe nói dưới thung lũng đang có hiện tượng thời tiết hiếm gặp. Chị ước gì ở đây thỉnh thoảng cũng có mưa...",
-"status": "DA_DICH",
+"vi": "Chị nghe nói có một sự kiện thời tiết hiếm gặp ở thung lũng. Giá mà ở đây thỉnh thoảng cũng có mưa nhỉ...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -407,8 +407,8 @@
 },
 "7c56b7b8e3": {
 "src": "Ah... that smell of fresh dirt. There's nothing quite like it. You can just tell the air is clean here... it feels good in the lungs.",
-"vi": "À... cái mùi đất mới này. Chẳng gì sánh bằng được. Cảm nhận rõ luôn bầu không khí ở đây trong lành đến thế nào... hít căng lồng ngực thấy dễ chịu quá.",
-"status": "DA_DICH",
+"vi": "A... mùi đất mới. Chẳng gì sánh được. Hít một hơi là biết ngay không khí ở đây trong lành cỡ nào... sảng khoái cả người.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -539,8 +539,8 @@
 },
 "7c6db1114a": {
 "src": "⟦1⟧Pam⟦/1⟧ and ⟦2⟧Clint⟦/2⟧ come into the saloon almost every night. I'd probably go out of business if they stopped coming. So make sure you don't drive them away!",
-"vi": "⟦1⟧Pam⟦/1⟧ và ⟦2⟧Clint⟦/2⟧ hầu như tối nào cũng ghé quán rượu. Nếu họ ngừng đến chắc chú sập tiệm mất. Nên cháu nhớ đừng làm họ bỏ đi nhé!",
-"status": "DA_DICH",
+"vi": "⟦1⟧Pam⟦/1⟧ và ⟦2⟧Clint⟦/2⟧ hầu như tối nào cũng đến quán. Nếu họ không đến nữa có khi chú sập tiệm mất. Vậy nên cháu nhớ đừng đuổi hai người đó đi đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -549,7 +549,7 @@
 },
 "7c6e759535": {
 "src": "I have to go into town today. Don't work too hard, and eat something good for lunch!",
-"vi": "Em phải vào thị trấn một chút. Đừng làm việc quá sức, và nhớ ăn gì đó ngon cho bữa trưa nhé, anh yêu!",
+"vi": "Hôm nay em/chị phải vào thị trấn. Mình đừng làm quá sức, trưa nhớ ăn gì ngon ngon nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -630,8 +630,8 @@
 },
 "7c7d8ae484": {
 "src": "... summer. The warm sun heats up the cans for me. Then at night I've got a warm meal to look forward to.",
-"vi": "...mùa hè. Ánh nắng ấm áp giúp hâm nóng mấy hộp đồ ăn cho chú. Thế là tối đến chú lại có một bữa ăn nóng hổi để mong chờ.",
-"status": "DA_DICH",
+"vi": "À... mùa hè. Nắng ấm làm nóng sẵn mấy hộp đồ ăn cho chú. Thế là tối đến chú lại có một bữa nóng hổi để mong chờ rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -814,8 +814,8 @@
 },
 "7c905ddd13": {
 "src": "I'll be relieved after we're all settled in your farm.",
-"vi": "Anh sẽ thấy nhẹ nhõm hẳn sau khi chúng mình ổn định cuộc sống ở nông trại của em.",
-"status": "DA_DICH",
+"vi": "Anh sẽ thấy nhẹ nhõm hơn sau khi chúng ta thu xếp ổn định ở nông trại của em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -856,8 +856,8 @@
 },
 "7c9a304a5b": {
 "src": "Dear <player>,⟦1/⟧⟦2/⟧Thank you so much for the leeks. They look fresh and delicious. George will love them.⟦3/⟧⟦4/⟧Today, I'm going to surprise him with 12 little gift-wrapped treasures (thanks to you!). Stop by if you want to be there!⟦5/⟧⟦6/⟧-Evelyn⟦7/⟧⟦8/⟧P.S. Please accept this gift. I think you'll enjoy it!",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧⟦2/⟧Cảm ơn cháu rất nhiều vì mấy cây Hành Ba-rô. Trông chúng thật tươi ngon. George sẽ thích lắm đây.⟦3/⟧⟦4/⟧Hôm nay bà sẽ làm ông bất ngờ với 12 món quà nhỏ được gói cẩn thận (nhờ công cháu đấy!). Ghé chơi nếu cháu muốn chứng kiến nhé!⟦5/⟧⟦6/⟧-Evelyn⟦7/⟧⟦8/⟧T.B. Hãy nhận món quà này nhé. Bà nghĩ cháu sẽ thích đấy!",
-"status": "DA_DICH",
+"vi": "Gửi [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn cháu rất nhiều về đống tỏi tây. Chúng rất tươi ngon. George nhất định sẽ thích nó.⟦3/⟧⟦4/⟧Hôm nay, ta sẽ tạo bất ngờ cho ông ấy bằng 12 gói quà kho báu nhỏ nhắn xinh xắn (nhờ có cháu đấy!). Nếu được thì cháu hãy ghé qua chỗ bà nhé!⟦5/⟧⟦6/⟧-Evelyn⟦7/⟧⟦8/⟧P.S. Mong cháu sẽ thích món quà này!",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1242,8 +1242,8 @@
 },
 "7cdfc32ba4": {
 "src": "Hi <player>,⟦1/⟧⟦2/⟧Thanks again for the wonderful gemstones.⟦3/⟧These will be perfect for my energy re-alignment work!⟦4/⟧I wanted to thank you with this special gift. I hope you create some wonderful items with it!⟦5/⟧⟦6/⟧-Emily",
-"vi": "Chào <người chơi>,⟦1/⟧⟦2/⟧Một lần nữa cảm ơn em vì những viên đá quý tuyệt đẹp.⟦3/⟧Chúng sẽ rất hoàn hảo cho buổi tái cân bằng năng lượng của chị!⟦4/⟧Chị muốn cảm ơn em bằng món quà đặc biệt này. Mong em sẽ tạo ra nhiều món đồ thật tuyệt vời với nó!⟦5/⟧⟦6/⟧-Emily",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn em lần nữa về những viên đá quý đẹp lấp lánh đó nhé.⟦3/⟧Chúng cung cấp cho chị rất nhiều năng lượng tinh thần!⟦4/⟧Chị muốn cảm ơn em bằng món quà đặc biệt này. Mong là em có thể chế tạo những món đồ tuyệt vời với nó!⟦5/⟧⟦6/⟧-Emily",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [

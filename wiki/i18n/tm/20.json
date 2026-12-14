@@ -123,7 +123,7 @@
 },
 "200f736d31": {
 "src": "Living here with you is teaching me to come out of my shell a little bit. I think it's good for me.",
-"vi": "Sống ở đây với anh/em đang dạy em/anh cách bước ra khỏi vỏ ốc một chút. Chắc là tốt cho em/anh.",
+"vi": "Sống ở đây với anh/em giúp em/anh dần bước ra khỏi vỏ ốc của mình. Chắc thế là tốt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -143,8 +143,8 @@
 },
 "20104385b0": {
 "src": "Today I'm just going to relax and think positively. Do you ever take a day off?",
-"vi": "Hôm nay cô chỉ định thư giãn và nghĩ về những điều tích cực thôi. Cháu có bao giờ cho mình nghỉ một ngày không?",
-"status": "DA_DICH",
+"vi": "Hôm nay cô sẽ chỉ thư giãn và nghĩ tới những điều tích cực thôi. Cháu có bao giờ có ngày nghỉ không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -153,7 +153,7 @@
 },
 "2010ea8e50": {
 "src": "The cutscene is the only part of the game that hints at a relationship between the player's ⟦1⟧Grandpa⟦/1⟧ and ⟦2⟧Mr. Qi⟦/2⟧.",
-"vi": "Đoạn cắt cảnh này là phần duy nhất trong trò chơi gợi ý về mối quan hệ giữa ⟦1⟧Ông Nội⟦/1⟧ của anh/chị và ⟦2⟧Mr. Qi⟦/2⟧.",
+"vi": "Đoạn cắt cảnh này là phần duy nhất trong trò chơi gợi ý về mối quan hệ giữa ⟦1⟧Ông Nội⟦/1⟧ của anh/chị và ⟦2⟧Kỳ Tiên Sinh⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -163,8 +163,8 @@
 },
 "2013975fb7": {
 "src": "People stay indoors a lot during the winter, and do boring stuff. Maybe if I read a book I'd be less bored... nah.",
-"vi": "Vào Mùa Đông mọi người toàn ở lì trong nhà làm mấy thứ chán phèo. Có lẽ nếu đọc sách thì em sẽ đỡ chán hơn... thôi bỏ đi.",
-"status": "DA_DICH",
+"vi": "Mùa đông ai cũng ru rú trong nhà, làm mấy việc tẻ nhạt. Hay đọc quyển sách cho đỡ chán... thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -563,7 +563,7 @@
 },
 "2054589cf1": {
 "src": "I consider the bees and butterflies to be my special friends!",
-"vi": "Chị luôn coi ong bướm là những người bạn đặc biệt của mình!",
+"vi": "Em luôn coi ong bướm là những người bạn đặc biệt của mình!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -583,7 +583,7 @@
 },
 "20587fd177": {
 "src": "Life sure is different since we got married...",
-"vi": "Cuộc sống chắc sẽ thay đổi nhiều lắm nếu mình kết hôn...",
+"vi": "Từ khi cưới nhau, cuộc sống đúng là khác hẳn...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -623,7 +623,7 @@
 },
 "205f649016": {
 "src": "⟦1⟧Mines (Levels 40-79)⟦/1⟧⟦2/⟧⟦3/⟧ ⟦4⟧Junimo Kart (Slippery Slopes)⟦/4⟧",
-"vi": "⟦1⟧Hầm mỏ (Tầng 40–79)⟦/1⟧⟦2/⟧⟦3/⟧ ⟦4⟧Junimo Kart (Slippery Slopes)⟦/4⟧",
+"vi": "⟦1⟧Hầm mỏ (Tầng 40–79)⟦/1⟧⟦2/⟧⟦3/⟧ ⟦4⟧Junimo Kart (Bờ Dốc Trơn Trượt)⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -653,7 +653,7 @@
 },
 "206387e61e": {
 "src": "I work part-time at Gus' saloon. It pays the bills.",
-"vi": "Chị làm bán thời gian ở quán rượu của chú Gus. Cũng đủ trang trải.",
+"vi": "Em làm bán thời gian ở quán rượu của chú Gus. Cũng đủ trang trải chi phí.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -673,8 +673,8 @@
 },
 "206ba23dac": {
 "src": "Hey, you look like you're getting into some good shape this summer! All that farm work is paying off, huh?",
-"vi": "Này, hè này trông anh/chị săn chắc hẳn ra đấy! Bao công sức làm đồng có hiệu quả rồi nhỉ?",
-"status": "DA_DICH",
+"vi": "Này, mùa hè này trông cậu lên dáng phết đấy! Cày cuốc ngoài đồng cũng có tác dụng ra trò nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1279,7 +1279,7 @@
 },
 "20dc32301e": {
 "src": "Dangerous Slimes are a variation that can be found on any level of ⟦1⟧the Mines⟦/1⟧ after accepting ⟦2⟧Mr. Qi⟦/2⟧'s challenge ⟦3⟧\"Danger in the Deep\"⟦/3⟧. Successful completion of this quest activates the Shrine of Challenge on level 120. Thereafter, the shrine can toggle the mines overnight, alternating between the dangerous state and the normal state. If not toggled the first time, the mines stay dangerous. Dangerous Slimes replace regular slimes and appear as a larger slime with sunglasses and a smile. They are relatively stronger than their normal variations, with 2x health and attack.",
-"vi": "Slime Nguy Hiểm là một biến thể có thể xuất hiện ở bất kỳ tầng nào trong ⟦1⟧Hầm mỏ⟦/1⟧ sau khi nhận thử thách ⟦3⟧\"Hiểm Nguy Dưới Lòng Đất\"⟦/3⟧ của ⟦2⟧Mr. Qi⟦/2⟧. Hoàn thành nhiệm vụ này sẽ kích hoạt Điện Thờ Thử Thách ở tầng 120. Từ đó về sau, điện thờ cho phép chuyển đổi hầm mỏ qua đêm giữa trạng thái nguy hiểm và trạng thái bình thường. Nếu không gạt chuyển đổi ngay lần đầu, hầm mỏ sẽ giữ nguyên trạng thái nguy hiểm. Slime Nguy Hiểm thay thế slime thường và có hình dáng lớn hơn, đeo kính râm và cười tươi. Chúng mạnh hơn biến thể thường với máu và sức tấn công gấp 2 lần.",
+"vi": "Slime Nguy Hiểm là một biến thể có thể xuất hiện ở bất kỳ tầng nào trong ⟦1⟧Hầm mỏ⟦/1⟧ sau khi nhận thử thách ⟦3⟧\"Hiểm Nguy Dưới Lòng Đất\"⟦/3⟧ của ⟦2⟧Kỳ Tiên Sinh⟦/2⟧. Hoàn thành nhiệm vụ này sẽ kích hoạt Điện Thờ Thử Thách ở tầng 120. Từ đó về sau, điện thờ cho phép chuyển đổi hầm mỏ qua đêm giữa trạng thái nguy hiểm và trạng thái bình thường. Nếu không gạt chuyển đổi ngay lần đầu, hầm mỏ sẽ giữ nguyên trạng thái nguy hiểm. Slime Nguy Hiểm thay thế slime thường và có hình dáng lớn hơn, đeo kính râm và cười tươi. Chúng mạnh hơn biến thể thường với máu và sức tấn công gấp 2 lần.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1339,8 +1339,8 @@
 },
 "20e7f65b2f": {
 "src": "I just got off the phone with the Governor... Apparently this rain is supposed to be completely harmless. Just an unusual phenomenon of nature. Still, some of the townsfolk are panicking, which is never good...",
-"vi": "Ta vừa nói chuyện điện thoại với Thống đốc xong... Nghe nói cơn mưa này hoàn toàn vô hại. Chỉ là một hiện tượng tự nhiên bất thường thôi. Dù vậy, một số người dân trong thị trấn đang hoảng loạn, mà chuyện đó thì chẳng tốt chút nào...",
-"status": "DA_DICH",
+"vi": "Ta vừa gọi điện với Ngài Thủ Hiến xong... Nghe bảo cơn mưa này hoàn toàn vô hại, chỉ là một hiện tượng tự nhiên bất thường thôi. Nhưng một số bà con trong thị trấn đang hoảng loạn, chuyện đó chẳng hay ho chút nào...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

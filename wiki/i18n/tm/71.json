@@ -61,8 +61,8 @@
 },
 "710ef80d90": {
 "src": "Dear <player>,⟦1/⟧⟦2/⟧I guess people didn't take to 'Pierre's Prime Produce' like I'd hoped...⟦3/⟧⟦4/⟧Anyways, here's my old 'Mini-Shipping Bin'.⟦5/⟧The next time you get your hands on some produce worthy of the 'Pierre's Prime' luxury brand, maybe you could have them shipped my way?⟦6/⟧⟦7/⟧ -Pierre",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧⟦2/⟧Chú đoán mọi người không đón nhận 'Nông Sản Hảo Hạng Của Pierre' như chú kỳ vọng...⟦3/⟧⟦4/⟧Dù sao thì đây là chiếc 'Thùng Vận Chuyển Mini' cũ của chú.⟦5/⟧Lần tới nếu cháu có nông sản nào xứng tầm thương hiệu cao cấp 'Pierre Thượng Hạng', biết đâu cháu có thể gửi sang cho chú nhé?⟦6/⟧⟦7/⟧ -Pierre",
-"status": "DA_DICH",
+"vi": "Gửi [Tên người chơi],⟦1/⟧⟦2/⟧Có lẽ mọi người không đón nhận 'Sản Phẩm Chất Lượng Cao Của Pierre' như chú mong đợi...⟦3/⟧⟦4/⟧Dù sao thì, đây là 'Thùng Bán Hàng Mini' cũ của chú.⟦5/⟧Lần tới hãy ghé mua đồ chất lượng cao từ chỗ chú nhé, biết đâu cháu sẽ được chú ship tận nơi?⟦6/⟧⟦7/⟧ -Pierre",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -264,8 +264,8 @@
 },
 "71328d0461": {
 "src": "Another beautiful day on [farm name] farm... I have faith that something good will happen today!",
-"vi": "Lại một ngày tuyệt đẹp nữa tại nông trại [tên nông trại]... Em/Chị tin chắc hôm nay sẽ có điều tốt lành xảy ra!",
-"status": "DA_DICH",
+"vi": "Lại một ngày đẹp trời ở nông trại [tên nông trại]... Em tin chắc hôm nay sẽ có điều tốt đẹp xảy đến!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -406,7 +406,7 @@
 },
 "714ea7cc4b": {
 "src": "I think my Dad might be coming back next year.",
-"vi": "Tớ nghĩ Bố tớ có thể sẽ về vào năm tới.",
+"vi": "Tớ nghĩ sang năm bố tớ sẽ về.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -508,8 +508,8 @@
 },
 "71601e902b": {
 "src": "Some of the townsfolk are wary of strangers. You'll have to win their trust before they open up to you. Just be persistent and you'll get through to them.",
-"vi": "Một vài người dân trong thị trấn khá dè chừng người lạ. Cháu sẽ phải chiếm được lòng tin của họ trước khi họ mở lòng với cháu. Cứ kiên trì rồi cháu sẽ chạm tới được họ thôi.",
-"status": "DA_DICH",
+"vi": "Vài người dân ở đây hơi dè chừng người mới. Phải chiếm được lòng tin của họ thì họ mới chịu mở lòng. Cứ kiên nhẫn rồi cháu sẽ thuyết phục được thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -641,8 +641,8 @@
 },
 "716fb514be": {
 "src": "I feel like I've changed a lot from when we first met... you know? ...you might call it 'maturity'... hehe. But I'm at a place, now, where I'm actually really excited about our future together.. Even if that means just doing normal stuff, like... uh... buying groceries and changing diapers... hah...",
-"vi": "Em/Anh cảm thấy mình đã thay đổi rất nhiều kể từ ngày đầu hai đứa gặp nhau... anh/em biết không? ...có thể gọi là 'trưởng thành' đấy... hê hê. Nhưng giờ đây, em/anh thực sự vô cùng hào hứng về tương lai của chúng ta... Kể cả khi điều đó chỉ là làm những việc bình thường như... ờ... đi chợ mua đồ và thay tã... ha...",
-"status": "DA_DICH",
+"vi": "Anh nhận thấy rằng mình đã thay đổi rất nhiều kể từ lần gặp mặt đầu tiên của chúng ta... Không biết có thế không nhỉ? ...Có thể em sẽ gọi nó là 'sự trưởng thành'... Hehe. Giờ đây anh rất mong đợi vào tương lai của chúng ta... Dù tương lai đó chúng ta chỉ làm những điều bình thường, như... Ừm... Mua đồ và tã lót... Haha...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -791,8 +791,8 @@
 },
 "718d0ddf43": {
 "src": "Hi [Player]! Do you raise sheep in your barn? You can turn their wool into beautiful bolts of cloth! You'll need a loom, though. You can make them yourself if you know the crafting recipe.",
-"vi": "Chào [Người chơi]! Em có nuôi cừu trong chuồng bò không? Em có thể dệt len của chúng thành những cuộn vải tuyệt đẹp đấy! Nhưng em sẽ cần một khung cửi. Em có thể tự chế tạo nó nếu biết công thức.",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]! Anh/Chị có nuôi cừu trong chuồng không? Anh/Chị có thể dệt lông của chúng thành những súc vải tuyệt đẹp đấy! Nhưng sẽ cần khung cửi. Anh/Chị tự chế cũng được nếu biết công thức.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1053,7 +1053,7 @@
 },
 "71bdfbe0ed": {
 "src": "The weather's too horrible to get out of bed.",
-"vi": "Thời tiết này quá kinh khủng để bước ra khỏi giường.",
+"vi": "Trời gió mưa tệ thế này thì ai mà chui ra khỏi giường nổi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1175,8 +1175,8 @@
 },
 "71d6ddb4ea": {
 "src": "Remember, no matter how I act, you and the kids mean everything to me.",
-"vi": "Hãy nhớ rằng, dù anh có cư xử thế nào đi nữa, em và các con vẫn là tất cả đối với anh.",
-"status": "DA_DICH",
+"vi": "Hãy nhớ rằng, dù anh có cư xử ra sao, em và các con vẫn là tất cả của anh.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1330,7 +1330,7 @@
 },
 "71fa98a572": {
 "src": "I have to make little reminders for myself or else I'll totally forget to do things.",
-"vi": "Tớ phải tự nhắc mình những thứ nho nhỏ kiểu vậy, không là quên sạch.",
+"vi": "Tớ cứ phải tự bày mấy mẹo nhắc nhỏ kiểu này, không là quên sạch bách ngay.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,

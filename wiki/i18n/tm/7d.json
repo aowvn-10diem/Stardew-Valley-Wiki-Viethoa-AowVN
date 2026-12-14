@@ -1,8 +1,8 @@
 {
 "7d008e88ea": {
 "src": "I think I'll walk down to the beach today, it's always nice to see the ocean again.",
-"vi": "Em/Anh nghĩ hôm nay mình sẽ đi dạo xuống bãi biển, lúc nào ngắm lại đại dương cũng thấy thật dễ chịu.",
-"status": "DA_DICH",
+"vi": "Em/Anh nghĩ hôm nay sẽ xuống bãi biển một chuyến. Gặp lại biển lúc nào cũng dễ chịu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -62,8 +62,8 @@
 },
 "7d0ff4c00d": {
 "src": "There are rumors of some very rare fish in these parts... but only an experienced angler could stand a chance against them. You'll need the finest bait you can get if you want a rare fish to bite.",
-"vi": "Có tin đồn rằng vùng này có vài loài cá cực kỳ hiếm... nhưng chỉ những tay câu lão luyện mới có cơ hội khuất phục được chúng. Cậu/cô sẽ cần loại mồi xịn nhất có thể tìm được nếu muốn cá hiếm chịu cắn câu.",
-"status": "DA_DICH",
+"vi": "Nghe đồn quanh vùng này có mấy loài cá quý hiếm lắm... nhưng phải tay câu lão luyện mới mong đối chọi nổi. Muốn chúng chịu cắn câu thì cậu phải dùng loại mồi thượng hạng nhất đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -112,7 +112,7 @@
 },
 "7d1c587224": {
 "src": "⟦1⟧Seafoam Pudding⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧. One can be purchased for ⟦5/⟧ from the shop at the ⟦6⟧Dance of the Moonlight Jellies⟦/6⟧ festival each year. One Seafoam Pudding is part of the iridium tier reward on the 12th and 13th for the ⟦7⟧SquidFest⟦/7⟧ festival, assuming the player already earned ⟦8⟧The Art O' Crabbing⟦/8⟧ before from the festival. It can also be gifted by a ⟦9⟧pet⟦/9⟧ turtle with max ⟦10⟧friendship⟦/10⟧. It may also randomly appear at the ⟦11⟧Traveling Cart⟦/11⟧ for ⟦12/⟧.",
-"vi": "⟦1⟧Bánh Pudding Bọt Biển⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Có thể mua một phần với giá ⟦5/⟧ tại gian hàng trong lễ hội ⟦6⟧Vũ điệu của Đàn sứa Ánh trăng⟦/6⟧ hằng năm. Một phần Bánh Pudding Bọt Biển cũng nằm trong phần thưởng hạng iridium vào ngày 12 và 13 của lễ hội ⟦7⟧SquidFest⟦/7⟧, nếu anh/chị đã từng nhận ⟦8⟧Nghệ Thuật Bắt Cua⟦/8⟧ từ lễ hội này trước đó. Món này cũng có thể được rùa ⟦9⟧thú cưng⟦/9⟧ tặng khi đạt tối đa ⟦10⟧tình bạn⟦/10⟧, hoặc xuất hiện ngẫu nhiên tại ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ với giá ⟦12/⟧.",
+"vi": "⟦1⟧Bánh Pudding Bọt Biển⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Có thể mua một phần với giá ⟦5/⟧ tại gian hàng trong lễ hội ⟦6⟧Vũ điệu của Đàn sứa Ánh trăng⟦/6⟧ hằng năm. Một phần Bánh Pudding Bọt Biển cũng nằm trong phần thưởng hạng iridium vào ngày 12 và 13 của lễ hội ⟦7⟧Lễ hội Mực⟦/7⟧, nếu anh/chị đã từng nhận ⟦8⟧Nghệ Thuật Bắt Cua⟦/8⟧ từ lễ hội này trước đó. Món này cũng có thể được rùa ⟦9⟧thú cưng⟦/9⟧ tặng khi đạt tối đa ⟦10⟧tình bạn⟦/10⟧, hoặc xuất hiện ngẫu nhiên tại ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ với giá ⟦12/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -293,7 +293,7 @@
 },
 "7d30f624f8": {
 "src": "I saw the most beautiful family of butterflies sunning themselves in the town garden yesterday.",
-"vi": "Hôm qua bà trông thấy một đàn bướm đẹp không gì sánh được tắm nắng ở vườn hoa.",
+"vi": "Hôm qua bà bắt gặp cả một đàn bướm đẹp mê hồn đang tắm nắng ngoài vườn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -446,8 +446,8 @@
 },
 "7d465c7f7d": {
 "src": "I'm going to do two hundred sit-ups tonight. I'm pretty dedicated, aren't I? Need anything else?",
-"vi": "Tối nay em sẽ gập bụng hai trăm cái. Em kiên trì lắm đúng không? Còn cần gì nữa không?",
-"status": "DA_DICH",
+"vi": "Tối nay tớ sẽ làm hai trăm cái gập bụng. Tớ kỷ luật phết đúng không? Cậu cần gì nữa không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -486,7 +486,7 @@
 },
 "7d4af06dbc": {
 "src": "Ah... the wilted bouquet. A sight I'd hoped to never see...",
-"vi": "Ah... một bó hoa héo. Cảnh tượng anh mong rằng không bao giờ phải thấy...",
+"vi": "À... bó hoa héo. Cảnh tượng mà anh hằng mong sẽ chẳng bao giờ phải chứng kiến...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -536,8 +536,8 @@
 },
 "7d52b43c9c": {
 "src": "You know, I think I'll read a book today. I picked up something new from the library last time I was there. ⟦1⟧Gunther⟦/1⟧ asked me to say hi.",
-"vi": "Anh/Em biết không, hôm nay em/chị định đọc sách. Lần trước ghé thư viện em/chị mới mượn được một cuốn mới. Chú ⟦1⟧Gunther⟦/1⟧ có gửi lời hỏi thăm anh/em đấy.",
-"status": "DA_DICH",
+"vi": "Anh/Chị biết không, hôm nay em định dành thời gian đọc sách. Lần trước ghé thư viện em mượn được một cuốn mới. Chú ⟦1⟧Gunther⟦/1⟧ còn nhờ em gửi lời chào anh/chị đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -596,7 +596,7 @@
 },
 "7d5dafacec": {
 "src": "Do you think your Grandpa would be proud of us?",
-"vi": "Anh/Em nghĩ ông mình có tự hào về hai đứa không?",
+"vi": "Anh/Chị nghĩ ông nội có tự hào về tụi mình không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -779,8 +779,8 @@
 },
 "7d83a1a12c": {
 "src": "Hey. I was just thinking about my old room in the basement. I felt comfortable there, but this is a lot more interesting. And I don't miss the smell... I felt kind of embarrassed living in my mom's house for so long.",
-"vi": "Này. Em/Anh vừa nghĩ lại căn phòng cũ dưới tầng hầm. Ở đó cũng thoải mái, nhưng ở đây thú vị hơn nhiều. Với lại em/anh chẳng nhớ nổi cái mùi dưới đó đâu... Em/Anh từng thấy hơi ngại khi sống nhờ nhà mẹ lâu đến vậy.",
-"status": "DA_DICH",
+"vi": "Em/Anh vừa mới nghĩ về căn phòng tầng hầm cũ đấy. Ở đó thoải mái thật, nhưng ở đây thú vị hơn nhiều. Và em/anh chẳng nhớ cái mùi ẩm mốc chút nào... Sống lâu thế trong nhà mẹ cũng khiến em/anh ngại lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1093,8 +1093,8 @@
 },
 "7dadcd5ade": {
 "src": "I miss my old truck driving job. I used to go all around the valley, meetin' people, listenin' to the radio. Times sure do change.",
-"vi": "Cô nhớ nghề lái xe tải hồi xưa quá. Trước cô hay chạy khắp thung lũng, gặp gỡ mọi người, nghe đài phát thanh. Thời thế đúng là thay đổi rồi.",
-"status": "DA_DICH",
+"vi": "Cô nhớ công việc lái xe tải trước đây. Cô thường đi khắp thung lũng, gặp người này người khác, nghe đài phát thanh. Thời thế thay đổi thật rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1143,8 +1143,8 @@
 },
 "7dba3da97b": {
 "src": "Hi [Player]. Is anything exciting happening on your farm?",
-"vi": "Chào [Player]. Ngoài nông trại anh/chị có chuyện gì thú vị không?",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Ở nông trại có chuyện gì thú vị không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1243,8 +1243,8 @@
 },
 "7dca0d9d8e": {
 "src": "I'm glad you fixed up the bus, this is really fun!",
-"vi": "Mừng là anh/chị đã sửa lại xe buýt, ở đây vui thật đấy!",
-"status": "DA_DICH",
+"vi": "Em mừng là anh/chị đã sửa xe buýt! Vui ghê đó anh/chị.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1305,8 +1305,8 @@
 },
 "7dddff235e": {
 "src": "I had a nice time at the beach by myself, I watched the waves come and go, just like old times.",
-"vi": "Em/Anh đã có khoảng thời gian thật dễ chịu một mình ngoài bãi biển, ngắm sóng xô bờ hết đợt này đến đợt khác, hệt như ngày xưa vậy.",
-"status": "DA_DICH",
+"vi": "Em/Anh vừa có khoảng thời gian thật thư thái một mình bên bãi biển. Ngắm từng con sóng vỗ bờ rồi tan đi, y như thuở trước.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1315,8 +1315,8 @@
 },
 "7ddfd11cb9": {
 "src": "Hey, where'd you find that? *sniff*... Mmm... This will be perfect, grated over a fresh pasta! Thank you!",
-"vi": "Này, anh/chị tìm thấy nó ở đâu thế? *hít hà*... Ưm... Bào thứ này rắc lên đĩa mì Ý tươi thì tuyệt cú mèo luôn! Cảm ơn anh/chị!",
-"status": "DA_DICH",
+"vi": "Ồ, anh/chị kiếm đâu ra thế? *hít hà*... Mmm... Bào lên đĩa mì pasta tươi thì tuyệt phải biết. Cảm ơn anh/chị!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

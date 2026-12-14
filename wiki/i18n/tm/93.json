@@ -31,7 +31,7 @@
 },
 "93096ec0ff": {
 "src": "Mmm... You smell nice today.",
-"vi": "Mmm... Hôm nay anh/em thơm ghê.",
+"vi": "Mmm... Hôm nay anh/chị thơm quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -91,8 +91,8 @@
 },
 "93124607ab": {
 "src": "You did it.⟦1/⟧ I'm very impressed.⟦2/⟧ Enjoy your reward.⟦3/⟧ -Qi.",
-"vi": "Cháu làm được rồi.⟦1/⟧ Ta rất ấn tượng.⟦2/⟧ Tận hưởng phần thưởng đi nhé.⟦3/⟧ -Qi.",
-"status": "DA_DICH",
+"vi": "Cháu làm được rồi.⟦1/⟧ Ta rất ấn tượng đấy.⟦2/⟧ Tận hưởng phần thưởng của cháu đi.⟦3/⟧ -Qi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -338,7 +338,7 @@
 },
 "933e73a060": {
 "src": "It's purchasable from ⟦1⟧Mr. Qi⟦/1⟧'s shop in ⟦2⟧Qi's Walnut Room⟦/2⟧, for 50 ⟦3⟧Qi Gem⟦/3⟧s.",
-"vi": "Có thể mua vật phẩm này tại cửa hàng của ⟦1⟧Mr. Qi⟦/1⟧ trong ⟦2⟧Phòng Hạt óc chó của Qi⟦/2⟧ với giá 50 ⟦3⟧Đá Quý Qi⟦/3⟧.",
+"vi": "Có thể mua vật phẩm này tại cửa hàng của ⟦1⟧Kỳ Tiên Sinh⟦/1⟧ trong ⟦2⟧Phòng Hạt óc chó của Qi⟦/2⟧ với giá 50 ⟦3⟧Đá Quý Qi⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -408,7 +408,7 @@
 },
 "93488bc6ad": {
 "src": "*sniff*... *sniff*... Ah, I sense you've been spending some time in the old Community Center. It's good to know someone's taking care of the place.",
-"vi": "*khịt*... *khịt*... Ah, ta cảm nhận được cháu đã dành thời gian cho cái Nhà Văn Hóa cũ. Thật tốt khi biết còn có người đang chăm sóc cho nơi đó.",
+"vi": "*khịt*... *khịt*... À, ta cảm nhận được cháu đang dành thời gian chăm chút cho Nhà Văn Hóa cũ. Thật mừng khi biết vẫn có người quan tâm tới nơi đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -448,8 +448,8 @@
 },
 "93505bd3e9": {
 "src": "This is a dream-come-true! You can't begin to imagine how much stress JojaMart was causing me. For a small town like this, one store is enough! There's too much social pressure for me to overcharge, anyway.",
-"vi": "Đúng là giấc mơ thành hiện thực! Cháu không thể tưởng tượng nổi Siêu thị Joja đã gây ra bao nhiêu áp lực cho chú đâu. Với một thị trấn nhỏ thế này, một cửa hàng là đủ rồi! Đằng nào thì áp lực dư luận cũng lớn quá, chú đâu có dám bán đắt được.",
-"status": "DA_DICH",
+"vi": "Đúng là giấc mơ thành hiện thực! Cháu không tưởng tượng nổi Siêu Thị Joja đã làm chú đau đầu đến mức nào đâu. Thị trấn nhỏ thế này chỉ cần một cửa hàng là đủ! Dù sao thì áp lực dư luận cũng lớn lắm, chú có muốn bán đắt cũng chẳng dám.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -529,8 +529,8 @@
 },
 "935cf6bb7b": {
 "src": "Is it just me, or does Abigail play too many video games? Maybe I'm a little old-fashioned.",
-"vi": "Không biết có phải do cô khó tính không, chứ Abigail chơi điện tử nhiều quá rồi đấy? Chắc tại cô hơi cổ hủ một chút.",
-"status": "DA_DICH",
+"vi": "Chỉ cô thấy vậy, hay đúng là Abigail chơi điện tử quá nhiều nhỉ? Có lẽ cô hơi lạc hậu rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -539,7 +539,7 @@
 },
 "935e0fc18c": {
 "src": "Ah, summer... I can smell the spice berries already.",
-"vi": "A, mùa hè... em/chị đã ngửi thấy mùi quả mọng cay cay rồi.",
+"vi": "A, mùa hè... em đã ngửi thấy hương quả mọng cay rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -591,8 +591,8 @@
 },
 "9367b1eb3e": {
 "src": "I've had this recurring nightmare that you gave me a buzz cut... you wouldn't ever do that to me, would you? I trust you.",
-"vi": "Em/Anh cứ mơ đi mơ lại một cơn ác mộng rằng anh/em cạo đầu đinh cho em/anh... anh/em sẽ không bao giờ làm thế với em/anh đâu, đúng không? Em/Anh tin anh/em mà.",
-"status": "DA_DICH",
+"vi": "Em/Anh cứ mơ mãi một cơn ác mộng rằng anh/em cắt đầu đinh cho em/anh... Anh/Em sẽ không bao giờ làm thế chứ? Em/Anh tin anh/em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -693,7 +693,7 @@
 },
 "937646bbe2": {
 "src": "I'm teaching the kids about art history this week.⟦1/⟧It can be a little dry for the kids, so I'm having them learn by drawing a picture in the predominant style of each century.⟦2/⟧It's really been a hit!",
-"vi": "Tuần này em dạy bọn trẻ về lịch sử nghệ thuật.⟦1/⟧Chủ đề hơi khô nên em cho tụi nhỏ học bằng cách vẽ một bức theo phong cách chủ đạo của từng thế kỷ.⟦2/⟧Hiệu quả bất ngờ luôn!",
+"vi": "Tuần này mình dạy bọn trẻ về lịch sử nghệ thuật.⟦1/⟧Chủ đề hơi khô khan nên mình cho tụi nhỏ học bằng cách vẽ tranh theo phong cách đặc trưng của từng thế kỷ.⟦2/⟧Bọn trẻ thích mê luôn!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -733,8 +733,8 @@
 },
 "9379024c7a": {
 "src": "Have you had any time to play with [child] today? Maybe a second child will make things better.",
-"vi": "Hôm nay anh/em có thời gian chơi với [tên con] không? Biết đâu có thêm em bé thứ hai sẽ càng vui hơn.",
-"status": "DA_DICH",
+"vi": "Hôm nay anh/chị có kịp chơi với [tên con đầu] chút nào không? Biết đâu có thêm một bé nữa thì nhà sẽ vui hơn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -857,8 +857,8 @@
 },
 "938e03aa58": {
 "src": "You smell sweet, my dear. Like a cinnamon leaf floating in the summer breeze.",
-"vi": "Anh/Em thơm ngọt quá, người yêu dấu. Như chiếc lá quế bay dịu dàng trong làn gió mùa hạ vậy.",
-"status": "DA_DICH",
+"vi": "Người em thoảng hương ngọt dịu quá, em yêu. Như chiếc lá quế khẽ bay trong làn gió hạ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1334,8 +1334,8 @@
 },
 "93da05782a": {
 "src": "Oh, hi [Player]. Taking a break from your work? Me too. Oh! Nothing physical... just some online classes I'm taking.",
-"vi": "Ồ, chào [Player]. Anh/chị đang nghỉ giải lao à? Em cũng thế. À! Không phải việc chân tay đâu... chỉ là mấy lớp học trực tuyến em đang theo học thôi.",
-"status": "DA_DICH",
+"vi": "Ồ, chào [Tên người chơi]. Anh/Chị đang nghỉ tay à? Em cũng vậy. À! Không phải việc chân tay đâu... mấy lớp học trực tuyến em đang theo ấy mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1364,8 +1364,8 @@
 },
 "93dd7bbbea": {
 "src": "If you're reading this, it means I've passed on. I'm so sorry you had to go through this. Know that I love you both.",
-"vi": "Nếu mẹ đang đọc bức thư này, nghĩa là con đã ra đi rồi. Con rất xin lỗi vì đã để bố mẹ phải trải qua nỗi đau này. Xin hãy biết rằng con yêu cả hai bố mẹ.",
-"status": "DA_DICH",
+"vi": "Nếu mẹ đang đọc những dòng này, nghĩa là con đã không còn nữa. Con xin lỗi vì khiến mẹ phải chịu nỗi đau này. Con yêu cả hai người nhiều lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

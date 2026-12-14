@@ -43,7 +43,7 @@
 },
 "890859e5f7": {
 "src": "Baby, talk to me! I’m always interested to hear about your day.",
-"vi": "Cưng, nói chuyện với em/anh đi! Em/Anh lúc nào cũng muốn nghe chuyện ngày của anh/em.",
+"vi": "Cưng à, nói chuyện với em/anh đi! Lúc nào em/anh cũng hóng nghe kể chuyện cả ngày của anh/em đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -53,7 +53,7 @@
 },
 "890a3b3da4": {
 "src": "Shadow People",
-"vi": "Người Bóng Tối",
+"vi": "Tộc Người Bóng Đêm",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -375,8 +375,8 @@
 },
 "894031f300": {
 "src": "I've explored deep into the caves. They hold some hidden secrets. Just be cautious if you go in there.",
-"vi": "Chú đã từng thám hiểm sâu vào trong các hang động. Chúng ẩn chứa nhiều bí mật đấy. Nếu cháu vào trong đó thì nhớ cẩn thận nhé.",
-"status": "DA_DICH",
+"vi": "Chú đã vào khám phá sâu trong hang động. Chúng có ẩn chứa một số bí mật. Cẩn thận nếu cháu đi vào đó nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -518,7 +518,7 @@
 },
 "89529ce82a": {
 "src": "Aw... summer's almost gone. My muscles are starting to deflate...",
-"vi": "Tiếc ghê... mùa hè sắp qua rồi. Cơ bắp của em/anh đang bắt đầu xẹp...",
+"vi": "Tiếc ghê... mùa hè sắp qua mất rồi. Cơ bắp của em/anh bắt đầu xẹp dần đây này...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -662,7 +662,7 @@
 },
 "8972e06355": {
 "src": "Of course... *whisper* Then can we go home and snuggle?",
-"vi": "Tất nhiên rồi... *cười tủm tỉm* Xong rồi mình về nhà ôm nhau nhé?",
+"vi": "Tất nhiên rồi... *thì thầm* Xong rồi mình về nhà ôm nhau nhé?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1100,7 +1100,7 @@
 },
 "89c4a4fb50": {
 "src": "My wildest dreams have come true... just look at this incredible landscape!",
-"vi": "Những giấc mơ điên rồ nhất của em/anh đã thành hiện thực... cứ nhìn phong cảnh khó tin này xem!",
+"vi": "Những giấc mộng táo bạo nhất của em/anh nay đã thành sự thật... hãy ngắm nhìn khung cảnh diệu kỳ này xem!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1270,8 +1270,8 @@
 },
 "89ebb1fde6": {
 "src": "Hi [Player]! It's good to see you. You're a regular member of the community now, don't you think?",
-"vi": "Chào [Player]! Gặp cháu vui quá. Giờ cháu đã thực sự là một thành viên thân thuộc của cộng đồng mình rồi, cháu thấy đúng không?",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]! Thật vui khi gặp cháu. Giờ cháu đã là thành viên đáng mến của cộng đồng rồi đấy, cháu có biết không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

@@ -130,7 +130,7 @@
 },
 "a1120ceea2": {
 "src": "Anytime during ⟦1⟧SquidFest⟦/1⟧",
-"vi": "Bất kỳ lúc nào trong ⟦1⟧SquidFest⟦/1⟧",
+"vi": "Bất kỳ lúc nào trong ⟦1⟧Lễ hội Mực⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox fish.time",
 "n": 1,
@@ -140,7 +140,7 @@
 },
 "a112ba0628": {
 "src": "Mom and Dad are doing just fine. Their routine is still the same, even with me gone. How was your day?",
-"vi": "Bố mẹ em/chị vẫn khỏe. Sinh hoạt của hai người vẫn y như cũ, kể cả khi em/chị đi rồi. Còn ngày của anh/em thế nào?",
+"vi": "Bố mẹ em vẫn khỏe. Nếp sinh hoạt của hai người vẫn y như cũ, dù em không còn ở nhà nữa. Hôm nay của anh/chị thế nào?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -160,8 +160,8 @@
 },
 "a115490caf": {
 "src": "I couldn't sleep last night so I went for a night ride on the motorcycle. I need to stay independent, even though we're married. That's just how I am. I still love you, though.",
-"vi": "Đêm qua em/anh không ngủ được nên đã lấy xe mô-tô đi dạo một vòng. Em/Anh vẫn cần giữ sự tự do của mình, ngay cả khi đã kết hôn. Tính em/anh vốn thế mà. Nhưng em/anh vẫn yêu anh/em lắm.",
-"status": "DA_DICH",
+"vi": "Đêm qua em/anh không ngủ được nên chạy xe máy đi dạo đêm. Dù đã cưới, em/anh vẫn cần giữ sự độc lập. Tính em/anh là vậy. Nhưng em/anh vẫn yêu anh/em đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -254,7 +254,7 @@
 },
 "a11e6e7183": {
 "src": "Did you see the moon tonight? It always looks spectacular on the horizon.",
-"vi": "Anh/Em có thấy mặt trăng đêm nay không? Lúc nào nó cũng đẹp ngoạn mục ở chân trời.",
+"vi": "Anh/Chị có ngắm mặt trăng đêm nay không? Trăng ở sát đường chân trời lúc nào cũng đẹp ngoạn mục.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -418,8 +418,8 @@
 },
 "a132245f25": {
 "src": "My dear <player>,⟦1/⟧⟦2/⟧This will be my last letter before I return home. I've had a fine trip... though nothing too exciting. It's been nice to meet people who enjoy my work, but I'm eager to return home.⟦3/⟧⟦4/⟧I look forward to the comfort of our little house, the satisfying farm work, a home-cooked meal, and most of all, cozying into the flannel sheets with you.⟦5/⟧⟦6/⟧See you soon!⟦7/⟧-Love, Elliott",
-"vi": "<Người chơi> yêu dấu của anh,⟦1/⟧⟦2/⟧Đây sẽ là bức thư cuối cùng trước khi anh trở về nhà. Chuyến đi của anh khá ổn... dù không có gì quá hào hứng. Thật vui khi được gặp những người yêu thích tác phẩm của mình, nhưng anh chỉ nóng lòng muốn về nhà thôi.⟦3/⟧⟦4/⟧Anh mong được trở lại sự ấm cúng của ngôi nhà nhỏ, công việc nông trại đầy thỏa mãn, bữa cơm nhà, và hơn hết là cuộn mình trong lớp chăn vải nỉ êm ái bên em.⟦5/⟧⟦6/⟧Hẹn sớm gặp em!⟦7/⟧-Yêu em, Elliott",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] yêu dấu,⟦1/⟧⟦2/⟧Đây sẽ là bức thư cuối cùng trước khi anh về nhà. Anh đã có một chuyến đi thuận buồm xuôi gió... Nhưng không có quá nhiều điều khiến anh cảm thấy phấn khích. Được gặp những người hâm mộ cũng rất thích, nhưng con tim anh muốn hướng về quê hương hơn.⟦3/⟧⟦4/⟧Anh đang nóng lòng được quay trở lại lối sống thanh đạm, làm công việc đồng áng, ăn bữa cơm gia đình, và trên hết là được ở bên em trong chiếc ga ấm cúng.⟦5/⟧⟦6/⟧Gặp lại em sau!⟦7/⟧-Yêu Em, Elliott",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -693,8 +693,8 @@
 },
 "a16467e89f": {
 "src": "I'm a little embarrassed wearing my bathing suit in public. I hope no one's looking...",
-"vi": "Mặc đồ bơi nơi công cộng làm em hơi ngại. Hy vọng không ai đang nhìn...",
-"status": "DA_DICH",
+"vi": "Mình hơi ngại khi mặc đồ tắm ở chỗ đông người. Mong là không ai để ý...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -828,8 +828,8 @@
 },
 "a17a922807": {
 "src": "Ah, our favorite customer... I have exciting news for you! Joja headquarters has approved the construction of a new Joja \"entertainment opportunity\" to replace the nearby Joja Warehouse. We just need an investor willing to support our vision! So, naturally, I turn to you... our most devoted and generous Joja member.",
-"vi": "À, vị khách hàng yêu thích của chúng tôi... Tôi có tin vui cho anh/chị đây! Trụ sở chính Joja đã phê duyệt kế hoạch xây dựng một \"cơ hội giải trí\" mới của Joja nhằm thay thế cho Nhà kho Joja gần đây. Chúng tôi chỉ cần một nhà đầu tư sẵn lòng ủng hộ tầm nhìn này! Vì thế, lẽ dĩ nhiên, tôi tìm đến anh/chị... thành viên Joja tận tụy và hào phóng nhất của chúng tôi.",
-"status": "DA_DICH",
+"vi": "Ồ, khách hàng thân thiết của chúng tôi... Chúng tôi có một tin nóng hỏi đây! Hội đồng Joja đã phê duyệt việc xây dựng một 'cơ hội giải trí mới' của Joja để thay thế Kho Hàng Joja gần đó. Chúng tôi cần một nhà đầu tư sẵn sàng hỗ trợ cho chiến lược dài hạn! Và tôi nhận thấy rằng quý khách đây là thành viên Joja rộng lượng và cống hiến nhất.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -971,7 +971,7 @@
 },
 "a18edb0b5c": {
 "src": "On Summer 22, year 1 or after collecting the second ⟦1⟧Prize Ticket⟦/1⟧ from the Billboard, there is a cutscene with Mr. Qi in a plane after which ⟦2⟧Mystery Boxes⟦/2⟧ can be found.",
-"vi": "Vào Mùa Hè thứ 22 Năm 1 hoặc sau khi nhận ⟦1⟧Vé Đổi Thưởng⟦/1⟧ thứ hai từ Bảng Tin, một đoạn cắt cảnh với Mr. Qi trên máy bay sẽ diễn ra, sau đó có thể bắt đầu tìm thấy ⟦2⟧Hộp Bí Ẩn⟦/2⟧.",
+"vi": "Vào Mùa Hè thứ 22 Năm 1 hoặc sau khi nhận ⟦1⟧Vé Đổi Thưởng⟦/1⟧ thứ hai từ Bảng Tin, một đoạn cắt cảnh với Kỳ Tiên Sinh trên máy bay sẽ diễn ra, sau đó có thể bắt đầu tìm thấy ⟦2⟧Hộp Bí Ẩn⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1215,8 +1215,8 @@
 },
 "a1c5fd9284": {
 "src": "Dinner's been a lot quieter since Abigail moved out... No, not because she used to chew with her mouth open!",
-"vi": "Từ ngày Abigail dọn ra ở riêng, bữa tối yên ắng hẳn đi... À không, không phải vì trước đây con bé hay vừa nhai vừa mở miệng đâu nhé!",
-"status": "DA_DICH",
+"vi": "Bữa tối đã yên tĩnh hơn nhiều từ ngày Abigail chuyển đi... Không, không phải vì nó thường nhai thức ăn nhồm nhoàm đâu!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1245,7 +1245,7 @@
 },
 "a1c9d30b58": {
 "src": "Mmm... I'm having a hard time focusing on my work today.",
-"vi": "Mmm... Hôm nay em khó tập trung vào công việc quá.",
+"vi": "Ưm... Hôm nay em khó tập trung vào công việc quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1298,7 +1298,7 @@
 },
 "a1cfb0bef2": {
 "src": "I've heard rumors of rare and powerful magic rings, forged long ago by forgotten civilizations. I'm not sure if it's true or just a fairy tale.",
-"vi": "Chị nghe đồn có những chiếc nhẫn phép mạnh mẽ và quý hiếm, được luyện ra từ xa xưa bởi những nền văn minh bị lãng quên. Chị cũng không chắc chuyện đó có thật hay là cổ tích nữa.",
+"vi": "Em nghe đồn có những chiếc nhẫn phép quý hiếm đầy quyền năng, do những nền văn minh bị lãng quên rèn ra từ thuở xa xưa. Em cũng không chắc là thật hay chỉ là chuyện cổ tích nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1328,8 +1328,8 @@
 },
 "a1d234de94": {
 "src": "...I found you unconscious in the mines. I almost mistook you for a piece of exotic wood! Be a little more careful next time, okay?",
-"vi": "...Cô tìm thấy cháu nằm bất tỉnh dưới hầm mỏ đấy. Cô suýt nữa thì tưởng nhầm cháu là một khúc gỗ quý hiếm! Lần sau nhớ cẩn thận hơn một chút nhé, được không?",
-"status": "DA_DICH",
+"vi": "...Cô tìm thấy cháu nằm bất tỉnh trong mỏ. Suýt nữa cô còn nhầm cháu là một khúc gỗ kỳ lạ nữa đấy! Lần sau nhớ cẩn thận hơn một chút, được chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1358,7 +1358,7 @@
 },
 "a1d939e9a9": {
 "src": "The shop is closed on all festival days, with exception of ⟦1⟧Desert Festival⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧ and ⟦4⟧Night Market⟦/4⟧, as well as ⟦5⟧Spirit's Eve⟦/5⟧.",
-"vi": "Cửa hàng đóng cửa vào mọi ngày lễ hội, ngoại trừ ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧, ⟦4⟧Chợ Đêm⟦/4⟧ và ⟦5⟧Đêm hội Linh hồn⟦/5⟧.",
+"vi": "Cửa hàng đóng cửa vào mọi ngày lễ hội, ngoại trừ ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Lễ hội Đua Cá Hồi⟦/2⟧, ⟦3⟧Lễ hội Mực⟦/3⟧, ⟦4⟧Chợ Đêm⟦/4⟧ và ⟦5⟧Đêm hội Linh hồn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

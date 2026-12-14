@@ -1,7 +1,7 @@
 {
 "24010fc966": {
 "src": "Did you get a haircut or something? You're looking pretty good today. Maybe it's all that fresh air...",
-"vi": "Anh/Em vừa cắt tóc hay gì đó à? Hôm nay trông anh/em tuyệt lắm. Có lẽ là nhờ bầu không khí trong lành...",
+"vi": "Anh/Em mới cắt tóc hay làm gì thế? Hôm nay trông anh/em cuốn hút ghê. Chắc tại không khí ở đây trong lành quá...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -23,8 +23,8 @@
 },
 "2401d8a352": {
 "src": "Sometimes I look for crawdads in the river. Don't tell Aunt Marnie... but I fed one to a cow once. She loved it.",
-"vi": "Thỉnh thoảng cháu hay ra sông tìm tôm đất. Chú/cô đừng mách dì Marnie nhé... có lần cháu cho một con bò ăn thử. Nó thích mê luôn.",
-"status": "DA_DICH",
+"vi": "Thi thoảng cháu có đi mò tôm dưới sông. Đừng nói với Bác Marnie nhé... có lần cháu mang chúng cho một con bò ăn. Nó thích lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -166,8 +166,8 @@
 },
 "2421ba5f04": {
 "src": "Hi, [player]. Do you want to hang out or something?",
-"vi": "Chào, [người chơi]. Cậu có muốn đi chơi hay làm gì đó không?",
-"status": "DA_DICH",
+"vi": "Chào, [Tên người chơi]. Cậu muốn đi chơi hay làm gì không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -341,8 +341,8 @@
 },
 "243e1652ed": {
 "src": "I'm waiting for this clown to start doing something funny. Pretty disappointing.",
-"vi": "Chú đang chờ gã hề này làm trò gì đó buồn cười đây. Khá là thất vọng đấy.",
-"status": "DA_DICH",
+"vi": "Chú đang đợi tay hề này bắt đầu làm gì đó vui nhộn. Khá là thất vọng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -618,8 +618,8 @@
 },
 "246d1e170c": {
 "src": "Our house is in such a beautiful area, don't you think? Everything looks still after a fresh snow.",
-"vi": "Nhà cô nằm ở một khu vực đẹp quá, cháu thấy đúng không? Mọi thứ trông thật tĩnh lặng sau một trận tuyết mới rơi.",
-"status": "DA_DICH",
+"vi": "Nhà cô nằm ở một vùng phong cảnh đẹp tuyệt, cháu thấy đúng không? Mọi thứ đều trở nên tĩnh lặng sau trận tuyết mới rơi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -659,8 +659,8 @@
 },
 "247d74de1b": {
 "src": "*crunch*... Mmm... Nuts. That hits the spot. Thanks, (Name)!",
-"vi": "*rốp*... Ưmm... Hạt bùi ghê. Đúng thứ em đang thèm luôn. Cảm ơn anh/chị, [Tên người chơi]!",
-"status": "DA_DICH",
+"vi": "*rộp rộp*... Ưm... Hạt khô. Đúng bài luôn. Cảm ơn nhé, [Tên người chơi]!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -679,7 +679,7 @@
 },
 "2480bf46aa": {
 "src": "Be careful out there! Sometimes I worry that you aren't eating enough wholesome food.",
-"vi": "Cẩn thận ngoài đó nhé! Đôi khi em/chị lo anh/em không ăn đủ đồ ăn lành mạnh.",
+"vi": "Ra ngoài nhớ cẩn thận nhé! Đôi khi em cứ lo anh/chị ăn uống không đủ bữa lành mạnh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1020,7 +1020,7 @@
 },
 "24c2832431": {
 "src": "...I'll have to wash it before pressing it to my lips, though.",
-"vi": "...Dù sao thì em cũng phải rửa nó trước khi đặt lên môi.",
+"vi": "...Mà chắc vẫn phải rửa sạch đã rồi mới dám kề lên môi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1040,7 +1040,7 @@
 },
 "24c6668b81": {
 "src": "I thought we were doing okay... I guess I was way off... alright, then.",
-"vi": "Anh cứ tưởng hai đứa vẫn ổn mà... Hóa ra chỉ mình anh nghĩ thế... thôi được.",
+"vi": "Em/Anh cứ tưởng hai đứa vẫn ổn mà... Hóa ra em/anh lầm to rồi... thôi được.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1070,8 +1070,8 @@
 },
 "24d2beff68": {
 "src": "Haley and I aren't made for such a big house. It's a hassle to keep it clean. Ah well. I really shouldn't be complaining. Your farmhouse seems nice and cozy.",
-"vi": "Chị với Haley chẳng hợp sống trong một ngôi nhà to thế này đâu. Dọn dẹp mệt bở hơi tai luôn. Thôi kệ vậy. Chị thực sự không nên than vãn. Nhà nông trại của em trông xinh xắn và ấm cúng lắm.",
-"status": "DA_DICH",
+"vi": "Em với Haley không hợp ở nhà to thế này đâu. Dọn dẹp mệt bở hơi tai. Thôi kệ, than vãn làm gì. Căn nhà nông trại của anh/chị trông xinh xắn, ấm cúng ghê.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1170,7 +1170,7 @@
 },
 "24e1cc2be2": {
 "src": "I can't talk right now, [young man/miss]. My favorite program is on.",
-"vi": "Giờ ta không nói chuyện được đâu, [chàng trai/cô gái]. Chương trình yêu thích của ta đang chiếu rồi.",
+"vi": "Giờ ta không rảnh nói chuyện đâu, [chàng trai/cô bé]. Chương trình yêu thích của ta đang chiếu rồi.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1220,8 +1220,8 @@
 },
 "24ebd8868f": {
 "src": "Oh, sweetie... that was so nice of you to put Pam up in a beautiful new house! It warms my heart when people take care of each other like that...",
-"vi": "Ôi, cháu yêu... cháu thật tốt bụng khi xây cho Pam một ngôi nhà mới xinh đẹp như vậy! Lòng bà ấm áp lắm mỗi khi thấy mọi người quan tâm chăm sóc lẫn nhau như thế...",
-"status": "DA_DICH",
+"vi": "Ồ, cháu yêu... cháu thật tốt bụng khi dựng cho Pam căn nhà mới tuyệt đẹp đó! Bà thấy ấm lòng lắm khi mọi người biết chăm lo cho nhau như vậy...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

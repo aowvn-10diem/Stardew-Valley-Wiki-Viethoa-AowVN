@@ -41,7 +41,7 @@
 },
 "7a0a215ce0": {
 "src": "My own workshop, two wonderful kids, and a beautiful plot of land. Life is pretty good.",
-"vi": "Xưởng riêng, hai đứa con tuyệt vời, và một mảnh đất đẹp. Đời thế này là tốt lắm rồi.",
+"vi": "Một xưởng chế tạo riêng, hai đứa con ngoan, thêm mảnh đất đẹp nữa. Cuộc sống thế này còn gì bằng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -212,8 +212,8 @@
 },
 "7a20437ee1": {
 "src": "Don’t worry, I'll feed [First Child] today. You can just focus on running the farm.",
-"vi": "Đừng lo, hôm nay em/anh sẽ cho [Con đầu] ăn. Anh/Em cứ tập trung lo việc nông trại đi.",
-"status": "DA_DICH",
+"vi": "Đừng lo, hôm nay em/anh sẽ chăm [tên con đầu] cho. Mình cứ yên tâm lo việc đồng áng nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -282,8 +282,8 @@
 },
 "7a290ad851": {
 "src": "Mines (Visitor To The Unknown)",
-"vi": "",
-"status": "GIU_NGUYEN",
+"vi": "Hầm Mỏ (Vị Khách Đến Chốn Vô Định)",
+"status": "DA_DICH",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -424,8 +424,8 @@
 },
 "7a49b74299": {
 "src": "I wonder how far I could swim out, and still make it back? I'm guessing at least a mile. ... Don't worry, I'm not going to try it.",
-"vi": "Không biết em bơi ra xa bao nhiêu mà vẫn bơi ngược vào bờ nổi nhỉ? Em đoán ít nhất cũng phải một dặm đấy. ...Đừng lo, em không thử thật đâu.",
-"status": "DA_DICH",
+"vi": "Không biết tớ bơi ra xa tới đâu mà vẫn quay vào nổi nhỉ? Chắc cũng phải tầm một dặm. ... Yên tâm, tớ không dại thử đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -536,7 +536,7 @@
 },
 "7a5d1938b7": {
 "src": "Last night, I had a dream that I was looking through a gigantic telescope. I saw something moving in the [random noun] nebula. Kind of spooky.",
-"vi": "Đêm qua em/chị mơ thấy mình đang nhìn qua một chiếc kính thiên văn khổng lồ. Em/Chị thấy có thứ gì đó chuyển động trong tinh vân [danh từ ngẫu nhiên]. Cũng hơi rợn người đấy.",
+"vi": "Đêm qua em mơ thấy mình đang nhìn qua một chiếc kính thiên văn khổng lồ. Có thứ gì đó đang chuyển động trong tinh vân [danh từ ngẫu nhiên]. Hơi rùng mình thật.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -706,8 +706,8 @@
 },
 "7a81806df6": {
 "src": "[Player], there's something I want to tell you...",
-"vi": "[Player], có chuyện này em muốn nói với anh/chị...",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] này, em có chuyện muốn nói với anh/chị...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -756,8 +756,8 @@
 },
 "7a90ca058b": {
 "src": "Oh... hi. You want to talk? If you find any interesting artifacts or minerals, Gunther will gladly display them in the museum. He told me he has special gifts for people who donate.",
-"vi": "Ồ... chào anh/chị. Anh/chị muốn nói chuyện à? Nếu tìm thấy cổ vật hay khoáng sản nào thú vị, chú Gunther sẽ rất vui được trưng bày chúng trong bảo tàng. Chú ấy bảo còn có quà đặc biệt cho người quyên góp nữa.",
-"status": "DA_DICH",
+"vi": "Ồ... chào bạn. Bạn muốn trò chuyện à? Nếu bạn tìm được cổ vật hay khoáng vật gì thú vị, chú Gunther sẵn lòng trưng bày ở bảo tàng đấy. Chú còn bảo có quà riêng cho người hiến tặng nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1241,7 +1241,7 @@
 },
 "7aecb6cff6": {
 "src": "I was just daydreaming... do you think MARILDA is okay? I hope she finds some place where she truly belongs...",
-"vi": "Em/Chị vừa mơ mộng một chút... anh/em nghĩ MARILDA có ổn không? Mong là nó tìm được nơi nó thực sự thuộc về...",
+"vi": "Em vừa thẫn thờ nghĩ vẩn vơ... Anh/Chị nghĩ MARILDA vẫn ổn chứ? Mong cô ấy tìm được chốn thực sự thuộc về mình...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

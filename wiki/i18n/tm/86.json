@@ -131,7 +131,7 @@
 },
 "86133fb618": {
 "src": "I feel inspired today... I think I'll do some writing.",
-"vi": "Hôm nay em/anh thấy đầy cảm hứng... chắc sẽ viết một chút.",
+"vi": "Hôm nay em/anh thấy tràn trề cảm hứng... chắc sẽ ngồi viết vài dòng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -151,8 +151,8 @@
 },
 "861803ece7": {
 "src": "I'm glad you're feeling hopeful",
-"vi": "Cháu mừng vì cô đang thấy tràn đầy hy vọng",
-"status": "DA_DICH",
+"vi": "Tôi mừng vì cô cảm thấy hy vọng hơn",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -291,8 +291,8 @@
 },
 "86457b258c": {
 "src": "<Player>,⟦1/⟧I am pleased to announce that you've been chosen as \"Neighbor of the year\"! That comes with a 10,000g prize! Congratulations! Everyone in town wants to say 'thanks' for all you've done. ⟦2/⟧ -Mayor",
-"vi": "<Người chơi>,⟦1/⟧Ta rất vui mừng thông báo rằng cháu đã được bình chọn là \"Hàng Xóm Của Năm\"! Đi kèm với đó là giải thưởng 10,000đ! Xin chúc mừng! Mọi người trong thị trấn đều muốn gửi lời 'cảm ơn' vì tất cả những gì cháu đã làm. ⟦2/⟧ -Thị trưởng",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Ta vui mừng thông báo cháu đã được chọn là \"Hàng Xóm Của Năm\"! Kèm theo đó là phần thưởng 10.000g! Xin chúc mừng! Mọi người trong thị trấn muốn nói 'cảm ơn' vì tất cả những gì cháu đã làm. ⟦2/⟧ -Thị trưởng",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -363,7 +363,7 @@
 },
 "864ffe5dbf": {
 "src": "Can be placed inside your house.",
-"vi": "Có thể đặt bên trong nhà.",
+"vi": "Có thể đặt trong nhà của anh/chị.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -811,8 +811,8 @@
 },
 "86a6667bd2": {
 "src": "We don't have a school here but I'm doing my best to give ⟦1⟧Vincent⟦/1⟧ and ⟦2⟧Jas⟦/2⟧ a proper education. Every child deserves a chance to be successful. ⟦3⟧Jas⟦/3⟧ is very good at math and reading. ⟦4⟧Vincent⟦/4⟧ is good at... well, he has an active imagination.",
-"vi": "Ở đây không có trường học nhưng em đang cố hết sức để dạy dỗ ⟦1⟧Vincent⟦/1⟧ và ⟦2⟧Jas⟦/2⟧ cho đàng hoàng. Đứa trẻ nào cũng xứng đáng có cơ hội thành công. ⟦3⟧Jas⟦/3⟧ rất giỏi toán và đọc. Còn ⟦4⟧Vincent⟦/4⟧ thì giỏi... à, thằng bé có trí tưởng tượng phong phú lắm.",
-"status": "DA_DICH",
+"vi": "Ở đây không có trường học, nhưng mình cố gắng hết sức mang lại cho ⟦1⟧Vincent⟦/1⟧ và ⟦2⟧Jas⟦/2⟧ một nền tảng tử tế. Đứa trẻ nào cũng xứng đáng có cơ hội thành công. ⟦3⟧Jas⟦/3⟧ rất giỏi toán với đọc hiểu. Còn ⟦4⟧Vincent⟦/4⟧ thì... ừm, trí tưởng tượng phong phú lắm!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1047,8 +1047,8 @@
 },
 "86cdc2f730": {
 "src": "Good news!⟦1/⟧⟦2/⟧The ol' boat is seaworthy once again, thanks to you!⟦3/⟧⟦4/⟧Stop by the back room whenever you want a ride.⟦5/⟧⟦6/⟧My shop is now open at 8AM every day, so you can get an early start.⟦7/⟧⟦8/⟧-Willy",
-"vi": "Tin vui đây!⟦1/⟧⟦2/⟧Con thuyền cũ lại có thể ra khơi rồi, tất cả là nhờ cháu!⟦3/⟧⟦4/⟧Cứ ghé phòng sau bất cứ lúc nào cháu muốn đi một chuyến.⟦5/⟧⟦6/⟧Cửa hàng của chú giờ mở cửa từ 8:00 mỗi ngày, để cháu có thể khởi hành sớm.⟦7/⟧⟦8/⟧-Willy",
-"status": "DA_DICH",
+"vi": "Tin tốt đây!⟦1/⟧⟦2/⟧Nhờ có cháu mà con thuyền cũ đã có thể ra khơi trở lại rồi!⟦3/⟧⟦4/⟧Hãy ghé qua kho nếu cháu muốn lái thử nhé.⟦5/⟧⟦6/⟧Cửa hàng của chú mở cửa lúc 8AM mỗi ngày.⟦7/⟧⟦8/⟧-Willy",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1057,8 +1057,8 @@
 },
 "86cfdc0102": {
 "src": "I meant to let the parrot go free, but his wing never fully healed. He seems content, though. I give him lots of attention. He told me that he's happy here.",
-"vi": "Em/Chị định thả tự do cho chú vẹt, nhưng cánh nó chẳng bao giờ lành hẳn được nữa. Dù vậy trông nó có vẻ mãn nguyện lắm. Em/Chị quan tâm chăm sóc nó suốt mà. Nó bảo với em/chị rằng ở đây nó rất hạnh phúc.",
-"status": "DA_DICH",
+"vi": "Em định thả chú vẹt về trời, nhưng cánh nó chẳng lành hẳn được. May là nó có vẻ mãn nguyện lắm, em cũng hay trò chuyện với nó mà. Nó bảo ở đây vui lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1108,7 +1108,7 @@
 },
 "86d66f09c8": {
 "src": "Alright, alright... I'm done giving you the cold shoulder. Just promise me you'll never, ever lie to me again.",
-"vi": "Được rồi, được rồi... Em thôi lạnh nhạt với anh/chị đây. Chỉ cần hứa với em là sẽ không bao giờ nói dối em nữa.",
+"vi": "Thôi được rồi... Em hết giận dỗi anh/chị đây. Chỉ cần hứa là đừng bao giờ nói dối em nữa nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1200,8 +1200,8 @@
 },
 "86ddc3e9a0": {
 "src": "I wonder if anyone would be up for a volleyball tournament. Don't worry, I'll go easy!",
-"vi": "Không biết có ai hứng thú lập giải bóng chuyền không nhỉ. Đừng lo, em sẽ nương tay cho!",
-"status": "DA_DICH",
+"vi": "Không biết có ai hứng làm một giải bóng chuyền không nhỉ. Yên tâm, tớ sẽ nương tay cho!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1240,7 +1240,7 @@
 },
 "86e6c76730": {
 "src": "Ah, a book... Yes, perhaps the prose within these pages will offer a new insight. Thank you.",
-"vi": "À, một cuốn sách... Quả thực, có lẽ những dòng văn xuôi trong những trang này sẽ mang đến một cái nhìn mới. Cảm ơn em.",
+"vi": "À, một cuốn sách... Phải rồi, biết đâu những áng văn nơi trang giấy này sẽ mở ra cho anh một góc nhìn mới mẻ. Cảm ơn em.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

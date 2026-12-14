@@ -1,8 +1,8 @@
 {
 "d8033add48": {
 "src": "Hmm.. if I give the cue ball a bit of a top spin, maybe I could...",
-"vi": "Hừm... nếu mình đánh xoáy đỉnh bi cái một chút, biết đâu sẽ...",
-"status": "DA_DICH",
+"vi": "Hừm... Nếu đánh bi cái xoáy lên trên, biết đâu tớ sẽ...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -41,7 +41,7 @@
 },
 "d8099266da": {
 "src": "Oh, you've been foraging! Thank you!",
-"vi": "Ôi, cháu đi hái lượm à! Cảm ơn cháu nhé!",
+"vi": "Ôi, cháu đi hái lượm về à! Cảm ơn cháu nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -103,7 +103,7 @@
 },
 "d81a03b5ec": {
 "src": "I'll see you back in the valley.",
-"vi": "Gặp em sau nhé.",
+"vi": "Hẹn gặp lại em khi về thung lũng nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -193,7 +193,7 @@
 },
 "d82e04538c": {
 "src": "Have you had much luck in the local waters? You look like you could be a strong angler if you set your mind to it.",
-"vi": "Cậu có gặp may ở vùng nước quanh đây chưa? Cậu có vẻ sẽ là một tay câu cứng cựa nếu chú tâm vào việc đó đấy.",
+"vi": "Bữa giờ buông cần quanh vùng có gặp may không cậu? Trông dáng dấp cậu mà chịu khó rèn thì thành tay câu cừ khôi ngay.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -337,7 +337,7 @@
 },
 "d843db4cc1": {
 "src": "-----SquidFest-----⟦1/⟧ Friday the 12th and Saturday the 13th.⟦2/⟧ A two-day squid fishing bonanza. If you can reach our daily catch targets, you'll win prizes.⟦3/⟧ (Note: Any personal items found near this sign will be sent to the lost and found)",
-"vi": "-----SquidFest-----⟦1/⟧ Thứ Sáu ngày 12 và Thứ Bảy ngày 13.⟦2/⟧ Sự kiện câu mực kéo dài hai ngày. Nếu đạt được chỉ tiêu mỗi ngày của chúng tôi, bạn sẽ giành được phần thưởng.⟦3/⟧ (Lưu ý: Mọi vật phẩm cá nhân để gần tấm biển này sẽ được chuyển tới hộp đồ thất lạc)",
+"vi": "-----Lễ hội Mực-----⟦1/⟧ Thứ Sáu ngày 12 và Thứ Bảy ngày 13.⟦2/⟧ Sự kiện câu mực kéo dài hai ngày. Nếu đạt được chỉ tiêu mỗi ngày của chúng tôi, bạn sẽ giành được phần thưởng.⟦3/⟧ (Lưu ý: Mọi vật phẩm cá nhân để gần tấm biển này sẽ được chuyển tới hộp đồ thất lạc)",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -418,7 +418,7 @@
 },
 "d85133ad9b": {
 "src": "Obtained as a reward from the ⟦1⟧SquidFest⟦/1⟧.",
-"vi": "Nhận làm phần thưởng từ ⟦1⟧SquidFest⟦/1⟧.",
+"vi": "Nhận làm phần thưởng từ ⟦1⟧Lễ hội Mực⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -438,8 +438,8 @@
 },
 "d85224e7a9": {
 "src": "I think Clint's mad at me. He never looks at me anymore... I always thought we were friends.",
-"vi": "Chị nghĩ Clint đang giận chị. Anh ấy chẳng thèm nhìn mặt chị nữa... Chị vẫn luôn nghĩ tụi chị là bạn cơ mà.",
-"status": "DA_DICH",
+"vi": "Em nghĩ Clint đang giận em. Anh ấy chẳng còn nhìn em nữa... Thế mà em cứ tưởng tụi em là bạn cơ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -559,8 +559,8 @@
 },
 "d866512032": {
 "src": "Hey, you must be getting pretty fit working on that farm all day. Maybe you'll reach my level some day. Something to look forward to, huh? Why do you have that look on your face?",
-"vi": "Này, làm việc ngoài nông trại cả ngày chắc em cũng dẻo dai lắm nhỉ. Biết đâu một ngày nào đó em sẽ đạt tới đẳng cấp của anh. Cũng đáng để mong chờ đấy chứ? Sao em lại nhìn anh bằng ánh mắt đó?",
-"status": "DA_DICH",
+"vi": "Này, làm đồng suốt ngày chắc cậu săn chắc hẳn ra rồi nhỉ. Biết đâu ngày nào đó cậu sẽ đạt tới đẳng cấp của tớ. Cũng đáng để trông chờ đấy chứ? Sao mặt cậu lại có biểu cảm đó?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -599,7 +599,7 @@
 },
 "d86a0e8e34": {
 "src": "⟦1⟧SquidFest⟦/1⟧ • ⟦2⟧Bookseller⟦/2⟧",
-"vi": "⟦1⟧SquidFest⟦/1⟧ • ⟦2⟧Người Bán Sách⟦/2⟧",
+"vi": "⟦1⟧Lễ hội Mực⟦/1⟧ • ⟦2⟧Người Bán Sách⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -855,8 +855,8 @@
 },
 "d89f7953f3": {
 "src": "It's summer... that means the house is full of flies. Don't worry, I'll take care of them. It's good protein!",
-"vi": "Mùa hè rồi... nghĩa là trong nhà đầy ruồi. Đừng lo, tôi sẽ xử lý hết chúng. Nguồn đạm tốt lắm đấy!",
-"status": "DA_DICH",
+"vi": "Hè đến rồi... nghĩa là nhà lại đầy ruồi. Đừng lo, để tôi lo liệu. Đạm tốt đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -955,8 +955,8 @@
 },
 "d8b1db6ed7": {
 "src": "That sounds fun.",
-"vi": "Nghe vui đấy.",
-"status": "DA_DICH",
+"vi": "Nghe hay đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -965,8 +965,8 @@
 },
 "d8b3c24d3e": {
 "src": "The older I get, the less I'm drawn to the city. It had a certain mystique to it, once. But it turns out that was just a romantic fantasy. The city's so busy, so full of people... I don't belong there. I'm a loner.",
-"vi": "Càng lớn, em/anh càng ít bị thành phố thu hút hơn. Ngày xưa nó từng có sức hấp dẫn bí ẩn nào đó. Nhưng hóa ra đó chỉ là mộng tưởng hão huyền. Thành phố quá ồn ào, quá đông đúc... Em/Anh không thuộc về nơi đó. Em/Anh là người thích ở một mình.",
-"status": "DA_DICH",
+"vi": "Càng lớn em/anh càng chẳng còn mặn mà với thành phố. Trước đây cứ thấy nơi đó có nét bí ẩn lắm, hóa ra chỉ là mộng tưởng hão huyền. Chốn thị thành xô bồ, đông đúc quá... Em/Anh không hợp. Em/Anh vốn thích yên tĩnh một mình.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -975,7 +975,7 @@
 },
 "d8b3c73be6": {
 "src": "Dangerous slimes also appear on any level of the ⟦1⟧Skull Cavern⟦/1⟧ during either of ⟦2⟧Mr. Qi⟦/2⟧'s Special Orders ⟦3⟧\"Skull Cavern Invasion\"⟦/3⟧ or ⟦4⟧\"Qi's Hungry Challenge\"⟦/4⟧. The Skull Cavern is dangerous only during one of these quests.",
-"vi": "Slime Nguy Hiểm cũng xuất hiện ở bất kỳ tầng nào trong ⟦1⟧Hang Đầu lâu⟦/1⟧ khi đang thực hiện một trong hai Đơn Đặt Hàng Đặc Biệt của ⟦2⟧Mr. Qi⟦/2⟧ là ⟦3⟧\"Cuộc Xâm Lược Hang Đầu lâu\"⟦/3⟧ hoặc ⟦4⟧\"Thử Thách Đói Bụng Của Qi\"⟦/4⟧. Hang Đầu lâu chỉ ở trạng thái nguy hiểm trong thời gian diễn ra một trong hai nhiệm vụ này.",
+"vi": "Slime Nguy Hiểm cũng xuất hiện ở bất kỳ tầng nào trong ⟦1⟧Hang Đầu lâu⟦/1⟧ khi đang thực hiện một trong hai Đơn Đặt Hàng Đặc Biệt của ⟦2⟧Kỳ Tiên Sinh⟦/2⟧ là ⟦3⟧\"Cuộc Xâm Lược Hang Đầu lâu\"⟦/3⟧ hoặc ⟦4⟧\"Thử Thách Đói Bụng Của Qi\"⟦/4⟧. Hang Đầu lâu chỉ ở trạng thái nguy hiểm trong thời gian diễn ra một trong hai nhiệm vụ này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1159,8 +1159,8 @@
 },
 "d8defffc4f": {
 "src": "How did you find me back here? I thought I was well-hidden. Perhaps you are blessed with the gift of clairvoyance. I'm here to observe the Lunaloos... or 'Moonlight Jellies', as you call them. They possess an unusually potent magical aura for an aquatic life form.",
-"vi": "Sao cháu lại tìm thấy ta ở đằng sau này? Ta cứ tưởng mình đã ẩn nấp kỹ lắm rồi chứ. Có lẽ cháu được ban cho thiên phú thấu thị chăng. Ta đến đây để quan sát loài Lunaloo... hay \"Sứa Ánh Trăng\", theo cách gọi của các cháu. Chúng sở hữu một luồng hào quang ma pháp mạnh mẽ khác thường đối với một sinh vật dưới nước.",
-"status": "DA_DICH",
+"vi": "Sao cháu tìm được ta ở đây? Ta nghĩ ta đã nấp kỹ lắm rồi mà. Có lẽ cháu được ban cho thiên lý nhãn. Ta ở đây để quan sát bọn Lunaloos... hoặc 'Đàn sứa Ánh trăng', như cách các cháu gọi. Chúng có sở hữu một tiềm năng ma thuật khác thường so với những dạng sống thủy sinh khác.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1199,7 +1199,7 @@
 },
 "d8e86a57da": {
 "src": "If you're ever bored, come say hi.",
-"vi": "Nếu lúc nào thấy buồn chán, cứ đến gặp em.",
+"vi": "Lúc nào chán thì cứ ghé qua nói chuyện với em nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1209,8 +1209,8 @@
 },
 "d8e9a71df5": {
 "src": "My husband Kent is a soldier, working overseas. That's why he's not here right now. I know he'll come back safe once his tour is over! Need something?",
-"vi": "Chồng cô, Kent, là quân nhân đang đóng quân ở nước ngoài. Vì thế nên hiện tại chú ấy không có ở đây. Cô biết chú ấy sẽ bình an trở về khi hết đợt công tác! Cháu cần gì sao?",
-"status": "DA_DICH",
+"vi": "Chú Kent nhà cô đi lính ở tận nước ngoài, nên giờ không có mặt ở đây. Cô tin hết đợt công tác chú ấy sẽ bình an trở về thôi!! Cháu cần gì không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

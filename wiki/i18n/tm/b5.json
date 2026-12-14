@@ -11,8 +11,8 @@
 },
 "b505834940": {
 "src": "Sometimes when I lay in bed I can hear a distant foghorn cut through the rain. But when I look out the window I see only a curtain of gray.",
-"vi": "Đôi khi lúc nằm trên giường, anh nghe thấy tiếng còi sương từ phương xa vang vọng xuyên qua màn mưa. Nhưng khi nhìn ra cửa sổ, anh chỉ thấy một bức màn xám xịt.",
-"status": "DA_DICH",
+"vi": "Đôi lúc nằm trên giường anh có thể nghe thấy tiếng còi hiệu sương mù xuyên qua màn mưa. Nhưng khi ngó ra ngoài cửa sổ anh chẳng thấy gì ngoài một bức màn xám xịt.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -253,8 +253,8 @@
 },
 "b53a3ecb4a": {
 "src": "I can't believe you bought me a house! Is there any catch? Sorry, I'm not used to people being so nice...",
-"vi": "Cô không thể tin nổi là cháu đã mua nhà cho cô! Có điều kiện gì kèm theo không đấy? Xin lỗi, cô không quen được người khác đối xử tốt đến thế...",
-"status": "DA_DICH",
+"vi": "Không thể tin cháu lại mua cho cô cả một căn nhà! Có ràng buộc gì không thế? Xin lỗi, cô không quen thấy có người tốt đến vậy...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -313,8 +313,8 @@
 },
 "b54535c9e3": {
 "src": "Sure, it's getting colder... But it's still warm enough for sports! That's all I care about.",
-"vi": "Đúng là trời bắt đầu se lạnh rồi... Nhưng vẫn đủ ấm để chơi thể thao! Em chỉ cần có thế thôi.",
-"status": "DA_DICH",
+"vi": "Công nhận trời bắt đầu se lạnh rồi... Nhưng vẫn thừa ấm để chơi thể thao! Tớ chỉ cần có thế thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -323,8 +323,8 @@
 },
 "b54723bdc7": {
 "src": "The merpeople are curious about your festivities. They become upset when you litter into the ocean.",
-"vi": "Người cá rất tò mò về các lễ hội của anh/chị. Họ sẽ buồn lòng khi anh/chị xả rác xuống đại dương.",
-"status": "DA_DICH",
+"vi": "Những người cá rất tò mò về lễ hội của con người. Họ buồn khi con người xả rác xuống đại dương.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
 "pages": [
@@ -384,8 +384,8 @@
 },
 "b5552971fb": {
 "src": "\"Why not start a 'frog sanctuary'?\"",
-"vi": "\"Sao không làm hẳn một 'khu bảo tồn ếch' đi?\"",
-"status": "DA_DICH",
+"vi": "Sao không lập một 'khu bảo tồn ếch nhỉ'?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -404,7 +404,7 @@
 },
 "b555fb94c0": {
 "src": "This is one of the newer traditions in Pelican Town... but we've taken to it rather quickly. Haven't we, George?",
-"vi": "Đây là một trong những truyền thống mới ở Thị trấn Pelican... nhưng chúng ta hòa nhập với nó khá nhanh đấy chứ. Phải không ông George?",
+"vi": "Đây là một trong những truyền thống mới ở Thị Trấn Pelican... nhưng mọi người thích nghi nhanh đấy chứ. Phải không ông George?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -444,7 +444,7 @@
 },
 "b55ab04289": {
 "src": "I've heard some terrible things about the ⟦1⟧Gotoro Empire⟦/1⟧...",
-"vi": "Tớ nghe đồn nhiều chuyện kinh khủng lắm về ⟦1⟧Đế chế Gotoro⟦/1⟧...",
+"vi": "Tớ nghe đồn nhiều chuyện đáng sợ lắm về ⟦1⟧Đế quốc Gotoro⟦/1⟧...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -474,7 +474,7 @@
 },
 "b55d36173c": {
 "src": "I'm glad you're home... It's a good night to get under the covers and stay warm.",
-"vi": "Mừng anh/em đã về... Một đêm tuyệt vời để chui vào chăn và giữ ấm cho nhau.",
+"vi": "Mừng anh/chị đã về... Đêm thế này chui vào chăn ủ ấm thì còn gì bằng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -545,8 +545,8 @@
 },
 "b5660e84e8": {
 "src": "I've got an unusual request. Could you keep this a secret?⟦1/⟧ I want you to deliver an amethyst to Emily. It's her favorite stone. Tell her it's from me.⟦2/⟧ -Clint",
-"vi": "Tôi có một chuyện hơi khác thường muốn nhờ. Cậu giữ bí mật giúp tôi được không?⟦1/⟧ Tôi muốn cậu mang một viên Thạch Anh Tím tặng cho Emily. Đó là loại đá cô ấy thích nhất. Hãy nói là của tôi tặng nhé.⟦2/⟧ -Clint",
-"status": "DA_DICH",
+"vi": "Tôi có một yêu cầu hơi lạ. Cậu giữ bí mật giúp tôi được không?⟦1/⟧ Tôi muốn nhờ cậu mang một viên Thạch Anh Tím đến cho Emily. Đó là loại đá cô ấy thích nhất. Nói với cô ấy là tôi gửi nhé.⟦2/⟧ -Clint",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -698,8 +698,8 @@
 },
 "b5795bd3af": {
 "src": "<Player>, I'm not sure how the human message system works, so I asked Wizard to help me write this letter.⟦1/⟧⟦2/⟧I hope you are doing okay.⟦3/⟧⟦4/⟧I wanted to share this with you... it's notes on how my people build a certain item.⟦5/⟧⟦6/⟧ -Krobus",
-"vi": "<Người chơi>, tôi không rõ hệ thống thư tín của con người hoạt động thế nào, nên tôi đã nhờ Pháp sư giúp viết bức thư này.⟦1/⟧⟦2/⟧Tôi mong cậu/cô vẫn ổn.⟦3/⟧⟦4/⟧Tôi muốn chia sẻ thứ này với cậu/cô... đây là ghi chép về cách người của tôi chế tạo một vật phẩm đặc biệt.⟦5/⟧⟦6/⟧ -Krobus",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], Tôi không rành về hệ thống nhắn tin của con người, nên tôi đã nhờ Ngài Phù Thủy viết giúp bức thư này.⟦1/⟧⟦2/⟧Tôi mong cậu/cô vẫn ổn.⟦3/⟧⟦4/⟧Tôi muốn chia sẻ thứ này với cậu/cô... Đó là cách người của tôi chế tạo một món đồ nhất định.⟦5/⟧⟦6/⟧ -Krobus",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -718,7 +718,7 @@
 },
 "b584867996": {
 "src": "I'm just here for my annual check-up! Don't worry, I'm not preg... I mean, I'm not sick! Heh.",
-"vi": "Em chỉ tới khám sức khỏe định kỳ thôi! Đừng lo, em không có tha... ý em là, em không bị ốm đâu! Hì.",
+"vi": "Em chỉ tới khám sức khỏe định kỳ thôi! Đừng lo, em đâu có mang tha... ý em là, không bị ốm đau gì đâu! Hì.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -827,7 +827,7 @@
 },
 "b59104d147": {
 "src": "'How can I cheat the system for my own benefit?', you thought.",
-"vi": "'Làm sao để lách luật vì lợi ích của mình?', ngươi đã nghĩ thế.",
+"vi": "'Làm sao để lách luật trục lợi cho bản thân đây?', ngươi đã nghĩ thế chứ gì.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -979,8 +979,8 @@
 },
 "b5aaa2581c": {
 "src": "I've got a new item in stock... It's called the \"Auto-Grabber\".",
-"vi": "Bác vừa nhập về một mặt hàng mới... Nó được gọi là \"Máy Hút Tự Động\".",
-"status": "DA_DICH",
+"vi": "Cô vừa nhập một món đồ mới... Nó tên là \"Máy Thu Hoạch Tự Động\".",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1049,8 +1049,8 @@
 },
 "b5b1938bc2": {
 "src": "<Player>,⟦1/⟧I'm really glad you've become part of our community! I've enclosed a 500g check from the Stardew Valley Agricultural Fund to help you continue your good work. ⟦2/⟧Maybe you can buy some more seeds with it.⟦3/⟧Sincerely, Mr. Lewis",
-"vi": "<Người chơi>,⟦1/⟧Ta thực sự rất vui khi cháu trở thành một phần của cộng đồng chúng ta! Ta gửi kèm tấm séc 500đ từ Quỹ Nông nghiệp Thung lũng Stardew để giúp cháu tiếp tục công việc tốt đẹp của mình. ⟦2/⟧Biết đâu cháu có thể mua thêm ít hạt giống.⟦3/⟧Trân trọng, Ông Lewis",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Chú rất mừng vì cháu đã trở thành một phần của cộng đồng chúng ta! Chú gửi kèm tấm séc 500g từ Quỹ Nông Nghiệp Stardew Valley để giúp cháu tiếp tục công việc tốt đẹp này. ⟦2/⟧Có khi cháu dùng nó mua thêm ít hạt giống.⟦3/⟧Trân trọng, ông Lewis",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1129,7 +1129,7 @@
 },
 "b5bfe337ee": {
 "src": "My shoes always seem to wear out this time of year. Look, my toe's poking through!",
-"vi": "Mùa này giày của tớ lúc nào cũng như sắp rách ấy. Nhìn này, ngón chân tớ lòi cả ra!",
+"vi": "Cứ tới mùa này là giày tớ lại rách te tua. Nhìn này, lòi cả ngón chân ra rồi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1211,8 +1211,8 @@
 },
 "b5d1177b87": {
 "src": "Mariner: The cold air makes me feel tough, like a piece of jerky.⟦1/⟧ Mariner: When the air is too warm I feel like a pudding.",
-"vi": "Thủy Thủ: Khí trời lạnh giá khiến tôi thấy mình cứng cáp như một miếng thịt khô vậy.⟦1/⟧ Thủy Thủ: Trời mà ấm quá thì tôi lại thấy mình nhũn ra như bánh pudding.",
-"status": "DA_DICH",
+"vi": "Thủy thủ: Gió lạnh làm tôi thấy mình rắn rỏi như miếng thịt khô ấy.⟦1/⟧ Thủy thủ: Còn trời ấm quá thì người cứ mềm nhũn như bánh pudding.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1342,7 +1342,7 @@
 },
 "b5e67294e3": {
 "src": "Aye...  A timeless classic. Brings a tear to me eye, with every read. A fisherman can never have too many copies! Thank ye.",
-"vi": "Ài... Một tác phẩm kinh điển vượt thời gian. Đọc đến đâu lại rưng rưng đến đó. Một ngư dân không bao giờ có thể có quá nhiều bản sao! Cảm ơn cậu nhé.",
+"vi": "Ài... Đúng là tác phẩm kinh điển vượt thời gian. Lần nào đọc lão cũng thấy rưng rưng. Dân chài lưới thì giữ bao nhiêu bản cũng chẳng thấy thừa! Cảm ơn cậu nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1426,7 +1426,7 @@
 },
 "b5f5e0dd2b": {
 "src": "I can't trust a person who doesn't like animals...",
-"vi": "Em không thể tin tưởng một người không thích động vật...",
+"vi": "Em chẳng tin nổi ai mà lại ghét thú cưng cả...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

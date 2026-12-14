@@ -111,8 +111,8 @@
 },
 "9e16a24fda": {
 "src": "Have you thought about what you're going to put in the luau soup? I have no idea what's good... you're the chef!",
-"vi": "Anh/em đã nghĩ xem sẽ bỏ gì vào nồi súp tiệc Luau chưa? Em/anh chẳng biết thứ gì ngon đâu... anh/em mới là đầu bếp mà!",
-"status": "DA_DICH",
+"vi": "Anh/Em đã nghĩ bỏ gì vào nồi súp tiệc Luau chưa? Em/Anh thì mù tịt mấy món đó... Anh/Em là bếp trưởng mà!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -212,8 +212,8 @@
 },
 "9e23ca2dbd": {
 "src": "I saw Pam earlier today... she was grinning from ear to ear! She said someone bought her a new house! Whoever it was, they truly deserve the best!",
-"vi": "Sáng nay chú gặp Pam... cô ấy cười toe toét luôn! Cô ấy bảo có ai đó đã mua tặng cô ấy một ngôi nhà mới! Dù là ai làm việc đó, người ấy thực sự xứng đáng nhận được những điều tốt đẹp nhất!",
-"status": "DA_DICH",
+"vi": "Nãy chú gặp Pam... bà ấy cười tươi rói tới tận mang tai! Nghe bảo có ai đó mua tặng hẳn căn nhà mới! Dù là ai làm việc thiện ấy, họ cũng xứng đáng nhận được mọi điều tốt đẹp nhất!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -233,8 +233,8 @@
 },
 "9e25985b7e": {
 "src": "As much as I try to be civilized, I have the urge to be mischievous sometimes... They say it's a condition of my people.",
-"vi": "Dù tôi cố gắng cư xử văn minh đến đâu, đôi lúc tôi vẫn thấy thôi thúc muốn bày trò nghịch ngợm... Người ta bảo đó là bản tính của tộc tôi.",
-"status": "DA_DICH",
+"vi": "Hiện giờ tôi đang cố gắng sống hòa nhập theo kiểu con người, nhưng nhiều khi tôi lại muốn tỏ ra nghịch ngợm đôi chút... Người ta nói đó là một đặc tính của giống loài tôi đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -518,8 +518,8 @@
 },
 "9e5f4bc461": {
 "src": "Do you ever take a whole day off? It's a refreshing break.",
-"vi": "Anh/Chị có bao giờ nghỉ trọn một ngày không? Nghỉ ngơi như vậy sảng khoái lắm đấy.",
-"status": "DA_DICH",
+"vi": "Anh/Chị có bao giờ nghỉ hẳn một ngày không? Giải lao như thế người nhẹ hẳn ra đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -578,8 +578,8 @@
 },
 "9e6e8de681": {
 "src": "I usually tend to the gardens, but they're covered in snow. I still like to check up on them now and then.",
-"vi": "Bình thường bà vẫn hay chăm sóc mấy luống hoa, nhưng giờ tuyết phủ kín hết cả rồi. Dù vậy thi thoảng bà vẫn thích ra ngó nghiêng xem chúng thế nào.",
-"status": "DA_DICH",
+"vi": "Bà thường chăm lo cho vườn hoa, nhưng chúng bị tuyết phủ đầy rồi. Thi thoảng bà vẫn thích ra đó kiểm tra xem chúng thế nào.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -669,8 +669,8 @@
 },
 "9e7cfddd82": {
 "src": "One day you'll have to tell me about this beverage you call \"milk\"",
-"vi": "Một ngày nào đó cậu/cô phải kể cho tôi nghe về thứ đồ uống mà cậu/cô gọi là \"sữa\" nhé.",
-"status": "DA_DICH",
+"vi": "Một ngày nào đó cậu/cô phải kể cho tôi nghe về thứ đồ uống mà loài người gọi là \"sữa\".",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -689,7 +689,7 @@
 },
 "9e7f97f9e7": {
 "src": "Hello, it's nice to meet you.  You picked a good time to move here... The spring is lovely.",
-"vi": "Chào anh/chị, rất vui được gặp. Anh/Chị chọn đúng thời điểm để chuyển đến đấy... Mùa xuân ở đây đẹp lắm.",
+"vi": "Chào anh/chị, rất vui được làm quen. Anh/Chị chọn đúng lúc chuyển về đây đấy... Mùa xuân ở thung lũng này thơ mộng lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -699,8 +699,8 @@
 },
 "9e83924f95": {
 "src": "[Player]! Let me turn off this darned television and we can have a little chat. So what are the young people doing these days?",
-"vi": "[Player]! Để ta tắt cái TV chết tiệt này đi rồi ông cháu mình trò chuyện một lát. Thế dạo này thanh niên các cháu hay làm gì nào?",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]! Để ông tắt cái ti-vi chết tiệt này đi, ông cháu mình ngồi tán chuyện nào. Thế dạo này đám trẻ các cháu hay làm gì?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1017,8 +1017,8 @@
 },
 "9ec00c1f0d": {
 "src": "Oh, it's beautiful, [Name]! I hope you didn't put yourself in too much danger to get this.",
-"vi": "Ồ, đẹp quá đi mất, [Tên]! Chị mong em đã không phải mạo hiểm quá nhiều để tìm ra thứ này.",
-"status": "DA_DICH",
+"vi": "Ồ, đẹp quá, [Tên người chơi]! Mong là anh/chị không phải mạo hiểm quá nhiều để tìm ra nó.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1077,8 +1077,8 @@
 },
 "9eca760636": {
 "src": "Have you thought about what you're going to put in the soup? It might be funny to put something nasty. You know, play a prank on the governor! Sorry...",
-"vi": "Anh/Em đã nghĩ xem định bỏ gì vào nồi súp chưa? Bỏ thứ gì đó kinh dị vào chắc buồn cười lắm nhỉ. Kiểu chơi khăm ông thống đốc ấy! Xin lỗi...",
-"status": "DA_DICH",
+"vi": "Anh/Em đã nghĩ sẽ bỏ gì vào nồi súp tiệc Luau chưa? Bỏ thứ gì kinh kinh vào chắc vui đấy. Kiểu chơi khăm Ngài Thủ Hiến ấy! Xin lỗi mà...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1157,7 +1157,7 @@
 },
 "9ed9ba6e09": {
 "src": "I used to be special to you, your best friend... now you only seem to put up with me when I make a hot dinner.",
-"vi": "Em/Chị từng là người đặc biệt với anh/em, bạn thân nhất của anh/em... giờ thì anh/em chỉ chịu để ý đến em/chị khi có bữa tối nóng hổi thôi.",
+"vi": "Em từng là người đặc biệt với anh/chị, bạn thân nhất của anh/chị... giờ thì anh/chị chỉ chịu để ý tới em lúc có bữa tối nóng hổi thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1229,8 +1229,8 @@
 },
 "9ee5f5e178": {
 "src": "I did some work on the laptop today. I was actually brainstorming some ideas for a game I want to make. With your farming income, I can afford to do what I want with my life. It's pretty amazing. Thank you.",
-"vi": "Hôm nay em/anh làm chút việc trên laptop. Thật ra em/anh đang lên ý tưởng cho một tựa game mình muốn tự làm. Nhờ thu nhập từ nông trại của anh/em, em/anh có thể làm điều mình thích trong đời. Thật tuyệt vời. Cảm ơn anh/em.",
-"status": "DA_DICH",
+"vi": "Hôm nay em/anh ngồi làm việc trên laptop, thực ra là đang lên ý tưởng cho một tựa game tự làm. Nhờ thu nhập từ nông trại của anh/em, em/anh mới đủ điều kiện làm thứ mình đam mê. Tuyệt lắm. Cảm ơn anh/em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1349,8 +1349,8 @@
 },
 "9efb1ca246": {
 "src": "Hey, how was your day? I just layed around and read comics most of the day… it was great.",
-"vi": "Này, hôm nay của anh/em thế nào? Em/Anh chỉ nằm ườn đọc truyện tranh gần hết cả ngày… đã cực.",
-"status": "DA_DICH",
+"vi": "Ê, hôm nay của anh/em sao rồi? Em/Anh nằm ườn đọc truyện tranh gần hết ngày... sướng mê tơi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

@@ -111,8 +111,8 @@
 },
 "390ecae46f": {
 "src": "Have you been to that strange tower west of my house? One time I heard this terrible, otherworldly noise coming from there. I would avoid that place if I were you...",
-"vi": "Cháu đã đến tòa tháp kỳ lạ ở phía tây nhà bác chưa? Có lần bác nghe thấy một âm thanh ghê rợn, không giống thứ gì trên đời phát ra từ đó. Là bác thì bác sẽ tránh xa chỗ đó ra...",
-"status": "DA_DICH",
+"vi": "Cháu đã bao giờ tới tòa tháp kỳ lạ ở phía tây nhà bác chưa? Có lần bác nghe được những tiếng ồn kinh khủng, kỳ quái phát ra từ bên trong. Nếu là cháu bác sẽ tránh xa chỗ đó...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -151,8 +151,8 @@
 },
 "3914c16825": {
 "src": "Everyone's enjoying the weather instead of shopping... ⟦1/⟧",
-"vi": "Mọi người toàn đi tận hưởng thời tiết đẹp thay vì đi mua sắm... ⟦1/⟧",
-"status": "DA_DICH",
+"vi": "Mọi người đang tận hưởng thời tiết thay vì đi mua sắm... ⟦1/⟧",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -660,8 +660,8 @@
 },
 "39681c91b1": {
 "src": "Journey of the Prairie King (The Outlaw)",
-"vi": "",
-"status": "GIU_NGUYEN",
+"vi": "Hành Trình Của Vua Thảo Nguyên (Kẻ Ngoài Vòng Pháp Luật)",
+"status": "DA_DICH",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -861,8 +861,8 @@
 },
 "3987101f78": {
 "src": "Heh... it just dawned on me... We've reached the summit, but not just physically... metaphorically as well. How poetic!",
-"vi": "Hê... em/anh vừa chợt nhận ra... Chúng ta đã chạm tới đỉnh cao, không chỉ theo nghĩa đen... mà còn theo nghĩa bóng nữa. Thật nên thơ biết bao!",
-"status": "DA_DICH",
+"vi": "Giờ anh mới nhận ra... Chúng ta đã lên đến đỉnh, không chỉ về mặt thể chất... Mà còn là về mặt tinh thần. Thật là lãng mạn mà!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -935,8 +935,8 @@
 },
 "399469931e": {
 "src": "I think you can find salmon in the river this time of year. At least that's what I heard.",
-"vi": "Em nghĩ mùa này có thể câu được cá hồi ngoài sông đấy. Ít nhất thì em nghe đồn thế.",
-"status": "DA_DICH",
+"vi": "Tớ nghĩ mùa này cậu câu được cá hồi dưới sông đấy. Ít nhất thì tớ nghe đồn thế.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1028,8 +1028,8 @@
 },
 "39a5c4c78f": {
 "src": "You look really pretty today.",
-"vi": "Hôm nay trông chị xinh lắm đấy.",
-"status": "DA_DICH",
+"vi": "Hôm nay chị xinh quá đi mất.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1100,7 +1100,7 @@
 },
 "39b2b8219a": {
 "src": "The Saloon is closed on all festival days, with exception of ⟦1⟧Desert Festival⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧ and ⟦4⟧Night Market⟦/4⟧, as well as ⟦5⟧Dance of the Moonlight Jellies⟦/5⟧.",
-"vi": "Quán rượu đóng cửa vào tất cả các ngày lễ hội, ngoại trừ ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧, ⟦4⟧Chợ Đêm⟦/4⟧ và ⟦5⟧Vũ điệu của Đàn sứa Ánh trăng⟦/5⟧.",
+"vi": "Quán rượu đóng cửa vào tất cả các ngày lễ hội, ngoại trừ ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Lễ hội Đua Cá Hồi⟦/2⟧, ⟦3⟧Lễ hội Mực⟦/3⟧, ⟦4⟧Chợ Đêm⟦/4⟧ và ⟦5⟧Vũ điệu của Đàn sứa Ánh trăng⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1210,8 +1210,8 @@
 },
 "39ca30e8e7": {
 "src": "To Farmer <player>:⟦1/⟧My knee's acting up again, and you know what helps? ⟦2/⟧Rubbing the darn thing with hot pepper.⟦3/⟧ Trouble is, my supply's run dry. If you've got one to spare I'd be much obliged.⟦4/⟧ -George",
-"vi": "Gửi nông dân <người chơi>:⟦1/⟧Đầu gối ta lại giở chứng rồi, cháu biết cái gì giúp đỡ đau không? ⟦2/⟧Xoa cái chỗ quái quỷ đó bằng Ớt Cay đấy.⟦3/⟧ Khổ nỗi nhà ta hết sạch rồi. Nếu cháu còn dư quả nào thì ta mang ơn lắm.⟦4/⟧ -George",
-"status": "DA_DICH",
+"vi": "Gửi nông dân [Tên người chơi]:⟦1/⟧Đầu gối ta lại giở chứng rồi, và cháu biết cái gì giúp được không? ⟦2/⟧Xoa nó với ớt cay đấy.⟦3/⟧ Rắc rối là ta hết sạch ớt rồi. Nếu cháu có dư một trái thì ta sẽ rất biết ơn.⟦4/⟧ -George",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1220,7 +1220,7 @@
 },
 "39cb3f7b7e": {
 "src": "Dear, I filed our adoption papers. Now all we can do is cross our fingers and wait.",
-"vi": "Anh/em yêu, em/anh đã nộp hồ sơ nhận con nuôi rồi. Giờ chúng mình chỉ còn biết cầu mong mọi chuyện suôn sẻ và chờ đợi thôi.",
+"vi": "Anh/Em yêu, mình nộp đơn xin nhận con nuôi rồi đấy. Giờ chỉ còn cách cầu mong mọi chuyện suôn sẻ và chờ đợi thôi.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1356,8 +1356,8 @@
 },
 "39e258ebd1": {
 "src": "I love being around animals. They're so innocent. Farm animals are wonderful, too.",
-"vi": "Em thích ở gần mấy loài động vật lắm. Chúng thật ngây thơ. Gia súc ở nông trại cũng tuyệt vời nữa.",
-"status": "DA_DICH",
+"vi": "Em thích ở cạnh loài vật. Chúng hồn nhiên lắm. Vật nuôi trong nông trại cũng tuyệt nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1448,7 +1448,7 @@
 },
 "39f4b59857": {
 "src": "*gulp* ... I've been looking forward to this beverage all afternoon. Heh heh.",
-"vi": "*Ực* ... Cô đã hóng cốc bia này suốt buổi chiều rồi. Hờ hờ.",
+"vi": "*Ực*... Cô mong cốc này suốt cả buổi chiều rồi đấy. Hờ hờ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1468,7 +1468,7 @@
 },
 "39f809bb3d": {
 "src": "Haley and I get along much better now that she's moved out. I look forward to her visits!",
-"vi": "Từ hồi nó dọn ra, chị với Haley lại hợp nhau hẳn. Chị mong nó ghé thăm ghê!",
+"vi": "Từ hồi con bé dọn ra, em với Haley lại hợp nhau hẳn. Em mong nó ghé thăm ghê!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

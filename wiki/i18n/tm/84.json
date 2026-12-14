@@ -170,8 +170,8 @@
 },
 "84153310d6": {
 "src": "I definitely don't want to go swimming, if that's what you're going to ask. Oh, you just stopped to say hi? Sorry.",
-"vi": "Nếu cậu định rủ thì tớ chắc chắn không đi bơi đâu nhé. Ồ, cậu chỉ ghé qua chào thôi à? Xin lỗi nhé.",
-"status": "DA_DICH",
+"vi": "Tớ chắc chắn không muốn đi bơi đâu, nếu cậu định hỏi thế. Ồ, cậu chỉ ghé chào thôi à? Xin lỗi nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -301,8 +301,8 @@
 },
 "843170a5dc": {
 "src": "Hi, honey! If I knew more about farm work I'd help you out more. Sorry! I'll be thinking of you.",
-"vi": "Chào cưng! Giá mà em/chị rành việc nông trại hơn thì đã giúp anh/em được nhiều hơn rồi. Xin lỗi nhé! Em/chị sẽ nghĩ về anh/em.",
-"status": "DA_DICH",
+"vi": "Chào mình yêu! Giá mà em/anh rành việc đồng áng hơn thì đã đỡ đần mình được nhiều rồi. Xin lỗi nhé! Em/Anh sẽ luôn nghĩ về mình.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -321,8 +321,8 @@
 },
 "8433500e58": {
 "src": "Ready to hit the hay? I actually made the bed for once…",
-"vi": "Sẵn sàng đi ngủ chưa? Hiếm hoi lắm hôm nay em/anh có dọn giường đấy…",
-"status": "DA_DICH",
+"vi": "Đi ngủ chưa? Hiếm hoi lắm em/anh mới dọn giường đấy...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -411,8 +411,8 @@
 },
 "843deb48fa": {
 "src": "Winter is tough, but you can still fish and forage to get by. If you have any animals you should keep them inside.",
-"vi": "Mùa đông khắc nghiệt thật đấy, nhưng cháu vẫn có thể câu cá và hái lượm để xoay xở. Nếu cháu có nuôi vật nuôi thì nhớ giữ chúng ở trong chuồng nhé.",
-"status": "DA_DICH",
+"vi": "Mùa đông rất khắc nghiệt, nhưng cháu vẫn có thể câu cá và hái lượm để sống qua ngày. Nếu cháu có nuôi động vật gì thì cũng nên giữ chúng bên trong nhà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -592,7 +592,7 @@
 },
 "84635130b9": {
 "src": "Hi [Player]. I wish I could go for a walk, but I can't leave the store unattended.",
-"vi": "Chào [Player]. Chú ước gì mình có thể đi dạo một chút, nhưng lại không thể bỏ cửa hàng không ai trông coi được.",
+"vi": "Chào [Tên người chơi]. Ước gì được ra ngoài đi dạo một lát, nhưng lại chẳng thể bỏ trống cửa hàng được.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -685,7 +685,7 @@
 },
 "847320a315": {
 "src": "Nothing's better than an energetic day at the beach with your friends... right?",
-"vi": "Không gì tuyệt hơn một ngày năng động trên bãi biển với những người bạn... đúng không?",
+"vi": "Chẳng gì sướng bằng một ngày cháy hết mình ngoài bãi biển cùng đám bạn... đúng không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -840,7 +840,7 @@
 },
 "8489f24210": {
 "src": "Ugh... Tomorrow is the worst festival of the year by a mile. Just wait and see how stupid I look during the flower dance.",
-"vi": "Haiz... Ngày mai là lễ hội tệ nhất năm, không gì bằng. Cứ chờ xem tớ trông dở hơi thế nào trong Vũ Hội Hoa nhé.",
+"vi": "Haiz... Mai là cái lễ hội tệ nhất năm, bỏ xa mấy cái khác. Cứ chờ xem tớ trông ngớ ngẩn cỡ nào trong Vũ Hội Hoa nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -850,8 +850,8 @@
 },
 "848c13ccca": {
 "src": "My mom's freaking out, but I'm actually kind of enjoying this. I bet the frogs are going wild out there! I'm gonna stay here to try and keep her calm, though.",
-"vi": "Mẹ tớ đang hoảng loạn lên kia kìa, nhưng thật ra tớ lại thấy khá thích. Cá là lũ ếch ngoài kia đang mở tiệc tưng bừng! Dù sao tớ vẫn ở lại đây để cố giữ mẹ bình tĩnh.",
-"status": "DA_DICH",
+"vi": "Mẹ tớ đang hoảng hết cả lên, nhưng thực ra tớ lại khoái kiểu này. Cá là lũ ếch ngoài kia đang mở tiệc tưng bừng rồi! Dù vậy tớ vẫn ở đây cố trấn an mẹ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -920,8 +920,8 @@
 },
 "84993da76d": {
 "src": "I don't want any changes!",
-"vi": "Tôi không muốn thay đổi gì cả!",
-"status": "DA_DICH",
+"vi": "Anh/Chị không muốn thay đổi gì cả!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1203,8 +1203,8 @@
 },
 "84d44c3f3d": {
 "src": "I don't know if I'll ever get used to being back home. The peacefulness of the town feels like a mask. That's probably just me though.",
-"vi": "Chú không biết mình có bao giờ quen được với việc trở về nhà không. Sự yên bình của thị trấn cứ như một chiếc mặt nạ vậy. Nhưng chắc chỉ mình chú thấy thế thôi.",
-"status": "DA_DICH",
+"vi": "Chú không biết liệu mình có quen được với việc ở nhà không nữa. Sự bình yên của thị trấn này cứ như một lớp mặt nạ vậy. Nhưng chắc chỉ chú thấy thế thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
 "pages": [
@@ -1295,7 +1295,7 @@
 },
 "84eb5bd1b7": {
 "src": "Well, the fish seem as healthy as ever. In fact, I swear they've been biting with extra vigor!",
-"vi": "Chà, lũ cá vẫn khỏe mạnh như thường. Thực ra, lão thề là chúng còn cắn câu mạnh mẽ hơn hẳn!",
+"vi": "Chà, lũ cá vẫn khỏe re như thường. Thậm chí lão thề là chúng còn đớp mồi hăng hơn trước ấy chứ!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1356,7 +1356,7 @@
 },
 "84eea6acfc": {
 "src": "How much longer do you need, doc? I'm hungry.",
-"vi": "Anh cần thêm bao lâu nữa đây, bác sĩ? Em đói quá.",
+"vi": "Còn lâu nữa không bác sĩ? Em đói meo rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1386,7 +1386,7 @@
 },
 "84f6408840": {
 "src": "What are you doing in here? I could've been naked!",
-"vi": "Cậu vào đây làm gì thế? Tớ có thể đang khỏa thân đấy!",
+"vi": "Cậu vào đây làm gì thế? Nhỡ tớ đang không mặc gì thì sao!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1426,7 +1426,7 @@
 },
 "84fe3ace85": {
 "src": "Happy new year's eve, my dear. Please accept this ⟦1⟧Wine⟦/1⟧ to celebrate.",
-"vi": "Chúc mừng đêm giao thừa, người yêu dấu. Hãy nhận lấy chai ⟦1⟧Rượu⟦/1⟧ này để cùng ăn mừng nhé.",
+"vi": "Chúc mừng đêm giao thừa, anh yêu/em yêu. Hãy nhận chai ⟦1⟧Rượu⟦/1⟧ này để đôi mình cùng nâng ly chúc mừng nhé.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,

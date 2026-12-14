@@ -73,8 +73,8 @@
 },
 "120eb864c9": {
 "src": "\"You have something to tell me.\"",
-"vi": "\"Em có chuyện muốn nói với anh/chị.\"",
-"status": "DA_DICH",
+"vi": "Em có điều gì muốn nói với anh/chị.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -228,8 +228,8 @@
 },
 "1221b9f402": {
 "src": "\"Sam dropped the snack as he was handing it to me.\"",
-"vi": "\"Sam lỡ làm rơi đồ ăn vặt lúc đưa cho cháu.\"",
-"status": "DA_DICH",
+"vi": "Sam làm rơi đồ ăn nhẹ khi đang đưa cho tôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -238,8 +238,8 @@
 },
 "1221eb27be": {
 "src": "Make sure your boots are clean before you go stompin' around in my house. It's annoying to clean a mess. You should know that by now.",
-"vi": "Nhớ chùi sạch ủng trước khi giậm thình thịch vào nhà cô đấy. Dọn dẹp phiền chết đi được. Giờ này cháu phải biết điều đó rồi chứ.",
-"status": "DA_DICH",
+"vi": "Nhớ lau sạch giày trước khi đạp bừa vào nhà cô nhé. Dọn dẹp phiền phức lắm. Giờ cháu phải biết điều đó rồi chứ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -320,7 +320,7 @@
 },
 "123ce2eb1a": {
 "src": "If you moved on to the spirit world, I'd set up a little shrine for you next to Grandpa's.",
-"vi": "Nếu anh/em sang thế giới bên kia, em/chị sẽ lập cho anh/em một bàn thờ nhỏ ngay cạnh bàn thờ của ông mình.",
+"vi": "Nếu anh/chị có sang thế giới bên kia, em sẽ lập cho anh/chị một miếu nhỏ ngay cạnh chỗ của ông nội.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -542,7 +542,7 @@
 },
 "12620956b4": {
 "src": "I feel more energetic in this wonderful weather.",
-"vi": "Bà cảm thấy tràn trề sức sống trong thời tiết tuyệt vời này.",
+"vi": "Trời nắng ấm thế này làm bà thấy người khỏe khoắn hẳn ra.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -603,8 +603,8 @@
 },
 "126c13e7f1": {
 "src": "*sigh*... My days of being Flower Queen are over... so it's a bittersweet dance for me. But, yes...",
-"vi": "*thở dài*... Thời làm Nữ hoàng Hoa của em/chị qua rồi... nên điệu nhảy này vừa vui vừa có chút bùi ngùi. Nhưng mà, vâng...",
-"status": "DA_DICH",
+"vi": "*thở dài*... Thời làm Nữ hoàng Hoa của em qua rồi... nên điệu nhảy này vừa vui lại vừa hơi tiếc nuối. Nhưng mà, được thôi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -613,7 +613,7 @@
 },
 "126c5fee5b": {
 "src": "Oh, you want to see a show, huh? Buy me a snack and it's a deal, hehe...",
-"vi": "Ồ, em/cậu muốn đi xem phim cơ à? Mua đồ ăn cho anh rồi chúng mình cùng đi xem nhé, hehe...",
+"vi": "Ồ, em/cậu rủ đi xem phim cơ à? Mua cho anh chút đồ ăn vặt thì chốt kèo luôn, hehe...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -695,8 +695,8 @@
 },
 "127a4d08c9": {
 "src": "It's considered a 'luxury item', so I'm charging 25,000g.",
-"vi": "Nó được xếp vào hàng 'xa xỉ phẩm', nên bác bán với giá 25,000đ.",
-"status": "DA_DICH",
+"vi": "Nó được xem là 'hàng xa xỉ', nên cô bán giá 25.000đ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -828,8 +828,8 @@
 },
 "129beea732": {
 "src": "The weather doesn't really matter to me. I typically stay near my shop year-round. Depressing, huh?",
-"vi": "Thời tiết đối với tôi chẳng quan trọng lắm. Quanh năm suốt tháng tôi toàn quanh quẩn bên tiệm rèn thôi. Nghe chán nản lắm đúng không?",
-"status": "DA_DICH",
+"vi": "Thời tiết với tôi chẳng khác mấy. Quanh năm suốt tháng tôi chỉ quanh quẩn bên tiệm rèn thôi mà. Nghe chán lắm nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -858,7 +858,7 @@
 },
 "12a070d210": {
 "src": "Want some dessert? It's my special raw, gluten-free version, sweetened only with cactus syrup.",
-"vi": "Muốn ăn chút tráng miệng không? Đây là món đặc biệt hoàn toàn thuần thô, không gluten của em/chị, chỉ tạo ngọt bằng si-rô xương rồng thôi đấy.",
+"vi": "Anh/Chị ăn chút tráng miệng nhé? Món bánh tươi không gluten công thức riêng của em đấy, chỉ tạo ngọt bằng si-rô xương rồng thôi.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -968,8 +968,8 @@
 },
 "12b328499e": {
 "src": "Ahh! Be careful with that! Are you touching it with your bare hands? ... Sorry... hehe... With proper handling, this will be perfect for an exotic machine I'm building.",
-"vi": "Á! Cẩn thận với thứ đó chứ! Anh/Chị đang cầm nó bằng tay trần đấy à? ... Xin lỗi... hì hì... Nếu xử lý đúng cách, thứ này sẽ hoàn hảo cho một cỗ máy độc đáo mà em đang chế tạo.",
-"status": "DA_DICH",
+"vi": "Á! Cẩn thận với thứ đó! Anh/Chị đang cầm bằng tay không đấy à? ... Xin lỗi... hì hì... Nếu xử lý đúng cách, cái này sẽ cực hợp cho một cỗ máy độc đáo em đang chế tạo.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -998,8 +998,8 @@
 },
 "12b62ea97b": {
 "src": "Welcome to the Festival of Ice! The highlight of today's festival is the ice fishing competition. We set up this 'frozen lake' and stocked it full of fish. Just let me know when you're ready to compete.",
-"vi": "Chào mừng đến với Lễ hội Băng! Điểm nhấn của lễ hội hôm nay là cuộc thi câu cá trên băng. Chúng ta đã chuẩn bị 'hồ đóng băng' này và thả đầy cá vào đó. Khi nào cháu sẵn sàng thi đấu thì cứ báo ta nhé.",
-"status": "DA_DICH",
+"vi": "Chào mừng tới với Lễ hội Băng! Trọng tâm của lễ hội hôm nay là cuộc thi câu cá trên băng. Chúng tôi đã bố trí 'hồ băng' này và đổ đầy cá vào đó. Cứ cho ta biết khi nào cháu đã sẵn sàng thi đấu nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1101,8 +1101,8 @@
 },
 "12cfb45b38": {
 "src": "Hey, you must be getting pretty strong working on that farm all day. Maybe you'll reach my level some day. Something to look forward to, huh? Why do you have that look on your face?",
-"vi": "Này, làm việc ngoài nông trại cả ngày chắc anh cũng khỏe lên nhiều nhỉ. Biết đâu một ngày nào đó anh sẽ đạt tới đẳng cấp của em. Cũng đáng để mong chờ đấy chứ? Sao anh lại nhìn em bằng ánh mắt đó?",
-"status": "DA_DICH",
+"vi": "Này, làm đồng suốt ngày chắc cậu săn chắc hẳn ra rồi nhỉ. Biết đâu ngày nào đó cậu sẽ đạt tới đẳng cấp của tớ. Cũng đáng để trông chờ đấy chứ? Sao mặt cậu lại có biểu cảm đó?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1121,8 +1121,8 @@
 },
 "12d1851dff": {
 "src": "I've encountered some beautiful shells in front of my house. I would imagine the rarer varieties to be quite valuable.",
-"vi": "Anh từng bắt gặp vài chiếc vỏ sò tuyệt đẹp ngay trước nhà mình. Anh đoán những loại hiếm hẳn phải có giá trị lắm đấy.",
-"status": "DA_DICH",
+"vi": "Anh vừa bắt gặp vài chiếc vỏ ốc tuyệt đẹp ngay trước thềm nhà. Hẳn những loài quý hiếm hơn sẽ có giá trị lắm đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1223,8 +1223,8 @@
 },
 "12e1d931bb": {
 "src": "⟦1⟧Emily⟦/1⟧ meditates in a crystal garden.",
-"vi": "",
-"status": "",
+"vi": "⟦1⟧Emily⟦/1⟧ thiền trong khu vườn pha lê.",
+"status": "DA_DICH",
 "kind": "body",
 "n": 0,
 "pages": [
@@ -1365,7 +1365,7 @@
 },
 "12f981b2ac": {
 "src": "Any big plans this winter? I'll probably end up watching a lot of TV and just hanging out around the house.",
-"vi": "Đông này có dự định lớn gì không? Em/Anh chắc lại xem TV lêu đêu quanh nhà thôi.",
+"vi": "Đông này có kế hoạch lớn gì không? Em/Anh chắc lại dán mắt vào TV rồi loanh quanh trong nhà thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

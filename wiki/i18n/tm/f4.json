@@ -164,7 +164,7 @@
 },
 "f41cf5eed5": {
 "src": "Good morning, [Player]! I made you a nutritious breakfast. Eggs are a good source of essential nutrients, so eat up.",
-"vi": "Chào buổi sáng, [Player]! Em/anh đã làm cho anh/em một bữa sáng đầy đủ dinh dưỡng rồi đây. Trứng là nguồn cung cấp dưỡng chất thiết yếu rất tốt, nên ăn hết nhé.",
+"vi": "Chào buổi sáng, [Tên người chơi]! Em/Anh làm bữa sáng đủ chất cho anh/em rồi đây. Trứng là nguồn dinh dưỡng thiết yếu tốt lắm, ăn hết nhé.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -185,7 +185,7 @@
 },
 "f41f6477f0": {
 "src": "Could you picture someone like me living on a farm? It seems ridiculous.",
-"vi": "Cậu có tưởng tượng được người như tớ sống ở một nông trại không? Trông khá lố bịch.",
+"vi": "Cậu hình dung nổi kiểu người như tớ sống ở nông trại không? Nghe buồn cười thật.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -267,7 +267,7 @@
 },
 "f42e11bd68": {
 "src": "The ⟦1⟧Fish Shop⟦/1⟧ is the home of ⟦2⟧Willy⟦/2⟧. It's located on the docks of ⟦3⟧the Beach⟦/3⟧ south of ⟦4⟧Pelican Town⟦/4⟧. The shop can be entered beginning on ⟦5⟧Spring⟦/5⟧ 2 Year 1. Although the door will unlock on ⟦6⟧Saturdays⟦/6⟧, the shop will be closed unless it is ⟦7⟧raining⟦/7⟧, with the exception of Winter 13, the second day of ⟦8⟧SquidFest⟦/8⟧.",
-"vi": "⟦1⟧Hàng Cá⟦/1⟧ là nhà của ⟦2⟧Willy⟦/2⟧, nằm trên cầu tàu của ⟦3⟧Bãi Biển⟦/3⟧ ở phía nam ⟦4⟧Thị trấn Pelican⟦/4⟧. Có thể vào cửa hàng bắt đầu từ ⟦5⟧Mùa Xuân⟦/5⟧ thứ 2 Năm 1. Dù cửa có mở khóa vào ⟦6⟧Thứ Bảy⟦/6⟧, cửa hàng vẫn đóng cửa trừ khi trời ⟦7⟧mưa⟦/7⟧, ngoại trừ Mùa Đông thứ 13, tức ngày thứ hai của ⟦8⟧SquidFest⟦/8⟧.",
+"vi": "⟦1⟧Hàng Cá⟦/1⟧ là nhà của ⟦2⟧Willy⟦/2⟧, nằm trên cầu tàu của ⟦3⟧Bãi Biển⟦/3⟧ ở phía nam ⟦4⟧Thị trấn Pelican⟦/4⟧. Có thể vào cửa hàng bắt đầu từ ⟦5⟧Mùa Xuân⟦/5⟧ thứ 2 Năm 1. Dù cửa có mở khóa vào ⟦6⟧Thứ Bảy⟦/6⟧, cửa hàng vẫn đóng cửa trừ khi trời ⟦7⟧mưa⟦/7⟧, ngoại trừ Mùa Đông thứ 13, tức ngày thứ hai của ⟦8⟧Lễ hội Mực⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -487,7 +487,7 @@
 },
 "f459b5645c": {
 "src": "This valley has a very vibrant and diverse ecosystem. That's one reason I was excited to move here.",
-"vi": "Thung lũng này có hệ sinh thái hết sức đặc sắc và đa dạng. Đó là một trong những lý do chú rất hào hứng khi chuyển đến đây.",
+"vi": "Thung lũng này có hệ sinh thái phong phú và đa dạng lắm. Đó cũng là một trong những lý do khiến chú nôn nóng chuyển về đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -519,8 +519,8 @@
 },
 "f45fc1fcd6": {
 "src": "*sigh*... [Player], I've come to accept that it's time for my 'little girl' to become a woman. You have my blessing.",
-"vi": "*thở dài*... [Player] à, chú đã chấp nhận rằng đã đến lúc \"cô bé nhỏ\" của chú trưởng thành thành một người phụ nữ rồi. Chú chúc phúc cho hai đứa.",
-"status": "DA_DICH",
+"vi": "*thở dài*... [Tên người chơi], chú đã chấp nhận việc 'cô gái bé nhỏ' của chú đến lúc trở thành một người phụ nữ rồi. Chú chúc phúc cho cháu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -640,7 +640,7 @@
 },
 "f47244a8c5": {
 "src": "Thank you! This is my favorite stone. It's so pretty.",
-"vi": "Cảm ơn anh/chị! Đây là loại đá em thích nhất đó. Đẹp ghê.",
+"vi": "Cảm ơn anh/chị! Đây là loại đá em mê nhất đấy. Đẹp ghê.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -965,8 +965,8 @@
 },
 "f4a3a14627": {
 "src": "A Stillness in the Rain (Abigail's Melody)",
-"vi": "",
-"status": "GIU_NGUYEN",
+"vi": "Tĩnh Lặng Trong Mưa (Giai Điệu Của Abigail)",
+"status": "DA_DICH",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1095,8 +1095,8 @@
 },
 "f4c632d3fb": {
 "src": "Have you tried ⟦1⟧Gus⟦/1⟧' 'secret' spaghetti sauce? ...The ingredients may be secret, but the smell isn't. I'll see you later.",
-"vi": "Cháu đã thử sốt mì Ý 'bí truyền' của ⟦1⟧Gus⟦/1⟧ chưa? ...Nguyên liệu thì có thể bí mật, chứ mùi thơm thì giấu sao nổi. Gặp lại cháu sau nhé.",
-"status": "DA_DICH",
+"vi": "Cháu đã nếm thử món sốt Mì Ý 'bí truyền' của ⟦1⟧Gus⟦/1⟧ chưa? ...Công thức thì giấu kỹ, chứ mùi hương thì bay khắp nơi. Thôi hẹn cháu lúc khác nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1185,8 +1185,8 @@
 },
 "f4db775160": {
 "src": "I can't see the color green very well. I guess it's part of living underground for so long.",
-"vi": "Tôi không nhìn rõ màu xanh lá cho lắm. Tôi đoán đó là do sống dưới lòng đất quá lâu.",
-"status": "DA_DICH",
+"vi": "Tôi không nhìn rõ màu xanh lắm. Chắc là do tôi đã sống dưới lòng đất quá lâu rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

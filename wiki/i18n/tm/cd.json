@@ -153,7 +153,7 @@
 },
 "cd157e6eed": {
 "src": "This place is really starting to feel like home.",
-"vi": "Nơi này thực sự bắt đầu cảm thấy như nhà rồi, vì có anh/em ở đây, bất cứ đâu cũng thành mái ấm.",
+"vi": "Nơi này đã dần trở thành mái ấm trong lòng em rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -377,8 +377,8 @@
 },
 "cd45d14b3c": {
 "src": "Whaa! Is it acid? Will it burn through the roof and sizzle us alive? I gotta keep my little brother safe!",
-"vi": "Ối giời ơi! Là mưa axit hả? Nó có ăn mòn thủng mái nhà rồi thiêu cháy tụi mình không? Tớ phải bảo vệ em trai tớ mới được!",
-"status": "DA_DICH",
+"vi": "Á á! Mưa axit hả trời? Nó có ăn thủng mái nhà rồi thiêu rụi tụi mình không đấy? Tớ phải bảo vệ em trai tớ mới được!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -510,8 +510,8 @@
 },
 "cd5e48dea4": {
 "src": "Hi, [Player]. I'll just hang out in here today and uh... maybe sweep the floor a little bit or something.",
-"vi": "Chào [Tên người chơi]. Hôm nay em/anh cứ quanh quẩn trong nhà rồi ừm... chắc quét dọn sàn nhà một chút hay làm gì đó.",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Hôm nay em/anh chỉ loanh quanh trong nhà thôi, ừm... chắc quét sơ cái sàn hay gì đó.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -774,8 +774,8 @@
 },
 "cd8ffbaf26": {
 "src": "Phew, it feels good to finally get these abs a little sunlight. Kind of a shame to have them hidden away all the time back home.",
-"vi": "Phù, cuối cùng cũng được cho mấy múi bụng này tắm nắng một chút, sướng ghê. Ở nhà cứ phải giấu kín suốt ngày cũng hơi phí.",
-"status": "DA_DICH",
+"vi": "Phù, cuối cùng mấy múi bụng này cũng được phơi nắng. Ở nhà cứ giấu kín mãi, kể cũng phí.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -886,7 +886,7 @@
 },
 "cda32b41e0": {
 "src": "⟦1⟧Joja Cola Ornament⟦/1⟧",
-"vi": "⟦1⟧Vật Trang Trí Joja Cola⟦/1⟧",
+"vi": "⟦1⟧Vật Trang Trí Nước Ngọt Joja⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1061,7 +1061,7 @@
 },
 "cdc15ebded": {
 "src": "The player's ⟦1⟧Grandpa⟦/1⟧ is revealed to be an acquaintance of Mr. Qi in ⟦2⟧The Summit cutscene⟦/2⟧.",
-"vi": "⟦1⟧Ông Nội⟦/1⟧ của người chơi được tiết lộ là người quen của Mr. Qi trong ⟦2⟧cắt cảnh Đỉnh Núi⟦/2⟧.",
+"vi": "⟦1⟧Ông Nội⟦/1⟧ của người chơi được tiết lộ là người quen của Kỳ Tiên Sinh trong ⟦2⟧cắt cảnh Đỉnh Núi⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1081,8 +1081,8 @@
 },
 "cdc647874c": {
 "src": "Dear <player>,⟦1/⟧I am now selling higher quality fertilizers, as well as new crop selections! See you soon. ⟦2/⟧ -Pierre",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Chú hiện đã bán các loại phân bón chất lượng cao hơn cùng nhiều giống cây trồng mới! Hẹn sớm gặp cháu. ⟦2/⟧ -Pierre",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Giờ chú đã bán phân bón chất lượng cao hơn, cùng với các loại giống cây trồng mới! Hẹn sớm gặp lại cháu. ⟦2/⟧ -Pierre",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1142,7 +1142,7 @@
 },
 "cdd18f3d68": {
 "src": "Level 5",
-"vi": "Cấp 5",
+"vi": "Màn 5",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -1184,8 +1184,8 @@
 },
 "cdd938ce19": {
 "src": "Hey... you look great. I've been thinking about you all day...",
-"vi": "Này... trông cậu tuyệt lắm. Cả ngày nay tớ cứ nghĩ về cậu mãi...",
-"status": "DA_DICH",
+"vi": "Này... Hôm nay trông em tuyệt lắm. Cả ngày nay anh cứ nghĩ về em mãi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1244,7 +1244,7 @@
 },
 "cdde0cfec7": {
 "src": "Ah, you've been doing some beach combing... A fine hobby! Thank you.",
-"vi": "À, em đã đi nhặt nhạnh đồ ở bãi biển à... Một sở thích thú vị! Cảm ơn em.",
+"vi": "À, em vừa đi dạo tìm nhặt những món quà của biển cả sao... Một thú vui thật tao nhã! Cảm ơn em.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1374,8 +1374,8 @@
 },
 "cdf69601bd": {
 "src": "I drank too much coffee... my mouth feels about as dry as the Calico Desert. Oh... sorry about the coffee breath.",
-"vi": "Em/Anh uống nhiều cà phê quá... miệng khô khốc chẳng khác nào Sa mạc Calico. Ồ... xin lỗi vì hơi thở nồng mùi cà phê nhé.",
-"status": "DA_DICH",
+"vi": "Em/Anh lỡ uống hơi nhiều cà phê... cổ họng khô khốc như Sa Mạc Calico vậy. Ồ... thứ lỗi nếu hơi thở còn nồng mùi nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

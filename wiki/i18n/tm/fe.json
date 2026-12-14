@@ -24,7 +24,7 @@
 },
 "fe05956375": {
 "src": "You look fresh today. I guess it's that crisp winter air.",
-"vi": "Hôm nay trông anh/chị có vẻ sảng khoái/tươi tắn. Có lẽ là do cái tiết trời lạnh khô này.",
+"vi": "Hôm nay trông anh sảng khoái/chị tươi tắn hẳn lên. Chắc nhờ cái không khí mùa đông lạnh khô này đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -188,8 +188,8 @@
 },
 "fe1cd85466": {
 "src": "Dear <player>,⟦1/⟧I ordered too much fertilizer for the garden!! I bet you can put it to some good use. Take care!⟦2/⟧ -Jodi",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Cô lỡ đặt quá nhiều phân bón cho khu vườn rồi!! Cô tin cháu sẽ tận dụng tốt chỗ này. Bảo trọng nhé!⟦2/⟧ -Jodi",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Cô lỡ đặt dư phân bón cho khu vườn!! Chắc cháu sẽ dùng nó hữu ích lắm đây. Giữ gìn sức khỏe nhé!⟦2/⟧ -Jodi",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -258,7 +258,7 @@
 },
 "fe248d7778": {
 "src": "Ugh... I'm not in a good mood right now.",
-"vi": "Hự... Giờ em đang không được vui.",
+"vi": "Hừ... Tâm trạng em đang chán ngắt đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -330,8 +330,8 @@
 },
 "fe33ae10f7": {
 "src": "My day wasn't all that exciting... I stayed inside because of the weather. It was relaxing, though. I kicked back with the latest 'Schematics Weekly'.",
-"vi": "Ngày hôm nay của em/chị cũng chẳng có gì sôi nổi lắm... Trời thế này nên em/chị chỉ ở trong nhà thôi. Nhưng mà cũng thư giãn phết. Em/Chị nằm dài đọc số mới nhất của tờ 'Tuần san Sơ đồ Kỹ thuật'.",
-"status": "DA_DICH",
+"vi": "Hôm nay của em chẳng có gì đặc biệt... mưa gió nên em ở nhà suốt. Nhưng cũng thư giãn lắm. Em ngồi đọc số mới nhất của tuần san 'Bản Vẽ Kỹ Thuật'.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -622,8 +622,8 @@
 },
 "fe60678a3c": {
 "src": "The birds of this valley don't mind the cold so much. I'm a little jealous of their warm coats...",
-"vi": "Lũ chim ở thung lũng này chẳng ngại cái lạnh chút nào cả. Em hơi ghen tị với bộ áo khoác ấm áp của chúng đấy...",
-"status": "DA_DICH",
+"vi": "Chim chóc ở thung lũng này không hề sợ lạnh quá nhỉ. Em có hơi ghen tị với bộ lông dày mà chúng có...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -876,7 +876,7 @@
 },
 "fe8f7f088c": {
 "src": "With all this space, I can really achieve a full body workout.",
-"vi": "Rộng rãi thế này thì em/anh tập cả người cho thoải mái luôn.",
+"vi": "Nhà rộng rãi thế này thì em/anh tập trọn bài toàn thân mới đã.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1018,8 +1018,8 @@
 },
 "fea0ad13d7": {
 "src": "Honey... you're worth more to me than a chest full of quartz. Now, a chest full of amethyst? Hmm... I'd have to think about that one.",
-"vi": "Anh/Em yêu à... với em/chị anh/em còn quý hơn cả một rương thạch anh đấy. Còn một rương thạch anh tím thì sao á? Hừm... để em/chị suy nghĩ đã nhé.",
-"status": "DA_DICH",
+"vi": "Mình ơi... với em, anh/chị quý hơn cả một rương đầy thạch anh. Còn cả rương thạch anh tím á? Hừm... vụ đó thì để em cân nhắc lại đã.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1454,8 +1454,8 @@
 },
 "fee00e9f49": {
 "src": "I see you've entered the Skull Cavern. Well done.⟦1/⟧I've got a better challenge for you, kid. Make it at least 25 levels deep. I've got a mountain of $ to send if you can do it.⟦2/⟧Your friend, Mr. Qi",
-"vi": "Ta thấy cháu đã bước vào Hang Đầu lâu rồi. Khá lắm.⟦1/⟧Ta có một thử thách hay hơn cho cháu đây, nhóc. Hãy xuống sâu ít nhất 25 tầng. Ta có cả núi tiền sẵn sàng gửi nếu cháu làm được.⟦2/⟧Người bạn của cháu, Mr. Qi",
-"status": "DA_DICH",
+"vi": "Ta thấy cháu đã vào Hang Đầu lâu. Làm tốt lắm.⟦1/⟧Ta có một thử thách hay hơn cho cháu đây, nhóc. Xuống ít nhất tầng 25 đi. Ta sẽ gửi cho cháu cả núi tiền nếu cháu làm được.⟦2/⟧Bạn của cháu, ngài Qi",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1464,8 +1464,8 @@
 },
 "fee2d75f3b": {
 "src": "Good evening, honey. Did you accomplish everything you wanted to today? If not, that's okay. We've got all the time in the world!",
-"vi": "Chào buổi tối, anh/em yêu. Hôm nay anh/em đã hoàn thành hết những việc mình muốn làm chưa? Nếu chưa thì cũng không sao đâu. Chúng ta có cả đời mà!",
-"status": "DA_DICH",
+"vi": "Chào buổi tối, anh/chị yêu. Hôm nay anh/chị làm xong hết những việc dự định chưa? Chưa cũng không sao đâu. Hai đứa mình còn cả đời bên nhau mà!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1504,8 +1504,8 @@
 },
 "fee770b99f": {
 "src": "Now you can enjoy 'Journey Of The Prairie King' from the comfort of your own home.",
-"vi": "Giờ đây anh/chị có thể thưởng thức 'Journey Of The Prairie King' ngay tại sự thoải mái trong chính ngôi nhà của mình.",
-"status": "DA_DICH",
+"vi": "Giờ bạn có thể thưởng thức 'Cuộc Phiêu Lưu Của Vua Thảo Nguyên' ngay tại nhà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [

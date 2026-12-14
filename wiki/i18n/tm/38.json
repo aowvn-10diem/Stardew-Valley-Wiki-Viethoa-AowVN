@@ -51,8 +51,8 @@
 },
 "380b4af0f4": {
 "src": "Hey, [Player]. Nice to see you back on the island, just like old times. This is fun! You know, I was scared when you first arrived... I knew my life was about to change.",
-"vi": "Chào [Player]. Vui quá khi thấy anh/chị quay lại hòn đảo, y như hồi trước vậy. Thích thật đấy! Anh/chị biết không, hồi anh/chị mới đến em sợ lắm... Em biết cuộc đời mình sắp sửa thay đổi.",
-"status": "DA_DICH",
+"vi": "À, [Tên người chơi]. Mừng quá khi thấy anh/chị trở lại đảo, cứ như hồi trước ấy nhỉ. Vui lắm đó! Anh/Chị biết không, hồi đầu thấy anh/chị tới đây em sợ lắm... Em biết cuộc sống của mình sẽ đổi khác mãi mãi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -91,8 +91,8 @@
 },
 "38172a2adc": {
 "src": "Unghh.. one... Unghhh.. two... It feels great to lift weights outdoors!",
-"vi": "Hự... một... Hựuu... hai... Nâng tạ ngoài trời cảm giác đã thật đấy!",
-"status": "DA_DICH",
+"vi": "Hự... một... hự... hai... Tập tạ ngoài trời đã thật!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -141,7 +141,7 @@
 },
 "381fe57361": {
 "src": "Excuse me, but there are special matters I can only attend to on this day.",
-"vi": "Xin lỗi cháu, nhưng có những vấn đề đặc biệt mà ta chỉ có thể giải quyết trong ngày hôm nay.",
+"vi": "Thứ lỗi cho ta, nhưng có những chuyện trọng đại mà ta chỉ có thể xử lý trong ngày hôm nay.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -243,8 +243,8 @@
 },
 "383531030d": {
 "src": "This house was left in our care by my parents. They've been traveling the world for the last two years. We have no idea when they'll be back. I enjoy living here, though. It's a beautiful area and the town is nice.",
-"vi": "Ngôi nhà này do bố mẹ chị để lại cho hai chị em trông nom. Hai năm nay bố mẹ chị đi du lịch vòng quanh thế giới rồi. Tụi chị cũng chẳng biết bao giờ họ mới về. Dù sao chị cũng thích sống ở đây lắm. Khu này đẹp mà thị trấn cũng dễ thương nữa.",
-"status": "DA_DICH",
+"vi": "Ngôi nhà này bố mẹ giao lại cho hai chị em trông nom. Hai năm nay bố mẹ đi du lịch vòng quanh thế giới rồi. Tụi em cũng chẳng biết bao giờ bố mẹ mới về. Nhưng em thích sống ở đây lắm. Cảnh đẹp mà thị trấn cũng dễ mến.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -313,7 +313,7 @@
 },
 "383b988a78": {
 "src": "I'll definitely be going to the saloon tonight. What else is there to do?",
-"vi": "Chắc chắn tối này anh sẽ tới quán rượu. Còn việc gì khác để làm đâu?",
+"vi": "Tối nay chắc chắn anh lại ra quán rượu. Còn việc gì khác để làm đâu?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -394,8 +394,8 @@
 },
 "3843a162f8": {
 "src": "Moonlight Jellies'... I wonder how they taste? I would never try it, of course!",
-"vi": "'Sứa Ánh Trăng'... Chú tò mò không biết chúng có vị thế nào nhỉ? Tất nhiên là chú sẽ không bao giờ ăn thử đâu!",
-"status": "DA_DICH",
+"vi": "'Đàn sứa Ánh trăng'... không biết chúng có vị thế nào nhỉ? Chú sẽ không bao giờ thử nếm chúng, tất nhiên rồi!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -686,8 +686,8 @@
 },
 "387158c240": {
 "src": "Fisherman: I came all the way from Grampleton for this.⟦1/⟧ Fisherman: I'm not leaving without a bag full of trout!",
-"vi": "Ngư dân: Tôi đã lặn lội từ tận Grampleton tới đây vì lễ hội này đấy.⟦1/⟧ Ngư dân: Tôi sẽ không ra về nếu chưa đầy một túi cá hồi!",
-"status": "DA_DICH",
+"vi": "Ngư dân: Tôi lặn lội từ tận Grampleton sang đây vì dịp này đấy.⟦1/⟧ Ngư dân: Chưa đầy một giỏ cá hồi thì tôi quyết không về!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1040,7 +1040,7 @@
 },
 "38b5caf965": {
 "src": "It *is* kind of awkward that you're both still living in this tiny town, though.",
-"vi": "Dù sao thì, việc cả hai anh/chị vẫn sống trong thị trấn nhỏ bé này cũng hơi khó xử thật đấy.",
+"vi": "Dù sao thì, việc cả hai người vẫn sống chung trong cái thị trấn bé xíu này cũng hơi khó xử thật.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1246,8 +1246,8 @@
 },
 "38dbc6a65e": {
 "src": "Umm... I know I'm pretty big on eggs... But this isn't what I meant... Oh well... Down the hatch! *gulp*",
-"vi": "Ừm... Em biết là em rất mê trứng... Nhưng không phải loại này đâu... Thôi kệ... Chén luôn! *ực*",
-"status": "DA_DICH",
+"vi": "Khoan... Tớ biết tớ mê trứng thật... Nhưng không phải loại này đâu... Thôi kệ... Đổ thẳng vào họng luôn! *ực*",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1366,8 +1366,8 @@
 },
 "38f74ae7af": {
 "src": "Sometimes I wonder if humans and shadow people could really ever co-exist... It's a lovely idea, but is it realistic? I hope so...",
-"vi": "Đôi khi tôi tự hỏi liệu loài người và người bóng tối có thực sự chung sống hòa bình được không... Đó là một ý tưởng đẹp, nhưng liệu có thực tế không? Tôi mong là có...",
-"status": "DA_DICH",
+"vi": "Đôi khi tôi tự hỏi liệu con người và tộc người bóng tối có bao giờ chung sống hòa bình được không... Ý tưởng thì đẹp đấy, nhưng có thành hiện thực nổi không? Tôi mong là có...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

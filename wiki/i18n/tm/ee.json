@@ -571,8 +571,8 @@
 },
 "ee599627a4": {
 "src": "\"Uh... can I get the rest to go?\"",
-"vi": "\"Ờm... tôi gói phần còn lại mang về được không?\"",
-"status": "DA_DICH",
+"vi": "ừm... anh/chị xin phần còn lại mang về được không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -672,8 +672,8 @@
 },
 "ee6887dcbc": {
 "src": "Hi [Player]! Hey, don't you think my snowman looks kind of like you?",
-"vi": "Chào [Người chơi]! Này, anh/chị có thấy người tuyết em đắp trông hơi giống anh/chị không?",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]! Anh/Chị có thấy người tuyết em đắp hơi giống anh/chị không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -899,8 +899,8 @@
 },
 "ee9e1542d2": {
 "src": "Feel free to stop by my office if you're ever feeling ill. You're young, though. You'll probably stay healthy without trying.",
-"vi": "Cứ ghé qua phòng khám của anh bất cứ lúc nào nếu em thấy trong người không khỏe nhé. Dù sao em cũng còn trẻ. Chắc em sẽ luôn khỏe mạnh thôi.",
-"status": "DA_DICH",
+"vi": "Khi nào thấy trong người không khỏe, em cứ ghé phòng khám của anh nhé. Mà em còn trẻ khỏe lắm. Chắc chẳng cần lo nhiều cũng vẫn dồi dào sức lực thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -919,8 +919,8 @@
 },
 "eea243af7d": {
 "src": "Do you like rainy days as much as I do, [Player]?",
-"vi": "Cậu/cô có thích những ngày mưa nhiều như tôi không, [Player]?",
-"status": "DA_DICH",
+"vi": "Cậu/Cô có thích những ngày mưa như tôi không, [Tên người chơi]?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1052,7 +1052,7 @@
 },
 "eebd759ae4": {
 "src": "Hey, so I picked up [item] at the store last night. Grandma made her special casserole...",
-"vi": "Này, tối qua em mua ít [vật phẩm] ở cửa hàng đấy. Bà nội đã làm món thịt hầm đặc biệt của bà...",
+"vi": "Ê, tối qua anh vừa mua [vật phẩm] ở cửa hàng xong. Bà lại làm món thịt hầm đặc biệt của bà...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1182,8 +1182,8 @@
 },
 "eed3c03989": {
 "src": "Heh... The rain is a blessing. A reminder that there will always be forces greater than anything conceived of by man. That's actually a comfort, [Player].",
-"vi": "Hừ... Cơn mưa này là một phước lành. Một lời nhắc nhở rằng sẽ luôn có những thế lực vĩ đại hơn bất cứ thứ gì con người có thể nghĩ ra. Thật ra điều đó lại khiến chú thấy yên lòng đấy, [Player].",
-"status": "DA_DICH",
+"vi": "Hừm... Cơn mưa này là một ân huệ. Nó nhắc ta rằng luôn có những thế lực lớn lao hơn mọi thứ con người từng nghĩ tới. Nghĩ vậy chú lại thấy nhẹ lòng, [Tên người chơi].",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1212,8 +1212,8 @@
 },
 "eed5db4b54": {
 "src": "\"Emily, take the high road and do it this time.\"",
-"vi": "\"Emily, chị nhường nhịn chút rồi làm lần này đi.\"",
-"status": "DA_DICH",
+"vi": "\"Emily này, lần này cứ nhường đi, làm luôn cho xong đi.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1232,8 +1232,8 @@
 },
 "eedc58be3c": {
 "src": "I’ll change [First Child]’s diaper… don’t worry about it. You’ve got enough on your plate.",
-"vi": "Để em/anh thay tã cho [Con đầu] cho… đừng lo lắng nhé. Anh/Em vốn đã đủ thứ việc phải lo rồi.",
-"status": "DA_DICH",
+"vi": "Để em/anh thay tã cho [tên con đầu]... khỏi lo nhé. Anh/Em có cả đống việc phải lo rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1292,8 +1292,8 @@
 },
 "eeea26e450": {
 "src": "Mines (Marimba Of Frozen Bones)",
-"vi": "",
-"status": "GIU_NGUYEN",
+"vi": "Hầm Mỏ (Marimba Của Xương Đóng Băng)",
+"status": "DA_DICH",
 "kind": "cell",
 "n": 1,
 "pages": [

@@ -85,8 +85,8 @@
 },
 "bb0a62710d": {
 "src": "We've done well, [Player]. The farm is doing excellent and our healthy children are a great joy. I couldn't be happier.",
-"vi": "Chúng ta đã làm rất tốt, [Người chơi]. Nông trại phát triển rực rỡ và các con khỏe mạnh chính là niềm vui lớn lao. Em/Anh chẳng thể nào hạnh phúc hơn nữa.",
-"status": "DA_DICH",
+"vi": "Mình làm tốt lắm, [Tên người chơi]. Nông trại thì thịnh vượng, hai đứa trẻ lại khỏe mạnh. Em/Anh chẳng còn mong gì hơn nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -227,8 +227,8 @@
 },
 "bb1906453f": {
 "src": "Hey <player>,⟦1/⟧⟦2/⟧Just wanted to let you know about a new item I'm carrying... it's called a 'Wood Chipper'.⟦3/⟧⟦4/⟧You can use it to break hardwood into several pieces of regular wood!⟦5/⟧⟦6/⟧I know wood can be hard to come by in the winter, so if your supply gets low, consider picking one up.⟦7/⟧ -Robin",
-"vi": "Này <người chơi>,⟦1/⟧⟦2/⟧Cô chỉ muốn báo cháu về một món hàng mới cô đang bán... gọi là 'Máy Băm Gỗ'.⟦3/⟧⟦4/⟧Cháu có thể dùng nó để băm Gỗ cứng thành nhiều khúc Gỗ thường!⟦5/⟧⟦6/⟧Cô biết mùa đông kiếm gỗ khá khó, nên nếu sắp cạn nguồn cung thì cân nhắc mua một chiếc nhé.⟦7/⟧ -Robin",
-"status": "DA_DICH",
+"vi": "Này [Tên người chơi],⟦1/⟧⟦2/⟧Cô chỉ muốn thông báo cho cháu rằng cô vừa nhập một mặt hàng mới...⟦3/⟧⟦4/⟧Nó gọi là 'Máy Tách Gỗ'. Cháu có thể dùng nó để tách gỗ cứng thành nhiều khối gỗ thông thường!⟦5/⟧⟦6/⟧Cô biết gỗ sẽ khó kiếm vào mùa đông, nên nếu cháu cần thì hãy cân nhắc mua nó nhé.⟦7/⟧ -Robin",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -278,8 +278,8 @@
 },
 "bb283de153": {
 "src": "Fisherman Wanted⟦1/⟧I need a good pufferfish specimen. I'm conducting an experiment on the toxin created by the pufferfish.⟦2/⟧Reward: 1000g⟦3/⟧ -Demetrius",
-"vi": "Cần Tìm Ngư Dân⟦1/⟧Tôi cần một mẫu Cá Nóc chất lượng tốt. Tôi đang tiến hành thí nghiệm về độc tố do Cá Nóc tiết ra.⟦2/⟧Phần thưởng: 1000đ⟦3/⟧ -Demetrius",
-"status": "DA_DICH",
+"vi": "Cần Tìm Ngư Dân⟦1/⟧Chú cần một mẫu vật cá nóc tốt. Chú đang tiến hành thí nghiệm về độc tố mà cá nóc tạo ra.⟦2/⟧Phần thưởng: 1000g⟦3/⟧ -Demetrius",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -441,8 +441,8 @@
 },
 "bb4af0d073": {
 "src": "Hey! I heard some weird noises last night, and woke up this morning to find the quarry bridge completely repaired! It's a miracle of woodworking!",
-"vi": "Này! Đêm qua cô nghe thấy mấy tiếng động lạ lắm, sáng nay thức dậy thì thấy cây cầu ra bãi đá đã được sửa lại nguyên vẹn rồi! Đúng là kỳ tích của nghề mộc!",
-"status": "DA_DICH",
+"vi": "Chào cháu! Đêm qua cô nghe thấy vài tiếng ồn lạ, và sáng nay thức dậy thì đã thấy cây cầu sang mỏ đá được sửa xong rồi! Đúng là một phép màu của ngành mộc!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -521,8 +521,8 @@
 },
 "bb5600bc4b": {
 "src": "\"I'm glad I was there to help.\"",
-"vi": "\"Em mừng vì lúc đó mình đã ở đó giúp anh.\"",
-"status": "DA_DICH",
+"vi": "Tôi mừng vì đã có mặt để giúp bạn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -684,8 +684,8 @@
 },
 "bb7a0fde0d": {
 "src": "I found some wild fruits this morning! Sorry, I don't have any left. Keep looking, I'm sure you'll find something.",
-"vi": "Sáng nay em tìm được ít quả dại đấy! Tiếc là em ăn hết mất rồi. Cứ chịu khó tìm đi, em chắc chắn anh/chị cũng sẽ nhặt được gì đó.",
-"status": "DA_DICH",
+"vi": "Sáng nay em hái được ít trái cây dại! Xin lỗi nhé, em không còn quả nào. Cứ tìm tiếp đi, em chắc anh/chị sẽ thấy gì đó thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -937,8 +937,8 @@
 },
 "bba5abf5d6": {
 "src": "I'm a simple man...when my pipe is full, I'm happy. When my pipe is empty...well, then I just fill 'er up again.",
-"vi": "Lão là người đơn giản thôi... tẩu thuốc đầy là lão vui. Khi tẩu cạn... thì lão lại nhồi đầy vào thôi.",
-"status": "DA_DICH",
+"vi": "Lão sống đơn giản lắm... tẩu đầy thuốc là thấy đời vui. Hết thuốc rồi... thì lại nhồi thêm cối nữa thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -947,8 +947,8 @@
 },
 "bba603262a": {
 "src": "Hello? Hi [Player]! Yup, we're open right now. Hope to see you soon! *click*",
-"vi": "Alô? Chào [Player]! Ừ, quán chú đang mở cửa. Mong sớm gặp cháu nhé! *cạch*",
-"status": "DA_DICH",
+"vi": "Alo? Chào [Tên người chơi]! Ừ, quán chú đang mở cửa đây. Mong sớm gặp cháu nhé! *cách*",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -967,8 +967,8 @@
 },
 "bba7e247d4": {
 "src": "Monsters don't deserve our sympathy!",
-"vi": "Quái vật không xứng đáng được thương hại!",
-"status": "DA_DICH",
+"vi": "Quái vật không đáng được thương xót!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1037,8 +1037,8 @@
 },
 "bbaf9c04af": {
 "src": "It's so hot today! I wish I had some ice cream.",
-"vi": "Hôm nay nóng quá đi mất! Ước gì giờ có một cây kem thì tuyệt.",
-"status": "DA_DICH",
+"vi": "Hôm nay nóng quá đi! Ước gì có que kem.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1118,7 +1118,7 @@
 },
 "bbbebe9293": {
 "src": "This is a precious egg... A baby! I'm glad you brought it to me, I'll keep it safe.",
-"vi": "Đây là một quả trứng quý... Một em bé! Em mừng là cậu đã mang nó đến cho em, em sẽ giữ nó an toàn.",
+"vi": "Đây là một quả trứng quý... Một em bé! Em mừng là anh/chị đã mang nó đến cho em, em sẽ giữ nó an toàn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1300,8 +1300,8 @@
 },
 "bbd8f1dedf": {
 "src": "You can find coconuts and cactus fruits outside. Feel free to take as many as you can find. They're oooh-yummy, too. Heeee!",
-"vi": "Em có thể tìm thấy dừa và quả xương rồng ở bên ngoài đấy. Cứ thoải mái nhặt bao nhiêu tùy thích nhé. Chúng cũng ngon tuyệt luôn ấy. Hííí!",
-"status": "DA_DICH",
+"vi": "Em có thể tìm thấy dừa và quả xương rồng ngoài kia. Tha hồ lấy bao nhiêu tùy thích. Chúng siêu ngon nữa đấy. Heeee!~",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1372,7 +1372,7 @@
 },
 "bbec112bc7": {
 "src": "Pumpkin spice this... pumpkin spice that... man, I do get sick of these seasonal fads.",
-"vi": "Bí ngô nấu cái này... bí ngô xào cái kia... trời, tớ phát ốm với mấy món ăn thời vụ này mất.",
+"vi": "Nào là gia vị bí ngô thế này... rồi hương bí ngô thế kia... trời ạ, tớ ngấy tận cổ mấy trào lưu theo mùa này rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1432,8 +1432,8 @@
 },
 "bbf42b03e5": {
 "src": "\"Honor your mother's memory by always doing your best.\"",
-"vi": "\"Hãy tưởng nhớ mẹ bằng cách luôn cố gắng hết sức mình nhé.\"",
-"status": "DA_DICH",
+"vi": "\"Cứ luôn cố gắng hết mình để tưởng nhớ mẹ cậu nhé.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1472,7 +1472,7 @@
 },
 "bbfb25cd6c": {
 "src": "It's around this time of year that my good friends visit the region... I mean the parrots!",
-"vi": "Cứ khoảng thời gian này trong năm các bạn tốt của chị lại ghé đến vùng này... ý chị là đám vẹt!",
+"vi": "Cứ tầm này hằng năm là những người bạn thân của em lại bay ngang vùng này... ý em là đàn vẹt ấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

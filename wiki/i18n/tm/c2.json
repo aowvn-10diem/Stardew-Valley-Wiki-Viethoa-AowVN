@@ -131,8 +131,8 @@
 },
 "c220da008a": {
 "src": "\"I'm a simple man [Player]... I'm thankful for a solid roof over me head, and a hot can o' beans in the mornin'!",
-"vi": "\"Lão là người đơn giản thôi, [Player]... Lão thấy biết ơn vì có một mái nhà vững chãi trên đầu, và một hộp đậu nóng hổi vào buổi sáng!",
-"status": "DA_DICH",
+"vi": "Chú là một người đơn giản, [Tên người chơi]... Chú biết ơn một mái nhà vững chắc để che đầu, và một lon đậu nóng hổi vào buổi sáng!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -141,7 +141,7 @@
 },
 "c223b3a058": {
 "src": "The exceptions to this rule are the ⟦1⟧Desert Festival⟦/1⟧,  ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧, and ⟦4⟧Night Market⟦/4⟧, where homes and shops are open, and time continues to pass during the festivals.",
-"vi": "Ngoại lệ của quy tắc này là ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧ và ⟦4⟧Chợ Đêm⟦/4⟧ — trong những ngày này nhà dân và cửa hàng vẫn mở cửa và thời gian vẫn trôi bình thường.",
+"vi": "Ngoại lệ của quy tắc này là ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Lễ hội Đua Cá Hồi⟦/2⟧, ⟦3⟧Lễ hội Mực⟦/3⟧ và ⟦4⟧Chợ Đêm⟦/4⟧ — trong những ngày này nhà dân và cửa hàng vẫn mở cửa và thời gian vẫn trôi bình thường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -415,8 +415,8 @@
 },
 "c252715870": {
 "src": "Wow… you look great today, and the specks of mud just add some extra charm.",
-"vi": "Chà… hôm nay anh/em trông tuyệt lắm, mấy vết bùn lấm tấm kia lại càng thêm duyên ấy chứ.",
-"status": "DA_DICH",
+"vi": "Chà... hôm nay trông anh/em tuyệt lắm, vài vệt bùn lại càng thêm phần cuốn hút.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -477,7 +477,7 @@
 },
 "c25a1c6e2f": {
 "src": "⟦1⟧Qi Gems⟦/1⟧ are obtained by completing ⟦2⟧challenges⟦/2⟧ in ⟦3⟧Mr. Qi⟦/3⟧'s ⟦4⟧walnut room⟦/4⟧ on ⟦5⟧Ginger Island⟦/5⟧, and used to buy rewards in the same room. They can also be received from selling ⟦6⟧Golden Walnut⟦/6⟧s and can be dropped from monsters in the ⟦7⟧\"dangerous\"⟦/7⟧ versions of ⟦8⟧the Mines⟦/8⟧ and ⟦9⟧Skull Cavern⟦/9⟧. ⟦10⟧Stick Bug⟦/10⟧s in the Dangerous Mines are guaranteed to drop a Qi Gem when slain, with a 50% chance of dropping an extra one. The amount of Qi Gems that a player has is displayed directly underneath ⟦11⟧the Player⟦/11⟧'s name in the skills tab.",
-"vi": "⟦1⟧Đá Quý Qi⟦/1⟧ nhận được bằng cách hoàn thành các ⟦2⟧thử thách⟦/2⟧ trong ⟦4⟧phòng hạt óc chó⟦/4⟧ của ⟦3⟧Mr. Qi⟦/3⟧ trên ⟦5⟧Đảo Gừng⟦/5⟧, và được dùng để mua phần thưởng ngay trong căn phòng đó. Chúng cũng có thể nhận được từ việc bán ⟦6⟧Quả Óc Chó Vàng⟦/6⟧ hoặc rơi ra từ quái vật trong phiên bản ⟦7⟧\"nguy hiểm\"⟦/7⟧ của ⟦8⟧Hầm mỏ⟦/8⟧ và ⟦9⟧Hang Đầu lâu⟦/9⟧. ⟦10⟧Bọ Que⟦/10⟧ trong Hầm mỏ Nguy hiểm chắc chắn rơi ra một viên Đá Quý Qi khi bị tiêu diệt, kèm 50% cơ hội rơi thêm một viên nữa. Số lượng Đá Quý Qi hiện có được hiển thị ngay bên dưới tên của ⟦11⟧Người chơi⟦/11⟧ trong thẻ kỹ năng.",
+"vi": "⟦1⟧Đá Quý Qi⟦/1⟧ nhận được bằng cách hoàn thành các ⟦2⟧thử thách⟦/2⟧ trong ⟦4⟧phòng hạt óc chó⟦/4⟧ của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧ trên ⟦5⟧Đảo Gừng⟦/5⟧, và được dùng để mua phần thưởng ngay trong căn phòng đó. Chúng cũng có thể nhận được từ việc bán ⟦6⟧Quả Óc Chó Vàng⟦/6⟧ hoặc rơi ra từ quái vật trong phiên bản ⟦7⟧\"nguy hiểm\"⟦/7⟧ của ⟦8⟧Hầm mỏ⟦/8⟧ và ⟦9⟧Hang Đầu lâu⟦/9⟧. ⟦10⟧Bọ Que⟦/10⟧ trong Hầm mỏ Nguy hiểm chắc chắn rơi ra một viên Đá Quý Qi khi bị tiêu diệt, kèm 50% cơ hội rơi thêm một viên nữa. Số lượng Đá Quý Qi hiện có được hiển thị ngay bên dưới tên của ⟦11⟧Người chơi⟦/11⟧ trong thẻ kỹ năng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -487,8 +487,8 @@
 },
 "c25dca7019": {
 "src": "But... But I wanted to dance with... Just kidding! Of course I'm dancing with you. I love you.",
-"vi": "Nhưng... Nhưng em muốn nhảy với... Đùa thôi! Tất nhiên là em sẽ nhảy với anh/chị rồi. Em yêu anh/chị.",
-"status": "DA_DICH",
+"vi": "Nh... Nhưng mà... em định nhảy cùng... Đùa đấy! Tất nhiên là em nhảy với anh/chị rồi. Em yêu anh/chị.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -568,8 +568,8 @@
 },
 "c26c0cd696": {
 "src": "Ah... Fall's here! I was getting so tired of summer.",
-"vi": "À... Mùa thu đến rồi! Em đã chán ngấy mùa hè lắm rồi.",
-"status": "DA_DICH",
+"vi": "A... Mùa thu! Em chán mùa hè quá rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -591,7 +591,7 @@
 "c26cf70a85": {
 "src": "⟦1/⟧ This festival always has the best food.",
 "vi": "⟦1/⟧ Lễ hội này lúc nào cũng có đồ ăn ngon nhất.",
-"status": "DA_DICH",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -600,8 +600,8 @@
 },
 "c26f4f9851": {
 "src": "Dear <player>,⟦1/⟧⟦2/⟧Your dedication is truly impressive...⟦3/⟧⟦4/⟧Only a select few manage to acquire the complete Rarecrow collection!⟦5/⟧⟦6/⟧Please accept this blueprint to commemorate your achievement.⟦7/⟧ -The Z.C. Rarecrow Society",
-"vi": "Kính gửi <người chơi>,⟦1/⟧⟦2/⟧Sự tận tâm của anh/chị thực sự rất đáng nể...⟦3/⟧⟦4/⟧Chỉ một số rất ít người sưu tầm đủ trọn bộ Bù nhìn hiếm!⟦5/⟧⟦6/⟧Xin hãy nhận bản thiết kế này để kỷ niệm thành tựu của anh/chị.⟦7/⟧ -Hội Bù nhìn hiếm Z.C.",
-"status": "DA_DICH",
+"vi": "Kính gửi [Tên người chơi],⟦1/⟧⟦2/⟧Sự cống hiến của cậu/cô thực sự rất ấn tượng...⟦3/⟧⟦4/⟧Chỉ có một số ít người mới có thể thu thập được toàn bộ Bù Nhìn Hiếm!⟦5/⟧⟦6/⟧Xin hãy nhận bản thiết kế này xem như là món quà kỷ niệm cho thành tựu của cậu/cô.⟦7/⟧ -Hiệp Hội Bù Nhìn Hiếm Z.C.",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -902,7 +902,7 @@
 },
 "c2aff2aaef": {
 "src": "Haha... I can't believe Sam is a married man, now. Who would've thought?",
-"vi": "Haha... Em không thể tin Sam bây giờ đã là người có gia đình rồi. Ai mà ngờ được chứ?",
+"vi": "Haha... Không ngờ có ngày Sam cũng yên bề gia thất. Ai mà đoán được chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -934,7 +934,7 @@
 },
 "c2b21543e6": {
 "src": "I worked at the clinic yesterday. We didn't have a single patient.",
-"vi": "Hôm qua em làm việc ở trạm xá. Bọn em chẳng có một bệnh nhân nào.",
+"vi": "Hôm qua em trực ở trạm xá mà chẳng có lấy một bệnh nhân nào.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1159,7 +1159,7 @@
 },
 "c2d6e23193": {
 "src": "Hey. We had one of those [items] you sold at the shop for dinner last night... I guess it was starting to go bad and my Dad couldn't bear to throw it out. Unfortunately it tasted like [adjective].",
-"vi": "Này. Tối qua nhà em ăn một trong mấy món [vật phẩm] anh/chị bán ở cửa hàng đấy... Chắc nó bắt đầu hỏng rồi mà bố em tiếc không nỡ vứt. Tiếc là vị nó cứ như [tính từ] ấy.",
+"vi": "Ừm, tối qua nhà em ăn một trong số những [vật phẩm] mà anh/chị bán ở cửa hàng... Chắc là nó bắt đầu hư mà bố em lại không nỡ vứt đi. Tiếc là nó có vị y hệt [tính từ].",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,

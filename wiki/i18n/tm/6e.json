@@ -43,8 +43,8 @@
 },
 "6e09e9c6e8": {
 "src": "<Player>,⟦1/⟧meet me in front of my house tonight after dark. ⟦2/⟧ -Sam",
-"vi": "<Người chơi>,⟦1/⟧tối nay trời tối gặp tớ trước nhà tớ nhé. ⟦2/⟧ -Sam",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧tối nay gặp tớ trước nhà tớ sau khi trời tối nhé. ⟦2/⟧ -Sam",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -53,8 +53,8 @@
 },
 "6e0b39ee0e": {
 "src": "Pondering the big questions.",
-"vi": "Đang suy ngẫm về những câu hỏi lớn.",
-"status": "DA_DICH",
+"vi": "Đang suy ngẫm những câu hỏi lớn",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -165,7 +165,7 @@
 },
 "6e1b3f650d": {
 "src": "The ⟦1⟧Glacierfish Jr.⟦/1⟧ is one of the five ⟦2⟧Legendary Fish⟦/2⟧ that must be caught for ⟦3⟧Mr. Qi⟦/3⟧'s ⟦4⟧Extended Family Quest⟦/4⟧.  It has the same sell price, healing effect, location, and chance of hooking as the ⟦5⟧Glacierfish⟦/5⟧. It can only be caught when the quest is active, but more than one can be caught per quest.",
-"vi": "⟦1⟧Cá Băng Con⟦/1⟧ là một trong năm loài ⟦2⟧Cá Huyền Thoại⟦/2⟧ phải câu trong nhiệm vụ ⟦4⟧Đại Gia Đình⟦/4⟧ của ⟦3⟧Mr. Qi⟦/3⟧. Loài cá này có cùng giá bán, lượng hồi phục, địa điểm và tỷ lệ cắn câu như ⟦5⟧Cá Băng⟦/5⟧. Chỉ có thể câu được khi nhiệm vụ đang hoạt động, nhưng có thể câu nhiều hơn một con trong mỗi lần làm nhiệm vụ.",
+"vi": "⟦1⟧Cá Băng Con⟦/1⟧ là một trong năm loài ⟦2⟧Cá Huyền Thoại⟦/2⟧ phải câu trong nhiệm vụ ⟦4⟧Đại Gia Đình⟦/4⟧ của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧. Loài cá này có cùng giá bán, lượng hồi phục, địa điểm và tỷ lệ cắn câu như ⟦5⟧Cá Băng⟦/5⟧. Chỉ có thể câu được khi nhiệm vụ đang hoạt động, nhưng có thể câu nhiều hơn một con trong mỗi lần làm nhiệm vụ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -268,8 +268,8 @@
 },
 "6e23ae70bb": {
 "src": "\"Actually, your dad was being weird.\"",
-"vi": "\"Thực ra bố em vừa cư xử hơi kỳ lạ.\"",
-"status": "DA_DICH",
+"vi": "Thật ra, bố bạn cư xử hơi kỳ lạ đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -401,8 +401,8 @@
 },
 "6e44099793": {
 "src": "I feel bad admitting it, but sometimes I wish there was a real disaster, not just some dumb green rain. Something to shake everything up, you know? Not that I want people to get hurt... I just want to feel alive... To feel like I have a purpose...",
-"vi": "Thú nhận điều này tôi cũng thấy áy náy lắm, nhưng đôi khi tôi ước gì có một thảm họa thật sự xảy ra, chứ không chỉ là một cơn mưa xanh vớ vẩn. Một thứ gì đó làm đảo lộn tất cả, cậu hiểu không? Không phải tôi muốn mọi người bị thương đâu... tôi chỉ muốn cảm thấy mình đang thực sự sống... cảm thấy mình có một mục đích nào đó...",
-"status": "DA_DICH",
+"vi": "Nói ra thì hơi tệ, nhưng đôi lúc tôi ước có biến cố ra trò, chứ chẳng phải trận mưa xanh vớ vẩn này. Một chuyện gì đó khuấy đảo tất cả lên, cậu hiểu không? Đâu phải tôi mong ai bị thương... Tôi chỉ muốn thấy mình đang sống trọn vẹn... Sống có mục đích...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -471,8 +471,8 @@
 },
 "6e52e34d78": {
 "src": "Uh... <player>? We've been dating for almost a year. Is this going anywhere?",
-"vi": "Ờm... <người chơi>? Chúng ta hẹn hò gần một năm rồi đấy. Mối quan hệ này có đi đến đâu không nhỉ?",
-"status": "DA_DICH",
+"vi": "Ưm... [Tên người chơi]? Mình hẹn hò gần một năm rồi đấy. Chuyện này sẽ đi đến đâu đây?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -561,7 +561,7 @@
 },
 "6e61147cb2": {
 "src": "We're all going to hang out in the saloon this evening. It's kind of like a Friday tradition, I guess.",
-"vi": "Tối nay bọn em sẽ tụ tập ở quán rượu. Một kiểu truyền thống cho ngày thứ sáu, chắc vậy.",
+"vi": "Tối nay bọn em lại tụ tập ở quán rượu. Kiểu thông lệ tối thứ Sáu ấy mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -693,8 +693,8 @@
 },
 "6e71ed2426": {
 "src": "<Player>,⟦1/⟧I've got a new item in stock... It's called the \"Auto-Grabber\".⟦2/⟧⟦3/⟧This thing can milk your cows and goats, shear your sheep, gather eggs, and pluck your wooly rabbits... all on its own!⟦4/⟧⟦5/⟧It's considered a 'luxury item', so I'm charging 25,000g.⟦6/⟧⟦7/⟧-Marnie",
-"vi": "<Người chơi>,⟦1/⟧Bác mới có một món hàng mới về... Tên nó là \"Máy Hút Tự Động\".⟦2/⟧⟦3/⟧Thứ này có thể tự vắt sữa bò và dê, xén lông cừu, nhặt trứng và thu lông thỏ... hoàn toàn tự động luôn!⟦4/⟧⟦5/⟧Nó được xếp vào hàng 'xa xỉ phẩm', nên bác bán với giá 25,000đ nhé.⟦6/⟧⟦7/⟧-Marnie",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Cô vừa nhập một món đồ mới... Nó tên là \"Máy Thu Hoạch Tự Động\".⟦2/⟧⟦3/⟧Cái này có thể vắt sữa bò và dê, xén lông cừu, nhặt trứng, và nhổ lông thỏ... tất cả tự động!⟦4/⟧⟦5/⟧Nó được xem là 'hàng xa xỉ', nên cô bán giá 25.000g.⟦6/⟧⟦7/⟧-Marnie",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -813,8 +813,8 @@
 },
 "6e845197d1": {
 "src": "I've lived in Pelican Town my whole life. Can you believe that? I guess there's a lot out there I'll never experience.",
-"vi": "Em đã sống ở Thị trấn Pelican cả đời rồi. Anh/chị có tin nổi không? Chắc ngoài kia có rất nhiều điều em sẽ chẳng bao giờ được trải nghiệm.",
-"status": "DA_DICH",
+"vi": "Mình sống ở Thị Trấn Pelican cả đời rồi. Bạn tin nổi không? Chắc ngoài kia còn biết bao điều mình sẽ chẳng bao giờ được trải nghiệm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1027,8 +1027,8 @@
 },
 "6ea220b413": {
 "src": "...*sigh*... I know my parents mean well, but sometimes they just cannot understand my point of view. Weren't they ever young?",
-"vi": "...*thở dài*... Em biết bố mẹ chỉ muốn tốt cho em, nhưng đôi khi họ chẳng thể nào hiểu nổi góc nhìn của em. Chẳng lẽ họ chưa từng có tuổi trẻ sao?",
-"status": "DA_DICH",
+"vi": "...*thở dài*... Em biết bố mẹ có ý tốt, nhưng nhiều lúc họ chẳng chịu hiểu em nghĩ gì. Bộ hồi trẻ họ chưa từng như vậy chắc?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

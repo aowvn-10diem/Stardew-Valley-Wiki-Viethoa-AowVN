@@ -81,8 +81,8 @@
 },
 "fd14706521": {
 "src": "\"Hi-Energy dance music.\"",
-"vi": "\"Nhạc dance sôi động.\"",
-"status": "DA_DICH",
+"vi": "Nhạc dance năng động.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -91,8 +91,8 @@
 },
 "fd15df7ce5": {
 "src": "Hi honey, if I knew more about farm work I'd help you out more. Sorry! I'll be thinking of you.",
-"vi": "Chào anh/em yêu, giá mà em/chị biết nhiều hơn về việc đồng áng thì đã phụ anh/em được nhiều hơn rồi. Xin lỗi nhé! Em/Chị sẽ luôn nghĩ về anh/em.",
-"status": "DA_DICH",
+"vi": "Chào mình yêu! Giá mà em/anh rành việc đồng áng hơn thì đã đỡ đần mình được nhiều rồi. Xin lỗi nhé! Em/Anh sẽ luôn nghĩ về mình.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -324,8 +324,8 @@
 },
 "fd37e4d3f2": {
 "src": "How did I become Mayor in the first place? It's a long story. We're both too busy for stories right now.",
-"vi": "Làm thế nào mà ban đầu ta trở thành Thị trưởng à? Chuyện dài lắm. Giờ cả hai ta đều quá bận để kể chuyện rồi.",
-"status": "DA_DICH",
+"vi": "Chuyện hồi đầu sao ta lên làm Thị trưởng à? Kể ra thì dài dòng lắm. Giờ cả hai chú cháu mình đều bận, để dịp khác hẵng hay.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -374,8 +374,8 @@
 },
 "fd3ca38581": {
 "src": "⟦1/⟧... what time is it? I think I slept too much last night.",
-"vi": "⟦1/⟧... mấy giờ rồi? Hình như đêm qua tớ ngủ nhiều quá rồi.",
-"status": "DA_DICH",
+"vi": "⟦1/⟧... mấy giờ rồi? Tối qua tớ ngủ hơi nhiều thì phải.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -424,7 +424,7 @@
 },
 "fd45e52436": {
 "src": "I'm really looking forward to having rhubarb pie in the spring. Oh... that tang, that zest!",
-"vi": "Em/Chị đang mong đến mùa xuân để được ăn bánh đại hoàng. Ôi... cái vị chua chát, sảng khoái đó!",
+"vi": "Em đang ngóng đến mùa xuân để được ăn bánh đại hoàng. Ôi... cái vị chua thanh, thơm lừng khó cưỡng đó!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -706,8 +706,8 @@
 },
 "fd7610492a": {
 "src": "Where does all the time go? *sigh* I remember when Sam was a little baby wearing diapers. He was such a cute little kid. Don't tell him I said that. You must really like talking to me, huh?",
-"vi": "Thời gian trôi đi đâu nhanh thế không biết? *thở dài* Cô vẫn nhớ hồi Sam còn là một đứa bé mặc tã. Lúc nhỏ thằng bé đáng yêu lắm. Đừng kể với nó là cô nói thế nhé. Chắc cháu thích nói chuyện với cô lắm nhỉ?",
-"status": "DA_DICH",
+"vi": "Thời gian đi đâu hết rồi nhỉ? *thở dài* Cô nhớ hồi Sam còn mặc bỉm. Nó là một đứa bé thật dễ thương. Đừng cho nó biết cô nói thế nhé. Hẳn cháu thích trò chuyện với cô lắm, nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -918,8 +918,8 @@
 },
 "fd9619f411": {
 "src": "Hi there, [Player]! How're you doing today? If you see ⟦1⟧Marnie⟦/1⟧, tell her I say 'hi'.",
-"vi": "Chào cháu, [Player]! Hôm nay cháu thế nào? Nếu gặp ⟦1⟧Marnie⟦/1⟧, nhắn giúp là ta gửi lời hỏi thăm nhé.",
-"status": "DA_DICH",
+"vi": "Chào cháu, [Tên người chơi]! Hôm nay cháu thế nào? Nếu gặp ⟦1⟧Marnie⟦/1⟧ thì cho ta gửi lời chào nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1058,7 +1058,7 @@
 },
 "fdaa4841c5": {
 "src": "Uh... I'm not used to opening up like that...",
-"vi": "Ờ... Em không quen mở lòng như thế đâu...",
+"vi": "Ờ... Tớ không quen mở lòng kiểu đó đâu...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1069,7 +1069,7 @@
 "fdabcc4d29": {
 "src": "Yes! This is exactly what I've been looking for!",
 "vi": "Phải! Đây chính xác là thứ tôi đang tìm rồi!",
-"status": "DA_LAY_TU_GAME",
+"status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1290,8 +1290,8 @@
 },
 "fdce846992": {
 "src": "Hey [Player]. Check out my cactus. I'm trying to think of a name for him.",
-"vi": "Này [Người chơi]. Xem cây xương rồng của tớ này. Tớ đang nghĩ tên đặt cho nó đấy.",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Cậu xem cây xương rồng của tớ này. Tớ đang cố nghĩ tên cho nó đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1384,8 +1384,8 @@
 },
 "fde090ca9c": {
 "src": "Hey honey, do you mind standing a little to the left? Thanks, the sun was making it a little bit hard to read!",
-"vi": "Anh/Em yêu ơi, phiền anh/em đứng dịch sang trái một chút được không? Cảm ơn anh/em, nắng chiếu vào làm em/chị hơi khó đọc sách!",
-"status": "DA_DICH",
+"vi": "Anh/Chị ơi, đứng xích sang trái giùm em nhé? Cảm ơn anh/chị, nắng chiếu làm em chói mắt khó đọc quá!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -1484,8 +1484,8 @@
 },
 "fdefe4b751": {
 "src": "I'm still getting used to cooking and doing laundry...It's not exactly my favorite, but I knew what I was getting into when I married you.",
-"vi": "Em/anh vẫn đang tập làm quen với việc nấu nướng và giặt giũ... Không hẳn là việc em/anh thích nhất, nhưng em/anh biết trước mình sẽ làm gì khi cưới anh/em rồi mà.",
-"status": "DA_DICH",
+"vi": "Em/Anh vẫn đang làm quen với việc bếp núc và giặt giũ... Không hẳn là sở trường, nhưng cưới anh/em thì em/anh biết trước là sẽ thế này mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1504,7 +1504,7 @@
 },
 "fdf6df3b9d": {
 "src": "⟦1/⟧ ⟦2⟧Tiller⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Người Làm Đất⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Nhà Canh Tác⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

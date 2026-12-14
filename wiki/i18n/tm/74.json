@@ -133,8 +133,8 @@
 },
 "74164fd8c0": {
 "src": "Hey [Player]. You know, I was just thinking about how far the town has come since you first moved here. You should really be proud of all you've done!",
-"vi": "Chào [Player]. Cháu biết không, cô vừa nghĩ về việc thị trấn mình đã đổi thay nhiều thế nào từ ngày cháu chuyển đến đây. Cháu thực sự nên tự hào về tất cả những gì mình đã làm được!",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] à, cháu biết không, cô vừa nghĩ thị trấn mình đã khởi sắc đến nhường nào kể từ ngày cháu chuyển tới đây đấy. Cháu rất đáng tự hào về tất cả những gì mình đã làm được!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -206,8 +206,8 @@
 },
 "742587606d": {
 "src": "My day? Oh… I can hardly remember. I didn’t really do anything of note. Just relaxed and had a good time.",
-"vi": "Ngày hôm nay của em/anh á? Ồ… em/anh chẳng nhớ nổi nữa. Cũng chẳng làm gì đặc biệt cả. Chỉ thư giãn và tận hưởng thôi.",
-"status": "DA_DICH",
+"vi": "Ngày hôm nay của em/anh á? Ồ... chịu, chẳng nhớ nổi. Cũng chẳng làm gì to tát đâu. Cứ thư giãn rồi tận hưởng thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -226,8 +226,8 @@
 },
 "742a18928b": {
 "src": "Hey, the gridball game is on today! This might be my favorite day of the week.",
-"vi": "Này, hôm nay có trận đấu gridball đấy! Đây có lẽ là ngày em thích nhất trong tuần luôn.",
-"status": "DA_DICH",
+"vi": "Ê, hôm nay có trận gridball đấy! Có khi đây là ngày tớ khoái nhất trong tuần luôn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -236,8 +236,8 @@
 },
 "742a389c2e": {
 "src": "Have you had any time to entertain little (First child's name) today? Maybe a second child will make things easier for both of us.",
-"vi": "Hôm nay anh/em có chút thời gian nào chơi với bé (Tên con đầu) không? Biết đâu có thêm đứa thứ hai lại giúp mọi việc nhẹ nhàng hơn cho cả hai ta.",
-"status": "DA_DICH",
+"vi": "Hôm nay anh/em có chơi với bé [tên con đầu] chút nào không? Có lẽ thêm một đứa nữa thì cả hai mình sẽ nhàn hơn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -434,8 +434,8 @@
 },
 "744873dfc6": {
 "src": "Linus taught me how to make a special spice berry rubbed fish... He says if I eat enough of it it'll keep me warm this winter!",
-"vi": "Chú Linus đã dạy em cách làm món cá ướp Quả Gia Vị đặc biệt... Chú ấy bảo nếu em ăn đủ nhiều thì mùa đông này sẽ luôn ấm áp!",
-"status": "DA_DICH",
+"vi": "Bác Linus đã dạy em cách làm món cá ướp dâu dại... Bác bảo rằng nếu như em ăn nhiều món đó thì mùa đông này sẽ không thấy lạnh nữa!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -454,7 +454,7 @@
 },
 "7449dd31f3": {
 "src": "This house has been blessed with two children, now... Does that mean Yoba approves of our unconventional living arrangement?",
-"vi": "Ngôi nhà này đã được Yoba ban cho hai đứa trẻ... Điều đó có nghĩa là ngài ấy chấp thuận lối sống chung nhà độc đáo của chúng ta sao?",
+"vi": "Giờ ngôi nhà này đã có phúc đón hai đứa nhỏ... Phải chăng Yoba cũng tán thành kiểu sống chung nhà khác thường của chúng ta?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -484,8 +484,8 @@
 },
 "744f306c7c": {
 "src": "Hey, it's my skipper, [Player]! I'd give you a discount on bait if I could afford it.",
-"vi": "Này, thuyền trưởng của lão đây rồi, [Player]! Giá mà kham nổi thì lão đã giảm giá mồi cho cậu/cô rồi đấy.",
-"status": "DA_DICH",
+"vi": "Kìa, thuyền trưởng của lão, [Tên người chơi] đây mà! Giá mà lão dư dả chút thì lão đã giảm giá mồi câu cho cậu rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -778,7 +778,7 @@
 },
 "747924277d": {
 "src": "I was just admiring my wedding amulet... I'll cherish this treasure for the rest of my life.",
-"vi": "Em/Chị vừa ngắm lại chiếc bùa cưới của mình... nhỏ bé thôi, nhưng nặng trĩu cả một trời thương nhớ. Em/Chị sẽ trân trọng báu vật này suốt cả đời.",
+"vi": "Em vừa ngắm lại chiếc bùa cưới của mình... Em sẽ trân trọng báu vật này suốt cả đời.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -901,8 +901,8 @@
 },
 "748aab10d2": {
 "src": "You know, I would've made a good clown. I think I missed my calling.",
-"vi": "Em biết không, lẽ ra chị đã có thể làm một chú hề xuất sắc đấy. Chị thấy mình bỏ lỡ mất thiên chức rồi.",
-"status": "DA_DICH",
+"vi": "Em biết không, chị mà diễn hề nhất định sẽ hay. Chắc chị chọn nhầm nghề rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1193,8 +1193,8 @@
 },
 "74c6424094": {
 "src": "We used to do a rotten egg toss... Mayor Lewis put an end to that pretty quick.",
-"vi": "Ngày xưa ở đây từng có trò ném trứng thối... Thị trưởng Lewis đã dẹp ngay lập tức.",
-"status": "DA_DICH",
+"vi": "Bọn mình thường có trò ném trứng thối... Ngài Thị trưởng đã dẹp trò đó rất nhanh.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1406,8 +1406,8 @@
 },
 "74f8aa1ad9": {
 "src": "Are you friends with Alex? Sometime he worries me sick.",
-"vi": "Cháu có chơi thân với Alex không? Đôi lúc thằng bé làm bà lo đến phát ốm.",
-"status": "DA_DICH",
+"vi": "Cháu có chơi với Alex không? Đôi khi nó khiến bà lo đến phát ốm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

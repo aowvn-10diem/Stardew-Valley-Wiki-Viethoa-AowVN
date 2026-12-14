@@ -43,8 +43,8 @@
 },
 "0e09ab0b07": {
 "src": "*mumble* ...hmm, the toe feel is milky, but with plenty of body. Still, a bit mellower than back home...",
-"vi": "*lầm bầm* ...hừm, cảm giác nơi đầu ngón chân mịn màng như sữa, nhưng vẫn đủ độ sánh đậm. Dù sao vẫn có phần êm dịu hơn ở quê nhà...",
-"status": "DA_DICH",
+"vi": "*lẩm bẩm* Ừm, cảm giác dưới ngón chân thật mềm mịn, lại rất dày dặn. Dù sao thì cũng dịu hơn ở quê nhà một chút...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -133,8 +133,8 @@
 },
 "0e1dda5429": {
 "src": "Oh wow, (Name)! How'd you know this is my favorite?",
-"vi": "Ồ chà, [Tên người chơi]! Sao cậu/cô biết đây là món tôi thích nhất thế?",
-"status": "DA_DICH",
+"vi": "Ồ uao, [Tên người chơi]! Sao em biết anh thích thứ này?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -197,7 +197,7 @@
 },
 "0e2a73e6d1": {
 "src": "⟦1⟧⟦2⟧Marriage⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧⟦2⟧Hôn nhân⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧⟦2⟧Kết hôn⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -349,8 +349,8 @@
 },
 "0e45b9d2b7": {
 "src": "[Player], did you hear? It seems the old town bus started working again overnight! That old thing has been dormant for decades... This is truly a great mystery.",
-"vi": "[Player], cháu nghe tin gì chưa? Có vẻ chiếc xe buýt cũ của thị trấn bỗng dưng hoạt động trở lại chỉ sau một đêm! Cái xe cũ kỹ đó đã nằm im lìm suốt mấy thập kỷ rồi... Đây đúng là một bí ẩn lớn.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], cháu nghe tin gì chưa? Dường như tuyến xe buýt cũ của thị trấn đã bất ngờ hoạt động lại sau một đêm! Thứ đồ cổ đó đã ngủ yên hàng chục năm rồi... Thật là một bí ẩn lớn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -439,7 +439,7 @@
 },
 "0e59fafb36": {
 "src": "⟦1⟧Joja Cola Cans⟦/1⟧ are a decorative ⟦2⟧furniture⟦/2⟧ item available from the ⟦3⟧Joja Furniture Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Lon Joja Cola⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh Mục Nội Thất Joja⟦/3⟧.",
+"vi": "⟦1⟧Lon Nước Ngọt Joja⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh Mục Nội Thất Joja⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -449,7 +449,7 @@
 },
 "0e60209a3f": {
 "src": "Oh, this is perfect... I've been feeling a little sluggish lately. Rubies are great for energizing the spirit!",
-"vi": "Ồ, đúng thứ chị cần... Dạo này chị cứ uể oải. Hồng ngọc rất tốt cho việc tiếp sức cho tinh thần đấy!",
+"vi": "Ồ, đúng thứ em đang cần... Dạo này em cứ thấy uể oải. Hồng ngọc tiếp năng lượng cho tinh thần tốt lắm đấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -592,7 +592,7 @@
 },
 "0e8c123b8a": {
 "src": "The sounds of the night are louder out here. I'll never stop enjoying that.",
-"vi": "Tiếng của màn đêm ngoài này rõ hơn hẳn. Em/Chị nghe mãi không chán.",
+"vi": "Tiếng màn đêm ngoài này rõ hơn hẳn. Em nghe mãi không chán.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -856,8 +856,8 @@
 },
 "0ed4baa47b": {
 "src": "No, you'll most likely fail and become a salesman",
-"vi": "Không, khả năng cao là em sẽ thất bại rồi đi làm nhân viên bán hàng thôi",
-"status": "DA_DICH",
+"vi": "Không, chắc trượt rồi chuyển qua làm nhân viên bán hàng thôi",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -866,7 +866,7 @@
 },
 "0edd4d5d07": {
 "src": "This sand is so soft and fine. It feels great on my toes!",
-"vi": "Cát ở đây mềm mịn ghê. Lún chân sướng thật!",
+"vi": "Cát ở đây mềm mịn lắm. Chạm vào bàn chân thật dễ chịu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -146,8 +146,8 @@
 },
 "ac15721f66": {
 "src": "Yeah, I know a lot about the people living here. That's one of the benefits of being a bartender. Sometimes I hear too much...",
-"vi": "Ừ, chú biết nhiều chuyện về người dân sống ở đây lắm. Đó là một trong những cái hay của nghề pha chế rượu. Đôi khi chú còn nghe được hơi nhiều chuyện nữa cơ...",
-"status": "DA_DICH",
+"vi": "Ừ, chú biết khá nhiều về những người sống ở đây. Đó là một trong những lợi thế của nghề bán quán. Đôi khi chú còn nghe được quá nhiều nữa...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -369,7 +369,7 @@
 },
 "ac5038ae90": {
 "src": "Hey...want some coffee? I needed some...woke up early from a nightmare and I just couldn't fall back asleep.",
-"vi": "Này... uống cà phê không? Em/Anh cần một ly... sáng nay gặp ác mộng dậy sớm rồi chẳng ngủ lại được nữa.",
+"vi": "Uống cà phê không? Em/Anh cần tỉnh... dậy sớm vì ác mộng rồi không ngủ lại được.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -399,8 +399,8 @@
 },
 "ac529acdfc": {
 "src": "I shouldn’t have waxed my moustache this morning, it’s frozen solid! Oh dear…",
-"vi": "Sáng nay đáng lẽ anh không nên vuốt sáp ria mép, nó đông cứng lại luôn rồi! Trời đất ơi…",
-"status": "DA_DICH",
+"vi": "Đáng lẽ ra sáng nay anh không nên bôi sáp râu, giờ nó đóng băng cứng ngắc rồi! Ôi trời ơi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -491,7 +491,7 @@
 },
 "ac5effc2e9": {
 "src": "'⟦1⟧Squid Kid'⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It is part of the iridium tier reward on the first day of the ⟦3⟧SquidFest⟦/3⟧ festival.",
-"vi": "'⟦1⟧Mực Con'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Đây là một phần thưởng hạng Iridium trong ngày đầu tiên của lễ hội ⟦3⟧SquidFest⟦/3⟧.",
+"vi": "'⟦1⟧Mực Con'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Đây là một phần thưởng hạng Iridium trong ngày đầu tiên của lễ hội ⟦3⟧Lễ hội Mực⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -571,8 +571,8 @@
 },
 "ac73ed9b9e": {
 "src": "That's why I'm writing this letter to myself that I'll certainly crumple up and toss in the corner.",
-"vi": "Đó là lý do tôi tự viết bức thư này cho chính mình, để rồi chắc chắn sẽ vò nát và quẳng vào một góc thôi.",
-"status": "DA_DICH",
+"vi": "Bởi thế anh mới tự viết bức thư này cho riêng mình, rồi thể nào cũng vò nát quăng vào góc nhà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -763,8 +763,8 @@
 },
 "ac9f920526": {
 "src": "I wonder if my brother will ever have the courage to ask Abigail out.",
-"vi": "Không biết bao giờ anh trai em/chị mới đủ dũng khí rủ Abigail đi chơi nữa.",
-"status": "DA_DICH",
+"vi": "Không biết anh trai em có bao giờ đủ can đảm rủ Abigail đi hẹn hò không nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1017,8 +1017,8 @@
 },
 "accd93e999": {
 "src": "Right. It's best to be positive!",
-"vi": "Đúng rồi. Tốt nhất là nên sống tích cực!",
-"status": "DA_DICH",
+"vi": "Đúng vậy. Cứ lạc quan lên!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1077,7 +1077,7 @@
 },
 "acdf39aefe": {
 "src": "Well, well, well... Look who 'made it' to the summit.",
-"vi": "Chà chà chà... Xem ai đã 'lên đến' đỉnh núi này rồi đây.",
+"vi": "Chà, chà... Xem ai vừa 'đặt chân' lên tới đỉnh rồi đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

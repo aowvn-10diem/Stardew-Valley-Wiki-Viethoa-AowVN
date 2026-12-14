@@ -126,7 +126,7 @@
 },
 "94136f6cbf": {
 "src": "Need any ores?",
-"vi": "Em có cần quặng không?",
+"vi": "Cần quặng gì không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -216,7 +216,7 @@
 },
 "9422a219c5": {
 "src": "Hey, tomorrow's the fair. I need to get my old slingshot wrist back in shape...",
-"vi": "Mai là hội chợ rồi đó. Em/Anh phải luyện lại cổ tay bắn ná cho nó vào phom...",
+"vi": "Này, mai là hội chợ rồi đấy. Em/Anh phải luyện lại cổ tay bắn ná cho vào phom mới được...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -226,8 +226,8 @@
 },
 "9423ecde24": {
 "src": "If you go into town, make sure to say hi to everyone for me.",
-"vi": "Nếu anh/em có vào thị trấn, nhớ gửi lời hỏi thăm mọi người giúp em/anh nhé.",
-"status": "DA_DICH",
+"vi": "Nếu mình vào thị trấn, nhớ gửi lời chào của em/anh tới mọi người nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -236,8 +236,8 @@
 },
 "942858aea7": {
 "src": "Dear <player>,⟦1/⟧You've proven your ability to raise chickens, so I'm now selling ducks at my shop! ⟦2/⟧ -Marnie",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Cháu đã chứng minh được khả năng nuôi gà của mình, nên giờ bác bắt đầu bán vịt tại cửa hàng! ⟦2/⟧ -Marnie",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Cháu đã chứng minh được khả năng nuôi gà, nên giờ bác bắt đầu bán vịt ở cửa hàng rồi đấy! ⟦2/⟧ -Marnie",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -266,7 +266,7 @@
 },
 "9431702527": {
 "src": "I trust you enough to allow you in my basement. Treat what you find there with respect.",
-"vi": "Ta trao cho cháu sự tin tưởng để cháu vào tầng hầm của ta. Cháu nhớ trân trọng những gì mình thấy trong đó nhé.",
+"vi": "Ta đủ tin tưởng để cho phép cháu bước xuống tầng hầm của ta. Hãy đối đãi với những gì cháu thấy dưới đó bằng sự kính trọng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -286,8 +286,8 @@
 },
 "9437a47e5d": {
 "src": "My sweet <player>,⟦1/⟧⟦2/⟧Last night in Zuzu City was quite the experience! It seems there's a large literary scene here... a few dozen people showed up at my reading!⟦3/⟧⟦4/⟧I even signed a couple of autographs... it's strange to be seen as someone important. It's all a matter of framing, a grand illusion... for truly I am no one special. Only your devoted Elliott, as always.⟦5/⟧⟦6/⟧Currently I'm alone, in my hotel room, 'ingesting' a Joja Value Meal...⟦7/⟧⟦8/⟧Should this be called 'food'?⟦9/⟧Or 'edible matter'?⟦10/⟧I needn't long brood⟦11/⟧It must be the latter⟦12/⟧⟦13/⟧I look forward to returning home soon. Hope you enjoyed the crab cakes.⟦14/⟧⟦15/⟧-Love, Elliott",
-"vi": "<Người chơi> ngọt ngào của anh,⟦1/⟧⟦2/⟧Đêm qua ở Thành Phố Zuzu quả là một trải nghiệm đáng nhớ! Có vẻ giới văn chương ở đây rất sôi động... hàng chục người đã đến dự buổi đọc sách của anh!⟦3/⟧⟦4/⟧Anh thậm chí còn ký tặng vài cuốn... thật lạ khi được xem như một nhân vật quan trọng. Tất cả chỉ là góc nhìn, một ảo ảnh tráng lệ... vì thực tâm anh chẳng phải ai đặc biệt cả. Chỉ là Elliott luôn tận tụy của em như thuở nào.⟦5/⟧⟦6/⟧Hiện giờ anh đang ở một mình trong phòng khách sạn, 'nạp' một suất Ăn Tiết Kiệm Joja...⟦7/⟧⟦8/⟧Thứ này có nên gọi là 'thức ăn' không?⟦9/⟧Hay là 'vật chất ăn được'?⟦10/⟧Anh chẳng cần nghĩ ngợi lâu⟦11/⟧Chắc chắn là vế sau rồi⟦12/⟧⟦13/⟧Anh rất mong sớm được trở về nhà. Hy vọng em thích món Bánh Cua.⟦14/⟧⟦15/⟧-Yêu em, Elliott",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] yêu dấu,⟦1/⟧⟦2/⟧Đêm qua ở Thành Phố Zuzu là một trải nghiệm khá đáng nhớ đấy! Ở đây được bày trí cứ như ở trong một bối cảnh văn học nào đó vậy... Rất nhiều người đã có mặt tại buổi diễn thuyết của anh!⟦3/⟧⟦4/⟧Anh thậm chí đã ký tặng cho vài người... Cảm giác được người khác hâm mộ kì lạ phết. Một ảo ảnh vĩ cảnh... Anh không phải là một người đặc biệt. Anh chỉ là người chồng Elliott dấu yêu của em mà thôi, mãi mãi là như thế.⟦5/⟧⟦6/⟧Hiện tại anh đang ở một mình trong phòng khách sạn, 'thưởng thức' Bữa Ăn Joja Thịnh Soạn...⟦7/⟧⟦8/⟧Thứ này có nên được gọi là 'thức ăn' không?⟦9/⟧Hay là 'vật phẩm có thể tiêu thụ'?⟦10/⟧Anh không cần phải trăn trở lâu⟦11/⟧Nó chắc chắn là vế sau⟦12/⟧⟦13/⟧Anh đang rất muốn về nhà. Mong là chiếc bánh cua đó ngon.⟦14/⟧⟦15/⟧-Yêu Em, Elliott",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -306,8 +306,8 @@
 },
 "943cf3ff0e": {
 "src": "...!!! I accept!! ... I'll set everything up. We'll have the ceremony in three days, okay?",
-"vi": "...!!! Anh đồng ý!! ... Anh sẽ chuẩn bị hết mọi thứ. Chúng mình sẽ tổ chức hôn lễ sau ba ngày nữa, được không?",
-"status": "DA_DICH",
+"vi": "...!!! Đồng ý!! ... Tôi sẽ lo liệu mọi thứ. Chúng ta sẽ tổ chức lễ cưới sau 3 ngày nữa nhé?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -366,8 +366,8 @@
 },
 "9445c8cd5c": {
 "src": "Whenever I'm struggling with a technical problem, I always take a walk. It's surprising how much a change of scenery can help.",
-"vi": "Mỗi khi bí ý tưởng trước một vấn đề kỹ thuật, em luôn đi dạo một vòng. Thật bất ngờ khi chỉ cần đổi không gian một chút thôi cũng giúp ích nhiều đến vậy.",
-"status": "DA_DICH",
+"vi": "Mỗi khi bí một bài toán kỹ thuật, em luôn ra ngoài đi dạo. Đáng ngạc nhiên là chỉ cần đổi khung cảnh thôi cũng giúp đầu óc thông suốt hơn hẳn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -438,7 +438,7 @@
 },
 "9450a77f56": {
 "src": "Mmm... Duck egg... Rich and creamy. *crack*... *slurp*. Ahhhh...",
-"vi": "Ưm... Trứng vịt... Béo ngậy và sánh mịn. *Rắc*... *Húp*. Aaaa...",
+"vi": "Ưm... Trứng vịt... Béo ngậy, sánh mịn. *rắc*... *húp*. Đã quá...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -468,8 +468,8 @@
 },
 "945d1e59ea": {
 "src": "I've been keeping a journal ever since we moved in together. Now that I actually have a life, I have lots to write about. I want to make sure I always remember these years.",
-"vi": "Em/Anh vẫn luôn viết nhật ký từ ngày chúng ta dọn về sống chung. Giờ đây khi thực sự có một cuộc sống đúng nghĩa, em/anh có biết bao điều để viết. Em/Anh muốn chắc chắn mình sẽ mãi khắc ghi những năm tháng này.",
-"status": "DA_DICH",
+"vi": "Em/Anh viết nhật ký từ hồi mình về sống chung. Giờ đây em/anh thực sự có một cuộc sống, nên có biết bao điều để viết. Em/Anh muốn chắc rằng mình sẽ luôn nhớ những năm tháng này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -499,7 +499,7 @@
 },
 "94615e5ea4": {
 "src": "I'm enjoying this gloomy weather... although I have to say, it's a little cold.",
-"vi": "Tớ đang tận hưởng thời tiết âm u này... mặc dù vẫn phải nói là có hơi lạnh thật.",
+"vi": "Tớ thích kiểu trời âm u thế này... dù phải công nhận là hơi lạnh thật.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -571,7 +571,7 @@
 },
 "94691437a9": {
 "src": "Ah, nothin' like a hot beverage to wind down after a cold, dark day...",
-"vi": "Ah, không gì bằng một tách nóng hổi sau một ngày lạnh lẽo, tăm tối nhỉ...",
+"vi": "À, chẳng gì bằng một cốc đồ uống nóng hổi để thư giãn sau một ngày lạnh lẽo, âm u...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -663,8 +663,8 @@
 },
 "946d742935": {
 "src": "You know how I am...I've always been more of a cave dweller.",
-"vi": "Cậu biết tính tớ rồi đấy... Tớ lúc nào cũng giống người sống trong hang hơn.",
-"status": "DA_DICH",
+"vi": "Em/Cậu biết anh/tớ thế nào rồi mà... Anh/Tớ luôn là người của hang động hơn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -673,8 +673,8 @@
 },
 "946e71883a": {
 "src": "<Player>,⟦1/⟧Sorry to bother you again, but I need another favor.⟦2/⟧I got a new hammer and I want to try it on a variety of metals.⟦3/⟧Could you smelt an iron bar and bring it to me? ⟦4/⟧Thanks.⟦5/⟧ -Clint",
-"vi": "<Người chơi>,⟦1/⟧Xin lỗi vì lại làm phiền cậu, nhưng tôi cần nhờ thêm một việc nữa.⟦2/⟧Tôi mới có chiếc búa mới và muốn thử trên nhiều loại kim loại khác nhau.⟦3/⟧Cậu có thể nung một Thỏi Sắt rồi mang đến cho tôi được không? ⟦4/⟧Cảm ơn cậu.⟦5/⟧ -Clint",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Xin lỗi vì lại làm phiền cậu, nhưng tôi cần nhờ cậu một việc nữa.⟦2/⟧Tôi vừa có một cây bú a mới và muốn thử nó trên nhiều loại kim loại khác nhau.⟦3/⟧Cậu có thể nung một Thỏi Sắt và mang đến cho tôi được không? ⟦4/⟧Cảm ơn cậu.⟦5/⟧ -Clint",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -795,7 +795,7 @@
 },
 "9485c26a33": {
 "src": "It's good to get away from the computer and see the real world sometimes. I forget how nice it can be.",
-"vi": "Đôi khi rời xa máy tính và ra ngoài tận hưởng thế giới là điều cần thiết. Tớ quên mất nó có thể đẹp đến thế nào.",
+"vi": "Thỉnh thoảng rời khỏi máy tính ra ngắm thế giới thật cũng hay. Tớ quên béng nó đẹp tới mức nào rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1008,7 +1008,7 @@
 },
 "94b9292aa1": {
 "src": "The third level takes place underwater, resulting in slower falls. In addition, there's a large whale on the right side of the screen that periodically spews bubbles, which (like all hazards) are fatal upon impact unless the player lands on top of them, which causes the player to bounce a fair distance into the air. Collecting coins/fruit may be difficult, if not impossible, without jumping off the top of bubbles to reach high-up rails. The Gem Sea Giant is also the third level in Endless Mode.",
-"vi": "Màn thứ ba diễn ra dưới nước nên tốc độ rơi chậm hơn. Ngoài ra còn có một con cá voi khổng lồ bên phải màn hình định kỳ phun bong bóng; giống mọi mối nguy khác, chạm vào bong bóng sẽ chết ngay trừ khi người chơi đáp lên đỉnh bong bóng, lúc đó sẽ nảy cao lên không trung một đoạn khá xa. Việc nhặt xu/trái cây có thể rất khó, thậm chí bất khả thi, nếu không tận dụng việc nảy trên đỉnh bong bóng để với tới các đường ray trên cao. The Gem Sea Giant cũng là màn thứ ba trong Chế Độ Vô Tận.",
+"vi": "Màn thứ ba diễn ra dưới nước nên tốc độ rơi chậm hơn. Ngoài ra còn có một con cá voi khổng lồ bên phải màn hình định kỳ phun bong bóng; giống mọi mối nguy khác, chạm vào bong bóng sẽ chết ngay trừ khi người chơi đáp lên đỉnh bong bóng, lúc đó sẽ nảy cao lên không trung một đoạn khá xa. Việc nhặt xu/trái cây có thể rất khó, thậm chí bất khả thi, nếu không tận dụng việc nảy trên đỉnh bong bóng để với tới các đường ray trên cao. Cá Voi Biển Đá Quý cũng là màn thứ ba trong Chế Độ Vô Tận.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1199,7 +1199,7 @@
 },
 "94ca38d2b0": {
 "src": "Sebastian has replaced his Solarion Chronicles table with a terrarium in his spouse room. He explains that he made the terrarium for the frog, since it couldn't survive in the wild anymore. He's pleased that the frog is in better health, but wonders if it will be lonely. You can respond to him here:",
-"vi": "Sebastian đã thay chiếc bàn chơi Solarion Chronicles bằng một bể nuôi cạn trong phòng vợ/chồng của anh. Anh giải thích mình làm bể này cho chú ếch vì nó không thể tự sống ngoài tự nhiên được nữa. Anh vui vì chú ếch đã khỏe hơn, nhưng băn khoăn không biết nó có cô đơn không. Anh/chị có thể trả lời:",
+"vi": "Sebastian đã thay chiếc bàn chơi Biên Niên Sử Solarion bằng một bể nuôi cạn trong phòng vợ/chồng của anh. Anh giải thích mình làm bể này cho chú ếch vì nó không thể tự sống ngoài tự nhiên được nữa. Anh vui vì chú ếch đã khỏe hơn, nhưng băn khoăn không biết nó có cô đơn không. Anh/chị có thể trả lời:",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1289,7 +1289,7 @@
 },
 "94dc93a465": {
 "src": "Ah... cave carrot stew, cave carrot roast, cave carrot soup and cave carrots au gratin.",
-"vi": "A... hầm cà rốt hang, quay cà rốt hang, súp cà rốt hang và cà rốt hang kẹp phô mai.",
+"vi": "À... cà rốt hang hầm, nướng, nấu súp, rồi đút lò phô mai nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1319,8 +1319,8 @@
 },
 "94e2bcad08": {
 "src": "Would you still love me if I guzzled two gallons of pumpkin ale at the Spirits Eve Festival? Sometimes a man has primitive urges.",
-"vi": "Anh/Em có còn yêu em/anh nếu em/anh nốc liền hai gallon bia bí ngô ở Đêm hội Linh hồn không? Đôi khi đàn ông cũng có những thôi thúc bản năng mà.",
-"status": "DA_DICH",
+"vi": "Anh/Em có còn yêu em/anh nếu em/anh tu ừng ực hai gallon bia bí ngô ở Đêm Hội Linh Hồn không? Đôi khi đàn ông cũng có những thôi thúc nguyên thủy...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1339,7 +1339,7 @@
 },
 "94e80c1f9d": {
 "src": "⟦1⟧Mines (Levels 1-39)⟦/1⟧⟦2/⟧⟦3/⟧ ⟦4⟧Junimo Kart (Crumble Cavern)⟦/4⟧",
-"vi": "⟦1⟧Hầm mỏ (Tầng 1–39)⟦/1⟧⟦2/⟧⟦3/⟧ ⟦4⟧Junimo Kart (Crumble Cavern)⟦/4⟧",
+"vi": "⟦1⟧Hầm mỏ (Tầng 1–39)⟦/1⟧⟦2/⟧⟦3/⟧ ⟦4⟧Junimo Kart (Hang Động Sụp Đổ)⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,

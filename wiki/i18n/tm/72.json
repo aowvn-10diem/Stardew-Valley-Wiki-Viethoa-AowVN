@@ -123,8 +123,8 @@
 },
 "72118314c2": {
 "src": "Tomorrow we'll all be gathering at the docks to see the migration of the moonlight jellies. I think it starts at ten o' clock.",
-"vi": "Ngày mai cả thị trấn sẽ tụ tập ở bến tàu để xem đàn sứa ánh trăng di cư. Tớ nghĩ bắt đầu lúc 10 giờ tối.",
-"status": "DA_DICH",
+"vi": "Mai cả làng sẽ ra bến cảng ngắm đàn sứa ánh trăng di cư. Hình như bắt đầu lúc mười giờ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -385,7 +385,7 @@
 },
 "723c41b24c": {
 "src": "Merpeople",
-"vi": "Nhân ngư",
+"vi": "Tộc Người Cá",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -415,8 +415,8 @@
 },
 "7240971fab": {
 "src": "Would you do me a kindness and clean up my house? Just kidding.",
-"vi": "Cháu làm ơn dọn dẹp nhà cửa giúp cô được không? Đùa thôi.",
-"status": "DA_DICH",
+"vi": "Cháu có thể thương tình dọn nhà giúp cô không? Cô đùa thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -455,7 +455,7 @@
 },
 "724732a18e": {
 "src": "I love watching the fireflies on a hot summer's night. It's the closest I'll ever come to visiting the stars.",
-"vi": "Em/Chị mê ngắm đom đóm vào những đêm hè. Đó là lần gần nhất em/chị được tới thăm các vì sao.",
+"vi": "Em mê ngắm đom đóm vào mấy đêm hè nóng nực. Cảm giác như đó là lúc mình ở gần những vì sao nhất vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -568,8 +568,8 @@
 },
 "72591452e9": {
 "src": "Trout Man: Welp, squid are a bit different than trout, but I can catch them all the same.⟦1/⟧ Trout Man: You better get to fishing if you want a shot at the prize!",
-"vi": "Người Cá Hồi: Chà, mực thì hơi khác cá hồi một chút, nhưng tôi vẫn câu được hết thôi.⟦1/⟧ Người Cá Hồi: Bạn nên bắt đầu câu ngay đi nếu muốn có cơ hội nhận thưởng!",
-"status": "DA_DICH",
+"vi": "Người Cá Hồi: Chà, mực thì hơi khác cá hồi đấy, nhưng tôi vẫn câu được tuốt.⟦1/⟧ Người Cá Hồi: Lo mà buông cần đi nếu muốn có cơ hội giật giải!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -658,8 +658,8 @@
 },
 "726b737add": {
 "src": "Within these walls are tips, recipes, and even some of my most cherished tools... all the very best from the many happy years I spent in the valley.",
-"vi": "Bên trong những bức tường này là những mẹo hay, công thức, và thậm chí cả một số công cụ quý giá nhất của ông... tất cả những gì tinh túy nhất từ bao năm tháng hạnh phúc ông đã sống ở thung lũng này.",
-"status": "DA_DICH",
+"vi": "Lưu giữ nơi đây là những bí quyết, công thức và cả vài món công cụ ông trân quý nhất... tinh hoa đúc kết từ bao năm tháng hạnh phúc ông sống ở thung lũng này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -1127,8 +1127,8 @@
 },
 "72d50ee582": {
 "src": "Ah, yes. I have predicted your arrival a long time ago, young [Player]. However, your fate is ultimately in your own hands.",
-"vi": "À, phải rồi. Ta đã tiên đoán trước sự xuất hiện của cháu từ rất lâu rồi, [Player] trẻ tuổi. Tuy nhiên, vận mệnh của cháu suy cho cùng vẫn nằm trong chính đôi tay cháu.",
-"status": "DA_DICH",
+"vi": "À, phải rồi. Ta đã tiên đoán sự xuất hiện của cháu từ rất lâu rồi, [Tên người chơi] trẻ tuổi. Dẫu vậy, vận mệnh của cháu rốt cuộc vẫn nằm trong tay chính cháu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1237,7 +1237,7 @@
 },
 "72eb521903": {
 "src": "Shops and homes throughout Stardew Valley are not closed on the days of the Trout Derby and time continues to pass during the festival.",
-"vi": "Các cửa hàng và nhà dân khắp Thung lũng Stardew không đóng cửa vào những ngày diễn ra Trout Derby, và thời gian vẫn tiếp tục trôi trong suốt lễ hội.",
+"vi": "Các cửa hàng và nhà dân khắp Thung lũng Stardew không đóng cửa vào những ngày diễn ra Lễ hội Đua Cá Hồi, và thời gian vẫn tiếp tục trôi trong suốt lễ hội.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1287,7 +1287,7 @@
 },
 "72f32b900c": {
 "src": "Ah... I sense that a new viewer has joined us. A young lady from... Stardew Valley? Welcome, welcome!",
-"vi": "Ah... Tôi cảm thấy có một khán giả mới vừa tham gia cùng chúng ta. Một cô gái trẻ đến từ... Thung lũng Stardew? Xin chào, xin chào!",
+"vi": "À... Tôi cảm nhận được một khán giả mới vừa ghé xem chương trình. Một cô gái trẻ đến từ... Thung lũng Stardew ư? Hoan nghênh, hoan nghênh!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1318,7 +1318,7 @@
 },
 "72f6753a30": {
 "src": "Ah, 'Woodcutter's Weekly'... I was hoping to get my hands on the newest issue! They've got all the latest techniques in here!",
-"vi": "À, 'Tuần báo Thợ Đốn Củi'... Cô đã mong có được số mới nhất đấy! Trong đây có tất cả các kỹ thuật mới nhất!",
+"vi": "À, 'Tuần báo của Thợ đốn củi'... Cô đang ngóng số mới nhất đây! Trong này cập nhật đủ mọi kỹ thuật mới tinh!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

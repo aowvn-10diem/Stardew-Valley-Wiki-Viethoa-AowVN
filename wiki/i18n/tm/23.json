@@ -13,8 +13,8 @@
 },
 "2301cd14f0": {
 "src": "That shady-looking guy in the back? I'm not supposed to talk about it. Anyway... what's the weather like in the valley?",
-"vi": "Cái gã trông mờ ám ở phía sau ấy à? Chị không được phép nói về chuyện đó đâu. Mà thôi... thời tiết dưới thung lũng dạo này thế nào?",
-"status": "DA_DICH",
+"vi": "Cái gã có vẻ mờ ám ở nhà sau à? Chị không được nói về chuyện đó. Thế... tình hình thời tiết trong thung lũng thế nào?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -387,8 +387,8 @@
 },
 "23382666f1": {
 "src": "Hey, [Player]. Could you do me a favor? If you see Haley, tell her I'm busy. Thanks.",
-"vi": "Này, [Tên người chơi]. Nhờ anh/chị một việc được không? Nếu thấy Haley thì nhắn giúp là em đang bận nhé. Cảm ơn nhiều.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] này, nhờ cậu một chuyện được không? Nếu gặp Haley thì nhắn giùm là tớ đang bận nhé. Cảm ơn trước nha.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -526,8 +526,8 @@
 },
 "234880bfe2": {
 "src": "A gift of lovely perfume? Oh, (players name)... I'm blushing, but you probably can't notice...",
-"vi": "Tặng tôi một lọ nước hoa thơm ngát sao? Ồ, (tên người chơi)... Tôi đang đỏ mặt đây, nhưng chắc cậu/cô không nhận ra đâu...",
-"status": "DA_DICH",
+"vi": "Một món quà là nước hoa ư? Ồ, [Tên người chơi]... Tôi đang đỏ mặt đây, nhưng cậu/cô chắc không nhận ra đâu...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -638,8 +638,8 @@
 },
 "235fd8c4b7": {
 "src": "Oh, wow (Name)! This is exactly what I was craving! How'd you know?",
-"vi": "Ồ, chà (Tên)! Đây đúng là thứ em đang thèm luôn! Sao anh/chị biết hay vậy?",
-"status": "DA_DICH",
+"vi": "Ồ, chà, [Tên người chơi]! Đúng thứ em đang thèm luôn! Sao anh/chị biết hay vậy?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -778,7 +778,7 @@
 },
 "238b985a95": {
 "src": "Ah... The island life. I could get used to this!",
-"vi": "A... Sống ở đảo thế này, chắc em nghiện mất thôi!",
+"vi": "A... Cuộc sống trên đảo thế này, chắc tớ nghiện mất thôi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1140,7 +1140,7 @@
 },
 "23c84d54e2": {
 "src": "I'll make a spicy cocktail sauce with this. That'll put some hair on Pierre's chest.",
-"vi": "Cô sẽ làm nước sốt cocktail cay với thứ này. Đảm bảo Pierre mọc lông ngực luôn đó.",
+"vi": "Cô sẽ pha nước sốt cocktail cay với thứ này. Đảm bảo Pierre ăn xong thấy người bừng bừng khí thế luôn!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1211,8 +1211,8 @@
 },
 "23d6629af2": {
 "src": "Yep. The classics.",
-"vi": "Có chứ. Truyện kinh điển.",
-"status": "DA_DICH",
+"vi": "Có. Văn học kinh điển.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1297,7 +1297,7 @@
 },
 "23e946d37a": {
 "src": "Hehe... Gus is really in his element.",
-"vi": "Hahaha... chú Gus đúng là đang vào phom.",
+"vi": "Hahaha... Gus đúng là như cá gặp nước rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

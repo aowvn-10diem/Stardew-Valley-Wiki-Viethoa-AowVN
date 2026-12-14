@@ -121,7 +121,7 @@
 },
 "3b2386897f": {
 "src": "I'm glad that Sebastian found a way out of the basement...",
-"vi": "Em mừng vì anh Sebastian tìm được lối ra khỏi cái tầng hầm...",
+"vi": "Em mừng là anh Sebastian chịu chui ra khỏi cái tầng hầm ấy...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -131,8 +131,8 @@
 },
 "3b298db59d": {
 "src": "<Player>,⟦1/⟧Let's go camping! ⟦2/⟧⟦3/⟧ Meet me in the secret woods after 10pm.⟦4/⟧⟦5/⟧ Love, Emily",
-"vi": "<Người chơi>,⟦1/⟧Đi cắm trại thôi! ⟦2/⟧⟦3/⟧ Gặp chị ở Khu rừng Bí mật sau 22:00 nhé.⟦4/⟧⟦5/⟧ Thương em, Emily",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Mình đi cắm trại nào! ⟦2/⟧⟦3/⟧ Gặp em ở khu rừng bí mật sau 10 giờ tối nhé.⟦4/⟧⟦5/⟧ Yêu, Emily",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -265,7 +265,7 @@
 },
 "3b43bfadad": {
 "src": "George, dear... Is this the end? It's been a good life, but I'd like to see Alex find his way before departing...",
-"vi": "Ông George à... Đây là hồi kết rồi sao? Cuộc đời này thật trọn vẹn, nhưng bà vẫn muốn thấy Alex tìm được con đường của riêng mình trước khi nhắm mắt...",
+"vi": "Ông George à... Phải chăng đã đến hồi kết rồi sao? Đời mình sống thế cũng trọn vẹn lắm rồi, chỉ mong trước lúc đi còn được thấy Alex yên bề gia thất...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -386,7 +386,7 @@
 },
 "3b51eccd7f": {
 "src": "I don't know you well enough to trust you. Sorry.",
-"vi": "Chú không biết gì về cháu để có thể tin tưởng. Xin lỗi.",
+"vi": "Chú chưa hiểu cháu đủ nhiều để mà tin tưởng. Xin lỗi nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -396,8 +396,8 @@
 },
 "3b5a3f43d6": {
 "src": "I wonder what kind of things you could forage out here. I think I saw some tasty looking walnuts growing on a bush nearby.",
-"vi": "Không biết ra ngoài này hái lượm được những gì nhỉ. Hình như em vừa thấy mấy quả óc chó trông ngon mắt lắm mọc trên bụi cây gần đây.",
-"status": "DA_DICH",
+"vi": "Không biết ngoài này anh/chị hái lượm được những gì nhỉ. Hình như em vừa thấy mấy quả óc chó trông ngon lành mọc trong bụi gần đây.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -436,7 +436,7 @@
 },
 "3b6974272b": {
 "src": "Are you friends with Linus? He lives in a tent up in the mountains.",
-"vi": "Anh/Chị có quen chú Linus không? Chú sống trong túp lều trên núi.",
+"vi": "Bạn có thân với chú Linus không? Chú sống trong túp lều trên núi đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -507,7 +507,7 @@
 },
 "3b7472abb0": {
 "src": "The sound of rain used to bother me, when I lived in that old metal trailer. But it's quite soothing here.",
-"vi": "Hồi còn sống trong cái nhà xe kim loại cũ, tiếng mưa làm em/chị khó chịu lắm. Nhưng ở đây nó êm dịu ghê.",
+"vi": "Hồi còn sống trong chiếc nhà xe kim loại cũ, tiếng mưa làm em khó chịu lắm. Nhưng ở đây nghe lại êm dịu ghê.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -690,7 +690,7 @@
 },
 "3b9dbe9093": {
 "src": "Hey, thank you. I'll drink this when the sky gets dark.",
-"vi": "Ồ, cảm ơn cậu. Tớ sẽ uống thứ này khi trời tối.",
+"vi": "Này, cảm ơn nhé. Đợi trời tối tớ sẽ uống.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -964,7 +964,7 @@
 },
 "3bc5f68c14": {
 "src": "On Summer 20th and 21st during the ⟦1⟧Trout Derby⟦/1⟧ festival, Rainbow Trout can be caught in the Cindersap Forest during the entire day and regardless of weather. The fish can also be caught during Trout Derby without the normal restrictions in ⟦2⟧Farm Maps⟦/2⟧ with Cindersap Forest fish, such as the Riverland, Hilltop, Forest, and Meadowlands farms.",
-"vi": "Vào Mùa Hè thứ 20 và 21 trong lễ hội ⟦1⟧Trout Derby⟦/1⟧, Cá Hồi Vân có thể câu được tại Rừng Cindersap suốt cả ngày bất kể thời tiết. Trong thời gian diễn ra Trout Derby, cá cũng có thể câu được mà không chịu các giới hạn thông thường trên các ⟦2⟧Bản Đồ Nông Trại⟦/2⟧ có cá của Rừng Cindersap như nông trại Sông Nước, Đỉnh Đồi, Rừng và Đồng Cỏ.",
+"vi": "Vào Mùa Hè thứ 20 và 21 trong lễ hội ⟦1⟧Lễ hội Đua Cá Hồi⟦/1⟧, Cá Hồi Vân có thể câu được tại Rừng Cindersap suốt cả ngày bất kể thời tiết. Trong thời gian diễn ra Lễ hội Đua Cá Hồi, cá cũng có thể câu được mà không chịu các giới hạn thông thường trên các ⟦2⟧Bản Đồ Nông Trại⟦/2⟧ có cá của Rừng Cindersap như nông trại Sông Nước, Đỉnh Đồi, Rừng và Đồng Cỏ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1064,8 +1064,8 @@
 },
 "3bd73e0cbd": {
 "src": "Phew... feels good to have a cold drink... Or maybe a few...",
-"vi": "Phù... làm một ly đồ uống mát lạnh thật đã... Hoặc vài ly cũng nên...",
-"status": "DA_DICH",
+"vi": "Phù... làm một cốc đồ uống lạnh đã thật... Hoặc chắc là vài cốc...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1124,7 +1124,7 @@
 },
 "3be5a67b2b": {
 "src": "I'm sure ⟦1⟧Mom⟦/1⟧'s at the saloon right now... But I don't feel so bad about it anymore. It's out of my hands.",
-"vi": "Giờ này chắc ⟦1⟧mẹ⟦/1⟧ đang ở quán rượu... Nhưng em/chị không còn thấy nặng lòng vì chuyện đó nữa. Chuyện đó nằm ngoài tầm tay em/chị.",
+"vi": "Giờ này chắc ⟦1⟧mẹ⟦/1⟧ lại đang ở quán rượu rồi... Nhưng em không còn nặng lòng như trước nữa. Chuyện đó nằm ngoài tầm tay em.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1245,8 +1245,8 @@
 },
 "3bf64278fd": {
 "src": "No matter how much we clean, the house keeps getting dirty again. I guess farms are kind of dirty.",
-"vi": "Dù mình có dọn kỹ đến đâu thì nhà vẫn cứ bẩn lại thôi. Chắc sống ở nông trại thì khó tránh khỏi bụi bẩn.",
-"status": "DA_DICH",
+"vi": "Dù có lau dọn thế nào thì căn nhà cũng cứ bẩn trở lại. Chắc nông trại thì vốn dĩ bụi bặm vậy rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

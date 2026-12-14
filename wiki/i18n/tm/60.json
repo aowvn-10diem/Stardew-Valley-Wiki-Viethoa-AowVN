@@ -41,8 +41,8 @@
 },
 "6008f0cbc8": {
 "src": "I wanna look for bugs, but Mom gets mad when I'm all dirty. It's a tough choice.",
-"vi": "Cháu muốn đi bắt bọ, nhưng mẹ lại mắng nếu người cháu lấm lem. Khó chọn quá đi.",
-"status": "DA_DICH",
+"vi": "Cháu muốn đi bắt côn trùng, nhưng Mẹ sẽ điên lên khi cháu bị bẩn. Khó chọn quá đi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -91,8 +91,8 @@
 },
 "600dd60ac1": {
 "src": "I got these new shoes yesterday 'cuz my old pair had a brown smudge. I just threw them into the garbage. I would've donated them but I don't like the idea of some weirdo wearing my shoes, ya know? ...What?",
-"vi": "Hôm qua em mới tậu đôi giày mới này vì đôi cũ bị dính một vết bẩn màu nâu. Em vứt thẳng vào thùng rác luôn. Em cũng định đem quyên góp đấy nhưng em không thích nghĩ tới cảnh có gã lập dị nào đó đi giày của mình, anh/chị hiểu không? ...Sao thế?",
-"status": "DA_DICH",
+"vi": "Hôm qua tớ mới tậu đôi giày này vì đôi cũ bị dính vệt ố nâu. Tớ quẳng thẳng vào thùng rác luôn. Đem quyên góp cũng được, nhưng nghĩ cảnh gã lập dị nào đó xỏ chân vào đồ cũ của mình thấy ghê ghê sao ấy, cậu hiểu không? ...Gì thế?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -504,7 +504,7 @@
 },
 "6071ead00e": {
 "src": "Wow! It's so sweet! Mmmmm....",
-"vi": "Chà! Ngọt quá! Mmmmmm....",
+"vi": "Oa! Ngọt quá! Ưmmm...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -514,8 +514,8 @@
 },
 "6072e8d97e": {
 "src": "Dear Emily,⟦1/⟧I know you only think of me as a friend.⟦2/⟧It's my fault. I'm too shy. I'll never have the courage to tell you the truth.⟦3/⟧That's why I'm writing this letter to myself that I'll certainly crumple up and toss in the corner.",
-"vi": "Emily thân mến,⟦1/⟧Tôi biết em chỉ coi tôi là bạn.⟦2/⟧Là lỗi của tôi. Tôi quá nhút nhát. Tôi sẽ chẳng bao giờ đủ can đảm nói ra sự thật.⟦3/⟧Đó là lý do tôi viết bức thư này cho chính mình, để rồi chắc chắn sẽ vò nát và ném vào góc phòng.",
-"status": "DA_DICH",
+"vi": "Emily thân mến,⟦1/⟧Anh biết em chỉ xem anh là bạn.⟦2/⟧Lỗi tại anh cả. Anh quá nhút nhát, chẳng bao giờ đủ can đảm nói ra lòng mình.⟦3/⟧Bởi thế anh mới tự viết bức thư này cho riêng mình, rồi thể nào cũng vò nát quăng vào góc nhà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -840,8 +840,8 @@
 },
 "60b7a27ae6": {
 "src": "I've had this recurring dream that [child] is wearing a shadow shaman costume and sitting on a glowing pumpkin. Weird, huh?",
-"vi": "Em/Anh cứ mơ đi mơ lại cảnh [tên con] mặc đồ Pháp Sư Bóng Tối rồi ngồi trên một quả bí ngô phát sáng. Kỳ lạ thật đấy nhỉ?",
-"status": "DA_DICH",
+"vi": "Em/Anh cứ mơ mãi một giấc: [tên con thứ hai] mặc bộ đồ pháp sư bóng tối ngồi trên quả bí ngô phát sáng. Kỳ lạ ghê nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -890,7 +890,7 @@
 },
 "60be0dc5e8": {
 "src": "Spring: ⟦1⟧Flounder⟦/1⟧, ⟦2⟧Halibut⟦/2⟧, ⟦3⟧Largemouth Bass⟦/3⟧, ⟦4⟧Sardine⟦/4⟧, ⟦5⟧Sunfish⟦/5⟧",
-"vi": "Mùa Xuân: ⟦1⟧Cá bơn⟦/1⟧, ⟦2⟧Cá bơn Halibut⟦/2⟧, ⟦3⟧Cá Bass Miệng Lớn⟦/3⟧, ⟦4⟧Cá Trích⟦/4⟧, ⟦5⟧Cá Hoàng Hôn⟦/5⟧",
+"vi": "Mùa Xuân: ⟦1⟧Cá bơn⟦/1⟧, ⟦2⟧Cá bơn Cá Bơn⟦/2⟧, ⟦3⟧Cá Bass Miệng Lớn⟦/3⟧, ⟦4⟧Cá Trích⟦/4⟧, ⟦5⟧Cá Hoàng Hôn⟦/5⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -970,8 +970,8 @@
 },
 "60ca9db3b3": {
 "src": "\"We all have our strengths and weaknesses.\"",
-"vi": "\"Ai mà chẳng có điểm mạnh và điểm yếu riêng.\"",
-"status": "DA_DICH",
+"vi": "\"Ai cũng có điểm mạnh điểm yếu của riêng mình mà.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -980,8 +980,8 @@
 },
 "60cb106046": {
 "src": "I wonder if I could make a collage out of dried leaves? They're just so colorful... I can't help but think of the potential for art projects.",
-"vi": "Không biết em có thể làm tranh ghép từ lá khô không nhỉ? Chúng rực rỡ sắc màu quá đi mất... Em không ngừng nghĩ đến biết bao dự án nghệ thuật có thể làm từ chúng.",
-"status": "DA_DICH",
+"vi": "Không biết lá khô có làm tranh dán được không nhỉ? Chúng sặc sỡ thế kia... em không thể không nghĩ tới một dự án nghệ thuật mới.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

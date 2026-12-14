@@ -141,8 +141,8 @@
 },
 "f312e4da26": {
 "src": "I’m glad you gave this to me, [Name]. I’ll take very good care of it.",
-"vi": "Chị vui lắm khi em tặng thứ này cho chị, [Tên]. Chị sẽ chăm sóc nó thật chu đáo.",
-"status": "DA_DICH",
+"vi": "Em mừng vì anh/chị mang nó tới cho em, [Tên người chơi]. Em sẽ chăm chút thật cẩn thận.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -183,8 +183,8 @@
 },
 "f31608c79e": {
 "src": "I've never been to the forest, you know. It might be interesting to explore it some day.",
-"vi": "Anh/chị biết không, em chưa từng vào rừng bao giờ. Hôm nào đó thử khám phá chắc cũng thú vị đấy.",
-"status": "DA_DICH",
+"vi": "Em chưa từng vào rừng bao giờ đâu. Biết đâu hôm nào đó đi khám phá thử lại hay.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -193,8 +193,8 @@
 },
 "f31dead8e3": {
 "src": "Summer's great, but I'm ready for fall now. Should we watch the jellies tomorrow night? It's always kind of fun.",
-"vi": "Mùa Hè tuyệt thật, nhưng giờ em/anh sẵn sàng đón Mùa Thu rồi. Tối mai tụi mình đi xem sứa nhé? Lúc nào cũng vui phết mà.",
-"status": "DA_DICH",
+"vi": "Hè thì tuyệt thật, nhưng giờ em/anh đang mong đến thu. Tối mai mình đi ngắm sứa không? Lúc nào cũng vui.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -213,8 +213,8 @@
 },
 "f31fe751a3": {
 "src": "Hmm...I'm sensing that your fashion doesn't quite match your inner feeling. Just step in the box and we'll fix you up!",
-"vi": "Hừm... Chị cảm nhận được phong cách thời trang của em chưa thật sự khớp với cảm xúc bên trong đâu. Cứ bước vào buồng thay đồ đi rồi chị sẽ tút lại cho em!",
-"status": "DA_DICH",
+"vi": "Hmm... Mình cảm thấy phong cách của bạn chưa thực sự khớp với cảm xúc bên trong. Cứ bước vào hộp đi rồi mình sẽ giúp bạn chỉnh sửa!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -276,7 +276,7 @@
 },
 "f32954dae3": {
 "src": "It's been feeling a bit cooler lately, with a musty smell. You call this time of year 'fall', correct?",
-"vi": "Gần đây trời có cảm giác mát hơn một chút kèm theo mùi mốc trong không khí. Cậu/Cô gọi thời điểm này trong năm là 'mùa thu', đúng không?",
+"vi": "Gần đây trời có vẻ se mát hơn, trong không khí còn thoảng mùi ẩm mốc. Cậu/Cô gọi mùa này là 'mùa thu', phải không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -390,7 +390,7 @@
 },
 "f337fdbadc": {
 "src": "Hi... Um, are you doing okay?",
-"vi": "Chào... Ừm, anh/chị vẫn ổn chứ?",
+"vi": "Chào bạn... Ừm, bạn vẫn ổn chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -462,8 +462,8 @@
 },
 "f34600dcb7": {
 "src": "What's new? I'll be at the saloon tonight destroying Sam at pool again.",
-"vi": "Có gì mới không? Tối nay tớ sẽ ra quán rượu cho Sam đo ván ở bàn bi-a lần nữa.",
-"status": "DA_DICH",
+"vi": "Có gì mới không? Tối nay tớ sẽ lại ở quán rượu và hủy diệt Sam trên bàn bi-a thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -583,8 +583,8 @@
 },
 "f35aec4ded": {
 "src": "My eyesight may be poor, but my nose hasn't failed me yet! I can smell fallen leaves and mushrooms. It reminds me of the forests I used to play in as a girl.",
-"vi": "Mắt bà có thể đã kém, nhưng mũi bà thì vẫn còn tinh lắm! Bà ngửi thấy mùi lá rụng và mùi nấm. Nó làm bà nhớ lại những khu rừng mà bà từng nô đùa thời còn con gái.",
-"status": "DA_DICH",
+"vi": "Mắt bà tuy đã mờ, nhưng mũi vẫn còn tinh lắm nhé! Bà ngửi rõ mùi lá rụng với mùi nấm. Tự dưng nhớ lại khu rừng bà hay chạy chơi hồi còn bé xíu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -653,7 +653,7 @@
 },
 "f3680881fe": {
 "src": "Seeing the doctor makes me nervous... What if I only have a few years left? I'm not at peace with the world yet!",
-"vi": "Đi gặp bác sĩ luôn khiến chú căng thẳng... Sẽ ra sao nếu chú chỉ còn một vài năm? Chú vẫn còn chưa giảng hòa với thế giới này mà!",
+"vi": "Đi khám bác sĩ lúc nào cũng làm chú hồi hộp... Nhỡ đâu chú chỉ còn sống được vài năm nữa thì sao? Chú vẫn chưa sẵn sàng đâu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -855,8 +855,8 @@
 },
 "f393d22060": {
 "src": "Don't make fun of me... but I've never really had a girlfriend before.",
-"vi": "Đừng cười tớ nhé... nhưng tớ chưa từng thực sự có bạn gái bao giờ.",
-"status": "DA_DICH",
+"vi": "Đừng trêu nhé... anh chưa từng có bạn gái bao giờ đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1065,7 +1065,7 @@
 },
 "f3bb16db5b": {
 "src": "Whoa, that's a creepy looking book... I love it!⟦1/⟧*Flip* *flip* *flip*... Ooh... It's full of monsters...⟦2/⟧I'll have to study this before going into the caves... Thanks!",
-"vi": "Chà, cuốn sách trông rợn người quá... Em thích!⟦1/⟧*Lật* *lật* *lật*... Ối... Toàn quái vật là quái vật...⟦2/⟧Em sẽ phải nghiên cứu nó trước khi vào hang... Cảm ơn anh/chị!",
+"vi": "Chà, cuốn sách trông rợn người quá... Em mê tít!⟦1/⟧*Soạt* *soạt*... Ồ... Toàn là quái vật đủ kiểu...⟦2/⟧Em phải nghiền ngẫm cuốn này trước khi xuống hang mới được... Cảm ơn anh/chị nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1298,8 +1298,8 @@
 },
 "f3e4a400b9": {
 "src": "Hey... don't worry, you don't need to get me anything. I'm just happy to wake up next to you every morning... what else could a guy ask for?",
-"vi": "Này... đừng lo, anh/em chẳng cần mua gì cho em/anh đâu. Chỉ cần mỗi sáng thức dậy bên cạnh anh/em là em/anh đã hạnh phúc rồi... một thằng con trai còn mong gì hơn nữa?",
-"status": "DA_DICH",
+"vi": "Em đừng lo, em không cần tặng gì cho anh đâu. Anh chỉ hạnh phúc khi thức dậy cạnh em mỗi sáng... một người đàn ông còn có thể mong gì hơn nữa?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

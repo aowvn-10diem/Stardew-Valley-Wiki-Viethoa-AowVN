@@ -211,8 +211,8 @@
 },
 "321e62450d": {
 "src": "Is one child enough, or should we raise another? I guess we'll just see where fate leads us.",
-"vi": "Có một đứa con là đủ rồi, hay tụi mình sinh thêm đứa nữa nhỉ? Chắc cứ để xem duyên số dẫn lối ra sao thôi.",
-"status": "DA_DICH",
+"vi": "Nhà có một bé là đủ, hay tụi mình sinh/nhận nuôi thêm đứa nữa nhỉ? Thôi thì cứ thuận theo duyên số dẫn lối vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -253,7 +253,7 @@
 },
 "322766aab0": {
 "src": "Wow, it’s so pretty! And there’s a fairy inside? *giggle*... I can hear her singing. She’ll be my secret friend.",
-"vi": "Chà, đẹp quá đi mất! Có một cô tiên ở trong đó sao? *khúc khích*... Cháu nghe thấy cô ấy hát rồi. Cô ấy sẽ là bạn bí mật của cháu.",
+"vi": "Oa, đẹp quá đi mất! Có cả nàng tiên nhỏ ở bên trong sao? *khúc khích*... Cháu nghe thấy tiếng hát rồi. Bạn ấy sẽ là bạn bí mật của cháu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -378,8 +378,8 @@
 },
 "32429c08b0": {
 "src": "There's nothing like a glass of dry red wine on a day like this, huh? I love my job. Hehehe.",
-"vi": "Chẳng có gì sánh bằng một ly vang đỏ chát vào một ngày như thế này, cháu nhỉ? Chú yêu công việc của mình lắm. Hì hì hì.",
-"status": "DA_DICH",
+"vi": "Ngày thế này không gì bằng làm một ly vang đỏ chát, nhỉ? Chú mê cái nghề này lắm. Hehehe.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -480,8 +480,8 @@
 },
 "3254fa76c7": {
 "src": "That's right... I'm not wearing any shoes or socks. Some call it a public health risk. The crabs seem to enjoy it, though.",
-"vi": "Chuẩn đấy... tôi chẳng đi giày hay mang tất gì cả. Vài người bảo thế là mối nguy hại cho sức khỏe cộng đồng. Nhưng lũ cua có vẻ thích lắm.",
-"status": "DA_DICH",
+"vi": "Đúng vậy... Anh chẳng giày cũng chẳng tất. Có người bảo đó là mối nguy cho sức khỏe cộng đồng. Mà lũ cua thì có vẻ khoái lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -551,7 +551,7 @@
 },
 "326322f5c5": {
 "src": "Don't give up just yet! There's more squid in these waters...",
-"vi": "Đừng bỏ cuộc sớm thế, cậu nhóc/cô bé! Vẫn còn nhiều mực trong vùng biển này đấy...",
+"vi": "Đừng vội bỏ cuộc thế chứ cậu! Vùng biển này vẫn còn đầy mực đấy...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -561,8 +561,8 @@
 },
 "326483e711": {
 "src": "You've left a permanent scar on my heart, [Player]. Still... I'm ready to speak to you again.",
-"vi": "Anh/chị đã để lại một vết sẹo không thể xóa nhòa trong tim em, [Player]. Nhưng... em đã sẵn sàng nói chuyện lại với anh/chị rồi.",
-"status": "DA_DICH",
+"vi": "Anh/Chị để lại trong tim em một vết sẹo không bao giờ lành, [Tên người chơi] ạ. Dù vậy... em đã sẵn sàng nói chuyện lại rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -778,7 +778,7 @@
 },
 "32852afef0": {
 "src": "Sorry if I don't look my best... the air is just so humid that my hair doesn't hold up too well.",
-"vi": "Xin lỗi nếu trông em/chị không được đẹp như thường ngày... không khí ẩm quá nên tóc em/chị không giữ được nếp.",
+"vi": "Xin lỗi nếu hôm nay trông em không được xinh như mọi khi... trời ẩm quá nên tóc em chẳng giữ nếp nổi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -899,8 +899,8 @@
 },
 "329952322f": {
 "src": "The Adventure Guild",
-"vi": "",
-"status": "GIU_NGUYEN",
+"vi": "Hội Thám Hiểm",
+"status": "DA_DICH",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -909,7 +909,7 @@
 },
 "3299c84ee1": {
 "src": "I hate making decisions.",
-"vi": "Tớ ghét phải đưa ra quyết định.",
+"vi": "Tớ ghét phải quyết định mấy chuyện này ghê.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1070,8 +1070,8 @@
 },
 "32b495a353": {
 "src": "Hey. I know I joke around a lot, but I want you to know that I seriously love you…",
-"vi": "Này. Em/Anh biết mình hay đùa cợt, nhưng em/anh muốn anh/em biết rằng em/anh thực sự rất yêu anh/em…",
-"status": "DA_DICH",
+"vi": "Này. Em/Anh biết mình hay đùa cợt, nhưng em/anh muốn anh/em biết là em/anh yêu anh/em thật lòng đấy...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1131,8 +1131,8 @@
 },
 "32c23a6418": {
 "src": "I was just thinking about the time you helped me open a jar of pickles. Remember that? We've come a long way since then.",
-"vi": "Em/chị vừa nghĩ lại lần anh/em giúp em/chị mở lọ dưa muối. Còn nhớ không? Chúng mình đã đi một chặng đường dài kể từ ngày đó đấy.",
-"status": "DA_DICH",
+"vi": "Em vừa nghĩ tới lần anh/chị giúp em mở hũ dưa muối. Anh/Chị còn nhớ không? Mình đã đi một chặng đường dài kể từ hôm ấy rồi nhỉ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1191,7 +1191,7 @@
 },
 "32c99e6ec4": {
 "src": "⟦1⟧SquidFest⟦/1⟧ is a ⟦2⟧fishing⟦/2⟧ mini ⟦3⟧festival⟦/3⟧ which takes place at ⟦4⟧the Beach⟦/4⟧ on the 12th and 13th of every ⟦5⟧Winter⟦/5⟧. The festival begins at 6:10am and ends at 2:00am on both days. During the festival, ⟦6⟧Squid⟦/6⟧ can be caught all day long. Catching certain amounts of squid will earn the player prizes.",
-"vi": "⟦1⟧SquidFest⟦/1⟧ là một ⟦3⟧lễ hội⟦/3⟧ nhỏ về ⟦2⟧câu cá⟦/2⟧ diễn ra tại ⟦4⟧Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Đông⟦/5⟧ thứ 12 và 13 hằng năm. Lễ hội bắt đầu lúc 6:10 sáng và kết thúc lúc 2:00 sáng trong cả hai ngày. Trong suốt lễ hội, có thể câu ⟦6⟧Mực Ống⟦/6⟧ cả ngày lẫn đêm. Câu được số lượng mực nhất định sẽ mang lại phần thưởng cho người chơi.",
+"vi": "⟦1⟧Lễ hội Mực⟦/1⟧ là một ⟦3⟧lễ hội⟦/3⟧ nhỏ về ⟦2⟧câu cá⟦/2⟧ diễn ra tại ⟦4⟧Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Đông⟦/5⟧ thứ 12 và 13 hằng năm. Lễ hội bắt đầu lúc 6:10 sáng và kết thúc lúc 2:00 sáng trong cả hai ngày. Trong suốt lễ hội, có thể câu ⟦6⟧Mực Ống⟦/6⟧ cả ngày lẫn đêm. Câu được số lượng mực nhất định sẽ mang lại phần thưởng cho người chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1281,7 +1281,7 @@
 },
 "32d35e8a1f": {
 "src": "Maybe if all else fails, I'll become a submarine captain. That might be cool.",
-"vi": "Có lẽ nếu đến đường cùng, tớ sẽ trở thành một thuyền trưởng tàu ngầm. Như thế cũng ngầu phết.",
+"vi": "Biết đâu mai mốt hết đường thì tớ đi làm thuyền trưởng tàu ngầm. Nghe cũng ngầu phết đấy chứ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1411,8 +1411,8 @@
 },
 "32fa036e06": {
 "src": "Isn't the tree gorgeous? I spent all morning decorating it with Marnie and Jodi. It's a fun tradition!",
-"vi": "Cây thông đẹp quá cháu nhỉ? Cô đã dành cả buổi sáng để trang trí nó cùng Marnie và Jodi đấy. Đúng là một truyền thống thật vui!",
-"status": "DA_DICH",
+"vi": "Cây thông lộng lẫy quá phải không? Cô đã dành cả buổi sáng để trang trí nó cùng Marnie và Jodi đấy. Một truyền thống thật vui!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

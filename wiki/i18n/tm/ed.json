@@ -122,7 +122,7 @@
 },
 "ed11903b90": {
 "src": "*yawn*... I'm ready to call it a night pretty soon.",
-"vi": "*ngáp*... Chắc em/chị sắp đi ngủ đây.",
+"vi": "*ngáp*... Chắc em sắp đi ngủ sớm đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -192,7 +192,7 @@
 },
 "ed272596a9": {
 "src": "I'm sorry, but I can't let you pass... I'd lose my job.",
-"vi": "Ta rất tiếc, nhưng không thể để ngươi qua được... ta sẽ mất việc mất.",
+"vi": "Xin lỗi nhé, ta không thể cho ngươi qua được... ta sẽ mất việc mất.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -263,8 +263,8 @@
 },
 "ed340f2c77": {
 "src": "If I wasn't so busy I'd help you dig around in that cave by the lake. I bet there are some powerful crystals inside there.",
-"vi": "Nếu không bận rộn quá thì chị đã phụ em đào bới trong cái hang gần hồ rồi. Chị cá là trong đó có vài viên pha lê mang năng lượng mạnh mẽ lắm.",
-"status": "DA_DICH",
+"vi": "Nếu không bận quá thì em đã đi đào bới cái hang cạnh hồ cùng anh/chị rồi. Em cá trong đó có nhiều tinh thể mang năng lượng mạnh lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -557,7 +557,7 @@
 },
 "ed59aa4b56": {
 "src": "Wow, look at that color! It matches perfectly with my outfit.",
-"vi": "Chà, nhìn cái màu kìa! Hợp với bộ đồ của chị quá.",
+"vi": "Chà, nhìn sắc màu này kìa! Hợp rơ với bộ đồ của em quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -791,8 +791,8 @@
 },
 "ed900f3f45": {
 "src": "A gentle little sunbeam woke me up this morning. I've never felt so refreshed. I'm sorry if that isn't very interesting to you.",
-"vi": "Một tia nắng ban mai dịu nhẹ đã đánh thức anh sáng nay. Anh chưa bao giờ thấy sảng khoái đến thế. Xin lỗi nếu chuyện đó nghe chẳng mấy thú vị với em.",
-"status": "DA_DICH",
+"vi": "Một tia nắng sớm dịu dàng vừa đánh thức anh sáng nay. Chưa bao giờ anh thấy lòng khoan khoái đến thế. Xin lỗi nếu chuyện này nghe có hơi tẻ nhạt với em.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -801,8 +801,8 @@
 },
 "ed90af76c5": {
 "src": "Pierre's General Store! Oh, hello, [Player]! Yes, I'm open until 5pm today. Please come by for great deals on seeds and produce! Goodbye. *click*",
-"vi": "Cửa Hàng Bách Hóa Pierre xin nghe! Ồ, chào cháu, [Player]! Đúng rồi, hôm nay chú mở cửa đến 5:00 chiều. Nhớ ghé qua để mua hạt giống và nông sản giá hời nhé! Tạm biệt cháu. *cạch*",
-"status": "DA_DICH",
+"vi": "Cửa hàng Bách hóa Pierre xin nghe! Ồ, chào, [Tên người chơi]! Vâng, chú mở cửa tới 5 giờ chiều nay. Ghé qua tiệm để nhận được ưu đãi khi mua hạt giống và sản phẩm nhé. Tạm biệt. *cách*",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -952,8 +952,8 @@
 },
 "edb05eabeb": {
 "src": "I'll still come by every night to collect your produce, even in the snow. You still need to make money in the winter!",
-"vi": "Ta vẫn sẽ ghé qua mỗi đêm để thu gom nông sản của cháu, kể cả khi trời có tuyết. Mùa đông cháu vẫn cần kiếm tiền chứ!",
-"status": "DA_DICH",
+"vi": "Ta vẫn sẽ ghé thu mua nông sản của cháu mỗi đêm, kể cả khi có tuyết. Mùa đông cháu vẫn phải kiếm tiền chứ!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1022,7 +1022,7 @@
 },
 "edbe87011d": {
 "src": "...You want to get more serious? I feel the same way.",
-"vi": "...Anh muốn nghiêm túc sao? Em cũng nghĩ vậy.",
+"vi": "...Bạn muốn tiến xa hơn sao? Tôi cũng nghĩ vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -1254,8 +1254,8 @@
 },
 "ede77ae01f": {
 "src": "Have you ever noticed all the interesting birds that live here? If you listen closely, they might tell you something.",
-"vi": "Anh/chị có để ý thấy bao nhiêu loài chim thú vị sống ở đây không? Nếu lắng nghe thật kỹ, biết đâu chúng sẽ kể cho anh/chị nghe điều gì đó đấy.",
-"status": "DA_DICH",
+"vi": "Anh/Chị có bao giờ để ý những loài chim thú vị sống ở đây không? Nếu lắng nghe kỹ, chúng có thể mách cho anh/chị vài điều đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

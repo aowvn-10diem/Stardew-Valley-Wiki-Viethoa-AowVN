@@ -94,8 +94,8 @@
 },
 "8a0ecd9ae9": {
 "src": "I hope you're farming in a sustainable way. The valley's ecosystem is fragile! How do I know? I have a strong gut-feeling!",
-"vi": "Chị hy vọng em đang làm nông theo cách bền vững. Hệ sinh thái của thung lũng mong manh lắm đấy! Sao chị biết ư? Trực giác của chị mách bảo mạnh mẽ lắm!",
-"status": "DA_DICH",
+"vi": "Em mong anh/chị đang canh tác theo hướng bền vững. Hệ sinh thái trong thung lũng mong manh lắm! Sao em biết á? Linh cảm của em mách bảo chuẩn lắm đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -165,8 +165,8 @@
 },
 "8a15107e56": {
 "src": "\"Are you really a doctor? My pulse is fine!\"",
-"vi": "\"Anh có phải bác sĩ thật không đấy? Mạch của tôi bình thường mà!\"",
-"status": "DA_DICH",
+"vi": "\"Anh có đúng là bác sĩ không đấy? Nhịp tim em bình thường mà!\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -277,8 +277,8 @@
 },
 "8a2aced313": {
 "src": "Hey. What, you wanna talk to me? I'm busy.",
-"vi": "Này. Sao, anh/chị muốn nói chuyện với em à? Em đang bận.",
-"status": "DA_DICH",
+"vi": "Chào. Gì cơ, cậu muốn nói chuyện với tớ à? Tớ đang bận.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -299,7 +299,7 @@
 },
 "8a2d8eb60d": {
 "src": "These people are travelers, like me... I feel a connection. But I'm okay just staying here to listen and watch.",
-"vi": "Những người này đều là lữ khách, giống chú... Chú cảm nhận được mối liên kết. Nhưng với chú ở lại đây để quan sát và lắng nghe là đủ rồi.",
+"vi": "Những người này cũng là lữ khách, giống như chú vậy... Chú thấy có sự đồng điệu. Nhưng đứng đây lắng nghe và ngắm nhìn thôi với chú cũng đủ rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -482,8 +482,8 @@
 },
 "8a421bb919": {
 "src": "This smells delicious! I'll eat half, and use the other half to moisturize my body!",
-"vi": "Thứ này thơm ngon quá! Tôi sẽ ăn một nửa, còn một nửa để dưỡng ẩm cho cơ thể!",
-"status": "DA_DICH",
+"vi": "Thơm ngon quá! Tôi sẽ ăn một nửa, còn nửa kia dùng để dưỡng ẩm cơ thể...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -512,8 +512,8 @@
 },
 "8a4612de2f": {
 "src": "\"MarILDA's just a piece of machinery designed to act human.\"",
-"vi": "\"MarILDA chỉ là một cỗ máy được lập trình để bắt chước con người thôi.\"",
-"status": "DA_DICH",
+"vi": "MarILDA chỉ là một cỗ máy được thiết kế để hành xử như con người thôi mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -746,8 +746,8 @@
 },
 "8a790bc0e2": {
 "src": "Are you done with your work for the day? I'm ready to have some fun. But if you're tired I understand.",
-"vi": "Anh/em xong việc hôm nay chưa? Em/chị sẵn sàng vui vẻ một chút rồi đấy. Nhưng nếu anh/em mệt thì em/chị hiểu mà.",
-"status": "DA_DICH",
+"vi": "Mình xong việc hôm nay chưa? Em/Anh đang muốn xả hơi tí đây. Còn nếu mình mệt thì em/anh hiểu mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1009,7 +1009,7 @@
 },
 "8aa2206107": {
 "src": "Check out these gnarly waves... Guess what? I'm gonna save up for a surfboard.",
-"vi": "Nhìn mấy con sóng dữ dằn kia kìa... Biết gì không? Tớ sẽ để dành tiền mua một tấm ván lướt sóng.",
+"vi": "Nhìn mấy con sóng cuộn đã mắt kia kìa... Biết gì không? Tớ sẽ để dành tiền tậu một tấm ván lướt sóng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1099,8 +1099,8 @@
 },
 "8aa9f6e405": {
 "src": "The user hereby waives any right to hold Joja Co. liable for so-called \"shoddy workmanship\", and agrees that any and all bodily harm resulting from breakage, cracking, powdering, bending, clamping, pinching, impaling, or any other unintended effect of using Joja THRIVE Furniture, is solely the result of voluntary user action.",
-"vi": "Người dùng theo đây từ bỏ mọi quyền yêu cầu Công ty Joja chịu trách nhiệm đối với cái gọi là \"chất lượng gia công kém\", và đồng ý rằng bất kỳ cũng như mọi thương tích cơ thể phát sinh từ việc gãy vỡ, nứt toác, vụn nát, cong vênh, kẹp chặt, kẹp tay, đâm thủng hoặc bất kỳ hệ quả ngoài ý muốn nào khác khi sử dụng Nội thất Joja THRIVE hoàn toàn là kết quả từ hành động tự nguyện của người dùng.",
-"status": "DA_DICH",
+"vi": "Người dùng theo đây từ bỏ mọi quyền quy trách nhiệm cho Joja Co. về cái gọi là \"tay nghề kém\", và đồng ý rằng mọi thương tích cơ thể do gãy, nứt, mủn vụn, cong vênh, kẹp, véo, đâm xuyên hay bất kỳ hệ quả ngoài ý muốn nào khác khi dùng Nội Thất Joja THRIVE đều hoàn toàn xuất phát từ hành động tự nguyện của chính mình.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1179,8 +1179,8 @@
 },
 "8abbacce93": {
 "src": "Trout Man: Where I come from, they call me 'Trout Man'.⟦1/⟧ Trout Man: Yep, I spent five years learning how to think like a trout. Pretty simple, actually: food, food, food, lay eggs, rest, eat more food.⟦2/⟧ Trout Man: I happen to like food, myself. Not so good at laying eggs, though.",
-"vi": "Người Cá Hồi: Ở quê tôi, người ta gọi tôi là 'Người Cá Hồi'.⟦1/⟧ Người Cá Hồi: Ừ, tôi đã mất năm năm học cách suy nghĩ như một con cá hồi. Thật ra khá đơn giản: ăn, ăn, ăn, đẻ trứng, nghỉ ngơi, rồi lại ăn tiếp.⟦2/⟧ Người Cá Hồi: Tôi đây cũng thích ăn uống lắm. Có điều không giỏi đẻ trứng cho lắm thôi.",
-"status": "DA_DICH",
+"vi": "Người Cá Hồi: Ở quê tôi, thiên hạ gọi tôi là 'Người Cá Hồi'.⟦1/⟧ Người Cá Hồi: Ừ, tôi mất năm năm ròng để học cách tư duy như cá hồi. Thực ra đơn giản lắm: ăn, ăn, ăn, đẻ trứng, nghỉ, rồi lại ăn tiếp.⟦2/⟧ Người Cá Hồi: Bản thân tôi cũng mê ăn uống. Mỗi tội khoản đẻ trứng thì không rành lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [

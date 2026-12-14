@@ -183,8 +183,8 @@
 },
 "2226b0b06c": {
 "src": "Can I do anything for you? Take care.",
-"vi": "Anh có thể giúp gì cho em không? Bảo trọng nhé.",
-"status": "DA_DICH",
+"vi": "Anh giúp gì được em không? Bảo trọng nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -193,8 +193,8 @@
 },
 "2229e92d3c": {
 "src": "The people here seem nice, but they avoid me. People are afraid of the unknown.",
-"vi": "Mọi người ở đây có vẻ tốt bụng, nhưng họ lại tránh mặt chú. Con người thường sợ những điều họ không hiểu rõ.",
-"status": "DA_DICH",
+"vi": "Những người ở đây có vẻ tốt, nhưng họ vẫn lảng tránh chú. Con người sợ những thứ họ không biết.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -345,8 +345,8 @@
 },
 "22492811c7": {
 "src": "Do you ever get an urge to go exploring, [Player]?",
-"vi": "Anh/chị có bao giờ nổi hứng muốn đi thám hiểm không, [Player]?",
-"status": "DA_DICH",
+"vi": "Anh/Chị có bao giờ thèm đi thám hiểm không, [Tên người chơi]?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -405,8 +405,8 @@
 },
 "22538d6b98": {
 "src": "Dear neighbor,⟦1/⟧I hope you are feeling settled in your new home. I am writing to let you know that Pierre's store is now selling fertilizers! Why don't you swing by and see if you can afford a few dozen boxes or so?⟦2/⟧ -Pierre",
-"vi": "Cháu hàng xóm thân mến,⟦1/⟧Chú hy vọng cháu đã ổn định ở ngôi nhà mới. Chú viết thư này để báo rằng cửa hàng của Pierre hiện đã bán phân bón! Sao cháu không ghé qua xem có mua được vài chục hộp không nhỉ?⟦2/⟧ -Pierre",
-"status": "DA_DICH",
+"vi": "Hàng xóm thân mến,⟦1/⟧Chú mong cháu đã ổn định với ngôi nhà mới. Chú viết thư này để báo rằng cửa hàng của chú Pierre nay đã bán phân bón rồi! Sao cháu không ghé qua xem có đủ tiền mua vài chục hộp không?⟦2/⟧ -Pierre",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -445,7 +445,7 @@
 },
 "225fab92ac": {
 "src": "Hi, honey. How was your day? *Phew*... I'm exhausted... My patients are still healthy, so it was a good day.",
-"vi": "Chào cưng. Hôm nay của anh/em thế nào? *Phù*... Em/anh mệt rã rời luôn... Các bệnh nhân của em/anh vẫn khỏe mạnh cả, thế là một ngày tốt lành rồi.",
+"vi": "Em/Anh về rồi đây. Hôm nay anh/em có mệt không? *Phù*... rã rời cả người... Các bệnh nhân đều khỏe mạnh cả, thế là một ngày trọn vẹn rồi.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1300,8 +1300,8 @@
 },
 "22e165bbff": {
 "src": "\"Are you okay?\"",
-"vi": "\"Em có sao không?\"",
-"status": "DA_DICH",
+"vi": "\"Em có ổn không?\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

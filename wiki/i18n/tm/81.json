@@ -21,8 +21,8 @@
 },
 "810befaf6a": {
 "src": "You came all the way through the snow to see me? That's nice of you.",
-"vi": "Anh/chị lặn lội qua cả trời tuyết chỉ để gặp em à? Anh/chị tốt bụng thật đấy.",
-"status": "DA_DICH",
+"vi": "Cậu lặn lội qua lớp tuyết dày kia để tới gặp tớ á? Cậu tốt thật đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -222,8 +222,8 @@
 },
 "8134b65c05": {
 "src": "My arms are really sore, but that's the sign of progress for a guy like me. I must've done a thousand push-ups yesterday.",
-"vi": "Hai cánh tay em đau nhức rã rời, nhưng đó là dấu hiệu của sự tiến bộ đối với một chàng trai như em. Hôm qua em phải hít đất cả nghìn cái rồi ấy chứ.",
-"status": "DA_DICH",
+"vi": "Tay tớ mỏi nhừ cả ra, nhưng dân tập như tớ thì mỏi thế mới là đang lên cơ. Hôm qua tớ phải hít đất cả nghìn cái là ít.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -262,8 +262,8 @@
 },
 "813dc1b4ef": {
 "src": "\"Worthless? Yeah, that about sums it up.\"",
-"vi": "\"Vô dụng à? Ừ, tóm gọn lại thì đúng thế thật.\"",
-"status": "DA_DICH",
+"vi": "\"Vô dụng à? Ừ, nghe cũng đúng đấy.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -282,7 +282,7 @@
 },
 "813f3406a7": {
 "src": "It's been said that a pirate's ship, full of plundered gold, shipwrecked here a long time ago.",
-"vi": "Nghe đồn có một con tàu cướp biển, nó chứa đầy vàng cướp được và đã bị đắm ở đây từ lâu rồi.",
+"vi": "Tương truyền thuở xưa có một con tàu hải tặc chở đầy vàng bạc châu báu đã đắm ngay ngoài khơi vùng biển này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -453,8 +453,8 @@
 },
 "815b845b26": {
 "src": "Hmm... Something smells weird... You've been working on the farm, huh?",
-"vi": "Hừm... Có mùi gì lạ lắm... Anh/chị vừa làm việc ngoài nông trại về à?",
-"status": "DA_DICH",
+"vi": "Hừm... Có mùi lạ... Anh/Chị vừa làm việc ở nông trại hả?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -483,8 +483,8 @@
 },
 "8165182321": {
 "src": "Something in the air makes me feel positive… maybe it’s the faint whiff of pizza from Gus’ ovens.",
-"vi": "Có gì đó trong không khí khiến em/anh thấy lạc quan lắm… có khi là mùi pizza thoang thoảng từ lò nướng của chú Gus cũng nên.",
-"status": "DA_DICH",
+"vi": "Có gì đó trong không khí làm em/anh thấy lạc quan... chắc là mùi pizza thoang thoảng từ lò của chú Gus.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -597,7 +597,7 @@
 },
 "817d2faf10": {
 "src": "Ohh... Got it. Hah... I really don't have any luck when it comes to this stuff...",
-"vi": "Ohh... Hiểu rồi. Hah... Chuyện này em chẳng bao giờ may mắn cả...",
+"vi": "À... Em hiểu rồi. Ha... Chuyện tình cảm em chẳng bao giờ gặp may cả...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -657,8 +657,8 @@
 },
 "8184a64903": {
 "src": "You beat 'Journey Of The Prairie King', and were randomly selected in our exclusive winner's sweepstakes!",
-"vi": "Anh/chị đã phá đảo 'Journey Of The Prairie King' và được chọn ngẫu nhiên trong chương trình rút thăm trúng thưởng độc quyền dành cho người chiến thắng của chúng tôi!",
-"status": "DA_DICH",
+"vi": "Bạn đã đánh bại 'Cuộc Phiêu Lưu Của Vua Thảo Nguyên', và được chọn ngẫu nhiên trong chương trình rút thăm trúng thưởng độc quyền của chúng tôi!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -757,7 +757,7 @@
 },
 "819a8f69dc": {
 "src": "I ordered some shoes online more than a week ago! Man, they're really taking a long time.",
-"vi": "Tớ đặt mua đôi giày trên mạng từ hơn một tuần trước đấy! Trời ạ, bọn họ làm ăn lâu thật.",
+"vi": "Tớ đặt đôi giày trên mạng hơn tuần nay rồi đấy! Trời ạ, giao hàng gì mà lâu lắc.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -941,7 +941,7 @@
 },
 "81c110195c": {
 "src": "The farm life is great, but I'm glad I still work at the clinic... It's an important service for the community.",
-"vi": "Cuộc sống nông trại rất tuyệt, nhưng em/chị rất vui vì vẫn được làm việc ở phòng khám... Đó là một dịch vụ quan trọng cho cả cộng đồng.",
+"vi": "Cuộc sống nông trại rất tuyệt, nhưng em mừng vì vẫn được làm việc ở trạm xá... Công việc đó có ích cho cả thị trấn lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -961,7 +961,7 @@
 },
 "81c18cca6a": {
 "src": "The forest is a wonderful place. Have you been there?",
-"vi": "Khu rừng là một nơi tuyệt vời. Em tới đó bao giờ chưa?",
+"vi": "Khu rừng thật nên thơ. Em đã dạo bước vào đó bao giờ chưa?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1021,7 +1021,7 @@
 },
 "81c8aa357a": {
 "src": "I had dreams of marrying you for such a long time.",
-"vi": "Em/Chị đã mơ được làm cô dâu của anh/em từ rất lâu rồi, và giờ giấc mơ ấy đẹp hơn cả những gì em/chị từng tưởng tượng.",
+"vi": "Em đã mơ đến ngày được cưới anh/chị từ lâu lắm rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1131,7 +1131,7 @@
 },
 "81d1dbe274": {
 "src": "I wish I could spend more time outside, but there's so much work to do.",
-"vi": "Ước gì cô có thể dành thêm thời gian ở ngoài trời, nhưng có nhiều việc cần làm quá.",
+"vi": "Ước gì cô có thêm chút thì giờ ra ngoài hít thở, mà việc nhà ngập đầu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1162,7 +1162,7 @@
 },
 "81d797cab3": {
 "src": "Standing here, looking out on the horizon... I get a feeling of endless possibility. I'm just happy I get to explore this world, with you by my side...",
-"vi": "Đứng ở đây nhìn ra đường chân trời... em/chị cảm thấy phía trước có vô vàn khả năng. Em/Chị chỉ thấy hạnh phúc vì được khám phá thế giới này cùng anh/em bên cạnh...",
+"vi": "Đứng tại nơi này và ngắm nhìn chân trời... Em cảm thấy mình có thể làm được mọi thứ. Em cảm thấy thật hạnh phúc khi được khám phá thế giới này cùng anh/chị...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1192,8 +1192,8 @@
 },
 "81db495157": {
 "src": "Er... hi. I'm Clint. I'm the town blacksmith. If you ever need to upgrade your tools, I'm your guy.",
-"vi": "Ờ... chào. Tôi là Clint. Tôi là thợ rèn của thị trấn. Nếu cậu có cần nâng cấp công cụ thì cứ tìm tôi.",
-"status": "DA_DICH",
+"vi": "Ờ... chào. Tôi là Clint. Tôi phụ trách tiệm rèn ở thị trấn. Khi nào cần nâng cấp nông cụ thì cứ tìm tôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

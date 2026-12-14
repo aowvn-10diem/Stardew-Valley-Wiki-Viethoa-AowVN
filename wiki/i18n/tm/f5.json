@@ -23,7 +23,7 @@
 },
 "f50772f7f4": {
 "src": "Um... So, can I get a kiss now?",
-"vi": "Ừm... Vậy, giờ anh hôn em một cái được không?",
+"vi": "Ừm... Vậy, giờ em/anh hôn anh/em một cái được không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -238,8 +238,8 @@
 },
 "f5353480e1": {
 "src": "I wish Haley would get a job or at least contribute to cooking and cleaning. I think she's hoping to marry someone rich.",
-"vi": "Chị ước gì Haley chịu đi làm hoặc ít nhất là phụ nấu nướng, dọn dẹp một chút. Chị nghĩ con bé chỉ đang mong cưới được ai đó giàu có thôi.",
-"status": "DA_DICH",
+"vi": "Em ước gì Haley chịu đi làm hoặc ít ra cũng phụ em nấu nướng, dọn dẹp. Em nghĩ con bé vẫn mơ lấy được chồng giàu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -349,8 +349,8 @@
 },
 "f5492d2b3a": {
 "src": "I can't decide if I'm craving chocolate cake or ripe strawberries. Or maybe both...? Be honest, am I gaining weight?",
-"vi": "Em/Chị chẳng biết mình đang thèm Bánh Sô-cô-la hay dâu tây chín nữa. Hay là cả hai nhỉ...? Nói thật đi, dạo này em/chị có tăng cân không?",
-"status": "DA_DICH",
+"vi": "Em phân vân mãi không biết mình đang thèm bánh sô-cô-la hay dâu tây chín. Hay là cả hai nhỉ...? Nói thật nhé... em có béo lên không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -539,8 +539,8 @@
 },
 "f5786281e0": {
 "src": "...Have you encountered others like me, in the mines? I'm sorry if they were hostile towards you. You see, we've learned to fear humans... there have been too many... unpleasant encounters. You haven't... slain any of my friends, have you?",
-"vi": "...Cậu/cô có chạm trán những người giống tôi trong hầm mỏ chưa? Tôi xin lỗi nếu họ tỏ ra thù địch với cậu/cô. Cậu/cô thấy đấy, chúng tôi đã học cách sợ hãi loài người... đã có quá nhiều... cuộc chạm trán chẳng mấy tốt đẹp. Cậu/cô chưa... hạ sát người bạn nào của tôi đấy chứ?",
-"status": "DA_DICH",
+"vi": "...Cậu/Cô có gặp những người giống tôi trong hầm mỏ không? Tôi xin lỗi nếu họ thù địch với cậu/cô. Cậu/Cô thấy đấy, chúng tôi đã học cách sợ hãi con người... đã có quá nhiều... cuộc chạm trán khó chịu. Cậu/Cô chưa... tiêu diệt bất kỳ người bạn nào của tôi, phải không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -549,8 +549,8 @@
 },
 "f57a40d03e": {
 "src": "This town is so small. It sucks. I have to drive, like, twenty miles to buy any decent clothes. That's why I usually just order online. What?",
-"vi": "Cái thị trấn này bé tí à. Chán chết đi được. Muốn mua vài bộ đồ tử tế em phải lái xe tận hai mươi dặm ấy. Vì thế bình thường em toàn đặt mua trên mạng thôi. Gì nữa?",
-"status": "DA_DICH",
+"vi": "Thị trấn này nhỏ quá. Chán phèo. Em phải phóng xe cỡ ba chục cây mới mua nổi vài bộ đồ coi được. Thế nên em toàn đặt hàng trên mạng cho nhanh. Sao?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -660,7 +660,7 @@
 },
 "f59c915cd3": {
 "src": "Hmm... I'm going to do some maintenance over here. I just get the urge to do some hammering now and then.",
-"vi": "Hừm... em/chị sẽ sửa lại nhà ở đằng này. Đôi khi em/chị cứ thèm cầm búa đập chỗ này chỗ kia.",
+"vi": "Hừm... em ra đằng này tu sửa chút đồ nhé. Thỉnh thoảng em lại ngứa tay muốn cầm búa gõ vài nhát.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -713,8 +713,8 @@
 },
 "f5a77e24b1": {
 "src": "Hello, friend.⟦1/⟧The mountain lake has been kind to me lately. I'd like to share my good fortune with you.⟦2/⟧ -Linus",
-"vi": "Chào người bạn.⟦1/⟧Hồ trên núi dạo gần đây rất ưu ái chú. Chú muốn chia sẻ vận may của mình với cháu.⟦2/⟧ -Linus",
-"status": "DA_DICH",
+"vi": "Chào bạn.⟦1/⟧Dạo này hồ trên núi khá ưu ái chú. Chú muốn chia sẻ chút may mắn này với cháu.⟦2/⟧ -Linus",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -774,7 +774,7 @@
 },
 "f5b1a8869f": {
 "src": "My dream is to keep opening new stores until I become extremely wealthy. hehehe. Hi there. Is your farm still doing well? Maybe a few of my seeds will spruce things up.",
-"vi": "Ước mơ của chú là cứ mở thêm thật nhiều cửa hàng mới cho đến khi trở nên cực kỳ giàu có. Hì hì hì. Chào cháu. Nông trại của cháu vẫn làm ăn tốt chứ? Biết đâu mua thêm ít hạt giống của chú sẽ giúp mọi thứ khởi sắc hơn đấy.",
+"vi": "Ước mơ của chú là mở chuỗi cửa hàng nối tiếp nhau tới khi giàu nứt đố đổ vách mới thôi. Hề hề hề. Chào cháu. Nông trại vẫn thuận buồm xuôi gió chứ? Biết đâu mua thêm ít hạt giống bên chú lại giúp mùa màng rực rỡ hơn đấy.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -905,8 +905,8 @@
 },
 "f5c118bba8": {
 "src": "When it rains, strange birds visit. I try to speak to them... but they fly away. I guess they don't want to be friends...",
-"vi": "Mỗi khi trời mưa, lại có những loài chim lạ ghé thăm. Em cố nói chuyện với chúng... nhưng chúng lại bay mất. Chắc chúng không muốn làm bạn...",
-"status": "DA_DICH",
+"vi": "Khi trời mưa, có một loài chim lạ sẽ đến đây. Em đã thử nói chuyện với chúng... nhưng chúng lại bay đi. Em đoán là chúng không muốn kết bạn...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -927,8 +927,8 @@
 },
 "f5c4c289d4": {
 "src": "You're part of the family, now. I'm glad that my grandson found such a nice wife.",
-"vi": "Giờ cháu đã là người một nhà rồi. Ta mừng vì thằng cháu trai ta tìm được một người vợ tốt như cháu.",
-"status": "DA_DICH",
+"vi": "Giờ cháu là người trong gia đình rồi. Ta mừng vì cháu trai ta đã tìm được một người vợ tốt như vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -937,8 +937,8 @@
 },
 "f5c5992e2a": {
 "src": "⟦1⟧Gus⟦/1⟧ was just telling me about his artisan candy canes. ⟦2/⟧ I think he had too much cinnamon nog.",
-"vi": "⟦1⟧Gus⟦/1⟧ vừa kể cho em nghe về mấy cây kẹo gậy thủ công của chú ấy. ⟦2/⟧ Chắc chú ấy uống hơi quá chén rượu trứng quế rồi.",
-"status": "DA_DICH",
+"vi": "⟦1⟧Gus⟦/1⟧ vừa kể cho chị về những cây kẹo thủ công của chú ấy. ⟦2/⟧ Chị nghĩ chú ấy uống nhiều rượu quế quá rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1235,7 +1235,7 @@
 },
 "f5ff9b8d3c": {
 "src": "I'm going to take a nature walk today. I need to get out of the house.",
-"vi": "Hôm nay em/chị đi dạo giữa thiên nhiên một chút. Em/Chị cần ra khỏi nhà cho thoáng.",
+"vi": "Hôm nay em đi dạo ngoài rừng cho gần thiên nhiên. Cần ra khỏi nhà hít thở khí trời một chút.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

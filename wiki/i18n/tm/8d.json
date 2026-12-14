@@ -51,8 +51,8 @@
 },
 "8d06b4bd27": {
 "src": "Hello, <player>.⟦1/⟧This item was collecting dust in the toolshed. I figured you might be able to use it.⟦2/⟧ -Kent",
-"vi": "Chào <người chơi>.⟦1/⟧Món này để bám bụi trong nhà kho dụng cụ mãi. Chú nghĩ biết đâu cháu sẽ dùng được.⟦2/⟧ -Kent",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi].⟦1/⟧Món đồ này nằm phủ bụi trong nhà kho dụng cụ mãi. Chú nghĩ có khi cháu dùng được.⟦2/⟧ -Kent",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -621,8 +621,8 @@
 },
 "8d6a40f724": {
 "src": "⟦1/⟧ I just finished my chores. Now we can spend some time together. So, tell me about your day. ...",
-"vi": "⟦1/⟧ Em/chị vừa làm xong việc nhà rồi. Giờ mình có thể dành thời gian bên nhau. Nào, kể em/chị nghe hôm nay của anh/em thế nào đi. ...",
-"status": "DA_DICH",
+"vi": "⟦1/⟧ Em/Anh vừa làm xong việc nhà. Giờ hai đứa có thể dành thời gian cho nhau rồi. Nào, kể em/anh nghe ngày hôm nay của mình đi. ...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -755,7 +755,7 @@
 },
 "8d7b27783a": {
 "src": "Wow, I just realized it's Friday.  Sometimes I totally lose track of time.",
-"vi": "Ồ, em vừa nhận ra hôm nay là thứ sáu. Đôi khi em chẳng biết ngày tháng thế nào nữa.",
+"vi": "Ồ, em vừa mới nhận ra hôm nay là thứ Sáu. Lắm lúc em mất sạch khái niệm thời gian luôn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -795,8 +795,8 @@
 },
 "8d8a205e14": {
 "src": "Just think of this as a stepping stone in your career...",
-"vi": "Cứ xem đây là bước đệm cho sự nghiệp của anh/em đi...",
-"status": "DA_DICH",
+"vi": "Cứ nghĩ đây là bước đệm cho sự nghiệp của cậu đi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -825,8 +825,8 @@
 },
 "8d8b38d838": {
 "src": "I'm eager to move out. It's such a burden to be worrying about Mom all the time. I want her to be happy, but I can't stay here forever... you know?",
-"vi": "Em rất mong được dọn ra ở riêng. Lúc nào cũng phải lo lắng cho mẹ thật sự là một gánh nặng. Em muốn mẹ hạnh phúc, nhưng em không thể ở đây mãi được... anh/chị hiểu không?",
-"status": "DA_DICH",
+"vi": "Em nóng lòng được dọn ra riêng lắm rồi. Ngày nào cũng nơm nớp lo cho mẹ, mệt mỏi lắm. Em muốn mẹ hạnh phúc, nhưng em không thể ở đây mãi được... Anh/Chị hiểu không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1225,7 +1225,7 @@
 },
 "8ddb6acfe0": {
 "src": "How was your day? Did you see any animals out there?",
-"vi": "Ngày hôm nay thế nào? Anh/Em có thấy con vật nào ngoài đó không?",
+"vi": "Hôm nay của anh/chị thế nào? Ngoài đó anh/chị có bắt gặp con vật nào không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1265,8 +1265,8 @@
 },
 "8de5180607": {
 "src": "Hmm... I'm struggling to make ends meet. I don't have enough patients. I guess I should try to get patients from the neighboring towns...",
-"vi": "Hừm... Anh đang hơi chật vật để xoay xở chi tiêu. Trạm xá không có đủ bệnh nhân. Chắc anh nên thử tìm thêm bệnh nhân từ các thị trấn lân cận xem sao...",
-"status": "DA_DICH",
+"vi": "Hừm... Phòng khám dạo này chật vật mới đủ trang trải. Ít người tới khám quá. Chắc anh phải tìm cách thu hút thêm bệnh nhân từ mấy vùng lân cận...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

@@ -71,8 +71,8 @@
 },
 "051781ed6f": {
 "src": "I had another dream about us last night. We had climbed to the top of a crystal tree, looking down on the most lush and beautiful meadow. I keep having this dream. I don't know what it means, but I feel that it's a good omen.",
-"vi": "Đêm qua em/chị lại mơ thấy hai đứa mình. Chúng ta trèo lên đỉnh một cái cây pha lê, phóng tầm mắt xuống đồng cỏ xanh mướt đẹp mê hồn. Em/Chị cứ mơ đi mơ lại giấc mơ này. Chẳng rõ nó mang ý nghĩa gì, nhưng em/chị cảm nhận đó là một điềm lành.",
-"status": "DA_DICH",
+"vi": "Đêm qua em lại mơ về hai đứa mình. Tụi mình trèo lên đỉnh một cây pha lê, phóng tầm mắt xuống đồng cỏ xanh mướt đẹp nhất đời. Em cứ mơ giấc này hoài. Em không biết nó mang ý nghĩa gì, nhưng em cảm nhận đó là điềm lành.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -81,8 +81,8 @@
 },
 "051833db33": {
 "src": "Dear <player>,⟦1/⟧I saw an article about you in the local paper! It sounds like the country life is a good fit for you! I'm so proud of you. Take care, sweety. Love, Mom",
-"vi": "Con <người chơi> yêu quý,⟦1/⟧Mẹ thấy có bài báo viết về con trên báo địa phương đấy! Nghe có vẻ cuộc sống vùng quê hợp với con lắm! Mẹ tự hào về con vô cùng. Giữ gìn sức khỏe nhé con yêu. Yêu con, Mẹ",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] yêu quý,⟦1/⟧Mẹ thấy có bài báo về con trên tờ báo địa phương đấy! Nghe có vẻ cuộc sống miền quê rất hợp với con! Mẹ tự hào về con lắm. Giữ gìn sức khỏe nhé, con yêu. Yêu con, Mẹ",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -162,7 +162,7 @@
 },
 "0528455590": {
 "src": "From one woodcutter to another... Thank you.",
-"vi": "Một thợ đốn củi gửi đến một thợ đốn củi khác... Cảm ơn cháu nhé.",
+"vi": "Tình nghĩa giữa dân cầm rìu với nhau... Cảm ơn cháu nhiều nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -223,7 +223,7 @@
 },
 "0537825efb": {
 "src": "⟦1⟧Festival of Ice⟦/1⟧",
-"vi": "⟦1⟧Lễ hội Băng⟦/1⟧",
+"vi": "⟦1⟧Lễ Hội Băng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 10,
@@ -245,8 +245,8 @@
 },
 "053f216610": {
 "src": "I have special earrings I only wear once a year for this event. They're little daffodils... see?",
-"vi": "Cô có đôi hoa tai đặc biệt mỗi năm chỉ đeo đúng một lần vào dịp này thôi. Hình hoa thủy tiên vàng nhỏ xíu đấy... cháu thấy không?",
-"status": "DA_DICH",
+"vi": "Cô có một đôi khuyên tai đặc biệt chỉ đeo một lần mỗi năm cho sự kiện này. Chúng là những bông thủy tiên nhỏ... thấy không cháu?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -265,7 +265,7 @@
 },
 "0541b3f922": {
 "src": "Three festivals take place in Cindersap Forest: the ⟦1⟧Flower Dance⟦/1⟧ on ⟦2⟧Spring⟦/2⟧ 24, the ⟦3⟧Trout Derby⟦/3⟧ on ⟦4⟧Summer⟦/4⟧ 20-21, and the ⟦5⟧Festival of Ice⟦/5⟧ on ⟦6⟧Winter⟦/6⟧ 8.",
-"vi": "Ba lễ hội diễn ra tại Rừng Cindersap: ⟦1⟧Vũ hội Hoa⟦/1⟧ vào ⟦2⟧Mùa Xuân⟦/2⟧ thứ 24, ⟦3⟧Trout Derby⟦/3⟧ vào ⟦4⟧Mùa Hè⟦/4⟧ thứ 20–21 và ⟦5⟧Lễ hội Băng⟦/5⟧ vào ⟦6⟧Mùa Đông⟦/6⟧ thứ 8.",
+"vi": "Ba lễ hội diễn ra tại Rừng Cindersap: ⟦1⟧Vũ hội Hoa⟦/1⟧ vào ⟦2⟧Mùa Xuân⟦/2⟧ thứ 24, ⟦3⟧Lễ hội Đua Cá Hồi⟦/3⟧ vào ⟦4⟧Mùa Hè⟦/4⟧ thứ 20–21 và ⟦5⟧Lễ hội Băng⟦/5⟧ vào ⟦6⟧Mùa Đông⟦/6⟧ thứ 8.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -295,8 +295,8 @@
 },
 "05435774fa": {
 "src": "Somehow, the water here looks so different... I can hardly believe this is the same ocean I've been gazing at my entire life.",
-"vi": "Chẳng hiểu sao nước biển ở đây trông khác hẳn... Em khó tin nổi đây lại là cùng một đại dương mà em đã ngắm nhìn suốt cả đời.",
-"status": "DA_DICH",
+"vi": "Lạ thật, nước biển ở đây trông khác hẳn... Mình khó tin nổi đây vẫn là đại dương mình vẫn ngắm từ bé tới giờ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -385,7 +385,7 @@
 },
 "054eb905a2": {
 "src": "\"I actually prefer the look of raw, unadulterated wood.\"",
-"vi": "\"Thực ra anh/chị thích vẻ mộc mạc, nguyên bản của gỗ thô hơn.\"",
+"vi": "\"Thật ra tôi thích vẻ đẹp thô mộc, chưa qua chỉnh sửa của gỗ hơn.\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -457,7 +457,7 @@
 },
 "055d1a32aa": {
 "src": "It's hard to be in a foul mood when the sun is beaming and the butterflies are dancing on a Spice-berry breeze.",
-"vi": "Khó mà cáu bẳn được khi mặt trời rực rỡ và bướm nhảy múa trên làn gió thơm mùi quả mọng.",
+"vi": "Thật khó lòng mà ủ rũ được khi nắng hạ rực rỡ và đàn bướm dập dờn trên làn gió thoảng hương quả mọng cay.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -477,8 +477,8 @@
 },
 "055eb15d89": {
 "src": "It's okay to get a moderate amount of sunlight. Just don't get burnt. Okay. Take care! Stay healthy.",
-"vi": "Phơi nắng vừa phải thì cũng tốt. Chỉ cần đừng để bị cháy nắng là được. Được rồi. Bảo trọng nhé! Giữ gìn sức khỏe đấy.",
-"status": "DA_DICH",
+"vi": "Tắm nắng vừa phải thì rất tốt. Chỉ đừng để da bị cháy nắng nhé. Thôi, em bảo trọng nhé! Nhớ giữ gìn sức khỏe.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -743,8 +743,8 @@
 },
 "0587b291df": {
 "src": "[Player]? I just want to say that I appreciate all the hard work you do for our household.",
-"vi": "[Player] à? Em/Anh chỉ muốn nói là em/anh rất trân trọng mọi công sức anh/em bỏ ra cho gia đình mình.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]? Em/Anh chỉ muốn nói... cảm ơn mình, vì tất cả những vất vả mình lặng lẽ gánh vác cho tổ ấm này.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1163,7 +1163,7 @@
 },
 "05d2c39966": {
 "src": "Now that winter's over, we've got lots of sunny weather to look forward to. I'm excited.",
-"vi": "Mùa đông qua rồi, phía trước là bao ngày nắng để mong chờ. Em/Chị háo hức quá.",
+"vi": "Mùa đông qua rồi, phía trước là bao ngày nắng đẹp để mong chờ. Em háo hức quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1183,7 +1183,7 @@
 },
 "05d626f129": {
 "src": "Ghastly Galleon",
-"vi": "Chiến Thuyền Ma Quái",
+"vi": "Chiếc Thuyền Rùng Rợn",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -1335,8 +1335,8 @@
 },
 "05ec48efb4": {
 "src": "\"I was. You should've asked instead of assuming George wanted help.\"",
-"vi": "\"Có. Em nên hỏi trước thay vì tự cho rằng George cần giúp.\"",
-"status": "DA_DICH",
+"vi": "Đúng vậy. Cậu nên hỏi trước thay vì tữ ý cho rằng George cần giúp.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

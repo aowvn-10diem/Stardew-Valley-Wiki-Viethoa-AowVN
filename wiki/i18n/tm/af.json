@@ -11,8 +11,8 @@
 },
 "af02a59b6b": {
 "src": "Hello [Player]. I had a feeling I'd be seeing you today.",
-"vi": "Chào [Người chơi]. Chị đã có linh cảm hôm nay sẽ gặp em mà.",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]. Em có linh cảm hôm nay sẽ gặp anh/chị mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -113,7 +113,7 @@
 },
 "af153890d1": {
 "src": "⟦1⟧Manager of the Year⟦/1⟧",
-"vi": "⟦1⟧Quản lý của Năm⟦/1⟧",
+"vi": "⟦1⟧Quản Lý Của Năm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -193,8 +193,8 @@
 },
 "af27c75365": {
 "src": "Dear <player>,⟦1/⟧I now have goats available for purchase at the animal shop. You've done well so far! ⟦2/⟧ -Marnie",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Bác hiện đã có dê bán tại cửa hàng vật nuôi. Đến giờ cháu làm tốt lắm! ⟦2/⟧ -Marnie",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Giờ cửa hàng thú nuôi của bác đã có dê để bán rồi. Cháu làm tốt lắm từ trước đến giờ! ⟦2/⟧ -Marnie",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -394,8 +394,8 @@
 },
 "af57ef0d83": {
 "src": "*yawn*... It's past my bed-time. Hey, did you see that candle-boat? I crafted it myself.",
-"vi": "*ngáp*... Quá giờ đi ngủ của cô rồi. Này, cháu có thấy chiếc thuyền nến kia không? Cô tự tay đóng đấy.",
-"status": "DA_DICH",
+"vi": "*ngáp*... Quá giờ cô đi ngủ rồi. Cháu thấy cái thuyền nến kia không? Cô tự đóng đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -600,8 +600,8 @@
 },
 "af87943b26": {
 "src": "You're destined to be a sports legend",
-"vi": "Em sinh ra để trở thành huyền thoại thể thao rồi",
-"status": "DA_DICH",
+"vi": "Chắc chắn cậu sẽ thành huyền thoại thể thao",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -821,7 +821,7 @@
 },
 "afa65948f6": {
 "src": "Did you remember your wallet?",
-"vi": "Cậu/Cháu có nhớ mang ví không thế?",
+"vi": "Cậu/Cô có nhớ mang ví không thế?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -931,7 +931,7 @@
 },
 "afb7bc8fc1": {
 "src": "Ow! I can't believe you would do that to me!",
-"vi": "Ow! Không thể tin được cậu lại làm thế với tôi!",
+"vi": "Ái! Không thể tin được cậu lại làm thế với tôi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1182,8 +1182,8 @@
 },
 "afe6280e94": {
 "src": "The jellies were here a year ago, and they'll be back a year from now... Nature is amazing.",
-"vi": "Đàn sứa đã ở đây từ một năm trước, và một năm sau chúng sẽ lại quay về... Thiên nhiên thật kỳ diệu.",
-"status": "DA_DICH",
+"vi": "Đàn sứa đã ở đây một năm trước, và sẽ trở lại vào đúng một năm sau... thiên nhiên thật kỳ diệu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1292,7 +1292,7 @@
 },
 "aff8c3274f": {
 "src": "One sec... I gotta beat this level.",
-"vi": "Một giây thôi... tôi phải chơi nốt bàn này đã.",
+"vi": "Một giây thôi... tớ phải qua nốt màn này đã.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

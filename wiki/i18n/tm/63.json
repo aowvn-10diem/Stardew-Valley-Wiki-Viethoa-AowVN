@@ -11,8 +11,8 @@
 },
 "6303b379b7": {
 "src": "I've been Mayor of ⟦1⟧Pelican Town⟦/1⟧ for over twenty years! No one ever runs against me when it's time for an election. I like to think that it means I'm doing my job well. I like being Mayor.",
-"vi": "Ta đã làm Thị trưởng ⟦1⟧Thị trấn Pelican⟦/1⟧ hơn hai mươi năm rồi! Mỗi lần bầu cử chẳng ai ra tranh cử với ta cả. Ta thích nghĩ rằng điều đó có nghĩa là ta đang làm tốt công việc của mình. Ta thích làm Thị trưởng.",
-"status": "DA_DICH",
+"vi": "Ta giữ ghế Thị trưởng ⟦1⟧Thị Trấn Pelican⟦/1⟧ hơn hai chục năm rồi đấy! Mỗi kỳ bầu cử chẳng thấy ai đứng ra tranh cử cùng. Ta cứ coi như vậy nghĩa là mình đang làm tròn bổn phận. Ta quý công việc này lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -153,7 +153,7 @@
 },
 "631bf09603": {
 "src": "On the third day, Marnie and you are waiting outside the saloon, and Shane goes in. You try to catch him in the act of drinking, but he is instead standing in front of an arcade machine. Marnie is confused and asks about the cans on the floor, and Shane explains that they're Joja Cola cans. He also explains that playing video games helps him calm the urge to drink.",
-"vi": "Vào ngày thứ ba, Marnie và anh/chị chờ bên ngoài quán rượu, rồi thấy Shane đi vào trong. Anh/chị định bắt quả tang anh đang uống rượu, nhưng thay vào đó lại thấy anh đang đứng trước một máy chơi game thùng. Marnie bối rối hỏi về mấy cái lon dưới sàn, và Shane giải thích rằng đó là những Lon Joja Cola. Anh cũng giải thích rằng chơi trò chơi điện tử giúp anh kiềm chế cơn thèm rượu.",
+"vi": "Vào ngày thứ ba, Marnie và anh/chị chờ bên ngoài quán rượu, rồi thấy Shane đi vào trong. Anh/chị định bắt quả tang anh đang uống rượu, nhưng thay vào đó lại thấy anh đang đứng trước một máy chơi game thùng. Marnie bối rối hỏi về mấy cái lon dưới sàn, và Shane giải thích rằng đó là những Lon Nước Ngọt Joja. Anh cũng giải thích rằng chơi trò chơi điện tử giúp anh kiềm chế cơn thèm rượu.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -193,8 +193,8 @@
 },
 "63212e9548": {
 "src": "Let me see... it looks perfect. You're a good student, (Name).",
-"vi": "Để chú xem nào... trông hoàn hảo lắm. Cháu là một học trò giỏi đấy, (Name).",
-"status": "DA_DICH",
+"vi": "Để chú xem... trông hoàn hảo lắm. Cháu là một học trò giỏi đấy, [Tên người chơi].",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -233,7 +233,7 @@
 },
 "632916ceeb": {
 "src": "Blahh... I had one too many caramel porters at the saloon last night... Go away.",
-"vi": "Blahh... Tối qua cô uống hơi nhiều porter caramel ở quán rượu... Đi chỗ khác đi.",
+"vi": "Ặc... Tối qua cô nốc hơi quá chén bia đen caramel ở quán rượu... Biến đi cho khuất mắt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -333,8 +333,8 @@
 },
 "63429101f8": {
 "src": "Oh, don't mind me. I'm just doing a little shopping.",
-"vi": "Ồ, đừng để ý đến cô. Cô chỉ đang đi mua sắm một chút thôi.",
-"status": "DA_DICH",
+"vi": "Ôi, đừng bận tâm cô, cô chỉ đang đi mua sắm một chút thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -376,7 +376,7 @@
 },
 "63473b88b5": {
 "src": "Vincent has been asking me about slugs for weeks... so I prepared a whole lesson on them. They're actually pretty interesting!⟦1/⟧Whenever I see a banana slug, I feel like it's a sign of good luck.",
-"vi": "Vincent hỏi em về sên suốt mấy tuần nay... nên em soạn hẳn một bài về chúng. Hóa ra cũng thú vị phết đấy!⟦1/⟧Cứ thấy con sên chuối là em lại nghĩ đó là điềm may.",
+"vi": "Vincent hỏi mình về loài sên suốt mấy tuần nay... nên mình soạn hẳn một bài học về chúng. Hóa ra cũng thú vị lắm đấy!⟦1/⟧Cứ thấy sên chuối là mình lại nghĩ đó là điềm may.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -386,7 +386,7 @@
 },
 "634a1085d7": {
 "src": "Hey, I heard you and Sam got together... He's a really good guy!",
-"vi": "Em nghe nói anh/chị với Sam đã đến với nhau... Cậu ấy là một chàng trai rất tốt đó!",
+"vi": "Này, em nghe tin anh/chị với Sam thành đôi rồi... Cậu ấy tốt tính lắm đấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -618,8 +618,8 @@
 },
 "637bff5614": {
 "src": "Tomorrow, at the beach, is the start of a little gathering... called 'SquidFest'. Aye... tis' a difficult catch, the squid. But I trust that you've developed a knack for the sport, by now.",
-"vi": "Ngày mai, ngoài bãi biển sẽ bắt đầu một buổi tụ họp nho nhỏ... gọi là 'SquidFest'. Ừm... câu mực là một thử thách khó nhằn đấy. Nhưng lão tin tầm này cậu/cô cũng đã có khiếu với bộ môn này rồi.",
-"status": "DA_DICH",
+"vi": "Ngày mai, ngoài bãi biển sẽ mở màn một buổi tụ họp nhỏ... gọi là 'Lễ hội Mực'. Ừ... mực là loài khó nhằn đấy. Nhưng lão tin tầm này cậu đã có khiếu với môn câu kéo rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -658,7 +658,7 @@
 },
 "63811d78de": {
 "src": "I'm tutoring ⟦1⟧Vincent⟦/1⟧ and ⟦2⟧Jas⟦/2⟧ today... They're a handful, but it's nice to make a difference in someone's life.",
-"vi": "Hôm nay em dạy kèm ⟦1⟧Vincent⟦/1⟧ với ⟦2⟧Jas⟦/2⟧... Hai đứa nghịch lắm, nhưng được góp phần thay đổi cuộc đời ai đó cũng vui.",
+"vi": "Hôm nay mình dạy kèm ⟦1⟧Vincent⟦/1⟧ với ⟦2⟧Jas⟦/2⟧... Hai bé nghịch lắm, nhưng được góp phần làm nên điều tốt đẹp cho cuộc đời ai đó cũng vui.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -758,7 +758,7 @@
 },
 "6395b5fbaa": {
 "src": "\"No, and your ex sounds like an idiot.\"",
-"vi": "\"Không, với lại người yêu cũ của em nghe như một kẻ ngốc vậy.\"",
+"vi": "\"Không, mà nghe người yêu cũ của cậu có vẻ ngốc lắm.\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,

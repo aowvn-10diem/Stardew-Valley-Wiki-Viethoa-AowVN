@@ -1,7 +1,7 @@
 {
 "ec0016ac4c": {
 "src": "⟦1⟧Fish Shop⟦/1⟧ • ⟦2⟧Crafting⟦/2⟧ • ⟦3⟧SquidFest⟦/3⟧ festival",
-"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • Lễ hội ⟦3⟧SquidFest⟦/3⟧",
+"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • Lễ hội ⟦3⟧Lễ hội Mực⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -33,8 +33,8 @@
 },
 "ec05ca3876": {
 "src": "I know you're just getting started as a gardener, so I wanted to give you a little tip.",
-"vi": "Bà biết cháu mới bắt đầu làm vườn nên bà muốn mách cho cháu một mẹo nhỏ.",
-"status": "DA_DICH",
+"vi": "Bà biết cháu mới bắt đầu làm vườn, nên bà muốn cho cháu một mẹo nhỏ.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -53,7 +53,7 @@
 },
 "ec0f9b32fc": {
 "src": "Big Slimes may appear on slime-infested floors of ⟦1⟧the Mines⟦/1⟧ in the color for that section of the Mines. They are most common in the ⟦2⟧Skull Cavern⟦/2⟧, where they can be found on any floor as Big Purple Sludges. Big Purple Sludges have a chance to drop additional items during certain of ⟦3⟧Mr. Qi⟦/3⟧'s Special Orders. When they hold such a drop, they appear semi-transparent so that the drop may be seen within beforehand. They must be killed to get the drop.  During the ⟦4⟧\"Qi's Hungry Challenge\"⟦/4⟧ Special Order, they may drop a heart that heals 10 HP.",
-"vi": "Slime Lớn có thể xuất hiện ở các tầng tràn ngập slime trong ⟦1⟧Hầm mỏ⟦/1⟧ với màu sắc tương ứng từng khu vực của Hầm mỏ. Chúng phổ biến nhất trong ⟦2⟧Hang Đầu lâu⟦/2⟧, nơi chúng xuất hiện ở mọi tầng dưới dạng Bùn Nhớt Tím Lớn. Bùn Nhớt Tím Lớn có cơ hội rơi thêm vật phẩm trong một số Đơn Đặt Hàng Đặc Biệt của ⟦3⟧Mr. Qi⟦/3⟧. Khi mang theo vật phẩm rơi thêm như vậy, thân chúng trông bán trong suốt để có thể nhìn thấy vật phẩm bên trong trước đó. Phải tiêu diệt chúng mới lấy được vật phẩm. Trong Đơn Đặt Hàng Đặc Biệt ⟦4⟧\"Thử Thách Đói Bụng Của Qi\"⟦/4⟧, chúng có thể rơi ra trái tim hồi 10 HP.",
+"vi": "Slime Lớn có thể xuất hiện ở các tầng tràn ngập slime trong ⟦1⟧Hầm mỏ⟦/1⟧ với màu sắc tương ứng từng khu vực của Hầm mỏ. Chúng phổ biến nhất trong ⟦2⟧Hang Đầu lâu⟦/2⟧, nơi chúng xuất hiện ở mọi tầng dưới dạng Bùn Nhớt Tím Lớn. Bùn Nhớt Tím Lớn có cơ hội rơi thêm vật phẩm trong một số Đơn Đặt Hàng Đặc Biệt của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧. Khi mang theo vật phẩm rơi thêm như vậy, thân chúng trông bán trong suốt để có thể nhìn thấy vật phẩm bên trong trước đó. Phải tiêu diệt chúng mới lấy được vật phẩm. Trong Đơn Đặt Hàng Đặc Biệt ⟦4⟧\"Thử Thách Đói Bụng Của Qi\"⟦/4⟧, chúng có thể rơi ra trái tim hồi 10 HP.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -248,8 +248,8 @@
 },
 "ec28fa8529": {
 "src": "You can learn a lot from trees. Spend time with them and they might tell you their secrets. Go in peace, young one.",
-"vi": "Cháu có thể học được rất nhiều điều từ cây cối. Hãy dành thời gian bên chúng và biết đâu chúng sẽ kể cho cháu nghe bí mật của mình. Đi bình an nhé, người trẻ tuổi.",
-"status": "DA_DICH",
+"vi": "Cháu có thể học được rất nhiều điều từ cây cối. Dành thời gian ở bên chúng, rồi biết đâu chúng sẽ thì thầm cho cháu nghe bí mật của mình. Đi bình an nhé, cháu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -308,8 +308,8 @@
 },
 "ec409f6467": {
 "src": "I have no idea how these skeletons are walking... creepy. It's pretty cool though.",
-"vi": "Tớ chẳng hiểu sao mấy bộ xương này đi lại được... rợn người thật. Nhưng cũng ngầu phết.",
-"status": "DA_DICH",
+"vi": "Tớ không thể hiểu nổi sao mấy bộ xương này đi lại được... ghê quá. Nhưng cũng khá ngầu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -318,8 +318,8 @@
 },
 "ec42c75387": {
 "src": "Don't make fun of me... but I've never been in a relationship like this before.",
-"vi": "Đừng cười tớ nhé... nhưng tớ chưa bao giờ ở trong một mối quan hệ thế này trước đây.",
-"status": "DA_DICH",
+"vi": "Đừng cười nhé... anh chưa từng yêu ai nghiêm túc thế này bao giờ đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -459,8 +459,8 @@
 },
 "ec64b94968": {
 "src": "You look like you've been doing a lot of hard work. Why don't you take the rest of the day off?",
-"vi": "Trông anh/chị có vẻ đã làm việc vất vả lắm rồi. Sao không nghỉ nốt phần còn lại của ngày hôm nay đi?",
-"status": "DA_DICH",
+"vi": "Trông anh/chị như vừa làm lụng cực nhọc lắm ấy. Sao không nghỉ nốt ngày hôm nay đi?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1011,7 +1011,7 @@
 },
 "eccc79e98c": {
 "src": "Visit my cabin whenever you like. I could use the company.",
-"vi": "Nếu thích thì em cứ tới nhà anh nhé, khi nào cũng được. Anh muốn có bạn mà.",
+"vi": "Bất cứ khi nào muốn, em cứ ghé căn nhà gỗ của anh nhé. Có thêm người bầu bạn thật quý hóa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1081,7 +1081,7 @@
 },
 "ecda8f5f55": {
 "src": "How will we stay afloat this winter? Oh, you don't have to tell me... I trust you to make the right decisions.",
-"vi": "Đông này mình trụ nổi không nhỉ? Ồ, anh/em không cần nói đâu... em/chị tin anh/em sẽ quyết định đúng.",
+"vi": "Mùa đông này nhà mình xoay xở sao nhỉ? Ồ, anh/chị không cần bận tâm giải thích đâu... em tin anh/chị sẽ luôn đưa ra quyết định đúng đắn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1111,7 +1111,7 @@
 },
 "ecdc7a12e8": {
 "src": "Whoa... this is great. Thanks!",
-"vi": "Chà... cái này tuyệt thật. Cảm ơn nhé!",
+"vi": "Chà... thứ này đỉnh thật đấy. Cảm ơn nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1121,8 +1121,8 @@
 },
 "ecdcaf1579": {
 "src": "Thanks for a great year, [Player]. I'm excited to tackle next year together.",
-"vi": "Cảm ơn anh/em vì một năm thật tuyệt vời, [Người chơi]. Em/Chị rất háo hức cùng anh/em đón chào năm mới.",
-"status": "DA_DICH",
+"vi": "Cảm ơn mình vì một năm thật đáng nhớ, [Tên người chơi]. Em/Anh mong được cùng mình đón năm mới lắm rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -1214,8 +1214,8 @@
 },
 "ecebf96676": {
 "src": "Aunt Marnie won't let me go out after 6 o'clock. It's not fair! I'm not afraid of the dark anymore!",
-"vi": "Dì Marnie không cho cháu ra ngoài sau 6 giờ tối. Không công bằng chút nào! Cháu có còn sợ bóng tối nữa đâu!",
-"status": "DA_DICH",
+"vi": "Bác Marnie không cho cháu ra ngoài sau 6 giờ. Thật bất công! Cháu đâu còn sợ bóng tối nữa!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

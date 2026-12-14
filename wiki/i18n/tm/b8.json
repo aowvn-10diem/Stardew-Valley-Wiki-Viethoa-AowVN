@@ -322,7 +322,7 @@
 },
 "b82ec4dba8": {
 "src": "I hope it's nice and sunny tomorrow morning. Too much rain can make me moody.",
-"vi": "Em/Chị mong sáng mai trời sẽ nắng đẹp. Mưa nhiều quá làm em/chị ủ rũ lắm.",
+"vi": "Em mong sáng mai trời nắng đẹp. Mưa nhiều quá làm em ủ rũ lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -342,7 +342,7 @@
 },
 "b83045c5f8": {
 "src": "I feel uninspired today.",
-"vi": "Hôm nay em/chị thấy không có cảm hứng.",
+"vi": "Hôm nay em thấy cạn hết cảm hứng rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -373,7 +373,7 @@
 },
 "b8385bcd71": {
 "src": "Dear <player>,⟦1/⟧I would like to give you some information about an upcoming event: the Feast of the Winter Star. It's a time for the community to come together and think back on all the good fortune we've had this year.⟦2/⟧A favorite tradition is the \"secret gift exchange\", where everyone in town is randomly assigned to someone else. On the day of the festival, everyone brings a gift for their secret friend and surprise them with something special!⟦3/⟧This year, your secret friend is:⟦4/⟧    <secretsanta> ⟦5/⟧Don't tell anyone! The feast will take place on the 25th from 10AM to 2PM at the town square. See you then! ⟦6/⟧   -Mayor Lewis",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Ta muốn thông báo cho cháu về một sự kiện sắp tới: Lễ Hội Ngôi Sao Mùa Đông. Đây là dịp để cả cộng đồng quây quần và cùng nhìn lại những điều tốt đẹp chúng ta đã có trong năm qua.⟦2/⟧Một truyền thống được yêu thích là \"trao đổi quà bí mật\", khi mọi người trong thị trấn được bốc thăm ngẫu nhiên một người khác. Vào ngày lễ hội, ai cũng mang quà tặng cho người bạn bí mật của mình để tạo nên một bất ngờ thật đặc biệt!⟦3/⟧Năm nay, người bạn bí mật của cháu là:⟦4/⟧    <người tặng quà bí mật> ⟦5/⟧Đừng tiết lộ với ai nhé! Lễ hội sẽ diễn ra vào ngày 25, từ 10:00 đến 14:00 tại Quảng Trường thị trấn. Hẹn gặp cháu khi đó! ⟦6/⟧   -Thị trưởng Lewis",
+"vi": "Gửi [Tên người chơi],⟦1/⟧Ta muốn báo cho cháu vài thông tin về một sự kiện sắp tới: Lễ Hội Sao Mùa Đông. Đây là dịp để cả cộng đồng quây quần và cùng nhìn lại những may mắn trong năm.⟦2/⟧Một truyền thống được yêu thích là \"trao quà bí mật\", trong đó mỗi người trong thị trấn được bốc thăm ngẫu nhiên cho một người khác. Vào ngày lễ hội, mọi người mang một món quà cho người bạn bí mật của mình và tạo bất ngờ bằng điều gì đó đặc biệt!⟦3/⟧Năm nay, người bạn bí mật của cháu là:⟦4/⟧    <người tặng quà bí mật> ⟦5/⟧Đừng nói cho ai nhé! Lễ hội sẽ diễn ra vào ngày 25 từ 10 giờ sáng đến 2 giờ chiều tại quảng trường thị trấn. Hẹn gặp cháu! ⟦6/⟧   -Thị trưởng Lewis",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -496,8 +496,8 @@
 },
 "b85580bced": {
 "src": "\"I guess so. It's a natural urge.\"",
-"vi": "\"Chắc là có. Đó là bản năng tự nhiên mà.\"",
-"status": "DA_DICH",
+"vi": "Chắc là có. Đó là một nhu cầu tự nhiên mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -536,8 +536,8 @@
 },
 "b85b3c6f43": {
 "src": "Our house is in such a beautiful area, don't you think? I love the fresh air of the mountains.",
-"vi": "Nhà cô nằm ở một khu vực đẹp quá, cháu thấy đúng không? Cô mê không khí trong lành trên núi lắm.",
-"status": "DA_DICH",
+"vi": "Nhà cô nằm ở một vùng phong cảnh đẹp tuyệt, cháu thấy đúng không? Cô yêu bầu không khí trong lành của vùng núi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -576,8 +576,8 @@
 },
 "b8627d9fb4": {
 "src": "I’m going to be really happy as your husband, [Player]. I’m excited.",
-"vi": "Tớ sẽ hạnh phúc lắm khi được làm chồng của cậu, [Người chơi]. Tớ hồi hộp quá đi mất.",
-"status": "DA_DICH",
+"vi": "Anh sẽ thực sự rất hạnh phúc khi được làm người chồng tương lai của em, [Tên người chơi]. Anh mong chờ được thấy ngày đó quá.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1055,8 +1055,8 @@
 },
 "b8a36d5de7": {
 "src": "\"Yes, I heard everything.\"",
-"vi": "\"Có, anh/chị nghe thấy hết rồi.\"",
-"status": "DA_DICH",
+"vi": "\"Có, tôi nghe hết rồi.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1127,7 +1127,7 @@
 },
 "b8b105e6f9": {
 "src": "Three Warp Totem: Farm is one of the prizes from the ⟦1⟧Trout Derby⟦/1⟧ festival.",
-"vi": "Ba Tượng Dịch Chuyển: Nông Trại là một trong các phần thưởng từ lễ hội ⟦1⟧Trout Derby⟦/1⟧.",
+"vi": "Ba Tượng Dịch Chuyển: Nông Trại là một trong các phần thưởng từ lễ hội ⟦1⟧Lễ hội Đua Cá Hồi⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1399,8 +1399,8 @@
 },
 "b8dd5dce77": {
 "src": "\"Yeah, a little.\"",
-"vi": "\"Ừ, hơi ích kỷ một chút.\"",
-"status": "DA_DICH",
+"vi": "\"Có, một chút.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -1449,7 +1449,7 @@
 },
 "b8eb47699a": {
 "src": "⟦1⟧Joja Cola Cans⟦/1⟧",
-"vi": "⟦1⟧Lon Joja Cola⟦/1⟧",
+"vi": "⟦1⟧Lon Nước Ngọt Joja⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

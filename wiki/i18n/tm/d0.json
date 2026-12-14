@@ -123,8 +123,8 @@
 },
 "d021663aa6": {
 "src": "...I found you unconscious in the mines. I think I blew my back out, dragging you all the way up here. Be a little more careful next time, okay?",
-"vi": "...Tôi thấy cậu nằm bất tỉnh dưới hầm mỏ. Kéo cậu lết lên tận đây chắc tôi sụn cả lưng mất rồi. Lần sau cẩn thận hơn một chút nhé, được không?",
-"status": "DA_DICH",
+"vi": "...Tôi tìm thấy cậu bất tỉnh dưới hầm mỏ. Chắc tôi phải trẹo cả lưng mới lôi được cậu lên tới đây. Lần sau cẩn thận hơn chút nhé?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -183,8 +183,8 @@
 },
 "d03581b001": {
 "src": "I had a great time. Thanks for being my friend. Come back again any time!",
-"vi": "Chị đã có một khoảng thời gian tuyệt vời. Cảm ơn em đã làm bạn với chị. Cứ ghé lại bất cứ lúc nào nhé!",
-"status": "DA_DICH",
+"vi": "Hôm nay chị vui lắm. Cảm ơn em vì đã làm bạn của chị nhé. Lúc nào rảnh lại ghé chơi với chị nha!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -193,8 +193,8 @@
 },
 "d03669c705": {
 "src": "Keep your mind open and some interesting things might take root. Anyway, how is your day going?",
-"vi": "Hãy cứ mở lòng ra nhé, biết đâu những điều thú vị sẽ bén rễ đấy. À mà hôm nay của em thế nào?",
-"status": "DA_DICH",
+"vi": "Cứ giữ tâm hồn cởi mở nhé, biết đâu những điều thú vị sẽ bén rễ. Mà hôm nay anh/chị thế nào?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -213,8 +213,8 @@
 },
 "d0384995bc": {
 "src": "If I was rich the first thing I'd do would be to hire a maid and a chef. My goodness, that would be nice!",
-"vi": "Nếu mà giàu có thì việc đầu tiên cô làm sẽ là thuê một người giúp việc và một đầu bếp. Trời ơi, thế thì còn gì bằng!",
-"status": "DA_DICH",
+"vi": "Nếu trở nên giàu có thì việc đầu tiên cô làm sẽ là thuê ngay một cô hầu gái và một ông đầu bếp. Ôi trời, sẽ tuyệt lắm đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -355,8 +355,8 @@
 },
 "d058c2a03e": {
 "src": "Hehe. Me? Married? I never thought this would happen. We're going to have a lot of fun together.",
-"vi": "Hề hề. Em/Chị á? Kết hôn á? Em/Chị chưa từng nghĩ chuyện này sẽ xảy ra luôn. Chúng ta sẽ có rất nhiều niềm vui bên nhau đấy.",
-"status": "DA_DICH",
+"vi": "Hihi. Em á? Kết hôn? Em chưa từng nghĩ chuyện này sẽ xảy ra nữa. Chúng ta sẽ có nhiều tháng ngày vui vẻ cùng nhau đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -750,7 +750,7 @@
 },
 "d0a85cfec6": {
 "src": "You're giving me wha...?",
-"vi": "Anh/Chị định chia tay em th...?",
+"vi": "Anh/Em đưa cái gì cơ...?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -792,7 +792,7 @@
 },
 "d0b860e106": {
 "src": "I shudder to think what would happen if these got loose... Fear not, my dear! I would run the cursed wretch through, before it could lay a finger on you.",
-"vi": "Em/Anh rùng mình mỗi khi nghĩ chuyện gì sẽ xảy ra nếu đám này sổng ra ngoài... Đừng sợ, người yêu dấu! Em/Anh sẽ đâm xuyên con quái vật bị nguyền rủa ấy trước khi nó kịp chạm một ngón tay vào anh/em.",
+"vi": "Anh rùng mình khi nghĩ đến điều gì sẽ xảy ra nếu mấy thứ này thoát ra... Đừng lo, em yêu! Anh sẽ đâm xuyên tên khốn bị nguyền rủa đó, trước khi nó kịp chạm vào em.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -834,8 +834,8 @@
 },
 "d0c4f67406": {
 "src": "But I don't regret having a family [Player]...Sam and Vincent mean everything to me!",
-"vi": "Nhưng cô không hề hối hận khi lập gia đình đâu [Player]... Sam và Vincent là tất cả đối với cô!",
-"status": "DA_DICH",
+"vi": "Nhưng cô không hối hận vì đã có gia đình, [Tên người chơi]... Sam và Vincent là tất cả với cô!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1137,8 +1137,8 @@
 },
 "d0fec23ab3": {
 "src": "Maru sure spends a lot of time working on those gadgets of hers. I'm glad she's so dedicated.",
-"vi": "Maru đúng là dành rất nhiều thời gian cho mấy món đồ công nghệ của con bé. Chú rất mừng vì con bé tận tâm đến vậy.",
-"status": "DA_DICH",
+"vi": "Maru dành rất nhiều thời gian làm mấy món đồ chơi công nghệ của nó. Chú cũng mừng khi thấy nó tận tâm như thế.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

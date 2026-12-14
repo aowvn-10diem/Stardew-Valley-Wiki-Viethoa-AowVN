@@ -249,8 +249,8 @@
 },
 "762bac3ff0": {
 "src": "Dear <player>,⟦1/⟧I was conducting a field study the other day, and I found this specimen. ⟦2/⟧I hope you find it as interesting as I did.⟦3/⟧ -Demetrius",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧Hôm trước chú đi khảo sát thực địa và tìm thấy mẫu vật này. ⟦2/⟧Chú hy vọng cháu cũng thấy nó thú vị như chú vậy.⟦3/⟧ -Demetrius",
-"status": "DA_DICH",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Hôm nọ chú đang thực hiện một nghiên cứu thực địa thì tìm được mẫu vật này. ⟦2/⟧Chú hy vọng cháu sẽ thấy nó thú vị như chú.⟦3/⟧ -Demetrius",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -309,8 +309,8 @@
 },
 "7632ee2d11": {
 "src": "I remember the first Moonlight Jellies Festival that you came to. You didn't notice, but I was watching you when the jellies came up. You looked beautiful in that blue light...",
-"vi": "Em/Anh vẫn nhớ Lễ hội Sứa Ánh Trăng đầu tiên mà anh/em đến dự. Anh/Em không để ý đâu, nhưng em/anh đã ngắm anh/em suốt lúc đàn sứa nổi lên. Trong ánh sáng xanh ấy anh/em trông đẹp lắm...",
-"status": "DA_DICH",
+"vi": "Anh nhớ lễ hội Sứa Đêm Trăng đầu tiên mà em đến. Em không để ý đâu, nhưng anh đã nhìn em khi những con sứa hiện lên. Em trông thật đẹp trong ánh sáng xanh đó...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -545,8 +545,8 @@
 },
 "765781a7cc": {
 "src": "I feel responsible for the health of this whole community... it's kind of stressful. It's a pretty small community, and I'm fortunate to be able to build a good relationship with my patients.",
-"vi": "Anh cảm thấy mình có trách nhiệm với sức khỏe của cả cộng đồng này... nên đôi khi cũng hơi áp lực. Thị trấn mình khá nhỏ, và anh thấy may mắn khi có thể xây dựng mối quan hệ tốt đẹp với các bệnh nhân.",
-"status": "DA_DICH",
+"vi": "Anh cảm thấy mình gánh trách nhiệm với sức khỏe của cả thị trấn này... nhiều lúc cũng áp lực lắm. Thị trấn nhỏ thôi, nên anh may mắn gắn bó được thân tình với từng bệnh nhân của mình.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -555,7 +555,7 @@
 },
 "7657b40f30": {
 "src": "I oughta take up fishin', seein' as how close the river is.",
-"vi": "Cô nên tập câu cá, khi mà dòng sông ở gần đến thế này.",
+"vi": "Cô nên tập đi câu cá mới được, nhà ngay sát bờ sông thế này mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -719,8 +719,8 @@
 },
 "76821594b9": {
 "src": "Say hi to my sister for me. And remind her to visit me tomorrow.",
-"vi": "Gửi lời chào của chị tới em gái nhé. Và nhắc nó ngày mai nhớ ghé thăm chị đấy.",
-"status": "DA_DICH",
+"vi": "Cho em gửi lời hỏi thăm em gái em nhé! Nhớ nhắc con bé mai qua chơi với em nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -793,8 +793,8 @@
 },
 "768adccb00": {
 "src": "How can two men get married? It's unnatural... Hmmph. I guess I'm just \"old fashioned\"...",
-"vi": "Sao hai người đàn ông lại cưới nhau được cơ chứ? Thật chẳng thuận tự nhiên chút nào... Hừm. Chắc ta chỉ là người \"cổ hủ\" thôi...",
-"status": "DA_DICH",
+"vi": "Làm sao hai người đàn ông có thể cưới nhau? Thật trái tự nhiên... Hừm. Chắc ta chỉ là kẻ \"cổ hủ\"...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1114,8 +1114,8 @@
 },
 "76d51f3671": {
 "src": "If you ever find any interesting looking driftwood, I could use it. It would be special that you gave it to me.",
-"vi": "Nếu anh/chị có nhặt được khúc gỗ trôi nào có hình thù thú vị thì em rất cần đấy. Sẽ đặc biệt lắm nếu chính anh/chị là người tặng nó cho em.",
-"status": "DA_DICH",
+"vi": "Nếu anh/chị tình cờ nhặt được khúc gỗ trôi nào hay hay, em dùng được đấy. Anh/Chị cho thì còn ý nghĩa nữa.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1216,8 +1216,8 @@
 },
 "76da5ee5d7": {
 "src": "Did you remember to bring good stuff for our grange display? I hope we win this year",
-"vi": "Anh/em có nhớ mang đồ xịn cho gian hàng trưng bày của nhà mình không? Em/chị mong năm nay mình sẽ thắng",
-"status": "DA_DICH",
+"vi": "Anh/Chị có nhớ mang những thứ tốt nhất cho gian trưng bày của chúng ta không đấy? Em hy vọng năm nay chúng ta sẽ thắng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1386,8 +1386,8 @@
 },
 "76f5a9bb15": {
 "src": "Hello? Um... Uhhh... This is Vincent... Um... Do you have any piggies on your farm? ... Okay I gotta go! *click*",
-"vi": "Alô? Ừm... Ờ... Cháu là Vincent đây ạ... Ừm... Chú/cô có nuôi heo con nào trên nông trại không ạ? ... Thôi cháu phải cúp máy đây! *cạch*",
-"status": "DA_DICH",
+"vi": "Alo? Ờ... Ừm... Vincent đây ạ. ... Ừm... Chú/Cô có nuôi heo trong nông trại không? ... Ôi thôi cháu cúp máy nhé! *cách*",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

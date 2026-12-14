@@ -221,8 +221,8 @@
 },
 "ef2bb00ff7": {
 "src": "\"(creepy) May I have a kiss?\"",
-"vi": "\"(sỗ sàng) Cho anh/chị hôn một cái được không?\"",
-"status": "DA_DICH",
+"vi": "\"(rợn người) Cho tôi hôn một cái được không?\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -241,8 +241,8 @@
 },
 "ef2f71f8c5": {
 "src": "[Player], when you're around... I feel unusually creative. I know... strange, but it's true.",
-"vi": "[Người chơi], mỗi khi có em ở bên... anh lại thấy cảm hứng sáng tác tuôn trào lạ thường. Anh biết... nghe thật kỳ lạ, nhưng đó là sự thật.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], khi có em bên cạnh... anh cảm thấy giàu sức sáng tạo khác thường. Lạ... anh biết, nhưng đúng là thế đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -341,8 +341,8 @@
 },
 "ef408d468c": {
 "src": "Hey. I know you're smart, but I still worry about you sometimes. The world is full of monsters. Just promise me you'll be careful. I don't want to lose you.",
-"vi": "Này. Em/Chị biết anh/em rất thông minh, nhưng đôi khi em/chị vẫn lo lắm. Thế giới này đầy rẫy quái vật. Hứa với em/chị là anh/em sẽ cẩn thận nhé. Em/Chị không muốn mất anh/em đâu.",
-"status": "DA_DICH",
+"vi": "Nghe này. Em biết anh/chị thông minh, nhưng đôi khi em vẫn lo. Ngoài kia đầy quái vật. Hứa với em là sẽ cẩn thận nhé. Em không muốn mất anh/chị đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -361,7 +361,7 @@
 },
 "ef424b71d3": {
 "src": "You've brought this upon yourself... now I'm free... Hee hee hee!",
-"vi": "Ngươi đã tự chuốc họa vào thân rồi... ta được tự do rồi... Hee hee hee!",
+"vi": "Ngươi tự chuốc họa vào thân đấy... giờ ta được tự do rồi... Hí hí hí!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -425,7 +425,7 @@
 },
 "ef4befff5e": {
 "src": "What... you want me to clean? Make you a sandwich? *sigh*...",
-"vi": "Cái gì... cậu muốn tôi dọn dẹp? Làm Sandwich? *buồn*...",
+"vi": "Cái gì... bạn muốn tôi dọn dẹp? Làm bánh kẹp? *thở dài*...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -556,8 +556,8 @@
 },
 "ef6ca35097": {
 "src": "Sometimes I stop and realize that I'm nothing more than a bag of juicy, squishy flesh. But hey... that's just fine... what's life, anyway?",
-"vi": "Đôi khi em/anh chợt dừng lại và nhận ra mình chẳng khác nào một túi thịt mọng nước, mềm nhũn. Nhưng này... thế cũng chẳng sao... rốt cuộc cuộc đời là cái quái gì đâu chứ?",
-"status": "DA_DICH",
+"vi": "Đôi khi em/anh dừng lại và nhận ra mình chẳng qua là một túi thịt mềm nhũn biết đi. Nhưng mà... cũng chẳng sao... đời là gì chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -678,8 +678,8 @@
 },
 "ef79f44be1": {
 "src": "Thanks, (Name). I always like to have a copy of the Almanac around. It's pretty accurate!",
-"vi": "Cảm ơn cháu, (Name). Bác lúc nào cũng thích để sẵn một cuốn Niên giám bên mình. Nó chính xác lắm đấy!",
-"status": "DA_DICH",
+"vi": "Cảm ơn cháu, [Tên người chơi]. Bác luôn thích có sẵn một cuốn Niên giám ở đây. Nó khá chính xác đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -759,8 +759,8 @@
 },
 "ef89353f13": {
 "src": "What's going on out there? Any action? I gotta stay here with my grandparents...",
-"vi": "Ngoài kia đang có chuyện gì thế? Có gì kịch tính không? Em phải ở lại đây trông ông bà...",
-"status": "DA_DICH",
+"vi": "Ngoài kia có chuyện gì thế? Có gì gay cấn không? Tớ phải ở nhà trông ông bà rồi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -871,7 +871,7 @@
 },
 "ef98ce1b45": {
 "src": "Flowers? I can hardly see them. It's too bright out here!",
-"vi": "Hoa à? Ta chẳng nhìn rõ nổi chúng nữa. Ngoài này nắng chói quá!",
+"vi": "Hoa nào? Ta có thấy chúng đâu. Ngoài này chói quá!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -941,8 +941,8 @@
 },
 "efa7a7759b": {
 "src": "Maybe a witch will visit us tonight? Hah...if only life was that interesting...",
-"vi": "Biết đâu tối nay sẽ có phù thủy ghé thăm nhà mình nhỉ? Ha... giá mà cuộc sống thú vị được như thế...",
-"status": "DA_DICH",
+"vi": "Biết đâu tối nay có phù thủy ghé qua nhỉ? Hề... giá mà đời thú vị được thế...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1071,7 +1071,7 @@
 },
 "efc3c0f85e": {
 "src": "It's a quiet little town, so it's very exciting when someone new moves in! Having a farmer around could really change things.",
-"vi": "Đây vốn là một thị trấn nhỏ bình yên, nên nó rất hào hứng mỗi khi có người mới chuyển đến! Thêm một nông dân thực sự có thể thay đổi mọi thứ đấy.",
+"vi": "Thị trấn này nhỏ bé yên bình lắm, nên hễ có người mới dọn về là cả làng rộn ràng hẳn lên! Có thêm nông dân chắc mọi thứ sẽ đổi khác nhiều đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1123,7 +1123,7 @@
 },
 "efcc85b6bf": {
 "src": "⟦1⟧Crafting⟦/1⟧ • ⟦2⟧Trout Derby⟦/2⟧ • Box in ⟦3⟧Ginger Island jungle⟦/3⟧",
-"vi": "⟦1⟧Chế tạo⟦/1⟧ • ⟦2⟧Trout Derby⟦/2⟧ • Thùng gỗ trong ⟦3⟧rừng Đảo Gừng⟦/3⟧",
+"vi": "⟦1⟧Chế tạo⟦/1⟧ • ⟦2⟧Lễ hội Đua Cá Hồi⟦/2⟧ • Thùng gỗ trong ⟦3⟧rừng Đảo Gừng⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -1314,8 +1314,8 @@
 },
 "efea37db50": {
 "src": "Hey Kid,⟦1/⟧here's the recipe for a little treat my pappy used to make. Cook it slow. ⟦2/⟧ -Pam",
-"vi": "Này nhóc,⟦1/⟧đây là công thức món ngon ngày xưa bố cô hay nấu. Nhớ ninh thật chậm nhé. ⟦2/⟧ -Pam",
-"status": "DA_DICH",
+"vi": "Này nhóc,⟦1/⟧đây là công thức món ăn nhỏ mà bố cô hay làm hồi xưa. Nấu chậm rãi thôi nhé. ⟦2/⟧ -Pam",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1334,7 +1334,7 @@
 },
 "efeba20f87": {
 "src": "I think she sells some rare products.",
-"vi": "Chị nghĩ cô ấy bán vài món hàng hiếm lắm.",
+"vi": "Chị nghĩ cô ấy bán vài món hàng khá quý hiếm đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1374,8 +1374,8 @@
 },
 "efef0d37c0": {
 "src": "The beach is a cool place to hang out and soak up some rays. You gotta spend some time in the sun or else you'll get all pale. *sigh*... I wish there were more girls in this town, know what I mean?",
-"vi": "Bãi biển là chỗ cực đã để tụ tập và tắm nắng đấy. Anh phải phơi nắng một chút không thì da trắng bệch ra mất. *thở dài*... Ước gì thị trấn này có nhiều con gái hơn, anh hiểu ý em mà đúng không?",
-"status": "DA_DICH",
+"vi": "Bãi biển là chỗ cực đã để tụ tập và phơi nắng đấy. Phải chịu khó ra nắng chút, không là da trắng bệch ra ngay. *thở dài*... Ước gì thị trấn này có thêm mấy cô gái nữa, cậu hiểu ý tớ chứ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
 "pages": [
@@ -1444,8 +1444,8 @@
 },
 "effae4a3ea": {
 "src": "I don't mind the rain. Sure, I can't watch the planes go by, but I can still listen to the radio chatter. It makes the whole thing a little more mysterious.",
-"vi": "Em/anh không ngại trời mưa đâu. Đúng là không ngắm được máy bay bay qua, nhưng vẫn có thể nghe tiếng liên lạc trên sóng vô tuyến. Điều đó khiến mọi thứ trở nên hơi bí ẩn hơn một chút.",
-"status": "DA_DICH",
+"vi": "Em/Anh chẳng ngại mưa đâu. Đúng là không ngắm máy bay bay qua được, nhưng vẫn nghe sóng liên lạc trên đài mà. Như thế mọi thứ càng thêm phần bí ẩn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

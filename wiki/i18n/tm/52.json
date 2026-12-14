@@ -148,7 +148,7 @@
 },
 "5228b2c375": {
 "src": "Now, don't overeat dear. I wouldn't want you getting a stomach ache.",
-"vi": "Nào, đừng ăn quá no nhé cháu yêu. Bà không muốn cháu bị đau bụng đâu.",
+"vi": "Giờ thì đừng ăn quá nhiều nhé cháu. Bà không muốn cháu bị đau bụng đâu.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -212,8 +212,8 @@
 },
 "5231a9edb6": {
 "src": "[Player]! I was just thinking about the future... Where do you picture yourself in ten years? I have a few ideas for myself...",
-"vi": "[Player] ơi! Em vừa nghĩ về tương lai... Anh/chị hình dung mình sẽ ở đâu trong mười năm tới? Em cũng có vài dự định cho riêng mình rồi...",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]! Em vừa nghĩ về tương lai... Anh/Chị nghĩ mình sẽ ở đâu trong mười năm nữa? Em đã có một vài ý tưởng cho riêng mình rồi đấy...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -294,7 +294,7 @@
 },
 "523acc5da4": {
 "src": "Yes... could I refuse that soft, kind face? The touch of spring-time's sweet embrace?",
-"vi": "Vâng... làm sao anh có thể từ chối gương mặt hiền dịu đó được? Cái chạm ngọt ngào của mùa xuân?",
+"vi": "Tất nhiên rồi... nào ai nỡ chối từ gương mặt dịu hiền ấy? Hay vòng tay ấm áp giữa sắc xuân đong đầy?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -344,8 +344,8 @@
 },
 "5243acd56f": {
 "src": "Squid Chef: Oh, don't mind me... I'm just here for the bulk squid prices!⟦1/⟧ Squid Chef: Well, what are you waiting for? Those squid aren't going to catch themselves!",
-"vi": "Đầu Bếp Mực: Ồ, đừng để ý tới tôi... Tôi chỉ đến đây để mua Mực Ống giá sỉ thôi!⟦1/⟧ Đầu Bếp Mực: Nào, bạn còn chờ gì nữa? Đám Mực Ống đó đâu có tự chui vào lưới đâu!",
-"status": "DA_DICH",
+"vi": "Đầu bếp mực: Ồ, đừng để ý tôi... Tôi ra đây săn mực giá sỉ thôi!⟦1/⟧ Đầu bếp mực: Nào, còn đứng đấy làm gì? Lũ mực có tự chui vào lưới đâu!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
 "pages": [
@@ -384,8 +384,8 @@
 },
 "5249f5b2fb": {
 "src": "I thought we had something special... I guess I was wrong,",
-"vi": "Em cứ ngỡ chúng ta có một điều gì đó thật đặc biệt... Chắc là em đã nhầm,",
-"status": "DA_DICH",
+"vi": "Em/Anh cứ tưởng giữa hai đứa có gì đó đặc biệt... Hóa ra em/anh lầm rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -766,8 +766,8 @@
 },
 "5282338863": {
 "src": "Hehe... It might be funny to put something disgusting in the potluck soup tomorrow. Just don't poison anyone. Why ruin the potluck? Hmm... I guess some people feel liberated when the rigid structures of society break down a little. Maybe I'm weird.",
-"vi": "Hề hề... Ngày mai bỏ thứ gì đó kinh dị vào nồi súp chung chắc vui lắm nhỉ. Chỉ cần đừng đầu độc ai là được. Sao lại phá nồi súp à? Hừm... Tớ nghĩ vài người thấy được giải phóng khi những khuôn khổ cứng nhắc của xã hội bị phá vỡ một chút. Chắc tớ hơi lập dị.",
-"status": "DA_DICH",
+"vi": "Hề... Mai lén thả thứ gì ghê ghê vào nồi súp chung chắc vui phải biết. Miễn đừng đầu độc ai là được. Sao lại muốn phá đám á? Hừm... Chắc vài người thấy nhẹ nhõm khi mấy quy tắc cứng nhắc của xã hội bị lung lay đôi chút. Hoặc tại tớ lập dị thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1031,8 +1031,8 @@
 },
 "52b39df64e": {
 "src": "Another year is almost over! I hope you had a productive year!",
-"vi": "Một năm nữa lại sắp khép lại rồi! Ta mong cháu đã có một năm thật năng suất!",
-"status": "DA_DICH",
+"vi": "Lại sắp hết thêm một năm nữa rồi! Mong là năm qua cháu gặt hái được nhiều thành quả!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1162,8 +1162,8 @@
 },
 "52cb8ee0b4": {
 "src": "[Player]... I'm afraid we'll have to keep this a secret... Neither my people nor yours would accept us living together.",
-"vi": "[Player]... Tôi e rằng chúng ta sẽ phải giữ bí mật chuyện này... Cả tộc người của tôi lẫn loài người của cậu/cô đều sẽ không chấp nhận việc chúng ta sống chung đâu.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi]... Chúng ta phải giữ bí mật thôi... Nếu không thì những người khác sẽ không chấp nhận việc chúng ta sống cùng nhau.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1419,7 +1419,7 @@
 },
 "52f3596a28": {
 "src": "Ahoy there, [son/lass]. Looks like decent weather for fishing, eh?",
-"vi": "A-hôi, [chàng trai/cô gái]. Thời tiết hôm nay có vẻ đẹp để đi câu đấy, nhỉ?",
+"vi": "Chào [chàng trai/cô nương]. Trời hôm nay có vẻ đẹp để buông cần đấy nhỉ?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1449,7 +1449,7 @@
 },
 "52fcd3ec7d": {
 "src": "Mermaid",
-"vi": "Nàng Tiên Cá",
+"vi": "Người Cá",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,

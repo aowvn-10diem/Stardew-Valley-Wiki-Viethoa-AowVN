@@ -21,7 +21,7 @@
 },
 "c90355207d": {
 "src": "The ⟦1⟧Golden Tag⟦/1⟧ is a special item that can be obtained by catching a ⟦2⟧Rainbow Trout⟦/2⟧ during the ⟦3⟧Trout Derby⟦/3⟧ festival. It can be exchanged for ⟦4⟧prizes⟦/4⟧ at the ⟦5⟧derby booth⟦/5⟧.",
-"vi": "⟦1⟧Thẻ Vàng⟦/1⟧ là một vật phẩm đặc biệt nhận được khi câu ⟦2⟧Cá Hồi Vân⟦/2⟧ trong lễ hội ⟦3⟧Trout Derby⟦/3⟧. Có thể đổi thẻ này lấy ⟦4⟧phần thưởng⟦/4⟧ tại ⟦5⟧quầy lễ hội⟦/5⟧.",
+"vi": "⟦1⟧Thẻ Vàng⟦/1⟧ là một vật phẩm đặc biệt nhận được khi câu ⟦2⟧Cá Hồi Vân⟦/2⟧ trong lễ hội ⟦3⟧Lễ hội Đua Cá Hồi⟦/3⟧. Có thể đổi thẻ này lấy ⟦4⟧phần thưởng⟦/4⟧ tại ⟦5⟧quầy lễ hội⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -124,8 +124,8 @@
 },
 "c91c47ee01": {
 "src": "Come visit me if you need a break from your labors. I'm usually at my house.",
-"vi": "Cứ ghé thăm anh bất cứ khi nào em cần tạm nghỉ tay khỏi công việc đồng áng. Anh thường ở nhà thôi.",
-"status": "DA_DICH",
+"vi": "Khi nào mệt nhoài với công việc đồng áng, cứ ghé chỗ anh nghỉ chân nhé. Anh thường ở nhà cả ngày.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -335,7 +335,7 @@
 },
 "c945b9b52c": {
 "src": "Well, it was just another boring day at the clinic. Hey. Did you have a more exciting day than me? I hope so. Well, it's time to kick back and relax. Did you leave me any dinner? I'm just looking forward to bed-time.",
-"vi": "Chà, lại một ngày nhàm chán nữa ở trạm xá thôi. Này. Hôm nay anh/em có ngày làm việc thú vị hơn em/chị không? Mong là có. Thôi, đến lúc thả lỏng nghỉ ngơi rồi. Anh/Em có chừa bữa tối cho em/chị không đấy? Em/Chị chỉ mong đến giờ đi ngủ thôi.",
+"vi": "Ừm, lại một ngày đều đều ở trạm xá thôi. Này, hôm nay của anh/em có gì thú vị hơn em/chị không? Mong là có nhé. Cuối cùng cũng được ngả lưng nghỉ ngơi. Anh/Em có chừa cơm tối cho em/chị không đấy? Giờ em/chị chỉ mong được chui vào chăn thôi.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -405,8 +405,8 @@
 },
 "c952fc288e": {
 "src": "I woke up early, fed the kids and changed their diapers! We’re all set. You can just focus on raking in that sweet money. I’m just kidding… I didn’t marry you for the money.",
-"vi": "Em/Anh dậy sớm cho lũ trẻ ăn và thay tã hết rồi! Xong xuôi cả. Anh/Em cứ tập trung hốt bạc về thôi nhé. Đùa thôi… em/anh cưới anh/em đâu phải vì tiền.",
-"status": "DA_DICH",
+"vi": "Em/Anh dậy sớm cho hai đứa ăn uống, thay tã xong xuôi hết rồi! Mọi thứ đâu vào đấy. Anh/Em cứ yên tâm ra ngoài hốt bạc đi nhé. Đùa thôi... Em/Anh đâu có cưới anh/em vì tiền.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -571,8 +571,8 @@
 },
 "c972e964a0": {
 "src": "I hope we can raise [child] to be kind and considerate. That's more important than getting A's in school.",
-"vi": "Em/Chị mong hai đứa mình sẽ nuôi dạy [tên con] trở thành người nhân hậu và biết quan tâm. Điều đó còn quan trọng hơn cả việc đạt điểm A ở trường.",
-"status": "DA_DICH",
+"vi": "Em hy vọng tụi mình sẽ nuôi dạy [tên con đầu] thành người tử tế và biết quan tâm. Điều đó còn quan trọng hơn đạt điểm cao ở trường.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -764,8 +764,8 @@
 },
 "c9a323de6e": {
 "src": "Hi, [Player]. I've actually been having a pretty good day so far.",
-"vi": "Chào [Tên người chơi]. Hôm nay của tôi từ sáng tới giờ khá là ổn đấy.",
-"status": "DA_DICH",
+"vi": "Chào cậu/em, [Tên người chơi]. Thực ra tới giờ hôm nay của anh khá ổn đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -816,8 +816,8 @@
 },
 "c9aae1c790": {
 "src": "Never stop striving to achieve perfection. Settle for nothing less than excellence in everything you do.",
-"vi": "Đừng bao giờ ngừng phấn đấu để đạt đến sự hoàn hảo. Đừng chấp nhận bất cứ điều gì kém hơn sự xuất sắc trong mọi việc cháu làm.",
-"status": "DA_DICH",
+"vi": "Đừng bao giờ ngừng phấn đấu để đạt tới sự hoàn hảo. Đừng nhắm cái đích nào thấp hơn sự ưu tú trong mọi việc cháu làm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -836,8 +836,8 @@
 },
 "c9abaafc64": {
 "src": "Every Wednesday I have buckwheat waffles and coffee for breakfast. It's a little tradition I keep to keep the bachelor life interesting.",
-"vi": "Cứ mỗi thứ Tư, bữa sáng của ta là bánh quế kiều mạch và cà phê. Đó là một truyền thống nho nhỏ ta duy trì để cuộc sống độc thân thêm phần thú vị.",
-"status": "DA_DICH",
+"vi": "Thứ tư nào ta cũng dùng bánh kiều mạch và cà-phê cho bữa sáng. Đó là một truyền thống nhỏ ta theo đuổi để giữ cuộc sống độc thân thêm thú vị.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -986,7 +986,7 @@
 },
 "c9d18f805f": {
 "src": "I never told you this... but when you first moved here I had a dream about you. I knew right then that our life-paths would intertwine.",
-"vi": "Em/Chị chưa từng kể cho anh/em chuyện này... nhưng khi anh/em mới chuyển đến em/chị đã mơ thấy anh/em đấy. Lúc đó em/chị đã biết ngay đường đời của chúng ta sẽ gặp nhau.",
+"vi": "Em chưa từng kể anh/chị chuyện này... nhưng hồi anh/chị mới chuyển đến, em đã mơ thấy anh/chị đấy. Lúc đó em biết ngay đường đời của hai đứa mình sẽ giao nhau.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1138,8 +1138,8 @@
 },
 "c9e9b54a58": {
 "src": "Go away! We're adversaries until the egg hunt is over!",
-"vi": "Đi chỗ khác đi! Chúng ta là đối thủ cho đến khi cuộc săn trứng kết thúc đấy!",
-"status": "DA_DICH",
+"vi": "Tránh ra, chúng ta là kẻ thù cho tới khi cuộc thi săn trứng kết thúc!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1168,7 +1168,7 @@
 },
 "c9eaf4d53d": {
 "src": "Don't worry, this is only Joja Cola.",
-"vi": "Đừng lo, đây chỉ là Joja Cola thôi.",
+"vi": "Đừng lo, đây chỉ là Nước Ngọt Joja thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1303,7 +1303,7 @@
 },
 "c9fc8fa812": {
 "src": "Slomp's Stomp",
-"vi": "Bước Dậm Của Slomp",
+"vi": "Cú Dậm Của Slomp",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,

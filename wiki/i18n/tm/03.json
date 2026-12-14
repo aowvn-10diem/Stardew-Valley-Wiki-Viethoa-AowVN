@@ -51,7 +51,7 @@
 },
 "030b2ef87f": {
 "src": "I wonder how the old shop is doing? I should visit my parents again soon.",
-"vi": "Không biết cửa hàng nhà em/chị dạo này ra sao nhỉ? Phải thu xếp về thăm bố mẹ sớm mới được.",
+"vi": "Không biết tiệm tạp hóa nhà em dạo này ra sao nhỉ? Phải thu xếp về thăm bố mẹ sớm mới được.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -101,8 +101,8 @@
 },
 "0314805fa1": {
 "src": "Notice:⟦1/⟧⟦2/⟧The price of raw materials at Robin's shop and Clint's shop has increased.",
-"vi": "Thông báo:⟦1/⟧⟦2/⟧Giá nguyên liệu thô tại cửa hàng của Robin và cửa hàng của Clint đã tăng.",
-"status": "DA_DICH",
+"vi": "Thông báo:⟦1/⟧⟦2/⟧Giá nguyên vật liệu tại cửa hàng của Robin và cửa hàng của Clint đã tăng.",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -121,8 +121,8 @@
 },
 "0317d34a1e": {
 "src": "Hi <player>,⟦1/⟧⟦2/⟧Thanks for your help with the fish.⟦3/⟧Nature is usually good at keeping things balanced, but sometimes artificial factors can cause an imbalance.⟦4/⟧⟦5/⟧I've enclosed a blueprint from a science magazine that you might find interesting.⟦6/⟧⟦7/⟧-Demetrius",
-"vi": "Chào <người chơi>,⟦1/⟧⟦2/⟧Cảm ơn cháu đã giúp giải quyết chuyện đàn cá.⟦3/⟧Tự nhiên thường tự cân bằng rất tốt, nhưng đôi khi các yếu tố nhân tạo có thể gây mất cân bằng.⟦4/⟧⟦5/⟧Chú có gửi kèm một bản thiết kế lấy từ tạp chí khoa học mà cháu có thể sẽ thấy thú vị.⟦6/⟧⟦7/⟧-Demetrius",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn cháu đã giúp chú giải quyết vấn đề về cá.⟦3/⟧Thiên nhiên có cơ chế tự cân bằng mọi thứ, nhưng đôi khi những nhân tố con người sẽ khiến cán cân nghiêng về một bên.⟦4/⟧⟦5/⟧Chú đã đính kèm theo bản thiết kế từ một tạp chí khoa học, cháu có lẽ sẽ cảm thấy hứng thú với nó.⟦6/⟧⟦7/⟧-Demetrius",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -131,8 +131,8 @@
 },
 "031cce62ba": {
 "src": "Pierre is very serious about his grange display. He's been setting aside the best-looking produce for weeks in preparation. Hey, best of luck to you if you enter!",
-"vi": "Pierre nghiêm túc với gian hàng trưng bày nông sản của chú ấy lắm. Chú ấy đã để dành mấy loại nông sản đẹp mã nhất suốt mấy tuần liền để chuẩn bị rồi. Này, nếu cháu có tham gia thì chúc cháu gặp thật nhiều may mắn nhé!",
-"status": "DA_DICH",
+"vi": "Pierre rất nghiêm túc với gian trưng bày sản phẩm. Anh ấy đã để ra những sản phẩm bắt mắt nhất từ nhiều tuần nay rồi. Nếu cháu cũng tham gia thi thì chúc cháu may mắn nhé!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -191,8 +191,8 @@
 },
 "032846a425": {
 "src": "Were you able to accomplish much today, hun? I tried to fix up some things around the house... you know, just little stuff.",
-"vi": "Hôm nay anh/em có làm được nhiều việc không, mình ơi? Em/Chị cố sửa sang lại vài thứ quanh nhà... toàn mấy việc lặt vặt thôi ấy mà.",
-"status": "DA_DICH",
+"vi": "Hôm nay anh/chị có làm được nhiều việc không? Em đã thử sửa chữa vài thứ quanh ngôi nhà... chỉ là mấy đồ vặt vãnh thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -261,8 +261,8 @@
 },
 "03334d6c3d": {
 "src": "Wow, you look nice today. I mean, that summer air is really good for the complexion, isn't it?... heh...",
-"vi": "Chà, hôm nay anh/chị trông bảnh/xinh ghê. Ý em là, không khí mùa hè rất tốt cho làn da ấy mà, đúng không?... hì...",
-"status": "DA_DICH",
+"vi": "Chà, hôm nay trông anh/chị cuốn hút ghê. Ý em là, nắng gió mùa hè tốt cho làn da lắm nhỉ?... hì...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -334,8 +334,8 @@
 },
 "03540c790f": {
 "src": "Thanks for letting me stay here, [Player]. I'm looking forward to another great year!",
-"vi": "Cảm ơn cậu/cô đã cho tôi ở lại đây, [Player]. Tôi rất mong chờ thêm một năm tuyệt vời nữa!",
-"status": "DA_DICH",
+"vi": "Cảm ơn cậu/cô đã cho tôi tá túc ở đây, [Tên người chơi]. Mong năm tới của hai ta lại thêm nhiều niềm vui mới!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -768,7 +768,7 @@
 },
 "03b79accfe": {
 "src": "Or wait, do you even have a TV set...?",
-"vi": "À đợi đã, cậu có tivi không...?",
+"vi": "À khoan, nhà cậu có tivi không nhỉ...?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -931,8 +931,8 @@
 },
 "03d6d47e16": {
 "src": "\"Yes, but it's dangerous. You should stay safe.\"",
-"vi": "\"Rồi, nhưng nguy hiểm lắm. Em nên giữ an toàn.\"",
-"status": "DA_DICH",
+"vi": "\"Có, nhưng nguy hiểm lắm. Cậu nên giữ an toàn.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [

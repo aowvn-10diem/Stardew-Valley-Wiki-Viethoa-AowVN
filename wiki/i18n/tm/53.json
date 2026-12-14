@@ -315,7 +315,7 @@
 },
 "534a8ae33e": {
 "src": "⟦1⟧(Music: Junimo Kart (Ghastly Galleon))⟦/1⟧",
-"vi": "⟦1⟧(Nhạc: Junimo Kart (Ghastly Galleon))⟦/1⟧",
+"vi": "⟦1⟧(Nhạc: Junimo Kart (Chiếc Thuyền Rùng Rợn))⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -335,7 +335,7 @@
 },
 "534b47662f": {
 "src": "Thanks for taking me into your home. I love this new life.",
-"vi": "Cảm ơn anh/em đã đón em/chị về mái nhà này. Em/Chị yêu cuộc sống mới này lắm.",
+"vi": "Cảm ơn anh/chị đã đón em về mái nhà này. Em yêu cuộc sống mới này lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -445,8 +445,8 @@
 },
 "536aa9c267": {
 "src": "During all these years I've discovered a few secrets about life. You'll have to find out for yourself.",
-"vi": "Suốt bao năm qua, chú đã khám phá ra vài bí mật về cuộc sống. Cháu sẽ phải tự mình tìm ra thôi.",
-"status": "DA_DICH",
+"vi": "Trong những năm qua chú đã khám phá ra một vài bí mật về cuộc sống. Cháu sẽ phải tự mình tìm chúng thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -465,8 +465,8 @@
 },
 "53708948d3": {
 "src": "So... do you like to decorate your farm house? It must be nice having your own place to decorate.",
-"vi": "Vậy... anh/chị có thích trang trí nhà nông trại không? Có một ngôi nhà của riêng mình để trang hoàng chắc thích lắm nhỉ.",
-"status": "DA_DICH",
+"vi": "À... bạn có thích trang trí nhà cửa không? Có một không gian của riêng mình để bày biện chắc thích lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -516,7 +516,7 @@
 },
 "53776eff83": {
 "src": "⟦1⟧The Stardrop Saloon⟦/1⟧",
-"vi": "⟦1⟧Quán rượu Stardrop⟦/1⟧",
+"vi": "⟦1⟧Quán Rượu Stardrop⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox villager.address",
 "n": 3,
@@ -648,7 +648,7 @@
 },
 "5385417878": {
 "src": "Reward from the ⟦1⟧Trout Derby⟦/1⟧ and ⟦2⟧SquidFest⟦/2⟧ festivals.",
-"vi": "Phần thưởng từ lễ hội ⟦1⟧Trout Derby⟦/1⟧ và ⟦2⟧SquidFest⟦/2⟧.",
+"vi": "Phần thưởng từ lễ hội ⟦1⟧Lễ hội Đua Cá Hồi⟦/1⟧ và ⟦2⟧Lễ hội Mực⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -658,8 +658,8 @@
 },
 "538623c65b": {
 "src": "Things haven't changed much since I've been gone. Except that we have a new farmer in town.",
-"vi": "Mọi thứ không thay đổi nhiều kể từ khi chú đi. Ngoại trừ việc thị trấn có thêm một người nông dân mới.",
-"status": "DA_DICH",
+"vi": "Mọi thứ chẳng mấy thay đổi so với ngày chú đi. Trừ việc chúng ta có thêm một nông dân mới đến thị trấn.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -871,8 +871,8 @@
 },
 "53a0db6e8c": {
 "src": "My inspiration for writing is like the weather... It comes and goes at random. Today I feel entirely dull. Perhaps I'll read one of the classics to get my creative juices flowing.",
-"vi": "Cảm hứng viết lách của em/anh cũng giống như thời tiết vậy... Nó chợt đến rồi chợt đi chẳng theo quy luật nào. Hôm nay đầu óc em/anh hoàn toàn trống rỗng. Có lẽ em/anh sẽ đọc lại một tác phẩm kinh điển để khơi dậy dòng chảy sáng tạo.",
-"status": "DA_DICH",
+"vi": "Cảm hứng viết của em/anh cũng như thời tiết... đến rồi đi thất thường. Hôm nay đầu óc em/anh trống rỗng hẳn. Có lẽ sẽ đọc một cuốn kinh điển để mạch sáng tạo chảy lại.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -941,8 +941,8 @@
 },
 "53aa88ec66": {
 "src": "[Player], can we go on a camping trip someday? The most exotic place I've been is Zuzu city.",
-"vi": "[Player], hôm nào mình đi cắm trại một chuyến nhé? Nơi xa lạ nhất em từng đến mới chỉ là Thành Phố Zuzu thôi.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], hôm nào đó mình đi cắm trại nhé? Nơi xa lạ nhất em từng đến là Thành phố Zuzu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -982,7 +982,7 @@
 },
 "53b3959b75": {
 "src": "I'm glad the path to the railroad tracks is open again. I like going up there when I feel like being alone.",
-"vi": "Tớ mừng là con đường lên đường ray xe lửa đã mở lại. Tớ thích lên đó mỗi khi muốn ở một mình.",
+"vi": "Tớ mừng là đường lên ray xe lửa đã mở lại. Tớ thích lên đó mỗi khi muốn ở một mình.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1062,8 +1062,8 @@
 },
 "53c2fe9612": {
 "src": "I'm just going to hang out here, okay? There's a lot of interesting bugs and things out here. ⟦1/⟧",
-"vi": "Em/Chị đứng chơi ở đây một lát nhé? Ngoài này có nhiều bọ và mấy thứ hay ho lắm. ⟦1/⟧",
-"status": "DA_DICH",
+"vi": "Em ngồi chơi quanh đây nhé? Ngoài này nhiều côn trùng với đồ thú vị lắm. ⟦1/⟧",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1122,8 +1122,8 @@
 },
 "53cb701f68": {
 "src": "Robin has a hot temper. It's better to stay on her good side. Don't tell her I said that.",
-"vi": "Robin hơi nóng tính một chút. Tốt hơn hết là nên làm cô ấy vui lòng. Đừng kể với cô ấy là chú nói thế nhé.",
-"status": "DA_DICH",
+"vi": "Robin nóng tính lắm. Tốt nhất là đừng chọc giận cô ấy. Đừng mách lại là chú nói đấy nhé.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1152,7 +1152,7 @@
 },
 "53ce87d259": {
 "src": "⟦1⟧Golden Mystery Boxes⟦/1⟧ are drop crates unlocked after claiming ⟦2⟧Foraging Mastery⟦/2⟧ and viewing the cutscene with ⟦3⟧Mr. Qi⟦/3⟧ informing the player that ⟦4⟧Mystery Box⟦/4⟧es can now be found. They are similar to normal ⟦5⟧Mystery Box⟦/5⟧es, and they can be obtained in a variety of ways. With the exception of the ⟦6⟧Golden Animal Cracker⟦/6⟧ and ⟦7⟧Auto-Petter⟦/7⟧, every item in a Golden Mystery Box can also be found in a Mystery Box.",
-"vi": "⟦1⟧Hộp Bí Ẩn Vàng⟦/1⟧ là những chiếc hộp rơi ra sau khi nhận ⟦2⟧Tinh thông Hái Lượm⟦/2⟧ và xem hoạt cảnh với ⟦3⟧Mr. Qi⟦/3⟧ thông báo rằng giờ đây có thể tìm thấy ⟦4⟧Hộp Bí Ẩn⟦/4⟧. Chúng tương tự như ⟦5⟧Hộp Bí Ẩn⟦/5⟧ thường và có thể thu được qua nhiều cách khác nhau. Ngoại trừ ⟦6⟧Bánh Quy Vàng Cho Gia Súc⟦/6⟧ và ⟦7⟧Máy Vuốt Ve Tự Động⟦/7⟧, mọi vật phẩm trong Hộp Bí Ẩn Vàng đều có thể tìm thấy trong Hộp Bí Ẩn thường.",
+"vi": "⟦1⟧Hộp Bí Ẩn Vàng⟦/1⟧ là những chiếc hộp rơi ra sau khi nhận ⟦2⟧Tinh thông Hái Lượm⟦/2⟧ và xem hoạt cảnh với ⟦3⟧Kỳ Tiên Sinh⟦/3⟧ thông báo rằng giờ đây có thể tìm thấy ⟦4⟧Hộp Bí Ẩn⟦/4⟧. Chúng tương tự như ⟦5⟧Hộp Bí Ẩn⟦/5⟧ thường và có thể thu được qua nhiều cách khác nhau. Ngoại trừ ⟦6⟧Bánh Quy Vàng Cho Gia Súc⟦/6⟧ và ⟦7⟧Máy Vuốt Ve Tự Động⟦/7⟧, mọi vật phẩm trong Hộp Bí Ẩn Vàng đều có thể tìm thấy trong Hộp Bí Ẩn thường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1262,8 +1262,8 @@
 },
 "53e1bdcdbd": {
 "src": "<Player>,⟦1/⟧this recipe of mine won 1st place in a cooking competition! I hope you like it. Thanks for being a friend! ⟦2/⟧ -Jodi",
-"vi": "<Người chơi>,⟦1/⟧công thức này của cô từng giành giải nhất trong một cuộc thi nấu ăn đấy! Mong là cháu sẽ thích. Cảm ơn cháu vì đã là một người bạn tốt! ⟦2/⟧ -Jodi",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧công thức này của cô đã đoạt giải nhất trong một cuộc thi nấu ăn đấy! Cô mong cháu sẽ thích nó. Cảm ơn cháu vì đã làm bạn với cô! ⟦2/⟧ -Jodi",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1282,8 +1282,8 @@
 },
 "53e6de2dc6": {
 "src": "Well, we can't forget about the farm, time to get to work.",
-"vi": "Chà, chúng ta không thể quên việc ở nông trại được, đến giờ bắt tay vào việc rồi.",
-"status": "DA_DICH",
+"vi": "Nhưng chúng ta không thể bỏ quên nông trại được... đến lúc làm việc rồi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1405,8 +1405,8 @@
 },
 "53f90aeaef": {
 "src": "I plan on winning the ice fishing competition! Willy is gonna be pretty hard to beat, though... He does this kinda stuff day and night.",
-"vi": "Cô tính giật giải nhất cuộc thi câu cá trên băng đấy! Cơ mà đánh bại được Willy thì hơi bị khoai... Ông ấy làm mấy chuyện này suốt ngày đêm mà.",
-"status": "DA_DICH",
+"vi": "Cô dự định sẽ thắng cuộc thi câu cá trên băng! Nhưng Willy sẽ khó đánh bại đấy... Anh ta làm việc này suốt ngày mà.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

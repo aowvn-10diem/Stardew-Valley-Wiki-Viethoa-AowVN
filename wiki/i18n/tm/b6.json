@@ -53,7 +53,7 @@
 },
 "b60ce04820": {
 "src": "I feel burnt out in your absence. But when I hear that sound of muddy boots on wood, my heart rises from the ash.",
-"vi": "Thiếu anh/em là em/anh kiệt sức. Nhưng chỉ cần nghe tiếng đôi ủng dính bùn trên sàn gỗ, trái tim em/anh lại trỗi dậy từ đống tro tàn.",
+"vi": "Vắng anh/em, lòng em/anh như lụi tàn. Nhưng chỉ cần nghe tiếng đôi ủng lấm bùn bước trên sàn gỗ, trái tim em/anh lại hồi sinh từ đống tro tàn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -94,8 +94,8 @@
 },
 "b6146e95ab": {
 "src": "I became a scientist because I wanted to contribute to the progression of our species. Of course, none of this would be possible without farmers such as yourself.",
-"vi": "Chú trở thành nhà khoa học vì muốn đóng góp vào sự tiến bộ của loài người. Tất nhiên, chẳng có điều nào trong số đó thành hiện thực được nếu thiếu những người nông dân như cháu.",
-"status": "DA_DICH",
+"vi": "Chú trở thành nhà khoa học vì muốn đóng góp cho sự tiến bộ của nhân loại. Tất nhiên, những thứ này không thể thành công được nếu thiếu những người nông dân như cháu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -216,7 +216,7 @@
 },
 "b62a553154": {
 "src": "My love... I wouldn't trade you for 100 iridium bars.",
-"vi": "Cưng à... em/anh sẽ không đổi anh/em lấy 100 thỏi iridium đâu.",
+"vi": "Mình yêu... dẫu đổi lấy 100 thỏi Iridium, em/anh cũng chẳng màng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -316,8 +316,8 @@
 },
 "b63dbe0f13": {
 "src": "I wonder if they're poisonous.",
-"vi": "Không biết bọn chúng có độc không nhỉ.",
-"status": "DA_DICH",
+"vi": "Chẳng biết chúng có độc không nhỉ?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -336,8 +336,8 @@
 },
 "b63e912962": {
 "src": "Mom doesn't take very good care of herself... I worry about her.",
-"vi": "Mẹ chẳng chịu chăm sóc bản thân gì cả... Em lo cho mẹ lắm.",
-"status": "DA_DICH",
+"vi": "Mẹ chẳng biết giữ gìn sức khỏe gì cả... Em lo cho mẹ lắm.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1168,7 +1168,7 @@
 },
 "b6cf265fe7": {
 "src": "Or, in layman's terms: 'Me me me me me me me me me me me me'.",
-"vi": "Hay nói một cách dễ hiểu hơn: 'Tôi tôi tôi tôi tôi tôi tôi tôi tôi tôi tôi tôi'.",
+"vi": "Nói trắng ra thì chỉ toàn: 'Tôi tôi tôi tôi tôi tôi tôi tôi tôi tôi tôi tôi'.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1258,7 +1258,7 @@
 },
 "b6dc87a53f": {
 "src": "<Player>,⟦1/⟧Someone dropped you off at the clinic last night. You'd passed out from exhaustion!⟦2/⟧You've got to take better care of yourself and go to bed at a reasonable hour.⟦3/⟧I've billed you ⟦4/⟧1-1000 to cover your medical expenses.⟦5/⟧⟦6/⟧-Dr. Harvey",
-"vi": "<Người chơi>,⟦1/⟧Đêm qua có người đã đưa em đến trạm xá. Em đã ngất xỉu vì kiệt sức đấy!⟦2/⟧Em cần chăm sóc bản thân tốt hơn và đi ngủ đúng giờ nhé.⟦3/⟧Anh đã tính phí ⟦4/⟧1-1000 cho chi phí y tế của em.⟦5/⟧⟦6/⟧-Bác sĩ Harvey",
+"vi": "[Tên người chơi],⟦1/⟧Có ai đó đã đưa em đến phòng khám tối qua. Em đã ngất xỉu vì kiệt sức!⟦2/⟧Em cần chăm sóc bản thân tốt hơn và đi ngủ đúng giờ giấc.⟦3/⟧Anh đã tính phí em ⟦4/⟧1-1000 để trang trải chi phí y tế.⟦5/⟧⟦6/⟧-Bác sĩ Harvey",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1318,8 +1318,8 @@
 },
 "b6e97e0138": {
 "src": "Sunscreen? Check... Sun hat? Check...",
-"vi": "Kem chống nắng? Đủ... Mũ chống nắng? Đủ...",
-"status": "DA_DICH",
+"vi": "Kem chống nắng? Đủ... Mũ rộng vành? Có...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1371,7 +1371,7 @@
 },
 "b6ef5df6fa": {
 "src": "My house ain't pretty but at least it's by the river.",
-"vi": "Nhà cô không đẹp nhưng ít ra cũng cạnh bờ sông.",
+"vi": "Nhà cô chẳng đẹp đẽ gì nhưng ít ra cũng ngay bờ sông.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

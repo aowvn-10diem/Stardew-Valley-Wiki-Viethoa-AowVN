@@ -401,7 +401,7 @@
 },
 "703abd9a6a": {
 "src": "⟦1⟧Trout Derby⟦/1⟧",
-"vi": "⟦1⟧Trout Derby⟦/1⟧",
+"vi": "⟦1⟧Lễ hội Đua Cá Hồi⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,
@@ -546,8 +546,8 @@
 },
 "704f307bed": {
 "src": "\"Jas needs you. You're like a father to her.\"",
-"vi": "\"Jas cần anh. Anh như một người cha đối với con bé vậy.\"",
-"status": "DA_DICH",
+"vi": "Jas cần bạn. Bạn giống như một người cha đối với con bé vậy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -700,8 +700,8 @@
 },
 "7068f55363": {
 "src": "Do you have a kitchen in your house yet? Cooking is kind of like doing lab work.",
-"vi": "Nhà cháu đã có bếp chưa? Nấu ăn cũng hơi giống làm việc trong phòng thí nghiệm vậy.",
-"status": "DA_DICH",
+"vi": "Cháu có bếp trong căn nhà đang ở chưa? Nấu ăn cũng khá giống làm việc trong phòng thí nghiệm đấy.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -710,7 +710,7 @@
 },
 "706b347968": {
 "src": "Mr. Qi awards the player with \"iridium snake milk\", which permanently increases the player's ⟦1⟧health⟦/1⟧ by 25 points.",
-"vi": "Mr. Qi thưởng cho người chơi \"sữa rắn iridium\", giúp tăng vĩnh viễn 25 điểm ⟦1⟧máu⟦/1⟧.",
+"vi": "Kỳ Tiên Sinh thưởng cho người chơi \"sữa rắn iridium\", giúp tăng vĩnh viễn 25 điểm ⟦1⟧máu⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -730,8 +730,8 @@
 },
 "7070772766": {
 "src": "Hi <player>,⟦1/⟧⟦2/⟧Thanks for the eggs.⟦3/⟧The yolks look amazing... I think this will be my best omelet yet!⟦4/⟧⟦5/⟧Please accept this gift.⟦6/⟧⟦7/⟧-Gus",
-"vi": "Chào <người chơi>,⟦1/⟧⟦2/⟧Cảm ơn cháu vì đống trứng nhé.⟦3/⟧Lòng đỏ trông tuyệt hảo quá... chú nghĩ đây sẽ là mẻ trứng chiên ngon nhất từ trước đến nay của chú!⟦4/⟧⟦5/⟧Hãy nhận món quà này nhé.⟦6/⟧⟦7/⟧-Gus",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn cháu vì những quả trứng.⟦3/⟧Phần lòng đỏ nhìn đã thấy mê rới... Chú nghĩ đây sẽ là món trứng ốp lết đỉnh nhất mà chú từng ăn!⟦4/⟧⟦5/⟧Cháu hãy chấp nhận món quà này nhé.⟦6/⟧⟦7/⟧-Gus",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -900,8 +900,8 @@
 },
 "7093701994": {
 "src": "<Player>,⟦1/⟧I'm creating an enchanted staff of phenomenal power.⟦2/⟧However, I'm missing something: an Iridium Bar.⟦3/⟧I'm willing to pay 5x the market value for it. Bring it as soon as you can.⟦4/⟧ -M. Rasmodius, Wizard",
-"vi": "<Người chơi>,⟦1/⟧Ta đang chế tạo một cây quyền trượng phù phép mang sức mạnh phi thường.⟦2/⟧Tuy nhiên, ta vẫn còn thiếu một thứ: một Thanh Iridium.⟦3/⟧Ta sẵn sàng trả gấp 5 lần giá thị trường cho nó. Hãy mang đến càng sớm càng tốt.⟦4/⟧ -M. Rasmodius, Pháp sư",
-"status": "DA_DICH",
+"vi": "[Tên người chơi],⟦1/⟧Ta đang chế tạo một cây trượng phù phép với sức mạnh phi thường.⟦2/⟧Tuy nhiên, ta còn thiếu một thứ: một Thỏi Iridium.⟦3/⟧Ta sẵn lòng trả gấp 5 lần giá thị trường cho nó. Mang đến cho ta sớm nhất có thể nhé.⟦4/⟧ -M. Rasmodius, Phù Thủy",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -1097,7 +1097,7 @@
 },
 "70ac328668": {
 "src": "It’s fun to see the babies playing with each other. I think they’re going to be very close.",
-"vi": "Thích thật khi thấy hai đứa chơi với nhau. Em/Anh nghĩ sau này chúng sẽ rất thân thiết đấy.",
+"vi": "Nhìn hai đứa nhỏ chơi đùa với nhau vui ghê. Chắc lớn lên tụi nó sẽ quấn quýt nhau lắm đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1159,7 +1159,7 @@
 },
 "70b2a3de75": {
 "src": "I'm starting to really feel my age... and I'm not comfortable with that at all.",
-"vi": "Em/Anh bắt đầu thật sự cảm nhận tuổi tác của mình... và thấy chẳng dễ chịu tí nào.",
+"vi": "Em/Anh bắt đầu thấm thía tuổi tác rồi đấy... và thấy chẳng dễ chịu tẹo nào.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

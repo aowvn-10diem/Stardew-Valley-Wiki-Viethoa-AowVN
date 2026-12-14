@@ -226,8 +226,8 @@
 },
 "4d29500de2": {
 "src": "\"No, but you would've been better off staying in the city.\"",
-"vi": "\"Không, nhưng đáng lẽ ở lại thành phố thì sẽ tốt hơn cho em.\"",
-"status": "DA_DICH",
+"vi": "\"Không, nhưng cậu có khi đã tốt hơn nếu ở lại thành phố.\"",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
 "pages": [
@@ -269,7 +269,7 @@
 },
 "4d2fd2ec8b": {
 "src": "This makes you wonder... Thousands of years ago, there was probably a little purple-haired cavewoman who played this flute, just like me.",
-"vi": "Cái này khiến em tự hỏi... Hàng nghìn năm trước, có lẽ đã có một cô gái tóc tím trong hang động chơi cây sáo này, giống hệt em.",
+"vi": "Nghĩ mà xem... Hàng nghìn năm trước, biết đâu cũng có một cô nàng tóc tím sống trong hang thổi cây sáo này giống hệt em.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -391,8 +391,8 @@
 },
 "4d4a39dcae": {
 "src": "Are you friends with Clint? He's a nice guy, if you get to know him. He gets lonely working in his shop all day. But he's so shy he has trouble making new friends.",
-"vi": "Em có chơi thân với Clint không? Anh ấy tốt bụng lắm đấy, nếu em chịu tìm hiểu. Làm việc trong tiệm cả ngày khiến anh ấy cô đơn lắm. Nhưng anh ấy lại quá nhút nhát nên khó kết bạn mới.",
-"status": "DA_DICH",
+"vi": "Anh/Chị có thân với Clint không? Tiếp xúc kỹ mới thấy anh ấy tốt tính lắm. Lủi thủi trong tiệm cả ngày nên trông có vẻ cô đơn. Mà tính lại nhát, khó mở lòng kết bạn với ai.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -554,8 +554,8 @@
 },
 "4d699c1bff": {
 "src": "Hello? Oh, hi [Player]! *BANG*... Um, one sec... (Muffled Voice: Honey, could you close the door? I'm trying to run a business here.)... Sorry! Yes, I'm open until 5pm today. See you later! *click*",
-"vi": "Alô? Ồ, chào [Player]! *RẦM*... Ừm, đợi cô một giây... (Giọng nói bị bóp nghẹt: Anh ơi, đóng cửa lại giúp em được không? Em đang làm việc mà.)... Xin lỗi cháu nhé! Ừ, hôm nay cô mở cửa đến 5:00 chiều. Hẹn gặp lại cháu sau! *cạch*",
-"status": "DA_DICH",
+"vi": "Xin chào? Ồ, chào [Tên người chơi]! *BÙM*... Ờm, đợi cô một giây nhé... (Nói khẽ: Anh yêu, anh đóng cửa lại được không? Em đang làm ăn đây này.)... Xin lỗi nhé! Vâng, cô mở cửa tiệm tới 5 giờ chiều nay nhé. Gặp cháu sau! *cách*",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -654,8 +654,8 @@
 },
 "4d7b9021c3": {
 "src": "Maybe some day, I'll visit Zuzu City... But I'm not even close to being ready, yet. This world is already so strange to me, and I'm very comfortable here right now!",
-"vi": "Biết đâu một ngày nào đó em sẽ ghé thăm Thành Phố Zuzu... Nhưng hiện tại em còn chưa sẵn sàng chút nào đâu. Thế giới này đối với em vốn đã lạ lẫm lắm rồi, và bây giờ em đang thấy rất thoải mái ở đây!",
-"status": "DA_DICH",
+"vi": "Có lẽ vào một ngày nào đó em sẽ tham quan Thành phố Zuzu... Nhưng bây giờ thì em chưa sẵn sàng đâu. Thế giới ở thị trấn này vốn đã quá lạ lẫm với em rồi, và giờ em thấy rất thoải mái khi ở đây!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -674,8 +674,8 @@
 },
 "4d7ccdab71": {
 "src": "Ooh!... I can read it on your face. You're going to love it here in Pelican Town. If you're ever looking for something to do in the evening, stop by the saloon. That's where I work!",
-"vi": "Ồ!... Chị nhìn nét mặt em là đọc ra ngay. Em sẽ yêu thích Thị trấn Pelican này cho xem. Buổi tối nếu em muốn tìm gì đó để làm thì cứ ghé quán rượu nhé. Chị làm việc ở đó đấy!",
-"status": "DA_DICH",
+"vi": "Ố ồ!... Nhìn mặt anh/chị là em biết ngay. Anh/Chị sẽ mê Thị Trấn Pelican này cho mà xem. Tối nào rảnh không biết làm gì thì cứ ghé quán rượu nhé. Em làm ở đó đấy!",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -734,8 +734,8 @@
 },
 "4d877deaac": {
 "src": "Meet me in the bath house after dark. ⟦1/⟧ -Penny",
-"vi": "Gặp mình ở nhà tắm hơi sau khi trời tối nhé. ⟦1/⟧ -Penny",
-"status": "DA_DICH",
+"vi": "Gặp mình ở nhà tắm công cộng sau khi trời tối nhé. ⟦1/⟧ -Penny",
+"status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
 "pages": [
@@ -784,7 +784,7 @@
 },
 "4d9058ec57": {
 "src": "Heads out to ⟦1⟧the beach⟦/1⟧ to fish in the ⟦2⟧SquidFest⟦/2⟧.",
-"vi": "Ra ⟦1⟧bãi biển⟦/1⟧ để câu cá trong ⟦2⟧SquidFest⟦/2⟧.",
+"vi": "Ra ⟦1⟧bãi biển⟦/1⟧ để câu cá trong ⟦2⟧Lễ hội Mực⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -824,8 +824,8 @@
 },
 "4d94a77d99": {
 "src": "I feel bad for Linus. People judge him, but he's just living a different lifestyle. I wish everyone could learn to be accepting of others.",
-"vi": "Chị thấy thương chú Linus quá. Mọi người cứ hay phán xét chú ấy, trong khi chú chỉ chọn một lối sống khác biệt thôi. Chị ước gì ai cũng biết học cách chấp nhận người khác.",
-"status": "DA_DICH",
+"vi": "Em thấy thương chú Linus quá. Thiên hạ cứ hay phán xét, trong khi chú ấy chỉ chọn một lối sống khác thôi. Ước gì ai cũng học được cách bao dung với người khác.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -854,7 +854,7 @@
 },
 "4d967464f2": {
 "src": "It's a sign from the Almighty... We're doomed...",
-"vi": "Đó là điềm báo từ Đấng Toàn Năng... Chúng ta tiêu đời rồi...",
+"vi": "Đó là một dấu hiệu từ Đấng Toàn Năng... Chúng ta tàn đời rồi...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1268,8 +1268,8 @@
 },
 "4dced41d52": {
 "src": "⟦1/⟧... All these happy families. But for me, just another lonely year.",
-"vi": "⟦1/⟧... Toàn những gia đình hạnh phúc. Còn với tôi, lại thêm một năm cô đơn nữa.",
-"status": "DA_DICH",
+"vi": "⟦1/⟧... Bao nhiêu gia đình hạnh phúc. Nhưng với tôi, lại một năm cô đơn nữa mà thôi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1308,7 +1308,7 @@
 },
 "4dd4a005fe": {
 "src": "Trout Derby",
-"vi": "Trout Derby",
+"vi": "Lễ hội Đua Cá Hồi",
 "status": "DA_DICH",
 "kind": "param:infobox mousehat.source",
 "n": 2,
@@ -1339,7 +1339,7 @@
 },
 "4ddd795edd": {
 "src": "Oh! I just remembered I'm supposed to call my Grandma. Okay, I'm going to put this rubber band on my wrist so I don't forget.",
-"vi": "Ỡ! Tớ vừa nhớ ra phải gọi cho bà. Được rồi, tớ đeo sợi dây chun này vào cổ tay cho khỏi quên.",
+"vi": "Ối! Tớ vừa nhớ ra phải gọi cho bà. Được rồi, đeo sợi dây chun này vào cổ tay cho khỏi quên.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1469,8 +1469,8 @@
 },
 "4df21e20e4": {
 "src": "Look out there, at the endless sea. Deep underwater, all kinds of life forms are moving around in the dark. Eerie, isn't it?",
-"vi": "Nhìn ra ngoài kia xem, đại dương mênh mông bất tận. Sâu dưới đáy nước, biết bao loài sinh vật đang chuyển động trong bóng tối. Kỳ bí quá phải không?",
-"status": "DA_DICH",
+"vi": "Nhìn ra kia xem, ngoài biển cả vô tận ấy. Sâu dưới mặt nước, đủ loại dạng sống đang di chuyển lặng lẽ trong màn đêm. Kỳ lạ, đúng không?",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [

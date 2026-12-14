@@ -173,8 +173,8 @@
 },
 "9b247e0d36": {
 "src": "Hmm, you think I could sneak my guinea pig onto the island? Nah, David's probably not much of a swimmer anyways.",
-"vi": "Hừm, anh/chị nghĩ em có lén mang chuột lang lên đảo được không? Thôi, chắc David cũng chẳng biết bơi đâu.",
-"status": "DA_DICH",
+"vi": "Hừm, anh/chị nghĩ em lén mang con chuột lang ra đảo được không? Thôi, chắc David cũng chẳng biết bơi đâu.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -243,7 +243,7 @@
 },
 "9b3a8faf5d": {
 "src": "⟦1⟧Joja Cola Fridge⟦/1⟧",
-"vi": "⟦1⟧Tủ lạnh Joja Cola⟦/1⟧",
+"vi": "⟦1⟧Tủ lạnh Nước Ngọt Joja⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -283,7 +283,7 @@
 },
 "9b45db93db": {
 "src": "⟦1⟧Willy⟦/1⟧ is present at the Trout Derby, making his shop unavailable for the duration of the event. He can still be given gifts, however.",
-"vi": "⟦1⟧Willy⟦/1⟧ có mặt tại Trout Derby nên cửa hàng của chú sẽ tạm đóng trong suốt thời gian diễn ra sự kiện. Tuy nhiên, vẫn có thể tặng quà cho Willy.",
+"vi": "⟦1⟧Willy⟦/1⟧ có mặt tại Lễ hội Đua Cá Hồi nên cửa hàng của chú sẽ tạm đóng trong suốt thời gian diễn ra sự kiện. Tuy nhiên, vẫn có thể tặng quà cho Willy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -506,7 +506,7 @@
 },
 "9b7569693f": {
 "src": "With a little planning, we could automate most of the farm work and just relax!",
-"vi": "Chỉ cần lên kế hoạch một chút là mình có thể tự động hóa gần hết việc đồng áng rồi ngồi chơi!",
+"vi": "Chỉ cần tính toán kỹ càng là mình tự động hóa được gần hết việc đồng áng rồi tha hồ ngồi chơi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -576,7 +576,7 @@
 },
 "9b955e521a": {
 "src": "Does Abigail look anything like me? Don't tell my wife, but sometimes I wonder if I'm really the father.",
-"vi": "Abigail trông có giống chú không? Đừng nói với vợ chú nhé, nhưng đôi khi chú cũng thắc mắc liệu chú có phải cha ruột nó không nữa.",
+"vi": "Abigail trông có nét nào giống chú không? Giữ kín chuyện này với vợ chú nhé, đôi lúc chú vẫn chột dạ chẳng biết mình có phải cha ruột con bé không nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -629,8 +629,8 @@
 },
 "9b9aab2c41": {
 "src": "I don't want to get soft now that I'm a married guy. Maybe I should start eating more hot pepper and working out? Just an idea...",
-"vi": "Em/Anh không muốn trở nên yếu ớt sau khi lấy vợ/chồng đâu. Hay là em/anh nên bắt đầu ăn nhiều Ớt Cay và tập thể dục nhỉ? Chỉ là ý tưởng thôi...",
-"status": "DA_DICH",
+"vi": "Đã làm chồng rồi thì không được để mình mềm yếu đi. Hay em/anh nên bắt đầu ăn ớt nhiều hơn và tập thể dục nhỉ? Một ý tưởng thôi...",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -639,7 +639,7 @@
 },
 "9b9d04f956": {
 "src": "I believe a child should be allowed to play and explore to their heart's content. You're only a kid once.",
-"vi": "Em/Anh tin trẻ con nên được chơi và khám phá thỏa thích. Đời chỉ được làm trẻ con một lần thôi.",
+"vi": "Em/Anh tin con trẻ nên được vui chơi và khám phá thỏa thích. Cả đời người chỉ có một lần tuổi thơ thôi mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -729,7 +729,7 @@
 },
 "9bae4db18c": {
 "src": "The darkness this time of year is very soothing. If only it were warmer!",
-"vi": "Bóng tối của mùa này êm dịu thật. Giá mà ấm hơn một chút!",
+"vi": "Bóng tối mùa này dịu dàng làm sao. Giá mà trời ấm áp hơn nữa!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -739,8 +739,8 @@
 },
 "9baedf1867": {
 "src": "[Player], I was just thinking about you. Maybe you sensed it. So! Tell me about your day.",
-"vi": "[Người chơi], anh vừa mới nghĩ đến em xong. Biết đâu em cảm nhận được đấy. Nào! Kể anh nghe hôm nay của em thế nào đi.",
-"status": "DA_DICH",
+"vi": "[Tên người chơi], anh vừa nghĩ đến em xong. Chắc em cũng cảm nhận được. Thế nào! Kể về ngày hôm nay của em đi.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -882,7 +882,7 @@
 },
 "9bcacb90f1": {
 "src": "-----Trout Derby-----⟦1/⟧ This weekend, Summer 20th through 21st:⟦2/⟧ Come prove your freshwater skills and win prizes!⟦3/⟧ (Note: Any personal items found near this sign will be sent to the lost and found)",
-"vi": "-----Trout Derby-----⟦1/⟧ Cuối tuần này, Mùa Hè thứ 20 đến 21:⟦2/⟧ Hãy đến thể hiện kỹ năng câu cá nước ngọt và giành giải thưởng!⟦3/⟧ (Lưu ý: Mọi vật phẩm cá nhân để gần tấm biển này sẽ được chuyển tới hộp đồ thất lạc)",
+"vi": "-----Lễ hội Đua Cá Hồi-----⟦1/⟧ Cuối tuần này, Mùa Hè thứ 20 đến 21:⟦2/⟧ Hãy đến thể hiện kỹ năng câu cá nước ngọt và giành giải thưởng!⟦3/⟧ (Lưu ý: Mọi vật phẩm cá nhân để gần tấm biển này sẽ được chuyển tới hộp đồ thất lạc)",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -954,8 +954,8 @@
 },
 "9bdbc0ddfd": {
 "src": "Hi [Player]! How are you doing today? I wish I could make your farming job easier somehow.",
-"vi": "Chào [Player]! Hôm nay cháu thế nào? Ước gì chú có cách nào đó giúp công việc đồng áng của cháu nhẹ nhàng hơn.",
-"status": "DA_DICH",
+"vi": "Chào [Tên người chơi]! Hôm nay cháu thế nào? Giá như chú có thể làm công việc đồng áng của cháu dễ dàng hơn bằng cách nào đó.",
+"status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
 "pages": [
@@ -1097,7 +1097,7 @@
 },
 "9bf1f4c6e5": {
 "src": "I've been teaching Jas and Vincent about Dwarvish Archaeology...⟦1/⟧Jas is curious about the origins of the Dwarves... but Vincent is mainly interested in dwarvish weapons!",
-"vi": "Em đang dạy Jas với Vincent về khảo cổ học Người Lùn...⟦1/⟧Jas thì tò mò về nguồn gốc Người Lùn... còn Vincent thì chỉ khoái vũ khí của họ thôi!",
+"vi": "Mình đang dạy Jas với Vincent về khảo cổ học Người Lùn...⟦1/⟧Jas thì tò mò nguồn gốc của họ... còn Vincent chỉ mê tít mấy món vũ khí cổ thôi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
