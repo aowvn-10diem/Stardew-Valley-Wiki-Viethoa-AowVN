@@ -1,0 +1,96 @@
+{
+  "_ghi_chu": "Tham so template duoc trich de dich (key la ten tham so, tham so khong ten la '1','2'...). Danh sach bao thu: chi gom tham so la van xuan/ghi chu. Ten rieng/khoa tra cuu (name, description, image...) KHONG dua vao vi Lua/link co the dung lam khoa. Mo rong sau khi thu dung thanh cong bang MediaWiki. | 11/12/2026: BO 'history' va 'version history hotfixes' (ghi chu lich su phien ban tung trang): sep chi dich ban moi nhat cua lich su phien ban, nen cac ghi chu cu de nguyen tieng Anh, khong dua vao goi dich.",
+  "templates": {
+    "squote": [
+      "1"
+    ],
+    "quote": [
+      "1"
+    ],
+    "choice": [
+      "1"
+    ],
+    "heart event": [
+      "trigger",
+      "details"
+    ],
+    "collapse": [
+      "content"
+    ],
+    "for": [
+      "1",
+      "R"
+    ],
+    "stub": [
+      "1"
+    ],
+    "upcoming": [
+      "2"
+    ],
+    "infobox": [
+      "address",
+      "openhours",
+      "closed",
+      "drops",
+      "requires",
+      "ad",
+      "source",
+      "location",
+      "xp",
+      "time",
+      "produces",
+      "ingredients",
+      "os",
+      "as"
+    ],
+    "infobox furniture": [
+      "os",
+      "source"
+    ],
+    "infobox weapon": [
+      "source"
+    ],
+    "infobox clothing": [
+      "source"
+    ],
+    "infobox fish": [
+      "source",
+      "location",
+      "time",
+      "xp"
+    ],
+    "infobox artifact": [
+      "as",
+      "os"
+    ],
+    "infobox mousehat": [
+      "ad",
+      "requires",
+      "source"
+    ],
+    "infobox monster": [
+      "location",
+      "drops"
+    ],
+    "infobox location": [
+      "address",
+      "closed",
+      "openhours",
+      "occupants"
+    ],
+    "infobox seed": [
+      "recipe",
+      "produces"
+    ],
+    "infobox mineral": [
+      "source"
+    ],
+    "infobox villager": [
+      "address"
+    ],
+    "infobox tool": [
+      "skillreq",
+      "improvements"
+    ]
+  }
+}

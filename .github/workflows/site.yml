@@ -1,0 +1,52 @@
+name: Wiki - dung site va dua len repo cong khai
+
+# Dung toan bo site tinh tu ban xuat XML + kho dich (wiki/i18n), roi day sang repo cong khai chi chua site.
+# Can secret SITE_REPO_TOKEN: token (fine-grained, chi repo site, quyen Contents: write).
+# Khong co secret -> van dung, chi luu artifact. 0 token Claude.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ["wiki/site/**", "wiki/tools/site/**", ".github/workflows/site.yml"]
+  push:
+    branches: [claude/project-thread-xi5cml]
+    paths: ["wiki/i18n/**", "wiki/site/**", "wiki/tools/site/**", "wiki/tools/prune*", "wiki/tools/wikiseg.py", ".github/workflows/site.yml"]
+
+permissions:
+  contents: read
+
+env:
+  SITE_REPO: aowvn-10diem/Stardew-Valley-Wiki-Viet-Nam
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          extensions: intl, mbstring, xml, sqlite3, curl, pdo_sqlite
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r wiki/tools/requirements.txt lxml
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Dung site
+        run: wiki/tools/site/build_all.sh wiki/raw/Stardew_Valley_Wiki-20261209.xml "$RUNNER_TEMP/work" "$RUNNER_TEMP/dist"
+      - name: Nen ban dung
+        run: tar czf "$RUNNER_TEMP/site.tar.gz" -C "$RUNNER_TEMP" dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: ${{ runner.temp }}/site.tar.gz
+          retention-days: 7
+      - name: Day sang repo cong khai
+        if: github.event_name != 'pull_request'
+        env:
+          TOKEN: ${{ secrets.SITE_REPO_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "Chua co SITE_REPO_TOKEN, bo qua buoc day."; exit 0; fi
+          wiki/tools/site/deploy.sh "$RUNNER_TEMP/dist" "https://x-access-token:${TOKEN}@github.com/${SITE_REPO}.git" main

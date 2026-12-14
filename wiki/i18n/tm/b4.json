@@ -1,0 +1,1418 @@
+{
+"b40074f611": {
+"src": "We go to heaven.",
+"vi": "Lên Thiên Đàng.",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"b4012ea379": {
+"src": "Thank you for calling Pierre's General Store. We're closed at the moment, but our hours are 9AM to 5PM. See you then! *beep*",
+"vi": "Cảm ơn quý khách đã gọi tới Cửa Hàng Bách Hóa Pierre. Hiện cửa hàng đã đóng cửa, giờ phục vụ từ 9 giờ sáng đến 5 giờ chiều. Hẹn gặp lại! *bíp*",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Telephone"
+]
+},
+"b4058d5750": {
+"src": "If ⟦1⟧Robin⟦/1⟧ is working on constructing a building on ⟦2⟧the Farm⟦/2⟧, she will not attend the Night Market.",
+"vi": "Nếu ⟦1⟧Robin⟦/1⟧ đang thi công một công trình trên ⟦2⟧Nông Trại⟦/2⟧, cô ấy sẽ không tham dự Chợ Đêm.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Night Market"
+]
+},
+"b406bde85a": {
+"src": "Updated gridball portrait to have 5 fingers instead of 4.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Alex"
+]
+},
+"b406fb57b2": {
+"src": "Black",
+"vi": "Đen",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Slimes"
+]
+},
+"b409390ff0": {
+"src": "Celestine is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ with ⟦2⟧Cloth⟦/2⟧ in the feed to create a ⟦3/⟧. It is an iron dye when used in the spool of the Sewing Machine with a dyeable clothing item in the feed.",
+"vi": "Celestine được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ cùng ⟦2⟧Vải⟦/2⟧ trong khay nạp để tạo ra ⟦3/⟧. Nó đóng vai trò là thuốc nhuộm màu sắt khi đặt vào ống chỉ của Máy May cùng một món trang phục có thể nhuộm trong khay nạp.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Celestine"
+]
+},
+"b40d8fbd0e": {
+"src": "⟦1⟧Iridium Crab⟦/1⟧s in the ⟦2⟧Skull Cavern⟦/2⟧ may drop Crab Cakes when slain (50% chance).  ⟦3⟧Gus⟦/3⟧ will also sell an unlimited number of Crab Cakes at ⟦4⟧The Stardrop Saloon⟦/4⟧ for ⟦5/⟧ each for approximately 4 days after viewing ⟦6⟧Willy⟦/6⟧'s 6-heart cutscene. It is also sold by the ⟦7⟧Calico Egg Merchant⟦/7⟧ in the ⟦8⟧Desert Festival⟦/8⟧ for ⟦9/⟧ ⟦10⟧Calico Egg⟦/10⟧s. 5 Crab Cakes can be obtained as a prize from the ⟦11⟧Prize Machine⟦/11⟧. One Crab Cakes may be received from opening a ⟦12⟧Mystery Box⟦/12⟧.",
+"vi": "⟦1⟧Cua Iridium⟦/1⟧ trong ⟦2⟧Hang Đầu lâu⟦/2⟧ có thể rơi ra Bánh Cua khi bị tiêu diệt (tỉ lệ 50%). ⟦3⟧Gus⟦/3⟧ cũng sẽ bán không giới hạn số lượng Bánh Cua tại ⟦4⟧Quán rượu Stardrop⟦/4⟧ với giá ⟦5/⟧ mỗi phần trong khoảng 4 ngày sau khi anh/chị xem đoạn cắt cảnh 6 tim của ⟦6⟧Willy⟦/6⟧. Món này cũng được ⟦7⟧Thương nhân Trứng Calico⟦/7⟧ bán tại ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧ với giá ⟦9/⟧ ⟦10⟧Trứng Calico⟦/10⟧. Có thể nhận 5 phần Bánh Cua làm phần thưởng từ ⟦11⟧Máy Đổi Thưởng⟦/11⟧, hoặc nhận được một phần Bánh Cua khi mở ⟦12⟧Hộp Bí Ẩn⟦/12⟧.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Crab Cakes"
+]
+},
+"b40f1c5868": {
+"src": "Before Leo moves to the mainland, it is just a large tree. The night after the player reaches 6 hearts with Leo and he agrees to move to the mainland, a cutscene will show the parrots transforming the tree into Leo's treehouse.",
+"vi": "Trước khi Leo chuyển về đất liền, đây chỉ là một cái cây lớn. Vào đêm sau khi người chơi đạt 6 tim với Leo và cậu đồng ý chuyển về đất liền, một đoạn hoạt cảnh sẽ cho thấy đàn vẹt biến cái cây thành nhà trên cây cho Leo.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Treehouse"
+]
+},
+"b40f2b5774": {
+"src": "Fixed Russian Qi coin and casino slots offset issues.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"b41093c1d0": {
+"src": "Geminite is not used in any recipes.",
+"vi": "Đá Geminit không được dùng trong bất kỳ công thức nào.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Geminite"
+]
+},
+"b411d0e6e7": {
+"src": "⟦1⟧Winter 15 (at ⟦2⟧the Stardrop Saloon⟦/2⟧)⟦/1⟧",
+"vi": "⟦1⟧Mùa Đông thứ 15 (tại ⟦2⟧Quán rượu Stardrop⟦/2⟧)⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Willy"
+]
+},
+"b4123e9f93": {
+"src": "⟦1⟧Rhubarb Seeds⟦/1⟧ are a type of seed. Mature plants yield ⟦2⟧Rhubarb⟦/2⟧.",
+"vi": "⟦1⟧Hạt Đại Hoàng⟦/1⟧ là một loại hạt giống. Cây trưởng thành sẽ cho thu hoạch ⟦2⟧Đại Hoàng⟦/2⟧.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Rhubarb Seeds"
+]
+},
+"b41669928d": {
+"src": "Whoever picks up the forageable gets the experience.",
+"vi": "Ai nhặt vật phẩm hái lượm sẽ nhận kinh nghiệm.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Multiplayer"
+]
+},
+"b4187ac9d1": {
+"src": "Fixed players becoming stuck while in auto attack.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"b41b60e977": {
+"src": "The ⟦1/⟧ Crafting tab displays the crafting recipes the player has learned. Players can also craft items from this tab.",
+"vi": "Thẻ ⟦1/⟧ Chế tạo hiển thị các công thức chế tạo đã học. Anh/chị cũng có thể chế tạo vật phẩm trực tiếp từ thẻ này.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Player Menu"
+]
+},
+"b41fcf4ff7": {
+"src": "'⟦1⟧Colorful Set'⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ and it can be purchased for ⟦5/⟧ from ⟦6⟧Pierre⟦/6⟧'s booth at the ⟦7⟧Egg Festival⟦/7⟧.",
+"vi": "'⟦1⟧Bộ Đầy Màu Sắc'⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ treo tường. Vật phẩm có thể xuất hiện luân phiên trong danh sách bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ và cũng được bán với giá ⟦5/⟧ tại gian hàng của ⟦6⟧Pierre⟦/6⟧ trong ⟦7⟧Lễ hội Trứng⟦/7⟧.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Colorful Set"
+]
+},
+"b41ff92e13": {
+"src": "Fixed fertilizer prices in Pierre's shop.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"b421553b80": {
+"src": "Processed Item",
+"vi": "Sản phẩm sau chế biến",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Animal Products Profitability"
+]
+},
+"b421b8b691": {
+"src": "Leah takes you to find a more secluded spot and admits the picnic didn't quite pan out like she'd wanted it to.",
+"vi": "Leah kéo anh/chị đi tìm một góc kín đáo hơn và thừa nhận buổi dã ngoại đã không diễn ra suôn sẻ như cô mong muốn.",
+"status": "DA_DICH",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"b42381f9f1": {
+"src": "Gave ⟦1⟧bouquet⟦/1⟧",
+"vi": "Đã tặng ⟦1⟧Bó Hoa⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Friendship"
+]
+},
+"b4242c746b": {
+"src": "⟦1⟧Pregnant Spouse⟦/1⟧",
+"vi": "⟦1⟧Vợ/chồng đang mang thai⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Abigail",
+"Penny"
+]
+},
+"b4264c89bf": {
+"src": "Fixed a bug where ambient noise would loop incorrectly in the Secret Woods at night.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Secret Woods"
+]
+},
+"b427f00240": {
+"src": "The biggest contiguous (tillable) rectangular area is 63 x 31 (1953) tiles.",
+"vi": "Khu đất hình chữ nhật liền mạch (cày được) lớn nhất có kích thước 63 x 31 (1953) ô.",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Farm Maps"
+]
+},
+"b428cb8fa3": {
+"src": "⟦1⟧Log Section⟦/1⟧",
+"vi": "⟦1⟧Khúc Gỗ⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Carpenter's Shop",
+"Night Market"
+]
+},
+"b429b86c69": {
+"src": "⟦1⟧Gold Pan⟦/1⟧",
+"vi": "⟦1⟧Sàng Vàng⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Gold Bar",
+"Gold Pan (hat)"
+]
+},
+"b42a25df5e": {
+"src": "Can also be produced with ⟦1⟧Wheat⟦/1⟧ in a ⟦2⟧Mill⟦/2⟧.",
+"vi": "Cũng có thể chế biến từ ⟦1⟧Lúa mì⟦/1⟧ trong ⟦2⟧Cối Xay⟦/2⟧.",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Cooking"
+]
+},
+"b42d32b07e": {
+"src": "Includes the changes in ⟦1/⟧, ⟦2/⟧, ⟦3/⟧, ⟦4/⟧, ⟦5/⟧, ⟦6/⟧, ⟦7/⟧, ⟦8/⟧, ⟦9/⟧, and ⟦10/⟧, from PC (except non-LAN multiplayer).",
+"vi": "Bao gồm các thay đổi trong ⟦1/⟧, ⟦2/⟧, ⟦3/⟧, ⟦4/⟧, ⟦5/⟧, ⟦6/⟧, ⟦7/⟧, ⟦8/⟧, ⟦9/⟧ và ⟦10/⟧ từ bản PC (ngoại trừ chế độ chơi nhiều người không qua mạng LAN).",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Mobile Version History"
+]
+},
+"b4346a5caf": {
+"src": "⟦1⟧The Mines⟦/1⟧ floor 60 chest reward (remixed mine rewards only)⟦2/⟧⟦3⟧Adventurer's Guild⟦/3⟧ (after unlocking ⟦4⟧the Mines⟦/4⟧ floor 25)",
+"vi": "Rương thưởng tầng 60 ⟦1⟧Hầm mỏ⟦/1⟧ (chỉ có ở phần thưởng hầm mỏ xáo trộn)⟦2/⟧⟦3⟧Hội Thám Hiểm⟦/3⟧ (sau khi mở khóa tầng 25 ⟦4⟧Hầm mỏ⟦/4⟧)",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Weapons"
+]
+},
+"b434bdde6a": {
+"src": "Up to 5 Golden Walnuts can be obtained by killing enemies.",
+"vi": "Có thể nhận tối đa 5 Quả Óc Chó Vàng khi tiêu diệt quái vật.",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Golden Walnut",
+"Volcano Dungeon"
+]
+},
+"b4395df3a4": {
+"src": "Fixed various bugs.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Mobile Version History"
+]
+},
+"b439b95a42": {
+"src": "Fixed occasional spacing issues with the messages on the daily quest board.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"b44101a428": {
+"src": "Demetrius sends you a recipe in the mail.",
+"vi": "Demetrius gửi cho anh/chị một công thức qua thư.",
+"status": "DA_DICH",
+"kind": "param:heart event.trigger",
+"n": 2,
+"pages": [
+"Demetrius"
+]
+},
+"b441198e30": {
+"src": "Band Practice",
+"vi": "",
+"status": "GIU_NGUYEN",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"b441992916": {
+"src": "⟦1/⟧ ⟦2⟧Sewing Machine⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Máy May⟦/2⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"b444fd4f13": {
+"src": "⟦1⟧Gus⟦/1⟧ at ⟦2⟧Beach Resort's bar⟦/2⟧ for ⟦3/⟧",
+"vi": "⟦1⟧Gus⟦/1⟧ tại ⟦2⟧quầy bar Khu nghỉ dưỡng Bãi biển⟦/2⟧ với giá ⟦3/⟧",
+"status": "DA_DICH",
+"kind": "param:infobox.source",
+"n": 1,
+"pages": [
+"Piña Colada"
+]
+},
+"b44a10a77b": {
+"src": "During the Summer, Demetrius will send you a letter informing you about the ⟦1⟧Dance of the Moonlight Jellies⟦/1⟧.",
+"vi": "Vào Mùa Hè, Demetrius sẽ gửi thư thông báo cho anh/chị về ⟦1⟧Vũ điệu của Đàn sứa Ánh trăng⟦/1⟧.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Demetrius"
+]
+},
+"b44a5a0bd4": {
+"src": "Hops use a trellis, and continue to produce after maturity.",
+"vi": "Hoa bia cần giàn leo và tiếp tục cho thu hoạch sau khi trưởng thành.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Crops"
+]
+},
+"b44c94766f": {
+"src": "Fixed ⟦1⟧garden pots⟦/1⟧ clearing their fertilizers when a crop is harvested.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"b44cfa04dd": {
+"src": "Shane lives at his aunt ⟦1⟧Marnie⟦/1⟧'s ranch with his goddaughter ⟦2⟧Jas⟦/2⟧. He works at ⟦3⟧JojaMart⟦/3⟧ (unless the ⟦4⟧Community Center⟦/4⟧ is completed), and ⟦5⟧Morris⟦/5⟧ is his manager there.",
+"vi": "Shane sống tại trang trại của dì anh là ⟦1⟧Marnie⟦/1⟧ cùng con gái đỡ đầu ⟦2⟧Jas⟦/2⟧. Anh làm việc tại ⟦3⟧Siêu thị Joja⟦/3⟧ (trừ khi ⟦4⟧Nhà Văn Hóa⟦/4⟧ đã hoàn thành), với ⟦5⟧Morris⟦/5⟧ là quản lý của anh.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Shane"
+]
+},
+"b44db453e8": {
+"src": "⟦1⟧8+ Hearts, Monday:⟦/1⟧",
+"vi": "⟦1⟧Từ 8 Tim trở lên, Thứ Hai:⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"b44fe0d781": {
+"src": "⟦1⟧Marble Brazier⟦/1⟧",
+"vi": "⟦1⟧Lồng Đèn Đá Cẩm Thạch⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 5,
+"pages": [
+"Aquamarine",
+"Crafting",
+"Deconstructor"
+]
+},
+"b44ff04101": {
+"src": "In multiplayer, if one player buys the stocklist, every player will be able to buy seeds from other seasons.",
+"vi": "Trong chế độ nhiều người chơi, chỉ cần một người mua danh sách hàng thì mọi người chơi đều có thể mua hạt giống của các mùa khác.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Pierre's Missing Stocklist"
+]
+},
+"b4500ac7c4": {
+"src": "0.66% chance",
+"vi": "0.66% tỉ lệ",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Wood Chipper"
+]
+},
+"b45100fb25": {
+"src": "Fish Focus: ⟦1⟧Catfish⟦/1⟧. This relatively rare fish comes out of hiding when it rains. You'll find them living in rivers beside towns, where they enjoy feeding on whatever scraps end up in the water. They don't like hot weather, so don't bother fishing for them in the summer!",
+"vi": "Tiêu điểm Cá: ⟦1⟧Cá Trê⟦/1⟧. Loài cá tương đối hiếm này chỉ chui ra khỏi chỗ ẩn nấp khi trời mưa. Chúng sống ở các con sông cạnh thị trấn, thích ăn mọi thứ thức ăn thừa trôi xuống nước. Chúng không ưa thời tiết nóng, nên đừng mất công câu vào mùa hè nhé!",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Livin' Off The Land"
+]
+},
+"b4572223be": {
+"src": "Once obtained for the first time it can be bought again from the ⟦1⟧Carpenter's Shop⟦/1⟧ for ⟦2/⟧.",
+"vi": "Sau khi sở hữu lần đầu, có thể mua lại chiếc giường này tại ⟦1⟧Cửa Hàng Mộc⟦/1⟧ với giá ⟦2/⟧.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 2,
+"pages": [
+"Blue Pinstripe Bed",
+"Blue Pinstripe Double Bed"
+]
+},
+"b45ef35f33": {
+"src": "If you go home and talk to Abigail the same day as the event she'll say: \"Good thing I brought my sword today!\"",
+"vi": "Nếu về nhà và nói chuyện với Abigail trong cùng ngày diễn ra sự kiện, cô sẽ nói: \"May mà hôm nay em mang theo kiếm!\"",
+"status": "DA_DICH",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"b45f99aceb": {
+"src": "90 dart",
+"vi": "90 phóng",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Fish"
+]
+},
+"b45fc80297": {
+"src": "Find all ⟦1⟧Golden Walnut⟦/1⟧s on ⟦2⟧Ginger Island⟦/2⟧.",
+"vi": "Tìm tất cả ⟦1⟧Quả Óc Chó Vàng⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧.",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Qi's Walnut Room"
+]
+},
+"b4628be403": {
+"src": "Added VSync option. Disabling VSync may improve overall framerate at the expense of frame rate stability.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"b465774a36": {
+"src": "Slime hutch changes:",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"b46c6bb88b": {
+"src": "⟦1⟧Good Mood / High Hearts⟦/1⟧",
+"vi": "⟦1⟧Tâm trạng tốt / Tim cao⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"b46d07e1dc": {
+"src": "Hmm... What sort of gadget should I tinker with this summer?",
+"vi": "Hừm... Hè này mày mò chế tạo món gì bây giờ nhỉ?",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Maru"
+]
+},
+"b46e2506a1": {
+"src": "The ⟦1⟧Island Trader⟦/1⟧ sells 1 ⟦2⟧Small Cap⟦/2⟧ for 30 ⟦3⟧Taro Root⟦/3⟧s.",
+"vi": "⟦1⟧Thương nhân Đảo⟦/1⟧ đổi 1 ⟦2⟧Mũ Lưỡi Trai Nhỏ⟦/2⟧ lấy 30 ⟦3⟧Khoai Môn⟦/3⟧.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Days of the Week"
+]
+},
+"b470aec43e": {
+"src": "Reach level 40 in ⟦1⟧the mines⟦/1⟧.",
+"vi": "Đạt tầng 40 trong ⟦1⟧Hầm mỏ⟦/1⟧.",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"b4717375e7": {
+"src": "⟦1⟧\"Suit yourself.\"⟦/1⟧",
+"vi": "⟦1⟧\"Tùy cậu thôi.\"⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Willy"
+]
+},
+"b471c72ff8": {
+"src": "⟦1⟧Monster⟦/1⟧ Drops: ⟦2⟧Rock Crab⟦/2⟧ • ⟦3⟧Lava Crab⟦/3⟧",
+"vi": "Rơi từ ⟦1⟧Quái vật⟦/1⟧: ⟦2⟧Cua Đá⟦/2⟧ • ⟦3⟧Cua Dung Nham⟦/3⟧",
+"status": "DA_DICH",
+"kind": "param:infobox fish.source",
+"n": 1,
+"pages": [
+"Crab"
+]
+},
+"b475a898ff": {
+"src": "Enter ⟦1⟧Pelican Town⟦/1⟧ on a sunny day between 9am and 2pm.",
+"vi": "Đi vào ⟦1⟧Thị trấn Pelican⟦/1⟧ vào một ngày nắng từ 9:00 sáng đến 2:00 chiều.",
+"status": "DA_DICH",
+"kind": "param:heart event.trigger",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"b47d1d6757": {
+"src": "⟦1⟧Island Farmhouse⟦/1⟧⟦2/⟧(4)",
+"vi": "⟦1⟧Nhà nông trại Đảo⟦/1⟧⟦2/⟧(4)",
+"status": "DA_DICH",
+"kind": "param:infobox furniture.os",
+"n": 1,
+"pages": [
+"Indoor Palm"
+]
+},
+"b482948cfc": {
+"src": "Phew... I'm afraid to move, or else I might start to sweat.",
+"vi": "Phù... em ngại đi lại lắm, cứ đi là bắt đầu đổ mồ hôi ngay.",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 2,
+"pages": [
+"Haley"
+]
+},
+"b4836b6aa7": {
+"src": "I've been working hard all week. I deserve a little relaxation on a Friday night.",
+"vi": "Chú làm việc vất vả cả tuần rồi. Tối thứ Sáu cũng phải tự thưởng cho mình phút thư giãn chứ.",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Pierre"
+]
+},
+"b48397fe29": {
+"src": "A ⟦1⟧Shed⟦/1⟧, optimally filled with kegs, holds 67 of them, while occupying only 21 tiles of land. An upgraded Big Shed, optimally filled, holds 137 kegs on the same land space. A ⟦2⟧Barn⟦/2⟧, however, is cheaper, and holds 90 kegs on 28 tiles of land. The Deluxe Barn increases building costs considerably, but has so far been shown to be able to fit 136 kegs on the same land space as the initial Barn. ⟦3⟧Coop⟦/3⟧s are cheaper still, but smaller, permitting fewer kegs per tile of external farmland used. ⟦4⟧Cabin⟦/4⟧s are the cheapest initially, occupy the smallest land area of 15 tiles, but can only hold 42 kegs without upgrades, assuming the cabin is unclaimed and the gift and bed must remain. The first level of upgraded cabin can hold 114 kegs at a lower cost than any other option. While the second upgrade significantly raises costs, 351 kegs can be stored, in version 1.6, new cabin renovations were added, and 593 kegs can be stored, allowing the largest number of kegs per external farmland used.",
+"vi": "Một ⟦1⟧Nhà Kho⟦/1⟧ khi xếp tối ưu chứa được 67 thùng ủ mà chỉ chiếm 21 ô đất. Nhà Kho Lớn nâng cấp khi xếp tối ưu chứa được 137 thùng ủ trên cùng diện tích đất. Tuy nhiên, một ⟦2⟧Chuồng Bò⟦/2⟧ có giá rẻ hơn và chứa được 90 thùng ủ trên 28 ô đất. Chuồng Bò Cao Cấp làm tăng chi phí xây dựng đáng kể, nhưng có thể xếp tới 136 thùng ủ trên cùng diện tích đất như Chuồng Bò ban đầu. ⟦3⟧Chuồng Gà⟦/3⟧ còn rẻ hơn nữa nhưng nhỏ hơn, chứa được ít thùng ủ hơn trên mỗi ô đất nông trại sử dụng. ⟦4⟧Nhà Chòi⟦/4⟧ có chi phí ban đầu rẻ nhất và chiếm diện tích nhỏ nhất là 15 ô đất, nhưng chỉ chứa được 42 thùng ủ khi chưa nâng cấp (giả sử nhà chòi chưa có người nhận và phải giữ nguyên hộp quà cùng giường). Nhà chòi nâng cấp bậc một chứa được 114 thùng ủ với chi phí thấp hơn mọi lựa chọn khác. Dù lần nâng cấp thứ hai tốn kém hơn đáng kể, nó có thể chứa 351 thùng ủ; và từ phiên bản 1.6 với các tùy chọn cải tạo nhà chòi mới, có thể đặt tới 593 thùng ủ, đạt mật độ thùng ủ trên mỗi ô đất nông trại cao nhất.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Keg"
+]
+},
+"b486d31acd": {
+"src": "\"I'm not exactly sure.\"",
+"vi": "Anh/Chị không chắc lắm.",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"b488fed0d1": {
+"src": "⟦1⟧Pierre's Missing Stocklist⟦/1⟧ can no longer be given away at the festival.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Feast of the Winter Star"
+]
+},
+"b489b07be9": {
+"src": "It's so smooth! When I hold it... I can feel the energy of all the mermaids in the sea. Thank you!",
+"vi": "Mịn quá đi! Cầm trên tay mà em cảm nhận được nguồn năng lượng của bao nàng tiên cá ngoài khơi. Cảm ơn anh/chị!",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Emily"
+]
+},
+"b48b920fcc": {
+"src": "The ⟦1⟧Apricot Tree⟦/1⟧ is a type of ⟦2⟧fruit tree⟦/2⟧. It takes 28 days to grow to maturity, after which it will produce one ⟦3⟧Apricot⟦/3⟧ each day during the ⟦4⟧Spring⟦/4⟧. It can only grow in the center of a 3x3 square, each square of which must be kept completely clear of objects, flooring, and terrain features (including grass).  The 3x3 grid must not overlap the 3x3 grid of another Fruit Tree.",
+"vi": "⟦1⟧Cây Mơ⟦/1⟧ là một loại ⟦2⟧cây ăn quả⟦/2⟧. Cây mất 28 ngày để trưởng thành, sau đó sẽ cho một quả ⟦3⟧Mơ⟦/3⟧ mỗi ngày trong suốt ⟦4⟧Mùa Xuân⟦/4⟧. Cây chỉ có thể phát triển khi nằm ở tâm một vùng vuông 3x3 hoàn toàn trống trải, không có vật thể, sàn lát hay yếu tố địa hình nào (kể cả cỏ). Vùng 3x3 này không được chồng lấn lên vùng 3x3 của một Cây Ăn Quả khác.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Apricot Tree"
+]
+},
+"b48cea53af": {
+"src": "After reaching seven hearts with Leo, he sends the player a recipe in the mail.",
+"vi": "Sau khi đạt 7 tim với Leo, cậu sẽ gửi tặng một công thức nấu ăn qua thư.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Leo"
+]
+},
+"b48d6d3ad1": {
+"src": "It now gets dark an hour earlier in winter.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"b48d831dad": {
+"src": "Fixed bug that prevented them from being found in ⟦1⟧artifact spots⟦/1⟧ in ⟦2⟧The Desert⟦/2⟧ and at ⟦3⟧The Beach⟦/3⟧. Increased chance to find in ⟦4⟧Cindersap Forest⟦/4⟧. Can now be used in ⟦5⟧Tailoring⟦/5⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Palm Fossil"
+]
+},
+"b48dfc5647": {
+"src": "1:10AM",
+"vi": "",
+"status": "GIU_NGUYEN",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Energy"
+]
+},
+"b48eb9dbe6": {
+"src": "⟦1⟧Coffee⟦/1⟧ is available at ⟦2⟧the Stardrop Saloon⟦/2⟧ every day for ⟦3/⟧, but the other dishes may appear only randomly on Gus' menu.",
+"vi": "⟦1⟧Cà Phê⟦/1⟧ được bán tại ⟦2⟧Quán rượu Stardrop⟦/2⟧ hằng ngày với giá ⟦3/⟧, còn các món khác chỉ xuất hiện ngẫu nhiên trong thực đơn của Gus.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Speed"
+]
+},
+"b48fea165f": {
+"src": "9am - 3pm",
+"vi": "",
+"status": "GIU_NGUYEN",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Shop Schedules"
+]
+},
+"b490cb1f06": {
+"src": "| Homesteader",
+"vi": "| Chủ nông trại",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Achievements"
+]
+},
+"b4910d810e": {
+"src": "Limestone is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ with ⟦2⟧Cloth⟦/2⟧ in the feed to create a ⟦3/⟧. It is a gray dye when used in the spool of the Sewing Machine with a dyeable clothing item in the feed.",
+"vi": "Đá Vôi được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ cùng ⟦2⟧Vải⟦/2⟧ trong khay nạp để tạo ra ⟦3/⟧. Vật phẩm này đóng vai trò là thuốc nhuộm xám khi đặt vào ống chỉ của Máy May cùng một món trang phục có thể nhuộm trong khay nạp.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Limestone"
+]
+},
+"b49330924d": {
+"src": "Welcome to Welwick's Oracle... the ONLY show where the voice of the spirits is channeled directly... to YOU.",
+"vi": "Chào mừng đến với Lời Sấm Của Welwick... chương trình DUY NHẤT nơi giọng nói của những linh hồn được truyền trực tiếp... tới BẠN.",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Luck"
+]
+},
+"b493c04e0e": {
+"src": "Added ⟦1/⟧ event. Fixed bug where a ⟦2⟧Rain Totem⟦/2⟧ used on a stormy day would cause the next day to be stormy, allowing for multiple stormy days to be chained in a row. Can no longer rain on ⟦3⟧Spring⟦/3⟧ 5 Year 1. ⟦4⟧The Desert⟦/4⟧ now has its own weather apart from the rest of the valley, set to a default value of sunny.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Weather"
+]
+},
+"b493db5c1d": {
+"src": "Players without high-level tools or weapons might benefit from using a ⟦1⟧Staircase⟦/1⟧ to skip these floors to save time.",
+"vi": "Người chơi chưa có công cụ hoặc vũ khí cấp cao có thể dùng ⟦1⟧Cầu Thang⟦/1⟧ để bỏ qua các tầng này nhằm tiết kiệm thời gian.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"The Mines"
+]
+},
+"b4984cc4d9": {
+"src": "⟦1/⟧⟦2/⟧⟦3⟧Becomes available after getting it from the ⟦4⟧prize machine⟦/4⟧ at the Mayor's Manor⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Mở bán sau khi nhận được từ ⟦4⟧máy đổi thưởng⟦/4⟧ tại Trang Viên Của Thị Trưởng⟦/3⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Marnie's Ranch"
+]
+},
+"b4999b2f45": {
+"src": "In ⟦1⟧the clinic⟦/1⟧'s waiting room.",
+"vi": "Trong phòng chờ của ⟦1⟧trạm xá⟦/1⟧.",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"b499a2729f": {
+"src": "⟦1⟧Cranberry Seeds⟦/1⟧",
+"vi": "⟦1⟧Hạt Giống Nam Việt Quất⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 4,
+"pages": [
+"JojaMart",
+"Night Market",
+"Pierre's General Store"
+]
+},
+"b49b531b64": {
+"src": "A shirt inspired by the popular beverage.",
+"vi": "Một chiếc áo lấy cảm hứng từ thức uống nổi tiếng.",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"b49e0b3d5a": {
+"src": "⟦1⟧Wedding⟦/1⟧ (after the kiss)",
+"vi": "⟦1⟧Đám cưới⟦/1⟧ (sau nụ hôn)",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"b49ee8469e": {
+"src": "The Emerald Ring increases ⟦1/⟧ ⟦2⟧Weapon Speed⟦/2⟧ by 10%. This effect is applied after any Weapon Speed buff effects.⟦3/⟧",
+"vi": "Nhẫn Ngọc Lục Bảo tăng 10% ⟦1/⟧ ⟦2⟧Tốc Độ Vũ Khí⟦/2⟧. Hiệu ứng này được áp dụng sau mọi hiệu ứng tăng Tốc Độ Vũ Khí khác.⟦3/⟧",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Emerald Ring"
+]
+},
+"b49fcde782": {
+"src": "\"Sure.\"",
+"vi": "\"Được chứ.\"",
+"status": "DA_DICH",
+"kind": "param:choice.1",
+"n": 1,
+"pages": [
+"Penny"
+]
+},
+"b4a00771d6": {
+"src": "It's said that my people came here long ago, when a great catastrophe allowed spirits from the void to cross into the physical plane.",
+"vi": "Người xưa kể rằng tộc người bóng đêm chúng tôi đã đến đây từ rất lâu rồi, khi mà có một thảm họa khủng khiếp đã để cho các linh hồn từ cõi hư vô trôi dạt vào cõi vật chất nơi đây.",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Krobus"
+]
+},
+"b4a0f99f16": {
+"src": "⟦1⟧Red Plate⟦/1⟧ Recipe",
+"vi": "Công thức ⟦1⟧Đĩa Đỏ⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"b4a187505d": {
+"src": "The flowers here are nice, but they aren't as colorful as back home! I wonder if I'll ever have to get up there and dance...",
+"vi": "Những bông hoa ở đây rất đẹp, nhưng chúng không đẹp bằng ở quê được! Không biết em có phải lên đó nhảy không nữa...",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Leo"
+]
+},
+"b4a1f0811e": {
+"src": "If you ask him why he likes frogs, he tells you that he gained a natural affinity for frogs from being out in the rain. If you congratulate him on his new hobby, he enthuses about having a physical hobby and says he might even consider frog breeding.",
+"vi": "Nếu hỏi vì sao anh thích ếch, anh kể mình có cảm tình tự nhiên với loài ếch từ những lần ra ngoài trời mưa. Nếu chúc mừng sở thích mới của anh, anh tỏ ra hào hứng vì có một thú vui thực tế ngoài đời và nói thậm chí có thể cân nhắc việc nhân giống ếch.",
+"status": "DA_DICH",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Sebastian"
+]
+},
+"b4a262b212": {
+"src": "⟦1⟧⟦2⟧Day before the Dance of the Moonlight Jellies⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧⟦2⟧Ngày trước Vũ điệu của Đàn sứa Ánh trăng⟦/2⟧⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"b4a48bc2c6": {
+"src": "Fixed unable to talk to Robin after accepting a house upgrade.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"b4a7460d95": {
+"src": "⟦1⟧The Mines⟦/1⟧⟦2/⟧(Floors 80-120)",
+"vi": "⟦1⟧Hầm mỏ⟦/1⟧⟦2/⟧(Tầng 80-120)",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Slimes"
+]
+},
+"b4a86e6bb8": {
+"src": "2 days ⟦1⟧1⟦/1⟧⟦2/⟧ 1 day ⟦3⟧2⟦/3⟧",
+"vi": "2 ngày ⟦1⟧1⟦/1⟧⟦2/⟧ 1 ngày ⟦3⟧2⟦/3⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 3,
+"pages": [
+"Crops"
+]
+},
+"b4ab4b1a8e": {
+"src": "Note that the sell price of Mead does not change based on the type of Honey used. Several types of Flower Honey sell for more than Mead, making it more profitable to sell the Honey.",
+"vi": "Lưu ý rằng giá bán Rượu Mật Ong không thay đổi theo loại Mật Ong nguyên liệu. Nhiều loại Mật Ong Hoa bán được giá cao hơn Rượu Mật Ong, nên bán trực tiếp Mật Ong sẽ có lãi hơn.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Honey"
+]
+},
+"b4ae1ab10e": {
+"src": "⟦1/⟧ \"Oh yeah? I guess that makes sense. Me? I get bored with Pelican Town sometimes. But... I like that you're different. We balance each other out.\"",
+"vi": "⟦1/⟧ \"Ồ vậy à? Anh nghĩ cũng dễ hiểu thôi. Còn anh? Thỉnh thoảng anh thấy Thị trấn Pelican hơi chán. Nhưng... anh thích việc em khác với anh. Hai đứa mình bù trừ cho nhau mà.\"",
+"status": "DA_DICH",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Shane"
+]
+},
+"b4b0cdbda9": {
+"src": "⟦1⟧Winter 17 (at ⟦2⟧the Stardrop Saloon⟦/2⟧)⟦/1⟧",
+"vi": "⟦1⟧Mùa Đông thứ 17 (tại ⟦2⟧Quán rượu Stardrop⟦/2⟧)⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Willy"
+]
+},
+"b4b25d3558": {
+"src": "Leaves home to work at ⟦1⟧The Stardrop Saloon⟦/1⟧.",
+"vi": "Rời nhà đi làm việc tại ⟦1⟧Quán rượu Stardrop⟦/1⟧.",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Emily"
+]
+},
+"b4b47e3d8a": {
+"src": "Fishing in ⟦1⟧Calico Desert⟦/1⟧ southern pond (near bench)",
+"vi": "Câu cá ở ao phía Nam ⟦1⟧Sa mạc Calico⟦/1⟧ (gần ghế băng)",
+"status": "DA_DICH",
+"kind": "param:infobox furniture.os",
+"n": 1,
+"pages": [
+"Pyramid Decal"
+]
+},
+"b4b592c3cf": {
+"src": "There is a booth set up where the player can purchase a ⟦1⟧Dandelion⟦/1⟧, ⟦2⟧Daffodil⟦/2⟧, ⟦3⟧Tub o' Flowers⟦/3⟧, ⟦4⟧Seasonal Decor⟦/4⟧, ⟦5⟧Seasonal Plant⟦/5⟧s, ⟦6⟧Rarecrow #5⟦/6⟧, and other items.",
+"vi": "Có một gian hàng nơi người chơi có thể mua ⟦1⟧Bồ Công Anh⟦/1⟧, ⟦2⟧Hoa Thủy Tiên⟦/2⟧, ⟦3⟧Bồn Hoa⟦/3⟧, ⟦4⟧Vật Trang Trí Theo Mùa⟦/4⟧, ⟦5⟧Cây Trồng Theo Mùa⟦/5⟧, ⟦6⟧Bù nhìn hiếm #5⟦/6⟧ và các vật phẩm khác.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Festivals"
+]
+},
+"b4bced2bdd": {
+"src": "Fixed exploit where a farmhand would have full energy after passing out if they disconnected while sleeping earlier in the day.",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"b4be1efe25": {
+"src": "⟦1⟧Waterfall fish⟦/1⟧",
+"vi": "⟦1⟧Cá Thác nước⟦/1⟧",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Curiosity Lure"
+]
+},
+"b4bf47d3dd": {
+"src": "1 ⟦1⟧Magma Cap⟦/1⟧",
+"vi": "1 ⟦1⟧Nấm Dung Nham⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Fish Pond"
+]
+},
+"b4c01a0558": {
+"src": "⟦1⟧See also: ⟦2⟧SquidFest⟦/2⟧.⟦/1⟧",
+"vi": "⟦1⟧Xem thêm: ⟦2⟧Lễ hội Mực⟦/2⟧.⟦/1⟧",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Squid"
+]
+},
+"b4c187fde7": {
+"src": "Hey. ⟦1/⟧I found this in a drawer somewhere. Thought you could use it. ⟦2/⟧ -Pam",
+"vi": "Nhóc à, ⟦1/⟧Cô tìm thấy cái này trong ngăn kéo nào đó. Nghĩ là cháu dùng được. ⟦2/⟧ -Pam",
+"status": "DA_LAY_TU_GAME",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Letters"
+]
+},
+"b4c1b820c3": {
+"src": "⟦1⟧Leprechaun Shoes⟦/1⟧ are a ⟦2⟧footwear⟦/2⟧ item in Stardew Valley. They can be found as one of the items that fall off the trains that pass through the ⟦3⟧Railroad⟦/3⟧.",
+"vi": "⟦1⟧Giày Yêu Tinh⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ trong Thung lũng Stardew. Có thể nhặt được khi đôi giày này rơi ra từ các đoàn tàu chạy qua ⟦3⟧Đường Tàu⟦/3⟧.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Leprechaun Shoes"
+]
+},
+"b4c32a53d6": {
+"src": "Bone Flute is now liked by Abigail. Can now be used in the ⟦1⟧Bone Mill⟦/1⟧.",
+"vi": "",
+"status": "",
+"kind": "param:history.2",
+"n": 0,
+"pages": [
+"Bone Flute"
+]
+},
+"b4c46b8aec": {
+"src": "Fireworks (Green) are not used in any ⟦1⟧quests⟦/1⟧.",
+"vi": "Pháo Hoa (Xanh Lá) không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Fireworks (Green)"
+]
+},
+"b4c5b528b3": {
+"src": "Villager",
+"vi": "Dân làng",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 11,
+"pages": [
+"Fall",
+"Friendship",
+"Harvey's Clinic"
+]
+},
+"b4c6d237b0": {
+"src": "Kent always seems a little antsy during big gatherings like this...",
+"vi": "Anh Kent có vẻ hơi lo lắng khi ở nơi đông người thế này...",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Jodi"
+]
+},
+"b4c78d98e8": {
+"src": "Hey, I guess we're kind of like sisters now!",
+"vi": "Haha, giờ hai đứa mình coi như chị em một nhà rồi nhé!",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Haley"
+]
+},
+"b4c78dc403": {
+"src": "You see her arguing with her ex-partner on the phone, who is asking her to come back to the city she left. After the call, she tells you her story and asks if it was selfish to move out of the city to be an artist.",
+"vi": "Anh/Chị bắt gặp cô ấy đang cãi nhau qua điện thoại với người yêu cũ — kẻ đang đòi cô quay về thành phố mà cô từng rời bỏ. Sau cuộc gọi, cô kể cho anh/chị nghe câu chuyện của mình và hỏi liệu việc rời thành phố để theo đuổi nghệ thuật có phải là ích kỷ không.",
+"status": "DA_DICH",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Leah"
+]
+},
+"b4cc168f44": {
+"src": "Garbage cans have predetermined contents each day. The chance for this predetermined item to drop is affected by daily ⟦1⟧luck⟦/1⟧. In addition, certain garbage cans have special drops which have a chance to replace the predetermined drop. This chance is partially affected by daily luck. The first reading of ⟦2⟧The Alleyway Buffet⟦/2⟧ will increase the chance to find items by 20%.⟦3/⟧",
+"vi": "Thùng rác có vật phẩm được định sẵn mỗi ngày. Cơ hội rơi vật phẩm định sẵn này chịu ảnh hưởng của ⟦1⟧may mắn⟦/1⟧ hằng ngày. Ngoài ra, một số thùng rác có vật phẩm rơi đặc biệt có cơ hội thay thế vật phẩm định sẵn; tỷ lệ này chịu ảnh hưởng một phần từ may mắn hằng ngày. Đọc ⟦2⟧Tiệc Tự Chọn Hẻm Sau⟦/2⟧ lần đầu sẽ tăng cơ hội tìm thấy vật phẩm thêm 20%.⟦3/⟧",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Garbage Can"
+]
+},
+"b4cf4fbbae": {
+"src": "⟦1/⟧ Black Licorice⟦2/⟧⟦3/⟧ Hummus Snack Pack⟦4/⟧⟦5/⟧ Jasmine Tea⟦6/⟧⟦7/⟧ Joja Cola⟦8/⟧⟦9/⟧ JojaCorn⟦10/⟧⟦11/⟧ Kale Smoothie⟦12/⟧⟦13/⟧ Panzanella Salad",
+"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Gói Ăn Vặt Hummus⟦4/⟧⟦5/⟧ Trà Hoa Nhài⟦6/⟧⟦7/⟧ Nước ngọt Joja⟦8/⟧⟦9/⟧ Bắp Rang Joja⟦10/⟧⟦11/⟧ Sinh Tố Cải Xoăn⟦12/⟧⟦13/⟧ Sa Lát Panzanella",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Abigail",
+"Demetrius"
+]
+},
+"b4d4c13592": {
+"src": "Oh. It's [Player]? Okay. Sorry.",
+"vi": "À. Là [Tên người chơi] hả? Được rồi. Xin lỗi nhé.",
+"status": "DA_DICH",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Alex"
+]
+},
+"b4d5efb770": {
+"src": "Dropped by ⟦1⟧Haunted Skull⟦/1⟧s (0.13% chance).",
+"vi": "Rơi ra từ ⟦1⟧Đầu Lâu Ma Ám⟦/1⟧ (tỷ lệ 0,13%).",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Magic Rock Candy"
+]
+},
+"b4d67dbd35": {
+"src": "⟦1/⟧ \"Ah, to a harmonious future for the community... what a virtuous idea. Here's to Pelican Town!\"",
+"vi": "⟦1/⟧ \"À, vì một tương lai hài hòa cho cộng đồng... quả là một ý tưởng cao đẹp. Cạn ly vì Thị trấn Pelican!\"",
+"status": "DA_DICH",
+"kind": "param:heart event.details",
+"n": 1,
+"pages": [
+"Elliott"
+]
+},
+"b4d6e957a5": {
+"src": "Hi there, honey. Yep, it's just me, alone in this big old shop. Hmmm... Well, except for that creepy guy in the back. But he never moves a muscle, so I often forget about him.",
+"vi": "Chào cưng. Ừ, chỉ có mình chị lủi thủi trong cái tiệm rộng thênh thang này thôi. Hừm... À, trừ gã kỳ quái đứng phía sau. Cơ mà gã cứ đứng trơ như tượng, nên chị toàn quên khuấy mất.",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Sandy"
+]
+},
+"b4d8594684": {
+"src": "Summer: 4 ⟦1/⟧ Summer and ⟦2⟧Fall⟦/2⟧: 11",
+"vi": "Mùa Hè: 4 ⟦1/⟧ Mùa Hè và ⟦2⟧Mùa Thu⟦/2⟧: 11",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Summer"
+]
+},
+"b4dbbe0165": {
+"src": "⟦1⟧magic rock candy⟦/1⟧;",
+"vi": "",
+"status": "",
+"kind": "body",
+"n": 0,
+"pages": [
+"Version History"
+]
+},
+"b4de3a9853": {
+"src": "On the southeast part of the beach, below the farm area, there is a shipwreck which the player can enter to collect a ⟦1⟧Golden Walnut⟦/1⟧. When speaking to ⟦2⟧Birdie⟦/2⟧ for the first time, she explains that her husband was the captain of the ship.",
+"vi": "Ở phần đông nam bãi biển, phía dưới khu nông trại, có một xác tàu đắm mà người chơi có thể bước vào để nhặt 1 ⟦1⟧Quả Óc Chó Vàng⟦/1⟧. Khi trò chuyện lần đầu với ⟦2⟧Birdie⟦/2⟧, bà giải thích rằng chồng bà từng là thuyền trưởng con tàu này.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Ginger Island"
+]
+},
+"b4e01a13c5": {
+"src": "Catch a Squid",
+"vi": "Câu Mực",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Quests"
+]
+},
+"b4e3efeba1": {
+"src": "Sound",
+"vi": "Âm thanh",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 2,
+"pages": [
+"Flute Block",
+"Options"
+]
+},
+"b4e4729e35": {
+"src": "Sunflower is used in the ⟦1/⟧.",
+"vi": "Hoa Hướng Dương được dùng trong ⟦1/⟧.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Sunflower"
+]
+},
+"b4e4c92b5c": {
+"src": "Snail can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Rain Coat⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a yellow dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
+"vi": "Ốc sên có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để may ⟦2⟧Áo Mưa⟦/2⟧. ⟦3/⟧ Vật phẩm này cũng dùng trong ⟦4⟧nhuộm màu⟦/4⟧, làm thuốc nhuộm vàng tại các chậu nhuộm ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Snail"
+]
+},
+"b4e632f2a9": {
+"src": "⟦1⟧Mountain Lake⟦/1⟧",
+"vi": "⟦1⟧Hồ Trên Núi⟦/1⟧",
+"status": "DA_DICH",
+"kind": "param:infobox fish.location",
+"n": 4,
+"pages": [
+"Bullhead",
+"Legend",
+"Legend II"
+]
+},
+"b4e78bbc4c": {
+"src": "⟦1/⟧ ⟦2⟧Egg Festival⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Lễ hội Trứng⟦/2⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Spring"
+]
+},
+"b4e81bced4": {
+"src": "⟦1⟧\"The Strong Stuff\"⟦/1⟧: On the Special Orders board in front of the ⟦2⟧Mayor's Manor⟦/2⟧ during ⟦3⟧Spring⟦/3⟧, Pam may randomly request that the player brew 12 ⟦4⟧Potato Juice⟦/4⟧ and place them in the kitchen in her house. The reward is ⟦5/⟧, 250 ⟦6⟧Friendship⟦/6⟧ points, and the F.I.B.S. ⟦7⟧television⟦/7⟧ channel.",
+"vi": "⟦1⟧\"Thức Uống Nặng Đô\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Trang Viên Của Thị Trưởng⟦/2⟧ trong ⟦3⟧Mùa Xuân⟦/3⟧, Pam có thể ngẫu nhiên yêu cầu ủ 12 chai ⟦4⟧Nước Ép Khoai Tây⟦/4⟧ và đặt vào bếp nhà bà. Phần thưởng là ⟦5/⟧, 250 điểm ⟦6⟧Tình bạn⟦/6⟧ và kênh ⟦7⟧truyền hình⟦/7⟧ F.I.B.S.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Pam"
+]
+},
+"b4e93eccc1": {
+"src": "Mushrooms",
+"vi": "Nấm",
+"status": "DA_DICH",
+"kind": "heading",
+"n": 1,
+"pages": [
+"The Cave"
+]
+},
+"b4e9c03e8f": {
+"src": "Note: Access to a Switch's saves requires custom firmware (CFW)",
+"vi": "Lưu ý: Việc truy cập tệp lưu của Switch yêu cầu phần mềm hệ thống tùy chỉnh (CFW)",
+"status": "DA_DICH",
+"kind": "body",
+"n": 2,
+"pages": [
+"Saves"
+]
+},
+"b4ebbfd4fe": {
+"src": "⟦1⟧In His Room⟦/1⟧",
+"vi": "⟦1⟧Trong phòng riêng⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Sam"
+]
+},
+"b4ec0037cd": {
+"src": "Abigail responds: \"I'm glad. It's embarrassing to share your art with others. But I think you and I are on the same page.\"",
+"vi": "Abigail đáp: \"Em mừng ghê. Chia sẻ tác phẩm của mình với người khác cũng hơi ngại. Nhưng em nghĩ anh/chị với em hợp gu nhau đó.\"",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Abigail"
+]
+},
+"b4ecfde0ac": {
+"src": "After reaching five hearts with Willy he will send you a recipe in the mail.",
+"vi": "Sau khi đạt 5 tim với Willy, ông sẽ gửi tặng một công thức nấu ăn qua thư.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Willy"
+]
+},
+"b4ed6fd9dd": {
+"src": "Ms. Angler can be placed in a ⟦1⟧Fish Pond⟦/1⟧. The pond capacity is 1 fish and this cannot be increased. The only possible output is Ms. Angler ⟦2⟧Roe⟦/2⟧.",
+"vi": "Có thể thả Cá Nàng Câu vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng Cá⟦/2⟧ Nàng Câu.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Ms. Angler"
+]
+},
+"b4f03f6a1f": {
+"src": "Goat Cheese may be aged in ⟦1⟧Cask⟦/1⟧s to increase its quality.",
+"vi": "Phô Mai Dê có thể ủ trong ⟦1⟧Thùng Rượu⟦/1⟧ để tăng phẩm chất.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 2,
+"pages": [
+"Goat Milk",
+"Large Goat Milk"
+]
+},
+"b4f74c9baa": {
+"src": "Crop growth stages.",
+"vi": "Các giai đoạn phát triển của cây trồng.",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Developer Blog"
+]
+},
+"b4f93ab6a3": {
+"src": "Lots of pockets to store your tackle.",
+"vi": "Rất nhiều túi để đựng đồ câu.",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Tailoring"
+]
+},
+"b4fb8631c2": {
+"src": "⟦1⟧Meeting Marlon cutscene (in the Mines)⟦/1⟧",
+"vi": "⟦1⟧Hoạt cảnh gặp Marlon (trong Hầm mỏ)⟦/1⟧",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Soundtrack"
+]
+},
+"b4fbf42965": {
+"src": "The ⟦1⟧Wizard Tea Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧ for ⟦4/⟧.",
+"vi": "⟦1⟧Bàn trà Pháp Sư⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh mục Pháp Sư⟦/3⟧ với giá ⟦4/⟧.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Wizard Tea Table"
+]
+},
+"b4fc56a0fa": {
+"src": "⟦1⟧Magma Cap⟦/1⟧ (gold-quality)",
+"vi": "⟦1⟧Nấm Dung Nham⟦/1⟧ (chất lượng vàng)",
+"status": "DA_DICH",
+"kind": "cell",
+"n": 1,
+"pages": [
+"Volcano Dungeon"
+]
+},
+"b4fcf2a70c": {
+"src": "⟦1⟧Inventory Slot #9⟦/1⟧ ⟦2/⟧ Set the keybind for selecting the ninth slot in the inventory and toolbar. ⟦3⟧Default 9⟦/3⟧",
+"vi": "⟦1⟧Ô túi đồ #9⟦/1⟧ ⟦2/⟧ Gán phím chọn ô thứ chín trong túi đồ và thanh công cụ. ⟦3⟧Mặc định 9⟦/3⟧",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Options"
+]
+},
+"b4fd9091d4": {
+"src": "Its radius is larger than the standard ⟦1⟧Scythe⟦/1⟧⟦2/⟧ and it is more likely to cut all grass in its radius.",
+"vi": "Phạm vi vung rộng hơn ⟦1⟧Lưỡi Hái⟦/1⟧ thường⟦2/⟧ và dễ cắt sạch toàn bộ cỏ trong tầm vung hơn.",
+"status": "DA_DICH",
+"kind": "body",
+"n": 1,
+"pages": [
+"Golden Scythe"
+]
+},
+"b4fecf2407": {
+"src": "Well, winter is here! That means the townspeople will be spending most of their days indoors. At least you'll know where to find them!",
+"vi": "Mùa đông tới rồi! Từ giờ bà con trong thị trấn chủ yếu sẽ ở lì trong nhà thôi. Ít ra cháu cũng dễ biết đường mà tìm họ!",
+"status": "DA_LAY_TU_GAME",
+"kind": "param:squote.1",
+"n": 1,
+"pages": [
+"Lewis"
+]
+}
+}

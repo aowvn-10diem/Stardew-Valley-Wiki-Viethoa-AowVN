@@ -28,6 +28,10 @@ python3 tools/ci_validate.py /tmp/rc1
 
 Kiểm định tĩnh đạt **không** có nghĩa là chạy được game.
 
+## Wiki việt hóa (`wiki/`)
+
+Bản việt hóa phi thương mại của Stardew Valley Wiki (CC BY-NC-SA 3.0): nguồn wikitext, bộ tách/ghép chuỗi và bộ nhớ dịch. Xem `wiki/README.md` và `wiki/NOTICE.md`.
+
 ## Kế hoạch
 
 Plan phân chia model và lộ trình G0–G7: wiki Notion, trang "16. Plan tiếp quản".
