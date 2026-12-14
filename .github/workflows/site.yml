@@ -16,6 +16,7 @@ permissions:
 
 env:
   SITE_REPO: aowvn-10diem/Stardew-Valley-Wiki-Viet-Nam
+  SITE_DOMAIN: sv.aow.vn
 
 jobs:
   site:
