@@ -17,8 +17,12 @@ var art=document.querySelector('article.content');
 var mobile=window.matchMedia('(max-width:700px)');
 function openFor(h){if(!h)return;var el=document.getElementById(decodeURIComponent(h.replace(/^#/,'')));
   while(el&&el!==document.body){if(el.tagName==='DETAILS')el.open=true;el=el.parentElement}}
-if(art&&document.body.classList.contains('k-article')&&mobile.matches){
-  var box=art.querySelector('.mw-parser-output')||art;var kids=Array.prototype.slice.call(box.children),cur=null,body=null;
+/* [sửa GD 12/2026 #9] trước đây chỉ gập mục khi trang MỞ ở màn hẹp; xoay ngang/đổi cỡ cửa sổ qua mốc 700px thì
+   bố cục lệch. Nay gập khi vào màn hẹp và trả lại tiêu đề h2 khi ra màn rộng. */
+var box=art&&(art.querySelector('.mw-parser-output')||art),hashOn=false;
+function jump(){var e=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(e)e.scrollIntoView()}
+function fold2(){
+  var kids=Array.prototype.slice.call(box.children),cur=null,body=null;
   kids.forEach(function(k){
     if(k.tagName==='H2'){
       cur=document.createElement('details');cur.className='acc';
@@ -29,8 +33,22 @@ if(art&&document.body.classList.contains('k-article')&&mobile.matches){
     }else if(cur){body.appendChild(k)}
   });
   var first=art.querySelector('details.acc');if(first&&!location.hash)first.open=true;
-  openFor(location.hash);window.addEventListener('hashchange',function(){openFor(location.hash);var e=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(e)e.scrollIntoView()});
-  if(location.hash){setTimeout(function(){var e=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(e)e.scrollIntoView()},50)}
+  openFor(location.hash);
+  if(!hashOn){hashOn=true;window.addEventListener('hashchange',function(){openFor(location.hash);jump()})}
+}
+function unfold(){
+  Array.prototype.slice.call(box.querySelectorAll(':scope>details.acc')).forEach(function(d){
+    var h=document.createElement('h2'),s=d.querySelector(':scope>summary'),b=d.querySelector(':scope>.acc-body');
+    h.innerHTML=s?s.innerHTML:'';if(d.id)h.id=d.id;
+    box.insertBefore(h,d);
+    if(b)while(b.firstChild)box.insertBefore(b.firstChild,d);
+    box.removeChild(d);
+  });
+}
+if(box&&document.body.classList.contains('k-article')){
+  if(mobile.matches){fold2();if(location.hash)setTimeout(jump,50)}
+  var onMq=function(e){if(e.matches)fold2();else unfold()};
+  if(mobile.addEventListener)mobile.addEventListener('change',onMq);else if(mobile.addListener)mobile.addListener(onMq);
 }
 /* mục lục dạng bottom sheet trên điện thoại */
 var toc=document.querySelector('.side .toc'),open=document.querySelector('.toc-open');
