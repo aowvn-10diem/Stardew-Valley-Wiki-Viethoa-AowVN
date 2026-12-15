@@ -1,15 +1,25 @@
-:root{--ink:#3a2418;--muted:#6a4c3a;--wood:#5a3b32;--wood-d:#38231c;--cream:#ffe9b2;--cream2:#fff6d4;--cream3:#f6d98f;--gold:#f6c335;--grass:#3f9b2b;--grass-d:#27701b;--link:#1b4fa0;--line:#d8b66a;--hd:'Stardew Pixel','Nunito',system-ui,sans-serif}
+:root{--ink:#3a2418;--muted:#6a4c3a;--wood:#5a3b32;--wood-d:#38231c;--cream:#ffe9b2;--cream2:#fff6d4;--cream3:#f6d98f;--gold:#f6c335;--grass:#3f9b2b;--grass-d:#27701b;--link:#8f3b12;--link-h:#5e2208;--line:#d8b66a;--hd:'Stardew Pixel','Nunito',system-ui,sans-serif}
 @font-face{font-family:'Stardew Pixel';src:url(fonts/SpriteFont1.woff2) format('woff2');font-display:swap}
 *{box-sizing:border-box}
 html{scroll-padding-top:84px}
 body{margin:0;font-family:'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:#1d5a3a;line-height:1.65;font-size:16.5px}
-a{color:var(--link)}a:hover{color:#0f3270}
+/* [GD 15/12] lien ket mau nau gach thay xanh duong (xanh lan voi nen bau troi); gach chan mo, re chuot thi to nen vang */
+a{color:var(--link);text-decoration-color:rgba(143,59,18,.4);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--link-h);text-decoration-color:currentColor}
+.content a:hover{background:rgba(246,195,53,.28)}
+.content a.new{color:#a8541e}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
 h1,h2,h3,h4{font-family:var(--hd);font-weight:400;font-synthesis:none;line-height:1.3;color:var(--ink)}
 .bar{background:var(--wood);color:var(--cream);box-shadow:0 4px 0 0 var(--wood-d);display:flex;align-items:center;gap:18px;padding:10px 24px;position:sticky;top:0;z-index:10}
 .logo{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font-family:var(--hd);font-size:25px;white-space:nowrap;line-height:1.2}
 .logo em{font-style:normal;color:var(--gold)}
-.leaf{width:28px;height:28px;flex:none;background:url(game/icons.png) 0 14.2857%/100% 800% no-repeat;image-rendering:pixelated}
+.chk{width:32px;height:32px;flex:none;image-rendering:pixelated;filter:drop-shadow(2px 2px 0 var(--wood-d))}
+/* font pixel khong co ban dam: lam dam bang bong lech 1px cung mau (giu net pixel) */
+.logo span{text-shadow:1px 0 0 currentColor,0 1px 0 rgba(0,0,0,.25)}
+.logo em{text-shadow:1px 0 0 var(--gold)}
+.upd{display:flex;flex-direction:column;align-items:flex-end;line-height:1.15;font-size:12.5px;color:#e9cf9a;white-space:nowrap;font-weight:700}
+.upd b{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--gold);font-weight:800}
+.upd time{font-variant-numeric:tabular-nums}
 /* nen bau troi trong game: lop co dinh phia sau, khong cuon theo (muot tren dien thoai) */
 body::before{content:'';position:fixed;inset:0;z-index:-1;background:#1d5a3a url(game/sky.png) center bottom/cover no-repeat;image-rendering:pixelated}
 .gi{display:block;width:48px;height:48px;flex:none;background:url(game/icons.png) 0 0/100% 800% no-repeat;image-rendering:pixelated}
@@ -29,7 +39,8 @@ body::before{content:'';position:fixed;inset:0;z-index:-1;background:#1d5a3a url
 .side{align-self:stretch}
 .content{background:var(--cream2);padding:26px 30px 34px;box-shadow:0 0 0 4px var(--wood),inset 0 0 0 4px var(--cream3);min-width:0;overflow-wrap:anywhere}
 .pg-title{font-size:33.333px;margin:0 0 14px;padding-bottom:10px;border-bottom:4px solid var(--wood)}
-.k-home .pg-title{border:0;font-size:50px}.k-home .pg-title span{color:var(--grass-d)}
+.k-home .pg-title{border:0;font-size:50px}.k-home .pg-title span{color:var(--grass-d);font-size:.667em}
+.pg-title strong{font-weight:400;text-shadow:2px 0 0 currentColor}
 .lead{font-weight:600;color:var(--muted);font-size:17.5px}
 .content h2{font-size:25px;margin:30px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--line)}
 .content h3{font-size:25px;margin:22px 0 8px}
@@ -70,12 +81,23 @@ td#infoboxdetail{vertical-align:top;padding:3px 8px 3px 6px}
 #stub{border-color:green}#construction{border-color:#97a50c}
 .content pre,.content code{background:var(--cream);padding:1px 5px;font-size:14px}
 .nomobile{display:block}
-.toc{position:sticky;top:84px;background:var(--cream2);padding:14px 16px;box-shadow:0 0 0 4px var(--wood);font-size:14.5px;max-height:calc(100vh - 110px);overflow:auto}
-.toc .toc-t{display:block;font-family:var(--hd);font-size:25px;margin-bottom:6px}
-.toc ol{list-style:none;margin:0;padding:0}
-.toc li{margin:2px 0;line-height:1.35}.toc li.l3{padding-left:14px;font-size:13.5px}
-.toc a{text-decoration:none;display:block;padding:3px 6px;color:var(--ink);font-weight:700}
-.toc a:hover{background:var(--cream3)}
+.toc{position:sticky;top:84px;background:var(--cream2);box-shadow:0 0 0 4px var(--wood);font-size:14.5px;max-height:calc(100vh - 110px);display:flex;flex-direction:column}
+/* [GD 15/12] muc luc kieu wiki: thanh tieu de go + nut an/hien, danh so 1 / 1.1, duong ke cap con, muc dang doc to sang */
+.toc-h{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--wood);color:var(--cream);padding:6px 10px 6px 14px;flex:none}
+.toc .toc-t{display:block;font-family:var(--hd);font-weight:400;font-size:25px;line-height:1.2;text-shadow:1px 0 0 currentColor}
+.toc-tg{border:0;background:var(--wood-d);color:var(--gold);font:inherit;font-size:12.5px;font-weight:800;padding:3px 9px;cursor:pointer}
+.toc-tg:hover{background:var(--gold);color:var(--wood-d)}
+.toc>ol{list-style:none;margin:0;padding:8px 6px 10px;overflow:auto;flex:1;min-height:0}
+.toc.shut>ol{display:none}
+.toc ol ol{list-style:none;margin:1px 0 4px 18px;padding:0 0 0 6px;border-left:2px solid var(--line)}
+.toc li{margin:0;line-height:1.35}
+.toc a{display:flex;gap:7px;align-items:baseline;text-decoration:none;padding:4px 8px;color:var(--ink);font-weight:700;border-left:3px solid transparent}
+.toc li.l3>a{font-weight:600;font-size:13.5px;padding:3px 8px}
+.toc .tn{flex:none;min-width:1.4em;color:var(--muted);font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums}
+.toc .tt{min-width:0}
+.toc a:hover{background:var(--cream3);color:var(--ink)}
+.toc a.on{background:var(--cream);border-left-color:var(--grass);color:var(--grass-d)}
+.toc a.on .tn{color:var(--grass-d)}
 /* [sua GD 12/2026 #8] dem duoi 90px chi can tren dien thoai (chua cho thanh tab co dinh), xem @media 700px */
 .foot{background:var(--wood);color:#f3dfb4;padding:22px 24px;font-size:14px;font-weight:600;box-shadow:0 -4px 0 0 var(--wood-d)}
 .foot p{margin:4px auto;max-width:1100px}.foot a{color:var(--gold)}
@@ -106,17 +128,23 @@ details.acc>.acc-body{padding:12px 14px 16px;overflow-x:auto}
 .sheet{position:fixed;inset:0;background:rgba(40,24,16,.55);z-index:30;display:none}
 .sheet.on{display:block}
 .sheet .box{position:absolute;left:0;right:0;bottom:0;max-height:78vh;overflow:auto;background:var(--cream2);padding:14px 16px 24px;box-shadow:0 -4px 0 0 var(--wood)}
-.sheet .toc{position:static;box-shadow:none;max-height:none;padding:0;font-size:16px}
-.sheet .toc a{padding:11px 8px}
+.sheet .toc{position:static;box-shadow:none;max-height:none;font-size:16px}
+.sheet .toc>ol{overflow:visible}
+.sheet .toc a{padding:10px 8px}
+.sheet .toc-tg{display:none}
+.sheet .toc.shut>ol{display:block}
 body.k-home .bar .search{display:none}
 @media(max-width:900px){
  .wrap{grid-template-columns:minmax(0,1fr)}.side{display:none}
  .nav a:not(.dl-btn){display:none}
 }
+@media(max-width:1100px){.upd b{display:none}}
 @media(max-width:700px){
  body{font-size:16px}
  .bar{flex-wrap:wrap;gap:8px;padding:8px 12px}.logo{font-size:21px}
  .search{order:3;flex:1 1 100%;max-width:none;margin:0;height:46px}
+ .upd{margin-left:auto;font-size:11.5px}.upd b{display:block;font-size:10px}
+ .chk{width:28px;height:28px}
  .nav{display:none}
  .wrap{margin:14px auto 20px;padding:0 10px}
  .content{padding:16px 14px 24px}
@@ -172,3 +200,28 @@ body.k-home .bar .search{display:none}
 .content figure.mw-halign-left{float:left;margin:0 14px 10px 0}
 .content p:empty{display:none}
 
+
+/* [GD 15/12] thanh cuon theo phong cach go/giay cua wiki (Firefox: scrollbar-color; Chrome/Edge/Safari: ::-webkit-scrollbar) */
+html{scrollbar-color:var(--gold) var(--wood-d)}
+.toc>ol,.sheet .box,.tbl-wrap,.acc-body,.ac{scrollbar-width:thin;scrollbar-color:var(--wood) var(--cream3)}
+::-webkit-scrollbar{width:14px;height:14px}
+::-webkit-scrollbar-track{background:var(--wood-d);box-shadow:inset 3px 0 0 #2a1912}
+::-webkit-scrollbar-thumb{background:var(--gold);border:3px solid var(--wood-d);box-shadow:inset -3px -3px 0 #c9952a,inset 3px 3px 0 #ffe27a}
+::-webkit-scrollbar-thumb:hover{background:#ffd24f}
+::-webkit-scrollbar-corner{background:var(--wood-d)}
+.toc>ol::-webkit-scrollbar,.sheet .box::-webkit-scrollbar,.tbl-wrap::-webkit-scrollbar,.acc-body::-webkit-scrollbar,.ac::-webkit-scrollbar{width:10px;height:10px}
+.toc>ol::-webkit-scrollbar-track,.sheet .box::-webkit-scrollbar-track,.tbl-wrap::-webkit-scrollbar-track,.acc-body::-webkit-scrollbar-track,.ac::-webkit-scrollbar-track{background:var(--cream3);box-shadow:none}
+.toc>ol::-webkit-scrollbar-thumb,.sheet .box::-webkit-scrollbar-thumb,.tbl-wrap::-webkit-scrollbar-thumb,.acc-body::-webkit-scrollbar-thumb,.ac::-webkit-scrollbar-thumb{background:var(--wood);border:2px solid var(--cream3);box-shadow:none}
+
+/* [GD 15/12] goi y khi go trong o tim kiem */
+.search{position:relative}
+.ac{position:absolute;left:-4px;right:-4px;top:calc(100% + 4px);z-index:40;background:#fffdf0;box-shadow:0 0 0 4px var(--wood-d),0 10px 24px rgba(30,15,8,.35);max-height:min(70vh,460px);overflow:auto;display:none}
+.ac.on{display:block}
+.ac a{display:flex;flex-direction:column;padding:8px 14px;text-decoration:none;color:var(--ink);border-top:2px solid var(--cream3)}
+.ac a:first-child{border-top:0}
+.ac a b{font-weight:800}.ac a small{color:var(--muted);font-weight:600;font-size:13px}
+.ac a mark{background:rgba(246,195,53,.55);color:inherit;padding:0}
+.ac a.sel,.ac a:hover{background:var(--cream3);color:var(--ink)}
+.ac .ac-h{padding:6px 14px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--cream)}
+.ac .ac-all{font-weight:800;color:var(--link);background:var(--cream)}
+.dym{font-weight:700;margin:6px 0 0}.dym a{font-weight:800}

@@ -5,17 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{TITLE}} · Wiki Stardew Valley Việt hóa</title>
 <meta name="description" content="Wiki Stardew Valley bản tiếng Việt do cộng đồng AowVN dịch: vật phẩm, dân làng, câu cá, nông trại và mọi thứ về trò chơi.">
-<link rel="icon" type="image/png" href="{{ROOT}}assets/game/favicon.png">
-<link rel="stylesheet" href="{{ROOT}}assets/site.css">
+<meta name="theme-color" content="#5a3b32">
+<link rel="icon" type="image/png" href="{{ROOT}}assets/game/favicon.png?v={{VER}}">
+<link rel="apple-touch-icon" href="{{ROOT}}assets/game/apple-touch-icon.png?v={{VER}}">
+<link rel="preload" href="{{ROOT}}assets/fonts/SpriteFont1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ROOT}}assets/site.css?v={{VER}}">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.json"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="k-{{PAGEKIND}}">
 <a class="skip" href="#main">Bỏ qua, tới nội dung</a>
 <header class="bar">
-  <a class="logo" href="{{ROOT}}index.html"><span class="leaf" aria-hidden="true"></span><span>Stardew Wiki <em>Việt hóa</em></span></a>
+  <a class="logo" href="{{ROOT}}index.html"><img class="chk" src="{{ROOT}}assets/game/chicken.png" width="32" height="32" alt=""><span>Stardew Wiki <em>Việt hóa</em></span></a>
   <form class="search" action="{{ROOT}}tim-kiem.html" role="search">
     <input name="q" type="search" placeholder="Tìm trong wiki, gõ có dấu hoặc không dấu" aria-label="Tìm kiếm" autocomplete="off">
     <button type="submit" aria-label="Tìm">Tìm</button>
   </form>
+  <span class="upd" title="Lần cập nhật nội dung wiki gần nhất"><b>Cập nhật</b><time datetime="{{UPDATED_ISO}}">{{UPDATED}}</time></span>
   <nav class="nav" aria-label="Chính">
     <a href="{{ROOT}}tat-ca.html">Tất cả bài</a>
     <a class="dl-btn" href="{{ROOT}}tai-ve.html">Tải bản Việt hóa</a>
@@ -38,6 +43,6 @@
   <button type="button" class="toc-open" hidden><b>☰</b>Mục lục</button>
   <a href="{{ROOT}}tai-ve.html"><b>⇩</b>Tải về</a>
 </nav>
-<script src="{{ROOT}}assets/site.js" data-root="{{ROOT}}" defer></script>
+<script src="{{ROOT}}assets/site.js?v={{VER}}" data-root="{{ROOT}}" data-ver="{{VER}}" defer></script>
 </body>
 </html>
