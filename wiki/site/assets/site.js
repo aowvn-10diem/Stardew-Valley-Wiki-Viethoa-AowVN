@@ -21,7 +21,7 @@ if('serviceWorker' in navigator&&location.protocol==='https:'){window.addEventLi
 function lev(a,b,max){var m=a.length,n=b.length;if(Math.abs(m-n)>max)return max+1;var d=[],i,j;for(i=0;i<=m;i++){d[i]=[i]}for(j=0;j<=n;j++)d[0][j]=j;
   for(i=1;i<=m;i++){var lo=max+1;for(j=1;j<=n;j++){var c=a[i-1]===b[j-1]?0:1;var v=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+c);
     if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,d[i-2][j-2]+1);d[i][j]=v;if(v<lo)lo=v}if(lo>max)return max+1}return d[m][n]}
-function tol(w){return w.length<3?0:w.length<6?1:2}
+function tol(w){return w.length<3?0:w.length<8?1:2}
 function mkIndex(list){return list.map(function(p){var f=fold(p.t),fe=p.e?fold(p.e):'';
   var ws=(f+' '+fe).split(/[^a-z0-9]+/).filter(Boolean);return {p:p,f:f,fe:fe,ws:ws}})}
 function rank(idx,q,lim){
