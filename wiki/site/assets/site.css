@@ -25,6 +25,8 @@ body::before{content:'';position:fixed;inset:0;z-index:-1;background:#1d5a3a url
 .wrap{max-width:1180px;margin:26px auto 40px;padding:0 16px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:22px;align-items:start}
 .wrap.k-home,.wrap.k-page,.wrap.k-search{grid-template-columns:minmax(0,1fr);max-width:980px}
 .k-home .side,.k-page .side,.k-search .side{display:none}
+/* [sua GD 12/2026 #4] cot trai phai cao bang ca bai thi .toc sticky moi dinh khi cuon (truoc: align-items:start lam cot chi cao bang muc luc) */
+.side{align-self:stretch}
 .content{background:var(--cream2);padding:26px 30px 34px;box-shadow:0 0 0 4px var(--wood),inset 0 0 0 4px var(--cream3);min-width:0;overflow-wrap:anywhere}
 .pg-title{font-size:33.333px;margin:0 0 14px;padding-bottom:10px;border-bottom:4px solid var(--wood)}
 .k-home .pg-title{border:0;font-size:50px}.k-home .pg-title span{color:var(--grass-d)}
@@ -38,15 +40,24 @@ body::before{content:'';position:fixed;inset:0;z-index:-1;background:#1d5a3a url
 .content ul,.content ol{padding-left:24px}
 .content blockquote{margin:12px 0;padding:6px 14px;border-left:5px solid var(--gold);background:var(--cream);font-style:italic}
 .content table{border-collapse:collapse;max-width:100%}
+/* [sua GD 12/2026 #1] .content dung overflow-wrap:anywhere (cho link dai trong doan van) nhung trong bang no cho phep bat chu
+   o MOI ky tu -> trinh duyet bop bang den muc 'H/ì/n/h'. Trong bang chi xuong dong o khoang trang; bang rong thi .tbl-wrap cuon ngang. */
+.content table{overflow-wrap:break-word;word-break:normal}
 .content .wikitable,.content table.wikitable{background:#fffdf0;font-size:15px}
 .content .wikitable th,.content .wikitable td{border:2px solid var(--line);padding:7px 10px;vertical-align:top}
 .content .wikitable th{background:var(--wood);color:var(--cream);text-align:left;font-weight:800}
 .content .wikitable tr:nth-child(even) td{background:var(--cream)}
 .tbl-wrap{overflow-x:auto;margin:12px 0;max-width:100%}
+/* [sua GD 12/2026 #1] .tbl-wrap (overflow) dat canh hop thong tin tha noi bi co bang phan con trong (~400px) va giu nguyen do hep
+   ca khi da qua hop -> bang du lieu cap 1 xuong duoi hop thong tin, dung du be ngang. */
+.mw-parser-output>.tbl-wrap:has(>table.wikitable){clear:both}
 td#infoboxsection{background:var(--wood);color:var(--cream);font-weight:800;text-align:center}
 td#infoboxdetail{background:#fffdf0}
 #infoboxborder{float:right;clear:right;margin:0 0 15px 18px;min-width:300px;max-width:100%;background:#fffdf0;box-shadow:0 0 0 4px var(--wood);padding:6px}
 #infoboxtable{max-width:350px;width:100%}
+/* [sua GD 12/2026 #6] ban do vi tri co dinh 400x244px (ghim dat theo px) rong hon khung 350px: cho khung vua ban do tren PC,
+   tren dien thoai hep thu nho ca ban do bang zoom (ghim van dung cho) */
+#infoboxtable:has(.mapcontainer){max-width:412px}
 td#infoboxheader{text-align:center;font-family:var(--hd);font-size:25px;padding:5px;background:var(--cream3)}
 td#infoboxsection{vertical-align:top;padding:4px 8px 4px 12px;width:105px}
 td#infoboxdetail{vertical-align:top;padding:3px 8px 3px 6px}
@@ -65,7 +76,8 @@ td#infoboxdetail{vertical-align:top;padding:3px 8px 3px 6px}
 .toc li{margin:2px 0;line-height:1.35}.toc li.l3{padding-left:14px;font-size:13.5px}
 .toc a{text-decoration:none;display:block;padding:3px 6px;color:var(--ink);font-weight:700}
 .toc a:hover{background:var(--cream3)}
-.foot{background:var(--wood);color:#f3dfb4;padding:22px 24px 90px;font-size:14px;font-weight:600;box-shadow:0 -4px 0 0 var(--wood-d)}
+/* [sua GD 12/2026 #8] dem duoi 90px chi can tren dien thoai (chua cho thanh tab co dinh), xem @media 700px */
+.foot{background:var(--wood);color:#f3dfb4;padding:22px 24px;font-size:14px;font-weight:600;box-shadow:0 -4px 0 0 var(--wood-d)}
 .foot p{margin:4px auto;max-width:1100px}.foot a{color:var(--gold)}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--grass);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 0 0 4px var(--grass-d),inset 4px 4px 0 0 #6fd052,inset -4px -4px 0 0 var(--grass-d)}
 .btn:hover{color:#fff;filter:brightness(1.08)}
@@ -114,16 +126,27 @@ body.k-home .bar .search{display:none}
  .tabs-m a,.tabs-m button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;min-height:58px;color:var(--cream);text-decoration:none;font:inherit;font-size:11.5px;font-weight:800;background:none;border:0;cursor:pointer;padding:0}
  .tabs-m b{font-size:20px;line-height:1.1}
  .tabs-m a:hover,.tabs-m button:hover{color:var(--gold)}
- .tbl-wrap.cards table,.tbl-wrap.cards tbody,.tbl-wrap.cards tr,.tbl-wrap.cards td{display:block;width:100%}
- .tbl-wrap.cards thead,.tbl-wrap.cards tr:has(>th){display:none}
- .tbl-wrap.cards tr{margin:0 0 12px;background:#fffdf0;box-shadow:0 0 0 3px var(--wood)}
- .tbl-wrap.cards td{border:0;border-top:2px solid var(--line);padding:7px 12px;display:grid;grid-template-columns:38% 1fr;gap:8px}
- .tbl-wrap.cards td:first-child{border-top:0;background:var(--cream3);font-weight:800}
- .tbl-wrap.cards td::before{content:attr(data-label);font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;align-self:center}
- .tbl-wrap.cards td:first-child::before{color:var(--ink)}
- .tbl-wrap.cards td[data-label='']::before{display:none}
+ /* [sua GD 12/2026 #2] chi ap dang the cho o cua CHINH bang (>), khong lan vao bang con long ben trong (truoc dung bo chon hau due) */
+ .tbl-wrap.cards>table,.tbl-wrap.cards>table>tbody,.tbl-wrap.cards>table>tbody>tr,.tbl-wrap.cards>table>tbody>tr>td{display:block;width:100%}
+ .tbl-wrap.cards>table>thead,.tbl-wrap.cards>table>tbody>tr:has(>th){display:none}
+ .tbl-wrap.cards>table>tbody>tr{margin:0 0 12px;background:#fffdf0;box-shadow:0 0 0 3px var(--wood)}
+ .tbl-wrap.cards>table>tbody>tr>td{border:0;border-top:2px solid var(--line);padding:7px 12px;display:grid;grid-template-columns:38% minmax(0,1fr);gap:8px}
+ .tbl-wrap.cards>table>tbody>tr>td:first-child{border-top:0;background:var(--cream3);font-weight:800}
+ .tbl-wrap.cards>table>tbody>tr>td::before{content:attr(data-label);font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;align-self:center}
+ .tbl-wrap.cards>table>tbody>tr>td:first-child::before{color:var(--ink)}
+ .tbl-wrap.cards>table>tbody>tr>td:not([data-label])::before,.tbl-wrap.cards>table>tbody>tr>td[data-label='']::before{display:none}
+ .tbl-wrap.cards>table>tbody>tr>td:not([data-label]){display:block}
+ /* [sua GD 12/2026 #2] bang bo cuc (vd Lich kham benh: 4 mua canh nhau) -> xep doc tung mua, bo o dem rong 18px */
+ .tbl-wrap.layout>table,.tbl-wrap.layout>table>tbody,.tbl-wrap.layout>table>tbody>tr,.tbl-wrap.layout>table>tbody>tr>td{display:block;width:100%!important}
+ .tbl-wrap.layout>table>tbody>tr>td:empty{display:none}
+ /* [sua GD 12/2026 #5] khung dieu huong cuoi trang: o nhom nho gon hon de chua cho cot lien ket */
+ #navbox th{padding:5px 6px;font-size:13.5px}
+ /* [sua GD 12/2026 #8] cho thanh tab co dinh o day man hinh */
+ .foot{padding-bottom:90px}
  .azlist{columns:2 140px}
 }
+/* [sua GD 12/2026 #6] ban do 400px tren dien thoai hep (360-414px): thu nho ca khung, ghim van dung cho */
+@media(max-width:470px){.mapcontainer{zoom:.75}}
 @media print{.bar,.tabs-m,.side,.foot{display:none}body{background:#fff}.content{box-shadow:none}}
 
 .content img:not([src]){visibility:hidden}
@@ -133,3 +156,19 @@ body.k-home .bar .search{display:none}
 .azlist small{opacity:.65;margin-left:.35em}
 
 .more{margin:18px 2px 0;font-weight:700}
+
+/* [sua GD 12/2026 #3] Thu vien anh (gallery): truoc chua co CSS nao -> hien nhu danh sach thuong (co dau cham dau dong). */
+.content ul.gallery{list-style:none;padding:0;margin:12px 0;display:flex;flex-wrap:wrap;gap:12px}
+.content ul.gallery .gallerybox{margin:0;padding:6px;background:#fffdf0;box-shadow:0 0 0 3px var(--line);text-align:center;max-width:100%}
+.content ul.gallery .thumb{display:flex;align-items:center;justify-content:center}
+.content ul.gallery .gallerytext{font-size:14px;margin-top:4px}
+/* anh van loi (khong co tren may chu anh) thi an ca o, khong de khung trong */
+.content ul.gallery .gallerybox:has(img.gone){display:none}
+
+/* [sua GD 12/2026 #7] anh can giua (mw-halign-center) chua co CSS -> bi lech trai; doan <p> rong sau hop thong tin tao khoang trang */
+.content figure{margin:0}
+.content figure.mw-halign-center{display:table;margin:0 auto}
+.content figure.mw-halign-right{float:right;margin:0 0 10px 14px}
+.content figure.mw-halign-left{float:left;margin:0 14px 10px 0}
+.content p:empty{display:none}
+

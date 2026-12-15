@@ -121,8 +121,7 @@ class Site:
                 el.text = vi
         # hinh anh
         for sp in root.xpath('//span[contains(@class,"mw-broken-media")]'):
-            name = (sp.text_content() or "").strip()
-            name = re.sub(r"^File:", "", name)
+            name = self.file_name(sp) or re.sub(r"^File:", "", (sp.text_content() or "").strip())
             if not name:
                 continue
             img = etree.Element("img")
@@ -170,6 +169,16 @@ class Site:
             for k in ("title", "class"):
                 if k in a.attrib and k != "class":
                     del a.attrib[k]
+        # doan <p> chi co khoang trang (vd ngay sau hop thong tin) tao khoang trong thua -> bo (sua giao dien 12/2026 #7)
+        for p in root.xpath("//p[not(*)]"):
+            if not (p.text or "").strip() and p.getparent() is not None:
+                prev = p.getprevious()
+                if p.tail:
+                    if prev is not None:
+                        prev.tail = (prev.tail or "") + p.tail
+                    else:
+                        p.getparent().text = (p.getparent().text or "") + p.tail
+                p.getparent().remove(p)
         # bang
         for tb in root.xpath("//table"):
             self.table(tb)
@@ -313,6 +322,23 @@ class Site:
             c.tail = vi[i + len(x):end]
         return True
 
+    @staticmethod
+    def file_name(sp):
+        """Ten tep that cua anh hong (sua giao dien 12/2026).
+        Chu trong span.mw-broken-media la CHU THICH/alt neu bai co ghi (vd gallery 'Clinic Interior.png|Clinic Interior'
+        hay [[File:Recipe.png|48]] -> '48'), khong phai ten tep -> data-img thieu duoi .png, anh loi va bi an
+        (147 trang, 535 anh). Ten that nam o the <a> cha: href ...&wpDestFile=Ten.png hoac title="File:Ten.png"."""
+        a = sp.getparent()
+        if a is None or a.tag != "a":
+            return None
+        q = urllib.parse.parse_qs(urllib.parse.urlsplit(html.unescape(a.get("href", ""))).query)
+        if q.get("wpDestFile"):
+            return q["wpDestFile"][0].replace("_", " ").strip()
+        t = a.get("title", "")
+        if t.startswith("File:"):
+            return t[5:].strip()
+        return None
+
     def unwrap(self, a):
         par = a.getparent()
         if par is None:
@@ -346,8 +372,12 @@ class Site:
 
     def table(self, tb):
         cls = tb.get("class", "")
-        rows = tb.xpath(".//tr")
-        simple = bool(rows) and not tb.xpath(".//*[@rowspan or @colspan]") and not tb.xpath(".//table//table") \
+        # Chi lay hang cua CHINH bang nay (sua giao dien 12/2026): truoc day ".//tr" lay ca hang cua bang con long ben trong,
+        # va ".//table//table" chi bat bang long 2 tang -> bang bo cuc (vd "Lich kham benh" xep 4 mua thanh 4 cot, moi o
+        # chua 1 bang con) bi gan nham "cards" + nhan "Ngay/Dan lang/Thoi gian" cua bang con, vo hoan toan tren dien thoai.
+        rows = tb.xpath("./tr|./tbody/tr|./thead/tr|./tfoot/tr")
+        nested = bool(tb.xpath(".//table"))
+        simple = bool(rows) and not tb.xpath(".//*[@rowspan or @colspan]") and not nested \
             and "infobox" not in cls and not tb.xpath("ancestor::table")
         head = None
         if simple:
@@ -357,7 +387,10 @@ class Site:
         if head and len([r for r in rows if r.xpath("./td")]) < 3:
             head = None  # bang it dong: giu dang bang, cuon ngang neu rong
         wrap = etree.Element("div")
-        wrap.set("class", "tbl-wrap" + (" cards" if head else ""))
+        # "layout": bang chi dung de xep cac bang con canh nhau (khong phai bang du lieu) -> tren dien thoai xep doc (site.css)
+        layout = nested and "wikitable" not in cls and not tb.xpath("ancestor::table") and "infobox" not in cls \
+            and tb.get("id") not in ("infoboxtable", "navbox") and not tb.xpath("ancestor::*[@id='infoboxborder']")
+        wrap.set("class", "tbl-wrap" + (" cards" if head else "") + (" layout" if layout else ""))
         par = tb.getparent()
         if par is None:
             return
