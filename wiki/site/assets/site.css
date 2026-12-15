@@ -76,7 +76,7 @@ td#infoboxdetail{vertical-align:top;padding:3px 8px 3px 6px}
 #navbox{margin:15px auto 0;width:92%;border:3px solid var(--line);padding:6px;clear:both}
 .alert{border:3px solid var(--wood);margin:0 auto 15px;padding:5px;font-size:14px;max-width:700px}
 .skillsubheader{text-align:center;font-size:12px}
-.villagergallery img,.portraitgallery img{width:128px;height:128px}
+
 .pixels{image-rendering:pixelated}
 #stub{border-color:green}#construction{border-color:#97a50c}
 .content pre,.content code{background:var(--cream);padding:1px 5px;font-size:14px}
@@ -225,3 +225,20 @@ html{scrollbar-color:var(--gold) var(--wood-d)}
 .ac .ac-h{padding:6px 14px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--cream)}
 .ac .ac-all{font-weight:800;color:var(--link);background:var(--cream)}
 .dym{font-weight:700;margin:6px 0 0}.dym a{font-weight:800}
+
+/* [GD 15/12] Thu vien anh: MediaWiki ghi cung style="width:112px" cho o va kich thuoc anh sai (1800x165) -> anh 128px bi bop
+   ngang thanh 100px (gian doc). Bo kich thuoc cung, anh giu ti le that (object-fit), o tu co theo anh. */
+.content ul.gallery .gallerybox{width:auto!important}
+.content ul.gallery .thumb{height:auto!important;width:auto!important}
+.content ul.gallery img{width:auto;height:auto;max-width:100%;object-fit:contain}
+/* chan dung dan lang: luoi the deu nhau, anh vuong 128px (dung co goc, net pixel), ten ben duoi khong gach chan */
+.content ul.villagergallery,.content ul.portraitgallery{display:grid;grid-template-columns:repeat(auto-fill,148px);gap:14px;justify-content:start}
+.content ul.villagergallery .gallerybox,.content ul.portraitgallery .gallerybox{display:flex;flex-direction:column;align-items:center;padding:8px 6px 6px;background:#fffdf0;box-shadow:0 0 0 3px var(--line);transition:transform .12s,box-shadow .12s}
+.content ul.villagergallery .gallerybox:hover,.content ul.portraitgallery .gallerybox:hover{transform:translateY(-2px);box-shadow:0 0 0 3px var(--gold),0 4px 0 0 var(--wood)}
+.content ul.villagergallery img,.content ul.portraitgallery img{width:128px;height:128px;max-width:100%;image-rendering:pixelated;background:var(--cream);box-shadow:inset 0 0 0 2px var(--cream3)}
+.content ul.villagergallery .gallerytext,.content ul.portraitgallery .gallerytext{margin-top:6px;font-weight:800;font-size:15px;line-height:1.25}
+.content ul.villagergallery .gallerytext a,.content ul.portraitgallery .gallerytext a{text-decoration:none}
+@media(max-width:700px){
+ .content ul.villagergallery,.content ul.portraitgallery{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+ .content ul.villagergallery img,.content ul.portraitgallery img{width:96px;height:96px}
+}
