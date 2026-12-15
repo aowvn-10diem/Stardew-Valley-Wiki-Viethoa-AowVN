@@ -15,6 +15,21 @@ import lxml.html as LH
 from lxml import etree
 
 NS = "http://www.mediawiki.org/xml/export-0.11/"
+# Font khong co chu Viet dung san (o, e, a + dau thanh): trinh duyet ghep dau tach roi, vd "so´ng" (TemplateStyles Quote cua wiki goc dung Georgia nghieng)
+FONT_THIEU_VIET = re.compile(r"""\s*(?:"(?:Georgia|Trebuchet MS)"|'(?:Georgia|Trebuchet MS)'|&quot;(?:Georgia|Trebuchet MS)&quot;|Georgia|Trebuchet MS)\s*,""", re.I)
+
+
+def sua_font_viet(h):
+    """Bo font thieu chu Viet khoi moi khai bao font-family; chuan hoa NFC. Tra (html moi, so khai bao da sua)."""
+    import unicodedata
+    n = [0]
+
+    def fix(m):
+        decl, k = FONT_THIEU_VIET.subn("", m.group(0))
+        n[0] += 1 if k else 0
+        return decl
+    h = re.sub(r"font-family\s*:(?:&quot;|[^;}<])*", fix, h)
+    return unicodedata.normalize("NFC", h), n[0]
 ORIG = "https://stardewvalleywiki.com/"
 SKIP_PREFIX = ("File:", "Category:", "Special:", "Template:", "Module:", "Help:", "MediaWiki:", "User:", "Talk:")
 
@@ -448,6 +463,7 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
     outpages, pageids = {}, {}
     index = []
     missing = 0
+    fontfix = 0
     for t in titles:
         f = os.path.join(htmldir, render_name(t))
         if not os.path.exists(f):
@@ -463,6 +479,8 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
         toc = site.toc(root)
         body = "".join(LH.tostring(c, encoding="unicode") if not isinstance(c, str) else c for c in root)
         body = (root.text or "") + body
+        body, k = sua_font_viet(body)
+        fontfix += k
         tochtml = ""
         if len(toc) >= 3:
             tochtml = toc_html(toc)
@@ -530,6 +548,7 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
     open(os.path.join(dist, "sw.js"), "w", encoding="utf-8").write(sw)
     shutil.copy(os.path.join(sitedir, "site.config.json"), os.path.join(dist, "site.config.json"))
     open(os.path.join(dist, ".nojekyll"), "w").write("")
+    print("font thieu chu Viet da bo (khai bao):", fontfix)
     print("trang", len(seen), "thieu html", missing, "cap nhat", upd[1], "ver", ver, "-> ", dist)
 
 
