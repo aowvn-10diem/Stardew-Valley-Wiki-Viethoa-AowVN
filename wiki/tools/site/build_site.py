@@ -7,8 +7,9 @@ Ban dich them trong <i18n_dir> (neu co):
                 khoi co lien ket thi giu nguyen lien ket (tim chu Viet cua tung lien ket trong cau moi), khong khop thi bo qua.
   titles.json   {tieu de EN: tieu de Viet}: H1 (kem ten EN nho), the <title>, trang Tat ca bai viet, tim kiem. Ten tep giu EN.
   sua_cau.json  {chu dang hien: chu moi}: sua ca cau dich do (vd mau 'For X, see Y').
-Bien moi truong: IMG_BASE (mac dinh lay tu site.config.json: image_base)."""
-import sys, os, re, json, html, hashlib, shutil, collections, urllib.parse
+Bien moi truong: IMG_BASE (mac dinh lay tu site.config.json: image_base);
+  WIKI_UPDATED (ISO 8601, mac dinh = gio commit HEAD cua repo, khong co git thi gio dung) -> ngay gio cap nhat tren header."""
+import sys, os, re, json, html, hashlib, shutil, collections, urllib.parse, subprocess, datetime
 import xml.etree.ElementTree as ET
 import lxml.html as LH
 from lxml import etree
@@ -436,6 +437,12 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
     os.makedirs(os.path.join(dist, "w"))
     shutil.copytree(os.path.join(sitedir, "assets"), os.path.join(dist, "assets"))
     shell = open(os.path.join(sitedir, "shell.html"), encoding="utf-8").read()
+    upd = updated_at(sitedir)
+    vh = hashlib.sha1(upd[0].encode())
+    for n in ("site.css", "site.js", "game/chicken.png"):
+        vh.update(open(os.path.join(sitedir, "assets", n), "rb").read())
+    ver = vh.hexdigest()[:10]
+    shell = fill_common(shell, ver, upd)
     seen = {}
     wc = collections.Counter()
     outpages, pageids = {}, {}
@@ -458,8 +465,7 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
         body = (root.text or "") + body
         tochtml = ""
         if len(toc) >= 3:
-            tochtml = '<nav class="toc" aria-label="Mục lục"><b class="toc-t">Mục lục</b><ol>' + "".join(
-                '<li class="l%d"><a href="#%s">%s</a></li>' % (lv, html.escape(i, quote=True), html.escape(x)) for lv, i, x in toc) + "</ol></nav>"
+            tochtml = toc_html(toc)
         plain = re.sub(r"\s+", " ", root.text_content()).strip()
         wc.update(w.lower() for w in re.findall(r"[^\W\d_]+", plain))
         tv = vt.get(t) or t
@@ -516,9 +522,65 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
             vocab[f].append(wd)
     vocab = {k: v for k, v in vocab.items() if len(v) > 1 or v[0] != k}
     json.dump(vocab, open(os.path.join(dist, "assets", "vocab.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    # goi y khi go (o tim kiem tren header): chi tieu de Viet, tieu de EN, duong dan -> nhe hon pages.json nhieu
+    sug = [[e["t"], e["u"][2:-5]] + ([e["e"]] if "e" in e else []) for e in index]
+    json.dump(sug, open(os.path.join(dist, "assets", "suggest.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    # service worker o goc site (pham vi toan site), ma phien ban doi moi lan dung -> cache cu tu xoa
+    sw = open(os.path.join(sitedir, "sw.js"), encoding="utf-8").read().replace("{{VER}}", ver)
+    open(os.path.join(dist, "sw.js"), "w", encoding="utf-8").write(sw)
     shutil.copy(os.path.join(sitedir, "site.config.json"), os.path.join(dist, "site.config.json"))
     open(os.path.join(dist, ".nojekyll"), "w").write("")
-    print("trang", len(seen), "thieu html", missing, "-> ", dist)
+    print("trang", len(seen), "thieu html", missing, "cap nhat", upd[1], "ver", ver, "-> ", dist)
+
+
+def updated_at(sitedir):
+    """Gio cap nhat wiki (gio Viet Nam): env WIKI_UPDATED > gio commit HEAD > gio dung."""
+    iso = os.environ.get("WIKI_UPDATED", "").strip()
+    if not iso:
+        try:
+            iso = subprocess.run(["git", "-C", sitedir, "log", "-1", "--format=%cI"], capture_output=True, text=True, timeout=20).stdout.strip()
+        except Exception:
+            iso = ""
+    try:
+        d = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    except ValueError:
+        d = datetime.datetime.now(datetime.timezone.utc)
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=datetime.timezone.utc)
+    vn = d.astimezone(datetime.timezone(datetime.timedelta(hours=7)))
+    return vn.isoformat(timespec="minutes"), vn.strftime("%H:%M, %d/%m/%Y")
+
+
+def fill_common(page, ver, upd):
+    return page.replace("{{VER}}", ver).replace("{{UPDATED_ISO}}", upd[0]).replace("{{UPDATED}}", upd[1])
+
+
+def toc_html(toc):
+    """Muc luc kieu wiki: so muc 1, 1.1, 1.2 ... nut an/hien, muc dang doc to sang (site.js)."""
+    out, n2, n3, open3 = [], 0, 0, False
+    for lv, i, x in toc:
+        a = '<a href="#%s"><span class="tn">%%s</span><span class="tt">%s</span></a>' % (html.escape(i, quote=True), html.escape(x))
+        if lv == 2 or n2 == 0:
+            if open3:
+                out.append("</ol>")
+                open3 = False
+            if n2:
+                out.append("</li>")
+            n2 += 1
+            n3 = 0
+            out.append('<li class="l2">' + a % n2)
+        else:
+            if not open3:
+                out.append("<ol>")
+                open3 = True
+            n3 += 1
+            out.append('<li class="l3">' + a % ("%d.%d" % (n2, n3)) + "</li>")
+    if open3:
+        out.append("</ol>")
+    if n2:
+        out.append("</li>")
+    return ('<nav class="toc" aria-label="Mục lục"><div class="toc-h"><b class="toc-t">Mục lục</b>'
+            '<button type="button" class="toc-tg" aria-expanded="true">ẩn</button></div><ol>' + "".join(out) + "</ol></nav>")
 
 
 def write_simple(dist, name, title, body, shell, kind):
