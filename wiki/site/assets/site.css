@@ -231,14 +231,18 @@ html{scrollbar-color:var(--gold) var(--wood-d)}
 .content ul.gallery .gallerybox{width:auto!important}
 .content ul.gallery .thumb{height:auto!important;width:auto!important}
 .content ul.gallery img{width:auto;height:auto;max-width:100%;object-fit:contain}
-/* chan dung dan lang: luoi the deu nhau, anh vuong 128px (dung co goc, net pixel), ten ben duoi khong gach chan */
-.content ul.villagergallery,.content ul.portraitgallery{display:grid;grid-template-columns:repeat(auto-fill,148px);gap:14px;justify-content:start}
+/* chan dung dan lang: luoi the deu nhau, anh vuong 112px (thu nho muot, du 6 nguoi/hang tren PC), ten ben duoi khong gach chan */
+.content ul.villagergallery,.content ul.portraitgallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:12px}
 .content ul.villagergallery .gallerybox,.content ul.portraitgallery .gallerybox{display:flex;flex-direction:column;align-items:center;padding:8px 6px 6px;background:#fffdf0;box-shadow:0 0 0 3px var(--line);transition:transform .12s,box-shadow .12s}
 .content ul.villagergallery .gallerybox:hover,.content ul.portraitgallery .gallerybox:hover{transform:translateY(-2px);box-shadow:0 0 0 3px var(--gold),0 4px 0 0 var(--wood)}
-.content ul.villagergallery img,.content ul.portraitgallery img{width:128px;height:128px;max-width:100%;image-rendering:pixelated;background:var(--cream);box-shadow:inset 0 0 0 2px var(--cream3)}
+.content ul.villagergallery img,.content ul.portraitgallery img{width:112px;height:112px;max-width:100%;image-rendering:auto;background:var(--cream);box-shadow:inset 0 0 0 2px var(--cream3)}
 .content ul.villagergallery .gallerytext,.content ul.portraitgallery .gallerytext{margin-top:6px;font-weight:800;font-size:15px;line-height:1.25}
 .content ul.villagergallery .gallerytext a,.content ul.portraitgallery .gallerytext a{text-decoration:none}
 @media(max-width:700px){
  .content ul.villagergallery,.content ul.portraitgallery{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
  .content ul.villagergallery img,.content ul.portraitgallery img{width:96px;height:96px}
 }
+/* [GD 15/12] tieu de muc gap tren dien thoai co lien ket ben trong (vd "Ung vien <a>ket hon</a>"): flex tach chu ra hai dau -> doi sang block, mui ten dat tuyet doi */
+details.acc>summary{display:block;position:relative;padding:12px 44px 12px 14px}
+details.acc>summary::after{position:absolute;right:14px;top:50%;margin-top:-.65em}
+details.acc[open]>summary a{color:var(--gold)}
