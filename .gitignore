@@ -1,1 +1,10 @@
 ci-report/
+
+# Đầu ra nhận bản game mới (chứa văn bản gốc của game, không commit)
+ban_moi_ra/
+_ban_game/
+*.xnb
+*.apk
+*.xapk
+*.ipa
+__pycache__/
