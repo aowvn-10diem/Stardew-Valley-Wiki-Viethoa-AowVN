@@ -53,7 +53,7 @@
 },
 "020336602d": {
 "src": "When this power is active rocks broken in the mines have a (multiplicative) 40% higher chance to drop coal, or 20% if the player has the ⟦1⟧Prospector⟦/1⟧ profession.⟦2/⟧",
-"vi": "Khi sức mạnh này kích hoạt, đá bị phá trong hầm mỏ có tỷ lệ rơi than cao hơn 40% (theo hệ số nhân), hoặc 20% nếu người chơi có nghề ⟦1⟧Thợ Thăm Dò⟦/1⟧.⟦2/⟧",
+"vi": "Khi sức mạnh này kích hoạt, đá bị phá trong hầm mỏ có tỷ lệ rơi than cao hơn 40% (theo hệ số nhân), hoặc 20% nếu người chơi có nghề ⟦1⟧Người Tìm Khoáng⟦/1⟧.⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -153,7 +153,7 @@
 },
 "021e5b3f09": {
 "src": "⟦1⟧The Mines⟦/1⟧⟦2/⟧⟦3⟧The Cave⟦/3⟧",
-"vi": "⟦1⟧Hầm mỏ⟦/1⟧⟦2/⟧⟦3⟧Hang động⟦/3⟧",
+"vi": "⟦1⟧Hầm Mỏ⟦/1⟧⟦2/⟧⟦3⟧Hang Động⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -163,7 +163,7 @@
 },
 "021f05c110": {
 "src": "⟦1⟧Joja Couch⟦/1⟧",
-"vi": "⟦1⟧Ghế trường kỷ Joja⟦/1⟧",
+"vi": "⟦1⟧Ghế Sofa Joja⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -183,7 +183,7 @@
 },
 "0227272286": {
 "src": "The Mines: 7 ⟦1⟧Foraging XP⟦/1⟧",
-"vi": "Hầm mỏ: 7 ⟦1⟧XP Hái Lượm⟦/1⟧",
+"vi": "Hầm Mỏ: 7 ⟦1⟧XP Hái Lượm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.xp",
 "n": 1,
@@ -274,7 +274,7 @@
 },
 "0241f63eaf": {
 "src": "The ⟦1⟧Tropical Double Bed⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available on Sundays at the ⟦3⟧Island Trader⟦/3⟧ for 5 ⟦4⟧Banana⟦/4⟧s.",
-"vi": "⟦1⟧Giường Đôi Nhiệt Đới⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể đổi vào các ngày Chủ Nhật tại ⟦3⟧Thương nhân Đảo⟦/3⟧ với giá 5 ⟦4⟧Chuối⟦/4⟧.",
+"vi": "⟦1⟧Giường Đôi Nhiệt Đới⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể đổi vào các ngày Chủ Nhật tại ⟦3⟧Thương Nhân Đảo⟦/3⟧ với giá 5 ⟦4⟧Chuối⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -304,7 +304,7 @@
 },
 "024a9e0e85": {
 "src": "Spring 9: Can shop from 9am-10am before Willy leaves for his check-up.⟦1/⟧ Shop doors open at 8 after Boat to Ginger Island is repaired, though Willy's schedule remains unchanged. After getting the Key to the Town, the boat can be accessed at any time, althought the shop's schedule remains unchanged.",
-"vi": "Ngày 9 Mùa Xuân: Có thể mua hàng từ 9am-10am trước khi Willy đi khám bệnh.⟦1/⟧ Cửa hàng mở cửa lúc 8am sau khi sửa xong thuyền ra Đảo Gừng, nhưng lịch của Willy không đổi. Khi có Chìa Khóa Vạn Năng, có thể lên thuyền bất kỳ lúc nào, nhưng giờ mở cửa hàng vẫn không đổi.",
+"vi": "Ngày 9 Mùa Xuân: Có thể mua hàng từ 9:00-10:00 trước khi Willy đi khám bệnh.⟦1/⟧ Cửa hàng mở cửa lúc 8:00 sau khi sửa xong thuyền ra Đảo Gừng, nhưng lịch của Willy không đổi. Khi có Chìa Khóa Vạn Năng, có thể lên thuyền bất kỳ lúc nào, nhưng giờ mở cửa hàng vẫn không đổi.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -324,7 +324,7 @@
 },
 "024c6b46d3": {
 "src": "Mining Monthly is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Tạp chí Khai thác mỏ hàng tháng không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Nguyệt San Khai Mỏ không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -376,7 +376,7 @@
 },
 "025353cace": {
 "src": "⟦1⟧Elixir Shelf⟦/1⟧",
-"vi": "⟦1⟧Kệ thuốc⟦/1⟧",
+"vi": "⟦1⟧Kệ Thuốc⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -436,7 +436,7 @@
 },
 "0258e9e8c3": {
 "src": "⟦1⟧Skull Cavern⟦/1⟧",
-"vi": "⟦1⟧Hang Đầu lâu⟦/1⟧",
+"vi": "⟦1⟧Hang Đầu Lâu⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox mousehat.source",
 "n": 18,
@@ -510,7 +510,7 @@
 },
 "0262db2672": {
 "src": "Note that ⟦1⟧Clam⟦/1⟧s and ⟦2⟧Mussel⟦/2⟧s can be foraged from ⟦3⟧The Beach⟦/3⟧ during any season.  ⟦4⟧Crab⟦/4⟧s may also be dropped by ⟦5⟧Rock Crab⟦/5⟧s or ⟦6⟧Lava Crab⟦/6⟧s in ⟦7⟧The Mines⟦/7⟧.",
-"vi": "Lưu ý rằng ⟦1⟧Nghêu⟦/1⟧ và ⟦2⟧Vẹm⟦/2⟧ có thể nhặt tại ⟦3⟧Bãi Biển⟦/3⟧ vào mọi mùa. ⟦4⟧Cua⟦/4⟧ cũng có thể rơi ra từ ⟦5⟧Cua Đá⟦/5⟧ hoặc ⟦6⟧Cua Dung Nham⟦/6⟧ trong ⟦7⟧Hầm mỏ⟦/7⟧.",
+"vi": "Lưu ý rằng ⟦1⟧Nghêu⟦/1⟧ và ⟦2⟧Vẹm⟦/2⟧ có thể nhặt tại ⟦3⟧Bãi Biển⟦/3⟧ vào mọi mùa. ⟦4⟧Cua⟦/4⟧ cũng có thể rơi ra từ ⟦5⟧Cua Đá⟦/5⟧ hoặc ⟦6⟧Cua Dung Nham⟦/6⟧ trong ⟦7⟧Hầm Mỏ⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -541,7 +541,7 @@
 },
 "026cc9239c": {
 "src": "If the player is unmarried and has given a bouquet to all available bachelorettes, raised ⟦1⟧friendship⟦/1⟧ with each bachelorette to 10 hearts, and seen each bachelorette's 10-heart event, then entering ⟦2⟧Haley/Emily's House⟦/2⟧ will trigger a cutscene. If ⟦3⟧Haley⟦/3⟧ is the final bachelorette you share a Ten-Heart Event with, the Group Ten-Heart Event will be unavoidable as it is triggered immediately afterwards.",
-"vi": "Nếu người chơi chưa kết hôn, đã tặng Bó Hoa cho tất cả các ứng viên nữ, nâng ⟦1⟧tình bạn⟦/1⟧ với từng người lên 10 tim và đã xem hết sự kiện 10 tim của mỗi người, thì khi bước vào ⟦2⟧Nhà Haley/Emily⟦/2⟧ sẽ kích hoạt một đoạn cắt cảnh. Nếu ⟦3⟧Haley⟦/3⟧ là người cuối cùng anh/chị xem Sự kiện 10 Tim, Sự kiện 10 Tim nhóm sẽ không thể tránh khỏi vì nó diễn ra ngay sau đó.",
+"vi": "Nếu người chơi chưa kết hôn, đã tặng Bó Hoa cho tất cả các ứng viên nữ, nâng ⟦1⟧tình bạn⟦/1⟧ với từng người lên 10 tim và đã xem hết sự kiện 10 tim của mỗi người, thì khi bước vào ⟦2⟧Nhà Haley/Emily⟦/2⟧ sẽ kích hoạt một đoạn cắt cảnh. Nếu ⟦3⟧Haley⟦/3⟧ là người cuối cùng anh/chị xem sự kiện 10 tim, sự kiện 10 tim nhóm sẽ không thể tránh khỏi vì nó diễn ra ngay sau đó.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -561,7 +561,7 @@
 },
 "02742a227b": {
 "src": "From the chest on floor 120 of ⟦1⟧the Mines⟦/1⟧.",
-"vi": "Từ rương ở tầng 120 của ⟦1⟧Hầm mỏ⟦/1⟧.",
+"vi": "Từ rương ở tầng 120 của ⟦1⟧Hầm Mỏ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -581,7 +581,7 @@
 },
 "0279390531": {
 "src": "Wheat is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Crop Tank Top⟦/2⟧.",
-"vi": "Lúa mì được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để may ⟦2⟧Áo Ba Lỗ Lửng⟦/2⟧ có thể nhuộm màu.",
+"vi": "Lúa Mì được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để may ⟦2⟧Áo Ba Lỗ Lửng⟦/2⟧ có thể nhuộm màu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -653,7 +653,7 @@
 },
 "0287b722dc": {
 "src": "The Iridium Scythe has the following benefits:",
-"vi": "Lưỡi hái Iridium có những lợi ích sau:",
+"vi": "Lưỡi Hái Iridium có những lợi ích sau:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -675,7 +675,7 @@
 },
 "028d4d208a": {
 "src": "⟦1⟧Junimo Kart⟦/1⟧ is a game playable on the arcade machine in ⟦2⟧The Stardrop Saloon⟦/2⟧. It is initially locked and requires the ⟦3⟧Skull Key⟦/3⟧ to play. The day after beating all six levels on \"Progress Mode\", a ⟦4⟧Junimo Kart Arcade System⟦/4⟧ will be sent in the mail.",
-"vi": "⟦1⟧Junimo Kart⟦/1⟧ là trò chơi có thể chơi trên máy arcade trong ⟦2⟧Quán rượu Stardrop⟦/2⟧. Ban đầu trò chơi bị khóa và cần ⟦3⟧Chìa Khóa Đầu Lâu⟦/3⟧ để chơi. Một ngày sau khi vượt qua cả sáu màn ở \"Chế Độ Tiến Trình\", một ⟦4⟧Máy Game Arcade Junimo Kart⟦/4⟧ sẽ được gửi qua thư.",
+"vi": "⟦1⟧Junimo Kart⟦/1⟧ là trò chơi có thể chơi trên máy arcade trong ⟦2⟧Quán Rượu Stardrop⟦/2⟧. Ban đầu trò chơi bị khóa và cần ⟦3⟧Chìa Khóa Đầu Lâu⟦/3⟧ để chơi. Một ngày sau khi vượt qua cả sáu màn ở \"Chế Độ Tiến Trình\", một ⟦4⟧Máy Game Arcade Junimo Kart⟦/4⟧ sẽ được gửi qua thư.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -695,7 +695,7 @@
 },
 "028e691afb": {
 "src": "3 ⟦1⟧Acorn⟦/1⟧s, 10 ⟦2⟧Bug Meat⟦/2⟧, 3 ⟦3⟧Maple Seed⟦/3⟧s, or 3 ⟦4⟧Pine Cone⟦/4⟧s",
-"vi": "3 ⟦1⟧Hạt sồi⟦/1⟧, 10 ⟦2⟧Thịt Côn Trùng⟦/2⟧, 3 ⟦3⟧Hạt Phong⟦/3⟧, hoặc 3 ⟦4⟧Hạt Thông⟦/4⟧",
+"vi": "3 ⟦1⟧Hạt Sồi⟦/1⟧, 10 ⟦2⟧Thịt Côn Trùng⟦/2⟧, 3 ⟦3⟧Hạt Giống Phong⟦/3⟧, hoặc 3 ⟦4⟧Hạt Thông⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 8,
@@ -834,7 +834,7 @@
 },
 "02988de43d": {
 "src": "Much like upgrading the ⟦1⟧Farmhouse⟦/1⟧, each farmhand can upgrade their cabin three times at the ⟦2⟧Carpenter's Shop⟦/2⟧. The process is identical, taking place through the same dialogue, with each upgrade having the same cost as the equivalent farmhouse upgrade and taking 3 days to complete. Individual cabin upgrades are independent of any other farmhand's housing, and Farmhands can only upgrade their own housing. There is no option to upgrade any other cabin (or the main ⟦3⟧Farmhouse⟦/3⟧) on behalf of others.",
-"vi": "Tương tự việc nâng cấp ⟦1⟧Nhà Nông Trại⟦/1⟧, mỗi người chơi phụ có thể nâng cấp nhà chòi của mình ba lần tại ⟦2⟧Cửa Hàng Mộc⟦/2⟧. Quy trình hoàn toàn giống nhau, thông qua cùng đoạn hội thoại, với chi phí tương đương cấp nâng cấp nhà nông trại tương ứng và mất 3 ngày để hoàn thành. Việc nâng cấp từng nhà chòi độc lập với nhà của người chơi phụ khác, và người chơi phụ chỉ có thể tự nâng cấp nhà của mình. Không có tùy chọn nâng cấp hộ nhà chòi khác (hoặc ⟦3⟧Nhà Nông Trại⟦/3⟧ chính).",
+"vi": "Tương tự việc nâng cấp ⟦1⟧Nhà Nông Trại⟦/1⟧, mỗi tá điền có thể nâng cấp nhà chòi của mình ba lần tại ⟦2⟧Cửa Hàng Mộc⟦/2⟧. Quy trình hoàn toàn giống nhau, thông qua cùng đoạn hội thoại, với chi phí tương đương cấp nâng cấp nhà nông trại tương ứng và mất 3 ngày để hoàn thành. Việc nâng cấp từng nhà chòi độc lập với nhà của tá điền khác, và tá điền chỉ có thể tự nâng cấp nhà của mình. Không có tùy chọn nâng cấp hộ nhà chòi khác (hoặc ⟦3⟧Nhà Nông Trại⟦/3⟧ chính).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -896,7 +896,7 @@
 },
 "02a36efea1": {
 "src": "Green Algae is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Tảo xanh không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
+"vi": "Tảo Xanh không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -978,7 +978,7 @@
 },
 "02b0b69458": {
 "src": "⟦1⟧Pierre's General Store⟦/1⟧ sells various seeds, saplings, fertilizer, ingredients and other useful items. As well as selling those items, Pierre also buys ⟦2⟧foraged⟦/2⟧ items, ⟦3⟧crops⟦/3⟧ and crop seeds, ⟦4⟧artisan goods⟦/4⟧, ⟦5⟧cooked dishes⟦/5⟧, and ⟦6⟧animal⟦/6⟧ products from the player. This avoids waiting overnight for ⟦7⟧shipping⟦/7⟧, but does not count as shipping for the purpose of ⟦8⟧achievements⟦/8⟧ or ⟦9⟧collections⟦/9⟧. Some products in stock, namely seeds, will vary from season to season and others are in-stock year-round. Pierre's main competitor in the valley is ⟦10⟧JojaMart⟦/10⟧.",
-"vi": "⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ bán nhiều loại hạt giống, cây non, phân bón, nguyên liệu và các vật phẩm hữu ích khác. Ngoài bán hàng, Pierre còn thu mua vật phẩm ⟦2⟧hái lượm⟦/2⟧, ⟦3⟧cây trồng⟦/3⟧, hạt giống, ⟦4⟧hàng thủ công⟦/4⟧, ⟦5⟧món ăn nấu chín⟦/5⟧ và sản phẩm từ ⟦6⟧vật nuôi⟦/6⟧ của người chơi. Bán trực tiếp giúp nhận tiền ngay mà không phải đợi qua đêm như ⟦7⟧vận chuyển⟦/7⟧, nhưng sẽ không được tính vào số liệu vận chuyển cho ⟦8⟧thành tựu⟦/8⟧ hay ⟦9⟧bộ sưu tập⟦/9⟧. Một số mặt hàng, nhất là hạt giống, thay đổi theo mùa còn các mặt hàng khác được bán quanh năm. Đối thủ chính của Pierre trong thung lũng là ⟦10⟧Siêu thị Joja⟦/10⟧.",
+"vi": "⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ bán nhiều loại hạt giống, cây non, phân bón, nguyên liệu và các vật phẩm hữu ích khác. Ngoài bán hàng, Pierre còn thu mua vật phẩm ⟦2⟧hái lượm⟦/2⟧, ⟦3⟧cây trồng⟦/3⟧, hạt giống, ⟦4⟧hàng thủ công⟦/4⟧, ⟦5⟧món ăn nấu chín⟦/5⟧ và sản phẩm từ ⟦6⟧vật nuôi⟦/6⟧ của người chơi. Bán trực tiếp giúp nhận tiền ngay mà không phải đợi qua đêm như ⟦7⟧vận chuyển⟦/7⟧, nhưng sẽ không được tính vào số liệu vận chuyển cho ⟦8⟧thành tựu⟦/8⟧ hay ⟦9⟧bộ sưu tập⟦/9⟧. Một số mặt hàng, nhất là hạt giống, thay đổi theo mùa còn các mặt hàng khác được bán quanh năm. Đối thủ chính của Pierre trong thung lũng là ⟦10⟧Siêu Thị Joja⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1018,7 +1018,7 @@
 },
 "02b8dc0ed5": {
 "src": "⟦1⟧Wild Bait⟦/1⟧ gives a 25% chance to yield double the amount of items and, if the player does not have the Mariner profession, decreases the chance of junk by the same amount as Deluxe Bait (from 38% to 30% in most areas).",
-"vi": "⟦1⟧Mồi Hoang Dã⟦/1⟧ mang lại 25% tỷ lệ thu được gấp đôi vật phẩm và, nếu người chơi không chọn nghề Thủy thủ, giảm tỷ lệ dính rác tương đương Mồi Cao Cấp (từ 38% xuống 30% ở hầu hết khu vực).",
+"vi": "⟦1⟧Mồi Hoang Dã⟦/1⟧ mang lại 25% tỷ lệ thu được gấp đôi vật phẩm và, nếu người chơi không chọn nghề Thợ Lặn, giảm tỷ lệ dính rác tương đương Mồi Cao Cấp (từ 38% xuống 30% ở hầu hết khu vực).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1161,7 +1161,7 @@
 },
 "02cc961c7d": {
 "src": "Summer's known for its lightning storms. If you know how to craft a ⟦1⟧lightning rod⟦/1⟧, you can harvest the electricity and create ⟦2⟧battery packs⟦/2⟧. These can be sold or used for ⟦3⟧crafting⟦/3⟧!",
-"vi": "Mùa hè nổi tiếng với những cơn giông sét. Nếu biết cách chế tạo ⟦1⟧cột thu lôi⟦/1⟧, anh/chị có thể thu điện năng và tạo ra ⟦2⟧cục pin⟦/2⟧. Chúng có thể đem bán hoặc dùng để ⟦3⟧chế tạo⟦/3⟧!",
+"vi": "Mùa Hè nổi tiếng với những cơn giông sét. Nếu biết cách chế tạo ⟦1⟧cột thu lôi⟦/1⟧, anh/chị có thể thu điện năng và tạo ra ⟦2⟧cục pin⟦/2⟧. Chúng có thể đem bán hoặc dùng để ⟦3⟧chế tạo⟦/3⟧!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1171,7 +1171,7 @@
 },
 "02ce45a30e": {
 "src": "25% chance from a ⟦1⟧Mystic Stone⟦/1⟧ in ⟦2⟧the Mines⟦/2⟧ at floors 100+, ⟦3⟧Skull Cavern⟦/3⟧, ⟦4⟧Quarry⟦/4⟧, and ⟦5⟧Volcano Dungeon⟦/5⟧.",
-"vi": "25% cơ hội từ ⟦1⟧Đá Huyền Bí⟦/1⟧ trong ⟦2⟧Hầm mỏ⟦/2⟧ từ tầng 100 trở xuống, ⟦3⟧Hang Đầu lâu⟦/3⟧, ⟦4⟧Bãi Đá⟦/4⟧ và ⟦5⟧Hầm Ngục Núi Lửa⟦/5⟧.",
+"vi": "25% cơ hội từ ⟦1⟧Đá Huyền Bí⟦/1⟧ trong ⟦2⟧Hầm Mỏ⟦/2⟧ từ tầng 100 trở xuống, ⟦3⟧Hang Đầu Lâu⟦/3⟧, ⟦4⟧Bãi Đá⟦/4⟧ và ⟦5⟧Hầm Ngục Núi Lửa⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1181,7 +1181,7 @@
 },
 "02ce96f414": {
 "src": "The ⟦1⟧Volcano Dungeon⟦/1⟧ is located inside the volcano at the north end of ⟦2⟧Ginger Island⟦/2⟧, accessed through a large cave on the south side of the volcano. The dungeon consists of ten floors through which the player must proceed in sequence to reach the ⟦3⟧Forge⟦/3⟧, thereby \"completing\" the dungeon.",
-"vi": "⟦1⟧Hầm Ngục Núi Lửa⟦/1⟧ nằm bên trong ngọn núi lửa ở cực bắc ⟦2⟧Đảo Gừng⟦/2⟧, đi vào qua hang lớn ở mặt nam núi lửa. Hầm ngục gồm mười tầng mà người chơi phải vượt qua lần lượt để tới ⟦3⟧Lò Rèn⟦/3⟧, qua đó \"hoàn thành\" hầm ngục.",
+"vi": "⟦1⟧Hầm Ngục Núi Lửa⟦/1⟧ nằm bên trong ngọn Núi Lửa ở cực bắc ⟦2⟧Đảo Gừng⟦/2⟧, đi vào qua hang lớn ở mặt nam Núi Lửa. Hầm ngục gồm mười tầng mà người chơi phải vượt qua lần lượt để tới ⟦3⟧Lò Rèn⟦/3⟧, qua đó \"hoàn thành\" hầm ngục.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1293,7 +1293,7 @@
 },
 "02dc5e5d59": {
 "src": "Skull Cavern Invasion",
-"vi": "Cuộc Xâm Lược Hang Đầu lâu",
+"vi": "Hang Đầu Lâu Bị Xâm Chiếm",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1374,7 +1374,7 @@
 },
 "02e8b69ac0": {
 "src": "Mother Catch (Catch 100 ⟦1⟧fish⟦/1⟧)",
-"vi": "Bắt lớn (Câu 100 con ⟦1⟧cá⟦/1⟧)",
+"vi": "Bắt Lớn (Câu 100 con ⟦1⟧cá⟦/1⟧)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1404,7 +1404,7 @@
 },
 "02f05f2e8b": {
 "src": "West side of ⟦1⟧the Mountain⟦/1⟧ Lake.",
-"vi": "Phía tây Hồ ⟦1⟧Dãy Núi⟦/1⟧.",
+"vi": "Phía tây Hồ Trên ⟦1⟧Núi⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1414,7 +1414,7 @@
 },
 "02f16227b3": {
 "src": "The nation in which Stardew Valley is located. ⟦1⟧Kent⟦/1⟧ is a soldier for the Ferngill Republic, and is a survivor from a Gotoro prison camp. ⟦2⟧Morris⟦/2⟧ believes that the Joja Corporation is good for the country as a whole.",
-"vi": "Quốc gia nơi Thung lũng Stardew tọa lạc. ⟦1⟧Kent⟦/1⟧ là một người lính của Cộng hòa Ferngill và từng sống sót từ trại tù binh của Đế chế Gotoro. ⟦2⟧Morris⟦/2⟧ tin rằng Tập đoàn Joja mang lại lợi ích cho cả đất nước.",
+"vi": "Quốc gia nơi Thung Lũng Stardew tọa lạc. ⟦1⟧Kent⟦/1⟧ là một người lính của Cộng hòa Ferngill và từng sống sót từ trại tù binh của Đế chế Gotoro. ⟦2⟧Morris⟦/2⟧ tin rằng Tập đoàn Joja mang lại lợi ích cho cả đất nước.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1424,7 +1424,7 @@
 },
 "02f3f8a393": {
 "src": "⟦1⟧L. Light String⟦/1⟧",
-"vi": "⟦1⟧Dây đèn lớn⟦/1⟧",
+"vi": "⟦1⟧Dây Đèn Lớn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1454,7 +1454,7 @@
 },
 "02f93809dd": {
 "src": "If the frog is allowed to eat the last monster on an ⟦1⟧infested floor⟦/1⟧ the ladder will not spawn.  This may force the player to abandon a mining run unless they have (or can craft) a ⟦2⟧Staircase⟦/2⟧.",
-"vi": "Nếu để chú ếch ăn mất con quái vật cuối cùng trên một ⟦1⟧tầng đầy quái vật⟦/1⟧, cầu thang sẽ không xuất hiện. Điều này có thể buộc người chơi phải rời khỏi chuyến khai khoáng trừ khi đang có sẵn (hoặc có thể chế tạo) một chiếc ⟦2⟧Cầu Thang⟦/2⟧.",
+"vi": "Nếu để chú ếch ăn mất con quái vật cuối cùng trên một ⟦1⟧tầng đầy quái vật⟦/1⟧, lối xuống tầng dưới sẽ không xuất hiện. Điều này có thể buộc người chơi phải rời khỏi chuyến khai khoáng trừ khi đang có sẵn (hoặc có thể chế tạo) một chiếc ⟦2⟧Cầu Thang⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1464,7 +1464,7 @@
 },
 "02fa08448c": {
 "src": "One Jelly (of any type) or one Pickles (of any type) may be requested by ⟦1⟧Catfish⟦/1⟧, ⟦2⟧Rainbow Trout⟦/2⟧, ⟦3⟧Spook Fish⟦/3⟧, ⟦4⟧Super Cucumber⟦/4⟧, or ⟦5⟧Sturgeon⟦/5⟧ in ⟦6⟧Fish Pond quests⟦/6⟧.",
-"vi": "⟦1⟧Cá Trê⟦/1⟧, ⟦2⟧Cá Hồi Vân⟦/2⟧, ⟦3⟧Cá Ma⟦/3⟧, ⟦4⟧Dưa Chuột Siêu Cấp⟦/4⟧ hoặc ⟦5⟧Cá Tầm⟦/5⟧ có thể yêu cầu 1 hũ Thạch (loại bất kỳ) hoặc 1 hũ Dưa muối (loại bất kỳ) trong các ⟦6⟧nhiệm vụ Ao Cá⟦/6⟧.",
+"vi": "⟦1⟧Cá Trê⟦/1⟧, ⟦2⟧Cá Hồi Vân⟦/2⟧, ⟦3⟧Cá Ma Quái⟦/3⟧, ⟦4⟧Dưa Chuột Siêu Cấp⟦/4⟧ hoặc ⟦5⟧Cá Tầm⟦/5⟧ có thể yêu cầu 1 hũ Thạch (loại bất kỳ) hoặc 1 hũ Dưa Muối (loại bất kỳ) trong các ⟦6⟧nhiệm vụ Ao Cá⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1494,7 +1494,7 @@
 },
 "02fdc67d2c": {
 "src": "Mead is one of the options for the ⟦1/⟧.",
-"vi": "Rượu Mật Ong là một trong những lựa chọn cho ⟦1/⟧.",
+"vi": "Rượu Mật là một trong những lựa chọn cho ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -53,7 +53,7 @@
 },
 "520b44037a": {
 "src": "70% of the time, players will catch town river ⟦1⟧fish⟦/1⟧, ⟦2⟧i.e.,⟦/2⟧ ⟦3⟧fish⟦/3⟧ that are found in ⟦4⟧Pelican Town⟦/4⟧.",
-"vi": "70% thời gian, người chơi sẽ câu được ⟦1⟧cá⟦/1⟧ sông thị trấn, ⟦2⟧tức là⟦/2⟧ các loài ⟦3⟧cá⟦/3⟧ có ở ⟦4⟧Thị trấn Pelican⟦/4⟧.",
+"vi": "70% thời gian, người chơi sẽ câu được ⟦1⟧cá⟦/1⟧ sông thị trấn, ⟦2⟧tức là⟦/2⟧ các loài ⟦3⟧cá⟦/3⟧ có ở ⟦4⟧Thị Trấn Pelican⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -93,7 +93,7 @@
 },
 "52104a1d6b": {
 "src": "⟦1/⟧ ⟦2⟧Halibut⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá bơn⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Bơn Lớn⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -114,7 +114,7 @@
 },
 "521b1505bd": {
 "src": "⟦1⟧Lightning Rod⟦/1⟧",
-"vi": "⟦1⟧Cột thu lôi⟦/1⟧",
+"vi": "⟦1⟧Cột Thu Lôi⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -178,7 +178,7 @@
 },
 "522be4b897": {
 "src": "Similarly, normal sized ⟦1⟧Milk⟦/1⟧ always produces normal quality ⟦2⟧Cheese⟦/2⟧ and ⟦3⟧Large Milk⟦/3⟧ always produces gold quality Cheese.  Normal sized ⟦4⟧Goat Milk⟦/4⟧ always produces normal quality ⟦5⟧Goat Cheese⟦/5⟧ and ⟦6⟧Large Goat Milk⟦/6⟧ always produces gold quality Goat Cheese.  The quality of the milk is not a factor.",
-"vi": "Tương tự, ⟦1⟧Sữa⟦/1⟧ cỡ thường luôn cho ra ⟦2⟧Phô mai⟦/2⟧ phẩm chất thường và ⟦3⟧Sữa Lớn⟦/3⟧ luôn cho ra Phô mai phẩm chất vàng. ⟦4⟧Sữa Dê⟦/4⟧ cỡ thường luôn cho ra ⟦5⟧Phô Mai Dê⟦/5⟧ phẩm chất thường và ⟦6⟧Sữa Dê Lớn⟦/6⟧ luôn cho ra Phô Mai Dê phẩm chất vàng. Phẩm chất của sữa đầu vào không ảnh hưởng đến kết quả.",
+"vi": "Tương tự, ⟦1⟧Sữa⟦/1⟧ cỡ thường luôn cho ra ⟦2⟧Phô Mai⟦/2⟧ phẩm chất thường và ⟦3⟧Sữa Lớn⟦/3⟧ luôn cho ra Phô Mai phẩm chất vàng. ⟦4⟧Sữa Dê⟦/4⟧ cỡ thường luôn cho ra ⟦5⟧Phô Mai Dê⟦/5⟧ phẩm chất thường và ⟦6⟧Sữa Dê Lớn⟦/6⟧ luôn cho ra Phô Mai Dê phẩm chất vàng. Phẩm chất của sữa đầu vào không ảnh hưởng đến kết quả.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -200,7 +200,7 @@
 },
 "5230aba8e6": {
 "src": "⟦1⟧The Mines⟦/1⟧ (Floors 41-79)",
-"vi": "⟦1⟧Hầm mỏ⟦/1⟧ (Tầng 41-79)",
+"vi": "⟦1⟧Hầm Mỏ⟦/1⟧ (Tầng 41-79)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -252,7 +252,7 @@
 },
 "5236c69a4c": {
 "src": "10 ⟦1⟧Hardwood⟦/1⟧",
-"vi": "10 ⟦1⟧Gỗ cứng⟦/1⟧",
+"vi": "10 ⟦1⟧Gỗ Cứng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -284,7 +284,7 @@
 },
 "523aa50139": {
 "src": "While relaxing in the spa or swimming, the player's energy and health increase by 1 every 100ms until both are full, if they have not moved recently.⟦1/⟧",
-"vi": "Khi thư giãn hoặc bơi trong Suối Nước Nóng, năng lượng và máu tăng thêm 1 điểm mỗi 100ms cho đến khi đầy cả hai, miễn là không di chuyển gần đó.⟦1/⟧",
+"vi": "Khi thư giãn hoặc bơi trong Suối Nước Nóng, năng lượng và máu tăng thêm 1 điểm mỗi 100ms cho đến khi đầy cả hai, miễn là gần đây người chơi không di chuyển.⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -324,7 +324,7 @@
 },
 "524129a564": {
 "src": "Fringed Vest",
-"vi": "Áo Ghi Lê Có Tua Rua",
+"vi": "Áo Ghi Lê Tua Rua",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -526,7 +526,7 @@
 },
 "525d5c639d": {
 "src": "⟦1⟧Artifact⟦/1⟧ dug up from Mountain, Bus Stop, Forest, or Town; ⟦2⟧Fishing Treasure Chests⟦/2⟧",
-"vi": "⟦1⟧Cổ vật⟦/1⟧ đào được ở Dãy Núi, Bến Xe, Rừng hoặc Thị Trấn; ⟦2⟧Rương Kho Báu Câu Cá⟦/2⟧",
+"vi": "⟦1⟧Cổ vật⟦/1⟧ đào được ở Dãy Núi, Bến Xe, Rừng hoặc Thị Trấn; ⟦2⟧Rương Báu Câu Cá⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -596,7 +596,7 @@
 },
 "5265f42de3": {
 "src": "Milk can be used to make the following ⟦1⟧Artisan Goods⟦/1⟧. Note that regular Milk always produces regular quality ⟦2⟧Cheese⟦/2⟧, while ⟦3⟧Large Milk⟦/3⟧ always produces gold-quality ⟦4⟧Cheese⟦/4⟧. The quality of the Milk is not a factor.",
-"vi": "Sữa có thể dùng để chế biến các ⟦1⟧Hàng thủ công⟦/1⟧ sau. Lưu ý rằng Sữa thường luôn tạo ra ⟦2⟧Phô mai⟦/2⟧ chất lượng thường, còn ⟦3⟧Sữa Lớn⟦/3⟧ luôn tạo ra ⟦4⟧Phô mai⟦/4⟧ chất lượng vàng; chất lượng của Sữa không ảnh hưởng.",
+"vi": "Sữa có thể dùng để chế biến các ⟦1⟧Hàng Thủ Công⟦/1⟧ sau. Lưu ý rằng Sữa thường luôn tạo ra ⟦2⟧Phô Mai⟦/2⟧ chất lượng thường, còn ⟦3⟧Sữa Lớn⟦/3⟧ luôn tạo ra ⟦4⟧Phô Mai⟦/4⟧ chất lượng vàng; chất lượng của Sữa không ảnh hưởng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -606,7 +606,7 @@
 },
 "5267123ea7": {
 "src": "⟦1⟧Abigail⟦/1⟧, ⟦2⟧Clint⟦/2⟧, ⟦3⟧Demetrius⟦/3⟧, ⟦4⟧Dwarf⟦/4⟧, ⟦5⟧Emily⟦/5⟧, ⟦6⟧Evelyn⟦/6⟧, ⟦7⟧Haley⟦/7⟧, ⟦8⟧Jas⟦/8⟧, ⟦9⟧Leah⟦/9⟧, ⟦10⟧Leo⟦/10⟧, ⟦11⟧Lewis⟦/11⟧, ⟦12⟧Linus⟦/12⟧, ⟦13⟧Marnie⟦/13⟧, ⟦14⟧Maru⟦/14⟧, ⟦15⟧Pam⟦/15⟧, ⟦16⟧Pierre⟦/16⟧, ⟦17⟧Sam⟦/17⟧, ⟦18⟧Sebastian⟦/18⟧, ⟦19⟧Shane⟦/19⟧, ⟦20⟧Vincent⟦/20⟧, ⟦21⟧Wizard⟦/21⟧",
-"vi": "⟦1⟧Abigail⟦/1⟧, ⟦2⟧Clint⟦/2⟧, ⟦3⟧Demetrius⟦/3⟧, ⟦4⟧Dwarf⟦/4⟧, ⟦5⟧Emily⟦/5⟧, ⟦6⟧Evelyn⟦/6⟧, ⟦7⟧Haley⟦/7⟧, ⟦8⟧Jas⟦/8⟧, ⟦9⟧Leah⟦/9⟧, ⟦10⟧Leo⟦/10⟧, ⟦11⟧Lewis⟦/11⟧, ⟦12⟧Linus⟦/12⟧, ⟦13⟧Marnie⟦/13⟧, ⟦14⟧Maru⟦/14⟧, ⟦15⟧Pam⟦/15⟧, ⟦16⟧Pierre⟦/16⟧, ⟦17⟧Sam⟦/17⟧, ⟦18⟧Sebastian⟦/18⟧, ⟦19⟧Shane⟦/19⟧, ⟦20⟧Vincent⟦/20⟧, ⟦21⟧Pháp sư⟦/21⟧",
+"vi": "⟦1⟧Abigail⟦/1⟧, ⟦2⟧Clint⟦/2⟧, ⟦3⟧Demetrius⟦/3⟧, ⟦4⟧Dwarf⟦/4⟧, ⟦5⟧Emily⟦/5⟧, ⟦6⟧Evelyn⟦/6⟧, ⟦7⟧Haley⟦/7⟧, ⟦8⟧Jas⟦/8⟧, ⟦9⟧Leah⟦/9⟧, ⟦10⟧Leo⟦/10⟧, ⟦11⟧Lewis⟦/11⟧, ⟦12⟧Linus⟦/12⟧, ⟦13⟧Marnie⟦/13⟧, ⟦14⟧Maru⟦/14⟧, ⟦15⟧Pam⟦/15⟧, ⟦16⟧Pierre⟦/16⟧, ⟦17⟧Sam⟦/17⟧, ⟦18⟧Sebastian⟦/18⟧, ⟦19⟧Shane⟦/19⟧, ⟦20⟧Vincent⟦/20⟧, ⟦21⟧Phù Thủy⟦/21⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -616,7 +616,7 @@
 },
 "5267dbc830": {
 "src": "Inside ⟦1⟧Museum⟦/1⟧ library looking at books.",
-"vi": "Ở trong thư viện ⟦1⟧Bảo tàng⟦/1⟧ xem sách.",
+"vi": "Ở trong thư viện ⟦1⟧Bảo Tàng⟦/1⟧ xem sách.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -636,7 +636,7 @@
 },
 "526a0009ab": {
 "src": "Hey [Player], just want to say that I'm happy for you and [Spouse].",
-"vi": "Này [Player], chú chỉ muốn nói là chú rất mừng cho cháu và [Vợ/Chồng].",
+"vi": "Này [Tên người chơi], chú chỉ muốn nói là chú rất mừng cho cháu và [tên bạn đời].",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -696,7 +696,7 @@
 },
 "526fc33daa": {
 "src": "Mahogany Seed is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧. It can be used in ⟦3⟧dyeing⟦/3⟧, serving as an orange dye at the dye pots, located in ⟦4⟧Emily⟦/4⟧ and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Hạt Gỗ Gụ được đặt vào suốt chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧. Vật phẩm này có thể dùng để ⟦3⟧nhuộm màu⟦/3⟧, đóng vai trò thuốc nhuộm cam tại các hũ nhuộm trong nhà ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ ở ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Hạt Giống Gỗ Gụ được đặt vào suốt chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧. Vật phẩm này có thể dùng để ⟦3⟧nhuộm màu⟦/3⟧, đóng vai trò thuốc nhuộm cam tại các hũ nhuộm trong nhà ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ ở ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -726,7 +726,7 @@
 },
 "527662fc8c": {
 "src": "Rare drop floors 20-60 in ⟦1⟧the Mines⟦/1⟧.",
-"vi": "Rơi hiếm từ tầng 20–60 trong ⟦1⟧Hầm mỏ⟦/1⟧.",
+"vi": "Rơi hiếm từ tầng 20–60 trong ⟦1⟧Hầm Mỏ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -796,7 +796,7 @@
 },
 "52925d3c26": {
 "src": "⟦1⟧The Stardrop Saloon⟦/1⟧ is owned by ⟦2⟧Gus⟦/2⟧, and is located in the center of ⟦3⟧Pelican Town⟦/3⟧. It's a meeting place for many ⟦4⟧villagers⟦/4⟧, and hosts a variety of entertainment, including fully playable arcade machines, a jukebox, and a ⟦5⟧Joja Cola⟦/5⟧ vending machine.",
-"vi": "⟦1⟧Quán rượu Stardrop⟦/1⟧ thuộc sở hữu của ⟦2⟧Gus⟦/2⟧, nằm tại trung tâm ⟦3⟧Thị trấn Pelican⟦/3⟧. Đây là nơi tụ tập của nhiều ⟦4⟧dân làng⟦/4⟧ với nhiều tiện ích giải trí, bao gồm các máy chơi game thùng chơi được, một máy hát tự động và một máy bán hàng tự động bán ⟦5⟧Nước ngọt Joja⟦/5⟧.",
+"vi": "⟦1⟧Quán Rượu Stardrop⟦/1⟧ thuộc sở hữu của ⟦2⟧Gus⟦/2⟧, nằm tại trung tâm ⟦3⟧Thị Trấn Pelican⟦/3⟧. Đây là nơi tụ tập của nhiều ⟦4⟧dân làng⟦/4⟧ với nhiều tiện ích giải trí, bao gồm các máy chơi game thùng chơi được, một máy hát tự động và một máy bán hàng tự động bán ⟦5⟧Nước Ngọt Joja⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -846,7 +846,7 @@
 },
 "529566f4a8": {
 "src": "The first time the player rides the boat, a cutscene triggers showing the coast of the region, including some other islands that can be seen on the way. All visits after that, only the animation of Willy getting on the boat and starting to steer it is shown. The boat arrives at a dock on the island with only a single path leading inland at first, as the rest of the island is closed off. The island is largely inhabited by parrots, which can be offered ⟦1⟧Golden Walnut⟦/1⟧s to unlock additional areas or features. Ginger Island is rather unique amongst the player-visitable areas of Stardew Valley because similar to the ⟦2⟧Greenhouse⟦/2⟧, the current ⟦3⟧season⟦/3⟧ does not affect which ⟦4⟧crops⟦/4⟧ can be planted and grown on the island, nor does the current season affect which ⟦5⟧fish⟦/5⟧ can be caught there.",
-"vi": "Trong lần đầu tiên đi thuyền, một đoạn cắt cảnh sẽ hiện ra cho thấy bờ biển khu vực này cùng vài hòn đảo khác trên đường đi. Từ những lần sau, chỉ hiện hoạt ảnh Willy lên thuyền và bắt đầu lái. Thuyền cập bến tại cầu cảng trên đảo, ban đầu chỉ có một lối duy nhất dẫn vào trong vì phần còn lại của đảo đang bị chặn. Đảo có rất nhiều vẹt sinh sống; có thể đưa ⟦1⟧Quả Óc Chó Vàng⟦/1⟧ cho chúng để mở khóa thêm khu vực hoặc tính năng. Đảo Gừng rất đặc biệt trong số các khu vực có thể ghé thăm của Thung lũng Stardew vì tương tự ⟦2⟧Nhà Kính⟦/2⟧, ⟦3⟧mùa⟦/3⟧ hiện tại không ảnh hưởng đến loại ⟦4⟧cây trồng⟦/4⟧ có thể gieo trồng hay loại ⟦5⟧cá⟦/5⟧ có thể câu được trên đảo.",
+"vi": "Trong lần đầu tiên đi thuyền, một đoạn cắt cảnh sẽ hiện ra cho thấy bờ biển khu vực này cùng vài hòn đảo khác trên đường đi. Từ những lần sau, chỉ hiện hoạt ảnh Willy lên thuyền và bắt đầu lái. Thuyền cập bến tại cầu cảng trên đảo, ban đầu chỉ có một lối duy nhất dẫn vào trong vì phần còn lại của đảo đang bị chặn. Đảo có rất nhiều vẹt sinh sống; có thể đưa ⟦1⟧Quả Óc Chó Vàng⟦/1⟧ cho chúng để mở khóa thêm khu vực hoặc tính năng. Đảo Gừng rất đặc biệt trong số các khu vực có thể ghé thăm của Thung Lũng Stardew vì tương tự ⟦2⟧Nhà Kính⟦/2⟧, ⟦3⟧mùa⟦/3⟧ hiện tại không ảnh hưởng đến loại ⟦4⟧cây trồng⟦/4⟧ có thể gieo trồng hay loại ⟦5⟧cá⟦/5⟧ có thể câu được trên đảo.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -856,7 +856,7 @@
 },
 "5295d2669b": {
 "src": "Speak to the Henchman outside the Witch's hut and give him ⟦1⟧Void Mayonnaise⟦/1⟧ as a gift.",
-"vi": "Nói chuyện với Tay Sai bên ngoài túp lều của Phù thủy và tặng hắn ⟦1⟧Sốt Mayonnaise Hư Không⟦/1⟧.",
+"vi": "Nói chuyện với Tay Sai bên ngoài Lều Mụ Phù Thủy và tặng hắn ⟦1⟧Mayonnaise Hư Không⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -866,7 +866,7 @@
 },
 "529728fc3e": {
 "src": "The '⟦1⟧Groovy'⟦/1⟧ painting is a ⟦2⟧furniture⟦/2⟧ item available from the ⟦3⟧Retro Catalogue⟦/3⟧.",
-"vi": "Bức tranh '⟦1⟧Sành điệu'⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Cổ Điển⟦/3⟧.",
+"vi": "Bức tranh '⟦1⟧Sành Điệu'⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Cổ Điển⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -937,7 +937,7 @@
 },
 "52a4803c10": {
 "src": "One Dragon Tooth is requested by ⟦1⟧Stingray⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 5 to 10.",
-"vi": "Một Răng Rồng được ⟦1⟧Cá Đuối Gai Độc⟦/1⟧ yêu cầu trong một ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 5 lên 10 con.",
+"vi": "Một Răng Rồng được ⟦1⟧Cá Đuối Gai⟦/1⟧ yêu cầu trong một ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 5 lên 10 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -957,7 +957,7 @@
 },
 "52ae8545cb": {
 "src": "The ⟦1⟧Snake Vertebrae⟦/1⟧ can be obtained by digging up ⟦2⟧Artifact Spots⟦/2⟧ on ⟦3⟧Ginger Island West⟦/3⟧ (22.5% chance), mining ⟦4⟧Mussel Nodes⟦/4⟧ on the Ginger Island ⟦5⟧beach⟦/5⟧ (2.5% chance),⟦6/⟧ or breaking other rocks on Ginger Island West (1% chance).⟦7/⟧",
-"vi": "⟦1⟧Xương sống rắn⟦/1⟧ có thể tìm thấy bằng cách đào các ⟦2⟧Điểm Cổ Vật⟦/2⟧ ở ⟦3⟧phía Tây Đảo Gừng⟦/3⟧ (tỉ lệ 22,5%), đập các ⟦4⟧Đá Vẹm⟦/4⟧ trên ⟦5⟧bãi biển⟦/5⟧ Đảo Gừng (tỉ lệ 2,5%),⟦6/⟧ hoặc đập các tảng đá khác ở phía Tây Đảo Gừng (tỉ lệ 1%).⟦7/⟧",
+"vi": "⟦1⟧Xương Sống Rắn⟦/1⟧ có thể tìm thấy bằng cách đào các ⟦2⟧Điểm Cổ Vật⟦/2⟧ ở ⟦3⟧phía Tây Đảo Gừng⟦/3⟧ (tỉ lệ 22,5%), đập các ⟦4⟧Đá Vẹm⟦/4⟧ trên ⟦5⟧bãi biển⟦/5⟧ Đảo Gừng (tỉ lệ 2,5%),⟦6/⟧ hoặc đập các tảng đá khác ở phía Tây Đảo Gừng (tỉ lệ 1%).⟦7/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -999,7 +999,7 @@
 },
 "52b296f8f7": {
 "src": "Large Milk can be used to make the following ⟦1⟧Artisan Goods⟦/1⟧.  Note that regular ⟦2⟧Milk⟦/2⟧ always produces regular quality ⟦3⟧Cheese⟦/3⟧, while Large Milk always produces gold-quality ⟦4⟧Cheese⟦/4⟧.  The quality of the Milk is not a factor.",
-"vi": "Có thể dùng Sữa Lớn để chế biến các ⟦1⟧Hàng thủ công⟦/1⟧ sau. Lưu ý rằng ⟦2⟧Sữa⟦/2⟧ cỡ thường luôn tạo ra ⟦3⟧Phô mai⟦/3⟧ phẩm chất thường, còn Sữa Lớn luôn tạo ra ⟦4⟧Phô mai⟦/4⟧ phẩm chất vàng; phẩm chất của sữa đầu vào không ảnh hưởng đến kết quả.",
+"vi": "Có thể dùng Sữa Lớn để chế biến các ⟦1⟧Hàng Thủ Công⟦/1⟧ sau. Lưu ý rằng ⟦2⟧Sữa⟦/2⟧ cỡ thường luôn tạo ra ⟦3⟧Phô Mai⟦/3⟧ phẩm chất thường, còn Sữa Lớn luôn tạo ra ⟦4⟧Phô Mai⟦/4⟧ phẩm chất vàng; phẩm chất của sữa đầu vào không ảnh hưởng đến kết quả.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1041,7 +1041,7 @@
 },
 "52b5186e40": {
 "src": "The ⟦1⟧Desert Trader⟦/1⟧ sells 1 ⟦2⟧Cheese⟦/2⟧ for 1 ⟦3⟧Emerald⟦/3⟧.",
-"vi": "⟦1⟧Thương nhân Sa mạc⟦/1⟧ đổi 1 ⟦2⟧Phô mai⟦/2⟧ lấy 1 ⟦3⟧Ngọc Lục Bảo⟦/3⟧.",
+"vi": "⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ đổi 1 ⟦2⟧Phô Mai⟦/2⟧ lấy 1 ⟦3⟧Ngọc Lục Bảo⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1071,7 +1071,7 @@
 },
 "52b5b394e0": {
 "src": "Leah lives alone on the outskirts of ⟦1⟧Pelican Town⟦/1⟧. She thinks she doesn't have many friends in town. She moved from the city to Stardew Valley to pursue her dream of being an artist. She has an ex-partner, Kel, who will be mentioned in several Heart Events.",
-"vi": "Leah sống một mình ở vùng ngoại ô ⟦1⟧Thị trấn Pelican⟦/1⟧. Cô nghĩ mình không có nhiều bạn trong thị trấn. Cô chuyển từ thành phố về Thung lũng Stardew để theo đuổi ước mơ làm nghệ sĩ. Cô có người yêu cũ tên Kel, được nhắc đến trong nhiều Sự kiện tâm tình.",
+"vi": "Leah sống một mình ở vùng ngoại ô ⟦1⟧Thị Trấn Pelican⟦/1⟧. Cô nghĩ mình không có nhiều bạn trong thị trấn. Cô chuyển từ thành phố về Thung Lũng Stardew để theo đuổi ước mơ làm nghệ sĩ. Cô có người yêu cũ tên Kel, được nhắc đến trong nhiều Sự kiện tâm tình.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1101,7 +1101,7 @@
 },
 "52ba7b96d6": {
 "src": "Shirt And Tie",
-"vi": "Áo Sơ Mi và Cà Vạt",
+"vi": "Áo Sơ Mi Và Cà Vạt",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1111,7 +1111,7 @@
 },
 "52c091bd4c": {
 "src": "Reach Floor 55 of ⟦1⟧the Mines⟦/1⟧.",
-"vi": "Đến tầng 55 của ⟦1⟧Hầm mỏ⟦/1⟧.",
+"vi": "Đến tầng 55 của ⟦1⟧Hầm Mỏ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1132,7 +1132,7 @@
 },
 "52c82ecfc6": {
 "src": "With the Burglar's Ring equipped, ⟦1⟧Monsters⟦/1⟧ will drop (on average) twice as much loot; the game will make two random rolls instead of one for each item in a monster's drop list. The effect ⟦2⟧does not⟦/2⟧ stack with two Burglar's Rings equipped, but it does stack with the power from the ⟦3⟧Monster Compendium⟦/3⟧.",
-"vi": "Khi trang bị Nhẫn Kẻ Trộm, ⟦1⟧Quái vật⟦/1⟧ sẽ rơi ra lượng chiến lợi phẩm gấp đôi (tính trung bình); trò chơi sẽ quay ngẫu nhiên hai lần thay vì một lần cho mỗi vật phẩm trong danh sách rơi của quái vật. Hiệu ứng này ⟦2⟧không⟦/2⟧ cộng dồn khi đeo hai Nhẫn Kẻ Trộm cùng lúc, nhưng có cộng dồn với sức mạnh từ ⟦3⟧Sách Quái Vật⟦/3⟧.",
+"vi": "Khi trang bị Nhẫn Kẻ Trộm, ⟦1⟧quái vật⟦/1⟧ sẽ rơi ra lượng chiến lợi phẩm gấp đôi (tính trung bình); trò chơi sẽ quay ngẫu nhiên hai lần thay vì một lần cho mỗi vật phẩm trong danh sách rơi của quái vật. Hiệu ứng này ⟦2⟧không⟦/2⟧ cộng dồn khi đeo hai Nhẫn Kẻ Trộm cùng lúc, nhưng có cộng dồn với sức mạnh từ ⟦3⟧Sách Quái Vật⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1225,7 +1225,7 @@
 },
 "52cf3dc42c": {
 "src": "After retrieving the Wizard's ⟦1⟧Magic Ink⟦/1⟧, he'll make some unique buildings available for sale. After unlocking ⟦2⟧Ginger Island⟦/2⟧ as well, the ⟦3⟧Island Obelisk⟦/3⟧ will become available. These buildings require no build time, but are very expensive.",
-"vi": "Sau khi tìm lại ⟦1⟧Mực Ma Thuật⟦/1⟧ cho Pháp sư, ông sẽ mở bán một số công trình đặc biệt. Sau khi mở khóa thêm ⟦2⟧Đảo Gừng⟦/2⟧, công trình ⟦3⟧Trụ Đá Đảo⟦/3⟧ cũng sẽ được mở bán. Các công trình này không tốn thời gian xây dựng nhưng có giá rất đắt đỏ.",
+"vi": "Sau khi tìm lại ⟦1⟧Mực Ma Thuật⟦/1⟧ cho Phù Thủy, ông sẽ mở bán một số công trình đặc biệt. Sau khi mở khóa thêm ⟦2⟧Đảo Gừng⟦/2⟧, công trình ⟦3⟧Trụ Đá Đảo⟦/3⟧ cũng sẽ được mở bán. Các công trình này không tốn thời gian xây dựng nhưng có giá rất đắt đỏ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1307,7 +1307,7 @@
 },
 "52daba1162": {
 "src": "Donating this item, along with the ⟦1⟧Prehistoric Skull⟦/1⟧ and ⟦2⟧Skeletal Hand⟦/2⟧, will reward the player with the ⟦3⟧Sloth Skeleton L⟦/3⟧ statue.",
-"vi": "Quyên góp vật phẩm này cùng với ⟦1⟧Hộp Sọ Tiền Sử⟦/1⟧ và ⟦2⟧Bàn Tay Xương⟦/2⟧ sẽ thưởng cho người chơi bức tượng ⟦3⟧Xương Khung Lười L⟦/3⟧.",
+"vi": "Quyên góp vật phẩm này cùng với ⟦1⟧Hộp Sọ Tiền Sử⟦/1⟧ và ⟦2⟧Bàn Tay Xương⟦/2⟧ sẽ thưởng cho người chơi bức tượng ⟦3⟧Bộ Xương Lười L⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1347,7 +1347,7 @@
 },
 "52e3ef4841": {
 "src": "Purchase at the ⟦1⟧Adventurer's Guild⟦/1⟧ after reaching floor 90 in ⟦2⟧the Mines⟦/2⟧.",
-"vi": "Mua tại ⟦1⟧Hội Thám Hiểm⟦/1⟧ sau khi đến tầng 90 trong ⟦2⟧Hầm mỏ⟦/2⟧.",
+"vi": "Mua tại ⟦1⟧Hội Thám Hiểm⟦/1⟧ sau khi đến tầng 90 trong ⟦2⟧Hầm Mỏ⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1399,7 +1399,7 @@
 },
 "52f2581d56": {
 "src": "Oil is given no quality rating, so its sell price doesn't benefit from quality increases. It also does not benefit from the ⟦1⟧Artisan Profession⟦/1⟧. Its main benefit lies in its use as a ⟦2⟧cooking⟦/2⟧ ingredient. Oil made from base quality ⟦3⟧sunflower⟦/3⟧s, grown ⟦4⟧sunflower seeds⟦/4⟧, and gold or lower qualities of ⟦5⟧corn⟦/5⟧ is profitable, though corn is more profitable in the ⟦6⟧Keg⟦/6⟧, ⟦7⟧Preserves Jar⟦/7⟧, or ⟦8⟧Seed Maker⟦/8⟧.",
-"vi": "Dầu Ăn không có cấp độ chất lượng nên giá bán không tăng theo chất lượng, đồng thời cũng không được hưởng lợi từ ⟦1⟧Nghề Thợ thủ công⟦/1⟧. Giá trị chính của nó nằm ở việc làm nguyên liệu ⟦2⟧nấu ăn⟦/2⟧. Ép dầu từ ⟦3⟧hoa hướng dương⟦/3⟧ chất lượng thường, ⟦4⟧hạt hướng dương⟦/4⟧ tự trồng và ⟦5⟧ngô⟦/5⟧ chất lượng vàng trở xuống đều có lãi, dù ngô sẽ sinh lời cao hơn khi cho vào ⟦6⟧Thùng ủ⟦/6⟧, ⟦7⟧Hũ Đồ Ngâm⟦/7⟧ hoặc ⟦8⟧Máy Tạo Hạt Giống⟦/8⟧.",
+"vi": "Dầu Ăn không có cấp độ chất lượng nên giá bán không tăng theo chất lượng, đồng thời cũng không được hưởng lợi từ ⟦1⟧Nghề Thợ Thủ Công⟦/1⟧. Giá trị chính của nó nằm ở việc làm nguyên liệu ⟦2⟧nấu ăn⟦/2⟧. Ép dầu từ ⟦3⟧hoa hướng dương⟦/3⟧ chất lượng thường, ⟦4⟧Hạt Giống Hướng Dương⟦/4⟧ tự trồng và ⟦5⟧ngô⟦/5⟧ chất lượng vàng trở xuống đều có lãi, dù ngô sẽ sinh lời cao hơn khi cho vào ⟦6⟧Thùng Ủ⟦/6⟧, ⟦7⟧Hũ Đồ Ngâm⟦/7⟧ hoặc ⟦8⟧Máy Ép Hạt Giống⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1459,7 +1459,7 @@
 },
 "52ff921b29": {
 "src": "He feels threatened by ⟦1⟧JojaMart⟦/1⟧ and ⟦2⟧Morris⟦/2⟧' attempts to draw his customers away from the store, and worries that he won't be able to make as much money because of this.",
-"vi": "Ông cảm thấy bị đe dọa bởi ⟦1⟧Siêu thị Joja⟦/1⟧ và nỗ lực của ⟦2⟧Morris⟦/2⟧ nhằm lôi kéo khách hàng khỏi cửa hàng của mình, đồng thời lo lắng rằng điều này sẽ khiến ông không kiếm được nhiều tiền như trước.",
+"vi": "Ông cảm thấy bị đe dọa bởi ⟦1⟧Siêu Thị Joja⟦/1⟧ và nỗ lực của ⟦2⟧Morris⟦/2⟧ nhằm lôi kéo khách hàng khỏi cửa hàng của mình, đồng thời lo lắng rằng điều này sẽ khiến ông không kiếm được nhiều tiền như trước.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

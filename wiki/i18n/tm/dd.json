@@ -1,7 +1,7 @@
 {
 "dd0196b22f": {
 "src": "Note that item quality, base sell price, and edibility (healing effect) are the three determining factors of the Governor's reaction. ⟦1⟧Profession bonuses⟦/1⟧ that increase the sell price of items (such as ⟦2⟧Rancher⟦/2⟧, ⟦3⟧Angler⟦/3⟧, etc.) are not considered in the game's calculations.⟦4/⟧",
-"vi": "Lưu ý rằng chất lượng vật phẩm, giá bán cơ bản và độ ăn được (hiệu quả hồi phục) là ba yếu tố quyết định phản ứng của Thống đốc. Các ⟦1⟧phần thưởng nghề nghiệp⟦/1⟧ giúp tăng giá bán vật phẩm (như ⟦2⟧Chủ Trang Trại⟦/2⟧, ⟦3⟧Ngư Phủ⟦/3⟧, v.v.) không được tính vào phép tính của trò chơi.⟦4/⟧",
+"vi": "Lưu ý rằng chất lượng vật phẩm, giá bán cơ bản và độ ăn được (hiệu quả hồi phục) là ba yếu tố quyết định phản ứng của Thống đốc. Các ⟦1⟧phần thưởng nghề nghiệp⟦/1⟧ giúp tăng giá bán vật phẩm (như ⟦2⟧Nhà Chăn Nuôi⟦/2⟧, ⟦3⟧Cá Cần Câu⟦/3⟧, v.v.) không được tính vào phép tính của trò chơi.⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -11,7 +11,7 @@
 },
 "dd0452c6b2": {
 "src": "Each increase in Combat Level adds 5 HP (⟦1⟧health⟦/1⟧ points) to the player's health meter, with the exceptions of levels 5 and 10. Health points are only increased when levelling up to levels 5 or 10 if the Fighter and Defender professions are chosen. Level-ups may also add ⟦2⟧Crafting⟦/2⟧ or ⟦3⟧Cooking⟦/3⟧ recipes. Unlike other skills, there is no ⟦4⟧proficiency⟦/4⟧ effect from this skill since ⟦5⟧weapons⟦/5⟧ do not require energy.",
-"vi": "Mỗi lần tăng cấp Chiến Đấu sẽ cộng thêm 5 HP (điểm ⟦1⟧máu⟦/1⟧) vào thanh máu tối đa, ngoại trừ cấp 5 và cấp 10. Lên cấp 5 hoặc 10 chỉ tăng máu nếu chọn nghề Chiến Binh và Hộ Vệ. Lên cấp cũng có thể mở khóa thêm công thức ⟦2⟧Chế tạo⟦/2⟧ hoặc ⟦3⟧Nấu ăn⟦/3⟧. Khác với các kỹ năng khác, kỹ năng này không có hiệu ứng ⟦4⟧thành thạo⟦/4⟧ vì ⟦5⟧vũ khí⟦/5⟧ không tiêu tốn năng lượng.",
+"vi": "Mỗi lần tăng cấp Chiến Đấu sẽ cộng thêm 5 HP (điểm ⟦1⟧máu⟦/1⟧) vào thanh máu tối đa, ngoại trừ cấp 5 và cấp 10. Lên cấp 5 hoặc 10 chỉ tăng máu nếu chọn nghề Đấu Sĩ và Người Bảo Hộ. Lên cấp cũng có thể mở khóa thêm công thức ⟦2⟧Chế tạo⟦/2⟧ hoặc ⟦3⟧Nấu ăn⟦/3⟧. Khác với các kỹ năng khác, kỹ năng này không có hiệu ứng ⟦4⟧thành thạo⟦/4⟧ vì ⟦5⟧vũ khí⟦/5⟧ không tiêu tốn năng lượng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -21,7 +21,7 @@
 },
 "dd08ea43cf": {
 "src": "⟦1⟧Tomato Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Cà Chua⟦/1⟧",
+"vi": "⟦1⟧Hạt Giống Cà Chua⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -169,7 +169,7 @@
 },
 "dd195a0921": {
 "src": "There are various ways to earn ⟦1⟧income⟦/1⟧ and many activities to choose from including ⟦2⟧farming⟦/2⟧, ⟦3⟧fishing⟦/3⟧, ⟦4⟧foraging⟦/4⟧, ⟦5⟧mining⟦/5⟧, ⟦6⟧combat (fighting enemies)⟦/6⟧, ⟦7⟧crafting⟦/7⟧, ⟦8⟧cooking⟦/8⟧, ⟦9⟧gift giving⟦/9⟧, completing ⟦10⟧quests⟦/10⟧, donating to the ⟦11⟧Museum⟦/11⟧ and restoring the ⟦12⟧Community Center⟦/12⟧.",
-"vi": "Có nhiều cách để kiếm ⟦1⟧thu nhập⟦/1⟧ và nhiều hoạt động để lựa chọn như ⟦2⟧trồng trọt⟦/2⟧, ⟦3⟧câu cá⟦/3⟧, ⟦4⟧hái lượm⟦/4⟧, ⟦5⟧khai khoáng⟦/5⟧, ⟦6⟧chiến đấu (đánh kẻ địch)⟦/6⟧, ⟦7⟧chế tạo⟦/7⟧, ⟦8⟧nấu ăn⟦/8⟧, ⟦9⟧tặng quà⟦/9⟧, hoàn thành ⟦10⟧nhiệm vụ⟦/10⟧, quyên góp cho ⟦11⟧Bảo tàng⟦/11⟧ và khôi phục ⟦12⟧Nhà Văn Hóa⟦/12⟧.",
+"vi": "Có nhiều cách để kiếm ⟦1⟧thu nhập⟦/1⟧ và nhiều hoạt động để lựa chọn như ⟦2⟧trồng trọt⟦/2⟧, ⟦3⟧câu cá⟦/3⟧, ⟦4⟧hái lượm⟦/4⟧, ⟦5⟧khai khoáng⟦/5⟧, ⟦6⟧chiến đấu (đánh kẻ địch)⟦/6⟧, ⟦7⟧chế tác⟦/7⟧, ⟦8⟧nấu ăn⟦/8⟧, ⟦9⟧tặng quà⟦/9⟧, hoàn thành ⟦10⟧nhiệm vụ⟦/10⟧, quyên góp cho ⟦11⟧Bảo Tàng⟦/11⟧ và khôi phục ⟦12⟧Nhà Văn Hóa⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -259,7 +259,7 @@
 },
 "dd2522a911": {
 "src": "| Full House",
-"vi": "| Gia đình trọn vẹn",
+"vi": "| Gia Đình Trọn Vẹn",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -279,7 +279,7 @@
 },
 "dd2ad8105d": {
 "src": "Two Sandfish may be requested by ⟦1⟧Dorado⟦/1⟧, ⟦2⟧Lingcod⟦/2⟧, or ⟦3⟧Pike⟦/3⟧ in a ⟦4⟧Fish Pond quest⟦/4⟧ to increase the capacity of the pond from 7 to 10.",
-"vi": "Hai con Cá Cát có thể được ⟦1⟧Cá Dorado⟦/1⟧, ⟦2⟧Cá Lingcod⟦/2⟧ hoặc ⟦3⟧Cá chó⟦/3⟧ yêu cầu trong một ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 7 lên 10 con.",
+"vi": "Hai con Cá Cát có thể được ⟦1⟧Cá Dorado⟦/1⟧, ⟦2⟧Cá Lingcod⟦/2⟧ hoặc ⟦3⟧Cá Chó⟦/3⟧ yêu cầu trong một ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 7 lên 10 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -299,7 +299,7 @@
 },
 "dd2b520732": {
 "src": "The Santa Hat outfit also includes the ⟦1/⟧ ⟦2⟧Fancy Red Blouse⟦/2⟧ and ⟦3/⟧ ⟦4⟧Shorts⟦/4⟧ (dyed RGB value ⟦5⟧139,255,99⟦/5⟧).⟦6/⟧",
-"vi": "Bộ trang phục Mũ Ông Già Tuyết còn đi kèm ⟦1/⟧ ⟦2⟧Áo Blouse Đỏ Sang Trọng⟦/2⟧ và ⟦3/⟧ ⟦4⟧Quần Short⟦/4⟧ (nhuộm mã màu RGB ⟦5⟧139,255,99⟦/5⟧).⟦6/⟧",
+"vi": "Bộ trang phục Mũ Giáng Sinh còn đi kèm ⟦1/⟧ ⟦2⟧Áo Kiểu Đỏ Sang Trọng⟦/2⟧ và ⟦3/⟧ ⟦4⟧Quần Short⟦/4⟧ (nhuộm mã màu RGB ⟦5⟧139,255,99⟦/5⟧).⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -329,7 +329,7 @@
 },
 "dd333f8714": {
 "src": "⟦1⟧The Farm⟦/1⟧ • ⟦2⟧Secret Woods⟦/2⟧ • ⟦3⟧The Mines (Shrine ON)⟦/3⟧",
-"vi": "⟦1⟧Nông trại⟦/1⟧ • ⟦2⟧Khu rừng Bí mật⟦/2⟧ • ⟦3⟧Hầm mỏ (Bật Đền Thờ)⟦/3⟧",
+"vi": "⟦1⟧Nông trại⟦/1⟧ • ⟦2⟧Khu Rừng Bí Mật⟦/2⟧ • ⟦3⟧Hầm Mỏ (Bật Đền Thờ)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -411,7 +411,7 @@
 },
 "dd42278cbc": {
 "src": "⟦1⟧Wizard Dresser⟦/1⟧",
-"vi": "⟦1⟧Tủ Ngăn Kéo Pháp Sư⟦/1⟧",
+"vi": "⟦1⟧Tủ Ngăn Kéo Phù Thủy⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -562,7 +562,7 @@
 },
 "dd63d1d017": {
 "src": "2.38% (if Volcano Shortcut is open)⟦1/⟧0% (if Volcano Shortcut isn't open)⟦2/⟧",
-"vi": "2.38% (nếu đã mở Lối tắt Núi lửa)⟦1/⟧0% (nếu chưa mở Lối tắt Núi lửa)⟦2/⟧",
+"vi": "2.38% (nếu đã mở Lối tắt Núi Lửa)⟦1/⟧0% (nếu chưa mở Lối tắt Núi Lửa)⟦2/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -572,7 +572,7 @@
 },
 "dd6440877c": {
 "src": "⟦1⟧Sloth Skeleton R⟦/1⟧",
-"vi": "⟦1⟧Xương Khung Lười R⟦/1⟧",
+"vi": "⟦1⟧Bộ Xương Lười R⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -582,7 +582,7 @@
 },
 "dd65fe374c": {
 "src": "Mango Sticky Rice is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create a ⟦2⟧Yellow Suit⟦/2⟧. ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a yellow dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Xôi Xoài được dùng trong cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Bộ Vàng⟦/2⟧. ⟦3/⟧ Món này có thể dùng trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm màu vàng tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Xôi Xoài được dùng trong cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Bộ Vest Vàng⟦/2⟧. ⟦3/⟧ Món này có thể dùng trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm màu vàng tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -622,7 +622,7 @@
 },
 "dd7052f7e5": {
 "src": "Chowder is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Fringed Vest⟦/2⟧.  ⟦3/⟧",
-"vi": "Súp Đặc được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra chiếc ⟦2⟧Áo Ghi Lê Có Tua Rua⟦/2⟧ có thể nhuộm màu. ⟦3/⟧",
+"vi": "Súp Đặc được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra chiếc ⟦2⟧Áo Ghi Lê Tua Rua⟦/2⟧ có thể nhuộm màu. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -652,7 +652,7 @@
 },
 "dd77824fd7": {
 "src": "Amount of ⟦1⟧gold⟦/1⟧ and items lost when dying in the Mines or ⟦2⟧Skull Cavern⟦/2⟧.",
-"vi": "Lượng ⟦1⟧tiền⟦/1⟧ và vật phẩm bị mất khi bất tỉnh trong Hầm mỏ hoặc ⟦2⟧Hang Đầu lâu⟦/2⟧.",
+"vi": "Lượng ⟦1⟧tiền⟦/1⟧ và vật phẩm bị mất khi bất tỉnh trong Hầm Mỏ hoặc ⟦2⟧Hang Đầu Lâu⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -662,7 +662,7 @@
 },
 "dd77b348d8": {
 "src": "Repairs the ⟦1⟧bus⟦/1⟧ that runs to ⟦2⟧the Calico Desert⟦/2⟧.",
-"vi": "Sửa chiếc ⟦1⟧xe buýt⟦/1⟧ chạy đến ⟦2⟧Sa mạc Calico⟦/2⟧.",
+"vi": "Sửa chiếc ⟦1⟧xe buýt⟦/1⟧ chạy đến ⟦2⟧Sa Mạc Calico⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -744,7 +744,7 @@
 },
 "dd84084c19": {
 "src": "⟦1⟧Witch's Swamp⟦/1⟧",
-"vi": "⟦1⟧Đầm Lầy Phù Thủy⟦/1⟧",
+"vi": "⟦1⟧Đầm Lầy Mụ Phù Thủy⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -806,7 +806,7 @@
 },
 "dd9b5cecc9": {
 "src": "⟦1⟧Dangerous Mines⟦/1⟧",
-"vi": "⟦1⟧Hầm mỏ Nguy hiểm⟦/1⟧",
+"vi": "⟦1⟧Hầm Mỏ Nguy hiểm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox monster.location",
 "n": 12,
@@ -848,7 +848,7 @@
 },
 "dd9de933c4": {
 "src": "The forest encroaches on the land, limiting farming space. However, there are renewable stumps on the west edge of the map, and seasonal ⟦1⟧forage⟦/1⟧ items spawn there as well. There is a type of ⟦2⟧weed⟦/2⟧ which spawns on this farm, which looks unique and will always drop ⟦3⟧mixed seeds⟦/3⟧ when cut.",
-"vi": "Rừng lấn vào đất nông trại làm thu hẹp diện tích canh tác. Tuy nhiên, có các gốc cây tái tạo ở rìa phía tây bản đồ cùng vật phẩm ⟦1⟧Hái Lượm⟦/1⟧ theo mùa xuất hiện tại đó. Có một loại ⟦2⟧cỏ dại⟦/2⟧ đặc trưng mọc trên nông trại này, khi cắt sẽ luôn rơi ra ⟦3⟧Hạt Giống Hỗn Hợp⟦/3⟧.",
+"vi": "Rừng lấn vào đất nông trại làm thu hẹp diện tích canh tác. Tuy nhiên, có các gốc cây tái tạo ở rìa phía tây bản đồ cùng vật phẩm ⟦1⟧hái lượm⟦/1⟧ theo mùa xuất hiện tại đó. Có một loại ⟦2⟧cỏ dại⟦/2⟧ đặc trưng mọc trên nông trại này, khi cắt sẽ luôn rơi ra ⟦3⟧Hạt Giống Hỗn Hợp⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -878,7 +878,7 @@
 },
 "dd9eef4b8d": {
 "src": "Placing a ⟦1⟧Wicked Statue⟦/1⟧ inside the slime hutch prevents the Witch from cursing it.",
-"vi": "Đặt một ⟦1⟧Tượng Quỷ Quái⟦/1⟧ bên trong Nhà Nuôi Slime sẽ ngăn Phù thủy yểm bùa lên nhà nuôi.",
+"vi": "Đặt một ⟦1⟧Tượng Quỷ Quái⟦/1⟧ bên trong Nhà Nuôi Slime sẽ ngăn Mụ Phù Thủy yểm bùa lên nhà nuôi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -888,7 +888,7 @@
 },
 "dd9f52e40a": {
 "src": "Chest on Floor 70 of ⟦1⟧The Mines⟦/1⟧",
-"vi": "Rương ở Tầng 70 ⟦1⟧Hầm mỏ⟦/1⟧",
+"vi": "Rương ở Tầng 70 ⟦1⟧Hầm Mỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox weapon.source",
 "n": 1,
@@ -990,7 +990,7 @@
 },
 "ddbafd48ad": {
 "src": "Joja Cola",
-"vi": "Nước ngọt Joja",
+"vi": "Nước Ngọt Joja",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1020,7 +1020,7 @@
 },
 "ddbc70f3a8": {
 "src": "⟦1/⟧⟦2/⟧ ⟦3⟧Wild Seeds (Fa)⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧ ⟦3⟧Hạt Dại (Thu)⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧ ⟦3⟧Hạt Giống Hoang Dã (Thu)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1080,7 +1080,7 @@
 },
 "ddc553edeb": {
 "src": "Once per day from the ⟦1⟧Statue Of True Perfection⟦/1⟧.",
-"vi": "Một mảnh mỗi ngày từ ⟦1⟧Tượng Hoàn Hảo Thật Sự⟦/1⟧.",
+"vi": "Một mảnh mỗi ngày từ ⟦1⟧Tượng Hoàn Hảo Đích Thực⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1190,7 +1190,7 @@
 },
 "ddd819923e": {
 "src": "In late-game, the ⟦1⟧Witch's Hut⟦/1⟧ can be visited, but the witch is never present.",
-"vi": "Về cuối trò chơi, có thể ghé thăm ⟦1⟧Túp lều Phù thủy⟦/1⟧, nhưng phù thủy không bao giờ có mặt ở đó.",
+"vi": "Về cuối trò chơi, có thể ghé thăm ⟦1⟧Lều Mụ Phù Thủy⟦/1⟧, nhưng mụ phù thủy không bao giờ có mặt ở đó.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1200,7 +1200,7 @@
 },
 "dddb07e03d": {
 "src": "⟦1⟧Bait And Bobber⟦/1⟧, ⟦2⟧Combat Quarterly⟦/2⟧, ⟦3⟧Mining Monthly⟦/3⟧, ⟦4⟧Stardew Valley Almanac⟦/4⟧, or ⟦5⟧Woodcutter's Weekly⟦/5⟧",
-"vi": "⟦1⟧Mồi và Phao⟦/1⟧, ⟦2⟧Tạp chí Chiến đấu hàng quý⟦/2⟧, ⟦3⟧Tạp chí Khai thác mỏ hàng tháng⟦/3⟧, ⟦4⟧Niên giám Stardew Valley⟦/4⟧ hoặc ⟦5⟧Tuần báo của Thợ đốn củi⟦/5⟧",
+"vi": "⟦1⟧Mồi Và Phao⟦/1⟧, ⟦2⟧Quý San Chiến Đấu⟦/2⟧, ⟦3⟧Nguyệt San Khai Mỏ⟦/3⟧, ⟦4⟧Niên Giám Stardew Valley⟦/4⟧ hoặc ⟦5⟧Tuần Báo Của Thợ Đốn Củi⟦/5⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1220,7 +1220,7 @@
 },
 "dddd09c4b1": {
 "src": "The Dark Ballcap outfit also includes the ⟦1/⟧ ⟦2⟧Skeleton Shirt⟦/2⟧ and ⟦3/⟧ ⟦4⟧Tight Pants⟦/4⟧ (dyed RGB value ⟦5⟧223,213,183⟦/5⟧).⟦6/⟧",
-"vi": "Bộ trang phục Mũ Lưỡi Trai Tối Màu còn bao gồm ⟦1/⟧ ⟦2⟧Áo Xương⟦/2⟧ và ⟦3/⟧ ⟦4⟧Quần Bó Sát⟦/4⟧ (nhuộm màu RGB ⟦5⟧223,213,183⟦/5⟧).⟦6/⟧",
+"vi": "Bộ trang phục Mũ Lưỡi Trai Đen còn bao gồm ⟦1/⟧ ⟦2⟧Áo Xương⟦/2⟧ và ⟦3/⟧ ⟦4⟧Quần Bó Sát⟦/4⟧ (nhuộm màu RGB ⟦5⟧223.213.183⟦/5⟧).⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1230,7 +1230,7 @@
 },
 "ddddab5803": {
 "src": "⟦1⟧Day before the Dance of the Moonlight Jellies⟦/1⟧",
-"vi": "⟦1⟧Ngày trước Vũ điệu của Đàn sứa Ánh trăng⟦/1⟧",
+"vi": "⟦1⟧Ngày trước Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1240,7 +1240,7 @@
 },
 "ddde59cc95": {
 "src": "All ⟦1⟧Fruit⟦/1⟧ ⟦2⟧(except ⟦3⟧Strawberry⟦/3⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Dâu tây⟦/3⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Dâu Tây⟦/3⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1260,7 +1260,7 @@
 },
 "dde8a086d8": {
 "src": "Dear Mr./Ms. <player>,⟦1/⟧Last night, a Joja team member found you incapacitated. A medical team was dispatched to bring you home safely.⟦2/⟧We're glad you're okay!⟦3/⟧⟦4/⟧Since you have no money, we were obligated by law to provide this service free of charge.⟦5/⟧⟦6/⟧-Morris⟦7/⟧Joja Customer Satisfaction Representative",
-"vi": "Kính gửi Ông/Bà <người chơi>,⟦1/⟧Đêm qua, một nhân viên Joja đã phát hiện anh/chị bất tỉnh. Một đội y tế đã được điều động để đưa anh/chị về nhà an toàn.⟦2/⟧Chúng tôi rất mừng vì anh/chị đã bình an!⟦3/⟧⟦4/⟧Vì anh/chị không có tiền nên theo luật chúng tôi có nghĩa vụ cung cấp dịch vụ này miễn phí.⟦5/⟧⟦6/⟧-Morris⟦7/⟧Đại diện Chăm sóc Khách hàng Joja",
+"vi": "Kính gửi Ông/Bà [Tên người chơi],⟦1/⟧Đêm qua, một nhân viên Joja đã phát hiện anh/chị bất tỉnh. Một đội y tế đã được điều động để đưa anh/chị về nhà an toàn.⟦2/⟧Chúng tôi rất mừng vì anh/chị đã bình an!⟦3/⟧⟦4/⟧Vì anh/chị không có tiền nên theo luật chúng tôi có nghĩa vụ cung cấp dịch vụ này miễn phí.⟦5/⟧⟦6/⟧-Morris⟦7/⟧Đại Diện Chăm Sóc Khách Hàng Joja",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1310,7 +1310,7 @@
 },
 "ddf78c9537": {
 "src": "⟦1⟧The Mines⟦/1⟧ random dungeon floors",
-"vi": "Các tầng ngục ngẫu nhiên trong ⟦1⟧Hầm mỏ⟦/1⟧",
+"vi": "Các tầng ngục ngẫu nhiên trong ⟦1⟧Hầm Mỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox monster.location",
 "n": 1,

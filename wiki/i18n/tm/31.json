@@ -1,7 +1,7 @@
 {
 "310216c5ee": {
 "src": "⟦1⟧Mahogany Tree⟦/1⟧s grow from ⟦2/⟧. When ⟦3⟧tapped⟦/3⟧, they yield ⟦4/⟧ every day, with both normal ⟦5⟧Tapper⟦/5⟧ and ⟦6⟧Heavy Tapper⟦/6⟧.",
-"vi": "⟦1⟧Cây Gỗ Gụ⟦/1⟧ mọc từ ⟦2/⟧. Khi ⟦3⟧gắn vòi lấy nhựa⟦/3⟧, cây cho ra ⟦4/⟧ mỗi ngày đối với cả ⟦5⟧Thợ Cạo Mủ⟦/5⟧ thường lẫn ⟦6⟧Vòi Lấy Nhựa Hạng Nặng⟦/6⟧.",
+"vi": "⟦1⟧Cây Gỗ Gụ⟦/1⟧ mọc từ ⟦2/⟧. Khi ⟦3⟧gắn vòi lấy nhựa⟦/3⟧, cây cho ra ⟦4/⟧ mỗi ngày đối với cả ⟦5⟧Vòi Lấy Nhựa⟦/5⟧ thường lẫn ⟦6⟧Vòi Lấy Nhựa Hạng Nặng⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -11,7 +11,7 @@
 },
 "3105b58f9a": {
 "src": "⟦1/⟧ Quality Fish Bundle",
-"vi": "⟦1/⟧ Gói Cá chất lượng cao",
+"vi": "⟦1/⟧ Gói Cá Chất Lượng",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -94,7 +94,7 @@
 },
 "31165d9093": {
 "src": "Effect of Coopmaster and Shepherd on Animal Product Quality Frequency",
-"vi": "Tác động của nghề Bậc Thầy Chuồng Gà và Người Chăn Cừu lên tần suất chất lượng sản phẩm động vật",
+"vi": "Tác động của nghề Bậc Thầy Gia Cầm và Người Chăn Cừu lên tần suất chất lượng sản phẩm động vật",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -165,7 +165,7 @@
 },
 "311fe6890a": {
 "src": "One Diamond may be requested by the Raccoon at the ⟦1⟧Giant Stump⟦/1⟧ as part of his fifth request, or as part of any request starting with the sixth.",
-"vi": "Gấu Mèo tại ⟦1⟧Gốc cây khổng lồ⟦/1⟧ có thể yêu cầu 1 viên Kim Cương trong yêu cầu thứ năm, hoặc trong bất kỳ yêu cầu nào từ thứ sáu trở đi.",
+"vi": "Gấu Mèo tại ⟦1⟧Gốc Cây Khổng Lồ⟦/1⟧ có thể yêu cầu 1 viên Kim Cương trong yêu cầu thứ năm, hoặc trong bất kỳ yêu cầu nào từ thứ sáu trở đi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -245,7 +245,7 @@
 },
 "31328357d6": {
 "src": "10 ⟦1⟧Bug Meat⟦/1⟧, 2-3 ⟦2⟧Clay⟦/2⟧, 2-3 ⟦3⟧Green Algae⟦/3⟧, or 5 ⟦4⟧Slime⟦/4⟧s",
-"vi": "10 ⟦1⟧Thịt Côn Trùng⟦/1⟧, 2–3 ⟦2⟧Đất Sét⟦/2⟧, 2–3 ⟦3⟧Tảo xanh⟦/3⟧, hoặc 5 ⟦4⟧Chất Nhờn⟦/4⟧",
+"vi": "10 ⟦1⟧Thịt Côn Trùng⟦/1⟧, 2–3 ⟦2⟧Đất Sét⟦/2⟧, 2–3 ⟦3⟧Tảo Xanh⟦/3⟧, hoặc 5 ⟦4⟧Chất Nhờn⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -256,7 +256,7 @@
 },
 "31338bc12a": {
 "src": "Universal Loves exceptions",
-"vi": "Ngoại lệ Quà Yêu thích chung",
+"vi": "Ngoại lệ quà yêu thích chung",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -306,7 +306,7 @@
 },
 "314179f21c": {
 "src": "Inside the lobby on the lefthand side is a Crane Game machine.  Players can play the Crane Game for ⟦1/⟧ to win prizes.  The crane game will always be occupied and unplayable during the player's first visit to the Movie Theater.  Afterwards, there is a 25% chance that the Crane Game will be occupied prior to the movie.  There is no limit to how many times the Crane Game can be played when it is available, but it must be played before watching the movie as it will always be occupied once the movie has finished.",
-"vi": "Bên trái trong sảnh có một Máy Gắp Thú. Người chơi có thể chơi với giá ⟦1/⟧ mỗi lượt để trúng thưởng. Trong lần đầu tiên đến Rạp chiếu phim, máy gắp thú luôn có người đứng chơi nên không thể dùng. Từ các lần sau, có 25% khả năng máy bị chiếm trước giờ chiếu. Khi máy trống, có thể chơi bao nhiêu lượt tùy thích nhưng phải chơi trước khi xem phim vì máy luôn có người chơi sau khi phim kết thúc.",
+"vi": "Bên trái trong sảnh có một Máy Gắp Quà. Người chơi có thể chơi với giá ⟦1/⟧ mỗi lượt để trúng thưởng. Trong lần đầu tiên đến Rạp Chiếu Phim, Máy Gắp Quà luôn có người đứng chơi nên không thể dùng. Từ các lần sau, có 25% khả năng máy bị chiếm trước giờ chiếu. Khi máy trống, có thể chơi bao nhiêu lượt tùy thích nhưng phải chơi trước khi xem phim vì máy luôn có người chơi sau khi phim kết thúc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -356,7 +356,7 @@
 },
 "3148ea5369": {
 "src": "To use the Incubator, place an egg into it by left-clicking.  An egg cannot be removed once it is placed in an incubator unless the coop is at capacity.",
-"vi": "Để sử dụng Lồng ấp, hãy đặt một quả trứng vào bằng cách nhấp chuột trái. Một khi đã đặt trứng vào lồng ấp thì không thể lấy ra trừ khi chuồng gà đã đầy.",
+"vi": "Để sử dụng Lồng Ấp, hãy đặt một quả trứng vào bằng cách nhấp chuột trái. Một khi đã đặt trứng vào Lồng Ấp thì không thể lấy ra trừ khi chuồng gà đã đầy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -406,7 +406,7 @@
 },
 "314fb71155": {
 "src": "⟦1⟧Tip:⟦/1⟧ Placing the first Dinosaur Egg found into an incubator instead of donating it to the Museum will ensure that the player both obtains a Dinosaur and completes the Museum collection.",
-"vi": "⟦1⟧Mẹo:⟦/1⟧ Đặt quả Trứng Khủng Long đầu tiên tìm được vào lồng ấp thay vì quyên góp ngay cho Bảo tàng sẽ giúp anh/chị vừa có Khủng Long vừa hoàn thành bộ sưu tập Bảo tàng.",
+"vi": "⟦1⟧Mẹo:⟦/1⟧ Đặt quả Trứng Khủng Long đầu tiên tìm được vào lồng ấp thay vì quyên góp ngay cho Bảo Tàng sẽ giúp anh/chị vừa có Khủng Long vừa hoàn thành bộ sưu tập Bảo Tàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -416,7 +416,7 @@
 },
 "3150b840f7": {
 "src": "All ⟦1⟧Fish⟦/1⟧ ⟦2⟧(except ⟦3⟧Carp⟦/3⟧, ⟦4⟧Octopus⟦/4⟧, ⟦5⟧Snail⟦/5⟧ ⟦6/⟧ ⟦7⟧Squid⟦/7⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Cá⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Cá Chép⟦/3⟧, ⟦4⟧Bạch Tuộc⟦/4⟧, ⟦5⟧Ốc sên⟦/5⟧ ⟦6/⟧ ⟦7⟧Mực Ống⟦/7⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Cá⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Cá Chép⟦/3⟧, ⟦4⟧Bạch Tuộc⟦/4⟧, ⟦5⟧Ốc Sên⟦/5⟧ ⟦6/⟧ ⟦7⟧Mực Ống⟦/7⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -487,7 +487,7 @@
 },
 "315d1f9740": {
 "src": "The ⟦1⟧Blue Pinstripe Double Bed⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can be obtained as the sixth prize from the prize machine inside ⟦3⟧Mayor's Manor⟦/3⟧.",
-"vi": "⟦1⟧Giường Đôi Sọc Kẻ Xanh⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧, nhận được làm phần thưởng thứ sáu từ Máy Đổi Thưởng bên trong ⟦3⟧Trang Viên Của Thị Trưởng⟦/3⟧.",
+"vi": "⟦1⟧Giường Đôi Sọc Kẻ Xanh⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧, nhận được làm phần thưởng thứ sáu từ Máy Đổi Thưởng bên trong ⟦3⟧Dinh Thự Thị Trưởng⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -537,7 +537,7 @@
 },
 "3163b12b1a": {
 "src": "The ⟦1⟧Dwarf Scroll IV⟦/1⟧ is an ⟦2⟧Artifact⟦/2⟧ that can be found as a drop from any ⟦3⟧monster⟦/3⟧ (other than the ⟦4⟧Wilderness Golem⟦/4⟧, ⟦5⟧Serpent⟦/5⟧, ⟦6⟧Skeleton⟦/6⟧, ⟦7⟧Carbon Ghost⟦/7⟧, ⟦8⟧Iridium Bat⟦/8⟧, ⟦9⟧Iridium Crab⟦/9⟧, and ⟦10⟧Haunted Skull⟦/10⟧), or by using the ⟦11⟧hoe⟦/11⟧ on dirt in ⟦12⟧The Mines⟦/12⟧ (floor 80+).",
-"vi": "⟦1⟧Cuộn Giấy Lùn IV⟦/1⟧ là một ⟦2⟧Cổ vật⟦/2⟧ có thể rơi ra từ bất kỳ ⟦3⟧quái vật⟦/3⟧ nào (ngoại trừ ⟦4⟧Wilderness Golem⟦/4⟧, ⟦5⟧Rắn Bay⟦/5⟧, ⟦6⟧Xương Khô⟦/6⟧, ⟦7⟧Ma Carbon⟦/7⟧, ⟦8⟧Dơi Iridium⟦/8⟧, ⟦9⟧Cua Iridium⟦/9⟧ và ⟦10⟧Đầu Lâu Ma Ám⟦/10⟧), hoặc bằng cách dùng ⟦11⟧cuốc⟦/11⟧ đào đất trong ⟦12⟧Hầm mỏ⟦/12⟧ (từ tầng 80 trở đi).",
+"vi": "⟦1⟧Cuộn Thư Người Lùn IV⟦/1⟧ là một ⟦2⟧Cổ vật⟦/2⟧ có thể rơi ra từ bất kỳ ⟦3⟧quái vật⟦/3⟧ nào (ngoại trừ ⟦4⟧Wilderness Golem⟦/4⟧, ⟦5⟧Rắn Bay⟦/5⟧, ⟦6⟧Xương Khô⟦/6⟧, ⟦7⟧Ma Carbon⟦/7⟧, ⟦8⟧Dơi Iridium⟦/8⟧, ⟦9⟧Cua Iridium⟦/9⟧ và ⟦10⟧Đầu Lâu Ma Ám⟦/10⟧), hoặc bằng cách dùng ⟦11⟧cuốc⟦/11⟧ đào đất trong ⟦12⟧Hầm Mỏ⟦/12⟧ (từ tầng 80 trở đi).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -547,7 +547,7 @@
 },
 "316a204837": {
 "src": "Holly is not used in any recipes.",
-"vi": "Cây nhựa ruồi không được dùng trong bất kỳ công thức nào.",
+"vi": "Nhựa Ruồi không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -557,7 +557,7 @@
 },
 "316c3d0221": {
 "src": "Villagers who are ⟦1⟧married⟦/1⟧ to ⟦2⟧the Player⟦/2⟧ do not attend the Night Market, but instead follow their normal Monday/Tuesday/Wednesday marriage schedules.",
-"vi": "Những dân làng đã ⟦1⟧kết hôn⟦/1⟧ với ⟦2⟧Người chơi⟦/2⟧ sẽ không tham dự Chợ Đêm mà thay vào đó tuân theo lịch trình hôn nhân Thứ Hai/Thứ Ba/Thứ Tư bình thường.",
+"vi": "Những dân làng đã ⟦1⟧kết hôn⟦/1⟧ với ⟦2⟧người chơi⟦/2⟧ sẽ không tham dự Chợ Đêm mà thay vào đó tuân theo lịch trình hôn nhân Thứ Hai/Thứ Ba/Thứ Tư bình thường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -567,7 +567,7 @@
 },
 "316d90f0ed": {
 "src": "Leaves the farmhouse and heads to work at ⟦1⟧Harvey's Clinic⟦/1⟧.",
-"vi": "Rời nhà nông trại và đi làm tại ⟦1⟧Trạm Xá của Harvey⟦/1⟧.",
+"vi": "Rời nhà nông trại và đi làm tại ⟦1⟧Trạm Xá Của Harvey⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -587,7 +587,7 @@
 },
 "3176a71a31": {
 "src": "One Mystic Rug is obtained when the ⟦1⟧Bedroom⟦/1⟧ is redecorated by ⟦2⟧Penny⟦/2⟧ in her ⟦3⟧14-Heart⟦/3⟧ event, choosing Forest and Moon: Peaceful Blue.",
-"vi": "Nhận được một tấm Thảm huyền bí khi ⟦2⟧Penny⟦/2⟧ trang trí lại ⟦1⟧Phòng ngủ⟦/1⟧ trong sự kiện ⟦3⟧14 Tim⟦/3⟧ của cô nếu chọn chủ đề Rừng và Trăng: Xanh Yên Bình.",
+"vi": "Nhận được một tấm Thảm Huyền Bí khi ⟦2⟧Penny⟦/2⟧ trang trí lại ⟦1⟧Phòng ngủ⟦/1⟧ trong sự kiện ⟦3⟧14 Tim⟦/3⟧ của cô nếu chọn chủ đề Rừng và Trăng: Xanh Yên Bình.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -597,7 +597,7 @@
 },
 "3176c1e80c": {
 "src": "The ⟦1⟧Palm Wall Ornament⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It can be purchased from the ⟦3⟧Island Trader⟦/3⟧ for 1 ⟦4⟧Pineapple⟦/4⟧ every Tuesday.",
-"vi": "⟦1⟧Đồ Trang Trí Tường Lá Cọ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí treo tường, có thể đổi tại ⟦3⟧Thương nhân Đảo⟦/3⟧ với giá 1 ⟦4⟧Quả dứa⟦/4⟧ vào mỗi Thứ Ba.",
+"vi": "⟦1⟧Đồ Trang Trí Tường Lá Cọ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí treo tường, có thể đổi tại ⟦3⟧Thương Nhân Đảo⟦/3⟧ với giá 1 ⟦4⟧Quả Dứa⟦/4⟧ vào mỗi Thứ Ba.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -617,7 +617,7 @@
 },
 "3179cc2a82": {
 "src": "Aquatic Overpopulation",
-"vi": "Bùng Nổ Sinh Vật Biển",
+"vi": "Bùng Nổ Thủy Sinh",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -637,7 +637,7 @@
 },
 "317c1f5980": {
 "src": "The ⟦1⟧Blue Bow⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Calico Egg Merchant⟦/3⟧ at the ⟦4⟧Desert Festival⟦/4⟧ for ⟦5/⟧ ⟦6⟧Calico Egg⟦/6⟧s.",
-"vi": "⟦1⟧Nơ Xanh⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua từ ⟦3⟧Thương nhân Trứng Calico⟦/3⟧ tại ⟦4⟧Lễ Hội Sa Mạc⟦/4⟧ với giá ⟦5/⟧ ⟦6⟧Trứng Calico⟦/6⟧.",
+"vi": "⟦1⟧Nơ Xanh⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua từ ⟦3⟧Thương Nhân Trứng Calico⟦/3⟧ tại ⟦4⟧Lễ Hội Sa Mạc⟦/4⟧ với giá ⟦5/⟧ ⟦6⟧Trứng Calico⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -689,7 +689,7 @@
 },
 "31862ae306": {
 "src": "Crates and Barrels",
-"vi": "Thùng gỗ và Thùng rượu",
+"vi": "Thùng gỗ và thùng phuy",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 2,
@@ -801,7 +801,7 @@
 },
 "319ad32147": {
 "src": "Moves from stove to Pelican Town Data Book.",
-"vi": "Rời bếp lò sang đứng cạnh Sổ Dữ Liệu Thị trấn Pelican.",
+"vi": "Rời bếp lò sang đứng cạnh Sổ Dữ Liệu Thị Trấn Pelican.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -925,7 +925,7 @@
 },
 "31ae812271": {
 "src": "⟦1⟧The Mines⟦/1⟧ • ⟦2⟧Skull Cavern⟦/2⟧",
-"vi": "⟦1⟧Hầm mỏ⟦/1⟧ • ⟦2⟧Hang Đầu lâu⟦/2⟧",
+"vi": "⟦1⟧Hầm Mỏ⟦/1⟧ • ⟦2⟧Hang Đầu Lâu⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox weapon.source",
 "n": 2,
@@ -1048,7 +1048,7 @@
 },
 "31c270e493": {
 "src": "Greenhorn",
-"vi": "Lính mới",
+"vi": "Lính Mới",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1070,7 +1070,7 @@
 },
 "31c6cbf655": {
 "src": "⟦1⟧The day before the Egg Festival⟦/1⟧",
-"vi": "⟦1⟧Ngày trước Lễ hội Trứng⟦/1⟧",
+"vi": "⟦1⟧Ngày trước Lễ Hội Trứng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1100,7 +1100,7 @@
 },
 "31ca90ccdd": {
 "src": "⟦1⟧Cave Jelly⟦/1⟧ is an item that can be caught using a ⟦2⟧Fishing Pole⟦/2⟧ at floors 20, 60, and 100 of ⟦3⟧the Mines⟦/3⟧. Each level of ⟦4⟧Luck Buff⟦/4⟧ applied significantly increases the chance of catching it. ⟦5⟧Daily Luck⟦/5⟧ has no effect.",
-"vi": "⟦1⟧Sứa Hang Động⟦/1⟧ là vật phẩm có thể câu bằng ⟦2⟧Cần Câu⟦/2⟧ tại các tầng 20, 60 và 100 của ⟦3⟧Hầm mỏ⟦/3⟧. Mỗi cấp ⟦4⟧Hiệu ứng May Mắn⟦/4⟧ làm tăng đáng kể cơ hội câu được nó. ⟦5⟧May Mắn Hằng Ngày⟦/5⟧ không có tác dụng.",
+"vi": "⟦1⟧Sứa Hang Động⟦/1⟧ là vật phẩm có thể câu bằng ⟦2⟧Cần Câu⟦/2⟧ tại các tầng 20, 60 và 100 của ⟦3⟧Hầm Mỏ⟦/3⟧. Mỗi cấp ⟦4⟧Hiệu ứng May Mắn⟦/4⟧ làm tăng đáng kể cơ hội câu được nó. ⟦5⟧May Mắn Hằng Ngày⟦/5⟧ không có tác dụng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1190,7 +1190,7 @@
 },
 "31d72101c2": {
 "src": "The ⟦1⟧Sloth Skeleton⟦/1⟧ is a ⟦2⟧furniture⟦/2⟧ item composed of three pieces.  Each piece can be obtained by donating skeleton ⟦3⟧Artifacts⟦/3⟧ to the ⟦4⟧Museum⟦/4⟧.",
-"vi": "⟦1⟧Bộ Xương Lười⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ gồm ba phần ghép lại. Mỗi phần nhận được khi quyên góp các ⟦3⟧Cổ vật⟦/3⟧ xương cho ⟦4⟧Bảo tàng⟦/4⟧.",
+"vi": "⟦1⟧Bộ Xương Lười⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ gồm ba phần ghép lại. Mỗi phần nhận được khi quyên góp các ⟦3⟧Cổ vật⟦/3⟧ xương cho ⟦4⟧Bảo Tàng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1210,7 +1210,7 @@
 },
 "31d8502e09": {
 "src": "⟦1⟧Crafting⟦/1⟧ with ⟦2/⟧ ⟦3⟧Combat⟦/3⟧ Level 7",
-"vi": "⟦1⟧Chế tạo⟦/1⟧ ở ⟦2/⟧ ⟦3⟧Chiến Đấu⟦/3⟧ Cấp 7",
+"vi": "⟦1⟧Chế Tác⟦/1⟧ ở ⟦2/⟧ ⟦3⟧Chiến Đấu⟦/3⟧ Cấp 7",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1241,7 +1241,7 @@
 },
 "31e136b2a8": {
 "src": "Big Slimes can also be found when ⟦1⟧The Mines⟦/1⟧ or the ⟦2⟧Skull Cavern⟦/2⟧ are in a ⟦3⟧dangerous⟦/3⟧ state. They should then be considered dangerous slimes, relatively stronger by 2x health and attack, as with small slimes. Dangerous Big Purple Sludges, which may appear during the ⟦4⟧\"Skull Cavern Invasion\"⟦/4⟧ Special Order, may drop a ⟦5⟧Qi Gem⟦/5⟧ (10% chance) or ⟦6⟧Galaxy Soul⟦/6⟧ (0.45% chance).⟦7/⟧",
-"vi": "Slime Lớn cũng có thể xuất hiện khi ⟦1⟧Hầm mỏ⟦/1⟧ hoặc ⟦2⟧Hang Đầu lâu⟦/2⟧ đang ở trạng thái ⟦3⟧nguy hiểm⟦/3⟧. Khi đó chúng được tính là slime nguy hiểm, mạnh hơn với máu và sức tấn công gấp 2 lần, tương tự slime nhỏ. Bùn Nhớt Tím Lớn Nguy Hiểm — có thể xuất hiện trong Đơn Đặt Hàng Đặc Biệt ⟦4⟧\"Cuộc Xâm Lược Hang Đầu lâu\"⟦/4⟧ — có thể rơi ra ⟦5⟧Đá Quý Qi⟦/5⟧ (tỷ lệ 10%) hoặc ⟦6⟧Hồn Thiên Hà⟦/6⟧ (tỷ lệ 0.45%).⟦7/⟧",
+"vi": "Slime Lớn cũng có thể xuất hiện khi ⟦1⟧Hầm Mỏ⟦/1⟧ hoặc ⟦2⟧Hang Đầu Lâu⟦/2⟧ đang ở trạng thái ⟦3⟧nguy hiểm⟦/3⟧. Khi đó chúng được tính là slime nguy hiểm, mạnh hơn với máu và sức tấn công gấp 2 lần, tương tự slime nhỏ. Bùn Nhớt Tím Lớn Nguy Hiểm — có thể xuất hiện trong Đơn Đặt Hàng Đặc Biệt ⟦4⟧\"Hang Đầu Lâu Bị Xâm Chiếm\"⟦/4⟧ — có thể rơi ra ⟦5⟧Đá Quý Qi⟦/5⟧ (tỷ lệ 10%) hoặc ⟦6⟧Hồn Thiên Hà⟦/6⟧ (tỷ lệ 0.45%).⟦7/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1281,7 +1281,7 @@
 },
 "31e6da5452": {
 "src": "The ⟦1⟧Drum Block⟦/1⟧ is a ⟦2⟧crafted⟦/2⟧ piece of ⟦3⟧Furniture⟦/3⟧. The recipe can be obtained from ⟦4⟧Robin⟦/4⟧'s 6 heart event. One Drum Block is the reward for donating 3 ⟦5⟧artifacts⟦/5⟧ that include the ⟦6⟧Ancient Drum⟦/6⟧ to the ⟦7⟧Museum⟦/7⟧.",
-"vi": "⟦1⟧Khối Trống⟦/1⟧ là một món ⟦3⟧Nội thất⟦/3⟧ có thể ⟦2⟧chế tạo⟦/2⟧. Công thức nhận được từ sự kiện 6 tim của ⟦4⟧Robin⟦/4⟧. Ngoài ra, quyên góp 3 ⟦5⟧cổ vật⟦/5⟧ trong đó có ⟦6⟧Trống Cổ⟦/6⟧ cho ⟦7⟧Bảo tàng⟦/7⟧ cũng thưởng 1 Khối Trống.",
+"vi": "⟦1⟧Khối Trống⟦/1⟧ là một món ⟦3⟧Nội thất⟦/3⟧ có thể ⟦2⟧chế tạo⟦/2⟧. Công thức nhận được từ sự kiện 6 tim của ⟦4⟧Robin⟦/4⟧. Ngoài ra, quyên góp 3 ⟦5⟧cổ vật⟦/5⟧ trong đó có ⟦6⟧Trống Cổ⟦/6⟧ cho ⟦7⟧Bảo Tàng⟦/7⟧ cũng thưởng 1 Khối Trống.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1314,7 +1314,7 @@
 },
 "31e9e0da14": {
 "src": "Each day, Willy sells a limited quantity (8-12) of one ⟦1⟧Targeted Bait⟦/1⟧ (⟦2⟧e.g.⟦/2⟧ Catfish Bait, Sardine Bait) for double the bait's sell price. The type of bait Willy sells depends on the season. Below is the list of all targeted bait Willy can sell in each season.",
-"vi": "Mỗi ngày, Willy bán số lượng giới hạn (8–12) của một loại ⟦1⟧Mồi Chuyên Dụng⟦/1⟧ (⟦2⟧ví dụ:⟦/2⟧ Mồi Cá Trê, Mồi Cá Trích) với giá gấp đôi giá bán lại của mồi đó. Loại mồi Willy bán phụ thuộc vào mùa. Dưới đây là danh sách tất cả các loại mồi chuyên dụng Willy có thể bán theo từng mùa.",
+"vi": "Mỗi ngày, Willy bán số lượng giới hạn (8–12) của một loại ⟦1⟧Mồi Chuyên Dụng⟦/1⟧ (⟦2⟧ví dụ:⟦/2⟧ Mồi Cá Trê, Mồi Cá Mòi) với giá gấp đôi giá bán lại của mồi đó. Loại mồi Willy bán phụ thuộc vào mùa. Dưới đây là danh sách tất cả các loại mồi chuyên dụng Willy có thể bán theo từng mùa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1324,7 +1324,7 @@
 },
 "31ea624b97": {
 "src": "The cellar allows the player to craft and house ⟦1⟧Cask⟦/1⟧s which can age specific products (⟦2⟧i.e.,⟦/2⟧ ⟦3⟧Cheese⟦/3⟧, ⟦4⟧Goat Cheese⟦/4⟧, ⟦5⟧Beer⟦/5⟧, ⟦6⟧Mead⟦/6⟧, ⟦7⟧Pale Ale⟦/7⟧, and ⟦8⟧Wine⟦/8⟧) to increase their quality and value.",
-"vi": "Tầng hầm cho phép chế tạo và đặt ⟦1⟧Thùng Rượu⟦/1⟧ để ủ một số sản phẩm nhất định (⟦2⟧gồm⟦/2⟧ ⟦3⟧Phô mai⟦/3⟧, ⟦4⟧Phô Mai Dê⟦/4⟧, ⟦5⟧Bia⟦/5⟧, ⟦6⟧Rượu Mật Ong⟦/6⟧, ⟦7⟧Bia Nhạt⟦/7⟧ và ⟦8⟧Rượu⟦/8⟧) nhằm tăng chất lượng và giá trị.",
+"vi": "Tầng hầm cho phép chế tạo và đặt ⟦1⟧Thùng Rượu⟦/1⟧ để ủ một số sản phẩm nhất định (⟦2⟧gồm⟦/2⟧ ⟦3⟧Phô Mai⟦/3⟧, ⟦4⟧Phô Mai Dê⟦/4⟧, ⟦5⟧Bia⟦/5⟧, ⟦6⟧Rượu Mật⟦/6⟧, ⟦7⟧Bia Nhạt⟦/7⟧ và ⟦8⟧Rượu⟦/8⟧) nhằm tăng chất lượng và giá trị.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1334,7 +1334,7 @@
 },
 "31ee2b660f": {
 "src": "⟦1⟧Pufferfish⟦/1⟧ Bait, ⟦2⟧Tuna⟦/2⟧ Bait, ⟦3⟧Sardine⟦/3⟧ Bait, ⟦4⟧Bream⟦/4⟧ Bait, ⟦5⟧Largemouth Bass⟦/5⟧ Bait, ⟦6⟧Rainbow Trout⟦/6⟧ Bait, ⟦7⟧Pike⟦/7⟧ Bait, ⟦8⟧Red Mullet⟦/8⟧ Bait, ⟦9⟧Octopus⟦/9⟧ Bait, ⟦10⟧Super Cucumber⟦/10⟧ Bait, ⟦11⟧Flounder⟦/11⟧ Bait, ⟦12⟧Sturgeon⟦/12⟧ Bait, ⟦13⟧Dorado⟦/13⟧ Bait, ⟦14⟧Tilapia⟦/14⟧ Bait, ⟦15⟧Ice Pip⟦/15⟧ Bait",
-"vi": "Mồi ⟦1⟧Cá Nóc⟦/1⟧, Mồi ⟦2⟧Cá Ngừ⟦/2⟧, Mồi ⟦3⟧Cá Trích⟦/3⟧, Mồi ⟦4⟧Cá Bream⟦/4⟧, Mồi ⟦5⟧Cá Bass Miệng Lớn⟦/5⟧, Mồi ⟦6⟧Cá Hồi Vân⟦/6⟧, Mồi ⟦7⟧Cá chó⟦/7⟧, Mồi ⟦8⟧Cá Đối Đỏ⟦/8⟧, Mồi ⟦9⟧Bạch Tuộc⟦/9⟧, Mồi ⟦10⟧Dưa Chuột Siêu Cấp⟦/10⟧, Mồi ⟦11⟧Cá bơn⟦/11⟧, Mồi ⟦12⟧Cá Tầm⟦/12⟧, Mồi ⟦13⟧Cá Dorado⟦/13⟧, Mồi ⟦14⟧Cá Rô Phi⟦/14⟧, Mồi ⟦15⟧Cá Băng⟦/15⟧",
+"vi": "Mồi ⟦1⟧Cá Nóc⟦/1⟧, Mồi ⟦2⟧Cá Ngừ⟦/2⟧, Mồi ⟦3⟧Cá Mòi⟦/3⟧, Mồi ⟦4⟧Cá Bream⟦/4⟧, Mồi ⟦5⟧Cá Bass Miệng Lớn⟦/5⟧, Mồi ⟦6⟧Cá Hồi Vân⟦/6⟧, Mồi ⟦7⟧Cá Chó⟦/7⟧, Mồi ⟦8⟧Cá Đối Đỏ⟦/8⟧, Mồi ⟦9⟧Bạch Tuộc⟦/9⟧, Mồi ⟦10⟧Dưa Chuột Siêu Cấp⟦/10⟧, Mồi ⟦11⟧Cá Bơn⟦/11⟧, Mồi ⟦12⟧Cá Tầm⟦/12⟧, Mồi ⟦13⟧Cá Dorado⟦/13⟧, Mồi ⟦14⟧Cá Rô Phi⟦/14⟧, Mồi ⟦15⟧Cá Băng Nhỏ⟦/15⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1344,7 +1344,7 @@
 },
 "31fe210186": {
 "src": "The ⟦1⟧Cone Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Magic Shop Boat⟦/3⟧ at the ⟦4⟧Night Market⟦/4⟧.  Each year, its purchase price on Winter 15 is ⟦5/⟧, on Winter 16 is ⟦6/⟧, and on Winter 17 is ⟦7/⟧.",
-"vi": "⟦1⟧Mũ Dự Tiệc⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Thuyền Cửa Hàng Phép Thuật⟦/3⟧ ở ⟦4⟧Chợ Đêm⟦/4⟧. Mỗi năm, giá mua vào ngày 15 Mùa Đông là ⟦5/⟧, vào ngày 16 Mùa Đông là ⟦6/⟧ và vào ngày 17 Mùa Đông là ⟦7/⟧.",
+"vi": "⟦1⟧Nón Lá⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Thuyền Cửa Hàng Phép Thuật⟦/3⟧ ở ⟦4⟧Chợ Đêm⟦/4⟧. Mỗi năm, giá mua vào ngày 15 Mùa Đông là ⟦5/⟧, vào ngày 16 Mùa Đông là ⟦6/⟧ và vào ngày 17 Mùa Đông là ⟦7/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

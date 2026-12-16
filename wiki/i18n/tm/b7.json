@@ -1,7 +1,7 @@
 {
 "b70439600f": {
 "src": "One Crystalarium is the reward for donating 50 ⟦1⟧Minerals⟦/1⟧ to the ⟦2⟧Museum⟦/2⟧. One Crystalarium is also the reward for completing the ⟦3/⟧. Occasionally it can be found in a ⟦4⟧treasure room⟦/4⟧ in the Skull Cavern.",
-"vi": "Một Máy Tạo Pha Lê là phần thưởng khi quyên góp 50 ⟦1⟧Khoáng sản⟦/1⟧ cho ⟦2⟧Bảo tàng⟦/2⟧. Một chiếc khác cũng là phần thưởng khi hoàn thành ⟦3/⟧. Đôi khi có thể tìm thấy máy này trong ⟦4⟧phòng kho báu⟦/4⟧ ở Hang Đầu lâu.",
+"vi": "Một Máy Tạo Pha Lê là phần thưởng khi quyên góp 50 ⟦1⟧Khoáng sản⟦/1⟧ cho ⟦2⟧Bảo Tàng⟦/2⟧. Một chiếc khác cũng là phần thưởng khi hoàn thành ⟦3/⟧. Đôi khi có thể tìm thấy máy này trong ⟦4⟧phòng kho báu⟦/4⟧ ở Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "b70eaf8fe3": {
 "src": "The Beloved Farmer",
-"vi": "Nông dân đáng yêu",
+"vi": "Nông Dân Đáng Yêu",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -134,7 +134,7 @@
 },
 "b71d54d90e": {
 "src": "⟦1⟧Fish Shop⟦/1⟧ • ⟦2⟧Crafting⟦/2⟧ • ⟦3⟧Fishing Treasure Chests⟦/3⟧ • ⟦4⟧Deluxe Worm Bin⟦/4⟧ • ⟦5⟧Bookseller⟦/5⟧ • ⟦6⟧Trout Derby⟦/6⟧ • ⟦7⟧SquidFest⟦/7⟧",
-"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Thùng Giun Cao Cấp⟦/4⟧ • ⟦5⟧Người Bán Sách⟦/5⟧ • ⟦6⟧Lễ hội Đua Cá Hồi⟦/6⟧ • ⟦7⟧Lễ hội Mực⟦/7⟧",
+"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Thùng Giun Cao Cấp⟦/4⟧ • ⟦5⟧Người Bán Sách⟦/5⟧ • ⟦6⟧Lễ Hội Đua Cá Hồi⟦/6⟧ • ⟦7⟧Lễ Hội Mực⟦/7⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -370,7 +370,7 @@
 },
 "b747dbbb87": {
 "src": "Despite Parmesan being a kind of cheese, and the dish being described as 'cheesy', the recipe does not actually call for ⟦1⟧Cheese⟦/1⟧.",
-"vi": "Mặc dù Parmesan là một loại phô mai và món ăn được mô tả là \"béo ngậy vị phô mai\", công thức thực tế lại không hề cần ⟦1⟧Phô mai⟦/1⟧.",
+"vi": "Mặc dù Parmesan là một loại Phô Mai và món ăn được mô tả là \"béo ngậy vị Phô Mai\", công thức thực tế lại không hề cần ⟦1⟧Phô Mai⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -441,7 +441,7 @@
 },
 "b7596901f8": {
 "src": "For example, drinking an alcoholic beverage makes the player \"Tipsy\". Drinking another alcoholic beverage replaces the first \"Tipsy\" effect with a new one (the magnitude remains -1 speed, but the duration is reset). Consuming any other drink or food (including ones with buffs) will not remove the \"Tipsy\" effect -- at best, +1 Speed buff (⟦1⟧e.g.,⟦/1⟧ from Coffee) can be used to counteract the -1 Speed.",
-"vi": "Ví dụ, uống đồ uống có cồn sẽ khiến người chơi bị \"Chếnh Choáng\". Uống thêm một thức uống có cồn khác sẽ thay thế trạng thái \"Chếnh Choáng\" cũ bằng trạng thái mới (mức giảm vẫn là -1 tốc độ, nhưng thời lượng được đặt lại). Tiêu thụ bất kỳ món ăn hay thức uống nào khác (kể cả món có hiệu ứng) đều không xóa được trạng thái \"Chếnh Choáng\" — tối đa chỉ có thể dùng hiệu ứng +1 Tốc Độ (⟦1⟧ví dụ:⟦/1⟧ từ Cà Phê) để bù trừ mức -1 Tốc Độ.",
+"vi": "Ví dụ, uống đồ uống có cồn sẽ khiến người chơi bị \"Ngà Ngà Say\". Uống thêm một thức uống có cồn khác sẽ thay thế trạng thái \"Ngà Ngà Say\" cũ bằng trạng thái mới (mức giảm vẫn là -1 tốc độ, nhưng thời lượng được đặt lại). Tiêu thụ bất kỳ món ăn hay thức uống nào khác (kể cả món có hiệu ứng) đều không xóa được trạng thái \"Ngà Ngà Say\" — tối đa chỉ có thể dùng hiệu ứng +1 Tốc Độ (⟦1⟧ví dụ:⟦/1⟧ từ Cà Phê) để bù trừ mức -1 Tốc Độ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -501,7 +501,7 @@
 },
 "b763f4d99e": {
 "src": "If the player has both foraged and non-foraged fruit of the same quality, stacking the items together always results in non-foraged fruit: the Tiller bonus will apply to the entire stack of fruit.⟦1/⟧",
-"vi": "Nếu anh/chị có cả trái cây hái lượm và không hái lượm cùng phẩm chất, việc gộp chúng vào cùng một ô sẽ luôn biến cả chồng thành trái cây không hái lượm: phần thưởng từ nghề Người Làm Đất sẽ áp dụng cho toàn bộ chồng trái cây đó.⟦1/⟧",
+"vi": "Nếu anh/chị có cả trái cây hái lượm và không hái lượm cùng phẩm chất, việc gộp chúng vào cùng một ô sẽ luôn biến cả chồng thành trái cây không hái lượm: phần thưởng từ nghề Nhà Canh Tác sẽ áp dụng cho toàn bộ chồng trái cây đó.⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -511,7 +511,7 @@
 },
 "b7643a9ac9": {
 "src": "Chipped Amphora is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Bình Amphora sứt mẻ không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Bình Amphora Sứt Mẻ không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -603,7 +603,7 @@
 },
 "b773d68f52": {
 "src": "Hay can be purchased, either from ⟦1⟧Marnie's Ranch⟦/1⟧ for ⟦2/⟧ or from the ⟦3⟧Desert Trader⟦/3⟧ who sells 3 Hay in exchange for 1 ⟦4⟧Omni Geode⟦/4⟧ on Mondays. ⟦5⟧Marnie⟦/5⟧ may randomly send the player 30 Hay in the mail. Marnie also sells Hay at her ⟦6⟧Desert Festival⟦/6⟧ ⟦7⟧shop⟦/7⟧ for ⟦8/⟧ ⟦9⟧Calico Egg⟦/9⟧. 100 Hay is sometimes sold at the ⟦10⟧Stardew Valley Fair⟦/10⟧ for ⟦11/⟧. Fifteen pieces of hay are provided by Mayor Lewis at the start of the game if the player has chosen the ⟦12⟧Meadowlands Farm⟦/12⟧.",
-"vi": "Có thể mua Cỏ khô từ ⟦1⟧Trang trại của Marnie⟦/1⟧ với giá ⟦2/⟧ hoặc từ ⟦3⟧Thương nhân Sa mạc⟦/3⟧, người đổi 3 Cỏ khô lấy 1 ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧ vào các ngày Thứ Hai. ⟦5⟧Marnie⟦/5⟧ có thể gửi ngẫu nhiên cho anh/chị 30 Cỏ khô qua thư. Marnie cũng bán Cỏ khô tại ⟦7⟧gian hàng⟦/7⟧ của bà ở ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧ với giá ⟦8/⟧ ⟦9⟧Trứng Calico⟦/9⟧. 100 Cỏ khô đôi khi cũng được bán tại ⟦10⟧Hội chợ Thung lũng Stardew⟦/10⟧ với giá ⟦11/⟧. Thị trưởng Lewis sẽ tặng sẵn 15 bó Cỏ khô ngay đầu game nếu anh/chị chọn ⟦12⟧Nông Trại Đồng Cỏ⟦/12⟧.",
+"vi": "Có thể mua Cỏ Khô từ ⟦1⟧Trang Trại Của Marnie⟦/1⟧ với giá ⟦2/⟧ hoặc từ ⟦3⟧Thương Nhân Sa Mạc⟦/3⟧, người đổi 3 Cỏ Khô lấy 1 ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧ vào các ngày Thứ Hai. ⟦5⟧Marnie⟦/5⟧ có thể gửi ngẫu nhiên cho anh/chị 30 Cỏ Khô qua thư. Marnie cũng bán Cỏ Khô tại ⟦7⟧gian hàng⟦/7⟧ của bà ở ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧ với giá ⟦8/⟧ ⟦9⟧Trứng Calico⟦/9⟧. 100 Cỏ Khô đôi khi cũng được bán tại ⟦10⟧Hội Chợ Thung Lũng Stardew⟦/10⟧ với giá ⟦11/⟧. Thị trưởng Lewis sẽ tặng sẵn 15 bó Cỏ Khô ngay đầu game nếu anh/chị chọn ⟦12⟧Nông Trại Đồng Cỏ⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -613,7 +613,7 @@
 },
 "b774857698": {
 "src": "Note:  The ⟦1⟧Cookie⟦/1⟧ recipe will be available only for players who have seen ⟦2⟧Evelyn⟦/2⟧'s 4-heart event but experienced a bug where they have not received the Cookie recipe.",
-"vi": "Lưu ý: Công thức ⟦1⟧Bánh quy⟦/1⟧ chỉ xuất hiện đối với người chơi đã xem sự kiện 4 tim của ⟦2⟧Evelyn⟦/2⟧ nhưng gặp lỗi không nhận được công thức Bánh quy.",
+"vi": "Lưu ý: Công thức ⟦1⟧Bánh Quy⟦/1⟧ chỉ xuất hiện đối với người chơi đã xem sự kiện 4 tim của ⟦2⟧Evelyn⟦/2⟧ nhưng gặp lỗi không nhận được công thức Bánh Quy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -623,7 +623,7 @@
 },
 "b7752e704a": {
 "src": "Bean Hotpot may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. One Bean Hotpot may be received from opening a ⟦5⟧Mystery Box⟦/5⟧. The ⟦6⟧Statue Of Endless Fortune⟦/6⟧ produces one Bean Hotpot per year on ⟦7⟧Demetrius⟦/7⟧' birthday, ⟦8⟧Summer 19⟦/8⟧.",
-"vi": "Lẩu Đậu có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu hoặc trong thực đơn xoay vòng của ⟦4⟧Quán rượu Stardrop⟦/4⟧. Có thể nhận 1 Lẩu Đậu khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧. ⟦6⟧Tượng Phú Quý Vô Tận⟦/6⟧ cũng tạo ra 1 Lẩu Đậu mỗi năm vào sinh nhật của ⟦7⟧Demetrius⟦/7⟧, tức ngày 19 ⟦8⟧Mùa Hè⟦/8⟧.",
+"vi": "Lẩu Đậu có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu hoặc trong thực đơn xoay vòng của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Có thể nhận 1 Lẩu Đậu khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧. ⟦6⟧Tượng Phú Quý Vô Tận⟦/6⟧ cũng tạo ra 1 Lẩu Đậu mỗi năm vào sinh nhật của ⟦7⟧Demetrius⟦/7⟧, tức ngày 19 ⟦8⟧Mùa Hè⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -745,7 +745,7 @@
 },
 "b78849dc6e": {
 "src": "The ⟦1⟧Glowstone Ring⟦/1⟧ is a ⟦2⟧ring⟦/2⟧ that can be ⟦3⟧crafted⟦/3⟧ after earning the recipe at ⟦4/⟧ ⟦5⟧Mining⟦/5⟧ Level 4. It can also be purchased at the ⟦6⟧Stardew Valley Fair⟦/6⟧ for ⟦7/⟧, although it's not guaranteed to be in stock. It can also be found in ⟦8⟧Mystery Box⟦/8⟧es.",
-"vi": "⟦1⟧Nhẫn Đá Phát Sáng⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể ⟦3⟧chế tạo⟦/3⟧ sau khi mở khóa công thức ở ⟦4/⟧ ⟦5⟧Khai Khoáng⟦/5⟧ cấp 4. Cũng có thể mua tại ⟦6⟧Hội chợ Thung lũng Stardew⟦/6⟧ với giá ⟦7/⟧, dù không đảm bảo luôn có hàng, hoặc tìm thấy trong ⟦8⟧Hộp Bí Ẩn⟦/8⟧.",
+"vi": "⟦1⟧Nhẫn Đá Phát Sáng⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể ⟦3⟧chế tạo⟦/3⟧ sau khi mở khóa công thức ở ⟦4/⟧ ⟦5⟧Khai Khoáng⟦/5⟧ cấp 4. Cũng có thể mua tại ⟦6⟧Hội Chợ Thung Lũng Stardew⟦/6⟧ với giá ⟦7/⟧, dù không đảm bảo luôn có hàng, hoặc tìm thấy trong ⟦8⟧Hộp Bí Ẩn⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -775,7 +775,7 @@
 },
 "b78f3f9e87": {
 "src": "Acorns can be planted in tillable ground outside ⟦1⟧The Farm⟦/1⟧. The ground must be un-tilled to plant the seed.",
-"vi": "Hạt sồi có thể trồng trên đất cày được bên ngoài ⟦1⟧Nông Trại⟦/1⟧. Đất phải ở trạng thái chưa cuốc mới trồng được hạt.",
+"vi": "Hạt Sồi có thể trồng trên đất cày được bên ngoài ⟦1⟧Nông Trại⟦/1⟧. Đất phải ở trạng thái chưa cuốc mới trồng được hạt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -815,7 +815,7 @@
 },
 "b79570e4ff": {
 "src": "Fried Eel may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. One Fried Eel may be received from opening a ⟦5⟧Mystery Box⟦/5⟧.",
-"vi": "Lươn Chiên có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán rượu Stardrop⟦/4⟧. Cũng có thể nhận một phần Lươn Chiên khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧.",
+"vi": "Lươn Chiên có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Cũng có thể nhận một phần Lươn Chiên khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -905,7 +905,7 @@
 },
 "b7a4ab2639": {
 "src": "⟦1⟧Totem Mask⟦/1⟧",
-"vi": "⟦1⟧Mặt Nạ Dịch Chuyển⟦/1⟧",
+"vi": "⟦1⟧Mặt Nạ Vật Tổ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -926,7 +926,7 @@
 },
 "b7a5c173a6": {
 "src": "On random days between 9am and 6pm, a train can pass through the area. If the player is outdoors, a message will pop up saying \"A train is passing through Stardew Valley\" accompanied by a train whistle sound. The train is only available for 1 in game hour or 1-2 real life minutes.",
-"vi": "Vào những ngày ngẫu nhiên trong khoảng từ 9:00 sáng đến 6:00 chiều, một đoàn tàu có thể chạy qua khu vực này. Nếu người chơi đang ở ngoài trời, một thông báo sẽ xuất hiện ghi \"Một đoàn tàu đang chạy qua Thung lũng Stardew\" kèm theo tiếng còi tàu. Đoàn tàu chỉ đi qua trong vòng 1 giờ trong game, tương đương 1–2 phút thực tế.",
+"vi": "Vào những ngày ngẫu nhiên trong khoảng từ 9:00 sáng đến 6:00 chiều, một đoàn tàu có thể chạy qua khu vực này. Nếu người chơi đang ở ngoài trời, một thông báo sẽ xuất hiện ghi \"Một đoàn tàu đang chạy qua Thung Lũng Stardew\" kèm theo tiếng còi tàu. Đoàn tàu chỉ đi qua trong vòng 1 giờ trong game, tương đương 1–2 phút thực tế.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1028,7 +1028,7 @@
 },
 "b7bbbf20d1": {
 "src": "⟦1/⟧ ⟦2⟧Transmute (Au)⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Biến đổi (Au)⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Chuyển hóa (Au)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1081,7 +1081,7 @@
 },
 "b7bf8b0a33": {
 "src": "Completing all Bulletin Board bundles improves the player's ⟦1⟧friendship⟦/1⟧ rating with every ⟦2⟧non-datable villager⟦/2⟧ by two hearts (500 points).  Note that this applies only to non-datable villagers whom the player has met in person. Villagers who do not show on the \"Social\" tab of the player menu and villagers whose names appear as \"???' will not receive 500 points. If the player completes all the bundles before ⟦3⟧Kent⟦/3⟧ arrives on 1 Spring, Year 2, he will not benefit from the friendship increase, and will start at 0 hearts. The ⟦4⟧Dwarf⟦/4⟧'s friendship will be unaffected if the player does not have the ⟦5⟧Dwarvish Translation Guide⟦/5⟧.",
-"vi": "Hoàn thành toàn bộ gói của Bảng Tin sẽ tăng điểm ⟦1⟧tình bạn⟦/1⟧ với mọi ⟦2⟧dân làng không thể kết hôn⟦/2⟧ thêm hai tim (500 điểm). Lưu ý điều này chỉ áp dụng với những dân làng không thể kết hôn mà người chơi đã gặp mặt trực tiếp. Những dân làng chưa xuất hiện trong thẻ \"Xã hội\" của menu người chơi hoặc có tên hiển thị là \"???\" sẽ không nhận được 500 điểm. Nếu hoàn thành toàn bộ gói trước khi ⟦3⟧Kent⟦/3⟧ xuất hiện vào ngày 1 Mùa Xuân, Năm thứ 2, ông ấy sẽ không được hưởng mức tăng tình bạn này và bắt đầu ở 0 tim. Tình bạn với ⟦4⟧Dwarf⟦/4⟧ cũng sẽ không đổi nếu người chơi chưa có ⟦5⟧Hướng Dẫn Dịch Tiếng Người Lùn⟦/5⟧.",
+"vi": "Hoàn thành toàn bộ gói của Bảng Tin sẽ tăng điểm ⟦1⟧tình bạn⟦/1⟧ với mọi ⟦2⟧dân làng không thể kết hôn⟦/2⟧ thêm hai tim (500 điểm). Lưu ý điều này chỉ áp dụng với những dân làng không thể kết hôn mà người chơi đã gặp mặt trực tiếp. Những dân làng chưa xuất hiện trong thẻ \"Xã Giao\" của menu người chơi hoặc có tên hiển thị là \"???\" sẽ không nhận được 500 điểm. Nếu hoàn thành toàn bộ gói trước khi ⟦3⟧Kent⟦/3⟧ xuất hiện vào ngày 1 Mùa Xuân, Năm thứ 2, ông ấy sẽ không được hưởng mức tăng tình bạn này và bắt đầu ở 0 tim. Tình bạn với ⟦4⟧Dwarf⟦/4⟧ cũng sẽ không đổi nếu người chơi chưa có ⟦5⟧Hướng Dẫn Dịch Tiếng Người Lùn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1173,7 +1173,7 @@
 },
 "b7cfc222e1": {
 "src": "Radish Salad! There's nothing like a fresh, peppery ⟦1⟧radish⟦/1⟧. It reminds me of the late spring... my mother would slice up our fresh radishes and serve them on grainy bread with a little salt and pepper. Ah, those were the days... but I digress. Now, watch closely...",
-"vi": "Gỏi Củ Cải! Chẳng gì sánh bằng những ⟦1⟧củ cải⟦/1⟧ tươi giòn cay nhẹ. Nó khiến tôi nhớ về những ngày cuối xuân... mẹ tôi thường thái lát củ cải tươi rồi xếp lên bánh mỳ ngũ cốc rắc chút muối tiêu. Ôi, kỷ niệm xưa... nhưng tôi lạc đề mất rồi. Nào, hãy xem kỹ nhé...",
+"vi": "Gỏi Củ Cải! Chẳng gì sánh bằng những ⟦1⟧Củ Cải⟦/1⟧ tươi giòn cay nhẹ. Nó khiến tôi nhớ về những ngày cuối xuân... mẹ tôi thường thái lát Củ Cải tươi rồi xếp lên bánh mỳ ngũ cốc rắc chút muối tiêu. Ôi, kỷ niệm xưa... nhưng tôi lạc đề mất rồi. Nào, hãy xem kỹ nhé...",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1213,7 +1213,7 @@
 },
 "b7d632dba3": {
 "src": "One method of gathering large quantities of stone is repeatedly entering and exiting the 1st level of ⟦1⟧the Mines⟦/1⟧ and only breaking ⟦2⟧boulder⟦/2⟧s and silver rocks.",
-"vi": "Một cách để gom nhanh số lượng lớn Đá là liên tục ra vào tầng 1 của ⟦1⟧Hầm mỏ⟦/1⟧ và chỉ đập các ⟦2⟧Đá Tảng⟦/2⟧ cùng các tảng đá màu bạc.",
+"vi": "Một cách để gom nhanh số lượng lớn Đá là liên tục ra vào tầng 1 của ⟦1⟧Hầm Mỏ⟦/1⟧ và chỉ đập các ⟦2⟧Đá Tảng⟦/2⟧ cùng các tảng đá màu bạc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1253,7 +1253,7 @@
 },
 "b7dada04eb": {
 "src": "Throughout Stardew Valley, ⟦1⟧The Mines⟦/1⟧",
-"vi": "Khắp Thung lũng Stardew, ⟦1⟧Hầm mỏ⟦/1⟧",
+"vi": "Khắp Thung Lũng Stardew, ⟦1⟧Hầm Mỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1357,7 +1357,7 @@
 },
 "b7e57e47a1": {
 "src": "The Pelican Town JojaMart is Morris' first store as manager. He truly believes that ⟦1⟧Joja Corporation⟦/1⟧ will propel the Ferngill Republic toward a more prosperous future.",
-"vi": "Siêu thị Joja tại Thị trấn Pelican là cửa hàng đầu tiên Morris giữ vai trò quản lý. Ông thực sự tin rằng ⟦1⟧Tập đoàn Joja⟦/1⟧ sẽ đưa Cộng hòa Ferngill tiến tới một tương lai thịnh vượng hơn.",
+"vi": "Siêu Thị Joja tại Thị Trấn Pelican là cửa hàng đầu tiên Morris giữ vai trò quản lý. Ông thực sự tin rằng ⟦1⟧Tập đoàn Joja⟦/1⟧ sẽ đưa Cộng hòa Ferngill tiến tới một tương lai thịnh vượng hơn.",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -1367,7 +1367,7 @@
 },
 "b7e6a4dead": {
 "src": "There is a small chance to receive this hat from slaying ⟦1⟧monsters⟦/1⟧, breaking ⟦2⟧crates and barrels⟦/2⟧, chopping ⟦3⟧trees⟦/3⟧, shaking trees with seeds, digging ⟦4⟧Artifact Spot⟦/4⟧s, or ⟦5⟧panning⟦/5⟧.⟦6/⟧",
-"vi": "Có một tỷ lệ nhỏ nhận được chiếc mũ này khi tiêu diệt ⟦1⟧quái vật⟦/1⟧, đập ⟦2⟧thùng và hộp gỗ⟦/2⟧, chặt ⟦3⟧cây⟦/3⟧, rung cây có hạt, đào ⟦4⟧Điểm Cổ Vật⟦/4⟧ hoặc ⟦5⟧đãi sàng⟦/5⟧.⟦6/⟧",
+"vi": "Có một tỷ lệ nhỏ nhận được chiếc mũ này khi tiêu diệt ⟦1⟧quái vật⟦/1⟧, đập ⟦2⟧Thùng Gỗ và Thùng Phuy⟦/2⟧, chặt ⟦3⟧cây⟦/3⟧, rung cây có hạt, đào ⟦4⟧Điểm Cổ Vật⟦/4⟧ hoặc ⟦5⟧đãi sàng⟦/5⟧.⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 16,
@@ -1389,7 +1389,7 @@
 },
 "b7ea456ba5": {
 "src": "An unfertilised Mossy Seed has approximately a 20% chance to grow to the next stage each night during ⟦1⟧Spring⟦/1⟧, ⟦2⟧Summer⟦/2⟧, or ⟦3⟧Fall⟦/3⟧. There are 5 stages of growth in total. The median time to maturity is about 18 days, with over 90% of seeds maturing in less than 32 growing days.",
-"vi": "Một Hạt Rêu không bón phân có khoảng 20% xác suất phát triển sang giai đoạn tiếp theo mỗi đêm trong ⟦1⟧Mùa Xuân⟦/1⟧, ⟦2⟧Mùa Hè⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧. Cây có tổng cộng 5 giai đoạn sinh trưởng. Thời gian trung vị để trưởng thành là khoảng 18 ngày, và hơn 90% hạt sẽ trưởng thành trong dưới 32 ngày sinh trưởng.",
+"vi": "Một Hạt Giống Rêu không bón phân có khoảng 20% xác suất phát triển sang giai đoạn tiếp theo mỗi đêm trong ⟦1⟧Mùa Xuân⟦/1⟧, ⟦2⟧Mùa Hè⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧. Cây có tổng cộng 5 giai đoạn sinh trưởng. Thời gian trung vị để trưởng thành là khoảng 18 ngày, và hơn 90% hạt sẽ trưởng thành trong dưới 32 ngày sinh trưởng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

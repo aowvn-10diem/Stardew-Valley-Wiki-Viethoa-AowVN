@@ -1,7 +1,7 @@
 {
 "a701fc4124": {
 "src": "⟦1⟧Fishing⟦/1⟧ at the ⟦2⟧Secret Woods⟦/2⟧ pond",
-"vi": "⟦1⟧Câu Cá⟦/1⟧ tại ao ⟦2⟧Khu rừng Bí mật⟦/2⟧",
+"vi": "⟦1⟧Câu Cá⟦/1⟧ tại ao ⟦2⟧Khu Rừng Bí Mật⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -21,7 +21,7 @@
 },
 "a7034e41c7": {
 "src": "It can be sold for ⟦1/⟧. Until obtaining the ⟦2⟧Crystalarium⟦/2⟧ it is a lot faster and easier to obtain Refined Quartz via the ⟦3⟧Recycling Machine⟦/3⟧ than from ⟦4⟧quartz⟦/4⟧ itself.",
-"vi": "Có thể bán với giá ⟦1/⟧. Trước khi có ⟦2⟧Máy Tạo Pha Lê⟦/2⟧, kiếm Thạch Anh Tinh Luyện qua ⟦3⟧Máy Tái Chế⟦/3⟧ nhanh và dễ hơn nhiều so với việc nung từ ⟦4⟧Thạch anh⟦/4⟧.",
+"vi": "Có thể bán với giá ⟦1/⟧. Trước khi có ⟦2⟧Máy Tạo Pha Lê⟦/2⟧, kiếm Thạch Anh Tinh Luyện qua ⟦3⟧Máy Tái Chế⟦/3⟧ nhanh và dễ hơn nhiều so với việc nung từ ⟦4⟧Thạch Anh⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "a703fe9ee3": {
 "src": "Hey, [Player]. Enjoying the heat?",
-"vi": "Chào cháu, [Player]. Cháu thấy cái nóng ở đây thế nào?",
+"vi": "Chào cháu, [Tên người chơi]. Cháu thấy cái nóng ở đây thế nào?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -41,7 +41,7 @@
 },
 "a70414f0e4": {
 "src": "A random trash item is caught while ⟦1⟧fishing⟦/1⟧, after failing skill checks to get a bite (\"hit\") from every type of ⟦2⟧fish⟦/2⟧ and ⟦3⟧other catchables⟦/3⟧ currently available at a location. More types of fish currently available at a location generally results in a greater chance of a bite, which results in a decreased chance of catching trash.⟦4⟧See ⟦5⟧GameLocation::GetFishFromLocationData⟦/5⟧ and ⟦6⟧Data/Locations.xnb⟦/6⟧ in the game code.⟦/4⟧ Trash is therefore much more common when fishing in locations with few types of fish and rarer fish, such as ⟦7⟧The Mines⟦/7⟧, and trash is the only possible result when fishing in the ⟦8⟧Farm Pond⟦/8⟧ on a ⟦9⟧Standard Farm and Beach Farm⟦/9⟧.<ref>See ⟦10⟧Data/Locations.xnb⟦/10⟧ in the game code.</samp></ref>",
-"vi": "Một vật phẩm rác ngẫu nhiên sẽ bị câu lên khi ⟦1⟧câu cá⟦/1⟧ sau khi không vượt qua được lượt kiểm tra kỹ năng để cắn câu từ mọi loài ⟦2⟧cá⟦/2⟧ và ⟦3⟧vật phẩm câu được khác⟦/3⟧ hiện có tại địa điểm đó. Càng có nhiều loài cá xuất hiện tại một địa điểm thì tỷ lệ cá cắn câu nhìn chung càng cao, kéo theo tỷ lệ câu trúng rác càng giảm.⟦4⟧Xem ⟦5⟧GameLocation::GetFishFromLocationData⟦/5⟧ và ⟦6⟧Data/Locations.xnb⟦/6⟧ trong mã nguồn trò chơi.⟦/4⟧ Do đó, rác xuất hiện phổ biến hơn nhiều khi câu ở những nơi có ít loài cá hoặc nhiều cá hiếm như ⟦7⟧Hầm mỏ⟦/7⟧, và rác là kết quả duy nhất khi câu tại ⟦8⟧Ao Nông Trại⟦/8⟧ trên ⟦9⟧Nông Trại Tiêu Chuẩn và Nông Trại Bãi Biển⟦/9⟧.<ref>Xem ⟦10⟧Data/Locations.xnb⟦/10⟧ trong mã nguồn trò chơi.</samp></ref>",
+"vi": "Một vật phẩm rác ngẫu nhiên sẽ bị câu lên khi ⟦1⟧câu cá⟦/1⟧ sau khi không vượt qua được lượt kiểm tra kỹ năng để cắn câu từ mọi loài ⟦2⟧cá⟦/2⟧ và ⟦3⟧vật phẩm câu được khác⟦/3⟧ hiện có tại địa điểm đó. Càng có nhiều loài cá xuất hiện tại một địa điểm thì tỷ lệ cá cắn câu nhìn chung càng cao, kéo theo tỷ lệ câu trúng rác càng giảm.⟦4⟧Xem ⟦5⟧GameLocation::GetFishFromLocationData⟦/5⟧ và ⟦6⟧Data/Locations.xnb⟦/6⟧ trong mã nguồn trò chơi.⟦/4⟧ Do đó, rác xuất hiện phổ biến hơn nhiều khi câu ở những nơi có ít loài cá hoặc nhiều cá hiếm như ⟦7⟧Hầm Mỏ⟦/7⟧, và rác là kết quả duy nhất khi câu tại ⟦8⟧Ao Nông Trại⟦/8⟧ trên ⟦9⟧Nông Trại Tiêu Chuẩn và Nông Trại Bãi Biển⟦/9⟧.<ref>Xem ⟦10⟧Data/Locations.xnb⟦/10⟧ trong mã nguồn trò chơi.</samp></ref>",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "a705353147": {
 "src": "5 or 10 Omni Geodes can be obtained from Skull Cavern ⟦1⟧treasure rooms⟦/1⟧.",
-"vi": "Có thể nhận 5 hoặc 10 Hốc Tinh Vạn Năng từ ⟦1⟧phòng kho báu⟦/1⟧ trong Hang Đầu lâu.",
+"vi": "Có thể nhận 5 hoặc 10 Hốc Tinh Vạn Năng từ ⟦1⟧phòng kho báu⟦/1⟧ trong Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "a7148b1521": {
 "src": "⟦1⟧Joja Cola Painting⟦/1⟧",
-"vi": "⟦1⟧Tranh Nước Ngọt Joja⟦/1⟧",
+"vi": "⟦1⟧Tranh Joja Cola⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -121,7 +121,7 @@
 },
 "a71aa6775e": {
 "src": "The ⟦1⟧Emerald Crystal Ball⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Quả Cầu Ngọc Lục Bảo⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh mục Pháp Sư⟦/3⟧.",
+"vi": "⟦1⟧Quả Cầu Ngọc Lục Bảo⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "a71bb219ac": {
 "src": "Nor 1000",
-"vi": "1000 thanh cũng không",
+"vi": "1000 thỏi cũng không",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -203,7 +203,7 @@
 },
 "a72e1e7975": {
 "src": "⟦1⟧??HMTGF??⟦/1⟧ is a secret piece of ⟦2⟧furniture⟦/2⟧ obtained by placing a ⟦3⟧Super Cucumber⟦/3⟧ in the brown box located north of the ⟦4⟧Blacksmith⟦/4⟧'s shop, inside the fenced area. A hole in the fence allowing access to the box is hidden behind a tree on the right-hand side of the enclosure. Once placed, the statue can be moved by holding left-click, or by using a ⟦5⟧tool⟦/5⟧.",
-"vi": "⟦1⟧??HMTGF??⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ bí mật nhận được khi đặt một con ⟦3⟧Dưa Chuột Siêu Cấp⟦/3⟧ vào chiếc hộp màu nâu nằm phía bắc ⟦4⟧Tiệm rèn⟦/4⟧, bên trong khu vực có hàng rào. Một khe hở trên hàng rào để đi tới chiếc hộp được giấu sau một cái cây ở phía bên phải bãi rào. Sau khi đặt xuống, có thể di chuyển bức tượng bằng cách giữ chuột trái hoặc dùng một ⟦5⟧công cụ⟦/5⟧.",
+"vi": "⟦1⟧??HMTGF??⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ bí mật nhận được khi đặt một con ⟦3⟧Dưa Chuột Siêu Cấp⟦/3⟧ vào chiếc hộp màu nâu nằm phía bắc ⟦4⟧Tiệm Rèn⟦/4⟧, bên trong khu vực có hàng rào. Một khe hở trên hàng rào để đi tới chiếc hộp được giấu sau một cái cây ở phía bên phải bãi rào. Sau khi đặt xuống, có thể di chuyển bức tượng bằng cách giữ chuột trái hoặc dùng một ⟦5⟧công cụ⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -314,7 +314,7 @@
 },
 "a75352a975": {
 "src": "Once placed, the Mini-Jukebox works just like the full sized Jukebox inside ⟦1⟧The Stardrop Saloon⟦/1⟧ does. Mini-Jukeboxes placed outside will not work on a rainy day. When interacting with one outside on a rainy day, it will display the message: \"The Mini-Jukebox cannot be played in the rain!\"",
-"vi": "Sau khi đặt xuống, Máy Hát Mini hoạt động giống hệt máy hát cỡ lớn trong ⟦1⟧Quán rượu Stardrop⟦/1⟧. Máy Hát Mini đặt ngoài trời sẽ không hoạt động vào ngày mưa; khi tương tác ngoài trời lúc trời mưa, thông báo sẽ hiện lên: \"Không thể phát Máy Hát Mini dưới trời mưa!\"",
+"vi": "Sau khi đặt xuống, Máy Hát Mini hoạt động giống hệt máy hát cỡ lớn trong ⟦1⟧Quán Rượu Stardrop⟦/1⟧. Máy Hát Mini đặt ngoài trời sẽ không hoạt động vào ngày mưa; khi tương tác ngoài trời lúc trời mưa, thông báo sẽ hiện lên: \"Không thể phát Máy Hát Mini dưới trời mưa!\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -424,7 +424,7 @@
 },
 "a76ae04838": {
 "src": "By default, Mystic Trees have a 15% chance to grow to the next stage each night during ⟦1⟧Spring⟦/1⟧, ⟦2⟧Summer⟦/2⟧, or ⟦3⟧Fall⟦/3⟧. With ⟦4⟧Tree Fertilizer⟦/4⟧, Mystic Trees have a 30% chance to grow to the next stage each night, including during ⟦5⟧Winter⟦/5⟧.⟦6/⟧ This means that unfertilized mystic trees usually grow in 26±12 days, while fertilized ones usually grow in 13±5 days. Mystic Tree Seeds cannot be planted around the border of the ⟦7⟧Greenhouse⟦/7⟧.",
-"vi": "Mặc định, Cây Huyền Bí có 15% cơ hội chuyển sang giai đoạn phát triển tiếp theo vào mỗi đêm trong ⟦1⟧Mùa Xuân⟦/1⟧, ⟦2⟧Mùa Hè⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧. Khi bón ⟦4⟧Phân Bón Cây⟦/4⟧, tỉ lệ này tăng lên 30% mỗi đêm, kể cả trong ⟦5⟧Mùa Đông⟦/5⟧.⟦6/⟧ Điều này có nghĩa là cây không bón phân thường mất 26±12 ngày để trưởng thành, còn cây có bón phân thường mất 13±5 ngày. Không thể trồng Hạt Cây Huyền Bí quanh viền trong ⟦7⟧Nhà Kính⟦/7⟧.",
+"vi": "Mặc định, Cây Huyền Bí có 15% cơ hội chuyển sang giai đoạn phát triển tiếp theo vào mỗi đêm trong ⟦1⟧Mùa Xuân⟦/1⟧, ⟦2⟧Mùa Hè⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧. Khi bón ⟦4⟧Phân Bón Cây⟦/4⟧, tỉ lệ này tăng lên 30% mỗi đêm, kể cả trong ⟦5⟧Mùa Đông⟦/5⟧.⟦6/⟧ Điều này có nghĩa là cây không bón phân thường mất 26±12 ngày để trưởng thành, còn cây có bón phân thường mất 13±5 ngày. Không thể trồng Hạt Giống Cây Huyền Bí quanh viền trong ⟦7⟧Nhà Kính⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -454,7 +454,7 @@
 },
 "a772302b22": {
 "src": "Two Bream may be requested by ⟦1⟧Dorado⟦/1⟧, ⟦2⟧Lingcod⟦/2⟧, or ⟦3⟧Pike⟦/3⟧ in a ⟦4⟧Fish Pond quest⟦/4⟧ to increase the capacity of the pond from 3 to 5.",
-"vi": "Hai con Cá Bream có thể được ⟦1⟧Cá Dorado⟦/1⟧, ⟦2⟧Cá Lingcod⟦/2⟧ hoặc ⟦3⟧Cá chó⟦/3⟧ yêu cầu trong một ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 3 lên 5.",
+"vi": "Hai con Cá Bream có thể được ⟦1⟧Cá Dorado⟦/1⟧, ⟦2⟧Cá Lingcod⟦/2⟧ hoặc ⟦3⟧Cá Chó⟦/3⟧ yêu cầu trong một ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 3 lên 5.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -474,7 +474,7 @@
 },
 "a774a45ba9": {
 "src": "⟦1/⟧ \"Oh really? I'm surprised... Didn't you move to Stardew Valley to escape the noise of the city? I mean... Don't get me wrong, I totally understand. My life in Pelican Town is pretty bland, you know.\"",
-"vi": "⟦1/⟧ \"Ồ thật sao? Anh bất ngờ đấy... Chẳng phải em chuyển tới Thung lũng Stardew để trốn khỏi sự ồn ào của thành phố sao? Ý anh là... đừng hiểu lầm nhé, anh hoàn toàn thông cảm. Cuộc sống của anh ở Thị trấn Pelican cũng tẻ nhạt lắm.\"",
+"vi": "⟦1/⟧ \"Ồ thật sao? Anh bất ngờ đấy... Chẳng phải em chuyển tới Thung Lũng Stardew để trốn khỏi sự ồn ào của thành phố sao? Ý anh là... đừng hiểu lầm nhé, anh hoàn toàn thông cảm. Cuộc sống của anh ở Thị Trấn Pelican cũng tẻ nhạt lắm.\"",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -544,7 +544,7 @@
 },
 "a77eda42b2": {
 "src": "Craft Master (Craft every item)",
-"vi": "Bậc thầy Chế tác (Chế tạo mọi vật phẩm)",
+"vi": "Bậc Thầy Chế Tác (Chế tạo mọi vật phẩm)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -574,7 +574,7 @@
 },
 "a78158bb89": {
 "src": "Spicy Eel can also be dropped by ⟦1⟧Serpent⟦/1⟧s in the ⟦2⟧Skull Cavern⟦/2⟧ (6% chance). A ⟦3⟧Lava Eel⟦/3⟧ ⟦4⟧Fish Pond⟦/4⟧ may produce 5 Spicy Eel when the population of the pond is at least 9 (3-4% chance). One Spicy Eel may be received from opening a ⟦5⟧Mystery Box⟦/5⟧. Five Spicy Eel can be obtained as a prize from the ⟦6⟧Prize Machine⟦/6⟧.",
-"vi": "Lươn Cay cũng có thể rơi ra từ ⟦1⟧Rắn Bay⟦/1⟧ trong ⟦2⟧Hang Đầu lâu⟦/2⟧ (tỷ lệ 6%). ⟦4⟧Ao Cá⟦/4⟧ nuôi ⟦3⟧Lươn Dung Nham⟦/3⟧ có thể cho ra 5 Lươn Cay khi số lượng đạt ít nhất 9 con (tỷ lệ 3-4%). Có thể nhận 1 Lươn Cay khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧, hoặc nhận 5 Lươn Cay làm phần thưởng từ ⟦6⟧Máy Đổi Thưởng⟦/6⟧.",
+"vi": "Lươn Cay cũng có thể rơi ra từ ⟦1⟧Rắn Bay⟦/1⟧ trong ⟦2⟧Hang Đầu Lâu⟦/2⟧ (tỷ lệ 6%). ⟦4⟧Ao Cá⟦/4⟧ nuôi ⟦3⟧Lươn Dung Nham⟦/3⟧ có thể cho ra 5 Lươn Cay khi số lượng đạt ít nhất 9 con (tỷ lệ 3-4%). Có thể nhận 1 Lươn Cay khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧, hoặc nhận 5 Lươn Cay làm phần thưởng từ ⟦6⟧Máy Đổi Thưởng⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -594,7 +594,7 @@
 },
 "a782e5c715": {
 "src": "All Trinkets, with the exceptions of the ⟦1⟧Basilisk Paw⟦/1⟧ and the ⟦2⟧Magic Hair Gel⟦/2⟧, can be re-forged on an ⟦3⟧Anvil⟦/3⟧. This randomizes their stats and costs 3 ⟦4⟧Iridium Bar⟦/4⟧s per re-roll.",
-"vi": "Tất cả Phụ kiện, ngoại trừ ⟦1⟧Chân Tử Xà⟦/1⟧ và ⟦2⟧Gel Nhuộm Tóc Ma Thuật⟦/2⟧, đều có thể rèn lại trên ⟦3⟧Đe⟦/3⟧. Thao tác này sẽ ngẫu nhiên hóa lại chỉ số của chúng và tốn 3 ⟦4⟧Thanh Iridium⟦/4⟧ mỗi lần rèn lại.",
+"vi": "Tất cả Phụ kiện, ngoại trừ ⟦1⟧Chân Tử Xà⟦/1⟧ và ⟦2⟧Gel Tóc Ma Thuật⟦/2⟧, đều có thể rèn lại trên ⟦3⟧Đe⟦/3⟧. Thao tác này sẽ ngẫu nhiên hóa lại chỉ số của chúng và tốn 3 ⟦4⟧Thỏi Iridium⟦/4⟧ mỗi lần rèn lại.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -604,7 +604,7 @@
 },
 "a7848b5164": {
 "src": "The ⟦1⟧Dwarf⟦/1⟧ is a ⟦2⟧valley resident⟦/2⟧ who lives in ⟦3⟧the Mines⟦/3⟧. Initially the way is blocked off by an unbreakable rock, just inside the entrance. After upgrading to at least a ⟦4⟧steel pickaxe⟦/4⟧, the stone can be broken. A ⟦5⟧cherry bomb⟦/5⟧ (or stronger bomb) will also break the rock.",
-"vi": "⟦1⟧Dwarf⟦/1⟧ là một ⟦2⟧cư dân thung lũng⟦/2⟧ sống trong ⟦3⟧Hầm mỏ⟦/3⟧. Ban đầu lối vào bị chặn bởi một tảng đá không thể đập vỡ nằm ngay phía trong cửa hang. Sau khi nâng cấp lên tối thiểu ⟦4⟧Cuốc Chim Thép⟦/4⟧, có thể đập vỡ tảng đá này. Dùng ⟦5⟧Bom Anh đào⟦/5⟧ (hoặc bom mạnh hơn) cũng phá được tảng đá.",
+"vi": "⟦1⟧Dwarf⟦/1⟧ là một ⟦2⟧cư dân thung lũng⟦/2⟧ sống trong ⟦3⟧Hầm Mỏ⟦/3⟧. Ban đầu lối vào bị chặn bởi một tảng đá không thể đập vỡ nằm ngay phía trong cửa hang. Sau khi nâng cấp lên tối thiểu ⟦4⟧Cuốc Chim Thép⟦/4⟧, có thể đập vỡ tảng đá này. Dùng ⟦5⟧Bom Anh Đào⟦/5⟧ (hoặc bom mạnh hơn) cũng phá được tảng đá.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -656,7 +656,7 @@
 },
 "a7946e287c": {
 "src": "He operates the ⟦1⟧Casino⟦/1⟧ which is located behind ⟦2⟧Sandy⟦/2⟧'s store, the ⟦3⟧Oasis⟦/3⟧, in ⟦4⟧the Calico Desert⟦/4⟧. To gain access to the Casino players must complete the quest line \"⟦5⟧The Mysterious Qi⟦/5⟧\". After the quest is complete the ⟦6⟧Bouncer⟦/6⟧ will move aside to allow the player to enter. He can be found inside the Casino whenever it is open.",
-"vi": "Ông điều hành ⟦1⟧Sòng Bạc⟦/1⟧ nằm phía sau cửa hàng của ⟦2⟧Sandy⟦/2⟧ là ⟦3⟧Ốc Đảo⟦/3⟧ tại ⟦4⟧Sa mạc Calico⟦/4⟧. Để vào được Sòng Bạc, người chơi phải hoàn thành chuỗi nhiệm vụ \"⟦5⟧Kỳ Bí⟦/5⟧\". Sau khi hoàn thành nhiệm vụ, ⟦6⟧Bảo Vệ⟦/6⟧ sẽ tránh đường cho người chơi bước vào. Có thể gặp ông bên trong Sòng Bạc bất cứ khi nào nơi này mở cửa.",
+"vi": "Ông điều hành ⟦1⟧Sòng Bạc⟦/1⟧ nằm phía sau cửa hàng của ⟦2⟧Sandy⟦/2⟧ là ⟦3⟧Ốc Đảo⟦/3⟧ tại ⟦4⟧Sa Mạc Calico⟦/4⟧. Để vào được Sòng Bạc, người chơi phải hoàn thành chuỗi nhiệm vụ \"⟦5⟧Kỳ Bí⟦/5⟧\". Sau khi hoàn thành nhiệm vụ, ⟦6⟧Bảo Vệ⟦/6⟧ sẽ tránh đường cho người chơi bước vào. Có thể gặp ông bên trong Sòng Bạc bất cứ khi nào nơi này mở cửa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -666,7 +666,7 @@
 },
 "a79bf67315": {
 "src": "⟦1⟧Octopus⟦/1⟧...... 6:00am-1:00pm, ocean",
-"vi": "⟦1⟧Bạch Tuộc⟦/1⟧...... 6:00am-1:00pm, biển",
+"vi": "⟦1⟧Bạch Tuộc⟦/1⟧...... 6:00-13:00, biển",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -750,7 +750,7 @@
 },
 "a7b2e9c605": {
 "src": "Kegs can be stored almost anywhere outside the farm.  Out of the way places are best as NPCs walking through a keg will destroy it.  Other good options not pictured are ⟦1⟧the Desert⟦/1⟧ and the ⟦2⟧Railroad⟦/2⟧.",
-"vi": "Thùng ủ có thể đặt ở hầu như bất kỳ đâu bên ngoài nông trại. Nên chọn những vị trí khuất lối đi vì NPC đi ngang qua sẽ phá hủy thùng ủ. Các địa điểm tốt khác không có trong hình gồm ⟦1⟧Sa mạc Calico⟦/1⟧ và ⟦2⟧Đường Tàu⟦/2⟧.",
+"vi": "Thùng Ủ có thể đặt ở hầu như bất kỳ đâu bên ngoài nông trại. Nên chọn những vị trí khuất lối đi vì NPC đi ngang qua sẽ phá hủy thùng ủ. Các địa điểm tốt khác không có trong hình gồm ⟦1⟧Sa Mạc Calico⟦/1⟧ và ⟦2⟧Đường Tàu⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -770,7 +770,7 @@
 },
 "a7b491b767": {
 "src": "| Protector Of The Valley",
-"vi": "| Người bảo vệ Thung lũng",
+"vi": "| Người Bảo Vệ Thung Lũng",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -800,7 +800,7 @@
 },
 "a7b8c134b0": {
 "src": "Hops can be put into a ⟦1⟧Keg⟦/1⟧ to make ⟦2⟧Pale Ale⟦/2⟧.",
-"vi": "Hoa bia có thể cho vào ⟦1⟧Thùng ủ⟦/1⟧ để làm ⟦2⟧Bia Nhạt⟦/2⟧.",
+"vi": "Hoa Bia có thể cho vào ⟦1⟧Thùng Ủ⟦/1⟧ để làm ⟦2⟧Bia Nhạt⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -840,7 +840,7 @@
 },
 "a7be324b94": {
 "src": "The Farmhouse is the only form of player housing. On the Standard farm map, the house features a TV, a single bed, a picture, a table and chair, decorative dishes, and a fireplace. The appearance and specific furniture of the Farmhouse varies based on the chosen farm map. The farmhouse can be upgraded 3 times: once by paying ⟦1/⟧ and giving 450 ⟦2⟧Wood⟦/2⟧ to ⟦3⟧Robin⟦/3⟧, and again by paying ⟦4/⟧ and giving 100 ⟦5⟧Hardwood⟦/5⟧ to ⟦6⟧Robin⟦/6⟧. The final upgrade adds a cellar which can age wine and cheese in ⟦7⟧Cask⟦/7⟧s; it costs ⟦8/⟧.  All upgrades take approximately 2 full days to complete.",
-"vi": "Nhà Nông Trại là nơi ở duy nhất của người chơi. Trên bản đồ nông trại Tiêu chuẩn, ngôi nhà có sẵn một chiếc TV, một giường đơn, một bức tranh, một bộ bàn ghế, đĩa trang trí và một lò sưởi. Ngoại hình và đồ nội thất cụ thể của Nhà Nông Trại thay đổi tùy theo bản đồ nông trại đã chọn. Nhà nông trại có thể nâng cấp 3 lần: lần đầu trả ⟦1/⟧ cùng 450 ⟦2⟧Gỗ⟦/2⟧ cho ⟦3⟧Robin⟦/3⟧, lần thứ hai trả ⟦4/⟧ cùng 100 ⟦5⟧Gỗ cứng⟦/5⟧ cho ⟦6⟧Robin⟦/6⟧. Bản nâng cấp cuối cùng thêm tầng hầm có thể ủ rượu và phô mai trong ⟦7⟧Thùng Rượu⟦/7⟧ với chi phí ⟦8/⟧. Mọi bản nâng cấp đều mất khoảng 2 ngày trọn vẹn để hoàn thành.",
+"vi": "Nhà Nông Trại là nơi ở duy nhất của người chơi. Trên bản đồ nông trại Tiêu chuẩn, ngôi nhà có sẵn một chiếc TV, một giường đơn, một bức tranh, một bộ bàn ghế, đĩa trang trí và một lò sưởi. Ngoại hình và đồ nội thất cụ thể của Nhà Nông Trại thay đổi tùy theo bản đồ nông trại đã chọn. Nhà nông trại có thể nâng cấp 3 lần: lần đầu trả ⟦1/⟧ cùng 450 ⟦2⟧Gỗ⟦/2⟧ cho ⟦3⟧Robin⟦/3⟧, lần thứ hai trả ⟦4/⟧ cùng 100 ⟦5⟧Gỗ Cứng⟦/5⟧ cho ⟦6⟧Robin⟦/6⟧. Bản nâng cấp cuối cùng thêm tầng hầm có thể ủ rượu và phô mai trong ⟦7⟧Thùng Rượu⟦/7⟧ với chi phí ⟦8/⟧. Mọi bản nâng cấp đều mất khoảng 2 ngày trọn vẹn để hoàn thành.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -902,7 +902,7 @@
 },
 "a7c284dece": {
 "src": "Cheese may be aged in ⟦1⟧Cask⟦/1⟧s to increase its quality.",
-"vi": "Có thể ủ Phô mai trong ⟦1⟧Thùng Rượu⟦/1⟧ để nâng cao phẩm chất.",
+"vi": "Có thể ủ Phô Mai trong ⟦1⟧Thùng Rượu⟦/1⟧ để nâng cao phẩm chất.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -934,7 +934,7 @@
 },
 "a7c5171cc5": {
 "src": "Despite being labeled as the \"budget\" option, the Budget TV actually costs ⟦1/⟧ more than the ⟦2⟧Floor TV⟦/2⟧.",
-"vi": "Mặc dù mang tên là \"tiết kiệm\", TV Tiết Kiệm thực tế lại đắt hơn ⟦2⟧Tivi đặt sàn⟦/2⟧ ⟦1/⟧.",
+"vi": "Mặc dù mang tên là \"tiết kiệm\", TV Tiết Kiệm thực tế lại đắt hơn ⟦2⟧Tivi Đặt Sàn⟦/2⟧ ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1026,7 +1026,7 @@
 },
 "a7d5bc0684": {
 "src": "⟦1⟧Fish Taco⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧. It can also be found in ⟦5⟧Golden Fishing Treasure Chests⟦/5⟧ (7% chance).⟦6/⟧",
-"vi": "⟦1⟧Taco cá⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧, được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Cũng có thể tìm thấy trong ⟦5⟧Rương Kho Báu Câu Cá Vàng⟦/5⟧ (tỷ lệ 7%).⟦6/⟧",
+"vi": "⟦1⟧Taco Cá⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧, được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Cũng có thể tìm thấy trong ⟦5⟧Rương Báu Câu Cá Vàng⟦/5⟧ (tỷ lệ 7%).⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1036,7 +1036,7 @@
 },
 "a7d5ff681d": {
 "src": "Son of Crimsonfish can be placed in a ⟦1⟧Fish Pond⟦/1⟧. The pond capacity is 1 fish and this cannot be increased. The only possible output is Son of Crimsonfish ⟦2⟧Roe⟦/2⟧.",
-"vi": "Có thể thả Con trai của Cá Đỏ Thẫm vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng Cá⟦/2⟧ Con trai của Cá Đỏ Thẫm.",
+"vi": "Có thể thả Con Trai Của Cá Đỏ Thẫm vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng Cá⟦/2⟧ Con Trai Của Cá Đỏ Thẫm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1118,7 +1118,7 @@
 },
 "a7e992f97d": {
 "src": "A prize machine, located next to the Town Ledger, rewards various prizes in exchange for ⟦1⟧Prize Ticket⟦/1⟧s. Prize Tickets are earned by completing ⟦2⟧Quests⟦/2⟧, ⟦3⟧Special Orders⟦/3⟧, the ⟦4⟧Stardew Valley Fair⟦/4⟧ shop, and through repeated ⟦5⟧Egg Festival⟦/5⟧ and ⟦6⟧Festival of Ice⟦/6⟧ wins. When using the prize machine, the player can see how many Prize Tickets they currently have as well as the next three prizes to be dispensed. Claiming a prize gives the player the first prize in line and advances the remaining prizes forward by one space.",
-"vi": "Một máy đổi thưởng đặt cạnh Sổ Cái Thị Trấn sẽ trao nhiều phần thưởng khác nhau khi đổi ⟦1⟧Vé Đổi Thưởng⟦/1⟧. Vé Đổi Thưởng nhận được khi hoàn thành ⟦2⟧Nhiệm vụ⟦/2⟧, ⟦3⟧Đơn Đặt Hàng Đặc Biệt⟦/3⟧, mua tại gian hàng ⟦4⟧Hội chợ Thung lũng Stardew⟦/4⟧ và khi chiến thắng lặp lại ở ⟦5⟧Lễ hội Trứng⟦/5⟧ cũng như ⟦6⟧Lễ hội Băng⟦/6⟧. Khi dùng máy đổi thưởng, anh/chị có thể thấy số Vé Đổi Thưởng hiện có cùng ba phần thưởng kế tiếp. Nhận thưởng sẽ trao phần thưởng đầu hàng và đẩy các phần thưởng còn lại tiến lên một vị trí.",
+"vi": "Một máy đổi thưởng đặt cạnh Sổ Cái Thị Trấn sẽ trao nhiều phần thưởng khác nhau khi đổi ⟦1⟧Vé Đổi Thưởng⟦/1⟧. Vé Đổi Thưởng nhận được khi hoàn thành ⟦2⟧Nhiệm vụ⟦/2⟧, ⟦3⟧Đơn Đặt Hàng Đặc Biệt⟦/3⟧, mua tại gian hàng ⟦4⟧Hội Chợ Thung Lũng Stardew⟦/4⟧ và khi chiến thắng lặp lại ở ⟦5⟧Lễ Hội Trứng⟦/5⟧ cũng như ⟦6⟧Lễ Hội Băng⟦/6⟧. Khi dùng máy đổi thưởng, anh/chị có thể thấy số Vé Đổi Thưởng hiện có cùng ba phần thưởng kế tiếp. Nhận thưởng sẽ trao phần thưởng đầu hàng và đẩy các phần thưởng còn lại tiến lên một vị trí.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1190,7 +1190,7 @@
 },
 "a7f283bbe2": {
 "src": "⟦1⟧Backwoods⟦/1⟧ • ⟦2⟧Bus Stop⟦/2⟧ • ⟦3⟧Cindersap Forest⟦/3⟧ • ⟦4⟧Farm⟦/4⟧ • ⟦5⟧Mountain⟦/5⟧ • ⟦6⟧Pelican Town⟦/6⟧ • ⟦7⟧Railroad⟦/7⟧ (before 12 PM)",
-"vi": "⟦1⟧Rừng Sâu⟦/1⟧ • ⟦2⟧Bến Xe⟦/2⟧ • ⟦3⟧Rừng Cindersap⟦/3⟧ • ⟦4⟧Nông Trại⟦/4⟧ • ⟦5⟧Dãy Núi⟦/5⟧ • ⟦6⟧Thị trấn Pelican⟦/6⟧ • ⟦7⟧Đường Tàu⟦/7⟧ (trước 12 giờ trưa)",
+"vi": "⟦1⟧Rừng Sâu⟦/1⟧ • ⟦2⟧Bến Xe⟦/2⟧ • ⟦3⟧Rừng Cindersap⟦/3⟧ • ⟦4⟧Nông Trại⟦/4⟧ • ⟦5⟧Dãy Núi⟦/5⟧ • ⟦6⟧Thị Trấn Pelican⟦/6⟧ • ⟦7⟧Đường Tàu⟦/7⟧ (trước 12 giờ trưa)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1291,7 +1291,7 @@
 },
 "a7faac248d": {
 "src": "⟦1⟧Mill⟦/1⟧ • ⟦2⟧Pierre's⟦/2⟧ • ⟦3⟧JojaMart⟦/3⟧",
-"vi": "⟦1⟧Cối Xay⟦/1⟧ • ⟦2⟧Cửa hàng Pierre⟦/2⟧ • ⟦3⟧Siêu thị Joja⟦/3⟧",
+"vi": "⟦1⟧Cối Xay⟦/1⟧ • ⟦2⟧Cửa Hàng Pierre⟦/2⟧ • ⟦3⟧Siêu Thị Joja⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 3,
@@ -1303,7 +1303,7 @@
 },
 "a7fbefb625": {
 "src": "Bait And Bobber is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Mồi và Phao không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Mồi Và Phao không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1323,7 +1323,7 @@
 },
 "a7fe5727a9": {
 "src": "If the player does not currently have the ⟦1⟧Club Card⟦/1⟧ and tries to get past the bouncer by using the ⟦2⟧sword swing glitch⟦/2⟧, they'll be prevented from entering the casino and Bouncer will drop a ⟦3⟧Mega Bomb⟦/3⟧ while exclaiming 'Now I'm angry!' or 'You little punk...'.",
-"vi": "Nếu chưa có ⟦1⟧Thẻ Hội Viên⟦/1⟧ mà cố vượt qua Bảo Vệ bằng ⟦2⟧lỗi vung kiếm⟦/2⟧, anh/chị sẽ bị chặn không cho vào sòng bạc và Bảo Vệ sẽ thả một quả ⟦3⟧Bom Cực Lớn⟦/3⟧ đồng thời quát 'Giờ ta nổi điên rồi đấy!' hoặc 'Đồ nhãi ranh...'.",
+"vi": "Nếu chưa có ⟦1⟧Thẻ Hội Viên⟦/1⟧ mà cố vượt qua Bảo Vệ bằng ⟦2⟧lỗi vung kiếm⟦/2⟧, anh/chị sẽ bị chặn không cho vào sòng bạc và Bảo Vệ sẽ thả một quả ⟦3⟧Bom Cực Lớn⟦/3⟧ đồng thời quát 'Giờ ta nổi điên rồi đấy!' hoặc 'Nhóc con...'.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

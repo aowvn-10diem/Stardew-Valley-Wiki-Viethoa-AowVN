@@ -1,7 +1,7 @@
 {
 "f301f6327f": {
 "src": "Hi, [Mr./Mrs.] [Player]. It's fun to live on a farm.",
-"vi": "Cháu chào [chú/cô] [Player] ạ. Sống trên nông trại vui lắm ạ.",
+"vi": "Cháu chào [chú/cô] [Tên người chơi] ạ. Sống trên nông trại vui lắm ạ.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -11,7 +11,7 @@
 },
 "f30243a106": {
 "src": "Follow the path depicted in the note.  Start at the circle in the center of ⟦1⟧Pelican Town⟦/1⟧, and follow each directional arrow until the character hits a permanent obstacle. This path will bring them around town, up across the bridge to ⟦2⟧JojaMart⟦/2⟧, and ultimately to a truck parked beside JojaMart. Interacting with the truck will allow the player to speak to a truck driver who requests a ⟦3⟧Rabbit's Foot⟦/3⟧. If the player has one in their inventory, they can trade it for the Special Charm. (The charm can still be obtained if JojaMart has been abandoned or turned into a ⟦4⟧Movie Theater⟦/4⟧.)",
-"vi": "Đi theo lộ trình vẽ trong ghi chú. Bắt đầu từ vòng tròn ở trung tâm ⟦1⟧Thị trấn Pelican⟦/1⟧, đi theo từng mũi tên chỉ hướng cho đến khi nhân vật chạm phải vật cản cố định. Lộ trình này sẽ đưa người chơi đi vòng quanh thị trấn, băng qua cây cầu lên phía ⟦2⟧Siêu thị Joja⟦/2⟧ và cuối cùng dừng ở chiếc xe tải đỗ cạnh Siêu thị Joja. Tương tác với xe tải để trò chuyện với tài xế, người sẽ yêu cầu một chiếc ⟦3⟧Chân Thỏ⟦/3⟧. Nếu có sẵn trong túi đồ, anh/chị có thể đổi nó lấy Bùa Đặc Biệt. (Vẫn có thể nhận bùa ngay cả khi Siêu thị Joja đã bị bỏ hoang hoặc biến thành ⟦4⟧Rạp chiếu phim⟦/4⟧.)",
+"vi": "Đi theo lộ trình vẽ trong ghi chú. Bắt đầu từ vòng tròn ở trung tâm ⟦1⟧Thị Trấn Pelican⟦/1⟧, đi theo từng mũi tên chỉ hướng cho đến khi nhân vật chạm phải vật cản cố định. Lộ trình này sẽ đưa người chơi đi vòng quanh thị trấn, băng qua cây cầu lên phía ⟦2⟧Siêu Thị Joja⟦/2⟧ và cuối cùng dừng ở chiếc xe tải đỗ cạnh Siêu Thị Joja. Tương tác với xe tải để trò chuyện với tài xế, người sẽ yêu cầu một chiếc ⟦3⟧Chân Thỏ⟦/3⟧. Nếu có sẵn trong túi đồ, anh/chị có thể đổi nó lấy Bùa Đặc Biệt. (Vẫn có thể nhận bùa ngay cả khi Siêu Thị Joja đã bị bỏ hoang hoặc biến thành ⟦4⟧Rạp Chiếu Phim⟦/4⟧.)",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -21,7 +21,7 @@
 },
 "f302631457": {
 "src": "⟦1/⟧ (if using ⟦2⟧Bread⟦/2⟧ made with ⟦3⟧Wheat Flour⟦/3⟧ from the ⟦4⟧Mill⟦/4⟧)",
-"vi": "⟦1/⟧ (nếu dùng ⟦2⟧Bánh Mỳ⟦/2⟧ làm từ ⟦3⟧Bột mì⟦/3⟧ của ⟦4⟧Cối Xay⟦/4⟧)",
+"vi": "⟦1/⟧ (nếu dùng ⟦2⟧Bánh Mì⟦/2⟧ làm từ ⟦3⟧Bột Mì⟦/3⟧ của ⟦4⟧Cối Xay⟦/4⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "f3029451e1": {
 "src": "Special Items & Powers",
-"vi": "Vật phẩm đặc biệt & Năng lực",
+"vi": "Vật phẩm & sức mạnh đặc biệt",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -286,7 +286,7 @@
 },
 "f32c8b2103": {
 "src": "They can be purchased  at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 16, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. They can also be obtained by using the ⟦5⟧Seed Maker⟦/5⟧.  Five to twenty Tomato Seeds may occasionally be found in ⟦6⟧treasure rooms⟦/6⟧ in the Skull Cavern.",
-"vi": "Có thể mua hạt giống này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể thu được bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧. Đôi khi có 5 đến 20 Hạt Cà Chua trong ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu lâu.",
+"vi": "Có thể mua hạt giống này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể thu được bằng ⟦5⟧Máy Ép Hạt Giống⟦/5⟧. Đôi khi có 5 đến 20 Hạt Giống Cà Chua trong ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -370,7 +370,7 @@
 },
 "f332b600f8": {
 "src": "⟦1⟧The \"Dangerous Mines\"⟦/1⟧",
-"vi": "⟦1⟧\"Hầm mỏ Nguy hiểm\"⟦/1⟧",
+"vi": "⟦1⟧\"Hầm Mỏ Nguy hiểm\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -400,7 +400,7 @@
 },
 "f33a5daf58": {
 "src": "⟦1⟧Marnie's Ranch⟦/1⟧ for ⟦2/⟧",
-"vi": "⟦1⟧Trang trại của Marnie⟦/1⟧ với giá ⟦2/⟧",
+"vi": "⟦1⟧Trang Trại Của Marnie⟦/1⟧ với giá ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 6,
@@ -512,7 +512,7 @@
 },
 "f34dbf4cdf": {
 "src": "⟦1⟧Foraging⟦/1⟧: ⟦2⟧The Beach⟦/2⟧, ⟦3⟧Beach⟦/3⟧ Farm",
-"vi": "⟦1⟧Hái Lượm⟦/1⟧: ⟦2⟧Bãi Biển⟦/2⟧, Nông trại ⟦3⟧Bãi biển⟦/3⟧",
+"vi": "⟦1⟧Hái Lượm⟦/1⟧: ⟦2⟧Bãi Biển⟦/2⟧, Nông Trại ⟦3⟧Bãi Biển⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -593,7 +593,7 @@
 },
 "f35b4dc966": {
 "src": "The ⟦1⟧Fish Smoker⟦/1⟧ is a type of ⟦2⟧Artisan Equipment⟦/2⟧ that is used to create ⟦3⟧smoked fish⟦/3⟧ using any ⟦4⟧fish⟦/4⟧ and 1 ⟦5⟧coal⟦/5⟧. It doubles the sell price of a fish while retaining quality, as well as multiplying the ⟦6⟧energy⟦/6⟧ and ⟦7⟧health⟦/7⟧ restoration by 1.5 (if that fish restored energy or health, otherwise the value remains unchanged).⟦8/⟧ The smoker accepts ⟦9⟧Legendary Fish⟦/9⟧ as well as ⟦10⟧Crab Pot⟦/10⟧ specific fish, making the latter edible.⟦11/⟧",
-"vi": "⟦1⟧Lò Hun Cá⟦/1⟧ là một loại ⟦2⟧Thiết bị Thủ công⟦/2⟧ dùng để chế biến ⟦3⟧cá hun khói⟦/3⟧ từ bất kỳ loài ⟦4⟧cá⟦/4⟧ nào cùng 1 ⟦5⟧than⟦/5⟧. Lò giúp nhân đôi giá bán của cá trong khi vẫn giữ nguyên chất lượng, đồng thời nhân 1,5 lần lượng ⟦6⟧năng lượng⟦/6⟧ và ⟦7⟧máu⟦/7⟧ hồi phục (nếu loài cá đó vốn hồi năng lượng hoặc máu; nếu không thì giữ nguyên giá trị).⟦8/⟧ Lò Hun Cá chấp nhận cả ⟦9⟧Cá Huyền Thoại⟦/9⟧ lẫn các loài cá riêng của ⟦10⟧Lồng Cua⟦/10⟧, giúp các loài cá lồng cua trở nên ăn được.⟦11/⟧",
+"vi": "⟦1⟧Lò Hun Cá⟦/1⟧ là một loại ⟦2⟧Thiết bị Thủ công⟦/2⟧ dùng để chế biến ⟦3⟧cá hun khói⟦/3⟧ từ bất kỳ loài ⟦4⟧cá⟦/4⟧ nào cùng 1 ⟦5⟧than⟦/5⟧. Lò giúp nhân đôi giá bán của cá trong khi vẫn giữ nguyên chất lượng, đồng thời nhân 1,5 lần lượng ⟦6⟧năng lượng⟦/6⟧ và ⟦7⟧máu⟦/7⟧ hồi phục (nếu loài cá đó vốn hồi năng lượng hoặc máu; nếu không thì giữ nguyên giá trị).⟦8/⟧ Lò Hun Cá chấp nhận cả ⟦9⟧Cá Huyền Thoại⟦/9⟧ lẫn các loài cá riêng của ⟦10⟧Lồng Cua⟦/10⟧, giúp các loài cá Lồng Cua trở nên ăn được.⟦11/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -673,7 +673,7 @@
 },
 "f369c5171e": {
 "src": "Despite hating ⟦1⟧Joja Cola⟦/1⟧ as a gift, a ⟦2⟧Movie Theater⟦/2⟧ Joja Cola will be a loved snack if you purchase it for Shane.",
-"vi": "Dù ghét nhận ⟦1⟧Nước ngọt Joja⟦/1⟧ làm quà, một lon Nước ngọt Joja mua tại ⟦2⟧Rạp chiếu phim⟦/2⟧ lại là đồ ăn vặt yêu thích nếu anh/chị mua cho Shane.",
+"vi": "Dù ghét nhận ⟦1⟧Nước Ngọt Joja⟦/1⟧ làm quà, một lon Nước Ngọt Joja mua tại ⟦2⟧Rạp Chiếu Phim⟦/2⟧ lại là đồ ăn vặt yêu thích nếu anh/chị mua cho Shane.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -714,7 +714,7 @@
 },
 "f370aa867a": {
 "src": "⟦1⟧Golden Egg⟦/1⟧s and ⟦2⟧Golden Chicken⟦/2⟧s are unlocked, with the first egg available either via ⟦3⟧Marnie's Ranch⟦/3⟧, ⟦4⟧Qi's Walnut Room⟦/4⟧, a random ⟦5⟧Golden Witch⟦/5⟧ event, or from a ⟦6⟧Fishing Treasure Chest⟦/6⟧.",
-"vi": "Mở khóa ⟦1⟧Trứng Vàng⟦/1⟧ và ⟦2⟧Gà Vàng⟦/2⟧; quả trứng đầu tiên có thể nhận qua ⟦3⟧Trang trại của Marnie⟦/3⟧, ⟦4⟧Phòng Hạt óc chó của Qi⟦/4⟧, sự kiện ngẫu nhiên ⟦5⟧Phù Thủy Vàng⟦/5⟧ hoặc từ ⟦6⟧Rương Báu Câu Cá⟦/6⟧.",
+"vi": "Mở khóa ⟦1⟧Trứng Vàng⟦/1⟧ và ⟦2⟧Gà Vàng⟦/2⟧; quả trứng đầu tiên có thể nhận qua ⟦3⟧Trang Trại Của Marnie⟦/3⟧, ⟦4⟧Phòng Óc Chó Của Qi⟦/4⟧, sự kiện ngẫu nhiên ⟦5⟧Phù Thủy Vàng⟦/5⟧ hoặc từ ⟦6⟧Rương Báu Câu Cá⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -724,7 +724,7 @@
 },
 "f3726b5e22": {
 "src": "The ⟦1⟧Island Trader⟦/1⟧ sells 1 ⟦2⟧Tropical Chair⟦/2⟧ for 1 Lionfish each on even days of the ⟦3⟧season⟦/3⟧.",
-"vi": "⟦1⟧Thương nhân Đảo⟦/1⟧ bán 1 chiếc ⟦2⟧Ghế Nhiệt Đới⟦/2⟧ đổi lấy 1 con Cá Sư Tử vào các ngày chẵn trong ⟦3⟧mùa⟦/3⟧.",
+"vi": "⟦1⟧Thương Nhân Đảo⟦/1⟧ bán 1 chiếc ⟦2⟧Ghế Nhiệt Đới⟦/2⟧ đổi lấy 1 con Cá Sư Tử vào các ngày chẵn trong ⟦3⟧mùa⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -744,7 +744,7 @@
 },
 "f3781df3f5": {
 "src": "They can be purchased at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 17, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. ⟦5⟧Jas⟦/5⟧ sells twenty-five Fairy Seeds in her ⟦6⟧shop⟦/6⟧ at the ⟦7⟧Desert Festival⟦/7⟧ for ⟦8/⟧ ⟦9⟧Calico Egg⟦/9⟧s each. They can also be obtained by using the ⟦10⟧Seed Maker⟦/10⟧.",
-"vi": "Có thể mua hạt này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật ở ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 17 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. ⟦5⟧Jas⟦/5⟧ bán 25 Hạt Giống Tiên tại ⟦6⟧gian hàng⟦/6⟧ của cô bé trong ⟦7⟧Lễ Hội Sa Mạc⟦/7⟧ với giá ⟦8/⟧ ⟦9⟧Trứng Calico⟦/9⟧ mỗi hạt. Cũng có thể tạo ra hạt này bằng ⟦10⟧Máy Tạo Hạt Giống⟦/10⟧.",
+"vi": "Có thể mua hạt này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật ở ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 17 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. ⟦5⟧Jas⟦/5⟧ bán 25 Hạt Giống Tiên tại ⟦6⟧gian hàng⟦/6⟧ của cô bé trong ⟦7⟧Lễ Hội Sa Mạc⟦/7⟧ với giá ⟦8/⟧ ⟦9⟧Trứng Calico⟦/9⟧ mỗi hạt. Cũng có thể tạo ra hạt này bằng ⟦10⟧Máy Ép Hạt Giống⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -754,7 +754,7 @@
 },
 "f37961e70b": {
 "src": "Despite his dislike of the sound of popcorn, it is a loved concession when given to him at the ⟦1⟧Movie Theater⟦/1⟧. This is most likely because he still loves the snack, but if he were around while it's being cooked it would trigger his PTSD.",
-"vi": "Dù không thích tiếng nổ của bỏng ngô, đây lại là món ăn vặt yêu thích của ông khi tặng tại ⟦1⟧Rạp chiếu phim⟦/1⟧. Có thể là vì ông vẫn thích món ăn này, nhưng nếu đứng gần lúc bỏng ngô đang nổ thì sẽ kích phát chứng PTSD của ông.",
+"vi": "Dù không thích tiếng nổ của bỏng ngô, đây lại là món ăn vặt yêu thích của ông khi tặng tại ⟦1⟧Rạp Chiếu Phim⟦/1⟧. Có thể là vì ông vẫn thích món ăn này, nhưng nếu đứng gần lúc bỏng ngô đang nổ thì sẽ kích phát chứng PTSD của ông.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -764,7 +764,7 @@
 },
 "f381f437a8": {
 "src": "⟦1⟧Spotted Headscarf⟦/1⟧",
-"vi": "⟦1⟧Khăn Chùm Đầu Đốm⟦/1⟧",
+"vi": "⟦1⟧Khăn Trùm Đầu Đốm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -835,7 +835,7 @@
 },
 "f392e7e636": {
 "src": "The following foraged items can be pickled: ⟦1⟧Cave Carrot⟦/1⟧, ⟦2⟧Chanterelle⟦/2⟧, ⟦3⟧Common Mushroom⟦/3⟧, ⟦4⟧Dandelion⟦/4⟧, ⟦5⟧Ginger⟦/5⟧, ⟦6⟧Hazelnut⟦/6⟧, ⟦7⟧Leek⟦/7⟧, ⟦8⟧Magma Cap⟦/8⟧, ⟦9⟧Morel⟦/9⟧, ⟦10⟧Purple Mushroom⟦/10⟧, ⟦11⟧Snow Yam⟦/11⟧, ⟦12⟧Spring Onion⟦/12⟧, ⟦13⟧Wild Horseradish⟦/13⟧, and ⟦14⟧Winter Root⟦/14⟧.",
-"vi": "Các vật phẩm hái lượm sau có thể muối chua: ⟦1⟧Cà Rốt Hang Động⟦/1⟧, ⟦2⟧Nấm Chanterelle⟦/2⟧, ⟦3⟧Nấm Thường⟦/3⟧, ⟦4⟧Bồ Công Anh⟦/4⟧, ⟦5⟧Gừng⟦/5⟧, ⟦6⟧Hạt phỉ⟦/6⟧, ⟦7⟧Hành Ba-rô⟦/7⟧, ⟦8⟧Nấm Dung Nham⟦/8⟧, ⟦9⟧Nấm Morel⟦/9⟧, ⟦10⟧Nấm Tím⟦/10⟧, ⟦11⟧Khoai từ tuyết⟦/11⟧, ⟦12⟧Hành Lá⟦/12⟧, ⟦13⟧Cải Ngựa Dại⟦/13⟧ và ⟦14⟧Củ Mùa Đông⟦/14⟧.",
+"vi": "Các vật phẩm hái lượm sau có thể muối chua: ⟦1⟧Cà Rốt Hang Động⟦/1⟧, ⟦2⟧Nấm Chanterelle⟦/2⟧, ⟦3⟧Nấm Thường⟦/3⟧, ⟦4⟧Bồ Công Anh⟦/4⟧, ⟦5⟧Gừng⟦/5⟧, ⟦6⟧Hạt Phỉ⟦/6⟧, ⟦7⟧Hành Ba-rô⟦/7⟧, ⟦8⟧Nấm Dung Nham⟦/8⟧, ⟦9⟧Nấm Morel⟦/9⟧, ⟦10⟧Nấm Tím⟦/10⟧, ⟦11⟧Khoai Từ Tuyết⟦/11⟧, ⟦12⟧Hành Lá⟦/12⟧, ⟦13⟧Cải Ngựa Dại⟦/13⟧ và ⟦14⟧Củ Mùa Đông⟦/14⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -905,7 +905,7 @@
 },
 "f3a02dd2e6": {
 "src": "The festival features a maze where it is possible to obtain the ⟦1⟧Golden Pumpkin⟦/1⟧ on odd years and a ⟦2⟧Prize Ticket⟦/2⟧ on even years. ⟦3⟧Pierre⟦/3⟧ has a shopping booth where the player can purchase festive items including a ⟦4⟧Rarecrow⟦/4⟧, ⟦5⟧Jack-O-Lantern⟦/5⟧, the Jack-O-Lantern recipe, and other items.",
-"vi": "Lễ hội có một mê cung nơi người chơi có thể lấy được ⟦1⟧Bí Ngô Vàng⟦/1⟧ vào các năm lẻ và một ⟦2⟧Vé Đổi Thưởng⟦/2⟧ vào các năm chẵn. ⟦3⟧Pierre⟦/3⟧ mở một gian hàng bán đồ lễ hội bao gồm một ⟦4⟧Bù nhìn hiếm⟦/4⟧, ⟦5⟧Đèn Lồng Bí Ngô⟦/5⟧, công thức Đèn Lồng Bí Ngô và các vật phẩm khác.",
+"vi": "Lễ hội có một mê cung nơi người chơi có thể lấy được ⟦1⟧Bí Ngô Vàng⟦/1⟧ vào các năm lẻ và một ⟦2⟧Vé Đổi Thưởng⟦/2⟧ vào các năm chẵn. ⟦3⟧Pierre⟦/3⟧ mở một gian hàng bán đồ lễ hội bao gồm một ⟦4⟧Bù Nhìn Hiếm⟦/4⟧, ⟦5⟧Đèn Lồng Bí Ngô⟦/5⟧, công thức Đèn Lồng Bí Ngô và các vật phẩm khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -935,7 +935,7 @@
 },
 "f3a3407cce": {
 "src": "Purchase at the ⟦1⟧Spirit's Eve⟦/1⟧ festival for ⟦2/⟧",
-"vi": "Mua tại lễ hội ⟦1⟧Đêm hội Linh hồn⟦/1⟧ với giá ⟦2/⟧",
+"vi": "Mua tại lễ hội ⟦1⟧Đêm Hội Linh Hồn⟦/1⟧ với giá ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -955,7 +955,7 @@
 },
 "f3a7ec38a0": {
 "src": "Sold for ⟦1/⟧ at the ⟦2⟧Stardew Valley Fair⟦/2⟧.",
-"vi": "Mua với giá ⟦1/⟧ tại ⟦2⟧Hội chợ Thung lũng Stardew⟦/2⟧.",
+"vi": "Mua với giá ⟦1/⟧ tại ⟦2⟧Hội Chợ Thung Lũng Stardew⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -965,7 +965,7 @@
 },
 "f3a8a385e0": {
 "src": "⟦1⟧After the first time:⟦/1⟧ Letter with 10 ⟦2⟧Cherry Bomb⟦/2⟧s, 5 ⟦3⟧Bomb⟦/3⟧s, or 3 ⟦4⟧Eggplant Parmesan⟦/4⟧",
-"vi": "⟦1⟧Sau lần đầu tiên:⟦/1⟧ Thư kèm 10 ⟦2⟧Bom Anh đào⟦/2⟧, 5 ⟦3⟧Bom⟦/3⟧ hoặc 3 ⟦4⟧Cà Tím Parmesan⟦/4⟧",
+"vi": "⟦1⟧Sau lần đầu tiên:⟦/1⟧ Thư kèm 10 ⟦2⟧Bom Anh Đào⟦/2⟧, 5 ⟦3⟧Bom⟦/3⟧ hoặc 3 ⟦4⟧Cà Tím Parmesan⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1015,7 +1015,7 @@
 },
 "f3b201d9df": {
 "src": "The ⟦1⟧Trash Catalogue⟦/1⟧ is a catalogue of furniture and decor items that can be obtained from searching ⟦2⟧Garbage Can⟦/2⟧s. After a player records a minimum of 50 garbage cans searched, there is a 0.2% (1 in 500) chance of receiving the catalogue for each can searched. Several items included in the catalogue can be seen around the valley.",
-"vi": "⟦1⟧Catalogue Rác⟦/1⟧ là danh mục nội thất và đồ trang trí có thể nhận được khi lục tìm ⟦2⟧Thùng Rác⟦/2⟧. Sau khi người chơi lục tối thiểu 50 thùng rác, mỗi lần lục sau đó có 0.2% (1 trên 500) xác suất nhận được danh mục này. Nhiều món đồ trong danh mục có thể bắt gặp rải rác quanh thung lũng.",
+"vi": "⟦1⟧Danh Mục Rác⟦/1⟧ là danh mục nội thất và đồ trang trí có thể nhận được khi lục tìm ⟦2⟧Thùng Rác⟦/2⟧. Sau khi người chơi lục tối thiểu 50 thùng rác, mỗi lần lục sau đó có 0.2% (1 trên 500) xác suất nhận được danh mục này. Nhiều món đồ trong danh mục có thể bắt gặp rải rác quanh thung lũng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1075,7 +1075,7 @@
 },
 "f3bf13fb41": {
 "src": "Leaves her house and heads for ⟦1⟧JojaMart⟦/1⟧.",
-"vi": "Rời khỏi nhà và đi tới ⟦1⟧Siêu thị Joja⟦/1⟧.",
+"vi": "Rời khỏi nhà và đi tới ⟦1⟧Siêu Thị Joja⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1115,7 +1115,7 @@
 },
 "f3c47713e1": {
 "src": "Reach Floor 25 of ⟦1⟧the Mines⟦/1⟧.",
-"vi": "Đến tầng 25 của ⟦1⟧Hầm mỏ⟦/1⟧.",
+"vi": "Đến tầng 25 của ⟦1⟧Hầm Mỏ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1268,7 +1268,7 @@
 },
 "f3dd599348": {
 "src": "The ⟦1⟧Raccoon Journal⟦/1⟧ is a power ⟦2⟧book⟦/2⟧ that can be obtained as the reward for the ⟦3⟧second request⟦/3⟧ from the Raccoon family at the Giant Stump. After fulfilling that request, 999 ⟦4⟧Fiber⟦/4⟧ can be traded for one Raccoon Journal at the ⟦5⟧Raccoon Wife's Shop⟦/5⟧. It can also be purchased from the ⟦6⟧Bookseller⟦/6⟧ for ⟦7/⟧ starting in Year 3 (≈9% chance to appear).⟦8/⟧",
-"vi": "⟦1⟧Nhật Ký Gấu Mèo⟦/1⟧ là một cuốn ⟦2⟧sách⟦/2⟧ sức mạnh nhận được làm phần thưởng cho ⟦3⟧yêu cầu thứ hai⟦/3⟧ của gia đình Gấu Mèo tại Gốc cây khổng lồ. Sau khi hoàn thành yêu cầu đó, có thể đổi 999 ⟦4⟧Sợi⟦/4⟧ lấy một cuốn Nhật Ký Gấu Mèo tại ⟦5⟧Cửa hàng của Vợ Gấu Mèo⟦/5⟧. Cũng có thể mua cuốn sách này từ ⟦6⟧Người Bán Sách⟦/6⟧ với giá ⟦7/⟧ bắt đầu từ Năm thứ 3 (tỉ lệ xuất hiện ≈9%).⟦8/⟧",
+"vi": "⟦1⟧Nhật Ký Gấu Mèo⟦/1⟧ là một cuốn ⟦2⟧sách⟦/2⟧ sức mạnh nhận được làm phần thưởng cho ⟦3⟧yêu cầu thứ hai⟦/3⟧ của gia đình Gấu Mèo tại Gốc Cây Khổng Lồ. Sau khi hoàn thành yêu cầu đó, có thể đổi 999 ⟦4⟧Sợi⟦/4⟧ lấy một cuốn Nhật Ký Gấu Mèo tại ⟦5⟧Cửa hàng của Vợ Gấu Mèo⟦/5⟧. Cũng có thể mua cuốn sách này từ ⟦6⟧Người Bán Sách⟦/6⟧ với giá ⟦7/⟧ bắt đầu từ Năm thứ 3 (tỉ lệ xuất hiện ≈9%).⟦8/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1378,7 +1378,7 @@
 },
 "f3eb97b4ff": {
 "src": "Wheat may be planted in both Summer and Fall. There is no difference in its behavior in either season.",
-"vi": "Lúa mì có thể trồng vào cả Mùa Hè và Mùa Thu mà không có sự khác biệt nào về đặc tính giữa hai mùa.",
+"vi": "Lúa Mì có thể trồng vào cả Mùa Hè và Mùa Thu mà không có sự khác biệt nào về đặc tính giữa hai mùa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1408,7 +1408,7 @@
 },
 "f3ed755c3b": {
 "src": "⟦1⟧Deluxe Bait⟦/1⟧ is used to reduce the delay before a nibble on a fishing rod by 67%.⟦2/⟧ It also increases the ⟦3⟧fishing bar size⟦/3⟧ by 12 pixels.⟦4/⟧ Deluxe Bait can be purchased at the ⟦5⟧Fish Shop⟦/5⟧ after reaching ⟦6⟧Fishing level 4⟦/6⟧ for ⟦7/⟧ each, ⟦8⟧crafted⟦/8⟧, randomly found in ⟦9⟧Fishing Treasure Chests⟦/9⟧ after reaching Fishing level 6, or grown in a ⟦10⟧Deluxe Worm Bin⟦/10⟧.",
-"vi": "⟦1⟧Mồi Cao Cấp⟦/1⟧ giúp giảm 67% thời gian chờ cá cắn câu trên cần câu.⟦2/⟧ Loại mồi này cũng tăng ⟦3⟧kích thước thanh câu cá⟦/3⟧ thêm 12 pixel.⟦4/⟧ Có thể mua Mồi Cao Cấp tại ⟦5⟧Hàng Cá⟦/5⟧ sau khi đạt ⟦6⟧Câu Cá cấp 4⟦/6⟧ với giá ⟦7/⟧ mỗi cái, tự ⟦8⟧chế tạo⟦/8⟧, tìm thấy ngẫu nhiên trong ⟦9⟧Rương Kho Báu Câu Cá⟦/9⟧ sau khi đạt Câu Cá cấp 6, hoặc thu hoạch từ ⟦10⟧Thùng Giun Cao Cấp⟦/10⟧.",
+"vi": "⟦1⟧Mồi Cao Cấp⟦/1⟧ giúp giảm 67% thời gian chờ cá cắn câu trên cần câu.⟦2/⟧ Loại mồi này cũng tăng ⟦3⟧kích thước thanh câu cá⟦/3⟧ thêm 12 pixel.⟦4/⟧ Có thể mua Mồi Cao Cấp tại ⟦5⟧Hàng Cá⟦/5⟧ sau khi đạt ⟦6⟧Câu Cá cấp 4⟦/6⟧ với giá ⟦7/⟧ mỗi cái, tự ⟦8⟧chế tạo⟦/8⟧, tìm thấy ngẫu nhiên trong ⟦9⟧Rương Báu Câu Cá⟦/9⟧ sau khi đạt Câu Cá cấp 6, hoặc thu hoạch từ ⟦10⟧Thùng Giun Cao Cấp⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1418,7 +1418,7 @@
 },
 "f3edbb8879": {
 "src": "Baggy Pants",
-"vi": "Quần Rộng Thùng Thình",
+"vi": "Quần Ống Rộng",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1448,7 +1448,7 @@
 },
 "f3f16f1b10": {
 "src": "Common Mushrooms are the only fall forageable that can be directly put into the ⟦1⟧Seed Maker⟦/1⟧.",
-"vi": "Nấm Thường là vật phẩm hái lượm Mùa Thu duy nhất có thể bỏ trực tiếp vào ⟦1⟧Máy Tạo Hạt Giống⟦/1⟧.",
+"vi": "Nấm Thường là vật phẩm hái lượm Mùa Thu duy nhất có thể bỏ trực tiếp vào ⟦1⟧Máy Ép Hạt Giống⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1540,7 +1540,7 @@
 },
 "f3fc9e132a": {
 "src": "Below is a table of all possible treasures that can be randomly found inside Treasure Chests in the Skull Cavern. All percent chances listed below are assuming that the player has claimed ⟦1⟧Farming Mastery⟦/1⟧ (for the ⟦2⟧Golden Animal Cracker⟦/2⟧) and ⟦3⟧Combat Mastery⟦/3⟧ (for the ⟦4⟧Trinkets⟦/4⟧). If either or both have not been claimed, then the chances for all other available items are slightly increased.",
-"vi": "Bảng dưới đây liệt kê toàn bộ kho báu có thể tìm thấy ngẫu nhiên trong Rương Báu ở Hang Đầu lâu. Mọi tỉ lệ phần trăm đều giả định người chơi đã nhận ⟦1⟧Tinh thông Trồng Trọt⟦/1⟧ (để có ⟦2⟧Bánh Quy Vàng Cho Gia Súc⟦/2⟧) và ⟦3⟧Tinh thông Chiến Đấu⟦/3⟧ (để có ⟦4⟧Phụ kiện⟦/4⟧). Nếu chưa nhận một hoặc cả hai, tỉ lệ xuất hiện của tất cả các vật phẩm khác sẽ tăng nhẹ.",
+"vi": "Bảng dưới đây liệt kê toàn bộ kho báu có thể tìm thấy ngẫu nhiên trong Rương Báu ở Hang Đầu Lâu. Mọi tỉ lệ phần trăm đều giả định người chơi đã nhận ⟦1⟧Tinh thông Trồng Trọt⟦/1⟧ (để có ⟦2⟧Bánh Quy Vàng Cho Gia Súc⟦/2⟧) và ⟦3⟧Tinh thông Chiến Đấu⟦/3⟧ (để có ⟦4⟧Phụ kiện⟦/4⟧). Nếu chưa nhận một hoặc cả hai, tỉ lệ xuất hiện của tất cả các vật phẩm khác sẽ tăng nhẹ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

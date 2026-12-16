@@ -43,7 +43,7 @@
 },
 "de0362a20e": {
 "src": "⟦1⟧Player⟦/1⟧, I'm not sure how the human message system works, so I asked ⟦2⟧Wizard⟦/2⟧ to help me write this letter.",
-"vi": "⟦1⟧Người chơi⟦/1⟧, tôi không rõ hệ thống thư từ của loài người hoạt động ra sao, nên tôi đã nhờ ⟦2⟧Pháp sư⟦/2⟧ giúp viết lá thư này.",
+"vi": "⟦1⟧[Tên người chơi]⟦/1⟧, tôi không rõ hệ thống thư từ của loài người hoạt động ra sao, nên tôi đã nhờ ⟦2⟧Phù Thủy⟦/2⟧ giúp viết lá thư này.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -63,7 +63,7 @@
 },
 "de09396f57": {
 "src": "Purchase prices for seeds at ⟦1⟧Pierre's General Store⟦/1⟧ and purchase prices for ⟦2⟧Grass Starter⟦/2⟧, ⟦3⟧Sugar⟦/3⟧, ⟦4⟧Wheat Flour⟦/4⟧, and ⟦5⟧Rice⟦/5⟧ at ⟦6⟧JojaMart⟦/6⟧ are scaled with the profit margin set. Prices for other items (including ⟦7⟧Blacksmith⟦/7⟧, ⟦8⟧Fish Shop⟦/8⟧, and ⟦9⟧Traveling Cart⟦/9⟧ items, buildings, and tool upgrades) and ⟦10⟧quest⟦/10⟧ gold rewards are not affected.",
-"vi": "Giá mua hạt giống tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ cùng giá mua ⟦2⟧Hạt Cỏ⟦/2⟧, ⟦3⟧Đường⟦/3⟧, ⟦4⟧Bột mì⟦/4⟧ và ⟦5⟧Gạo⟦/5⟧ tại ⟦6⟧Siêu thị Joja⟦/6⟧ đều được điều chỉnh theo tỷ suất lợi nhuận đã chọn. Giá của các vật phẩm khác (bao gồm hàng tại ⟦7⟧Tiệm rèn⟦/7⟧, ⟦8⟧Hàng Cá⟦/8⟧, ⟦9⟧Xe Hàng Lưu Động⟦/9⟧, công trình và nâng cấp công cụ) cũng như tiền thưởng từ ⟦10⟧nhiệm vụ⟦/10⟧ không bị ảnh hưởng.",
+"vi": "Giá mua hạt giống tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ cùng giá mua ⟦2⟧Hạt Giống Cỏ⟦/2⟧, ⟦3⟧Đường⟦/3⟧, ⟦4⟧Bột Mì⟦/4⟧ và ⟦5⟧Gạo⟦/5⟧ tại ⟦6⟧Siêu Thị Joja⟦/6⟧ đều được điều chỉnh theo tỷ suất lợi nhuận đã chọn. Giá của các vật phẩm khác (bao gồm hàng tại ⟦7⟧Tiệm Rèn⟦/7⟧, ⟦8⟧Hàng Cá⟦/8⟧, ⟦9⟧Xe Hàng Lưu Động⟦/9⟧, công trình và nâng cấp công cụ) cũng như tiền thưởng từ ⟦10⟧nhiệm vụ⟦/10⟧ không bị ảnh hưởng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -73,7 +73,7 @@
 },
 "de0afefb33": {
 "src": "The player can stay awake until 2am, after which their character will pass out. This means the player is unable to be active after 2am, even if they have energy remaining. If the character passes out ⟦1⟧outside⟦/1⟧ their ⟦2⟧Farmhouse⟦/2⟧ or ⟦3⟧Cabin⟦/3⟧, they will wake up in bed, having been dragged there by either a ⟦4⟧JojaMart⟦/4⟧ medical team, ⟦5⟧Linus⟦/5⟧, ⟦6⟧Marlon⟦/6⟧, or Dr. ⟦7⟧Harvey⟦/7⟧ if they are not married to him. In each case except Marlon's, 10% of the player's gold, up to a maximum of ⟦8/⟧ (or ⟦9/⟧ on ⟦10⟧Ginger Island⟦/10⟧, including the ⟦11⟧Volcano Dungeon⟦/11⟧), will be lost. The details of this transaction will appear as a letter in the player's mailbox the next day, although Linus does not count the gold lost (the amount is still stored in the ⟦12⟧save file⟦/12⟧). There is no penalty for falling asleep while inside a Farmhouse or Cabin. In a ⟦13⟧multiplayer⟦/13⟧ game, any player that passes out will be announced in chat, even if they are inside the farmhouse.",
-"vi": "Người chơi có thể thức đến 2 giờ sáng, sau đó nhân vật sẽ ngất xỉu. Nghĩa là người chơi không thể tiếp tục hoạt động sau 2 giờ sáng ngay cả khi vẫn còn năng lượng. Nếu nhân vật ngất xỉu ⟦1⟧bên ngoài⟦/1⟧ ⟦2⟧Nhà Nông Trại⟦/2⟧ hoặc ⟦3⟧Nhà Chòi⟦/3⟧, họ sẽ tỉnh dậy trên giường sau khi được đội y tế của ⟦4⟧Siêu thị Joja⟦/4⟧, ⟦5⟧Linus⟦/5⟧, ⟦6⟧Marlon⟦/6⟧ hoặc bác sĩ ⟦7⟧Harvey⟦/7⟧ (nếu chưa kết hôn với anh) đưa về. Trong mọi trường hợp trừ Marlon, người chơi bị mất 10% số tiền hiện có, tối đa ⟦8/⟧ (hoặc ⟦9/⟧ trên ⟦10⟧Đảo Gừng⟦/10⟧, bao gồm cả ⟦11⟧Hầm Ngục Núi Lửa⟦/11⟧). Chi tiết khoản phí sẽ gửi qua thư trong hòm thư ngày hôm sau, dù Linus không nêu số tiền bị mất (số tiền vẫn được ghi lại trong ⟦12⟧tệp lưu⟦/12⟧). Ngất đi khi đang ở trong Nhà Nông Trại hoặc Nhà Chòi sẽ không bị phạt. Trong chế độ ⟦13⟧nhiều người chơi⟦/13⟧, bất kỳ ai ngất xỉu đều sẽ được thông báo trên khung chat, kể cả khi ở trong nhà nông trại.",
+"vi": "Người chơi có thể thức đến 2 giờ sáng, sau đó nhân vật sẽ ngất xỉu. Nghĩa là người chơi không thể tiếp tục hoạt động sau 2 giờ sáng ngay cả khi vẫn còn năng lượng. Nếu nhân vật ngất xỉu ⟦1⟧bên ngoài⟦/1⟧ ⟦2⟧Nhà Nông Trại⟦/2⟧ hoặc ⟦3⟧Nhà Chòi⟦/3⟧, họ sẽ tỉnh dậy trên giường sau khi được đội y tế của ⟦4⟧Siêu Thị Joja⟦/4⟧, ⟦5⟧Linus⟦/5⟧, ⟦6⟧Marlon⟦/6⟧ hoặc bác sĩ ⟦7⟧Harvey⟦/7⟧ (nếu chưa kết hôn với anh) đưa về. Trong mọi trường hợp trừ Marlon, người chơi bị mất 10% số tiền hiện có, tối đa ⟦8/⟧ (hoặc ⟦9/⟧ trên ⟦10⟧Đảo Gừng⟦/10⟧, bao gồm cả ⟦11⟧Hầm Ngục Núi Lửa⟦/11⟧). Chi tiết khoản phí sẽ gửi qua thư trong hòm thư ngày hôm sau, dù Linus không nêu số tiền bị mất (số tiền vẫn được ghi lại trong ⟦12⟧tệp lưu⟦/12⟧). Ngất đi khi đang ở trong Nhà Nông Trại hoặc Nhà Chòi sẽ không bị phạt. Trong chế độ ⟦13⟧nhiều người chơi⟦/13⟧, bất kỳ ai ngất xỉu đều sẽ được thông báo trên khung chat, kể cả khi ở trong nhà nông trại.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -135,7 +135,7 @@
 },
 "de1876b54f": {
 "src": "During the festival, each Rainbow Trout catch caught anywhere (with the exception of from a ⟦1⟧Fish Pond⟦/1⟧) has a 33% chance to give the player a Golden Tag. This chance is multiplied by the number of Rainbow Trout caught, so it increases to 66% if 2 Rainbow Trout are caught at once and to 99% if 3 are caught at once.⟦2/⟧ Only 1 Golden Tag can be caught per catch even if the player caught multiple Rainbow Trout at once. When a Golden Tag is obtained, if the player did not get a ⟦3⟧Fishing Treasure Chest⟦/3⟧ it will be caught with the fish itself. Otherwise it will be obtained with the treasure chest that appears while catching the Rainbow Trout.",
-"vi": "Trong suốt lễ hội, mỗi lần câu được Cá Hồi Vân ở bất kỳ đâu (ngoại trừ trong ⟦1⟧Ao Cá⟦/1⟧) đều có 33% cơ hội tặng người chơi một Thẻ Vàng. Tỉ lệ này nhân theo số lượng Cá Hồi Vân câu được trong một lần, tăng lên 66% nếu câu được 2 con cùng lúc và 99% nếu câu được 3 con cùng lúc.⟦2/⟧ Chỉ có thể nhận tối đa 1 Thẻ Vàng mỗi lần câu kể cả khi câu nhiều Cá Hồi Vân cùng lúc. Khi nhận được Thẻ Vàng, nếu người chơi không câu trúng ⟦3⟧Rương Báu Câu Cá⟦/3⟧ thì thẻ sẽ đi kèm với con cá. Ngược lại, thẻ sẽ nằm chung với rương báu xuất hiện lúc câu Cá Hồi Vân.",
+"vi": "Trong suốt lễ hội, mỗi lần câu được Cá Hồi Vân ở bất kỳ đâu (ngoại trừ trong ⟦1⟧Ao Cá⟦/1⟧) đều có 33% cơ hội tặng người chơi một Thẻ Vàng. Tỉ lệ này nhân theo số lượng Cá Hồi Vân câu được trong một lần, tăng lên 66% nếu câu được 2 con cùng lúc và 99% nếu câu được 3 con cùng lúc.⟦2/⟧ Chỉ có thể nhận tối đa 1 Thẻ Vàng mỗi lần câu kể cả khi câu nhiều Cá Hồi Vân cùng lúc. Khi nhận được Thẻ Vàng, nếu người chơi không câu trúng ⟦3⟧Rương Báu Câu Cá⟦/3⟧ thì thẻ sẽ đi kèm với con cá. Ngược lại, thẻ sẽ nằm chung với Rương Báu xuất hiện lúc câu Cá Hồi Vân.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -195,7 +195,7 @@
 },
 "de1c424173": {
 "src": "⟦1⟧Secret Woods⟦/1⟧ • ⟦2⟧Skull Cavern⟦/2⟧ • ⟦3⟧Dangerous Mines⟦/3⟧ • ⟦4⟧ Ginger Island Jungle⟦/4⟧ • ⟦5⟧Green Rain Tree (type 3)⟦/5⟧ • ⟦6⟧Desert Festival⟦/6⟧",
-"vi": "⟦1⟧Khu rừng Bí mật⟦/1⟧ • ⟦2⟧Hang Đầu lâu⟦/2⟧ • ⟦3⟧Hầm mỏ Nguy hiểm⟦/3⟧ • ⟦4⟧Rừng Đảo Gừng⟦/4⟧ • ⟦5⟧Cây Mưa Xanh (loại 3)⟦/5⟧ • ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧",
+"vi": "⟦1⟧Khu Rừng Bí Mật⟦/1⟧ • ⟦2⟧Hang Đầu Lâu⟦/2⟧ • ⟦3⟧Hầm Mỏ Nguy Hiểm⟦/3⟧ • ⟦4⟧Rừng Đảo Gừng⟦/4⟧ • ⟦5⟧Cây Mưa Xanh (loại 3)⟦/5⟧ • ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.location",
 "n": 1,
@@ -215,7 +215,7 @@
 },
 "de1e1939a7": {
 "src": "⟦1⟧Albacore⟦/1⟧ • ⟦2⟧Amaranth⟦/2⟧ • ⟦3⟧Angler⟦/3⟧ • ⟦4⟧Apple⟦/4⟧ • ⟦5⟧Apricot Wine⟦/5⟧ • ⟦6⟧Artichoke⟦/6⟧ • ⟦7⟧Banana⟦/7⟧ • ⟦8⟧Beer⟦/8⟧ • ⟦9⟧Beet⟦/9⟧ • ⟦10⟧Blue Discus⟦/10⟧ • ⟦11⟧Blueberry Wine⟦/11⟧ • ⟦12⟧Bok Choy⟦/12⟧ • ⟦13⟧Broccoli⟦/13⟧ • ⟦14⟧Bullhead⟦/14⟧ • ⟦15⟧Cactus Fruit⟦/15⟧ • ⟦16⟧Cactus Fruit Wine⟦/16⟧ • ⟦17⟧Carrot⟦/17⟧ • ⟦18⟧Catfish⟦/18⟧ • ⟦19⟧Cauliflower⟦/19⟧ • ⟦20⟧Chanterelle⟦/20⟧ • ⟦21⟧Cheese⟦/21⟧ • ⟦22⟧Cherry⟦/22⟧ • ⟦23⟧Cherry Wine⟦/23⟧ • ⟦24⟧Coconut Wine⟦/24⟧ • ⟦25⟧Cranberries⟦/25⟧ • ⟦26⟧Cranberries Wine⟦/26⟧ • ⟦27⟧Crystal Fruit⟦/27⟧ • ⟦28⟧Dorado⟦/28⟧ • ⟦29⟧Duck Egg⟦/29⟧ • ⟦30⟧Eel⟦/30⟧ • ⟦31⟧Fairy Rose⟦/31⟧ • ⟦32⟧Fiddlehead Fern⟦/32⟧ • ⟦33⟧Flounder⟦/33⟧ • ⟦34⟧Glacierfish⟦/34⟧ • ⟦35⟧Glacierfish Jr.⟦/35⟧ • ⟦36⟧Goat Milk⟦/36⟧ • ⟦37⟧Golden Egg⟦/37⟧ • ⟦38⟧Grape⟦/38⟧ • ⟦39⟧Grape Wine⟦/39⟧ • ⟦40⟧Halibut⟦/40⟧ • ⟦41⟧Hazelnut⟦/41⟧ • ⟦42⟧Hot Pepper Wine⟦/42⟧ • ⟦43⟧Kale⟦/43⟧ • ⟦44⟧Large Egg (white/brown)⟦/44⟧ • ⟦45⟧Large Milk⟦/45⟧ • ⟦46⟧Largemouth Bass⟦/46⟧ • ⟦47⟧Lingcod⟦/47⟧ • ⟦48⟧Lionfish⟦/48⟧ • ⟦49⟧Mango⟦/49⟧ • ⟦50⟧Mayonnaise⟦/50⟧ • ⟦51⟧Melon⟦/51⟧ • ⟦52⟧Midnight Carp⟦/52⟧ • ⟦53⟧Midnight Squid⟦/53⟧ • ⟦54⟧Milk⟦/54⟧ • ⟦55⟧Morel⟦/55⟧ • ⟦56⟧Ms. Angler⟦/56⟧  • ⟦57⟧Mutant Carp⟦/57⟧ • ⟦58⟧Orange⟦/58⟧ • ⟦59⟧Peach⟦/59⟧ • ⟦60⟧Pike⟦/60⟧ • ⟦61⟧Pineapple⟦/61⟧ • ⟦62⟧Pomegranate⟦/62⟧ • ⟦63⟧Poppy⟦/63⟧ • ⟦64⟧Potato⟦/64⟧ • ⟦65⟧Powdermelon⟦/65⟧ • ⟦66⟧Powdermelon Wine⟦/66⟧ • ⟦67⟧Purple Mushroom⟦/67⟧ • ⟦68⟧Radioactive Carp⟦/68⟧ • ⟦69⟧Radish⟦/69⟧ • ⟦70⟧Red Cabbage⟦/70⟧ • ⟦71⟧Red Mullet⟦/71⟧ • ⟦72⟧Salmon⟦/72⟧ • ⟦73⟧Sandfish⟦/73⟧ • ⟦74⟧Slimejack⟦/74⟧ • ⟦75⟧Smoked Albacore⟦/75⟧ • ⟦76⟧Smoked Blue Discus⟦/76⟧ • ⟦77⟧Smoked Bream⟦/77⟧ • ⟦78⟧Smoked Bullhead⟦/78⟧ • ⟦79⟧Smoked Chub⟦/79⟧ • ⟦80⟧Smoked Clam⟦/80⟧ • ⟦81⟧Smoked Cockle⟦/81⟧ • ⟦82⟧Smoked Crab⟦/82⟧ • ⟦83⟧Smoked Crayfish⟦/83⟧ • ⟦84⟧Smoked Dorado⟦/84⟧ • ⟦85⟧Smoked Eel⟦/85⟧ • ⟦86⟧Smoked Flounder⟦/86⟧ • ⟦87⟧Smoked Ghostfish⟦/87⟧ • ⟦88⟧Smoked Halibut⟦/88⟧ • ⟦89⟧Smoked Largemouth Bass⟦/89⟧ • ⟦90⟧Smoked Lingcod⟦/90⟧ • ⟦91⟧Smoked Lionfish⟦/91⟧ • ⟦92⟧Smoked Lobster⟦/92⟧ • ⟦93⟧Smoked Midnight Squid⟦/93⟧ • ⟦94⟧Smoked Oyster⟦/94⟧ • ⟦95⟧Smoked Perch⟦/95⟧ • ⟦96⟧Smoked Pike⟦/96⟧ • ⟦97⟧Smoked Rainbow Trout⟦/97⟧ • ⟦98⟧Smoked Red Mullet⟦/98⟧ • ⟦99⟧Smoked Red Snapper⟦/99⟧ • ⟦100⟧Smoked Salmon⟦/100⟧ • ⟦101⟧Smoked Sandfish⟦/101⟧ • ⟦102⟧Smoked Sardine⟦/102⟧ • ⟦103⟧Smoked Shad⟦/103⟧ • ⟦104⟧Smoked Shrimp⟦/104⟧ • ⟦105⟧Smoked Slimejack⟦/105⟧ • ⟦106⟧Smoked Smallmouth Bass⟦/106⟧ • ⟦107⟧Smoked Snail⟦/107⟧ • ⟦108⟧Smoked Squid⟦/108⟧ • ⟦109⟧Smoked Tilapia⟦/109⟧ • ⟦110⟧Smoked Tuna⟦/110⟧ • ⟦111⟧Smoked Walleye⟦/111⟧ • ⟦112⟧Smoked Woodskip⟦/112⟧ • ⟦113⟧Snow Yam⟦/113⟧ • ⟦114⟧Spice Berry⟦/114⟧ • ⟦115⟧Spice Berry Wine⟦/115⟧ • ⟦116⟧Spook Fish⟦/116⟧ • ⟦117⟧Squid⟦/117⟧ • ⟦118⟧Stingray⟦/118⟧ • ⟦119⟧Strawberry⟦/119⟧ • ⟦120⟧Sturgeon⟦/120⟧ • ⟦121⟧Summer Spangle⟦/121⟧ • ⟦122⟧Summer Squash⟦/122⟧ • ⟦123⟧Sunflower⟦/123⟧ • ⟦124⟧Super Cucumber⟦/124⟧ • ⟦125⟧Taro Root⟦/125⟧ • ⟦126⟧Tiger Trout⟦/126⟧ • ⟦127⟧Tilapia⟦/127⟧ • ⟦128⟧Truffle⟦/128⟧ • ⟦129⟧Tuna⟦/129⟧ • ⟦130⟧Void Salmon⟦/130⟧ • ⟦131⟧Walleye⟦/131⟧ • ⟦132⟧Wild Plum⟦/132⟧ • ⟦133⟧Wild Plum Wine⟦/133⟧ • ⟦134⟧Winter Root⟦/134⟧ • ⟦135⟧Woodskip⟦/135⟧ • ⟦136⟧Yam⟦/136⟧",
-"vi": "⟦1⟧Cá Ngừ Albacore⟦/1⟧ • ⟦2⟧Dền⟦/2⟧ • ⟦3⟧Ngư Phủ⟦/3⟧ • ⟦4⟧Táo⟦/4⟧ • ⟦5⟧Rượu Mơ⟦/5⟧ • ⟦6⟧Atisô⟦/6⟧ • ⟦7⟧Chuối⟦/7⟧ • ⟦8⟧Bia⟦/8⟧ • ⟦9⟧Củ Dền⟦/9⟧ • ⟦10⟧Cá Đĩa Xanh⟦/10⟧ • ⟦11⟧Rượu Quả Việt Quất⟦/11⟧ • ⟦12⟧Cải Thìa⟦/12⟧ • ⟦13⟧Bông Cải Xanh⟦/13⟧ • ⟦14⟧Cá Trê Bò⟦/14⟧ • ⟦15⟧Quả Xương Rồng⟦/15⟧ • ⟦16⟧Rượu Quả Xương Rồng⟦/16⟧ • ⟦17⟧Cà Rốt⟦/17⟧ • ⟦18⟧Cá Trê⟦/18⟧ • ⟦19⟧Bông Cải Trắng⟦/19⟧ • ⟦20⟧Nấm Chanterelle⟦/20⟧ • ⟦21⟧Phô mai⟦/21⟧ • ⟦22⟧Anh đào⟦/22⟧ • ⟦23⟧Rượu Anh đào⟦/23⟧ • ⟦24⟧Rượu Dừa⟦/24⟧ • ⟦25⟧Nam Việt Quất⟦/25⟧ • ⟦26⟧Rượu Nam Việt Quất⟦/26⟧ • ⟦27⟧Trái Pha Lê⟦/27⟧ • ⟦28⟧Cá Dorado⟦/28⟧ • ⟦29⟧Trứng Vịt⟦/29⟧ • ⟦30⟧Cá Chình⟦/30⟧ • ⟦31⟧Hoa Hồng Tiên⟦/31⟧ • ⟦32⟧Dương Xỉ Cuộn⟦/32⟧ • ⟦33⟧Cá bơn⟦/33⟧ • ⟦34⟧Cá Băng⟦/34⟧ • ⟦35⟧Cá Băng Con⟦/35⟧ • ⟦36⟧Sữa Dê⟦/36⟧ • ⟦37⟧Trứng Vàng⟦/37⟧ • ⟦38⟧Nho⟦/38⟧ • ⟦39⟧Rượu Nho⟦/39⟧ • ⟦40⟧Cá bơn⟦/40⟧ • ⟦41⟧Hạt phỉ⟦/41⟧ • ⟦42⟧Rượu Ớt Cay⟦/42⟧ • ⟦43⟧Cải Xoăn⟦/43⟧ • ⟦44⟧Trứng Lớn (trắng/nâu)⟦/44⟧ • ⟦45⟧Sữa Lớn⟦/45⟧ • ⟦46⟧Cá Bass Miệng Lớn⟦/46⟧ • ⟦47⟧Cá Lingcod⟦/47⟧ • ⟦48⟧Cá Sư Tử⟦/48⟧ • ⟦49⟧Xoài⟦/49⟧ • ⟦50⟧Sốt Mayonnaise⟦/50⟧ • ⟦51⟧Dưa Hấu⟦/51⟧ • ⟦52⟧Cá Chép Nửa Đêm⟦/52⟧ • ⟦53⟧Mực Nửa Đêm⟦/53⟧ • ⟦54⟧Sữa⟦/54⟧ • ⟦55⟧Nấm Morel⟦/55⟧ • ⟦56⟧Cá Nàng Câu⟦/56⟧ • ⟦57⟧Cá Chép Đột Biến⟦/57⟧ • ⟦58⟧Cam⟦/58⟧ • ⟦59⟧Đào⟦/59⟧ • ⟦60⟧Cá chó⟦/60⟧ • ⟦61⟧Quả dứa⟦/61⟧ • ⟦62⟧Lựu⟦/62⟧ • ⟦63⟧Anh Túc⟦/63⟧ • ⟦64⟧Khoai Tây⟦/64⟧ • ⟦65⟧Dưa Phấn⟦/65⟧ • ⟦66⟧Rượu Dưa Phấn⟦/66⟧ • ⟦67⟧Nấm Tím⟦/67⟧ • ⟦68⟧Cá Chép Phóng Xạ⟦/68⟧ • ⟦69⟧Củ Cải⟦/69⟧ • ⟦70⟧Bắp Cải Đỏ⟦/70⟧ • ⟦71⟧Cá Đối Đỏ⟦/71⟧ • ⟦72⟧Cá Hồi⟦/72⟧ • ⟦73⟧Cá Cát⟦/73⟧ • ⟦74⟧Cá Slime⟦/74⟧ • ⟦75⟧Cá Ngừ Albacore Hun Khói⟦/75⟧ • ⟦76⟧Cá Đĩa Xanh Hun Khói⟦/76⟧ • ⟦77⟧Cá Bream Hun Khói⟦/77⟧ • ⟦78⟧Cá Trê Bò Hun Khói⟦/78⟧ • ⟦79⟧Cá Vây Hun Khói⟦/79⟧ • ⟦80⟧Nghêu Hun Khói⟦/80⟧ • ⟦81⟧Ngao Vằn Hun Khói⟦/81⟧ • ⟦82⟧Cua Hun Khói⟦/82⟧ • ⟦83⟧Tôm Sông Hun Khói⟦/83⟧ • ⟦84⟧Cá Dorado Hun Khói⟦/84⟧ • ⟦85⟧Cá Chình Hun Khói⟦/85⟧ • ⟦86⟧Cá bơn Hun Khói⟦/86⟧ • ⟦87⟧Cá Ma Hun Khói⟦/87⟧ • ⟦88⟧Cá bơn Hun Khói⟦/88⟧ • ⟦89⟧Cá Bass Miệng Lớn Hun Khói⟦/89⟧ • ⟦90⟧Cá Lingcod Hun Khói⟦/90⟧ • ⟦91⟧Cá Sư Tử Hun Khói⟦/91⟧ • ⟦92⟧Tôm Hùm Hun Khói⟦/92⟧ • ⟦93⟧Mực Nửa Đêm Hun Khói⟦/93⟧ • ⟦94⟧Hàu Hun Khói⟦/94⟧ • ⟦95⟧Cá rô Hun Khói⟦/95⟧ • ⟦96⟧Cá chó Hun Khói⟦/96⟧ • ⟦97⟧Cá Hồi Vân Hun Khói⟦/97⟧ • ⟦98⟧Cá Đối Đỏ Hun Khói⟦/98⟧ • ⟦99⟧Cá Hồng Đỏ Hun Khói⟦/99⟧ • ⟦100⟧Cá Hồi Hun Khói⟦/100⟧ • ⟦101⟧Cá Cát Hun Khói⟦/101⟧ • ⟦102⟧Cá Trích Hun Khói⟦/102⟧ • ⟦103⟧Cá Diếc Hun Khói⟦/103⟧ • ⟦104⟧Tôm Hun Khói⟦/104⟧ • ⟦105⟧Cá Slime Hun Khói⟦/105⟧ • ⟦106⟧Cá Bass Miệng Nhỏ Hun Khói⟦/106⟧ • ⟦107⟧Ốc sên Hun Khói⟦/107⟧ • ⟦108⟧Mực Ống Hun Khói⟦/108⟧ • ⟦109⟧Cá Rô Phi Hun Khói⟦/109⟧ • ⟦110⟧Cá Ngừ Hun Khói⟦/110⟧ • ⟦111⟧Cá Walleye Hun Khói⟦/111⟧ • ⟦112⟧Cá Gỗ Hun Khói⟦/112⟧ • ⟦113⟧Khoai từ tuyết⟦/113⟧ • ⟦114⟧Quả Gia Vị⟦/114⟧ • ⟦115⟧Rượu Quả Gia Vị⟦/115⟧ • ⟦116⟧Cá Ma⟦/116⟧ • ⟦117⟧Mực Ống⟦/117⟧ • ⟦118⟧Cá Đuối Gai Độc⟦/118⟧ • ⟦119⟧Dâu tây⟦/119⟧ • ⟦120⟧Cá Tầm⟦/120⟧ • ⟦121⟧Hoa Mùa Hè⟦/121⟧ • ⟦122⟧Bí Mùa Hè⟦/122⟧ • ⟦123⟧Hoa Hướng Dương⟦/123⟧ • ⟦124⟧Dưa Chuột Siêu Cấp⟦/124⟧ • ⟦125⟧Khoai Môn⟦/125⟧ • ⟦126⟧Cá Hồi Hổ⟦/126⟧ • ⟦127⟧Cá Rô Phi⟦/127⟧ • ⟦128⟧Nấm Truffle⟦/128⟧ • ⟦129⟧Cá Ngừ⟦/129⟧ • ⟦130⟧Cá Hồi Hư Không⟦/130⟧ • ⟦131⟧Cá Walleye⟦/131⟧ • ⟦132⟧Mận Dại⟦/132⟧ • ⟦133⟧Rượu Mận Dại⟦/133⟧ • ⟦134⟧Củ Mùa Đông⟦/134⟧ • ⟦135⟧Cá Gỗ⟦/135⟧ • ⟦136⟧Khoai Mỡ⟦/136⟧",
+"vi": "⟦1⟧Cá Ngừ Trắng⟦/1⟧ • ⟦2⟧Dền⟦/2⟧ • ⟦3⟧Cá Cần Câu⟦/3⟧ • ⟦4⟧Táo⟦/4⟧ • ⟦5⟧Rượu Mơ⟦/5⟧ • ⟦6⟧Atisô⟦/6⟧ • ⟦7⟧Chuối⟦/7⟧ • ⟦8⟧Bia⟦/8⟧ • ⟦9⟧Củ Dền⟦/9⟧ • ⟦10⟧Cá Đĩa Xanh⟦/10⟧ • ⟦11⟧Rượu Quả Việt Quất⟦/11⟧ • ⟦12⟧Cải Thìa⟦/12⟧ • ⟦13⟧Bông Cải Xanh⟦/13⟧ • ⟦14⟧Cá Trê Bò⟦/14⟧ • ⟦15⟧Quả Xương Rồng⟦/15⟧ • ⟦16⟧Rượu Quả Xương Rồng⟦/16⟧ • ⟦17⟧Cà Rốt⟦/17⟧ • ⟦18⟧Cá Trê⟦/18⟧ • ⟦19⟧Bông Cải Trắng⟦/19⟧ • ⟦20⟧Nấm Chanterelle⟦/20⟧ • ⟦21⟧Phô Mai⟦/21⟧ • ⟦22⟧Anh Đào⟦/22⟧ • ⟦23⟧Rượu Anh Đào⟦/23⟧ • ⟦24⟧Rượu Dừa⟦/24⟧ • ⟦25⟧Nam Việt Quất⟦/25⟧ • ⟦26⟧Rượu Nam Việt Quất⟦/26⟧ • ⟦27⟧Trái Pha Lê⟦/27⟧ • ⟦28⟧Cá Dorado⟦/28⟧ • ⟦29⟧Trứng Vịt⟦/29⟧ • ⟦30⟧Cá Chình⟦/30⟧ • ⟦31⟧Hoa Hồng Tiên⟦/31⟧ • ⟦32⟧Dương Xỉ Cuộn⟦/32⟧ • ⟦33⟧Cá Bơn⟦/33⟧ • ⟦34⟧Cá Băng⟦/34⟧ • ⟦35⟧Cá Băng Con⟦/35⟧ • ⟦36⟧Sữa Dê⟦/36⟧ • ⟦37⟧Trứng Vàng⟦/37⟧ • ⟦38⟧Nho⟦/38⟧ • ⟦39⟧Rượu Nho⟦/39⟧ • ⟦40⟧Cá Bơn Lớn⟦/40⟧ • ⟦41⟧Hạt Phỉ⟦/41⟧ • ⟦42⟧Rượu Ớt Cay⟦/42⟧ • ⟦43⟧Cải Xoăn⟦/43⟧ • ⟦44⟧Trứng Lớn (trắng/nâu)⟦/44⟧ • ⟦45⟧Sữa Lớn⟦/45⟧ • ⟦46⟧Cá Bass Miệng Lớn⟦/46⟧ • ⟦47⟧Cá Lingcod⟦/47⟧ • ⟦48⟧Cá Sư Tử⟦/48⟧ • ⟦49⟧Xoài⟦/49⟧ • ⟦50⟧Sốt Mayonnaise⟦/50⟧ • ⟦51⟧Dưa Hấu⟦/51⟧ • ⟦52⟧Cá Chép Nửa Đêm⟦/52⟧ • ⟦53⟧Mực Nửa Đêm⟦/53⟧ • ⟦54⟧Sữa⟦/54⟧ • ⟦55⟧Nấm Morel⟦/55⟧ • ⟦56⟧Cá Nàng Câu⟦/56⟧ • ⟦57⟧Cá Chép Đột Biến⟦/57⟧ • ⟦58⟧Cam⟦/58⟧ • ⟦59⟧Đào⟦/59⟧ • ⟦60⟧Cá Chó⟦/60⟧ • ⟦61⟧Quả Dứa⟦/61⟧ • ⟦62⟧Lựu⟦/62⟧ • ⟦63⟧Anh Túc⟦/63⟧ • ⟦64⟧Khoai Tây⟦/64⟧ • ⟦65⟧Dưa Phấn⟦/65⟧ • ⟦66⟧Rượu Dưa Phấn⟦/66⟧ • ⟦67⟧Nấm Tím⟦/67⟧ • ⟦68⟧Cá Chép Phóng Xạ⟦/68⟧ • ⟦69⟧Củ Cải⟦/69⟧ • ⟦70⟧Bắp Cải Đỏ⟦/70⟧ • ⟦71⟧Cá Đối Đỏ⟦/71⟧ • ⟦72⟧Cá Hồi⟦/72⟧ • ⟦73⟧Cá Cát⟦/73⟧ • ⟦74⟧Cá Slime⟦/74⟧ • ⟦75⟧Cá Ngừ Trắng Hun Khói⟦/75⟧ • ⟦76⟧Cá Đĩa Xanh Hun Khói⟦/76⟧ • ⟦77⟧Cá Bream Hun Khói⟦/77⟧ • ⟦78⟧Cá Trê Bò Hun Khói⟦/78⟧ • ⟦79⟧Cá Vây Hun Khói⟦/79⟧ • ⟦80⟧Nghêu Hun Khói⟦/80⟧ • ⟦81⟧Ngao Vằn Hun Khói⟦/81⟧ • ⟦82⟧Cua Hun Khói⟦/82⟧ • ⟦83⟧Tôm Sông Hun Khói⟦/83⟧ • ⟦84⟧Cá Dorado Hun Khói⟦/84⟧ • ⟦85⟧Cá Chình Hun Khói⟦/85⟧ • ⟦86⟧Cá Bơn Hun Khói⟦/86⟧ • ⟦87⟧Cá Ma Hun Khói⟦/87⟧ • ⟦88⟧Cá Bơn Hun Khói⟦/88⟧ • ⟦89⟧Cá Bass Miệng Lớn Hun Khói⟦/89⟧ • ⟦90⟧Cá Lingcod Hun Khói⟦/90⟧ • ⟦91⟧Cá Sư Tử Hun Khói⟦/91⟧ • ⟦92⟧Tôm Hùm Hun Khói⟦/92⟧ • ⟦93⟧Mực Nửa Đêm Hun Khói⟦/93⟧ • ⟦94⟧Hàu Hun Khói⟦/94⟧ • ⟦95⟧Cá Rô Hun Khói⟦/95⟧ • ⟦96⟧Cá Chó Hun Khói⟦/96⟧ • ⟦97⟧Cá Hồi Vân Hun Khói⟦/97⟧ • ⟦98⟧Cá Đối Đỏ Hun Khói⟦/98⟧ • ⟦99⟧Cá Hồng Đỏ Hun Khói⟦/99⟧ • ⟦100⟧Cá Hồi Hun Khói⟦/100⟧ • ⟦101⟧Cá Cát Hun Khói⟦/101⟧ • ⟦102⟧Cá Trích Hun Khói⟦/102⟧ • ⟦103⟧Cá Diếc Hun Khói⟦/103⟧ • ⟦104⟧Tôm Hun Khói⟦/104⟧ • ⟦105⟧Cá Slime Hun Khói⟦/105⟧ • ⟦106⟧Cá Bass Miệng Nhỏ Hun Khói⟦/106⟧ • ⟦107⟧Ốc Sên Hun Khói⟦/107⟧ • ⟦108⟧Mực Ống Hun Khói⟦/108⟧ • ⟦109⟧Cá Rô Phi Hun Khói⟦/109⟧ • ⟦110⟧Cá Ngừ Hun Khói⟦/110⟧ • ⟦111⟧Cá Walleye Hun Khói⟦/111⟧ • ⟦112⟧Cá Gỗ Hun Khói⟦/112⟧ • ⟦113⟧Khoai Từ Tuyết⟦/113⟧ • ⟦114⟧Quả Gia Vị⟦/114⟧ • ⟦115⟧Rượu Quả Gia Vị⟦/115⟧ • ⟦116⟧Cá Ma Quái⟦/116⟧ • ⟦117⟧Mực Ống⟦/117⟧ • ⟦118⟧Cá Đuối Gai⟦/118⟧ • ⟦119⟧Dâu Tây⟦/119⟧ • ⟦120⟧Cá Tầm⟦/120⟧ • ⟦121⟧Hoa Mùa Hè⟦/121⟧ • ⟦122⟧Bí Mùa Hè⟦/122⟧ • ⟦123⟧Hoa Hướng Dương⟦/123⟧ • ⟦124⟧Dưa Chuột Siêu Cấp⟦/124⟧ • ⟦125⟧Khoai Môn⟦/125⟧ • ⟦126⟧Cá Hồi Hổ⟦/126⟧ • ⟦127⟧Cá Rô Phi⟦/127⟧ • ⟦128⟧Nấm Truffle⟦/128⟧ • ⟦129⟧Cá Ngừ⟦/129⟧ • ⟦130⟧Cá Hồi Hư Không⟦/130⟧ • ⟦131⟧Cá Walleye⟦/131⟧ • ⟦132⟧Mận Dại⟦/132⟧ • ⟦133⟧Rượu Mận Dại⟦/133⟧ • ⟦134⟧Củ Mùa Đông⟦/134⟧ • ⟦135⟧Cá Gỗ⟦/135⟧ • ⟦136⟧Khoai Mỡ⟦/136⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -255,7 +255,7 @@
 },
 "de24a2eb3b": {
 "src": "Cook",
-"vi": "Đầu bếp",
+"vi": "Đầu Bếp",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -308,7 +308,7 @@
 },
 "de2df15e43": {
 "src": "Northeast of the ⟦1⟧Volcano Dungeon⟦/1⟧ entrance, there is a curved tree protruding high from the side of the Volcano. The walnut hidden in that tree can be knocked down using a ⟦2⟧slingshot⟦/2⟧.",
-"vi": "Ở phía đông bắc lối vào ⟦1⟧Hầm Ngục Núi Lửa⟦/1⟧, có một cây cong mọc chìa ra trên cao sườn Núi lửa. Có thể dùng ⟦2⟧ná cao su⟦/2⟧ bắn rụng quả óc chó giấu trên cây đó.",
+"vi": "Ở phía đông bắc lối vào ⟦1⟧Hầm Ngục Núi Lửa⟦/1⟧, có một cây cong mọc chìa ra trên cao sườn Núi Lửa. Có thể dùng ⟦2⟧ná cao su⟦/2⟧ bắn rụng quả óc chó giấu trên cây đó.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -328,7 +328,7 @@
 },
 "de3000d18e": {
 "src": "The ⟦1⟧Plum Chapeau⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"Sous Chef\" ⟦5⟧Achievement⟦/5⟧ (⟦6⟧cook⟦/6⟧ 25 different recipes).",
-"vi": "⟦1⟧Nón Màu Mận Chín⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Bếp phó\" (⟦6⟧nấu⟦/6⟧ 25 công thức khác nhau).",
+"vi": "⟦1⟧Nón Màu Mận Chín⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Bếp Phó\" (⟦6⟧nấu⟦/6⟧ 25 công thức khác nhau).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -338,7 +338,7 @@
 },
 "de31859308": {
 "src": "Herring",
-"vi": "Cá trích",
+"vi": "Cá Trích",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -418,7 +418,7 @@
 },
 "de42b3b8f5": {
 "src": "Stops playing ⟦1⟧Journey of the Prairie King⟦/1⟧, starts walking ⟦2⟧home⟦/2⟧.",
-"vi": "Ngừng chơi ⟦1⟧Journey of the Prairie King⟦/1⟧, bắt đầu đi bộ về ⟦2⟧nhà⟦/2⟧.",
+"vi": "Ngừng chơi ⟦1⟧Hành Trình Của Vua Đồng Cỏ⟦/1⟧, bắt đầu đi bộ về ⟦2⟧nhà⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -428,7 +428,7 @@
 },
 "de42bb6604": {
 "src": "⟦1⟧George⟦/1⟧, ⟦2⟧Krobus⟦/2⟧, ⟦3⟧Wizard⟦/3⟧",
-"vi": "⟦1⟧George⟦/1⟧, ⟦2⟧Krobus⟦/2⟧, ⟦3⟧Pháp sư⟦/3⟧",
+"vi": "⟦1⟧George⟦/1⟧, ⟦2⟧Krobus⟦/2⟧, ⟦3⟧Phù Thủy⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -499,7 +499,7 @@
 },
 "de49606f76": {
 "src": "⟦1⟧Pelican Town⟦/1⟧ is where the player moves to at the start of the game, located in Stardew Valley. Pelican Town is where most of the ⟦2⟧villagers⟦/2⟧ live, work, and socialize.",
-"vi": "⟦1⟧Thị trấn Pelican⟦/1⟧ là nơi anh/chị chuyển đến sinh sống vào đầu trò chơi, nằm trong Thung lũng Stardew. Thị trấn Pelican là nơi phần lớn ⟦2⟧dân làng⟦/2⟧ sinh sống, làm việc và giao lưu.",
+"vi": "⟦1⟧Thị Trấn Pelican⟦/1⟧ là nơi anh/chị chuyển đến sinh sống vào đầu trò chơi, nằm trong Thung Lũng Stardew. Thị Trấn Pelican là nơi phần lớn ⟦2⟧dân làng⟦/2⟧ sinh sống, làm việc và giao lưu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -529,7 +529,7 @@
 },
 "de4faa176e": {
 "src": "The Ice Pip can be found in The Mines.",
-"vi": "Có thể tìm thấy Cá Băng trong Hầm mỏ.",
+"vi": "Có thể tìm thấy Cá Băng Nhỏ trong Hầm Mỏ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -629,7 +629,7 @@
 },
 "de62ca0d40": {
 "src": "Floor 100 of the Skull Cavern is guaranteed to contain a treasure chest. The only exception is during the run where the player completes the ⟦1/⟧. Floors 200 and 300 of the Skull Cavern are also guaranteed to contain 2 and 3 treasure chests, respectively.",
-"vi": "Tầng 100 của Hang Đầu lâu chắc chắn có một Rương Báu, ngoại trừ trong chuyến đi mà người chơi hoàn thành ⟦1/⟧. Tầng 200 và tầng 300 của Hang Đầu lâu cũng chắc chắn có lần lượt 2 và 3 Rương Báu.",
+"vi": "Tầng 100 của Hang Đầu Lâu chắc chắn có một Rương Báu, ngoại trừ trong chuyến đi mà người chơi hoàn thành ⟦1/⟧. Tầng 200 và tầng 300 của Hang Đầu Lâu cũng chắc chắn có lần lượt 2 và 3 Rương Báu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -659,7 +659,7 @@
 },
 "de6f2e4a1e": {
 "src": "| Enter ⟦1⟧JojaMart⟦/1⟧.",
-"vi": "| Bước vào ⟦1⟧Siêu thị Joja⟦/1⟧.",
+"vi": "| Bước vào ⟦1⟧Siêu Thị Joja⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -750,7 +750,7 @@
 },
 "de7ef5f23d": {
 "src": "⟦1⟧Marnie⟦/1⟧ sells Grass Starters at the ⟦2⟧Desert Festival⟦/2⟧ for ⟦3/⟧ ⟦4⟧Calico Egg⟦/4⟧s each.",
-"vi": "⟦1⟧Marnie⟦/1⟧ bán Hạt Cỏ tại ⟦2⟧Lễ Hội Sa Mạc⟦/2⟧ với giá ⟦3/⟧ ⟦4⟧Trứng Calico⟦/4⟧ mỗi gói.",
+"vi": "⟦1⟧Marnie⟦/1⟧ bán Hạt Giống Cỏ tại ⟦2⟧Lễ Hội Sa Mạc⟦/2⟧ với giá ⟦3/⟧ ⟦4⟧Trứng Calico⟦/4⟧ mỗi gói.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -790,7 +790,7 @@
 },
 "de87c4513f": {
 "src": "⟦1⟧Clint⟦/1⟧, ⟦2⟧Demetrius⟦/2⟧, ⟦3⟧Emily⟦/3⟧, ⟦4⟧Evelyn⟦/4⟧, ⟦5⟧Haley⟦/5⟧, ⟦6⟧Jas⟦/6⟧, ⟦7⟧Leah⟦/7⟧, ⟦8⟧Leo⟦/8⟧, ⟦9⟧Lewis⟦/9⟧, ⟦10⟧Linus⟦/10⟧, ⟦11⟧Marnie⟦/11⟧, ⟦12⟧Maru⟦/12⟧, ⟦13⟧Pam⟦/13⟧, ⟦14⟧Penny⟦/14⟧, ⟦15⟧Pierre⟦/15⟧, ⟦16⟧Sam⟦/16⟧, ⟦17⟧Sandy⟦/17⟧, ⟦18⟧Sebastian⟦/18⟧, ⟦19⟧Shane⟦/19⟧, ⟦20⟧Vincent⟦/20⟧, ⟦21⟧Wizard⟦/21⟧",
-"vi": "⟦1⟧Clint⟦/1⟧, ⟦2⟧Demetrius⟦/2⟧, ⟦3⟧Emily⟦/3⟧, ⟦4⟧Evelyn⟦/4⟧, ⟦5⟧Haley⟦/5⟧, ⟦6⟧Jas⟦/6⟧, ⟦7⟧Leah⟦/7⟧, ⟦8⟧Leo⟦/8⟧, ⟦9⟧Lewis⟦/9⟧, ⟦10⟧Linus⟦/10⟧, ⟦11⟧Marnie⟦/11⟧, ⟦12⟧Maru⟦/12⟧, ⟦13⟧Pam⟦/13⟧, ⟦14⟧Penny⟦/14⟧, ⟦15⟧Pierre⟦/15⟧, ⟦16⟧Sam⟦/16⟧, ⟦17⟧Sandy⟦/17⟧, ⟦18⟧Sebastian⟦/18⟧, ⟦19⟧Shane⟦/19⟧, ⟦20⟧Vincent⟦/20⟧, ⟦21⟧Pháp sư⟦/21⟧",
+"vi": "⟦1⟧Clint⟦/1⟧, ⟦2⟧Demetrius⟦/2⟧, ⟦3⟧Emily⟦/3⟧, ⟦4⟧Evelyn⟦/4⟧, ⟦5⟧Haley⟦/5⟧, ⟦6⟧Jas⟦/6⟧, ⟦7⟧Leah⟦/7⟧, ⟦8⟧Leo⟦/8⟧, ⟦9⟧Lewis⟦/9⟧, ⟦10⟧Linus⟦/10⟧, ⟦11⟧Marnie⟦/11⟧, ⟦12⟧Maru⟦/12⟧, ⟦13⟧Pam⟦/13⟧, ⟦14⟧Penny⟦/14⟧, ⟦15⟧Pierre⟦/15⟧, ⟦16⟧Sam⟦/16⟧, ⟦17⟧Sandy⟦/17⟧, ⟦18⟧Sebastian⟦/18⟧, ⟦19⟧Shane⟦/19⟧, ⟦20⟧Vincent⟦/20⟧, ⟦21⟧Phù Thủy⟦/21⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -850,7 +850,7 @@
 },
 "de8da999b7": {
 "src": "An ⟦1⟧Oak Tree⟦/1⟧ is a common ⟦2⟧Tree⟦/2⟧ that grows from an ⟦3⟧Acorn⟦/3⟧. It yields ⟦4⟧Oak Resin⟦/4⟧ every 7 days when ⟦5⟧tapped⟦/5⟧ (3 days with a ⟦6⟧Heavy Tapper⟦/6⟧). It can be chopped down with an axe, producing ⟦7⟧Wood⟦/7⟧, ⟦8⟧Sap⟦/8⟧, possible Acorns, and possible ⟦9⟧Hardwood⟦/9⟧ (if the player is a ⟦10⟧Lumberjack⟦/10⟧).",
-"vi": "⟦1⟧Cây Sồi⟦/1⟧ là một loài ⟦2⟧Cây⟦/2⟧ phổ biến lớn lên từ ⟦3⟧Hạt sồi⟦/3⟧. Cây cho thu hoạch ⟦4⟧Nhựa Gỗ Sồi⟦/4⟧ mỗi 7 ngày khi ⟦5⟧gắn vòi lấy nhựa⟦/5⟧ (3 ngày nếu dùng ⟦6⟧Vòi Lấy Nhựa Hạng Nặng⟦/6⟧). Có thể chặt hạ bằng rìu để thu được ⟦7⟧Gỗ⟦/7⟧, ⟦8⟧Nhựa Cây⟦/8⟧, có cơ hội rơi thêm Hạt sồi và ⟦9⟧Gỗ cứng⟦/9⟧ (nếu người chơi chọn nghề ⟦10⟧Tiều Phu⟦/10⟧).",
+"vi": "⟦1⟧Cây Sồi⟦/1⟧ là một loài ⟦2⟧cây⟦/2⟧ phổ biến lớn lên từ ⟦3⟧Hạt Sồi⟦/3⟧. Cây cho thu hoạch ⟦4⟧Nhựa Gỗ Sồi⟦/4⟧ mỗi 7 ngày khi ⟦5⟧gắn vòi lấy nhựa⟦/5⟧ (3 ngày nếu dùng ⟦6⟧Vòi Lấy Nhựa Hạng Nặng⟦/6⟧). Có thể chặt hạ bằng rìu để thu được ⟦7⟧Gỗ⟦/7⟧, ⟦8⟧Nhựa Cây⟦/8⟧, có cơ hội rơi thêm Hạt Sồi và ⟦9⟧Gỗ Cứng⟦/9⟧ (nếu người chơi chọn nghề ⟦10⟧Tiều Phu⟦/10⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -950,7 +950,7 @@
 },
 "de9da0165c": {
 "src": "The Chipped Amphora is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Bình Amphora sứt mẻ không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Bình Amphora Sứt Mẻ không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -960,7 +960,7 @@
 },
 "dea634b16b": {
 "src": "The Seed Maker creates an average of two seeds from one ⟦1⟧Sweet Gem Berry⟦/1⟧ 97.5% of the time. Since a ⟦2⟧Sweet Gem Berry⟦/2⟧ is worth at least ⟦3/⟧, each Rare Seed produced from the Seed Maker is created at a cost of ⟦4/⟧ to ⟦5/⟧ depending on the quality of the input. This makes the maximum price of ⟦6/⟧ at the ⟦7⟧Traveling Cart⟦/7⟧ a much better buy, even though the quantities offered there are limited.",
-"vi": "Máy Tạo Hạt Giống tạo ra trung bình hai hạt từ một ⟦1⟧Quả Ngọc Ngọt⟦/1⟧ trong 97,5% trường hợp. Vì một ⟦2⟧Quả Ngọc Ngọt⟦/2⟧ có giá trị tối thiểu ⟦3/⟧, mỗi Hạt Giống Hiếm tạo từ Máy Tạo Hạt Giống tốn chi phí quy đổi từ ⟦4/⟧ đến ⟦5/⟧ tùy theo chất lượng quả đầu vào. Do đó, mức giá tối đa ⟦6/⟧ tại ⟦7⟧Xe Hàng Lưu Động⟦/7⟧ kinh tế hơn nhiều, dù số lượng bán ra bị giới hạn.",
+"vi": "Máy Ép Hạt Giống tạo ra trung bình hai hạt từ một ⟦1⟧Quả Ngọc Ngọt⟦/1⟧ trong 97,5% trường hợp. Vì một ⟦2⟧Quả Ngọc Ngọt⟦/2⟧ có giá trị tối thiểu ⟦3/⟧, mỗi Hạt Giống Hiếm tạo từ Máy Ép Hạt Giống tốn chi phí quy đổi từ ⟦4/⟧ đến ⟦5/⟧ tùy theo chất lượng quả đầu vào. Do đó, mức giá tối đa ⟦6/⟧ tại ⟦7⟧Xe Hàng Lưu Động⟦/7⟧ kinh tế hơn nhiều, dù số lượng bán ra bị giới hạn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1040,7 +1040,7 @@
 },
 "deaf5f7b23": {
 "src": "The ⟦1⟧Small Wizard Bookcase⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Kệ Sách Pháp Sư Nhỏ⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh mục Pháp Sư⟦/3⟧.",
+"vi": "⟦1⟧Kệ Sách Phù Thủy Nhỏ⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1050,7 +1050,7 @@
 },
 "deb001158c": {
 "src": "⟦1⟧Copper Ore⟦/1⟧ is obtained from ⟦2⟧Copper Nodes⟦/2⟧ with a ⟦3⟧pickaxe⟦/3⟧. Mining a copper node will yield between 1 and 3 copper ore. The ⟦4⟧Miner Profession⟦/4⟧ can further increase this.",
-"vi": "⟦1⟧Quặng Đồng⟦/1⟧ thu được từ ⟦2⟧Mỏ Quặng Đồng⟦/2⟧ bằng ⟦3⟧cuốc chim⟦/3⟧. Khai thác một mỏ quặng đồng sẽ cho từ 1 đến 3 Quặng Đồng. ⟦4⟧Nghề Thợ Mỏ⟦/4⟧ có thể tăng thêm sản lượng này.",
+"vi": "⟦1⟧Quặng Đồng⟦/1⟧ thu được từ ⟦2⟧Mỏ Quặng Đồng⟦/2⟧ bằng ⟦3⟧cuốc chim⟦/3⟧. Khai thác một mỏ Quặng Đồng sẽ cho từ 1 đến 3 Quặng Đồng. ⟦4⟧Nghề Thợ Mỏ⟦/4⟧ có thể tăng thêm sản lượng này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1060,7 +1060,7 @@
 },
 "deb240b88d": {
 "src": "The ⟦1⟧Crimsonfish⟦/1⟧ lives in the warm ocean waters of ⟦2⟧summer⟦/2⟧. It's been sighted on the ⟦3⟧far eastern side⟦/3⟧ of ⟦4⟧the beach⟦/4⟧.",
-"vi": "⟦1⟧Cá Đỏ Thẫm⟦/1⟧ sống ở vùng nước biển ấm áp vào ⟦2⟧mùa hè⟦/2⟧. Nó từng được trông thấy ở ⟦3⟧rìa cực đông⟦/3⟧ của ⟦4⟧bãi biển⟦/4⟧.",
+"vi": "⟦1⟧Cá Đỏ Thẫm⟦/1⟧ sống ở vùng nước biển ấm áp vào ⟦2⟧Mùa Hè⟦/2⟧. Nó từng được trông thấy ở ⟦3⟧rìa cực đông⟦/3⟧ của ⟦4⟧bãi biển⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1233,7 +1233,7 @@
 },
 "dede37db65": {
 "src": "⟦1/⟧ ⟦2⟧Herring⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá trích⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Trích⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1253,7 +1253,7 @@
 },
 "dee0b3135f": {
 "src": "The ⟦1⟧Telephone⟦/1⟧ is a piece of equipment that allows players to check store hours and inventory.⟦2/⟧ It can be purchased from the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧. It may be placed anywhere in Stardew Valley, indoors or out.",
-"vi": "⟦1⟧Điện thoại⟦/1⟧ là một thiết bị cho phép người chơi kiểm tra giờ mở cửa và hàng hóa của các cửa hàng.⟦2/⟧ Có thể mua tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ và đặt ở bất kỳ đâu trong Thung lũng Stardew, cả trong nhà lẫn ngoài trời.",
+"vi": "⟦1⟧Điện Thoại⟦/1⟧ là một thiết bị cho phép người chơi kiểm tra giờ mở cửa và hàng hóa của các cửa hàng.⟦2/⟧ Có thể mua tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ và đặt ở bất kỳ đâu trong Thung Lũng Stardew, cả trong nhà lẫn ngoài trời.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1395,7 +1395,7 @@
 },
 "defd0d4aac": {
 "src": "Tiller Profession Details",
-"vi": "Chi tiết nghề Người Làm Đất",
+"vi": "Chi tiết nghề Nhà Canh Tác",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -1405,7 +1405,7 @@
 },
 "defe7078ca": {
 "src": "The ⟦1⟧Island Trader⟦/1⟧ exchanges one ⟦2⟧'Volcano' Photo⟦/2⟧ for 5 Mangoes on ⟦3⟧Thursdays⟦/3⟧.",
-"vi": "⟦1⟧Thương nhân Đảo⟦/1⟧ đổi một bức ⟦2⟧Ảnh 'Núi Lửa'⟦/2⟧ lấy 5 quả Xoài vào các ngày ⟦3⟧Thứ Năm⟦/3⟧.",
+"vi": "⟦1⟧Thương Nhân Đảo⟦/1⟧ đổi một bức ⟦2⟧Ảnh 'Núi Lửa'⟦/2⟧ lấy 5 quả Xoài vào các ngày ⟦3⟧Thứ Năm⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

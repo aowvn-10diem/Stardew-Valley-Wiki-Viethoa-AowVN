@@ -1,7 +1,7 @@
 {
 "ec0016ac4c": {
 "src": "⟦1⟧Fish Shop⟦/1⟧ • ⟦2⟧Crafting⟦/2⟧ • ⟦3⟧SquidFest⟦/3⟧ festival",
-"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • Lễ hội ⟦3⟧Lễ hội Mực⟦/3⟧",
+"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • ⟦3⟧Lễ Hội Mực⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -53,7 +53,7 @@
 },
 "ec0f9b32fc": {
 "src": "Big Slimes may appear on slime-infested floors of ⟦1⟧the Mines⟦/1⟧ in the color for that section of the Mines. They are most common in the ⟦2⟧Skull Cavern⟦/2⟧, where they can be found on any floor as Big Purple Sludges. Big Purple Sludges have a chance to drop additional items during certain of ⟦3⟧Mr. Qi⟦/3⟧'s Special Orders. When they hold such a drop, they appear semi-transparent so that the drop may be seen within beforehand. They must be killed to get the drop.  During the ⟦4⟧\"Qi's Hungry Challenge\"⟦/4⟧ Special Order, they may drop a heart that heals 10 HP.",
-"vi": "Slime Lớn có thể xuất hiện ở các tầng tràn ngập slime trong ⟦1⟧Hầm mỏ⟦/1⟧ với màu sắc tương ứng từng khu vực của Hầm mỏ. Chúng phổ biến nhất trong ⟦2⟧Hang Đầu lâu⟦/2⟧, nơi chúng xuất hiện ở mọi tầng dưới dạng Bùn Nhớt Tím Lớn. Bùn Nhớt Tím Lớn có cơ hội rơi thêm vật phẩm trong một số Đơn Đặt Hàng Đặc Biệt của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧. Khi mang theo vật phẩm rơi thêm như vậy, thân chúng trông bán trong suốt để có thể nhìn thấy vật phẩm bên trong trước đó. Phải tiêu diệt chúng mới lấy được vật phẩm. Trong Đơn Đặt Hàng Đặc Biệt ⟦4⟧\"Thử Thách Đói Bụng Của Qi\"⟦/4⟧, chúng có thể rơi ra trái tim hồi 10 HP.",
+"vi": "Slime Lớn có thể xuất hiện ở các tầng tràn ngập slime trong ⟦1⟧Hầm Mỏ⟦/1⟧ với màu sắc tương ứng từng khu vực của Hầm Mỏ. Chúng phổ biến nhất trong ⟦2⟧Hang Đầu Lâu⟦/2⟧, nơi chúng xuất hiện ở mọi tầng dưới dạng Bùn Nhớt Tím Lớn. Bùn Nhớt Tím Lớn có cơ hội rơi thêm vật phẩm trong một số Đơn Đặt Hàng Đặc Biệt của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧. Khi mang theo vật phẩm rơi thêm như vậy, thân chúng trông bán trong suốt để có thể nhìn thấy vật phẩm bên trong trước đó. Phải tiêu diệt chúng mới lấy được vật phẩm. Trong Đơn Đặt Hàng Đặc Biệt ⟦4⟧\"Thử Thách Chịu Đói Của Kì\"⟦/4⟧, chúng có thể rơi ra trái tim hồi 10 HP.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -63,7 +63,7 @@
 },
 "ec10ecc12c": {
 "src": "10am – 5pm",
-"vi": "10:00 SA – 5:00 CH",
+"vi": "10:00 – 17:00",
 "status": "DA_DICH",
 "kind": "param:infobox location.openhours",
 "n": 1,
@@ -125,7 +125,7 @@
 },
 "ec191e36ba": {
 "src": "Mossy Seed is not used in any ⟦1⟧tailoring⟦/1⟧ or ⟦2⟧dyeing⟦/2⟧.",
-"vi": "Hạt Rêu không được dùng trong ⟦1⟧may vá⟦/1⟧ hay ⟦2⟧nhuộm màu⟦/2⟧.",
+"vi": "Hạt Giống Rêu không được dùng trong ⟦1⟧may vá⟦/1⟧ hay ⟦2⟧nhuộm màu⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -155,7 +155,7 @@
 },
 "ec1ea99d41": {
 "src": "Twenty Bug Meat may be requested by the Raccoon at the ⟦1⟧Giant Stump⟦/1⟧ as part of his fifth request, or as part of any request starting with the sixth.",
-"vi": "Hai mươi Thịt Côn Trùng có thể được Gấu Mèo tại ⟦1⟧Gốc cây khổng lồ⟦/1⟧ yêu cầu trong yêu cầu thứ năm, hoặc trong bất kỳ yêu cầu nào từ lần thứ sáu trở đi.",
+"vi": "Hai mươi Thịt Côn Trùng có thể được Gấu Mèo tại ⟦1⟧Gốc Cây Khổng Lồ⟦/1⟧ yêu cầu trong yêu cầu thứ năm, hoặc trong bất kỳ yêu cầu nào từ lần thứ sáu trở đi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -165,7 +165,7 @@
 },
 "ec1f31c7c5": {
 "src": "⟦1⟧Dance of the Moonlight Jellies⟦/1⟧ Stall for ⟦2/⟧",
-"vi": "Gian hàng ⟦1⟧Vũ điệu của Đàn sứa Ánh trăng⟦/1⟧ với giá ⟦2/⟧",
+"vi": "Gian hàng ⟦1⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/1⟧ với giá ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,
@@ -195,7 +195,7 @@
 },
 "ec24638f08": {
 "src": "⟦1⟧Bait⟦/1⟧ (x1), ⟦2⟧Wild Bait⟦/2⟧ (x5), ⟦3⟧Sturdy Ring⟦/3⟧ (x25), ⟦4⟧Bug Steak⟦/4⟧ (x10), ⟦5⟧Magic Bait⟦/5⟧ (x3)",
-"vi": "⟦1⟧Mồi⟦/1⟧ (x1), ⟦2⟧Mồi Hoang Dã⟦/2⟧ (x5), ⟦3⟧Nhẫn Vững Chắc⟦/3⟧ (x25), ⟦4⟧Bít Tết Côn Trùng⟦/4⟧ (x10), ⟦5⟧Mồi Ma Thuật⟦/5⟧ (x3)",
+"vi": "⟦1⟧Mồi⟦/1⟧ (x1), ⟦2⟧Mồi Hoang Dã⟦/2⟧ (x5), ⟦3⟧Nhẫn Vững Chắc⟦/3⟧ (x25), ⟦4⟧Thịt Bọ Nướng⟦/4⟧ (x10), ⟦5⟧Mồi Ma Thuật⟦/5⟧ (x3)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -298,7 +298,7 @@
 },
 "ec33771464": {
 "src": "The ⟦1⟧Eggplant⟦/1⟧ is a ⟦2⟧vegetable⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Eggplant Seeds⟦/4⟧ after 5 days and continues to produce every 5 days after maturity.",
-"vi": "⟦1⟧Cà Tím⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧ phát triển từ ⟦4⟧Hạt Cà Tím⟦/4⟧ sau 5 ngày và tiếp tục cho thu hoạch mỗi 5 ngày sau khi trưởng thành.",
+"vi": "⟦1⟧Cà Tím⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧ phát triển từ ⟦4⟧Hạt Giống Cà Tím⟦/4⟧ sau 5 ngày và tiếp tục cho thu hoạch mỗi 5 ngày sau khi trưởng thành.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -449,7 +449,7 @@
 },
 "ec62227976": {
 "src": "Letters received from ⟦1⟧Sandy⟦/1⟧, the ⟦2⟧Wizard⟦/2⟧, and ⟦3⟧Krobus⟦/3⟧ will be written on a unique thematic background:",
-"vi": "Thư nhận từ ⟦1⟧Sandy⟦/1⟧, ⟦2⟧Pháp sư⟦/2⟧ và ⟦3⟧Krobus⟦/3⟧ được viết trên nền giấy theo chủ đề riêng:",
+"vi": "Thư nhận từ ⟦1⟧Sandy⟦/1⟧, ⟦2⟧Phù Thủy⟦/2⟧ và ⟦3⟧Krobus⟦/3⟧ được viết trên nền giấy theo chủ đề riêng:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -479,7 +479,7 @@
 },
 "ec68b11da4": {
 "src": "⟦1⟧Leah⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who lives in a ⟦3⟧small cottage⟦/3⟧ outside ⟦4⟧Pelican Town⟦/4⟧. She's one of the twelve characters available to ⟦5⟧marry⟦/5⟧.",
-"vi": "⟦1⟧Leah⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống trong một ⟦3⟧ngôi nhà nhỏ⟦/3⟧ bên ngoài ⟦4⟧Thị trấn Pelican⟦/4⟧. Cô là một trong mười hai nhân vật có thể ⟦5⟧kết hôn⟦/5⟧.",
+"vi": "⟦1⟧Leah⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống trong một ⟦3⟧ngôi nhà nhỏ⟦/3⟧ bên ngoài ⟦4⟧Thị Trấn Pelican⟦/4⟧. Cô là một trong mười hai nhân vật có thể ⟦5⟧kết hôn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -489,7 +489,7 @@
 },
 "ec698ae576": {
 "src": "⟦1⟧\"Prismatic Jelly\"⟦/1⟧: On the Special Orders board in front of the ⟦2⟧Mayor's Manor⟦/2⟧, the Wizard may randomly request that the player obtain and bring him a ⟦3⟧Prismatic Jelly⟦/3⟧. The reward is ⟦4/⟧ and the ⟦5⟧Monster Musk⟦/5⟧ recipe.",
-"vi": "⟦1⟧\"Thạch Ngũ Sắc\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Trang Viên Của Thị Trưởng⟦/2⟧, Pháp sư có thể ngẫu nhiên yêu cầu người chơi tìm và mang đến một ⟦3⟧Thạch Ngũ Sắc⟦/3⟧. Phần thưởng là ⟦4/⟧ và công thức ⟦5⟧Xạ Hương Quái Vật⟦/5⟧.",
+"vi": "⟦1⟧\"Thạch Ngũ Sắc\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Phù Thủy có thể ngẫu nhiên yêu cầu người chơi tìm và mang đến một ⟦3⟧Thạch Ngũ Sắc⟦/3⟧. Phần thưởng là ⟦4/⟧ và công thức ⟦5⟧Xạ Hương Quái Vật⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -569,7 +569,7 @@
 },
 "ec7e3816b4": {
 "src": "Bring ⟦1⟧Gus⟦/1⟧ an ⟦2⟧Albacore⟦/2⟧.",
-"vi": "Mang cho ⟦1⟧Gus⟦/1⟧ một con ⟦2⟧Cá Ngừ Albacore⟦/2⟧.",
+"vi": "Mang cho ⟦1⟧Gus⟦/1⟧ một con ⟦2⟧Cá Ngừ Trắng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -579,7 +579,7 @@
 },
 "ec7fc7d338": {
 "src": "⟦1⟧Stardrop Saloon⟦/1⟧ for ⟦2/⟧",
-"vi": "⟦1⟧Quán rượu Stardrop⟦/1⟧ với giá ⟦2/⟧",
+"vi": "⟦1⟧Quán Rượu Stardrop⟦/1⟧ với giá ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 7,
@@ -630,7 +630,7 @@
 },
 "ec89636737": {
 "src": "The ⟦1⟧Wizard Cushion⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Đệm Phù Thủy⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có trong ⟦3⟧Danh mục Pháp Sư⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Đệm Phù Thủy⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -650,7 +650,7 @@
 },
 "ec92518bc4": {
 "src": "The ⟦1⟧Calendar⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall.  Right-clicking ⟦3/⟧ on the calendar shows all birthdays and ⟦4⟧Festivals⟦/4⟧ of the current ⟦5⟧season⟦/5⟧.  Upcoming ⟦6⟧weddings⟦/6⟧ are also shown.",
-"vi": "⟦1⟧Lịch⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ treo tường. Nhấp chuột phải ⟦3/⟧ vào Lịch để xem toàn bộ ngày sinh nhật và các ⟦4⟧Lễ hội⟦/4⟧ của ⟦5⟧mùa⟦/5⟧ hiện tại. Các ⟦6⟧đám cưới⟦/6⟧ sắp tới cũng được hiển thị.",
+"vi": "⟦1⟧Lịch⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ treo tường. Nhấp chuột phải ⟦3/⟧ vào Lịch để xem toàn bộ ngày sinh nhật và các ⟦4⟧lễ hội⟦/4⟧ của ⟦5⟧mùa⟦/5⟧ hiện tại. Các ⟦6⟧đám cưới⟦/6⟧ sắp tới cũng được hiển thị.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -670,7 +670,7 @@
 },
 "ec9c6c0af7": {
 "src": "⟦1⟧Wizard Bed⟦/1⟧",
-"vi": "⟦1⟧Giường Pháp Sư⟦/1⟧",
+"vi": "⟦1⟧Giường Phù Thủy⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -700,7 +700,7 @@
 },
 "eca0974c1e": {
 "src": "⟦1⟧Prismatic Shard⟦/1⟧s and ⟦2⟧Diamond⟦/2⟧s from any monster after reaching the bottom of ⟦3⟧the mines⟦/3⟧.",
-"vi": "⟦1⟧Mảnh Tán Sắc⟦/1⟧ và ⟦2⟧Kim Cương⟦/2⟧ từ bất kỳ quái vật nào sau khi đã đến đáy ⟦3⟧Hầm mỏ⟦/3⟧.",
+"vi": "⟦1⟧Mảnh Tán Sắc⟦/1⟧ và ⟦2⟧Kim Cương⟦/2⟧ từ bất kỳ quái vật nào sau khi đã đến đáy ⟦3⟧Hầm Mỏ⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -774,7 +774,7 @@
 },
 "ecac25146c": {
 "src": "A small chocolate cake glazed with a cappuccino mousse.",
-"vi": "Một chiếc Bánh Sô-cô-la nhỏ phủ lớp mousse cappuccino.",
+"vi": "Một chiếc bánh sô-cô-la nhỏ phủ lớp mousse cappuccino.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -794,7 +794,7 @@
 },
 "ecafcb38b2": {
 "src": "Found in the pond in ⟦1⟧The Desert⟦/1⟧, 6am – 8pm, All Seasons",
-"vi": "Câu ở ao tại ⟦1⟧Sa mạc⟦/1⟧, 6am – 8pm, Mọi mùa",
+"vi": "Câu ở ao tại ⟦1⟧Sa mạc⟦/1⟧, 6:00 – 20:00, Mọi mùa",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -834,7 +834,7 @@
 },
 "ecb2ffee02": {
 "src": "The Skeletal Tail can be turned into ⟦1⟧Quality Fertilizer⟦/1⟧, ⟦2⟧Speed-Gro⟦/2⟧, ⟦3⟧Deluxe Speed-Gro⟦/3⟧ or ⟦4⟧Tree Fertilizer⟦/4⟧ in the ⟦5⟧Bone Mill⟦/5⟧.",
-"vi": "Đuôi Xương có thể chuyển hóa thành ⟦1⟧Phân Bón Chất Lượng Cao⟦/1⟧, ⟦2⟧Phân Bón Nhanh⟦/2⟧, ⟦3⟧Phân bón Nhanh cao cấp⟦/3⟧ hoặc ⟦4⟧Phân Bón Cây⟦/4⟧ trong ⟦5⟧Máy Nghiền Xương⟦/5⟧.",
+"vi": "Đuôi Xương có thể chuyển hóa thành ⟦1⟧Phân Bón Chất Lượng Cao⟦/1⟧, ⟦2⟧Phân Bón Nhanh⟦/2⟧, ⟦3⟧Phân Bón Nhanh Cao Cấp⟦/3⟧ hoặc ⟦4⟧Phân Bón Cây⟦/4⟧ trong ⟦5⟧Cối Xay Xương⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -854,7 +854,7 @@
 },
 "ecb3b88e32": {
 "src": "Purchase from ⟦1⟧Island Trader⟦/1⟧ for ⟦2/⟧",
-"vi": "Mua từ ⟦1⟧Thương nhân Đảo⟦/1⟧ với giá ⟦2/⟧",
+"vi": "Mua từ ⟦1⟧Thương Nhân Đảo⟦/1⟧ với giá ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -878,7 +878,7 @@
 },
 "ecb5034fd3": {
 "src": "⟦1⟧Willy⟦/1⟧ requests 100 Bug Meat in the ⟦2⟧\"Juicy Bugs Wanted!\"⟦/2⟧ Special Order. The rewards are ⟦3/⟧ and the ⟦4⟧Quality Bobber⟦/4⟧ recipe.",
-"vi": "⟦1⟧Willy⟦/1⟧ yêu cầu 100 Thịt Côn Trùng trong Đơn Đặt Hàng Đặc Biệt ⟦2⟧\"Cần Thịt Côn Trùng Mọng Nước!\"⟦/2⟧. Phần thưởng gồm ⟦3/⟧ và công thức ⟦4⟧Phao Câu Chất Lượng⟦/4⟧.",
+"vi": "⟦1⟧Willy⟦/1⟧ yêu cầu 100 Thịt Côn Trùng trong Đơn Đặt Hàng Đặc Biệt ⟦2⟧\"Cần Mua Bọ Mọng Nước!\"⟦/2⟧. Phần thưởng gồm ⟦3/⟧ và công thức ⟦4⟧Phao Câu Chất Lượng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -919,7 +919,7 @@
 },
 "ecbb191c98": {
 "src": "⟦1⟧Quality Sprinkler⟦/1⟧",
-"vi": "⟦1⟧Vòi Tưới Chất Lượng Cao⟦/1⟧",
+"vi": "⟦1⟧Béc Tưới Chất Lượng Cao⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -931,7 +931,7 @@
 },
 "ecbed9729a": {
 "src": "Leaves the ⟦1⟧fish shop⟦/1⟧, walks over to the ⟦2⟧Harvey's Clinic⟦/2⟧.⟦3/⟧\"Eh, I got a fish hook stuck in my thumb... the Doctor's gonna cut it out.\"",
-"vi": "Rời ⟦1⟧Hàng Cá⟦/1⟧, đi bộ đến ⟦2⟧Trạm Xá của Harvey⟦/2⟧.⟦3/⟧\"Chà, lão bị lưỡi câu móc vào ngón cái... Bác sĩ sắp rạch lấy nó ra.\"",
+"vi": "Rời ⟦1⟧Hàng Cá⟦/1⟧, đi bộ đến ⟦2⟧Trạm Xá Của Harvey⟦/2⟧.⟦3/⟧\"Chà, lão bị lưỡi câu móc vào ngón cái... Bác sĩ sắp rạch lấy nó ra.\"",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -971,7 +971,7 @@
 },
 "ecca86395e": {
 "src": "⟦1/⟧ Apple Slices⟦2/⟧⟦3/⟧ Cappuccino Mousse Cake⟦4/⟧⟦5/⟧ Chocolate Popcorn⟦6/⟧⟦7/⟧ Cotton Candy⟦8/⟧⟦9/⟧ Ice Cream Sandwich⟦10/⟧⟦11/⟧ Jawbreaker⟦12/⟧⟦13/⟧ Joja Cola⟦14/⟧⟦15/⟧ JojaCorn⟦16/⟧⟦17/⟧ Rock Candy⟦18/⟧⟦19/⟧ Star Cookie⟦20/⟧⟦21/⟧ Stardrop Sorbet",
-"vi": "⟦1/⟧ Táo Cắt Lát⟦2/⟧⟦3/⟧ Bánh Mousse Cappuccino⟦4/⟧⟦5/⟧ Bỏng Ngô Sô-cô-la⟦6/⟧⟦7/⟧ Kẹo Bông Gòn⟦8/⟧⟦9/⟧ Bánh Kẹp Kem⟦10/⟧⟦11/⟧ Kẹo Cứng Jawbreaker⟦12/⟧⟦13/⟧ Nước ngọt Joja⟦14/⟧⟦15/⟧ Bắp Rang Joja⟦16/⟧⟦17/⟧ Kẹo Đá⟦18/⟧⟦19/⟧ Bánh Quy Ngôi Sao⟦20/⟧⟦21/⟧ Kem Sorbet Stardrop",
+"vi": "⟦1/⟧ Táo Thái Lát⟦2/⟧⟦3/⟧ Bánh Mousse Cappuccino⟦4/⟧⟦5/⟧ Bắp Rang Sô Cô La⟦6/⟧⟦7/⟧ Kẹo Bông Gòn⟦8/⟧⟦9/⟧ Bánh Kẹp Kem⟦10/⟧⟦11/⟧ Kẹo Cứng Lớn⟦12/⟧⟦13/⟧ Nước Ngọt Joja⟦14/⟧⟦15/⟧ Ngô Joja⟦16/⟧⟦17/⟧ Kẹo Đá⟦18/⟧⟦19/⟧ Bánh Quy Ngôi Sao⟦20/⟧⟦21/⟧ Kem Sorbet Stardrop",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1001,7 +1001,7 @@
 },
 "eccc6c5a98": {
 "src": "The Fisherman, Act I",
-"vi": "Người Ngư dân, Hồi I",
+"vi": "Người Ngư Dân, Hồi I",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1041,7 +1041,7 @@
 },
 "eccff34c08": {
 "src": "Rice Pudding may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. One Rice Pudding may be received from opening a ⟦5⟧Mystery Box⟦/5⟧.",
-"vi": "Pudding Gạo đôi khi xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn xoay vòng của ⟦4⟧Quán rượu Stardrop⟦/4⟧. Cũng có thể nhận được một phần Pudding Gạo khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧.",
+"vi": "Pudding Gạo đôi khi xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn xoay vòng của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Cũng có thể nhận được một phần Pudding Gạo khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1224,7 +1224,7 @@
 },
 "eced40eaf1": {
 "src": "⟦1⟧All ⟦2⟧Cooking⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Bread⟦/4⟧, ⟦5⟧Fried Egg⟦/5⟧, ⟦6⟧Seafoam Pudding⟦/6⟧, ⟦7/⟧ ⟦8⟧Strange Bun⟦/8⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Món ăn⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Bánh Mỳ⟦/4⟧, ⟦5⟧Trứng Ốp La⟦/5⟧, ⟦6⟧Bánh Pudding Bọt Biển⟦/6⟧ ⟦7/⟧ ⟦8⟧Bánh Lạ⟦/8⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Món ăn⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Bánh Mì⟦/4⟧, ⟦5⟧Trứng Ốp La⟦/5⟧, ⟦6⟧Bánh Pudding Bọt Biển⟦/6⟧ ⟦7/⟧ ⟦8⟧Bánh Lạ⟦/8⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1266,7 +1266,7 @@
 },
 "ecf5697871": {
 "src": "Egg Festival",
-"vi": "Lễ hội Trứng",
+"vi": "Lễ Hội Trứng",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 2,
@@ -1287,7 +1287,7 @@
 },
 "ecfc07b0af": {
 "src": "If the player places a ⟦1⟧Diamond⟦/1⟧ into Grandpa's Shrine, he will reappear and re-evaluate the farm the next day. He will apologize for being too harsh and promptly give them a new answer if the player made some changes. Interacting with the shrine after this event will produce a ⟦2⟧Statue Of Perfection⟦/2⟧, if all four candles are lit.",
-"vi": "Nếu người chơi đặt một viên ⟦1⟧Kim Cương⟦/1⟧ vào Miếu Thờ Ông Nội, ông sẽ xuất hiện lại và đánh giá lại nông trại vào ngày hôm sau. Ông sẽ xin lỗi vì đã quá khắt khe và nhanh chóng đưa ra kết quả mới nếu người chơi có cải thiện. Tương tác với miếu thờ sau sự kiện này sẽ nhận được một ⟦2⟧Tượng Hoàn Hảo⟦/2⟧ nếu cả bốn ngọn nến đều được thắp sáng.",
+"vi": "Nếu người chơi đặt một viên ⟦1⟧Kim Cương⟦/1⟧ vào Mộ Ông Nội, ông sẽ xuất hiện lại và đánh giá lại nông trại vào ngày hôm sau. Ông sẽ xin lỗi vì đã quá khắt khe và nhanh chóng đưa ra kết quả mới nếu người chơi có cải thiện. Tương tác với miếu thờ sau sự kiện này sẽ nhận được một ⟦2⟧Tượng Hoàn Hảo⟦/2⟧ nếu cả bốn ngọn nến đều được thắp sáng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

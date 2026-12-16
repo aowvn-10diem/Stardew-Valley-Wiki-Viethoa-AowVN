@@ -31,7 +31,7 @@
 },
 "70043b2747": {
 "src": "⟦1/⟧ begin appearing at floor 50 in the Mines, at approximately .0020 chance (1 in 500) of appearing in place of a stone. For every floor after floor 50, frequency increases by .000016 per floor. This makes for a .0028 chance for Diamond Node to appear in place of a stone at floor 100 (1.4 in 500 or 7 in 2500), and ultimately a .003104 chance for a diamond node to appear in place of a stone at floor 119 (1.552 in 500 or 194 in 62500).",
-"vi": "⟦1/⟧ bắt đầu xuất hiện từ tầng 50 của Hầm mỏ, với xác suất khoảng 0,0020 (1 trên 500) thay thế cho một viên đá thường. Cứ mỗi tầng sau tầng 50, tần suất tăng thêm 0,000016 mỗi tầng. Nhờ đó, xác suất xuất hiện Mỏ Kim Cương thay cho đá thường ở tầng 100 là 0,0028 (1,4 trên 500 hay 7 trên 2500), và đạt 0,003104 ở tầng 119 (1,552 trên 500 hay 194 trên 62500).",
+"vi": "⟦1/⟧ bắt đầu xuất hiện từ tầng 50 của Hầm Mỏ, với xác suất khoảng 0,0020 (1 trên 500) thay thế cho một viên đá thường. Cứ mỗi tầng sau tầng 50, tần suất tăng thêm 0,000016 mỗi tầng. Nhờ đó, xác suất xuất hiện Mỏ Kim Cương thay cho đá thường ở tầng 100 là 0,0028 (1,4 trên 500 hay 7 trên 2500), và đạt 0,003104 ở tầng 119 (1.552 trên 500 hay 194 trên 62500).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -85,7 +85,7 @@
 },
 "701251db8f": {
 "src": "⟦1⟧\"Cave Patrol\"⟦/1⟧ Special Order",
-"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Tuần Tra Hang Động\"⟦/1⟧",
+"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Tuần Tra Hang\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -156,7 +156,7 @@
 },
 "7017db48b1": {
 "src": "Caviar is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Trứng Cá Muối không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Trứng Cá Tầm Muối không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -206,7 +206,7 @@
 },
 "701b5f548c": {
 "src": "⟦1/⟧ Black Licorice⟦2/⟧⟦3/⟧ Fries⟦4/⟧⟦5/⟧ Jasmine Tea⟦6/⟧⟦7/⟧ Joja Cola⟦8/⟧⟦9/⟧ JojaCorn⟦10/⟧⟦11/⟧ Nachos⟦12/⟧⟦13/⟧ Personal Pizza⟦14/⟧⟦15/⟧ Popcorn⟦16/⟧⟦17/⟧ Salted Peanuts⟦18/⟧⟦19/⟧ Truffle Popcorn",
-"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Khoai Tây Chiên⟦4/⟧⟦5/⟧ Trà Hoa Nhài⟦6/⟧⟦7/⟧ Nước ngọt Joja⟦8/⟧⟦9/⟧ Bắp Rang Joja⟦10/⟧⟦11/⟧ Bánh Nachos⟦12/⟧⟦13/⟧ Pizza Cá Nhân⟦14/⟧⟦15/⟧ Bỏng Ngô⟦16/⟧⟦17/⟧ Đậu Phộng Rang Muối⟦18/⟧⟦19/⟧ Bỏng Ngô Nấm Truffle",
+"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Khoai Chiên⟦4/⟧⟦5/⟧ Trà Hoa Lài⟦6/⟧⟦7/⟧ Nước Ngọt Joja⟦8/⟧⟦9/⟧ Ngô Joja⟦10/⟧⟦11/⟧ Nachos⟦12/⟧⟦13/⟧ Pizza Cá Nhân⟦14/⟧⟦15/⟧ Bắp Rang Bơ⟦16/⟧⟦17/⟧ Đậu Phộng Rang Muối⟦18/⟧⟦19/⟧ Bắp Rang Nấm Truffle",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -236,7 +236,7 @@
 },
 "70256bff6f": {
 "src": "⟦1/⟧ ⟦2⟧Clint⟦/2⟧ loves ⟦3⟧Gold Bar⟦/3⟧, ⟦4⟧Iridium Bar⟦/4⟧, ⟦5⟧Omni Geode⟦/5⟧; likes ⟦6⟧Copper Bar⟦/6⟧, ⟦7⟧Iron Bar⟦/7⟧; is neutral toward ⟦8⟧Coal⟦/8⟧, ⟦9⟧Gold Ore⟦/9⟧, ⟦10⟧Iridium Ore⟦/10⟧, ⟦11⟧Refined Quartz⟦/11⟧",
-"vi": "⟦1/⟧ ⟦2⟧Clint⟦/2⟧ yêu thích ⟦3⟧Thanh Vàng⟦/3⟧, ⟦4⟧Thanh Iridium⟦/4⟧, ⟦5⟧Hốc Tinh Vạn Năng⟦/5⟧; thích ⟦6⟧Thanh Đồng⟦/6⟧, ⟦7⟧Thỏi Sắt⟦/7⟧; bình thường với ⟦8⟧Than⟦/8⟧, ⟦9⟧Quặng Vàng⟦/9⟧, ⟦10⟧Quặng Iridium⟦/10⟧, ⟦11⟧Thạch Anh Tinh Luyện⟦/11⟧",
+"vi": "⟦1/⟧ ⟦2⟧Clint⟦/2⟧ yêu thích ⟦3⟧Thỏi Vàng⟦/3⟧, ⟦4⟧Thỏi Iridium⟦/4⟧, ⟦5⟧Hốc Tinh Vạn Năng⟦/5⟧; thích ⟦6⟧Thỏi Đồng⟦/6⟧, ⟦7⟧Thỏi Sắt⟦/7⟧; bình thường với ⟦8⟧Than⟦/8⟧, ⟦9⟧Quặng Vàng⟦/9⟧, ⟦10⟧Quặng Iridium⟦/10⟧, ⟦11⟧Thạch Anh Tinh Luyện⟦/11⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -319,7 +319,7 @@
 },
 "702e8d5ccf": {
 "src": "Dear <player>,⟦1/⟧the shipping tax passed. As of today, a 3% tax will be deducted from all your shipping profits. The reduced fee for public services is also in effect. See you soon! ⟦2/⟧ -Mayor",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧thuế vận chuyển đã được thông qua. Kể từ hôm nay, 3% thuế sẽ được khấu trừ từ toàn bộ lợi nhuận vận chuyển của cháu. Mức giảm phí cho các dịch vụ công cũng bắt đầu có hiệu lực. Hẹn sớm gặp cháu! ⟦2/⟧ -Thị trưởng",
+"vi": "Cháu [Tên người chơi] thân mến,⟦1/⟧thuế vận chuyển đã được thông qua. Kể từ hôm nay, 3% thuế sẽ được khấu trừ từ toàn bộ lợi nhuận vận chuyển của cháu. Mức giảm phí cho các dịch vụ công cũng bắt đầu có hiệu lực. Hẹn sớm gặp cháu! ⟦2/⟧ -Thị trưởng",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -339,7 +339,7 @@
 },
 "7035136365": {
 "src": "Chest at Floor 60 in ⟦1⟧The Mines⟦/1⟧",
-"vi": "Rương ở Tầng 60 ⟦1⟧Hầm mỏ⟦/1⟧",
+"vi": "Rương ở Tầng 60 ⟦1⟧Hầm Mỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox weapon.source",
 "n": 1,
@@ -369,7 +369,7 @@
 },
 "70361f1d80": {
 "src": "Hops is not used in any recipes.",
-"vi": "Hoa bia không được dùng trong bất kỳ công thức nấu ăn nào.",
+"vi": "Hoa Bia không được dùng trong bất kỳ công thức nấu ăn nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -401,7 +401,7 @@
 },
 "703abd9a6a": {
 "src": "⟦1⟧Trout Derby⟦/1⟧",
-"vi": "⟦1⟧Lễ hội Đua Cá Hồi⟦/1⟧",
+"vi": "⟦1⟧Lễ Hội Đua Cá Hồi⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,
@@ -462,7 +462,7 @@
 },
 "7040653c3b": {
 "src": "⟦1⟧Shad⟦/1⟧...... 9:00am-2:00am, rainy days, river",
-"vi": "⟦1⟧Cá Diếc⟦/1⟧...... 9:00am-2:00am, ngày mưa, sông",
+"vi": "⟦1⟧Cá Diếc⟦/1⟧...... 9:00-2:00, ngày mưa, sông",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -494,7 +494,7 @@
 },
 "704401808d": {
 "src": "Although not listed in the description, it decreases the time taken for fish to bite by the same amount as Wild Bait, reducing the delay before a nibble by 62.5%. Provides a chance to catch up to three of the same type of fish at once, including ⟦1⟧Legendary Fish⟦/1⟧. The recipe is earned after claiming ⟦2⟧Fishing Mastery⟦/2⟧.",
-"vi": "Dù không ghi trong mô tả, mồi này giảm thời gian chờ cá cắn câu tương đương Mồi Hoang Dã (giảm 62.5% thời gian chờ rỉa mồi). Có cơ hội câu được tối đa ba con cùng loại một lúc, kể cả ⟦1⟧Cá Huyền Thoại⟦/1⟧. Nhận công thức sau khi mở ⟦2⟧Tinh thông Câu Cá⟦/2⟧.",
+"vi": "Dù không ghi trong mô tả, mồi này giảm thời gian chờ cá cắn câu tương đương Mồi Hoang Dã (giảm 62.5% thời gian chờ rỉa mồi). Có cơ hội câu được tối đa ba con cùng loại một lúc, kể cả ⟦1⟧Cá Huyền Thoại⟦/1⟧. Nhận công thức sau khi mở ⟦2⟧Tinh Thông Câu Cá⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -536,7 +536,7 @@
 },
 "704d519957": {
 "src": "⟦1⟧Gold⟦/1⟧ ⟦2/⟧ is the primary currency of ⟦3⟧Stardew Valley⟦/3⟧. The amount of gold a player has is displayed at the top right of the screen, directly below the time. All players start with ⟦4/⟧. \"Total Earnings\" and \"Current Funds\" can be viewed at any time on the ⟦5⟧Inventory⟦/5⟧ screen of the pause menu.",
-"vi": "⟦1⟧Đồng⟦/1⟧ ⟦2/⟧ là đơn vị tiền tệ chính của ⟦3⟧Thung lũng Stardew⟦/3⟧. Số tiền hiện có được hiển thị ở góc trên bên phải màn hình, ngay dưới đồng hồ thời gian. Mọi người chơi đều bắt đầu với ⟦4/⟧. \"Tổng thu nhập\" và \"Tiền hiện có\" có thể xem bất cứ lúc nào trong thẻ ⟦5⟧Túi đồ⟦/5⟧ của menu tạm dừng.",
+"vi": "⟦1⟧Vàng⟦/1⟧ ⟦2/⟧ là đơn vị tiền tệ chính của ⟦3⟧Thung Lũng Stardew⟦/3⟧. Số tiền hiện có được hiển thị ở góc trên bên phải màn hình, ngay dưới đồng hồ thời gian. Mọi người chơi đều bắt đầu với ⟦4/⟧. \"Tổng Tiền Kiếm Được\" và \"Tài Sản Hiện Có\" có thể xem bất cứ lúc nào trong thẻ ⟦5⟧Hành Trang⟦/5⟧ của menu tạm dừng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -638,7 +638,7 @@
 },
 "705994ea1b": {
 "src": "Son of Crimsonfish can be found in the ocean at ⟦1⟧the beach⟦/1⟧ on the eastern pier.",
-"vi": "Có thể câu Con trai của Cá Đỏ Thẫm ở vùng biển tại ⟦1⟧bãi biển⟦/1⟧ trên cầu tàu phía đông.",
+"vi": "Có thể câu Con Trai Của Cá Đỏ Thẫm ở vùng biển tại ⟦1⟧bãi biển⟦/1⟧ trên cầu tàu phía đông.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -750,7 +750,7 @@
 },
 "70759992e0": {
 "src": "Putting them in the ⟦1⟧Stardew Valley Fair⟦/1⟧ grange display disqualifies the player, and ⟦2⟧Lewis⟦/2⟧ gives the player ⟦3/⟧ star tokens as a bribe to keep his secret. ⟦4⟧Marnie⟦/4⟧ also gives unique dialogue at the Fair after seeing the shorts in the display.",
-"vi": "Đặt nó lên gian hàng trưng bày tại ⟦1⟧Hội chợ Thung lũng Stardew⟦/1⟧ sẽ khiến người chơi bị loại khỏi cuộc thi, và ⟦2⟧Lewis⟦/2⟧ sẽ đưa ⟦3/⟧ xu sao để hối lộ nhằm giữ bí mật cho ông. ⟦4⟧Marnie⟦/4⟧ cũng có lời thoại đặc biệt tại Hội chợ sau khi nhìn thấy chiếc quần đùi trên gian hàng.",
+"vi": "Đặt nó lên gian hàng trưng bày tại ⟦1⟧Hội Chợ Thung Lũng Stardew⟦/1⟧ sẽ khiến người chơi bị loại khỏi cuộc thi, và ⟦2⟧Lewis⟦/2⟧ sẽ đưa ⟦3/⟧ Thẻ Sao để hối lộ nhằm giữ bí mật cho ông. ⟦4⟧Marnie⟦/4⟧ cũng có lời thoại đặc biệt tại Hội chợ sau khi nhìn thấy chiếc quần đùi trên gian hàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -790,7 +790,7 @@
 },
 "707dd918f3": {
 "src": "(or if grown 40g/120g)",
-"vi": "(hoặc nếu tự trồng: 40đ/120đ)",
+"vi": "(hoặc nếu tự trồng: 40g/120g)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -810,7 +810,7 @@
 },
 "707fd8d84f": {
 "src": "⟦1⟧Escargot, Fish Taco, or Tropical Curry⟦/1⟧",
-"vi": "⟦1⟧Escargot, Taco cá hoặc Cà Ri Nhiệt Đới⟦/1⟧",
+"vi": "⟦1⟧Escargot, Taco Cá hoặc Cà Ri Nhiệt Đới⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -830,7 +830,7 @@
 },
 "708171d0c1": {
 "src": "After reaching 12.5 Hearts (3125 ⟦1⟧friendship⟦/1⟧ points) with your spouse, the player can receive a ⟦2⟧Stardrop⟦/2⟧ as a token of their love.  In ⟦3⟧multiplayer⟦/3⟧ games where two players marry each other, the Stardrop appears as a present in a small purple box next to each player's bed upon waking up in the morning.",
-"vi": "Sau khi đạt 12,5 Tim (3125 điểm ⟦1⟧tình bạn⟦/1⟧) với bạn đời, người chơi có thể nhận được một ⟦2⟧Stardrop⟦/2⟧ như tín vật tình yêu. Trong chế độ ⟦3⟧chơi mạng⟦/3⟧ khi hai người chơi kết hôn với nhau, Stardrop sẽ xuất hiện dưới dạng quà tặng trong chiếc hộp tím nhỏ cạnh giường mỗi người chơi khi thức dậy vào buổi sáng.",
+"vi": "Sau khi đạt 12,5 tim (3125 điểm ⟦1⟧tình bạn⟦/1⟧) với bạn đời, người chơi có thể nhận được một ⟦2⟧Stardrop⟦/2⟧ như tín vật tình yêu. Trong chế độ ⟦3⟧chơi mạng⟦/3⟧ khi hai người chơi kết hôn với nhau, Stardrop sẽ xuất hiện dưới dạng quà tặng trong chiếc hộp tím nhỏ cạnh giường mỗi người chơi khi thức dậy vào buổi sáng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -870,7 +870,7 @@
 },
 "708bc8d961": {
 "src": "⟦1⟧⟦2⟧All Vegetables⟦/2⟧⟦/1⟧ (including ⟦3⟧Fiddlehead Fern⟦/3⟧, but excluding ⟦4⟧Hops⟦/4⟧, ⟦5⟧Tea Leaves⟦/5⟧, and ⟦6⟧Wheat⟦/6⟧, which are universally neutral, and ⟦7⟧Unmilled Rice⟦/7⟧, which is universally disliked.)",
-"vi": "⟦1⟧⟦2⟧Tất cả Rau củ⟦/2⟧⟦/1⟧ (bao gồm ⟦3⟧Dương Xỉ Cuộn⟦/3⟧, nhưng ngoại trừ ⟦4⟧Hoa bia⟦/4⟧, ⟦5⟧Lá Trà⟦/5⟧ và ⟦6⟧Lúa mì⟦/6⟧ ở mức bình thường chung, cùng ⟦7⟧Gạo Lứt⟦/7⟧ bị không thích chung.)",
+"vi": "⟦1⟧⟦2⟧Tất cả Rau củ⟦/2⟧⟦/1⟧ (bao gồm ⟦3⟧Dương Xỉ Cuộn⟦/3⟧, nhưng ngoại trừ ⟦4⟧Hoa Bia⟦/4⟧, ⟦5⟧Lá Trà⟦/5⟧ và ⟦6⟧Lúa Mì⟦/6⟧ ở mức bình thường chung, cùng ⟦7⟧Gạo Lứt⟦/7⟧ bị không thích chung.)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -993,7 +993,7 @@
 },
 "709cd39acd": {
 "src": "Tilling in Mines (floor 80+) (0.2%)⟦1/⟧",
-"vi": "Cuốc đất trong Hầm mỏ (tầng 80+) (0.2%)⟦1/⟧",
+"vi": "Cuốc đất trong Hầm Mỏ (tầng 80+) (0.2%)⟦1/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1055,7 +1055,7 @@
 },
 "70a8a3698b": {
 "src": "Krobus says that he normally does not sleep. However, he will fall asleep while watching any movie except ⟦1⟧Mysterium⟦/1⟧.",
-"vi": "Krobus nói rằng bình thường cậu không ngủ. Tuy nhiên, cậu sẽ ngủ gật khi xem bất kỳ bộ phim nào ngoại trừ ⟦1⟧Bí Ẩn Huyền Diệu⟦/1⟧.",
+"vi": "Krobus nói rằng bình thường cậu không ngủ. Tuy nhiên, cậu sẽ ngủ gật khi xem bất kỳ bộ phim nào ngoại trừ ⟦1⟧Huyền Bí⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1327,7 +1327,7 @@
 },
 "70cf743859": {
 "src": "⟦1⟧Small Stacked Elixir Shelf⟦/1⟧",
-"vi": "⟦1⟧Kệ thuốc chồng nhỏ⟦/1⟧",
+"vi": "⟦1⟧Kệ Thuốc Chồng Nhỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1378,7 +1378,7 @@
 },
 "70d9050c64": {
 "src": "Found on levels 41-69 of ⟦1⟧the Mines⟦/1⟧ while the ⟦2⟧Shrine of Challenge⟦/2⟧ is enabled, or the ⟦3⟧Danger in The Deep⟦/3⟧ quest is active.",
-"vi": "Tìm thấy ở tầng 41-69 của ⟦1⟧Hầm mỏ⟦/1⟧ khi ⟦2⟧Đền Thử Thách⟦/2⟧ đang bật hoặc khi nhiệm vụ ⟦3⟧Hiểm Nguy Dưới Lòng Đất⟦/3⟧ đang kích hoạt.",
+"vi": "Tìm thấy ở tầng 41-69 của ⟦1⟧Hầm Mỏ⟦/1⟧ khi ⟦2⟧Đền Thử Thách⟦/2⟧ đang bật hoặc khi nhiệm vụ ⟦3⟧Hiểm Nguy Dưới Lòng Đất⟦/3⟧ đang kích hoạt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1388,7 +1388,7 @@
 },
 "70daa70ead": {
 "src": "The ⟦1⟧Void Ghost Pendant⟦/1⟧ can be purchased from the ⟦2⟧Desert Trader⟦/2⟧ in exchange for 200 Void Essence, once the player has reached 10 hearts of ⟦3⟧friendship⟦/3⟧ with ⟦4⟧Krobus⟦/4⟧.",
-"vi": "Có thể mua ⟦1⟧Mặt Dây Chuyền Bóng Ma Hư Không⟦/1⟧ từ ⟦2⟧Thương nhân Sa mạc⟦/2⟧ để đổi lấy 200 Tinh Chất Hư Không sau khi đạt 10 tim ⟦3⟧tình bạn⟦/3⟧ với ⟦4⟧Krobus⟦/4⟧.",
+"vi": "Có thể mua ⟦1⟧Dây Chuyền Ma Hư Không⟦/1⟧ từ ⟦2⟧Thương Nhân Sa Mạc⟦/2⟧ để đổi lấy 200 Tinh Chất Hư Không sau khi đạt 10 tim ⟦3⟧tình bạn⟦/3⟧ với ⟦4⟧Krobus⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1480,7 +1480,7 @@
 },
 "70f1804686": {
 "src": "⟦1⟧Joja Coffee Table⟦/1⟧",
-"vi": "⟦1⟧Bàn cà phê Joja⟦/1⟧",
+"vi": "⟦1⟧Bàn Cà Phê Joja⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1542,7 +1542,7 @@
 },
 "70f7bef481": {
 "src": "The Fishing Information Broadcasting Service is a channel unlocked after completing Pam's special order \"⟦1⟧The Strong Stuff⟦/1⟧\". ⟦2⟧Pam⟦/2⟧ sends the player a letter in the mail the day after the \"Potato Juice\" cutscene, asking if the player has ever tuned in to channel 736. It provides information about the current season's ⟦3⟧fishing⟦/3⟧ opportunities (including species, time, weather requirement, and location).",
-"vi": "Dịch Vụ Phát Sóng Thông Tin Câu Cá là kênh mở khóa sau khi hoàn thành đơn đặt hàng đặc biệt \"⟦1⟧Thức Uống Nặng Đô⟦/1⟧\" của Pam. ⟦2⟧Pam⟦/2⟧ sẽ gửi thư cho anh/chị vào ngày tiếp theo sau đoạn cắt cảnh \"Nước Ép Khoai Tây\", hỏi xem anh/chị đã từng bật kênh 736 chưa. Kênh này cung cấp thông tin về các loài cá có thể ⟦3⟧câu⟦/3⟧ trong mùa hiện tại (bao gồm loài cá, khung giờ, điều kiện thời tiết và địa điểm).",
+"vi": "Dịch Vụ Phát Sóng Thông Tin Câu Cá là kênh mở khóa sau khi hoàn thành đơn đặt hàng đặc biệt \"⟦1⟧Rượu Mạnh⟦/1⟧\" của Pam. ⟦2⟧Pam⟦/2⟧ sẽ gửi thư cho anh/chị vào ngày tiếp theo sau đoạn cắt cảnh \"Nước Ép Khoai Tây\", hỏi xem anh/chị đã từng bật kênh 736 chưa. Kênh này cung cấp thông tin về các loài cá có thể ⟦3⟧câu⟦/3⟧ trong mùa hiện tại (bao gồm loài cá, khung giờ, điều kiện thời tiết và địa điểm).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1572,7 +1572,7 @@
 },
 "70fb50559b": {
 "src": "⟦1/⟧ ⟦2⟧Wild Seeds (Wi)⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Hạt Dại (Đông)⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Hạt Giống Hoang Dã (Đông)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

@@ -32,7 +32,7 @@
 },
 "aa0ae1bd98": {
 "src": "⟦1⟧Cherry Sapling⟦/1⟧",
-"vi": "⟦1⟧Cây non Anh đào⟦/1⟧",
+"vi": "⟦1⟧Cây Non Anh Đào⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -53,7 +53,7 @@
 },
 "aa0b33d94e": {
 "src": "⟦1⟧Artisan Goods⟦/1⟧ • ⟦2⟧Desert Trader⟦/2⟧ • ⟦3⟧Cat⟦/3⟧",
-"vi": "⟦1⟧Hàng thủ công⟦/1⟧ • ⟦2⟧Thương Nhân Sa Mạc⟦/2⟧ • ⟦3⟧Mèo⟦/3⟧",
+"vi": "⟦1⟧Hàng Thủ Công⟦/1⟧ • ⟦2⟧Thương Nhân Sa Mạc⟦/2⟧ • ⟦3⟧Mèo⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -73,7 +73,7 @@
 },
 "aa0d9ba92c": {
 "src": "⟦1⟧Aquatic Overpopulation:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ may request 10 Lingcod to be caught in ⟦3⟧Winter⟦/3⟧ at the ⟦4⟧Special Orders board⟦/4⟧ outside the ⟦5⟧Mayor's Manor⟦/5⟧ for a reward of gold equivalent to selling the fish and the ⟦6⟧Farm Computer⟦/6⟧ recipe.",
-"vi": "⟦1⟧Bùng Nổ Sinh Vật Biển:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ có thể yêu cầu câu 10 Cá Lingcod vào ⟦3⟧Mùa Đông⟦/3⟧ trên ⟦4⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/4⟧ bên ngoài ⟦5⟧Trang Viên Của Thị Trưởng⟦/5⟧ với phần thưởng là số tiền tương đương giá bán cá cùng công thức ⟦6⟧Máy tính Nông Trại⟦/6⟧.",
+"vi": "⟦1⟧Bùng Nổ Thủy Sinh:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ có thể yêu cầu câu 10 Cá Lingcod vào ⟦3⟧Mùa Đông⟦/3⟧ trên ⟦4⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/4⟧ bên ngoài ⟦5⟧Dinh Thự Thị Trưởng⟦/5⟧ với phần thưởng là số tiền tương đương giá bán cá cùng công thức ⟦6⟧Máy Tính Nông Trại⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -205,7 +205,7 @@
 },
 "aa2d0703e0": {
 "src": "The ⟦1⟧Dragon Tooth⟦/1⟧ is a special item that can be obtained in the ⟦2⟧Volcano Dungeon⟦/2⟧ within the skeletal remains of a dragon or by killing a ⟦3⟧Lava Lurk⟦/3⟧ (15% drop chance). They can also be acquired from a ⟦4⟧Stingray⟦/4⟧ ⟦5⟧Fish Pond⟦/5⟧ with a population of at least 9.",
-"vi": "⟦1⟧Răng Rồng⟦/1⟧ là vật phẩm đặc biệt có thể nhặt trong ⟦2⟧Hầm Ngục Núi Lửa⟦/2⟧ quanh bộ xương rồng hoặc thu được khi tiêu diệt ⟦3⟧Rồng Lặn Dung Nham⟦/3⟧ (tỷ lệ rơi 15%). Cũng có thể thu được từ ⟦5⟧Ao Cá⟦/5⟧ nuôi ⟦4⟧Cá Đuối Gai Độc⟦/4⟧ có ít nhất 9 con.",
+"vi": "⟦1⟧Răng Rồng⟦/1⟧ là vật phẩm đặc biệt có thể nhặt trong ⟦2⟧Hầm Ngục Núi Lửa⟦/2⟧ quanh bộ xương rồng hoặc thu được khi tiêu diệt ⟦3⟧Quái Dung Nham⟦/3⟧ (tỷ lệ rơi 15%). Cũng có thể thu được từ ⟦5⟧Ao Cá⟦/5⟧ nuôi ⟦4⟧Cá Đuối Gai⟦/4⟧ có ít nhất 9 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -215,7 +215,7 @@
 },
 "aa2d4f74ec": {
 "src": "Flounder can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing two quests. The primary output is dark brown Flounder ⟦2⟧Roe⟦/2⟧. However, ⟦3⟧Sea Jelly⟦/3⟧ is also possible starting at population 7.",
-"vi": "Có thể thả Cá bơn vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sẽ sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành hai nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ bơn màu nâu đậm. Tuy nhiên, cũng có thể thu được ⟦3⟧Sứa Biển⟦/3⟧ bắt đầu từ mức số lượng 7 con.",
+"vi": "Có thể thả Cá Bơn vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sẽ sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành hai nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ bơn màu nâu đậm. Tuy nhiên, cũng có thể thu được ⟦3⟧Sứa Biển⟦/3⟧ bắt đầu từ mức số lượng 7 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -295,7 +295,7 @@
 },
 "aa38e3798f": {
 "src": "⟦1/⟧ Treasure Hunter's Bundle",
-"vi": "⟦1/⟧ Gói Thợ săn kho báu",
+"vi": "⟦1/⟧ Gói Thợ Săn Kho Báu",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -315,7 +315,7 @@
 },
 "aa3d3fa6d1": {
 "src": "Petrified Slime is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Chất nhờn hóa đá không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Chất Nhờn Hóa Đá không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -447,7 +447,7 @@
 },
 "aa4d3c9e5f": {
 "src": "⟦1⟧Secret Woods⟦/1⟧ (52%)",
-"vi": "⟦1⟧Khu rừng Bí mật⟦/1⟧ (52%)",
+"vi": "⟦1⟧Khu Rừng Bí Mật⟦/1⟧ (52%)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -538,7 +538,7 @@
 },
 "aa5eec729b": {
 "src": "Catch ⟦1⟧Ms. Angler⟦/1⟧, ⟦2⟧Glacierfish Jr.⟦/2⟧, ⟦3⟧Son of Crimsonfish⟦/3⟧, ⟦4⟧Radioactive Carp⟦/4⟧, and ⟦5⟧Legend II⟦/5⟧. They can be caught in the same locations as the older generation of fish but the fishing bar is not distinctly marked as it is with the original legendary fish. It does not have to be raining for Legend II to appear, as the original ⟦6⟧Legend⟦/6⟧.",
-"vi": "Câu ⟦1⟧Cá Nàng Câu⟦/1⟧, ⟦2⟧Cá Băng Con⟦/2⟧, ⟦3⟧Con trai của Cá Đỏ Thẫm⟦/3⟧, ⟦4⟧Cá Chép Phóng Xạ⟦/4⟧ và ⟦5⟧Cá Huyền Thoại II⟦/5⟧. Chúng có thể câu được tại cùng địa điểm với thế hệ cá cũ nhưng thanh câu cá không có biểu tượng đánh dấu riêng như cá huyền thoại gốc. Không cần trời mưa để Cá Huyền Thoại II xuất hiện như ⟦6⟧Cá Huyền Thoại⟦/6⟧ gốc.",
+"vi": "Câu ⟦1⟧Cá Nàng Câu⟦/1⟧, ⟦2⟧Cá Băng Con⟦/2⟧, ⟦3⟧Con Trai Của Cá Đỏ Thẫm⟦/3⟧, ⟦4⟧Cá Chép Phóng Xạ⟦/4⟧ và ⟦5⟧Cá Huyền Thoại II⟦/5⟧. Chúng có thể câu được tại cùng địa điểm với thế hệ cá cũ nhưng thanh câu cá không có biểu tượng đánh dấu riêng như cá huyền thoại gốc. Không cần trời mưa để Cá Huyền Thoại II xuất hiện như ⟦6⟧Cá Huyền Thoại⟦/6⟧ gốc.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -619,7 +619,7 @@
 },
 "aa72dd89c0": {
 "src": "The ⟦1⟧My First Painting⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧. It is obtained by finishing ⟦3⟧Leah⟦/3⟧'s ⟦4⟧14-Heart⟦/4⟧ event.",
-"vi": "⟦1⟧Bức Tranh Đầu Tiên Của Tôi⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí. Nhận được khi hoàn thành sự kiện ⟦4⟧14 Tim⟦/4⟧ của ⟦3⟧Leah⟦/3⟧.",
+"vi": "⟦1⟧Bức Tranh Đầu Tay⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí. Nhận được khi hoàn thành sự kiện ⟦4⟧14 Tim⟦/4⟧ của ⟦3⟧Leah⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -743,7 +743,7 @@
 },
 "aa7fb7acb4": {
 "src": "Dropped by ⟦1⟧Ghost⟦/1⟧s, ⟦2⟧Squid Kid⟦/2⟧s, or ⟦3⟧Metal Head⟦/3⟧s in ⟦4⟧The Mines⟦/4⟧, or by ⟦5⟧Mummies⟦/5⟧ in the ⟦6⟧Skull Cavern⟦/6⟧; ⟦7⟧Fish Pond⟦/7⟧ product from ⟦8⟧Sunfish⟦/8⟧; buy from ⟦9⟧Krobus⟦/9⟧",
-"vi": "Rơi từ ⟦1⟧Ma⟦/1⟧, ⟦2⟧Mực Con⟦/2⟧ hoặc ⟦3⟧Đầu Sắt⟦/3⟧ trong ⟦4⟧Hầm mỏ⟦/4⟧, hoặc ⟦5⟧Xác Ướp⟦/5⟧ trong ⟦6⟧Hang Đầu lâu⟦/6⟧; sản phẩm ⟦7⟧Ao Cá⟦/7⟧ từ ⟦8⟧Cá Hoàng Hôn⟦/8⟧; mua từ ⟦9⟧Krobus⟦/9⟧",
+"vi": "Rơi từ ⟦1⟧Ma⟦/1⟧, ⟦2⟧Mực Con⟦/2⟧ hoặc ⟦3⟧Đầu Sắt⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧, hoặc ⟦5⟧Xác Ướp⟦/5⟧ trong ⟦6⟧Hang Đầu Lâu⟦/6⟧; sản phẩm ⟦7⟧Ao Cá⟦/7⟧ từ ⟦8⟧Cá Hoàng Hôn⟦/8⟧; mua từ ⟦9⟧Krobus⟦/9⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -763,7 +763,7 @@
 },
 "aa849c77e2": {
 "src": "⟦1⟧Icy Banner⟦/1⟧",
-"vi": "⟦1⟧Biểu Ngữ Băng Giá⟦/1⟧",
+"vi": "⟦1⟧Cờ Băng Giá⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -783,7 +783,7 @@
 },
 "aa88013e69": {
 "src": "The Slime Ball can be right-clicked to release 10 to 21 ⟦1/⟧ items.  Slime balls also have a 33% chance to contain ⟦2⟧Petrified Slime⟦/2⟧.⟦3/⟧",
-"vi": "Có thể nhấp chuột phải vào Khối Chất Nhờn để thu được từ 10 đến 21 ⟦1/⟧. Khối Chất Nhờn cũng có 33% cơ hội chứa ⟦2⟧Chất nhờn hóa đá⟦/2⟧.⟦3/⟧",
+"vi": "Có thể nhấp chuột phải vào Khối Chất Nhờn để thu được từ 10 đến 21 ⟦1/⟧. Khối Chất Nhờn cũng có 33% cơ hội chứa ⟦2⟧Chất Nhờn Hóa Đá⟦/2⟧.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -884,7 +884,7 @@
 },
 "aa9edbe789": {
 "src": "The ⟦1⟧Witch's Broom⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Chổi Phù Thủy⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh mục Pháp Sư⟦/3⟧.",
+"vi": "⟦1⟧Chổi Phù Thủy⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -915,7 +915,7 @@
 },
 "aaa2ff7bfa": {
 "src": "The Lava Eel can be found in the Mines and at the Volcano Caldera.",
-"vi": "Có thể câu Lươn Dung Nham trong Hầm mỏ và tại Miệng Núi Lửa.",
+"vi": "Có thể câu Lươn Dung Nham trong Hầm Mỏ và tại Miệng Núi Lửa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -955,7 +955,7 @@
 },
 "aaa7a67257": {
 "src": "5 ⟦1⟧Hardwood⟦/1⟧",
-"vi": "5 ⟦1⟧Gỗ cứng⟦/1⟧",
+"vi": "5 ⟦1⟧Gỗ Cứng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1015,7 +1015,7 @@
 },
 "aab057e013": {
 "src": "I don't actually drink very much myself. I'm mainly doing this to make a living. Although I do enjoy a taste of the Stardew Valley vintage from time to time.",
-"vi": "Thực ra chú không uống được nhiều lắm. Chú làm việc này chủ yếu để kiếm sống thôi. Dù vậy đôi lúc chú cũng thích nhấp một ly vang của Thung lũng Stardew.",
+"vi": "Thực ra chú không uống được nhiều lắm. Chú làm việc này chủ yếu để kiếm sống thôi. Dù vậy đôi lúc chú cũng thích nhấp một ly vang của Thung Lũng Stardew.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1025,7 +1025,7 @@
 },
 "aab21c9ca1": {
 "src": "The ⟦1⟧Decorative Oak Ladder⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It is obtained from the ⟦3⟧Furniture Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Thang gỗ sồi trang trí⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ treo tường, lấy từ ⟦3⟧Danh Mục Đồ Nội Thất⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Thang Gỗ Sồi Trang Trí⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ treo tường, lấy từ ⟦3⟧Danh Mục Đồ Nội Thất⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1087,7 +1087,7 @@
 },
 "aab9ba65c0": {
 "src": "a detailed analysis of profit using the Keg",
-"vi": "phân tích chi tiết về lợi nhuận khi dùng Thùng ủ",
+"vi": "phân tích chi tiết về lợi nhuận khi dùng Thùng Ủ",
 "status": "DA_DICH",
 "kind": "param:for.1",
 "n": 3,
@@ -1099,7 +1099,7 @@
 },
 "aabbec86aa": {
 "src": "The ⟦1⟧wizard⟦/1⟧ wants you to descend into ⟦2⟧the mines⟦/2⟧ and fetch him a ⟦3⟧Void Essence⟦/3⟧. He needs it for some kind of dark magic.",
-"vi": "⟦1⟧Pháp sư⟦/1⟧ muốn anh/chị xuống ⟦2⟧Hầm mỏ⟦/2⟧ lấy về một ⟦3⟧Tinh Chất Hư Không⟦/3⟧. Ông cần nó cho một loại ma thuật hắc ám nào đó.",
+"vi": "⟦1⟧Phù Thủy⟦/1⟧ muốn anh/chị xuống ⟦2⟧Hầm mỏ⟦/2⟧ lấy về một ⟦3⟧Tinh Chất Hư Không⟦/3⟧. Ông cần nó cho một loại ma thuật hắc ám nào đó.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1129,7 +1129,7 @@
 },
 "aac5c4adee": {
 "src": "Classic overalls with a shirt that can be dyed.",
-"vi": "Yếm Kinh Điển kèm áo sơ mi có thể nhuộm.",
+"vi": "Yếm kinh điển kèm áo sơ mi có thể nhuộm.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1139,7 +1139,7 @@
 },
 "aac80b6beb": {
 "src": "15 Spring, Year 1⟦1/⟧15 Spring, Year 2",
-"vi": "Ngày 15 Mùa Xuân, Năm thứ 1⟦1/⟧ngày 15 Mùa Xuân, Năm thứ 2",
+"vi": "Ngày 15 Mùa Xuân, Năm thứ 1⟦1/⟧Ngày 15 Mùa Xuân, Năm thứ 2",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1189,7 +1189,7 @@
 },
 "aacc24e1ad": {
 "src": "There are 2 ⟦1⟧Achievements⟦/1⟧ associating with completing Help Wanted Quests. Note that completing ⟦2/⟧ quests (both from Mr. Qi and in Pelican Town) count towards the required \"Help Wanted\" quests.",
-"vi": "Có 2 ⟦1⟧Thành tựu⟦/1⟧ gắn với việc hoàn thành nhiệm vụ Cần Giúp Đỡ. Lưu ý rằng việc hoàn thành các nhiệm vụ ⟦2/⟧ (cả của Ông Qi lẫn tại Thị trấn Pelican) đều được tính vào số nhiệm vụ \"Cần Giúp Đỡ\" yêu cầu.",
+"vi": "Có 2 ⟦1⟧Thành tựu⟦/1⟧ gắn với việc hoàn thành nhiệm vụ Cần Giúp Đỡ. Lưu ý rằng việc hoàn thành các nhiệm vụ ⟦2/⟧ (cả của Kỳ Tiên Sinh lẫn tại Thị Trấn Pelican) đều được tính vào số nhiệm vụ \"Cần Giúp Đỡ\" yêu cầu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1249,7 +1249,7 @@
 },
 "aad5696c8a": {
 "src": "You're doing great work, [Player]. Keep it up.",
-"vi": "Anh/Em đang làm tốt lắm đấy, [Người chơi]. Cứ phát huy nhé.",
+"vi": "Anh/Em đang làm tốt lắm đấy, [Tên người chơi]. Cứ phát huy nhé.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1309,7 +1309,7 @@
 },
 "aaddcbca51": {
 "src": "The player can lose items if they collapse due to low health in ⟦1⟧the Mines⟦/1⟧, ⟦2⟧Quarry Mine⟦/2⟧, ⟦3⟧Skull Cavern⟦/3⟧ or ⟦4⟧Volcano Dungeon⟦/4⟧. In that case they can speak to ⟦5⟧Marlon⟦/5⟧ in the Adventurer's Guild to use the \"Item Recovery Service\", which will recover one of the lost items for a fee. The fee is equivalent to the sell price of the item or stack - recovering a non-saleable item is free. The item will be mailed to the player overnight. Only one item (or one stack) can be recovered; the rest are lost permanently after it's selected. The player can make their choice anytime until their next collapse due to low health, which will reset it to the new lost items.",
-"vi": "Anh/chị có thể bị mất vật phẩm nếu ngất xỉu do cạn máu trong ⟦1⟧Hầm mỏ⟦/1⟧, ⟦2⟧Mỏ Bãi Đá⟦/2⟧, ⟦3⟧Hang Đầu lâu⟦/3⟧ hoặc ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧. Khi đó, có thể nói chuyện với ⟦5⟧Marlon⟦/5⟧ tại Hội Thám Hiểm để sử dụng \"Dịch vụ Thu hồi Vật phẩm\", giúp lấy lại một vật phẩm đã mất với một khoản phí. Mức phí tương đương giá bán của vật phẩm hoặc chồng vật phẩm đó — thu hồi vật phẩm không bán được sẽ miễn phí. Vật phẩm sẽ được gửi qua thư vào sáng hôm sau. Chỉ có thể thu hồi một vật phẩm (hoặc một chồng vật phẩm); những món còn lại sẽ mất vĩnh viễn sau khi đã chọn. Có thể chọn bất kỳ lúc nào cho đến lần ngất xỉu do cạn máu tiếp theo, lúc đó danh sách sẽ được đặt lại theo các vật phẩm mới bị mất.",
+"vi": "Anh/chị có thể bị mất vật phẩm nếu ngất xỉu do cạn máu trong ⟦1⟧Hầm Mỏ⟦/1⟧, ⟦2⟧Mỏ Bãi Đá⟦/2⟧, ⟦3⟧Hang Đầu Lâu⟦/3⟧ hoặc ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧. Khi đó, có thể nói chuyện với ⟦5⟧Marlon⟦/5⟧ tại Hội Thám Hiểm để sử dụng \"Dịch Vụ Lấy Lại Vật Phẩm\", giúp lấy lại một vật phẩm đã mất với một khoản phí. Mức phí tương đương giá bán của vật phẩm hoặc chồng vật phẩm đó — thu hồi vật phẩm không bán được sẽ miễn phí. Vật phẩm sẽ được gửi qua thư vào sáng hôm sau. Chỉ có thể thu hồi một vật phẩm (hoặc một chồng vật phẩm); những món còn lại sẽ mất vĩnh viễn sau khi đã chọn. Có thể chọn bất kỳ lúc nào cho đến lần ngất xỉu do cạn máu tiếp theo, lúc đó danh sách sẽ được đặt lại theo các vật phẩm mới bị mất.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1319,7 +1319,7 @@
 },
 "aade33d723": {
 "src": "If the player plans to buy the bus first, it may be more \"rewarding\" to complete the Community Center bundles instead for a total cost of ⟦1/⟧ (vs Joja's price of ⟦2/⟧) and receive 3 ⟦3⟧Chocolate Cake⟦/3⟧s, 30 ⟦4⟧Quality Fertilizer⟦/4⟧s, a ⟦5⟧Lightning Rod⟦/5⟧, and a ⟦6⟧Crystalarium⟦/6⟧.",
-"vi": "Nếu người chơi dự định mở khóa xe buýt trước, hoàn thành các gói tại Nhà Văn Hóa với tổng chi phí ⟦1/⟧ (so với mức giá ⟦2/⟧ của Joja) có thể \"hời\" hơn vì còn nhận thêm 3 ⟦3⟧Bánh Sô-cô-la⟦/3⟧, 30 ⟦4⟧Phân Bón Chất Lượng Cao⟦/4⟧, một ⟦5⟧Cột thu lôi⟦/5⟧ và một ⟦6⟧Máy Tạo Pha Lê⟦/6⟧.",
+"vi": "Nếu người chơi dự định mở khóa xe buýt trước, hoàn thành các gói tại Nhà Văn Hóa với tổng chi phí ⟦1/⟧ (so với mức giá ⟦2/⟧ của Joja) có thể \"hời\" hơn vì còn nhận thêm 3 ⟦3⟧Bánh Sô-cô-la⟦/3⟧, 30 ⟦4⟧Phân Bón Chất Lượng Cao⟦/4⟧, một ⟦5⟧Cột Thu Lôi⟦/5⟧ và một ⟦6⟧Máy Tạo Pha Lê⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1399,7 +1399,7 @@
 },
 "aaec0466d2": {
 "src": "On rainy mornings, Penny may offer you ⟦1⟧Large Milk⟦/1⟧, ⟦2⟧Egg⟦/2⟧, ⟦3⟧Mixed Seeds⟦/3⟧, or a ⟦4⟧Geode⟦/4⟧.  On mornings when Penny stays inside all day, she may offer you ⟦5⟧Omelet⟦/5⟧, ⟦6⟧Hashbrowns⟦/6⟧, or ⟦7⟧Pancakes⟦/7⟧ for breakfast. On rainy nights she may offer you dinner:  ⟦8⟧Salmon Dinner⟦/8⟧, ⟦9⟧Crispy Bass⟦/9⟧, ⟦10⟧Fried Eel⟦/10⟧, ⟦11⟧Carp Surprise⟦/11⟧, or ⟦12⟧Vegetable Medley⟦/12⟧.",
-"vi": "Vào những buổi sáng mưa, Penny có thể tặng anh/chị ⟦1⟧Sữa Lớn⟦/1⟧, ⟦2⟧Trứng⟦/2⟧, ⟦3⟧Hạt Giống Hỗn Hợp⟦/3⟧ hoặc một ⟦4⟧Hốc Tinh⟦/4⟧. Vào những buổi sáng Penny ở trong nhà cả ngày, cô có thể làm ⟦5⟧Trứng Chiên⟦/5⟧, ⟦6⟧Khoai tây chiên giòn⟦/6⟧ hoặc ⟦7⟧Bánh Kếp⟦/7⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối gồm: ⟦8⟧Bữa Tối Cá Hồi⟦/8⟧, ⟦9⟧Cá Vược Giòn⟦/9⟧, ⟦10⟧Lươn Chiên⟦/10⟧, ⟦11⟧Cá Chép Bất Ngờ⟦/11⟧ hoặc ⟦12⟧Rau Thập Cẩm⟦/12⟧.",
+"vi": "Vào những buổi sáng mưa, Penny có thể tặng anh/chị ⟦1⟧Sữa Lớn⟦/1⟧, ⟦2⟧Trứng⟦/2⟧, ⟦3⟧Hạt Giống Hỗn Hợp⟦/3⟧ hoặc một ⟦4⟧Hốc Tinh⟦/4⟧. Vào những buổi sáng Penny ở trong nhà cả ngày, cô có thể làm ⟦5⟧Trứng Chiên⟦/5⟧, ⟦6⟧Khoai Tây Bào⟦/6⟧ hoặc ⟦7⟧Bánh Kếp⟦/7⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối gồm: ⟦8⟧Bữa Tối Cá Hồi⟦/8⟧, ⟦9⟧Cá Vược Giòn⟦/9⟧, ⟦10⟧Lươn Chiên⟦/10⟧, ⟦11⟧Cá Chép Bất Ngờ⟦/11⟧ hoặc ⟦12⟧Rau Thập Cẩm⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1419,7 +1419,7 @@
 },
 "aaedd92523": {
 "src": "After completing ⟦1⟧Journey of the Prairie King⟦/1⟧, the player has the option to start over in Hard Mode. All upgrades and coins are carried over into the new game, but lives reset to the default \"x3\", and held power-ups are removed. Enemies spawn in greater numbers, some move faster, and each has at least one extra hit point. Additionally, Imps now spawn in every level except boss stages, and extra lives drop far less often.",
-"vi": "Sau khi phá đảo ⟦1⟧Journey of the Prairie King⟦/1⟧, người chơi có tùy chọn chơi lại ở Chế độ Khó. Toàn bộ nâng cấp và xu được giữ nguyên sang lượt chơi mới, nhưng số mạng đặt lại về mặc định \"x3\" và vật phẩm tăng sức mạnh đang giữ bị xóa. Kẻ địch xuất hiện đông hơn, một số di chuyển nhanh hơn và mỗi con có thêm ít nhất một điểm máu. Ngoài ra, tiểu quỷ giờ sẽ xuất hiện ở mọi màn trừ màn đấu trùm, và mạng thêm rơi ra ít hơn nhiều.",
+"vi": "Sau khi phá đảo ⟦1⟧Journey of the Prairie King⟦/1⟧, người chơi có tùy chọn chơi lại ở Chế độ Khó. Toàn bộ nâng cấp và xu được giữ nguyên sang lượt chơi mới, nhưng số mạng đặt lại về mặc định \"x3\" và vật phẩm tăng sức mạnh đang giữ bị xóa. Kẻ địch xuất hiện đông hơn, một số di chuyển nhanh hơn và mỗi con có thêm ít nhất một điểm máu. Ngoài ra, Tiểu Quỷ giờ sẽ xuất hiện ở mọi màn trừ màn đấu trùm, và mạng thêm rơi ra ít hơn nhiều.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1439,7 +1439,7 @@
 },
 "aaee8da59d": {
 "src": "Donating ⟦1⟧Ancient Seed⟦/1⟧ artifact to ⟦2⟧Museum⟦/2⟧",
-"vi": "Quyên góp cổ vật ⟦1⟧Hạt Giống Cổ Đại⟦/1⟧ cho ⟦2⟧Bảo tàng⟦/2⟧",
+"vi": "Quyên góp cổ vật ⟦1⟧Hạt Giống Cổ Đại⟦/1⟧ cho ⟦2⟧Bảo Tàng⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox seed.recipe",
 "n": 1,

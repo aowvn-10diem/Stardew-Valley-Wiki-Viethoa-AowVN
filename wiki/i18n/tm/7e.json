@@ -12,7 +12,7 @@
 },
 "7e004894ba": {
 "src": "Donating this item, along with the ⟦1⟧Prehistoric Vertebra⟦/1⟧, will reward the player with the ⟦2⟧Sloth Skeleton M⟦/2⟧ statue.",
-"vi": "Quyên góp vật phẩm này cùng với ⟦1⟧Đốt Sống Tiền Sử⟦/1⟧ sẽ thưởng cho người chơi bức tượng ⟦2⟧Xương Khung Lười M⟦/2⟧.",
+"vi": "Quyên góp vật phẩm này cùng với ⟦1⟧Đốt Sống Tiền Sử⟦/1⟧ sẽ thưởng cho người chơi bức tượng ⟦2⟧Bộ Xương Lười M⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -142,7 +142,7 @@
 },
 "7e18173079": {
 "src": "⟦1⟧\"Tropical Fish\"⟦/1⟧ Special Order",
-"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Cá Nhiệt Đới\"⟦/1⟧",
+"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Hải Sản Nhiệt Đới\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 2,
@@ -153,7 +153,7 @@
 },
 "7e1994f61a": {
 "src": "Unlocking the ⟦1⟧Quarry⟦/1⟧ does not enable ⟦2⟧Dungeon Floors⟦/2⟧ in ⟦3⟧the Mines⟦/3⟧ to randomly appear. The Quarry Mine itself must be entered in order to enable Dungeon Floors.",
-"vi": "Mở khóa ⟦1⟧Bãi Đá⟦/1⟧ không làm các ⟦2⟧Tầng Ngục Tối⟦/2⟧ xuất hiện ngẫu nhiên trong ⟦3⟧Hầm mỏ⟦/3⟧. Anh/chị bắt buộc phải bước vào chính Mỏ Bãi Đá để kích hoạt các Tầng Ngục Tối.",
+"vi": "Mở khóa ⟦1⟧Bãi Đá⟦/1⟧ không làm các ⟦2⟧Tầng Ngục Tối⟦/2⟧ xuất hiện ngẫu nhiên trong ⟦3⟧Hầm Mỏ⟦/3⟧. Anh/chị bắt buộc phải bước vào chính Mỏ Bãi Đá để kích hoạt các Tầng Ngục Tối.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -183,7 +183,7 @@
 },
 "7e1de52356": {
 "src": "⟦1⟧Elliott⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Haley⟦/3⟧, ⟦4⟧Harvey⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Leah⟦/6⟧, ⟦7⟧Linus⟦/7⟧, ⟦8⟧Wizard⟦/8⟧",
-"vi": "⟦1⟧Elliott⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Haley⟦/3⟧, ⟦4⟧Harvey⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Leah⟦/6⟧, ⟦7⟧Linus⟦/7⟧, ⟦8⟧Pháp sư⟦/8⟧",
+"vi": "⟦1⟧Elliott⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Haley⟦/3⟧, ⟦4⟧Harvey⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Leah⟦/6⟧, ⟦7⟧Linus⟦/7⟧, ⟦8⟧Phù Thủy⟦/8⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -399,7 +399,7 @@
 },
 "7e35c5a2bf": {
 "src": "Wheat may be placed in a ⟦1⟧Keg⟦/1⟧ to produce ⟦2⟧Beer⟦/2⟧.  Beer may be aged in ⟦3⟧Cask⟦/3⟧s to increase its quality.",
-"vi": "Có thể cho Lúa mì vào ⟦1⟧Thùng ủ⟦/1⟧ để làm ⟦2⟧Bia⟦/2⟧. Bia có thể ủ tiếp trong ⟦3⟧Thùng Rượu⟦/3⟧ để tăng phẩm chất.",
+"vi": "Có thể cho Lúa Mì vào ⟦1⟧Thùng Ủ⟦/1⟧ để làm ⟦2⟧Bia⟦/2⟧. Bia có thể ủ tiếp trong ⟦3⟧Thùng Rượu⟦/3⟧ để tăng phẩm chất.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -429,7 +429,7 @@
 },
 "7e3ee603d0": {
 "src": "⟦1⟧\"Wanted: Lobster\"⟦/1⟧: Gus will send you a letter on the 6th of ⟦2⟧Fall⟦/2⟧, Year 2, requesting a ⟦3⟧Lobster⟦/3⟧. The reward offered in the letter is ⟦4/⟧ but he actually gives ⟦5/⟧ and 1 ⟦6⟧Friendship⟦/6⟧ heart upon completion.",
-"vi": "⟦1⟧\"Truy Nã: Tôm Hùm\"⟦/1⟧: Gus sẽ gửi thư cho anh/chị vào ngày 6 ⟦2⟧Mùa Thu⟦/2⟧, Năm thứ 2, yêu cầu một con ⟦3⟧Tôm Hùm⟦/3⟧. Phần thưởng ghi trong thư là ⟦4/⟧ nhưng thực tế ông trả ⟦5/⟧ và 1 tim ⟦6⟧Tình bạn⟦/6⟧ khi hoàn thành.",
+"vi": "⟦1⟧\"Truy Nã: Tôm Hùm\"⟦/1⟧: Gus sẽ gửi thư cho anh/chị vào ngày 6 ⟦2⟧Mùa Thu⟦/2⟧, Năm thứ 2, yêu cầu một con ⟦3⟧Tôm Hùm⟦/3⟧. Phần thưởng ghi trong thư là ⟦4/⟧ nhưng thực tế ông trả ⟦5/⟧ và 1 tim ⟦6⟧tình bạn⟦/6⟧ khi hoàn thành.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -621,7 +621,7 @@
 },
 "7e6a90fde6": {
 "src": "Gifting a ⟦1⟧Movie Ticket⟦/1⟧ to a spouse then seeing the movie without speaking to the spouse until after the movie will result in them displaying pre-movie dialogue, such as \"I'll meet you at the theater.\"",
-"vi": "Tặng ⟦1⟧Vé Xem Phim⟦/1⟧ cho bạn đời rồi đi xem phim mà không nói chuyện với họ cho đến sau buổi chiếu sẽ khiến họ hiện lời thoại trước giờ chiếu, chẳng hạn \"Anh/em sẽ gặp anh/em ở rạp nhé.\"",
+"vi": "Tặng ⟦1⟧Vé Xem Phim⟦/1⟧ cho bạn đời rồi đi xem phim mà không nói chuyện với họ cho đến sau buổi chiếu sẽ khiến họ hiện lời thoại trước giờ chiếu, chẳng hạn \"Hẹn gặp anh/em ở rạp nhé.\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -701,7 +701,7 @@
 },
 "7e727a9f53": {
 "src": "⟦1⟧Keg⟦/1⟧,⟦2/⟧⟦3⟧The Stardrop Saloon⟦/3⟧",
-"vi": "⟦1⟧Thùng ủ⟦/1⟧,⟦2/⟧⟦3⟧Quán rượu Stardrop⟦/3⟧",
+"vi": "⟦1⟧Thùng Ủ⟦/1⟧,⟦2/⟧⟦3⟧Quán Rượu Stardrop⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -751,7 +751,7 @@
 },
 "7e789f81e1": {
 "src": "Found in the Ocean, 6am – 7pm, ⟦1⟧Spring⟦/1⟧, ⟦2⟧Fall⟦/2⟧, and ⟦3⟧Winter⟦/3⟧",
-"vi": "Câu ở Biển, 6am – 7pm, ⟦1⟧Mùa Xuân⟦/1⟧, ⟦2⟧Mùa Thu⟦/2⟧ và ⟦3⟧Mùa Đông⟦/3⟧",
+"vi": "Câu ở Biển, 6:00 – 19:00, ⟦1⟧Mùa Xuân⟦/1⟧, ⟦2⟧Mùa Thu⟦/2⟧ và ⟦3⟧Mùa Đông⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -773,7 +773,7 @@
 },
 "7e7ae7d328": {
 "src": "The ⟦1⟧Walnut Dresser⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Tủ Ngăn Kéo Gỗ Óc Chó⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
+"vi": "⟦1⟧Tủ Kéo Gỗ Óc Chó⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -813,7 +813,7 @@
 },
 "7e7de063dd": {
 "src": "Folks, I've got an announcement to make. This is the last new episode of Livin' Off The Land before my retirement. I've had a good time, and I'll miss you folks. Oh, and I've been told the station's going to start playing reruns next year.",
-"vi": "Bà con ơi, tôi có một thông báo muốn gửi tới mọi người. Đây là tập mới cuối cùng của Sống Dựa Vào Đất trước khi tôi nghỉ hưu. Tôi đã có khoảng thời gian thật tuyệt và sẽ rất nhớ mọi người. À, tôi nghe nói đài truyền hình sẽ bắt đầu phát lại các tập cũ vào năm sau.",
+"vi": "Bà con ơi, tôi có một thông báo muốn gửi tới mọi người. Đây là tập mới cuối cùng của Sống Nhờ Đất Mẹ trước khi tôi nghỉ hưu. Tôi đã có khoảng thời gian thật tuyệt và sẽ rất nhớ mọi người. À, tôi nghe nói đài truyền hình sẽ bắt đầu phát lại các tập cũ vào năm sau.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -853,7 +853,7 @@
 },
 "7e8081fd28": {
 "src": "⟦1⟧Spinner⟦/1⟧",
-"vi": "⟦1⟧Mồi Giả Xoay⟦/1⟧",
+"vi": "⟦1⟧Mồi Xoay⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -895,7 +895,7 @@
 },
 "7e86e4d242": {
 "src": "Perch can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Fishing Vest⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a yellow dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Cá rô có thể dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để may ⟦2⟧Áo Ghile Câu Cá⟦/2⟧. ⟦3/⟧ Ngoài ra, nó có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, tạo ra màu vàng tại các chậu thuốc nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Cá Rô có thể dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để may ⟦2⟧Áo Ghi Lê Câu Cá⟦/2⟧. ⟦3/⟧ Ngoài ra, nó có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, tạo ra màu vàng tại các chậu thuốc nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -905,7 +905,7 @@
 },
 "7e86f85938": {
 "src": "Natural Wonders: Exploring Our Vibrant World",
-"vi": "Kỳ Quan Thiên Nhiên: Khám Phá Thế Giới Đầy Sức Sống Của Chúng Ta",
+"vi": "Kỳ Quan Thiên Nhiên: Khám Phá Thế Giới Sống Động Của Chúng Ta",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -957,7 +957,7 @@
 },
 "7e926c34fe": {
 "src": "During the fishing minigame at the ⟦1⟧Stardew Valley Fair⟦/1⟧ and the ice-fishing contest at the ⟦2⟧Festival of Ice⟦/2⟧, the contest timer is never paused.",
-"vi": "Trong mini-game câu cá tại ⟦1⟧Hội chợ Thung lũng Stardew⟦/1⟧ và cuộc thi câu cá trên băng tại ⟦2⟧Lễ hội Băng⟦/2⟧, đồng hồ cuộc thi không bao giờ tạm dừng.",
+"vi": "Trong mini-game câu cá tại ⟦1⟧Hội Chợ Thung Lũng Stardew⟦/1⟧ và cuộc thi câu cá trên băng tại ⟦2⟧Lễ Hội Băng⟦/2⟧, đồng hồ cuộc thi không bao giờ tạm dừng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -977,7 +977,7 @@
 },
 "7e9463960b": {
 "src": "⟦1⟧Artifacts⟦/1⟧ (5), ⟦2⟧Chicken Statue⟦/2⟧",
-"vi": "⟦1⟧Cổ vật⟦/1⟧ (5), ⟦2⟧Tượng gà⟦/2⟧",
+"vi": "⟦1⟧Cổ vật⟦/1⟧ (5), ⟦2⟧Tượng Gà⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1067,7 +1067,7 @@
 },
 "7ea49804a8": {
 "src": "The ⟦1⟧Gnome's Cap⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"Craft Master\" ⟦5⟧Achievement⟦/5⟧ (⟦6⟧craft⟦/6⟧ every item). It can also be obtained from ⟦7⟧Emily's outfit services⟦/7⟧ at the ⟦8⟧Desert Festival⟦/8⟧. There is a ≈2% chance⟦9/⟧ to receive the gender-neutral outfit with the Gnome's Cap.",
-"vi": "⟦1⟧Mũ Thần Lùn⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Bậc thầy Chế tác\" (⟦6⟧chế tạo⟦/6⟧ mọi vật phẩm). Nó cũng có thể nhận được từ ⟦7⟧dịch vụ phối đồ của Emily⟦/7⟧ tại ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧. Tỉ lệ nhận được bộ trang phục trung tính kèm Mũ Thần Lùn là ≈2%.⟦9/⟧",
+"vi": "⟦1⟧Mũ Thần Lùn⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Bậc Thầy Chế Tác\" (⟦6⟧chế tạo⟦/6⟧ mọi vật phẩm). Nó cũng có thể nhận được từ ⟦7⟧dịch vụ phối đồ của Emily⟦/7⟧ tại ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧. Tỉ lệ nhận được bộ trang phục trung tính kèm Mũ Thần Lùn là ≈2%.⟦9/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1087,7 +1087,7 @@
 },
 "7ea50321a8": {
 "src": "However, regardless of whether the player has ⟦1⟧Trapper profession⟦/1⟧, ⟦2⟧Crab Pot⟦/2⟧ would be deconstructed into 2 ⟦3⟧Copper Bars⟦/3⟧.",
-"vi": "Tuy nhiên, bất kể anh/chị có chọn ⟦1⟧nghề Thợ Bẫy⟦/1⟧ hay không, ⟦2⟧Lồng Cua⟦/2⟧ vẫn luôn bị hủy thành 2 ⟦3⟧Thanh Đồng⟦/3⟧.",
+"vi": "Tuy nhiên, bất kể anh/chị có chọn ⟦1⟧nghề Thợ Săn Cua⟦/1⟧ hay không, ⟦2⟧Lồng Cua⟦/2⟧ vẫn luôn bị hủy thành 2 ⟦3⟧Thỏi Đồng⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1200,7 +1200,7 @@
 },
 "7ebab102e4": {
 "src": "right pond gives you ⟦1⟧Periwinkle⟦/1⟧",
-"vi": "ao bên phải cho ra ⟦1⟧Ốc Pê-ri-vin-cồ⟦/1⟧",
+"vi": "ao bên phải cho ra ⟦1⟧Ốc Periwinkle⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1324,7 +1324,7 @@
 },
 "7ed3be3cb6": {
 "src": "Green Algae can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2/⟧ ⟦3⟧Collared Shirt⟦/3⟧. It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a green dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Tảo xanh có thể dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Sơ Mi Cổ Bẻ⟦/3⟧ có thể nhuộm màu. Vật phẩm cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧ như thuốc nhuộm xanh lục tại các chậu nhuộm đặt ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Tảo Xanh có thể dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Sơ Mi Cổ Bẻ⟦/3⟧ có thể nhuộm màu. Vật phẩm cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧ như thuốc nhuộm xanh lục tại các chậu nhuộm đặt ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1345,7 +1345,7 @@
 },
 "7ed6f6d125": {
 "src": "The highest possible rates for Cave Jelly are when fishing on Floor 100 of ⟦1⟧the Mines⟦/1⟧. When fishing in this location there are only 3 possible catches: Cave Jelly, ⟦2⟧Lava Eel⟦/2⟧, and ⟦3⟧Trash⟦/3⟧. Any rod other than the ⟦4⟧Training Rod⟦/4⟧ may be used, as the Training Rod removes both Cave Jelly and Lava Eel from the pool of possible catches. The chance of catching a Lava Eel can be reduced by fishing closer to the shore, marginally increasing the chance of catching a Cave Jelly.⟦5/⟧",
-"vi": "Tỷ lệ câu được Sứa Hang Động cao nhất là khi câu tại tầng 100 của ⟦1⟧Hầm mỏ⟦/1⟧. Tại vị trí này chỉ có 3 thứ có thể câu lên: Sứa Hang Động, ⟦2⟧Lươn Dung Nham⟦/2⟧ và ⟦3⟧Rác⟦/3⟧. Có thể dùng bất kỳ cần câu nào ngoại trừ ⟦4⟧Cần Câu Tập⟦/4⟧, vì Cần Câu Tập loại bỏ cả Sứa Hang Động lẫn Lươn Dung Nham khỏi nhóm vật phẩm có thể câu được. Có thể giảm tỷ lệ câu trúng Lươn Dung Nham bằng cách quăng cần gần bờ hơn, qua đó tăng nhẹ cơ hội câu được Sứa Hang Động.⟦5/⟧",
+"vi": "Tỷ lệ câu được Sứa Hang Động cao nhất là khi câu tại tầng 100 của ⟦1⟧Hầm Mỏ⟦/1⟧. Tại vị trí này chỉ có 3 thứ có thể câu lên: Sứa Hang Động, ⟦2⟧Lươn Dung Nham⟦/2⟧ và ⟦3⟧Rác⟦/3⟧. Có thể dùng bất kỳ cần câu nào ngoại trừ ⟦4⟧Cần Câu Tập⟦/4⟧, vì Cần Câu Tập loại bỏ cả Sứa Hang Động lẫn Lươn Dung Nham khỏi nhóm vật phẩm có thể câu được. Có thể giảm tỷ lệ câu trúng Lươn Dung Nham bằng cách quăng cần gần bờ hơn, qua đó tăng nhẹ cơ hội câu được Sứa Hang Động.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1375,7 +1375,7 @@
 },
 "7edbadbdd7": {
 "src": "⟦1⟧Tailoring⟦/1⟧ them with a ⟦2⟧gold bar⟦/2⟧ produces Trimmed Lucky Purple Shorts. These are equivalent to the Lucky Purple Shorts for completing the quest or triggering some of the other secrets, but it can also be worn by the player for an amusing reaction from ⟦3⟧Marnie⟦/3⟧ and ⟦4⟧Lewis⟦/4⟧.",
-"vi": "⟦1⟧May vá⟦/1⟧ nó cùng với một ⟦2⟧Thanh Vàng⟦/2⟧ sẽ tạo ra Quần Đùi Tím May Mắn Được Viền. Vật phẩm này có giá trị tương đương Quần Đùi Tím May Mắn khi hoàn thành nhiệm vụ hoặc kích hoạt một số bí mật khác, đồng thời người chơi còn có thể mặc lên người để xem phản ứng hài hước từ ⟦3⟧Marnie⟦/3⟧ và ⟦4⟧Lewis⟦/4⟧.",
+"vi": "⟦1⟧May vá⟦/1⟧ nó cùng với một ⟦2⟧Thỏi Vàng⟦/2⟧ sẽ tạo ra Quần Đùi Tím May Mắn Được Viền. Vật phẩm này có giá trị tương đương Quần Đùi Tím May Mắn khi hoàn thành nhiệm vụ hoặc kích hoạt một số bí mật khác, đồng thời người chơi còn có thể mặc lên người để xem phản ứng hài hước từ ⟦3⟧Marnie⟦/3⟧ và ⟦4⟧Lewis⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1426,7 +1426,7 @@
 },
 "7ee09a5ed8": {
 "src": "Red, Purple, Copper, or Iron ⟦1⟧Slime⟦/1⟧, ⟦2⟧Dwarvish Sentry⟦/2⟧, ⟦3⟧Duggy⟦/3⟧, ⟦4⟧Iridium Golem⟦/4⟧, or ⟦5⟧Wilderness Golem⟦/5⟧ drop.",
-"vi": "Rơi từ ⟦1⟧Slime⟦/1⟧ Đỏ, Tím, Đồng hoặc Sắt, ⟦2⟧Hộ Vệ Người Lùn⟦/2⟧, ⟦3⟧Sâu Đất⟦/3⟧, ⟦4⟧Golem Iridium⟦/4⟧ hoặc ⟦5⟧Wilderness Golem⟦/5⟧.",
+"vi": "Rơi từ ⟦1⟧Chất Nhờn⟦/1⟧ Đỏ, Tím, Đồng hoặc Sắt, ⟦2⟧Hộ Vệ Người Lùn⟦/2⟧, ⟦3⟧Sâu Đất⟦/3⟧, ⟦4⟧Golem Iridium⟦/4⟧ hoặc ⟦5⟧Wilderness Golem⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1496,7 +1496,7 @@
 },
 "7ef3115a61": {
 "src": "The ⟦1/⟧ Social tab displays the player's friendship level with each villager, represented by hearts. It also shows how many gifts the player has given them that week, and whether the player has spoken to them that day. The player can select any villager to display their 'Gift Log', a record of their gift preferences that the player has learned.",
-"vi": "Thẻ ⟦1/⟧ Xã hội hiển thị mức độ tình bạn với từng dân làng bằng số tim. Thẻ này cũng cho biết số quà đã tặng họ trong tuần và hôm nay đã trò chuyện với họ hay chưa. Anh/chị có thể chọn bất kỳ dân làng nào để xem 'Nhật ký quà tặng', nơi lưu lại sở thích quà tặng đã biết của họ.",
+"vi": "Thẻ ⟦1/⟧ Xã giao hiển thị mức độ tình bạn với từng dân làng bằng số tim. Thẻ này cũng cho biết số quà đã tặng họ trong tuần và hôm nay đã trò chuyện với họ hay chưa. Anh/chị có thể chọn bất kỳ dân làng nào để xem 'Nhật Ký Quà', nơi lưu lại sở thích quà tặng đã biết của họ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1526,7 +1526,7 @@
 },
 "7efa6dd6e8": {
 "src": "The Iridium Sprinkler is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Hệ thống tưới Iridium không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Béc Tưới Iridium không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1556,7 +1556,7 @@
 },
 "7efcfdf9ab": {
 "src": "⟦1⟧Amethyst⟦/1⟧ is a ⟦2⟧Mineral⟦/2⟧ that can be obtained from ⟦3⟧Amethyst Node⟦/3⟧s and ⟦4⟧Gem Node⟦/4⟧s in ⟦5⟧the Mines⟦/5⟧, from the purple ⟦6⟧Gem Bird⟦/6⟧ on ⟦7⟧Ginger Island⟦/7⟧ during ⟦8⟧rainy days⟦/8⟧, from ⟦9⟧panning⟦/9⟧, or as a rare drop from ⟦10⟧Green Slimes⟦/10⟧. It has a 10% chance to be dropped by a slain ⟦11⟧Dwarvish Sentry⟦/11⟧ in the ⟦12⟧Volcano Dungeon⟦/12⟧. It may also occasionally be found in ⟦13⟧Fishing Treasure Chests⟦/13⟧ or in a ⟦14⟧Garbage Can⟦/14⟧.  A ⟦15⟧Super Cucumber⟦/15⟧ ⟦16⟧Fish Pond⟦/16⟧ may produce 1-3 Amethyst when the population of the pond reaches 9. The ⟦17⟧Statue Of Endless Fortune⟦/17⟧ produces one Amethyst per year, on ⟦18⟧Abigail⟦/18⟧'s birthday, ⟦19⟧Fall 13⟦/19⟧.",
-"vi": "⟦1⟧Thạch Anh Tím⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧ có thể thu được từ ⟦3⟧Mỏ Thạch Anh Tím⟦/3⟧ và ⟦4⟧Mỏ Đá Quý⟦/4⟧ trong ⟦5⟧Hầm mỏ⟦/5⟧, từ ⟦6⟧Chim Đá Quý⟦/6⟧ màu tím trên ⟦7⟧Đảo Gừng⟦/7⟧ vào những ⟦8⟧ngày mưa⟦/8⟧, từ việc ⟦9⟧sàng lọc⟦/9⟧ hoặc rơi hiếm từ ⟦10⟧Slime Xanh Lá⟦/10⟧. Nó có 10% tỷ lệ rơi ra khi hạ gục ⟦11⟧Hộ Vệ Người Lùn⟦/11⟧ trong ⟦12⟧Hầm Ngục Núi Lửa⟦/12⟧, đồng thời thỉnh thoảng xuất hiện trong ⟦13⟧Rương Kho Báu Câu Cá⟦/13⟧ hoặc ⟦14⟧Thùng Rác⟦/14⟧. Một ⟦16⟧Ao Cá⟦/16⟧ nuôi ⟦15⟧Dưa Chuột Siêu Cấp⟦/15⟧ có thể tạo ra 1–3 Thạch Anh Tím khi số lượng cá trong ao đạt 9 con. ⟦17⟧Tượng Phú Quý Vô Tận⟦/17⟧ tạo ra một viên Thạch Anh Tím mỗi năm vào ngày sinh nhật của ⟦18⟧Abigail⟦/18⟧, tức ngày 13 ⟦19⟧Mùa Thu⟦/19⟧.",
+"vi": "⟦1⟧Thạch Anh Tím⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧ có thể thu được từ ⟦3⟧Mỏ Thạch Anh Tím⟦/3⟧ và ⟦4⟧Mỏ Đá Quý⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧, từ ⟦6⟧Chim Đá Quý⟦/6⟧ màu tím trên ⟦7⟧Đảo Gừng⟦/7⟧ vào những ⟦8⟧ngày mưa⟦/8⟧, từ việc ⟦9⟧sàng lọc⟦/9⟧ hoặc rơi hiếm từ ⟦10⟧Slime Xanh Lá⟦/10⟧. Nó có 10% tỷ lệ rơi ra khi hạ gục ⟦11⟧Hộ Vệ Người Lùn⟦/11⟧ trong ⟦12⟧Hầm Ngục Núi Lửa⟦/12⟧, đồng thời thỉnh thoảng xuất hiện trong ⟦13⟧Rương Báu Câu Cá⟦/13⟧ hoặc ⟦14⟧Thùng Rác⟦/14⟧. Một ⟦16⟧Ao Cá⟦/16⟧ nuôi ⟦15⟧Dưa Chuột Siêu Cấp⟦/15⟧ có thể tạo ra 1–3 Thạch Anh Tím khi số lượng cá trong ao đạt 9 con. ⟦17⟧Tượng Phú Quý Vô Tận⟦/17⟧ tạo ra một viên Thạch Anh Tím mỗi năm vào ngày sinh nhật của ⟦18⟧Abigail⟦/18⟧, tức ngày 13 ⟦19⟧Mùa Thu⟦/19⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

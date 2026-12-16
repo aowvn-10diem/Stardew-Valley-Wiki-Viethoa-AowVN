@@ -1,7 +1,7 @@
 {
 "510087acdc": {
 "src": "Fruit found in the cave can be of any quality (normal, silver, gold, or iridium).  If the ⟦1⟧Botanist Profession⟦/1⟧ is chosen, the fruit will be iridium quality.  The ⟦2⟧Gatherer⟦/2⟧ profession gives the player a chance of obtaining two fruit.  Each fruit obtained from the cave gives the player 7 ⟦3⟧Foraging⟦/3⟧ experience points.",
-"vi": "Trái cây tìm thấy trong hang có thể thuộc bất kỳ phẩm chất nào (thường, bạc, vàng hoặc iridium). Nếu chọn ⟦1⟧Nghề Nhà Thực Vật Học⟦/1⟧, trái cây sẽ luôn đạt phẩm chất iridium. Nghề ⟦2⟧Người Thu Lượm⟦/2⟧ cho anh/chị cơ hội nhặt được hai quả. Mỗi quả nhặt từ hang mang lại 7 điểm kinh nghiệm ⟦3⟧Hái Lượm⟦/3⟧.",
+"vi": "Trái cây tìm thấy trong hang có thể thuộc bất kỳ phẩm chất nào (thường, bạc, vàng hoặc iridium). Nếu chọn ⟦1⟧nghề Nhà Thực Vật⟦/1⟧, trái cây sẽ luôn đạt phẩm chất iridium. Nghề ⟦2⟧Người Hái Lượm⟦/2⟧ cho anh/chị cơ hội nhặt được hai quả. Mỗi quả nhặt từ hang mang lại 7 điểm kinh nghiệm ⟦3⟧Hái Lượm⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -62,7 +62,7 @@
 },
 "510b82ba15": {
 "src": "⟦1⟧Soapstone⟦/1⟧",
-"vi": "⟦1⟧Đá xà phòng⟦/1⟧",
+"vi": "⟦1⟧Đá Xà Phòng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -116,7 +116,7 @@
 },
 "51179c552b": {
 "src": "When ⟦1⟧the Player⟦/1⟧ has hay in their inventory, hay can be added to the silo by left- or right-clicking on the silo while holding the hay.",
-"vi": "Khi ⟦1⟧người chơi⟦/1⟧ có Cỏ khô trong túi đồ, có thể nạp vào Kho Thức Ăn bằng cách cầm Cỏ khô rồi nhấp chuột trái hoặc phải vào kho.",
+"vi": "Khi ⟦1⟧người chơi⟦/1⟧ có Cỏ Khô trong túi đồ, có thể nạp vào Kho Thức Ăn bằng cách cầm Cỏ Khô rồi nhấp chuột trái hoặc phải vào kho.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -178,7 +178,7 @@
 },
 "51282d16cb": {
 "src": "2 ⟦1⟧Dressed Spinner⟦/1⟧s: Reduces maximum delay before a nibble by 15 seconds, double the amount of time as with 1 Dressed Spinner.",
-"vi": "2 ⟦1⟧Con Quay Trang Trí⟦/1⟧: Giảm thời gian chờ tối đa trước khi cá cắn câu đi 15 giây, gấp đôi so với khi dùng 1 Con Quay Trang Trí.",
+"vi": "2 ⟦1⟧Mồi Xoay Trang Trí⟦/1⟧: Giảm thời gian chờ tối đa trước khi cá cắn câu đi 15 giây, gấp đôi so với khi dùng 1 Mồi Xoay Trang Trí.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -290,7 +290,7 @@
 },
 "51416d7b1d": {
 "src": "⟦1⟧Island Trader⟦/1⟧ on Mondays in exchange for 30 ⟦2⟧Taro Root⟦/2⟧s.",
-"vi": "Đổi tại ⟦1⟧Thương nhân Đảo⟦/1⟧ vào Thứ Hai lấy 30 ⟦2⟧Khoai Môn⟦/2⟧.",
+"vi": "Đổi tại ⟦1⟧Thương Nhân Đảo⟦/1⟧ vào Thứ Hai lấy 30 ⟦2⟧Khoai Môn⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -390,7 +390,7 @@
 },
 "514d6da268": {
 "src": "The ⟦1/⟧ Exit Game tab allows the player to leave the game. There are two options: ⟦2⟧Exit to Desktop⟦/2⟧ (PC only) and ⟦3⟧Exit to Title⟦/3⟧. Note that, except on mobile, the game does not automatically ⟦4⟧save⟦/4⟧ when exiting; if the player exits mid-day, they will return to the start of the ⟦5⟧day⟦/5⟧ the next time the save is loaded.",
-"vi": "Thẻ ⟦1/⟧ Thoát game cho phép rời khỏi trò chơi với hai lựa chọn: ⟦2⟧Thoát ra Màn hình chính⟦/2⟧ (chỉ có trên PC) và ⟦3⟧Thoát về Màn hình tiêu đề⟦/3⟧. Lưu ý rằng ngoại trừ bản di động, game không tự động ⟦4⟧lưu⟦/4⟧ khi thoát; nếu thoát giữa ngày, anh/chị sẽ quay lại đầu ⟦5⟧ngày⟦/5⟧ ở lần tải bản lưu tiếp theo.",
+"vi": "Thẻ ⟦1/⟧ Thoát trò chơi cho phép rời khỏi trò chơi với hai lựa chọn: ⟦2⟧Thoát ra Màn Hình⟦/2⟧ (chỉ có trên PC) và ⟦3⟧Về Màn Hình Chính⟦/3⟧. Lưu ý rằng ngoại trừ bản di động, game không tự động ⟦4⟧lưu⟦/4⟧ khi thoát; nếu thoát giữa ngày, anh/chị sẽ quay lại đầu ⟦5⟧ngày⟦/5⟧ ở lần tải bản lưu tiếp theo.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -410,7 +410,7 @@
 },
 "515433a319": {
 "src": "⟦1⟧Fiber⟦/1⟧ is a ⟦2/⟧ obtained by destroying ⟦3⟧Weeds⟦/3⟧ or harvesting fully-grown ⟦4⟧Fiber Seeds⟦/4⟧. Each weed has a 50% chance to drop 1 Fiber when cut with a ⟦5⟧Scythe⟦/5⟧, ⟦6⟧Axe⟦/6⟧, ⟦7⟧Pickaxe⟦/7⟧, ⟦8⟧Hoe⟦/8⟧, or ⟦9⟧Sword⟦/9⟧, or blown up by a ⟦10⟧bomb⟦/10⟧. The ⟦11⟧Desert Trader⟦/11⟧ will also exchange five ⟦12⟧stone⟦/12⟧ for one fiber on ⟦13⟧Tuesdays⟦/13⟧. ⟦14⟧Vincent⟦/14⟧ sells Fiber in his ⟦15⟧shop⟦/15⟧ at the ⟦16⟧Desert Festival⟦/16⟧ for ⟦17/⟧ ⟦18⟧Calico Egg⟦/18⟧s per set of 10.",
-"vi": "⟦1⟧Sợi⟦/1⟧ là một loại ⟦2/⟧ thu được khi dọn ⟦3⟧Cỏ dại⟦/3⟧ hoặc thu hoạch ⟦4⟧Hạt Giống Sợi⟦/4⟧ đã trưởng thành. Mỗi bụi cỏ dại có 50% tỷ lệ rơi 1 Sợi khi cắt bằng ⟦5⟧Lưỡi Hái⟦/5⟧, ⟦6⟧Rìu⟦/6⟧, ⟦7⟧Cuốc Chim⟦/7⟧, ⟦8⟧Cuốc⟦/8⟧, ⟦9⟧Kiếm⟦/9⟧ hoặc phá hủy bằng ⟦10⟧bom⟦/10⟧. ⟦11⟧Thương Nhân Sa Mạc⟦/11⟧ cũng đổi năm viên ⟦12⟧đá⟦/12⟧ lấy một Sợi vào các ngày ⟦13⟧Thứ Ba⟦/13⟧. ⟦14⟧Vincent⟦/14⟧ bán Sợi tại ⟦15⟧gian hàng⟦/15⟧ của cậu trong ⟦16⟧Lễ Hội Sa Mạc⟦/16⟧ với giá ⟦17/⟧ ⟦18⟧Trứng Calico⟦/18⟧ cho mỗi bó 10 Sợi.",
+"vi": "⟦1⟧Sợi⟦/1⟧ là một loại ⟦2/⟧ thu được khi dọn ⟦3⟧Cỏ Dại⟦/3⟧ hoặc thu hoạch ⟦4⟧Hạt Giống Sợi⟦/4⟧ đã trưởng thành. Mỗi bụi Cỏ Dại có 50% tỷ lệ rơi 1 Sợi khi cắt bằng ⟦5⟧Lưỡi Hái⟦/5⟧, ⟦6⟧Rìu⟦/6⟧, ⟦7⟧Cuốc Chim⟦/7⟧, ⟦8⟧Cuốc⟦/8⟧, ⟦9⟧Kiếm⟦/9⟧ hoặc phá hủy bằng ⟦10⟧bom⟦/10⟧. ⟦11⟧Thương Nhân Sa Mạc⟦/11⟧ cũng đổi năm viên ⟦12⟧đá⟦/12⟧ lấy một Sợi vào các ngày ⟦13⟧Thứ Ba⟦/13⟧. ⟦14⟧Vincent⟦/14⟧ bán Sợi tại ⟦15⟧gian hàng⟦/15⟧ của cậu trong ⟦16⟧Lễ Hội Sa Mạc⟦/16⟧ với giá ⟦17/⟧ ⟦18⟧Trứng Calico⟦/18⟧ cho mỗi bó 10 Sợi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -420,7 +420,7 @@
 },
 "5159b5b9ec": {
 "src": "The ⟦1⟧Goblin Mask⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"Full Shipment\" ⟦5⟧Achievement⟦/5⟧ (⟦6⟧ship⟦/6⟧ every item).",
-"vi": "⟦1⟧Mặt Nạ Goblin⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Gói hàng đầy đủ\" (⟦6⟧vận chuyển⟦/6⟧ mọi vật phẩm).",
+"vi": "⟦1⟧Mặt Nạ Goblin⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Gói Hàng Đầy Đủ\" (⟦6⟧vận chuyển⟦/6⟧ mọi vật phẩm).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -440,7 +440,7 @@
 },
 "515bd9d2a3": {
 "src": "Two or three Acorns may be requested by several fish in ⟦1⟧Fish Pond quests⟦/1⟧.",
-"vi": "Hai hoặc ba Hạt sồi có thể được một số loài cá yêu cầu trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
+"vi": "Hai hoặc ba Hạt Sồi có thể được một số loài cá yêu cầu trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -590,7 +590,7 @@
 },
 "51738a8efc": {
 "src": "The first time the player hooks a fish, a tutorial will pop up explaining the controls of the fishing minigame. Only the following fish can be selected by the game for the first-catch tutorial: ⟦1⟧Pufferfish⟦/1⟧, ⟦2⟧Anchovy⟦/2⟧, ⟦3⟧Tuna⟦/3⟧, ⟦4⟧Sardine⟦/4⟧, ⟦5⟧Bream⟦/5⟧, ⟦6⟧Largemouth Bass⟦/6⟧, ⟦7⟧Smallmouth Bass⟦/7⟧, ⟦8⟧Rainbow Trout⟦/8⟧, ⟦9⟧Salmon⟦/9⟧, ⟦10⟧Walleye⟦/10⟧, ⟦11⟧Perch⟦/11⟧, ⟦12⟧Carp⟦/12⟧, ⟦13⟧Catfish⟦/13⟧, ⟦14⟧Pike⟦/14⟧, ⟦15⟧Sunfish⟦/15⟧, ⟦16⟧Red Mullet⟦/16⟧, ⟦17⟧Herring⟦/17⟧, ⟦18⟧Eel⟦/18⟧, ⟦19⟧Octopus⟦/19⟧, ⟦20⟧Red Snapper⟦/20⟧, and ⟦21⟧Squid⟦/21⟧. If the player hooks anything not on this list (⟦22/⟧, Jelly, ⟦23⟧Trash⟦/23⟧, etc.), a ⟦24⟧Sunfish⟦/24⟧ will be hooked instead for the tutorial. This can happen regardless of time, weather, season, or location.",
-"vi": "Lần đầu tiên người chơi móc trúng cá, một hướng dẫn sẽ hiện lên giải thích cách điều khiển trò chơi nhỏ câu cá. Chỉ các loài cá sau đây mới có thể được trò chơi chọn cho lần câu hướng dẫn đầu tiên: ⟦1⟧Cá Nóc⟦/1⟧, ⟦2⟧Cá Trích⟦/2⟧, ⟦3⟧Cá Ngừ⟦/3⟧, ⟦4⟧Cá Trích⟦/4⟧, ⟦5⟧Cá Bream⟦/5⟧, ⟦6⟧Cá Bass Miệng Lớn⟦/6⟧, ⟦7⟧Cá Bass Miệng Nhỏ⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Hồi⟦/9⟧, ⟦10⟧Cá Walleye⟦/10⟧, ⟦11⟧Cá rô⟦/11⟧, ⟦12⟧Cá Chép⟦/12⟧, ⟦13⟧Cá Trê⟦/13⟧, ⟦14⟧Cá chó⟦/14⟧, ⟦15⟧Cá Hoàng Hôn⟦/15⟧, ⟦16⟧Cá Đối Đỏ⟦/16⟧, ⟦17⟧Cá trích⟦/17⟧, ⟦18⟧Cá Chình⟦/18⟧, ⟦19⟧Bạch Tuộc⟦/19⟧, ⟦20⟧Cá Hồng Đỏ⟦/20⟧ và ⟦21⟧Mực Ống⟦/21⟧. Nếu người chơi móc trúng bất kỳ thứ gì ngoài danh sách này (⟦22/⟧, Thạch, ⟦23⟧Rác⟦/23⟧, v.v.), một con ⟦24⟧Cá Hoàng Hôn⟦/24⟧ sẽ được thay thế cho lượt câu hướng dẫn. Điều này có thể xảy ra bất kể thời gian, thời tiết, mùa hay địa điểm.",
+"vi": "Lần đầu tiên người chơi móc trúng cá, một hướng dẫn sẽ hiện lên giải thích cách điều khiển trò chơi nhỏ câu cá. Chỉ các loài cá sau đây mới có thể được trò chơi chọn cho lần câu hướng dẫn đầu tiên: ⟦1⟧Cá Nóc⟦/1⟧, ⟦2⟧Cá Cơm⟦/2⟧, ⟦3⟧Cá Ngừ⟦/3⟧, ⟦4⟧Cá Mòi⟦/4⟧, ⟦5⟧Cá Bream⟦/5⟧, ⟦6⟧Cá Bass Miệng Lớn⟦/6⟧, ⟦7⟧Cá Bass Miệng Nhỏ⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Hồi⟦/9⟧, ⟦10⟧Cá Walleye⟦/10⟧, ⟦11⟧Cá Rô⟦/11⟧, ⟦12⟧Cá Chép⟦/12⟧, ⟦13⟧Cá Trê⟦/13⟧, ⟦14⟧Cá Chó⟦/14⟧, ⟦15⟧Cá Hoàng Hôn⟦/15⟧, ⟦16⟧Cá Đối Đỏ⟦/16⟧, ⟦17⟧Cá Trích⟦/17⟧, ⟦18⟧Cá Chình⟦/18⟧, ⟦19⟧Bạch Tuộc⟦/19⟧, ⟦20⟧Cá Hồng Đỏ⟦/20⟧ và ⟦21⟧Mực Ống⟦/21⟧. Nếu người chơi móc trúng bất kỳ thứ gì ngoài danh sách này (⟦22/⟧, Thạch, ⟦23⟧Rác⟦/23⟧, v.v.), một con ⟦24⟧Cá Hoàng Hôn⟦/24⟧ sẽ được thay thế cho lượt câu hướng dẫn. Điều này có thể xảy ra bất kể thời gian, thời tiết, mùa hay địa điểm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -660,7 +660,7 @@
 },
 "5188f35c29": {
 "src": "After reaching maximum friendship with the initial pet or reaching Year 2 without a pet, the player can purchase pet licenses from ⟦1⟧Marnie's Ranch⟦/1⟧ to adopt additional pets.⟦2/⟧ Cats and dogs cost ⟦3/⟧ each. There are also two varieties of turtles, one for ⟦4/⟧ and the other for ⟦5/⟧. The player should construct one additional outdoor ⟦6⟧Pet Bowl⟦/6⟧ for each new pet using the ⟦7⟧Carpenter's Shop⟦/7⟧, to avoid losing friendship with that pet. Any pets that are no longer wanted can be removed from the farm by using ⟦8⟧Butterfly Powder⟦/8⟧ on them. The default name for these additional pets is generated randomly.",
-"vi": "Sau khi đạt điểm tình bạn tối đa với thú cưng đầu tiên hoặc sang Năm thứ 2 mà chưa có thú cưng, người chơi có thể mua giấy phép nuôi thú cưng tại ⟦1⟧Trang trại của Marnie⟦/1⟧ để nhận nuôi thêm thú cưng.⟦2/⟧ Mèo và chó có giá ⟦3/⟧ mỗi con. Ngoài ra còn có hai giống rùa, một giống giá ⟦4/⟧ và giống còn lại giá ⟦5/⟧. Nên xây thêm một ⟦6⟧Bát Thú Cưng⟦/6⟧ ngoài trời cho mỗi thú cưng mới tại ⟦7⟧Cửa Hàng Mộc⟦/7⟧ để tránh bị giảm điểm tình bạn với thú cưng đó. Có thể xóa thú cưng không muốn nuôi nữa khỏi nông trại bằng cách dùng ⟦8⟧Bột Bướm⟦/8⟧ lên chúng. Tên mặc định của các thú cưng nhận nuôi thêm được tạo ngẫu nhiên.",
+"vi": "Sau khi đạt điểm tình bạn tối đa với thú cưng đầu tiên hoặc sang Năm thứ 2 mà chưa có thú cưng, người chơi có thể mua giấy phép nuôi thú cưng tại ⟦1⟧Trang Trại Của Marnie⟦/1⟧ để nhận nuôi thêm thú cưng.⟦2/⟧ Mèo và chó có giá ⟦3/⟧ mỗi con. Ngoài ra còn có hai giống rùa, một giống giá ⟦4/⟧ và giống còn lại giá ⟦5/⟧. Nên xây thêm một ⟦6⟧Bát Thú Cưng⟦/6⟧ ngoài trời cho mỗi thú cưng mới tại ⟦7⟧Cửa Hàng Mộc⟦/7⟧ để tránh bị giảm điểm tình bạn với thú cưng đó. Có thể xóa thú cưng không muốn nuôi nữa khỏi nông trại bằng cách dùng ⟦8⟧Bột Bướm⟦/8⟧ lên chúng. Tên mặc định của các thú cưng nhận nuôi thêm được tạo ngẫu nhiên.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -670,7 +670,7 @@
 },
 "518a18c697": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Jazz Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt giống Jazz⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Jazz⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -702,7 +702,7 @@
 },
 "5190c6c33c": {
 "src": "⟦1⟧⟦2⟧Stardew Valley⟦/2⟧⟦/1⟧ is an open-ended game, allowing ⟦3⟧the player⟦/3⟧ to ⟦4⟧achieve⟦/4⟧ goals non-linearly.⟦5/⟧",
-"vi": "⟦1⟧⟦2⟧Stardew Valley⟦/2⟧⟦/1⟧ là một trò chơi thế giới mở, cho phép ⟦3⟧người chơi⟦/3⟧ ⟦4⟧đạt được⟦/4⟧ các mục tiêu theo cách phi tuyến tính.⟦5/⟧",
+"vi": "⟦1⟧⟦2⟧Stardew Valley⟦/2⟧⟦/1⟧ là một trò chơi có lối chơi mở, cho phép ⟦3⟧người chơi⟦/3⟧ ⟦4⟧đạt được⟦/4⟧ các mục tiêu theo cách phi tuyến tính.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -712,7 +712,7 @@
 },
 "5191f323bd": {
 "src": "Gray Baggy Pants and Gray Relaxed Fit Pants may be dropped by ⟦1⟧Haunted Skull⟦/1⟧s.",
-"vi": "Quần Rộng Thùng Thình màu xám và Quần Ống Rộng Thoải Mái màu xám có thể rơi ra từ ⟦1⟧Đầu Lâu Ma Ám⟦/1⟧.",
+"vi": "Quần Ống Rộng màu xám và Quần Ống Rộng Thoải Mái màu xám có thể rơi ra từ ⟦1⟧Đầu Lâu Ma Ám⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -722,7 +722,7 @@
 },
 "5195ece4d9": {
 "src": "9:00am to 4:00pm",
-"vi": "9:00 SA đến 4:00 CH",
+"vi": "9:00 đến 16:00",
 "status": "DA_DICH",
 "kind": "param:infobox location.openhours",
 "n": 1,
@@ -752,7 +752,7 @@
 },
 "519a4bc426": {
 "src": "Initially, there are ⟦1⟧weeds⟦/1⟧ located near ⟦2⟧2 Willow Lane⟦/2⟧, in the area behind ⟦3⟧1 Willow Lane⟦/3⟧, behind ⟦4⟧JojaMart⟦/4⟧, and to the west of the ⟦5⟧Community Center⟦/5⟧, below the playground. These weeds will die during ⟦6⟧Winter⟦/6⟧, but will respawn at the start of each new year.",
-"vi": "Ban đầu, có các bụi ⟦1⟧cỏ dại⟦/1⟧ mọc gần ⟦2⟧Số 2 Đường Cây Liễu⟦/2⟧, ở khu vực phía sau ⟦3⟧Số 1 Đường Cây Liễu⟦/3⟧, phía sau ⟦4⟧Siêu thị Joja⟦/4⟧ và phía tây ⟦5⟧Nhà Văn Hóa⟦/5⟧, bên dưới sân chơi. Số cỏ dại này sẽ chết vào ⟦6⟧Mùa Đông⟦/6⟧ nhưng sẽ mọc lại vào đầu mỗi năm mới.",
+"vi": "Ban đầu, có các bụi ⟦1⟧cỏ dại⟦/1⟧ mọc gần ⟦2⟧Số 2 Đường Cây Liễu⟦/2⟧, ở khu vực phía sau ⟦3⟧Số 1 Đường Cây Liễu⟦/3⟧, phía sau ⟦4⟧Siêu Thị Joja⟦/4⟧ và phía tây ⟦5⟧Nhà Văn Hóa⟦/5⟧, bên dưới sân chơi. Số cỏ dại này sẽ chết vào ⟦6⟧Mùa Đông⟦/6⟧ nhưng sẽ mọc lại vào đầu mỗi năm mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -792,7 +792,7 @@
 },
 "519ef164a8": {
 "src": "⟦1⟧\"Blackberry Basket\"⟦/1⟧: Linus sends the player a ⟦2⟧letter⟦/2⟧ on ⟦3⟧Fall⟦/3⟧ 8 that says he lost his blackberry basket. The reward for returning it to him is one heart of ⟦4⟧friendship⟦/4⟧ (250 friendship points).",
-"vi": "⟦1⟧\"Giỏ Mâm Xôi\"⟦/1⟧: Linus gửi ⟦2⟧thư⟦/2⟧ vào ngày 8 ⟦3⟧Mùa Thu⟦/3⟧ báo rằng ông bị mất giỏ mâm xôi. Phần thưởng khi trả lại cho ông là 1 tim ⟦4⟧tình bạn⟦/4⟧ (250 điểm tình bạn).",
+"vi": "⟦1⟧\"Giỏ Mâm Xôi\"⟦/1⟧: Linus gửi ⟦2⟧thư⟦/2⟧ vào ngày 8 ⟦3⟧Mùa Thu⟦/3⟧ báo rằng ông bị mất Giỏ Mâm Xôi. Phần thưởng khi trả lại cho ông là 1 tim ⟦4⟧tình bạn⟦/4⟧ (250 điểm tình bạn).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -812,7 +812,7 @@
 },
 "519f4ee106": {
 "src": "⟦1⟧All ⟦2⟧Fish⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Carp⟦/4⟧ ⟦5/⟧ ⟦6⟧Snail⟦/6⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Cá⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Cá Chép⟦/4⟧ ⟦5/⟧ ⟦6⟧Ốc sên⟦/6⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Cá⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Cá Chép⟦/4⟧ ⟦5/⟧ ⟦6⟧Ốc Sên⟦/6⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -872,7 +872,7 @@
 },
 "51a7f48709": {
 "src": "⟦1⟧Hay⟦/1⟧ comes from dried plants and is used to feed farm ⟦2⟧animals⟦/2⟧.",
-"vi": "⟦1⟧Cỏ khô⟦/1⟧ được tạo ra từ thực vật phơi khô và dùng làm thức ăn cho ⟦2⟧vật nuôi⟦/2⟧ nông trại.",
+"vi": "⟦1⟧Cỏ Khô⟦/1⟧ được tạo ra từ thực vật phơi khô và dùng làm thức ăn cho ⟦2⟧vật nuôi⟦/2⟧ nông trại.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -912,7 +912,7 @@
 },
 "51ad496997": {
 "src": "⟦1⟧Spiders⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in ⟦3⟧the Mines⟦/3⟧ after activating the ⟦4⟧Shrine of Challenge⟦/4⟧ or during the ⟦5⟧Danger In The Deep⟦/5⟧ quest.",
-"vi": "⟦1⟧Nhện⟦/1⟧ là một loại ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm mỏ⟦/3⟧ sau khi kích hoạt ⟦4⟧Đền Thờ Thử Thách⟦/4⟧ hoặc trong nhiệm vụ ⟦5⟧Hiểm Nguy Dưới Lòng Đất⟦/5⟧.",
+"vi": "⟦1⟧Nhện⟦/1⟧ là một loại ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Mỏ⟦/3⟧ sau khi kích hoạt ⟦4⟧Đền Thờ Thử Thách⟦/4⟧ hoặc trong nhiệm vụ ⟦5⟧Hiểm Nguy Dưới Lòng Đất⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -974,7 +974,7 @@
 },
 "51c6e4f260": {
 "src": "Soggy Newspaper can be ⟦1⟧recycled⟦/1⟧ into ⟦2⟧Torch⟦/2⟧es or ⟦3⟧Cloth⟦/3⟧.",
-"vi": "Báo ẩm có thể ⟦1⟧tái chế⟦/1⟧ thành ⟦2⟧Đuốc⟦/2⟧ hoặc ⟦3⟧Vải⟦/3⟧.",
+"vi": "Báo Ẩm có thể ⟦1⟧tái chế⟦/1⟧ thành ⟦2⟧Đuốc⟦/2⟧ hoặc ⟦3⟧Vải⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1034,7 +1034,7 @@
 },
 "51cfdedceb": {
 "src": "Caroline continues telling you how peaceful her sunroom sanctuary is, and offers you a cup of her home-grown ⟦1⟧Green Tea⟦/1⟧. You can choose \"yes\" or \"no\" without penalty. In either case, a surrealistic cutscene plays, after which Caroline says \"Feel free to come here and relax any time you want, okay?\"",
-"vi": "Caroline tiếp tục kể cho anh/chị nghe góc phòng tắm nắng của cô yên bình ra sao, rồi mời anh/chị một tách ⟦1⟧Trà xanh⟦/1⟧ do chính tay cô trồng. Anh/chị có thể chọn \"có\" hoặc \"không\" mà không bị trừ điểm tình bạn. Dù chọn thế nào, một đoạn cắt cảnh đầy huyền ảo cũng sẽ diễn ra, sau đó Caroline nói: \"Cứ thoải mái ghé qua đây thư giãn bất cứ lúc nào cháu muốn nhé, được không?\"",
+"vi": "Caroline tiếp tục kể cho anh/chị nghe góc phòng tắm nắng của cô yên bình ra sao, rồi mời anh/chị một tách ⟦1⟧Trà Xanh⟦/1⟧ do chính tay cô trồng. Anh/chị có thể chọn \"có\" hoặc \"không\" mà không bị trừ điểm tình bạn. Dù chọn thế nào, một đoạn cắt cảnh đầy huyền ảo cũng sẽ diễn ra, sau đó Caroline nói: \"Cứ thoải mái ghé qua đây thư giãn bất cứ lúc nào cháu muốn nhé, được không?\"",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1086,7 +1086,7 @@
 },
 "51d4add74c": {
 "src": "The ⟦1⟧Return Scepter⟦/1⟧ is a non-consumable ⟦2⟧Warp Totem⟦/2⟧. It warps ⟦3⟧the Player⟦/3⟧ directly outside of their ⟦4⟧Farmhouse⟦/4⟧.",
-"vi": "⟦1⟧Trượng Hồi Nguyên⟦/1⟧ là một loại ⟦2⟧Tượng Dịch Chuyển⟦/2⟧ không bị tiêu hao, giúp dịch chuyển ⟦3⟧Người Chơi⟦/3⟧ thẳng ra trước cửa ⟦4⟧Nhà Nông Trại⟦/4⟧.",
+"vi": "⟦1⟧Trượng Hồi Nguyên⟦/1⟧ là một loại ⟦2⟧Tượng Dịch Chuyển⟦/2⟧ không bị tiêu hao, giúp dịch chuyển ⟦3⟧người chơi⟦/3⟧ thẳng ra trước cửa ⟦4⟧Nhà Nông Trại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1147,7 +1147,7 @@
 },
 "51db8f8dce": {
 "src": "It's good to finally meet ya, kid. Welcome to my exclusive clubhouse. You've got the 'spark'... that's why I singled you out. What spark? Ah... The conduit of mystery, of art... People like us have a responsiblity [sic] to keep the world alive, to give folks a taste of the extraordinary. You see, kid... The world's like a bowl of rice. It's got substance, but it ain't worth nothin' without a good, zesty sauce. That's where we come in. Didn't you ever wonder who put those treasure chests in the old mineshaft? I like to give people surprises. You'll understand someday. Just keep doing your best and never give up.",
-"vi": "Cuối cùng cũng được gặp nhóc rồi. Chào mừng đến với câu lạc bộ độc quyền của ta. Cháu có \"tia lửa\" đó... đó là lý do ta chọn cháu. Tia lửa gì ư? À... Mạch nguồn của sự bí ẩn, của nghệ thuật... Những người như chúng ta có trách nhiệm giữ cho thế giới này luôn sống động, cho mọi người nếm trải điều phi thường. Nhóc thấy đấy... Thế giới cũng giống như một bát cơm vậy. Nó có chất dinh dưỡng, nhưng chẳng đáng một xu nếu thiếu đi một thứ nước sốt đậm đà, cay nồng. Đó chính là vai trò của chúng ta. Cháu chưa từng tự hỏi ai đã đặt những chiếc rương kho báu đó dưới hầm mỏ cũ sao? Ta thích mang lại bất ngờ cho mọi người. Một ngày nào đó cháu sẽ hiểu thôi. Cứ tiếp tục cố gắng hết mình và đừng bao giờ bỏ cuộc.",
+"vi": "Cuối cùng cũng được gặp nhóc rồi. Chào mừng đến với câu lạc bộ độc quyền của ta. Cháu có \"tia lửa\" đó... đó là lý do ta chọn cháu. Tia lửa gì ư? À... Mạch nguồn của sự bí ẩn, của nghệ thuật... Những người như chúng ta có trách nhiệm giữ cho thế giới này luôn sống động, cho mọi người nếm trải điều phi thường. Nhóc thấy đấy... Thế giới cũng giống như một bát cơm vậy. Nó có chất dinh dưỡng, nhưng chẳng đáng một xu nếu thiếu đi một thứ nước sốt đậm đà, cay nồng. Đó chính là vai trò của chúng ta. Cháu chưa từng tự hỏi ai đã đặt những chiếc rương báu đó dưới hầm mỏ cũ sao? Ta thích mang lại bất ngờ cho mọi người. Một ngày nào đó cháu sẽ hiểu thôi. Cứ tiếp tục cố gắng hết mình và đừng bao giờ bỏ cuộc.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1157,7 +1157,7 @@
 },
 "51dd78781e": {
 "src": "If Pam is unavailable for the day, she leaves a ⟦1⟧Text Sign⟦/1⟧ in front of the bus telling the player why she is out and that they can drive the bus themself. This allows the player to drive to the Calico Desert on Spring 25, when Pam usually has an appointment at ⟦2⟧Harvey's Clinic⟦/2⟧, or when she is on vacation at the ⟦3⟧Ginger Island Resort⟦/3⟧. The player still has to pay ⟦4/⟧ to use the bus.",
-"vi": "Nếu Pam vắng mặt trong ngày, bà sẽ để lại một ⟦1⟧Bảng Chữ⟦/1⟧ trước xe buýt báo lý do vắng mặt và cho biết người chơi có thể tự lái xe. Điều này cho phép người chơi tự lái tới Sa mạc Calico vào ngày 25 Mùa Xuân, khi Pam thường có lịch hẹn tại ⟦2⟧Trạm Xá của Harvey⟦/2⟧, hoặc khi bà đi nghỉ tại ⟦3⟧Khu nghỉ dưỡng Đảo Gừng⟦/3⟧. Người chơi vẫn phải trả ⟦4/⟧ để sử dụng xe buýt.",
+"vi": "Nếu Pam vắng mặt trong ngày, bà sẽ để lại một ⟦1⟧Bảng Chữ⟦/1⟧ trước xe buýt báo lý do vắng mặt và cho biết người chơi có thể tự lái xe. Điều này cho phép người chơi tự lái tới Sa Mạc Calico vào ngày 25 Mùa Xuân, khi Pam thường có lịch hẹn tại ⟦2⟧Trạm Xá Của Harvey⟦/2⟧, hoặc khi bà đi nghỉ tại ⟦3⟧Khu Nghỉ Mát Đảo Gừng⟦/3⟧. Người chơi vẫn phải trả ⟦4/⟧ để sử dụng xe buýt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1177,7 +1177,7 @@
 },
 "51e04c2177": {
 "src": "When the farmhouse is not upgraded, Cherry Bomb is twice as likely to be chosen (28.6%) as everything else (14.3%)",
-"vi": "Khi nhà nông trại chưa nâng cấp, Bom Anh đào có tỷ lệ được chọn cao gấp đôi (28,6%) so với mọi vật phẩm khác (14,3%)",
+"vi": "Khi nhà nông trại chưa nâng cấp, Bom Anh Đào có tỷ lệ được chọn cao gấp đôi (28,6%) so với mọi vật phẩm khác (14,3%)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1207,7 +1207,7 @@
 },
 "51e393eab0": {
 "src": "<li>⟦1⟧Skull Cavern⟦/1⟧ (Floor 40+)<li>⟦2⟧Quarry Mine⟦/2⟧<li>⟦3⟧Fishing Treasure Chests⟦/3⟧",
-"vi": "<li>⟦1⟧Hang Đầu lâu⟦/1⟧ (Tầng 40+)<li>⟦2⟧Mỏ Bãi Đá⟦/2⟧<li>⟦3⟧Rương Báu Câu Cá⟦/3⟧",
+"vi": "<li>⟦1⟧Hang Đầu Lâu⟦/1⟧ (Tầng 40+)<li>⟦2⟧Mỏ Bãi Đá⟦/2⟧<li>⟦3⟧Rương Báu Câu Cá⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox clothing.source",
 "n": 1,
@@ -1237,7 +1237,7 @@
 },
 "51ec7f600b": {
 "src": "Blue Grass Starter is not used in any ⟦1⟧tailoring⟦/1⟧. It can be used in ⟦2⟧dyeing⟦/2⟧, serving as a blue dye at the dye pots located in ⟦3⟧Emily⟦/3⟧'s and ⟦4⟧Haley⟦/4⟧'s house, ⟦5⟧2 Willow Lane⟦/5⟧. It can also be used as a blue dye when used in the spool of the ⟦6⟧Sewing Machine⟦/6⟧ with a dyeable clothing item in the feed.",
-"vi": "Hạt Cỏ Xanh không được dùng trong ⟦1⟧may vá⟦/1⟧. Vật phẩm này có thể dùng để ⟦2⟧nhuộm màu⟦/2⟧ như thuốc nhuộm xanh lam tại các hũ nhuộm trong nhà của ⟦3⟧Emily⟦/3⟧ và ⟦4⟧Haley⟦/4⟧ tại ⟦5⟧Số 2 Đường Cây Liễu⟦/5⟧, hoặc đặt vào ống chỉ của ⟦6⟧Máy May⟦/6⟧ cùng một món trang phục có thể nhuộm ở khay nạp.",
+"vi": "Hạt Giống Cỏ Xanh không được dùng trong ⟦1⟧may vá⟦/1⟧. Vật phẩm này có thể dùng để ⟦2⟧nhuộm màu⟦/2⟧ như thuốc nhuộm xanh lam tại các hũ nhuộm trong nhà của ⟦3⟧Emily⟦/3⟧ và ⟦4⟧Haley⟦/4⟧ tại ⟦5⟧Số 2 Đường Cây Liễu⟦/5⟧, hoặc đặt vào ống chỉ của ⟦6⟧Máy May⟦/6⟧ cùng một món trang phục có thể nhuộm ở khay nạp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1317,7 +1317,7 @@
 },
 "51f58b5df8": {
 "src": "Slime Eggs take ⟦1/⟧ to incubate.⟦2/⟧ The ⟦3⟧Coopmaster Profession⟦/3⟧ cuts this time in half, but ⟦4⟧Fairy Dust⟦/4⟧ does not work on Slime Incubators. If an incubator finishes processing during the day, then a Slime will hatch the next morning.⟦5/⟧",
-"vi": "Trứng Slime mất ⟦1/⟧ để ấp nở.⟦2/⟧ ⟦3⟧Nghề Bậc Thầy Chuồng Gà⟦/3⟧ giảm một nửa thời gian này, nhưng ⟦4⟧Bụi Tiên⟦/4⟧ không có tác dụng lên Lồng Ấp Slime. Nếu lồng ấp hoàn tất quá trình vào ban ngày, Slime sẽ nở vào sáng hôm sau.⟦5/⟧",
+"vi": "Trứng Slime mất ⟦1/⟧ để ấp nở.⟦2/⟧ ⟦3⟧Nghề Bậc Thầy Gia Cầm⟦/3⟧ giảm một nửa thời gian này, nhưng ⟦4⟧Bụi Tiên⟦/4⟧ không có tác dụng lên Lồng Ấp Slime. Nếu lồng ấp hoàn tất quá trình vào ban ngày, Slime sẽ nở vào sáng hôm sau.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

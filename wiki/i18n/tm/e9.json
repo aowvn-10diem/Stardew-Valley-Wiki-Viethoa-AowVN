@@ -154,7 +154,7 @@
 },
 "e926ae5aa7": {
 "src": "After obtaining ⟦1⟧Combat Mastery⟦/1⟧, the player can craft a ⟦2⟧Mini-Forge⟦/2⟧, which acts exactly the same as this one and can be placed anywhere.",
-"vi": "Sau khi đạt ⟦1⟧Tinh thông Chiến Đấu⟦/1⟧, người chơi có thể chế tạo ⟦2⟧Lò Rèn Mini⟦/2⟧; thiết bị này hoạt động y hệt Lò Rèn và có thể đặt ở bất kỳ đâu.",
+"vi": "Sau khi đạt ⟦1⟧Tinh Thông Chiến Đấu⟦/1⟧, người chơi có thể chế tạo ⟦2⟧Lò Rèn Mini⟦/2⟧; thiết bị này hoạt động y hệt Lò Rèn và có thể đặt ở bất kỳ đâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -174,7 +174,7 @@
 },
 "e92b4f1731": {
 "src": "⟦1⟧Hazelnut⟦/1⟧",
-"vi": "⟦1⟧Hạt phỉ⟦/1⟧",
+"vi": "⟦1⟧Hạt Phỉ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 37,
@@ -198,7 +198,7 @@
 },
 "e93732ac71": {
 "src": "Enter Kent's home while he and ⟦1⟧Jodi⟦/1⟧ are both there.",
-"vi": "Bước vào nhà Kent khi cả chú ấy và ⟦1⟧Jodi⟦/1⟧ đều đang ở nhà.",
+"vi": "Bước vào nhà Kent khi cả ông và ⟦1⟧Jodi⟦/1⟧ đều đang ở nhà.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -258,7 +258,7 @@
 },
 "e9479be815": {
 "src": "Lost Book or Mixed Seeds",
-"vi": "Cuốn Sách Mất Tích hoặc Hạt Giống Hỗn Hợp",
+"vi": "Sách Thất Lạc hoặc Hạt Giống Hỗn Hợp",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 7,
@@ -320,7 +320,7 @@
 },
 "e94caeed4e": {
 "src": "⟦1⟧Your skin exudes a pungent aroma⟦/1⟧⟦2/⟧Prevents ⟦3⟧infested floors⟦/3⟧, ⟦4⟧swarms⟦/4⟧, and, in the Mines, all enemies.⟦5/⟧Does not work in the ⟦6⟧Dangerous Mines⟦/6⟧ or the ⟦7⟧Skull Cavern⟦/7⟧.",
-"vi": "⟦1⟧Da của anh/chị tỏa ra mùi hăng nồng⟦/1⟧⟦2/⟧Ngăn chặn ⟦3⟧tầng nhiễm quái⟦/3⟧, ⟦4⟧bầy quái kéo đến⟦/4⟧ và mọi kẻ địch trong Hầm mỏ.⟦5/⟧Không có tác dụng trong ⟦6⟧Hầm mỏ Nguy hiểm⟦/6⟧ hoặc ⟦7⟧Hang Đầu lâu⟦/7⟧.",
+"vi": "⟦1⟧Da của anh/chị tỏa ra mùi hăng nồng⟦/1⟧⟦2/⟧Ngăn chặn ⟦3⟧tầng nhiễm quái⟦/3⟧, ⟦4⟧bầy quái kéo đến⟦/4⟧ và mọi kẻ địch trong Hầm Mỏ.⟦5/⟧Không có tác dụng trong ⟦6⟧Hầm Mỏ Nguy hiểm⟦/6⟧ hoặc ⟦7⟧Hang Đầu Lâu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -350,7 +350,7 @@
 },
 "e95646423b": {
 "src": "⟦1/⟧ Maru responds: \"... You have a point, I did program her to act human... but her neural net is so complex, I can't be sure conciousness didn't emerge on its own. Furthermore, isn't it a little arrogant to assume that human-like consciousness is the only worthwhile vessel of existence? Computer brains are different than ours, but that doesn't mean we can disregard them.\" She thanks you for coming by and leaves.",
-"vi": "⟦1/⟧ Maru đáp: \"... Anh/Chị nói cũng có lý, đúng là em đã lập trình để cô ấy hành xử như người... nhưng mạng nơ-ron của cô ấy phức tạp đến mức em không thể chắc liệu ý thức có tự hình thành hay không. Hơn nữa, chẳng phải hơi ngạo mạn khi cho rằng ý thức kiểu con người là dạng tồn tại duy nhất đáng giá sao? Bộ não máy tính khác với chúng ta, nhưng điều đó không có nghĩa là ta được quyền coi thường chúng.\" Em cảm ơn anh/chị đã ghé qua rồi rời đi.",
+"vi": "⟦1/⟧ Maru đáp: \"... Anh/Chị nói cũng có lý, đúng là em đã lập trình để cô ấy hành xử như người... nhưng mạng nơ-ron của cô ấy phức tạp đến mức em không thể chắc liệu ý thức có tự hình thành hay không. Hơn nữa, chẳng phải hơi ngạo mạn khi cho rằng ý thức kiểu con người là dạng tồn tại duy nhất đáng giá sao? Bộ não máy tính khác với chúng ta, nhưng điều đó không có nghĩa là ta được quyền coi thường chúng.\" Cô ấy cảm ơn anh/chị đã ghé qua rồi rời đi.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -360,7 +360,7 @@
 },
 "e956c61436": {
 "src": "Wild Bait can be ⟦1⟧crafted⟦/1⟧ after being taught the recipe by ⟦2⟧Linus⟦/2⟧ during his ⟦3⟧4-heart cutscene⟦/3⟧. Once the recipe is known it is also possible to obtain Wild Bait from regular ⟦4⟧Fishing Treasure Chests⟦/4⟧ and ⟦5⟧Golden Fishing Treasure Chests⟦/5⟧. It can also be found in ⟦6⟧artifact spots⟦/6⟧ on ⟦7⟧Ginger Island⟦/7⟧, even before triggering the cutscene with Linus.",
-"vi": "Mồi Hoang Dã có thể ⟦1⟧chế tạo⟦/1⟧ sau khi được ⟦2⟧Linus⟦/2⟧ dạy công thức trong ⟦3⟧sự kiện 4 tim⟦/3⟧ của ông. Khi đã biết công thức, anh/chị cũng có thể nhặt Mồi Hoang Dã từ ⟦4⟧Rương Kho Báu Câu Cá⟦/4⟧ thường và ⟦5⟧Rương Kho Báu Câu Cá Vàng⟦/5⟧. Ngoài ra, mồi còn xuất hiện trong các ⟦6⟧điểm cổ vật⟦/6⟧ trên ⟦7⟧Đảo Gừng⟦/7⟧ ngay cả trước khi kích hoạt sự kiện với Linus.",
+"vi": "Mồi Hoang Dã có thể ⟦1⟧chế tạo⟦/1⟧ sau khi được ⟦2⟧Linus⟦/2⟧ dạy công thức trong ⟦3⟧sự kiện 4 tim⟦/3⟧ của ông. Khi đã biết công thức, anh/chị cũng có thể nhặt Mồi Hoang Dã từ ⟦4⟧Rương Báu Câu Cá⟦/4⟧ thường và ⟦5⟧Rương Báu Câu Cá Vàng⟦/5⟧. Ngoài ra, mồi còn xuất hiện trong các ⟦6⟧điểm cổ vật⟦/6⟧ trên ⟦7⟧Đảo Gừng⟦/7⟧ ngay cả trước khi kích hoạt sự kiện với Linus.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -370,7 +370,7 @@
 },
 "e95b4e6548": {
 "src": "| Legend",
-"vi": "| Huyền thoại",
+"vi": "| Huyền Thoại",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -533,7 +533,7 @@
 },
 "e981f67072": {
 "src": "Using the ⟦1⟧Prize Machine⟦/1⟧ in the Mayor's Manor (20% chance to be the 15th prize).⟦2/⟧",
-"vi": "Sử dụng ⟦1⟧Máy Đổi Thưởng⟦/1⟧ trong Trang Viên Của Thị Trưởng (20% cơ hội là phần thưởng thứ 15).⟦2/⟧",
+"vi": "Sử dụng ⟦1⟧Máy Đổi Thưởng⟦/1⟧ trong Dinh Thự Thị Trưởng (20% cơ hội là phần thưởng thứ 15).⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 5,
@@ -565,7 +565,7 @@
 },
 "e987c67351": {
 "src": "The Tapper can be removed from a tree by hitting it once with an ⟦1⟧axe⟦/1⟧ or ⟦2⟧pickaxe⟦/2⟧. This leaves the Tapper intact and able to be reused. If the Tapper is on a tree when it is struck by ⟦3⟧lightning⟦/3⟧ or hit by an exploding ⟦4⟧bomb⟦/4⟧, both the Tapper and its contents are destroyed.",
-"vi": "Có thể tháo Thợ Cạo Mủ khỏi cây bằng cách đánh một lần bằng ⟦1⟧rìu⟦/1⟧ hoặc ⟦2⟧cuốc chim⟦/2⟧. Cách này giữ nguyên vẹn thiết bị để tái sử dụng. Nếu Thợ Cạo Mủ đang gắn trên cây bị ⟦3⟧sét⟦/3⟧ đánh hoặc trúng ⟦4⟧bom⟦/4⟧ nổ, cả thiết bị lẫn sản phẩm bên trong đều bị phá hủy.",
+"vi": "Có thể tháo Vòi Lấy Nhựa khỏi cây bằng cách đánh một lần bằng ⟦1⟧rìu⟦/1⟧ hoặc ⟦2⟧cuốc chim⟦/2⟧. Cách này giữ nguyên vẹn thiết bị để tái sử dụng. Nếu Vòi Lấy Nhựa đang gắn trên cây bị ⟦3⟧sét⟦/3⟧ đánh hoặc trúng ⟦4⟧bom⟦/4⟧ nổ, cả thiết bị lẫn sản phẩm bên trong đều bị phá hủy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -575,7 +575,7 @@
 },
 "e98adc5cef": {
 "src": "⟦1/⟧⟦2⟧Although you cannot reach the Wizard to see the dialogue in-game, he has dialogue scripted in underlying data files.⟦/2⟧",
-"vi": "⟦1/⟧⟦2⟧Dù không thể tiếp cận Pháp sư để xem lời thoại này trong game, ông vẫn có lời thoại được lập trình sẵn trong tệp dữ liệu.⟦/2⟧",
+"vi": "⟦1/⟧⟦2⟧Dù không thể tiếp cận Phù Thủy để xem lời thoại này trong game, ông vẫn có lời thoại được lập trình sẵn trong tệp dữ liệu.⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -585,7 +585,7 @@
 },
 "e98e208bff": {
 "src": "⟦1⟧Monsters⟦/1⟧ become more difficult to kill with increased damage after reaching the bottom of the Mines,⟦2/⟧ so this technique is not without penalties.",
-"vi": "⟦1⟧Quái vật⟦/1⟧ trở nên khó hạ hơn và gây sát thương cao hơn sau khi xuống tới đáy Hầm mỏ,⟦2/⟧ nên cách làm này không phải không có mặt trái.",
+"vi": "⟦1⟧Quái vật⟦/1⟧ trở nên khó hạ hơn và gây sát thương cao hơn sau khi xuống tới đáy Hầm Mỏ,⟦2/⟧ nên cách làm này không phải không có mặt trái.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -625,7 +625,7 @@
 },
 "e99762b482": {
 "src": "⟦1⟧Penny's Fryer⟦/1⟧",
-"vi": "⟦1⟧Chảo Chiên Của Penny⟦/1⟧",
+"vi": "⟦1⟧Chảo Chiên Penny⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -635,7 +635,7 @@
 },
 "e9986e1313": {
 "src": "Sunflower Seeds are not used in any recipes.",
-"vi": "Hạt Hướng Dương không được dùng trong bất kỳ công thức nào.",
+"vi": "Hạt Giống Hướng Dương không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -675,7 +675,7 @@
 },
 "e99e62e380": {
 "src": "It's my liver, isn't it Doctor? I can see it on your face. *Sigh*... I really need to cut back on that sweet, delicious Stardew Valley wine.",
-"vi": "Gan tôi có vấn đề rồi phải không bác sĩ? Nhìn nét mặt anh là tôi biết ngay. *Thở dài*... Chắc tôi phải bớt uống thứ rượu vang Thung lũng Stardew ngon ngọt ấy lại thôi.",
+"vi": "Gan tôi có vấn đề rồi phải không bác sĩ? Nhìn nét mặt anh là tôi biết ngay. *Thở dài*... Chắc tôi phải bớt uống thứ rượu vang Thung Lũng Stardew ngon ngọt ấy lại thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -746,7 +746,7 @@
 },
 "e9addb1efc": {
 "src": "A nice thick button down shirt with a cross-hatch pattern. Perfect for cold winters.",
-"vi": "Một chiếc Áo Sơ Mi Cài Khuy dày dặn họa tiết kẻ ca-rô. Rất hợp cho mùa đông lạnh giá.",
+"vi": "Một chiếc áo sơ mi cài khuy dày dặn họa tiết kẻ ca-rô. Rất hợp cho mùa đông lạnh giá.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -756,7 +756,7 @@
 },
 "e9b05274d2": {
 "src": "After being hit, the Lightning Rod changes to a \"processing\" state for the remainder of the day and will not intercept any additional strikes, so multiple rods are needed to intercept additional strikes. The number of lightning strikes during one day is random, and increases with higher daily ⟦1⟧luck⟦/1⟧.⟦2/⟧",
-"vi": "Sau khi bị sét đánh, Cột thu lôi chuyển sang trạng thái \"đang xử lý\" trong suốt phần còn lại của ngày và sẽ không chặn thêm tia sét nào nữa, nên cần đặt nhiều cột để chặn các tia sét tiếp theo. Số tia sét đánh xuống trong một ngày là ngẫu nhiên và tăng lên khi ⟦1⟧may mắn⟦/1⟧ hàng ngày cao hơn.⟦2/⟧",
+"vi": "Sau khi bị sét đánh, Cột Thu Lôi chuyển sang trạng thái \"đang xử lý\" trong suốt phần còn lại của ngày và sẽ không chặn thêm tia sét nào nữa, nên cần đặt nhiều cột để chặn các tia sét tiếp theo. Số tia sét đánh xuống trong một ngày là ngẫu nhiên và tăng lên khi ⟦1⟧may mắn⟦/1⟧ hàng ngày cao hơn.⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -766,7 +766,7 @@
 },
 "e9b316d425": {
 "src": "Mail, after collecting all 8 ⟦1⟧Rarecrows⟦/1⟧",
-"vi": "Qua thư, sau khi thu thập đủ 8 ⟦1⟧Bù nhìn hiếm⟦/1⟧",
+"vi": "Qua thư, sau khi thu thập đủ 8 ⟦1⟧Bù Nhìn Hiếm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -800,7 +800,7 @@
 },
 "e9b5db2d07": {
 "src": "⟦1⟧Serpents⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in the ⟦3⟧Skull Cavern⟦/3⟧. 250 Serpents (any type) need to be killed for the ⟦4⟧Monster Eradication Goal⟦/4⟧ at the ⟦5⟧Adventurer's Guild⟦/5⟧.",
-"vi": "⟦1⟧Rắn Bay⟦/1⟧ là một loại ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trong ⟦3⟧Hang Đầu lâu⟦/3⟧. Cần tiêu diệt 250 Rắn Bay (mọi loại) cho ⟦4⟧Mục Tiêu Diệt Quái Vật⟦/4⟧ tại ⟦5⟧Hội Thám Hiểm⟦/5⟧.",
+"vi": "⟦1⟧Rắn Bay⟦/1⟧ là một loại ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trong ⟦3⟧Hang Đầu Lâu⟦/3⟧. Cần tiêu diệt 250 Rắn Bay (mọi loại) cho ⟦4⟧Mục Tiêu Diệt Quái Vật⟦/4⟧ tại ⟦5⟧Hội Thám Hiểm⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -904,7 +904,7 @@
 },
 "e9c0fad21e": {
 "src": "⟦1⟧Museum⟦/1⟧ donation",
-"vi": "Quyên góp ⟦1⟧Bảo tàng⟦/1⟧",
+"vi": "Quyên góp ⟦1⟧Bảo Tàng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 2,
@@ -1109,7 +1109,7 @@
 },
 "e9e999952b": {
 "src": "⟦1⟧'Mysterium'⟦/1⟧",
-"vi": "⟦1⟧'Bí Ẩn Huyền Diệu'⟦/1⟧",
+"vi": "⟦1⟧'Huyền Bí'⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1169,7 +1169,7 @@
 },
 "e9f4ce39b6": {
 "src": "A Copper Bar is used in the ⟦1/⟧.",
-"vi": "Một Thanh Đồng được dùng trong ⟦1/⟧.",
+"vi": "Một Thỏi Đồng được dùng trong ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1199,7 +1199,7 @@
 },
 "e9fa4cbdbc": {
 "src": "⟦1⟧Short Wizard Bookcase⟦/1⟧",
-"vi": "⟦1⟧Kệ Sách Pháp Sư Ngắn⟦/1⟧",
+"vi": "⟦1⟧Kệ Sách Phù Thủy Ngắn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

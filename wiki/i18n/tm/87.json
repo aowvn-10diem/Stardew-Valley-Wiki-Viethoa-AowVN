@@ -61,7 +61,7 @@
 },
 "8705c7b024": {
 "src": "It can be purchased from the ⟦1⟧Island Trader⟦/1⟧ in exchange for 75 ⟦2⟧Mussel⟦/2⟧s. Mango Saplings can sometimes be found by breaking open a ⟦3⟧Golden Coconut⟦/3⟧. ⟦4⟧Professor Snail⟦/4⟧ gives a Mango Sapling as a reward for completing the Snake collection in the ⟦5⟧Island Field Office⟦/5⟧. They also have a 0.5% chance to drop from ⟦6⟧Tiger Slimes⟦/6⟧.",
-"vi": "Có thể mua cây giống từ ⟦1⟧Thương nhân Đảo⟦/1⟧ bằng cách đổi 75 ⟦2⟧Vẹm⟦/2⟧. Đôi khi cũng có thể tìm thấy Cây Xoài Con khi đập ⟦3⟧Dừa Vàng⟦/3⟧. ⟦4⟧Giáo sư Ốc Sên⟦/4⟧ tặng một Cây Xoài Con làm phần thưởng khi hoàn thành bộ sưu tập Rắn tại ⟦5⟧Văn Phòng Dã Chiến Đảo⟦/5⟧. Ngoài ra còn có tỉ lệ 0,5% rơi ra từ ⟦6⟧Slime Vằn⟦/6⟧.",
+"vi": "Có thể mua cây giống từ ⟦1⟧Thương Nhân Đảo⟦/1⟧ bằng cách đổi 75 ⟦2⟧Vẹm⟦/2⟧. Đôi khi cũng có thể tìm thấy Cây Xoài Con khi đập ⟦3⟧Dừa Vàng⟦/3⟧. ⟦4⟧Giáo Sư Ốc Sên⟦/4⟧ tặng một Cây Xoài Con làm phần thưởng khi hoàn thành bộ sưu tập Rắn tại ⟦5⟧Văn Phòng Dã Chiến Đảo⟦/5⟧. Ngoài ra còn có tỉ lệ 0,5% rơi ra từ ⟦6⟧Slime Vằn⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -81,7 +81,7 @@
 },
 "8708814b45": {
 "src": "Hi there [Player]. I'm glad to see you! You're always welcome here.",
-"vi": "Chào cháu [Player]. Gặp cháu chú mừng quá! Ở đây lúc nào cũng chào đón cháu.",
+"vi": "Chào cháu [Tên người chơi]. Gặp cháu chú mừng quá! Ở đây lúc nào cũng chào đón cháu.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -101,7 +101,7 @@
 },
 "870a4ee235": {
 "src": "⟦1⟧Void Spirits:⟦/1⟧⟦2/⟧⟦3/⟧⟦4/⟧⟦5/⟧ ⟦6/⟧",
-"vi": "⟦1⟧Linh Hồn Hư Không:⟦/1⟧⟦2/⟧⟦3/⟧⟦4/⟧⟦5/⟧ ⟦6/⟧",
+"vi": "⟦1⟧Tinh Linh Hư Không:⟦/1⟧⟦2/⟧⟦3/⟧⟦4/⟧⟦5/⟧ ⟦6/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -121,7 +121,7 @@
 },
 "870b732ef7": {
 "src": "⟦1⟧Abigail⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who lives at ⟦3⟧Pierre's General Store⟦/3⟧ in ⟦4⟧Pelican Town⟦/4⟧. She's one of the twelve characters available to ⟦5⟧marry⟦/5⟧.",
-"vi": "⟦1⟧Abigail⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ ở ⟦4⟧Thị trấn Pelican⟦/4⟧. Cô là một trong mười hai nhân vật có thể ⟦5⟧kết hôn⟦/5⟧.",
+"vi": "⟦1⟧Abigail⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ ở ⟦4⟧Thị Trấn Pelican⟦/4⟧. Cô là một trong mười hai nhân vật có thể ⟦5⟧kết hôn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -211,7 +211,7 @@
 },
 "8711c213e3": {
 "src": "⟦1⟧Smoked Fish⟦/1⟧ is an ⟦2⟧Artisan Good⟦/2⟧ made from the ⟦3⟧Fish Smoker⟦/3⟧ using any ⟦4⟧fish⟦/4⟧ and 1 ⟦5⟧coal⟦/5⟧, taking 50 minutes. It doubles the sell price of the fish while retaining quality, as well as multiplying the ⟦6⟧energy⟦/6⟧ and ⟦7⟧health⟦/7⟧ restoration by 1.5 (if that fish restored energy or health, otherwise the value remains unchanged).⟦8/⟧ The smoker accepts ⟦9⟧Legendary Fish⟦/9⟧ as well as ⟦10⟧Crab Pot⟦/10⟧ specific fish, making the latter edible.⟦11/⟧",
-"vi": "⟦1⟧Cá Hun Khói⟦/1⟧ là một ⟦2⟧Hàng thủ công⟦/2⟧ được làm từ ⟦3⟧Lò Hun Cá⟦/3⟧ bằng bất kỳ loài ⟦4⟧cá⟦/4⟧ nào và 1 ⟦5⟧than⟦/5⟧, mất 50 phút. Quá trình này nhân đôi giá bán của cá đồng thời giữ nguyên phẩm chất, cũng như nhân 1.5 lượng hồi ⟦6⟧năng lượng⟦/6⟧ và ⟦7⟧máu⟦/7⟧ (nếu loài cá đó vốn có hồi năng lượng hoặc máu, nếu không thì giữ nguyên).⟦8/⟧ Lò Hun Cá chấp nhận cả ⟦9⟧Cá Huyền Thoại⟦/9⟧ lẫn các loài bắt từ ⟦10⟧Lồng Cua⟦/10⟧, giúp nhóm cá lồng cua trở nên ăn được.⟦11/⟧",
+"vi": "⟦1⟧Cá Hun Khói⟦/1⟧ là một ⟦2⟧Hàng Thủ Công⟦/2⟧ được làm từ ⟦3⟧Lò Hun Cá⟦/3⟧ bằng bất kỳ loài ⟦4⟧cá⟦/4⟧ nào và 1 ⟦5⟧than⟦/5⟧, mất 50 phút. Quá trình này nhân đôi giá bán của cá đồng thời giữ nguyên phẩm chất, cũng như nhân 1.5 lượng hồi ⟦6⟧năng lượng⟦/6⟧ và ⟦7⟧máu⟦/7⟧ (nếu loài cá đó vốn có hồi năng lượng hoặc máu, nếu không thì giữ nguyên).⟦8/⟧ Lò Hun Cá chấp nhận cả ⟦9⟧Cá Huyền Thoại⟦/9⟧ lẫn các loài bắt từ ⟦10⟧Lồng Cua⟦/10⟧, giúp nhóm cá Lồng Cua trở nên ăn được.⟦11/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -511,7 +511,7 @@
 },
 "87394536f5": {
 "src": "The ⟦1⟧Shad⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the river (in ⟦3⟧Pelican Town⟦/3⟧ or ⟦4⟧Cindersap Forest⟦/4⟧) and the ⟦5⟧Riverlands Farm⟦/5⟧, ⟦6⟧Forest Farm⟦/6⟧, or ⟦7⟧Hill-Top Farm⟦/7⟧ during ⟦8⟧Spring⟦/8⟧, ⟦9⟧Summer⟦/9⟧, and ⟦10⟧Fall⟦/10⟧ while ⟦11⟧raining⟦/11⟧. It can also be gifted by a ⟦12⟧pet⟦/12⟧ cat with max ⟦13⟧friendship⟦/13⟧. It may also randomly appear in ⟦14⟧Krobus⟦/14⟧' shop on ⟦15⟧Wednesdays⟦/15⟧ for ⟦16/⟧, or at the ⟦17⟧Traveling Cart⟦/17⟧ for ⟦18/⟧.",
-"vi": "⟦1⟧Cá Diếc⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu ở sông (tại ⟦3⟧Thị trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧) và tại ⟦5⟧Nông Trại Sông Nước⟦/5⟧, ⟦6⟧Nông Trại Rừng⟦/6⟧ hoặc ⟦7⟧Nông Trại Đỉnh Đồi⟦/7⟧ vào ⟦8⟧Mùa Xuân⟦/8⟧, ⟦9⟧Mùa Hè⟦/9⟧ và ⟦10⟧Mùa Thu⟦/10⟧ khi trời ⟦11⟧mưa⟦/11⟧. Nó cũng có thể được mèo ⟦12⟧thú cưng⟦/12⟧ đạt tối đa ⟦13⟧độ thân thiện⟦/13⟧ tặng. Ngoài ra còn có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦14⟧Krobus⟦/14⟧ vào ⟦15⟧Thứ Tư⟦/15⟧ với giá ⟦16/⟧, hoặc tại ⟦17⟧Xe Hàng Lưu Động⟦/17⟧ với giá ⟦18/⟧.",
+"vi": "⟦1⟧Cá Diếc⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu ở sông (tại ⟦3⟧Thị Trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧) và tại ⟦5⟧Nông Trại Sông Nước⟦/5⟧, ⟦6⟧Nông Trại Rừng⟦/6⟧ hoặc ⟦7⟧Nông Trại Đỉnh Đồi⟦/7⟧ vào ⟦8⟧Mùa Xuân⟦/8⟧, ⟦9⟧Mùa Hè⟦/9⟧ và ⟦10⟧Mùa Thu⟦/10⟧ khi trời ⟦11⟧mưa⟦/11⟧. Nó cũng có thể được mèo ⟦12⟧thú cưng⟦/12⟧ đạt tối đa ⟦13⟧độ thân thiện⟦/13⟧ tặng. Ngoài ra còn có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦14⟧Krobus⟦/14⟧ vào ⟦15⟧Thứ Tư⟦/15⟧ với giá ⟦16/⟧, hoặc tại ⟦17⟧Xe Hàng Lưu Động⟦/17⟧ với giá ⟦18/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -541,7 +541,7 @@
 },
 "873ae94845": {
 "src": "⟦1/⟧ ⟦2⟧Professor Snail⟦/2⟧ after completing his ⟦3⟧collections and surveys⟦/3⟧",
-"vi": "⟦1/⟧ ⟦2⟧Giáo sư Ốc Sên⟦/2⟧ sau khi hoàn thành ⟦3⟧bộ sưu tập và khảo sát⟦/3⟧ của ông",
+"vi": "⟦1/⟧ ⟦2⟧Giáo Sư Ốc Sên⟦/2⟧ sau khi hoàn thành ⟦3⟧bộ sưu tập và khảo sát⟦/3⟧ của ông",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -581,7 +581,7 @@
 },
 "87461def78": {
 "src": "10 ⟦1⟧Bug Meat⟦/1⟧, 2-3 ⟦2⟧Clay⟦/2⟧, 2-3 ⟦3⟧Green Algae⟦/3⟧, or 5 ⟦4⟧Slime⟦/4⟧",
-"vi": "10 ⟦1⟧Thịt Côn Trùng⟦/1⟧, 2-3 ⟦2⟧Đất Sét⟦/2⟧, 2-3 ⟦3⟧Tảo xanh⟦/3⟧ hoặc 5 ⟦4⟧Chất Nhờn⟦/4⟧",
+"vi": "10 ⟦1⟧Thịt Côn Trùng⟦/1⟧, 2-3 ⟦2⟧Đất Sét⟦/2⟧, 2-3 ⟦3⟧Tảo Xanh⟦/3⟧ hoặc 5 ⟦4⟧Chất Nhờn⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -703,7 +703,7 @@
 },
 "87593f04b9": {
 "src": "The ⟦1⟧Cherry Sapling⟦/1⟧ is a ⟦2⟧Fruit Tree⟦/2⟧ sapling that takes 28 days to grow into a ⟦3⟧Cherry Tree⟦/3⟧, after which it will produce one fruit each day during the ⟦4⟧Spring⟦/4⟧. Like all Fruit Trees, it will produce fruit all year round if planted in the ⟦5⟧Greenhouse⟦/5⟧.",
-"vi": "⟦1⟧Cây non Anh đào⟦/1⟧ là một loại cây giống ⟦2⟧Cây Ăn Quả⟦/2⟧ mất 28 ngày để trưởng thành thành ⟦3⟧Cây Anh đào⟦/3⟧, sau đó sẽ cho một quả mỗi ngày vào ⟦4⟧Mùa Xuân⟦/4⟧. Giống như mọi Cây Ăn Quả khác, cây sẽ ra quả quanh năm nếu trồng trong ⟦5⟧Nhà Kính⟦/5⟧.",
+"vi": "⟦1⟧Cây Non Anh Đào⟦/1⟧ là một loại cây giống ⟦2⟧Cây Ăn Quả⟦/2⟧ mất 28 ngày để trưởng thành thành ⟦3⟧Cây Anh Đào⟦/3⟧, sau đó sẽ cho một quả mỗi ngày vào ⟦4⟧Mùa Xuân⟦/4⟧. Giống như mọi Cây Ăn Quả khác, cây sẽ ra quả quanh năm nếu trồng trong ⟦5⟧Nhà Kính⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -865,7 +865,7 @@
 },
 "877740acd8": {
 "src": "Two Sardines are requested by ⟦1⟧Squid⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 5 to 10.",
-"vi": "⟦1⟧Mực Ống⟦/1⟧ yêu cầu 2 con Cá Trích trong một ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 5 lên 10 con.",
+"vi": "⟦1⟧Mực Ống⟦/1⟧ yêu cầu 2 con Cá Mòi trong một ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 5 lên 10 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -885,7 +885,7 @@
 },
 "877e4033e5": {
 "src": "They can be purchased  at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 16, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. They can also be obtained by using the ⟦5⟧Seed Maker⟦/5⟧, as well as having a chance of being planted when using ⟦6⟧Mixed Seeds⟦/6⟧.  Five to twenty Pepper Seeds may occasionally be found in ⟦7⟧treasure rooms⟦/7⟧ in the Skull Cavern. Eight to twenty Pepper Seeds may be received from opening a ⟦8⟧Mystery Box⟦/8⟧ or ⟦9⟧Golden Mystery Box⟦/9⟧.",
-"vi": "Có thể mua hạt giống này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể thu được bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧ hoặc có tỷ lệ mọc lên khi gieo ⟦6⟧Hạt Giống Hỗn Hợp⟦/6⟧. Đôi khi có 5 đến 20 Hạt Ớt trong ⟦7⟧phòng kho báu⟦/7⟧ ở Hang Đầu lâu, và có thể nhận 8 đến 20 Hạt Ớt khi mở ⟦8⟧Hộp Bí Ẩn⟦/8⟧ hoặc ⟦9⟧Hộp Bí Ẩn Vàng⟦/9⟧.",
+"vi": "Có thể mua hạt giống này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể thu được bằng ⟦5⟧Máy Ép Hạt Giống⟦/5⟧ hoặc có tỷ lệ mọc lên khi gieo ⟦6⟧Hạt Giống Hỗn Hợp⟦/6⟧. Đôi khi có 5 đến 20 Hạt Giống Ớt trong ⟦7⟧phòng kho báu⟦/7⟧ ở Hang Đầu Lâu, và có thể nhận 8 đến 20 Hạt Giống Ớt khi mở ⟦8⟧Hộp Bí Ẩn⟦/8⟧ hoặc ⟦9⟧Hộp Bí Ẩn Vàng⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -915,7 +915,7 @@
 },
 "87835c7b30": {
 "src": "(You hear slurping and chewing sounds on the other end...) *gulp* ... Uh.. Oh! Well, hello! Hahah... pardon me, I was just tasting today's special, '[dish of the day]'. It's delicious. Yes... Yes we're open right now. Come by if you want a taste! *click*",
-"vi": "(Bạn nghe tiếng ăn uống ở đầu kia đường dây...) *ực*... Ơ... Ồ! Ờ, chào! Hahaha... chú xin lỗi nhé, chú chỉ đang nếm thử món đặc biệt '[món đặc biệt trong ngày]' của hôm nay thôi. Nó ngon lắm đấy. Ừ... tiệm chú hiện đang mở cửa đấy. Ghé qua nếu cháu muốn ăn gì đó nhé! *cách*",
+"vi": "(Anh/chị nghe thấy tiếng húp và nhai ở đầu dây bên kia...) *ực*... Ơ... Ồ! Ờ, chào! Hahaha... chú xin lỗi nhé, chú chỉ đang nếm thử món đặc biệt '[món đặc biệt trong ngày]' của hôm nay thôi. Nó ngon lắm đấy. Ừ... tiệm chú hiện đang mở cửa đấy. Ghé qua nếu cháu muốn ăn gì đó nhé! *cách*",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -936,7 +936,7 @@
 },
 "8784ade094": {
 "src": "⟦1/⟧ ⟦2⟧Wizard⟦/2⟧ ⟦3⟧special order⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Đơn Đặt Hàng Đặc Biệt⟦/3⟧ của ⟦2⟧Pháp sư⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Đơn Đặt Hàng Đặc Biệt⟦/3⟧ của ⟦2⟧Phù Thủy⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1066,7 +1066,7 @@
 },
 "879b7f39db": {
 "src": "⟦1/⟧Mixed Seeds will turn into the following seeds upon planting. Note that Mixed Seeds can turn into ⟦2⟧Artichoke Seeds⟦/2⟧ during year 1, despite the fact that Artichoke Seeds are normally unavailable until year 2. During Spring, on ⟦3⟧the Farm⟦/3⟧, ⟦4⟧Parsnip Seeds⟦/4⟧ are twice as likely to be chosen as Cauliflower or Potato Seeds.⟦5/⟧",
-"vi": "⟦1/⟧Hạt Giống Hỗn Hợp sẽ biến thành các loại hạt giống sau khi gieo xuống. Lưu ý rằng Hạt Giống Hỗn Hợp có thể mọc ra ⟦2⟧Hạt Atisô⟦/2⟧ ngay trong năm thứ 1, dù bình thường Hạt Atisô phải đến năm thứ 2 mới mở bán. Vào Mùa Xuân, trên ⟦3⟧Nông Trại⟦/3⟧, tỷ lệ mọc ra ⟦4⟧Hạt Parsnip⟦/4⟧ cao gấp đôi so với Hạt Bông Cải Trắng hoặc Hạt Khoai Tây.⟦5/⟧",
+"vi": "⟦1/⟧Hạt Giống Hỗn Hợp sẽ biến thành các loại hạt giống sau khi gieo xuống. Lưu ý rằng Hạt Giống Hỗn Hợp có thể mọc ra ⟦2⟧Hạt Giống Atisô⟦/2⟧ ngay trong năm thứ 1, dù bình thường Hạt Giống Atisô phải đến năm thứ 2 mới mở bán. Vào Mùa Xuân, trên ⟦3⟧Nông Trại⟦/3⟧, tỷ lệ mọc ra ⟦4⟧Hạt Giống Parsnip⟦/4⟧ cao gấp đôi so với Hạt Giống Bông Cải Trắng hoặc Hạt Giống Khoai Tây.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1116,7 +1116,7 @@
 },
 "87a45227b6": {
 "src": "Unlike ⟦1⟧Marlon⟦/1⟧, Gil does not attend any ⟦2⟧festivals⟦/2⟧, except the ⟦3⟧Desert Festival⟦/3⟧. Gil sometimes accompanies Marlon to the ⟦4⟧Movie Theater⟦/4⟧, where he frequently falls asleep.",
-"vi": "Khác với ⟦1⟧Marlon⟦/1⟧, Gil không tham dự bất kỳ ⟦2⟧lễ hội⟦/2⟧ nào ngoại trừ ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧. Thỉnh thoảng Gil đi cùng Marlon đến ⟦4⟧Rạp chiếu phim⟦/4⟧, nơi ông rất hay ngủ gật.",
+"vi": "Khác với ⟦1⟧Marlon⟦/1⟧, Gil không tham dự bất kỳ ⟦2⟧lễ hội⟦/2⟧ nào ngoại trừ ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧. Thỉnh thoảng Gil đi cùng Marlon đến ⟦4⟧Rạp Chiếu Phim⟦/4⟧, nơi ông rất hay ngủ gật.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1146,7 +1146,7 @@
 },
 "87a8be950f": {
 "src": "⟦1/⟧ ⟦2⟧Fishing⟦/2⟧ Level 2",
-"vi": "⟦1/⟧ ⟦2⟧Câu Cá⟦/2⟧ Cấp 2",
+"vi": "⟦1/⟧ ⟦2⟧Câu Cá⟦/2⟧ cấp 2",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1168,7 +1168,7 @@
 },
 "87a9187073": {
 "src": "This is a list of gifts the player can receive from their secret gift-giver. The only children are ⟦1⟧Jas⟦/1⟧, ⟦2⟧Vincent⟦/2⟧, and ⟦3⟧Leo⟦/3⟧ (if he has moved into Stardew Valley); everyone else is an adult. The ⟦4⟧Dwarf⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Marlon⟦/6⟧, ⟦7⟧Sandy⟦/7⟧, and the ⟦8⟧Wizard⟦/8⟧ are never secret gift givers.",
-"vi": "Đây là danh sách các món quà anh/chị có thể nhận từ người tặng quà bí mật của mình. Các nhân vật trẻ em duy nhất là ⟦1⟧Jas⟦/1⟧, ⟦2⟧Vincent⟦/2⟧ và ⟦3⟧Leo⟦/3⟧ (nếu cậu đã chuyển đến Thung lũng Stardew); tất cả những người còn lại đều là người lớn. ⟦4⟧Dwarf⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Marlon⟦/6⟧, ⟦7⟧Sandy⟦/7⟧ và ⟦8⟧Pháp sư⟦/8⟧ không bao giờ là người tặng quà bí mật.",
+"vi": "Đây là danh sách các món quà anh/chị có thể nhận từ người tặng quà bí mật của mình. Các nhân vật trẻ em duy nhất là ⟦1⟧Jas⟦/1⟧, ⟦2⟧Vincent⟦/2⟧ và ⟦3⟧Leo⟦/3⟧ (nếu cậu đã chuyển đến Thung Lũng Stardew); tất cả những người còn lại đều là người lớn. ⟦4⟧Dwarf⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Marlon⟦/6⟧, ⟦7⟧Sandy⟦/7⟧ và ⟦8⟧Phù Thủy⟦/8⟧ không bao giờ là người tặng quà bí mật.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1178,7 +1178,7 @@
 },
 "87ad131566": {
 "src": "⟦1⟧Green Rain Trees⟦/1⟧ grow from ⟦2/⟧. There are three varieties of Green Rain Trees found spawning naturally during the ⟦3⟧Green Rain⟦/3⟧ weather event, and by planting Mossy Seeds. They may drop a Mossy Seed when shaken. When chopped with an axe, they drop possible Moss, ⟦4⟧Wood⟦/4⟧, ⟦5⟧Sap⟦/5⟧, possible Mossy Seeds, and possible ⟦6⟧Hardwood⟦/6⟧ (if the player is a ⟦7⟧Lumberjack⟦/7⟧).",
-"vi": "⟦1⟧Cây Mưa Xanh⟦/1⟧ mọc từ ⟦2/⟧. Có ba biến thể Cây Mưa Xanh xuất hiện tự nhiên trong sự kiện thời tiết ⟦3⟧Mưa Xanh⟦/3⟧, và bằng cách trồng Hạt Rêu. Cây có thể rơi Hạt Rêu khi rung. Khi chặt bằng rìu, cây có thể rơi Rêu, ⟦4⟧Gỗ⟦/4⟧, ⟦5⟧Nhựa Cây⟦/5⟧, Hạt Rêu và ⟦6⟧Gỗ cứng⟦/6⟧ (nếu người chơi có nghề ⟦7⟧Tiều Phu⟦/7⟧).",
+"vi": "⟦1⟧Cây Mưa Xanh⟦/1⟧ mọc từ ⟦2/⟧. Có ba biến thể Cây Mưa Xanh xuất hiện tự nhiên trong sự kiện thời tiết ⟦3⟧Mưa Xanh⟦/3⟧, và bằng cách trồng Hạt Rêu. Cây có thể rơi Hạt Rêu khi rung. Khi chặt bằng rìu, cây có thể rơi Rêu, ⟦4⟧Gỗ⟦/4⟧, ⟦5⟧Nhựa Cây⟦/5⟧, Hạt Rêu và ⟦6⟧Gỗ Cứng⟦/6⟧ (nếu người chơi có nghề ⟦7⟧Tiều Phu⟦/7⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1198,7 +1198,7 @@
 },
 "87ae0557e5": {
 "src": "⟦1⟧The Mines⟦/1⟧ (Shrine ON or during the ⟦2⟧\"Danger in the Deep\" Quest⟦/2⟧) and ⟦3⟧Skull Cavern⟦/3⟧ (Shrine ON or during the ⟦4⟧\"Skull Cavern Invasion\" Quest⟦/4⟧)",
-"vi": "⟦1⟧Hầm mỏ⟦/1⟧ (khi bật Đền Thờ hoặc đang làm nhiệm vụ ⟦2⟧\"Hiểm Nguy Dưới Lòng Đất\"⟦/2⟧) và ⟦3⟧Hang Đầu lâu⟦/3⟧ (khi bật Đền Thờ hoặc đang làm nhiệm vụ ⟦4⟧\"Cuộc Xâm Lược Hang Đầu lâu\"⟦/4⟧)",
+"vi": "⟦1⟧Hầm Mỏ⟦/1⟧ (khi bật Đền Thờ hoặc đang làm nhiệm vụ ⟦2⟧\"Hiểm Nguy Dưới Lòng Đất\"⟦/2⟧) và ⟦3⟧Hang Đầu Lâu⟦/3⟧ (khi bật Đền Thờ hoặc đang làm nhiệm vụ ⟦4⟧\"Cuộc Xâm Lược Hang Đầu Lâu\"⟦/4⟧)",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -1218,7 +1218,7 @@
 },
 "87b277cd86": {
 "src": "[Player], I'm happy to see you today.",
-"vi": "[Player], hôm nay gặp được anh/chị em vui lắm.",
+"vi": "[Tên người chơi], hôm nay gặp được anh/chị em vui lắm.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1228,7 +1228,7 @@
 },
 "87b407e24f": {
 "src": "⟦1⟧Templar's Blade⟦/1⟧",
-"vi": "⟦1⟧Lưỡi Kiếm Hiệp Sĩ Dòng Đền⟦/1⟧",
+"vi": "⟦1⟧Kiếm Hiệp Sĩ Đền⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1300,7 +1300,7 @@
 },
 "87be4c20bb": {
 "src": "⟦1⟧Forest Farmhouse⟦/1⟧",
-"vi": "⟦1⟧Nhà nông trại Rừng⟦/1⟧",
+"vi": "⟦1⟧Nhà Nông Trại Rừng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 6,
@@ -1332,7 +1332,7 @@
 },
 "87c1fd6241": {
 "src": "A ⟦1⟧Lightning Rod⟦/1⟧ placed anywhere on the farm has a chance to intercept a lightning strike regardless of where it is placed⟦2/⟧, as long as it is not already processing a strike into a ⟦3⟧Battery Pack⟦/3⟧.",
-"vi": "Một ⟦1⟧Cột thu lôi⟦/1⟧ đặt ở bất cứ đâu trên nông trại đều có cơ hội thu sét bất kể vị trí đặt⟦2/⟧, miễn là nó chưa đang xử lý tia sét trước đó thành ⟦3⟧Cục Pin⟦/3⟧.",
+"vi": "Một ⟦1⟧Cột Thu Lôi⟦/1⟧ đặt ở bất cứ đâu trên nông trại đều có cơ hội thu sét bất kể vị trí đặt⟦2/⟧, miễn là nó chưa đang xử lý tia sét trước đó thành ⟦3⟧Cục Pin⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1352,7 +1352,7 @@
 },
 "87c2a633d0": {
 "src": "<Player>,⟦1/⟧I wanted to thank you for taking care of my special order. All of the hard work you've done has been a great boost to Pelican Town's image.⟦2/⟧Here's a 'Mini-Shipping Bin' as a token of my appreciation.⟦3/⟧Place it anywhere and I'll be sure to make a stop when I make my rounds.⟦4/⟧⟦5/⟧ -Lewis",
-"vi": "[Tên người chơi],⟦1/⟧Cảm ơn cháu đã nhận những đơn hàng đặc biệt. Những nỗ lực của cháu đã góp phần to lớn trong việc thúc đẩy hình ảnh cho Thị trấn Pelican trong mắt dân chúng.⟦2/⟧Đây là 'Thùng Bán Hàng Mini' xem như là quà cảm kích của ta.⟦3/⟧Đặt nó ở đâu đó, ta chắc chắn mình sẽ ghé qua nếu bắt gặp.⟦4/⟧⟦5/⟧ -Lewis",
+"vi": "[Tên người chơi],⟦1/⟧Cảm ơn cháu đã nhận những đơn hàng đặc biệt. Những nỗ lực của cháu đã góp phần to lớn trong việc thúc đẩy hình ảnh cho Thị Trấn Pelican trong mắt dân chúng.⟦2/⟧Đây là 'Thùng Bán Hàng Mini' xem như là quà cảm kích của ta.⟦3/⟧Đặt nó ở đâu đó, ta chắc chắn mình sẽ ghé qua nếu bắt gặp.⟦4/⟧⟦5/⟧ -Lewis",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1392,7 +1392,7 @@
 },
 "87ced6c3d0": {
 "src": "Jasmine Tea",
-"vi": "Trà Hoa Nhài",
+"vi": "Trà Hoa Lài",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1483,7 +1483,7 @@
 },
 "87dd953ff4": {
 "src": "⟦1⟧The Mines⟦/1⟧ floor 10 chest reward (remixed mine rewards only)⟦2/⟧⟦3⟧The Mines⟦/3⟧ (Floors 21-39)",
-"vi": "Rương thưởng tầng 10 ⟦1⟧Hầm mỏ⟦/1⟧ (chỉ có ở phần thưởng hầm mỏ xáo trộn)⟦2/⟧⟦3⟧Hầm mỏ⟦/3⟧ (Tầng 21-39)",
+"vi": "Rương thưởng tầng 10 ⟦1⟧Hầm Mỏ⟦/1⟧ (chỉ có ở phần thưởng Hầm Mỏ xáo trộn)⟦2/⟧⟦3⟧Hầm Mỏ⟦/3⟧ (Tầng 21-39)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1493,7 +1493,7 @@
 },
 "87ddcb8ebd": {
 "src": "To smelt Quartz, equip it and activate the ⟦1⟧furnace⟦/1⟧ while there is ⟦2⟧Coal⟦/2⟧ in inventory. One unit of Coal is required for each smelting operation, regardless of the material or duration.",
-"vi": "Để nung Thạch anh, cầm nó trên tay và tương tác với ⟦1⟧lò nung⟦/1⟧ khi có ⟦2⟧Than⟦/2⟧ trong túi đồ. Mỗi lần nung cần một đơn vị Than, bất kể nguyên liệu hay thời gian nung.",
+"vi": "Để nung Thạch Anh, cầm nó trên tay và tương tác với ⟦1⟧lò nung⟦/1⟧ khi có ⟦2⟧Than⟦/2⟧ trong túi đồ. Mỗi lần nung cần một đơn vị Than, bất kể nguyên liệu hay thời gian nung.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

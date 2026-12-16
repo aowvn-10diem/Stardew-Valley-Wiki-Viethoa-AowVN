@@ -11,7 +11,7 @@
 },
 "d60125ebd9": {
 "src": "⟦1⟧Blue Grass Starter⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Hạt Cỏ Xanh⟦/1⟧",
+"vi": "Công thức ⟦1⟧Hạt Giống Cỏ Xanh⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -21,7 +21,7 @@
 },
 "d6014e5b29": {
 "src": "Prizes include items on the conveyor belts as well as some of the stationary items shown.  Some of the more rare prizes (like the ⟦1⟧Dinosaur Egg⟦/1⟧ or ⟦2⟧Movie Ticket⟦/2⟧) can be hidden behind foliage in the Crane Game and may become dislodged when the crane drops another prize.",
-"vi": "Phần thưởng gồm các vật phẩm trên băng chuyền cũng như một số vật phẩm đứng yên. Một số phần thưởng hiếm (như ⟦1⟧Trứng Khủng Long⟦/1⟧ hay ⟦2⟧Vé Xem Phim⟦/2⟧) có thể giấu sau tán cây trong máy gắp và rơi lộ ra khi cần gắp làm rớt món quà khác.",
+"vi": "Phần thưởng gồm các vật phẩm trên băng chuyền cũng như một số vật phẩm đứng yên. Một số phần thưởng hiếm (như ⟦1⟧Trứng Khủng Long⟦/1⟧ hay ⟦2⟧Vé Xem Phim⟦/2⟧) có thể giấu sau tán cây trong Máy Gắp Quà và rơi lộ ra khi cần gắp làm rớt món quà khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -41,7 +41,7 @@
 },
 "d6034f7336": {
 "src": "Grass can be cut using a scythe, sword, or dagger. If the player has built a ⟦1⟧Silo⟦/1⟧, each patch of grass cut with the basic ⟦2⟧Scythe⟦/2⟧ has a 50% chance of producing ⟦3⟧Hay⟦/3⟧, which is automatically added to the contents of the silo. With a ⟦4⟧Golden Scythe⟦/4⟧, there's a 75% chance, and with an ⟦5⟧Iridium Scythe⟦/5⟧, there's a 100% chance. During winter, hay chances for all scythes are reduced by 67%.⟦6/⟧ Once all the farm's silos are full, no more hay is produced or stored until there is available room. Cutting grass with a sword or dagger does not produce hay at any time.",
-"vi": "Cỏ có thể cắt bằng lưỡi hái, kiếm hoặc dao găm. Nếu người chơi đã xây ⟦1⟧Kho Thức Ăn⟦/1⟧, mỗi bụi cỏ cắt bằng ⟦2⟧Lưỡi Hái⟦/2⟧ thường có 50% tỷ lệ tạo ra ⟦3⟧Cỏ khô⟦/3⟧ và tự động chuyển vào Kho Thức Ăn. Với ⟦4⟧Lưỡi Hái Vàng⟦/4⟧ tỷ lệ là 75%, và với ⟦5⟧Lưỡi hái Iridium⟦/5⟧ tỷ lệ là 100%. Trong Mùa Đông, tỷ lệ ra cỏ khô của mọi loại lưỡi hái giảm đi 67%.⟦6/⟧ Khi tất cả Kho Thức Ăn trên nông trại đã đầy, sẽ không có thêm cỏ khô nào được tạo ra hay lưu trữ cho đến khi còn chỗ trống. Cắt cỏ bằng kiếm hoặc dao găm không bao giờ tạo ra cỏ khô.",
+"vi": "Cỏ có thể cắt bằng Lưỡi Hái, kiếm hoặc dao găm. Nếu người chơi đã xây ⟦1⟧Kho Thức Ăn⟦/1⟧, mỗi bụi cỏ cắt bằng ⟦2⟧Lưỡi Hái⟦/2⟧ thường có 50% tỷ lệ tạo ra ⟦3⟧Cỏ Khô⟦/3⟧ và tự động chuyển vào Kho Thức Ăn. Với ⟦4⟧Lưỡi Hái Vàng⟦/4⟧ tỷ lệ là 75%, và với ⟦5⟧Lưỡi Hái Iridium⟦/5⟧ tỷ lệ là 100%. Trong Mùa Đông, tỷ lệ ra cỏ khô của mọi loại Lưỡi Hái giảm đi 67%.⟦6/⟧ Khi tất cả Kho Thức Ăn trên nông trại đã đầy, sẽ không có thêm cỏ khô nào được tạo ra hay lưu trữ cho đến khi còn chỗ trống. Cắt cỏ bằng kiếm hoặc dao găm không bao giờ tạo ra cỏ khô.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -61,7 +61,7 @@
 },
 "d6067e30a7": {
 "src": "The ⟦1⟧Anchovy⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the ocean at ⟦3⟧The Beach⟦/3⟧ or on the ⟦4⟧Beach Farm⟦/4⟧ during ⟦5⟧Spring⟦/5⟧ and ⟦6⟧Fall⟦/6⟧.  At higher ⟦7⟧fishing levels⟦/7⟧, casting less than the maximum distance may increase the chances of hooking an Anchovy.",
-"vi": "⟦1⟧Cá Trích⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ hoặc trên ⟦4⟧Nông Trại Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Xuân⟦/5⟧ và ⟦6⟧Mùa Thu⟦/6⟧. Ở các ⟦7⟧cấp Câu Cá⟦/7⟧ cao hơn, quăng cần ngắn hơn tầm tối đa có thể làm tăng tỷ lệ cắn câu Cá Trích.",
+"vi": "⟦1⟧Cá Cơm⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ hoặc trên ⟦4⟧Nông Trại Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Xuân⟦/5⟧ và ⟦6⟧Mùa Thu⟦/6⟧. Ở các ⟦7⟧cấp Câu Cá⟦/7⟧ cao hơn, quăng cần ngắn hơn tầm tối đa có thể làm tăng tỷ lệ cắn câu Cá Cơm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -174,7 +174,7 @@
 },
 "d61361b756": {
 "src": "The ⟦1⟧Statue Of True Perfection⟦/1⟧ is unlocked, obtained by interacting with the ⟦2⟧Perfection Tracker⟦/2⟧ statue in ⟦3⟧Qi's Walnut Room⟦/3⟧.",
-"vi": "Mở khóa ⟦1⟧Tượng Hoàn Hảo Thật Sự⟦/1⟧, nhận được bằng cách tương tác với bức tượng ⟦2⟧Bảng Theo Dõi Hoàn Hảo⟦/2⟧ trong ⟦3⟧Phòng Hạt óc chó của Qi⟦/3⟧.",
+"vi": "Mở khóa ⟦1⟧Tượng Hoàn Hảo Đích Thực⟦/1⟧, nhận được bằng cách tương tác với bức tượng ⟦2⟧Bảng Theo Dõi Hoàn Hảo⟦/2⟧ trong ⟦3⟧Phòng Óc Chó Của Qi⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -255,7 +255,7 @@
 },
 "d6216f62d7": {
 "src": "Using an ⟦1⟧Axe⟦/1⟧ on a tapped tree covered in Moss will remove the ⟦2⟧Tapper⟦/2⟧ and the Moss in one hit, while a ⟦3⟧Pickaxe⟦/3⟧ will remove only the tapper on the first hit. Using any other methods will harvest moss without collecting the tapper.",
-"vi": "Dùng ⟦1⟧Rìu⟦/1⟧ lên cây đã gắn vòi lấy nhựa và phủ Rêu sẽ gỡ cả ⟦2⟧Thợ Cạo Mủ⟦/2⟧ lẫn Rêu chỉ trong một nhát, còn ⟦3⟧Cuốc Chim⟦/3⟧ chỉ gỡ Thợ Cạo Mủ ở nhát đầu tiên. Dùng các phương pháp khác sẽ thu hoạch rêu mà không làm rơi Thợ Cạo Mủ.",
+"vi": "Dùng ⟦1⟧Rìu⟦/1⟧ lên cây đã gắn vòi lấy nhựa và phủ Rêu sẽ gỡ cả ⟦2⟧Vòi Lấy Nhựa⟦/2⟧ lẫn Rêu chỉ trong một nhát, còn ⟦3⟧Cuốc Chim⟦/3⟧ chỉ gỡ Vòi Lấy Nhựa ở nhát đầu tiên. Dùng các phương pháp khác sẽ thu hoạch rêu mà không làm rơi Vòi Lấy Nhựa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -305,7 +305,7 @@
 },
 "d624c1f720": {
 "src": "Large Pack (24 slots)",
-"vi": "Ba lô Lớn (24 ô)",
+"vi": "Ba-lô Lớn (24 ô)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -335,7 +335,7 @@
 },
 "d6262e8efa": {
 "src": "Levels 21-29 of ⟦1⟧The Mines⟦/1⟧ and the ⟦2⟧Mutant Bug Lair⟦/2⟧ are generally the best sources of ⟦3⟧bug meat⟦/3⟧ for players focusing on ⟦4⟧fishing⟦/4⟧.",
-"vi": "Các tầng 21–29 của ⟦1⟧Hầm mỏ⟦/1⟧ và ⟦2⟧Hang Bọ Đột Biến⟦/2⟧ nhìn chung là nguồn cung cấp ⟦3⟧Thịt Côn Trùng⟦/3⟧ tốt nhất cho người chơi tập trung vào ⟦4⟧câu cá⟦/4⟧.",
+"vi": "Các tầng 21–29 của ⟦1⟧Hầm Mỏ⟦/1⟧ và ⟦2⟧Hang Bọ Đột Biến⟦/2⟧ nhìn chung là nguồn cung cấp ⟦3⟧Thịt Côn Trùng⟦/3⟧ tốt nhất cho người chơi tập trung vào ⟦4⟧câu cá⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -415,7 +415,7 @@
 },
 "d63bde2dde": {
 "src": "After the ⟦1⟧Beach Resort⟦/1⟧ on Ginger Island is unlocked, Maru may randomly spend the day there. After leaving the Island at 6pm, Maru will immediately go home to bed. Maru never visits the Resort on Tuesdays, Thursdays, or ⟦2⟧Festival⟦/2⟧ days.",
-"vi": "Sau khi mở khóa ⟦1⟧Khu nghỉ dưỡng Bãi biển⟦/1⟧ trên Đảo Gừng, Maru có thể ngẫu nhiên dành cả ngày ở đó. Sau khi rời đảo lúc 6 giờ tối, Maru sẽ về thẳng nhà đi ngủ. Maru không bao giờ đến Khu nghỉ dưỡng vào Thứ Ba, Thứ Năm hoặc ngày ⟦2⟧Lễ hội⟦/2⟧.",
+"vi": "Sau khi mở khóa ⟦1⟧Khu Nghỉ Mát Bãi biển⟦/1⟧ trên Đảo Gừng, Maru có thể ngẫu nhiên dành cả ngày ở đó. Sau khi rời đảo lúc 6 giờ tối, Maru sẽ về thẳng nhà đi ngủ. Maru không bao giờ đến Khu Nghỉ Mát vào Thứ Ba, Thứ Năm hoặc ngày ⟦2⟧Lễ hội⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -467,7 +467,7 @@
 },
 "d642a3f6a2": {
 "src": "⟦1⟧Day before the Luau⟦/1⟧",
-"vi": "⟦1⟧Ngày trước tiệc Luau⟦/1⟧",
+"vi": "⟦1⟧Ngày trước Tiệc Luau⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -509,7 +509,7 @@
 },
 "d6457d6e5e": {
 "src": "The ⟦1⟧Island Trader⟦/1⟧ sells 1 ⟦2⟧Bluebird Mask⟦/2⟧ for 30 ⟦3⟧Taro Root⟦/3⟧s.",
-"vi": "⟦1⟧Thương nhân Đảo⟦/1⟧ đổi 1 ⟦2⟧Mặt Nạ Chim Xanh⟦/2⟧ lấy 30 ⟦3⟧Khoai Môn⟦/3⟧.",
+"vi": "⟦1⟧Thương Nhân Đảo⟦/1⟧ đổi 1 ⟦2⟧Mặt Nạ Chim Xanh⟦/2⟧ lấy 30 ⟦3⟧Khoai Môn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -600,7 +600,7 @@
 },
 "d6581f511f": {
 "src": "When the player first interacts with the Wizard Catalogue, a letter from the Wizard is shown.",
-"vi": "Khi lần đầu tương tác với Danh mục Pháp Sư, một bức thư từ Pháp sư sẽ hiện ra.",
+"vi": "Khi lần đầu tương tác với Danh Mục Phù Thủy, một bức thư từ Phù Thủy sẽ hiện ra.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -640,7 +640,7 @@
 },
 "d65c2b9262": {
 "src": "⟦1⟧Mystery Boxes⟦/1⟧ are drop crates released by ⟦2⟧Mr. Qi⟦/2⟧. After spending 50 days in the valley or after collecting the second ⟦3⟧Prize Ticket⟦/3⟧ from the billboard,⟦4/⟧ the player will see a cutscene with ⟦5⟧Mr. Qi⟦/5⟧ and will be informed by a pop up that Mystery Boxes can now be found. Afterwards, they can be obtained in a variety of ways. After opening more than 10 boxes, they can contain any item found in ⟦6⟧Golden Mystery Box⟦/6⟧es (other than ⟦7⟧Golden Animal Cracker⟦/7⟧s or ⟦8⟧Auto-Petter⟦/8⟧s).",
-"vi": "⟦1⟧Hộp Bí Ẩn⟦/1⟧ là các hòm quà do ⟦2⟧Kỳ Tiên Sinh⟦/2⟧ thả xuống. Sau khi trải qua 50 ngày tại thung lũng hoặc sau khi nhận ⟦3⟧Vé Đổi Thưởng⟦/3⟧ thứ hai từ bảng tin,⟦4/⟧ anh/chị sẽ xem một đoạn cắt cảnh với ⟦5⟧Kỳ Tiên Sinh⟦/5⟧ và nhận thông báo rằng giờ đây đã có thể tìm thấy Hộp Bí Ẩn. Sau đó, có thể kiếm chúng bằng nhiều cách khác nhau. Sau khi mở hơn 10 hộp, chúng có thể chứa bất kỳ vật phẩm nào có trong ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧ (trừ ⟦7⟧Bánh Quy Vàng Cho Gia Súc⟦/7⟧ hoặc ⟦8⟧Máy Vuốt Ve Tự Động⟦/8⟧).",
+"vi": "⟦1⟧Hộp Bí Ẩn⟦/1⟧ là các hòm quà do ⟦2⟧Kỳ Tiên Sinh⟦/2⟧ thả xuống. Sau khi trải qua 50 ngày tại thung lũng hoặc sau khi nhận ⟦3⟧Vé Đổi Thưởng⟦/3⟧ thứ hai từ bảng tin,⟦4/⟧ anh/chị sẽ xem một đoạn cắt cảnh với ⟦5⟧Kỳ Tiên Sinh⟦/5⟧ và nhận thông báo rằng giờ đây đã có thể tìm thấy Hộp Bí Ẩn. Sau đó, có thể kiếm chúng bằng nhiều cách khác nhau. Sau khi mở hơn 10 hộp, chúng có thể chứa bất kỳ vật phẩm nào có trong ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧ (trừ ⟦7⟧Bánh Quy Vàng Cho Gia Súc⟦/7⟧ hoặc ⟦8⟧Máy Nựng Tự Động⟦/8⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -682,7 +682,7 @@
 },
 "d65f625bd9": {
 "src": "Leaves the ⟦1⟧trailer⟦/1⟧ and walks to the ⟦2⟧Museum⟦/2⟧.",
-"vi": "Rời ⟦1⟧nhà lưu động⟦/1⟧ và đi bộ đến ⟦2⟧Bảo tàng⟦/2⟧.",
+"vi": "Rời ⟦1⟧nhà lưu động⟦/1⟧ và đi bộ đến ⟦2⟧Bảo Tàng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -773,7 +773,7 @@
 },
 "d678942f6e": {
 "src": "Normal quality Corn sells for ⟦1/⟧, but 2 packets of ⟦2⟧Corn Seeds⟦/2⟧ sell for a total of ⟦3/⟧. This is the same sell price as corn pickles (assuming no ⟦4⟧Artisan Profession⟦/4⟧), but instead of 4000 minutes in a ⟦5⟧Preserves Jar⟦/5⟧, it takes 20 minutes in a ⟦6⟧Seed Maker⟦/6⟧.",
-"vi": "Ngô chất lượng thường bán được ⟦1/⟧, nhưng 2 túi ⟦2⟧Hạt Giống Ngô⟦/2⟧ bán được tổng cộng ⟦3/⟧. Mức giá này ngang bằng ngô muối chua (khi không có ⟦4⟧nghề Thợ thủ công⟦/4⟧), nhưng thay vì mất 4.000 phút trong ⟦5⟧Hũ Đồ Ngâm⟦/5⟧ thì chỉ tốn 20 phút trong ⟦6⟧Máy Tạo Hạt Giống⟦/6⟧.",
+"vi": "Ngô chất lượng thường bán được ⟦1/⟧, nhưng 2 túi ⟦2⟧Hạt Giống Ngô⟦/2⟧ bán được tổng cộng ⟦3/⟧. Mức giá này ngang bằng ngô muối chua (khi không có ⟦4⟧nghề Thợ Thủ Công⟦/4⟧), nhưng thay vì mất 4.000 phút trong ⟦5⟧Hũ Đồ Ngâm⟦/5⟧ thì chỉ tốn 20 phút trong ⟦6⟧Máy Ép Hạt Giống⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -834,7 +834,7 @@
 },
 "d683f26333": {
 "src": "Preparing land by tilling, fertilizing, and watering before the ⟦1⟧Egg Festival⟦/1⟧ can help ensure maximum growth of seeds planted after the festival ends at 10pm. The following table shows the maximum number of harvests possible when planting the night of the Egg Festival, and the day after.",
-"vi": "Chuẩn bị sẵn đất bằng cách cuốc, bón phân và tưới nước trước ⟦1⟧Lễ hội Trứng⟦/1⟧ có thể giúp đảm bảo tốc độ phát triển tối đa cho hạt giống gieo sau khi lễ hội kết thúc lúc 10 giờ tối. Bảng dưới đây cho thấy số lần thu hoạch tối đa khi gieo hạt ngay đêm diễn ra Lễ hội Trứng và vào ngày hôm sau.",
+"vi": "Chuẩn bị sẵn đất bằng cách cuốc, bón phân và tưới nước trước ⟦1⟧Lễ Hội Trứng⟦/1⟧ có thể giúp đảm bảo tốc độ phát triển tối đa cho hạt giống gieo sau khi lễ hội kết thúc lúc 10 giờ tối. Bảng dưới đây cho thấy số lần thu hoạch tối đa khi gieo hạt ngay đêm diễn ra Lễ Hội Trứng và vào ngày hôm sau.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -854,7 +854,7 @@
 },
 "d68719ddf8": {
 "src": "The Fish Tank appears after completing one bundle. Completing all Fish Tank bundles will remove the Glittering Boulder to the left of ⟦1⟧The Mines⟦/1⟧ entrance. ⟦2⟧Willy⟦/2⟧ will also give the player a ⟦3⟧Copper Pan⟦/3⟧ that can be used to collect metal ores and other items from bodies of water. Upon completion, the broken fish tank will turn into a working ⟦4⟧Fish Tank⟦/4⟧, containing 1 ⟦5⟧Catfish⟦/5⟧, 1 ⟦6⟧Sunfish⟦/6⟧, and 1 ⟦7⟧Snail⟦/7⟧. Players can then add fish and decorations to the tank, as with any other fish tank.",
-"vi": "Bể Cá xuất hiện sau khi hoàn thành một gói. Hoàn thành toàn bộ gói trong Bể Cá sẽ dọn bỏ Đá Tảng Lấp Lánh ở bên trái lối vào ⟦1⟧Hầm mỏ⟦/1⟧. ⟦2⟧Willy⟦/2⟧ cũng sẽ tặng người chơi một chiếc ⟦3⟧Sàng Đồng⟦/3⟧ dùng để đãi quặng kim loại và các vật phẩm khác từ mặt nước. Sau khi hoàn thành, chiếc bể cá vỡ sẽ trở thành một ⟦4⟧Bể Cá⟦/4⟧ hoạt động bình thường với 1 con ⟦5⟧Cá Trê⟦/5⟧, 1 con ⟦6⟧Cá Hoàng Hôn⟦/6⟧ và 1 con ⟦7⟧Ốc sên⟦/7⟧. Người chơi có thể thả thêm cá và trang trí vào bể như mọi bể cá khác.",
+"vi": "Bể Cá xuất hiện sau khi hoàn thành một gói. Hoàn thành toàn bộ gói trong Bể Cá sẽ dọn bỏ Đá Tảng Lấp Lánh ở bên trái lối vào ⟦1⟧Hầm Mỏ⟦/1⟧. ⟦2⟧Willy⟦/2⟧ cũng sẽ tặng người chơi một chiếc ⟦3⟧Sàng Đồng⟦/3⟧ dùng để đãi quặng kim loại và các vật phẩm khác từ mặt nước. Sau khi hoàn thành, chiếc bể cá vỡ sẽ trở thành một ⟦4⟧Bể Cá⟦/4⟧ hoạt động bình thường với 1 con ⟦5⟧Cá Trê⟦/5⟧, 1 con ⟦6⟧Cá Hoàng Hôn⟦/6⟧ và 1 con ⟦7⟧Ốc Sên⟦/7⟧. Người chơi có thể thả thêm cá và trang trí vào bể như mọi bể cá khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -884,7 +884,7 @@
 },
 "d689feec70": {
 "src": "After the ⟦1⟧Beach Resort⟦/1⟧ on Ginger Island is unlocked, Sebastian may randomly spend the day there. After leaving the Island at 6pm, Sebastian will immediately go home to bed. Sebastian never visits the Resort on ⟦2⟧Festival⟦/2⟧ days or his checkup day at ⟦3⟧Harvey's Clinic⟦/3⟧.",
-"vi": "Sau khi mở khóa ⟦1⟧Khu nghỉ dưỡng Bãi biển⟦/1⟧ trên Đảo Gừng, Sebastian có thể ngẫu nhiên dành cả ngày ở đó. Sau khi rời đảo lúc 6 giờ tối, Sebastian sẽ về thẳng nhà đi ngủ. Sebastian không bao giờ đến Khu nghỉ dưỡng vào ngày ⟦2⟧Lễ hội⟦/2⟧ hoặc ngày khám định kỳ tại ⟦3⟧Trạm Xá của Harvey⟦/3⟧.",
+"vi": "Sau khi mở khóa ⟦1⟧Khu Nghỉ Mát Bãi Biển⟦/1⟧ trên Đảo Gừng, Sebastian có thể ngẫu nhiên dành cả ngày ở đó. Sau khi rời đảo lúc 6 giờ tối, Sebastian sẽ về thẳng nhà đi ngủ. Sebastian không bao giờ đến Khu Nghỉ Mát vào ngày ⟦2⟧Lễ hội⟦/2⟧ hoặc ngày khám định kỳ tại ⟦3⟧Trạm Xá Của Harvey⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -915,7 +915,7 @@
 },
 "d691f0714b": {
 "src": "Vegetables (other than ⟦1⟧Hops⟦/1⟧, ⟦2⟧Tea Leaves⟦/2⟧, ⟦3⟧Unmilled Rice⟦/3⟧, and ⟦4⟧Wheat⟦/4⟧) are a ⟦5⟧universally liked gift⟦/5⟧; all villagers other than ⟦6⟧Abigail⟦/6⟧, ⟦7⟧Haley⟦/7⟧, ⟦8⟧Jas⟦/8⟧, ⟦9⟧Sam⟦/9⟧, and ⟦10⟧Vincent⟦/10⟧ like them. There are various individual exceptions, however, as detailed at ⟦11⟧Universal Likes exceptions⟦/11⟧, and on the individual vegetable and villager pages.",
-"vi": "Rau củ (ngoại trừ ⟦1⟧Hoa bia⟦/1⟧, ⟦2⟧Lá Trà⟦/2⟧, ⟦3⟧Gạo Lứt⟦/3⟧ và ⟦4⟧Lúa mì⟦/4⟧) là ⟦5⟧món quà được thích chung⟦/5⟧; mọi dân làng ngoại trừ ⟦6⟧Abigail⟦/6⟧, ⟦7⟧Haley⟦/7⟧, ⟦8⟧Jas⟦/8⟧, ⟦9⟧Sam⟦/9⟧ và ⟦10⟧Vincent⟦/10⟧ đều thích chúng. Tuy nhiên, vẫn có nhiều ngoại lệ riêng lẻ như chi tiết tại mục ⟦11⟧Ngoại lệ Quà Thích chung⟦/11⟧ cũng như trên trang riêng của từng loại rau củ và dân làng.",
+"vi": "Rau củ (ngoại trừ ⟦1⟧Hoa Bia⟦/1⟧, ⟦2⟧Lá Trà⟦/2⟧, ⟦3⟧Gạo Lứt⟦/3⟧ và ⟦4⟧Lúa Mì⟦/4⟧) là ⟦5⟧món quà được thích chung⟦/5⟧; mọi dân làng ngoại trừ ⟦6⟧Abigail⟦/6⟧, ⟦7⟧Haley⟦/7⟧, ⟦8⟧Jas⟦/8⟧, ⟦9⟧Sam⟦/9⟧ và ⟦10⟧Vincent⟦/10⟧ đều thích chúng. Tuy nhiên, vẫn có nhiều ngoại lệ riêng lẻ như chi tiết tại mục ⟦11⟧Ngoại lệ Quà Thích chung⟦/11⟧ cũng như trên trang riêng của từng loại rau củ và dân làng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -975,7 +975,7 @@
 },
 "d69d8ff486": {
 "src": "Two Snake Vertebrae can be donated to the ⟦1⟧Island Field Office⟦/1⟧ as part of the ⟦2⟧Snake⟦/2⟧ specimen, for which the reward is 3 ⟦3⟧Golden Walnut⟦/3⟧s and a ⟦4⟧Mango Sapling⟦/4⟧.",
-"vi": "Hai Xương sống rắn có thể quyên góp cho ⟦1⟧Văn Phòng Dã Chiến Đảo⟦/1⟧ để hoàn thiện mẫu vật ⟦2⟧Rắn⟦/2⟧, với phần thưởng là 3 ⟦3⟧Quả Óc Chó Vàng⟦/3⟧ và một ⟦4⟧Cây Xoài Con⟦/4⟧.",
+"vi": "Hai Xương Sống Rắn có thể quyên góp cho ⟦1⟧Văn Phòng Dã Chiến Đảo⟦/1⟧ để hoàn thiện mẫu vật ⟦2⟧Rắn⟦/2⟧, với phần thưởng là 3 ⟦3⟧Quả Óc Chó Vàng⟦/3⟧ và một ⟦4⟧Cây Xoài Con⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1098,7 +1098,7 @@
 },
 "d6b872f2cc": {
 "src": "Once ⟦1⟧Ginger Island⟦/1⟧ is unlocked, KOZU-5 also displays the island forecast immediately after the one for Stardew Valley itself.",
-"vi": "Sau khi mở khóa ⟦1⟧Đảo Gừng⟦/1⟧, kênh KOZU-5 cũng sẽ hiển thị dự báo thời tiết cho hòn đảo ngay sau bản tin của Thung lũng Stardew.",
+"vi": "Sau khi mở khóa ⟦1⟧Đảo Gừng⟦/1⟧, kênh KOZU-5 cũng sẽ hiển thị dự báo thời tiết cho hòn đảo ngay sau bản tin của Thung Lũng Stardew.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1181,7 +1181,7 @@
 },
 "d6c61487c3": {
 "src": "All methods, other than trading at the Raccoon Wife's Shop and using the Seed Maker, only yield Summer Squash Seeds between ⟦1⟧Spring⟦/1⟧ 24 and ⟦2⟧Summer⟦/2⟧ 20.",
-"vi": "Mọi cách kiếm khác ngoài việc trao đổi tại Cửa hàng của vợ Gấu Mèo và dùng Máy Tạo Hạt Giống chỉ cho ra Hạt Giống Bí Mùa Hè trong khoảng từ ngày 24 ⟦1⟧Mùa Xuân⟦/1⟧ đến ngày 20 ⟦2⟧Mùa Hè⟦/2⟧.",
+"vi": "Mọi cách kiếm khác ngoài việc trao đổi tại Cửa hàng của vợ Gấu Mèo và dùng Máy Ép Hạt Giống chỉ cho ra Hạt Giống Bí Mùa Hè trong khoảng từ ngày 24 ⟦1⟧Mùa Xuân⟦/1⟧ đến ngày 20 ⟦2⟧Mùa Hè⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1191,7 +1191,7 @@
 },
 "d6c893bff9": {
 "src": "Good morning, [Player]. I've planted these in a little pot out back... I grew that with great love and attention. Enjoy it.",
-"vi": "Chào buổi sáng, [Người chơi]. Em/Chị đã trồng thứ này trong một cái chậu nhỏ sau nhà... chăm bón bằng tất cả tình yêu thương và sự nâng niu đấy. Anh/Em thưởng thức nhé.",
+"vi": "Chào buổi sáng, [Tên người chơi]. Em/Chị đã trồng thứ này trong một cái chậu nhỏ sau nhà... chăm bón bằng tất cả tình yêu thương và sự nâng niu đấy. Anh/Em thưởng thức nhé.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1271,7 +1271,7 @@
 },
 "d6dbbbec6f": {
 "src": "⟦1/⟧ ⟦2⟧Perch⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá rô⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Rô⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1342,7 +1342,7 @@
 },
 "d6e2b80dd6": {
 "src": "⟦1⟧Foraging⟦/1⟧ • ⟦2⟧Spring Seeds⟦/2⟧ • purchase at the ⟦3⟧Flower Dance⟦/3⟧",
-"vi": "⟦1⟧Hái Lượm⟦/1⟧ • ⟦2⟧Hạt Giống Mùa Xuân⟦/2⟧ • mua tại ⟦3⟧Vũ hội Hoa⟦/3⟧",
+"vi": "⟦1⟧Hái Lượm⟦/1⟧ • ⟦2⟧Hạt Giống Mùa Xuân⟦/2⟧ • mua tại ⟦3⟧Vũ Hội Hoa⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -1434,7 +1434,7 @@
 },
 "d6f5d4a3f9": {
 "src": "\"Fancy House Plants\" can be obtained from the ⟦1⟧Prize Machine⟦/1⟧ in the ⟦2⟧Mayor's Manor⟦/2⟧ and are available in 3 varieties.",
-"vi": "\"Cây cảnh sang trọng\" có thể nhận từ ⟦1⟧Máy Đổi Thưởng⟦/1⟧ trong ⟦2⟧Trang Viên Của Thị Trưởng⟦/2⟧ và gồm 3 biến thể.",
+"vi": "\"Cây Cảnh Sang Trọng\" có thể nhận từ ⟦1⟧Máy Đổi Thưởng⟦/1⟧ trong ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧ và gồm 3 biến thể.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

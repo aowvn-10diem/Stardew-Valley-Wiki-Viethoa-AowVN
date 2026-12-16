@@ -1,7 +1,7 @@
 {
 "6500032960": {
 "src": "Snails can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. Typical output includes yellow Snail ⟦2⟧Roe⟦/2⟧, ⟦3⟧Green Algae⟦/3⟧, and various ⟦4⟧Trash⟦/4⟧ items, but more valuable items are possible starting at population 5.",
-"vi": "Có thể thả Ốc sên vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con và có thể mở rộng lên 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm thường gặp gồm ⟦2⟧Trứng Cá⟦/2⟧ Ốc sên màu vàng, ⟦3⟧Tảo xanh⟦/3⟧ và các loại ⟦4⟧Rác⟦/4⟧, nhưng từ số lượng 5 con trở lên có thể tạo ra các vật phẩm giá trị hơn.",
+"vi": "Có thể thả Ốc Sên vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con và có thể mở rộng lên 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm thường gặp gồm ⟦2⟧Trứng Cá⟦/2⟧ Ốc Sên màu vàng, ⟦3⟧Tảo Xanh⟦/3⟧ và các loại ⟦4⟧Rác⟦/4⟧, nhưng từ số lượng 5 con trở lên có thể tạo ra các vật phẩm giá trị hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -21,7 +21,7 @@
 },
 "6506eeb739": {
 "src": "The ⟦1⟧Crystal Fruit⟦/1⟧ is found via ⟦2⟧foraging⟦/2⟧ in the ⟦3⟧Winter⟦/3⟧, by killing ⟦4⟧Dust Sprite⟦/4⟧s in ⟦5⟧The Mines⟦/5⟧ (floors 41 to 79), or by growing ⟦6⟧Winter wild seeds⟦/6⟧. It can also randomly be found in ⟦7⟧Garbage Can⟦/7⟧s during Winter.",
-"vi": "⟦1⟧Trái Pha Lê⟦/1⟧ có thể tìm thấy qua ⟦2⟧hái lượm⟦/2⟧ vào ⟦3⟧Mùa Đông⟦/3⟧, tiêu diệt ⟦4⟧Bồ Hóng⟦/4⟧ trong ⟦5⟧Hầm mỏ⟦/5⟧ (tầng 41 đến 79), hoặc trồng từ ⟦6⟧Hạt Giống Mùa Đông⟦/6⟧. Đôi khi cũng có thể nhặt được trong ⟦7⟧Thùng Rác⟦/7⟧ vào Mùa Đông.",
+"vi": "⟦1⟧Trái Pha Lê⟦/1⟧ có thể tìm thấy qua ⟦2⟧hái lượm⟦/2⟧ vào ⟦3⟧Mùa Đông⟦/3⟧, tiêu diệt ⟦4⟧Bồ Hóng⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧ (tầng 41 đến 79), hoặc trồng từ ⟦6⟧Hạt Giống Mùa Đông⟦/6⟧. Đôi khi cũng có thể nhặt được trong ⟦7⟧Thùng Rác⟦/7⟧ vào Mùa Đông.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "650857a350": {
 "src": "1 ⟦1⟧Diamond⟦/1⟧, 3 ⟦2⟧Iron Bar⟦/2⟧, 1 ⟦3⟧Mayonnaise⟦/3⟧, or 1 ⟦4⟧Pickles⟦/4⟧",
-"vi": "1 ⟦1⟧Kim Cương⟦/1⟧, 3 ⟦2⟧Thỏi Sắt⟦/2⟧, 1 ⟦3⟧Sốt Mayonnaise⟦/3⟧ hoặc 1 ⟦4⟧Dưa muối⟦/4⟧",
+"vi": "1 ⟦1⟧Kim Cương⟦/1⟧, 3 ⟦2⟧Thỏi Sắt⟦/2⟧, 1 ⟦3⟧Sốt Mayonnaise⟦/3⟧ hoặc 1 ⟦4⟧Dưa Muối⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "650954f037": {
 "src": "⟦1⟧Dangerous Mines⟦/1⟧, ⟦2⟧Quarry Mine⟦/2⟧",
-"vi": "⟦1⟧Hầm mỏ Nguy hiểm⟦/1⟧, ⟦2⟧Mỏ Bãi Đá⟦/2⟧",
+"vi": "⟦1⟧Hầm Mỏ Nguy hiểm⟦/1⟧, ⟦2⟧Mỏ Bãi Đá⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox monster.location",
 "n": 2,
@@ -92,7 +92,7 @@
 },
 "650b49d51d": {
 "src": "or purchase at the ⟦1⟧Festival of Ice⟦/1⟧ for ⟦2/⟧.",
-"vi": "hoặc mua tại ⟦1⟧Lễ hội Băng⟦/1⟧ với giá ⟦2/⟧.",
+"vi": "hoặc mua tại ⟦1⟧Lễ Hội Băng⟦/1⟧ với giá ⟦2/⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -112,7 +112,7 @@
 },
 "650ea8fe9e": {
 "src": "Emerald will be requested by ⟦1⟧Emily⟦/1⟧ as part of the \"Rock Rejuvenation\" quest at the ⟦2⟧Special Orders⟦/2⟧ board outside Mayor ⟦3⟧Lewis⟦/3⟧' house.",
-"vi": "Ngọc Lục Bảo sẽ được ⟦1⟧Emily⟦/1⟧ yêu cầu trong nhiệm vụ \"Tái Tạo Đá Quý\" trên bảng ⟦2⟧Đơn Đặt Hàng Đặc Biệt⟦/2⟧ bên ngoài nhà Thị trưởng ⟦3⟧Lewis⟦/3⟧.",
+"vi": "Ngọc Lục Bảo sẽ được ⟦1⟧Emily⟦/1⟧ yêu cầu trong nhiệm vụ \"Khoáng Thạch Hồi Xuân\" trên bảng ⟦2⟧Đơn Đặt Hàng Đặc Biệt⟦/2⟧ bên ngoài nhà Thị trưởng ⟦3⟧Lewis⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -172,7 +172,7 @@
 },
 "6523628f98": {
 "src": "In the Mines, can break rocks on floors 80-120 in 1 hit. Breaks Copper and Iron Nodes in 1 hit, Gold Nodes in 2 hits, and Iridium Nodes in 4 hits. Can break boulders in the Quarry Mine in 4 hits.",
-"vi": "Trong Hầm mỏ, đập vỡ đá ở tầng 80-120 sau 1 nhát. Đập Mỏ Đồng và Mỏ Sắt sau 1 nhát, Mỏ Vàng sau 2 nhát và Mỏ Iridium sau 4 nhát. Đập tảng đá lớn trong Mỏ Bãi Đá sau 4 nhát.",
+"vi": "Trong Hầm Mỏ, đập vỡ đá ở tầng 80-120 sau 1 nhát. Đập Mỏ Đồng và Mỏ Sắt sau 1 nhát, Mỏ Vàng sau 2 nhát và Mỏ Iridium sau 4 nhát. Đập tảng đá lớn trong Mỏ Bãi Đá sau 4 nhát.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -182,7 +182,7 @@
 },
 "6524d0bba1": {
 "src": "⟦1/⟧ Black Licorice⟦2/⟧⟦3/⟧ Cotton Candy⟦4/⟧⟦5/⟧ Jawbreaker⟦6/⟧⟦7/⟧ Joja Cola⟦8/⟧⟦9/⟧ JojaCorn⟦10/⟧⟦11/⟧ Rock Candy⟦12/⟧⟦13/⟧ Sour Slimes",
-"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Kẹo Bông Gòn⟦4/⟧⟦5/⟧ Kẹo Cứng Jawbreaker⟦6/⟧⟦7/⟧ Nước ngọt Joja⟦8/⟧⟦9/⟧ Bắp Rang Joja⟦10/⟧⟦11/⟧ Kẹo Đá⟦12/⟧⟦13/⟧ Kẹo Dẻo Slime Chua",
+"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Kẹo Bông Gòn⟦4/⟧⟦5/⟧ Kẹo Cứng Lớn⟦6/⟧⟦7/⟧ Nước Ngọt Joja⟦8/⟧⟦9/⟧ Ngô Joja⟦10/⟧⟦11/⟧ Kẹo Đá⟦12/⟧⟦13/⟧ Kẹo Slime Chua",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -215,7 +215,7 @@
 },
 "652955cdc9": {
 "src": "Stardrop Tea does not count as a loved gift for the ⟦1⟧Qi's Kindness⟦/1⟧ quest.",
-"vi": "Trà Stardrop không được tính là quà yêu thích cho nhiệm vụ ⟦1⟧Lòng Tốt Của Qi⟦/1⟧.",
+"vi": "Trà Stardrop không được tính là quà yêu thích cho nhiệm vụ ⟦1⟧Lòng Tốt Của Kì⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -376,7 +376,7 @@
 },
 "6549e430e2": {
 "src": "⟦1/⟧ ⟦2⟧Demetrius⟦/2⟧ likes ⟦3⟧Dinosaur Egg⟦/3⟧; is neutral toward ⟦4⟧⟦5⟧All Fish⟦/5⟧⟦/4⟧ (except ⟦6⟧Carp⟦/6⟧ ⟦7/⟧ ⟦8⟧Snail⟦/8⟧)",
-"vi": "⟦1/⟧ ⟦2⟧Demetrius⟦/2⟧ thích ⟦3⟧Trứng Khủng Long⟦/3⟧; bình thường với ⟦4⟧⟦5⟧Tất cả Các loại cá⟦/5⟧⟦/4⟧ (ngoại trừ ⟦6⟧Cá Chép⟦/6⟧ ⟦7/⟧ ⟦8⟧Ốc sên⟦/8⟧)",
+"vi": "⟦1/⟧ ⟦2⟧Demetrius⟦/2⟧ thích ⟦3⟧Trứng Khủng Long⟦/3⟧; bình thường với ⟦4⟧⟦5⟧Tất cả các loại cá⟦/5⟧⟦/4⟧ (ngoại trừ ⟦6⟧Cá Chép⟦/6⟧ ⟦7/⟧ ⟦8⟧Ốc Sên⟦/8⟧)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -386,7 +386,7 @@
 },
 "654acb1baf": {
 "src": "The ⟦1⟧Woodskip⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the pond in the ⟦3⟧Secret Woods⟦/3⟧ during any season. It is most prevalent there on non-rainy days, with each cast having a 15% to 27% chance to hook a Woodskip depending on ⟦4⟧fishing skill⟦/4⟧. The Woodskip is more likely to be caught when casting at least 3 tiles from shore.⟦5/⟧ It can also be caught on the ⟦6⟧Forest Farm⟦/6⟧, with each cast having a 0% to 17.5% chance to hook a Woodskip depending on daily ⟦7⟧luck⟦/7⟧.⟦8/⟧ It can also randomly be found at the ⟦9⟧Traveling Cart⟦/9⟧ for ⟦10/⟧.",
-"vi": "⟦1⟧Cá Gỗ⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được tại ao trong ⟦3⟧Khu rừng Bí mật⟦/3⟧ vào bất kỳ mùa nào. Cá xuất hiện nhiều nhất ở đây vào những ngày không mưa, với mỗi lần quăng cần có tỷ lệ từ 15% đến 27% câu trúng tùy theo ⟦4⟧kỹ năng câu cá⟦/4⟧. Tỷ lệ câu được Cá Gỗ sẽ cao hơn khi quăng cần cách bờ ít nhất 3 ô.⟦5/⟧ Loài cá này cũng câu được trên ⟦6⟧Nông Trại Rừng⟦/6⟧, với tỷ lệ mỗi lần quăng cần từ 0% đến 17,5% tùy thuộc ⟦7⟧độ may mắn⟦/7⟧ hằng ngày.⟦8/⟧ Ngoài ra, Cá Gỗ còn xuất hiện ngẫu nhiên tại ⟦9⟧Xe Hàng Lưu Động⟦/9⟧ với giá ⟦10/⟧.",
+"vi": "⟦1⟧Cá Gỗ⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được tại ao trong ⟦3⟧Khu Rừng Bí Mật⟦/3⟧ vào bất kỳ mùa nào. Cá xuất hiện nhiều nhất ở đây vào những ngày không mưa, với mỗi lần quăng cần có tỷ lệ từ 15% đến 27% câu trúng tùy theo ⟦4⟧kỹ năng câu cá⟦/4⟧. Tỷ lệ câu được Cá Gỗ sẽ cao hơn khi quăng cần cách bờ ít nhất 3 ô.⟦5/⟧ Loài cá này cũng câu được trên ⟦6⟧Nông Trại Rừng⟦/6⟧, với tỷ lệ mỗi lần quăng cần từ 0% đến 17,5% tùy thuộc ⟦7⟧độ may mắn⟦/7⟧ hằng ngày.⟦8/⟧ Ngoài ra, Cá Gỗ còn xuất hiện ngẫu nhiên tại ⟦9⟧Xe Hàng Lưu Động⟦/9⟧ với giá ⟦10/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -396,7 +396,7 @@
 },
 "654c02404d": {
 "src": "Hi [Uncle/Auntie] [Player]! Don't tell Mom... but you're my favorite grown-up.",
-"vi": "Cháu chào [Chú/Cô] [Player] ạ! Đừng mách mẹ nhé... nhưng chú/cô là người lớn mà cháu thích nhất đấy.",
+"vi": "Cháu chào [Chú/Cô] [Tên người chơi] ạ! Đừng mách mẹ nhé... nhưng chú/cô là người lớn mà cháu thích nhất đấy.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -406,7 +406,7 @@
 },
 "654cb1d3ed": {
 "src": "On rainy mornings, Krobus may gift you a ⟦1⟧Sea Urchin⟦/1⟧, ⟦2⟧Void Egg⟦/2⟧, ⟦3⟧Void Mayonnaise⟦/3⟧, or ⟦4⟧Void Salmon⟦/4⟧. On non-rainy days, he may gift you a ⟦5⟧Fried Eel⟦/5⟧, ⟦6⟧Lucky Lunch⟦/6⟧, or ⟦7⟧Poppyseed Muffin⟦/7⟧. He may also gift you a ⟦8⟧Strange Bun⟦/8⟧ regardless of the current weather.",
-"vi": "Vào những buổi sáng trời mưa, Krobus có thể tặng anh/chị một ⟦1⟧Nhím Biển⟦/1⟧, ⟦2⟧Trứng Hư Không⟦/2⟧, ⟦3⟧Sốt Mayonnaise Hư Không⟦/3⟧ hoặc ⟦4⟧Cá Hồi Hư Không⟦/4⟧. Vào những ngày không mưa, cậu có thể tặng ⟦5⟧Lươn Chiên⟦/5⟧, ⟦6⟧Bữa Trưa May Mắn⟦/6⟧ hoặc ⟦7⟧Bánh Muffin Hạt Anh Túc⟦/7⟧. Cậu cũng có thể tặng ⟦8⟧Bánh Lạ⟦/8⟧ bất kể thời tiết.",
+"vi": "Vào những buổi sáng trời mưa, Krobus có thể tặng anh/chị một ⟦1⟧Nhím Biển⟦/1⟧, ⟦2⟧Trứng Hư Không⟦/2⟧, ⟦3⟧Mayonnaise Hư Không⟦/3⟧ hoặc ⟦4⟧Cá Hồi Hư Không⟦/4⟧. Vào những ngày không mưa, cậu có thể tặng ⟦5⟧Lươn Chiên⟦/5⟧, ⟦6⟧Bữa Trưa May Mắn⟦/6⟧ hoặc ⟦7⟧Muffin Hạt Anh Túc⟦/7⟧. Cậu cũng có thể tặng ⟦8⟧Bánh Lạ⟦/8⟧ bất kể thời tiết.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -446,7 +446,7 @@
 },
 "65538a9557": {
 "src": "The ⟦1⟧Trucker Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"Artisan\" ⟦5⟧Achievement⟦/5⟧ (⟦6⟧craft⟦/6⟧ 30 different items).",
-"vi": "⟦1⟧Mũ Tài Xế Xe Tải⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Thợ thủ công\" (⟦6⟧chế tạo⟦/6⟧ 30 vật phẩm khác nhau).",
+"vi": "⟦1⟧Mũ Tài Xế Xe Tải⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Thợ Thủ Công\" (⟦6⟧chế tạo⟦/6⟧ 30 vật phẩm khác nhau).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -456,7 +456,7 @@
 },
 "6553dafcd9": {
 "src": "When placed in a ⟦1⟧Fish Pond⟦/1⟧, Squid will produce ⟦2⟧Squid Ink⟦/2⟧ instead of ⟦3⟧Roe⟦/3⟧, although Squid Roe can be found in ⟦4⟧Fishing Treasure Chests⟦/4⟧ after obtaining the power from the ⟦5⟧Jewels Of The Sea⟦/5⟧ book.",
-"vi": "Khi thả vào ⟦1⟧Ao Cá⟦/1⟧, Mực Ống sẽ tạo ra ⟦2⟧Mực Của Mực Ống⟦/2⟧ thay vì ⟦3⟧Trứng Cá⟦/3⟧, tuy nhiên Trứng Cá Mực Ống vẫn có thể tìm thấy trong ⟦4⟧Rương Kho Báu Câu Cá⟦/4⟧ sau khi nhận được năng lực từ cuốn sách ⟦5⟧Ngọc Biển Khơi⟦/5⟧.",
+"vi": "Khi thả vào ⟦1⟧Ao Cá⟦/1⟧, Mực Ống sẽ tạo ra ⟦2⟧Mực Của Mực Ống⟦/2⟧ thay vì ⟦3⟧Trứng Cá⟦/3⟧, tuy nhiên Trứng Cá Mực Ống vẫn có thể tìm thấy trong ⟦4⟧Rương Báu Câu Cá⟦/4⟧ sau khi nhận được năng lực từ cuốn sách ⟦5⟧Ngọc Biển Khơi⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -586,7 +586,7 @@
 },
 "6573820505": {
 "src": "Fragments of the past",
-"vi": "Mảnh Vỡ Quá Khứ",
+"vi": "Một Mảnh Thời Gian",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -758,7 +758,7 @@
 },
 "658b1ba682": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Artichoke Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Atisô⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Atisô⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -839,7 +839,7 @@
 },
 "65934d77b0": {
 "src": "Putting a Spice Berry in a ⟦1⟧Seed Maker⟦/1⟧ will generate 1-3 ⟦2⟧Summer Seeds⟦/2⟧.",
-"vi": "Cho một Quả Gia Vị vào ⟦1⟧Máy Tạo Hạt Giống⟦/1⟧ sẽ tạo ra 1–3 ⟦2⟧Hạt Giống Mùa Hè⟦/2⟧.",
+"vi": "Cho một Quả Gia Vị vào ⟦1⟧Máy Ép Hạt Giống⟦/1⟧ sẽ tạo ra 1–3 ⟦2⟧Hạt Giống Mùa Hè⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -900,7 +900,7 @@
 },
 "659dec4f71": {
 "src": "⟦1⟧Mines⟦/1⟧ • ⟦2⟧Sewers⟦/2⟧ • ⟦3⟧Mutant Bug Lair⟦/3⟧ • ⟦4⟧Witch's Swamp⟦/4⟧",
-"vi": "⟦1⟧Hầm mỏ⟦/1⟧ • ⟦2⟧Cống Ngầm⟦/2⟧ • ⟦3⟧Hang Bọ Đột Biến⟦/3⟧ • ⟦4⟧Đầm Lầy Phù Thủy⟦/4⟧",
+"vi": "⟦1⟧Hầm Mỏ⟦/1⟧ • ⟦2⟧Cống Ngầm⟦/2⟧ • ⟦3⟧Hang Bọ Đột Biến⟦/3⟧ • ⟦4⟧Đầm Lầy Mụ Phù Thủy⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -910,7 +910,7 @@
 },
 "65a0ca11e2": {
 "src": "⟦1⟧Pepper Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Ớt⟦/1⟧",
+"vi": "⟦1⟧Hạt Giống Ớt⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -952,7 +952,7 @@
 },
 "65a625fafc": {
 "src": "The ⟦1⟧Jack-O-Lantern⟦/1⟧ is a ⟦2⟧craftable⟦/2⟧ decorative lighting item that can be held or placed to provide light. It can be purchased from ⟦3⟧Pierre⟦/3⟧'s booth at the ⟦4⟧Spirit's Eve⟦/4⟧ festival for ⟦5/⟧. The recipe is also available from the booth for ⟦6/⟧.",
-"vi": "⟦1⟧Đèn Lồng Bí Ngô⟦/1⟧ là một vật phẩm trang trí phát sáng ⟦2⟧chế tạo được⟦/2⟧, có thể cầm trên tay hoặc đặt xuống để chiếu sáng. Có thể mua tại gian hàng của ⟦3⟧Pierre⟦/3⟧ ở lễ hội ⟦4⟧Đêm hội Linh hồn⟦/4⟧ với giá ⟦5/⟧; công thức chế tạo cũng được bán tại đây với giá ⟦6/⟧.",
+"vi": "⟦1⟧Đèn Lồng Bí Ngô⟦/1⟧ là một vật phẩm trang trí phát sáng ⟦2⟧chế tạo được⟦/2⟧, có thể cầm trên tay hoặc đặt xuống để chiếu sáng. Có thể mua tại gian hàng của ⟦3⟧Pierre⟦/3⟧ ở lễ hội ⟦4⟧Đêm Hội Linh Hồn⟦/4⟧ với giá ⟦5/⟧; công thức chế tạo cũng được bán tại đây với giá ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1092,7 +1092,7 @@
 },
 "65be23ce2e": {
 "src": "The following foraged items can be made into Juice: ⟦1⟧Cave Carrot⟦/1⟧, ⟦2⟧Dandelion⟦/2⟧, ⟦3⟧Ginger⟦/3⟧, ⟦4⟧Hazelnut⟦/4⟧, ⟦5⟧Leek⟦/5⟧, ⟦6⟧Spring Onion⟦/6⟧, ⟦7⟧Snow Yam⟦/7⟧, ⟦8⟧Wild Horseradish⟦/8⟧, and ⟦9⟧Winter Root⟦/9⟧.",
-"vi": "Các vật phẩm hái lượm sau đây có thể dùng để làm Nước Ép: ⟦1⟧Cà Rốt Hang Động⟦/1⟧, ⟦2⟧Bồ Công Anh⟦/2⟧, ⟦3⟧Gừng⟦/3⟧, ⟦4⟧Hạt phỉ⟦/4⟧, ⟦5⟧Hành Ba-rô⟦/5⟧, ⟦6⟧Hành Lá⟦/6⟧, ⟦7⟧Khoai từ tuyết⟦/7⟧, ⟦8⟧Cải Ngựa Dại⟦/8⟧ và ⟦9⟧Củ Mùa Đông⟦/9⟧.",
+"vi": "Các vật phẩm hái lượm sau đây có thể dùng để làm Nước Ép: ⟦1⟧Cà Rốt Hang Động⟦/1⟧, ⟦2⟧Bồ Công Anh⟦/2⟧, ⟦3⟧Gừng⟦/3⟧, ⟦4⟧Hạt Phỉ⟦/4⟧, ⟦5⟧Hành Ba-rô⟦/5⟧, ⟦6⟧Hành Lá⟦/6⟧, ⟦7⟧Khoai Từ Tuyết⟦/7⟧, ⟦8⟧Cải Ngựa Dại⟦/8⟧ và ⟦9⟧Củ Mùa Đông⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1132,7 +1132,7 @@
 },
 "65c603cbc5": {
 "src": "I'd like to share an ol' cooking recipe my pappy used to make. It's important the fish is FRESH.",
-"vi": "Chú muốn chia sẻ một công thức nấu ăn xưa bố chú hay làm. Quan trọng là cá phải TƯƠI.",
+"vi": "Lão muốn chia sẻ một công thức nấu ăn xưa mà bố lão hay làm. Quan trọng là cá phải TƯƠI.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1163,7 +1163,7 @@
 },
 "65d1210bdd": {
 "src": "Marlon randomly offers two of the following ⟦1⟧Skull Cavern quests⟦/1⟧ during each day of the ⟦2⟧Desert Festival⟦/2⟧:",
-"vi": "Marlon đưa ra ngẫu nhiên hai trong số các ⟦1⟧nhiệm vụ Hang Đầu lâu⟦/1⟧ sau vào mỗi ngày diễn ra ⟦2⟧Lễ Hội Sa Mạc⟦/2⟧:",
+"vi": "Marlon đưa ra ngẫu nhiên hai trong số các ⟦1⟧nhiệm vụ Hang Đầu Lâu⟦/1⟧ sau vào mỗi ngày diễn ra ⟦2⟧Lễ Hội Sa Mạc⟦/2⟧:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1205,7 +1205,7 @@
 },
 "65d5de0ee7": {
 "src": "⟦1⟧Skull Cavern⟦/1⟧ • ⟦2⟧Quarry Mine⟦/2⟧ • ⟦3⟧Panning⟦/3⟧",
-"vi": "⟦1⟧Hang Đầu lâu⟦/1⟧ • ⟦2⟧Mỏ Bãi Đá⟦/2⟧ • ⟦3⟧Sàng quặng⟦/3⟧",
+"vi": "⟦1⟧Hang Đầu Lâu⟦/1⟧ • ⟦2⟧Mỏ Bãi Đá⟦/2⟧ • ⟦3⟧Sàng quặng⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox clothing.source",
 "n": 1,
@@ -1226,7 +1226,7 @@
 },
 "65db17999f": {
 "src": "SquidFest",
-"vi": "Lễ hội Mực",
+"vi": "Lễ Hội Mực",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 2,
@@ -1337,7 +1337,7 @@
 },
 "65f58b5ac9": {
 "src": "⟦1⟧Harvey Portrait⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It can be purchased from the ⟦3⟧Traveling Cart⟦/3⟧ for ⟦4/⟧ after reaching 14 ⟦5⟧hearts⟦/5⟧ with ⟦6⟧Harvey⟦/6⟧.",
-"vi": "⟦1⟧Chân dung Harvey⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ treo tường. Có thể mua tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧ với giá ⟦4/⟧ sau khi đạt 14 ⟦5⟧tim⟦/5⟧ với ⟦6⟧Harvey⟦/6⟧.",
+"vi": "⟦1⟧Chân Dung Harvey⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ treo tường. Có thể mua tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧ với giá ⟦4/⟧ sau khi đạt 14 ⟦5⟧tim⟦/5⟧ với ⟦6⟧Harvey⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
