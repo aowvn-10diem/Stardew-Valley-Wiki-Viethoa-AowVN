@@ -65,6 +65,8 @@ def fold(s):
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
 
 
+RX_CO_DAU = re.compile(r"[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]", re.I)
+
 class Site:
     def __init__(self, titles, labels, cfg, vtitles=None, fixes=None, manh=None):
         self.titles = set(titles)
@@ -343,6 +345,16 @@ class Site:
                 if t != s:
                     setattr(el, attr, t)
                     self.stat["mau_tieng_anh"] += 1
+        # mao tu "The" con sot truoc lien ket da dich trong cau tieng Viet (vd chu thich anh "The <a>Tay Sai</a> ben trong ...")
+        lich_su = self._muc_lich_su(root)
+        for a in root.iter("a"):
+            par = a.getparent()
+            if par is None or par in lich_su or a.getprevious() is not None:
+                continue
+            if (par.text or "").strip() != "The" or not RX_CO_DAU.search(a.tail or ""):
+                continue
+            par.text = par.text[:len(par.text) - len(par.text.lstrip())]
+            self.stat["mau_tieng_anh"] += 1
 
     def quy_uoc(self, root, title):
         if title in self.TRANG_LICH_SU:
