@@ -1,9 +1,14 @@
 name: Dong bo ten game va wiki
 
-# Game là chuẩn. Kiểm tên giữa text game (nhánh GAME_BRANCH, mặc định claude/project-thread-rdbzhu) và wiki (wiki/i18n):
-#  - game đổi tên  -> tự thay trong wiki, mở/cập nhật PR nháp nhánh dong-bo/tu-dong để người duyệt merge
-#  - wiki lệch tên game (chỗ mới, chưa có trong wiki/dong_bo/ngoai_le.json) -> mở/cập nhật issue nhãn "dong-bo"
-#  - trên PR sửa wiki: chỉ kiểm, báo lỗi nếu PR thêm chỗ lệch mới
+# Game là chuẩn: wiki phải theo text game (tên riêng và cả câu). Kiểm giữa text game (nhánh GAME_BRANCH,
+# mặc định claude/project-thread-rdbzhu) và wiki (wiki/i18n):
+#  - câu game đổi (thoại, mô tả, thư, giao diện...) -> dong_bo_cau.py đặt câu wiki đúng bằng câu game
+#  - tên game đổi -> kiem_lech.py thay tên trong wiki
+#  - có thay đổi và kiểm tra đạt (kiem_truoc_merge.py + không thêm chỗ lệch tên) -> TỰ MERGE PR dong-bo/tu-dong
+#    vào nhánh chính rồi gọi site.yml dựng lại sv.aow.vn. Kiểm tra không đạt -> để PR mở, ghi issue.
+#  - xung đột không tự giải được (wiki lệch tên game chưa duyệt, một câu EN có nhiều bản Việt trong game)
+#    -> mở/cập nhật issue nhãn "dong-bo"
+#  - trên PR sửa wiki: chỉ kiểm, báo lỗi nếu PR thêm chỗ lệch tên mới
 # Chạy: mỗi sáng 08:00 giờ VN, khi wiki đổi trên nhánh chính, khi nhánh text game đổi (workflow bao-dong-bo.yml
 # bên nhánh game gọi sang), hoặc bấm tay (Actions > Dong bo ten game va wiki > Run workflow). 0 token Claude.
 on:
@@ -25,6 +30,7 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
+  actions: write
 
 concurrency:
   group: dong-bo-game-wiki-${{ github.event_name == 'pull_request' && github.event.pull_request.number || 'chinh' }}
@@ -55,6 +61,18 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Dong bo cau
+        id: cau
+        run: |
+          SHA=$(git -C _game rev-parse --short HEAD)
+          GHI=""
+          if [ "${{ github.event_name }}" != "pull_request" ]; then GHI="--ghi"; fi
+          python3 -I tools/dong_bo/dong_bo_cau.py --source _game/source --i18n wiki/i18n \
+            --ngoai-le wiki/dong_bo/ngoai_le_cau.json --ra "$RUNNER_TEMP/bao_cao/cau" --game-ref "$GAME_REF@$SHA" $GHI
+          cat "$RUNNER_TEMP/bao_cao/cau/bao_cao.md" >> "$GITHUB_STEP_SUMMARY"
+          python3 -c "import json,sys; k=json.load(open(sys.argv[1])); print('sua_cau=%d' % k['sua_cau']); print('xung_dot_cau=%d' % k['xung_dot_cau'])" \
+            "$RUNNER_TEMP/bao_cao/cau/ket_qua.json" >> "$GITHUB_OUTPUT"
+
       - name: Kiem lech
         id: kiem
         run: |
@@ -84,30 +102,48 @@ jobs:
           echo "Sửa theo tên game, hoặc nếu có chủ đích thì thêm mã vào wiki/dong_bo/ngoai_le.json."
           exit 1
 
-      - name: Mo hoac cap nhat PR nhap dong bo
+      - name: Tu merge dong bo
+        id: merge
         if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet; then echo "Không có gì để đồng bộ."; exit 0; fi
+          if git diff --quiet; then echo "Không có gì để đồng bộ."; echo "ket=khong_doi" >> "$GITHUB_OUTPUT"; exit 0; fi
+          DAT=1
+          python3 -I tools/dong_bo/kiem_truoc_merge.py --i18n wiki/i18n --goc HEAD || DAT=0
+          if [ "${{ steps.kiem.outputs.lech_moi }}" != "0" ]; then DAT=0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          BASE="${{ github.event.repository.default_branch }}"
           git checkout -B "$NHANH_PR"
           git add -A wiki/i18n wiki/dong_bo
-          git commit -q -m "Đồng bộ wiki theo tên game ($GAME_REF@${{ steps.kiem.outputs.sha }})"
+          git commit -q -m "Đồng bộ wiki theo text game ($GAME_REF@${{ steps.kiem.outputs.sha }}): ${{ steps.cau.outputs.sua_cau }} câu, ${{ steps.kiem.outputs.sua_wiki }} chỗ tên"
           git push -f origin "$NHANH_PR"
-          BASE="${{ github.event.repository.default_branch }}"
           BODY="$RUNNER_TEMP/body.md"
-          { echo "Tự động từ workflow **Dong bo ten game va wiki**. Game là chuẩn; người duyệt xem rồi merge (merge xong site sv.aow.vn tự dựng lại)."
-            echo; head -c 60000 "$RUNNER_TEMP/bao_cao/bao_cao.md"
+          { echo "Tự động từ workflow **Dong bo ten game va wiki**. Game là chuẩn: wiki lấy đúng câu và tên của text game."
+            if [ "$DAT" = 1 ]; then echo "Kiểm tra đạt nên workflow tự merge; site sv.aow.vn tự dựng lại."
+            else echo "**Kiểm tra chưa đạt nên chưa merge.** Xem lỗi ở bước Tu merge dong bo của lần chạy bên dưới."; fi
+            echo; head -c 30000 "$RUNNER_TEMP/bao_cao/cau/bao_cao.md"
+            echo; head -c 30000 "$RUNNER_TEMP/bao_cao/bao_cao.md"
             echo; echo "Chi tiết từng chỗ: artifact \`bao-cao-dong-bo\` của lần chạy ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           } > "$BODY"
           SO=$(gh pr list --head "$NHANH_PR" --state open --json number --jq '.[0].number')
           if [ -n "$SO" ]; then
             gh pr edit "$SO" --body-file "$BODY"
-          elif ! gh pr create --draft --base "$BASE" --head "$NHANH_PR" --title "[Đồng bộ] Wiki theo tên game mới" --body-file "$BODY"; then
-            echo "::warning::Không tạo được PR (repo cần bật Settings > Actions > General > 'Allow GitHub Actions to create and approve pull requests'). Nhánh $NHANH_PR đã đẩy, mở PR tay."
+          else
+            SO=$(gh pr create --base "$BASE" --head "$NHANH_PR" --title "[Đồng bộ] Wiki theo text game" --body-file "$BODY" | grep -o '[0-9]*$' || true)
           fi
+          if [ "$DAT" != 1 ]; then echo "ket=chua_dat" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ -n "$SO" ]; then
+            gh pr ready "$SO" 2>/dev/null || true
+            gh pr merge "$SO" --merge --delete-branch
+          else
+            echo "::warning::Không tạo được PR (repo cần bật Settings > Actions > General > 'Allow GitHub Actions to create and approve pull requests'). Đẩy thẳng vào $BASE."
+            git push origin "HEAD:$BASE"
+          fi
+          echo "ket=da_merge" >> "$GITHUB_OUTPUT"
+          # Commit bằng GITHUB_TOKEN không tự kích hoạt workflow khác, nên gọi tay site.yml để dựng lại sv.aow.vn
+          gh workflow run site.yml --ref "$BASE"
 
       - name: Mo, cap nhat hoac dong issue lech
         if: github.event_name != 'pull_request'
@@ -116,14 +152,18 @@ jobs:
         run: |
           gh label create "$NHAN" --color 0E8A16 --description "Lệch tên giữa game và wiki" 2>/dev/null || true
           SO=$(gh issue list --label "$NHAN" --state open --search "in:title \"$TIEU_DE_ISSUE\"" --json number --jq '.[0].number')
-          if [ "${{ steps.kiem.outputs.lech_moi }}" = "0" ]; then
-            if [ -n "$SO" ]; then gh issue close "$SO" --comment "Lần chạy ${{ github.run_id }}: không còn chỗ lệch mới."; fi
+          if [ "${{ steps.kiem.outputs.lech_moi }}" = "0" ] && [ "${{ steps.cau.outputs.xung_dot_cau }}" = "0" ] && [ "${{ steps.merge.outputs.ket }}" != "chua_dat" ]; then
+            if [ -n "$SO" ]; then gh issue close "$SO" --comment "Lần chạy ${{ github.run_id }}: không còn chỗ lệch hay xung đột."; fi
             exit 0
           fi
           BODY="$RUNNER_TEMP/issue.md"
-          { echo "Wiki có **${{ steps.kiem.outputs.lech_moi }}** chỗ lệch tên game chưa được duyệt."
-            echo "Sửa wiki theo tên game, hoặc thêm mã vào \`wiki/dong_bo/ngoai_le.json\` nếu có chủ đích. Issue tự đóng khi hết lệch."
-            echo; head -c 60000 "$RUNNER_TEMP/bao_cao/bao_cao.md"
+          { echo "Luồng đồng bộ còn việc không tự giải được:"
+            echo "- Wiki lệch tên game chưa duyệt: **${{ steps.kiem.outputs.lech_moi }}** (sửa wiki theo game, hoặc thêm mã vào \`wiki/dong_bo/ngoai_le.json\` nếu có chủ đích)."
+            echo "- Câu tiếng Anh có nhiều bản Việt trong game, không tự chọn được: **${{ steps.cau.outputs.xung_dot_cau }}** (thống nhất câu trong game, hoặc thêm mã vào \`wiki/dong_bo/ngoai_le_cau.json\`)."
+            if [ "${{ steps.merge.outputs.ket }}" = "chua_dat" ]; then echo "- **PR đồng bộ kiểm tra chưa đạt nên chưa merge** (xem lần chạy bên dưới)."; fi
+            echo "Issue tự đóng khi hết việc."
+            echo; head -c 30000 "$RUNNER_TEMP/bao_cao/cau/bao_cao.md"
+            echo; head -c 30000 "$RUNNER_TEMP/bao_cao/bao_cao.md"
             echo; echo "Lần chạy: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           } > "$BODY"
           if [ -n "$SO" ]; then gh issue edit "$SO" --body-file "$BODY"

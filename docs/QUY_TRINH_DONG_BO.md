@@ -17,7 +17,9 @@ Repo `aowvn-10diem/Stardew-Valley-Wiki-Viethoa-AowVN` (công khai) có hai nhán
 
 **Không bao giờ commit** tệp game (APK, XAPK, IPA, XNB, DLL, romfs) hay bản trích tiếng Anh mới vào repo. Repo công khai. Chỉ commit text tiếng Việt, công cụ, và báo cáo chỉ có số liệu.
 
-## 2. Luồng tự đồng bộ tên game ↔ wiki
+## 2. Luồng tự đồng bộ game → wiki (tên và câu)
+
+**Quy tắc (sếp chốt 17/12/2026): wiki luôn theo text game, tự làm, tự gộp.** Game đổi thì luồng tự sửa wiki và tự merge khi kiểm tra đạt, không chờ người duyệt. Chỉ khi có xung đột không tự giải được mới để lại issue.
 
 Tệp: `.github/workflows/dong-bo-game-wiki.yml` (nhánh wiki), `.github/workflows/bao-dong-bo.yml` (nhánh text game), `tools/dong_bo/`.
 
@@ -30,14 +32,18 @@ Tệp: `.github/workflows/dong-bo-game-wiki.yml` (nhánh wiki), `.github/workflo
 
 ### Làm gì
 
-1. `ten_game.py` dựng bảng tên từ `source/` (khoảng 2.170 tên: vật phẩm, nội thất, NPC, quái, mũ, giày, bó Trung tâm, phù phép, nhiệm vụ...). So với ảnh chụp lần trước `wiki/dong_bo/ten_game.json`.
-2. Tên nào đổi chữ Việt trong game → `kiem_lech.py` tìm chữ cũ trong wiki và thay bằng chữ mới. Chỉ thay khi câu tiếng Anh của mục đó có đúng tên tiếng Anh ấy, đúng ranh giới từ, và chữ cũ không nằm trong một tên dài hơn ("Súp Cá Hồi" không bị đụng khi đổi "Cá Hồi"). Chỗ không chắc ghi vào `can_xem.csv`.
-3. Quét lệch: mục wiki có tên tiếng Anh của game trong câu gốc nhưng bản dịch không có tên Việt của game.
-4. Kết quả:
-   - Có chỗ wiki được thay → đẩy nhánh `dong-bo/tu-dong` và mở (hoặc cập nhật) **PR nháp** vào nhánh wiki. Người duyệt rồi merge; merge xong site tự dựng lại.
-   - Có lệch MỚI → mở (hoặc cập nhật) issue **"[Đồng bộ] Wiki lệch tên game"**. Hết lệch thì issue tự đóng.
-   - PR sửa wiki tạo ra lệch mới → PR bị đánh trượt kiểm tra.
-   - Báo cáo đầy đủ ở artifact `bao-cao-dong-bo` của lần chạy (`bao_cao.md`, `sua_wiki.csv`, `can_xem.csv`, `lech_moi.csv`, `lech_tat_ca.csv`).
+1. `dong_bo_cau.py` đồng bộ **câu**: ghép từng chuỗi game với bản tiếng Anh đi kèm (`*.es-ES.json`), tách theo dấu ngắt hộp thoại (`#$b#`, `#$e#`, `#`), bỏ mã chân dung, đổi `${anh^chị}$` thành "anh/chị" và `@` thành "[Tên người chơi]". Mục bộ nhớ dịch wiki nào có câu tiếng Anh trùng khít câu game (từ 3 chữ trở lên), hoặc là nhiều hộp thoại liền nhau của game ghép lại, thì bản dịch wiki được đặt đúng bằng câu game. Một câu tiếng Anh có nhiều bản Việt trong game: chọn bản của tệp mang tên nhân vật trùng trang wiki; vẫn không chọn được thì ghi xung đột (`xung_dot_cau.csv`), không sửa. Mục cố ý khác game: thêm mã vào `wiki/dong_bo/ngoai_le_cau.json`.
+2. `ten_game.py` dựng bảng tên từ `source/` (khoảng 2.170 tên: vật phẩm, nội thất, NPC, quái, mũ, giày, bó Trung tâm, phù phép, nhiệm vụ...). So với ảnh chụp lần trước `wiki/dong_bo/ten_game.json`.
+3. Tên nào đổi chữ Việt trong game → `kiem_lech.py` tìm chữ cũ trong wiki và thay bằng chữ mới. Chỉ thay khi câu tiếng Anh của mục đó có đúng tên tiếng Anh ấy, đúng ranh giới từ, và chữ cũ không nằm trong một tên dài hơn ("Súp Cá Hồi" không bị đụng khi đổi "Cá Hồi"). Tên cũ mà vẫn là tên game của mục khác cùng chữ tiếng Anh (vd "Golem Hoang Dã") thì không lan. Chỗ không chắc ghi vào `can_xem.csv`.
+4. Quét lệch: mục wiki có tên tiếng Anh của game trong câu gốc nhưng bản dịch không có tên Việt của game.
+5. Kết quả:
+   - Có chỗ wiki được thay → `kiem_truoc_merge.py` kiểm (JSON đọc được; mục đổi không rỗng, giữ đủ mã ⟦n⟧, không còn mã game thô) và không có lệch tên mới → đẩy nhánh `dong-bo/tu-dong`, mở PR vào nhánh wiki rồi **tự merge**, sau đó gọi `site.yml` dựng lại sv.aow.vn (commit của Actions không tự kích hoạt workflow khác nên phải gọi tay). Không mở được PR thì đẩy thẳng vào nhánh wiki.
+   - Kiểm tra không đạt → để PR mở, không merge, ghi vào issue.
+   - Còn lệch tên MỚI, xung đột câu, hoặc PR chưa đạt → mở (hoặc cập nhật) issue **"[Đồng bộ] Wiki lệch tên game"**. Hết việc thì issue tự đóng.
+   - PR sửa wiki tạo ra lệch tên mới → PR bị đánh trượt kiểm tra.
+   - Báo cáo đầy đủ ở artifact `bao-cao-dong-bo` của lần chạy (`cau/bao_cao.md`, `cau/sua_cau.csv`, `cau/xung_dot_cau.csv`, `bao_cao.md`, `sua_wiki.csv`, `can_xem.csv`, `lech_moi.csv`, `lech_tat_ca.csv`).
+
+Đợt đầu (17/12/2026): đưa wiki khớp các câu đã sửa ở phần 1–4 và mọi câu wiki trích từ game: 951 câu. Còn 13 câu xung đột, đều do chính game có nhiều bản dịch cho cùng một câu tiếng Anh (vd thoại vợ chồng chung và thoại riêng của Abigail); đội game thống nhất câu thì lần chạy sau wiki tự theo.
 
 ### Mốc ban đầu
 
@@ -64,14 +70,17 @@ Trong game có 5 tên tiếng Anh mang 2 tên Việt (Skeleton, Sloth Skeleton L
 python3 -I tools/dong_bo/kiem_lech.py --source ../game/source --i18n wiki/i18n \
   --snapshot wiki/dong_bo/ten_game.json --ngoai-le wiki/dong_bo/ngoai_le.json --ra /tmp/bao_cao_dong_bo
 # thêm --ghi để ghi thay đổi vào wiki và cập nhật ảnh chụp
+python3 -I tools/dong_bo/dong_bo_cau.py --source ../game/source --i18n wiki/i18n \
+  --ngoai-le wiki/dong_bo/ngoai_le_cau.json --ra /tmp/bao_cao_cau   # thêm --ghi để ghi
+python3 -I tools/dong_bo/kiem_truoc_merge.py --i18n wiki/i18n --goc HEAD
 ```
 
-Không tốn token, không cần mạng, chạy khoảng 6 giây.
+Không tốn token, không cần mạng, cả ba chạy dưới 30 giây.
 
 ### Cài đặt tùy chọn
 
-- Cho Actions tự mở PR: Settings → Actions → General → Workflow permissions → bật **Allow GitHub Actions to create and approve pull requests**. Không bật thì luồng vẫn đẩy nhánh `dong-bo/tu-dong` và ghi cảnh báo; người mở PR bằng tay.
-- PR do Actions mở không tự chạy các kiểm tra khác (giới hạn của GitHub). Người duyệt có thể đóng rồi mở lại PR, hoặc đẩy thêm một commit, để kiểm tra chạy.
+- Cho Actions tự mở PR: Settings → Actions → General → Workflow permissions → bật **Allow GitHub Actions to create and approve pull requests**. Không bật thì luồng đẩy thẳng thay đổi đã kiểm vào nhánh wiki (vẫn có commit để lần lại) và ghi cảnh báo.
+- PR do Actions mở không tự chạy các kiểm tra khác (giới hạn của GitHub), nên luồng tự kiểm bằng `kiem_truoc_merge.py` và quét lệch tên trước khi merge. Site dựng lại sau merge; lỗi dựng site hiện ở lần chạy `site.yml`.
 
 ## 3. Nhận bản game mới (PC, iOS, Android, Switch)
 
@@ -124,7 +133,7 @@ mkdir -p docs/ban-moi && cp $RA/bao_cao/BAO_CAO.md docs/ban-moi/$VER.md
 Sau đó:
 1. Dịch các dòng MỚI/ĐỔI (hoặc dùng `tools/text_export/build_export.py` trên thư mục `en/` để ra bảng XLSX cho dịch giả, như đợt 1.6.15).
 2. Ghi bản dịch vào `source/`, cập nhật `source/*.es-ES.json` bằng tiếng Anh mới (để lần sau so đúng mốc). Mở PR vào nhánh text game.
-3. Merge vào nhánh text game → luồng đồng bộ ở mục 2 tự chạy, lan tên mới sang wiki bằng PR nháp.
+3. Merge vào nhánh text game → luồng đồng bộ ở mục 2 tự chạy, đưa tên và câu mới sang wiki rồi tự merge.
 
 ### Đã kiểm và chưa kiểm
 
@@ -151,9 +160,9 @@ Tệp: `mods/`, `tools/mods/kiem_mod.py`, `.github/workflows/mods.yml`. Chi ti�
 |---|---|
 | Sếp gửi bản game mới | Mục 3: trích, so sánh, commit `docs/ban-moi/<ver>.md`, gửi `viec_can_dich.csv` vào thư mục chung, báo sếp số chuỗi cần dịch |
 | Sửa text game | Sửa `source/` trên nhánh claude/*, PR vào nhánh text game. Merge xong luồng đồng bộ tự chạy |
-| Sửa wiki | PR vào nhánh wiki. Kiểm tra "Dong bo ten game va wiki" phải xanh |
-| Issue "[Đồng bộ] Wiki lệch tên game" | Sửa wiki theo tên game, hoặc nếu có chủ đích thì chạy lại với `--tao-ngoai-le` (chỉ khi đội đã duyệt hết) |
-| PR nháp từ `dong-bo/tu-dong` | Soát `sua_wiki.csv` và `can_xem.csv` trong artifact, merge nếu đúng |
+| Sửa wiki | PR vào nhánh wiki. Kiểm tra "Dong bo ten game va wiki" phải xanh. Câu wiki trích từ game thì sửa ở game, wiki tự theo |
+| Issue "[Đồng bộ] Wiki lệch tên game" | Lệch tên: sửa wiki theo tên game, hoặc thêm mã vào `ngoai_le.json` nếu có chủ đích. Xung đột câu: thống nhất câu trong game, hoặc thêm mã vào `ngoai_le_cau.json`. PR chưa đạt: xem lỗi ở lần chạy, sửa rồi chạy lại |
+| PR từ `dong-bo/tu-dong` còn mở | Kiểm tra chưa đạt nên luồng không tự merge. Xem lỗi, sửa, chạy lại workflow |
 | Thêm mod | Mục 4, chỉ khi sếp chốt mod và tác giả cho phép |
 
 ## Thuật ngữ đã chốt

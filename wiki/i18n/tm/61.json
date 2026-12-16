@@ -51,7 +51,7 @@
 },
 "61060b79fa": {
 "src": "Hi, [Player]. Need any seeds or fruit tree saplings?",
-"vi": "Chào [Tên người chơi]. Cháu cần hạt giống hay cây con?",
+"vi": "Chào [Tên người chơi]. Cháu cần hạt giống hay cây ăn quả con không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "610f5fb3d6": {
 "src": "You musn't tell anyone... but I have reason to believe that one of the locals is actually my daughter... I could be mistaken... It's rare, but it does happen.",
-"vi": "Tuyệt đối đừng hé lộ với ai... nhưng ta có cơ sở để tin rằng một cư dân nơi đây chính là con gái ruột của ta... Cũng có thể ta lầm... Hiếm khi lắm, nhưng vẫn có khả năng.",
+"vi": "Tuyệt đối đừng hé lộ với ai... nhưng ta có cơ sở để tin rằng một cư dân nơi đây chính là con gái ruột của ta... Cũng có thể ta lầm... Hiếm lắm, nhưng vẫn có lúc xảy ra.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -272,7 +272,7 @@
 },
 "6128bee504": {
 "src": "Mmm... excellent sauce. *slurp* Ah, this green stuff is spicy! *munch* *crunch* ...ow.",
-"vi": "Măm... nước sốt ngon thật. *sụp* A, rau này cay quá! *tóp tép* *rắc* ...ớ.",
+"vi": "Ừm... nước sốt ngon đấy. *chép miệng* Á, cái thứ xanh xanh này cay thế! *nhai rồm rộp* *rắc*... ối.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -353,7 +353,7 @@
 },
 "6133e7627e": {
 "src": "I had some extra wood, so I made these mini bookcases...",
-"vi": "Mình có ít gỗ thừa nên làm mấy cái kệ sách mini này...",
+"vi": "Em có ít gỗ thừa nên làm mấy cái kệ sách mini này...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -373,7 +373,7 @@
 },
 "6137aa939f": {
 "src": "We've been watching every step of the way",
-"vi": "Chúng ta đã dõi theo từng bước",
+"vi": "Chúng tôi đã dõi theo từng bước chân của bạn",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -393,7 +393,7 @@
 },
 "6138bffe6f": {
 "src": "I found this in my scrap pile. Think you could find a use for it?",
-"vi": "Em/Chị tìm thấy thứ này trong đống phế liệu của mình. Anh/Em thấy có tận dụng được vào việc gì không?",
+"vi": "Em lục được cái này trong đống phế liệu. Anh/Chị xem có dùng được vào việc gì không nhé?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -443,7 +443,7 @@
 },
 "61435d6923": {
 "src": "Don't you have anything to do today?",
-"vi": "Hôm nay anh/em không có việc gì phải làm à?",
+"vi": "Hôm nay anh/chị không có việc gì phải làm à?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -735,7 +735,7 @@
 },
 "6166aeb067": {
 "src": "I always knew something important would happen between us... I just never thought it would be this! The parrot is excited too.",
-"vi": "Em luôn biết giữa chúng ta sẽ có chuyện gì đó sẽ xảy ra... Nhưng em chưa từng nghĩ tới điều này! Đến con vẹt cũng phấn khích nữa.",
+"vi": "Em luôn biết giữa hai đứa mình sẽ có chuyện gì đó thật đặc biệt xảy ra... Nhưng em chưa từng ngờ lại là chuyện này! Đến chú vẹt cũng phấn khích lây nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1483,7 +1483,7 @@
 },
 "61fd954f38": {
 "src": "It's made from a smooth silky substance.",
-"vi": "Làm từ chất liệu lụa mịn mượt.",
+"vi": "Được làm từ chất liệu mềm mại như lụa.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

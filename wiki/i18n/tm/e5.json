@@ -92,7 +92,7 @@
 },
 "e50e5b13b6": {
 "src": "It's shimmering with prismatic energy. Has white sleeves.",
-"vi": "Lấp lánh năng lượng lăng trụ. Có tay áo màu trắng.",
+"vi": "Lấp lánh luồng năng lượng tán sắc. Có tay áo màu trắng.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -647,7 +647,7 @@
 },
 "e588c5f00e": {
 "src": "Hi there, [Player]. Taking a break? I hope the river doesn't overflow...",
-"vi": "Chào cháu, [Tên người chơi]. Đang nghỉ giải lao à? Ta hy vọng nước sông sẽ không dâng lên...",
+"vi": "Chào cháu, [Tên người chơi]. Đang nghỉ giải lao à? Ta chỉ mong nước sông đừng tràn bờ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -727,7 +727,7 @@
 },
 "e599cba8d1": {
 "src": "Check store inventory",
-"vi": "Kiểm tra hàng hóa trong cửa hàng",
+"vi": "Kiểm tra hàng trong kho",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -1046,7 +1046,7 @@
 },
 "e5ccb8541b": {
 "src": "I'm just catching up with some old friends... you go on and have a good time.",
-"vi": "Em/Anh hàn huyên với mấy người bạn cũ một chút... anh/em cứ đi chơi vui vẻ nhé.",
+"vi": "Em/Anh đứng tán gẫu với mấy đứa bạn cũ một lát thôi, anh/em cứ đi chơi cho vui nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -1179,7 +1179,7 @@
 },
 "e5da2689e8": {
 "src": "A Curious Substance",
-"vi": "Một Chất Kỳ Lạ",
+"vi": "Chất Lạ Bí Ẩn",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

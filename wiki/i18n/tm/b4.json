@@ -11,7 +11,7 @@
 },
 "b4012ea379": {
 "src": "Thank you for calling Pierre's General Store. We're closed at the moment, but our hours are 9AM to 5PM. See you then! *beep*",
-"vi": "Cảm ơn quý khách đã gọi tới Cửa Hàng Bách Hóa Pierre. Hiện cửa hàng đã đóng cửa, giờ phục vụ từ 9 giờ sáng đến 5 giờ chiều. Hẹn gặp lại! *bíp*",
+"vi": "Cảm ơn quý khách đã gọi tới Cửa Hàng Bách Hóa Pierre. Hiện cửa hàng đã đóng cửa, giờ phục vụ từ 9 giờ đến 17 giờ. Hẹn gặp lại! *bíp*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -800,7 +800,7 @@
 },
 "b49b531b64": {
 "src": "A shirt inspired by the popular beverage.",
-"vi": "Một chiếc áo lấy cảm hứng từ thức uống nổi tiếng.",
+"vi": "Một chiếc áo lấy cảm hứng từ đồ uống phổ biến.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -840,7 +840,7 @@
 },
 "b4a00771d6": {
 "src": "It's said that my people came here long ago, when a great catastrophe allowed spirits from the void to cross into the physical plane.",
-"vi": "Người xưa kể rằng tộc người bóng đêm chúng tôi đã đến đây từ rất lâu rồi, khi mà có một thảm họa khủng khiếp đã để cho các linh hồn từ cõi hư vô trôi dạt vào cõi vật chất nơi đây.",
+"vi": "Người xưa kể rằng Tộc người Bóng đêm chúng tôi đã đến đây từ rất lâu, khi một đại thảm họa mở đường cho các linh hồn từ cõi hư vô tràn sang cõi vật chất.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -860,7 +860,7 @@
 },
 "b4a187505d": {
 "src": "The flowers here are nice, but they aren't as colorful as back home! I wonder if I'll ever have to get up there and dance...",
-"vi": "Những bông hoa ở đây rất đẹp, nhưng chúng không đẹp bằng ở quê được! Không biết em có phải lên đó nhảy không nữa...",
+"vi": "Hoa ở đây đẹp thật, nhưng không rực rỡ bằng hoa ở quê em! Không biết em có phải lên đó nhảy không nữa...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1123,7 +1123,7 @@
 },
 "b4d4c13592": {
 "src": "Oh. It's [Player]? Okay. Sorry.",
-"vi": "À. Là [Tên người chơi] hả? Được rồi. Xin lỗi nhé.",
+"vi": "Ồ. Là [Tên người chơi] à? Được rồi. Xin lỗi nhé.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1347,7 +1347,7 @@
 },
 "b4f93ab6a3": {
 "src": "Lots of pockets to store your tackle.",
-"vi": "Rất nhiều túi để đựng đồ câu.",
+"vi": "Nhiều túi để đựng đồ câu cá của bạn.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
