@@ -1,14 +1,14 @@
 {
-  "RandomNegativeItemNoun": "rác#rác rưởi#đồng nát#phế thải#phân",
-  "RandomPositiveAdjective_Child": "ngầu#vui tính#sắc sảo#tốt bụng#khéo léo#xuất sắc#tuyệt vời",
-  "RandomPositiveAdjective_AdultMale": "thú vị#lí thú#sắc sảo#vui tính#tuyệt vời#xuất sắc",
-  "RandomPositiveAdjective_AdultFemale": "tuyệt vời#đáng kinh ngạc#ấm áp#kỳ diệu#không thể tin được#đáng yêu#phấn khởi#say mê",
-  "RandomPositiveAdjective_PlaceOrEvent": "tuyệt vời#đáng kinh ngạc#ấm áp#kỳ diệu#không thể tin được#đáng yêu#phấn khởi#say mê",
-  "RandomDeliciousAdjective": "ngon miệng#ngon#tuyệt vời#thỏa mãn#no nê#ngon tuyệt#khoái khẩu#say mê",
+  "RandomNegativeItemNoun": "rác#rác rưởi#đồng nát#phế thải#đồ bỏ đi",
+  "RandomPositiveAdjective_Child": "ngầu#vui#hay#đỉnh#xịn#cực chất#tuyệt cú mèo",
+  "RandomPositiveAdjective_AdultMale": "thú vị#hấp dẫn#hay ho#vui vẻ#cừ khôi#xuất sắc",
+  "RandomPositiveAdjective_AdultFemale": "tuyệt diệu#đáng kinh ngạc#ấm lòng#kỳ diệu#khó tin nổi#đáng yêu#hào hứng#dễ chịu",
+  "RandomPositiveAdjective_PlaceOrEvent": "tuyệt diệu#ấn tượng#ấm cúng#kỳ diệu#khó tin nổi#đáng yêu#sôi nổi#thú vị",
+  "RandomDeliciousAdjective": "ngon miệng#đậm đà#tuyệt hảo#vừa miệng#no nê#thơm lừng#bắt vị#hấp dẫn",
   "RandomDeliciousAdjective_Child": "ngon",
   "RandomNegativeFoodAdjective_Child": "ghê",
   "RandomNegativeFoodAdjective_Polite": "...thú vị#...khác thường#...lạ miệng#...khác biệt",
-  "RandomNegativeFoodAdjective": "kinh tởm#gớm guốc#ghê tởm#tầm thường#kinh tởm#kinh tởm#tệ hại#ghê tởm#buồn nôn#hôi thối#kinh khủng#thối",
+  "RandomNegativeFoodAdjective": "khó nuốt#gớm ghiếc#ghê tởm#tệ hại#buồn ói#kinh dị#dở tệ#phản cảm#buồn nôn#hôi hám#kinh khủng#thiu thối",
   "RandomSlightlyPositiveFoodAdjective": "khá#ngon#ăn được",
   "ChildTerm_Male": "trai",
   "ChildTerm_Female": "gái",
@@ -18,5 +18,5 @@
   "QuestionDialogue_No": "Không",
   "GenericPlayerTerm": "nông dân",
   "Possessive_Pronoun_Male": "của anh ấy",
-  "Possessive_Pronoun_Female": "cô ấy"
+  "Possessive_Pronoun_Female": "của cô ấy"
 }
