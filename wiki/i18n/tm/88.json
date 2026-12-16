@@ -202,7 +202,7 @@
 },
 "8826b0d85e": {
 "src": "⟦1⟧\"Catch a Lingcod\"⟦/1⟧: Willy will send you a letter on the 13th of ⟦2⟧Winter⟦/2⟧, year 2, asking you to catch and bring him a ⟦3⟧Lingcod⟦/3⟧.  The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧\"Bắt Cá Tuyết Trâu\"⟦/1⟧: Willy sẽ gửi thư vào ngày 13 ⟦2⟧Mùa Đông⟦/2⟧, Năm thứ 2, nhờ câu và mang cho ông một con ⟦3⟧Cá Lingcod⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "⟦1⟧\"Câu Cá Lingcod\"⟦/1⟧: Willy sẽ gửi thư vào ngày 13 ⟦2⟧Mùa Đông⟦/2⟧, Năm thứ 2, nhờ câu và mang cho ông một con ⟦3⟧Cá Lingcod⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -448,7 +448,7 @@
 },
 "8857168b18": {
 "src": "Smelting",
-"vi": "Nấu chảy",
+"vi": "Nấu Chảy",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 10,
@@ -480,7 +480,7 @@
 },
 "885aff3e7f": {
 "src": "Maple Bar is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Bánh Dài Phong không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
+"vi": "Bánh Rán Phong không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1237,7 +1237,7 @@
 },
 "88d298cacc": {
 "src": "⟦1⟧Floor TV⟦/1⟧",
-"vi": "⟦1⟧Tivi Đặt Sàn⟦/1⟧",
+"vi": "⟦1⟧TV Đặt Sàn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1287,7 +1287,7 @@
 },
 "88d80a7a04": {
 "src": "Catch a Lingcod",
-"vi": "Bắt Cá Tuyết Trâu",
+"vi": "Câu Cá Lingcod",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1327,7 +1327,7 @@
 },
 "88de2f6296": {
 "src": "⟦1⟧Qi Bean⟦/1⟧s (During ⟦2⟧Qi's Crop⟦/2⟧ quest only 25% chance of 2-5). If selected, it will continue to produce more drops.",
-"vi": "⟦1⟧Đậu Qi⟦/1⟧ (chỉ trong nhiệm vụ ⟦2⟧Hoa Màu Của Kì⟦/2⟧, tỷ lệ 25% ra 2–5 hạt). Nếu được chọn, điểm đó vẫn tiếp tục xét rơi thêm các vật phẩm khác.",
+"vi": "⟦1⟧Đậu Qi⟦/1⟧ (chỉ trong nhiệm vụ ⟦2⟧Hoa Màu Của Qi⟦/2⟧, tỷ lệ 25% ra 2–5 hạt). Nếu được chọn, điểm đó vẫn tiếp tục xét rơi thêm các vật phẩm khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1439,7 +1439,7 @@
 },
 "88f692d3c9": {
 "src": "Winter Roots are the only winter forageable that can be directly put into the ⟦1⟧Seed Maker⟦/1⟧.",
-"vi": "Củ Mùa Đông là vật phẩm hái lượm mùa đông duy nhất có thể cho trực tiếp vào ⟦1⟧Máy Ép Hạt Giống⟦/1⟧.",
+"vi": "Củ Mùa Đông là vật phẩm hái lượm mùa đông duy nhất có thể cho trực tiếp vào ⟦1⟧Máy Tạo Hạt Giống⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1459,7 +1459,7 @@
 },
 "88f75c365e": {
 "src": "⟦1/⟧ worth of freshly cooked items are requested in the ⟦2⟧Qi's Cuisine⟦/2⟧ quest. During this quest, cooking will create dishes with the word \"Fresh\" at the beginning of their names (⟦3⟧i.e.,⟦/3⟧ Fresh Fried Egg, Fresh Omelet, etc.), which cannot stack with food items cooked before the start of the quest.",
-"vi": "Nhiệm vụ ⟦2⟧Ẩm Thực Của Kì⟦/2⟧ yêu cầu số món ăn mới nấu trị giá ⟦1/⟧. Trong thời gian làm nhiệm vụ này, các món nấu ra sẽ có thêm chữ \"Tươi\" ở đầu tên (⟦3⟧ví dụ:⟦/3⟧ Trứng Ốp La Tươi, Trứng Chiên Tươi, v.v.), và không thể xếp chồng với món ăn đã nấu trước khi nhận nhiệm vụ.",
+"vi": "Nhiệm vụ ⟦2⟧Ẩm Thực Của Qi⟦/2⟧ yêu cầu số món ăn mới nấu trị giá ⟦1/⟧. Trong thời gian làm nhiệm vụ này, các món nấu ra sẽ có thêm chữ \"Tươi\" ở đầu tên (⟦3⟧ví dụ:⟦/3⟧ Trứng Ốp La Tươi, Trứng Chiên Tươi, v.v.), và không thể xếp chồng với món ăn đã nấu trước khi nhận nhiệm vụ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
