@@ -155,3 +155,7 @@ Tệp: `mods/`, `tools/mods/kiem_mod.py`, `.github/workflows/mods.yml`. Chi ti�
 | Issue "[Đồng bộ] Wiki lệch tên game" | Sửa wiki theo tên game, hoặc nếu có chủ đích thì chạy lại với `--tao-ngoai-le` (chỉ khi đội đã duyệt hết) |
 | PR nháp từ `dong-bo/tu-dong` | Soát `sua_wiki.csv` và `can_xem.csv` trong artifact, merge nếu đúng |
 | Thêm mod | Mục 4, chỉ khi sếp chốt mod và tác giả cho phép |
+
+## Thuật ngữ đã chốt
+
+Bảng tên đã chốt và lý do từng tên: `docs/thuat_ngu/QUYET_DINH_THUAT_NGU.md`. Luật nằm trong `docs/thuat_ngu/quyet_dinh.py`; muốn đổi lại một tên, sửa luật rồi chạy `python3 docs/thuat_ngu/ap_dung.py game <thư mục source>` trên nhánh text game và `python3 docs/thuat_ngu/ap_dung.py wiki wiki/i18n` trên nhánh wiki.
