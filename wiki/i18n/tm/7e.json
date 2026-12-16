@@ -142,7 +142,7 @@
 },
 "7e18173079": {
 "src": "⟦1⟧\"Tropical Fish\"⟦/1⟧ Special Order",
-"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Hải Sản Nhiệt Đới\"⟦/1⟧",
+"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Cá Nhiệt Đới\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 2,
@@ -773,7 +773,7 @@
 },
 "7e7ae7d328": {
 "src": "The ⟦1⟧Walnut Dresser⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Tủ Kéo Gỗ Óc Chó⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
+"vi": "⟦1⟧Tủ Ngăn Kéo Gỗ Óc Chó⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1027,7 +1027,7 @@
 },
 "7e9de8bedc": {
 "src": "Vincent will explain how to clean ⟦1⟧Spring Onion⟦/1⟧s by removing insects.  Afterward, the player gains ⟦2⟧Spring Onion Mastery⟦/2⟧, which permanently increases the sell price of Spring Onions by 5x.",
-"vi": "Vincent sẽ giải thích cách làm sạch ⟦1⟧Hành Lá⟦/1⟧ bằng cách bắt bỏ côn trùng. Sau đó, anh/chị nhận được ⟦2⟧Cao Thủ Hành Ta⟦/2⟧, giúp tăng vĩnh viễn giá bán Hành Lá lên gấp 5 lần.",
+"vi": "Vincent sẽ giải thích cách làm sạch ⟦1⟧Hành Lá⟦/1⟧ bằng cách bắt bỏ côn trùng. Sau đó, anh/chị nhận được ⟦2⟧Cao Thủ Hành Lá⟦/2⟧, giúp tăng vĩnh viễn giá bán Hành Lá lên gấp 5 lần.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1426,7 +1426,7 @@
 },
 "7ee09a5ed8": {
 "src": "Red, Purple, Copper, or Iron ⟦1⟧Slime⟦/1⟧, ⟦2⟧Dwarvish Sentry⟦/2⟧, ⟦3⟧Duggy⟦/3⟧, ⟦4⟧Iridium Golem⟦/4⟧, or ⟦5⟧Wilderness Golem⟦/5⟧ drop.",
-"vi": "Rơi từ ⟦1⟧Chất Nhờn⟦/1⟧ Đỏ, Tím, Đồng hoặc Sắt, ⟦2⟧Hộ Vệ Người Lùn⟦/2⟧, ⟦3⟧Sâu Đất⟦/3⟧, ⟦4⟧Golem Iridium⟦/4⟧ hoặc ⟦5⟧Wilderness Golem⟦/5⟧.",
+"vi": "Rơi từ ⟦1⟧Chất Nhờn⟦/1⟧ Đỏ, Tím, Đồng hoặc Sắt, ⟦2⟧Hộ Vệ Người Lùn⟦/2⟧, ⟦3⟧Sâu Đất⟦/3⟧, ⟦4⟧Golem Iridium⟦/4⟧ hoặc ⟦5⟧Golem Hoang Dã⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1556,7 +1556,7 @@
 },
 "7efcfdf9ab": {
 "src": "⟦1⟧Amethyst⟦/1⟧ is a ⟦2⟧Mineral⟦/2⟧ that can be obtained from ⟦3⟧Amethyst Node⟦/3⟧s and ⟦4⟧Gem Node⟦/4⟧s in ⟦5⟧the Mines⟦/5⟧, from the purple ⟦6⟧Gem Bird⟦/6⟧ on ⟦7⟧Ginger Island⟦/7⟧ during ⟦8⟧rainy days⟦/8⟧, from ⟦9⟧panning⟦/9⟧, or as a rare drop from ⟦10⟧Green Slimes⟦/10⟧. It has a 10% chance to be dropped by a slain ⟦11⟧Dwarvish Sentry⟦/11⟧ in the ⟦12⟧Volcano Dungeon⟦/12⟧. It may also occasionally be found in ⟦13⟧Fishing Treasure Chests⟦/13⟧ or in a ⟦14⟧Garbage Can⟦/14⟧.  A ⟦15⟧Super Cucumber⟦/15⟧ ⟦16⟧Fish Pond⟦/16⟧ may produce 1-3 Amethyst when the population of the pond reaches 9. The ⟦17⟧Statue Of Endless Fortune⟦/17⟧ produces one Amethyst per year, on ⟦18⟧Abigail⟦/18⟧'s birthday, ⟦19⟧Fall 13⟦/19⟧.",
-"vi": "⟦1⟧Thạch Anh Tím⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧ có thể thu được từ ⟦3⟧Mỏ Thạch Anh Tím⟦/3⟧ và ⟦4⟧Mỏ Đá Quý⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧, từ ⟦6⟧Chim Đá Quý⟦/6⟧ màu tím trên ⟦7⟧Đảo Gừng⟦/7⟧ vào những ⟦8⟧ngày mưa⟦/8⟧, từ việc ⟦9⟧sàng lọc⟦/9⟧ hoặc rơi hiếm từ ⟦10⟧Slime Xanh Lá⟦/10⟧. Nó có 10% tỷ lệ rơi ra khi hạ gục ⟦11⟧Hộ Vệ Người Lùn⟦/11⟧ trong ⟦12⟧Hầm Ngục Núi Lửa⟦/12⟧, đồng thời thỉnh thoảng xuất hiện trong ⟦13⟧Rương Báu Câu Cá⟦/13⟧ hoặc ⟦14⟧Thùng Rác⟦/14⟧. Một ⟦16⟧Ao Cá⟦/16⟧ nuôi ⟦15⟧Dưa Chuột Siêu Cấp⟦/15⟧ có thể tạo ra 1–3 Thạch Anh Tím khi số lượng cá trong ao đạt 9 con. ⟦17⟧Tượng Phú Quý Vô Tận⟦/17⟧ tạo ra một viên Thạch Anh Tím mỗi năm vào ngày sinh nhật của ⟦18⟧Abigail⟦/18⟧, tức ngày 13 ⟦19⟧Mùa Thu⟦/19⟧.",
+"vi": "⟦1⟧Thạch Anh Tím⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧ có thể thu được từ ⟦3⟧Mỏ Thạch Anh Tím⟦/3⟧ và ⟦4⟧Mỏ Đá Quý⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧, từ ⟦6⟧Chim Đá Quý⟦/6⟧ màu tím trên ⟦7⟧Đảo Gừng⟦/7⟧ vào những ⟦8⟧ngày mưa⟦/8⟧, từ việc ⟦9⟧sàng lọc⟦/9⟧ hoặc rơi hiếm từ ⟦10⟧Slime Xanh Lá⟦/10⟧. Nó có 10% tỷ lệ rơi ra khi hạ gục ⟦11⟧Hộ Vệ Người Lùn⟦/11⟧ trong ⟦12⟧Hầm Ngục Núi Lửa⟦/12⟧, đồng thời thỉnh thoảng xuất hiện trong ⟦13⟧Rương Báu Câu Cá⟦/13⟧ hoặc ⟦14⟧Thùng Rác⟦/14⟧. Một ⟦16⟧Ao Cá⟦/16⟧ nuôi ⟦15⟧Hải Sâm Siêu Cấp⟦/15⟧ có thể tạo ra 1–3 Thạch Anh Tím khi số lượng cá trong ao đạt 9 con. ⟦17⟧Tượng Phú Quý Vô Tận⟦/17⟧ tạo ra một viên Thạch Anh Tím mỗi năm vào ngày sinh nhật của ⟦18⟧Abigail⟦/18⟧, tức ngày 13 ⟦19⟧Mùa Thu⟦/19⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -103,7 +103,7 @@
 },
 "200c582d3e": {
 "src": "⟦1⟧Cooking:⟦/1⟧ ⟦2⟧Fruit Salad⟦/2⟧, ⟦3⟧Pink Cake⟦/3⟧⟦4/⟧⟦5⟧Flowers:⟦/5⟧ ⟦6⟧Sunflower⟦/6⟧",
-"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Gỏi Trái Cây⟦/2⟧, ⟦3⟧Bánh Hồng⟦/3⟧⟦4/⟧⟦5⟧Hoa:⟦/5⟧ ⟦6⟧Hoa Hướng Dương⟦/6⟧",
+"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Gỏi Trái Cây⟦/2⟧, ⟦3⟧Bánh Kem Hồng⟦/3⟧⟦4/⟧⟦5⟧Hoa:⟦/5⟧ ⟦6⟧Hoa Hướng Dương⟦/6⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -173,7 +173,7 @@
 },
 "2013f51dd1": {
 "src": "Pirate Theme: ⟦1⟧Pirate Rug⟦/1⟧ and ⟦2⟧Pirate Double Bed⟦/2⟧",
-"vi": "Chủ Đề Hải Tặc: ⟦1⟧Thảm Hải Tặc⟦/1⟧ và ⟦2⟧Giường Đôi Cướp Biển⟦/2⟧",
+"vi": "Chủ Đề Hải Tặc: ⟦1⟧Thảm Hải Tặc⟦/1⟧ và ⟦2⟧Giường Đôi Hải Tặc⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -293,7 +293,7 @@
 },
 "2029b82ff1": {
 "src": "Putting a Winter Root in a ⟦1⟧Seed Maker⟦/1⟧ will generate 1-3 ⟦2⟧Winter Seeds⟦/2⟧.",
-"vi": "Cho Củ Mùa Đông vào ⟦1⟧Máy Ép Hạt Giống⟦/1⟧ sẽ tạo ra 1–3 ⟦2⟧Hạt Giống Mùa Đông⟦/2⟧.",
+"vi": "Cho Củ Mùa Đông vào ⟦1⟧Máy Tạo Hạt Giống⟦/1⟧ sẽ tạo ra 1–3 ⟦2⟧Hạt Giống Mùa Đông⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -815,7 +815,7 @@
 },
 "208c876af7": {
 "src": "⟦1⟧Carved Brazier⟦/1⟧",
-"vi": "⟦1⟧Lò Than Khắc Họa⟦/1⟧",
+"vi": "⟦1⟧Lò Than Chạm Khắc⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -927,7 +927,7 @@
 },
 "20a067dae5": {
 "src": "⟦1/⟧⟦2⟧If the player attempts to gift Elliott a Sea Cucumber or Super Cucumber, he will give it back to them reverting the item to regular quality.⟦/2⟧",
-"vi": "⟦1/⟧⟦2⟧Nếu người chơi tặng Elliott Hải Sâm hoặc Dưa Chuột Siêu Cấp, anh sẽ trả lại và đưa vật phẩm về chất lượng thường.⟦/2⟧",
+"vi": "⟦1/⟧⟦2⟧Nếu người chơi tặng Elliott Hải Sâm hoặc Hải Sâm Siêu Cấp, anh sẽ trả lại và đưa vật phẩm về chất lượng thường.⟦/2⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1309,7 +1309,7 @@
 },
 "20dea31775": {
 "src": "⟦1⟧Cow Decal⟦/1⟧",
-"vi": "⟦1⟧Decal Bò⟦/1⟧",
+"vi": "⟦1⟧Đề Can Bò⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
