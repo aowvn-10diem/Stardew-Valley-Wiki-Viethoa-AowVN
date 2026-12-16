@@ -145,7 +145,7 @@
 },
 "9814874f08": {
 "src": "⟦1⟧1⟦/1⟧ Unirrigated",
-"vi": "⟦1⟧1⟦/1⟧ Không có nước tưới tự nhiên",
+"vi": "⟦1⟧1⟦/1⟧ Chưa tưới",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -305,7 +305,7 @@
 },
 "983b5bfaa2": {
 "src": "The ⟦1⟧Joja Furniture Catalogue⟦/1⟧ is a catalogue of furniture and decor items that can be purchased at ⟦2⟧JojaMart⟦/2⟧ for ⟦3/⟧. It can also appear in the ⟦4⟧Traveling Cart⟦/4⟧ for ⟦5/⟧, but only after completing the ⟦6⟧Community Center⟦/6⟧ ⟦7⟧Bundles⟦/7⟧. There is a 10% chance the catalogue will appear in the Traveling Cart's shop inventory.",
-"vi": "⟦1⟧Danh Mục Nội Thất Joja⟦/1⟧ là một cuốn Danh Mục chứa đồ nội thất và vật dụng trang trí có thể mua tại ⟦2⟧Siêu Thị Joja⟦/2⟧ với giá ⟦3/⟧. Nó cũng có thể xuất hiện tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧ với giá ⟦5/⟧, nhưng chỉ sau khi đã hoàn thành các ⟦7⟧Gói vật phẩm⟦/7⟧ của ⟦6⟧Nhà Văn Hóa⟦/6⟧. Có 10% cơ hội Danh Mục này xuất hiện trong hàng hóa của Xe Hàng Lưu Động.",
+"vi": "⟦1⟧Danh Mục Nội Thất Joja⟦/1⟧ là một cuốn danh mục chứa đồ nội thất và vật dụng trang trí có thể mua tại ⟦2⟧Siêu Thị Joja⟦/2⟧ với giá ⟦3/⟧. Nó cũng có thể xuất hiện tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧ với giá ⟦5/⟧, nhưng chỉ sau khi đã hoàn thành các ⟦7⟧Gói vật phẩm⟦/7⟧ của ⟦6⟧Nhà Văn Hóa⟦/6⟧. Có 10% cơ hội danh mục này xuất hiện trong hàng hóa của Xe Hàng Lưu Động.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -704,7 +704,7 @@
 },
 "98809d967a": {
 "src": "⟦1⟧Fishing treasure chests⟦/1⟧.",
-"vi": "⟦1⟧Rương kho báu khi câu cá⟦/1⟧.",
+"vi": "⟦1⟧Rương Báu Câu Cá⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -744,7 +744,7 @@
 },
 "988f5ed12b": {
 "src": "⟦1⟧Mutant Bug Lair⟦/1⟧, ⟦2⟧Skull Cavern⟦/2⟧",
-"vi": "⟦1⟧Hang Bọ Đột Biến⟦/1⟧, ⟦2⟧Hang Đầu lâu⟦/2⟧",
+"vi": "⟦1⟧Hang Bọ Đột Biến⟦/1⟧, ⟦2⟧Hang Đầu Lâu⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox monster.location",
 "n": 1,
@@ -844,7 +844,7 @@
 },
 "989e1f0d04": {
 "src": "The ⟦1⟧Anchor⟦/1⟧ is an ⟦2⟧Artifact⟦/2⟧ that can be found by digging up an ⟦3⟧Artifact Spot⟦/3⟧ at ⟦4⟧the Beach⟦/4⟧ or from ⟦5⟧Fishing Treasure Chests⟦/5⟧. It also has a chance to appear inside ⟦6⟧Artifact Trove⟦/6⟧s.",
-"vi": "⟦1⟧Mỏ Neo⟦/1⟧ là một ⟦2⟧Cổ vật⟦/2⟧ có thể tìm thấy khi đào ⟦3⟧Điểm Cổ Vật⟦/3⟧ ở ⟦4⟧Bãi Biển⟦/4⟧ hoặc từ ⟦5⟧Rương Kho Báu Câu Cá⟦/5⟧. Nó cũng có tỷ lệ xuất hiện trong ⟦6⟧Kho Báu Cổ Vật⟦/6⟧.",
+"vi": "⟦1⟧Mỏ Neo⟦/1⟧ là một ⟦2⟧Cổ vật⟦/2⟧ có thể tìm thấy khi đào ⟦3⟧Điểm Cổ Vật⟦/3⟧ ở ⟦4⟧Bãi Biển⟦/4⟧ hoặc từ ⟦5⟧Rương Báu Câu Cá⟦/5⟧. Nó cũng có tỷ lệ xuất hiện trong ⟦6⟧Kho Báu Cổ Vật⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -934,7 +934,7 @@
 },
 "98aa8f586d": {
 "src": "Donation of this item contributes to the total count of donations for the ⟦1⟧Museum⟦/1⟧.",
-"vi": "Quyên góp vật phẩm này sẽ được tính vào tổng số vật phẩm quyên góp cho ⟦1⟧Bảo tàng⟦/1⟧.",
+"vi": "Quyên góp vật phẩm này sẽ được tính vào tổng số vật phẩm quyên góp cho ⟦1⟧Bảo Tàng⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 36,
@@ -1167,7 +1167,7 @@
 },
 "98d2023e05": {
 "src": "⟦1⟧Cookie⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Bánh quy⟦/1⟧",
+"vi": "Công thức ⟦1⟧Bánh Quy⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1278,7 +1278,7 @@
 },
 "98e7ae516d": {
 "src": "The ⟦1⟧Spotted Headscarf⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be ⟦3⟧tailored⟦/3⟧ using ⟦4⟧Cloth⟦/4⟧ and a ⟦5⟧Red Mushroom⟦/5⟧ at the sewing machine inside ⟦6⟧Emily's house⟦/6⟧ or the ⟦7⟧Sewing Machine⟦/7⟧ received as a reward for the ⟦8⟧\"Rock Rejuvenation\"⟦/8⟧ special order. It can also be obtained from ⟦9⟧Emily's outfit services⟦/9⟧ at the ⟦10⟧Desert Festival⟦/10⟧. Female players have a ≈2% chance⟦11/⟧ to receive the outfit with the Spotted Headscarf.",
-"vi": "⟦1⟧Khăn Chùm Đầu Đốm⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ và một cây ⟦5⟧Nấm Đỏ⟦/5⟧ tại Máy May trong ⟦6⟧nhà Emily⟦/6⟧, hoặc bằng chiếc ⟦7⟧Máy May⟦/7⟧ nhận được sau khi hoàn thành đơn đặt hàng đặc biệt ⟦8⟧\"Tái Tạo Đá Quý\"⟦/8⟧. Cũng có thể nhận được từ ⟦9⟧dịch vụ phối đồ của Emily⟦/9⟧ tại ⟦10⟧Lễ Hội Sa Mạc⟦/10⟧; nhân vật nữ có tỷ lệ ≈2%⟦11/⟧ nhận được bộ trang phục kèm Khăn Chùm Đầu Đốm.",
+"vi": "⟦1⟧Khăn Chùm Đầu Đốm⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ và một cây ⟦5⟧Nấm Đỏ⟦/5⟧ tại Máy May trong ⟦6⟧nhà Emily⟦/6⟧, hoặc bằng chiếc ⟦7⟧Máy May⟦/7⟧ nhận được sau khi hoàn thành đơn đặt hàng đặc biệt ⟦8⟧\"Khoáng Thạch Hồi Xuân\"⟦/8⟧. Cũng có thể nhận được từ ⟦9⟧dịch vụ phối đồ của Emily⟦/9⟧ tại ⟦10⟧Lễ Hội Sa Mạc⟦/10⟧; nhân vật nữ có tỷ lệ ≈2%⟦11/⟧ nhận được bộ trang phục kèm Khăn Chùm Đầu Đốm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1308,7 +1308,7 @@
 },
 "98ebf90f52": {
 "src": "⟦1/⟧ Crab Pot Bundle",
-"vi": "⟦1/⟧ Gói Lồng Cua",
+"vi": "⟦1/⟧ Gói Bẫy Cua",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,

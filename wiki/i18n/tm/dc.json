@@ -62,7 +62,7 @@
 },
 "dc0beea8ed": {
 "src": "Pizza is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Pizza không được dùng trong bất kỳ ⟦1⟧Gói⟦/1⟧ nào.",
+"vi": "Pizza không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -194,7 +194,7 @@
 },
 "dc2d45340f": {
 "src": "The Frozen Geode can be broken open by ⟦1⟧Clint⟦/1⟧ in the ⟦2⟧Blacksmith shop⟦/2⟧ for ⟦3/⟧ or by using a ⟦4⟧Geode Crusher⟦/4⟧.",
-"vi": "Có thể nhờ ⟦1⟧Clint⟦/1⟧ đập mở Hốc Tinh Băng tại ⟦2⟧Tiệm rèn⟦/2⟧ với phí ⟦3/⟧ hoặc dùng ⟦4⟧Máy Đập Hốc Tinh⟦/4⟧.",
+"vi": "Có thể nhờ ⟦1⟧Clint⟦/1⟧ đập mở Hốc Tinh Băng tại ⟦2⟧Tiệm Rèn⟦/2⟧ với phí ⟦3/⟧ hoặc dùng ⟦4⟧Máy Đập Hốc Tinh⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -336,7 +336,7 @@
 },
 "dc44e91aa3": {
 "src": "⟦1/⟧ Black Licorice⟦2/⟧⟦3/⟧ Fries⟦4/⟧⟦5/⟧ Joja Cola⟦6/⟧⟦7/⟧ JojaCorn⟦8/⟧⟦9/⟧ Nachos⟦10/⟧⟦11/⟧ Salted Peanuts⟦12/⟧⟦13/⟧ Truffle Popcorn",
-"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Khoai Tây Chiên⟦4/⟧⟦5/⟧ Nước Ngọt Joja⟦6/⟧⟦7/⟧ Bắp Rang Joja⟦8/⟧⟦9/⟧ Bánh Nachos⟦10/⟧⟦11/⟧ Đậu Phộng Muối⟦12/⟧⟦13/⟧ Bắp Rang Nấm Truffle",
+"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Khoai Chiên⟦4/⟧⟦5/⟧ Nước Ngọt Joja⟦6/⟧⟦7/⟧ Ngô Joja⟦8/⟧⟦9/⟧ Nachos⟦10/⟧⟦11/⟧ Đậu Phộng Rang Muối⟦12/⟧⟦13/⟧ Bỏng Ngô Nấm Truffle",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -346,7 +346,7 @@
 },
 "dc4e5f1870": {
 "src": "Regular Slime drops",
-"vi": "Vật phẩm rơi từ Chất Nhờn thường",
+"vi": "Vật phẩm rơi từ Slime thường",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 8,
@@ -579,7 +579,7 @@
 },
 "dc772f68ee": {
 "src": "Good morning, [Player]. I went out early and found this for you. I hope it's not too strange.",
-"vi": "Chào buổi sáng, [Player]. Tôi đã ra ngoài từ sớm và tìm thấy thứ này cho cậu/cô. Mong là nó không quá kỳ lạ.",
+"vi": "Chào buổi sáng, [Tên người chơi]. Tôi đã ra ngoài từ sớm và tìm thấy thứ này cho cậu/cô. Mong là nó không quá kỳ lạ.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -599,7 +599,7 @@
 },
 "dc79d8ed9d": {
 "src": "The following ⟦1⟧Crops⟦/1⟧ can be grown in Summer. Note that the \"Seed Price\" shown is the ⟦2⟧General Store⟦/2⟧ price, unless otherwise indicated. \"Maximum Harvests per Season\" assumes no ⟦3⟧fertilizer⟦/3⟧ is used and the ⟦4⟧Agriculturist profession⟦/4⟧ is not chosen. \"Gold/Day\" assumes no fertilizer is used and the ⟦5⟧Tiller profession⟦/5⟧ is not chosen. See the ⟦6⟧Crops page⟦/6⟧ for the full calculation.",
-"vi": "Các loại ⟦1⟧Cây Trồng⟦/1⟧ sau đây có thể trồng vào Mùa Hè. Lưu ý rằng \"Giá Hạt Giống\" hiển thị là giá tại ⟦2⟧Cửa Hàng Bách Hóa⟦/2⟧, trừ khi có ghi chú khác. \"Số Lần Thu Hoạch Tối Đa Mỗi Mùa\" giả định không dùng ⟦3⟧phân bón⟦/3⟧ và không chọn ⟦4⟧nghề Nhà Nông Học⟦/4⟧. \"Đồng/Ngày\" giả định không dùng phân bón và không chọn ⟦5⟧nghề Người Làm Đất⟦/5⟧. Xem ⟦6⟧trang Cây Trồng⟦/6⟧ để biết cách tính đầy đủ.",
+"vi": "Các loại ⟦1⟧cây trồng⟦/1⟧ sau đây có thể trồng vào Mùa Hè. Lưu ý rằng \"Giá Hạt Giống\" hiển thị là giá tại ⟦2⟧Cửa Hàng Bách Hóa⟦/2⟧, trừ khi có ghi chú khác. \"Số Lần Thu Hoạch Tối Đa Mỗi Mùa\" giả định không dùng ⟦3⟧phân bón⟦/3⟧ và không chọn ⟦4⟧nghề Nhà Nông Học⟦/4⟧. \"Đồng/Ngày\" giả định không dùng phân bón và không chọn ⟦5⟧nghề Nhà Canh Tác⟦/5⟧. Xem ⟦6⟧trang Cây Trồng⟦/6⟧ để biết cách tính đầy đủ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -609,7 +609,7 @@
 },
 "dc7bce1a5a": {
 "src": "Located to the southwest of the pond, this run-down building will open up shop when ⟦1⟧Achievements⟦/1⟧ start to be earned. Once open for business, the ⟦2⟧Hat Mouse⟦/2⟧ will sell the player ⟦3⟧hats⟦/3⟧ based on the achievements they've unlocked.",
-"vi": "Nằm ở phía tây nam cái ao, căn nhà đổ nát này sẽ mở bán khi bắt đầu đạt được ⟦1⟧Thành tựu⟦/1⟧. Khi mở cửa, ⟦2⟧Chuột Bán Mũ⟦/2⟧ sẽ bán ⟦3⟧mũ⟦/3⟧ dựa trên các thành tựu đã mở khóa.",
+"vi": "Nằm ở phía tây nam cái ao, căn nhà đổ nát này sẽ mở bán khi bắt đầu đạt được ⟦1⟧Thành Tựu⟦/1⟧. Khi mở cửa, ⟦2⟧Chuột Bán Mũ⟦/2⟧ sẽ bán ⟦3⟧mũ⟦/3⟧ dựa trên các thành tựu đã mở khóa.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -619,7 +619,7 @@
 },
 "dc7cf52586": {
 "src": "⟦1/⟧ ⟦2/⟧ ⟦3⟧Mining⟦/3⟧ Mastery",
-"vi": "⟦1/⟧ ⟦2/⟧ Tinh thông ⟦3⟧Khai Khoáng⟦/3⟧",
+"vi": "⟦1/⟧ ⟦2/⟧ Tinh Thông ⟦3⟧Khai Khoáng⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -659,7 +659,7 @@
 },
 "dc82468ffd": {
 "src": "The ⟦1⟧Farm Computer⟦/1⟧ is a piece of ⟦2⟧craftable equipment⟦/2⟧ for displaying information about the current location. The player receives the recipe after completing either the ⟦3⟧\"Biome Balance\"⟦/3⟧ or ⟦4⟧\"Aquatic Overpopulation\"⟦/4⟧ special orders for ⟦5⟧Demetrius⟦/5⟧.",
-"vi": "⟦1⟧Máy Tính Nông Trại⟦/1⟧ là một ⟦2⟧thiết bị chế tạo được⟦/2⟧ dùng để hiển thị thông tin về khu vực hiện tại. Người chơi nhận được công thức sau khi hoàn thành một trong hai đơn đặt hàng đặc biệt ⟦3⟧\"Cân Bằng Sinh Thái\"⟦/3⟧ hoặc ⟦4⟧\"Bùng Nổ Sinh Vật Biển\"⟦/4⟧ cho ⟦5⟧Demetrius⟦/5⟧.",
+"vi": "⟦1⟧Máy Tính Nông Trại⟦/1⟧ là một ⟦2⟧thiết bị chế tạo được⟦/2⟧ dùng để hiển thị thông tin về khu vực hiện tại. Người chơi nhận được công thức sau khi hoàn thành một trong hai đơn đặt hàng đặc biệt ⟦3⟧\"Cân Bằng Sinh Thái\"⟦/3⟧ hoặc ⟦4⟧\"Bùng Nổ Thủy Sinh\"⟦/4⟧ cho ⟦5⟧Demetrius⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -689,7 +689,7 @@
 },
 "dc87886ae7": {
 "src": "They can be purchased at ⟦1⟧Pierre's General Store⟦/1⟧ starting in year 2, from the Magic Shop Boat at the ⟦2⟧Night Market⟦/2⟧ on Winter 17 (starting in year 2), and occasionally from the ⟦3⟧Traveling Cart⟦/3⟧. They can also be obtained by using the ⟦4⟧Seed Maker⟦/4⟧, as well as having a chance of being planted when using ⟦5⟧Mixed Seeds⟦/5⟧.  Five to twenty Artichoke Seeds may occasionally be found in ⟦6⟧treasure rooms⟦/6⟧ in the Skull Cavern. Eight to twenty Artichoke Seeds may be received from opening a ⟦7⟧Mystery Box⟦/7⟧ or ⟦8⟧Golden Mystery Box⟦/8⟧.",
-"vi": "Có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ từ Năm thứ 2 trở đi, tại Thuyền Cửa Hàng Phép Thuật ở ⟦2⟧Chợ Đêm⟦/2⟧ vào ngày 17 Mùa Đông (từ Năm thứ 2 trở đi), và thỉnh thoảng tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧. Cũng có thể thu được bằng ⟦4⟧Máy Tạo Hạt Giống⟦/4⟧ hoặc có tỉ lệ mọc ra khi gieo ⟦5⟧Hạt Giống Hỗn Hợp⟦/5⟧. Đôi khi có thể tìm thấy 5 đến 20 Hạt Giống Atisô trong ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu lâu, hoặc nhận được 8 đến 20 hạt khi mở ⟦7⟧Hộp Bí Ẩn⟦/7⟧ hay ⟦8⟧Hộp Bí Ẩn Vàng⟦/8⟧.",
+"vi": "Có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ từ Năm thứ 2 trở đi, tại Thuyền Cửa Hàng Phép Thuật ở ⟦2⟧Chợ Đêm⟦/2⟧ vào ngày 17 Mùa Đông (từ Năm thứ 2 trở đi), và thỉnh thoảng tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧. Cũng có thể thu được bằng ⟦4⟧Máy Tạo Hạt Giống⟦/4⟧ hoặc có tỉ lệ mọc ra khi gieo ⟦5⟧Hạt Giống Hỗn Hợp⟦/5⟧. Đôi khi có thể tìm thấy 5 đến 20 Hạt Giống Atisô trong ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu, hoặc nhận được 8 đến 20 hạt khi mở ⟦7⟧Hộp Bí Ẩn⟦/7⟧ hay ⟦8⟧Hộp Bí Ẩn Vàng⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -793,7 +793,7 @@
 },
 "dc99b099fc": {
 "src": "⟦1/⟧ Black Licorice⟦2/⟧⟦3/⟧ Cotton Candy⟦4/⟧⟦5/⟧ Fries⟦6/⟧⟦7/⟧ Jawbreaker⟦8/⟧⟦9/⟧ Joja Cola⟦10/⟧⟦11/⟧ JojaCorn⟦12/⟧⟦13/⟧ Nachos⟦14/⟧⟦15/⟧ Personal Pizza⟦16/⟧⟦17/⟧ Rock Candy⟦18/⟧⟦19/⟧ Sour Slimes",
-"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Kẹo Bông Gòn⟦4/⟧⟦5/⟧ Khoai Tây Chiên⟦6/⟧⟦7/⟧ Kẹo Cứng Jawbreaker⟦8/⟧⟦9/⟧ Nước Ngọt Joja⟦10/⟧⟦11/⟧ Bắp Rang Joja⟦12/⟧⟦13/⟧ Bánh Nachos⟦14/⟧⟦15/⟧ Pizza Cá Nhân⟦16/⟧⟦17/⟧ Kẹo Đá⟦18/⟧⟦19/⟧ Kẹo Dẻo Slime Chua",
+"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Kẹo Bông Gòn⟦4/⟧⟦5/⟧ Khoai Tây Chiên⟦6/⟧⟦7/⟧ Kẹo Cứng Jawbreaker⟦8/⟧⟦9/⟧ Nước Ngọt Joja⟦10/⟧⟦11/⟧ Bắp Rang Joja⟦12/⟧⟦13/⟧ Bánh Nachos⟦14/⟧⟦15/⟧ Pizza Cá Nhân⟦16/⟧⟦17/⟧ Kẹo Đá⟦18/⟧⟦19/⟧ Kẹo Slime Chua",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -915,7 +915,7 @@
 },
 "dcb8e36cc2": {
 "src": "The official updates on PC are ported to other platforms by specialized porting companies. ⟦1⟧The Secret Police⟦/1⟧ ported mobile versions 1.0 through 1.4, and ⟦2⟧Sickhead Games⟦/2⟧ ported mobile version 1.5. Sickhead Games also ported all console versions.",
-"vi": "Các bản cập nhật chính thức trên PC được chuyển hệ sang các nền tảng khác bởi các công ty chuyên trách. ⟦1⟧The Secret Police⟦/1⟧ đã chuyển hệ các phiên bản di động từ 1.0 đến 1.4, và ⟦2⟧Sickhead Games⟦/2⟧ chuyển hệ phiên bản di động 1.5. Sickhead Games cũng là đơn vị chuyển hệ toàn bộ các phiên bản máy chơi game console.",
+"vi": "Các công ty chuyên trách sẽ chuyển hệ các bản cập nhật chính thức trên PC sang các nền tảng khác. ⟦1⟧The Secret Police⟦/1⟧ đã chuyển hệ các phiên bản di động từ 1.0 đến 1.4, và ⟦2⟧Sickhead Games⟦/2⟧ chuyển hệ phiên bản di động 1.5. Sickhead Games cũng là đơn vị chuyển hệ toàn bộ các phiên bản máy chơi game console.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1069,7 +1069,7 @@
 },
 "dcccac66ca": {
 "src": "Grandpa's Shrine",
-"vi": "Đền Thờ Ông Nội",
+"vi": "Mộ Ông Nội",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -1161,7 +1161,7 @@
 },
 "dce877e0d4": {
 "src": "⟦1⟧Museum⟦/1⟧ donation reward",
-"vi": "Thưởng quyên góp ⟦1⟧Bảo tàng⟦/1⟧",
+"vi": "Thưởng quyên góp ⟦1⟧Bảo Tàng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,

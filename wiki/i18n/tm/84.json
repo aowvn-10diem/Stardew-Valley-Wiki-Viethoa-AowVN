@@ -63,7 +63,7 @@
 },
 "840c375387": {
 "src": "The ⟦1⟧Standing Geode⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that can be obtained only by donating 11 ⟦3⟧Minerals⟦/3⟧ to the ⟦4⟧Museum⟦/4⟧.",
-"vi": "⟦1⟧Hốc Tinh Đứng⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ chỉ có thể nhận được bằng cách quyên góp 11 ⟦3⟧Khoáng sản⟦/3⟧ cho ⟦4⟧Bảo tàng⟦/4⟧.",
+"vi": "⟦1⟧Hốc Tinh Đứng⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ chỉ có thể nhận được bằng cách quyên góp 11 ⟦3⟧Khoáng sản⟦/3⟧ cho ⟦4⟧Bảo Tàng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -220,7 +220,7 @@
 },
 "84276dc6f9": {
 "src": "Add Southern Room",
-"vi": "Thêm phòng phía Nam",
+"vi": "Thêm phòng phía nam",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -311,7 +311,7 @@
 },
 "84325267aa": {
 "src": "Marnie greets the player as they come out of the ⟦1⟧farmhouse⟦/1⟧. She will tell the player that she is trying to train her goats to say \"hello\" but they will not cooperate unless she has their favorite food, ⟦2⟧Cave Carrot⟦/2⟧s. Marnie asks the player to bring one to her ranch between 9 AM and 5 PM. If the player enters ⟦3⟧Marnie's Ranch⟦/3⟧ during that time (opening hours may contradict this) with a ⟦4⟧Cave Carrot⟦/4⟧ in their inventory, a cutscene will occur with the player giving Marnie the carrot. This cutscene will trigger regardless of whether or not Marnie is home.",
-"vi": "Marnie chào hỏi anh/chị khi anh/chị bước ra khỏi ⟦1⟧nhà nông trại⟦/1⟧. Bác ấy kể rằng mình đang tập cho đàn dê nói \"xin chào\" nhưng chúng không chịu hợp tác nếu không có món khoái khẩu là ⟦2⟧Cà Rốt Hang Động⟦/2⟧. Marnie nhờ anh/chị mang một củ đến trang trại của bác ấy trong khoảng 9:00 sáng đến 5:00 chiều. Nếu anh/chị bước vào ⟦3⟧Trang trại của Marnie⟦/3⟧ trong khung giờ đó (giờ mở cửa có thể không khớp với khung giờ này) với một củ ⟦4⟧Cà Rốt Hang Động⟦/4⟧ trong hành trang, một đoạn cắt cảnh sẽ diễn ra khi anh/chị đưa củ Cà Rốt cho Marnie. Đoạn cắt cảnh này sẽ kích hoạt bất kể Marnie có ở nhà hay không.",
+"vi": "Marnie chào hỏi anh/chị khi anh/chị bước ra khỏi ⟦1⟧nhà nông trại⟦/1⟧. Bác ấy kể rằng mình đang tập cho đàn dê nói \"xin chào\" nhưng chúng không chịu hợp tác nếu không có món khoái khẩu là ⟦2⟧Cà Rốt Hang Động⟦/2⟧. Marnie nhờ anh/chị mang một củ đến trang trại của bác ấy trong khoảng 9:00 sáng đến 5:00 chiều. Nếu anh/chị bước vào ⟦3⟧Trang Trại Của Marnie⟦/3⟧ trong khung giờ đó (giờ mở cửa có thể không khớp với khung giờ này) với một củ ⟦4⟧Cà Rốt Hang Động⟦/4⟧ trong hành trang, một đoạn cắt cảnh sẽ diễn ra khi anh/chị đưa củ Cà Rốt cho Marnie. Đoạn cắt cảnh này sẽ kích hoạt bất kể Marnie có ở nhà hay không.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -431,7 +431,7 @@
 },
 "843f5220b9": {
 "src": "If the player runs out of ⟦1⟧health⟦/1⟧ while exploring Skull Cavern, they will wake up sometime later on the same day in ⟦2⟧Harvey's Clinic⟦/2⟧. A fee of ⟦3/⟧ will be deducted for emergency surgery. Several items may also be lost. Passing out at 2:00 am will cause the player to lose ⟦4/⟧ or 10% of funds, whichever is less.",
-"vi": "Nếu cạn ⟦1⟧máu⟦/1⟧ khi đang khám phá Hang Đầu lâu, người chơi sẽ tỉnh dậy muộn hơn trong cùng ngày tại ⟦2⟧Trạm Xá của Harvey⟦/2⟧, bị trừ ⟦3/⟧ phí phẫu thuật khẩn cấp và có thể mất một số vật phẩm. Ngất xỉu lúc 2:00 sáng sẽ làm mất ⟦4/⟧ hoặc 10% số tiền hiện có, tùy mức nào thấp hơn.",
+"vi": "Nếu cạn ⟦1⟧máu⟦/1⟧ khi đang khám phá Hang Đầu Lâu, người chơi sẽ tỉnh dậy muộn hơn trong cùng ngày tại ⟦2⟧Trạm Xá Của Harvey⟦/2⟧, bị trừ ⟦3/⟧ phí phẫu thuật khẩn cấp và có thể mất một số vật phẩm. Ngất xỉu lúc 2:00 sáng sẽ làm mất ⟦4/⟧ hoặc 10% số tiền hiện có, tùy mức nào thấp hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -491,7 +491,7 @@
 },
 "844f96a4e4": {
 "src": "⟦1⟧The morning after donating 60 items to the ⟦2⟧Museum⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧Buổi sáng sau khi quyên góp 60 vật phẩm cho ⟦2⟧Bảo tàng⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧Buổi sáng sau khi quyên góp 60 vật phẩm cho ⟦2⟧Bảo Tàng⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -511,7 +511,7 @@
 },
 "8452cd8537": {
 "src": "The best times to upgrade the watering can are the day before it is predicted to rain, as the rain will water the crops, or the 27th day of the ⟦1⟧season⟦/1⟧ after watering any crops that are expected to ripen on the 28th. The ⟦2⟧Blacksmith⟦/2⟧ will need 2 days to upgrade any tools, including the watering can.",
-"vi": "Thời điểm tốt nhất để nâng cấp Bình Tưới là vào ngày trước hôm có dự báo mưa (vì nước mưa sẽ tưới cây thay), hoặc vào ngày thứ 27 của ⟦1⟧mùa⟦/1⟧ sau khi đã tưới xong các cây dự kiến chín vào ngày 28. ⟦2⟧Tiệm rèn⟦/2⟧ cần 2 ngày để nâng cấp bất kỳ công cụ nào, bao gồm cả Bình Tưới.",
+"vi": "Thời điểm tốt nhất để nâng cấp Bình Tưới là vào ngày trước hôm có dự báo mưa (vì nước mưa sẽ tưới cây thay), hoặc vào ngày thứ 27 của ⟦1⟧mùa⟦/1⟧ sau khi đã tưới xong các cây dự kiến chín vào ngày 28. ⟦2⟧Tiệm Rèn⟦/2⟧ cần 2 ngày để nâng cấp bất kỳ công cụ nào, bao gồm cả Bình Tưới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -612,7 +612,7 @@
 },
 "8467e3aed6": {
 "src": "Leaving home to go to the river south of ⟦1⟧Marnie's Ranch⟦/1⟧.",
-"vi": "Rời nhà đi ra bờ sông phía nam ⟦1⟧Trang trại của Marnie⟦/1⟧.",
+"vi": "Rời nhà đi ra bờ sông phía nam ⟦1⟧Trang Trại Của Marnie⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -705,7 +705,7 @@
 },
 "84735cf0e9": {
 "src": "The ⟦1⟧Grave Stone⟦/1⟧ decoration can be purchased and used to decorate the farm.  It can also be seen at the ⟦2⟧Spirit's Eve⟦/2⟧ festival, at the maze entrance and on the playground.",
-"vi": "Đồ trang trí ⟦1⟧Bia Mộ⟦/1⟧ có thể mua về để trang trí nông trại. Cũng xuất hiện tại lễ hội ⟦2⟧Đêm hội Linh hồn⟦/2⟧, ngay lối vào mê cung và ở sân chơi.",
+"vi": "Đồ trang trí ⟦1⟧Bia Mộ⟦/1⟧ có thể mua về để trang trí nông trại. Cũng xuất hiện tại lễ hội ⟦2⟧Đêm Hội Linh Hồn⟦/2⟧, ngay lối vào mê cung và ở sân chơi.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -735,7 +735,7 @@
 },
 "847a1c8761": {
 "src": "⟦1⟧See ⟦2⟧Proficiency⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧Xem ⟦2⟧Độ thành thạo⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧Xem ⟦2⟧Hiệu Năng⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 4,
@@ -747,7 +747,7 @@
 },
 "847bb4bc4f": {
 "src": "Reach level 25 in the ⟦1⟧Skull Cavern⟦/1⟧.",
-"vi": "Đạt tới tầng 25 trong ⟦1⟧Hang Đầu lâu⟦/1⟧.",
+"vi": "Đạt tới tầng 25 trong ⟦1⟧Hang Đầu Lâu⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1060,7 +1060,7 @@
 },
 "84bdfc9409": {
 "src": "⟦1/⟧ Maru responds: \"I see. Well it wasn't a very funny joke.\" She thanks you for coming by and leaves.",
-"vi": "⟦1/⟧ Maru đáp: \"Ra vậy. Mà câu đùa đó chẳng vui chút nào đâu.\" Em cảm ơn anh/chị đã ghé qua rồi rời đi.",
+"vi": "⟦1/⟧ Maru đáp: \"Ra vậy. Mà câu đùa đó chẳng vui chút nào đâu.\" Cô ấy cảm ơn anh/chị đã ghé qua rồi rời đi.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1090,7 +1090,7 @@
 },
 "84c102bc19": {
 "src": "You've really accomplished a lot since you moved here, [Player]. It's incredible. I think it's safe to say that you were meant to be a farmer!",
-"vi": "Anh/Em đã đạt được biết bao nhiêu thành quả kể từ ngày chuyển về đây rồi đấy, [Người chơi]. Thật đáng kinh ngạc. Em/Chị tin chắc anh/em sinh ra là để làm nông dân rồi!",
+"vi": "Anh/Em đã đạt được biết bao nhiêu thành quả kể từ ngày chuyển về đây rồi đấy, [Tên người chơi]. Thật đáng kinh ngạc. Em/Chị tin chắc anh/em sinh ra là để làm nông dân rồi!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1263,7 +1263,7 @@
 },
 "84e706ac19": {
 "src": "⟦1⟧Thermal Boots⟦/1⟧ are a ⟦2⟧footwear⟦/2⟧ item in Stardew Valley. They can be found as a ⟦3⟧special item⟦/3⟧ on floors 41-79 of ⟦4⟧The Mines⟦/4⟧ by killing ⟦5⟧special monsters⟦/5⟧ or by breaking ⟦6⟧crates and barrels⟦/6⟧. They can also be found in ⟦7⟧Fishing Treasure Chests⟦/7⟧ after reaching ⟦8⟧Fishing level 2⟦/8⟧. They are a possible reward for the chest on floor 50 of the Mines if \"remixed\" mine rewards are selected in the ⟦9⟧Advanced Options⟦/9⟧ menu when starting a new game.",
-"vi": "⟦1⟧Ủng Nhiệt Năng⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ trong Thung lũng Stardew. Có thể tìm thấy dưới dạng ⟦3⟧vật phẩm đặc biệt⟦/3⟧ tại các tầng 41–79 của ⟦4⟧Hầm Mỏ⟦/4⟧ bằng cách tiêu diệt ⟦5⟧quái vật đặc biệt⟦/5⟧ hoặc đập vỡ ⟦6⟧thùng gỗ và thùng phi⟦/6⟧. Cũng có thể tìm thấy trong ⟦7⟧Rương Báu Câu Cá⟦/7⟧ sau khi đạt ⟦8⟧Câu Cá cấp 2⟦/8⟧. Đây cũng là một phần thưởng có thể xuất hiện trong rương ở tầng 50 của Hầm Mỏ nếu tùy chọn phần thưởng Hầm Mỏ \"trộn lại\" được bật trong menu ⟦9⟧Tùy Chọn Nâng Cao⟦/9⟧ khi tạo trò chơi mới.",
+"vi": "⟦1⟧Ủng Nhiệt Năng⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ trong Thung Lũng Stardew. Có thể tìm thấy dưới dạng ⟦3⟧vật phẩm đặc biệt⟦/3⟧ tại các tầng 41–79 của ⟦4⟧Hầm Mỏ⟦/4⟧ bằng cách tiêu diệt ⟦5⟧quái vật đặc biệt⟦/5⟧ hoặc đập vỡ ⟦6⟧Thùng Gỗ và Thùng Phuy⟦/6⟧. Cũng có thể tìm thấy trong ⟦7⟧Rương Báu Câu Cá⟦/7⟧ sau khi đạt ⟦8⟧Câu Cá cấp 2⟦/8⟧. Đây cũng là một phần thưởng có thể xuất hiện trong rương ở tầng 50 của Hầm Mỏ nếu tùy chọn phần thưởng Hầm Mỏ \"trộn lại\" được bật trong menu ⟦9⟧Tùy Chọn Nâng Cao⟦/9⟧ khi tạo trò chơi mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

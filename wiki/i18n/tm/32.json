@@ -347,7 +347,7 @@
 },
 "323de4432e": {
 "src": "Pantry⟦1/⟧Reward",
-"vi": "Phần thưởng⟦1/⟧Phòng Chứa Đồ",
+"vi": "Phần thưởng⟦1/⟧Chạn Thức Ăn",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -430,7 +430,7 @@
 },
 "32486843e4": {
 "src": "⟦1⟧Orange⟦/1⟧: ⟦2⟧Copper Ore⟦/2⟧ from the ⟦3⟧Blacksmith⟦/3⟧ (Cost: ⟦4/⟧ x 100 = ⟦5/⟧)",
-"vi": "⟦1⟧Cam⟦/1⟧: ⟦2⟧Quặng Đồng⟦/2⟧ mua tại ⟦3⟧Tiệm rèn⟦/3⟧ (Chi phí: ⟦4/⟧ x 100 = ⟦5/⟧)",
+"vi": "⟦1⟧Cam⟦/1⟧: ⟦2⟧Quặng Đồng⟦/2⟧ mua tại ⟦3⟧Tiệm Rèn⟦/3⟧ (Chi phí: ⟦4/⟧ x 100 = ⟦5/⟧)",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -521,7 +521,7 @@
 },
 "325c83c9cc": {
 "src": "The solar panel counts sunny days based on the location it is placed. Thus, a solar panel placed down on ⟦1⟧Ginger Island⟦/1⟧ will not be affected by rain in Stardew Valley, and vice versa.",
-"vi": "Tấm Năng Lượng Mặt Trời đếm số ngày nắng dựa trên khu vực đặt máy. Do đó, tấm đặt trên ⟦1⟧Đảo Gừng⟦/1⟧ sẽ không bị ảnh hưởng bởi trời mưa ở Thung lũng Stardew và ngược lại.",
+"vi": "Tấm Năng Lượng Mặt Trời đếm số ngày nắng dựa trên khu vực đặt máy. Do đó, tấm đặt trên ⟦1⟧Đảo Gừng⟦/1⟧ sẽ không bị ảnh hưởng bởi trời mưa ở Thung Lũng Stardew và ngược lại.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -581,7 +581,7 @@
 },
 "3265038c4e": {
 "src": "In addition to quests posted on the \"Help Wanted\" board, there are several Story Quests unlocked during gameplay.  There is no penalty for accepting a Story Quest involving item delivery and then deleting it from the player's journal without completing it.  Story Quests do not count towards the \"Gofer\" or \"A Big Help\" ⟦1⟧Achievements⟦/1⟧.",
-"vi": "Ngoài các nhiệm vụ đăng trên bảng \"Cần Giúp Đỡ\", trò chơi còn có nhiều Nhiệm vụ Cốt truyện mở khóa trong quá trình chơi. Không có hình phạt nào nếu nhận Nhiệm vụ Cốt truyện yêu cầu giao vật phẩm rồi xóa khỏi nhật ký mà không hoàn thành. Nhiệm vụ Cốt truyện không tính vào ⟦1⟧Thành tựu⟦/1⟧ \"Người Chạy việc\" hay \"Sự giúp đỡ lớn\".",
+"vi": "Ngoài các nhiệm vụ đăng trên bảng \"Cần Giúp Đỡ\", trò chơi còn có nhiều Nhiệm vụ Cốt truyện mở khóa trong quá trình chơi. Không có hình phạt nào nếu nhận Nhiệm vụ Cốt truyện yêu cầu giao vật phẩm rồi xóa khỏi nhật ký mà không hoàn thành. Nhiệm vụ Cốt truyện không tính vào ⟦1⟧Thành tựu⟦/1⟧ \"Người Chạy Việc\" hay \"Sự Giúp Đỡ Lớn\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -839,7 +839,7 @@
 },
 "328e274fe4": {
 "src": "Farmhouse upgrades require three days to complete.",
-"vi": "Các lần nâng cấp Nhà nông trại mất 3 ngày để hoàn thành.",
+"vi": "Các lần nâng cấp Nhà Nông Trại mất 3 ngày để hoàn thành.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -849,7 +849,7 @@
 },
 "328ef10df4": {
 "src": "|⟦1⟧Blue Grass Starter⟦/1⟧",
-"vi": "|⟦1⟧Hạt Cỏ Xanh⟦/1⟧",
+"vi": "|⟦1⟧Hạt Giống Cỏ Xanh⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -990,7 +990,7 @@
 },
 "32a558de3f": {
 "src": "Geminite is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Đá Geminit không được dùng trong bất kỳ ⟦1⟧Gói⟦/1⟧ nào.",
+"vi": "Đá Geminit không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1121,7 +1121,7 @@
 },
 "32bbbee544": {
 "src": "By the river south of ⟦1⟧Marnie's Ranch⟦/1⟧, taking pictures.",
-"vi": "Đứng chụp ảnh bên bờ sông phía nam ⟦1⟧Trang trại của Marnie⟦/1⟧.",
+"vi": "Đứng chụp ảnh bên bờ sông phía nam ⟦1⟧Trang Trại Của Marnie⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1151,7 +1151,7 @@
 },
 "32c2c49cd8": {
 "src": "Qi's Kindness",
-"vi": "Lòng Tốt Của Qi",
+"vi": "Lòng Tốt Của Kì",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1191,7 +1191,7 @@
 },
 "32c99e6ec4": {
 "src": "⟦1⟧SquidFest⟦/1⟧ is a ⟦2⟧fishing⟦/2⟧ mini ⟦3⟧festival⟦/3⟧ which takes place at ⟦4⟧the Beach⟦/4⟧ on the 12th and 13th of every ⟦5⟧Winter⟦/5⟧. The festival begins at 6:10am and ends at 2:00am on both days. During the festival, ⟦6⟧Squid⟦/6⟧ can be caught all day long. Catching certain amounts of squid will earn the player prizes.",
-"vi": "⟦1⟧Lễ hội Mực⟦/1⟧ là một ⟦3⟧lễ hội⟦/3⟧ nhỏ về ⟦2⟧câu cá⟦/2⟧ diễn ra tại ⟦4⟧Bãi Biển⟦/4⟧ vào ngày 12 và 13 ⟦5⟧Mùa Đông⟦/5⟧ hằng năm. Lễ hội bắt đầu lúc 6:10 sáng và kết thúc lúc 2:00 sáng trong cả hai ngày. Trong suốt lễ hội, có thể câu ⟦6⟧Mực Ống⟦/6⟧ cả ngày lẫn đêm. Câu được số lượng mực nhất định sẽ mang lại phần thưởng cho người chơi.",
+"vi": "⟦1⟧Lễ Hội Mực⟦/1⟧ là một ⟦3⟧lễ hội⟦/3⟧ nhỏ về ⟦2⟧câu cá⟦/2⟧ diễn ra tại ⟦4⟧Bãi Biển⟦/4⟧ vào ngày 12 và 13 ⟦5⟧Mùa Đông⟦/5⟧ hằng năm. Lễ hội bắt đầu lúc 6:10 sáng và kết thúc lúc 2:00 sáng trong cả hai ngày. Trong suốt lễ hội, có thể câu ⟦6⟧Mực Ống⟦/6⟧ cả ngày lẫn đêm. Câu được số lượng mực nhất định sẽ mang lại phần thưởng cho người chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1311,7 +1311,7 @@
 },
 "32da2bee00": {
 "src": "⟦1/⟧ Wild Medicine Bundle",
-"vi": "⟦1/⟧ Gói Thầy thuốc",
+"vi": "⟦1/⟧ Gói Thầy Thuốc",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1401,7 +1401,7 @@
 },
 "32f750baba": {
 "src": "Enter ⟦1⟧Marnie's Ranch⟦/1⟧ at any time.",
-"vi": "Vào ⟦1⟧Trang trại của Marnie⟦/1⟧ vào bất kỳ thời điểm nào.",
+"vi": "Vào ⟦1⟧Trang Trại Của Marnie⟦/1⟧ vào bất kỳ thời điểm nào.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,

@@ -154,7 +154,7 @@
 },
 "821ff50f49": {
 "src": "Unlocks the door to the ⟦1⟧Skull Cavern⟦/1⟧ and unlocks the ⟦2⟧Junimo Kart⟦/2⟧ machine in ⟦3⟧the Stardrop Saloon⟦/3⟧.",
-"vi": "Mở khóa cửa vào ⟦1⟧Hang Đầu lâu⟦/1⟧ và mở khóa máy game ⟦2⟧Junimo Kart⟦/2⟧ tại ⟦3⟧Quán Rượu Stardrop⟦/3⟧.",
+"vi": "Mở khóa cửa vào ⟦1⟧Hang Đầu Lâu⟦/1⟧ và mở khóa máy game ⟦2⟧Junimo Kart⟦/2⟧ tại ⟦3⟧Quán Rượu Stardrop⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -174,7 +174,7 @@
 },
 "8221f431d0": {
 "src": "Speak to the ⟦1⟧Henchman⟦/1⟧ outside the Witch's hut and give him ⟦2⟧Void Mayonnaise⟦/2⟧ as a gift. Take the ⟦3⟧Magic Ink⟦/3⟧ from the Witch's Hut and give it to the Wizard.",
-"vi": "Nói chuyện với ⟦1⟧Tay Sai⟦/1⟧ bên ngoài Túp Lều Phù Thủy và tặng hắn ⟦2⟧Sốt Mayonnaise Hư Không⟦/2⟧. Lấy ⟦3⟧Mực Ma Thuật⟦/3⟧ trong Túp Lều Phù Thủy và giao lại cho Phù Thủy.",
+"vi": "Nói chuyện với ⟦1⟧Tay Sai⟦/1⟧ bên ngoài Lều Mụ Phù Thủy và tặng hắn ⟦2⟧Sốt Mayonnaise Hư Không⟦/2⟧. Lấy ⟦3⟧Mực Ma Thuật⟦/3⟧ trong Lều Mụ Phù Thủy và giao lại cho Phù Thủy.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -204,7 +204,7 @@
 },
 "82236337b8": {
 "src": "Tap-to-move & (Joystick & Buttons) (weapons)",
-"vi": "Chạm để di chuyển & (Cần điều khiển & Nút bấm) (vũ khí)",
+"vi": "Chạm Di Chuyển & (Cần Điều Khiển & Nút Bấm) (vũ khí)",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -359,7 +359,7 @@
 },
 "823832af4f": {
 "src": "⟦1/⟧ Maru responds: \"Thanks. That means a lot to me, <your name>. I know gadgets aren't really your kind of thing... but I do appreciate that you're showing interest in what I do. I wish I could return the favor somehow.\"",
-"vi": "⟦1/⟧ Maru đáp: \"Cảm ơn anh/chị. Câu nói đó có ý nghĩa với em lắm, <tên anh/chị>. Em biết mấy món đồ máy móc không hẳn là gu của anh/chị... nhưng em thực sự trân trọng việc anh/chị quan tâm đến những gì em làm. Ước gì em có cách nào đó để đền đáp lại.\"",
+"vi": "⟦1/⟧ Maru đáp: \"Cảm ơn anh/chị. Câu nói đó có ý nghĩa với em lắm, [Tên người chơi]. Em biết mấy món đồ máy móc không hẳn là gu của anh/chị... nhưng em thực sự trân trọng việc anh/chị quan tâm đến những gì em làm. Ước gì em có cách nào đó để đền đáp lại.\"",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -369,7 +369,7 @@
 },
 "8238747da8": {
 "src": "(Name),",
-"vi": "(Tên),",
+"vi": "[Tên người chơi],",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -444,7 +444,7 @@
 },
 "8240824cff": {
 "src": "Pantry",
-"vi": "Phòng Chứa Đồ",
+"vi": "Chạn Thức Ăn",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 2,
@@ -698,7 +698,7 @@
 },
 "82755646da": {
 "src": "⟦1⟧\"Aquatic Overpopulation\" / \"Biome Balance\"⟦/1⟧ Special Order",
-"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Bùng Nổ Sinh Vật Biển\" / \"Cân Bằng Sinh Thái\"⟦/1⟧",
+"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Bùng Nổ Thủy Sinh\" / \"Cân Bằng Sinh Thái\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -819,7 +819,7 @@
 },
 "8292b7e0dc": {
 "src": "Once the player has gained 4 hearts of ⟦1⟧friendship⟦/1⟧ with the Wizard, the teleportation runes located in the Witch's Hut and Wizard's Tower basement can be used at anytime to teleport between the two locations.  Prior to earning 4 hearts, the player will be teleported to the Wizard's basement from the Witch's Hut, but will not be able to return.",
-"vi": "Sau khi đạt 4 tim ⟦1⟧tình bạn⟦/1⟧ với Phù Thủy, các ấn ký dịch chuyển tại Lều Phù Thủy và tầng hầm Tháp Phù Thủy có thể dùng bất cứ lúc nào để di chuyển qua lại giữa hai địa điểm. Trước khi đạt 4 tim, người chơi chỉ có thể dịch chuyển từ Lều Phù Thủy về tầng hầm của Phù Thủy chứ chưa thể quay ngược lại.",
+"vi": "Sau khi đạt 4 tim ⟦1⟧tình bạn⟦/1⟧ với Phù Thủy, các ấn ký dịch chuyển tại Lều Mụ Phù Thủy và tầng hầm Tháp Phù Thủy có thể dùng bất cứ lúc nào để di chuyển qua lại giữa hai địa điểm. Trước khi đạt 4 tim, người chơi chỉ có thể dịch chuyển từ Lều Mụ Phù Thủy về tầng hầm của Phù Thủy chứ chưa thể quay ngược lại.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -979,7 +979,7 @@
 },
 "82a9f2a2ef": {
 "src": "After claiming Farming Mastery, Golden Animal Crackers can be found by:",
-"vi": "Sau khi nhận Tinh thông Trồng Trọt, có thể tìm thấy Bánh Quy Vàng Cho Gia Súc thông qua:",
+"vi": "Sau khi nhận Tinh Thông Trồng Trọt, có thể tìm thấy Bánh Quy Vàng Cho Gia Súc thông qua:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1233,7 +1233,7 @@
 },
 "82d1538521": {
 "src": "The ⟦1⟧Tempered Broadsword⟦/1⟧ is a ⟦2⟧sword weapon⟦/2⟧ that can be obtained as a ⟦3⟧special item drop⟦/3⟧ on Floors 81-99 of ⟦4⟧The Mines⟦/4⟧, in the ⟦5⟧Skull Cavern⟦/5⟧⟦6/⟧, or in the ⟦7⟧Quarry Mine⟦/7⟧ by killing ⟦8⟧special monsters⟦/8⟧ or by breaking ⟦9⟧crates and barrels⟦/9⟧. It is a possible reward for the chest on floor 90 of the Mines if \"remixed\" mine rewards are selected in the ⟦10⟧Advanced Options⟦/10⟧ menu when starting a new game.",
-"vi": "⟦1⟧Đại Kiếm Tôi Luyện⟦/1⟧ là một ⟦2⟧vũ khí kiếm⟦/2⟧ có thể nhận dưới dạng ⟦3⟧vật phẩm rơi đặc biệt⟦/3⟧ từ tầng 81–99 của ⟦4⟧Hầm Mỏ⟦/4⟧, trong ⟦5⟧Hang Đầu lâu⟦/5⟧⟦6/⟧, hoặc trong ⟦7⟧Mỏ Bãi Đá⟦/7⟧ khi tiêu diệt ⟦8⟧quái vật đặc biệt⟦/8⟧ hay đập ⟦9⟧thùng và hộp gỗ⟦/9⟧. Đây cũng là phần thưởng có thể xuất hiện trong rương tầng 90 của Hầm Mỏ nếu bật phần thưởng Hầm Mỏ \"trộn lại\" trong mục ⟦10⟧Tùy chọn Nâng cao⟦/10⟧ khi tạo trò chơi mới.",
+"vi": "⟦1⟧Đại Kiếm Tôi Luyện⟦/1⟧ là một ⟦2⟧vũ khí kiếm⟦/2⟧ có thể nhận dưới dạng ⟦3⟧vật phẩm rơi đặc biệt⟦/3⟧ từ tầng 81–99 của ⟦4⟧Hầm Mỏ⟦/4⟧, trong ⟦5⟧Hang Đầu Lâu⟦/5⟧⟦6/⟧, hoặc trong ⟦7⟧Mỏ Bãi Đá⟦/7⟧ khi tiêu diệt ⟦8⟧quái vật đặc biệt⟦/8⟧ hay đập ⟦9⟧thùng gỗ và thùng phuy⟦/9⟧. Đây cũng là phần thưởng có thể xuất hiện trong rương tầng 90 của Hầm Mỏ nếu bật phần thưởng Hầm Mỏ \"trộn lại\" trong mục ⟦10⟧Tùy chọn Nâng cao⟦/10⟧ khi tạo trò chơi mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1437,7 +1437,7 @@
 },
 "82f86daa23": {
 "src": "Cave Jelly is displayed in the ⟦1⟧Fish section⟦/1⟧ of the ⟦2⟧collection⟦/2⟧ tab, and counts towards the four fishing ⟦3⟧Achievements⟦/3⟧. However, it is otherwise not considered to be a fish, and therefore cannot be sold to ⟦4⟧Willy⟦/4⟧ at the ⟦5⟧Fish Shop⟦/5⟧, does not benefit from fish price bonuses, cannot be used in place of \"Any Fish\" in ⟦6⟧recipes⟦/6⟧, and cannot be put in a ⟦7⟧Bait Maker⟦/7⟧, ⟦8⟧Fish Smoker⟦/8⟧, or ⟦9⟧Fish Pond⟦/9⟧.",
-"vi": "Sứa Hang Động hiển thị trong ⟦1⟧mục Cá⟦/1⟧ của thẻ ⟦2⟧bộ sưu tập⟦/2⟧ và được tính vào bốn ⟦3⟧Thành tựu⟦/3⟧ câu cá. Tuy nhiên, nó không được coi là cá, do đó không thể bán cho ⟦4⟧Willy⟦/4⟧ tại ⟦5⟧Hàng Cá⟦/5⟧, không được hưởng các hệ số tăng giá bán cá, không thể thay thế cho \"Cá bất kỳ\" trong ⟦6⟧công thức nấu ăn⟦/6⟧, và không thể cho vào ⟦7⟧Máy Chế Mồi⟦/7⟧, ⟦8⟧Lò Hun Cá⟦/8⟧ hay ⟦9⟧Ao Cá⟦/9⟧.",
+"vi": "Sứa Hang Động hiển thị trong ⟦1⟧mục Cá⟦/1⟧ của thẻ ⟦2⟧bộ sưu tập⟦/2⟧ và được tính vào bốn ⟦3⟧Thành Tựu⟦/3⟧ câu cá. Tuy nhiên, nó không được coi là cá, do đó không thể bán cho ⟦4⟧Willy⟦/4⟧ tại ⟦5⟧Hàng Cá⟦/5⟧, không được hưởng các hệ số tăng giá bán cá, không thể thay thế cho \"Cá bất kỳ\" trong ⟦6⟧công thức nấu ăn⟦/6⟧, và không thể cho vào ⟦7⟧Máy Chế Mồi⟦/7⟧, ⟦8⟧Lò Hun Cá⟦/8⟧ hay ⟦9⟧Ao Cá⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1467,7 +1467,7 @@
 },
 "82fc810042": {
 "src": "Found in the gold trash can between the ⟦1⟧Blacksmith⟦/1⟧ and the ⟦2⟧JojaMart⟦/2⟧, through a hidden hole in the fence.",
-"vi": "Tìm thấy trong Thùng Rác Vàng giữa ⟦1⟧Tiệm rèn⟦/1⟧ và ⟦2⟧Siêu Thị Joja⟦/2⟧, đi qua lỗ hổng ẩn trên hàng rào.",
+"vi": "Tìm thấy trong Thùng Rác Vàng giữa ⟦1⟧Tiệm Rèn⟦/1⟧ và ⟦2⟧Siêu Thị Joja⟦/2⟧, đi qua lỗ hổng ẩn trên hàng rào.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

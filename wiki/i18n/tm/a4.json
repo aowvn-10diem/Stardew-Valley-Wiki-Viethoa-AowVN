@@ -53,7 +53,7 @@
 },
 "a40d1b7f61": {
 "src": "Cave Kebab",
-"vi": "Thịt Xiên Hang Động",
+"vi": "Kebab Hang Động",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -166,7 +166,7 @@
 },
 "a41cad076d": {
 "src": "Wild Seeds (Sp)⟦1/⟧(⟦2⟧Spring Seeds⟦/2⟧)",
-"vi": "Hạt Dại (Xuân)⟦1/⟧(⟦2⟧Hạt Giống Mùa Xuân⟦/2⟧)",
+"vi": "Hạt Giống Hoang Dã (Xuân)⟦1/⟧(⟦2⟧Hạt Giống Mùa Xuân⟦/2⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -276,7 +276,7 @@
 },
 "a42a883a17": {
 "src": "⟦1⟧Grass Starter⟦/1⟧ can be planted in a tile on ⟦2⟧the Farm⟦/2⟧ to create a full-grown patch of ⟦3⟧Grass⟦/3⟧ instantly. Over time, a patch of grass grows and spreads to surrounding tiles in spring through fall. In winter, it goes dormant until the next spring. Grass can be harvested with the ⟦4⟧Scythe⟦/4⟧ to produce ⟦5⟧Hay⟦/5⟧, once a ⟦6⟧Silo⟦/6⟧ is built. Harvesting grass in winter is less productive than in the other seasons.",
-"vi": "⟦1⟧Hạt Cỏ⟦/1⟧ có thể gieo lên một ô đất trong ⟦2⟧Nông Trại⟦/2⟧ để tạo ngay một bụi ⟦3⟧cỏ⟦/3⟧ trưởng thành hoàn toàn. Theo thời gian, bụi cỏ sẽ phát triển và lan sang các ô xung quanh từ Mùa Xuân đến hết Mùa Thu. Sang Mùa Đông, cỏ sẽ ngủ đông cho đến Mùa Xuân năm sau. Có thể dùng ⟦4⟧Lưỡi Hái⟦/4⟧ để cắt cỏ lấy ⟦5⟧Cỏ Khô⟦/5⟧ sau khi đã xây ⟦6⟧Kho Thức Ăn⟦/6⟧. Cắt cỏ vào Mùa Đông cho năng suất thấp hơn so với các mùa khác.",
+"vi": "⟦1⟧Hạt Giống Cỏ⟦/1⟧ có thể gieo lên một ô đất trong ⟦2⟧Nông Trại⟦/2⟧ để tạo ngay một bụi ⟦3⟧cỏ⟦/3⟧ trưởng thành hoàn toàn. Theo thời gian, bụi cỏ sẽ phát triển và lan sang các ô xung quanh từ Mùa Xuân đến hết Mùa Thu. Sang Mùa Đông, cỏ sẽ ngủ đông cho đến Mùa Xuân năm sau. Có thể dùng ⟦4⟧Lưỡi Hái⟦/4⟧ để cắt cỏ lấy ⟦5⟧Cỏ Khô⟦/5⟧ sau khi đã xây ⟦6⟧Kho Thức Ăn⟦/6⟧. Cắt cỏ vào Mùa Đông cho năng suất thấp hơn so với các mùa khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -356,7 +356,7 @@
 },
 "a435dc0f87": {
 "src": "Sebastian responds: \"Oh yea? Hmm... Not really my thing, but everyone's different I guess.\"",
-"vi": "Sebastian đáp: \"Ồ vậy à? Ừm... Không hợp gu tôi lắm, nhưng mỗi người một sở thích nhỉ.\"",
+"vi": "Sebastian đáp: \"Ồ vậy à? Ừm... Không hợp gu tớ lắm, nhưng mỗi người một sở thích nhỉ.\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 6,
@@ -376,7 +376,7 @@
 },
 "a440668186": {
 "src": "⟦1⟧Pierre⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who lives in ⟦3⟧Pelican Town⟦/3⟧. He owns and runs ⟦4⟧Pierre's General Store⟦/4⟧.",
-"vi": "⟦1⟧Pierre⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Thị trấn Pelican⟦/3⟧. Ông là chủ sở hữu kiêm người điều hành ⟦4⟧Cửa Hàng Bách Hóa Pierre⟦/4⟧.",
+"vi": "⟦1⟧Pierre⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Thị Trấn Pelican⟦/3⟧. Ông là chủ sở hữu kiêm người điều hành ⟦4⟧Cửa Hàng Bách Hóa Pierre⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -418,7 +418,7 @@
 },
 "a44c2ec710": {
 "src": "⟦1⟧Gil⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who lives in the ⟦3⟧Adventurer's Guild⟦/3⟧ in ⟦4⟧the Mountain⟦/4⟧, north of ⟦5⟧Pelican Town⟦/5⟧. He rewards players with special ⟦6⟧rings⟦/6⟧, ⟦7⟧hats⟦/7⟧ and other valuable items when they complete ⟦8⟧Monster Eradication Goals⟦/8⟧.",
-"vi": "⟦1⟧Gil⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Hội Thám Hiểm⟦/3⟧ trên ⟦4⟧Dãy Núi⟦/4⟧, phía bắc ⟦5⟧Thị trấn Pelican⟦/5⟧. Ông trao thưởng cho người chơi các loại ⟦6⟧nhẫn⟦/6⟧, ⟦7⟧mũ⟦/7⟧ đặc biệt và nhiều vật phẩm giá trị khác khi hoàn thành ⟦8⟧Mục tiêu Diệt Quái vật⟦/8⟧.",
+"vi": "⟦1⟧Gil⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Hội Thám Hiểm⟦/3⟧ trên ⟦4⟧Dãy Núi⟦/4⟧, phía bắc ⟦5⟧Thị Trấn Pelican⟦/5⟧. Ông trao thưởng cho người chơi các loại ⟦6⟧nhẫn⟦/6⟧, ⟦7⟧mũ⟦/7⟧ đặc biệt và nhiều vật phẩm giá trị khác khi hoàn thành ⟦8⟧Mục Tiêu Tiêu Diệt Quái Vật⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -608,7 +608,7 @@
 },
 "a47a414af5": {
 "src": "⟦1/⟧ Cappuccino Mousse Cake⟦2/⟧⟦3/⟧ Stardrop Sorbet⟦4/⟧⟦5/⟧ Truffle Popcorn",
-"vi": "⟦1/⟧ Bánh Mousse Cappuccino⟦2/⟧⟦3/⟧ Kem Tuyết Stardrop⟦4/⟧⟦5/⟧ Bắp Rang Bơ Nấm Truffle",
+"vi": "⟦1/⟧ Bánh Mousse Cappuccino⟦2/⟧⟦3/⟧ Kem Sorbet Stardrop⟦4/⟧⟦5/⟧ Bỏng Ngô Nấm Truffle",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -628,7 +628,7 @@
 },
 "a47c973b67": {
 "src": "Unlike other festivals, shops and homes throughout Stardew Valley (including those at the beach) are ⟦1⟧not⟦/1⟧ closed on the days of the event, and time continues to pass during the festival. ⟦2⟧Animals⟦/2⟧ also need to be fed during the event; the game will not automatically consider them to be fed.",
-"vi": "Khác với các lễ hội khác, các cửa hàng và nhà dân khắp Thung lũng Stardew (bao gồm cả ở bãi biển) ⟦1⟧không⟦/1⟧ đóng cửa trong những ngày diễn ra sự kiện, và thời gian vẫn tiếp tục trôi. ⟦2⟧Vật nuôi⟦/2⟧ cũng vẫn cần được cho ăn trong thời gian sự kiện; game sẽ không tự động tính là chúng đã ăn.",
+"vi": "Khác với các lễ hội khác, các cửa hàng và nhà dân khắp Thung Lũng Stardew (bao gồm cả ở bãi biển) ⟦1⟧không⟦/1⟧ đóng cửa trong những ngày diễn ra sự kiện, và thời gian vẫn tiếp tục trôi. ⟦2⟧Vật nuôi⟦/2⟧ cũng vẫn cần được cho ăn trong thời gian sự kiện; game sẽ không tự động tính là chúng đã ăn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -761,7 +761,7 @@
 },
 "a49d2d6711": {
 "src": "An orange shirt.",
-"vi": "Một chiếc Áo Cam.",
+"vi": "Một chiếc áo màu cam.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -771,7 +771,7 @@
 },
 "a4a9aab7e4": {
 "src": "Leaves Marnie's Ranch to attend the ⟦1⟧Night Market⟦/1⟧.",
-"vi": "Rời Trang trại của Marnie để tham dự ⟦1⟧Chợ Đêm⟦/1⟧.",
+"vi": "Rời Trang Trại Của Marnie để tham dự ⟦1⟧Chợ Đêm⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1041,7 +1041,7 @@
 },
 "a4e31e5a69": {
 "src": "⟦1⟧Mummies⟦/1⟧ are a type of ⟦2⟧enemy⟦/2⟧ found in the ⟦3⟧Skull Cavern⟦/3⟧. 100 Mummies (any type) need to be killed for the ⟦4⟧Monster Eradication Goal⟦/4⟧ at the ⟦5⟧Adventurer's Guild⟦/5⟧.",
-"vi": "⟦1⟧Xác Ướp⟦/1⟧ là một loại ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hang Đầu lâu⟦/3⟧. Cần tiêu diệt 100 Xác Ướp (bất kỳ loại nào) để hoàn thành ⟦4⟧Mục Tiêu Tiêu Diệt Quái Vật⟦/4⟧ tại ⟦5⟧Hội Thám Hiểm⟦/5⟧.",
+"vi": "⟦1⟧Xác Ướp⟦/1⟧ là một loại ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hang Đầu Lâu⟦/3⟧. Cần tiêu diệt 100 Xác Ướp (bất kỳ loại nào) để hoàn thành ⟦4⟧Mục Tiêu Tiêu Diệt Quái Vật⟦/4⟧ tại ⟦5⟧Hội Thám Hiểm⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

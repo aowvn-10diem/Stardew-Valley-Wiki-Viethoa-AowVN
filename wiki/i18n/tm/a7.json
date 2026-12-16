@@ -31,7 +31,7 @@
 },
 "a703fe9ee3": {
 "src": "Hey, [Player]. Enjoying the heat?",
-"vi": "Chào cháu, [Player]. Cháu thấy cái nóng ở đây thế nào?",
+"vi": "Chào cháu, [Tên người chơi]. Cháu thấy cái nóng ở đây thế nào?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "a705353147": {
 "src": "5 or 10 Omni Geodes can be obtained from Skull Cavern ⟦1⟧treasure rooms⟦/1⟧.",
-"vi": "Có thể nhận 5 hoặc 10 Hốc Tinh Vạn Năng từ ⟦1⟧phòng kho báu⟦/1⟧ trong Hang Đầu lâu.",
+"vi": "Có thể nhận 5 hoặc 10 Hốc Tinh Vạn Năng từ ⟦1⟧phòng kho báu⟦/1⟧ trong Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "a7148b1521": {
 "src": "⟦1⟧Joja Cola Painting⟦/1⟧",
-"vi": "⟦1⟧Tranh Nước Ngọt Joja⟦/1⟧",
+"vi": "⟦1⟧Tranh Joja Cola⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "a71bb219ac": {
 "src": "Nor 1000",
-"vi": "1000 thanh cũng không",
+"vi": "1000 thỏi cũng không",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -203,7 +203,7 @@
 },
 "a72e1e7975": {
 "src": "⟦1⟧??HMTGF??⟦/1⟧ is a secret piece of ⟦2⟧furniture⟦/2⟧ obtained by placing a ⟦3⟧Super Cucumber⟦/3⟧ in the brown box located north of the ⟦4⟧Blacksmith⟦/4⟧'s shop, inside the fenced area. A hole in the fence allowing access to the box is hidden behind a tree on the right-hand side of the enclosure. Once placed, the statue can be moved by holding left-click, or by using a ⟦5⟧tool⟦/5⟧.",
-"vi": "⟦1⟧??HMTGF??⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ bí mật nhận được khi đặt một con ⟦3⟧Dưa Chuột Siêu Cấp⟦/3⟧ vào chiếc hộp màu nâu nằm phía bắc ⟦4⟧Tiệm rèn⟦/4⟧, bên trong khu vực có hàng rào. Một khe hở trên hàng rào để đi tới chiếc hộp được giấu sau một cái cây ở phía bên phải bãi rào. Sau khi đặt xuống, có thể di chuyển bức tượng bằng cách giữ chuột trái hoặc dùng một ⟦5⟧công cụ⟦/5⟧.",
+"vi": "⟦1⟧??HMTGF??⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ bí mật nhận được khi đặt một con ⟦3⟧Dưa Chuột Siêu Cấp⟦/3⟧ vào chiếc hộp màu nâu nằm phía bắc ⟦4⟧Tiệm Rèn⟦/4⟧, bên trong khu vực có hàng rào. Một khe hở trên hàng rào để đi tới chiếc hộp được giấu sau một cái cây ở phía bên phải bãi rào. Sau khi đặt xuống, có thể di chuyển bức tượng bằng cách giữ chuột trái hoặc dùng một ⟦5⟧công cụ⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -424,7 +424,7 @@
 },
 "a76ae04838": {
 "src": "By default, Mystic Trees have a 15% chance to grow to the next stage each night during ⟦1⟧Spring⟦/1⟧, ⟦2⟧Summer⟦/2⟧, or ⟦3⟧Fall⟦/3⟧. With ⟦4⟧Tree Fertilizer⟦/4⟧, Mystic Trees have a 30% chance to grow to the next stage each night, including during ⟦5⟧Winter⟦/5⟧.⟦6/⟧ This means that unfertilized mystic trees usually grow in 26±12 days, while fertilized ones usually grow in 13±5 days. Mystic Tree Seeds cannot be planted around the border of the ⟦7⟧Greenhouse⟦/7⟧.",
-"vi": "Mặc định, Cây Huyền Bí có 15% cơ hội chuyển sang giai đoạn phát triển tiếp theo vào mỗi đêm trong ⟦1⟧Mùa Xuân⟦/1⟧, ⟦2⟧Mùa Hè⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧. Khi bón ⟦4⟧Phân Bón Cây⟦/4⟧, tỉ lệ này tăng lên 30% mỗi đêm, kể cả trong ⟦5⟧Mùa Đông⟦/5⟧.⟦6/⟧ Điều này có nghĩa là cây không bón phân thường mất 26±12 ngày để trưởng thành, còn cây có bón phân thường mất 13±5 ngày. Không thể trồng Hạt Cây Huyền Bí quanh viền trong ⟦7⟧Nhà Kính⟦/7⟧.",
+"vi": "Mặc định, Cây Huyền Bí có 15% cơ hội chuyển sang giai đoạn phát triển tiếp theo vào mỗi đêm trong ⟦1⟧Mùa Xuân⟦/1⟧, ⟦2⟧Mùa Hè⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧. Khi bón ⟦4⟧Phân Bón Cây⟦/4⟧, tỉ lệ này tăng lên 30% mỗi đêm, kể cả trong ⟦5⟧Mùa Đông⟦/5⟧.⟦6/⟧ Điều này có nghĩa là cây không bón phân thường mất 26±12 ngày để trưởng thành, còn cây có bón phân thường mất 13±5 ngày. Không thể trồng Hạt Giống Cây Huyền Bí quanh viền trong ⟦7⟧Nhà Kính⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -474,7 +474,7 @@
 },
 "a774a45ba9": {
 "src": "⟦1/⟧ \"Oh really? I'm surprised... Didn't you move to Stardew Valley to escape the noise of the city? I mean... Don't get me wrong, I totally understand. My life in Pelican Town is pretty bland, you know.\"",
-"vi": "⟦1/⟧ \"Ồ thật sao? Anh bất ngờ đấy... Chẳng phải em chuyển tới Thung lũng Stardew để trốn khỏi sự ồn ào của thành phố sao? Ý anh là... đừng hiểu lầm nhé, anh hoàn toàn thông cảm. Cuộc sống của anh ở Thị trấn Pelican cũng tẻ nhạt lắm.\"",
+"vi": "⟦1/⟧ \"Ồ thật sao? Anh bất ngờ đấy... Chẳng phải em chuyển tới Thung Lũng Stardew để trốn khỏi sự ồn ào của thành phố sao? Ý anh là... đừng hiểu lầm nhé, anh hoàn toàn thông cảm. Cuộc sống của anh ở Thị Trấn Pelican cũng tẻ nhạt lắm.\"",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -544,7 +544,7 @@
 },
 "a77eda42b2": {
 "src": "Craft Master (Craft every item)",
-"vi": "Bậc thầy Chế tác (Chế tạo mọi vật phẩm)",
+"vi": "Bậc Thầy Chế Tác (Chế tạo mọi vật phẩm)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -574,7 +574,7 @@
 },
 "a78158bb89": {
 "src": "Spicy Eel can also be dropped by ⟦1⟧Serpent⟦/1⟧s in the ⟦2⟧Skull Cavern⟦/2⟧ (6% chance). A ⟦3⟧Lava Eel⟦/3⟧ ⟦4⟧Fish Pond⟦/4⟧ may produce 5 Spicy Eel when the population of the pond is at least 9 (3-4% chance). One Spicy Eel may be received from opening a ⟦5⟧Mystery Box⟦/5⟧. Five Spicy Eel can be obtained as a prize from the ⟦6⟧Prize Machine⟦/6⟧.",
-"vi": "Lươn Cay cũng có thể rơi ra từ ⟦1⟧Rắn Bay⟦/1⟧ trong ⟦2⟧Hang Đầu lâu⟦/2⟧ (tỷ lệ 6%). ⟦4⟧Ao Cá⟦/4⟧ nuôi ⟦3⟧Lươn Dung Nham⟦/3⟧ có thể cho ra 5 Lươn Cay khi số lượng đạt ít nhất 9 con (tỷ lệ 3-4%). Có thể nhận 1 Lươn Cay khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧, hoặc nhận 5 Lươn Cay làm phần thưởng từ ⟦6⟧Máy Đổi Thưởng⟦/6⟧.",
+"vi": "Lươn Cay cũng có thể rơi ra từ ⟦1⟧Rắn Bay⟦/1⟧ trong ⟦2⟧Hang Đầu Lâu⟦/2⟧ (tỷ lệ 6%). ⟦4⟧Ao Cá⟦/4⟧ nuôi ⟦3⟧Lươn Dung Nham⟦/3⟧ có thể cho ra 5 Lươn Cay khi số lượng đạt ít nhất 9 con (tỷ lệ 3-4%). Có thể nhận 1 Lươn Cay khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧, hoặc nhận 5 Lươn Cay làm phần thưởng từ ⟦6⟧Máy Đổi Thưởng⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -604,7 +604,7 @@
 },
 "a7848b5164": {
 "src": "The ⟦1⟧Dwarf⟦/1⟧ is a ⟦2⟧valley resident⟦/2⟧ who lives in ⟦3⟧the Mines⟦/3⟧. Initially the way is blocked off by an unbreakable rock, just inside the entrance. After upgrading to at least a ⟦4⟧steel pickaxe⟦/4⟧, the stone can be broken. A ⟦5⟧cherry bomb⟦/5⟧ (or stronger bomb) will also break the rock.",
-"vi": "⟦1⟧Dwarf⟦/1⟧ là một ⟦2⟧cư dân thung lũng⟦/2⟧ sống trong ⟦3⟧Hầm Mỏ⟦/3⟧. Ban đầu lối vào bị chặn bởi một tảng đá không thể đập vỡ nằm ngay phía trong cửa hang. Sau khi nâng cấp lên tối thiểu ⟦4⟧Cuốc Chim Thép⟦/4⟧, có thể đập vỡ tảng đá này. Dùng ⟦5⟧Bom Anh đào⟦/5⟧ (hoặc bom mạnh hơn) cũng phá được tảng đá.",
+"vi": "⟦1⟧Dwarf⟦/1⟧ là một ⟦2⟧cư dân thung lũng⟦/2⟧ sống trong ⟦3⟧Hầm Mỏ⟦/3⟧. Ban đầu lối vào bị chặn bởi một tảng đá không thể đập vỡ nằm ngay phía trong cửa hang. Sau khi nâng cấp lên tối thiểu ⟦4⟧Cuốc Chim Thép⟦/4⟧, có thể đập vỡ tảng đá này. Dùng ⟦5⟧Bom Anh Đào⟦/5⟧ (hoặc bom mạnh hơn) cũng phá được tảng đá.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -656,7 +656,7 @@
 },
 "a7946e287c": {
 "src": "He operates the ⟦1⟧Casino⟦/1⟧ which is located behind ⟦2⟧Sandy⟦/2⟧'s store, the ⟦3⟧Oasis⟦/3⟧, in ⟦4⟧the Calico Desert⟦/4⟧. To gain access to the Casino players must complete the quest line \"⟦5⟧The Mysterious Qi⟦/5⟧\". After the quest is complete the ⟦6⟧Bouncer⟦/6⟧ will move aside to allow the player to enter. He can be found inside the Casino whenever it is open.",
-"vi": "Ông điều hành ⟦1⟧Sòng Bạc⟦/1⟧ nằm phía sau cửa hàng của ⟦2⟧Sandy⟦/2⟧ là ⟦3⟧Ốc Đảo⟦/3⟧ tại ⟦4⟧Sa mạc Calico⟦/4⟧. Để vào được Sòng Bạc, người chơi phải hoàn thành chuỗi nhiệm vụ \"⟦5⟧Kỳ Bí⟦/5⟧\". Sau khi hoàn thành nhiệm vụ, ⟦6⟧Bảo Vệ⟦/6⟧ sẽ tránh đường cho người chơi bước vào. Có thể gặp ông bên trong Sòng Bạc bất cứ khi nào nơi này mở cửa.",
+"vi": "Ông điều hành ⟦1⟧Sòng Bạc⟦/1⟧ nằm phía sau cửa hàng của ⟦2⟧Sandy⟦/2⟧ là ⟦3⟧Ốc Đảo⟦/3⟧ tại ⟦4⟧Sa Mạc Calico⟦/4⟧. Để vào được Sòng Bạc, người chơi phải hoàn thành chuỗi nhiệm vụ \"⟦5⟧Kỳ Bí⟦/5⟧\". Sau khi hoàn thành nhiệm vụ, ⟦6⟧Bảo Vệ⟦/6⟧ sẽ tránh đường cho người chơi bước vào. Có thể gặp ông bên trong Sòng Bạc bất cứ khi nào nơi này mở cửa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -750,7 +750,7 @@
 },
 "a7b2e9c605": {
 "src": "Kegs can be stored almost anywhere outside the farm.  Out of the way places are best as NPCs walking through a keg will destroy it.  Other good options not pictured are ⟦1⟧the Desert⟦/1⟧ and the ⟦2⟧Railroad⟦/2⟧.",
-"vi": "Thùng ủ có thể đặt ở hầu như bất kỳ đâu bên ngoài nông trại. Nên chọn những vị trí khuất lối đi vì NPC đi ngang qua sẽ phá hủy thùng ủ. Các địa điểm tốt khác không có trong hình gồm ⟦1⟧Sa mạc Calico⟦/1⟧ và ⟦2⟧Đường Tàu⟦/2⟧.",
+"vi": "Thùng Ủ có thể đặt ở hầu như bất kỳ đâu bên ngoài nông trại. Nên chọn những vị trí khuất lối đi vì NPC đi ngang qua sẽ phá hủy thùng ủ. Các địa điểm tốt khác không có trong hình gồm ⟦1⟧Sa Mạc Calico⟦/1⟧ và ⟦2⟧Đường Tàu⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -770,7 +770,7 @@
 },
 "a7b491b767": {
 "src": "| Protector Of The Valley",
-"vi": "| Người bảo vệ Thung lũng",
+"vi": "| Người Bảo Vệ Thung Lũng",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1026,7 +1026,7 @@
 },
 "a7d5bc0684": {
 "src": "⟦1⟧Fish Taco⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧. It can also be found in ⟦5⟧Golden Fishing Treasure Chests⟦/5⟧ (7% chance).⟦6/⟧",
-"vi": "⟦1⟧Taco Cá⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧, được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Cũng có thể tìm thấy trong ⟦5⟧Rương Kho Báu Câu Cá Vàng⟦/5⟧ (tỷ lệ 7%).⟦6/⟧",
+"vi": "⟦1⟧Taco Cá⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧, được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Cũng có thể tìm thấy trong ⟦5⟧Rương Báu Câu Cá Vàng⟦/5⟧ (tỷ lệ 7%).⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1190,7 +1190,7 @@
 },
 "a7f283bbe2": {
 "src": "⟦1⟧Backwoods⟦/1⟧ • ⟦2⟧Bus Stop⟦/2⟧ • ⟦3⟧Cindersap Forest⟦/3⟧ • ⟦4⟧Farm⟦/4⟧ • ⟦5⟧Mountain⟦/5⟧ • ⟦6⟧Pelican Town⟦/6⟧ • ⟦7⟧Railroad⟦/7⟧ (before 12 PM)",
-"vi": "⟦1⟧Rừng Sâu⟦/1⟧ • ⟦2⟧Bến Xe⟦/2⟧ • ⟦3⟧Rừng Cindersap⟦/3⟧ • ⟦4⟧Nông Trại⟦/4⟧ • ⟦5⟧Dãy Núi⟦/5⟧ • ⟦6⟧Thị trấn Pelican⟦/6⟧ • ⟦7⟧Đường Tàu⟦/7⟧ (trước 12 giờ trưa)",
+"vi": "⟦1⟧Rừng Sâu⟦/1⟧ • ⟦2⟧Bến Xe⟦/2⟧ • ⟦3⟧Rừng Cindersap⟦/3⟧ • ⟦4⟧Nông Trại⟦/4⟧ • ⟦5⟧Dãy Núi⟦/5⟧ • ⟦6⟧Thị Trấn Pelican⟦/6⟧ • ⟦7⟧Đường Tàu⟦/7⟧ (trước 12 giờ trưa)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1291,7 +1291,7 @@
 },
 "a7faac248d": {
 "src": "⟦1⟧Mill⟦/1⟧ • ⟦2⟧Pierre's⟦/2⟧ • ⟦3⟧JojaMart⟦/3⟧",
-"vi": "⟦1⟧Cối Xay⟦/1⟧ • ⟦2⟧Cửa hàng Pierre⟦/2⟧ • ⟦3⟧Siêu Thị Joja⟦/3⟧",
+"vi": "⟦1⟧Cối Xay⟦/1⟧ • ⟦2⟧Cửa Hàng Pierre⟦/2⟧ • ⟦3⟧Siêu Thị Joja⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 3,
@@ -1323,7 +1323,7 @@
 },
 "a7fe5727a9": {
 "src": "If the player does not currently have the ⟦1⟧Club Card⟦/1⟧ and tries to get past the bouncer by using the ⟦2⟧sword swing glitch⟦/2⟧, they'll be prevented from entering the casino and Bouncer will drop a ⟦3⟧Mega Bomb⟦/3⟧ while exclaiming 'Now I'm angry!' or 'You little punk...'.",
-"vi": "Nếu chưa có ⟦1⟧Thẻ Hội Viên⟦/1⟧ mà cố vượt qua Bảo Vệ bằng ⟦2⟧lỗi vung kiếm⟦/2⟧, anh/chị sẽ bị chặn không cho vào sòng bạc và Bảo Vệ sẽ thả một quả ⟦3⟧Bom Cực Lớn⟦/3⟧ đồng thời quát 'Giờ ta nổi điên rồi đấy!' hoặc 'Đồ nhãi ranh...'.",
+"vi": "Nếu chưa có ⟦1⟧Thẻ Hội Viên⟦/1⟧ mà cố vượt qua Bảo Vệ bằng ⟦2⟧lỗi vung kiếm⟦/2⟧, anh/chị sẽ bị chặn không cho vào sòng bạc và Bảo Vệ sẽ thả một quả ⟦3⟧Bom Cực Lớn⟦/3⟧ đồng thời quát 'Giờ ta nổi điên rồi đấy!' hoặc 'Nhóc con...'.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

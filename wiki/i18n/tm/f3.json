@@ -1,7 +1,7 @@
 {
 "f301f6327f": {
 "src": "Hi, [Mr./Mrs.] [Player]. It's fun to live on a farm.",
-"vi": "Cháu chào [chú/cô] [Player] ạ. Sống trên nông trại vui lắm ạ.",
+"vi": "Cháu chào [chú/cô] [Tên người chơi] ạ. Sống trên nông trại vui lắm ạ.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -11,7 +11,7 @@
 },
 "f30243a106": {
 "src": "Follow the path depicted in the note.  Start at the circle in the center of ⟦1⟧Pelican Town⟦/1⟧, and follow each directional arrow until the character hits a permanent obstacle. This path will bring them around town, up across the bridge to ⟦2⟧JojaMart⟦/2⟧, and ultimately to a truck parked beside JojaMart. Interacting with the truck will allow the player to speak to a truck driver who requests a ⟦3⟧Rabbit's Foot⟦/3⟧. If the player has one in their inventory, they can trade it for the Special Charm. (The charm can still be obtained if JojaMart has been abandoned or turned into a ⟦4⟧Movie Theater⟦/4⟧.)",
-"vi": "Đi theo lộ trình vẽ trong ghi chú. Bắt đầu từ vòng tròn ở trung tâm ⟦1⟧Thị trấn Pelican⟦/1⟧, đi theo từng mũi tên chỉ hướng cho đến khi nhân vật chạm phải vật cản cố định. Lộ trình này sẽ đưa người chơi đi vòng quanh thị trấn, băng qua cây cầu lên phía ⟦2⟧Siêu Thị Joja⟦/2⟧ và cuối cùng dừng ở chiếc xe tải đỗ cạnh Siêu Thị Joja. Tương tác với xe tải để trò chuyện với tài xế, người sẽ yêu cầu một chiếc ⟦3⟧Chân Thỏ⟦/3⟧. Nếu có sẵn trong túi đồ, anh/chị có thể đổi nó lấy Bùa Đặc Biệt. (Vẫn có thể nhận bùa ngay cả khi Siêu Thị Joja đã bị bỏ hoang hoặc biến thành ⟦4⟧Rạp Chiếu Phim⟦/4⟧.)",
+"vi": "Đi theo lộ trình vẽ trong ghi chú. Bắt đầu từ vòng tròn ở trung tâm ⟦1⟧Thị Trấn Pelican⟦/1⟧, đi theo từng mũi tên chỉ hướng cho đến khi nhân vật chạm phải vật cản cố định. Lộ trình này sẽ đưa người chơi đi vòng quanh thị trấn, băng qua cây cầu lên phía ⟦2⟧Siêu Thị Joja⟦/2⟧ và cuối cùng dừng ở chiếc xe tải đỗ cạnh Siêu Thị Joja. Tương tác với xe tải để trò chuyện với tài xế, người sẽ yêu cầu một chiếc ⟦3⟧Chân Thỏ⟦/3⟧. Nếu có sẵn trong túi đồ, anh/chị có thể đổi nó lấy Bùa Đặc Biệt. (Vẫn có thể nhận bùa ngay cả khi Siêu Thị Joja đã bị bỏ hoang hoặc biến thành ⟦4⟧Rạp Chiếu Phim⟦/4⟧.)",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "f3029451e1": {
 "src": "Special Items & Powers",
-"vi": "Vật phẩm đặc biệt & Năng lực",
+"vi": "Vật phẩm & sức mạnh đặc biệt",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -286,7 +286,7 @@
 },
 "f32c8b2103": {
 "src": "They can be purchased  at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 16, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. They can also be obtained by using the ⟦5⟧Seed Maker⟦/5⟧.  Five to twenty Tomato Seeds may occasionally be found in ⟦6⟧treasure rooms⟦/6⟧ in the Skull Cavern.",
-"vi": "Có thể mua hạt giống này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể thu được bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧. Đôi khi có 5 đến 20 Hạt Giống Cà Chua trong ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu lâu.",
+"vi": "Có thể mua hạt giống này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể thu được bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧. Đôi khi có 5 đến 20 Hạt Giống Cà Chua trong ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -400,7 +400,7 @@
 },
 "f33a5daf58": {
 "src": "⟦1⟧Marnie's Ranch⟦/1⟧ for ⟦2/⟧",
-"vi": "⟦1⟧Trang trại của Marnie⟦/1⟧ với giá ⟦2/⟧",
+"vi": "⟦1⟧Trang Trại Của Marnie⟦/1⟧ với giá ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 6,
@@ -512,7 +512,7 @@
 },
 "f34dbf4cdf": {
 "src": "⟦1⟧Foraging⟦/1⟧: ⟦2⟧The Beach⟦/2⟧, ⟦3⟧Beach⟦/3⟧ Farm",
-"vi": "⟦1⟧Hái Lượm⟦/1⟧: ⟦2⟧Bãi Biển⟦/2⟧, Nông trại ⟦3⟧Bãi biển⟦/3⟧",
+"vi": "⟦1⟧Hái Lượm⟦/1⟧: ⟦2⟧Bãi Biển⟦/2⟧, Nông Trại ⟦3⟧Bãi Biển⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -714,7 +714,7 @@
 },
 "f370aa867a": {
 "src": "⟦1⟧Golden Egg⟦/1⟧s and ⟦2⟧Golden Chicken⟦/2⟧s are unlocked, with the first egg available either via ⟦3⟧Marnie's Ranch⟦/3⟧, ⟦4⟧Qi's Walnut Room⟦/4⟧, a random ⟦5⟧Golden Witch⟦/5⟧ event, or from a ⟦6⟧Fishing Treasure Chest⟦/6⟧.",
-"vi": "Mở khóa ⟦1⟧Trứng Vàng⟦/1⟧ và ⟦2⟧Gà Vàng⟦/2⟧; quả trứng đầu tiên có thể nhận qua ⟦3⟧Trang trại của Marnie⟦/3⟧, ⟦4⟧Phòng Hạt Óc Chó Của Qi⟦/4⟧, sự kiện ngẫu nhiên ⟦5⟧Phù Thủy Vàng⟦/5⟧ hoặc từ ⟦6⟧Rương Báu Câu Cá⟦/6⟧.",
+"vi": "Mở khóa ⟦1⟧Trứng Vàng⟦/1⟧ và ⟦2⟧Gà Vàng⟦/2⟧; quả trứng đầu tiên có thể nhận qua ⟦3⟧Trang Trại Của Marnie⟦/3⟧, ⟦4⟧Phòng Hạt Óc Chó Của Qi⟦/4⟧, sự kiện ngẫu nhiên ⟦5⟧Phù Thủy Vàng⟦/5⟧ hoặc từ ⟦6⟧Rương Báu Câu Cá⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -935,7 +935,7 @@
 },
 "f3a3407cce": {
 "src": "Purchase at the ⟦1⟧Spirit's Eve⟦/1⟧ festival for ⟦2/⟧",
-"vi": "Mua tại lễ hội ⟦1⟧Đêm hội Linh hồn⟦/1⟧ với giá ⟦2/⟧",
+"vi": "Mua tại lễ hội ⟦1⟧Đêm Hội Linh Hồn⟦/1⟧ với giá ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1015,7 +1015,7 @@
 },
 "f3b201d9df": {
 "src": "The ⟦1⟧Trash Catalogue⟦/1⟧ is a catalogue of furniture and decor items that can be obtained from searching ⟦2⟧Garbage Can⟦/2⟧s. After a player records a minimum of 50 garbage cans searched, there is a 0.2% (1 in 500) chance of receiving the catalogue for each can searched. Several items included in the catalogue can be seen around the valley.",
-"vi": "⟦1⟧Catalogue Rác⟦/1⟧ là Danh Mục nội thất và đồ trang trí có thể nhận được khi lục tìm ⟦2⟧Thùng Rác⟦/2⟧. Sau khi người chơi lục tối thiểu 50 thùng rác, mỗi lần lục sau đó có 0.2% (1 trên 500) xác suất nhận được Danh Mục này. Nhiều món đồ trong Danh Mục có thể bắt gặp rải rác quanh thung lũng.",
+"vi": "⟦1⟧Catalogue Rác⟦/1⟧ là danh mục nội thất và đồ trang trí có thể nhận được khi lục tìm ⟦2⟧Thùng Rác⟦/2⟧. Sau khi người chơi lục tối thiểu 50 thùng rác, mỗi lần lục sau đó có 0.2% (1 trên 500) xác suất nhận được danh mục này. Nhiều món đồ trong danh mục có thể bắt gặp rải rác quanh thung lũng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1268,7 +1268,7 @@
 },
 "f3dd599348": {
 "src": "The ⟦1⟧Raccoon Journal⟦/1⟧ is a power ⟦2⟧book⟦/2⟧ that can be obtained as the reward for the ⟦3⟧second request⟦/3⟧ from the Raccoon family at the Giant Stump. After fulfilling that request, 999 ⟦4⟧Fiber⟦/4⟧ can be traded for one Raccoon Journal at the ⟦5⟧Raccoon Wife's Shop⟦/5⟧. It can also be purchased from the ⟦6⟧Bookseller⟦/6⟧ for ⟦7/⟧ starting in Year 3 (≈9% chance to appear).⟦8/⟧",
-"vi": "⟦1⟧Nhật Ký Gấu Mèo⟦/1⟧ là một cuốn ⟦2⟧sách⟦/2⟧ sức mạnh nhận được làm phần thưởng cho ⟦3⟧yêu cầu thứ hai⟦/3⟧ của gia đình Gấu Mèo tại Gốc cây khổng lồ. Sau khi hoàn thành yêu cầu đó, có thể đổi 999 ⟦4⟧Sợi⟦/4⟧ lấy một cuốn Nhật Ký Gấu Mèo tại ⟦5⟧Cửa hàng của Vợ Gấu Mèo⟦/5⟧. Cũng có thể mua cuốn sách này từ ⟦6⟧Người Bán Sách⟦/6⟧ với giá ⟦7/⟧ bắt đầu từ Năm thứ 3 (tỉ lệ xuất hiện ≈9%).⟦8/⟧",
+"vi": "⟦1⟧Nhật Ký Gấu Mèo⟦/1⟧ là một cuốn ⟦2⟧sách⟦/2⟧ sức mạnh nhận được làm phần thưởng cho ⟦3⟧yêu cầu thứ hai⟦/3⟧ của gia đình Gấu Mèo tại Gốc Cây Khổng Lồ. Sau khi hoàn thành yêu cầu đó, có thể đổi 999 ⟦4⟧Sợi⟦/4⟧ lấy một cuốn Nhật Ký Gấu Mèo tại ⟦5⟧Cửa hàng của Vợ Gấu Mèo⟦/5⟧. Cũng có thể mua cuốn sách này từ ⟦6⟧Người Bán Sách⟦/6⟧ với giá ⟦7/⟧ bắt đầu từ Năm thứ 3 (tỉ lệ xuất hiện ≈9%).⟦8/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1408,7 +1408,7 @@
 },
 "f3ed755c3b": {
 "src": "⟦1⟧Deluxe Bait⟦/1⟧ is used to reduce the delay before a nibble on a fishing rod by 67%.⟦2/⟧ It also increases the ⟦3⟧fishing bar size⟦/3⟧ by 12 pixels.⟦4/⟧ Deluxe Bait can be purchased at the ⟦5⟧Fish Shop⟦/5⟧ after reaching ⟦6⟧Fishing level 4⟦/6⟧ for ⟦7/⟧ each, ⟦8⟧crafted⟦/8⟧, randomly found in ⟦9⟧Fishing Treasure Chests⟦/9⟧ after reaching Fishing level 6, or grown in a ⟦10⟧Deluxe Worm Bin⟦/10⟧.",
-"vi": "⟦1⟧Mồi Cao Cấp⟦/1⟧ giúp giảm 67% thời gian chờ cá cắn câu trên cần câu.⟦2/⟧ Loại mồi này cũng tăng ⟦3⟧kích thước thanh câu cá⟦/3⟧ thêm 12 pixel.⟦4/⟧ Có thể mua Mồi Cao Cấp tại ⟦5⟧Hàng Cá⟦/5⟧ sau khi đạt ⟦6⟧Câu Cá cấp 4⟦/6⟧ với giá ⟦7/⟧ mỗi cái, tự ⟦8⟧chế tạo⟦/8⟧, tìm thấy ngẫu nhiên trong ⟦9⟧Rương Kho Báu Câu Cá⟦/9⟧ sau khi đạt Câu Cá cấp 6, hoặc thu hoạch từ ⟦10⟧Thùng Giun Cao Cấp⟦/10⟧.",
+"vi": "⟦1⟧Mồi Cao Cấp⟦/1⟧ giúp giảm 67% thời gian chờ cá cắn câu trên cần câu.⟦2/⟧ Loại mồi này cũng tăng ⟦3⟧kích thước thanh câu cá⟦/3⟧ thêm 12 pixel.⟦4/⟧ Có thể mua Mồi Cao Cấp tại ⟦5⟧Hàng Cá⟦/5⟧ sau khi đạt ⟦6⟧Câu Cá cấp 4⟦/6⟧ với giá ⟦7/⟧ mỗi cái, tự ⟦8⟧chế tạo⟦/8⟧, tìm thấy ngẫu nhiên trong ⟦9⟧Rương Báu Câu Cá⟦/9⟧ sau khi đạt Câu Cá cấp 6, hoặc thu hoạch từ ⟦10⟧Thùng Giun Cao Cấp⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1540,7 +1540,7 @@
 },
 "f3fc9e132a": {
 "src": "Below is a table of all possible treasures that can be randomly found inside Treasure Chests in the Skull Cavern. All percent chances listed below are assuming that the player has claimed ⟦1⟧Farming Mastery⟦/1⟧ (for the ⟦2⟧Golden Animal Cracker⟦/2⟧) and ⟦3⟧Combat Mastery⟦/3⟧ (for the ⟦4⟧Trinkets⟦/4⟧). If either or both have not been claimed, then the chances for all other available items are slightly increased.",
-"vi": "Bảng dưới đây liệt kê toàn bộ kho báu có thể tìm thấy ngẫu nhiên trong Rương Báu ở Hang Đầu lâu. Mọi tỉ lệ phần trăm đều giả định người chơi đã nhận ⟦1⟧Tinh thông Trồng Trọt⟦/1⟧ (để có ⟦2⟧Bánh Quy Vàng Cho Gia Súc⟦/2⟧) và ⟦3⟧Tinh thông Chiến Đấu⟦/3⟧ (để có ⟦4⟧Phụ kiện⟦/4⟧). Nếu chưa nhận một hoặc cả hai, tỉ lệ xuất hiện của tất cả các vật phẩm khác sẽ tăng nhẹ.",
+"vi": "Bảng dưới đây liệt kê toàn bộ kho báu có thể tìm thấy ngẫu nhiên trong Rương Báu ở Hang Đầu Lâu. Mọi tỉ lệ phần trăm đều giả định người chơi đã nhận ⟦1⟧Tinh thông Trồng Trọt⟦/1⟧ (để có ⟦2⟧Bánh Quy Vàng Cho Gia Súc⟦/2⟧) và ⟦3⟧Tinh thông Chiến Đấu⟦/3⟧ (để có ⟦4⟧Phụ kiện⟦/4⟧). Nếu chưa nhận một hoặc cả hai, tỉ lệ xuất hiện của tất cả các vật phẩm khác sẽ tăng nhẹ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

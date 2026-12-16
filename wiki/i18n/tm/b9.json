@@ -101,7 +101,7 @@
 },
 "b917254448": {
 "src": "Enjoying yourself, [Player]?",
-"vi": "Cháu đang tận hưởng chứ, [Player]?",
+"vi": "Cháu đang tận hưởng chứ, [Tên người chơi]?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -342,7 +342,7 @@
 },
 "b9512d1341": {
 "src": "The ⟦1⟧Dressed Spinner⟦/1⟧ is a ⟦2⟧tackle⟦/2⟧ that helps ⟦3⟧fishing⟦/3⟧ by reducing maximum delay before a nibble by 7.5 seconds (15 seconds if the player is using an ⟦4⟧Advanced Iridium Rod⟦/4⟧ with 2 Dressed Spinners). It can be ⟦5⟧crafted⟦/5⟧ or purchased from ⟦6⟧Willy's Fish Shop⟦/6⟧ for ⟦7/⟧ after reaching ⟦8⟧Fishing level 8⟦/8⟧. It can also be found in regular ⟦9⟧Fishing Treasure Chests⟦/9⟧ (4% chance) after reaching Fishing level 6 and ⟦10⟧Golden Fishing Treasure Chests⟦/10⟧ (9% chance).⟦11/⟧ It may also randomly appear at the ⟦12⟧Traveling Cart⟦/12⟧ for ⟦13/⟧ or obtained as a gift from ⟦14⟧Willy⟦/14⟧ at the ⟦15⟧Feast of the Winter Star⟦/15⟧. It can also be found in ⟦16⟧Mystery Box⟦/16⟧es and ⟦17⟧Golden Mystery Box⟦/17⟧es after reaching Fishing level 6.",
-"vi": "⟦1⟧Con Quay Trang Trí⟦/1⟧ là một loại ⟦2⟧phụ kiện câu⟦/2⟧ hỗ trợ ⟦3⟧câu cá⟦/3⟧ bằng cách giảm thời gian chờ tối đa trước khi cá cắn câu đi 7,5 giây (15 giây nếu dùng ⟦4⟧Cần Câu Iridium Nâng Cao⟦/4⟧ gắn 2 Con Quay Trang Trí). Có thể ⟦5⟧chế tạo⟦/5⟧ hoặc mua tại ⟦6⟧Hàng Cá của Willy⟦/6⟧ với giá ⟦7/⟧ sau khi đạt ⟦8⟧Câu Cá cấp 8⟦/8⟧. Vật phẩm này cũng có thể tìm thấy trong ⟦9⟧Rương Kho Báu Câu Cá⟦/9⟧ thường (tỷ lệ 4%) sau khi đạt Câu Cá cấp 6 và ⟦10⟧Rương Kho Báu Câu Cá Vàng⟦/10⟧ (tỷ lệ 9%).⟦11/⟧ Ngoài ra, nó có thể xuất hiện ngẫu nhiên tại ⟦12⟧Xe Hàng Lưu Động⟦/12⟧ với giá ⟦13/⟧, nhận làm quà từ ⟦14⟧Willy⟦/14⟧ tại ⟦15⟧Lễ Hội Ngôi Sao Mùa Đông⟦/15⟧, hoặc tìm thấy trong ⟦16⟧Hộp Bí Ẩn⟦/16⟧ và ⟦17⟧Hộp Bí Ẩn Vàng⟦/17⟧ sau khi đạt Câu Cá cấp 6.",
+"vi": "⟦1⟧Con Quay Trang Trí⟦/1⟧ là một loại ⟦2⟧đồ câu⟦/2⟧ hỗ trợ ⟦3⟧câu cá⟦/3⟧ bằng cách giảm thời gian chờ tối đa trước khi cá cắn câu đi 7,5 giây (15 giây nếu dùng ⟦4⟧Cần Câu Iridium Nâng Cao⟦/4⟧ gắn 2 Con Quay Trang Trí). Có thể ⟦5⟧chế tạo⟦/5⟧ hoặc mua tại ⟦6⟧Hàng Cá của Willy⟦/6⟧ với giá ⟦7/⟧ sau khi đạt ⟦8⟧Câu Cá cấp 8⟦/8⟧. Vật phẩm này cũng có thể tìm thấy trong ⟦9⟧Rương Báu Câu Cá⟦/9⟧ thường (tỷ lệ 4%) sau khi đạt Câu Cá cấp 6 và ⟦10⟧Rương Báu Câu Cá Vàng⟦/10⟧ (tỷ lệ 9%).⟦11/⟧ Ngoài ra, nó có thể xuất hiện ngẫu nhiên tại ⟦12⟧Xe Hàng Lưu Động⟦/12⟧ với giá ⟦13/⟧, nhận làm quà từ ⟦14⟧Willy⟦/14⟧ tại ⟦15⟧Lễ Hội Ngôi Sao Mùa Đông⟦/15⟧, hoặc tìm thấy trong ⟦16⟧Hộp Bí Ẩn⟦/16⟧ và ⟦17⟧Hộp Bí Ẩn Vàng⟦/17⟧ sau khi đạt Câu Cá cấp 6.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -392,7 +392,7 @@
 },
 "b95bb96fb1": {
 "src": "[Player], you look [rugged/pretty] today. I like it.",
-"vi": "[Player], hôm nay trông anh/chị [phong trần/xinh xắn] lắm đấy. Em thích thế.",
+"vi": "[Tên người chơi], hôm nay trông anh/chị [phong trần/xinh xắn] lắm đấy. Em thích thế.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -592,7 +592,7 @@
 },
 "b98820cb61": {
 "src": "Here's a reminder of the ⟦1⟧fish⟦/1⟧ you can only find in ⟦2⟧summer⟦/2⟧: ⟦3⟧Dorado⟦/3⟧, found in forest rivers during the day. ⟦4⟧Rainbow Trout⟦/4⟧, found in forest rivers and in the mountains during the day. ⟦5⟧Pufferfish⟦/5⟧, found in the ocean in the early afternoon. And ⟦6⟧Octopus⟦/6⟧, found in the ocean during the morning. Catch them while you can!",
-"vi": "Nhắc lại các loài ⟦1⟧cá⟦/1⟧ chỉ có vào ⟦2⟧mùa hè⟦/2⟧: ⟦3⟧Cá Dorado⟦/3⟧, sống ở sông trong rừng vào ban ngày. ⟦4⟧Cá Hồi Vân⟦/4⟧, sống ở sông trong rừng và trên núi vào ban ngày. ⟦5⟧Cá Nóc⟦/5⟧, xuất hiện ngoài biển vào đầu giờ chiều. Và ⟦6⟧Bạch Tuộc⟦/6⟧, xuất hiện ngoài biển vào buổi sáng. Hãy câu ngay khi còn kịp!",
+"vi": "Nhắc lại các loài ⟦1⟧cá⟦/1⟧ chỉ có vào ⟦2⟧Mùa Hè⟦/2⟧: ⟦3⟧Cá Dorado⟦/3⟧, sống ở sông trong rừng vào ban ngày. ⟦4⟧Cá Hồi Vân⟦/4⟧, sống ở sông trong rừng và trên núi vào ban ngày. ⟦5⟧Cá Nóc⟦/5⟧, xuất hiện ngoài biển vào đầu giờ chiều. Và ⟦6⟧Bạch Tuộc⟦/6⟧, xuất hiện ngoài biển vào buổi sáng. Hãy câu ngay khi còn kịp!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -662,7 +662,7 @@
 },
 "b98e43242e": {
 "src": "The high difficulty of these fish makes catching them challenging. Higher fishing skills than required just to hook the fish may be necessary, especially from food bonuses (⟦1⟧e.g.,⟦/1⟧ from ⟦2⟧Seafoam Pudding⟦/2⟧). Having the ⟦3⟧Iridium Rod⟦/3⟧ or ⟦4⟧Advanced Iridium Rod⟦/4⟧ and using a ⟦5⟧Tackle⟦/5⟧ such as the ⟦6⟧Trap Bobber⟦/6⟧ or ⟦7⟧Cork Bobber⟦/7⟧ can also help. Ultimately, catching these fish can depend more on luck than on good reactions. Simply try again and again until the fish doesn't move too fiercely.",
-"vi": "Độ khó cao khiến việc câu những loài cá này rất thử thách. Có thể cần cấp độ Câu Cá cao hơn mức tối thiểu để móc câu, đặc biệt thông qua hiệu ứng tăng chỉ số từ thức ăn (⟦1⟧ví dụ:⟦/1⟧ từ ⟦2⟧Bánh Pudding Bọt Biển⟦/2⟧). Sử dụng ⟦3⟧Cần Iridium⟦/3⟧ hoặc ⟦4⟧Cần Câu Iridium Nâng Cao⟦/4⟧ kèm ⟦5⟧Phao Câu⟦/5⟧ như ⟦6⟧Phao Bẫy⟦/6⟧ hay ⟦7⟧Phao Câu Bần⟦/7⟧ cũng rất hữu ích. Sau cùng, việc câu được chúng đôi khi phụ thuộc vào may mắn nhiều hơn phản xạ. Hãy thử đi thử lại cho đến khi gặp lượt cá di chuyển ít dữ dội hơn.",
+"vi": "Độ khó cao khiến việc câu những loài cá này rất thử thách. Có thể cần cấp độ Câu Cá cao hơn mức tối thiểu để móc câu, đặc biệt thông qua hiệu ứng tăng chỉ số từ thức ăn (⟦1⟧ví dụ:⟦/1⟧ từ ⟦2⟧Bánh Pudding Bọt Biển⟦/2⟧). Sử dụng ⟦3⟧Cần Iridium⟦/3⟧ hoặc ⟦4⟧Cần Câu Iridium Nâng Cao⟦/4⟧ kèm ⟦5⟧Đồ Câu⟦/5⟧ như ⟦6⟧Phao Bẫy⟦/6⟧ hay ⟦7⟧Phao Câu Bần⟦/7⟧ cũng rất hữu ích. Sau cùng, việc câu được chúng đôi khi phụ thuộc vào may mắn nhiều hơn phản xạ. Hãy thử đi thử lại cho đến khi gặp lượt cá di chuyển ít dữ dội hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -829,7 +829,7 @@
 },
 "b9b30596c9": {
 "src": "The Trout Derby takes place during Summer 20-21 in ⟦1⟧Cindersap Forest⟦/1⟧ near the river below ⟦2⟧Marnie's Ranch⟦/2⟧. It starts at 6:10am and ends at 2am. Players can catch ⟦3⟧Rainbow Trout⟦/3⟧ all day long in the Cindersap Forest river. Each Rainbow Trout caught has a chance to give a Golden Tag.",
-"vi": "Lễ hội Đua Cá Hồi diễn ra vào ngày 20–21 Mùa Hè tại ⟦1⟧Rừng Cindersap⟦/1⟧ gần con sông phía dưới ⟦2⟧Trang trại của Marnie⟦/2⟧. Sự kiện bắt đầu lúc 6:10 và kết thúc lúc 2:00 sáng. Người chơi có thể câu ⟦3⟧Cá Hồi Vân⟦/3⟧ cả ngày dọc con sông ở Rừng Cindersap. Mỗi con Cá Hồi Vân câu được đều có cơ hội rơi ra một Thẻ Vàng.",
+"vi": "Lễ Hội Đua Cá Hồi diễn ra vào ngày 20–21 Mùa Hè tại ⟦1⟧Rừng Cindersap⟦/1⟧ gần con sông phía dưới ⟦2⟧Trang Trại Của Marnie⟦/2⟧. Sự kiện bắt đầu lúc 6:10 và kết thúc lúc 2:00 sáng. Người chơi có thể câu ⟦3⟧Cá Hồi Vân⟦/3⟧ cả ngày dọc con sông ở Rừng Cindersap. Mỗi con Cá Hồi Vân câu được đều có cơ hội rơi ra một Thẻ Vàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -989,7 +989,7 @@
 },
 "b9d6471988": {
 "src": "⟦1⟧Void Chicken⟦/1⟧ • ⟦2⟧Witch⟦/2⟧ • ⟦3⟧Krobus⟦/3⟧ • ⟦4⟧Void Salmon⟦/4⟧ ⟦5⟧Fish Ponds⟦/5⟧",
-"vi": "⟦1⟧Gà Hư Không⟦/1⟧ • ⟦2⟧Phù Thủy⟦/2⟧ • ⟦3⟧Krobus⟦/3⟧ • ⟦5⟧Ao Cá⟦/5⟧ ⟦4⟧Cá Hồi Hư Không⟦/4⟧",
+"vi": "⟦1⟧Gà Hư Không⟦/1⟧ • ⟦2⟧Mụ Phù Thủy⟦/2⟧ • ⟦3⟧Krobus⟦/3⟧ • ⟦5⟧Ao Cá⟦/5⟧ ⟦4⟧Cá Hồi Hư Không⟦/4⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -1009,7 +1009,7 @@
 },
 "b9d722b281": {
 "src": "The ⟦1⟧Wedding Ring⟦/1⟧ does not count towards crafting achievements (\"D.I.Y.\", \"Artisan\", and \"Craft Master\"), even in ⟦2⟧Multiplayer⟦/2⟧ games.",
-"vi": "⟦1⟧Nhẫn Cưới⟦/1⟧ không được tính vào các thành tựu chế tạo (\"Tự túc\", \"Thợ thủ công\" và \"Bậc thầy Chế tác\"), kể cả trong chế độ ⟦2⟧Chơi nhiều người⟦/2⟧.",
+"vi": "⟦1⟧Nhẫn Cưới⟦/1⟧ không được tính vào các thành tựu chế tạo (\"Tự Túc\", \"Thợ Thủ Công\" và \"Bậc Thầy Chế Tác\"), kể cả trong chế độ ⟦2⟧Chơi Mạng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

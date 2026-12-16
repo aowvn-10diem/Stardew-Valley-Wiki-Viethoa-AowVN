@@ -154,7 +154,7 @@
 },
 "e926ae5aa7": {
 "src": "After obtaining ⟦1⟧Combat Mastery⟦/1⟧, the player can craft a ⟦2⟧Mini-Forge⟦/2⟧, which acts exactly the same as this one and can be placed anywhere.",
-"vi": "Sau khi đạt ⟦1⟧Tinh thông Chiến Đấu⟦/1⟧, người chơi có thể chế tạo ⟦2⟧Lò Rèn Mini⟦/2⟧; thiết bị này hoạt động y hệt Lò Rèn và có thể đặt ở bất kỳ đâu.",
+"vi": "Sau khi đạt ⟦1⟧Tinh Thông Chiến Đấu⟦/1⟧, người chơi có thể chế tạo ⟦2⟧Lò Rèn Mini⟦/2⟧; thiết bị này hoạt động y hệt Lò Rèn và có thể đặt ở bất kỳ đâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -198,7 +198,7 @@
 },
 "e93732ac71": {
 "src": "Enter Kent's home while he and ⟦1⟧Jodi⟦/1⟧ are both there.",
-"vi": "Bước vào nhà Kent khi cả chú ấy và ⟦1⟧Jodi⟦/1⟧ đều đang ở nhà.",
+"vi": "Bước vào nhà Kent khi cả ông và ⟦1⟧Jodi⟦/1⟧ đều đang ở nhà.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -320,7 +320,7 @@
 },
 "e94caeed4e": {
 "src": "⟦1⟧Your skin exudes a pungent aroma⟦/1⟧⟦2/⟧Prevents ⟦3⟧infested floors⟦/3⟧, ⟦4⟧swarms⟦/4⟧, and, in the Mines, all enemies.⟦5/⟧Does not work in the ⟦6⟧Dangerous Mines⟦/6⟧ or the ⟦7⟧Skull Cavern⟦/7⟧.",
-"vi": "⟦1⟧Da của anh/chị tỏa ra mùi hăng nồng⟦/1⟧⟦2/⟧Ngăn chặn ⟦3⟧tầng nhiễm quái⟦/3⟧, ⟦4⟧bầy quái kéo đến⟦/4⟧ và mọi kẻ địch trong Hầm Mỏ.⟦5/⟧Không có tác dụng trong ⟦6⟧Hầm Mỏ Nguy hiểm⟦/6⟧ hoặc ⟦7⟧Hang Đầu lâu⟦/7⟧.",
+"vi": "⟦1⟧Da của anh/chị tỏa ra mùi hăng nồng⟦/1⟧⟦2/⟧Ngăn chặn ⟦3⟧tầng nhiễm quái⟦/3⟧, ⟦4⟧bầy quái kéo đến⟦/4⟧ và mọi kẻ địch trong Hầm Mỏ.⟦5/⟧Không có tác dụng trong ⟦6⟧Hầm Mỏ Nguy hiểm⟦/6⟧ hoặc ⟦7⟧Hang Đầu Lâu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -350,7 +350,7 @@
 },
 "e95646423b": {
 "src": "⟦1/⟧ Maru responds: \"... You have a point, I did program her to act human... but her neural net is so complex, I can't be sure conciousness didn't emerge on its own. Furthermore, isn't it a little arrogant to assume that human-like consciousness is the only worthwhile vessel of existence? Computer brains are different than ours, but that doesn't mean we can disregard them.\" She thanks you for coming by and leaves.",
-"vi": "⟦1/⟧ Maru đáp: \"... Anh/Chị nói cũng có lý, đúng là em đã lập trình để cô ấy hành xử như người... nhưng mạng nơ-ron của cô ấy phức tạp đến mức em không thể chắc liệu ý thức có tự hình thành hay không. Hơn nữa, chẳng phải hơi ngạo mạn khi cho rằng ý thức kiểu con người là dạng tồn tại duy nhất đáng giá sao? Bộ não máy tính khác với chúng ta, nhưng điều đó không có nghĩa là ta được quyền coi thường chúng.\" Em cảm ơn anh/chị đã ghé qua rồi rời đi.",
+"vi": "⟦1/⟧ Maru đáp: \"... Anh/Chị nói cũng có lý, đúng là em đã lập trình để cô ấy hành xử như người... nhưng mạng nơ-ron của cô ấy phức tạp đến mức em không thể chắc liệu ý thức có tự hình thành hay không. Hơn nữa, chẳng phải hơi ngạo mạn khi cho rằng ý thức kiểu con người là dạng tồn tại duy nhất đáng giá sao? Bộ não máy tính khác với chúng ta, nhưng điều đó không có nghĩa là ta được quyền coi thường chúng.\" Cô ấy cảm ơn anh/chị đã ghé qua rồi rời đi.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -360,7 +360,7 @@
 },
 "e956c61436": {
 "src": "Wild Bait can be ⟦1⟧crafted⟦/1⟧ after being taught the recipe by ⟦2⟧Linus⟦/2⟧ during his ⟦3⟧4-heart cutscene⟦/3⟧. Once the recipe is known it is also possible to obtain Wild Bait from regular ⟦4⟧Fishing Treasure Chests⟦/4⟧ and ⟦5⟧Golden Fishing Treasure Chests⟦/5⟧. It can also be found in ⟦6⟧artifact spots⟦/6⟧ on ⟦7⟧Ginger Island⟦/7⟧, even before triggering the cutscene with Linus.",
-"vi": "Mồi Hoang Dã có thể ⟦1⟧chế tạo⟦/1⟧ sau khi được ⟦2⟧Linus⟦/2⟧ dạy công thức trong ⟦3⟧sự kiện 4 tim⟦/3⟧ của ông. Khi đã biết công thức, anh/chị cũng có thể nhặt Mồi Hoang Dã từ ⟦4⟧Rương Kho Báu Câu Cá⟦/4⟧ thường và ⟦5⟧Rương Kho Báu Câu Cá Vàng⟦/5⟧. Ngoài ra, mồi còn xuất hiện trong các ⟦6⟧điểm cổ vật⟦/6⟧ trên ⟦7⟧Đảo Gừng⟦/7⟧ ngay cả trước khi kích hoạt sự kiện với Linus.",
+"vi": "Mồi Hoang Dã có thể ⟦1⟧chế tạo⟦/1⟧ sau khi được ⟦2⟧Linus⟦/2⟧ dạy công thức trong ⟦3⟧sự kiện 4 tim⟦/3⟧ của ông. Khi đã biết công thức, anh/chị cũng có thể nhặt Mồi Hoang Dã từ ⟦4⟧Rương Báu Câu Cá⟦/4⟧ thường và ⟦5⟧Rương Báu Câu Cá Vàng⟦/5⟧. Ngoài ra, mồi còn xuất hiện trong các ⟦6⟧điểm cổ vật⟦/6⟧ trên ⟦7⟧Đảo Gừng⟦/7⟧ ngay cả trước khi kích hoạt sự kiện với Linus.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -370,7 +370,7 @@
 },
 "e95b4e6548": {
 "src": "| Legend",
-"vi": "| Huyền thoại",
+"vi": "| Huyền Thoại",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -746,7 +746,7 @@
 },
 "e9addb1efc": {
 "src": "A nice thick button down shirt with a cross-hatch pattern. Perfect for cold winters.",
-"vi": "Một chiếc Áo Sơ Mi Cài Khuy dày dặn họa tiết kẻ ca-rô. Rất hợp cho mùa đông lạnh giá.",
+"vi": "Một chiếc áo sơ mi cài khuy dày dặn họa tiết kẻ ca-rô. Rất hợp cho mùa đông lạnh giá.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -800,7 +800,7 @@
 },
 "e9b5db2d07": {
 "src": "⟦1⟧Serpents⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in the ⟦3⟧Skull Cavern⟦/3⟧. 250 Serpents (any type) need to be killed for the ⟦4⟧Monster Eradication Goal⟦/4⟧ at the ⟦5⟧Adventurer's Guild⟦/5⟧.",
-"vi": "⟦1⟧Rắn Bay⟦/1⟧ là một loại ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trong ⟦3⟧Hang Đầu lâu⟦/3⟧. Cần tiêu diệt 250 Rắn Bay (mọi loại) cho ⟦4⟧Mục Tiêu Diệt Quái Vật⟦/4⟧ tại ⟦5⟧Hội Thám Hiểm⟦/5⟧.",
+"vi": "⟦1⟧Rắn Bay⟦/1⟧ là một loại ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trong ⟦3⟧Hang Đầu Lâu⟦/3⟧. Cần tiêu diệt 250 Rắn Bay (mọi loại) cho ⟦4⟧Mục Tiêu Diệt Quái Vật⟦/4⟧ tại ⟦5⟧Hội Thám Hiểm⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -904,7 +904,7 @@
 },
 "e9c0fad21e": {
 "src": "⟦1⟧Museum⟦/1⟧ donation",
-"vi": "Quyên góp ⟦1⟧Bảo tàng⟦/1⟧",
+"vi": "Quyên góp ⟦1⟧Bảo Tàng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 2,

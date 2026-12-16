@@ -81,7 +81,7 @@
 },
 "c80af321ce": {
 "src": "Luck level 10, in addition to level 10 in all Skills, would be needed to get the highest title, Farm King. However, luck level (a value separate from daily ⟦1⟧Luck⟦/1⟧) is not implemented in the game. In the game code, Luck appears to have been intended as a 6th skill that could be leveled up, like the other skills. This means the highest level possible is 25, making \"Farmer\" the best obtainable title.",
-"vi": "Để đạt danh hiệu cao nhất là Vua Nông Trại, cần có cấp May Mắn 10 cùng với cấp 10 ở mọi Kỹ Năng khác. Tuy nhiên, cấp may mắn (giá trị tách biệt với chỉ số ⟦1⟧May Mắn⟦/1⟧ hằng ngày) không được triển khai trong game. Trong mã nguồn, May Mắn có vẻ từng được dự định là kỹ năng thứ 6 có thể lên cấp như các kỹ năng khác. Do đó, cấp độ cao nhất có thể đạt là 25, khiến \"Nông Dân\" trở thành danh hiệu cao nhất có thể nhận.",
+"vi": "Để đạt danh hiệu cao nhất là Vua Nông Trại, cần có cấp May Mắn 10 cùng với cấp 10 ở mọi Kỹ Năng khác. Tuy nhiên, cấp may mắn (giá trị tách biệt với chỉ số ⟦1⟧May Mắn⟦/1⟧ hằng ngày) không được triển khai trong game. Trong mã nguồn, May Mắn có vẻ từng được dự định là kỹ năng thứ 6 có thể lên cấp như các kỹ năng khác. Do đó, cấp độ cao nhất có thể đạt là 25, khiến \"Nông Phu\" trở thành danh hiệu cao nhất có thể nhận.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -91,7 +91,7 @@
 },
 "c80b3d6128": {
 "src": "⟦1⟧\"Cave Patrol\"⟦/1⟧ Special Order repetition",
-"vi": "Lặp lại Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Tuần Tra Hang Động\"⟦/1⟧",
+"vi": "Lặp lại Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Tuần Tra Hang\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -345,7 +345,7 @@
 },
 "c83318e1a1": {
 "src": "⟦1⟧Pam⟦/1⟧ becomes the Bus Driver once the bus is repaired. She arrives at the Bus Stop at 10:00am and will leave at 5:00pm every day, and tickets are available to purchase for ⟦2/⟧ during this time. Purchasing a ticket at the machine triggers the bus to take ⟦3⟧the Player⟦/3⟧ to ⟦4⟧the Calico Desert⟦/4⟧. Tickets include the return trip from the Desert to the Bus Stop.",
-"vi": "⟦1⟧Pam⟦/1⟧ trở thành Tài xế Xe buýt sau khi xe buýt được sửa. Bà đến Bến Xe lúc 10:00 sáng và rời đi lúc 5:00 chiều mỗi ngày; vé xe có thể mua với giá ⟦2/⟧ trong khung giờ này. Mua vé tại máy bán vé sẽ kích hoạt xe buýt đưa ⟦3⟧Người chơi⟦/3⟧ tới ⟦4⟧Sa mạc Calico⟦/4⟧. Vé đã bao gồm chuyến khứ hồi từ Sa mạc về Bến Xe.",
+"vi": "⟦1⟧Pam⟦/1⟧ trở thành Tài xế Xe buýt sau khi xe buýt được sửa. Bà đến Bến Xe lúc 10:00 sáng và rời đi lúc 5:00 chiều mỗi ngày; vé xe có thể mua với giá ⟦2/⟧ trong khung giờ này. Mua vé tại máy bán vé sẽ kích hoạt xe buýt đưa ⟦3⟧người chơi⟦/3⟧ tới ⟦4⟧Sa Mạc Calico⟦/4⟧. Vé đã bao gồm chuyến khứ hồi từ Sa mạc về Bến Xe.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -485,7 +485,7 @@
 },
 "c84c63f119": {
 "src": "She also teaches the local children, ⟦1⟧Jas⟦/1⟧, ⟦2⟧Vincent⟦/2⟧ and when he moves to ⟦3⟧Pelican Town⟦/3⟧ also ⟦4⟧Leo⟦/4⟧, at the ⟦5⟧museum⟦/5⟧ a few days a week and accompanies them to the playground once in a while.",
-"vi": "Cô cũng dạy học cho trẻ nhỏ trong thị trấn là ⟦1⟧Jas⟦/1⟧, ⟦2⟧Vincent⟦/2⟧ và cả ⟦4⟧Leo⟦/4⟧ sau khi cậu chuyển đến ⟦3⟧Thị trấn Pelican⟦/3⟧ tại ⟦5⟧Bảo tàng⟦/5⟧ vài ngày mỗi tuần, đồng thời thỉnh thoảng dẫn các em ra sân chơi.",
+"vi": "Cô cũng dạy học cho trẻ nhỏ trong thị trấn là ⟦1⟧Jas⟦/1⟧, ⟦2⟧Vincent⟦/2⟧ và cả ⟦4⟧Leo⟦/4⟧ sau khi cậu chuyển đến ⟦3⟧Thị Trấn Pelican⟦/3⟧ tại ⟦5⟧Bảo tàng⟦/5⟧ vài ngày mỗi tuần, đồng thời thỉnh thoảng dẫn các em ra sân chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -810,7 +810,7 @@
 },
 "c87590b4c2": {
 "src": "Close Menu Button",
-"vi": "Nút Đóng thực đơn",
+"vi": "Nút đóng menu",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -940,7 +940,7 @@
 },
 "c88c050733": {
 "src": "Non-Mariner",
-"vi": "Không phải Thủy Thủ",
+"vi": "Không phải Thợ Lặn",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1134,7 +1134,7 @@
 },
 "c8aca7642b": {
 "src": "The ⟦1⟧Rusty Cog⟦/1⟧ is an ⟦2⟧Artifact⟦/2⟧ that can be found by digging up an ⟦3⟧Artifact Spot⟦/3⟧ in ⟦4⟧the Mountain⟦/4⟧s, ⟦5⟧digging⟦/5⟧ up sand tiles in ⟦6⟧the Mines⟦/6⟧ or ⟦7⟧Skull Cavern⟦/7⟧, or from ⟦8⟧Fishing Treasure Chests⟦/8⟧ or ⟦9⟧Artifact Trove⟦/9⟧s. It can also be gifted by a ⟦10⟧pet⟦/10⟧ dog with max ⟦11⟧friendship⟦/11⟧.",
-"vi": "⟦1⟧Bánh Răng Rỉ Sét⟦/1⟧ là một ⟦2⟧Cổ vật⟦/2⟧ có thể tìm thấy khi đào ⟦3⟧Điểm Cổ Vật⟦/3⟧ ở ⟦4⟧Dãy Núi⟦/4⟧, ⟦5⟧đào⟦/5⟧ các ô đất cát trong ⟦6⟧Hầm Mỏ⟦/6⟧ hoặc ⟦7⟧Hang Đầu lâu⟦/7⟧, hoặc từ ⟦8⟧Rương Báu Câu Cá⟦/8⟧ hay ⟦9⟧Kho Báu Cổ Vật⟦/9⟧. Vật phẩm cũng có thể được chó ⟦10⟧thú cưng⟦/10⟧ tặng khi đạt tối đa ⟦11⟧tình bạn⟦/11⟧.",
+"vi": "⟦1⟧Bánh Răng Rỉ Sét⟦/1⟧ là một ⟦2⟧Cổ vật⟦/2⟧ có thể tìm thấy khi đào ⟦3⟧Điểm Cổ Vật⟦/3⟧ ở ⟦4⟧Dãy Núi⟦/4⟧, ⟦5⟧đào⟦/5⟧ các ô đất cát trong ⟦6⟧Hầm Mỏ⟦/6⟧ hoặc ⟦7⟧Hang Đầu Lâu⟦/7⟧, hoặc từ ⟦8⟧Rương Báu Câu Cá⟦/8⟧ hay ⟦9⟧Kho Báu Cổ Vật⟦/9⟧. Vật phẩm cũng có thể được chó ⟦10⟧thú cưng⟦/10⟧ tặng khi đạt tối đa ⟦11⟧độ thân thiện⟦/11⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1184,7 +1184,7 @@
 },
 "c8b2d88144": {
 "src": "34 Days",
-"vi": "34 Ngày",
+"vi": "34 ngày",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1224,7 +1224,7 @@
 },
 "c8bb0141de": {
 "src": "\"Give the sand dragon his final meal.\" (Put a ⟦1⟧Solar Essence⟦/1⟧ in the sand dragon's mouth in ⟦2⟧The Desert⟦/2⟧)",
-"vi": "\"Hãy cho rồng cát bữa ăn cuối cùng.\" (Đặt một ⟦1⟧Tinh Chất Mặt Trời⟦/1⟧ vào miệng rồng cát ở ⟦2⟧Sa mạc Calico⟦/2⟧)",
+"vi": "\"Hãy cho rồng cát bữa ăn cuối cùng.\" (Đặt một ⟦1⟧Tinh Chất Mặt Trời⟦/1⟧ vào miệng rồng cát ở ⟦2⟧Sa Mạc Calico⟦/2⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1426,7 +1426,7 @@
 },
 "c8df2d058e": {
 "src": "The ⟦1⟧Son of Crimsonfish⟦/1⟧ is one of the five ⟦2⟧Legendary Fish⟦/2⟧ that must be caught for ⟦3⟧Mr. Qi⟦/3⟧'s ⟦4⟧Extended Family Quest⟦/4⟧. It has the same sell price, healing effect, location, and chance of hooking as the ⟦5⟧Crimsonfish⟦/5⟧. It can only be caught when the quest is active, but more than one can be caught per quest.",
-"vi": "⟦1⟧Con Trai Của Cá Đỏ Thẫm⟦/1⟧ là một trong năm loài ⟦2⟧Cá Huyền Thoại⟦/2⟧ cần câu trong ⟦4⟧nhiệm vụ Đại Gia Đình⟦/4⟧ của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧. Loài cá này có cùng giá bán, lượng hồi phục, vị trí và tỉ lệ cắn câu với ⟦5⟧Cá Đỏ Thẫm⟦/5⟧. Chỉ có thể câu được khi nhiệm vụ đang kích hoạt, nhưng có thể câu nhiều hơn một con trong mỗi lần làm nhiệm vụ.",
+"vi": "⟦1⟧Con Trai Của Cá Đỏ Thẫm⟦/1⟧ là một trong năm loài ⟦2⟧Cá Huyền Thoại⟦/2⟧ cần câu trong ⟦4⟧nhiệm vụ Mở Rộng Gia Đình⟦/4⟧ của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧. Loài cá này có cùng giá bán, lượng hồi phục, vị trí và tỉ lệ cắn câu với ⟦5⟧Cá Đỏ Thẫm⟦/5⟧. Chỉ có thể câu được khi nhiệm vụ đang kích hoạt, nhưng có thể câu nhiều hơn một con trong mỗi lần làm nhiệm vụ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1456,7 +1456,7 @@
 },
 "c8e63058fd": {
 "src": "When choosing to play ⟦1⟧Multiplayer⟦/1⟧ from the main menu, or choosing \"Multiplayer Options\" from the ⟦2⟧Advanced Options⟦/2⟧ menu, ⟦3⟧cabin⟦/3⟧s will spawn at different locations depending on choice of ⟦4⟧Farm Map⟦/4⟧ and choice of \"Close\" or \"Separate\" option in the menu.",
-"vi": "Khi chọn chơi chế độ ⟦1⟧Nhiều người chơi⟦/1⟧ từ menu chính, hoặc chọn \"Tùy chọn nhiều người chơi\" trong menu ⟦2⟧Tùy chọn nâng cao⟦/2⟧, các ⟦3⟧nhà chòi⟦/3⟧ sẽ xuất hiện tại các vị trí khác nhau tùy theo ⟦4⟧Bản Đồ Nông Trại⟦/4⟧ và lựa chọn \"Gần nhau\" hay \"Tách biệt\".",
+"vi": "Khi chọn chơi chế độ ⟦1⟧Chơi Mạng⟦/1⟧ từ menu chính, hoặc chọn \"Tùy chọn nhiều người chơi\" trong menu ⟦2⟧Tùy chọn nâng cao⟦/2⟧, các ⟦3⟧nhà chòi⟦/3⟧ sẽ xuất hiện tại các vị trí khác nhau tùy theo ⟦4⟧Bản Đồ Nông Trại⟦/4⟧ và lựa chọn \"Gần nhau\" hay \"Tách biệt\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1558,7 +1558,7 @@
 },
 "c8f51e2488": {
 "src": "The ⟦1⟧Magma Geode⟦/1⟧ is a ⟦2⟧Mineral⟦/2⟧ deposit that contains ⟦3⟧minerals⟦/3⟧, ⟦4⟧artifacts⟦/4⟧, ores, or basic ⟦5/⟧. It can be found on levels 81 to 119 of ⟦6⟧the Mines⟦/6⟧ or in ⟦7⟧Fishing Treasure Chests⟦/7⟧. It can also be received as a gift at the ⟦8⟧Feast of the Winter Star⟦/8⟧. It may be additionally be found by breaking boxes and barrels in the ⟦9⟧Skull Cavern⟦/9⟧. Five Magma Geodes may be produced by ⟦10⟧Lava Eel⟦/10⟧ in a ⟦11⟧Fish Pond⟦/11⟧ containing at least 9 fish, and 10 Magma Geodes may be produced in a pond containing 10 fish. Magma Geodes can also be obtained by pickaxing ⟦12⟧Magma Geode Nodes⟦/12⟧. These are found in the small quarry on the ⟦13⟧Hill-top Farm⟦/13⟧ and ⟦14⟧Four Corners Farm⟦/14⟧. Magma Geodes may also drop from a ⟦15⟧train⟦/15⟧.",
-"vi": "⟦1⟧Hốc Tinh Dung Nham⟦/1⟧ là một khối ⟦2⟧Khoáng sản⟦/2⟧ chứa các loại ⟦3⟧khoáng sản⟦/3⟧, ⟦4⟧cổ vật⟦/4⟧, quặng hoặc ⟦5/⟧ cơ bản. Có thể tìm thấy chúng ở các tầng 81 đến 119 của ⟦6⟧Hầm Mỏ⟦/6⟧ hoặc trong ⟦7⟧Rương Kho Báu Câu Cá⟦/7⟧, cũng như nhận làm quà tại ⟦8⟧Lễ Hội Ngôi Sao Mùa Đông⟦/8⟧ hay đập thùng gỗ và thùng phi trong ⟦9⟧Hang Đầu lâu⟦/9⟧. ⟦10⟧Lươn Dung Nham⟦/10⟧ trong ⟦11⟧Ao Cá⟦/11⟧ có thể tạo ra 5 Hốc Tinh Dung Nham khi ao có ít nhất 9 con, và 10 Hốc Tinh Dung Nham khi ao đạt 10 con. Ngoài ra, có thể khai thác Hốc Tinh Dung Nham bằng cuốc chim từ các ⟦12⟧Mỏ Hốc Tinh Dung Nham⟦/12⟧ ở khu bãi đá nhỏ trên ⟦13⟧Nông Trại Đỉnh Đồi⟦/13⟧ và ⟦14⟧Nông Trại Bốn Góc⟦/14⟧, hoặc nhặt rơi từ ⟦15⟧tàu hỏa⟦/15⟧.",
+"vi": "⟦1⟧Hốc Tinh Dung Nham⟦/1⟧ là một khối ⟦2⟧Khoáng sản⟦/2⟧ chứa các loại ⟦3⟧khoáng sản⟦/3⟧, ⟦4⟧cổ vật⟦/4⟧, quặng hoặc ⟦5/⟧ cơ bản. Có thể tìm thấy chúng ở các tầng 81 đến 119 của ⟦6⟧Hầm Mỏ⟦/6⟧ hoặc trong ⟦7⟧Rương Báu Câu Cá⟦/7⟧, cũng như nhận làm quà tại ⟦8⟧Lễ Hội Ngôi Sao Mùa Đông⟦/8⟧ hay đập thùng gỗ và thùng phuy trong ⟦9⟧Hang Đầu Lâu⟦/9⟧. ⟦10⟧Lươn Dung Nham⟦/10⟧ trong ⟦11⟧Ao Cá⟦/11⟧ có thể tạo ra 5 Hốc Tinh Dung Nham khi ao có ít nhất 9 con, và 10 Hốc Tinh Dung Nham khi ao đạt 10 con. Ngoài ra, có thể khai thác Hốc Tinh Dung Nham bằng cuốc chim từ các ⟦12⟧Mỏ Hốc Tinh Dung Nham⟦/12⟧ ở khu bãi đá nhỏ trên ⟦13⟧Nông Trại Đỉnh Đồi⟦/13⟧ và ⟦14⟧Nông Trại Bốn Góc⟦/14⟧, hoặc nhặt rơi từ ⟦15⟧tàu hỏa⟦/15⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1578,7 +1578,7 @@
 },
 "c8f69e9996": {
 "src": "While wearing the Burglar's Ring does not affect the chances that a ⟦1⟧Big Slime⟦/1⟧ in the ⟦2⟧Skull Cavern⟦/2⟧ will contain a special item inside (⟦3⟧Pink Cake⟦/3⟧, ⟦4⟧Qi Gem⟦/4⟧, or ⟦5⟧Galaxy Soul⟦/5⟧), the player will receive two copies of that item when killing it if they have the Burglar's Ring equipped.⟦6/⟧",
-"vi": "Dù đeo Nhẫn Kẻ Trộm không ảnh hưởng đến tỷ lệ một ⟦1⟧Slime Lớn⟦/1⟧ trong ⟦2⟧Hang Đầu lâu⟦/2⟧ chứa vật phẩm đặc biệt bên trong (⟦3⟧Bánh Hồng⟦/3⟧, ⟦4⟧Đá Quý Qi⟦/4⟧ hoặc ⟦5⟧Hồn Thiên Hà⟦/5⟧), người chơi sẽ nhận được hai bản sao của vật phẩm đó khi tiêu diệt nó nếu đang trang bị Nhẫn Kẻ Trộm.⟦6/⟧",
+"vi": "Dù đeo Nhẫn Kẻ Trộm không ảnh hưởng đến tỷ lệ một ⟦1⟧Slime Lớn⟦/1⟧ trong ⟦2⟧Hang Đầu Lâu⟦/2⟧ chứa vật phẩm đặc biệt bên trong (⟦3⟧Bánh Hồng⟦/3⟧, ⟦4⟧Đá Quý Qi⟦/4⟧ hoặc ⟦5⟧Hồn Thiên Hà⟦/5⟧), người chơi sẽ nhận được hai bản sao của vật phẩm đó khi tiêu diệt nó nếu đang trang bị Nhẫn Kẻ Trộm.⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1598,7 +1598,7 @@
 },
 "c8f81afe8e": {
 "src": "Fall Seeds are a profitable recipe without the ⟦1⟧Botanist Profession⟦/1⟧. A craft of Fall seeds yields 10 seeds worth ⟦2/⟧ total, while a set of regular-quality ingredients to craft it sells for only ⟦3/⟧ and a set of gold-quality ingredients sells for ⟦4/⟧.  With the Botanist Profession, selling the individual crops yields ⟦5/⟧.",
-"vi": "Hạt Giống Mùa Thu là công thức có lãi khi không chọn ⟦1⟧Nghề Nhà Thực Vật Học⟦/1⟧. Mỗi lần chế tạo Hạt Giống Mùa Thu cho ra 10 hạt có tổng giá trị ⟦2/⟧, trong khi một bộ nguyên liệu phẩm chất thường chỉ bán được ⟦3/⟧ và một bộ phẩm chất vàng bán được ⟦4/⟧. Nếu có Nghề Nhà Thực Vật Học, bán lẻ từng nông sản sẽ thu được ⟦5/⟧.",
+"vi": "Hạt Giống Mùa Thu là công thức có lãi khi không chọn ⟦1⟧nghề Nhà Thực Vật⟦/1⟧. Mỗi lần chế tạo Hạt Giống Mùa Thu cho ra 10 hạt có tổng giá trị ⟦2/⟧, trong khi một bộ nguyên liệu phẩm chất thường chỉ bán được ⟦3/⟧ và một bộ phẩm chất vàng bán được ⟦4/⟧. Nếu có nghề Nhà Thực Vật, bán lẻ từng nông sản sẽ thu được ⟦5/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

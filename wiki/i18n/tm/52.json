@@ -53,7 +53,7 @@
 },
 "520b44037a": {
 "src": "70% of the time, players will catch town river ⟦1⟧fish⟦/1⟧, ⟦2⟧i.e.,⟦/2⟧ ⟦3⟧fish⟦/3⟧ that are found in ⟦4⟧Pelican Town⟦/4⟧.",
-"vi": "70% thời gian, người chơi sẽ câu được ⟦1⟧cá⟦/1⟧ sông thị trấn, ⟦2⟧tức là⟦/2⟧ các loài ⟦3⟧cá⟦/3⟧ có ở ⟦4⟧Thị trấn Pelican⟦/4⟧.",
+"vi": "70% thời gian, người chơi sẽ câu được ⟦1⟧cá⟦/1⟧ sông thị trấn, ⟦2⟧tức là⟦/2⟧ các loài ⟦3⟧cá⟦/3⟧ có ở ⟦4⟧Thị Trấn Pelican⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -284,7 +284,7 @@
 },
 "523aa50139": {
 "src": "While relaxing in the spa or swimming, the player's energy and health increase by 1 every 100ms until both are full, if they have not moved recently.⟦1/⟧",
-"vi": "Khi thư giãn hoặc bơi trong Suối Nước Nóng, năng lượng và máu tăng thêm 1 điểm mỗi 100ms cho đến khi đầy cả hai, miễn là không di chuyển gần đó.⟦1/⟧",
+"vi": "Khi thư giãn hoặc bơi trong Suối Nước Nóng, năng lượng và máu tăng thêm 1 điểm mỗi 100ms cho đến khi đầy cả hai, miễn là gần đây người chơi không di chuyển.⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -526,7 +526,7 @@
 },
 "525d5c639d": {
 "src": "⟦1⟧Artifact⟦/1⟧ dug up from Mountain, Bus Stop, Forest, or Town; ⟦2⟧Fishing Treasure Chests⟦/2⟧",
-"vi": "⟦1⟧Cổ vật⟦/1⟧ đào được ở Dãy Núi, Bến Xe, Rừng hoặc Thị Trấn; ⟦2⟧Rương Kho Báu Câu Cá⟦/2⟧",
+"vi": "⟦1⟧Cổ vật⟦/1⟧ đào được ở Dãy Núi, Bến Xe, Rừng hoặc Thị Trấn; ⟦2⟧Rương Báu Câu Cá⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -596,7 +596,7 @@
 },
 "5265f42de3": {
 "src": "Milk can be used to make the following ⟦1⟧Artisan Goods⟦/1⟧. Note that regular Milk always produces regular quality ⟦2⟧Cheese⟦/2⟧, while ⟦3⟧Large Milk⟦/3⟧ always produces gold-quality ⟦4⟧Cheese⟦/4⟧. The quality of the Milk is not a factor.",
-"vi": "Sữa có thể dùng để chế biến các ⟦1⟧Hàng thủ công⟦/1⟧ sau. Lưu ý rằng Sữa thường luôn tạo ra ⟦2⟧Phô Mai⟦/2⟧ chất lượng thường, còn ⟦3⟧Sữa Lớn⟦/3⟧ luôn tạo ra ⟦4⟧Phô Mai⟦/4⟧ chất lượng vàng; chất lượng của Sữa không ảnh hưởng.",
+"vi": "Sữa có thể dùng để chế biến các ⟦1⟧Hàng Thủ Công⟦/1⟧ sau. Lưu ý rằng Sữa thường luôn tạo ra ⟦2⟧Phô Mai⟦/2⟧ chất lượng thường, còn ⟦3⟧Sữa Lớn⟦/3⟧ luôn tạo ra ⟦4⟧Phô Mai⟦/4⟧ chất lượng vàng; chất lượng của Sữa không ảnh hưởng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -616,7 +616,7 @@
 },
 "5267dbc830": {
 "src": "Inside ⟦1⟧Museum⟦/1⟧ library looking at books.",
-"vi": "Ở trong thư viện ⟦1⟧Bảo tàng⟦/1⟧ xem sách.",
+"vi": "Ở trong thư viện ⟦1⟧Bảo Tàng⟦/1⟧ xem sách.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -636,7 +636,7 @@
 },
 "526a0009ab": {
 "src": "Hey [Player], just want to say that I'm happy for you and [Spouse].",
-"vi": "Này [Player], chú chỉ muốn nói là chú rất mừng cho cháu và [Vợ/Chồng].",
+"vi": "Này [Tên người chơi], chú chỉ muốn nói là chú rất mừng cho cháu và [tên bạn đời].",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -696,7 +696,7 @@
 },
 "526fc33daa": {
 "src": "Mahogany Seed is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧. It can be used in ⟦3⟧dyeing⟦/3⟧, serving as an orange dye at the dye pots, located in ⟦4⟧Emily⟦/4⟧ and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Hạt Gỗ Gụ được đặt vào suốt chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧. Vật phẩm này có thể dùng để ⟦3⟧nhuộm màu⟦/3⟧, đóng vai trò thuốc nhuộm cam tại các hũ nhuộm trong nhà ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ ở ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Hạt Giống Gỗ Gụ được đặt vào suốt chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧. Vật phẩm này có thể dùng để ⟦3⟧nhuộm màu⟦/3⟧, đóng vai trò thuốc nhuộm cam tại các hũ nhuộm trong nhà ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ ở ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -796,7 +796,7 @@
 },
 "52925d3c26": {
 "src": "⟦1⟧The Stardrop Saloon⟦/1⟧ is owned by ⟦2⟧Gus⟦/2⟧, and is located in the center of ⟦3⟧Pelican Town⟦/3⟧. It's a meeting place for many ⟦4⟧villagers⟦/4⟧, and hosts a variety of entertainment, including fully playable arcade machines, a jukebox, and a ⟦5⟧Joja Cola⟦/5⟧ vending machine.",
-"vi": "⟦1⟧Quán Rượu Stardrop⟦/1⟧ thuộc sở hữu của ⟦2⟧Gus⟦/2⟧, nằm tại trung tâm ⟦3⟧Thị trấn Pelican⟦/3⟧. Đây là nơi tụ tập của nhiều ⟦4⟧dân làng⟦/4⟧ với nhiều tiện ích giải trí, bao gồm các máy chơi game thùng chơi được, một máy hát tự động và một máy bán hàng tự động bán ⟦5⟧Nước Ngọt Joja⟦/5⟧.",
+"vi": "⟦1⟧Quán Rượu Stardrop⟦/1⟧ thuộc sở hữu của ⟦2⟧Gus⟦/2⟧, nằm tại trung tâm ⟦3⟧Thị Trấn Pelican⟦/3⟧. Đây là nơi tụ tập của nhiều ⟦4⟧dân làng⟦/4⟧ với nhiều tiện ích giải trí, bao gồm các máy chơi game thùng chơi được, một máy hát tự động và một máy bán hàng tự động bán ⟦5⟧Nước Ngọt Joja⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -846,7 +846,7 @@
 },
 "529566f4a8": {
 "src": "The first time the player rides the boat, a cutscene triggers showing the coast of the region, including some other islands that can be seen on the way. All visits after that, only the animation of Willy getting on the boat and starting to steer it is shown. The boat arrives at a dock on the island with only a single path leading inland at first, as the rest of the island is closed off. The island is largely inhabited by parrots, which can be offered ⟦1⟧Golden Walnut⟦/1⟧s to unlock additional areas or features. Ginger Island is rather unique amongst the player-visitable areas of Stardew Valley because similar to the ⟦2⟧Greenhouse⟦/2⟧, the current ⟦3⟧season⟦/3⟧ does not affect which ⟦4⟧crops⟦/4⟧ can be planted and grown on the island, nor does the current season affect which ⟦5⟧fish⟦/5⟧ can be caught there.",
-"vi": "Trong lần đầu tiên đi thuyền, một đoạn cắt cảnh sẽ hiện ra cho thấy bờ biển khu vực này cùng vài hòn đảo khác trên đường đi. Từ những lần sau, chỉ hiện hoạt ảnh Willy lên thuyền và bắt đầu lái. Thuyền cập bến tại cầu cảng trên đảo, ban đầu chỉ có một lối duy nhất dẫn vào trong vì phần còn lại của đảo đang bị chặn. Đảo có rất nhiều vẹt sinh sống; có thể đưa ⟦1⟧Quả Óc Chó Vàng⟦/1⟧ cho chúng để mở khóa thêm khu vực hoặc tính năng. Đảo Gừng rất đặc biệt trong số các khu vực có thể ghé thăm của Thung lũng Stardew vì tương tự ⟦2⟧Nhà Kính⟦/2⟧, ⟦3⟧mùa⟦/3⟧ hiện tại không ảnh hưởng đến loại ⟦4⟧cây trồng⟦/4⟧ có thể gieo trồng hay loại ⟦5⟧cá⟦/5⟧ có thể câu được trên đảo.",
+"vi": "Trong lần đầu tiên đi thuyền, một đoạn cắt cảnh sẽ hiện ra cho thấy bờ biển khu vực này cùng vài hòn đảo khác trên đường đi. Từ những lần sau, chỉ hiện hoạt ảnh Willy lên thuyền và bắt đầu lái. Thuyền cập bến tại cầu cảng trên đảo, ban đầu chỉ có một lối duy nhất dẫn vào trong vì phần còn lại của đảo đang bị chặn. Đảo có rất nhiều vẹt sinh sống; có thể đưa ⟦1⟧Quả Óc Chó Vàng⟦/1⟧ cho chúng để mở khóa thêm khu vực hoặc tính năng. Đảo Gừng rất đặc biệt trong số các khu vực có thể ghé thăm của Thung Lũng Stardew vì tương tự ⟦2⟧Nhà Kính⟦/2⟧, ⟦3⟧mùa⟦/3⟧ hiện tại không ảnh hưởng đến loại ⟦4⟧cây trồng⟦/4⟧ có thể gieo trồng hay loại ⟦5⟧cá⟦/5⟧ có thể câu được trên đảo.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -856,7 +856,7 @@
 },
 "5295d2669b": {
 "src": "Speak to the Henchman outside the Witch's hut and give him ⟦1⟧Void Mayonnaise⟦/1⟧ as a gift.",
-"vi": "Nói chuyện với Tay Sai bên ngoài túp lều của Phù thủy và tặng hắn ⟦1⟧Sốt Mayonnaise Hư Không⟦/1⟧.",
+"vi": "Nói chuyện với Tay Sai bên ngoài Lều Mụ Phù Thủy và tặng hắn ⟦1⟧Sốt Mayonnaise Hư Không⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -866,7 +866,7 @@
 },
 "529728fc3e": {
 "src": "The '⟦1⟧Groovy'⟦/1⟧ painting is a ⟦2⟧furniture⟦/2⟧ item available from the ⟦3⟧Retro Catalogue⟦/3⟧.",
-"vi": "Bức tranh '⟦1⟧Sành điệu'⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Cổ Điển⟦/3⟧.",
+"vi": "Bức tranh '⟦1⟧Sành Điệu'⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Cổ Điển⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -999,7 +999,7 @@
 },
 "52b296f8f7": {
 "src": "Large Milk can be used to make the following ⟦1⟧Artisan Goods⟦/1⟧.  Note that regular ⟦2⟧Milk⟦/2⟧ always produces regular quality ⟦3⟧Cheese⟦/3⟧, while Large Milk always produces gold-quality ⟦4⟧Cheese⟦/4⟧.  The quality of the Milk is not a factor.",
-"vi": "Có thể dùng Sữa Lớn để chế biến các ⟦1⟧Hàng thủ công⟦/1⟧ sau. Lưu ý rằng ⟦2⟧Sữa⟦/2⟧ cỡ thường luôn tạo ra ⟦3⟧Phô Mai⟦/3⟧ phẩm chất thường, còn Sữa Lớn luôn tạo ra ⟦4⟧Phô Mai⟦/4⟧ phẩm chất vàng; phẩm chất của sữa đầu vào không ảnh hưởng đến kết quả.",
+"vi": "Có thể dùng Sữa Lớn để chế biến các ⟦1⟧Hàng Thủ Công⟦/1⟧ sau. Lưu ý rằng ⟦2⟧Sữa⟦/2⟧ cỡ thường luôn tạo ra ⟦3⟧Phô Mai⟦/3⟧ phẩm chất thường, còn Sữa Lớn luôn tạo ra ⟦4⟧Phô Mai⟦/4⟧ phẩm chất vàng; phẩm chất của sữa đầu vào không ảnh hưởng đến kết quả.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1071,7 +1071,7 @@
 },
 "52b5b394e0": {
 "src": "Leah lives alone on the outskirts of ⟦1⟧Pelican Town⟦/1⟧. She thinks she doesn't have many friends in town. She moved from the city to Stardew Valley to pursue her dream of being an artist. She has an ex-partner, Kel, who will be mentioned in several Heart Events.",
-"vi": "Leah sống một mình ở vùng ngoại ô ⟦1⟧Thị trấn Pelican⟦/1⟧. Cô nghĩ mình không có nhiều bạn trong thị trấn. Cô chuyển từ thành phố về Thung lũng Stardew để theo đuổi ước mơ làm nghệ sĩ. Cô có người yêu cũ tên Kel, được nhắc đến trong nhiều Sự kiện tâm tình.",
+"vi": "Leah sống một mình ở vùng ngoại ô ⟦1⟧Thị Trấn Pelican⟦/1⟧. Cô nghĩ mình không có nhiều bạn trong thị trấn. Cô chuyển từ thành phố về Thung Lũng Stardew để theo đuổi ước mơ làm nghệ sĩ. Cô có người yêu cũ tên Kel, được nhắc đến trong nhiều Sự kiện tâm tình.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1132,7 +1132,7 @@
 },
 "52c82ecfc6": {
 "src": "With the Burglar's Ring equipped, ⟦1⟧Monsters⟦/1⟧ will drop (on average) twice as much loot; the game will make two random rolls instead of one for each item in a monster's drop list. The effect ⟦2⟧does not⟦/2⟧ stack with two Burglar's Rings equipped, but it does stack with the power from the ⟦3⟧Monster Compendium⟦/3⟧.",
-"vi": "Khi trang bị Nhẫn Kẻ Trộm, ⟦1⟧Quái vật⟦/1⟧ sẽ rơi ra lượng chiến lợi phẩm gấp đôi (tính trung bình); trò chơi sẽ quay ngẫu nhiên hai lần thay vì một lần cho mỗi vật phẩm trong danh sách rơi của quái vật. Hiệu ứng này ⟦2⟧không⟦/2⟧ cộng dồn khi đeo hai Nhẫn Kẻ Trộm cùng lúc, nhưng có cộng dồn với sức mạnh từ ⟦3⟧Sách Quái Vật⟦/3⟧.",
+"vi": "Khi trang bị Nhẫn Kẻ Trộm, ⟦1⟧quái vật⟦/1⟧ sẽ rơi ra lượng chiến lợi phẩm gấp đôi (tính trung bình); trò chơi sẽ quay ngẫu nhiên hai lần thay vì một lần cho mỗi vật phẩm trong danh sách rơi của quái vật. Hiệu ứng này ⟦2⟧không⟦/2⟧ cộng dồn khi đeo hai Nhẫn Kẻ Trộm cùng lúc, nhưng có cộng dồn với sức mạnh từ ⟦3⟧Sách Quái Vật⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1399,7 +1399,7 @@
 },
 "52f2581d56": {
 "src": "Oil is given no quality rating, so its sell price doesn't benefit from quality increases. It also does not benefit from the ⟦1⟧Artisan Profession⟦/1⟧. Its main benefit lies in its use as a ⟦2⟧cooking⟦/2⟧ ingredient. Oil made from base quality ⟦3⟧sunflower⟦/3⟧s, grown ⟦4⟧sunflower seeds⟦/4⟧, and gold or lower qualities of ⟦5⟧corn⟦/5⟧ is profitable, though corn is more profitable in the ⟦6⟧Keg⟦/6⟧, ⟦7⟧Preserves Jar⟦/7⟧, or ⟦8⟧Seed Maker⟦/8⟧.",
-"vi": "Dầu Ăn không có cấp độ chất lượng nên giá bán không tăng theo chất lượng, đồng thời cũng không được hưởng lợi từ ⟦1⟧Nghề Thợ thủ công⟦/1⟧. Giá trị chính của nó nằm ở việc làm nguyên liệu ⟦2⟧nấu ăn⟦/2⟧. Ép dầu từ ⟦3⟧hoa hướng dương⟦/3⟧ chất lượng thường, ⟦4⟧Hạt Giống Hướng Dương⟦/4⟧ tự trồng và ⟦5⟧ngô⟦/5⟧ chất lượng vàng trở xuống đều có lãi, dù ngô sẽ sinh lời cao hơn khi cho vào ⟦6⟧Thùng Ủ⟦/6⟧, ⟦7⟧Hũ Đồ Ngâm⟦/7⟧ hoặc ⟦8⟧Máy Tạo Hạt Giống⟦/8⟧.",
+"vi": "Dầu Ăn không có cấp độ chất lượng nên giá bán không tăng theo chất lượng, đồng thời cũng không được hưởng lợi từ ⟦1⟧Nghề Thợ Thủ Công⟦/1⟧. Giá trị chính của nó nằm ở việc làm nguyên liệu ⟦2⟧nấu ăn⟦/2⟧. Ép dầu từ ⟦3⟧hoa hướng dương⟦/3⟧ chất lượng thường, ⟦4⟧Hạt Giống Hướng Dương⟦/4⟧ tự trồng và ⟦5⟧ngô⟦/5⟧ chất lượng vàng trở xuống đều có lãi, dù ngô sẽ sinh lời cao hơn khi cho vào ⟦6⟧Thùng Ủ⟦/6⟧, ⟦7⟧Hũ Đồ Ngâm⟦/7⟧ hoặc ⟦8⟧Máy Tạo Hạt Giống⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

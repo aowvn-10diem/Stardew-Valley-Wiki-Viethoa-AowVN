@@ -400,7 +400,7 @@
 },
 "274eadc1ce": {
 "src": "The Pantry appears after completing one bundle. Completing all Pantry bundles will restore the dilapidated ⟦1⟧Greenhouse⟦/1⟧ on the farm, making it available to grow ⟦2⟧Crops⟦/2⟧, ⟦3⟧Fruit Trees⟦/3⟧, and ⟦4⟧Trees⟦/4⟧ year-round.",
-"vi": "Phòng Chứa Đồ xuất hiện sau khi hoàn thành một gói. Hoàn thành toàn bộ gói trong Phòng Chứa Đồ sẽ khôi phục ⟦1⟧Nhà Kính⟦/1⟧ đổ nát trên nông trại, cho phép trồng ⟦2⟧Nông sản⟦/2⟧, ⟦3⟧Cây ăn quả⟦/3⟧ và ⟦4⟧Cây gỗ⟦/4⟧ quanh năm.",
+"vi": "Chạn Thức Ăn xuất hiện sau khi hoàn thành một gói. Hoàn thành toàn bộ gói trong Chạn Thức Ăn sẽ khôi phục ⟦1⟧Nhà Kính⟦/1⟧ đổ nát trên nông trại, cho phép trồng ⟦2⟧nông sản⟦/2⟧, ⟦3⟧cây ăn quả⟦/3⟧ và ⟦4⟧cây gỗ⟦/4⟧ quanh năm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -420,7 +420,7 @@
 },
 "27535b5af1": {
 "src": "The \"Treasure Trove\" ⟦1⟧Achievement⟦/1⟧",
-"vi": "⟦1⟧Thành tựu⟦/1⟧ \"Tầm bảo\"",
+"vi": "⟦1⟧Thành tựu⟦/1⟧ \"Tầm Bảo\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -510,7 +510,7 @@
 },
 "2762a92bec": {
 "src": "in the ⟦1⟧Skull Cavern⟦/1⟧ from slain ⟦2⟧Mummies⟦/2⟧ (0.2% chance), slain ⟦3⟧Serpent⟦/3⟧s (0.2% chance), slain ⟦4⟧Purple Slimes⟦/4⟧ (0.125% chance)⟦5/⟧, or ⟦6⟧treasure rooms⟦/6⟧ (≈0.09% chance for 5 to 20 seeds).",
-"vi": "trong ⟦1⟧Hang Đầu lâu⟦/1⟧ khi tiêu diệt ⟦2⟧Xác Ướp⟦/2⟧ (tỷ lệ 0,2%), ⟦3⟧Rắn Bay⟦/3⟧ (tỷ lệ 0,2%), ⟦4⟧Slime Tím⟦/4⟧ (tỷ lệ 0,125%)⟦5/⟧ hoặc trong các ⟦6⟧phòng kho báu⟦/6⟧ (≈0,09% cơ hội nhận 5 đến 20 hạt giống).",
+"vi": "trong ⟦1⟧Hang Đầu Lâu⟦/1⟧ khi tiêu diệt ⟦2⟧Xác Ướp⟦/2⟧ (tỷ lệ 0,2%), ⟦3⟧Rắn Bay⟦/3⟧ (tỷ lệ 0,2%), ⟦4⟧Slime Tím⟦/4⟧ (tỷ lệ 0,125%)⟦5/⟧ hoặc trong các ⟦6⟧phòng kho báu⟦/6⟧ (≈0,09% cơ hội nhận 5 đến 20 hạt giống).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -540,7 +540,7 @@
 },
 "2765e551ec": {
 "src": "Hi, [Player].",
-"vi": "Chào anh/chị, [Người chơi].",
+"vi": "Chào anh/chị, [Tên người chơi].",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -550,7 +550,7 @@
 },
 "276659ab2b": {
 "src": "Tea Leaves can be put into a ⟦1⟧Keg⟦/1⟧ to make ⟦2⟧Green Tea⟦/2⟧, though Pickled Tea Leaves are more profitable.",
-"vi": "Lá Trà có thể cho vào ⟦1⟧Thùng Ủ⟦/1⟧ để làm ⟦2⟧Trà Xanh⟦/2⟧, mặc dù Lá Trà muối mang lại lợi nhuận cao hơn.",
+"vi": "Lá Trà có thể cho vào ⟦1⟧Thùng Ủ⟦/1⟧ để làm ⟦2⟧Trà Xanh⟦/2⟧, mặc dù Lá Trà Muối Chua mang lại lợi nhuận cao hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -560,7 +560,7 @@
 },
 "277250dd2f": {
 "src": "Honey can be made into ⟦1⟧mead⟦/1⟧ by placing it inside a ⟦2⟧keg⟦/2⟧.",
-"vi": "Mật Ong có thể ủ thành ⟦1⟧Rượu Mật Ong⟦/1⟧ bằng cách cho vào ⟦2⟧Thùng ủ⟦/2⟧.",
+"vi": "Mật Ong có thể ủ thành ⟦1⟧Rượu Mật Ong⟦/1⟧ bằng cách cho vào ⟦2⟧Thùng Ủ⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -590,7 +590,7 @@
 },
 "27782fd919": {
 "src": "Fruit Tree fruit receives the ⟦1⟧Tiller Profession⟦/1⟧ price bonus when sold, and ⟦2⟧jelly⟦/2⟧, ⟦3⟧wine⟦/3⟧, or ⟦4⟧dried fruits⟦/4⟧ made from fruit tree fruit receives the ⟦5⟧Artisan Profession⟦/5⟧ price bonus when sold.",
-"vi": "Trái từ Cây ăn quả được hưởng thưởng giá bán của ⟦1⟧nghề Người Làm Đất⟦/1⟧ khi bán ra, còn ⟦2⟧thạch⟦/2⟧, ⟦3⟧rượu⟦/3⟧ hoặc ⟦4⟧trái cây sấy khô⟦/4⟧ chế biến từ trái cây ăn quả được hưởng thưởng giá bán của ⟦5⟧nghề Thợ thủ công⟦/5⟧.",
+"vi": "Trái từ Cây ăn quả được hưởng thưởng giá bán của ⟦1⟧nghề Nhà Canh Tác⟦/1⟧ khi bán ra, còn ⟦2⟧thạch⟦/2⟧, ⟦3⟧rượu⟦/3⟧ hoặc ⟦4⟧trái cây sấy⟦/4⟧ chế biến từ trái cây ăn quả được hưởng thưởng giá bán của ⟦5⟧nghề Thợ Thủ Công⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -936,7 +936,7 @@
 },
 "27c62d8758": {
 "src": "Purchased from ⟦1⟧JojaMart⟦/1⟧.⟦2/⟧Rare reward from the ⟦3⟧Skull Cavern⟦/3⟧.",
-"vi": "Mua tại ⟦1⟧Siêu Thị Joja⟦/1⟧.⟦2/⟧Phần thưởng hiếm từ ⟦3⟧Hang Đầu lâu⟦/3⟧.",
+"vi": "Mua tại ⟦1⟧Siêu Thị Joja⟦/1⟧.⟦2/⟧Phần thưởng hiếm từ ⟦3⟧Hang Đầu Lâu⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -966,7 +966,7 @@
 },
 "27ca9e1411": {
 "src": "| Best Friends",
-"vi": "| Bạn thân",
+"vi": "| Bạn Thân",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -976,7 +976,7 @@
 },
 "27cbd08133": {
 "src": "The ⟦1⟧Lingcod⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the river (in ⟦3⟧Pelican Town⟦/3⟧ or ⟦4⟧Cindersap Forest⟦/4⟧) or the ⟦5⟧Mountain Lake⟦/5⟧ during ⟦6⟧Winter⟦/6⟧. It can also be gifted by a ⟦7⟧pet⟦/7⟧ cat with max ⟦8⟧friendship⟦/8⟧. It may also randomly appear in ⟦9⟧Krobus⟦/9⟧' shop on ⟦10⟧Wednesdays⟦/10⟧ for ⟦11/⟧, or at the ⟦12⟧Traveling Cart⟦/12⟧ for ⟦13/⟧.",
-"vi": "⟦1⟧Cá Lingcod⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ở sông (tại ⟦3⟧Thị trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧) hoặc tại ⟦5⟧Hồ Trên Núi⟦/5⟧ vào ⟦6⟧Mùa Đông⟦/6⟧. Loài cá này cũng có thể được mèo ⟦7⟧thú cưng⟦/7⟧ đạt tối đa ⟦8⟧tình bạn⟦/8⟧ tặng, xuất hiện ngẫu nhiên tại cửa hàng của ⟦9⟧Krobus⟦/9⟧ vào các ngày ⟦10⟧Thứ Tư⟦/10⟧ với giá ⟦11/⟧, hoặc tại ⟦12⟧Xe Hàng Lưu Động⟦/12⟧ với giá ⟦13/⟧.",
+"vi": "⟦1⟧Cá Lingcod⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ở sông (tại ⟦3⟧Thị Trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧) hoặc tại ⟦5⟧Hồ Trên Núi⟦/5⟧ vào ⟦6⟧Mùa Đông⟦/6⟧. Loài cá này cũng có thể được mèo ⟦7⟧thú cưng⟦/7⟧ đạt tối đa ⟦8⟧tình bạn⟦/8⟧ tặng, xuất hiện ngẫu nhiên tại cửa hàng của ⟦9⟧Krobus⟦/9⟧ vào các ngày ⟦10⟧Thứ Tư⟦/10⟧ với giá ⟦11/⟧, hoặc tại ⟦12⟧Xe Hàng Lưu Động⟦/12⟧ với giá ⟦13/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1036,7 +1036,7 @@
 },
 "27d3c1b964": {
 "src": "⟦1⟧Crates and barrels⟦/1⟧ in the Mines (Floors 80+), Skull Cavern, or Volcano Dungeon.",
-"vi": "⟦1⟧Thùng gỗ và thùng phuy⟦/1⟧ trong Hầm Mỏ (tầng 80 trở lên), Hang Đầu lâu hoặc Hầm Ngục Núi Lửa.",
+"vi": "⟦1⟧Thùng gỗ và thùng phuy⟦/1⟧ trong Hầm Mỏ (tầng 80 trở lên), Hang Đầu Lâu hoặc Hầm Ngục Núi Lửa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1056,7 +1056,7 @@
 },
 "27d59f80e7": {
 "src": "⟦1⟧Foraging⟦/1⟧ - ⟦2⟧The Beach⟦/2⟧, ⟦3⟧Saltwater Crab Pots⟦/3⟧",
-"vi": "⟦1⟧Hái Lượm⟦/1⟧ - ⟦2⟧Bãi Biển⟦/2⟧, ⟦3⟧Lồng Bắt Cua nước mặn⟦/3⟧",
+"vi": "⟦1⟧Hái Lượm⟦/1⟧ - ⟦2⟧Bãi Biển⟦/2⟧, ⟦3⟧Lồng Cua nước mặn⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1066,7 +1066,7 @@
 },
 "27d85167d8": {
 "src": "One Dried Fruit is requested by the Raccoon at the ⟦1⟧Giant Stump⟦/1⟧ as part of his second request. It may also be requested as part of any request starting with the sixth.",
-"vi": "Một phần Trái Cây Sấy Khô sẽ được Gấu Mèo tại ⟦1⟧Gốc cây khổng lồ⟦/1⟧ yêu cầu trong đơn hàng thứ hai. Nó cũng có thể được yêu cầu trong bất kỳ đơn hàng nào từ đơn thứ sáu trở đi.",
+"vi": "Một phần Trái Cây Sấy Khô sẽ được Gấu Mèo tại ⟦1⟧Gốc Cây Khổng Lồ⟦/1⟧ yêu cầu trong đơn hàng thứ hai. Nó cũng có thể được yêu cầu trong bất kỳ đơn hàng nào từ đơn thứ sáu trở đi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1087,7 +1087,7 @@
 },
 "27d8ee00ca": {
 "src": "The farm border is made of trees and foliage, just like in the ⟦1⟧Secret Woods⟦/1⟧.",
-"vi": "Đường viền nông trại được bao quanh bởi cây cối và tán lá, giống như trong ⟦1⟧Khu Rừng Bí Mật⟦/1⟧.",
+"vi": "Đường viền nông trại là cây cối và tán lá, giống như trong ⟦1⟧Khu Rừng Bí Mật⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1189,7 +1189,7 @@
 },
 "27e74001e6": {
 "src": "⟦1⟧Barrel Brazier⟦/1⟧ (x1), ⟦2⟧Iridium Band⟦/2⟧ (x50), ⟦3⟧Mega Bomb⟦/3⟧ (x1), ⟦4⟧Glowstone Ring⟦/4⟧ (x5), ⟦5⟧Quality Bobber⟦/5⟧ (x5), ⟦6⟧Mini-Obelisk⟦/6⟧ (x20), ⟦7⟧Hyper Speed-Gro⟦/7⟧ (x1)",
-"vi": "⟦1⟧Lò Than Thùng Gỗ⟦/1⟧ (x1), ⟦2⟧Vòng Iridium⟦/2⟧ (x50), ⟦3⟧Bom Cực Lớn⟦/3⟧ (x1), ⟦4⟧Nhẫn Đá Phát Sáng⟦/4⟧ (x5), ⟦5⟧Phao Câu Chất Lượng⟦/5⟧ (x5), ⟦6⟧Tháp Đá Mini⟦/6⟧ (x20), ⟦7⟧Phân Bón Tăng Tốc Cực Đại⟦/7⟧ (x1)",
+"vi": "⟦1⟧Lò Than Thùng Phuy⟦/1⟧ (x1), ⟦2⟧Vòng Iridium⟦/2⟧ (x50), ⟦3⟧Bom Cực Lớn⟦/3⟧ (x1), ⟦4⟧Nhẫn Đá Phát Sáng⟦/4⟧ (x5), ⟦5⟧Phao Câu Chất Lượng⟦/5⟧ (x5), ⟦6⟧Tháp Đá Mini⟦/6⟧ (x20), ⟦7⟧Phân Bón Tăng Tốc Cực Đại⟦/7⟧ (x1)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

@@ -63,7 +63,7 @@
 },
 "230a641155": {
 "src": "⟦1⟧Crafting⟦/1⟧ • ⟦2⟧Casino⟦/2⟧",
-"vi": "⟦1⟧Chế tạo⟦/1⟧ • ⟦2⟧Sòng bạc⟦/2⟧",
+"vi": "⟦1⟧Chế tạo⟦/1⟧ • ⟦2⟧Sòng Bạc⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -167,7 +167,7 @@
 },
 "23150e3f1f": {
 "src": "Your name is [Player], right? I keep forgetting.",
-"vi": "Tên anh/chị là [Player], đúng không? Em cứ quên hoài.",
+"vi": "Tên anh/chị là [Tên người chơi], đúng không? Em cứ quên hoài.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -187,7 +187,7 @@
 },
 "231bc22176": {
 "src": "⟦1⟧Honey⟦/1⟧ is an ⟦2⟧Artisan Good⟦/2⟧ produced by the ⟦3⟧Bee House⟦/3⟧ every 4 days in every season other than ⟦4⟧Winter⟦/4⟧ in the valley, and in every season on ⟦5⟧Ginger Island⟦/5⟧. It can be purchased from the ⟦6⟧Oasis⟦/6⟧ year-round on Fridays for ⟦7/⟧ or at the ⟦8⟧Traveling Cart⟦/8⟧ for ⟦9/⟧.",
-"vi": "⟦1⟧Mật Ong⟦/1⟧ là một ⟦2⟧Hàng thủ công⟦/2⟧ do ⟦3⟧Nhà Ong⟦/3⟧ tạo ra mỗi 4 ngày vào mọi mùa trừ ⟦4⟧Mùa Đông⟦/4⟧ ở thung lũng, và quanh năm trên ⟦5⟧Đảo Gừng⟦/5⟧. Có thể mua Mật Ong tại ⟦6⟧Ốc Đảo⟦/6⟧ vào mỗi Thứ Sáu quanh năm với giá ⟦7/⟧, hoặc tại ⟦8⟧Xe Hàng Lưu Động⟦/8⟧ với giá ⟦9/⟧.",
+"vi": "⟦1⟧Mật Ong⟦/1⟧ là một ⟦2⟧Hàng Thủ Công⟦/2⟧ do ⟦3⟧Nhà Ong⟦/3⟧ tạo ra mỗi 4 ngày vào mọi mùa trừ ⟦4⟧Mùa Đông⟦/4⟧ ở thung lũng, và quanh năm trên ⟦5⟧Đảo Gừng⟦/5⟧. Có thể mua Mật Ong tại ⟦6⟧Ốc Đảo⟦/6⟧ vào mỗi Thứ Sáu quanh năm với giá ⟦7/⟧, hoặc tại ⟦8⟧Xe Hàng Lưu Động⟦/8⟧ với giá ⟦9/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -197,7 +197,7 @@
 },
 "231bf453db": {
 "src": "⟦1⟧Armored Bugs⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in the ⟦3⟧Skull Cavern⟦/3⟧. They are invincible except when attacked by a weapon with the Bug Killer ⟦4⟧enchantment⟦/4⟧. 80 cave insects (any type) need to be killed for the ⟦5⟧Monster Eradication Goal⟦/5⟧ at the ⟦6⟧Adventurer's Guild⟦/6⟧.",
-"vi": "⟦1⟧Bọ Giáp⟦/1⟧ là một loại ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hang Đầu lâu⟦/3⟧. Chúng hoàn toàn bất tử trừ khi bị tấn công bằng vũ khí có ⟦4⟧phù phép⟦/4⟧ Tuyệt Diệt Sâu Bọ. Cần tiêu diệt 80 côn trùng hang động (bất kỳ loại nào) để hoàn thành ⟦5⟧Mục tiêu Tiêu diệt Quái vật⟦/5⟧ tại ⟦6⟧Hội Thám Hiểm⟦/6⟧.",
+"vi": "⟦1⟧Bọ Giáp⟦/1⟧ là một loại ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hang Đầu Lâu⟦/3⟧. Chúng hoàn toàn bất tử trừ khi bị tấn công bằng vũ khí có ⟦4⟧phù phép⟦/4⟧ Tuyệt Diệt Sâu Bọ. Cần tiêu diệt 80 côn trùng hang động (bất kỳ loại nào) để hoàn thành ⟦5⟧Mục tiêu Tiêu diệt Quái vật⟦/5⟧ tại ⟦6⟧Hội Thám Hiểm⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -217,7 +217,7 @@
 },
 "2320195136": {
 "src": "Taunt",
-"vi": "Trêu chọc",
+"vi": "Chọc",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -227,7 +227,7 @@
 },
 "2326069efb": {
 "src": "Houses and cabins on the ⟦1⟧Four Corners Farm⟦/1⟧ will have House Plants 2, 6, and 10 when the game begins.",
-"vi": "Nhà và nhà chòi trên ⟦1⟧Nông Trại Bốn Góc⟦/1⟧ sẽ có sẵn Cây cảnh trong nhà 2, 6 và 10 khi bắt đầu trò chơi.",
+"vi": "Nhà và nhà chòi trên ⟦1⟧Nông Trại Bốn Góc⟦/1⟧ sẽ có sẵn Cây Cảnh Trong Nhà 2, 6 và 10 khi bắt đầu trò chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -237,7 +237,7 @@
 },
 "232656db35": {
 "src": "Once the player has reached ⟦1⟧Farming Level 10⟦/1⟧, an ⟦2⟧Auto-Grabber⟦/2⟧ can be purchased from Marnie's Ranch for ⟦3/⟧, which will automatically shear all sheep from the ⟦4⟧barn⟦/4⟧ in which it is placed.",
-"vi": "Khi đạt ⟦1⟧Trồng Trọt cấp 10⟦/1⟧, có thể mua ⟦2⟧Máy Hút Tự Động⟦/2⟧ tại Trang trại của Marnie với giá ⟦3/⟧ để tự động xén lông toàn bộ cừu trong ⟦4⟧Chuồng Bò⟦/4⟧ nơi đặt máy.",
+"vi": "Khi đạt ⟦1⟧Trồng Trọt cấp 10⟦/1⟧, có thể mua ⟦2⟧Máy Hút Tự Động⟦/2⟧ tại Trang Trại Của Marnie với giá ⟦3/⟧ để tự động xén lông toàn bộ cừu trong ⟦4⟧Chuồng Bò⟦/4⟧ nơi đặt máy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -430,7 +430,7 @@
 },
 "233b3a0b98": {
 "src": "Top left: Forest Farm. This quadrant has a small grassy area containing a ⟦1⟧Large Stump⟦/1⟧, and weeds here can transform into the unique ones that always drop mixed seeds, the same as on the Forest Farm.",
-"vi": "Góc trên bên trái: Nông Trại Rừng. Khu này có bãi cỏ nhỏ chứa một ⟦1⟧Gốc cây lớn⟦/1⟧, và cỏ dại tại đây có thể biến thành loại đặc biệt luôn rơi Hạt Giống Hỗn Hợp giống như trên Nông Trại Rừng.",
+"vi": "Góc trên bên trái: Nông Trại Rừng. Khu này có bãi cỏ nhỏ chứa một ⟦1⟧Gốc Cây Lớn⟦/1⟧, và cỏ dại tại đây có thể biến thành loại đặc biệt luôn rơi Hạt Giống Hỗn Hợp giống như trên Nông Trại Rừng.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -556,7 +556,7 @@
 },
 "23519e8432": {
 "src": "The ⟦1⟧Night Sky Decal #1⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It is obtained by finishing ⟦3⟧Penny⟦/3⟧'s ⟦4⟧14-Heart⟦/4⟧ event (and choosing the Forest and Moon: Peaceful Blue option) or buying it from her during the ⟦5⟧Desert Festival⟦/5⟧ for ⟦6/⟧ ⟦7⟧Calico Egg⟦/7⟧s.",
-"vi": "⟦1⟧Đề can Bầu Trời Đêm #1⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ trang trí treo tường. Nhận được bằng cách hoàn thành sự kiện ⟦4⟧14 tim⟦/4⟧ của ⟦3⟧Penny⟦/3⟧ (và chọn chủ đề Rừng và Trăng: Xanh Yên Bình), hoặc mua từ cô ấy trong ⟦5⟧Lễ Hội Sa Mạc⟦/5⟧ với giá ⟦6/⟧ ⟦7⟧Trứng Calico⟦/7⟧.",
+"vi": "⟦1⟧Đề Can Bầu Trời Đêm #1⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ trang trí treo tường. Nhận được bằng cách hoàn thành sự kiện ⟦4⟧14 tim⟦/4⟧ của ⟦3⟧Penny⟦/3⟧ (và chọn chủ đề Rừng và Trăng: Xanh Yên Bình), hoặc mua từ cô ấy trong ⟦5⟧Lễ Hội Sa Mạc⟦/5⟧ với giá ⟦6/⟧ ⟦7⟧Trứng Calico⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -718,7 +718,7 @@
 },
 "2373ec2b5e": {
 "src": "The best weapon may be a regular sword swing (not a club or dagger), since its angle is large.  If possible, move in a direction contrary to the Skull so a mob is all on one side of the player, and swing at them all at once.",
-"vi": "Vũ khí tốt nhất là nhát chém kiếm thường (không phải chùy hay dao găm) vì góc chém rộng. Nếu có thể, hãy di chuyển ngược hướng với Đầu Lâu để gom cả bầy về một phía rồi chém tất cả cùng lúc.",
+"vi": "Vũ khí tốt nhất là nhát chém kiếm thường (không phải gậy hay dao găm) vì góc chém rộng. Nếu có thể, hãy di chuyển ngược hướng với Đầu Lâu để gom cả bầy về một phía rồi chém tất cả cùng lúc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -799,7 +799,7 @@
 },
 "239203a8f0": {
 "src": "⟦1⟧Skull Cavern⟦/1⟧ treasure chests",
-"vi": "Rương báu trong ⟦1⟧Hang Đầu lâu⟦/1⟧",
+"vi": "Rương báu trong ⟦1⟧Hang Đầu Lâu⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -809,7 +809,7 @@
 },
 "23924b4664": {
 "src": "⟦1⟧Winter⟦/1⟧'s coming soon... and that means your farming operations will be coming to a halt. No crops grow in winter, unless you're lucky enough to have a ⟦2⟧greenhouse⟦/2⟧. But there's still plenty to do! More next time.",
-"vi": "⟦1⟧Mùa Đông⟦/1⟧ sắp đến... đồng nghĩa việc đồng áng sẽ tạm ngưng. Không cây trồng nào mọc được vào mùa đông, trừ khi anh/chị đủ may mắn để có một ⟦2⟧Nhà Kính⟦/2⟧. Nhưng vẫn còn rất nhiều việc để làm! Hẹn gặp ở số sau.",
+"vi": "⟦1⟧Mùa Đông⟦/1⟧ sắp đến... đồng nghĩa việc đồng áng sẽ tạm ngưng. Không cây trồng nào mọc được vào Mùa Đông, trừ khi anh/chị đủ may mắn để có một ⟦2⟧Nhà Kính⟦/2⟧. Nhưng vẫn còn rất nhiều việc để làm! Hẹn gặp ở số sau.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -859,7 +859,7 @@
 },
 "2397559664": {
 "src": "Transmute (Fe)",
-"vi": "Biến đổi (Fe)",
+"vi": "Chuyển Hóa (Fe)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -959,7 +959,7 @@
 },
 "23a57eec4f": {
 "src": "Clint's ⟦1⟧Blacksmith⟦/1⟧ shop provides multiple services primarily related to ⟦2/⟧ found in ⟦3⟧the Mines⟦/3⟧. It chiefly serves as a location for upgrading ⟦4⟧tools⟦/4⟧, and breaking open ⟦5⟧geodes⟦/5⟧, although he also trades in ⟦6⟧Coal⟦/6⟧ and ores (⟦7⟧copper⟦/7⟧, ⟦8⟧iron⟦/8⟧, ⟦9/⟧ ⟦10⟧gold⟦/10⟧). Finally, the building is also ⟦11⟧Clint⟦/11⟧'s home, and his bedroom is out the back of the shop floor.",
-"vi": "⟦1⟧Tiệm rèn⟦/1⟧ của Clint cung cấp nhiều dịch vụ chủ yếu liên quan đến ⟦2/⟧ tìm thấy trong ⟦3⟧Hầm Mỏ⟦/3⟧. Nơi đây chủ yếu dùng để nâng cấp ⟦4⟧công cụ⟦/4⟧ và đập mở ⟦5⟧Hốc Tinh⟦/5⟧, ngoài ra Clint cũng mua bán ⟦6⟧Than⟦/6⟧ và các loại quặng (⟦7⟧đồng⟦/7⟧, ⟦8⟧sắt⟦/8⟧ ⟦9/⟧ ⟦10⟧vàng⟦/10⟧). Cuối cùng, tòa nhà này cũng là nhà của ⟦11⟧Clint⟦/11⟧, với phòng ngủ nằm phía sau khu vực cửa hàng.",
+"vi": "⟦1⟧Tiệm Rèn⟦/1⟧ của Clint cung cấp nhiều dịch vụ chủ yếu liên quan đến ⟦2/⟧ tìm thấy trong ⟦3⟧Hầm Mỏ⟦/3⟧. Nơi đây chủ yếu dùng để nâng cấp ⟦4⟧công cụ⟦/4⟧ và đập mở ⟦5⟧Hốc Tinh⟦/5⟧, ngoài ra Clint cũng mua bán ⟦6⟧Than⟦/6⟧ và các loại quặng (⟦7⟧đồng⟦/7⟧, ⟦8⟧sắt⟦/8⟧ ⟦9/⟧ ⟦10⟧vàng⟦/10⟧). Cuối cùng, tòa nhà này cũng là nhà của ⟦11⟧Clint⟦/11⟧, với phòng ngủ nằm phía sau khu vực cửa hàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1019,7 +1019,7 @@
 },
 "23ad8c7dc9": {
 "src": "A nation at war with the Ferngill Republic. Located across the ⟦1⟧Gem Sea⟦/1⟧, south of Stardew Valley. The ⟦2⟧Traveling Cart⟦/2⟧ contains goods smuggled out of the ⟦3⟧Gotoro Empire⟦/3⟧.",
-"vi": "Một quốc gia đang có chiến tranh với Cộng hòa Ferngill, nằm bên kia ⟦1⟧Biển Ngọc⟦/1⟧, phía nam Thung lũng Stardew. ⟦2⟧Xe Hàng Lưu Động⟦/2⟧ bày bán các mặt hàng được buôn lậu từ ⟦3⟧Đế chế Gotoro⟦/3⟧.",
+"vi": "Một quốc gia đang có chiến tranh với Cộng hòa Ferngill, nằm bên kia ⟦1⟧Biển Ngọc⟦/1⟧, phía nam Thung Lũng Stardew. ⟦2⟧Xe Hàng Lưu Động⟦/2⟧ bày bán các mặt hàng được buôn lậu từ ⟦3⟧Đế chế Gotoro⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

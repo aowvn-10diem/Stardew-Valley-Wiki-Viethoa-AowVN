@@ -85,7 +85,7 @@
 },
 "eb0fb61716": {
 "src": "The bin next to the ⟦1⟧Fish Shop⟦/1⟧ that is used to complete the ⟦2⟧\"Juicy Bugs Wanted!\"⟦/2⟧ special order is still present during the Night Market.",
-"vi": "Thùng chứa cạnh ⟦1⟧Hàng Cá⟦/1⟧ dùng để hoàn thành đơn đặt hàng đặc biệt ⟦2⟧\"Cần Thịt Côn Trùng Mọng Nước!\"⟦/2⟧ vẫn xuất hiện trong thời gian Chợ Đêm.",
+"vi": "Thùng chứa cạnh ⟦1⟧Hàng Cá⟦/1⟧ dùng để hoàn thành đơn đặt hàng đặc biệt ⟦2⟧\"Cần Mua Bọ Mọng Nước!\"⟦/2⟧ vẫn xuất hiện trong thời gian Chợ Đêm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -105,7 +105,7 @@
 },
 "eb11e5b644": {
 "src": "Drop from ⟦1⟧Slimes⟦/1⟧",
-"vi": "Rơi từ ⟦1⟧Chất Nhờn⟦/1⟧",
+"vi": "Rơi từ ⟦1⟧Slime⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -265,7 +265,7 @@
 },
 "eb23f7c45b": {
 "src": "⟦1⟧Farming Mastery⟦/1⟧ has been claimed",
-"vi": "Đã nhận ⟦1⟧Tinh thông Trồng Trọt⟦/1⟧",
+"vi": "Đã nhận ⟦1⟧Tinh Thông Trồng Trọt⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -395,7 +395,7 @@
 },
 "eb3b9ce843": {
 "src": "| Mother Catch",
-"vi": "| Bắt lớn",
+"vi": "| Bắt Lớn",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -415,7 +415,7 @@
 },
 "eb3bedf965": {
 "src": "A Warp Totem: Farm can be won from the Crane Game inside the ⟦1⟧Movie Theater⟦/1⟧ during any season.",
-"vi": "Có thể thắng được một Tượng Dịch Chuyển: Nông Trại từ Máy Gắp Thú bên trong ⟦1⟧Rạp Chiếu Phim⟦/1⟧ vào bất kỳ mùa nào.",
+"vi": "Có thể thắng được một Tượng Dịch Chuyển: Nông Trại từ Máy Gắp Quà bên trong ⟦1⟧Rạp Chiếu Phim⟦/1⟧ vào bất kỳ mùa nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -425,7 +425,7 @@
 },
 "eb3d0a852b": {
 "src": "The ⟦1⟧Mushroom Tree Seed⟦/1⟧ is a seed that grows into a ⟦2⟧Mushroom Tree⟦/2⟧.  It's purchasable from ⟦3⟧Mr. Qi⟦/3⟧'s shop in  ⟦4⟧Qi's Walnut Room⟦/4⟧, for ⟦5/⟧ ⟦6⟧Qi Gems⟦/6⟧. They can also be obtained from the natural seed spread near a Mushroom Tree. They ⟦7⟧cannot⟦/7⟧ be obtained by shaking Mushroom Trees.",
-"vi": "⟦1⟧Hạt Cây Nấm⟦/1⟧ là loại hạt giống mọc thành ⟦2⟧Cây Nấm⟦/2⟧. Có thể mua tại cửa hàng của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧ trong ⟦4⟧Phòng Hạt Óc Chó Của Qi⟦/4⟧ với giá ⟦5/⟧ ⟦6⟧Đá Quý Qi⟦/6⟧, hoặc thu thập từ hạt rụng tự nhiên xung quanh Cây Nấm. ⟦7⟧Không thể⟦/7⟧ lấy hạt bằng cách rung Cây Nấm.",
+"vi": "⟦1⟧Hạt Giống Cây Nấm⟦/1⟧ là loại hạt giống mọc thành ⟦2⟧Cây Nấm⟦/2⟧. Có thể mua tại cửa hàng của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧ trong ⟦4⟧Phòng Hạt Óc Chó Của Qi⟦/4⟧ với giá ⟦5/⟧ ⟦6⟧Đá Quý Qi⟦/6⟧, hoặc thu thập từ hạt rụng tự nhiên xung quanh Cây Nấm. ⟦7⟧Không thể⟦/7⟧ lấy hạt bằng cách rung Cây Nấm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -465,7 +465,7 @@
 },
 "eb409ba169": {
 "src": "The products produced usually sell for more than the raw input items, so using a Keg is almost always profitable. Items that lose gold are highlighted in red, and items whose net increase in value is zero are highlighted in orange. The profit made from processing items is lowest when using iridium quality and highest when using regular quality items.  ⟦1⟧Beer⟦/1⟧, ⟦2⟧Mead⟦/2⟧, ⟦3⟧Pale Ale⟦/3⟧, and ⟦4⟧Wine⟦/4⟧ can be aged in a ⟦5⟧Cask⟦/5⟧ to further increase their profit.  The table below shows profit for regular quality processed items only.",
-"vi": "Thành phẩm tạo ra thường có giá bán cao hơn nguyên liệu thô, nên việc sử dụng Thùng ủ hầu như luôn mang lại lợi nhuận. Các vật phẩm bị lỗ được tô đỏ, còn các vật phẩm có mức tăng giá trị ròng bằng 0 được tô cam. Lợi nhuận thu được từ việc chế biến là thấp nhất khi dùng nguyên liệu phẩm chất iridium và cao nhất khi dùng nguyên liệu phẩm chất thường. ⟦1⟧Bia⟦/1⟧, ⟦2⟧Rượu Mật Ong⟦/2⟧, ⟦3⟧Bia Nhạt⟦/3⟧ và ⟦4⟧Rượu⟦/4⟧ có thể ủ thêm trong ⟦5⟧Thùng Rượu⟦/5⟧ để tăng thêm lợi nhuận. Bảng bên dưới chỉ hiển thị lợi nhuận cho các vật phẩm chế biến phẩm chất thường.",
+"vi": "Thành phẩm tạo ra thường có giá bán cao hơn nguyên liệu thô, nên việc sử dụng Thùng Ủ hầu như luôn mang lại lợi nhuận. Các vật phẩm bị lỗ được tô đỏ, còn các vật phẩm có mức tăng giá trị ròng bằng 0 được tô cam. Lợi nhuận thu được từ việc chế biến là thấp nhất khi dùng nguyên liệu phẩm chất iridium và cao nhất khi dùng nguyên liệu phẩm chất thường. ⟦1⟧Bia⟦/1⟧, ⟦2⟧Rượu Mật Ong⟦/2⟧, ⟦3⟧Bia Nhạt⟦/3⟧ và ⟦4⟧Rượu⟦/4⟧ có thể ủ thêm trong ⟦5⟧Thùng Rượu⟦/5⟧ để tăng thêm lợi nhuận. Bảng bên dưới chỉ hiển thị lợi nhuận cho các vật phẩm chế biến phẩm chất thường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -669,7 +669,7 @@
 },
 "eb75362662": {
 "src": "Hello [Player]",
-"vi": "Chào [Player]",
+"vi": "Chào [Tên người chơi]",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -709,7 +709,7 @@
 },
 "eb7f5c103a": {
 "src": "⟦1⟧Fighter:⟦/1⟧",
-"vi": "⟦1⟧Chiến Binh:⟦/1⟧",
+"vi": "⟦1⟧Đấu Sĩ:⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -919,7 +919,7 @@
 },
 "eba5a68b1d": {
 "src": "Maple Seeds can be planted in tillable ground outside ⟦1⟧The Farm⟦/1⟧. The ground must be un-tilled to plant the seed.",
-"vi": "Hạt Phong có thể trồng trên nền đất cuốc được bên ngoài ⟦1⟧Nông Trại⟦/1⟧. Đất phải ở trạng thái chưa cuốc mới gieo hạt được.",
+"vi": "Hạt Giống Phong có thể trồng trên nền đất cuốc được bên ngoài ⟦1⟧Nông Trại⟦/1⟧. Đất phải ở trạng thái chưa cuốc mới gieo hạt được.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1030,7 +1030,7 @@
 },
 "ebb9ccc80d": {
 "src": "After claiming ⟦1⟧Fishing Mastery⟦/1⟧, the treasure chest that appears when fishing may be golden. ⟦2/⟧ The base chance of a fishing treasure chest to be golden is 25%. This is adjusted by the value of daily ⟦3⟧luck⟦/3⟧, increasing by 10% at best or decreasing by 10% at worst, with the ⟦4⟧Special Charm⟦/4⟧ adding 2.5%.⟦5/⟧ So the maximum possible chance for a fishing treasure chest to be golden is 37.5%, which happens at max daily luck and with the Special Charm obtained.",
-"vi": "Sau khi nhận ⟦1⟧Tinh thông Câu Cá⟦/1⟧, Rương Báu xuất hiện khi câu cá có thể là rương vàng. ⟦2/⟧ Tỷ lệ gốc để Rương Báu câu cá trở thành rương vàng là 25%. Tỷ lệ này điều chỉnh theo giá trị ⟦3⟧may mắn⟦/3⟧ trong ngày, tăng tối đa 10% hoặc giảm tối đa 10%, và ⟦4⟧Bùa Đặc Biệt⟦/4⟧ cộng thêm 2,5%.⟦5/⟧ Do đó, tỷ lệ tối đa để gặp Rương Báu vàng là 37,5%, đạt được khi may mắn trong ngày ở mức tối đa và đã có Bùa Đặc Biệt.",
+"vi": "Sau khi nhận ⟦1⟧Tinh Thông Câu Cá⟦/1⟧, Rương Báu xuất hiện khi câu cá có thể là rương vàng. ⟦2/⟧ Tỷ lệ gốc để Rương Báu câu cá trở thành rương vàng là 25%. Tỷ lệ này điều chỉnh theo giá trị ⟦3⟧may mắn⟦/3⟧ trong ngày, tăng tối đa 10% hoặc giảm tối đa 10%, và ⟦4⟧Bùa Đặc Biệt⟦/4⟧ cộng thêm 2,5%.⟦5/⟧ Do đó, tỷ lệ tối đa để gặp Rương Báu vàng là 37,5%, đạt được khi may mắn trong ngày ở mức tối đa và đã có Bùa Đặc Biệt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1120,7 +1120,7 @@
 },
 "ebc1fa0211": {
 "src": "One is obtained after claiming ⟦1⟧Fishing Mastery⟦/1⟧. Afterwards, additional rods can be purchased from the ⟦2⟧Fish Shop⟦/2⟧ for ⟦3/⟧.",
-"vi": "Nhận được một chiếc sau khi lĩnh hội ⟦1⟧Tinh thông Câu Cá⟦/1⟧. Sau đó, có thể mua thêm cần tại ⟦2⟧Hàng Cá⟦/2⟧ với giá ⟦3/⟧.",
+"vi": "Nhận được một chiếc sau khi lĩnh hội ⟦1⟧Tinh Thông Câu Cá⟦/1⟧. Sau đó, có thể mua thêm cần tại ⟦2⟧Hàng Cá⟦/2⟧ với giá ⟦3/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1222,7 +1222,7 @@
 },
 "ebd780fe37": {
 "src": "⟦1⟧Special Item⟦/1⟧ drops on Floors 81-119 of ⟦2⟧The Mines⟦/2⟧, in the ⟦3⟧Skull Cavern⟦/3⟧, and in the ⟦4⟧Quarry Mine⟦/4⟧",
-"vi": "Rơi từ ⟦1⟧Vật phẩm Đặc biệt⟦/1⟧ ở Tầng 81–119 của ⟦2⟧Hầm Mỏ⟦/2⟧, trong ⟦3⟧Hang Đầu lâu⟦/3⟧, và trong ⟦4⟧Mỏ Bãi Đá⟦/4⟧",
+"vi": "Rơi ra dưới dạng ⟦1⟧vật phẩm đặc biệt⟦/1⟧ ở Tầng 81–119 của ⟦2⟧Hầm Mỏ⟦/2⟧, trong ⟦3⟧Hang Đầu Lâu⟦/3⟧, và trong ⟦4⟧Mỏ Bãi Đá⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1232,7 +1232,7 @@
 },
 "ebda0be1dc": {
 "src": "Golden Mystery Boxes can be cracked by ⟦1⟧Clint⟦/1⟧ in the ⟦2⟧Blacksmith shop⟦/2⟧ for ⟦3/⟧, similar to ⟦4⟧Geode⟦/4⟧s. However, unlike Geodes, they cannot be broken open using a ⟦5⟧Geode Crusher⟦/5⟧.",
-"vi": "Hộp Bí Ẩn Vàng có thể nhờ ⟦1⟧Clint⟦/1⟧ đập mở tại ⟦2⟧Tiệm rèn⟦/2⟧ với giá ⟦3/⟧, tương tự ⟦4⟧Hốc Tinh⟦/4⟧. Tuy nhiên, khác với Hốc Tinh, chúng không thể đập bằng ⟦5⟧Máy Đập Hốc Tinh⟦/5⟧.",
+"vi": "Hộp Bí Ẩn Vàng có thể nhờ ⟦1⟧Clint⟦/1⟧ đập mở tại ⟦2⟧Tiệm Rèn⟦/2⟧ với giá ⟦3/⟧, tương tự ⟦4⟧Hốc Tinh⟦/4⟧. Tuy nhiên, khác với Hốc Tinh, chúng không thể đập bằng ⟦5⟧Máy Đập Hốc Tinh⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1404,7 +1404,7 @@
 },
 "ebf51e3132": {
 "src": "The \"Chance\" column below indicates the probabilities that the game will ⟦1⟧attempt⟦/1⟧ to spawn a Golden Mystery Box.  When such an attempt is made, the game performs a further check to see if it succeeds. If the player does not have ⟦2⟧Foraging Mastery⟦/2⟧, the check will fail. Otherwise, the probability of succeeding is 66% if the player does not have the power obtained from the ⟦3⟧Book of Mysteries⟦/3⟧ and 88% if they do.⟦4/⟧",
-"vi": "Cột \"Tỷ lệ\" bên dưới cho biết xác suất trò chơi ⟦1⟧thử⟦/1⟧ tạo ra một Hộp Bí Ẩn Vàng. Khi lần thử diễn ra, trò chơi thực hiện thêm một phép kiểm tra nữa để xem có thành công không. Nếu người chơi chưa có ⟦2⟧Tinh thông Hái Lượm⟦/2⟧, phép kiểm tra sẽ thất bại. Ngược lại, xác suất thành công là 66% nếu người chơi chưa có sức mạnh từ ⟦3⟧Sách Bí Ẩn⟦/3⟧ và 88% nếu đã có.⟦4/⟧",
+"vi": "Cột \"Tỷ lệ\" bên dưới cho biết xác suất trò chơi ⟦1⟧thử⟦/1⟧ tạo ra một Hộp Bí Ẩn Vàng. Khi lần thử diễn ra, trò chơi thực hiện thêm một phép kiểm tra nữa để xem có thành công không. Nếu người chơi chưa có ⟦2⟧Tinh Thông Hái Lượm⟦/2⟧, phép kiểm tra sẽ thất bại. Ngược lại, xác suất thành công là 66% nếu người chơi chưa có sức mạnh từ ⟦3⟧Sách Bí Ẩn⟦/3⟧ và 88% nếu đã có.⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

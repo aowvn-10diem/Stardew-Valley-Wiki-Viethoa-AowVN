@@ -41,7 +41,7 @@
 },
 "0d09670710": {
 "src": "The ⟦1/⟧ Tracker Profession makes spawned forageables in the current area easier to find. Small yellow arrows are added at the edge or corner of the screen that point towards each off-screen forageable (including inaccessible ones) and ⟦2⟧artifact spot⟦/2⟧. A similar small green arrow points towards any off-screen shimmering lights for ⟦3⟧panning⟦/3⟧. The tracker does not indicate berry bush locations.",
-"vi": "⟦1/⟧ Nghề Người Truy Dấu giúp dễ tìm các vật phẩm hái lượm xuất hiện trong khu vực hiện tại. Các mũi tên nhỏ màu vàng sẽ hiện ở mép hoặc góc màn hình, chỉ về hướng từng vật phẩm hái lượm nằm ngoài khung hình (kể cả những chỗ không với tới được) và ⟦2⟧Điểm Cổ Vật⟦/2⟧. Một mũi tên nhỏ màu xanh lá tương tự chỉ hướng các đốm sáng lấp lánh ngoài khung hình để ⟦3⟧sàng quặng⟦/3⟧. Nghề Người Truy Dấu không chỉ vị trí các bụi quả mọng.",
+"vi": "⟦1/⟧ Nghề Người Dò Tìm giúp dễ tìm các vật phẩm hái lượm xuất hiện trong khu vực hiện tại. Các mũi tên nhỏ màu vàng sẽ hiện ở mép hoặc góc màn hình, chỉ về hướng từng vật phẩm hái lượm nằm ngoài khung hình (kể cả những chỗ không với tới được) và ⟦2⟧Điểm Cổ Vật⟦/2⟧. Một mũi tên nhỏ màu xanh lá tương tự chỉ hướng các đốm sáng lấp lánh ngoài khung hình để ⟦3⟧sàng quặng⟦/3⟧. Nghề Người Dò Tìm không chỉ vị trí các bụi quả mọng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -61,7 +61,7 @@
 },
 "0d104e2e3e": {
 "src": "The ⟦1⟧Shrimp⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught using a ⟦3⟧Crab Pot⟦/3⟧ in any ⟦4⟧saltwater⟦/4⟧ body of water. It can also be gifted by a ⟦5⟧pet⟦/5⟧ cat with max ⟦6⟧friendship⟦/6⟧. It can also be randomly found at the ⟦7⟧Traveling Cart⟦/7⟧ for ⟦8/⟧. Like all fish caught from the crab pot, it cannot be eaten unless it is used in a ⟦9⟧Cooking⟦/9⟧ recipe or ⟦10⟧smoked⟦/10⟧.",
-"vi": "⟦1⟧Tôm⟦/1⟧ là một loại ⟦2⟧cá⟦/2⟧ có thể bắt bằng ⟦3⟧Lồng Cua⟦/3⟧ ở bất kỳ vùng ⟦4⟧nước mặn⟦/4⟧ nào. Cũng có thể được ⟦5⟧thú cưng⟦/5⟧ mèo có mức ⟦6⟧tình bạn⟦/6⟧ tối đa tặng, hoặc mua ngẫu nhiên tại ⟦7⟧Xe Hàng Lưu Động⟦/7⟧ với giá ⟦8/⟧. Giống như mọi loài đánh bắt từ Lồng Cua, Tôm không thể ăn trực tiếp trừ khi dùng trong công thức ⟦9⟧Nấu ăn⟦/9⟧ hoặc đem ⟦10⟧hun khói⟦/10⟧.",
+"vi": "⟦1⟧Tôm⟦/1⟧ là một loại ⟦2⟧cá⟦/2⟧ có thể bắt bằng ⟦3⟧Lồng Cua⟦/3⟧ ở bất kỳ vùng ⟦4⟧nước mặn⟦/4⟧ nào. Cũng có thể được ⟦5⟧thú cưng⟦/5⟧ mèo có mức ⟦6⟧độ thân thiện⟦/6⟧ tối đa tặng, hoặc mua ngẫu nhiên tại ⟦7⟧Xe Hàng Lưu Động⟦/7⟧ với giá ⟦8/⟧. Giống như mọi loài đánh bắt từ Lồng Cua, Tôm không thể ăn trực tiếp trừ khi dùng trong công thức ⟦9⟧Nấu ăn⟦/9⟧ hoặc đem ⟦10⟧hun khói⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "0d1051f471": {
 "src": "⟦1⟧Wild Seeds (Sp)⟦/1⟧",
-"vi": "⟦1⟧Hạt Dại (Xuân)⟦/1⟧",
+"vi": "⟦1⟧Hạt Giống Hoang Dã (Xuân)⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -609,7 +609,7 @@
 },
 "0d78e22526": {
 "src": "Geodes must be processed either using a ⟦1⟧Geode Crusher⟦/1⟧ or at the ⟦2⟧Blacksmith⟦/2⟧ to obtain the minerals inside. Clint charges ⟦3/⟧ each, while the Geode Crusher is free once available. Certain minerals are only available from certain types of Geodes, but ⟦4⟧Omni Geode⟦/4⟧s can contain any mineral.",
-"vi": "Hốc Tinh phải được xử lý bằng ⟦1⟧Máy Đập Hốc Tinh⟦/1⟧ hoặc tại ⟦2⟧Tiệm rèn⟦/2⟧ để lấy khoáng sản bên trong. Clint thu phí ⟦3/⟧ mỗi viên, còn Máy Đập Hốc Tinh thì miễn phí sau khi đã sở hữu. Một số khoáng sản chỉ có trong các loại Hốc Tinh nhất định, nhưng ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧ có thể chứa bất kỳ khoáng sản nào.",
+"vi": "Hốc Tinh phải được xử lý bằng ⟦1⟧Máy Đập Hốc Tinh⟦/1⟧ hoặc tại ⟦2⟧Tiệm Rèn⟦/2⟧ để lấy khoáng sản bên trong. Clint thu phí ⟦3/⟧ mỗi viên, còn Máy Đập Hốc Tinh thì miễn phí sau khi đã sở hữu. Một số khoáng sản chỉ có trong các loại Hốc Tinh nhất định, nhưng ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧ có thể chứa bất kỳ khoáng sản nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -689,7 +689,7 @@
 },
 "0d8187fe8a": {
 "src": "Harvey's Clinic.",
-"vi": "Trạm Xá của Harvey.",
+"vi": "Trạm Xá Của Harvey.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1011,7 +1011,7 @@
 },
 "0dc3d3c15d": {
 "src": "Polyculture",
-"vi": "Đa canh",
+"vi": "Đa Canh",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1033,7 +1033,7 @@
 },
 "0dc9df2dfd": {
 "src": "⟦1⟧Spirit's Eve⟦/1⟧ Festival",
-"vi": "Lễ hội ⟦1⟧Đêm hội Linh hồn⟦/1⟧",
+"vi": "Lễ hội ⟦1⟧Đêm Hội Linh Hồn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1154,7 +1154,7 @@
 },
 "0dd9e34878": {
 "src": "Tackle does not stack in ⟦1⟧inventory⟦/1⟧ or ⟦2⟧chest⟦/2⟧s; each tackle takes up one inventory slot.⟦3/⟧",
-"vi": "Phụ kiện câu không xếp chồng được trong ⟦1⟧túi đồ⟦/1⟧ hoặc ⟦2⟧rương⟦/2⟧; mỗi chiếc chiếm một ô túi đồ.⟦3/⟧",
+"vi": "Đồ Câu không xếp chồng được trong ⟦1⟧túi đồ⟦/1⟧ hoặc ⟦2⟧rương⟦/2⟧; mỗi chiếc chiếm một ô túi đồ.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1274,7 +1274,7 @@
 },
 "0deeb4028a": {
 "src": "⟦1⟧Marnie's Ranch⟦/1⟧ is located in the northeast area of ⟦2⟧Cindersap Forest⟦/2⟧, near the southwest entrance to ⟦3⟧Pelican Town⟦/3⟧. The Ranch is occupied by ⟦4⟧Marnie⟦/4⟧, her niece ⟦5⟧Jas⟦/5⟧, and her nephew ⟦6⟧Shane⟦/6⟧.",
-"vi": "⟦1⟧Trang trại của Marnie⟦/1⟧ nằm ở khu vực đông bắc của ⟦2⟧Rừng Cindersap⟦/2⟧, gần lối vào phía tây nam của ⟦3⟧Thị trấn Pelican⟦/3⟧. Đây là nơi ở của ⟦4⟧Marnie⟦/4⟧ cùng cháu gái ⟦5⟧Jas⟦/5⟧ và cháu trai ⟦6⟧Shane⟦/6⟧.",
+"vi": "⟦1⟧Trang Trại Của Marnie⟦/1⟧ nằm ở khu vực đông bắc của ⟦2⟧Rừng Cindersap⟦/2⟧, gần lối vào phía tây nam của ⟦3⟧Thị Trấn Pelican⟦/3⟧. Đây là nơi ở của ⟦4⟧Marnie⟦/4⟧ cùng cháu gái ⟦5⟧Jas⟦/5⟧ và cháu trai ⟦6⟧Shane⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

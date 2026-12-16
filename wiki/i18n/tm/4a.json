@@ -419,7 +419,7 @@
 },
 "4a4ef0cfef": {
 "src": "Leaves home and heads for ⟦1⟧Pelican Town⟦/1⟧.",
-"vi": "Rời nhà và đi đến ⟦1⟧Thị trấn Pelican⟦/1⟧.",
+"vi": "Rời nhà và đi đến ⟦1⟧Thị Trấn Pelican⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -673,7 +673,7 @@
 },
 "4a7b2a3f01": {
 "src": "This table does not take into account the effects of Tiller or Artisan ⟦1⟧professions⟦/1⟧, which reduce and increase the profit from a ⟦2⟧Keg⟦/2⟧, respectively.  To view the profitability for those professions, use the links at the top of the page.",
-"vi": "Bảng này chưa tính đến ảnh hưởng của nghề Người Làm Đất hay Thợ thủ công trong hệ thống ⟦1⟧nghề nghiệp⟦/1⟧, vốn lần lượt làm giảm và tăng lợi nhuận từ ⟦2⟧Thùng Ủ⟦/2⟧. Để xem mức lợi nhuận ứng với các nghề đó, hãy dùng các liên kết ở đầu trang.",
+"vi": "Bảng này chưa tính đến ảnh hưởng của nghề Nhà Canh Tác hay Thợ Thủ Công trong hệ thống ⟦1⟧nghề nghiệp⟦/1⟧, vốn lần lượt làm giảm và tăng lợi nhuận từ ⟦2⟧Thùng Ủ⟦/2⟧. Để xem mức lợi nhuận ứng với các nghề đó, hãy dùng các liên kết ở đầu trang.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -683,7 +683,7 @@
 },
 "4a7db8ac96": {
 "src": "1 Blue Grass Starter per craft",
-"vi": "1 Hạt Cỏ Xanh mỗi lần chế tạo",
+"vi": "1 Hạt Giống Cỏ Xanh mỗi lần chế tạo",
 "status": "DA_DICH",
 "kind": "param:infobox seed.produces",
 "n": 1,
@@ -744,7 +744,7 @@
 },
 "4a82954ed5": {
 "src": "⟦1⟧Harvey's Mallet⟦/1⟧ is a ⟦2⟧Club weapon⟦/2⟧ sold by ⟦3⟧Harvey⟦/3⟧ for ⟦4/⟧ ⟦5⟧Calico Egg⟦/5⟧s during the ⟦6⟧Desert Festival⟦/6⟧.",
-"vi": "⟦1⟧Búa Của Harvey⟦/1⟧ là một ⟦2⟧vũ khí dạng chùy⟦/2⟧ do ⟦3⟧Harvey⟦/3⟧ bán với giá ⟦4/⟧ ⟦5⟧Trứng Calico⟦/5⟧ trong ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧.",
+"vi": "⟦1⟧Búa Của Harvey⟦/1⟧ là một ⟦2⟧vũ khí dạng gậy⟦/2⟧ do ⟦3⟧Harvey⟦/3⟧ bán với giá ⟦4/⟧ ⟦5⟧Trứng Calico⟦/5⟧ trong ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -754,7 +754,7 @@
 },
 "4a843b5ce2": {
 "src": "Castle Village",
-"vi": "Làng Castle",
+"vi": "Làng Lâu Đài",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -814,7 +814,7 @@
 },
 "4a8cf38bf0": {
 "src": "⟦1⟧Minerals⟦/1⟧ are items that can be found in ⟦2⟧the Mines⟦/2⟧ and the ⟦3⟧Skull Cavern⟦/3⟧. Most minerals are acquired from ⟦4⟧geodes⟦/4⟧ after having ⟦5⟧Clint⟦/5⟧ ⟦6⟧process⟦/6⟧ them. Some are found on the ground and some ⟦7⟧can be mined⟦/7⟧ from nodes, which are also found in the ⟦8⟧Quarry⟦/8⟧. They can also sometimes be acquired as ⟦9⟧Monster Drops⟦/9⟧, as gifts from ⟦10⟧Villagers⟦/10⟧, or from the ⟦11⟧Statue of Endless Fortune⟦/11⟧. Minerals (other than geode minerals) are also possible items found in ⟦12⟧Fishing Treasure Chest⟦/12⟧s.",
-"vi": "⟦1⟧Khoáng sản⟦/1⟧ là các vật phẩm có thể tìm thấy trong ⟦2⟧Hầm Mỏ⟦/2⟧ và ⟦3⟧Hang Đầu lâu⟦/3⟧. Hầu hết khoáng sản thu được từ ⟦4⟧Hốc Tinh⟦/4⟧ sau khi nhờ ⟦5⟧Clint⟦/5⟧ ⟦6⟧đập mở⟦/6⟧. Một số nằm trên mặt đất và một số ⟦7⟧có thể khai thác⟦/7⟧ từ các mạch khoáng, vốn cũng xuất hiện ở ⟦8⟧Bãi Đá⟦/8⟧. Đôi khi chúng cũng rơi ra từ ⟦9⟧Quái vật⟦/9⟧, nhận được làm quà từ ⟦10⟧Dân làng⟦/10⟧ hoặc từ ⟦11⟧Tượng Phú Quý Vô Tận⟦/11⟧. Khoáng sản (không phải khoáng sản Hốc Tinh) cũng có thể xuất hiện trong ⟦12⟧Rương Báu Câu Cá⟦/12⟧.",
+"vi": "⟦1⟧Khoáng sản⟦/1⟧ là các vật phẩm có thể tìm thấy trong ⟦2⟧Hầm Mỏ⟦/2⟧ và ⟦3⟧Hang Đầu Lâu⟦/3⟧. Hầu hết khoáng sản thu được từ ⟦4⟧Hốc Tinh⟦/4⟧ sau khi nhờ ⟦5⟧Clint⟦/5⟧ ⟦6⟧đập mở⟦/6⟧. Một số nằm trên mặt đất và một số ⟦7⟧có thể khai thác⟦/7⟧ từ các mạch khoáng, vốn cũng xuất hiện ở ⟦8⟧Bãi Đá⟦/8⟧. Đôi khi chúng cũng rơi ra từ ⟦9⟧Quái vật⟦/9⟧, nhận được làm quà từ ⟦10⟧Dân làng⟦/10⟧ hoặc từ ⟦11⟧Tượng Phú Quý Vô Tận⟦/11⟧. Khoáng sản (không phải khoáng sản Hốc Tinh) cũng có thể xuất hiện trong ⟦12⟧Rương Báu Câu Cá⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -907,7 +907,7 @@
 },
 "4a9fa6f88a": {
 "src": "⟦1⟧See also: ⟦2⟧Bait⟦/2⟧, ⟦3⟧Tackle⟦/3⟧⟦/1⟧",
-"vi": "⟦1⟧Xem thêm: ⟦2⟧Mồi⟦/2⟧, ⟦3⟧Phao Câu⟦/3⟧⟦/1⟧",
+"vi": "⟦1⟧Xem thêm: ⟦2⟧Mồi⟦/2⟧, ⟦3⟧Đồ Câu⟦/3⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -927,7 +927,7 @@
 },
 "4a9ff8d820": {
 "src": "Standard randomly-spawned foraged items throughout Stardew Valley and Calico Desert.",
-"vi": "Các vật phẩm hái lượm xuất hiện ngẫu nhiên thông thường khắp Thung lũng Stardew và Sa mạc Calico.",
+"vi": "Các vật phẩm hái lượm xuất hiện ngẫu nhiên thông thường khắp Thung Lũng Stardew và Sa Mạc Calico.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1017,7 +1017,7 @@
 },
 "4abbca67e3": {
 "src": "⟦1⟧Crane Game⟦/1⟧ during ⟦2⟧Fall⟦/2⟧",
-"vi": "⟦1⟧Máy Gắp Thú⟦/1⟧ vào ⟦2⟧Mùa Thu⟦/2⟧",
+"vi": "⟦1⟧Máy Gắp Quà⟦/1⟧ vào ⟦2⟧Mùa Thu⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -1127,7 +1127,7 @@
 },
 "4ad561b65e": {
 "src": "Note that ⟦1⟧Rice Shoot⟦/1⟧s are never found at the Beach (neither in Artifact Spots nor in ⟦2⟧Fishing Treasure Chests⟦/2⟧).",
-"vi": "Lưu ý rằng ⟦1⟧Mạ Gạo⟦/1⟧ không bao giờ xuất hiện ở Bãi Biển (cả trong Điểm Cổ Vật lẫn ⟦2⟧Rương Kho Báu Câu Cá⟦/2⟧).",
+"vi": "Lưu ý rằng ⟦1⟧Mạ Gạo⟦/1⟧ không bao giờ xuất hiện ở Bãi Biển (cả trong Điểm Cổ Vật lẫn ⟦2⟧Rương Báu Câu Cá⟦/2⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1147,7 +1147,7 @@
 },
 "4ade356056": {
 "src": "Grapes grown as a crop (in Fall) receive the +10% ⟦1⟧Tiller⟦/1⟧ profession bonus when sold (as do all crops). However, foraged Grapes in summer do not get the Tiller bonus. If you combine Summer and Fall grapes into the same stack, the entire stack will receive the Tiller bonus (see ⟦2⟧the Fruit page⟦/2⟧ for more details).",
-"vi": "Nho trồng như cây nông nghiệp (vào Mùa Thu) nhận thưởng +10% giá bán từ nghề ⟦1⟧Người Làm Đất⟦/1⟧ (như mọi cây trồng khác). Tuy nhiên, Nho hái lượm vào Mùa Hè không nhận thưởng này. Nếu gộp Nho Mùa Hè và Mùa Thu vào cùng một ô vật phẩm, cả chồng sẽ được hưởng thưởng Người Cày Đất (xem ⟦2⟧trang Trái cây⟦/2⟧ để biết thêm chi tiết).",
+"vi": "Nho trồng như cây nông nghiệp (vào Mùa Thu) nhận thưởng +10% giá bán từ nghề ⟦1⟧Nhà Canh Tác⟦/1⟧ (như mọi cây trồng khác). Tuy nhiên, Nho hái lượm vào Mùa Hè không nhận thưởng này. Nếu gộp Nho Mùa Hè và Mùa Thu vào cùng một ô vật phẩm, cả chồng sẽ được hưởng thưởng Nhà Canh Tác (xem ⟦2⟧trang Trái cây⟦/2⟧ để biết thêm chi tiết).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

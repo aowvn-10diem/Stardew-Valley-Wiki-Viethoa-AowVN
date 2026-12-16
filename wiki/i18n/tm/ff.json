@@ -153,7 +153,7 @@
 },
 "ff284ddc9e": {
 "src": "⟦1⟧The Mines⟦/1⟧, floors 81-119, ⟦2⟧Skull Cavern⟦/2⟧ floors 20 and 40",
-"vi": "⟦1⟧Hầm Mỏ⟦/1⟧, tầng 81-119, ⟦2⟧Hang Đầu lâu⟦/2⟧ tầng 20 và 40",
+"vi": "⟦1⟧Hầm Mỏ⟦/1⟧, tầng 81-119, ⟦2⟧Hang Đầu Lâu⟦/2⟧ tầng 20 và 40",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -163,7 +163,7 @@
 },
 "ff2879a890": {
 "src": "Depending on the farm map selected by the player, different House Plants will appear inside of their starter house or cabin:",
-"vi": "Tùy vào bản đồ nông trại được chọn, các loại Cây cảnh trong nhà khác nhau sẽ xuất hiện sẵn bên trong ngôi nhà hoặc nhà chòi khởi đầu:",
+"vi": "Tùy vào bản đồ nông trại được chọn, các loại Cây Cảnh Trong Nhà khác nhau sẽ xuất hiện sẵn bên trong ngôi nhà hoặc nhà chòi khởi đầu:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -263,7 +263,7 @@
 },
 "ff3fda977c": {
 "src": "When consumed, it grants the player +30 ⟦1⟧Max Energy⟦/1⟧ and +0.5 ⟦2⟧Speed⟦/2⟧ for 4m 12s. As a drink, its ⟦3⟧buff⟦/3⟧ stacks with any food buffs (including Max Energy), but replaces any other drink buffs (⟦4⟧i.e.,⟦/4⟧ from ⟦5⟧Coffee⟦/5⟧, ⟦6⟧Ginger Ale⟦/6⟧ or ⟦7⟧Triple Shot Espresso⟦/7⟧).",
-"vi": "Khi uống, Trà xanh cộng cho người chơi +30 ⟦1⟧Năng lượng tối đa⟦/1⟧ và +0.5 ⟦2⟧Tốc độ⟦/2⟧ trong 4 phút 12 giây. Vì là đồ uống, ⟦3⟧hiệu ứng⟦/3⟧ của nó cộng dồn với mọi hiệu ứng từ thức ăn (kể cả Năng lượng tối đa), nhưng sẽ thay thế hiệu ứng của các đồ uống khác (⟦4⟧như⟦/4⟧ từ ⟦5⟧Cà Phê⟦/5⟧, ⟦6⟧Bia Gừng⟦/6⟧ hoặc ⟦7⟧Espresso Ba Cú⟦/7⟧).",
+"vi": "Khi uống, Trà Xanh cộng cho người chơi +30 ⟦1⟧Thể Lực Tối Đa⟦/1⟧ và +0.5 ⟦2⟧Tốc độ⟦/2⟧ trong 4 phút 12 giây. Vì là đồ uống, ⟦3⟧hiệu ứng⟦/3⟧ của nó cộng dồn với mọi hiệu ứng từ thức ăn (kể cả Thể Lực Tối Đa), nhưng sẽ thay thế hiệu ứng của các đồ uống khác (⟦4⟧như⟦/4⟧ từ ⟦5⟧Cà Phê⟦/5⟧, ⟦6⟧Bia Gừng⟦/6⟧ hoặc ⟦7⟧Espresso Ba Cú⟦/7⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -529,7 +529,7 @@
 },
 "ff7239fb6e": {
 "src": "Artifact spots spawn at an average rate of 0.1 per night, except in winter when the average rate increases to 1.0 per night.⟦1/⟧",
-"vi": "Điểm cổ vật xuất hiện với tốc độ trung bình 0,1 điểm mỗi đêm, ngoại trừ mùa đông tăng lên trung bình 1,0 điểm mỗi đêm.⟦1/⟧",
+"vi": "Điểm cổ vật xuất hiện với tốc độ trung bình 0,1 điểm mỗi đêm, ngoại trừ Mùa Đông tăng lên trung bình 1,0 điểm mỗi đêm.⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -569,7 +569,7 @@
 },
 "ff7833a1c5": {
 "src": "⟦1/⟧ When Harvey comes to investigate the noise, she tells Harvey that it was your fault.",
-"vi": "⟦1/⟧ Khi Harvey bước ra kiểm tra tiếng động, em nói với Harvey rằng đó là lỗi của anh/chị.",
+"vi": "⟦1/⟧ Khi Harvey bước ra kiểm tra tiếng động, cô nói với Harvey rằng đó là lỗi của anh/chị.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -834,7 +834,7 @@
 },
 "ffaf4e0bfe": {
 "src": "It is impossible to catch these fish while ⟦1⟧Mr. Qi⟦/1⟧'s ⟦2⟧Extended Family⟦/2⟧ quest is active because the corresponding ⟦3⟧Legendary Fish II⟦/3⟧ fish will be hooked instead.",
-"vi": "Không thể câu những loài cá này khi nhiệm vụ ⟦2⟧Đại Gia Đình⟦/2⟧ của ⟦1⟧Kỳ Tiên Sinh⟦/1⟧ đang kích hoạt vì các loài ⟦3⟧Cá Huyền Thoại II⟦/3⟧ tương ứng sẽ cắn câu thay thế.",
+"vi": "Không thể câu những loài cá này khi nhiệm vụ ⟦2⟧Mở Rộng Gia Đình⟦/2⟧ của ⟦1⟧Kỳ Tiên Sinh⟦/1⟧ đang kích hoạt vì các loài ⟦3⟧Cá Huyền Thoại II⟦/3⟧ tương ứng sẽ cắn câu thay thế.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -874,7 +874,7 @@
 },
 "ffb3afd1b2": {
 "src": "Found on a table in the ⟦1⟧Witch's Hut⟦/1⟧.",
-"vi": "Tìm thấy trên bàn trong ⟦1⟧Túp Lều Phù Thủy⟦/1⟧.",
+"vi": "Tìm thấy trên bàn trong ⟦1⟧Lều Mụ Phù Thủy⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1125,7 +1125,7 @@
 },
 "ffe9b9f693": {
 "src": "Donation of this item contributes to the total count of donations for the ⟦1⟧Museum⟦/1⟧.    After donating at least 4 other ⟦2⟧artifacts⟦/2⟧, donation of the Chicken Statue artifact rewards the player with a ⟦3⟧Chicken Statue⟦/3⟧ furniture item.",
-"vi": "Quyên góp vật phẩm này sẽ được tính vào tổng số hiện vật quyên góp cho ⟦1⟧Bảo tàng⟦/1⟧. Sau khi đã quyên góp ít nhất 4 ⟦2⟧cổ vật⟦/2⟧ khác, quyên góp cổ vật Tượng Gà sẽ thưởng cho người chơi món nội thất ⟦3⟧Tượng Gà⟦/3⟧.",
+"vi": "Quyên góp vật phẩm này sẽ được tính vào tổng số hiện vật quyên góp cho ⟦1⟧Bảo Tàng⟦/1⟧. Sau khi đã quyên góp ít nhất 4 ⟦2⟧cổ vật⟦/2⟧ khác, quyên góp cổ vật Tượng Gà sẽ thưởng cho người chơi món nội thất ⟦3⟧Tượng Gà⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1278,7 +1278,7 @@
 },
 "fffbd06346": {
 "src": "Gifting a Void Mayonnaise to the Henchman outside the ⟦1⟧Witch's Hut⟦/1⟧ will allow players to pass during the quest ⟦2⟧Goblin Problem⟦/2⟧.",
-"vi": "Tặng một lọ Sốt Mayonnaise Hư Không cho Tay Sai bên ngoài ⟦1⟧Túp Lều Phù Thủy⟦/1⟧ sẽ cho phép người chơi đi qua trong nhiệm vụ ⟦2⟧Vấn Đề Yêu Tinh⟦/2⟧.",
+"vi": "Tặng một lọ Sốt Mayonnaise Hư Không cho Tay Sai bên ngoài ⟦1⟧Lều Mụ Phù Thủy⟦/1⟧ sẽ cho phép người chơi đi qua trong nhiệm vụ ⟦2⟧Vấn Đề Yêu Tinh⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

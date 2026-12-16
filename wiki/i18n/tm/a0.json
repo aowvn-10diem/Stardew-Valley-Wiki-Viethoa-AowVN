@@ -1,7 +1,7 @@
 {
 "a001cd3b27": {
 "src": "⟦1⟧See also: ⟦2⟧Keg storage options⟦/2⟧, ⟦3⟧Crafted goods outside the farm⟦/3⟧⟦/1⟧",
-"vi": "⟦1⟧Xem thêm: ⟦2⟧Các phương án đặt Thùng ủ⟦/2⟧, ⟦3⟧Đồ chế tạo ngoài nông trại⟦/3⟧⟦/1⟧",
+"vi": "⟦1⟧Xem thêm: ⟦2⟧Các phương án đặt Thùng Ủ⟦/2⟧, ⟦3⟧Đồ chế tạo ngoài nông trại⟦/3⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -61,7 +61,7 @@
 },
 "a00ecbde25": {
 "src": "⟦1⟧The Mountain Lake⟦/1⟧ near the log. Requires level 10 fishing.",
-"vi": "⟦1⟧Hồ Vùng Núi⟦/1⟧ gần khúc gỗ. Cần cấp Câu Cá 10.",
+"vi": "⟦1⟧Hồ Trên Núi⟦/1⟧ gần khúc gỗ. Cần cấp Câu Cá 10.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -355,7 +355,7 @@
 },
 "a04d022e52": {
 "src": "The ⟦1⟧Ancient Doll⟦/1⟧ is an ⟦2⟧Artifact⟦/2⟧ that can be found by digging up an ⟦3⟧Artifact Spot⟦/3⟧ in ⟦4⟧The Mountain⟦/4⟧, ⟦5⟧Cindersap Forest⟦/5⟧, ⟦6⟧Bus Stop⟦/6⟧, or ⟦7⟧Pelican Town⟦/7⟧, and inside ⟦8⟧Fishing Treasure Chests⟦/8⟧ and ⟦9⟧Artifact Trove⟦/9⟧s.  It can also be received as a gift from ⟦10⟧Jas⟦/10⟧, ⟦11⟧Leo⟦/11⟧, or ⟦12⟧Vincent⟦/12⟧ at the ⟦13⟧Feast of the Winter Star⟦/13⟧. It can also be gifted by a ⟦14⟧pet⟦/14⟧ dog with max ⟦15⟧friendship⟦/15⟧.",
-"vi": "⟦1⟧Búp Bê Cổ⟦/1⟧ là một ⟦2⟧Cổ vật⟦/2⟧ có thể tìm thấy khi đào ⟦3⟧Điểm Cổ Vật⟦/3⟧ tại ⟦4⟧Dãy Núi⟦/4⟧, ⟦5⟧Rừng Cindersap⟦/5⟧, ⟦6⟧Bến Xe⟦/6⟧ hoặc ⟦7⟧Thị trấn Pelican⟦/7⟧, cũng như trong ⟦8⟧Rương Kho Báu Câu Cá⟦/8⟧ và ⟦9⟧Kho Báu Cổ Vật⟦/9⟧. Cũng có thể nhận làm quà từ ⟦10⟧Jas⟦/10⟧, ⟦11⟧Leo⟦/11⟧ hoặc ⟦12⟧Vincent⟦/12⟧ trong ⟦13⟧Lễ Hội Ngôi Sao Mùa Đông⟦/13⟧. Ngoài ra, ⟦14⟧thú cưng⟦/14⟧ là chó đạt tối đa điểm ⟦15⟧tình bạn⟦/15⟧ cũng có thể tặng vật phẩm này.",
+"vi": "⟦1⟧Búp Bê Cổ⟦/1⟧ là một ⟦2⟧Cổ vật⟦/2⟧ có thể tìm thấy khi đào ⟦3⟧Điểm Cổ Vật⟦/3⟧ tại ⟦4⟧Dãy Núi⟦/4⟧, ⟦5⟧Rừng Cindersap⟦/5⟧, ⟦6⟧Bến Xe⟦/6⟧ hoặc ⟦7⟧Thị Trấn Pelican⟦/7⟧, cũng như trong ⟦8⟧Rương Báu Câu Cá⟦/8⟧ và ⟦9⟧Kho Báu Cổ Vật⟦/9⟧. Cũng có thể nhận làm quà từ ⟦10⟧Jas⟦/10⟧, ⟦11⟧Leo⟦/11⟧ hoặc ⟦12⟧Vincent⟦/12⟧ trong ⟦13⟧Lễ Hội Ngôi Sao Mùa Đông⟦/13⟧. Ngoài ra, ⟦14⟧thú cưng⟦/14⟧ là chó đạt tối đa ⟦15⟧độ thân thiện⟦/15⟧ cũng có thể tặng vật phẩm này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -426,7 +426,7 @@
 },
 "a0556e5138": {
 "src": "The best weapon may be a regular sword swing (not a club or dagger), since its angle is large.  If possible, move in a contrary direction to the Skull so a mob is all on one side of the player, and swing at them all at once.",
-"vi": "Vũ khí hiệu quả nhất thường là đòn vung kiếm thông thường (không phải chùy hay dao găm) nhờ góc chém rộng. Nếu có thể, hãy di chuyển ngược hướng với Đầu Lâu để gom cả đàn về cùng một phía rồi vung kiếm đánh trúng tất cả cùng lúc.",
+"vi": "Vũ khí hiệu quả nhất thường là đòn vung kiếm thông thường (không phải gậy hay dao găm) nhờ góc chém rộng. Nếu có thể, hãy di chuyển ngược hướng với Đầu Lâu để gom cả đàn về cùng một phía rồi vung kiếm đánh trúng tất cả cùng lúc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -620,7 +620,7 @@
 },
 "a06b01e033": {
 "src": "The ⟦1⟧Flat Topped Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be ⟦3⟧tailored⟦/3⟧ using ⟦4⟧Cloth⟦/4⟧ and  either a ⟦5⟧Cranberry Sauce⟦/5⟧ or ⟦6⟧Stuffing⟦/6⟧ at the sewing machine inside ⟦7⟧Emily's house⟦/7⟧, or the ⟦8⟧Sewing Machine⟦/8⟧ received as a reward for the ⟦9⟧\"Rock Rejuvenation\"⟦/9⟧ special order.",
-"vi": "⟦1⟧Mũ Phẳng⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ kết hợp với ⟦5⟧Sốt Nam Việt Quất⟦/5⟧ hoặc ⟦6⟧Nhân Nhồi⟦/6⟧ tại Máy May trong ⟦7⟧nhà Emily⟦/7⟧, hoặc tại ⟦8⟧Máy May⟦/8⟧ nhận làm phần thưởng từ đơn đặt hàng đặc biệt ⟦9⟧\"Tái Tạo Đá Quý\"⟦/9⟧.",
+"vi": "⟦1⟧Mũ Phẳng⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ kết hợp với ⟦5⟧Sốt Nam Việt Quất⟦/5⟧ hoặc ⟦6⟧Nhân Nhồi⟦/6⟧ tại Máy May trong ⟦7⟧nhà Emily⟦/7⟧, hoặc tại ⟦8⟧Máy May⟦/8⟧ nhận làm phần thưởng từ đơn đặt hàng đặc biệt ⟦9⟧\"Khoáng Thạch Hồi Xuân\"⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -660,7 +660,7 @@
 },
 "a0705af524": {
 "src": "The ⟦1⟧Large Egg⟦/1⟧ and the ⟦2⟧Large Brown Egg⟦/2⟧ are ⟦3/⟧ obtained from ⟦4⟧Chicken⟦/4⟧s with sufficient ⟦5⟧friendship⟦/5⟧. Large Eggs produce Quality ⟦6⟧Mayonnaise⟦/6⟧ when used with a ⟦7⟧Mayonnaise Machine⟦/7⟧.",
-"vi": "⟦1⟧Trứng Trắng Lớn⟦/1⟧ và ⟦2⟧Trứng Nâu Lớn⟦/2⟧ là ⟦3/⟧ thu hoạch từ ⟦4⟧Gà⟦/4⟧ khi đạt đủ mức ⟦5⟧tình bạn⟦/5⟧. Trứng Lớn tạo ra ⟦6⟧Sốt Mayonnaise⟦/6⟧ chất lượng cao khi cho vào ⟦7⟧Máy Làm Sốt Mayonnaise⟦/7⟧.",
+"vi": "⟦1⟧Trứng Trắng Lớn⟦/1⟧ và ⟦2⟧Trứng Nâu Lớn⟦/2⟧ là ⟦3/⟧ thu hoạch từ ⟦4⟧Gà⟦/4⟧ khi đạt đủ ⟦5⟧độ thân thiện⟦/5⟧. Trứng Lớn tạo ra ⟦6⟧Sốt Mayonnaise⟦/6⟧ chất lượng cao khi cho vào ⟦7⟧Máy Làm Sốt Mayonnaise⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -902,7 +902,7 @@
 },
 "a098b3fc34": {
 "src": "The weather in ⟦1⟧Pelican Town⟦/1⟧ and ⟦2⟧Ginger Island⟦/2⟧ can be different, and the weather will only be changed in the region where the Rain Totem is activated.",
-"vi": "Thời tiết tại ⟦1⟧Thị trấn Pelican⟦/1⟧ và ⟦2⟧Đảo Gừng⟦/2⟧ có thể khác nhau, và thời tiết sẽ chỉ thay đổi ở khu vực nơi Vật Tổ Cầu Mưa được kích hoạt.",
+"vi": "Thời tiết tại ⟦1⟧Thị Trấn Pelican⟦/1⟧ và ⟦2⟧Đảo Gừng⟦/2⟧ có thể khác nhau, và thời tiết sẽ chỉ thay đổi ở khu vực nơi Vật Tổ Cầu Mưa được kích hoạt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1114,7 +1114,7 @@
 },
 "a0c9eade34": {
 "src": "Linus invites Leo to move to the mainland of Stardew Valley.  Willy says that there are other children there, and Leo can visit Ginger Island anytime he wants to.  Willy asks the player what they think.  (Choices have no effect on friendship).",
-"vi": "Linus mời Leo chuyển đến đất liền ở Thung lũng Stardew. Willy nói rằng ở đó có những đứa trẻ khác, và Leo có thể quay lại thăm Đảo Gừng bất cứ lúc nào cậu muốn. Willy hỏi ý kiến người chơi. (Các lựa chọn không ảnh hưởng đến điểm tình bạn).",
+"vi": "Linus mời Leo chuyển đến đất liền ở Thung Lũng Stardew. Willy nói rằng ở đó có những đứa trẻ khác, và Leo có thể quay lại thăm Đảo Gừng bất cứ lúc nào cậu muốn. Willy hỏi ý kiến người chơi. (Các lựa chọn không ảnh hưởng đến điểm tình bạn).",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1154,7 +1154,7 @@
 },
 "a0cdd79766": {
 "src": "⟦1/⟧ Treasure Appraisal Guide and ⟦2/⟧ Artisan",
-"vi": "⟦1/⟧ Cẩm Nang Định Giá Cổ Vật và ⟦2/⟧ Thợ thủ công",
+"vi": "⟦1/⟧ Cẩm Nang Định Giá Cổ Vật và ⟦2/⟧ Thợ Thủ Công",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1446,7 +1446,7 @@
 },
 "a0f9adab3d": {
 "src": "⟦1⟧Green Rain Trees⟦/1⟧ and ⟦2⟧weeds⟦/2⟧ spawn in large quantities throughout the entire valley (except on ⟦3⟧the Beach⟦/3⟧ and in ⟦4⟧the Calico Desert⟦/4⟧).",
-"vi": "⟦1⟧Cây Mưa Xanh⟦/1⟧ và ⟦2⟧cỏ dại⟦/2⟧ mọc ra với số lượng lớn trên khắp thung lũng (ngoại trừ ở ⟦3⟧Bãi Biển⟦/3⟧ và ⟦4⟧Sa mạc Calico⟦/4⟧).",
+"vi": "⟦1⟧Cây Mưa Xanh⟦/1⟧ và ⟦2⟧cỏ dại⟦/2⟧ mọc ra với số lượng lớn trên khắp thung lũng (ngoại trừ ở ⟦3⟧Bãi Biển⟦/3⟧ và ⟦4⟧Sa Mạc Calico⟦/4⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

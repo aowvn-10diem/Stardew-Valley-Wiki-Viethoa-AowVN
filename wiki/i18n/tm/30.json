@@ -83,7 +83,7 @@
 },
 "300d29fd5f": {
 "src": "Inventory",
-"vi": "Túi đồ",
+"vi": "Hành trang",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -93,7 +93,7 @@
 },
 "300d6bdf18": {
 "src": "Goes inside the ⟦1⟧Museum⟦/1⟧ to look at the bookshelves.",
-"vi": "Vào trong ⟦1⟧Bảo tàng⟦/1⟧ xem các giá sách.",
+"vi": "Vào trong ⟦1⟧Bảo Tàng⟦/1⟧ xem các giá sách.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -123,7 +123,7 @@
 },
 "30123a9fe9": {
 "src": "The ⟦1⟧Perch⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the river (in ⟦3⟧Pelican Town⟦/3⟧ or ⟦4⟧Cindersap Forest⟦/4⟧), the ⟦5⟧Mountain Lake⟦/5⟧, and the ⟦6⟧Cindersap Forest⟦/6⟧ pond during ⟦7⟧Winter⟦/7⟧.  It can also be gifted by a ⟦8⟧pet⟦/8⟧ cat with max ⟦9⟧friendship⟦/9⟧. It can also be found in ⟦10⟧Garbage Can⟦/10⟧s during Winter, or randomly at the ⟦11⟧Traveling Cart⟦/11⟧ for ⟦12/⟧. One Perch can sometimes be purchased for ⟦13/⟧ from ⟦14⟧Pierre⟦/14⟧'s booth at the ⟦15⟧Feast of the Winter Star⟦/15⟧.",
-"vi": "⟦1⟧Cá Rô⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được dưới sông (tại ⟦3⟧Thị trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧), tại ⟦5⟧Hồ Trên Núi⟦/5⟧ và ao ở ⟦6⟧Rừng Cindersap⟦/6⟧ vào ⟦7⟧Mùa Đông⟦/7⟧. Loài cá này cũng có thể được mèo ⟦8⟧thú cưng⟦/8⟧ đạt tối đa ⟦9⟧tình bạn⟦/9⟧ tặng, tìm thấy trong ⟦10⟧Thùng Rác⟦/10⟧ vào Mùa Đông, hoặc mua ngẫu nhiên tại ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ với giá ⟦12/⟧. Đôi khi có thể mua một con Cá Rô với giá ⟦13/⟧ tại gian hàng của ⟦14⟧Pierre⟦/14⟧ ở ⟦15⟧Lễ Hội Ngôi Sao Mùa Đông⟦/15⟧.",
+"vi": "⟦1⟧Cá Rô⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được dưới sông (tại ⟦3⟧Thị Trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧), tại ⟦5⟧Hồ Trên Núi⟦/5⟧ và ao ở ⟦6⟧Rừng Cindersap⟦/6⟧ vào ⟦7⟧Mùa Đông⟦/7⟧. Loài cá này cũng có thể được mèo ⟦8⟧thú cưng⟦/8⟧ đạt tối đa ⟦9⟧độ thân thiện⟦/9⟧ tặng, tìm thấy trong ⟦10⟧Thùng Rác⟦/10⟧ vào Mùa Đông, hoặc mua ngẫu nhiên tại ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ với giá ⟦12/⟧. Đôi khi có thể mua một con Cá Rô với giá ⟦13/⟧ tại gian hàng của ⟦14⟧Pierre⟦/14⟧ ở ⟦15⟧Lễ Hội Ngôi Sao Mùa Đông⟦/15⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -263,7 +263,7 @@
 },
 "30241b9d92": {
 "src": "Gemologist Sell Price",
-"vi": "Giá bán (Chuyên Gia Đá Quý)",
+"vi": "Giá bán (Nhà Đá Quý Học)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -428,7 +428,7 @@
 },
 "303db3a045": {
 "src": "Within the dungeon, the player will encounter a variety of monsters, and may find ⟦1⟧Mystic Stones⟦/1⟧ or other ⟦2⟧mining nodes⟦/2⟧ that yield ⟦3⟧Cinder Shard⟦/3⟧s, gems, or ores (including iridium). Floor nine always contains a chest. Unlike the Mines or Skull Cavern, the game populates each floor with these items only once each day. Leaving and reentering the dungeon does not cause re-spawning on the same day.",
-"vi": "Bên trong hầm ngục có nhiều loại quái vật cùng ⟦1⟧Đá Huyền Bí⟦/1⟧ hoặc các ⟦2⟧mỏ quặng⟦/2⟧ cho ra ⟦3⟧Mảnh Than Xỉ⟦/3⟧, đá quý hoặc quặng (bao gồm cả iridium). Tầng chín luôn có một chiếc rương. Khác với Hầm Mỏ hay Hang Đầu lâu, trò chơi chỉ tạo mới các vật thể trên từng tầng một lần duy nhất mỗi ngày; rời khỏi rồi quay lại hầm ngục trong cùng ngày sẽ không làm chúng hồi sinh.",
+"vi": "Bên trong hầm ngục có nhiều loại quái vật cùng ⟦1⟧Đá Huyền Bí⟦/1⟧ hoặc các ⟦2⟧mỏ quặng⟦/2⟧ cho ra ⟦3⟧Mảnh Than Xỉ⟦/3⟧, đá quý hoặc quặng (bao gồm cả iridium). Tầng chín luôn có một chiếc rương. Khác với Hầm Mỏ hay Hang Đầu Lâu, trò chơi chỉ tạo mới các vật thể trên từng tầng một lần duy nhất mỗi ngày; rời khỏi rồi quay lại hầm ngục trong cùng ngày sẽ không làm chúng hồi sinh.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -449,7 +449,7 @@
 },
 "303e7a9004": {
 "src": "The only way to remove Hay from a Feeding Bench is to use a ⟦1⟧Bomb⟦/1⟧. This makes it possible to withdraw Hay from the building's ⟦2⟧Hopper⟦/2⟧ when it is otherwise impossible, for example, if all buildings contain Autofeeders or if the player's ⟦3⟧Spouse⟦/3⟧ has fed the animals.",
-"vi": "Cách duy nhất để gỡ Cỏ khô khỏi Máng Ăn là dùng ⟦1⟧Bom⟦/1⟧. Điều này giúp anh/chị có thể rút Cỏ khô từ ⟦2⟧Phễu⟦/2⟧ của chuồng trong những trường hợp bình thường không thể rút được, chẳng hạn như khi mọi chuồng đều có hệ thống cho ăn tự động hoặc khi ⟦3⟧Bạn đời⟦/3⟧ của anh/chị đã cho vật nuôi ăn.",
+"vi": "Cách duy nhất để gỡ Cỏ Khô khỏi Máng Ăn là dùng ⟦1⟧Bom⟦/1⟧. Điều này giúp anh/chị có thể rút Cỏ Khô từ ⟦2⟧Phễu⟦/2⟧ của chuồng trong những trường hợp bình thường không thể rút được, chẳng hạn như khi mọi chuồng đều có hệ thống cho ăn tự động hoặc khi ⟦3⟧Bạn đời⟦/3⟧ của anh/chị đã cho vật nuôi ăn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -923,7 +923,7 @@
 },
 "3095616fc2": {
 "src": "Yes, I'd love to dance with you, [Player]!",
-"vi": "Có chứ, chị rất vui được khiêu vũ cùng em, [Người chơi]!",
+"vi": "Có chứ, chị rất vui được khiêu vũ cùng em, [Tên người chơi]!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1111,7 +1111,7 @@
 },
 "30afeb3dde": {
 "src": "⟦1⟧Bookseller⟦/1⟧ • ⟦2⟧Traveling Cart⟦/2⟧ • ⟦3⟧Fishing Treasure Chests⟦/3⟧ • ⟦4⟧Mayor's Manor⟦/4⟧ • ⟦5⟧Mystery Box⟦/5⟧es • ⟦6⟧Golden Mystery Box⟦/6⟧es • ⟦7⟧Monsters⟦/7⟧ • ⟦8⟧Crates and Barrels⟦/8⟧ • ⟦9⟧Trees⟦/9⟧ • ⟦10⟧Artifact Spot⟦/10⟧s",
-"vi": "⟦1⟧Người Bán Sách⟦/1⟧ • ⟦2⟧Xe Hàng Lưu Động⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Trang Viên Của Thị Trưởng⟦/4⟧ • ⟦5⟧Hộp Bí Ẩn⟦/5⟧ • ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧ • ⟦7⟧Quái vật⟦/7⟧ • ⟦8⟧Thùng gỗ và Thùng phuy⟦/8⟧ • ⟦9⟧Cây cối⟦/9⟧ • ⟦10⟧Điểm Cổ Vật⟦/10⟧",
+"vi": "⟦1⟧Người Bán Sách⟦/1⟧ • ⟦2⟧Xe Hàng Lưu Động⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Trang Viên Của Thị Trưởng⟦/4⟧ • ⟦5⟧Hộp Bí Ẩn⟦/5⟧ • ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧ • ⟦7⟧Quái vật⟦/7⟧ • ⟦8⟧Thùng Gỗ và Thùng Phuy⟦/8⟧ • ⟦9⟧Cây cối⟦/9⟧ • ⟦10⟧Điểm Cổ Vật⟦/10⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 4,
@@ -1193,7 +1193,7 @@
 },
 "30be02ac7c": {
 "src": "Leaves ⟦1⟧home⟦/1⟧ to go to ⟦2⟧Museum⟦/2⟧.",
-"vi": "Rời ⟦1⟧nhà⟦/1⟧ đến ⟦2⟧Bảo tàng⟦/2⟧.",
+"vi": "Rời ⟦1⟧nhà⟦/1⟧ đến ⟦2⟧Bảo Tàng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1265,7 +1265,7 @@
 },
 "30cfba959a": {
 "src": "Chance of finding ⟦1⟧Radioactive Nodes⟦/1⟧ in the Mines (while the ⟦2⟧Shrine of Challenge⟦/2⟧ is active) or ⟦3⟧Skull Cavern⟦/3⟧ (while ⟦4⟧Skull Cavern Invasion⟦/4⟧ is active).⟦5/⟧",
-"vi": "Tỷ lệ tìm thấy ⟦1⟧Mỏ Quặng Phóng Xạ⟦/1⟧ trong Hầm Mỏ (khi ⟦2⟧Đền Thờ Thử Thách⟦/2⟧ đang kích hoạt) hoặc trong ⟦3⟧Hang Đầu lâu⟦/3⟧ (khi nhiệm vụ ⟦4⟧Cuộc Xâm Lược Hang Đầu lâu⟦/4⟧ đang diễn ra).⟦5/⟧",
+"vi": "Tỷ lệ tìm thấy ⟦1⟧Mỏ Quặng Phóng Xạ⟦/1⟧ trong Hầm Mỏ (khi ⟦2⟧Đền Thờ Thử Thách⟦/2⟧ đang kích hoạt) hoặc trong ⟦3⟧Hang Đầu Lâu⟦/3⟧ (khi nhiệm vụ ⟦4⟧Hang Đầu Lâu Bị Xâm Chiếm⟦/4⟧ đang diễn ra).⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1275,7 +1275,7 @@
 },
 "30d17726ff": {
 "src": "Restore the Pelican Town ⟦1⟧Community Center⟦/1⟧.",
-"vi": "Khôi phục ⟦1⟧Nhà Văn Hóa⟦/1⟧ Thị trấn Pelican.",
+"vi": "Khôi phục ⟦1⟧Nhà Văn Hóa⟦/1⟧ Thị Trấn Pelican.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1435,7 +1435,7 @@
 },
 "30f735db41": {
 "src": "Cliques (Reach a 5-heart friend level with 4 people)",
-"vi": "Bè cánh (Đạt mức tình bạn 5 tim với 4 người)",
+"vi": "Bè Cánh (Đạt mức tình bạn 5 tim với 4 người)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1445,7 +1445,7 @@
 },
 "30f84a030a": {
 "src": "Unless the ⟦1⟧Botanist⟦/1⟧ profession is chosen, bush berries are always normal quality, regardless of the player's Foraging skill. (Botanists always obtain iridium quality, as with all foraged items.)",
-"vi": "Trừ khi đã chọn nghề ⟦1⟧Nhà Thực Vật Học⟦/1⟧, quả hái từ bụi luôn có chất lượng thường bất kể cấp độ kỹ năng Hái Lượm của người chơi. (Nhà Thực Vật Học luôn nhận được chất lượng iridium như với mọi vật phẩm hái lượm khác.)",
+"vi": "Trừ khi đã chọn nghề ⟦1⟧Nhà Thực Vật⟦/1⟧, quả hái từ bụi luôn có chất lượng thường bất kể cấp độ kỹ năng Hái Lượm của người chơi. (Nhà Thực Vật luôn nhận được chất lượng iridium như với mọi vật phẩm hái lượm khác.)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1455,7 +1455,7 @@
 },
 "30f95c571a": {
 "src": "⟦1⟧Cheese⟦/1⟧ is an ⟦2⟧Artisan Good⟦/2⟧ made from the ⟦3⟧Cheese Press⟦/3⟧, taking 3.3 hours. Using ⟦4⟧Milk⟦/4⟧ will produce normal quality Cheese, while ⟦5⟧Large Milk⟦/5⟧ will produce gold quality Cheese. It can also be gifted by a ⟦6⟧pet⟦/6⟧ cat with max ⟦7⟧friendship⟦/7⟧. The ⟦8⟧Desert Trader⟦/8⟧ will trade one Cheese for one ⟦9⟧Emerald⟦/9⟧ on Fridays.",
-"vi": "⟦1⟧Phô Mai⟦/1⟧ là một loại ⟦2⟧Hàng thủ công⟦/2⟧ được làm từ ⟦3⟧Máy Ép Phô Mai⟦/3⟧, mất 3,3 giờ. Dùng ⟦4⟧Sữa⟦/4⟧ sẽ cho ra Phô Mai chất lượng thường, còn ⟦5⟧Sữa Lớn⟦/5⟧ sẽ cho ra Phô Mai chất lượng vàng. Phô Mai cũng có thể được mèo ⟦6⟧thú cưng⟦/6⟧ tặng khi đạt tối đa ⟦7⟧tình bạn⟦/7⟧. ⟦8⟧Thương Nhân Sa Mạc⟦/8⟧ đổi một miếng Phô Mai lấy một viên ⟦9⟧Ngọc Lục Bảo⟦/9⟧ vào các ngày Thứ Sáu.",
+"vi": "⟦1⟧Phô Mai⟦/1⟧ là một loại ⟦2⟧Hàng Thủ Công⟦/2⟧ được làm từ ⟦3⟧Máy Ép Phô Mai⟦/3⟧, mất 3,3 giờ. Dùng ⟦4⟧Sữa⟦/4⟧ sẽ cho ra Phô Mai chất lượng thường, còn ⟦5⟧Sữa Lớn⟦/5⟧ sẽ cho ra Phô Mai chất lượng vàng. Phô Mai cũng có thể được mèo ⟦6⟧thú cưng⟦/6⟧ tặng khi đạt tối đa ⟦7⟧độ thân thiện⟦/7⟧. ⟦8⟧Thương Nhân Sa Mạc⟦/8⟧ đổi một miếng Phô Mai lấy một viên ⟦9⟧Ngọc Lục Bảo⟦/9⟧ vào các ngày Thứ Sáu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

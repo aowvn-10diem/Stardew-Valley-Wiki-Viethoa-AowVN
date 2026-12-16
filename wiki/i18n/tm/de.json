@@ -43,7 +43,7 @@
 },
 "de0362a20e": {
 "src": "⟦1⟧Player⟦/1⟧, I'm not sure how the human message system works, so I asked ⟦2⟧Wizard⟦/2⟧ to help me write this letter.",
-"vi": "⟦1⟧Người chơi⟦/1⟧, tôi không rõ hệ thống thư từ của loài người hoạt động ra sao, nên tôi đã nhờ ⟦2⟧Phù Thủy⟦/2⟧ giúp viết lá thư này.",
+"vi": "⟦1⟧[Tên người chơi]⟦/1⟧, tôi không rõ hệ thống thư từ của loài người hoạt động ra sao, nên tôi đã nhờ ⟦2⟧Phù Thủy⟦/2⟧ giúp viết lá thư này.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -63,7 +63,7 @@
 },
 "de09396f57": {
 "src": "Purchase prices for seeds at ⟦1⟧Pierre's General Store⟦/1⟧ and purchase prices for ⟦2⟧Grass Starter⟦/2⟧, ⟦3⟧Sugar⟦/3⟧, ⟦4⟧Wheat Flour⟦/4⟧, and ⟦5⟧Rice⟦/5⟧ at ⟦6⟧JojaMart⟦/6⟧ are scaled with the profit margin set. Prices for other items (including ⟦7⟧Blacksmith⟦/7⟧, ⟦8⟧Fish Shop⟦/8⟧, and ⟦9⟧Traveling Cart⟦/9⟧ items, buildings, and tool upgrades) and ⟦10⟧quest⟦/10⟧ gold rewards are not affected.",
-"vi": "Giá mua hạt giống tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ cùng giá mua ⟦2⟧Hạt Cỏ⟦/2⟧, ⟦3⟧Đường⟦/3⟧, ⟦4⟧Bột Mì⟦/4⟧ và ⟦5⟧Gạo⟦/5⟧ tại ⟦6⟧Siêu Thị Joja⟦/6⟧ đều được điều chỉnh theo tỷ suất lợi nhuận đã chọn. Giá của các vật phẩm khác (bao gồm hàng tại ⟦7⟧Tiệm rèn⟦/7⟧, ⟦8⟧Hàng Cá⟦/8⟧, ⟦9⟧Xe Hàng Lưu Động⟦/9⟧, công trình và nâng cấp công cụ) cũng như tiền thưởng từ ⟦10⟧nhiệm vụ⟦/10⟧ không bị ảnh hưởng.",
+"vi": "Giá mua hạt giống tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ cùng giá mua ⟦2⟧Hạt Giống Cỏ⟦/2⟧, ⟦3⟧Đường⟦/3⟧, ⟦4⟧Bột Mì⟦/4⟧ và ⟦5⟧Gạo⟦/5⟧ tại ⟦6⟧Siêu Thị Joja⟦/6⟧ đều được điều chỉnh theo tỷ suất lợi nhuận đã chọn. Giá của các vật phẩm khác (bao gồm hàng tại ⟦7⟧Tiệm Rèn⟦/7⟧, ⟦8⟧Hàng Cá⟦/8⟧, ⟦9⟧Xe Hàng Lưu Động⟦/9⟧, công trình và nâng cấp công cụ) cũng như tiền thưởng từ ⟦10⟧nhiệm vụ⟦/10⟧ không bị ảnh hưởng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -195,7 +195,7 @@
 },
 "de1c424173": {
 "src": "⟦1⟧Secret Woods⟦/1⟧ • ⟦2⟧Skull Cavern⟦/2⟧ • ⟦3⟧Dangerous Mines⟦/3⟧ • ⟦4⟧ Ginger Island Jungle⟦/4⟧ • ⟦5⟧Green Rain Tree (type 3)⟦/5⟧ • ⟦6⟧Desert Festival⟦/6⟧",
-"vi": "⟦1⟧Khu Rừng Bí Mật⟦/1⟧ • ⟦2⟧Hang Đầu lâu⟦/2⟧ • ⟦3⟧Hầm Mỏ Nguy hiểm⟦/3⟧ • ⟦4⟧Rừng Đảo Gừng⟦/4⟧ • ⟦5⟧Cây Mưa Xanh (loại 3)⟦/5⟧ • ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧",
+"vi": "⟦1⟧Khu Rừng Bí Mật⟦/1⟧ • ⟦2⟧Hang Đầu Lâu⟦/2⟧ • ⟦3⟧Hầm Mỏ Nguy Hiểm⟦/3⟧ • ⟦4⟧Rừng Đảo Gừng⟦/4⟧ • ⟦5⟧Cây Mưa Xanh (loại 3)⟦/5⟧ • ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.location",
 "n": 1,
@@ -255,7 +255,7 @@
 },
 "de24a2eb3b": {
 "src": "Cook",
-"vi": "Đầu bếp",
+"vi": "Đầu Bếp",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -328,7 +328,7 @@
 },
 "de3000d18e": {
 "src": "The ⟦1⟧Plum Chapeau⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"Sous Chef\" ⟦5⟧Achievement⟦/5⟧ (⟦6⟧cook⟦/6⟧ 25 different recipes).",
-"vi": "⟦1⟧Nón Màu Mận Chín⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Bếp phó\" (⟦6⟧nấu⟦/6⟧ 25 công thức khác nhau).",
+"vi": "⟦1⟧Nón Màu Mận Chín⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Bếp Phó\" (⟦6⟧nấu⟦/6⟧ 25 công thức khác nhau).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -418,7 +418,7 @@
 },
 "de42b3b8f5": {
 "src": "Stops playing ⟦1⟧Journey of the Prairie King⟦/1⟧, starts walking ⟦2⟧home⟦/2⟧.",
-"vi": "Ngừng chơi ⟦1⟧Journey of the Prairie King⟦/1⟧, bắt đầu đi bộ về ⟦2⟧nhà⟦/2⟧.",
+"vi": "Ngừng chơi ⟦1⟧Hành Trình Của Vua Đồng Cỏ⟦/1⟧, bắt đầu đi bộ về ⟦2⟧nhà⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -499,7 +499,7 @@
 },
 "de49606f76": {
 "src": "⟦1⟧Pelican Town⟦/1⟧ is where the player moves to at the start of the game, located in Stardew Valley. Pelican Town is where most of the ⟦2⟧villagers⟦/2⟧ live, work, and socialize.",
-"vi": "⟦1⟧Thị trấn Pelican⟦/1⟧ là nơi anh/chị chuyển đến sinh sống vào đầu trò chơi, nằm trong Thung lũng Stardew. Thị trấn Pelican là nơi phần lớn ⟦2⟧dân làng⟦/2⟧ sinh sống, làm việc và giao lưu.",
+"vi": "⟦1⟧Thị Trấn Pelican⟦/1⟧ là nơi anh/chị chuyển đến sinh sống vào đầu trò chơi, nằm trong Thung Lũng Stardew. Thị Trấn Pelican là nơi phần lớn ⟦2⟧dân làng⟦/2⟧ sinh sống, làm việc và giao lưu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -629,7 +629,7 @@
 },
 "de62ca0d40": {
 "src": "Floor 100 of the Skull Cavern is guaranteed to contain a treasure chest. The only exception is during the run where the player completes the ⟦1/⟧. Floors 200 and 300 of the Skull Cavern are also guaranteed to contain 2 and 3 treasure chests, respectively.",
-"vi": "Tầng 100 của Hang Đầu lâu chắc chắn có một Rương Báu, ngoại trừ trong chuyến đi mà người chơi hoàn thành ⟦1/⟧. Tầng 200 và tầng 300 của Hang Đầu lâu cũng chắc chắn có lần lượt 2 và 3 Rương Báu.",
+"vi": "Tầng 100 của Hang Đầu Lâu chắc chắn có một Rương Báu, ngoại trừ trong chuyến đi mà người chơi hoàn thành ⟦1/⟧. Tầng 200 và tầng 300 của Hang Đầu Lâu cũng chắc chắn có lần lượt 2 và 3 Rương Báu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -750,7 +750,7 @@
 },
 "de7ef5f23d": {
 "src": "⟦1⟧Marnie⟦/1⟧ sells Grass Starters at the ⟦2⟧Desert Festival⟦/2⟧ for ⟦3/⟧ ⟦4⟧Calico Egg⟦/4⟧s each.",
-"vi": "⟦1⟧Marnie⟦/1⟧ bán Hạt Cỏ tại ⟦2⟧Lễ Hội Sa Mạc⟦/2⟧ với giá ⟦3/⟧ ⟦4⟧Trứng Calico⟦/4⟧ mỗi gói.",
+"vi": "⟦1⟧Marnie⟦/1⟧ bán Hạt Giống Cỏ tại ⟦2⟧Lễ Hội Sa Mạc⟦/2⟧ với giá ⟦3/⟧ ⟦4⟧Trứng Calico⟦/4⟧ mỗi gói.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -850,7 +850,7 @@
 },
 "de8da999b7": {
 "src": "An ⟦1⟧Oak Tree⟦/1⟧ is a common ⟦2⟧Tree⟦/2⟧ that grows from an ⟦3⟧Acorn⟦/3⟧. It yields ⟦4⟧Oak Resin⟦/4⟧ every 7 days when ⟦5⟧tapped⟦/5⟧ (3 days with a ⟦6⟧Heavy Tapper⟦/6⟧). It can be chopped down with an axe, producing ⟦7⟧Wood⟦/7⟧, ⟦8⟧Sap⟦/8⟧, possible Acorns, and possible ⟦9⟧Hardwood⟦/9⟧ (if the player is a ⟦10⟧Lumberjack⟦/10⟧).",
-"vi": "⟦1⟧Cây Sồi⟦/1⟧ là một loài ⟦2⟧Cây⟦/2⟧ phổ biến lớn lên từ ⟦3⟧Hạt Sồi⟦/3⟧. Cây cho thu hoạch ⟦4⟧Nhựa Gỗ Sồi⟦/4⟧ mỗi 7 ngày khi ⟦5⟧gắn vòi lấy nhựa⟦/5⟧ (3 ngày nếu dùng ⟦6⟧Vòi Lấy Nhựa Hạng Nặng⟦/6⟧). Có thể chặt hạ bằng rìu để thu được ⟦7⟧Gỗ⟦/7⟧, ⟦8⟧Nhựa Cây⟦/8⟧, có cơ hội rơi thêm Hạt Sồi và ⟦9⟧Gỗ Cứng⟦/9⟧ (nếu người chơi chọn nghề ⟦10⟧Tiều Phu⟦/10⟧).",
+"vi": "⟦1⟧Cây Sồi⟦/1⟧ là một loài ⟦2⟧cây⟦/2⟧ phổ biến lớn lên từ ⟦3⟧Hạt Sồi⟦/3⟧. Cây cho thu hoạch ⟦4⟧Nhựa Gỗ Sồi⟦/4⟧ mỗi 7 ngày khi ⟦5⟧gắn vòi lấy nhựa⟦/5⟧ (3 ngày nếu dùng ⟦6⟧Vòi Lấy Nhựa Hạng Nặng⟦/6⟧). Có thể chặt hạ bằng rìu để thu được ⟦7⟧Gỗ⟦/7⟧, ⟦8⟧Nhựa Cây⟦/8⟧, có cơ hội rơi thêm Hạt Sồi và ⟦9⟧Gỗ Cứng⟦/9⟧ (nếu người chơi chọn nghề ⟦10⟧Tiều Phu⟦/10⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1060,7 +1060,7 @@
 },
 "deb240b88d": {
 "src": "The ⟦1⟧Crimsonfish⟦/1⟧ lives in the warm ocean waters of ⟦2⟧summer⟦/2⟧. It's been sighted on the ⟦3⟧far eastern side⟦/3⟧ of ⟦4⟧the beach⟦/4⟧.",
-"vi": "⟦1⟧Cá Đỏ Thẫm⟦/1⟧ sống ở vùng nước biển ấm áp vào ⟦2⟧mùa hè⟦/2⟧. Nó từng được trông thấy ở ⟦3⟧rìa cực đông⟦/3⟧ của ⟦4⟧bãi biển⟦/4⟧.",
+"vi": "⟦1⟧Cá Đỏ Thẫm⟦/1⟧ sống ở vùng nước biển ấm áp vào ⟦2⟧Mùa Hè⟦/2⟧. Nó từng được trông thấy ở ⟦3⟧rìa cực đông⟦/3⟧ của ⟦4⟧bãi biển⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1253,7 +1253,7 @@
 },
 "dee0b3135f": {
 "src": "The ⟦1⟧Telephone⟦/1⟧ is a piece of equipment that allows players to check store hours and inventory.⟦2/⟧ It can be purchased from the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧. It may be placed anywhere in Stardew Valley, indoors or out.",
-"vi": "⟦1⟧Điện Thoại⟦/1⟧ là một thiết bị cho phép người chơi kiểm tra giờ mở cửa và hàng hóa của các cửa hàng.⟦2/⟧ Có thể mua tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ và đặt ở bất kỳ đâu trong Thung lũng Stardew, cả trong nhà lẫn ngoài trời.",
+"vi": "⟦1⟧Điện Thoại⟦/1⟧ là một thiết bị cho phép người chơi kiểm tra giờ mở cửa và hàng hóa của các cửa hàng.⟦2/⟧ Có thể mua tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ và đặt ở bất kỳ đâu trong Thung Lũng Stardew, cả trong nhà lẫn ngoài trời.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1395,7 +1395,7 @@
 },
 "defd0d4aac": {
 "src": "Tiller Profession Details",
-"vi": "Chi tiết nghề Người Làm Đất",
+"vi": "Chi tiết nghề Nhà Canh Tác",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,

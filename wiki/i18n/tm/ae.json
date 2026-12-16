@@ -11,7 +11,7 @@
 },
 "ae0251e7f7": {
 "src": "The basic Axe is obtained at the beginning of the game. It can be upgraded at the ⟦1⟧Blacksmith⟦/1⟧. The cost and resource requirements for each upgrade are shown in the table below. The Axe can be given a random ⟦2⟧enchantment⟦/2⟧ at the Forge.",
-"vi": "Rìu cơ bản được cấp ngay khi bắt đầu trò chơi và có thể nâng cấp tại ⟦1⟧Tiệm rèn⟦/1⟧. Chi phí và nguyên liệu cho từng bậc nâng cấp được liệt kê trong bảng dưới đây. Rìu có thể nhận một ⟦2⟧phù phép⟦/2⟧ ngẫu nhiên tại Lò Rèn.",
+"vi": "Rìu cơ bản được cấp ngay khi bắt đầu trò chơi và có thể nâng cấp tại ⟦1⟧Tiệm Rèn⟦/1⟧. Chi phí và nguyên liệu cho từng bậc nâng cấp được liệt kê trong bảng dưới đây. Rìu có thể nhận một ⟦2⟧phù phép⟦/2⟧ ngẫu nhiên tại Lò Rèn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -213,7 +213,7 @@
 },
 "ae1e44ec1d": {
 "src": "⟦1/⟧ ⟦2⟧Museum Donation⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Quyên góp Bảo tàng⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Quyên góp Bảo Tàng⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 14,
@@ -253,7 +253,7 @@
 },
 "ae241a5c7b": {
 "src": "They can be purchased  at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 16, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. They can also be obtained by using the ⟦5⟧Seed Maker⟦/5⟧, as well as having a chance of being planted when using ⟦6⟧Mixed Seeds⟦/6⟧. Five to twenty Radish Seeds may occasionally be found in ⟦7⟧treasure rooms⟦/7⟧ in the Skull Cavern. Eight to twenty Radish Seeds may be received from opening a ⟦8⟧Mystery Box⟦/8⟧ or ⟦9⟧Golden Mystery Box⟦/9⟧.",
-"vi": "Có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể nhận bằng cách dùng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧ hoặc có tỷ lệ mọc ra khi gieo ⟦6⟧Hạt Giống Hỗn Hợp⟦/6⟧. Thỉnh thoảng có thể tìm thấy 5–20 Hạt Giống Củ Cải trong ⟦7⟧phòng kho báu⟦/7⟧ ở Hang Đầu lâu, hoặc nhận 8–20 Hạt Giống Củ Cải khi mở ⟦8⟧Hộp Bí Ẩn⟦/8⟧ hay ⟦9⟧Hộp Bí Ẩn Vàng⟦/9⟧.",
+"vi": "Có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể nhận bằng cách dùng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧ hoặc có tỷ lệ mọc ra khi gieo ⟦6⟧Hạt Giống Hỗn Hợp⟦/6⟧. Thỉnh thoảng có thể tìm thấy 5–20 Hạt Giống Củ Cải trong ⟦7⟧phòng kho báu⟦/7⟧ ở Hang Đầu Lâu, hoặc nhận 8–20 Hạt Giống Củ Cải khi mở ⟦8⟧Hộp Bí Ẩn⟦/8⟧ hay ⟦9⟧Hộp Bí Ẩn Vàng⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -383,7 +383,7 @@
 },
 "ae418516e2": {
 "src": "Rhubarb may be randomly requested in ⟦1⟧Spring⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points. It will never be requested before the 8th day of the season and until unlocking ⟦6⟧The Desert⟦/6⟧.",
-"vi": "Đại Hoàng có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Thân mật⟦/5⟧. Vật phẩm này sẽ không bao giờ được yêu cầu trước ngày thứ 8 của mùa và trước khi mở khóa ⟦6⟧Sa Mạc⟦/6⟧.",
+"vi": "Đại Hoàng có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Vật phẩm này sẽ không bao giờ được yêu cầu trước ngày thứ 8 của mùa và trước khi mở khóa ⟦6⟧Sa Mạc⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -424,7 +424,7 @@
 },
 "ae462b0ac6": {
 "src": "⟦1/⟧ ⟦2⟧Tiller⟦/2⟧ (+10%)",
-"vi": "⟦1/⟧ ⟦2⟧Người Làm Đất⟦/2⟧ (+10%)",
+"vi": "⟦1/⟧ ⟦2⟧Nhà Canh Tác⟦/2⟧ (+10%)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -497,7 +497,7 @@
 },
 "ae4fb5195b": {
 "src": "The player and some other villagers will have 50 seconds to search for small colored eggs hidden around Pelican Town.  The amount of eggs required to win is dependent on the number of players currently in the game. With only 1 player, the player must gather 9 colored eggs, or else ⟦1⟧Abigail⟦/1⟧ will win. With 2 players, 6 eggs are required to win. 5 eggs with 3 players. Or 4 eggs with 4 or more players.⟦2⟧See ⟦3⟧Event::eggHuntWinner⟦/3⟧ in the game code.⟦/2⟧",
-"vi": "Người chơi cùng một số dân làng sẽ có 50 giây để tìm những quả trứng màu nhỏ được giấu quanh Thị trấn Pelican. Số lượng trứng cần tìm để giành chiến thắng phụ thuộc vào số người chơi hiện tại trong game. Khi chơi 1 người, cần thu thập ít nhất 9 quả trứng màu, nếu không ⟦1⟧Abigail⟦/1⟧ sẽ thắng. Với 2 người chơi cần 6 quả; với 3 người chơi cần 5 quả; và với 4 người chơi trở lên cần 4 quả.⟦2⟧Xem ⟦3⟧Event::eggHuntWinner⟦/3⟧ trong mã nguồn game.⟦/2⟧",
+"vi": "Người chơi cùng một số dân làng sẽ có 50 giây để tìm những quả trứng màu nhỏ được giấu quanh Thị Trấn Pelican. Số lượng trứng cần tìm để giành chiến thắng phụ thuộc vào số người chơi hiện tại trong game. Khi chơi 1 người, cần thu thập ít nhất 9 quả trứng màu, nếu không ⟦1⟧Abigail⟦/1⟧ sẽ thắng. Với 2 người chơi cần 6 quả; với 3 người chơi cần 5 quả; và với 4 người chơi trở lên cần 4 quả.⟦2⟧Xem ⟦3⟧Event::eggHuntWinner⟦/3⟧ trong mã nguồn game.⟦/2⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -679,7 +679,7 @@
 },
 "ae6d304989": {
 "src": "⟦1/⟧⟦2⟧Monsters⟦/2⟧ in ⟦3⟧dangerous⟦/3⟧ Mines or Skull Cavern",
-"vi": "⟦1/⟧⟦2⟧Quái vật⟦/2⟧ trong Hầm Mỏ hoặc Hang Đầu lâu ⟦3⟧nguy hiểm⟦/3⟧",
+"vi": "⟦1/⟧⟦2⟧Quái vật⟦/2⟧ trong Hầm Mỏ hoặc Hang Đầu Lâu ⟦3⟧nguy hiểm⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -809,7 +809,7 @@
 },
 "ae80a8552e": {
 "src": "The ⟦1⟧Egg Festival⟦/1⟧ is the first ⟦2⟧festival⟦/2⟧ of the year, taking place on the 13th of every ⟦3⟧Spring⟦/3⟧ in ⟦4⟧Pelican Town⟦/4⟧ Square. Like other festivals, the event lasts for most of the day and consists of two parts: a social portion and an ⟦5/⟧ activity to finish the day. To take part, enter ⟦6⟧Pelican Town⟦/6⟧ Square between 9am and 2pm.  (It is impossible to enter the town before 9am; attempting to enter will say that the event is still being set up.) The festival will end immediately after the Egg Hunt or if the player leaves the Town, returning them to ⟦7⟧The Farm⟦/7⟧ at 10pm.",
-"vi": "⟦1⟧Lễ Hội Trứng⟦/1⟧ là ⟦2⟧lễ hội⟦/2⟧ đầu tiên trong năm, diễn ra vào ngày 13 ⟦3⟧Mùa Xuân⟦/3⟧ hằng năm tại Quảng Trường ⟦4⟧Thị trấn Pelican⟦/4⟧. Giống các lễ hội khác, sự kiện kéo dài gần trọn ngày và gồm hai phần: phần giao lưu và hoạt động ⟦5/⟧ kết thúc ngày lễ. Để tham gia, hãy đến Quảng Trường ⟦6⟧Thị trấn Pelican⟦/6⟧ trong khoảng từ 9 giờ sáng đến 2 giờ chiều. (Không thể vào thị trấn trước 9 giờ sáng; nếu cố vào sẽ nhận được thông báo sự kiện vẫn đang được chuẩn bị.) Lễ hội sẽ kết thúc ngay sau cuộc Săn Trứng hoặc khi người chơi rời khỏi Thị trấn, đưa người chơi trở về ⟦7⟧Nông Trại⟦/7⟧ lúc 10 giờ tối.",
+"vi": "⟦1⟧Lễ Hội Trứng⟦/1⟧ là ⟦2⟧lễ hội⟦/2⟧ đầu tiên trong năm, diễn ra vào ngày 13 ⟦3⟧Mùa Xuân⟦/3⟧ hằng năm tại Quảng Trường ⟦4⟧Thị Trấn Pelican⟦/4⟧. Giống các lễ hội khác, sự kiện kéo dài gần trọn ngày và gồm hai phần: phần giao lưu và hoạt động ⟦5/⟧ kết thúc ngày lễ. Để tham gia, hãy đến Quảng Trường ⟦6⟧Thị Trấn Pelican⟦/6⟧ trong khoảng từ 9 giờ sáng đến 2 giờ chiều. (Không thể vào thị trấn trước 9 giờ sáng; nếu cố vào sẽ nhận được thông báo sự kiện vẫn đang được chuẩn bị.) Lễ hội sẽ kết thúc ngay sau cuộc Săn Trứng hoặc khi người chơi rời khỏi Thị trấn, đưa người chơi trở về ⟦7⟧Nông Trại⟦/7⟧ lúc 10 giờ tối.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -891,7 +891,7 @@
 },
 "ae8d826b53": {
 "src": "Hats, shirts, and pants are purely cosmetic items, unlocked from collecting certain ⟦1⟧Achievements⟦/1⟧ or ⟦2⟧tailored⟦/2⟧.",
-"vi": "Mũ, áo và quần chỉ mang tính thẩm mỹ, được mở khóa khi đạt một số ⟦1⟧Thành tựu⟦/1⟧ nhất định hoặc tự ⟦2⟧may vá⟦/2⟧.",
+"vi": "Mũ, áo và quần chỉ mang tính thẩm mỹ, được mở khóa khi đạt một số ⟦1⟧Thành Tựu⟦/1⟧ nhất định hoặc tự ⟦2⟧may vá⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1111,7 +1111,7 @@
 },
 "aeafe1a8f9": {
 "src": "Takes the ⟦1⟧bus⟦/1⟧ to ⟦2⟧Calico Desert⟦/2⟧ to attend the ⟦3⟧Desert Festival⟦/3⟧.",
-"vi": "Đi ⟦1⟧xe buýt⟦/1⟧ tới ⟦2⟧Sa mạc Calico⟦/2⟧ để tham dự ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧.",
+"vi": "Đi ⟦1⟧xe buýt⟦/1⟧ tới ⟦2⟧Sa Mạc Calico⟦/2⟧ để tham dự ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1141,7 +1141,7 @@
 },
 "aebc4ad49f": {
 "src": "These are applied multiplicatively and stack, so if both Fighter and Brute are active, the effective damage increase is ⟦1/⟧.",
-"vi": "Các mức tăng này được áp dụng theo phép nhân và cộng dồn với nhau, nên nếu kích hoạt cả Chiến Binh và Cuồng Chiến, mức tăng sát thương thực tế là ⟦1/⟧.",
+"vi": "Các mức tăng này được áp dụng theo phép nhân và cộng dồn với nhau, nên nếu kích hoạt cả Đấu Sĩ và Kẻ Tàn Bạo, mức tăng sát thương thực tế là ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1191,7 +1191,7 @@
 },
 "aec8664272": {
 "src": "The ⟦1⟧Wizard⟦/1⟧'s basement becomes accessible from a trapdoor in his house when the player has at least ⟦2⟧four hearts⟦/2⟧ with him. It can also be accessed through a red portal in the ⟦3⟧Witch's Hut⟦/3⟧ as soon as the Witch's Hut is accessible.",
-"vi": "Tầng hầm của ⟦1⟧Phù Thủy⟦/1⟧ có thể đi xuống qua cửa sập trong nhà ông khi người chơi đạt ít nhất ⟦2⟧bốn tim⟦/2⟧ với ông. Cũng có thể vào qua cánh cổng đỏ trong ⟦3⟧Túp Lều Phù Thủy⟦/3⟧ ngay khi mở khóa được nơi này.",
+"vi": "Tầng hầm của ⟦1⟧Phù Thủy⟦/1⟧ có thể đi xuống qua cửa sập trong nhà ông khi người chơi đạt ít nhất ⟦2⟧bốn tim⟦/2⟧ với ông. Cũng có thể vào qua cánh cổng đỏ trong ⟦3⟧Lều Mụ Phù Thủy⟦/3⟧ ngay khi mở khóa được nơi này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1262,7 +1262,7 @@
 },
 "aed70a0f54": {
 "src": "A flannel shirt with a red and blue pattern.",
-"vi": "Một chiếc Áo Sơ Mi Flannel họa tiết đỏ và xanh dương.",
+"vi": "Một chiếc áo sơ mi flannel họa tiết đỏ và xanh dương.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1312,7 +1312,7 @@
 },
 "aedfb572c9": {
 "src": "Autumn's Bounty may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧The Stardrop Saloon⟦/4⟧'s rotating stock.  Five Autumn's Bounties may occasionally be found in a ⟦5⟧treasure room⟦/5⟧ in the Skull Cavern. One Autumn's Bounty may be received from opening a ⟦6⟧Mystery Box⟦/6⟧.",
-"vi": "Sản Vật Mùa Thu có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Thỉnh thoảng có thể tìm thấy năm phần Sản Vật Mùa Thu trong một ⟦5⟧phòng kho báu⟦/5⟧ ở Hang Đầu lâu. Cũng có thể nhận được một phần Sản Vật Mùa Thu khi mở ⟦6⟧Hộp Bí Ẩn⟦/6⟧.",
+"vi": "Sản Vật Mùa Thu có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Thỉnh thoảng có thể tìm thấy năm phần Sản Vật Mùa Thu trong một ⟦5⟧phòng kho báu⟦/5⟧ ở Hang Đầu Lâu. Cũng có thể nhận được một phần Sản Vật Mùa Thu khi mở ⟦6⟧Hộp Bí Ẩn⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1374,7 +1374,7 @@
 },
 "aeea0e7817": {
 "src": "⟦1⟧The Sewers⟦/1⟧ are a location unlocked by obtaining the ⟦2⟧Rusty Key⟦/2⟧ after donating 60 items (⟦3⟧artifacts⟦/3⟧ or ⟦4⟧minerals⟦/4⟧) to the ⟦5⟧Museum⟦/5⟧. The Sewers can be entered either through the sewer cover in the south of ⟦6⟧Pelican Town⟦/6⟧ or through the grates in the south of ⟦7⟧Cindersap Forest⟦/7⟧. ⟦8⟧Krobus⟦/8⟧ is located here and sells rare items.",
-"vi": "⟦1⟧Cống Ngầm⟦/1⟧ là khu vực được mở khóa khi nhận được ⟦2⟧Chìa Khóa Rỉ Sét⟦/2⟧ sau khi quyên góp 60 vật phẩm (⟦3⟧cổ vật⟦/3⟧ hoặc ⟦4⟧khoáng sản⟦/4⟧) cho ⟦5⟧Bảo tàng⟦/5⟧. Có thể vào Cống Ngầm qua nắp cống ở phía nam ⟦6⟧Thị trấn Pelican⟦/6⟧ hoặc qua song sắt ở phía nam ⟦7⟧Rừng Cindersap⟦/7⟧. ⟦8⟧Krobus⟦/8⟧ sống tại đây và bán nhiều vật phẩm hiếm.",
+"vi": "⟦1⟧Cống Ngầm⟦/1⟧ là khu vực được mở khóa khi nhận được ⟦2⟧Chìa Khóa Rỉ Sét⟦/2⟧ sau khi quyên góp 60 vật phẩm (⟦3⟧cổ vật⟦/3⟧ hoặc ⟦4⟧khoáng sản⟦/4⟧) cho ⟦5⟧Bảo Tàng⟦/5⟧. Có thể vào Cống Ngầm qua nắp cống ở phía nam ⟦6⟧Thị Trấn Pelican⟦/6⟧ hoặc qua song sắt ở phía nam ⟦7⟧Rừng Cindersap⟦/7⟧. ⟦8⟧Krobus⟦/8⟧ sống tại đây và bán nhiều vật phẩm hiếm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1434,7 +1434,7 @@
 },
 "aef3c0d093": {
 "src": "If the player has a ⟦1⟧Silo⟦/1⟧, they can use a scythe to harvest hay from the grass outside Marnie's Ranch, as long as it has grown close enough to the fence to reach.",
-"vi": "Nếu có ⟦1⟧Kho Thức Ăn⟦/1⟧, anh/chị có thể dùng lưỡi hái cắt cỏ bên ngoài Trang trại của Marnie để thu Cỏ khô, miễn là cỏ mọc đủ sát hàng rào để với tới.",
+"vi": "Nếu có ⟦1⟧Kho Thức Ăn⟦/1⟧, anh/chị có thể dùng lưỡi hái cắt cỏ bên ngoài Trang Trại Của Marnie để thu Cỏ Khô, miễn là cỏ mọc đủ sát hàng rào để với tới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1454,7 +1454,7 @@
 },
 "aef60b51c3": {
 "src": "River • ⟦1⟧Mountain Lake⟦/1⟧ • ⟦2⟧Forest⟦/2⟧ Pond • ⟦3⟧Forest Farm⟦/3⟧ Pond",
-"vi": "Sông • ⟦1⟧Hồ Trên Núi⟦/1⟧ • Ao ⟦2⟧Rừng⟦/2⟧ • Ao ⟦3⟧Nông trại Rừng⟦/3⟧",
+"vi": "Sông • ⟦1⟧Hồ Trên Núi⟦/1⟧ • Ao ⟦2⟧Rừng⟦/2⟧ • Ao ⟦3⟧Nông Trại Rừng⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox fish.location",
 "n": 1,

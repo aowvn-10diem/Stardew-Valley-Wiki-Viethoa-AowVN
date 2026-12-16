@@ -41,7 +41,7 @@
 },
 "ef09fd02f1": {
 "src": "|location  = ⟦1⟧Secret Woods⟦/1⟧ • ⟦2⟧The Mines⟦/2⟧ • ⟦3⟧Dangerous Mines⟦/3⟧ • ⟦4⟧Forest Farm⟦/4⟧ • ⟦5⟧Ginger Island mushroom cave⟦/5⟧",
-"vi": "|location  = ⟦1⟧Khu Rừng Bí Mật⟦/1⟧ • ⟦2⟧Hầm Mỏ⟦/2⟧ • ⟦3⟧Hầm Mỏ Nguy hiểm⟦/3⟧ • ⟦4⟧Nông Trại Rừng⟦/4⟧ • ⟦5⟧Hang nấm Đảo Gừng⟦/5⟧",
+"vi": "|location  = ⟦1⟧Khu Rừng Bí Mật⟦/1⟧ • ⟦2⟧Hầm Mỏ⟦/2⟧ • ⟦3⟧Hầm Mỏ Nguy Hiểm⟦/3⟧ • ⟦4⟧Nông Trại Rừng⟦/4⟧ • ⟦5⟧Hang nấm Đảo Gừng⟦/5⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -101,7 +101,7 @@
 },
 "ef13cc8c5f": {
 "src": "The player can discard unwanted items using the ⟦1⟧Trash Can⟦/1⟧ in their inventory. Normally, an item discarded in this way does not return any gold. However, by upgrading the Trash Can at the ⟦2⟧Blacksmith⟦/2⟧, the player can recover some of the item's value in gold.",
-"vi": "Có thể bỏ các vật phẩm không cần dùng bằng ⟦1⟧Thùng Rác⟦/1⟧ trong hành trang. Bình thường, vứt vật phẩm theo cách này không hoàn lại tiền. Tuy nhiên, khi nâng cấp Thùng Rác tại ⟦2⟧Tiệm rèn⟦/2⟧, người chơi có thể thu hồi một phần giá trị của vật phẩm bằng Đồng.",
+"vi": "Có thể bỏ các vật phẩm không cần dùng bằng ⟦1⟧Thùng Rác⟦/1⟧ trong hành trang. Bình thường, vứt vật phẩm theo cách này không hoàn lại tiền. Tuy nhiên, khi nâng cấp Thùng Rác tại ⟦2⟧Tiệm Rèn⟦/2⟧, người chơi có thể thu hồi một phần giá trị của vật phẩm bằng Vàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -111,7 +111,7 @@
 },
 "ef141615fe": {
 "src": "Night Market ⟦1⟧Added in v1.3⟦/1⟧",
-"vi": "Night Market ⟦1⟧Thêm ở v1.3⟦/1⟧",
+"vi": "Chợ Đêm ⟦1⟧Thêm ở v1.3⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -251,7 +251,7 @@
 },
 "ef316b9e3e": {
 "src": "The Gold Bar may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points. A Gold Bar will never be requested until you have the ⟦5⟧Furnace⟦/5⟧ blueprints.",
-"vi": "Thỏi Vàng có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình bạn⟦/4⟧. Thỏi Vàng sẽ không bao giờ được yêu cầu cho đến khi anh/chị có bản thiết kế ⟦5⟧Lò Nung⟦/5⟧.",
+"vi": "Thỏi Vàng có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧tình bạn⟦/4⟧. Thỏi Vàng sẽ không bao giờ được yêu cầu cho đến khi anh/chị có bản thiết kế ⟦5⟧Lò Nung⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -351,7 +351,7 @@
 },
 "ef41fe0eb2": {
 "src": "Grandpa's Shrine is a landmark located in the northwestern corner of the farm. Upon encountering the shrine, a note is present that reads \"Wait for my return at the dawn of the 3rd year\". Upon reaching the dawn of the 3rd year, a manifestation of grandpa appears and evaluates the player's performance.",
-"vi": "Miếu Thờ Ông Nội là công trình nằm ở góc tây bắc nông trại. Khi kiểm tra miếu thờ, có một mẩu giấy ghi \"Hãy chờ ta trở lại vào bình minh năm thứ 3\". Khi bước sang bình minh năm thứ 3, linh hồn Ông Nội sẽ xuất hiện và đánh giá thành quả của người chơi.",
+"vi": "Mộ Ông Nội là công trình nằm ở góc tây bắc nông trại. Khi kiểm tra miếu thờ, có một mẩu giấy ghi \"Hãy chờ ta trở lại vào bình minh năm thứ 3\". Khi bước sang bình minh năm thứ 3, linh hồn Ông Nội sẽ xuất hiện và đánh giá thành quả của người chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -495,7 +495,7 @@
 },
 "ef5c8e683b": {
 "src": "⟦1⟧Neptune's Glaive⟦/1⟧ is a ⟦2⟧sword weapon⟦/2⟧ that can be obtained from ⟦3⟧Fishing Treasure Chests⟦/3⟧ after reaching ⟦4⟧Fishing level 2⟦/4⟧.",
-"vi": "⟦1⟧Đao Hải Vương⟦/1⟧ là một ⟦2⟧vũ khí dạng kiếm⟦/2⟧ có thể tìm thấy trong ⟦3⟧Rương Kho Báu Câu Cá⟦/3⟧ sau khi đạt ⟦4⟧Câu Cá cấp 2⟦/4⟧.",
+"vi": "⟦1⟧Đao Hải Vương⟦/1⟧ là một ⟦2⟧vũ khí dạng kiếm⟦/2⟧ có thể tìm thấy trong ⟦3⟧Rương Báu Câu Cá⟦/3⟧ sau khi đạt ⟦4⟧Câu Cá cấp 2⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -516,7 +516,7 @@
 },
 "ef65bd5b08": {
 "src": "⟦1⟧Grandpa's Shrine⟦/1⟧",
-"vi": "⟦1⟧Đền Thờ Ông Nội⟦/1⟧",
+"vi": "⟦1⟧Mộ Ông Nội⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,
@@ -1011,7 +1011,7 @@
 },
 "efb4d753d6": {
 "src": "The ⟦1⟧Small Wall Pumpkin⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall.  It can be won in the Crane Game inside the ⟦3⟧Movie Theater⟦/3⟧, during ⟦4/⟧.",
-"vi": "⟦1⟧Bí Ngô Treo Tường Nhỏ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí treo tường, có thể gắp trúng tại Máy Gắp Thú bên trong ⟦3⟧Rạp Chiếu Phim⟦/3⟧ vào ⟦4/⟧.",
+"vi": "⟦1⟧Bí Ngô Treo Tường Nhỏ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí treo tường, có thể gắp trúng tại Máy Gắp Quà bên trong ⟦3⟧Rạp Chiếu Phim⟦/3⟧ vào ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1021,7 +1021,7 @@
 },
 "efb724fe45": {
 "src": "Shadow people are beings that cannot stand the light. They fought in the Elemental Wars when the Dwarves invaded their ancestral home deep underground. ⟦1⟧Krobus⟦/1⟧ is a shadow person who can be found living in ⟦2⟧The Sewers⟦/2⟧. Most of the shadow people encountered in the game are ⟦3⟧monsters⟦/3⟧ found in ⟦4⟧the Mines⟦/4⟧, known as ⟦5⟧Shadow Brute⟦/5⟧s and ⟦6⟧Shadow Shaman⟦/6⟧s. Humans also call them Void Spirits.",
-"vi": "Người Bóng Tối là những sinh vật không thể chịu được ánh sáng. Họ đã tham chiến trong Cuộc chiến Nguyên tố khi Người Lùn xâm chiếm quê hương tổ tiên sâu dưới lòng đất của họ. ⟦1⟧Krobus⟦/1⟧ là một người bóng tối sống tại ⟦2⟧Cống Ngầm⟦/2⟧. Hầu hết người bóng tối gặp trong game là ⟦3⟧quái vật⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧, được gọi là ⟦5⟧Du Côn Bóng Tối⟦/5⟧ và ⟦6⟧Pháp Sư Bóng Tối⟦/6⟧. Con người cũng gọi họ là Linh hồn Hư không.",
+"vi": "Người Bóng Tối là những sinh vật không thể chịu được ánh sáng. Họ đã tham chiến trong Cuộc chiến Nguyên tố khi Người Lùn xâm chiếm quê hương tổ tiên sâu dưới lòng đất của họ. ⟦1⟧Krobus⟦/1⟧ là một người bóng tối sống tại ⟦2⟧Cống Ngầm⟦/2⟧. Hầu hết người bóng tối gặp trong game là ⟦3⟧quái vật⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧, được gọi là ⟦5⟧Du Côn Bóng Tối⟦/5⟧ và ⟦6⟧Pháp Sư Bóng Tối⟦/6⟧. Con người cũng gọi họ là Tinh Linh Hư Không.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1123,7 +1123,7 @@
 },
 "efcc85b6bf": {
 "src": "⟦1⟧Crafting⟦/1⟧ • ⟦2⟧Trout Derby⟦/2⟧ • Box in ⟦3⟧Ginger Island jungle⟦/3⟧",
-"vi": "⟦1⟧Chế tạo⟦/1⟧ • ⟦2⟧Lễ hội Đua Cá Hồi⟦/2⟧ • Thùng gỗ trong ⟦3⟧rừng Đảo Gừng⟦/3⟧",
+"vi": "⟦1⟧Chế tạo⟦/1⟧ • ⟦2⟧Lễ Hội Đua Cá Hồi⟦/2⟧ • Thùng gỗ trong ⟦3⟧rừng Đảo Gừng⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -1173,7 +1173,7 @@
 },
 "efd3b4252b": {
 "src": "⟦1⟧Qi's Secret Walnut Room⟦/1⟧ for ⟦2/⟧",
-"vi": "⟦1⟧Phòng Hạt óc chó Bí mật của Qi⟦/1⟧ với giá ⟦2/⟧",
+"vi": "⟦1⟧Phòng Hạt Óc Chó Bí Mật Của Qi⟦/1⟧ với giá ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,
@@ -1304,7 +1304,7 @@
 },
 "efe9230e91": {
 "src": "3 Seconds (⟦1⟧min⟦/1⟧);⟦2/⟧4 Seconds",
-"vi": "3 Giây (⟦1⟧tối thiểu⟦/1⟧);⟦2/⟧4 Giây",
+"vi": "3 giây (⟦1⟧tối thiểu⟦/1⟧);⟦2/⟧4 giây",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1364,7 +1364,7 @@
 },
 "efed60c0a1": {
 "src": "Crab pots make on average ⟦1/⟧/day in freshwater and ⟦2/⟧/day in the ocean, assuming all ⟦3⟧trash⟦/3⟧ is ⟦4⟧recycled⟦/4⟧ and sold. This number can be increased to about ⟦5/⟧/day for freshwater or ⟦6/⟧/day for the ocean if all ⟦7⟧fish⟦/7⟧ that are worth less than ⟦8/⟧ are converted into ⟦9⟧Sashimi⟦/9⟧ and the ⟦10⟧Mariner⟦/10⟧ profession is chosen. Note that all of these numbers are multiplied by 1.25 if the player has the power obtained from ⟦11⟧The Art O' Crabbing⟦/11⟧.⟦12/⟧",
-"vi": "Lồng Cua mang lại trung bình ⟦1/⟧/ngày ở nước ngọt và ⟦2/⟧/ngày ở biển, giả sử toàn bộ ⟦3⟧rác⟦/3⟧ đều được ⟦4⟧tái chế⟦/4⟧ và đem bán. Con số này có thể tăng lên khoảng ⟦5/⟧/ngày ở nước ngọt hoặc ⟦6/⟧/ngày ở biển nếu tất cả ⟦7⟧cá⟦/7⟧ có giá trị dưới ⟦8/⟧ được chế biến thành ⟦9⟧Sashimi⟦/9⟧ và người chơi chọn nghề ⟦10⟧Thủy thủ⟦/10⟧. Lưu ý rằng toàn bộ các con số trên sẽ được nhân thêm 1,25 nếu người chơi có năng lực từ cuốn sách ⟦11⟧Nghệ Thuật Bắt Cua⟦/11⟧.⟦12/⟧",
+"vi": "Lồng Cua mang lại trung bình ⟦1/⟧/ngày ở nước ngọt và ⟦2/⟧/ngày ở biển, giả sử toàn bộ ⟦3⟧rác⟦/3⟧ đều được ⟦4⟧tái chế⟦/4⟧ và đem bán. Con số này có thể tăng lên khoảng ⟦5/⟧/ngày ở nước ngọt hoặc ⟦6/⟧/ngày ở biển nếu tất cả ⟦7⟧cá⟦/7⟧ có giá trị dưới ⟦8/⟧ được chế biến thành ⟦9⟧Sashimi⟦/9⟧ và người chơi chọn nghề ⟦10⟧Thợ Lặn⟦/10⟧. Lưu ý rằng toàn bộ các con số trên sẽ được nhân thêm 1,25 nếu người chơi có năng lực từ cuốn sách ⟦11⟧Nghệ Thuật Bắt Cua⟦/11⟧.⟦12/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1434,7 +1434,7 @@
 },
 "effa659a81": {
 "src": "⟦1⟧Skull Cavern⟦/1⟧ floors 51+, and on ⟦2⟧Prehistoric Floors⟦/2⟧",
-"vi": "⟦1⟧Hang Đầu lâu⟦/1⟧ tầng 51+ và tại ⟦2⟧Tầng Tiền Sử⟦/2⟧",
+"vi": "⟦1⟧Hang Đầu Lâu⟦/1⟧ tầng 51+ và tại ⟦2⟧Tầng Tiền Sử⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

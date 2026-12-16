@@ -66,10 +66,16 @@ def fold(s):
 
 
 class Site:
-    def __init__(self, titles, labels, cfg, vtitles=None, fixes=None):
+    def __init__(self, titles, labels, cfg, vtitles=None, fixes=None, manh=None):
         self.titles = set(titles)
+        # dich tung manh chu trong mot khoi sinh tu mau (sua_manh.json): {khoa: {chu manh EN: chu Viet}}
+        # khoa = cac manh tieng Anh cua khoi noi bang "|" (khong doi khi phan tieng Viet cua khoi doi)
+        self.manh = manh or {}
+        self.manh_vocab = {p for s in self.manh for p in s.split("|")}
         self.vtitles = vtitles or {}  # tieu de bai: {ten EN: ten Viet} (titles.json, goi G2)
         self.fixes = fixes or {}  # sua ca cau: {chu dang hien: chu moi} (sua_cau.json, goi G6)
+        # khop loi: chu dang hien co the doi hoa/thuong hoac dau cau sau khi sua TM, nen tra them theo dang rut gon
+        self.fixes_cf = {self._cf(k): v for k, v in self.fixes.items()}
         self.stat = collections.Counter()
         self.tnorm = {t.replace(" ", "_"): t for t in titles}
         self.labels = labels
@@ -200,6 +206,7 @@ class Site:
             self.table(tb)
         self.apply_text(root)
         self.quy_uoc(root, title)
+        self.apply_manh(root)
         return root
 
     # ---- quy uoc trinh bay (12/2026): so 1.000, gio 24h, tien "g"; bo qua muc Lich su (giu tieng Anh, TN26) ----
@@ -231,6 +238,48 @@ class Site:
         if t != s:
             self.stat["quy_uoc"] += 1
         return t
+
+    MANH_KHOI = ("p", "li", "td", "th", "dd", "dt", "caption", "blockquote", "figcaption", "div", "span", "h2", "h3", "h4")
+    MANH_BO = ("code", "pre", "kbd", "style", "script")
+
+    def _manh_nodes(self, el):
+        """Cac nut chu (phan tu, 'text'|'tail') trong khoi, theo thu tu, bo qua ma/style."""
+        out = []
+        def walk(e):
+            if e.tag in self.MANH_BO:
+                return
+            if e.text:
+                out.append((e, "text"))
+            for c in e:
+                if isinstance(c.tag, str):
+                    walk(c)
+                if c.tail:
+                    out.append((c, "tail"))
+        walk(el)
+        return out
+
+    def apply_manh(self, root):
+        if not self.manh:
+            return
+        for el in root.iter():
+            if not isinstance(el.tag, str) or el.tag not in self.MANH_KHOI:
+                continue
+            if el.xpath(".//p|.//li|.//td|.//th|.//table|.//div|.//ul|.//ol|.//dl"):
+                continue
+            nodes = self._manh_nodes(el)
+            keys = [self._ws(getattr(n, a)) for n, a in nodes]
+            sig = "|".join(k for k in keys if k in self.manh_vocab)
+            d = self.manh.get(sig)
+            if d is None:
+                continue
+            for (n, a), k in zip(nodes, keys):
+                if k in d:
+                    s = getattr(n, a)
+                    lead = s[:len(s) - len(s.lstrip())]
+                    trail = s[len(s.rstrip()):]
+                    v = d[k]
+                    setattr(n, a, (lead + v + trail) if v else (lead if lead else trail))
+            self.stat["manh_khoi"] += 1
 
     def quy_uoc(self, root, title):
         if title in self.TRANG_LICH_SU:
@@ -269,6 +318,10 @@ class Site:
     def _ws(s):
         return re.sub(r"\s+", " ", s).strip()
 
+    @staticmethod
+    def _cf(s):
+        return re.sub(r"[^\w]+", "", (s or "").casefold())
+
     def _swap(self, s, table):
         k = self._ws(s)
         v = table.get(k) if k else None
@@ -290,7 +343,7 @@ class Site:
             full = self._ws(el.text_content())
             if not full:
                 continue
-            vi = self.fixes.get(full) or self.labels.get(full)
+            vi = self.fixes.get(full) or self.labels.get(full) or self.fixes_cf.get(self._cf(full))
             if not vi or vi == full:
                 continue
             kids = [c for c in el if isinstance(c.tag, str)]
@@ -506,7 +559,7 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
     titles = load_titles(xml)
     opt = lambda n: json.load(open(os.path.join(i18n, n), encoding="utf-8")) if os.path.exists(os.path.join(i18n, n)) else {}
     vt = opt("titles.json")
-    site = Site(titles, labels, cfg, vt, opt("sua_cau.json"))
+    site = Site(titles, labels, cfg, vt, opt("sua_cau.json"), opt("sua_manh.json"))
     if os.path.exists(dist):
         shutil.rmtree(dist)
     os.makedirs(os.path.join(dist, "w"))

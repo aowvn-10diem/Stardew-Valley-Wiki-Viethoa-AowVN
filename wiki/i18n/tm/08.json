@@ -51,7 +51,7 @@
 },
 "0811823371": {
 "src": "Being hit by a ⟦1⟧Slime⟦/1⟧.",
-"vi": "Bị ⟦1⟧Chất Nhờn⟦/1⟧ đánh trúng.",
+"vi": "Bị ⟦1⟧Slime⟦/1⟧ đánh trúng.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "08223c3c75": {
 "src": "Universal Likes",
-"vi": "Quà Thích chung",
+"vi": "Quà thích chung",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -385,7 +385,7 @@
 },
 "08664d2221": {
 "src": "Oh, hi [Player]! Do you like kids?",
-"vi": "Ồ, chào [Player]! Anh/chị có thích trẻ con không?",
+"vi": "Ồ, chào [Tên người chơi]! Anh/chị có thích trẻ con không?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -557,7 +557,7 @@
 },
 "087cbf373d": {
 "src": "⟦1⟧\"Gifts for George\"⟦/1⟧ Special Order",
-"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Quà Cho George\"⟦/1⟧",
+"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Món Quà Cho George\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -567,7 +567,7 @@
 },
 "087cd6c7af": {
 "src": "Level 6",
-"vi": "Màn 6",
+"vi": "Cấp 6",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -661,7 +661,7 @@
 },
 "08903e183d": {
 "src": "Fish Focus: ⟦1⟧Salmon⟦/1⟧. Salmon return to their spawning ground in fall to lay eggs. That means the rivers are chock-full of them! You can only find them in fall, so get out there and cast your pole.",
-"vi": "Tiêu điểm Cá: ⟦1⟧Cá Hồi⟦/1⟧. Cá Hồi quay về bãi đẻ trứng vào mùa thu, nghĩa là các dòng sông đang dày đặc chúng! Chỉ có thể câu loài cá này vào mùa thu, nên hãy ra ngoài và quăng cần ngay thôi.",
+"vi": "Tiêu điểm Cá: ⟦1⟧Cá Hồi⟦/1⟧. Cá Hồi quay về bãi đẻ trứng vào Mùa Thu, nghĩa là các dòng sông đang dày đặc chúng! Chỉ có thể câu loài cá này vào Mùa Thu, nên hãy ra ngoài và quăng cần ngay thôi.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -671,7 +671,7 @@
 },
 "0892dfe65b": {
 "src": "House Plant 13 can be won in the Crane Game inside the ⟦1⟧Movie Theater⟦/1⟧. It can appear randomly, during any season. The description of House Plant 13 won at the Crane Game reads \"Adds some character to your home or farm.\". When right-clicking on this plant, its appearance changes between several varieties of House Plant.",
-"vi": "Cây Cảnh Trong Nhà 13 có thể giành được từ Máy Gắp Thú bên trong ⟦1⟧Rạp Chiếu Phim⟦/1⟧. Vật phẩm xuất hiện ngẫu nhiên vào bất kỳ mùa nào. Mô tả của Cây Cảnh Trong Nhà 13 trúng từ Máy Gắp Thú ghi: \"Tạo thêm nét chấm phá cho ngôi nhà hoặc nông trại của anh/chị.\". Khi nhấp chuột phải vào chậu cây này, hình dáng của nó sẽ chuyển đổi qua lại giữa nhiều mẫu Cây Cảnh Trong Nhà khác nhau.",
+"vi": "Cây Cảnh Trong Nhà 13 có thể giành được từ Máy Gắp Quà bên trong ⟦1⟧Rạp Chiếu Phim⟦/1⟧. Vật phẩm xuất hiện ngẫu nhiên vào bất kỳ mùa nào. Mô tả của Cây Cảnh Trong Nhà 13 trúng từ Máy Gắp Quà ghi: \"Tạo thêm nét chấm phá cho ngôi nhà hoặc nông trại của anh/chị.\". Khi nhấp chuột phải vào chậu cây này, hình dáng của nó sẽ chuyển đổi qua lại giữa nhiều mẫu Cây Cảnh Trong Nhà khác nhau.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -771,7 +771,7 @@
 },
 "08ae56ca59": {
 "src": "'⟦1⟧Hut'⟦/1⟧ is a painting available from the ⟦2⟧Junimo Catalogue⟦/2⟧.",
-"vi": "'⟦1⟧Túp lều'⟦/1⟧ là một bức tranh có sẵn trong ⟦2⟧Danh Mục Junimo⟦/2⟧.",
+"vi": "'⟦1⟧Túp Lều'⟦/1⟧ là một bức tranh có sẵn trong ⟦2⟧Danh Mục Junimo⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -791,7 +791,7 @@
 },
 "08af7c7550": {
 "src": "The ⟦1⟧Jade Ring⟦/1⟧ is a ⟦2⟧ring⟦/2⟧ that can be purchased from the ⟦3⟧Adventurer's Guild⟦/3⟧ for ⟦4/⟧ after completing the ⟦5⟧Deeper in the Mine⟦/5⟧ Quest. It can also be found in ⟦6⟧Fishing Treasure Chests⟦/6⟧ after reaching ⟦7⟧Fishing level 2⟦/7⟧. It can also be found in ⟦8⟧Mystery Box⟦/8⟧es.",
-"vi": "⟦1⟧Nhẫn Ngọc Bích⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể mua tại ⟦3⟧Hội Thám Hiểm⟦/3⟧ với giá ⟦4/⟧ sau khi hoàn thành nhiệm vụ ⟦5⟧Đào Sâu Thêm Nữa⟦/5⟧. Chiếc nhẫn cũng có thể tìm thấy trong ⟦6⟧Rương Kho Báu Câu Cá⟦/6⟧ sau khi đạt ⟦7⟧Câu Cá cấp 2⟦/7⟧, hoặc mở từ ⟦8⟧Hộp Bí Ẩn⟦/8⟧.",
+"vi": "⟦1⟧Nhẫn Ngọc Bích⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể mua tại ⟦3⟧Hội Thám Hiểm⟦/3⟧ với giá ⟦4/⟧ sau khi hoàn thành nhiệm vụ ⟦5⟧Đào Sâu Thêm Nữa⟦/5⟧. Chiếc nhẫn cũng có thể tìm thấy trong ⟦6⟧Rương Báu Câu Cá⟦/6⟧ sau khi đạt ⟦7⟧Câu Cá cấp 2⟦/7⟧, hoặc mở từ ⟦8⟧Hộp Bí Ẩn⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -941,7 +941,7 @@
 },
 "08c756c678": {
 "src": "Golden Coconuts can be cracked by ⟦1⟧Clint⟦/1⟧ in the ⟦2⟧Blacksmith shop⟦/2⟧ for ⟦3/⟧, similar to ⟦4⟧Geode⟦/4⟧s. However, unlike Geodes, they cannot be broken open using a ⟦5⟧Geode Crusher⟦/5⟧.",
-"vi": "Có thể nhờ ⟦1⟧Clint⟦/1⟧ đập vỡ Dừa Vàng tại ⟦2⟧Tiệm rèn⟦/2⟧ với giá ⟦3/⟧, tương tự như ⟦4⟧Hốc Tinh⟦/4⟧. Tuy nhiên, khác với Hốc Tinh, không thể đập Dừa Vàng bằng ⟦5⟧Máy Đập Hốc Tinh⟦/5⟧.",
+"vi": "Có thể nhờ ⟦1⟧Clint⟦/1⟧ đập vỡ Dừa Vàng tại ⟦2⟧Tiệm Rèn⟦/2⟧ với giá ⟦3/⟧, tương tự như ⟦4⟧Hốc Tinh⟦/4⟧. Tuy nhiên, khác với Hốc Tinh, không thể đập Dừa Vàng bằng ⟦5⟧Máy Đập Hốc Tinh⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -961,7 +961,7 @@
 },
 "08cb549e6f": {
 "src": "The ⟦1⟧Forager's Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be ⟦3⟧tailored⟦/3⟧ using ⟦4⟧Cloth⟦/4⟧ and a ⟦5⟧Ginger⟦/5⟧ at the sewing machine inside ⟦6⟧Emily's house⟦/6⟧ or the ⟦7⟧Sewing Machine⟦/7⟧ received as a reward for the ⟦8⟧\"Rock Rejuvenation\"⟦/8⟧ special order.",
-"vi": "⟦1⟧Mũ Du Mục⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ và một củ ⟦5⟧Gừng⟦/5⟧ tại Máy May trong ⟦6⟧nhà Emily⟦/6⟧, hoặc bằng chiếc ⟦7⟧Máy May⟦/7⟧ nhận được sau khi hoàn thành đơn đặt hàng đặc biệt ⟦8⟧\"Tái Tạo Đá Quý\"⟦/8⟧.",
+"vi": "⟦1⟧Mũ Du Mục⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ và một củ ⟦5⟧Gừng⟦/5⟧ tại Máy May trong ⟦6⟧nhà Emily⟦/6⟧, hoặc bằng chiếc ⟦7⟧Máy May⟦/7⟧ nhận được sau khi hoàn thành đơn đặt hàng đặc biệt ⟦8⟧\"Khoáng Thạch Hồi Xuân\"⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1062,7 +1062,7 @@
 },
 "08ddc5a67a": {
 "src": "Chance of finding certain modified monster drops, including ⟦1⟧Mahogany Seed⟦/1⟧, ⟦2⟧Galaxy Soul⟦/2⟧, and ⟦3⟧Qi Gem⟦/3⟧.⟦4/⟧",
-"vi": "Tỷ lệ rơi một số vật phẩm quái vật đã được chỉnh sửa, bao gồm ⟦1⟧Hạt Gỗ Gụ⟦/1⟧, ⟦2⟧Hồn Thiên Hà⟦/2⟧ và ⟦3⟧Đá Quý Qi⟦/3⟧.⟦4/⟧",
+"vi": "Tỷ lệ rơi một số vật phẩm quái vật đã được chỉnh sửa, bao gồm ⟦1⟧Hạt Giống Gỗ Gụ⟦/1⟧, ⟦2⟧Hồn Thiên Hà⟦/2⟧ và ⟦3⟧Đá Quý Qi⟦/3⟧.⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1072,7 +1072,7 @@
 },
 "08e1d29a6e": {
 "src": "The first reading grants the player a power that gives them a 50% discount on ⟦1⟧Marlon⟦/1⟧'s ⟦2⟧Item Recovery Service⟦/2⟧. Once read, it can be found in ⟦3⟧the Player⟦/3⟧'s Menu on the ⟦4⟧Special Items & Powers⟦/4⟧ tab. Each subsequent reading gives the player 100 ⟦5⟧Combat⟦/5⟧ ⟦6⟧XP⟦/6⟧.",
-"vi": "Lần đọc đầu tiên ban cho anh/chị năng lực giảm 50% chi phí cho ⟦2⟧Dịch Vụ Thu Hồi Vật Phẩm⟦/2⟧ của ⟦1⟧Marlon⟦/1⟧. Sau khi đọc, sách sẽ hiển thị trong mục ⟦4⟧Vật Phẩm Đặc Biệt & Sức Mạnh⟦/4⟧ thuộc bảng menu của ⟦3⟧người chơi⟦/3⟧. Mỗi lần đọc tiếp theo tặng 100 ⟦6⟧XP⟦/6⟧ ⟦5⟧Chiến Đấu⟦/5⟧.",
+"vi": "Lần đọc đầu tiên ban cho anh/chị năng lực giảm 50% chi phí cho ⟦2⟧Dịch Vụ Lấy Lại Vật Phẩm⟦/2⟧ của ⟦1⟧Marlon⟦/1⟧. Sau khi đọc, sách sẽ hiển thị trong mục ⟦4⟧Vật Phẩm & Sức Mạnh Đặc Biệt⟦/4⟧ thuộc bảng menu của ⟦3⟧người chơi⟦/3⟧. Mỗi lần đọc tiếp theo tặng 100 ⟦6⟧XP⟦/6⟧ ⟦5⟧Chiến Đấu⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1173,7 +1173,7 @@
 },
 "08f6fff4ea": {
 "src": "⟦1⟧See also: ⟦2⟧Fireworks (Red)⟦/2⟧, ⟦3⟧Fireworks (Green)⟦/3⟧.⟦/1⟧",
-"vi": "⟦1⟧Xem thêm: ⟦2⟧Pháo hoa (Đỏ)⟦/2⟧, ⟦3⟧Pháo Hoa (Xanh Lá)⟦/3⟧.⟦/1⟧",
+"vi": "⟦1⟧Xem thêm: ⟦2⟧Pháo Hoa (Đỏ)⟦/2⟧, ⟦3⟧Pháo Hoa (Xanh Lá)⟦/3⟧.⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

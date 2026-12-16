@@ -154,7 +154,7 @@
 },
 "c023da31ca": {
 "src": "Shown below are foods with ⟦1⟧Buffs⟦/1⟧ that are useful when exploring the Skull Cavern. Note that eating food with buffs will wipe out any active buffs and replace them with the buffs from the newly eaten food. If the newly eaten food has no buffs, the existing buffs will remain in effect. ⟦2⟧Coffee⟦/2⟧, ⟦3⟧Triple Shot Espresso⟦/3⟧ and ⟦4⟧Ginger Ale⟦/4⟧ are an exception to this rule; they will stack with other food buffs (but not each other).",
-"vi": "Dưới đây là các món ăn mang ⟦1⟧Hiệu ứng⟦/1⟧ hữu ích khi khám phá Hang Đầu lâu. Lưu ý rằng ăn món có hiệu ứng sẽ xóa toàn bộ hiệu ứng thức ăn đang có và thay bằng hiệu ứng của món vừa ăn; nếu món mới ăn không có hiệu ứng, các hiệu ứng hiện tại vẫn được giữ nguyên. ⟦2⟧Cà Phê⟦/2⟧, ⟦3⟧Espresso Ba Cú⟦/3⟧ và ⟦4⟧Bia Gừng⟦/4⟧ là ngoại lệ: chúng cộng dồn với các hiệu ứng thức ăn khác (nhưng không cộng dồn với nhau).",
+"vi": "Dưới đây là các món ăn mang ⟦1⟧Hiệu ứng⟦/1⟧ hữu ích khi khám phá Hang Đầu Lâu. Lưu ý rằng ăn món có hiệu ứng sẽ xóa toàn bộ hiệu ứng thức ăn đang có và thay bằng hiệu ứng của món vừa ăn; nếu món mới ăn không có hiệu ứng, các hiệu ứng hiện tại vẫn được giữ nguyên. ⟦2⟧Cà Phê⟦/2⟧, ⟦3⟧Espresso Ba Cú⟦/3⟧ và ⟦4⟧Bia Gừng⟦/4⟧ là ngoại lệ: chúng cộng dồn với các hiệu ứng thức ăn khác (nhưng không cộng dồn với nhau).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -287,7 +287,7 @@
 },
 "c02fdf911c": {
 "src": "⟦1⟧Void Mayonnaise⟦/1⟧ is an ⟦2⟧Artisan Good⟦/2⟧ made by placing a ⟦3⟧Void Egg⟦/3⟧ inside the ⟦4⟧Mayonnaise Machine⟦/4⟧. It can also be obtained by ⟦5⟧fishing⟦/5⟧ in the ⟦6⟧Witch's Swamp⟦/6⟧ if the player does not have one in inventory and the ⟦7⟧Henchman⟦/7⟧ is guarding the ⟦8⟧Witch's Hut⟦/8⟧ (5% chance).",
-"vi": "⟦1⟧Sốt Mayonnaise Hư Không⟦/1⟧ là một loại ⟦2⟧Hàng thủ công⟦/2⟧ được tạo ra bằng cách cho ⟦3⟧Trứng Hư Không⟦/3⟧ vào ⟦4⟧Máy Làm Sốt Mayonnaise⟦/4⟧. Nó cũng có thể kiếm được khi ⟦5⟧câu cá⟦/5⟧ tại ⟦6⟧Đầm Lầy Phù Thủy⟦/6⟧ nếu người chơi chưa có lọ nào trong túi đồ và ⟦7⟧Tay Sai⟦/7⟧ vẫn đang canh giữ ⟦8⟧Túp Lều Phù Thủy⟦/8⟧ (tỷ lệ 5%).",
+"vi": "⟦1⟧Sốt Mayonnaise Hư Không⟦/1⟧ là một loại ⟦2⟧Hàng thủ công⟦/2⟧ được tạo ra bằng cách cho ⟦3⟧Trứng Hư Không⟦/3⟧ vào ⟦4⟧Máy Làm Sốt Mayonnaise⟦/4⟧. Nó cũng có thể kiếm được khi ⟦5⟧câu cá⟦/5⟧ tại ⟦6⟧Đầm Lầy Mụ Phù Thủy⟦/6⟧ nếu người chơi chưa có lọ nào trong túi đồ và ⟦7⟧Tay Sai⟦/7⟧ vẫn đang canh giữ ⟦8⟧Lều Mụ Phù Thủy⟦/8⟧ (tỷ lệ 5%).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -453,7 +453,7 @@
 },
 "c0469e5c1a": {
 "src": "⟦1⟧Fish Pond⟦/1⟧ product from many ⟦2⟧Fish⟦/2⟧, ⟦3⟧Fishing Treasure Chests⟦/3⟧",
-"vi": "Sản phẩm ⟦1⟧Ao Cá⟦/1⟧ từ nhiều loài ⟦2⟧Cá⟦/2⟧, ⟦3⟧Rương Kho Báu Câu Cá⟦/3⟧",
+"vi": "Sản phẩm ⟦1⟧Ao Cá⟦/1⟧ từ nhiều loài ⟦2⟧Cá⟦/2⟧, ⟦3⟧Rương Báu Câu Cá⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -720,7 +720,7 @@
 },
 "c0866a9fa5": {
 "src": "Plant at least one Parsnip Seed and harvest at least one ⟦1⟧Parsnip⟦/1⟧ for the ⟦2⟧\"Getting Started\" Quest⟦/2⟧.",
-"vi": "Trồng ít nhất một Hạt Parsnip và thu hoạch ít nhất một ⟦1⟧Củ Parsnip⟦/1⟧ để hoàn thành ⟦2⟧nhiệm vụ \"Khởi Nghiệp\"⟦/2⟧.",
+"vi": "Trồng ít nhất một Hạt Giống Parsnip và thu hoạch ít nhất một ⟦1⟧Củ Parsnip⟦/1⟧ để hoàn thành ⟦2⟧nhiệm vụ \"Khởi Nghiệp\"⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -831,7 +831,7 @@
 },
 "c095e74299": {
 "src": "⟦1⟧Wizard buildings⟦/1⟧ available. Dark shrines now accessible in ⟦2⟧Witch's Hut⟦/2⟧.",
-"vi": "Mở khóa các ⟦1⟧công trình của Phù Thủy⟦/1⟧. Có thể sử dụng các đền thờ hắc ám trong ⟦2⟧Túp Lều Phù Thủy⟦/2⟧.",
+"vi": "Mở khóa các ⟦1⟧công trình của Phù Thủy⟦/1⟧. Có thể sử dụng các đền thờ hắc ám trong ⟦2⟧Lều Mụ Phù Thủy⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1092,7 +1092,7 @@
 },
 "c0b4858690": {
 "src": "Times have been tough lately. I got laid off of my job as a bus driver. If I got that job back I could drive you to Calico Desert.",
-"vi": "Dạo này khó khăn quá. Cô vừa bị cho nghỉ việc lái xe buýt rồi. Nếu lấy lại được việc đó thì cô đã chở cháu tới Sa mạc Calico được rồi.",
+"vi": "Dạo này khó khăn quá. Cô vừa bị cho nghỉ việc lái xe buýt rồi. Nếu lấy lại được việc đó thì cô đã chở cháu tới Sa Mạc Calico được rồi.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1152,7 +1152,7 @@
 },
 "c0be4ba828": {
 "src": "Hello, [Player]. It's nice to see you're doing well.",
-"vi": "Chào [Player]. Thấy anh/chị vẫn khỏe em vui lắm.",
+"vi": "Chào [Tên người chơi]. Thấy anh/chị vẫn khỏe em vui lắm.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1312,7 +1312,7 @@
 },
 "c0dd496c1c": {
 "src": "Certain game activities that involve transferring items give the player access to the entire inventory. These include interacting with an open ⟦1⟧chest⟦/1⟧ or a shop menu, or donating items at the ⟦2⟧Community Center⟦/2⟧ or ⟦3⟧Museum⟦/3⟧. Items that cannot be sold to a shop or donated will be grayed out (note that ⟦4⟧Pierre⟦/4⟧ and ⟦5⟧Willy⟦/5⟧ will only buy back items pertaining to their respective type of shop). Controls change somewhat during these activities. Moving items within the inventory is often restricted, and a mouse click on an inventory item can sell it to a shopkeeper, so careful control is required for guaranteeing one's intended actions.",
-"vi": "Một số hoạt động liên quan đến chuyển vật phẩm cho phép người chơi truy cập toàn bộ túi đồ, bao gồm tương tác với ⟦1⟧rương⟦/1⟧ đang mở, thực đơn cửa hàng hoặc quyên góp vật phẩm tại ⟦2⟧Nhà Văn Hóa⟦/2⟧ hay ⟦3⟧Bảo tàng⟦/3⟧. Những vật phẩm không thể bán cho cửa hàng hoặc không thể quyên góp sẽ bị làm mờ (lưu ý rằng ⟦4⟧Pierre⟦/4⟧ và ⟦5⟧Willy⟦/5⟧ chỉ thu mua các vật phẩm thuộc đúng loại cửa hàng của họ). Thao tác điều khiển có đôi chút thay đổi trong các hoạt động này: việc di chuyển vật phẩm trong túi đồ thường bị hạn chế, và nhấp chuột vào một vật phẩm có thể bán ngay nó cho chủ cửa hàng, nên cần thao tác cẩn thận để thực hiện đúng ý định.",
+"vi": "Một số hoạt động liên quan đến chuyển vật phẩm cho phép người chơi truy cập toàn bộ túi đồ, bao gồm tương tác với ⟦1⟧rương⟦/1⟧ đang mở, menu cửa hàng hoặc quyên góp vật phẩm tại ⟦2⟧Nhà Văn Hóa⟦/2⟧ hay ⟦3⟧Bảo Tàng⟦/3⟧. Những vật phẩm không thể bán cho cửa hàng hoặc không thể quyên góp sẽ bị làm mờ (lưu ý rằng ⟦4⟧Pierre⟦/4⟧ và ⟦5⟧Willy⟦/5⟧ chỉ thu mua các vật phẩm thuộc đúng loại cửa hàng của họ). Thao tác điều khiển có đôi chút thay đổi trong các hoạt động này: việc di chuyển vật phẩm trong túi đồ thường bị hạn chế, và nhấp chuột vào một vật phẩm có thể bán ngay nó cho chủ cửa hàng, nên cần thao tác cẩn thận để thực hiện đúng ý định.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1373,7 +1373,7 @@
 },
 "c0e7fffcd9": {
 "src": "The Wedding Ring does not count towards any of the ⟦1⟧Crafting Achievements⟦/1⟧ and is not required to be crafted for ⟦2⟧Perfection⟦/2⟧, even in ⟦3⟧Multiplayer⟦/3⟧.",
-"vi": "Nhẫn Cưới không được tính vào bất kỳ ⟦1⟧Thành tựu Chế tạo⟦/1⟧ nào và không bắt buộc phải chế tạo để đạt mức ⟦2⟧Hoàn Hảo⟦/2⟧, kể cả trong chế độ ⟦3⟧Chơi mạng⟦/3⟧.",
+"vi": "Nhẫn Cưới không được tính vào bất kỳ ⟦1⟧Thành tựu Chế tạo⟦/1⟧ nào và không bắt buộc phải chế tạo để đạt mức ⟦2⟧Hoàn Hảo⟦/2⟧, kể cả trong chế độ ⟦3⟧Chơi Mạng⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1404,7 +1404,7 @@
 },
 "c0ea064bd6": {
 "src": "The ⟦1⟧Dinosaur⟦/1⟧ is a farm ⟦2⟧animal⟦/2⟧ that lives in a ⟦3⟧Big Coop⟦/3⟧. Dinosaurs can be hatched by placing a ⟦4⟧Dinosaur Egg⟦/4⟧ into an ⟦5⟧Incubator⟦/5⟧, taking ⟦6/⟧ to incubate, or ⟦7/⟧ with the ⟦8⟧Coopmaster Profession⟦/8⟧.",
-"vi": "⟦1⟧Khủng Long⟦/1⟧ là một loài ⟦2⟧vật nuôi⟦/2⟧ nông trại sống trong ⟦3⟧Chuồng Gà Lớn⟦/3⟧. Có thể ấp nở Khủng Long bằng cách đặt ⟦4⟧Trứng Khủng Long⟦/4⟧ vào ⟦5⟧Lồng Ấp⟦/5⟧, mất ⟦6/⟧ để nở, hoặc ⟦7/⟧ nếu có ⟦8⟧Nghề Bậc Thầy Chuồng Gà⟦/8⟧.",
+"vi": "⟦1⟧Khủng Long⟦/1⟧ là một loài ⟦2⟧vật nuôi⟦/2⟧ nông trại sống trong ⟦3⟧Chuồng Gà Lớn⟦/3⟧. Có thể ấp nở Khủng Long bằng cách đặt ⟦4⟧Trứng Khủng Long⟦/4⟧ vào ⟦5⟧Lồng Ấp⟦/5⟧, mất ⟦6/⟧ để nở, hoặc ⟦7/⟧ nếu có ⟦8⟧nghề Bậc Thầy Gia Cầm⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1454,7 +1454,7 @@
 },
 "c0efe078b6": {
 "src": "Since sell price is based on Fruit Base Price alone, the profit compared to selling the raw ⟦1⟧fruit⟦/1⟧ will decrease for fruit of higher quality, and from the ⟦2⟧Tiller Profession⟦/2⟧.",
-"vi": "Vì giá bán chỉ dựa trên Giá Gốc Trái Cây, lợi nhuận so với bán ⟦1⟧trái cây⟦/1⟧ tươi sẽ giảm dần đối với trái cây phẩm chất cao hơn và khi có ⟦2⟧Nghề Người Làm Đất⟦/2⟧.",
+"vi": "Vì giá bán chỉ dựa trên Giá Gốc Trái Cây, lợi nhuận so với bán ⟦1⟧trái cây⟦/1⟧ tươi sẽ giảm dần đối với trái cây phẩm chất cao hơn và khi có ⟦2⟧Nghề Nhà Canh Tác⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1494,7 +1494,7 @@
 },
 "c0fba6f29e": {
 "src": "You want to be my partner for the flower dance?\" ... \"Okay. I look forward to it.",
-"vi": "Cậu muốn nhảy cùng tớ ở Vũ hội Hoa à?\" ... \"Được thôi. Tớ rất mong chờ đấy.",
+"vi": "Cậu muốn nhảy cùng tớ ở Vũ Hội Hoa à?\" ... \"Được thôi. Tớ rất mong chờ đấy.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,

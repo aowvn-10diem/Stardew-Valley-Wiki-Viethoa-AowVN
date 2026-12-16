@@ -85,7 +85,7 @@
 },
 "701251db8f": {
 "src": "⟦1⟧\"Cave Patrol\"⟦/1⟧ Special Order",
-"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Tuần Tra Hang Động\"⟦/1⟧",
+"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Tuần Tra Hang\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -206,7 +206,7 @@
 },
 "701b5f548c": {
 "src": "⟦1/⟧ Black Licorice⟦2/⟧⟦3/⟧ Fries⟦4/⟧⟦5/⟧ Jasmine Tea⟦6/⟧⟦7/⟧ Joja Cola⟦8/⟧⟦9/⟧ JojaCorn⟦10/⟧⟦11/⟧ Nachos⟦12/⟧⟦13/⟧ Personal Pizza⟦14/⟧⟦15/⟧ Popcorn⟦16/⟧⟦17/⟧ Salted Peanuts⟦18/⟧⟦19/⟧ Truffle Popcorn",
-"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Khoai Tây Chiên⟦4/⟧⟦5/⟧ Trà Hoa Nhài⟦6/⟧⟦7/⟧ Nước Ngọt Joja⟦8/⟧⟦9/⟧ Bắp Rang Joja⟦10/⟧⟦11/⟧ Bánh Nachos⟦12/⟧⟦13/⟧ Pizza Cá Nhân⟦14/⟧⟦15/⟧ Bỏng Ngô⟦16/⟧⟦17/⟧ Đậu Phộng Rang Muối⟦18/⟧⟦19/⟧ Bỏng Ngô Nấm Truffle",
+"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Khoai Chiên⟦4/⟧⟦5/⟧ Trà Hoa Lài⟦6/⟧⟦7/⟧ Nước Ngọt Joja⟦8/⟧⟦9/⟧ Ngô Joja⟦10/⟧⟦11/⟧ Nachos⟦12/⟧⟦13/⟧ Pizza Cá Nhân⟦14/⟧⟦15/⟧ Bắp Rang Bơ⟦16/⟧⟦17/⟧ Đậu Phộng Rang Muối⟦18/⟧⟦19/⟧ Bỏng Ngô Nấm Truffle",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -319,7 +319,7 @@
 },
 "702e8d5ccf": {
 "src": "Dear <player>,⟦1/⟧the shipping tax passed. As of today, a 3% tax will be deducted from all your shipping profits. The reduced fee for public services is also in effect. See you soon! ⟦2/⟧ -Mayor",
-"vi": "Cháu <người chơi> thân mến,⟦1/⟧thuế vận chuyển đã được thông qua. Kể từ hôm nay, 3% thuế sẽ được khấu trừ từ toàn bộ lợi nhuận vận chuyển của cháu. Mức giảm phí cho các dịch vụ công cũng bắt đầu có hiệu lực. Hẹn sớm gặp cháu! ⟦2/⟧ -Thị trưởng",
+"vi": "Cháu [Tên người chơi] thân mến,⟦1/⟧thuế vận chuyển đã được thông qua. Kể từ hôm nay, 3% thuế sẽ được khấu trừ từ toàn bộ lợi nhuận vận chuyển của cháu. Mức giảm phí cho các dịch vụ công cũng bắt đầu có hiệu lực. Hẹn sớm gặp cháu! ⟦2/⟧ -Thị trưởng",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -401,7 +401,7 @@
 },
 "703abd9a6a": {
 "src": "⟦1⟧Trout Derby⟦/1⟧",
-"vi": "⟦1⟧Lễ hội Đua Cá Hồi⟦/1⟧",
+"vi": "⟦1⟧Lễ Hội Đua Cá Hồi⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,
@@ -494,7 +494,7 @@
 },
 "704401808d": {
 "src": "Although not listed in the description, it decreases the time taken for fish to bite by the same amount as Wild Bait, reducing the delay before a nibble by 62.5%. Provides a chance to catch up to three of the same type of fish at once, including ⟦1⟧Legendary Fish⟦/1⟧. The recipe is earned after claiming ⟦2⟧Fishing Mastery⟦/2⟧.",
-"vi": "Dù không ghi trong mô tả, mồi này giảm thời gian chờ cá cắn câu tương đương Mồi Hoang Dã (giảm 62.5% thời gian chờ rỉa mồi). Có cơ hội câu được tối đa ba con cùng loại một lúc, kể cả ⟦1⟧Cá Huyền Thoại⟦/1⟧. Nhận công thức sau khi mở ⟦2⟧Tinh thông Câu Cá⟦/2⟧.",
+"vi": "Dù không ghi trong mô tả, mồi này giảm thời gian chờ cá cắn câu tương đương Mồi Hoang Dã (giảm 62.5% thời gian chờ rỉa mồi). Có cơ hội câu được tối đa ba con cùng loại một lúc, kể cả ⟦1⟧Cá Huyền Thoại⟦/1⟧. Nhận công thức sau khi mở ⟦2⟧Tinh Thông Câu Cá⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -536,7 +536,7 @@
 },
 "704d519957": {
 "src": "⟦1⟧Gold⟦/1⟧ ⟦2/⟧ is the primary currency of ⟦3⟧Stardew Valley⟦/3⟧. The amount of gold a player has is displayed at the top right of the screen, directly below the time. All players start with ⟦4/⟧. \"Total Earnings\" and \"Current Funds\" can be viewed at any time on the ⟦5⟧Inventory⟦/5⟧ screen of the pause menu.",
-"vi": "⟦1⟧Đồng⟦/1⟧ ⟦2/⟧ là đơn vị tiền tệ chính của ⟦3⟧Thung lũng Stardew⟦/3⟧. Số tiền hiện có được hiển thị ở góc trên bên phải màn hình, ngay dưới đồng hồ thời gian. Mọi người chơi đều bắt đầu với ⟦4/⟧. \"Tổng thu nhập\" và \"Tiền hiện có\" có thể xem bất cứ lúc nào trong thẻ ⟦5⟧Túi đồ⟦/5⟧ của menu tạm dừng.",
+"vi": "⟦1⟧Vàng⟦/1⟧ ⟦2/⟧ là đơn vị tiền tệ chính của ⟦3⟧Thung Lũng Stardew⟦/3⟧. Số tiền hiện có được hiển thị ở góc trên bên phải màn hình, ngay dưới đồng hồ thời gian. Mọi người chơi đều bắt đầu với ⟦4/⟧. \"Tổng Tiền Kiếm Được\" và \"Tài Sản Hiện Có\" có thể xem bất cứ lúc nào trong thẻ ⟦5⟧Hành Trang⟦/5⟧ của menu tạm dừng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -750,7 +750,7 @@
 },
 "70759992e0": {
 "src": "Putting them in the ⟦1⟧Stardew Valley Fair⟦/1⟧ grange display disqualifies the player, and ⟦2⟧Lewis⟦/2⟧ gives the player ⟦3/⟧ star tokens as a bribe to keep his secret. ⟦4⟧Marnie⟦/4⟧ also gives unique dialogue at the Fair after seeing the shorts in the display.",
-"vi": "Đặt nó lên gian hàng trưng bày tại ⟦1⟧Hội Chợ Thung Lũng Stardew⟦/1⟧ sẽ khiến người chơi bị loại khỏi cuộc thi, và ⟦2⟧Lewis⟦/2⟧ sẽ đưa ⟦3/⟧ xu sao để hối lộ nhằm giữ bí mật cho ông. ⟦4⟧Marnie⟦/4⟧ cũng có lời thoại đặc biệt tại Hội chợ sau khi nhìn thấy chiếc quần đùi trên gian hàng.",
+"vi": "Đặt nó lên gian hàng trưng bày tại ⟦1⟧Hội Chợ Thung Lũng Stardew⟦/1⟧ sẽ khiến người chơi bị loại khỏi cuộc thi, và ⟦2⟧Lewis⟦/2⟧ sẽ đưa ⟦3/⟧ Thẻ Sao để hối lộ nhằm giữ bí mật cho ông. ⟦4⟧Marnie⟦/4⟧ cũng có lời thoại đặc biệt tại Hội chợ sau khi nhìn thấy chiếc quần đùi trên gian hàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -830,7 +830,7 @@
 },
 "708171d0c1": {
 "src": "After reaching 12.5 Hearts (3125 ⟦1⟧friendship⟦/1⟧ points) with your spouse, the player can receive a ⟦2⟧Stardrop⟦/2⟧ as a token of their love.  In ⟦3⟧multiplayer⟦/3⟧ games where two players marry each other, the Stardrop appears as a present in a small purple box next to each player's bed upon waking up in the morning.",
-"vi": "Sau khi đạt 12,5 Tim (3125 điểm ⟦1⟧tình bạn⟦/1⟧) với bạn đời, người chơi có thể nhận được một ⟦2⟧Stardrop⟦/2⟧ như tín vật tình yêu. Trong chế độ ⟦3⟧chơi mạng⟦/3⟧ khi hai người chơi kết hôn với nhau, Stardrop sẽ xuất hiện dưới dạng quà tặng trong chiếc hộp tím nhỏ cạnh giường mỗi người chơi khi thức dậy vào buổi sáng.",
+"vi": "Sau khi đạt 12,5 tim (3125 điểm ⟦1⟧tình bạn⟦/1⟧) với bạn đời, người chơi có thể nhận được một ⟦2⟧Stardrop⟦/2⟧ như tín vật tình yêu. Trong chế độ ⟦3⟧chơi mạng⟦/3⟧ khi hai người chơi kết hôn với nhau, Stardrop sẽ xuất hiện dưới dạng quà tặng trong chiếc hộp tím nhỏ cạnh giường mỗi người chơi khi thức dậy vào buổi sáng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1542,7 +1542,7 @@
 },
 "70f7bef481": {
 "src": "The Fishing Information Broadcasting Service is a channel unlocked after completing Pam's special order \"⟦1⟧The Strong Stuff⟦/1⟧\". ⟦2⟧Pam⟦/2⟧ sends the player a letter in the mail the day after the \"Potato Juice\" cutscene, asking if the player has ever tuned in to channel 736. It provides information about the current season's ⟦3⟧fishing⟦/3⟧ opportunities (including species, time, weather requirement, and location).",
-"vi": "Dịch Vụ Phát Sóng Thông Tin Câu Cá là kênh mở khóa sau khi hoàn thành đơn đặt hàng đặc biệt \"⟦1⟧Thức Uống Nặng Đô⟦/1⟧\" của Pam. ⟦2⟧Pam⟦/2⟧ sẽ gửi thư cho anh/chị vào ngày tiếp theo sau đoạn cắt cảnh \"Nước Ép Khoai Tây\", hỏi xem anh/chị đã từng bật kênh 736 chưa. Kênh này cung cấp thông tin về các loài cá có thể ⟦3⟧câu⟦/3⟧ trong mùa hiện tại (bao gồm loài cá, khung giờ, điều kiện thời tiết và địa điểm).",
+"vi": "Dịch Vụ Phát Sóng Thông Tin Câu Cá là kênh mở khóa sau khi hoàn thành đơn đặt hàng đặc biệt \"⟦1⟧Rượu Mạnh⟦/1⟧\" của Pam. ⟦2⟧Pam⟦/2⟧ sẽ gửi thư cho anh/chị vào ngày tiếp theo sau đoạn cắt cảnh \"Nước Ép Khoai Tây\", hỏi xem anh/chị đã từng bật kênh 736 chưa. Kênh này cung cấp thông tin về các loài cá có thể ⟦3⟧câu⟦/3⟧ trong mùa hiện tại (bao gồm loài cá, khung giờ, điều kiện thời tiết và địa điểm).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1572,7 +1572,7 @@
 },
 "70fb50559b": {
 "src": "⟦1/⟧ ⟦2⟧Wild Seeds (Wi)⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Hạt Dại (Đông)⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Hạt Giống Hoang Dã (Đông)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

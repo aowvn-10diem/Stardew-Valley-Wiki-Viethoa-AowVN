@@ -256,7 +256,7 @@
 },
 "ee2ce8ab9b": {
 "src": "The questline to access the Witch's hut involves two quests, which become available after completing all of the ⟦1⟧Community Center⟦/1⟧ or ⟦2⟧Joja Warehouse⟦/2⟧ tasks.",
-"vi": "Chuỗi nhiệm vụ để vào Túp Lều Phù Thủy gồm hai nhiệm vụ, được mở khóa sau khi hoàn thành toàn bộ các mục của ⟦1⟧Nhà Văn Hóa⟦/1⟧ hoặc ⟦2⟧Nhà Kho Joja⟦/2⟧.",
+"vi": "Chuỗi nhiệm vụ để vào Lều Mụ Phù Thủy gồm hai nhiệm vụ, được mở khóa sau khi hoàn thành toàn bộ các mục của ⟦1⟧Nhà Văn Hóa⟦/1⟧ hoặc ⟦2⟧Nhà Kho Joja⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -266,7 +266,7 @@
 },
 "ee2e864b4d": {
 "src": "The Magnet Ring may be found in ⟦1⟧Fishing Treasure Chests⟦/1⟧ at ⟦2⟧Fishing⟦/2⟧ skill 2+, but only if your ⟦3⟧Luck⟦/3⟧ is buffed (higher magnitude buffs increase your chances).",
-"vi": "Nhẫn Hút có thể tìm thấy trong ⟦1⟧Rương Kho Báu Câu Cá⟦/1⟧ từ cấp 2 kỹ năng ⟦2⟧Câu Cá⟦/2⟧ trở lên, nhưng chỉ khi chỉ số ⟦3⟧May mắn⟦/3⟧ đang được tăng cường (hiệu ứng may mắn càng cao thì tỷ lệ càng lớn).",
+"vi": "Nhẫn Hút có thể tìm thấy trong ⟦1⟧Rương Báu Câu Cá⟦/1⟧ từ cấp 2 kỹ năng ⟦2⟧Câu Cá⟦/2⟧ trở lên, nhưng chỉ khi chỉ số ⟦3⟧May mắn⟦/3⟧ đang được tăng cường (hiệu ứng may mắn càng cao thì tỷ lệ càng lớn).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -378,7 +378,7 @@
 },
 "ee41e18a9f": {
 "src": "The interior is 16*8 (128 tiles), with 6 occupied tiles on the inside, leaving 122 tiles of usable space remaining. (1 additional tile is blocked by a ⟦1⟧Slime Incubator⟦/1⟧ at first, but this can be removed with a tool.) This leaves around 13*8 (104 tiles) of space to use for other purposes (kegs, preserves jars, etc.) while still being able to effectively house (and water) 20 slimes.",
-"vi": "Nội thất có kích thước 16*8 (128 ô), với 6 ô bị chiếm sẵn bên trong, còn lại 122 ô sử dụng được. (Ban đầu có thêm 1 ô bị chiếm bởi ⟦1⟧Lồng Ấp Slime⟦/1⟧, nhưng có thể gỡ bỏ bằng công cụ.) Nhờ đó vẫn còn khoảng 13*8 (104 ô) để dùng cho mục đích khác (Thùng ủ, Hũ Đồ Ngâm, v.v.) mà vẫn đủ chỗ nuôi (và cấp nước cho) 20 con Slime một cách hiệu quả.",
+"vi": "Nội thất có kích thước 16*8 (128 ô), với 6 ô bị chiếm sẵn bên trong, còn lại 122 ô sử dụng được. (Ban đầu có thêm 1 ô bị chiếm bởi ⟦1⟧Lồng Ấp Slime⟦/1⟧, nhưng có thể gỡ bỏ bằng công cụ.) Nhờ đó vẫn còn khoảng 13*8 (104 ô) để dùng cho mục đích khác (Thùng Ủ, Hũ Đồ Ngâm, v.v.) mà vẫn đủ chỗ nuôi (và cấp nước cho) 20 con Slime một cách hiệu quả.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -459,7 +459,7 @@
 },
 "ee4838619e": {
 "src": "Shown below are foods with ⟦1⟧Buffs⟦/1⟧ that are useful when exploring the ⟦2⟧Skull Cavern⟦/2⟧. Note that eating a food with buffs will wipe out any active buffs and replace them with the buffs from the newly eaten food. If the newly eaten food has no buffs, the existing buffs will remain in effect. ⟦3⟧Coffee⟦/3⟧, ⟦4⟧Triple Shot Espresso⟦/4⟧ and ⟦5⟧Ginger Ale⟦/5⟧ are an exception to this rule; they will stack with other food Buffs (but not each other).",
-"vi": "Dưới đây là các món ăn mang ⟦1⟧Hiệu ứng⟦/1⟧ hữu ích khi khám phá ⟦2⟧Hang Đầu lâu⟦/2⟧. Lưu ý rằng ăn một món có hiệu ứng sẽ xóa toàn bộ hiệu ứng thức ăn đang có và thay bằng hiệu ứng của món vừa ăn; nếu món mới ăn không có hiệu ứng, các hiệu ứng hiện tại vẫn được giữ nguyên. ⟦3⟧Cà Phê⟦/3⟧, ⟦4⟧Espresso Ba Cú⟦/4⟧ và ⟦5⟧Bia Gừng⟦/5⟧ là ngoại lệ: chúng cộng dồn với các hiệu ứng thức ăn khác (nhưng không cộng dồn với nhau).",
+"vi": "Dưới đây là các món ăn mang ⟦1⟧Hiệu ứng⟦/1⟧ hữu ích khi khám phá ⟦2⟧Hang Đầu Lâu⟦/2⟧. Lưu ý rằng ăn một món có hiệu ứng sẽ xóa toàn bộ hiệu ứng thức ăn đang có và thay bằng hiệu ứng của món vừa ăn; nếu món mới ăn không có hiệu ứng, các hiệu ứng hiện tại vẫn được giữ nguyên. ⟦3⟧Cà Phê⟦/3⟧, ⟦4⟧Espresso Ba Cú⟦/4⟧ và ⟦5⟧Bia Gừng⟦/5⟧ là ngoại lệ: chúng cộng dồn với các hiệu ứng thức ăn khác (nhưng không cộng dồn với nhau).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -479,7 +479,7 @@
 },
 "ee49f01992": {
 "src": "The ⟦1⟧Blackberry⟦/1⟧ is a ⟦2⟧Fruit⟦/2⟧ found via ⟦3⟧Foraging⟦/3⟧ throughout Stardew Valley.  It can be found on the ground during ⟦4⟧Fall⟦/4⟧ and on bushes during Blackberry Season (⟦5⟧Fall⟦/5⟧ 8-11).  It can also be grown from ⟦6⟧Wild Seeds (Fa)⟦/6⟧ (also known as ⟦7⟧Fall Seeds⟦/7⟧), or found in the ⟦8⟧Farm Cave⟦/8⟧ if the fruit bat option was selected. It can also randomly be found in ⟦9⟧Garbage Can⟦/9⟧s during Fall.",
-"vi": "⟦1⟧Quả Mâm Xôi Đen⟦/1⟧ là một loại ⟦2⟧Trái Cây⟦/2⟧ thu được qua hoạt động ⟦3⟧Hái Lượm⟦/3⟧ khắp Thung lũng Stardew. Có thể nhặt trên mặt đất vào ⟦4⟧Mùa Thu⟦/4⟧ và hái trên các bụi cây trong Mùa Quả Mâm Xôi Đen (Ngày 8–11 ⟦5⟧Mùa Thu⟦/5⟧). Cũng có thể trồng từ ⟦6⟧Hạt Giống Hoang Dã (Thu)⟦/6⟧ (còn gọi là ⟦7⟧Hạt Giống Mùa Thu⟦/7⟧), hoặc tìm thấy trong ⟦8⟧Hang Nông Trại⟦/8⟧ nếu chọn tùy chọn dơi ăn quả. Ngoài ra, loại quả này còn có thể xuất hiện ngẫu nhiên trong các ⟦9⟧Thùng Rác⟦/9⟧ vào Mùa Thu.",
+"vi": "⟦1⟧Quả Mâm Xôi Đen⟦/1⟧ là một loại ⟦2⟧Trái Cây⟦/2⟧ thu được qua hoạt động ⟦3⟧Hái Lượm⟦/3⟧ khắp Thung Lũng Stardew. Có thể nhặt trên mặt đất vào ⟦4⟧Mùa Thu⟦/4⟧ và hái trên các bụi cây trong Mùa Quả Mâm Xôi Đen (Ngày 8–11 ⟦5⟧Mùa Thu⟦/5⟧). Cũng có thể trồng từ ⟦6⟧Hạt Giống Hoang Dã (Thu)⟦/6⟧ (còn gọi là ⟦7⟧Hạt Giống Mùa Thu⟦/7⟧), hoặc tìm thấy trong ⟦8⟧Hang Nông Trại⟦/8⟧ nếu chọn tùy chọn dơi ăn quả. Ngoài ra, loại quả này còn có thể xuất hiện ngẫu nhiên trong các ⟦9⟧Thùng Rác⟦/9⟧ vào Mùa Thu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -509,7 +509,7 @@
 },
 "ee4cd0f71a": {
 "src": "A metal bar or a ⟦1⟧Refined Quartz⟦/1⟧, if the player can ⟦2⟧craft⟦/2⟧ a ⟦3⟧furnace⟦/3⟧",
-"vi": "Một thanh kim loại hoặc ⟦1⟧Thạch Anh Tinh Luyện⟦/1⟧, nếu người chơi có thể ⟦2⟧chế tạo⟦/2⟧ ⟦3⟧lò nung⟦/3⟧",
+"vi": "Một thỏi kim loại hoặc ⟦1⟧Thạch Anh Tinh Luyện⟦/1⟧, nếu người chơi có thể ⟦2⟧chế tạo⟦/2⟧ ⟦3⟧lò nung⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -775,7 +775,7 @@
 },
 "ee77c410ae": {
 "src": "Found by slaying ⟦1⟧monsters⟦/1⟧ or breaking containers in ⟦2⟧the Mines⟦/2⟧, ⟦3⟧Skull Cavern⟦/3⟧, and ⟦4⟧Volcano Dungeon⟦/4⟧",
-"vi": "Tìm thấy khi tiêu diệt ⟦1⟧quái vật⟦/1⟧ hoặc đập thùng trong ⟦2⟧Hầm Mỏ⟦/2⟧, ⟦3⟧Hang Đầu lâu⟦/3⟧ và ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧",
+"vi": "Tìm thấy khi tiêu diệt ⟦1⟧quái vật⟦/1⟧ hoặc đập thùng trong ⟦2⟧Hầm Mỏ⟦/2⟧, ⟦3⟧Hang Đầu Lâu⟦/3⟧ và ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -805,7 +805,7 @@
 },
 "ee7b9b1562": {
 "src": "⟦1⟧That's true... I guess it doesn't have to be one or the other. It might depend on the situation, too.⟦/1⟧",
-"vi": "⟦1⟧Đúng thật... Tôi nghĩ không nhất thiết phải chọn một trong hai. Còn tùy hoàn cảnh nữa.⟦/1⟧",
+"vi": "⟦1⟧Đúng thật... Em nghĩ không nhất thiết phải chọn một trong hai. Còn tùy hoàn cảnh nữa.⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1030,7 +1030,7 @@
 },
 "eebc28b507": {
 "src": "⟦1⟧Three Pillars⟦/1⟧ in ⟦2⟧the Calico Desert⟦/2⟧",
-"vi": "⟦1⟧Ba Trụ Đá⟦/1⟧ ở ⟦2⟧Sa mạc Calico⟦/2⟧",
+"vi": "⟦1⟧Ba Trụ Đá⟦/1⟧ ở ⟦2⟧Sa Mạc Calico⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox weapon.source",
 "n": 1,
@@ -1062,7 +1062,7 @@
 },
 "eebe79396e": {
 "src": "The ⟦1⟧Skull Key⟦/1⟧ is obtained on Floor 120 of ⟦2⟧the Mines⟦/2⟧, found in a chest. It unlocks the door to the ⟦3⟧Skull Cavern⟦/3⟧ in ⟦4⟧the Desert⟦/4⟧ and the ⟦5⟧Junimo Kart⟦/5⟧ arcade game in ⟦6⟧the Stardrop Saloon⟦/6⟧.",
-"vi": "⟦1⟧Chìa Khóa Đầu Lâu⟦/1⟧ nhận được trong một chiếc rương ở Tầng 120 của ⟦2⟧Hầm Mỏ⟦/2⟧. Chìa khóa dùng để mở cửa vào ⟦3⟧Hang Đầu lâu⟦/3⟧ ở ⟦4⟧Sa mạc⟦/4⟧ và máy chơi game thùng ⟦5⟧Junimo Kart⟦/5⟧ trong ⟦6⟧Quán Rượu Stardrop⟦/6⟧.",
+"vi": "⟦1⟧Chìa Khóa Đầu Lâu⟦/1⟧ nhận được trong một chiếc rương ở Tầng 120 của ⟦2⟧Hầm Mỏ⟦/2⟧. Chìa khóa dùng để mở cửa vào ⟦3⟧Hang Đầu Lâu⟦/3⟧ ở ⟦4⟧Sa mạc⟦/4⟧ và máy chơi game thùng ⟦5⟧Junimo Kart⟦/5⟧ trong ⟦6⟧Quán Rượu Stardrop⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1102,7 +1102,7 @@
 },
 "eec294451a": {
 "src": "⟦1⟧Mines⟦/1⟧ fish, other than ⟦2⟧Ghostfish⟦/2⟧, do not make use of the standard fishing algorithm at all, and so are unaffected by the usual effects of Targeted Bait. Instead, Targeted Bait provides a flat bonus to their hook chance. This is 10% for ⟦3⟧Stonefish⟦/3⟧, 9% for ⟦4⟧Ice Pip⟦/4⟧, and 8% for ⟦5⟧Lava Eel⟦/5⟧.⟦6/⟧",
-"vi": "Các loài cá trong ⟦1⟧Hầm Mỏ⟦/1⟧, ngoại trừ ⟦2⟧Cá Ma⟦/2⟧, hoàn toàn không dùng thuật toán câu cá tiêu chuẩn nên không chịu tác động từ các hiệu ứng thông thường của Mồi Nhắm Mục Tiêu. Thay vào đó, Mồi Nhắm Mục Tiêu cộng thẳng một tỷ lệ cố định vào xác suất câu trúng chúng: 10% cho ⟦3⟧Cá Đá⟦/3⟧, 9% cho ⟦4⟧Cá Băng⟦/4⟧ và 8% cho ⟦5⟧Lươn Dung Nham⟦/5⟧.⟦6/⟧",
+"vi": "Các loài cá trong ⟦1⟧Hầm Mỏ⟦/1⟧, ngoại trừ ⟦2⟧Cá Ma⟦/2⟧, hoàn toàn không dùng thuật toán câu cá tiêu chuẩn nên không chịu tác động từ các hiệu ứng thông thường của Mồi Chuyên Dụng. Thay vào đó, Mồi Chuyên Dụng cộng thẳng một tỷ lệ cố định vào xác suất câu trúng chúng: 10% cho ⟦3⟧Cá Đá⟦/3⟧, 9% cho ⟦4⟧Cá Băng⟦/4⟧ và 8% cho ⟦5⟧Lươn Dung Nham⟦/5⟧.⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1112,7 +1112,7 @@
 },
 "eec33054b4": {
 "src": "Stardew Valley is an open-ended country-life RPG! You’ve inherited your grandfather’s old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home? It won’t be easy. Ever since Joja Corporation came to town, the old ways of life have all but disappeared. The community center, once the town’s most vibrant hub of activity, now lies in shambles. But the valley seems full of opportunity. With a little dedication, you might just be the one to restore Stardew Valley to greatness!",
-"vi": "Stardew Valley là tựa game nhập vai nông trại kết thúc mở! Anh/chị thừa kế mảnh đất nông trại cũ của ông nội tại Thung lũng Stardew. Với vài công cụ cũ kỹ và chút ít tiền bạc, anh/chị bắt đầu cuộc sống mới. Liệu anh/chị có thể học cách sống dựa vào thiên nhiên và biến những cánh đồng hoang vu này thành một mái ấm trù phú? Điều đó không hề dễ dàng. Kể từ khi Tập đoàn Joja đặt chân đến thị trấn, nếp sống xưa cũ gần như biến mất. Nhà Văn Hóa, nơi từng là trung tâm sinh hoạt sôi động nhất thị trấn, nay chỉ còn là đống đổ nát. Nhưng thung lũng vẫn tràn đầy cơ hội. Chỉ cần một chút tâm huyết, anh/chị có thể chính là người khôi phục lại thời hoàng kim cho Thung lũng Stardew!",
+"vi": "Stardew Valley là tựa game nhập vai nông trại kết thúc mở! Anh/chị thừa kế mảnh đất nông trại cũ của ông nội tại Thung Lũng Stardew. Với vài công cụ cũ kỹ và chút ít tiền bạc, anh/chị bắt đầu cuộc sống mới. Liệu anh/chị có thể học cách sống dựa vào thiên nhiên và biến những cánh đồng hoang vu này thành một mái ấm trù phú? Điều đó không hề dễ dàng. Kể từ khi Tập đoàn Joja đặt chân đến thị trấn, nếp sống xưa cũ gần như biến mất. Nhà Văn Hóa, nơi từng là trung tâm sinh hoạt sôi động nhất thị trấn, nay chỉ còn là đống đổ nát. Nhưng thung lũng vẫn tràn đầy cơ hội. Chỉ cần một chút tâm huyết, anh/chị có thể chính là người khôi phục lại thời hoàng kim cho Thung Lũng Stardew!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1122,7 +1122,7 @@
 },
 "eec4655761": {
 "src": "⟦1⟧Main page: ⟦2⟧Livin' Off The Land⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧Bài chính: ⟦2⟧Sống Nhờ Đất Đai⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧Bài chính: ⟦2⟧Sống Nhờ Đất Mẹ⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1302,7 +1302,7 @@
 },
 "eeeaaa6b6f": {
 "src": "A ⟦1⟧Minecart⟦/1⟧ is located on the entry floor for quick travel to and from the Mines. It is unlocked after completing the ⟦2⟧Boiler Room Bundles⟦/2⟧ or by purchasing \"Minecarts\" from the ⟦3⟧Joja Community Development Form⟦/3⟧ at ⟦4⟧JojaMart⟦/4⟧ for ⟦5/⟧.",
-"vi": "Một chiếc ⟦1⟧Xe goòng⟦/1⟧ nằm ngay tại tầng cửa vào giúp di chuyển nhanh đến và rời khỏi Hầm Mỏ. Xe goòng được mở khóa sau khi hoàn thành ⟦2⟧các Gói Phòng Nồi Hơi⟦/2⟧ hoặc mua hạng mục \"Xe goòng\" trong ⟦3⟧Biểu mẫu Phát triển Cộng đồng Joja⟦/3⟧ tại ⟦4⟧Siêu Thị Joja⟦/4⟧ với giá ⟦5/⟧.",
+"vi": "Một chiếc ⟦1⟧Xe goòng⟦/1⟧ nằm ngay tại tầng cửa vào giúp di chuyển nhanh đến và rời khỏi Hầm Mỏ. Xe goòng được mở khóa sau khi hoàn thành ⟦2⟧các Gói Phòng Súp-de⟦/2⟧ hoặc mua hạng mục \"Xe goòng\" trong ⟦3⟧Đơn Phát Triển Cộng Đồng Joja⟦/3⟧ tại ⟦4⟧Siêu Thị Joja⟦/4⟧ với giá ⟦5/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

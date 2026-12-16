@@ -101,7 +101,7 @@
 },
 "1a0e4c4092": {
 "src": "⟦1⟧Bombs⟦/1⟧ will blow up the Statue of Perfection, but another can be obtained by interacting with Grandpa's Shrine.",
-"vi": "⟦1⟧Bom⟦/1⟧ có thể phá hủy Tượng Hoàn Hảo, nhưng có thể nhận lại một bức tượng khác bằng cách tương tác với Đền Thờ Ông Nội.",
+"vi": "⟦1⟧Bom⟦/1⟧ có thể phá hủy Tượng Hoàn Hảo, nhưng có thể nhận lại một bức tượng khác bằng cách tương tác với Mộ Ông Nội.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -263,7 +263,7 @@
 },
 "1a2e44aaec": {
 "src": "Opening ⟦1⟧treasure chests⟦/1⟧ in the ⟦2⟧Skull Cavern⟦/2⟧, if Foraging Mastery hasn't been claimed (3.6% chance, increased if Farming and/or Combat Mastery have not been claimed).⟦3/⟧",
-"vi": "Mở ⟦1⟧rương kho báu⟦/1⟧ trong ⟦2⟧Hang Đầu lâu⟦/2⟧, nếu chưa nhận Tinh thông Hái Lượm (tỷ lệ 3.6%, tăng thêm nếu chưa nhận Tinh thông Trồng Trọt và/hoặc Tinh thông Chiến Đấu).⟦3/⟧",
+"vi": "Mở ⟦1⟧Rương Báu⟦/1⟧ trong ⟦2⟧Hang Đầu Lâu⟦/2⟧, nếu chưa nhận Tinh Thông Hái Lượm (tỷ lệ 3.6%, tăng thêm nếu chưa nhận Tinh Thông Trồng Trọt và/hoặc Tinh Thông Chiến Đấu).⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -365,7 +365,7 @@
 },
 "1a3c1fc471": {
 "src": "Cave mushroom boxes produce every second day.⟦1/⟧ Mushrooms grown in the cave are always of normal quality, even if the ⟦2⟧Botanist Profession⟦/2⟧ is chosen.  Each mushroom collected awards the player with 5 ⟦3⟧Foraging⟦/3⟧ experience points.",
-"vi": "Các hộp nấm trong hang cho thu hoạch hai ngày một lần.⟦1/⟧ Nấm mọc trong hang luôn có phẩm chất thường, kể cả khi đã chọn ⟦2⟧Nghề Nhà Thực Vật Học⟦/2⟧. Mỗi cây nấm thu hoạch mang lại 5 điểm kinh nghiệm ⟦3⟧Hái Lượm⟦/3⟧.",
+"vi": "Các hộp nấm trong hang cho thu hoạch hai ngày một lần.⟦1/⟧ Nấm mọc trong hang luôn có phẩm chất thường, kể cả khi đã chọn ⟦2⟧nghề Nhà Thực Vật⟦/2⟧. Mỗi cây nấm thu hoạch mang lại 5 điểm kinh nghiệm ⟦3⟧Hái Lượm⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -395,7 +395,7 @@
 },
 "1a3e7c4cfe": {
 "src": "Non-forage items spawned on the ground in ⟦1⟧the Mines⟦/1⟧ and ⟦2⟧Skull Cavern⟦/2⟧, namely ⟦3⟧Quartz⟦/3⟧, ⟦4⟧Earth Crystal⟦/4⟧s, ⟦5⟧Frozen Tear⟦/5⟧s, ⟦6⟧Fire Quartz⟦/6⟧, and ⟦7⟧Dinosaur Egg⟦/7⟧s -- except that a ⟦8/⟧ causes any duplicates created by the Gatherer profession to give 7 XP.",
-"vi": "Các vật phẩm không thuộc nhóm hái lượm nằm trên mặt đất trong ⟦1⟧Hầm Mỏ⟦/1⟧ và ⟦2⟧Hang Đầu lâu⟦/2⟧, gồm ⟦3⟧Thạch Anh⟦/3⟧, ⟦4⟧Pha Lê Đất⟦/4⟧, ⟦5⟧Giọt Lệ Băng⟦/5⟧, ⟦6⟧Thạch Anh Lửa⟦/6⟧ và ⟦7⟧Trứng Khủng Long⟦/7⟧ — trừ trường hợp một ⟦8/⟧ khiến các vật phẩm nhân đôi từ nghề Người Thu Lượm vẫn cho 7 XP.",
+"vi": "Các vật phẩm không thuộc nhóm hái lượm nằm trên mặt đất trong ⟦1⟧Hầm Mỏ⟦/1⟧ và ⟦2⟧Hang Đầu Lâu⟦/2⟧, gồm ⟦3⟧Thạch Anh⟦/3⟧, ⟦4⟧Pha Lê Đất⟦/4⟧, ⟦5⟧Giọt Lệ Băng⟦/5⟧, ⟦6⟧Thạch Anh Lửa⟦/6⟧ và ⟦7⟧Trứng Khủng Long⟦/7⟧ — trừ trường hợp một ⟦8/⟧ khiến các vật phẩm nhân đôi từ nghề Người Hái Lượm vẫn cho 7 XP.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -425,7 +425,7 @@
 },
 "1a43ee8f1b": {
 "src": "The ⟦1⟧Magnet Ring⟦/1⟧ is a ⟦2⟧ring⟦/2⟧ that can be obtained as a ⟦3⟧monster⟦/3⟧ drop or by breaking crates and barrels in ⟦4⟧The Mines⟦/4⟧ at Floors 40+ and the ⟦5⟧Skull Cavern⟦/5⟧ at Floors 1-39. It is a possible reward for the chest on floor 20 of the Mines if \"remixed\" mine rewards are selected in the ⟦6⟧Advanced Options⟦/6⟧ menu when starting a new game.",
-"vi": "⟦1⟧Nhẫn Hút⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể rơi ra từ ⟦3⟧quái vật⟦/3⟧ hoặc khi đập thùng và hộp gỗ từ tầng 40 trở xuống của ⟦4⟧Hầm Mỏ⟦/4⟧ và tầng 1–39 của ⟦5⟧Hang Đầu lâu⟦/5⟧. Đây cũng là một phần thưởng có thể xuất hiện trong rương ở tầng 20 của Hầm Mỏ nếu chọn phần thưởng Hầm Mỏ \"ngẫu nhiên\" trong menu ⟦6⟧Tùy Chọn Nâng Cao⟦/6⟧ khi bắt đầu màn chơi mới.",
+"vi": "⟦1⟧Nhẫn Hút⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể rơi ra từ ⟦3⟧quái vật⟦/3⟧ hoặc khi đập thùng gỗ và thùng phuy từ tầng 40 trở xuống của ⟦4⟧Hầm Mỏ⟦/4⟧ và tầng 1–39 của ⟦5⟧Hang Đầu Lâu⟦/5⟧. Đây cũng là một phần thưởng có thể xuất hiện trong rương ở tầng 20 của Hầm Mỏ nếu chọn phần thưởng Hầm Mỏ \"ngẫu nhiên\" trong menu ⟦6⟧Tùy Chọn Nâng Cao⟦/6⟧ khi bắt đầu màn chơi mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -445,7 +445,7 @@
 },
 "1a44b1ef7b": {
 "src": "The ⟦1⟧Qi Bean⟦/1⟧ is a seed found throughout Stardew Valley and on ⟦2⟧Ginger Island⟦/2⟧ during the quest ⟦3⟧Qi's Crop⟦/3⟧. Mature plants yield ⟦4⟧Qi Fruit⟦/4⟧.",
-"vi": "⟦1⟧Đậu Qi⟦/1⟧ là một loại hạt giống có thể tìm thấy khắp Thung lũng Stardew và trên ⟦2⟧Đảo Gừng⟦/2⟧ trong thời gian thực hiện nhiệm vụ ⟦3⟧Mùa Vụ Của Qi⟦/3⟧. Cây trưởng thành sẽ cho thu hoạch ⟦4⟧Quả Qi⟦/4⟧.",
+"vi": "⟦1⟧Đậu Qi⟦/1⟧ là một loại hạt giống có thể tìm thấy khắp Thung Lũng Stardew và trên ⟦2⟧Đảo Gừng⟦/2⟧ trong thời gian thực hiện nhiệm vụ ⟦3⟧Hoa Màu Của Kì⟦/3⟧. Cây trưởng thành sẽ cho thu hoạch ⟦4⟧Quả Qi⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -455,7 +455,7 @@
 },
 "1a45ff8965": {
 "src": "Located to the south of the path to Pelican Town, this is where ⟦1⟧Leah⟦/1⟧ lives.",
-"vi": "Nằm ở phía nam con đường dẫn tới Thị trấn Pelican, đây là nơi ⟦1⟧Leah⟦/1⟧ sinh sống.",
+"vi": "Nằm ở phía nam con đường dẫn tới Thị Trấn Pelican, đây là nơi ⟦1⟧Leah⟦/1⟧ sinh sống.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -505,7 +505,7 @@
 },
 "1a53585090": {
 "src": "⟦1⟧Albacore⟦/1⟧ • ⟦2⟧Apricot⟦/2⟧ • ⟦3⟧Blackberry Wine⟦/3⟧ • ⟦4⟧Blue Jazz⟦/4⟧ • ⟦5⟧Blueberry⟦/5⟧ • ⟦6⟧Bok Choy⟦/6⟧ • ⟦7⟧Bream⟦/7⟧ • ⟦8⟧Bug Steak⟦/8⟧ • ⟦9⟧Bullhead⟦/9⟧ • ⟦10⟧Cave Carrot⟦/10⟧ • ⟦11⟧Cherry⟦/11⟧ • ⟦12⟧Chub⟦/12⟧ • ⟦13⟧Common Mushroom⟦/13⟧ • ⟦14⟧Corn⟦/14⟧ • ⟦15⟧Cranberries⟦/15⟧ • ⟦16⟧Dandelion⟦/16⟧ • ⟦17⟧Duck Egg⟦/17⟧ • ⟦18⟧Eel⟦/18⟧ • ⟦19⟧Egg (white/brown)⟦/19⟧ • ⟦20⟧Eggplant⟦/20⟧ • ⟦21⟧Fiddlehead Fern⟦/21⟧ • ⟦22⟧Garlic⟦/22⟧ • ⟦23⟧Ghostfish⟦/23⟧ • ⟦24⟧Ginger⟦/24⟧ • ⟦25⟧Grape⟦/25⟧ • ⟦26⟧Green Bean⟦/26⟧ • ⟦27⟧Halibut⟦/27⟧ • ⟦28⟧Hazelnut⟦/28⟧ • ⟦29⟧Hops⟦/29⟧ • ⟦30⟧Hot Pepper⟦/30⟧ • ⟦31⟧Large Egg (white/brown)⟦/31⟧ • ⟦32⟧Leek⟦/32⟧ • ⟦33⟧Parsnip⟦/33⟧ • ⟦34⟧Perch⟦/34⟧ • ⟦35⟧Pickled Spring Onion⟦/35⟧ • ⟦36⟧Potato⟦/36⟧ • ⟦37⟧Radish⟦/37⟧ • ⟦38⟧Rainbow Trout⟦/38⟧ • ⟦39⟧Red Mullet⟦/39⟧ • ⟦40⟧Red Snapper⟦/40⟧ • ⟦41⟧Salmon⟦/41⟧ • ⟦42⟧Sandfish⟦/42⟧ • ⟦43⟧Sardine⟦/43⟧ • ⟦44⟧Shad⟦/44⟧ • ⟦45⟧Smallmouth Bass⟦/45⟧ • ⟦46⟧Smoked Anchovy⟦/46⟧ • ⟦47⟧Smoked Bream⟦/47⟧ • ⟦48⟧Smoked Carp⟦/48⟧ • ⟦49⟧Smoked Herring⟦/49⟧ • ⟦50⟧Smoked Mussel⟦/50⟧ • ⟦51⟧Smoked Oyster⟦/51⟧ • ⟦52⟧Smoked Periwinkle⟦/52⟧ • ⟦53⟧Smoked Sardine⟦/53⟧ • ⟦54⟧Smoked Sunfish⟦/54⟧ • ⟦55⟧Spice Berry⟦/55⟧ • ⟦56⟧Squid⟦/56⟧ • ⟦57⟧Sugar⟦/57⟧ • ⟦58⟧Summer Spangle⟦/58⟧ • ⟦59⟧Sunflower⟦/59⟧ • ⟦60⟧Tilapia⟦/60⟧ • ⟦61⟧Tomato⟦/61⟧ • ⟦62⟧Tulip⟦/62⟧ • ⟦63⟧Wheat Flour⟦/63⟧ • ⟦64⟧Wild Horseradish⟦/64⟧ • ⟦65⟧Wild Plum⟦/65⟧ • ⟦66⟧Winter Root⟦/66⟧ • ⟦67⟧Woodskip⟦/67⟧",
-"vi": "⟦1⟧Cá Ngừ Albacore⟦/1⟧ • ⟦2⟧Mơ⟦/2⟧ • ⟦3⟧Rượu Quả Mâm Xôi Đen⟦/3⟧ • ⟦4⟧Hoa Đô-rê-mi Xanh⟦/4⟧ • ⟦5⟧Quả Việt Quất⟦/5⟧ • ⟦6⟧Cải Thìa⟦/6⟧ • ⟦7⟧Cá Bream⟦/7⟧ • ⟦8⟧Bít Tết Côn Trùng⟦/8⟧ • ⟦9⟧Cá Trê Bò⟦/9⟧ • ⟦10⟧Cà Rốt Hang Động⟦/10⟧ • ⟦11⟧Anh Đào⟦/11⟧ • ⟦12⟧Cá Vây⟦/12⟧ • ⟦13⟧Nấm Thường⟦/13⟧ • ⟦14⟧Ngô⟦/14⟧ • ⟦15⟧Nam Việt Quất⟦/15⟧ • ⟦16⟧Bồ Công Anh⟦/16⟧ • ⟦17⟧Trứng Vịt⟦/17⟧ • ⟦18⟧Cá Chình⟦/18⟧ • ⟦19⟧Trứng (trắng/nâu)⟦/19⟧ • ⟦20⟧Cà Tím⟦/20⟧ • ⟦21⟧Dương Xỉ Cuộn⟦/21⟧ • ⟦22⟧Tỏi⟦/22⟧ • ⟦23⟧Cá Ma⟦/23⟧ • ⟦24⟧Gừng⟦/24⟧ • ⟦25⟧Nho⟦/25⟧ • ⟦26⟧Đậu Que⟦/26⟧ • ⟦27⟧Cá Bơn⟦/27⟧ • ⟦28⟧Hạt Phỉ⟦/28⟧ • ⟦29⟧Hoa Bia⟦/29⟧ • ⟦30⟧Ớt Cay⟦/30⟧ • ⟦31⟧Trứng Lớn (trắng/nâu)⟦/31⟧ • ⟦32⟧Hành Ba-rô⟦/32⟧ • ⟦33⟧Củ Parsnip⟦/33⟧ • ⟦34⟧Cá Rô⟦/34⟧ • ⟦35⟧Hành Lá Muối⟦/35⟧ • ⟦36⟧Khoai Tây⟦/36⟧ • ⟦37⟧Củ Cải⟦/37⟧ • ⟦38⟧Cá Hồi Vân⟦/38⟧ • ⟦39⟧Cá Đối Đỏ⟦/39⟧ • ⟦40⟧Cá Hồng Đỏ⟦/40⟧ • ⟦41⟧Cá Hồi⟦/41⟧ • ⟦42⟧Cá Cát⟦/42⟧ • ⟦43⟧Cá Trích⟦/43⟧ • ⟦44⟧Cá Diếc⟦/44⟧ • ⟦45⟧Cá Bass Miệng Nhỏ⟦/45⟧ • ⟦46⟧Cá Trích Hun Khói⟦/46⟧ • ⟦47⟧Cá Bream Hun Khói⟦/47⟧ • ⟦48⟧Cá Chép Hun Khói⟦/48⟧ • ⟦49⟧Cá Trích Hun Khói⟦/49⟧ • ⟦50⟧Vẹm Hun Khói⟦/50⟧ • ⟦51⟧Hàu Hun Khói⟦/51⟧ • ⟦52⟧Ốc Pê-ri-vin-cồ Hun Khói⟦/52⟧ • ⟦53⟧Cá Trích Hun Khói⟦/53⟧ • ⟦54⟧Cá Hoàng Hôn Hun Khói⟦/54⟧ • ⟦55⟧Quả Gia Vị⟦/55⟧ • ⟦56⟧Mực Ống⟦/56⟧ • ⟦57⟧Đường⟦/57⟧ • ⟦58⟧Hoa Mùa Hè⟦/58⟧ • ⟦59⟧Hoa Hướng Dương⟦/59⟧ • ⟦60⟧Cá Rô Phi⟦/60⟧ • ⟦61⟧Cà Chua⟦/61⟧ • ⟦62⟧Hoa Tulip⟦/62⟧ • ⟦63⟧Bột Mì⟦/63⟧ • ⟦64⟧Cải Ngựa Dại⟦/64⟧ • ⟦65⟧Mận Dại⟦/65⟧ • ⟦66⟧Củ Mùa Đông⟦/66⟧ • ⟦67⟧Cá Gỗ⟦/67⟧",
+"vi": "⟦1⟧Cá Ngừ Albacore⟦/1⟧ • ⟦2⟧Mơ⟦/2⟧ • ⟦3⟧Rượu Quả Mâm Xôi Đen⟦/3⟧ • ⟦4⟧Hoa Đô-rê-mi Xanh⟦/4⟧ • ⟦5⟧Quả Việt Quất⟦/5⟧ • ⟦6⟧Cải Thìa⟦/6⟧ • ⟦7⟧Cá Bream⟦/7⟧ • ⟦8⟧Bít Tết Côn Trùng⟦/8⟧ • ⟦9⟧Cá Trê Bò⟦/9⟧ • ⟦10⟧Cà Rốt Hang Động⟦/10⟧ • ⟦11⟧Anh Đào⟦/11⟧ • ⟦12⟧Cá Vây⟦/12⟧ • ⟦13⟧Nấm Thường⟦/13⟧ • ⟦14⟧Ngô⟦/14⟧ • ⟦15⟧Nam Việt Quất⟦/15⟧ • ⟦16⟧Bồ Công Anh⟦/16⟧ • ⟦17⟧Trứng Vịt⟦/17⟧ • ⟦18⟧Cá Chình⟦/18⟧ • ⟦19⟧Trứng (trắng/nâu)⟦/19⟧ • ⟦20⟧Cà Tím⟦/20⟧ • ⟦21⟧Dương Xỉ Cuộn⟦/21⟧ • ⟦22⟧Tỏi⟦/22⟧ • ⟦23⟧Cá Ma⟦/23⟧ • ⟦24⟧Gừng⟦/24⟧ • ⟦25⟧Nho⟦/25⟧ • ⟦26⟧Đậu Que⟦/26⟧ • ⟦27⟧Cá Bơn⟦/27⟧ • ⟦28⟧Hạt Phỉ⟦/28⟧ • ⟦29⟧Hoa Bia⟦/29⟧ • ⟦30⟧Ớt Cay⟦/30⟧ • ⟦31⟧Trứng Lớn (trắng/nâu)⟦/31⟧ • ⟦32⟧Hành Ba-rô⟦/32⟧ • ⟦33⟧Củ Parsnip⟦/33⟧ • ⟦34⟧Cá Rô⟦/34⟧ • ⟦35⟧Dưa Hành Lá⟦/35⟧ • ⟦36⟧Khoai Tây⟦/36⟧ • ⟦37⟧Củ Cải⟦/37⟧ • ⟦38⟧Cá Hồi Vân⟦/38⟧ • ⟦39⟧Cá Đối Đỏ⟦/39⟧ • ⟦40⟧Cá Hồng Đỏ⟦/40⟧ • ⟦41⟧Cá Hồi⟦/41⟧ • ⟦42⟧Cá Cát⟦/42⟧ • ⟦43⟧Cá Trích⟦/43⟧ • ⟦44⟧Cá Diếc⟦/44⟧ • ⟦45⟧Cá Bass Miệng Nhỏ⟦/45⟧ • ⟦46⟧Cá Trích Hun Khói⟦/46⟧ • ⟦47⟧Cá Bream Hun Khói⟦/47⟧ • ⟦48⟧Cá Chép Hun Khói⟦/48⟧ • ⟦49⟧Cá Trích Hun Khói⟦/49⟧ • ⟦50⟧Vẹm Hun Khói⟦/50⟧ • ⟦51⟧Hàu Hun Khói⟦/51⟧ • ⟦52⟧Ốc Pê-ri-vin-cồ Hun Khói⟦/52⟧ • ⟦53⟧Cá Trích Hun Khói⟦/53⟧ • ⟦54⟧Cá Hoàng Hôn Hun Khói⟦/54⟧ • ⟦55⟧Quả Gia Vị⟦/55⟧ • ⟦56⟧Mực Ống⟦/56⟧ • ⟦57⟧Đường⟦/57⟧ • ⟦58⟧Hoa Mùa Hè⟦/58⟧ • ⟦59⟧Hoa Hướng Dương⟦/59⟧ • ⟦60⟧Cá Rô Phi⟦/60⟧ • ⟦61⟧Cà Chua⟦/61⟧ • ⟦62⟧Hoa Tulip⟦/62⟧ • ⟦63⟧Bột Mì⟦/63⟧ • ⟦64⟧Cải Ngựa Dại⟦/64⟧ • ⟦65⟧Mận Dại⟦/65⟧ • ⟦66⟧Củ Mùa Đông⟦/66⟧ • ⟦67⟧Cá Gỗ⟦/67⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -595,7 +595,7 @@
 },
 "1a69a41bb3": {
 "src": "Despite being spawned by pigs, truffles are not considered to be animal products, like eggs or milk. They do not receive a price increase from the ⟦1⟧Rancher⟦/1⟧ profession.",
-"vi": "Dù do lợn tìm ra, nấm truffle không được tính là sản phẩm chăn nuôi như trứng hay sữa. Chúng không được hưởng mức tăng giá từ nghề ⟦1⟧Chủ Trang Trại⟦/1⟧.",
+"vi": "Dù do lợn tìm ra, nấm truffle không được tính là sản phẩm chăn nuôi như trứng hay sữa. Chúng không được hưởng mức tăng giá từ nghề ⟦1⟧Nhà Chăn Nuôi⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -665,7 +665,7 @@
 },
 "1a6f5f9d12": {
 "src": "⟦1⟧'Checkers'⟦/1⟧",
-"vi": "⟦1⟧Cờ ca-rô⟦/1⟧",
+"vi": "⟦1⟧Cờ Ca-rô⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1125,7 +1125,7 @@
 },
 "1ac93a9bcf": {
 "src": "They can be purchased only from ⟦1⟧Sandy⟦/1⟧ at the ⟦2⟧Oasis⟦/2⟧ for ⟦3/⟧. Two to five Cactus Seeds can also be obtained from a ⟦4⟧Sandfish⟦/4⟧ or ⟦5⟧Scorpion Carp⟦/5⟧ ⟦6⟧Fish Pond⟦/6⟧ when the population of the pond reaches 10. Fifteen Cactus Seeds may occasionally be found in ⟦7⟧treasure rooms⟦/7⟧ in the Skull Cavern.",
-"vi": "Chỉ có thể mua hạt này từ ⟦1⟧Sandy⟦/1⟧ tại ⟦2⟧Ốc Đảo⟦/2⟧ với giá ⟦3/⟧. Cũng có thể nhận được từ hai đến năm Hạt Giống Xương Rồng từ ⟦6⟧Ao Cá⟦/6⟧ nuôi ⟦4⟧Cá Cát⟦/4⟧ hoặc ⟦5⟧Cá Chép Bọ Cạp⟦/5⟧ khi số lượng cá trong ao đạt 10. Đôi khi có thể tìm thấy 15 Hạt Giống Xương Rồng trong các ⟦7⟧phòng kho báu⟦/7⟧ tại Hang Đầu lâu.",
+"vi": "Chỉ có thể mua hạt này từ ⟦1⟧Sandy⟦/1⟧ tại ⟦2⟧Ốc Đảo⟦/2⟧ với giá ⟦3/⟧. Cũng có thể nhận được từ hai đến năm Hạt Giống Xương Rồng từ ⟦6⟧Ao Cá⟦/6⟧ nuôi ⟦4⟧Cá Cát⟦/4⟧ hoặc ⟦5⟧Cá Chép Bọ Cạp⟦/5⟧ khi số lượng cá trong ao đạt 10. Đôi khi có thể tìm thấy 15 Hạt Giống Xương Rồng trong các ⟦7⟧phòng kho báu⟦/7⟧ tại Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1207,7 +1207,7 @@
 },
 "1ad3d6e0b2": {
 "src": "These drop categories are not mutually exclusive. That is, each category below is checked individually, and multiple drops may be spawned from one crate or barrel.",
-"vi": "Các nhóm vật phẩm rơi này không loại trừ lẫn nhau. Nghĩa là mỗi nhóm bên dưới được kiểm tra độc lập và một thùng gỗ hoặc thùng rượu có thể rơi nhiều vật phẩm hiếm cùng lúc.",
+"vi": "Các nhóm vật phẩm rơi này không loại trừ lẫn nhau. Nghĩa là mỗi nhóm bên dưới được kiểm tra độc lập và một thùng gỗ hoặc thùng phuy có thể rơi nhiều vật phẩm hiếm cùng lúc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1227,7 +1227,7 @@
 },
 "1ad77cb4d3": {
 "src": "The ⟦1⟧Museum⟦/1⟧ can be found in the South-East corner of ⟦2⟧Pelican Town⟦/2⟧, south of the ⟦3⟧Blacksmith⟦/3⟧.",
-"vi": "⟦1⟧Bảo tàng⟦/1⟧ nằm ở góc đông nam của ⟦2⟧Thị trấn Pelican⟦/2⟧, phía nam ⟦3⟧Tiệm rèn⟦/3⟧.",
+"vi": "⟦1⟧Bảo Tàng⟦/1⟧ nằm ở góc đông nam của ⟦2⟧Thị Trấn Pelican⟦/2⟧, phía nam ⟦3⟧Tiệm Rèn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1307,7 +1307,7 @@
 },
 "1ae4116aeb": {
 "src": "⟦1⟧Shrine Candles Lit⟦/1⟧",
-"vi": "⟦1⟧Số nến đền thờ được thắp⟦/1⟧",
+"vi": "⟦1⟧Số nến được thắp trên mộ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1480,7 +1480,7 @@
 },
 "1afd8a9e09": {
 "src": "N/A (Wild Honey)",
-"vi": "Không có (Mật Ong Rừng)",
+"vi": "Không có (Mật Ong Dại)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

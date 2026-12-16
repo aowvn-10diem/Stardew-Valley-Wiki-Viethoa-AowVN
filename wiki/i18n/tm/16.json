@@ -41,7 +41,7 @@
 },
 "1608c4e586": {
 "src": "Breaking ⟦1⟧crates and barrels⟦/1⟧ in the Mines, Quarry Mine, Skull Cavern, and Volcano Dungeon.",
-"vi": "Phá vỡ ⟦1⟧thùng gỗ và thùng tròn⟦/1⟧ trong Hầm Mỏ, Mỏ Bãi Đá, Hang Đầu lâu và Hầm Ngục Núi Lửa.",
+"vi": "Phá vỡ ⟦1⟧thùng gỗ và thùng phuy⟦/1⟧ trong Hầm Mỏ, Mỏ Bãi Đá, Hang Đầu Lâu và Hầm Ngục Núi Lửa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -61,7 +61,7 @@
 },
 "160acdf08f": {
 "src": "⟦1/⟧ Ends the scene and disappoints Haley. If you talk to her immediately after the cutscene, she says \"Well the dark room looks great now, thanks <your name>\" with her annoyed portrait.",
-"vi": "⟦1/⟧ Kết thúc cảnh và khiến Haley thất vọng. Nếu nói chuyện với cô ấy ngay sau đoạn cắt cảnh, cô ấy sẽ nói \"Ừ thì cái phòng tối giờ trông đẹp rồi đấy, cảm ơn <tên người chơi>\" với biểu cảm khó chịu.",
+"vi": "⟦1/⟧ Kết thúc cảnh và khiến Haley thất vọng. Nếu nói chuyện với cô ấy ngay sau đoạn cắt cảnh, cô ấy sẽ nói \"Ừ thì cái phòng tối giờ trông đẹp rồi đấy, cảm ơn [Tên người chơi]\" với biểu cảm khó chịu.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -183,7 +183,7 @@
 },
 "162629266e": {
 "src": "If Morris is sitting on the right side of the bench, he will talk about how before the player moved, he considered moving into Pelican Town a step back in his career. He then says that the valley has grown on him over the years, and that it's been a humbling experience and opened his eyes to a different way of life. He ends by thanking the player for all the work they have done for Joja.",
-"vi": "Nếu Morris ngồi ở bên phải ghế dài, ông ta sẽ kể rằng trước khi anh/chị chuyển tới, ông ta từng coi việc chuyển về Thị trấn Pelican là một bước lùi trong sự nghiệp. Sau đó ông ta nói rằng qua nhiều năm, ông ta đã dần gắn bó với thung lũng, rằng đây là một trải nghiệm khiến bản thân khiêm nhường hơn và mở mang tầm mắt về một lối sống khác. Ông ta kết thúc bằng lời cảm ơn anh/chị vì tất cả những gì đã làm cho Joja.",
+"vi": "Nếu Morris ngồi ở bên phải ghế dài, ông ta sẽ kể rằng trước khi anh/chị chuyển tới, ông ta từng coi việc chuyển về Thị Trấn Pelican là một bước lùi trong sự nghiệp. Sau đó ông ta nói rằng qua nhiều năm, ông ta đã dần gắn bó với thung lũng, rằng đây là một trải nghiệm khiến bản thân khiêm nhường hơn và mở mang tầm mắt về một lối sống khác. Ông ta kết thúc bằng lời cảm ơn anh/chị vì tất cả những gì đã làm cho Joja.",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -193,7 +193,7 @@
 },
 "162635d3fc": {
 "src": "The ⟦1⟧White Turban⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be ⟦3⟧tailored⟦/3⟧ using ⟦4⟧Cloth⟦/4⟧ and a ⟦5⟧Sweet Gem Berry⟦/5⟧ at the sewing machine inside ⟦6⟧Emily's house⟦/6⟧ or the ⟦7⟧Sewing Machine⟦/7⟧ received as a reward for the ⟦8⟧\"Rock Rejuvenation\"⟦/8⟧ special order.  It can also be obtained from ⟦9⟧treasure rooms⟦/9⟧ in the ⟦10⟧Skull Cavern⟦/10⟧ (≈3.85% chance).⟦11/⟧ The hat can rarely be found in ⟦12⟧the Mines⟦/12⟧ as a ⟦13⟧special item⟦/13⟧, from special monster drops or crates and barrels, during the ⟦14⟧'Danger In The Deep'⟦/14⟧ quest or after activating the ⟦15⟧Shrine of Challenge⟦/15⟧.⟦16/⟧",
-"vi": "⟦1⟧Khăn Xếp Trắng⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ và một ⟦5⟧Quả Ngọc Ngọt⟦/5⟧ tại Máy May trong ⟦6⟧nhà của Emily⟦/6⟧ hoặc ⟦7⟧Máy May⟦/7⟧ nhận làm phần thưởng từ đơn đặt hàng đặc biệt ⟦8⟧\"Tái Tạo Đá Quý\"⟦/8⟧. Nó cũng có thể tìm thấy trong các ⟦9⟧phòng kho báu⟦/9⟧ của ⟦10⟧Hang Đầu lâu⟦/10⟧ (tỉ lệ ≈3,85%).⟦11/⟧ Chiếc mũ này hiếm khi xuất hiện trong ⟦12⟧Hầm Mỏ⟦/12⟧ dưới dạng ⟦13⟧vật phẩm đặc biệt⟦/13⟧ rơi từ quái vật đặc biệt hoặc thùng và hộp gỗ, trong thời gian làm nhiệm vụ ⟦14⟧'Hiểm Nguy Dưới Lòng Đất'⟦/14⟧ hoặc sau khi kích hoạt ⟦15⟧Đền Thử Thách⟦/15⟧.⟦16/⟧",
+"vi": "⟦1⟧Khăn Xếp Trắng⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ và một ⟦5⟧Quả Ngọc Ngọt⟦/5⟧ tại Máy May trong ⟦6⟧nhà của Emily⟦/6⟧ hoặc ⟦7⟧Máy May⟦/7⟧ nhận làm phần thưởng từ đơn đặt hàng đặc biệt ⟦8⟧\"Khoáng Thạch Hồi Xuân\"⟦/8⟧. Nó cũng có thể tìm thấy trong các ⟦9⟧phòng kho báu⟦/9⟧ của ⟦10⟧Hang Đầu Lâu⟦/10⟧ (tỉ lệ ≈3,85%).⟦11/⟧ Chiếc mũ này hiếm khi xuất hiện trong ⟦12⟧Hầm Mỏ⟦/12⟧ dưới dạng ⟦13⟧vật phẩm đặc biệt⟦/13⟧ rơi từ quái vật đặc biệt hoặc Thùng Gỗ và Thùng Phuy, trong thời gian làm nhiệm vụ ⟦14⟧'Hiểm Nguy Dưới Lòng Đất'⟦/14⟧ hoặc sau khi kích hoạt ⟦15⟧Đền Thử Thách⟦/15⟧.⟦16/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -405,7 +405,7 @@
 },
 "164df3e9b6": {
 "src": "⟦1⟧Fishing⟦/1⟧, ⟦2⟧Artifact Trove⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧, ⟦4⟧Secret Note #16⟦/4⟧, ⟦5⟧Fish Pond⟦/5⟧",
-"vi": "⟦1⟧Câu Cá⟦/1⟧, ⟦2⟧Kho Báu Cổ Vật⟦/2⟧, ⟦3⟧Lễ hội Mực⟦/3⟧, ⟦4⟧Ghi Chú Bí Mật #16⟦/4⟧, ⟦5⟧Ao Cá⟦/5⟧",
+"vi": "⟦1⟧Câu Cá⟦/1⟧, ⟦2⟧Kho Báu Cổ Vật⟦/2⟧, ⟦3⟧Lễ Hội Mực⟦/3⟧, ⟦4⟧Ghi Chú Bí Mật #16⟦/4⟧, ⟦5⟧Ao Cá⟦/5⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -581,7 +581,7 @@
 },
 "167742db95": {
 "src": "| Greenhorn",
-"vi": "| Lính mới",
+"vi": "| Lính Mới",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -724,7 +724,7 @@
 },
 "168acec6e3": {
 "src": "Most shops accept Gold as payment for their goods and services. Exceptions include the ⟦1⟧Desert Trader⟦/1⟧, the ⟦2⟧Island Trader⟦/2⟧, the ⟦3⟧Raccoon Wife's Shop⟦/3⟧, the booths at the ⟦4⟧Desert Festival⟦/4⟧ and ⟦5⟧Stardew Valley Fair⟦/5⟧, the ⟦6⟧Casino⟦/6⟧, and ⟦7⟧Qi's Walnut Room⟦/7⟧.",
-"vi": "Hầu hết các cửa hàng đều chấp nhận Đồng để thanh toán hàng hóa và dịch vụ. Ngoại lệ gồm ⟦1⟧Thương Nhân Sa Mạc⟦/1⟧, ⟦2⟧Thương Nhân Đảo⟦/2⟧, ⟦3⟧Cửa hàng của vợ Gấu Mèo⟦/3⟧, các gian hàng tại ⟦4⟧Lễ Hội Sa Mạc⟦/4⟧ và ⟦5⟧Hội Chợ Thung Lũng Stardew⟦/5⟧, ⟦6⟧Sòng bạc⟦/6⟧ và ⟦7⟧Phòng Hạt Óc Chó Của Qi⟦/7⟧.",
+"vi": "Hầu hết các cửa hàng đều chấp nhận Vàng để thanh toán hàng hóa và dịch vụ. Ngoại lệ gồm ⟦1⟧Thương Nhân Sa Mạc⟦/1⟧, ⟦2⟧Thương Nhân Đảo⟦/2⟧, ⟦3⟧Cửa hàng của vợ Gấu Mèo⟦/3⟧, các gian hàng tại ⟦4⟧Lễ Hội Sa Mạc⟦/4⟧ và ⟦5⟧Hội Chợ Thung Lũng Stardew⟦/5⟧, ⟦6⟧Sòng bạc⟦/6⟧ và ⟦7⟧Phòng Hạt Óc Chó Của Qi⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -744,7 +744,7 @@
 },
 "1694c27300": {
 "src": "⟦1/⟧ ⟦2⟧Museum⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Bảo tàng⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Bảo Tàng⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -754,7 +754,7 @@
 },
 "1694f1a41a": {
 "src": "A fish pond can be emptied either by using a fishing rod to catch and remove each fish or by selecting the “empty pond” option in the fish pond menu.",
-"vi": "Có thể làm trống Ao Cá bằng cách dùng cần câu vớt từng con cá ra, hoặc chọn tùy chọn \"làm trống ao\" trong menu của Ao Cá.",
+"vi": "Có thể làm trống Ao Cá bằng cách dùng cần câu vớt từng con cá ra, hoặc chọn tùy chọn \"Dọn Trống Ao\" trong menu của Ao Cá.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1009,7 +1009,7 @@
 },
 "16bf97953a": {
 "src": "Chance to find treasure rooms in the ⟦1⟧Skull Cavern⟦/1⟧.",
-"vi": "Tỷ lệ tìm thấy phòng kho báu trong ⟦1⟧Hang Đầu lâu⟦/1⟧.",
+"vi": "Tỷ lệ tìm thấy phòng kho báu trong ⟦1⟧Hang Đầu Lâu⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1224,7 +1224,7 @@
 },
 "16f4242b8c": {
 "src": "The ⟦1⟧Ms. Angler⟦/1⟧ is one of the five ⟦2⟧Legendary Fish⟦/2⟧ that must be caught for ⟦3⟧Mr. Qi⟦/3⟧'s ⟦4⟧Extended Family Quest⟦/4⟧.  It has the same sell price, healing effect, location, and chance of hooking as the ⟦5⟧Angler⟦/5⟧. It can only be caught when the quest is active, but more than one can be caught per quest.",
-"vi": "⟦1⟧Cá Nàng Câu⟦/1⟧ là một trong năm loài ⟦2⟧Cá Huyền Thoại⟦/2⟧ phải câu cho ⟦4⟧Nhiệm vụ Đại Gia Đình⟦/4⟧ của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧. Cá có cùng giá bán, hiệu ứng hồi phục, địa điểm và tỉ lệ cắn câu với cá ⟦5⟧Ngư Phủ⟦/5⟧. Chỉ có thể câu được khi nhiệm vụ đang kích hoạt, nhưng có thể câu nhiều hơn một con trong mỗi lần nhận nhiệm vụ.",
+"vi": "⟦1⟧Cá Nàng Câu⟦/1⟧ là một trong năm loài ⟦2⟧Cá Huyền Thoại⟦/2⟧ phải câu cho ⟦4⟧nhiệm vụ Mở Rộng Gia Đình⟦/4⟧ của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧. Cá có cùng giá bán, hiệu ứng hồi phục, địa điểm và tỉ lệ cắn câu với cá ⟦5⟧Ngư Phủ⟦/5⟧. Chỉ có thể câu được khi nhiệm vụ đang kích hoạt, nhưng có thể câu nhiều hơn một con trong mỗi lần nhận nhiệm vụ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

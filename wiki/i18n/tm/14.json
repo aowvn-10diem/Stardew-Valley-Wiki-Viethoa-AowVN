@@ -203,7 +203,7 @@
 },
 "14261bd338": {
 "src": "The ⟦1⟧Decorative Junimo Door⟦/1⟧ is a piece of wall decor available from the ⟦2⟧Junimo Catalogue⟦/2⟧. It is not a functional door.",
-"vi": "⟦1⟧Cửa Junimo Trang Trí⟦/1⟧ là một món đồ trang trí tường có sẵn trong ⟦2⟧Danh Mục Junimo⟦/2⟧. Đây không phải là Cánh Cửa có thể đi qua.",
+"vi": "⟦1⟧Cửa Junimo Trang Trí⟦/1⟧ là một món đồ trang trí tường có sẵn trong ⟦2⟧Danh Mục Junimo⟦/2⟧. Đây không phải là cánh cửa có thể đi qua.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -328,7 +328,7 @@
 },
 "143f07e304": {
 "src": "2-5 ⟦1/⟧: 6.7-13.4%⟦2/⟧ chance, only during the ⟦3⟧Qi's Crop⟦/3⟧ quest.",
-"vi": "2–5 ⟦1/⟧: tỷ lệ 6,7–13,4%⟦2/⟧, chỉ có trong nhiệm vụ ⟦3⟧Mùa Vụ Của Qi⟦/3⟧.",
+"vi": "2–5 ⟦1/⟧: tỷ lệ 6,7–13,4%⟦2/⟧, chỉ có trong nhiệm vụ ⟦3⟧Hoa Màu Của Kì⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -518,7 +518,7 @@
 },
 "146230e5e5": {
 "src": "All Qi Fruit and ⟦1⟧Qi Bean⟦/1⟧s despawn when the quest is over (⟦2⟧i.e.,⟦/2⟧ the day after the player ships them or the quest timer ends), including growing crops, all players' inventories, all types of Chests (⟦3⟧Big Chest⟦/3⟧, ⟦4⟧Big Stone Chest⟦/4⟧, ⟦5⟧Chest⟦/5⟧, ⟦6⟧Junimo Chest⟦/6⟧, and ⟦7⟧Stone Chest⟦/7⟧), ⟦8⟧Preserves Jar⟦/8⟧s, ⟦9⟧Keg⟦/9⟧s, items on tables, and ⟦10⟧Marlon⟦/10⟧'s ⟦11⟧Item Recovery Service⟦/11⟧ list.",
-"vi": "Toàn bộ Quả Qi và ⟦1⟧Đậu Qi⟦/1⟧ sẽ biến mất khi nhiệm vụ kết thúc (⟦2⟧tức là⟦/2⟧ ngày hôm sau khi người chơi giao đủ hàng hoặc hết thời hạn nhiệm vụ), bao gồm cả cây đang trồng, vật phẩm trong túi đồ của mọi người chơi, mọi loại Rương (⟦3⟧Rương Lớn⟦/3⟧, ⟦4⟧Rương Đá Lớn⟦/4⟧, ⟦5⟧Rương⟦/5⟧, ⟦6⟧Rương Junimo⟦/6⟧ và ⟦7⟧Rương Đá⟦/7⟧), ⟦8⟧Hũ Đồ Ngâm⟦/8⟧, ⟦9⟧Thùng Ủ⟦/9⟧, vật phẩm đặt trên bàn và danh sách ⟦11⟧Dịch Vụ Thu Hồi Vật Phẩm⟦/11⟧ của ⟦10⟧Marlon⟦/10⟧.",
+"vi": "Toàn bộ Quả Qi và ⟦1⟧Đậu Qi⟦/1⟧ sẽ biến mất khi nhiệm vụ kết thúc (⟦2⟧tức là⟦/2⟧ ngày hôm sau khi người chơi giao đủ hàng hoặc hết thời hạn nhiệm vụ), bao gồm cả cây đang trồng, vật phẩm trong túi đồ của mọi người chơi, mọi loại Rương (⟦3⟧Rương Lớn⟦/3⟧, ⟦4⟧Rương Đá Lớn⟦/4⟧, ⟦5⟧Rương⟦/5⟧, ⟦6⟧Rương Junimo⟦/6⟧ và ⟦7⟧Rương Đá⟦/7⟧), ⟦8⟧Hũ Đồ Ngâm⟦/8⟧, ⟦9⟧Thùng Ủ⟦/9⟧, vật phẩm đặt trên bàn và danh sách ⟦11⟧Dịch Vụ Lấy Lại Vật Phẩm⟦/11⟧ của ⟦10⟧Marlon⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -538,7 +538,7 @@
 },
 "1466ab21cb": {
 "src": "Enter ⟦1⟧Marnie's Ranch⟦/1⟧ while Shane is home.",
-"vi": "Vào ⟦1⟧Trang trại của Marnie⟦/1⟧ khi Shane đang ở nhà.",
+"vi": "Vào ⟦1⟧Trang Trại Của Marnie⟦/1⟧ khi Shane đang ở nhà.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -548,7 +548,7 @@
 },
 "1467164f15": {
 "src": "If a player places any ⟦1⟧Milk⟦/1⟧ or ⟦2⟧Cookie⟦/2⟧s on a ⟦3⟧table⟦/3⟧ or ⟦4⟧long table⟦/4⟧ during the night of Winter 24th, then they will be exchanged for a Mystery Box.⟦5/⟧ If multiple items are placed on multiple tables, only one milk and one cookie will be replaced.",
-"vi": "Nếu anh/chị đặt bất kỳ loại ⟦1⟧Sữa⟦/1⟧ hoặc ⟦2⟧Bánh quy⟦/2⟧ nào lên ⟦3⟧bàn⟦/3⟧ hoặc ⟦4⟧bàn dài⟦/4⟧ vào đêm ngày 24 Mùa Đông, chúng sẽ được đổi thành một Hộp Bí Ẩn.⟦5/⟧ Nếu đặt nhiều vật phẩm trên nhiều bàn, chỉ một bình sữa và một chiếc bánh quy được thay thế.",
+"vi": "Nếu anh/chị đặt bất kỳ loại ⟦1⟧Sữa⟦/1⟧ hoặc ⟦2⟧Bánh Quy⟦/2⟧ nào lên ⟦3⟧bàn⟦/3⟧ hoặc ⟦4⟧bàn dài⟦/4⟧ vào đêm ngày 24 Mùa Đông, chúng sẽ được đổi thành một Hộp Bí Ẩn.⟦5/⟧ Nếu đặt nhiều vật phẩm trên nhiều bàn, chỉ một bình sữa và một chiếc bánh quy được thay thế.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -618,7 +618,7 @@
 },
 "147097093d": {
 "src": "You found another note in the sand dragon's eye. It seems Mr. Qi's strange scavenger hunt has come to an end.",
-"vi": "Anh/chị tìm thấy một mẩu giấy khác trong mắt rồng cát. Có vẻ trò săn tìm kho báu kỳ lạ của Mr. Qi đã đi đến hồi kết.",
+"vi": "Anh/chị tìm thấy một mẩu giấy khác trong mắt rồng cát. Có vẻ trò săn tìm kho báu kỳ lạ của Kỳ Tiên Sinh đã đi đến hồi kết.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -680,7 +680,7 @@
 },
 "1485133b86": {
 "src": "Animals eat half the amount of tufts of Blue Grass compared to normal Grass (Coop animals 1 instead of 2 tufts, Barn animals 2 instead of 4 tufts).⟦1/⟧",
-"vi": "Vật nuôi ăn ít hơn một nửa số khóm Cỏ Xanh so với Cỏ thường (vật nuôi Chuồng Gà ăn 1 thay vì 2 khóm, vật nuôi Chuồng Bò ăn 2 thay vì 4 khóm).⟦1/⟧",
+"vi": "Vật nuôi chỉ ăn một nửa số khóm Cỏ Xanh so với Cỏ thường (vật nuôi Chuồng Gà ăn 1 thay vì 2 khóm, vật nuôi Chuồng Bò ăn 2 thay vì 4 khóm).⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -823,7 +823,7 @@
 },
 "14a15529e3": {
 "src": "⟦1⟧Fishing⟦/1⟧, ⟦2⟧JojaMart⟦/2⟧, ⟦3⟧Saloon Vending Machine⟦/3⟧, ⟦4⟧Garbage Can⟦/4⟧, ⟦5⟧Soda Machine⟦/5⟧",
-"vi": "⟦1⟧Câu Cá⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, ⟦3⟧Máy bán hàng tự động ở quán rượu⟦/3⟧, ⟦4⟧Thùng rác⟦/4⟧, ⟦5⟧Máy Nước Ngọt⟦/5⟧",
+"vi": "⟦1⟧Câu Cá⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, ⟦3⟧Máy bán hàng tự động ở quán rượu⟦/3⟧, ⟦4⟧Thùng Rác⟦/4⟧, ⟦5⟧Máy Nước Ngọt⟦/5⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -976,7 +976,7 @@
 },
 "14b2895b37": {
 "src": "The ⟦1⟧Desert Trader⟦/1⟧ in ⟦2⟧the Calico Desert⟦/2⟧ will trade one ⟦3⟧Butterfly Hutch⟦/3⟧ for 200 Bat Wings.",
-"vi": "⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ tại ⟦2⟧Sa mạc Calico⟦/2⟧ sẽ đổi một ⟦3⟧Chuồng Bướm⟦/3⟧ lấy 200 Cánh Dơi.",
+"vi": "⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ tại ⟦2⟧Sa Mạc Calico⟦/2⟧ sẽ đổi một ⟦3⟧Chuồng Bướm⟦/3⟧ lấy 200 Cánh Dơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -996,7 +996,7 @@
 },
 "14b431feff": {
 "src": "A ⟦1⟧Mossy Seed⟦/1⟧ is a ⟦2⟧tree⟦/2⟧ seed that grows into one of the ⟦3⟧Green Rain Tree⟦/3⟧ variants. Mossy Seeds can be obtained by shaking (5% chance) or chopping (5% chance) down a Green Rain Tree, including trees which temporarily become a Green Rain Tree during Fall & Winter or the ⟦4⟧Green Rain⟦/4⟧ event.⟦5/⟧ They can also be obtained by breaking ⟦6⟧Large Weeds⟦/6⟧ during the Green Rain event (5% chance).⟦7/⟧",
-"vi": "⟦1⟧Hạt Rêu⟦/1⟧ là một loại hạt giống ⟦2⟧cây⟦/2⟧ mọc thành một trong các biến thể của ⟦3⟧Cây Mưa Xanh⟦/3⟧. Hạt Rêu có thể thu được bằng cách rung (tỷ lệ 5%) hoặc chặt hạ (tỷ lệ 5%) Cây Mưa Xanh, bao gồm cả những cây tạm thời biến thành Cây Mưa Xanh vào Mùa Thu, Mùa Đông hoặc trong sự kiện ⟦4⟧Mưa Xanh⟦/4⟧.⟦5/⟧ Cũng có thể thu được khi phát ⟦6⟧Cỏ Dại Lớn⟦/6⟧ trong sự kiện Mưa Xanh (tỷ lệ 5%).⟦7/⟧",
+"vi": "⟦1⟧Hạt Giống Rêu⟦/1⟧ là một loại hạt giống ⟦2⟧cây⟦/2⟧ mọc thành một trong các biến thể của ⟦3⟧Cây Mưa Xanh⟦/3⟧. Hạt Giống Rêu có thể thu được bằng cách rung (tỷ lệ 5%) hoặc chặt hạ (tỷ lệ 5%) Cây Mưa Xanh, bao gồm cả những cây tạm thời biến thành Cây Mưa Xanh vào Mùa Thu, Mùa Đông hoặc trong sự kiện ⟦4⟧Mưa Xanh⟦/4⟧.⟦5/⟧ Cũng có thể thu được khi phát ⟦6⟧Cỏ Dại Lớn⟦/6⟧ trong sự kiện Mưa Xanh (tỷ lệ 5%).⟦7/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

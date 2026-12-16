@@ -121,7 +121,7 @@
 },
 "62205a37ab": {
 "src": "The quality of foraged goods comes in four levels: regular, silver, gold, and iridium. However, only players who have chosen the Botanist Profession can find iridium-quality foraged goods. Higher quality goods command higher prices when the goods are sold, and deliver greater ⟦1⟧energy⟦/1⟧ and ⟦2⟧health⟦/2⟧ benefits when they are consumed. If given as a gift to an NPC who likes or loves it, a quality gift also provides a higher number of ⟦3⟧friendship⟦/3⟧ points.",
-"vi": "Chất lượng vật phẩm hái lượm có bốn mức: thường, bạc, vàng và iridium. Tuy nhiên, chỉ người chơi chọn nghề Nhà Thực Vật Học mới có thể nhặt vật phẩm hái lượm chất lượng iridium. Vật phẩm chất lượng cao hơn có giá bán cao hơn và hồi nhiều ⟦1⟧năng lượng⟦/1⟧ cùng ⟦2⟧máu⟦/2⟧ hơn khi ăn. Nếu tặng cho NPC thích hoặc yêu thích món đó, vật phẩm chất lượng cao cũng cho nhiều điểm ⟦3⟧tình bạn⟦/3⟧ hơn.",
+"vi": "Chất lượng vật phẩm hái lượm có bốn mức: thường, bạc, vàng và iridium. Tuy nhiên, chỉ người chơi chọn nghề Nhà Thực Vật mới có thể nhặt vật phẩm hái lượm chất lượng iridium. Vật phẩm chất lượng cao hơn có giá bán cao hơn và hồi nhiều ⟦1⟧năng lượng⟦/1⟧ cùng ⟦2⟧máu⟦/2⟧ hơn khi ăn. Nếu tặng cho NPC thích hoặc yêu thích món đó, vật phẩm chất lượng cao cũng cho nhiều điểm ⟦3⟧tình bạn⟦/3⟧ hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -568,7 +568,7 @@
 },
 "6276af4f6d": {
 "src": "⟦1⟧Clothing⟦/1⟧ consists of ⟦2⟧hats⟦/2⟧, ⟦3⟧rings⟦/3⟧, ⟦4⟧footwear⟦/4⟧, ⟦5⟧trinkets⟦/5⟧, ⟦6⟧shirts, pants, shorts, and skirts⟦/6⟧ that can be equipped in the ⟦7⟧player⟦/7⟧'s ⟦8⟧inventory⟦/8⟧ screen. They can be found, bought, and won in several ways (for example, won during ⟦9⟧festivals⟦/9⟧ or found in ⟦10⟧the mines⟦/10⟧).",
-"vi": "⟦1⟧Trang phục⟦/1⟧ bao gồm ⟦2⟧mũ⟦/2⟧, ⟦3⟧nhẫn⟦/3⟧, ⟦4⟧giày dép⟦/4⟧, ⟦5⟧phụ kiện⟦/5⟧ cùng ⟦6⟧áo, quần dài, quần short và váy⟦/6⟧ có thể trang bị trong màn hình ⟦8⟧túi đồ⟦/8⟧ của ⟦7⟧người chơi⟦/7⟧. Chúng có thể tìm thấy, mua hoặc giành thưởng qua nhiều cách khác nhau (chẳng hạn thắng tại các ⟦9⟧lễ hội⟦/9⟧ hoặc tìm thấy trong ⟦10⟧Hầm mỏ⟦/10⟧).",
+"vi": "⟦1⟧Trang phục⟦/1⟧ bao gồm ⟦2⟧mũ⟦/2⟧, ⟦3⟧nhẫn⟦/3⟧, ⟦4⟧giày dép⟦/4⟧, ⟦5⟧phụ kiện⟦/5⟧ cùng ⟦6⟧áo, quần dài, quần short và váy⟦/6⟧ có thể trang bị trong màn hình ⟦8⟧túi đồ⟦/8⟧ của ⟦7⟧người chơi⟦/7⟧. Chúng có thể tìm thấy, mua hoặc giành thưởng qua nhiều cách khác nhau (chẳng hạn thắng tại các ⟦9⟧lễ hội⟦/9⟧ hoặc tìm thấy trong ⟦10⟧Hầm Mỏ⟦/10⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -628,7 +628,7 @@
 },
 "6286a6dad7": {
 "src": "With his love for chickens, I'm sure he'll fit right in on [the Player's] Farm!",
-"vi": "Với tình yêu dành cho lũ gà như thế, em chắc chắn anh ấy sẽ hòa nhập ngay với Nông trại của [Người chơi] thôi!",
+"vi": "Với tình yêu dành cho lũ gà như thế, em chắc chắn anh ấy sẽ hòa nhập ngay với nông trại của [Tên người chơi] thôi!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -698,7 +698,7 @@
 },
 "62996f004c": {
 "src": "5 mushrooms of the same quality are required to produce 1 bag of Dried Mushrooms. The amount of energy and health restored from Dried Mushrooms is 3 times the base mushroom Energy/Health restoration. The sell price of Dried Mushrooms depends on the mushrooms used: ((7.5 x mushroom Base Price) + 25) total, or ((1.5x mushroom Base Price) + 5) per mushroom used. When the player has the ⟦1⟧Artisan profession⟦/1⟧, the sell price changes to ((10.5 x mushroom Base Price) + 35) total, or ((2.1x mushroom Base Price) + 7) per mushroom used.",
-"vi": "Cần 5 cây nấm cùng chất lượng để tạo ra 1 túi Nấm Sấy Khô. Lượng năng lượng và máu hồi phục từ Nấm Sấy Khô gấp 3 lần mức hồi phục cơ bản của loại nấm đó. Giá bán của Nấm Sấy Khô phụ thuộc vào loại nấm sử dụng: tổng cộng ((7,5 × Giá Cơ Bản của nấm) + 25), tương đương ((1,5 × Giá Cơ Bản của nấm) + 5) cho mỗi cây nấm. Khi người chơi có ⟦1⟧nghề Thợ thủ công⟦/1⟧, giá bán tăng lên tổng cộng ((10,5 × Giá Cơ Bản của nấm) + 35), tương đương ((2,1 × Giá Cơ Bản của nấm) + 7) cho mỗi cây nấm.",
+"vi": "Cần 5 cây nấm cùng chất lượng để tạo ra 1 túi Nấm Sấy Khô. Lượng năng lượng và máu hồi phục từ Nấm Sấy Khô gấp 3 lần mức hồi phục cơ bản của loại nấm đó. Giá bán của Nấm Sấy Khô phụ thuộc vào loại nấm sử dụng: tổng cộng ((7,5 × Giá Cơ Bản của nấm) + 25), tương đương ((1,5 × Giá Cơ Bản của nấm) + 5) cho mỗi cây nấm. Khi người chơi có ⟦1⟧nghề Thợ Thủ Công⟦/1⟧, giá bán tăng lên tổng cộng ((10,5 × Giá Cơ Bản của nấm) + 35), tương đương ((2,1 × Giá Cơ Bản của nấm) + 7) cho mỗi cây nấm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -762,7 +762,7 @@
 },
 "62a91401ef": {
 "src": "Popcorn",
-"vi": "Bỏng Ngô",
+"vi": "Bắp Rang Bơ",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -874,7 +874,7 @@
 },
 "62b8339353": {
 "src": "The ⟦1⟧Cork Bobber⟦/1⟧ is a ⟦2⟧tackle⟦/2⟧ that helps ⟦3⟧fishing⟦/3⟧ by increasing the ⟦4⟧fishing bar size⟦/4⟧ by 24 pixels (48 pixels if the player is using an ⟦5⟧Advanced Iridium Rod⟦/5⟧ with 2 Cork Bobbers).⟦6/⟧ It can be ⟦7⟧crafted⟦/7⟧ or purchased from ⟦8⟧Willy's Fish Shop⟦/8⟧ for ⟦9/⟧ after reaching ⟦10⟧Fishing level 7⟦/10⟧. It may also randomly appear at the ⟦11⟧Traveling Cart⟦/11⟧ for ⟦12/⟧. It can also be found in ⟦13⟧Mystery Box⟦/13⟧es and ⟦14⟧Golden Mystery Box⟦/14⟧es after reaching Fishing level 6.",
-"vi": "⟦1⟧Phao Câu Bần⟦/1⟧ là một loại ⟦2⟧dụng cụ câu⟦/2⟧ hỗ trợ ⟦3⟧câu cá⟦/3⟧ bằng cách tăng ⟦4⟧kích thước thanh câu⟦/4⟧ thêm 24 pixel (48 pixel nếu dùng ⟦5⟧Cần Câu Iridium Nâng Cao⟦/5⟧ gắn 2 Phao Câu Bần).⟦6/⟧ Có thể ⟦7⟧chế tạo⟦/7⟧ hoặc mua tại ⟦8⟧Hàng Cá của Willy⟦/8⟧ với giá ⟦9/⟧ sau khi đạt ⟦10⟧Câu Cá cấp 7⟦/10⟧. Cũng có thể xuất hiện ngẫu nhiên tại ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ với giá ⟦12/⟧, hoặc tìm thấy trong ⟦13⟧Hộp Bí Ẩn⟦/13⟧ và ⟦14⟧Hộp Bí Ẩn Vàng⟦/14⟧ sau khi đạt Câu Cá cấp 6.",
+"vi": "⟦1⟧Phao Câu Bần⟦/1⟧ là một loại ⟦2⟧đồ câu⟦/2⟧ hỗ trợ ⟦3⟧câu cá⟦/3⟧ bằng cách tăng ⟦4⟧kích thước thanh câu⟦/4⟧ thêm 24 pixel (48 pixel nếu dùng ⟦5⟧Cần Câu Iridium Nâng Cao⟦/5⟧ gắn 2 Phao Câu Bần).⟦6/⟧ Có thể ⟦7⟧chế tạo⟦/7⟧ hoặc mua tại ⟦8⟧Hàng Cá của Willy⟦/8⟧ với giá ⟦9/⟧ sau khi đạt ⟦10⟧Câu Cá cấp 7⟦/10⟧. Cũng có thể xuất hiện ngẫu nhiên tại ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ với giá ⟦12/⟧, hoặc tìm thấy trong ⟦13⟧Hộp Bí Ẩn⟦/13⟧ và ⟦14⟧Hộp Bí Ẩn Vàng⟦/14⟧ sau khi đạt Câu Cá cấp 6.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -996,7 +996,7 @@
 },
 "62cead494e": {
 "src": "⟦1⟧Pelican Town⟦/1⟧",
-"vi": "⟦1⟧Thị trấn Pelican⟦/1⟧",
+"vi": "⟦1⟧Thị Trấn Pelican⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox fish.location",
 "n": 6,
@@ -1264,7 +1264,7 @@
 },
 "62f8b5be5b": {
 "src": "⟦1/⟧ ⟦2⟧Trapper⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Thợ Bẫy⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Thợ Săn Cua⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1304,7 +1304,7 @@
 },
 "62ffe711fb": {
 "src": "⟦1⟧For the statues that can be found in ⟦2⟧Skull Cavern⟦/2⟧ during the ⟦3⟧Desert Festival⟦/3⟧, see ⟦4⟧Desert Festival#Skull Cavern⟦/4⟧.⟦/1⟧",
-"vi": "⟦1⟧Đối với các bức tượng tìm thấy trong ⟦2⟧Hang Đầu lâu⟦/2⟧ dịp ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧, xem ⟦4⟧Lễ Hội Sa Mạc#Hang Đầu lâu⟦/4⟧.⟦/1⟧",
+"vi": "⟦1⟧Đối với các bức tượng tìm thấy trong ⟦2⟧Hang Đầu Lâu⟦/2⟧ dịp ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧, xem ⟦4⟧Lễ Hội Sa Mạc#Hang Đầu Lâu⟦/4⟧.⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

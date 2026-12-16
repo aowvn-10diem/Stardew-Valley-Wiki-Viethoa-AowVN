@@ -31,7 +31,7 @@
 },
 "7a08a94725": {
 "src": "After viewing Abigail's 10-heart event, she will appear in ⟦1⟧the Mines⟦/1⟧ on level 20 on days when it is raining. She will not appear in a ⟦2⟧Multiplayer⟦/2⟧ game, only in single-player mode.",
-"vi": "Sau khi xem sự kiện 10 tim của Abigail, cô sẽ xuất hiện ở tầng 20 của ⟦1⟧Hầm Mỏ⟦/1⟧ vào những ngày mưa. Cô không xuất hiện trong chế độ ⟦2⟧Chơi mạng⟦/2⟧ mà chỉ có ở chế độ chơi đơn.",
+"vi": "Sau khi xem sự kiện 10 tim của Abigail, cô sẽ xuất hiện ở tầng 20 của ⟦1⟧Hầm Mỏ⟦/1⟧ vào những ngày mưa. Cô không xuất hiện trong chế độ ⟦2⟧Chơi Mạng⟦/2⟧ mà chỉ có ở chế độ chơi đơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -61,7 +61,7 @@
 },
 "7a0d3ec32b": {
 "src": "⟦1⟧Spirit's Eve⟦/1⟧⟦2/⟧⟦3/⟧⟦4/⟧⟦5/⟧",
-"vi": "⟦1⟧Đêm hội Linh hồn⟦/1⟧⟦2/⟧⟦3/⟧⟦4/⟧⟦5/⟧",
+"vi": "⟦1⟧Đêm Hội Linh Hồn⟦/1⟧⟦2/⟧⟦3/⟧⟦4/⟧⟦5/⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -242,7 +242,7 @@
 },
 "7a258ca592": {
 "src": "Cave Patrol",
-"vi": "Tuần Tra Hang Động",
+"vi": "Tuần Tra Hang",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -272,7 +272,7 @@
 },
 "7a27c178f6": {
 "src": "In kitchen at ⟦1⟧Marnie's Ranch⟦/1⟧.",
-"vi": "Ở trong bếp tại ⟦1⟧Trang trại của Marnie⟦/1⟧.",
+"vi": "Ở trong bếp tại ⟦1⟧Trang Trại Của Marnie⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -302,7 +302,7 @@
 },
 "7a2cf901e1": {
 "src": "Grass Starter is meant to be used outside where farm animals can eat it, but it can be placed inside a ⟦1⟧Farm Building⟦/1⟧, or anywhere outside ⟦2⟧The Farm⟦/2⟧.  Animals will not eat it, and it will not grow/spread, but it can be harvested to create ⟦3⟧Hay⟦/3⟧.",
-"vi": "Hạt Cỏ vốn được dùng ngoài trời để vật nuôi trong nông trại ăn, nhưng vẫn có thể đặt bên trong một ⟦1⟧Công trình Nông Trại⟦/1⟧ hoặc ở bất kỳ đâu bên ngoài ⟦2⟧Nông Trại⟦/2⟧. Vật nuôi sẽ không ăn và cỏ cũng không mọc thêm hay lan rộng, nhưng vẫn có thể cắt để lấy ⟦3⟧Cỏ Khô⟦/3⟧.",
+"vi": "Hạt Giống Cỏ vốn được dùng ngoài trời để vật nuôi trong nông trại ăn, nhưng vẫn có thể đặt bên trong một ⟦1⟧Công trình Nông Trại⟦/1⟧ hoặc ở bất kỳ đâu bên ngoài ⟦2⟧Nông Trại⟦/2⟧. Vật nuôi sẽ không ăn và cỏ cũng không mọc thêm hay lan rộng, nhưng vẫn có thể cắt để lấy ⟦3⟧Cỏ Khô⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -576,7 +576,7 @@
 },
 "7a6738b1a8": {
 "src": "Hay can be harvested from ⟦1⟧Grass⟦/1⟧ or ⟦2⟧Wheat⟦/2⟧ using any scythe. It can only be harvested from Grass if there is an unfilled ⟦3⟧Silo⟦/3⟧ on the farm. For grass, when using a ⟦4⟧Scythe⟦/4⟧, there is a 50% chance of producing 1 Hay each time a tile is completely cleared of Grass; using a ⟦5⟧Golden Scythe⟦/5⟧, the chance is 75%, and using an ⟦6⟧Iridium Scythe⟦/6⟧, the chance is 100%. Using any scythe on wheat grants a 40% chance for hay. If successfully cut, a ⟦7⟧Blue Grass⟦/7⟧ will produce two pieces of hay, instead of the usual one. Note that although Grass can also be cleared using any ⟦8⟧Weapon⟦/8⟧ or ⟦9⟧Bomb⟦/9⟧, no Hay is produced. All Hay harvested from Grass is immediately placed directly into the farm's Silos. When harvesting ⟦10⟧Wheat⟦/10⟧ using any scythe there is a 40% chance that each harvested Wheat will drop one unit of Hay, which is added directly to the player's ⟦11⟧inventory⟦/11⟧ (or the ⟦12⟧Junimo Hut⟦/12⟧, if harvested by ⟦13⟧Junimos⟦/13⟧). While hay can be harvested from grass during ⟦14⟧Winter⟦/14⟧, it will yield 67% less and the grass will not grow back.",
-"vi": "Có thể thu hoạch Cỏ khô từ ⟦1⟧Cỏ⟦/1⟧ hoặc ⟦2⟧Lúa Mì⟦/2⟧ bằng bất kỳ loại Lưỡi Hái nào. Chỉ có thể thu hoạch từ Cỏ nếu trên nông trại có một ⟦3⟧Kho Thức Ăn⟦/3⟧ chưa đầy. Đối với cỏ, khi dùng ⟦4⟧Lưỡi Hái⟦/4⟧, có 50% cơ hội tạo ra 1 Cỏ khô mỗi khi dọn sạch hoàn toàn một ô Cỏ; khi dùng ⟦5⟧Lưỡi Hái Vàng⟦/5⟧, tỷ lệ là 75%, và khi dùng ⟦6⟧Lưỡi Hái Iridium⟦/6⟧, tỷ lệ là 100%. Dùng bất kỳ Lưỡi Hái nào để gặt Lúa Mì đều có 40% cơ hội nhận Cỏ khô. Nếu cắt thành công, một ô ⟦7⟧Cỏ Xanh Dương⟦/7⟧ sẽ cho hai bó Cỏ khô thay vì một như thường lệ. Lưu ý rằng dù có thể dọn Cỏ bằng bất kỳ ⟦8⟧Vũ khí⟦/8⟧ hoặc ⟦9⟧Bom⟦/9⟧ nào, cách đó sẽ không tạo ra Cỏ khô. Toàn bộ Cỏ khô cắt từ Cỏ được chuyển thẳng vào Kho Thức Ăn trên nông trại. Khi thu hoạch ⟦10⟧Lúa Mì⟦/10⟧ bằng bất kỳ Lưỡi Hái nào, mỗi cây Lúa Mì thu hoạch có 40% cơ hội rơi ra một bó Cỏ khô, được đưa thẳng vào ⟦11⟧túi đồ⟦/11⟧ của anh/chị (hoặc vào ⟦12⟧Lều Junimo⟦/12⟧ nếu do ⟦13⟧Junimo⟦/13⟧ thu hoạch). Dù vẫn có thể cắt cỏ lấy Cỏ khô vào ⟦14⟧Mùa Đông⟦/14⟧, sản lượng sẽ giảm 67% và cỏ sẽ không mọc lại.",
+"vi": "Có thể thu hoạch Cỏ Khô từ ⟦1⟧Cỏ⟦/1⟧ hoặc ⟦2⟧Lúa Mì⟦/2⟧ bằng bất kỳ loại Lưỡi Hái nào. Chỉ có thể thu hoạch từ Cỏ nếu trên nông trại có một ⟦3⟧Kho Thức Ăn⟦/3⟧ chưa đầy. Đối với cỏ, khi dùng ⟦4⟧Lưỡi Hái⟦/4⟧, có 50% cơ hội tạo ra 1 Cỏ Khô mỗi khi dọn sạch hoàn toàn một ô Cỏ; khi dùng ⟦5⟧Lưỡi Hái Vàng⟦/5⟧, tỷ lệ là 75%, và khi dùng ⟦6⟧Lưỡi Hái Iridium⟦/6⟧, tỷ lệ là 100%. Dùng bất kỳ Lưỡi Hái nào để gặt Lúa Mì đều có 40% cơ hội nhận Cỏ Khô. Nếu cắt thành công, một ô ⟦7⟧Cỏ Xanh Dương⟦/7⟧ sẽ cho hai bó Cỏ Khô thay vì một như thường lệ. Lưu ý rằng dù có thể dọn Cỏ bằng bất kỳ ⟦8⟧Vũ khí⟦/8⟧ hoặc ⟦9⟧Bom⟦/9⟧ nào, cách đó sẽ không tạo ra Cỏ Khô. Toàn bộ Cỏ Khô cắt từ Cỏ được chuyển thẳng vào Kho Thức Ăn trên nông trại. Khi thu hoạch ⟦10⟧Lúa Mì⟦/10⟧ bằng bất kỳ Lưỡi Hái nào, mỗi cây Lúa Mì thu hoạch có 40% cơ hội rơi ra một bó Cỏ Khô, được đưa thẳng vào ⟦11⟧túi đồ⟦/11⟧ của anh/chị (hoặc vào ⟦12⟧Lều Junimo⟦/12⟧ nếu do ⟦13⟧Junimo⟦/13⟧ thu hoạch). Dù vẫn có thể cắt cỏ lấy Cỏ Khô vào ⟦14⟧Mùa Đông⟦/14⟧, sản lượng sẽ giảm 67% và cỏ sẽ không mọc lại.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -596,7 +596,7 @@
 },
 "7a6c537330": {
 "src": "Five Quartz can be traded at the ⟦1⟧Desert Trader⟦/1⟧ in ⟦2⟧the Calico Desert⟦/2⟧ for one ⟦3⟧Bomb⟦/3⟧.",
-"vi": "Có thể đổi năm viên Thạch Anh tại ⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ ở ⟦2⟧Sa mạc Calico⟦/2⟧ để lấy một quả ⟦3⟧Bom⟦/3⟧.",
+"vi": "Có thể đổi năm viên Thạch Anh tại ⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ ở ⟦2⟧Sa Mạc Calico⟦/2⟧ để lấy một quả ⟦3⟧Bom⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -876,7 +876,7 @@
 },
 "7aacd15847": {
 "src": "Goes to the waiting room of ⟦1⟧Harvey's Clinic⟦/1⟧.",
-"vi": "Đến phòng chờ của ⟦1⟧Trạm Xá của Harvey⟦/1⟧.",
+"vi": "Đến phòng chờ của ⟦1⟧Trạm Xá Của Harvey⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1007,7 +1007,7 @@
 },
 "7ac7d9f870": {
 "src": "Well, a new year has arrived. Keep your eyes peeled for any new kinds of ⟦1⟧seeds⟦/1⟧ being stocked in your local general store. Hopefully you upgraded your ⟦2⟧tools⟦/2⟧ during the ⟦3⟧winter⟦/3⟧ and you're ready for a productive year!",
-"vi": "Chà, một năm mới lại đến rồi. Hãy để mắt xem cửa hàng bách hóa địa phương có nhập thêm loại ⟦1⟧hạt giống⟦/1⟧ mới nào không nhé. Hy vọng anh/chị đã nâng cấp ⟦2⟧công cụ⟦/2⟧ trong ⟦3⟧mùa đông⟦/3⟧ và sẵn sàng cho một năm năng suất!",
+"vi": "Chà, một năm mới lại đến rồi. Hãy để mắt xem cửa hàng bách hóa địa phương có nhập thêm loại ⟦1⟧hạt giống⟦/1⟧ mới nào không nhé. Hy vọng anh/chị đã nâng cấp ⟦2⟧công cụ⟦/2⟧ trong ⟦3⟧Mùa Đông⟦/3⟧ và sẵn sàng cho một năm năng suất!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1129,7 +1129,7 @@
 },
 "7add28e4e4": {
 "src": "An ⟦1⟧Earth Crystal⟦/1⟧ is a type of ⟦2⟧Mineral⟦/2⟧. It can be foraged in ⟦3⟧The Mines⟦/3⟧ (especially floors 1 - 39), or obtained from ⟦4⟧Geode⟦/4⟧s and ⟦5⟧Omni Geode⟦/5⟧s, dropped from ⟦6⟧Duggies⟦/6⟧ in the Mines (floors 1 - 29), dropped from ⟦7⟧Haunted Skull⟦/7⟧s, or from ⟦8⟧panning⟦/8⟧.  It can also be found in ⟦9⟧Fishing Treasure Chests⟦/9⟧ or in a ⟦10⟧Garbage Can⟦/10⟧.",
-"vi": "⟦1⟧Pha Lê Đất⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧. Có thể nhặt được trong ⟦3⟧Hầm Mỏ⟦/3⟧ (đặc biệt ở các tầng 1–39), đập từ ⟦4⟧Hốc Tinh⟦/4⟧ và ⟦5⟧Hốc Tinh Vạn Năng⟦/5⟧, rơi từ ⟦6⟧Sâu Đất⟦/6⟧ trong Hầm Mỏ (tầng 1–29), rơi từ ⟦7⟧Đầu Lâu Ma Ám⟦/7⟧ hoặc thu được khi ⟦8⟧sàng đãi⟦/8⟧. Ngoài ra còn có thể tìm thấy trong ⟦9⟧Rương Kho Báu Câu Cá⟦/9⟧ hoặc trong ⟦10⟧Thùng Rác⟦/10⟧.",
+"vi": "⟦1⟧Pha Lê Đất⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧. Có thể nhặt được trong ⟦3⟧Hầm Mỏ⟦/3⟧ (đặc biệt ở các tầng 1–39), đập từ ⟦4⟧Hốc Tinh⟦/4⟧ và ⟦5⟧Hốc Tinh Vạn Năng⟦/5⟧, rơi từ ⟦6⟧Sâu Đất⟦/6⟧ trong Hầm Mỏ (tầng 1–29), rơi từ ⟦7⟧Đầu Lâu Ma Ám⟦/7⟧ hoặc thu được khi ⟦8⟧sàng đãi⟦/8⟧. Ngoài ra còn có thể tìm thấy trong ⟦9⟧Rương Báu Câu Cá⟦/9⟧ hoặc trong ⟦10⟧Thùng Rác⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1271,7 +1271,7 @@
 },
 "7af1c69905": {
 "src": "Walnut Locations",
-"vi": "Vị trí Hạt Óc Chó",
+"vi": "Vị trí quả óc chó",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -1383,7 +1383,7 @@
 },
 "7afd0a8125": {
 "src": "Hotbar keys can be reassigned through the ⟦1⟧Options⟦/1⟧ menu.",
-"vi": "Phím thanh truy cập nhanh có thể gán lại trong thực đơn ⟦1⟧Tùy chọn⟦/1⟧.",
+"vi": "Phím thanh truy cập nhanh có thể gán lại trong menu ⟦1⟧Tùy chọn⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

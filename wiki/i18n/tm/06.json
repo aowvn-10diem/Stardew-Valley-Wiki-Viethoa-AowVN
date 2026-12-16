@@ -11,7 +11,7 @@
 },
 "0605e3408c": {
 "src": "Scroll down to the Multiplayer section and choose ⟦1⟧Start Local Co-op⟦/1⟧.",
-"vi": "Cuộn xuống mục Chơi nhiều người và chọn ⟦1⟧Bắt đầu Co-op cục bộ⟦/1⟧.",
+"vi": "Cuộn xuống mục Chơi nhiều người và chọn ⟦1⟧Bắt Đầu Mạng Cục Bộ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "0606648c62": {
 "src": "Hi, [Player]. I always knew we'd become close like this...",
-"vi": "Chào [Người chơi]. Chị luôn biết rằng hai đứa mình sẽ thân thiết thế này mà...",
+"vi": "Chào [Tên người chơi]. Chị luôn biết rằng hai đứa mình sẽ thân thiết thế này mà...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -350,7 +350,7 @@
 },
 "064371daec": {
 "src": "Northeast of the Carpenter's Shop; this is where ⟦1⟧Linus⟦/1⟧ lives and spends much of his time.",
-"vi": "Nằm về phía Đông Bắc của Cửa Hàng Mộc; đây là nơi ⟦1⟧Linus⟦/1⟧ sinh sống và dành phần lớn thời gian.",
+"vi": "Nằm về phía đông bắc của Cửa Hàng Mộc; đây là nơi ⟦1⟧Linus⟦/1⟧ sinh sống và dành phần lớn thời gian.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -402,7 +402,7 @@
 },
 "064c64a2e5": {
 "src": "⟦1⟧SquidFest⟦/1⟧ festival: 50% chance to obtain 10 Winter Seeds as a silver tier reward on the 12th, and 50% chance to obtain 15 Winter Seeds as a silver tier reward on the 13th",
-"vi": "Lễ hội ⟦1⟧Lễ hội Mực⟦/1⟧: 50% cơ hội nhận 10 Hạt Giống Mùa Đông làm phần thưởng hạng bạc vào ngày 12, và 50% cơ hội nhận 15 Hạt Giống Mùa Đông làm phần thưởng hạng bạc vào ngày 13",
+"vi": "⟦1⟧Lễ Hội Mực⟦/1⟧: 50% cơ hội nhận 10 Hạt Giống Mùa Đông làm phần thưởng hạng bạc vào ngày 12, và 50% cơ hội nhận 15 Hạt Giống Mùa Đông làm phần thưởng hạng bạc vào ngày 13",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -485,7 +485,7 @@
 },
 "0656048ef8": {
 "src": "⟦1⟧Slimes⟦/1⟧ produce ⟦2⟧Slime Balls⟦/2⟧ in a ⟦3⟧Slime Hutch⟦/3⟧ daily, but only if there are enough slimes present and the water troughs are filled. Up to four slime balls per day are possible in one Slime Hutch, and the types of slimes present have no impact on spawning.",
-"vi": "⟦1⟧Chất Nhờn⟦/1⟧ tạo ra ⟦2⟧Khối Chất Nhờn⟦/2⟧ mỗi ngày trong ⟦3⟧Nhà Nuôi Slime⟦/3⟧, nhưng chỉ khi có đủ slime và các máng nước đã được đổ đầy. Một Nhà Nuôi Slime có thể xuất hiện tối đa bốn Khối Chất Nhờn mỗi ngày, và chủng loại slime không ảnh hưởng đến việc sinh ra chúng.",
+"vi": "⟦1⟧Slime⟦/1⟧ tạo ra ⟦2⟧Khối Chất Nhờn⟦/2⟧ mỗi ngày trong ⟦3⟧Nhà Nuôi Slime⟦/3⟧, nhưng chỉ khi có đủ slime và các máng nước đã được đổ đầy. Một Nhà Nuôi Slime có thể xuất hiện tối đa bốn Khối Chất Nhờn mỗi ngày, và chủng loại slime không ảnh hưởng đến việc sinh ra chúng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -596,7 +596,7 @@
 },
 "066a062dff": {
 "src": "⟦1⟧\"Gus' Famous Omelet\"⟦/1⟧ Special Order",
-"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Món Trứng Chiên Trứ Danh Của Gus\"⟦/1⟧",
+"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Ốp La Trứ Danh Của Gus\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -657,7 +657,7 @@
 },
 "06799437ef": {
 "src": "The ⟦1/⟧ Special Items & Powers tab of the in-game menu displays the special items, ⟦2⟧book⟦/2⟧ powers, and ⟦3⟧mastery⟦/3⟧ powers the player has collected.",
-"vi": "Thẻ ⟦1/⟧ Vật phẩm & Năng lực đặc biệt trong menu hiển thị các vật phẩm đặc biệt, năng lực từ ⟦2⟧sách⟦/2⟧ và năng lực ⟦3⟧Tinh thông⟦/3⟧ đã thu thập được.",
+"vi": "Thẻ ⟦1/⟧ Vật Phẩm & Sức Mạnh Đặc Biệt trong menu hiển thị các vật phẩm đặc biệt, năng lực từ ⟦2⟧sách⟦/2⟧ và năng lực ⟦3⟧Tinh thông⟦/3⟧ đã thu thập được.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -667,7 +667,7 @@
 },
 "067a61d5d2": {
 "src": "The ⟦1⟧Watermelon Band⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"Mother Catch\" ⟦5⟧Achievement⟦/5⟧ (catch 100 ⟦6⟧fish⟦/6⟧). It can also be obtained from ⟦7⟧Emily's outfit services⟦/7⟧ at the ⟦8⟧Desert Festival⟦/8⟧. Female players have a ≈2% chance⟦9/⟧ to receive the outfit with the Watermelon Band.",
-"vi": "⟦1⟧Băng Đô Dưa Hấu⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Bắt lớn\" (câu được 100 con ⟦6⟧cá⟦/6⟧). Cũng có thể nhận từ ⟦7⟧dịch vụ phối đồ của Emily⟦/7⟧ tại ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧; người chơi nữ có tỷ lệ ≈2%⟦9/⟧ nhận được bộ trang phục kèm Băng Đô Dưa Hấu.",
+"vi": "⟦1⟧Băng Đô Dưa Hấu⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Bắt Lớn\" (câu được 100 con ⟦6⟧cá⟦/6⟧). Cũng có thể nhận từ ⟦7⟧dịch vụ phối đồ của Emily⟦/7⟧ tại ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧; người chơi nữ có tỷ lệ ≈2%⟦9/⟧ nhận được bộ trang phục kèm Băng Đô Dưa Hấu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -747,7 +747,7 @@
 },
 "068235384e": {
 "src": "The first reading grants the player a power that allows them to access Marnie's shop when she is not at the counter. As long as the player can enter the building, they can use her shop. Once read, it can be found in ⟦1⟧the Player⟦/1⟧'s Menu on the ⟦2⟧Special Items & Powers⟦/2⟧ tab. Subsequent readings do not give any effects or additional ⟦3⟧XP⟦/3⟧.⟦4/⟧",
-"vi": "Lần đọc đầu tiên sẽ ban cho người chơi năng lực cho phép sử dụng cửa hàng của Marnie ngay cả khi bác không đứng quầy. Chỉ cần vào được bên trong nhà là có thể mở cửa hàng. Sau khi đọc, sách sẽ hiển thị trong mục ⟦2⟧Vật phẩm Đặc biệt & Năng lực⟦/2⟧ thuộc bảng thông tin của ⟦1⟧người chơi⟦/1⟧. Các lần đọc sau không mang lại thêm hiệu ứng hay ⟦3⟧XP⟦/3⟧ nào.⟦4/⟧",
+"vi": "Lần đọc đầu tiên sẽ ban cho người chơi năng lực cho phép sử dụng cửa hàng của Marnie ngay cả khi bác không đứng quầy. Chỉ cần vào được bên trong nhà là có thể mở cửa hàng. Sau khi đọc, sách sẽ hiển thị trong mục ⟦2⟧Vật Phẩm & Sức Mạnh Đặc Biệt⟦/2⟧ thuộc bảng thông tin của ⟦1⟧người chơi⟦/1⟧. Các lần đọc sau không mang lại thêm hiệu ứng hay ⟦3⟧XP⟦/3⟧ nào.⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -767,7 +767,7 @@
 },
 "06872a7086": {
 "src": "Cook (Cook 10 different recipes)",
-"vi": "Đầu bếp (Nấu 10 công thức khác nhau)",
+"vi": "Đầu Bếp (Nấu 10 công thức khác nhau)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -917,7 +917,7 @@
 },
 "06ac43445a": {
 "src": "The Scythe cannot be upgraded at the ⟦1⟧Blacksmith⟦/1⟧, but better scythes may be found. The ⟦2⟧Golden Scythe⟦/2⟧, a more powerful scythe, is found in the ⟦3⟧Quarry Mine⟦/3⟧, accessible after the ⟦4⟧Quarry⟦/4⟧ is unlocked. The most powerful scythe, the ⟦5⟧Iridium Scythe⟦/5⟧, is received once ⟦6⟧the Player⟦/6⟧ has obtained ⟦7⟧Farming Mastery⟦/7⟧.",
-"vi": "Không thể nâng cấp Lưỡi Hái tại ⟦1⟧Tiệm rèn⟦/1⟧, nhưng có thể tìm được các loại Lưỡi Hái tốt hơn. ⟦2⟧Lưỡi Hái Vàng⟦/2⟧ mạnh hơn nằm trong ⟦3⟧Mỏ Bãi Đá⟦/3⟧, mở đường sau khi khai thông ⟦4⟧Bãi Đá⟦/4⟧. Loại mạnh nhất là ⟦5⟧Lưỡi Hái Iridium⟦/5⟧, nhận được khi ⟦6⟧anh/chị⟦/6⟧ đạt ⟦7⟧Tinh thông Trồng Trọt⟦/7⟧.",
+"vi": "Không thể nâng cấp Lưỡi Hái tại ⟦1⟧Tiệm Rèn⟦/1⟧, nhưng có thể tìm được các loại Lưỡi Hái tốt hơn. ⟦2⟧Lưỡi Hái Vàng⟦/2⟧ mạnh hơn nằm trong ⟦3⟧Mỏ Bãi Đá⟦/3⟧, mở đường sau khi khai thông ⟦4⟧Bãi Đá⟦/4⟧. Loại mạnh nhất là ⟦5⟧Lưỡi Hái Iridium⟦/5⟧, nhận được khi ⟦6⟧anh/chị⟦/6⟧ đạt ⟦7⟧Tinh Thông Trồng Trọt⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -927,7 +927,7 @@
 },
 "06b02d16c1": {
 "src": "⟦1⟧⟦2⟧Apple⟦/2⟧⟦/1⟧ • ⟦3⟧Bait⟦/3⟧ • ⟦4⟧⟦5⟧Baryte⟦/5⟧⟦/4⟧ • ⟦6⟧Bouquet⟦/6⟧ • ⟦7⟧⟦8⟧Bruschetta⟦/8⟧⟦/7⟧ • ⟦9⟧Bug Steak⟦/9⟧ • ⟦10⟧⟦11⟧Cave Jelly⟦/11⟧⟦/10⟧ • ⟦12⟧⟦13⟧Cherry⟦/13⟧⟦/12⟧ • ⟦14⟧⟦15⟧Cherry Bomb⟦/15⟧⟦/14⟧ • ⟦16⟧⟦17⟧Combat Quarterly⟦/17⟧⟦/16⟧ • ⟦18⟧⟦19⟧Coral⟦/19⟧⟦/18⟧ • ⟦20⟧⟦21⟧Crab⟦/21⟧⟦/20⟧ • ⟦22⟧⟦23⟧Cranberries⟦/23⟧⟦/22⟧ • ⟦24⟧⟦25⟧Cranberry Candy⟦/25⟧⟦/24⟧ • ⟦26⟧⟦27⟧Cranberry Sauce⟦/27⟧⟦/26⟧ • ⟦28⟧⟦29⟧Crimsonfish⟦/29⟧⟦/28⟧ • ⟦30⟧Dolomite⟦/30⟧ • ⟦31⟧⟦32⟧Dwarf Scroll I⟦/32⟧⟦/31⟧ • ⟦33⟧⟦34⟧Dwarvish Safety Manual⟦/34⟧⟦/33⟧ • ⟦35⟧⟦36⟧Eggplant Parmesan⟦/36⟧⟦/35⟧ • ⟦37⟧⟦38⟧Fireworks (Red)⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Energy Tonic⟦/40⟧⟦/39⟧ • ⟦41⟧⟦42⟧Explosive Ammo⟦/42⟧⟦/41⟧ • ⟦43⟧Fairy Rose⟦/43⟧ • ⟦44⟧⟦45⟧Fire Quartz⟦/45⟧⟦/44⟧ • ⟦46⟧Friendship 101⟦/46⟧  • ⟦47⟧⟦48⟧Helvite⟦/48⟧⟦/47⟧ • ⟦49⟧⟦50⟧Holly⟦/50⟧⟦/49⟧ • ⟦51⟧⟦52⟧Hot Pepper⟦/52⟧⟦/51⟧ • ⟦53⟧⟦54⟧Jasper⟦/54⟧⟦/53⟧ • ⟦55⟧⟦56⟧Jelly⟦/56⟧ (⟦57⟧Traveling Cart⟦/57⟧)⟦/55⟧ • ⟦58⟧⟦59⟧Lava Eel⟦/59⟧⟦/58⟧ • ⟦60⟧⟦61⟧Lobster⟦/61⟧⟦/60⟧ • ⟦62⟧⟦63⟧Magma Geode⟦/63⟧⟦/62⟧ • ⟦64⟧⟦65⟧Mega Bomb⟦/65⟧⟦/64⟧ • ⟦66⟧Melon⟦/66⟧ • ⟦67⟧⟦68⟧Miner's Treat⟦/68⟧⟦/67⟧ • ⟦69⟧Ms. Angler⟦/69⟧ • ⟦70⟧⟦71⟧Mushroom Tree Seed⟦/71⟧⟦/70⟧ • ⟦72⟧Nekoite⟦/72⟧ • ⟦73⟧Peach⟦/73⟧ • ⟦74⟧Pink Cake⟦/74⟧ • ⟦75⟧⟦76⟧Pizza⟦/76⟧⟦/75⟧ • ⟦77⟧Poi⟦/77⟧ • ⟦78⟧⟦79⟧Prize Ticket⟦/79⟧⟦/78⟧ • ⟦80⟧⟦81⟧Radish⟦/81⟧⟦/80⟧ • ⟦82⟧⟦83⟧Radish Salad⟦/83⟧⟦/82⟧ • ⟦84⟧⟦85⟧Red Mullet⟦/85⟧⟦/84⟧ • ⟦86⟧⟦87⟧Red Mushroom⟦/87⟧⟦/86⟧ • ⟦88⟧⟦89⟧Red Plate⟦/89⟧⟦/88⟧ • ⟦90⟧⟦91⟧Red Slime Egg⟦/91⟧⟦/90⟧ • ⟦92⟧⟦93⟧Red Snapper⟦/93⟧⟦/92⟧ • ⟦94⟧⟦95⟧Rhubarb⟦/95⟧⟦/94⟧ • ⟦96⟧⟦97⟧Rhubarb Pie⟦/97⟧⟦/96⟧ • ⟦98⟧⟦99⟧Ruby⟦/99⟧⟦/98⟧ • ⟦100⟧⟦101⟧Ruby Ring⟦/101⟧⟦/100⟧ • ⟦102⟧Salmon⟦/102⟧ • ⟦103⟧Salmon Dinner⟦/103⟧ • ⟦104⟧⟦105⟧Salmonberry⟦/105⟧⟦/104⟧ • ⟦106⟧Sashimi⟦/106⟧ • ⟦107⟧Shrimp⟦/107⟧ • ⟦108⟧Shrimp Cocktail⟦/108⟧ • ⟦109⟧⟦110⟧Son of Crimsonfish⟦/110⟧⟦/109⟧ • ⟦111⟧⟦112⟧Spaghetti⟦/112⟧⟦/111⟧ • ⟦113⟧⟦114⟧Spicy Eel⟦/114⟧⟦/113⟧ • ⟦115⟧Star Shards⟦/115⟧ • ⟦116⟧Strange Bun⟦/116⟧ • ⟦117⟧⟦118⟧Strawberry⟦/118⟧⟦/117⟧ • ⟦119⟧⟦120⟧Sweet Gem Berry⟦/120⟧⟦/119⟧ • ⟦121⟧⟦122⟧Tomato⟦/122⟧⟦/121⟧ • ⟦123⟧⟦124⟧Tulip⟦/124⟧⟦/123⟧ • ⟦125⟧⟦126⟧Vampire Ring⟦/126⟧⟦/125⟧ • ⟦127⟧⟦128⟧Void Mayonnaise⟦/128⟧⟦/127⟧",
-"vi": "⟦1⟧⟦2⟧Táo⟦/2⟧⟦/1⟧ • ⟦3⟧Mồi⟦/3⟧ • ⟦4⟧⟦5⟧Baryt⟦/5⟧⟦/4⟧ • ⟦6⟧Bó Hoa⟦/6⟧ • ⟦7⟧⟦8⟧Bruschetta⟦/8⟧⟦/7⟧ • ⟦9⟧Bít Tết Côn Trùng⟦/9⟧ • ⟦10⟧⟦11⟧Sứa Hang Động⟦/11⟧⟦/10⟧ • ⟦12⟧⟦13⟧Anh Đào⟦/13⟧⟦/12⟧ • ⟦14⟧⟦15⟧Bom Anh Đào⟦/15⟧⟦/14⟧ • ⟦16⟧⟦17⟧Tạp Chí Chiến Đấu Hàng Quý⟦/17⟧⟦/16⟧ • ⟦18⟧⟦19⟧San Hô⟦/19⟧⟦/18⟧ • ⟦20⟧⟦21⟧Cua⟦/21⟧⟦/20⟧ • ⟦22⟧⟦23⟧Nam Việt Quất⟦/23⟧⟦/22⟧ • ⟦24⟧⟦25⟧Kẹo Nam Việt Quất⟦/25⟧⟦/24⟧ • ⟦26⟧⟦27⟧Sốt Nam Việt Quất⟦/27⟧⟦/26⟧ • ⟦28⟧⟦29⟧Cá Đỏ Thẫm⟦/29⟧⟦/28⟧ • ⟦30⟧Dolomit⟦/30⟧ • ⟦31⟧⟦32⟧Cuộn Giấy Người Lùn I⟦/32⟧⟦/31⟧ • ⟦33⟧⟦34⟧Sổ Tay An Toàn Của Người Lùn⟦/34⟧⟦/33⟧ • ⟦35⟧⟦36⟧Cà Tím Parmesan⟦/36⟧⟦/35⟧ • ⟦37⟧⟦38⟧Pháo hoa (Đỏ)⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Thuốc Bổ Năng Lượng⟦/40⟧⟦/39⟧ • ⟦41⟧⟦42⟧Đạn Nổ⟦/42⟧⟦/41⟧ • ⟦43⟧Hoa Hồng Tiên⟦/43⟧ • ⟦44⟧⟦45⟧Thạch Anh Lửa⟦/45⟧⟦/44⟧ • ⟦46⟧Tình Bạn 101⟦/46⟧ • ⟦47⟧⟦48⟧Helvit⟦/48⟧⟦/47⟧ • ⟦49⟧⟦50⟧Cây Nhựa Ruồi⟦/50⟧⟦/49⟧ • ⟦51⟧⟦52⟧Ớt Cay⟦/52⟧⟦/51⟧ • ⟦53⟧⟦54⟧Jasper⟦/54⟧⟦/53⟧ • ⟦55⟧⟦56⟧Thạch⟦/56⟧ (⟦57⟧Xe Hàng Lưu Động⟦/57⟧)⟦/55⟧ • ⟦58⟧⟦59⟧Lươn Dung Nham⟦/59⟧⟦/58⟧ • ⟦60⟧⟦61⟧Tôm Hùm⟦/61⟧⟦/60⟧ • ⟦62⟧⟦63⟧Hốc Tinh Dung Nham⟦/63⟧⟦/62⟧ • ⟦64⟧⟦65⟧Bom Cực Lớn⟦/65⟧⟦/64⟧ • ⟦66⟧Dưa Hấu⟦/66⟧ • ⟦67⟧⟦68⟧Thức Ăn Thợ Mỏ⟦/68⟧⟦/67⟧ • ⟦69⟧Cá Nàng Câu⟦/69⟧ • ⟦70⟧⟦71⟧Hạt Cây Nấm⟦/71⟧⟦/70⟧ • ⟦72⟧Nekoit⟦/72⟧ • ⟦73⟧Đào⟦/73⟧ • ⟦74⟧Bánh Hồng⟦/74⟧ • ⟦75⟧⟦76⟧Pizza⟦/76⟧⟦/75⟧ • ⟦77⟧Poi⟦/77⟧ • ⟦78⟧⟦79⟧Vé Đổi Thưởng⟦/79⟧⟦/78⟧ • ⟦80⟧⟦81⟧Củ Cải⟦/81⟧⟦/80⟧ • ⟦82⟧⟦83⟧Gỏi Củ Cải⟦/83⟧⟦/82⟧ • ⟦84⟧⟦85⟧Cá Đối Đỏ⟦/85⟧⟦/84⟧ • ⟦86⟧⟦87⟧Nấm Đỏ⟦/87⟧⟦/86⟧ • ⟦88⟧⟦89⟧Đĩa Đỏ⟦/89⟧⟦/88⟧ • ⟦90⟧⟦91⟧Trứng Slime Đỏ⟦/91⟧⟦/90⟧ • ⟦92⟧⟦93⟧Cá Hồng Đỏ⟦/93⟧⟦/92⟧ • ⟦94⟧⟦95⟧Đại Hoàng⟦/95⟧⟦/94⟧ • ⟦96⟧⟦97⟧Bánh Đại Hoàng⟦/97⟧⟦/96⟧ • ⟦98⟧⟦99⟧Hồng Ngọc⟦/99⟧⟦/98⟧ • ⟦100⟧⟦101⟧Nhẫn Hồng Ngọc⟦/101⟧⟦/100⟧ • ⟦102⟧Cá Hồi⟦/102⟧ • ⟦103⟧Bữa Tối Cá Hồi⟦/103⟧ • ⟦104⟧⟦105⟧Mâm Xôi⟦/105⟧⟦/104⟧ • ⟦106⟧Sashimi⟦/106⟧ • ⟦107⟧Tôm⟦/107⟧ • ⟦108⟧Tôm Cocktail⟦/108⟧ • ⟦109⟧⟦110⟧Con Trai Của Cá Đỏ Thẫm⟦/110⟧⟦/109⟧ • ⟦111⟧⟦112⟧Mì Ý⟦/112⟧⟦/111⟧ • ⟦113⟧⟦114⟧Lươn Cay⟦/114⟧⟦/113⟧ • ⟦115⟧Mảnh Sao⟦/115⟧ • ⟦116⟧Bánh Lạ⟦/116⟧ • ⟦117⟧⟦118⟧Dâu Tây⟦/118⟧⟦/117⟧ • ⟦119⟧⟦120⟧Quả Ngọc Ngọt⟦/120⟧⟦/119⟧ • ⟦121⟧⟦122⟧Cà Chua⟦/122⟧⟦/121⟧ • ⟦123⟧⟦124⟧Hoa Tulip⟦/124⟧⟦/123⟧ • ⟦125⟧⟦126⟧Nhẫn Ma Cà Rồng⟦/126⟧⟦/125⟧ • ⟦127⟧⟦128⟧Sốt Mayonnaise Hư Không⟦/128⟧⟦/127⟧",
+"vi": "⟦1⟧⟦2⟧Táo⟦/2⟧⟦/1⟧ • ⟦3⟧Mồi⟦/3⟧ • ⟦4⟧⟦5⟧Baryt⟦/5⟧⟦/4⟧ • ⟦6⟧Bó Hoa⟦/6⟧ • ⟦7⟧⟦8⟧Bruschetta⟦/8⟧⟦/7⟧ • ⟦9⟧Bít Tết Côn Trùng⟦/9⟧ • ⟦10⟧⟦11⟧Sứa Hang Động⟦/11⟧⟦/10⟧ • ⟦12⟧⟦13⟧Anh Đào⟦/13⟧⟦/12⟧ • ⟦14⟧⟦15⟧Bom Anh Đào⟦/15⟧⟦/14⟧ • ⟦16⟧⟦17⟧Tạp Chí Chiến Đấu Hàng Quý⟦/17⟧⟦/16⟧ • ⟦18⟧⟦19⟧San Hô⟦/19⟧⟦/18⟧ • ⟦20⟧⟦21⟧Cua⟦/21⟧⟦/20⟧ • ⟦22⟧⟦23⟧Nam Việt Quất⟦/23⟧⟦/22⟧ • ⟦24⟧⟦25⟧Kẹo Nam Việt Quất⟦/25⟧⟦/24⟧ • ⟦26⟧⟦27⟧Sốt Nam Việt Quất⟦/27⟧⟦/26⟧ • ⟦28⟧⟦29⟧Cá Đỏ Thẫm⟦/29⟧⟦/28⟧ • ⟦30⟧Dolomit⟦/30⟧ • ⟦31⟧⟦32⟧Cuộn Giấy Người Lùn I⟦/32⟧⟦/31⟧ • ⟦33⟧⟦34⟧Sổ Tay An Toàn Của Người Lùn⟦/34⟧⟦/33⟧ • ⟦35⟧⟦36⟧Cà Tím Parmesan⟦/36⟧⟦/35⟧ • ⟦37⟧⟦38⟧Pháo Hoa (Đỏ)⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Thuốc Bổ Năng Lượng⟦/40⟧⟦/39⟧ • ⟦41⟧⟦42⟧Đạn Nổ⟦/42⟧⟦/41⟧ • ⟦43⟧Hoa Hồng Tiên⟦/43⟧ • ⟦44⟧⟦45⟧Thạch Anh Lửa⟦/45⟧⟦/44⟧ • ⟦46⟧Tình Bạn 101⟦/46⟧ • ⟦47⟧⟦48⟧Helvit⟦/48⟧⟦/47⟧ • ⟦49⟧⟦50⟧Cây Nhựa Ruồi⟦/50⟧⟦/49⟧ • ⟦51⟧⟦52⟧Ớt Cay⟦/52⟧⟦/51⟧ • ⟦53⟧⟦54⟧Jasper⟦/54⟧⟦/53⟧ • ⟦55⟧⟦56⟧Thạch⟦/56⟧ (⟦57⟧Xe Hàng Lưu Động⟦/57⟧)⟦/55⟧ • ⟦58⟧⟦59⟧Lươn Dung Nham⟦/59⟧⟦/58⟧ • ⟦60⟧⟦61⟧Tôm Hùm⟦/61⟧⟦/60⟧ • ⟦62⟧⟦63⟧Hốc Tinh Dung Nham⟦/63⟧⟦/62⟧ • ⟦64⟧⟦65⟧Bom Cực Lớn⟦/65⟧⟦/64⟧ • ⟦66⟧Dưa Hấu⟦/66⟧ • ⟦67⟧⟦68⟧Thức Ăn Thợ Mỏ⟦/68⟧⟦/67⟧ • ⟦69⟧Cá Nàng Câu⟦/69⟧ • ⟦70⟧⟦71⟧Hạt Giống Cây Nấm⟦/71⟧⟦/70⟧ • ⟦72⟧Nekoit⟦/72⟧ • ⟦73⟧Đào⟦/73⟧ • ⟦74⟧Bánh Hồng⟦/74⟧ • ⟦75⟧⟦76⟧Pizza⟦/76⟧⟦/75⟧ • ⟦77⟧Poi⟦/77⟧ • ⟦78⟧⟦79⟧Vé Đổi Thưởng⟦/79⟧⟦/78⟧ • ⟦80⟧⟦81⟧Củ Cải⟦/81⟧⟦/80⟧ • ⟦82⟧⟦83⟧Gỏi Củ Cải⟦/83⟧⟦/82⟧ • ⟦84⟧⟦85⟧Cá Đối Đỏ⟦/85⟧⟦/84⟧ • ⟦86⟧⟦87⟧Nấm Đỏ⟦/87⟧⟦/86⟧ • ⟦88⟧⟦89⟧Đĩa Đỏ⟦/89⟧⟦/88⟧ • ⟦90⟧⟦91⟧Trứng Slime Đỏ⟦/91⟧⟦/90⟧ • ⟦92⟧⟦93⟧Cá Hồng Đỏ⟦/93⟧⟦/92⟧ • ⟦94⟧⟦95⟧Đại Hoàng⟦/95⟧⟦/94⟧ • ⟦96⟧⟦97⟧Bánh Đại Hoàng⟦/97⟧⟦/96⟧ • ⟦98⟧⟦99⟧Hồng Ngọc⟦/99⟧⟦/98⟧ • ⟦100⟧⟦101⟧Nhẫn Hồng Ngọc⟦/101⟧⟦/100⟧ • ⟦102⟧Cá Hồi⟦/102⟧ • ⟦103⟧Bữa Tối Cá Hồi⟦/103⟧ • ⟦104⟧⟦105⟧Mâm Xôi⟦/105⟧⟦/104⟧ • ⟦106⟧Sashimi⟦/106⟧ • ⟦107⟧Tôm⟦/107⟧ • ⟦108⟧Tôm Cocktail⟦/108⟧ • ⟦109⟧⟦110⟧Con Trai Của Cá Đỏ Thẫm⟦/110⟧⟦/109⟧ • ⟦111⟧⟦112⟧Mì Ý⟦/112⟧⟦/111⟧ • ⟦113⟧⟦114⟧Lươn Cay⟦/114⟧⟦/113⟧ • ⟦115⟧Mảnh Sao⟦/115⟧ • ⟦116⟧Bánh Lạ⟦/116⟧ • ⟦117⟧⟦118⟧Dâu Tây⟦/118⟧⟦/117⟧ • ⟦119⟧⟦120⟧Quả Ngọc Ngọt⟦/120⟧⟦/119⟧ • ⟦121⟧⟦122⟧Cà Chua⟦/122⟧⟦/121⟧ • ⟦123⟧⟦124⟧Hoa Tulip⟦/124⟧⟦/123⟧ • ⟦125⟧⟦126⟧Nhẫn Ma Cà Rồng⟦/126⟧⟦/125⟧ • ⟦127⟧⟦128⟧Sốt Mayonnaise Hư Không⟦/128⟧⟦/127⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1147,7 +1147,7 @@
 },
 "06e3575c68": {
 "src": "Apart from ⟦1⟧Fruit Trees⟦/1⟧, there are 3 types of ⟦2⟧common trees⟦/2⟧ that grow in Stardew Valley: ⟦3⟧Maple Tree⟦/3⟧s, ⟦4⟧Oak Tree⟦/4⟧s, and ⟦5⟧Pine Tree⟦/5⟧s.",
-"vi": "Ngoài ⟦1⟧Cây Ăn Quả⟦/1⟧, có 3 loại ⟦2⟧cây thường⟦/2⟧ mọc tại Thung lũng Stardew: ⟦3⟧Cây Phong⟦/3⟧, ⟦4⟧Cây Sồi⟦/4⟧ và ⟦5⟧Cây Thông⟦/5⟧.",
+"vi": "Ngoài ⟦1⟧Cây Ăn Quả⟦/1⟧, có 3 loại ⟦2⟧cây thường⟦/2⟧ mọc tại Thung Lũng Stardew: ⟦3⟧Cây Phong⟦/3⟧, ⟦4⟧Cây Sồi⟦/4⟧ và ⟦5⟧Cây Thông⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1167,7 +1167,7 @@
 },
 "06e623de58": {
 "src": "Since these seeds grow Forage crops, they will always be of iridium quality if the ⟦1⟧Botanist Profession⟦/1⟧ is chosen.",
-"vi": "Vì loại hạt này cho ra vật phẩm Hái Lượm, sản phẩm thu hoạch sẽ luôn đạt chất lượng iridium nếu chọn ⟦1⟧nghề Nhà Thực Vật Học⟦/1⟧.",
+"vi": "Vì loại hạt này cho ra vật phẩm Hái Lượm, sản phẩm thu hoạch sẽ luôn đạt chất lượng iridium nếu chọn ⟦1⟧nghề Nhà Thực Vật⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1217,7 +1217,7 @@
 },
 "06ecda4468": {
 "src": "Gold Nodes in the ⟦1⟧Skull Cavern⟦/1⟧ rarely at floors 60+ and more commonly at floors 80+",
-"vi": "Mỏ Quặng Vàng trong ⟦1⟧Hang Đầu lâu⟦/1⟧, hiếm gặp từ tầng 60 trở đi và phổ biến hơn từ tầng 80 trở đi",
+"vi": "Mỏ Quặng Vàng trong ⟦1⟧Hang Đầu Lâu⟦/1⟧, hiếm gặp từ tầng 60 trở đi và phổ biến hơn từ tầng 80 trở đi",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1267,7 +1267,7 @@
 },
 "06f7fa46ad": {
 "src": "Although Maple Syrup is labeled \"Artisan Good\" in-game, it does not benefit from the ⟦1⟧Artisan Profession⟦/1⟧, but instead from the ⟦2⟧Tapper Profession⟦/2⟧ (+25% sell price).",
-"vi": "Mặc dù Xi-rô Phong được gắn nhãn \"Hàng thủ công\" trong game, nó không hưởng lợi từ ⟦1⟧nghề Thợ thủ công⟦/1⟧ mà hưởng lợi từ ⟦2⟧nghề Thợ Cạo Mủ⟦/2⟧ (+25% giá bán).",
+"vi": "Mặc dù Xi-rô Phong được gắn nhãn \"Hàng Thủ Công\" trong game, nó không hưởng lợi từ ⟦1⟧nghề Thợ Thủ Công⟦/1⟧ mà hưởng lợi từ ⟦2⟧nghề Thợ Cạo Mủ⟦/2⟧ (+25% giá bán).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1299,7 +1299,7 @@
 },
 "06fa354431": {
 "src": "Perfection Waivers",
-"vi": "Giấy Miễn Trừ Hoàn Hảo",
+"vi": "Giấy Miễn Hoàn Hảo",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,

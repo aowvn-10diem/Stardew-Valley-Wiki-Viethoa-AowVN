@@ -46,7 +46,7 @@
 },
 "760398ee43": {
 "src": "Chance of a ⟦1⟧Fishing Treasure Chest⟦/1⟧ being golden after claiming ⟦2⟧Fishing Mastery⟦/2⟧.",
-"vi": "Tỷ lệ ⟦1⟧Rương Báu Câu Cá⟦/1⟧ là rương vàng sau khi đã nhận ⟦2⟧Tinh thông Câu Cá⟦/2⟧.",
+"vi": "Tỷ lệ ⟦1⟧Rương Báu Câu Cá⟦/1⟧ là rương vàng sau khi đã nhận ⟦2⟧Tinh Thông Câu Cá⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -66,7 +66,7 @@
 },
 "76070d4869": {
 "src": "⟦1⟧Standard farmhouse⟦/1⟧",
-"vi": "⟦1⟧Nhà nông trại Tiêu chuẩn⟦/1⟧",
+"vi": "⟦1⟧Nhà Nông Trại Tiêu Chuẩn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,
@@ -259,7 +259,7 @@
 },
 "762e21f987": {
 "src": "The '⟦1⟧Wumbus'⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall.  It can be won in the Crane Game inside the ⟦3⟧Movie Theater⟦/3⟧, during ⟦4/⟧, when the movie \"Wumbus\" is playing in the Movie Theater.",
-"vi": "'⟦1⟧Wumbus'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí treo tường, có thể gắp trúng tại Máy Gắp Thú bên trong ⟦3⟧Rạp Chiếu Phim⟦/3⟧ vào ⟦4/⟧ khi bộ phim \"Wumbus\" đang công chiếu.",
+"vi": "'⟦1⟧Wumbus'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí treo tường, có thể gắp trúng tại Máy Gắp Quà bên trong ⟦3⟧Rạp Chiếu Phim⟦/3⟧ vào ⟦4/⟧ khi bộ phim \"Wumbus\" đang công chiếu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -421,7 +421,7 @@
 },
 "763edc7dfb": {
 "src": "Artisan (Craft 30 different items)",
-"vi": "Thợ thủ công (Chế tạo 30 vật phẩm khác nhau)",
+"vi": "Thợ Thủ Công (Chế tạo 30 vật phẩm khác nhau)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -586,7 +586,7 @@
 },
 "7661b351ed": {
 "src": "Tap-to-move & Joystick & Buttons",
-"vi": "Chạm để di chuyển & Cần điều khiển & Nút bấm",
+"vi": "Chạm Di Chuyển & Cần Điều Khiển & Nút Bấm",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -616,7 +616,7 @@
 },
 "7667304938": {
 "src": "A fully-grown and unharvested ⟦1⟧flower⟦/1⟧ within 5 tiles of a Bee House (including those grown in ⟦2⟧Garden Pot⟦/2⟧s) will cause it to produce flower honey, which always sells for more than flowerless Wild Honey. Flowers that are normally foraged (⟦3⟧i.e.,⟦/3⟧ ⟦4⟧Crocus⟦/4⟧ and ⟦5⟧Sweet Pea⟦/5⟧) do not affect the honey. Additionally, a ⟦6⟧Dandelion⟦/6⟧ or ⟦7⟧Daffodil⟦/7⟧ will not affect the honey as these items are classified as ⟦8⟧forage⟦/8⟧ rather than flowers.",
-"vi": "Một bông ⟦1⟧hoa⟦/1⟧ đã trưởng thành hoàn toàn và chưa thu hoạch nằm trong phạm vi 5 ô tính từ Nhà Ong (kể cả hoa trồng trong ⟦2⟧Chậu Trồng Cây⟦/2⟧) sẽ khiến Nhà Ong tạo ra Mật Ong hoa, luôn có giá bán cao hơn Mật Ong Rừng không có hoa. Những loài hoa vốn thu được qua hái lượm (⟦3⟧tức là⟦/3⟧ ⟦4⟧Nghệ Tây⟦/4⟧ và ⟦5⟧Đậu Ngọt⟦/5⟧) không ảnh hưởng đến Mật Ong. Ngoài ra, ⟦6⟧Bồ Công Anh⟦/6⟧ và ⟦7⟧Hoa Thủy Tiên⟦/7⟧ cũng không ảnh hưởng đến Mật Ong vì chúng được xếp vào nhóm ⟦8⟧vật phẩm hái lượm⟦/8⟧ thay vì hoa.",
+"vi": "Một bông ⟦1⟧hoa⟦/1⟧ đã trưởng thành hoàn toàn và chưa thu hoạch nằm trong phạm vi 5 ô tính từ Nhà Ong (kể cả hoa trồng trong ⟦2⟧Chậu Trồng Cây⟦/2⟧) sẽ khiến Nhà Ong tạo ra Mật Ong hoa, luôn có giá bán cao hơn Mật Ong Dại không có hoa. Những loài hoa vốn thu được qua hái lượm (⟦3⟧tức là⟦/3⟧ ⟦4⟧Nghệ Tây⟦/4⟧ và ⟦5⟧Đậu Ngọt⟦/5⟧) không ảnh hưởng đến Mật Ong. Ngoài ra, ⟦6⟧Bồ Công Anh⟦/6⟧ và ⟦7⟧Hoa Thủy Tiên⟦/7⟧ cũng không ảnh hưởng đến Mật Ong vì chúng được xếp vào nhóm ⟦8⟧vật phẩm hái lượm⟦/8⟧ thay vì hoa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -647,7 +647,7 @@
 },
 "7672e5c716": {
 "src": "⟦1⟧Skeleton Mages⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in ⟦3⟧the Mines⟦/3⟧ or after activating the ⟦4⟧Shrine of Challenge⟦/4⟧ or during the ⟦5⟧Danger In The Deep⟦/5⟧ quest. They can also be found in the ⟦6⟧Quarry Mine⟦/6⟧ at any time. 50 Skeletons (any type) need to be killed for the ⟦7⟧Monster Eradication Goal⟦/7⟧ at the ⟦8⟧Adventurer's Guild⟦/8⟧.",
-"vi": "⟦1⟧Pháp Sư Xương⟦/1⟧ là một loài ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Mỏ⟦/3⟧ sau khi kích hoạt ⟦4⟧Đền Thử Thách⟦/4⟧ hoặc trong thời gian làm nhiệm vụ ⟦5⟧Hiểm Nguy Dưới Lòng Đất⟦/5⟧. Chúng cũng xuất hiện trong ⟦6⟧Mỏ Bãi Đá⟦/6⟧ vào bất cứ lúc nào. Cần tiêu diệt 50 Xương Khô (bất kỳ loại nào) để hoàn thành ⟦7⟧Mục tiêu Tiêu diệt Quái vật⟦/7⟧ tại ⟦8⟧Hội Thám Hiểm⟦/8⟧.",
+"vi": "⟦1⟧Pháp Sư Xương⟦/1⟧ là một loài ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Mỏ⟦/3⟧, hoặc sau khi kích hoạt ⟦4⟧Đền Thử Thách⟦/4⟧, hoặc trong thời gian làm nhiệm vụ ⟦5⟧Hiểm Nguy Dưới Lòng Đất⟦/5⟧. Chúng cũng xuất hiện trong ⟦6⟧Mỏ Bãi Đá⟦/6⟧ vào bất cứ lúc nào. Cần tiêu diệt 50 Xương Khô (bất kỳ loại nào) để hoàn thành ⟦7⟧Mục tiêu Tiêu diệt Quái vật⟦/7⟧ tại ⟦8⟧Hội Thám Hiểm⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -834,7 +834,7 @@
 },
 "76960f85b2": {
 "src": "The ⟦1⟧Mummified Frog⟦/1⟧ is an item that can be obtained by cutting jungle ⟦2⟧weeds⟦/2⟧ in the ⟦3⟧Ginger Island jungle⟦/3⟧ or in floors 40 – 69 of the ⟦4⟧Dangerous Mines⟦/4⟧. Jungle weeds normally have a 1% chance to drop a Mummified Frog, except for the first Mummified Frog found after unlocking the ⟦5⟧Island Field Office⟦/5⟧, which has a 10% chance instead.",
-"vi": "⟦1⟧Ếch Ướp Xác⟦/1⟧ là vật phẩm thu được khi cắt ⟦2⟧cỏ dại⟦/2⟧ rừng rậm ở ⟦3⟧khu rừng Đảo Gừng⟦/3⟧ hoặc tại các tầng 40–69 của ⟦4⟧Hầm Mỏ Nguy hiểm⟦/4⟧. Cỏ dại rừng rậm thường có 1% tỉ lệ rơi Ếch Ướp Xác, riêng con Ếch Ướp Xác đầu tiên sau khi mở khóa ⟦5⟧Văn Phòng Dã Chiến Đảo⟦/5⟧ có tỉ lệ rơi là 10%.",
+"vi": "⟦1⟧Ếch Ướp Xác⟦/1⟧ là vật phẩm thu được khi cắt ⟦2⟧cỏ dại⟦/2⟧ rừng rậm ở ⟦3⟧khu rừng Đảo Gừng⟦/3⟧ hoặc tại các tầng 40–69 của ⟦4⟧Hầm Mỏ Nguy Hiểm⟦/4⟧. Cỏ dại rừng rậm thường có 1% tỉ lệ rơi Ếch Ướp Xác, riêng con Ếch Ướp Xác đầu tiên sau khi mở khóa ⟦5⟧Văn Phòng Dã Chiến Đảo⟦/5⟧ có tỉ lệ rơi là 10%.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -874,7 +874,7 @@
 },
 "76a5072f28": {
 "src": "Moves to the left examination room in Harvey's Clinic.",
-"vi": "Di chuyển vào phòng khám bên trái trong Trạm Xá của Harvey.",
+"vi": "Di chuyển vào phòng khám bên trái trong Trạm Xá Của Harvey.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1145,7 +1145,7 @@
 },
 "76d7b0be27": {
 "src": "⟦1/⟧⟦2/⟧ in ⟦3⟧The Mines⟦/3⟧ or ⟦4⟧Skull Cavern⟦/4⟧⟦5/⟧",
-"vi": "⟦1/⟧⟦2/⟧ trong ⟦3⟧Hầm Mỏ⟦/3⟧ hoặc ⟦4⟧Hang Đầu lâu⟦/4⟧⟦5/⟧",
+"vi": "⟦1/⟧⟦2/⟧ trong ⟦3⟧Hầm Mỏ⟦/3⟧ hoặc ⟦4⟧Hang Đầu Lâu⟦/4⟧⟦5/⟧",
 "status": "DA_DICH",
 "kind": "param:infobox artifact.os",
 "n": 2,
@@ -1206,7 +1206,7 @@
 },
 "76d9f7f7df": {
 "src": "South of the ⟦1⟧Museum⟦/1⟧ to ⟦2⟧the Beach⟦/2⟧",
-"vi": "Từ phía nam ⟦1⟧Bảo tàng⟦/1⟧ xuống ⟦2⟧Bãi Biển⟦/2⟧",
+"vi": "Từ phía nam ⟦1⟧Bảo Tàng⟦/1⟧ xuống ⟦2⟧Bãi Biển⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1326,7 +1326,7 @@
 },
 "76ea7f2043": {
 "src": "See? [Player] agrees with me.",
-"vi": "Thấy chưa? [Player] đồng ý với anh đấy.",
+"vi": "Thấy chưa? [Tên người chơi] đồng ý với anh đấy.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1396,7 +1396,7 @@
 },
 "76f7ffa835": {
 "src": "A New Friend (Reach a 5-heart friend level with someone)",
-"vi": "Người bạn mới (Đạt mức tình bạn 5 tim với một người)",
+"vi": "Người Bạn Mới (Đạt mức tình bạn 5 tim với một người)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

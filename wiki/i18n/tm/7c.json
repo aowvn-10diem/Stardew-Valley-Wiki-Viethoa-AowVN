@@ -64,7 +64,7 @@
 },
 "7c086aad7f": {
 "src": "⟦1⟧Skull Cavern⟦/1⟧ treasure rooms",
-"vi": "Phòng kho báu ⟦1⟧Hang Đầu lâu⟦/1⟧",
+"vi": "Phòng kho báu ⟦1⟧Hang Đầu Lâu⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 7,
@@ -337,7 +337,7 @@
 },
 "7c4b5fe2df": {
 "src": "Enter ⟦1⟧Marnie's Ranch⟦/1⟧ while Shane is home after triggering Shane's six heart event.",
-"vi": "Vào ⟦1⟧Trang trại của Marnie⟦/1⟧ khi Shane đang ở nhà, sau khi đã kích hoạt sự kiện 6 tim của Shane.",
+"vi": "Vào ⟦1⟧Trang Trại Của Marnie⟦/1⟧ khi Shane đang ở nhà, sau khi đã kích hoạt sự kiện 6 tim của Shane.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -377,7 +377,7 @@
 },
 "7c51eeaf43": {
 "src": "Pike can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 3 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The primary output is yellow Pike ⟦2⟧Roe⟦/2⟧ (⟦3/⟧), but ⟦4⟧Bug Meat⟦/4⟧ is also possible starting at population 9.",
-"vi": "Có thể thả Cá Chó vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sẽ sinh sản sau mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ chó màu vàng (⟦3/⟧), nhưng từ mốc 9 con trở lên ao cũng có thể tạo ra ⟦4⟧Thịt Côn Trùng⟦/4⟧.",
+"vi": "Có thể thả Cá Chó vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sẽ sinh sản sau mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ Chó màu vàng (⟦3/⟧), nhưng từ mốc 9 con trở lên ao cũng có thể tạo ra ⟦4⟧Thịt Côn Trùng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -387,7 +387,7 @@
 },
 "7c52701576": {
 "src": "Leaves his room and stands by the fireplace at ⟦1⟧Marnie's Ranch⟦/1⟧.",
-"vi": "Rời phòng và đứng cạnh lò sưởi tại ⟦1⟧Trang trại của Marnie⟦/1⟧.",
+"vi": "Rời phòng và đứng cạnh lò sưởi tại ⟦1⟧Trang Trại Của Marnie⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -467,7 +467,7 @@
 },
 "7c613e0acf": {
 "src": "⟦1⟧Fishing⟦/1⟧ at ⟦2⟧Calico Desert⟦/2⟧ southern pond",
-"vi": "⟦1⟧Câu Cá⟦/1⟧ tại ao phía nam ⟦2⟧Sa mạc Calico⟦/2⟧",
+"vi": "⟦1⟧Câu Cá⟦/1⟧ tại ao phía nam ⟦2⟧Sa Mạc Calico⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -732,7 +732,7 @@
 },
 "7c84f2076f": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Enemies killed by magic arrows count as kills towards ⟦4⟧quests⟦/4⟧ & ⟦5⟧Monster Eradication Goals⟦/5⟧.⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Kẻ địch bị hạ bởi mũi tên ma thuật được tính vào số lượng hạ gục cho ⟦4⟧nhiệm vụ⟦/4⟧ và ⟦5⟧Mục Tiêu Tiêu Diệt Quái Vật⟦/5⟧.⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Kẻ địch bị mũi tên ma thuật hạ gục được tính vào số lượng hạ gục cho ⟦4⟧nhiệm vụ⟦/4⟧ và ⟦5⟧Mục Tiêu Tiêu Diệt Quái Vật⟦/5⟧.⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -937,7 +937,7 @@
 },
 "7ca8bdd2db": {
 "src": "It can also be acquired from a ⟦1⟧Flounder⟦/1⟧ ⟦2⟧Fish Pond⟦/2⟧ with a population of at least 7. The ⟦3⟧Bookseller⟦/3⟧ may trade 3 Sea Jelly for 1 ⟦4⟧Jewels Of The Sea⟦/4⟧ each, provided the player has already earned the power from that book. It can also be gifted by a ⟦5⟧pet⟦/5⟧ turtle with max ⟦6⟧friendship⟦/6⟧.",
-"vi": "Cũng có thể nhận được từ ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Bơn⟦/1⟧ với số lượng từ 7 con trở lên. ⟦3⟧Người Bán Sách⟦/3⟧ có thể đổi 3 Sứa Biển lấy 1 ⟦4⟧Ngọc Biển Khơi⟦/4⟧ mỗi cuốn, với điều kiện anh/chị đã nhận sức mạnh từ cuốn sách đó. Ngoài ra, ⟦5⟧thú cưng⟦/5⟧ rùa đạt tối đa điểm ⟦6⟧tình bạn⟦/6⟧ cũng có thể tặng vật phẩm này.",
+"vi": "Cũng có thể nhận được từ ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Bơn⟦/1⟧ với số lượng từ 7 con trở lên. ⟦3⟧Người Bán Sách⟦/3⟧ có thể đổi 3 Sứa Biển lấy 1 ⟦4⟧Ngọc Biển Khơi⟦/4⟧ mỗi cuốn, với điều kiện anh/chị đã nhận sức mạnh từ cuốn sách đó. Ngoài ra, ⟦5⟧thú cưng⟦/5⟧ rùa đạt tối đa ⟦6⟧độ thân thiện⟦/6⟧ cũng có thể tặng vật phẩm này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1059,7 +1059,7 @@
 },
 "7cbf42a3ea": {
 "src": "⟦1/⟧ (if using ⟦2⟧Rice⟦/2⟧ from the ⟦3⟧Mill⟦/3⟧ and ⟦4⟧Vinegar⟦/4⟧ from a ⟦5⟧keg⟦/5⟧)",
-"vi": "⟦1/⟧ (nếu dùng ⟦2⟧Gạo⟦/2⟧ từ ⟦3⟧Cối Xay⟦/3⟧ và ⟦4⟧Giấm⟦/4⟧ từ ⟦5⟧Thùng ủ⟦/5⟧)",
+"vi": "⟦1/⟧ (nếu dùng ⟦2⟧Gạo⟦/2⟧ từ ⟦3⟧Cối Xay⟦/3⟧ và ⟦4⟧Giấm⟦/4⟧ từ ⟦5⟧Thùng Ủ⟦/5⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1151,7 +1151,7 @@
 },
 "7cd1645647": {
 "src": "The ⟦1⟧Ossified Blade⟦/1⟧ is a ⟦2⟧sword weapon⟦/2⟧ that can be obtained as a possible reward in the chest at floor 90 of ⟦3⟧the Mines⟦/3⟧ if \"remixed\" mine rewards are selected in the ⟦4⟧Advanced Options⟦/4⟧ menu when starting a new game. It can also be found from opening a ⟦5⟧Mystery Box⟦/5⟧ or ⟦6⟧Golden Mystery Box⟦/6⟧ at the ⟦7⟧Blacksmith⟦/7⟧.",
-"vi": "⟦1⟧Lưỡi Kiếm Hóa Xương⟦/1⟧ là một ⟦2⟧vũ khí kiếm⟦/2⟧ có thể nhận làm phần thưởng trong rương tầng 90 của ⟦3⟧Hầm Mỏ⟦/3⟧ nếu bật phần thưởng Hầm Mỏ \"ngẫu nhiên\" trong menu ⟦4⟧Tùy Chọn Nâng Cao⟦/4⟧ khi tạo lượt chơi mới. Cũng có thể tìm thấy khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧ hoặc ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧ tại ⟦7⟧Tiệm rèn⟦/7⟧.",
+"vi": "⟦1⟧Lưỡi Kiếm Hóa Xương⟦/1⟧ là một ⟦2⟧vũ khí kiếm⟦/2⟧ có thể nhận làm phần thưởng trong rương tầng 90 của ⟦3⟧Hầm Mỏ⟦/3⟧ nếu bật phần thưởng Hầm Mỏ \"hòa trộn\" trong menu ⟦4⟧Tùy Chọn Nâng Cao⟦/4⟧ khi tạo lượt chơi mới. Cũng có thể tìm thấy khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧ hoặc ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧ tại ⟦7⟧Tiệm Rèn⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1202,7 +1202,7 @@
 },
 "7cd96b157e": {
 "src": "+1-2 Defense",
-"vi": "+1-2 Phòng thủ",
+"vi": "+1-2 Phòng Thủ",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1293,7 +1293,7 @@
 },
 "7cec4c6db9": {
 "src": "The ⟦1⟧Futan Bear⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧. It's also available from the ⟦7⟧Furniture Catalogue⟦/7⟧ for ⟦8/⟧. It can also be won from the Crane Game inside the ⟦9⟧Movie Theater⟦/9⟧, during any season.",
-"vi": "⟦1⟧Gấu Futan⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧. Vật phẩm có thể xuất hiện luân phiên trong danh sách bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧, có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧, và cũng có thể giành được từ Máy Gắp Thú trong ⟦9⟧Rạp Chiếu Phim⟦/9⟧ vào bất kỳ mùa nào.",
+"vi": "⟦1⟧Gấu Futan⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧. Vật phẩm có thể xuất hiện luân phiên trong danh sách bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧, có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧, và cũng có thể giành được từ Máy Gắp Quà trong ⟦9⟧Rạp Chiếu Phim⟦/9⟧ vào bất kỳ mùa nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1363,7 +1363,7 @@
 },
 "7cf66ebfd9": {
 "src": "The ⟦1⟧Chub⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in ⟦3⟧the mountain lake⟦/3⟧ and the ⟦4⟧Cindersap Forest River⟦/4⟧ during all seasons.  Unlike most fish found in the Forest River, it cannot be caught in ⟦5⟧Pelican Town⟦/5⟧. It can also be gifted by a ⟦6⟧pet⟦/6⟧ cat with max ⟦7⟧friendship⟦/7⟧. It may also randomly appear in ⟦8⟧Krobus⟦/8⟧' shop on ⟦9⟧Wednesdays⟦/9⟧ for ⟦10/⟧, or at the ⟦11⟧Traveling Cart⟦/11⟧ for ⟦12/⟧.",
-"vi": "⟦1⟧Cá Vây⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu tại ⟦3⟧hồ trên núi⟦/3⟧ và ⟦4⟧sông Rừng Cindersap⟦/4⟧ vào tất cả các mùa. Khác với hầu hết các loài cá ở sông Rừng, loài này không thể câu ở ⟦5⟧Thị trấn Pelican⟦/5⟧. Nó cũng có thể được mèo ⟦6⟧thú cưng⟦/6⟧ đạt tối đa ⟦7⟧độ thân thiện⟦/7⟧ tặng. Ngoài ra còn có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦8⟧Krobus⟦/8⟧ vào ⟦9⟧Thứ Tư⟦/9⟧ với giá ⟦10/⟧, hoặc tại ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ với giá ⟦12/⟧.",
+"vi": "⟦1⟧Cá Vây⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu tại ⟦3⟧hồ trên núi⟦/3⟧ và ⟦4⟧sông Rừng Cindersap⟦/4⟧ vào tất cả các mùa. Khác với hầu hết các loài cá ở sông Rừng, loài này không thể câu ở ⟦5⟧Thị Trấn Pelican⟦/5⟧. Nó cũng có thể được mèo ⟦6⟧thú cưng⟦/6⟧ đạt tối đa ⟦7⟧độ thân thiện⟦/7⟧ tặng. Ngoài ra còn có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦8⟧Krobus⟦/8⟧ vào ⟦9⟧Thứ Tư⟦/9⟧ với giá ⟦10/⟧, hoặc tại ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ với giá ⟦12/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1383,7 +1383,7 @@
 },
 "7cffbb5b8d": {
 "src": "While this mainly acts as a toggle between the normal Skull Caverns (difficulty 0) and the \"dangerous\" Skull Caverns (difficulty > 0), there are some effects which stack. This includes the following:",
-"vi": "Dù chủ yếu đóng vai trò công tắc chuyển giữa Hang Đầu lâu thường (độ khó 0) và Hang Đầu lâu \"nguy hiểm\" (độ khó > 0), vẫn có một số hiệu ứng cộng dồn theo cấp độ khó, bao gồm:",
+"vi": "Dù chủ yếu đóng vai trò công tắc chuyển giữa Hang Đầu Lâu thường (độ khó 0) và Hang Đầu Lâu \"nguy hiểm\" (độ khó > 0), vẫn có một số hiệu ứng cộng dồn theo cấp độ khó, bao gồm:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

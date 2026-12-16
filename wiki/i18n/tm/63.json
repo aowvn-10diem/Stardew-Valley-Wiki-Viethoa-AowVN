@@ -153,7 +153,7 @@
 },
 "631bf09603": {
 "src": "On the third day, Marnie and you are waiting outside the saloon, and Shane goes in. You try to catch him in the act of drinking, but he is instead standing in front of an arcade machine. Marnie is confused and asks about the cans on the floor, and Shane explains that they're Joja Cola cans. He also explains that playing video games helps him calm the urge to drink.",
-"vi": "Vào ngày thứ ba, Marnie và anh/chị chờ bên ngoài quán rượu, rồi thấy Shane đi vào trong. Anh/chị định bắt quả tang anh đang uống rượu, nhưng thay vào đó lại thấy anh đang đứng trước một máy chơi game thùng. Marnie bối rối hỏi về mấy cái lon dưới sàn, và Shane giải thích rằng đó là những Lon Nước Ngọt Joja. Anh cũng giải thích rằng chơi trò chơi điện tử giúp anh kiềm chế cơn thèm rượu.",
+"vi": "Vào ngày thứ ba, Marnie và anh/chị chờ bên ngoài quán rượu, rồi thấy Shane đi vào trong. Anh/chị định bắt quả tang anh đang uống rượu, nhưng thay vào đó lại thấy anh đang đứng trước một máy chơi game thùng. Marnie bối rối hỏi về mấy cái lon dưới sàn, và Shane giải thích rằng đó là những lon Nước Ngọt Joja. Anh cũng giải thích rằng chơi trò chơi điện tử giúp anh kiềm chế cơn thèm rượu.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -173,7 +173,7 @@
 },
 "631e891e6b": {
 "src": "Are you going to be dancing today, [Player]?",
-"vi": "Hôm nay cháu có định tham gia khiêu vũ không, [Player]?",
+"vi": "Hôm nay cháu có định tham gia khiêu vũ không, [Tên người chơi]?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -213,7 +213,7 @@
 },
 "6322cf7160": {
 "src": "Occasionally, the golden walnut north of the entrance to Qi’s Walnut Room may fly off screen when shaken (like a ⟦1⟧Garbage Can⟦/1⟧ lid exploding, but without the sound) and not be counted as collected, making ⟦2⟧Perfection⟦/2⟧ impossible. The only workaround is to ask the Golden Joja Parrot to find the walnut.",
-"vi": "Đôi khi Quả Óc Chó Vàng ở phía bắc lối vào Phòng Hạt óc chó của Qi có thể bay ra khỏi màn hình khi rung bụi cây (giống nắp ⟦1⟧Thùng Rác⟦/1⟧ bật tung nhưng không có tiếng) và không được tính là đã nhặt, khiến việc đạt ⟦2⟧Hoàn Hảo⟦/2⟧ bất khả thi. Cách khắc phục duy nhất là nhờ Vẹt Vàng Joja tìm giúp.",
+"vi": "Đôi khi Quả Óc Chó Vàng ở phía bắc lối vào Phòng Hạt Óc Chó Của Qi có thể bay ra khỏi màn hình khi rung bụi cây (giống nắp ⟦1⟧Thùng Rác⟦/1⟧ bật tung nhưng không có tiếng) và không được tính là đã nhặt, khiến việc đạt ⟦2⟧Hoàn Hảo⟦/2⟧ bất khả thi. Cách khắc phục duy nhất là nhờ Vẹt Joja Vàng tìm giúp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -303,7 +303,7 @@
 },
 "633a9466a7": {
 "src": "Multiple harvest crops and fertilizer will never disappear from the greenhouse unless removed by the player. This is also true on ⟦1⟧Ginger Island⟦/1⟧. A cheap seed such as ⟦2⟧wheat⟦/2⟧ or ⟦3⟧parsnip⟦/3⟧ can be used in such a case to keep the fertilizer intact.",
-"vi": "Cây trồng thu hoạch nhiều lần và phân bón sẽ không bao giờ biến mất khỏi Nhà Kính trừ khi người chơi tự phá bỏ. Điều này cũng đúng trên ⟦1⟧Đảo Gừng⟦/1⟧. Có thể dùng một loại hạt giống rẻ tiền như ⟦2⟧Lúa mì⟦/2⟧ hoặc ⟦3⟧Củ Parsnip⟦/3⟧ trong trường hợp này để giữ nguyên phân bón.",
+"vi": "Cây trồng thu hoạch nhiều lần và phân bón sẽ không bao giờ biến mất khỏi Nhà Kính trừ khi người chơi tự phá bỏ. Điều này cũng đúng trên ⟦1⟧Đảo Gừng⟦/1⟧. Có thể dùng một loại hạt giống rẻ tiền như ⟦2⟧Lúa Mì⟦/2⟧ hoặc ⟦3⟧Củ Parsnip⟦/3⟧ trong trường hợp này để giữ nguyên phân bón.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -355,7 +355,7 @@
 },
 "6342e486b0": {
 "src": "⟦1⟧At the ⟦2⟧Museum⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧Tại ⟦2⟧Bảo tàng⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧Tại ⟦2⟧Bảo Tàng⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -396,7 +396,7 @@
 },
 "634ac5dbb6": {
 "src": "⟦1/⟧⟦2/⟧(⟦3⟧Available after completion of ⟦4⟧Tropical Fish⟦/4⟧ quest⟦/3⟧)",
-"vi": "⟦1/⟧⟦2/⟧(⟦3⟧Mở bán sau khi hoàn thành nhiệm vụ ⟦4⟧Cá Nhiệt Đới⟦/4⟧⟦/3⟧)",
+"vi": "⟦1/⟧⟦2/⟧(⟦3⟧Mở bán sau khi hoàn thành nhiệm vụ ⟦4⟧Hải Sản Nhiệt Đới⟦/4⟧⟦/3⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -426,7 +426,7 @@
 },
 "634f455a3b": {
 "src": "⟦1⟧\"Exotic Spirits\"⟦/1⟧: Gus will send you a letter on the 19th of ⟦2⟧Winter⟦/2⟧, Year 2, requesting a ⟦3⟧Coconut⟦/3⟧. The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧\"Thức Uống Kỳ Lạ\"⟦/1⟧: Gus sẽ gửi thư cho anh/chị vào ngày 19 ⟦2⟧Mùa Đông⟦/2⟧, Năm thứ 2, yêu cầu một quả ⟦3⟧Dừa⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "⟦1⟧\"Thức Uống Kỳ Lạ\"⟦/1⟧: Gus sẽ gửi thư cho anh/chị vào ngày 19 ⟦2⟧Mùa Đông⟦/2⟧, Năm thứ 2, yêu cầu một quả ⟦3⟧Dừa⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -568,7 +568,7 @@
 },
 "636d7e8214": {
 "src": "Placing a Wicked Statue in a ⟦1⟧Slime Hutch⟦/1⟧ prevents the witch from visiting it and turning all ⟦2⟧Slimes⟦/2⟧ black.",
-"vi": "Đặt một bức Tượng Quỷ Quái trong ⟦1⟧Nhà Nuôi Slime⟦/1⟧ sẽ ngăn phù thủy ghé thăm và biến toàn bộ ⟦2⟧Chất Nhờn⟦/2⟧ thành màu đen.",
+"vi": "Đặt một bức Tượng Quỷ Quái trong ⟦1⟧Nhà Nuôi Slime⟦/1⟧ sẽ ngăn Mụ Phù Thủy ghé thăm và biến toàn bộ ⟦2⟧Chất Nhờn⟦/2⟧ thành màu đen.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -870,7 +870,7 @@
 },
 "63a8d143cc": {
 "src": "Similar to how it is possible to sell crops directly to ⟦1⟧Pierre⟦/1⟧, it is also possible to sell ⟦2⟧gems⟦/2⟧, ⟦3⟧minerals⟦/3⟧, ore, and bars directly to Clint. Note that Clint will not directly buy any kind of ⟦4⟧geodes⟦/4⟧ (although it is possible to sell any ores they contain back to him).",
-"vi": "Tương tự như việc có thể bán nông sản trực tiếp cho ⟦1⟧Pierre⟦/1⟧, người chơi cũng có thể bán ⟦2⟧đá quý⟦/2⟧, ⟦3⟧khoáng sản⟦/3⟧, quặng và thanh kim loại trực tiếp cho Clint. Lưu ý rằng Clint sẽ không mua trực tiếp bất kỳ loại ⟦4⟧Hốc Tinh⟦/4⟧ nào (nhưng có thể bán lại các loại quặng mở ra từ chúng cho anh ấy).",
+"vi": "Tương tự như việc có thể bán nông sản trực tiếp cho ⟦1⟧Pierre⟦/1⟧, người chơi cũng có thể bán ⟦2⟧đá quý⟦/2⟧, ⟦3⟧khoáng sản⟦/3⟧, quặng và thỏi kim loại trực tiếp cho Clint. Lưu ý rằng Clint sẽ không mua trực tiếp bất kỳ loại ⟦4⟧Hốc Tinh⟦/4⟧ nào (nhưng có thể bán lại các loại quặng mở ra từ chúng cho anh ấy).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1154,7 +1154,7 @@
 },
 "63dd424d39": {
 "src": "The trick to reaching the end is to take the secret passage, which begins just underneath and to the left of the \"?\" signpost, and then continues to the right inside the cave to the North. It weaves to the left and right, which requires a little bit of blind navigation. Wearing a ring which provides light, such as the Glow Ring, will allow the player to track their movement more easily. They will exit down into the treasure section of the maze. Inside the treasure chest is a Golden Pumpkin.",
-"vi": "Mẹo để đi tới cuối mê cung là đi qua lối đi bí mật bắt đầu ngay bên dưới và phía trái biển báo \"?\", sau đó tiếp tục đi sang phải bên trong hang động ở phía Bắc. Lối đi ngoằn ngoèo sang trái rồi sang phải nên cần dò đường đôi chút trong bóng tối. Đeo một chiếc Nhẫn Phát Sáng như Nhẫn Phát Sáng sẽ giúp anh/chị dễ theo dõi vị trí di chuyển hơn. Anh/chị sẽ đi ra ở khu vực kho báu của mê cung. Bên trong Rương Báu có một Bí Ngô Vàng.",
+"vi": "Mẹo để đi tới cuối mê cung là đi qua lối đi bí mật bắt đầu ngay bên dưới và phía trái biển báo \"?\", sau đó tiếp tục đi sang phải bên trong hang động ở phía Bắc. Lối đi ngoằn ngoèo sang trái rồi sang phải nên cần dò đường đôi chút trong bóng tối. Đeo nhẫn có khả năng phát sáng, chẳng hạn Nhẫn Phát Sáng, sẽ giúp anh/chị dễ theo dõi vị trí di chuyển hơn. Anh/chị sẽ đi ra ở khu vực kho báu của mê cung. Bên trong Rương Báu có một Bí Ngô Vàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1256,7 +1256,7 @@
 },
 "63f4d2fc08": {
 "src": "The '⟦1⟧It Howls In The Rain'⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall.  It can be won in the Crane Game inside the ⟦3⟧Movie Theater⟦/3⟧, during ⟦4/⟧, when the movie \"It Howls In The Rain\" is playing in the Movie Theater.",
-"vi": "Áp phích '⟦1⟧Nó Gào Thét Trong Mưa'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí treo tường. Có thể gắp được từ Máy Gắp Thú bên trong ⟦3⟧Rạp Chiếu Phim⟦/3⟧ vào ⟦4/⟧, khi bộ phim \"Nó Gào Thét Trong Mưa\" đang công chiếu tại Rạp Chiếu Phim.",
+"vi": "Áp phích '⟦1⟧Nó Gầm Gừ Trong Mưa'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí treo tường. Có thể gắp được từ Máy Gắp Quà bên trong ⟦3⟧Rạp Chiếu Phim⟦/3⟧ vào ⟦4/⟧, khi bộ phim \"Nó Gào Thét Trong Mưa\" đang công chiếu tại Rạp Chiếu Phim.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1276,7 +1276,7 @@
 },
 "63f5febf9d": {
 "src": "Topaz is requested by ⟦1⟧Emily⟦/1⟧ as part of her ⟦2⟧\"Rock Rejuvenation\" special order⟦/2⟧.",
-"vi": "⟦1⟧Emily⟦/1⟧ yêu cầu Hoàng Ngọc trong ⟦2⟧đơn đặt hàng đặc biệt \"Tái Tạo Đá Quý\"⟦/2⟧ của cô.",
+"vi": "⟦1⟧Emily⟦/1⟧ yêu cầu Hoàng Ngọc trong ⟦2⟧đơn đặt hàng đặc biệt \"Khoáng Thạch Hồi Xuân\"⟦/2⟧ của cô.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

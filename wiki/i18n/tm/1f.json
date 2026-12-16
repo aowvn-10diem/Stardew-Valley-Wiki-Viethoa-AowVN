@@ -11,7 +11,7 @@
 },
 "1f021da8a0": {
 "src": "A ⟦1⟧Random Event⟦/1⟧ can occur whereby a ⟦2⟧Witch⟦/2⟧ turns all the slimes in a hutch into Black/Transparent ⟦3⟧Slimes⟦/3⟧.",
-"vi": "Một ⟦1⟧Sự kiện Ngẫu nhiên⟦/1⟧ có thể xảy ra, trong đó ⟦2⟧Phù thủy⟦/2⟧ sẽ biến toàn bộ Slime trong nhà nuôi thành ⟦3⟧Chất Nhờn⟦/3⟧ Đen/Trong suốt.",
+"vi": "Một ⟦1⟧Sự kiện Ngẫu nhiên⟦/1⟧ có thể xảy ra, trong đó ⟦2⟧Mụ Phù Thủy⟦/2⟧ sẽ biến toàn bộ Slime trong nhà nuôi thành ⟦3⟧Slime⟦/3⟧ Đen/Trong suốt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "1f04db8568": {
 "src": "The ⟦1⟧Upright Piano⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that can be purchased from the ⟦3⟧Magic Shop Boat⟦/3⟧ at the ⟦4⟧Night Market⟦/4⟧ for ⟦5/⟧.",
-"vi": "⟦1⟧Đàn Piano Đứng⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể mua tại ⟦3⟧Thuyền Phép Thuật⟦/3⟧ trong ⟦4⟧Chợ Đêm⟦/4⟧ với giá ⟦5/⟧.",
+"vi": "⟦1⟧Đàn Piano Đứng⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể mua tại ⟦3⟧Thuyền Cửa Hàng Phép Thuật⟦/3⟧ trong ⟦4⟧Chợ Đêm⟦/4⟧ với giá ⟦5/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "1f094c8c9d": {
 "src": "⟦1/⟧ Spring Foraging Bundle",
-"vi": "⟦1/⟧ Gói Hái Lượm Mùa Xuân",
+"vi": "⟦1/⟧ Gói Sản Phẩm Hái Lượm Mùa Xuân",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -293,7 +293,7 @@
 },
 "1f2f9df2ff": {
 "src": "If the player enters ⟦1⟧Town⟦/1⟧ from ⟦2⟧the Beach⟦/2⟧, ⟦3⟧the Sewers⟦/3⟧, or by exiting the ⟦4⟧Blacksmith⟦/4⟧, the ⟦5⟧Community Center⟦/5⟧, ⟦6⟧Harvey's Clinic⟦/6⟧, ⟦7⟧JojaMart⟦/7⟧, the ⟦8⟧Movie Theater⟦/8⟧ or the ⟦9⟧Museum⟦/9⟧, the Town theme will be triggered (given the weather, season and time conditions are met). It will also be triggered when exiting any town building if no music was previously playing.",
-"vi": "Nếu người chơi đi vào ⟦1⟧Thị trấn⟦/1⟧ từ ⟦2⟧Bãi Biển⟦/2⟧, ⟦3⟧Cống Ngầm⟦/3⟧, hoặc bước ra từ ⟦4⟧Tiệm rèn⟦/4⟧, ⟦5⟧Nhà Văn Hóa⟦/5⟧, ⟦6⟧Trạm Xá của Harvey⟦/6⟧, ⟦7⟧Siêu Thị Joja⟦/7⟧, ⟦8⟧Rạp Chiếu Phim⟦/8⟧ hay ⟦9⟧Bảo tàng⟦/9⟧, nhạc nền Thị trấn sẽ kích hoạt (nếu đáp ứng điều kiện thời tiết, mùa và thời gian). Nhạc cũng sẽ phát khi bước ra khỏi bất kỳ công trình nào trong thị trấn nếu trước đó không có nhạc.",
+"vi": "Nếu người chơi đi vào ⟦1⟧Thị trấn⟦/1⟧ từ ⟦2⟧Bãi Biển⟦/2⟧, ⟦3⟧Cống Ngầm⟦/3⟧, hoặc bước ra từ ⟦4⟧Tiệm Rèn⟦/4⟧, ⟦5⟧Nhà Văn Hóa⟦/5⟧, ⟦6⟧Trạm Xá Của Harvey⟦/6⟧, ⟦7⟧Siêu Thị Joja⟦/7⟧, ⟦8⟧Rạp Chiếu Phim⟦/8⟧ hay ⟦9⟧Bảo Tàng⟦/9⟧, nhạc nền Thị trấn sẽ kích hoạt (nếu đáp ứng điều kiện thời tiết, mùa và thời gian). Nhạc cũng sẽ phát khi bước ra khỏi bất kỳ công trình nào trong thị trấn nếu trước đó không có nhạc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -607,7 +607,7 @@
 },
 "1f5d95d01f": {
 "src": "The ⟦1⟧Lucky Ring⟦/1⟧ is a ⟦2⟧ring⟦/2⟧ that can be dropped as a ⟦3⟧special item⟦/3⟧ in the ⟦4⟧Skull Cavern⟦/4⟧ or the ⟦5⟧Quarry Mine⟦/5⟧. It can also be obtained by ⟦6⟧panning⟦/6⟧.",
-"vi": "⟦1⟧Nhẫn May Mắn⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể rơi ra như một ⟦3⟧vật phẩm đặc biệt⟦/3⟧ trong ⟦4⟧Hang Đầu lâu⟦/4⟧ hoặc ⟦5⟧Mỏ Bãi Đá⟦/5⟧. Cũng có thể nhận được bằng cách ⟦6⟧đãi sàng⟦/6⟧.",
+"vi": "⟦1⟧Nhẫn May Mắn⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể rơi ra như một ⟦3⟧vật phẩm đặc biệt⟦/3⟧ trong ⟦4⟧Hang Đầu Lâu⟦/4⟧ hoặc ⟦5⟧Mỏ Bãi Đá⟦/5⟧. Cũng có thể nhận được bằng cách ⟦6⟧đãi sàng⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -669,7 +669,7 @@
 },
 "1f69d919d2": {
 "src": "⟦1⟧Treasure Trove⟦/1⟧ may refer to:",
-"vi": "⟦1⟧Tầm bảo⟦/1⟧ có thể chỉ:",
+"vi": "⟦1⟧Tầm Bảo⟦/1⟧ có thể chỉ:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -809,7 +809,7 @@
 },
 "1f89f74924": {
 "src": "⟦1⟧Willy⟦/1⟧ may request 5 Lionfish to be caught at the ⟦2⟧Special Orders board⟦/2⟧ outside the ⟦3⟧Mayor's Manor⟦/3⟧ after ⟦4⟧Ginger Island⟦/4⟧ is unlocked as part of the \"Tropical Fish\" special order.",
-"vi": "⟦1⟧Willy⟦/1⟧ có thể yêu cầu câu 5 con Cá Sư Tử trên ⟦2⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/2⟧ bên ngoài ⟦3⟧Trang Viên Của Thị Trưởng⟦/3⟧ sau khi mở khóa ⟦4⟧Đảo Gừng⟦/4⟧ trong đơn đặt hàng đặc biệt \"Cá Nhiệt Đới\".",
+"vi": "⟦1⟧Willy⟦/1⟧ có thể yêu cầu câu 5 con Cá Sư Tử trên ⟦2⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/2⟧ bên ngoài ⟦3⟧Trang Viên Của Thị Trưởng⟦/3⟧ sau khi mở khóa ⟦4⟧Đảo Gừng⟦/4⟧ trong đơn đặt hàng đặc biệt \"Hải Sản Nhiệt Đới\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -889,7 +889,7 @@
 },
 "1f9955510d": {
 "src": "Minerals must be donated to the ⟦1⟧Museum⟦/1⟧ to count towards the Collections Tab of the player menu.",
-"vi": "Khoáng sản phải được quyên góp cho ⟦1⟧Bảo tàng⟦/1⟧ mới được tính vào thẻ Bộ sưu tập trong bảng chọn của người chơi.",
+"vi": "Khoáng sản phải được quyên góp cho ⟦1⟧Bảo Tàng⟦/1⟧ mới được tính vào thẻ Bộ sưu tập trong bảng chọn của người chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -929,7 +929,7 @@
 },
 "1f9cfe1a08": {
 "src": "Fireworks (Red) are not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Pháo hoa (Đỏ) không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Pháo Hoa (Đỏ) không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1069,7 +1069,7 @@
 },
 "1fbe51a62e": {
 "src": "⟦1⟧Tilling⟦/1⟧ soil throughout Stardew Valley",
-"vi": "⟦1⟧Cuốc đất⟦/1⟧ khắp Thung lũng Stardew",
+"vi": "⟦1⟧Cuốc đất⟦/1⟧ khắp Thung Lũng Stardew",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1170,7 +1170,7 @@
 },
 "1fcf8d50c6": {
 "src": "Pine Trees outside the farm, but not in ⟦1⟧Pelican Town⟦/1⟧, can also be tapped or chopped down. These trees will respawn as Stage 3 saplings (20% chance each day) and grow as normal after that, as long as the stump is removed, and there is nothing on the tree's tile.",
-"vi": "Cây Thông mọc ngoài nông trại (nhưng không nằm trong ⟦1⟧Thị trấn Pelican⟦/1⟧) cũng có thể gắn vòi lấy nhựa hoặc chặt hạ. Những cây này sẽ mọc lại dưới dạng cây non Giai đoạn 3 (20% cơ hội mỗi ngày) và lớn bình thường sau đó, miễn là gốc cây đã bị chặt bỏ và không có vật gì đặt trên ô đất của cây.",
+"vi": "Cây Thông mọc ngoài nông trại (nhưng không nằm trong ⟦1⟧Thị Trấn Pelican⟦/1⟧) cũng có thể gắn vòi lấy nhựa hoặc chặt hạ. Những cây này sẽ mọc lại dưới dạng cây non Giai đoạn 3 (20% cơ hội mỗi ngày) và lớn bình thường sau đó, miễn là gốc cây đã bị chặt bỏ và không có vật gì đặt trên ô đất của cây.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1190,7 +1190,7 @@
 },
 "1fd7cd61d1": {
 "src": "When the player enters Jodi and Kent's house, a cutscene begins and player walks into the kitchen and Jodi says, \"Hi, (Player)! I'm just making some popcorn.\" Kent screams and runs into the kitchen exclaiming \"That sound... You should've known that sound would remind me of the war!\" Jodi stops the popcorn, and Kent goes on to lament the loss of his friends. Jodi says, \"But, dear... popcorn was always your favorite before you left.\" Kent responds with, \"...Things have changed.\" Jodi then quietly asks the player's character if they can say something to Kent. There are three choices:",
-"vi": "Khi anh/chị bước vào nhà Jodi và Kent, một đoạn cắt cảnh bắt đầu; anh/chị đi vào bếp và Jodi nói: \"Chào cháu, (Player)! Cô đang làm ít bỏng ngô đây.\" Kent hét lên rồi chạy vào bếp và thốt lên: \"Tiếng động đó... Em đáng lẽ phải biết tiếng đó làm anh nhớ lại chiến tranh chứ!\" Jodi dừng làm bỏng ngô, còn Kent tiếp tục đau buồn thương tiếc những người đồng đội đã hy sinh. Jodi nói: \"Nhưng anh ơi... trước khi đi, bỏng ngô luôn là món anh thích nhất mà.\" Kent đáp: \"...Mọi thứ đã thay đổi rồi.\" Sau đó Jodi khẽ hỏi anh/chị có thể nói điều gì đó với Kent không. Có ba lựa chọn:",
+"vi": "Khi anh/chị bước vào nhà Jodi và Kent, một đoạn cắt cảnh bắt đầu; anh/chị đi vào bếp và Jodi nói: \"Chào cháu, [Tên người chơi]! Cô đang làm ít bỏng ngô đây.\" Kent hét lên rồi chạy vào bếp và thốt lên: \"Tiếng động đó... Em đáng lẽ phải biết tiếng đó làm anh nhớ lại chiến tranh chứ!\" Jodi dừng làm bỏng ngô, còn Kent tiếp tục đau buồn thương tiếc những người đồng đội đã hy sinh. Jodi nói: \"Nhưng anh ơi... trước khi đi, bỏng ngô luôn là món anh thích nhất mà.\" Kent đáp: \"...Mọi thứ đã thay đổi rồi.\" Sau đó Jodi khẽ hỏi anh/chị có thể nói điều gì đó với Kent không. Có ba lựa chọn:",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1300,7 +1300,7 @@
 },
 "1fed9ebc89": {
 "src": "⟦1⟧Super Cucumber Town⟦/1⟧",
-"vi": "⟦1⟧Dưa Chuột Siêu Cấp Thị trấn⟦/1⟧",
+"vi": "⟦1⟧Thị Trấn Dưa Chuột Siêu Cấp⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,

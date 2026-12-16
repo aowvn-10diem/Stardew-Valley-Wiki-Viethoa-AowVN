@@ -71,7 +71,7 @@
 },
 "150c6c8782": {
 "src": "Dropped by ⟦1⟧Slimes⟦/1⟧",
-"vi": "Rơi ra từ ⟦1⟧Chất Nhờn⟦/1⟧",
+"vi": "Rơi ra từ ⟦1⟧Slime⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -384,7 +384,7 @@
 },
 "15408a77a8": {
 "src": "Increases ⟦1⟧Slime⟦/1⟧ Dropped from ⟦2⟧Slimes⟦/2⟧ by ⟦3⟧1 + random(0, sqrt(slime's max health / 3))⟦/3⟧. Also triggers when killing Big Slimes. The amount of slime dropped is not affected by any loot-modifying buffs.",
-"vi": "Tăng lượng ⟦1⟧Chất Nhờn⟦/1⟧ rơi ra từ ⟦2⟧Chất Nhờn⟦/2⟧ thêm ⟦3⟧1 + random(0, sqrt(máu tối đa của slime / 3))⟦/3⟧. Cũng kích hoạt khi hạ Slime Lớn. Lượng Chất Nhờn rơi ra không bị ảnh hưởng bởi các hiệu ứng tăng vật phẩm rơi.",
+"vi": "Tăng lượng ⟦1⟧Chất Nhờn⟦/1⟧ rơi ra từ ⟦2⟧Slime⟦/2⟧ thêm ⟦3⟧1 + random(0, sqrt(máu tối đa của slime / 3))⟦/3⟧. Cũng kích hoạt khi hạ Slime Lớn. Lượng Chất Nhờn rơi ra không bị ảnh hưởng bởi các hiệu ứng tăng vật phẩm rơi.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -404,7 +404,7 @@
 },
 "1541dfe6c5": {
 "src": "⟦1⟧Genie Shoes⟦/1⟧ are a ⟦2⟧footwear⟦/2⟧ item in Stardew Valley. They can be obtained from ⟦3⟧Fishing Treasure Chests⟦/3⟧.  They can be found as a ⟦4⟧special item⟦/4⟧ on floors 81-119 of ⟦5⟧The Mines⟦/5⟧, in the ⟦6⟧Skull Cavern⟦/6⟧, or in the ⟦7⟧Quarry Mine⟦/7⟧ by killing ⟦8⟧special monsters⟦/8⟧ or by breaking ⟦9⟧crates and barrels⟦/9⟧.",
-"vi": "⟦1⟧Giày Thần Đèn⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ trong Stardew Valley. Có thể nhận được từ ⟦3⟧Rương Kho Báu Câu Cá⟦/3⟧, hoặc tìm thấy dưới dạng ⟦4⟧vật phẩm đặc biệt⟦/4⟧ tại các tầng 81-119 của ⟦5⟧Hầm Mỏ⟦/5⟧, trong ⟦6⟧Hang Đầu lâu⟦/6⟧ hoặc ⟦7⟧Mỏ Bãi Đá⟦/7⟧ khi tiêu diệt ⟦8⟧quái vật đặc biệt⟦/8⟧ hay phá vỡ ⟦9⟧thùng gỗ và thùng phi⟦/9⟧.",
+"vi": "⟦1⟧Giày Thần Đèn⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ trong Stardew Valley. Có thể nhận được từ ⟦3⟧Rương Báu Câu Cá⟦/3⟧, hoặc tìm thấy dưới dạng ⟦4⟧vật phẩm đặc biệt⟦/4⟧ tại các tầng 81-119 của ⟦5⟧Hầm Mỏ⟦/5⟧, trong ⟦6⟧Hang Đầu Lâu⟦/6⟧ hoặc ⟦7⟧Mỏ Bãi Đá⟦/7⟧ khi tiêu diệt ⟦8⟧quái vật đặc biệt⟦/8⟧ hay phá vỡ ⟦9⟧thùng gỗ và thùng phuy⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -526,7 +526,7 @@
 },
 "155ab2a238": {
 "src": "The ⟦1⟧Field Snack⟦/1⟧ is an ⟦2⟧edible crafted item⟦/2⟧.  The recipe is earned at ⟦3⟧Foraging Skill⟦/3⟧ level 1. Field Snacks can occasionally be found in ⟦4⟧Garbage Can⟦/4⟧s throughout ⟦5⟧Pelican Town⟦/5⟧.",
-"vi": "⟦1⟧Đồ Ăn Nhẹ Dã Ngoại⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo ăn được⟦/2⟧. Công thức mở khóa ở ⟦3⟧Kỹ năng Hái Lượm⟦/3⟧ cấp 1. Đồ Ăn Nhẹ Dã Ngoại đôi khi có thể tìm thấy trong ⟦4⟧Thùng Rác⟦/4⟧ khắp ⟦5⟧Thị trấn Pelican⟦/5⟧.",
+"vi": "⟦1⟧Đồ Ăn Nhẹ Dã Ngoại⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo ăn được⟦/2⟧. Công thức mở khóa ở ⟦3⟧Kỹ năng Hái Lượm⟦/3⟧ cấp 1. Đồ Ăn Nhẹ Dã Ngoại đôi khi có thể tìm thấy trong ⟦4⟧Thùng Rác⟦/4⟧ khắp ⟦5⟧Thị Trấn Pelican⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -616,7 +616,7 @@
 },
 "1573847bc1": {
 "src": "I'd like to talk about the famous ⟦1⟧Adventurer's Guild⟦/1⟧ near ⟦2⟧Pelican Town⟦/2⟧. The guild leader, ⟦3⟧Marlon⟦/3⟧, has a nice rewards program for anyone brave enough to slay monsters in the local caves. Adventurers will receive powerful items in exchange for slaying large quantities of monsters. There's a poster on the wall with more details. Very cool!",
-"vi": "Tôi muốn nhắc đến ⟦1⟧Hội Thám Hiểm⟦/1⟧ nổi tiếng gần ⟦2⟧Thị trấn Pelican⟦/2⟧. Hội trưởng ⟦3⟧Marlon⟦/3⟧ có một chương trình thưởng rất hấp dẫn cho những ai đủ dũng cảm tiêu diệt quái vật trong hang động địa phương. Các nhà thám hiểm sẽ nhận được vật phẩm mạnh mẽ khi diệt đủ số lượng quái vật lớn. Trên tường có bảng áp phích ghi rõ chi tiết. Quá ngầu!",
+"vi": "Tôi muốn nhắc đến ⟦1⟧Hội Thám Hiểm⟦/1⟧ nổi tiếng gần ⟦2⟧Thị Trấn Pelican⟦/2⟧. Hội trưởng ⟦3⟧Marlon⟦/3⟧ có một chương trình thưởng rất hấp dẫn cho những ai đủ dũng cảm tiêu diệt quái vật trong hang động địa phương. Các nhà thám hiểm sẽ nhận được vật phẩm mạnh mẽ khi diệt đủ số lượng quái vật lớn. Trên tường có bảng áp phích ghi rõ chi tiết. Quá ngầu!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -686,7 +686,7 @@
 },
 "1582d336bb": {
 "src": "⟦1⟧⟦2⟧(If Joja is still open)⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧⟦2⟧(Nếu Siêu thị Joja vẫn mở cửa)⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧⟦2⟧(Nếu Siêu Thị Joja vẫn mở cửa)⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -716,7 +716,7 @@
 },
 "15870a054a": {
 "src": "⟦1/⟧ ⟦2⟧Journey of the Prairie King (Final Boss and Ending)⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Journey of the Prairie King (Trùm cuối và Kết thúc)⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Hành Trình Của Vua Đồng Cỏ (Trùm cuối và Kết thúc)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -898,7 +898,7 @@
 },
 "15b257e300": {
 "src": "A Prismatic Shard can be donated to ⟦1⟧Gunther⟦/1⟧ at the ⟦2⟧Museum⟦/2⟧.",
-"vi": "Có thể quyên góp Mảnh Tán Sắc cho ⟦1⟧Gunther⟦/1⟧ tại ⟦2⟧Bảo tàng⟦/2⟧.",
+"vi": "Có thể quyên góp Mảnh Tán Sắc cho ⟦1⟧Gunther⟦/1⟧ tại ⟦2⟧Bảo Tàng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -918,7 +918,7 @@
 },
 "15b7f77c95": {
 "src": "Hi, [Player]! We've become decent friends, haven't we? That's fine with me. [You're a cool guy. / I'm glad.]",
-"vi": "Chào [Người chơi]! Hai đứa mình đã trở thành bạn khá thân rồi nhỉ? Chị thấy thế tuyệt lắm. [Em là một chàng trai thú vị đấy. / Chị vui lắm.]",
+"vi": "Chào [Tên người chơi]! Hai đứa mình đã trở thành bạn khá thân rồi nhỉ? Chị thấy thế tuyệt lắm. [Em là một chàng trai thú vị đấy. / Chị vui lắm.]",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1022,7 +1022,7 @@
 },
 "15cd789c83": {
 "src": "The ⟦1⟧Cow Decal⟦/1⟧ is a ⟦2⟧furniture⟦/2⟧ item that hangs on a wall. It can be obtained from the ⟦3⟧prize machine⟦/3⟧ in the ⟦4⟧Mayor's Manor⟦/4⟧ as the 17th prize. After obtaining it from the prize machine, additional Cow Decals can be purchased from ⟦5⟧Marnie's Ranch⟦/5⟧ for ⟦6/⟧.",
-"vi": "⟦1⟧Decal Bò⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ treo tường. Có thể nhận được từ ⟦3⟧máy đổi thưởng⟦/3⟧ trong ⟦4⟧Trang Viên Của Thị Trưởng⟦/4⟧ ở mốc phần thưởng thứ 17. Sau khi nhận từ máy đổi thưởng, có thể mua thêm Decal Bò tại ⟦5⟧Trang trại của Marnie⟦/5⟧ với giá ⟦6/⟧.",
+"vi": "⟦1⟧Decal Bò⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ treo tường. Có thể nhận được từ ⟦3⟧máy đổi thưởng⟦/3⟧ trong ⟦4⟧Trang Viên Của Thị Trưởng⟦/4⟧ ở mốc phần thưởng thứ 17. Sau khi nhận từ máy đổi thưởng, có thể mua thêm Decal Bò tại ⟦5⟧Trang Trại Của Marnie⟦/5⟧ với giá ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1062,7 +1062,7 @@
 },
 "15d6483a2a": {
 "src": "⟦1⟧Sandy⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who lives in ⟦3⟧the Calico Desert⟦/3⟧ where she runs the store, the ⟦4⟧Oasis⟦/4⟧.  Players won't meet her until they've repaired the bus by completing ⟦5⟧the vault bundle⟦/5⟧ or purchasing \"Bus\" for ⟦6/⟧ through the ⟦7⟧Joja Community Development Form⟦/7⟧.",
-"vi": "⟦1⟧Sandy⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Sa mạc Calico⟦/3⟧, nơi cô điều hành cửa hàng ⟦4⟧Ốc Đảo⟦/4⟧. Người chơi sẽ chưa thể gặp cô cho đến khi sửa xong xe buýt bằng cách hoàn thành ⟦5⟧gói Két Sắt⟦/5⟧ hoặc mua mục \"Xe Buýt\" với giá ⟦6/⟧ qua ⟦7⟧Đơn Phát Triển Cộng Đồng Joja⟦/7⟧.",
+"vi": "⟦1⟧Sandy⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Sa Mạc Calico⟦/3⟧, nơi cô điều hành cửa hàng ⟦4⟧Ốc Đảo⟦/4⟧. Người chơi sẽ chưa thể gặp cô cho đến khi sửa xong xe buýt bằng cách hoàn thành ⟦5⟧gói Két Sắt⟦/5⟧ hoặc mua mục \"Xe Buýt\" với giá ⟦6/⟧ qua ⟦7⟧Đơn Phát Triển Cộng Đồng Joja⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1102,7 +1102,7 @@
 },
 "15db79eb73": {
 "src": "28 Days",
-"vi": "28 Ngày",
+"vi": "28 ngày",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
