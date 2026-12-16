@@ -151,7 +151,7 @@
 },
 "861803ece7": {
 "src": "I'm glad you're feeling hopeful",
-"vi": "Tôi mừng vì cô cảm thấy hy vọng hơn",
+"vi": "Cháu mừng vì cô đã thấy hy vọng hơn",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -161,7 +161,7 @@
 },
 "8619aa631d": {
 "src": "You've reached Clint's answering machine. I'm not available right now... My business hours are from 9AM to 4PM. *beep*",
-"vi": "Bạn đang được chuyển tiếp vào hộp thư thoại của Clint. Tôi hiện giờ không có nhà... Tôi làm việc từ 9 giờ sáng đến 4 giờ chiều. *bíp*",
+"vi": "Đây là hộp thư thoại của Clint. Hiện tôi không nghe máy được... Giờ làm việc từ 9 giờ đến 16 giờ. *bíp*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -201,7 +201,7 @@
 },
 "862d618395": {
 "src": "For long days in the fields.",
-"vi": "Dành cho những ngày dài ngoài đồng ruộng.",
+"vi": "Dành cho những ngày dài trên cánh đồng.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -363,7 +363,7 @@
 },
 "864ffe5dbf": {
 "src": "Can be placed inside your house.",
-"vi": "Có thể đặt trong nhà của anh/chị.",
+"vi": "Có thể đặt trong nhà bạn.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,

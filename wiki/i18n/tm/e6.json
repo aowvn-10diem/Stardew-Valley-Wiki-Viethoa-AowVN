@@ -426,7 +426,7 @@
 },
 "e64ea09f24": {
 "src": "A shirt with a gold trim.",
-"vi": "Một chiếc áo có viền vàng.",
+"vi": "Một chiếc áo với đường viền vàng.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -776,7 +776,7 @@
 },
 "e6a0d3545b": {
 "src": "That was a beautiful wedding. I know Maru will make you very happy, she's a great person.",
-"vi": "Đám cưới hôm ấy đẹp lắm. Mình tin Maru sẽ mang lại thật nhiều hạnh phúc cho bạn, cậu ấy tốt tính lắm mà.",
+"vi": "Đám cưới hôm ấy đẹp lắm. Em tin Maru sẽ mang lại thật nhiều hạnh phúc cho anh/chị, cậu ấy tốt tính lắm mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -866,7 +866,7 @@
 },
 "e6b0a40a7d": {
 "src": "Hey, [Player]. You're my number one customer!",
-"vi": "Này, [Tên người chơi]. Cháu chính là khách hàng số một của chú đấy!",
+"vi": "Chào, [Tên người chơi]. Cháu là khách hàng số một của chú đấy!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -898,7 +898,7 @@
 },
 "e6b29bf673": {
 "src": "...I found you unconscious in the mines. I was hunting for minerals and I almost stepped on your head! Be a little more careful next time, okay?",
-"vi": "...Em tìm thấy anh/chị nằm bất tỉnh trong mỏ. Em đang đi tìm quặng và chút nữa đã giẫm phải anh/chị rồi! Lần sau nhớ cẩn thận hơn một chút, được chứ?",
+"vi": "...Em tìm thấy anh/chị bất tỉnh trong mỏ. Em đang đi tìm khoáng sản thì suýt giẫm lên đầu anh/chị đấy! Lần sau nhớ cẩn thận hơn nhé, được không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1088,7 +1088,7 @@
 },
 "e6dfc360ec": {
 "src": "Hey, [Player]. I'm just catching up with Sam. Go ahead and have some fun.",
-"vi": "[Tên người chơi] này. Anh hàn huyên với Sam một chút. Em cứ đi vui vẻ một chút đi nhé.",
+"vi": "[Tên người chơi] này. Anh đứng nói chuyện với Sam một lát. Em cứ đi chơi cho vui nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
