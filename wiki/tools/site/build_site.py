@@ -204,9 +204,21 @@ class Site:
         # bang
         for tb in root.xpath("//table"):
             self.table(tb)
+        # khoa sap xep cua mau lot ra thanh chu an (data-sort-value=...): bo han, khong de pagefind lap chi muc
+        for sp in root.xpath('//span[contains(@style,"display: none") or contains(@style,"display:none")]'):
+            if sp.text_content().lstrip().startswith("data-sort-value=") and sp.getparent() is not None:
+                par = sp.getparent()
+                if sp.tail:
+                    prev = sp.getprevious()
+                    if prev is not None:
+                        prev.tail = (prev.tail or "") + sp.tail
+                    else:
+                        par.text = (par.text or "") + sp.tail
+                par.remove(sp)
         self.apply_text(root)
         self.quy_uoc(root, title)
         self.apply_manh(root)
+        self.mau_tieng_anh(root)
         return root
 
     # ---- quy uoc trinh bay (12/2026): so 1.000, gio 24h, tien "g"; bo qua muc Lich su (giu tieng Anh, TN26) ----
@@ -280,6 +292,57 @@ class Site:
                     v = d[k]
                     setattr(n, a, (lead + v + trail) if v else (lead if lead else trail))
             self.stat["manh_khoi"] += 1
+        # nut don le nam trong khoi co the con (vd loi thoai co <p> ben trong): chi khop nguyen ca nut
+        for el in root.iter():
+            if not isinstance(el.tag, str) or el.tag in self.MANH_BO:
+                continue
+            if any(a.tag in self.MANH_BO for a in el.iterancestors()):
+                continue
+            for attr in ("text", "tail"):
+                s = getattr(el, attr)
+                if not s:
+                    continue
+                k = self._ws(s)
+                d = self.manh.get(k)
+                if not d or "|" in k or k not in d:
+                    continue
+                lead = s[:len(s) - len(s.lstrip())]
+                trail = s[len(s.rstrip()):]
+                setattr(el, attr, lead + d[k] + trail)
+                self.stat["manh_nut"] += 1
+
+    # chu tieng Anh do mau cua wiki goc sinh ra (khong nam trong ban dich): dich theo khuon
+    RX_SUA_LAN_CUOI = re.compile(r"Last edited by \[\[User:(?:imported>)?([^|\]]+)\|[^\]]*\]\] on (\d{4})-(\d\d)-(\d\d) (\d\d:\d\d):\d\d\.")
+    RX_SAP_RA = re.compile(r"As of the upcoming Stardew Valley ([\d.]+):")
+    def mau_tieng_anh(self, root):
+        for sp in root.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," mw-ext-cite-error ")]'):
+            par = sp.getparent()
+            if par is None:
+                continue
+            if sp.tail:
+                prev = sp.getprevious()
+                if prev is not None:
+                    prev.tail = (prev.tail or "") + sp.tail
+                else:
+                    par.text = (par.text or "") + sp.tail
+            par.remove(sp)
+            if par.tag == "p" and not len(par) and not (par.text or "").strip() and par.getparent() is not None:
+                par.getparent().remove(par)
+            self.stat["bo_loi_cite"] += 1
+        for el in root.iter():
+            if not isinstance(el.tag, str) or el.tag in self.MANH_BO:
+                continue
+            for attr in ("text", "tail"):
+                s = getattr(el, attr)
+                if not s:
+                    continue
+                t = self.RX_SUA_LAN_CUOI.sub(lambda m: "Sửa lần cuối bởi %s lúc %s ngày %s/%s/%s." % (m.group(1), m.group(5), m.group(4), m.group(3), m.group(2)), s)
+                t = self.RX_SAP_RA.sub(lambda m: "Từ bản Stardew Valley %s sắp ra mắt:" % m.group(1), t)
+                if t.strip() == "Under Construction":
+                    t = t.replace("Under Construction", "Đang hoàn thiện")
+                if t != s:
+                    setattr(el, attr, t)
+                    self.stat["mau_tieng_anh"] += 1
 
     def quy_uoc(self, root, title):
         if title in self.TRANG_LICH_SU:
@@ -331,7 +394,18 @@ class Site:
         trail = s[len(s.rstrip()):]
         return lead + v + trail
 
+    def _muc_lich_su(self, root):
+        """Tap phan tu nam trong muc Lich su (TN26: giu cau tieng Anh, chi doi ten rieng)."""
+        out = set()
+        for h in root.xpath('.//h2[span[@id="History"]]'):
+            sib = h.getnext()
+            while sib is not None and sib.tag != "h2":
+                out.update(e for e in sib.iter() if isinstance(e.tag, str))
+                sib = sib.getnext()
+        return out
+
     def apply_text(self, root):
+        ls = self._muc_lich_su(root)
         # 1) ca khoi: khop chu cua ca phan tu (gom chu cac the con dang dong)
         for el in list(root.iter()):
             if not isinstance(el.tag, str) or el.tag not in self.BLOCKS or el.get("data-tx"):
@@ -345,6 +419,8 @@ class Site:
                 continue
             vi = self.fixes.get(full) or self.labels.get(full) or self.fixes_cf.get(self._cf(full))
             if not vi or vi == full:
+                continue
+            if el in ls and full[:1].islower():
                 continue
             kids = [c for c in el if isinstance(c.tag, str)]
             if not kids:
@@ -360,11 +436,13 @@ class Site:
                 continue
             if el.get("data-tx") or el.xpath("ancestor::*[@data-tx]"):
                 continue
-            if el.text:
+            if el in ls and ((el.text or "").strip()[:1].islower()):
+                pass
+            elif el.text:
                 v = self._swap(el.text, self.labels)
                 if v is not None:
                     el.text = v; self.stat["nut"] += 1
-            if el.tail and el.getparent() is not None and not el.getparent().get("data-tx"):
+            if el.tail and el.getparent() is not None and not el.getparent().get("data-tx") and not (el in ls and el.tail.strip()[:1].islower()):
                 v = self._swap(el.tail, self.labels)
                 if v is not None:
                     el.tail = v; self.stat["nut"] += 1

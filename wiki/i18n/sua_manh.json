@@ -1957,5 +1957,72 @@
 "0.05 + Daily": "0.05 + chỉ số",
 "meaning there is no chance of hooking a Woodskip if daily luck is at or below -0.05. Maximum chance occurs with a natural daily luck of 0.1 and having the": "hằng ngày, nghĩa là không thể câu được Cá Gỗ nếu may mắn hằng ngày bằng hoặc thấp hơn -0.05. Tỉ lệ tối đa đạt được khi may mắn hằng ngày tự nhiên là 0.1 và có",
 "Special Charm": "Bùa Đặc Biệt"
+},
+"The contents of an Artifact Spot are determined by|, using data from|(for artifacts) and|(for extra items). The random number generator is seeded by the save game ID, the days played, the location and the number of treasure totems used. However, the number of treasure totems used is not used for the seed to check for Calico Eggs and the first round on Ginger Island. Each item is checked sequentially to see whether a random number is less than the item's specified chance; the first item that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given item is smaller than the value in the input file, because it can only be found if all previous artifacts failed their tests. Extra items are affected the most strongly, because they are checked last, and therefore they are less likely in winter (by 50%) and in spring (by 6,25%).": {
+"The contents of an Artifact Spot are determined by": "Vật phẩm trong Điểm Cổ Vật được quyết định bởi",
+", using data from": ", dùng dữ liệu từ",
+"(for artifacts) and": "(cho cổ vật) và",
+"(for extra items). The random number generator is seeded by the save game ID, the days played, the location and the number of treasure totems used. However, the number of treasure totems used is not used for the seed to check for Calico Eggs and the first round on Ginger Island. Each item is checked sequentially to see whether a random number is less than the item's specified chance; the first item that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given item is smaller than the value in the input file, because it can only be found if all previous artifacts failed their tests. Extra items are affected the most strongly, because they are checked last, and therefore they are less likely in winter (by 50%) and in spring (by 6,25%).": "(cho vật phẩm thêm). Bộ sinh số ngẫu nhiên lấy hạt giống từ mã tệp lưu, số ngày đã chơi, địa điểm và số Tượng Thần Kho Báu đã dùng. Tuy vậy, số Tượng Thần Kho Báu đã dùng không được tính vào hạt giống khi xét Trứng Calico và lượt đầu tiên trên Đảo Gừng. Từng vật phẩm được xét lần lượt xem số ngẫu nhiên có nhỏ hơn tỷ lệ đã định của vật phẩm đó không; vật phẩm đầu tiên đạt sẽ là vật phẩm đào được. Theo cách tính này, tỷ lệ thực tế để đào được một vật phẩm thấp hơn giá trị trong tệp dữ liệu, vì nó chỉ ra khi mọi cổ vật xét trước đều trượt. Vật phẩm thêm bị ảnh hưởng nặng nhất vì được xét sau cùng, nên chúng hiếm hơn vào mùa đông (giảm 50%) và mùa xuân (giảm 6,25%)."
+},
+"Once the player has a|, they have the chance to dig up an unseen|. If the player has seen all possible secret notes, or doesn't have the magnifying glass, or the random check to produce a note fails, they will instead receive a|. The chance for the random check succeeding and providing a secret note ranges from 12% to 80% depending upon how many notes have been seen, giving a 1.32 to 8,8% chance for this step to give a secret note. See|in the game code, and|in the game files.": {
+"Once the player has a": "Khi người chơi đã có",
+", they have the chance to dig up an unseen": ", sẽ có cơ hội đào được một",
+". If the player has seen all possible secret notes, or doesn't have the magnifying glass, or the random check to produce a note fails, they will instead receive a": "chưa xem. Nếu người chơi đã xem hết các ghi chú bí mật, chưa có kính lúp, hoặc lượt xét ngẫu nhiên ra ghi chú bị trượt, người chơi sẽ nhận",
+". The chance for the random check succeeding and providing a secret note ranges from 12% to 80% depending upon how many notes have been seen, giving a 1.32 to 8,8% chance for this step to give a secret note. See": "thay thế. Tỷ lệ lượt xét thành công và cho ra ghi chú bí mật từ 12% đến 80% tùy số ghi chú đã xem, tức bước này có 1,32% đến 8,8% cơ hội cho ra ghi chú bí mật. Xem",
+"và": "và",
+"in the game code, and": "trong mã nguồn game, và",
+"in the game files.": "trong tệp game."
+},
+"in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20,2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": {
+"See": "Xem",
+"in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20,2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": "trong mã nguồn game. Với Mồi Cao Cấp, Mồi Hoang Dã và Mồi Nhử Mục Tiêu, tỷ lệ ra rác ban đầu là 10%; nếu không trúng, mã sẽ quay về nhánh rác, cộng thêm 20,2% tỷ lệ ra rác. Tỷ lệ này thấp hơn nếu dùng Mồi Nhử Mục Tiêu dành cho cá của Lồng Cua."
+},
+"There are 2 different code sections to assign coal to a rock outside the Mines. One is|, a chance of 5% * (1 + DailyLuck/2 + 0.005*MiningSkill) for a rock giving coal which does give the +5 bonus. The other is|, a 3,5% chance for a coal that doesn't give bonus XP. From a player's view, the game will randomly give 6 XP sometimes for coal-dropping rocks, and sometimes just 1 randomly. Prospector causes|to roll twice for the coal drop (but the extra roll grants no XP), while doubling the chances for": {
+"There are 2 different code sections to assign coal to a rock outside the Mines. One is": "Có 2 đoạn mã khác nhau gán than cho đá bên ngoài Hầm Mỏ. Đoạn thứ nhất là",
+", a chance of 5% * (1 + DailyLuck/2 + 0.005*MiningSkill) for a rock giving coal which does give the +5 bonus. The other is": ", với tỷ lệ 5% * (1 + DailyLuck/2 + 0.005*MiningSkill) để đá rơi than và có cộng thêm 5 điểm kinh nghiệm. Đoạn thứ hai là",
+", a 3,5% chance for a coal that doesn't give bonus XP. From a player's view, the game will randomly give 6 XP sometimes for coal-dropping rocks, and sometimes just 1 randomly. Prospector causes": ", với tỷ lệ 3,5% rơi than nhưng không cộng thêm kinh nghiệm. Với người chơi, đá rơi than lúc thì cho 6 điểm kinh nghiệm, lúc thì chỉ 1 điểm, một cách ngẫu nhiên. Nghề Người Tìm Khoáng khiến",
+"to roll twice for the coal drop (but the extra roll grants no XP), while doubling the chances for": "xét hai lần khả năng rơi than (lần xét thêm không cho kinh nghiệm), đồng thời nhân đôi tỷ lệ của",
+"to 7%.": "lên 7%."
+},
+"(1,5%, ±7,5% with daily luck, +0,37% for each Pan upgrade)": {
+"(1,5%, ±7,5% with daily luck, +0,37% for each Pan upgrade)": "(1,5%, ±7,5% theo may mắn trong ngày, +0,37% cho mỗi lần nâng cấp Sàng)"
+},
+"(0% with neutral daily luck, up to 3,3% with perfect daily luck, +0,06% per Luck level)": {
+"(0% with neutral daily luck, up to 3,3% with perfect daily luck, +0,06% per Luck level)": "(0% khi may mắn trong ngày trung bình, tối đa 3,3% khi may mắn trong ngày cao nhất, +0,06% mỗi cấp May Mắn)"
+},
+"Monsters, crates, artifact spots and trees use|to drop cosmetic items, with fixed odds ranging from 0.066% to 0,4% depending on activity. Panning instead calls|directly, with odds controlled by|, ranging from 0% to 13,4% depending on pan upgrades, luck, and daily luck.": {
+"Monsters, crates, artifact spots and trees use": "Quái vật, thùng gỗ, điểm cổ vật và cây dùng",
+"to drop cosmetic items, with fixed odds ranging from 0.066% to 0,4% depending on activity. Panning instead calls": "để rơi vật phẩm trang trí, với tỷ lệ cố định từ 0,066% đến 0,4% tùy hoạt động. Còn đãi sàng thì gọi thẳng",
+"directly, with odds controlled by": ", với tỷ lệ do",
+", ranging from 0% to 13,4% depending on pan upgrades, luck, and daily luck.": "quyết định, từ 0% đến 13,4% tùy cấp nâng cấp Sàng, May Mắn và may mắn trong ngày."
+},
+"in the game code. The 1,66x multiplier is applied after distance from land, fishing level, and curiosity lure modifiers, and the 0.9 cap.": {
+"See": "Xem",
+"in the game code. The 1,66x multiplier is applied after distance from land, fishing level, and curiosity lure modifiers, and the 0.9 cap.": "trong mã nguồn game. Hệ số 1,66x được áp dụng sau các hệ số khoảng cách tới bờ, cấp Câu Cá và Mồi Nhử Kỳ Lạ, và sau mức trần 0,9."
+},
+"meditates in a crystal garden.": {
+"meditates in a crystal garden.": "ngồi thiền trong vườn pha lê."
+},
+"“Oh, is it my birthday? I was hoping I'd forget.": {
+"“Oh, is it my birthday? I was hoping I'd forget.": "“Ồ, nay sinh nhật anh à? Anh còn mong quên béng đi cơ."
+},
+"“Is that a birthday present? Can I open it now?": {
+"“Is that a birthday present? Can I open it now?": "“Quà sinh nhật cho cháu ạ, chú/cô? Cháu mở luôn được không ạ?"
+},
+"Getting|Started": {
+"Getting": "Bắt đầu chơi",
+"Started": ""
+},
+"The|Player": {
+"The": "Người chơi",
+"Player": ""
+},
+"Ngày|Cycle": {
+"Ngày": "Chu kỳ ngày",
+"Cycle": ""
+},
+"Di động|Điều khiển": {
+"Di động": "Điều khiển",
+"Điều khiển": "trên di động"
 }
 }
