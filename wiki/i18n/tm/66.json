@@ -101,7 +101,7 @@
 },
 "66142cd32d": {
 "src": "Chub can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Fishing Vest⟦/2⟧.  ⟦3/⟧",
-"vi": "Cá Vây có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Ghile Câu Cá⟦/2⟧. ⟦3/⟧",
+"vi": "Cá Vây có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Ghi Lê Câu Cá⟦/2⟧. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -121,7 +121,7 @@
 },
 "661a298453": {
 "src": "20 Magic Bait will be received when purchased. The recipe can also be purchased from ⟦1⟧Qi's Walnut Room⟦/1⟧ for ⟦2/⟧. The bite rate is the same as for standard bait.",
-"vi": "Mua sẽ nhận được 20 Mồi Ma Thuật. Công thức cũng có thể mua tại ⟦1⟧Phòng Hạt Óc Chó Của Qi⟦/1⟧ với giá ⟦2/⟧. Tốc độ cá cắn câu giống mồi thường.",
+"vi": "Mua sẽ nhận được 20 Mồi Ma Thuật. Công thức cũng có thể mua tại ⟦1⟧Phòng Óc Chó Của Qi⟦/1⟧ với giá ⟦2/⟧. Tốc độ cá cắn câu giống mồi thường.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -372,7 +372,7 @@
 },
 "6650897f7e": {
 "src": "⟦1⟧Qi Seasoning⟦/1⟧, which can be purchased from ⟦2⟧Qi's Walnut Room⟦/2⟧ for ⟦3/⟧ for a stack of ten, makes cooked food Gold quality, increasing its health and energy values by 80% and its sell price by 50%. It will also increase the buffs given (excluding ⟦4⟧Speed⟦/4⟧ buffs) by one level. For example, ⟦5⟧Seafoam Pudding⟦/5⟧ would give +5 fishing rather than +4 if cooked with Qi Seasoning. It will be used automatically if it is in inventory, the refrigerator, or a ⟦6⟧Mini-Fridge⟦/6⟧ when cooking. Running out of Qi Seasoning will result in a message saying: \"You've used up all of your Qi Seasoning.\"",
-"vi": "⟦1⟧Gia Vị Qi⟦/1⟧, có thể mua tại ⟦2⟧Phòng Hạt Óc Chó Của Qi⟦/2⟧ với giá ⟦3/⟧ cho mỗi xấp 10 gói, giúp món ăn nấu ra đạt phẩm chất Vàng, tăng 80% giá trị máu và năng lượng hồi phục cùng 50% giá bán. Nó cũng tăng thêm một cấp cho các hiệu ứng của món ăn (trừ hiệu ứng ⟦4⟧Tốc Độ⟦/4⟧). Ví dụ, ⟦5⟧Bánh Pudding Bọt Biển⟦/5⟧ sẽ cộng +5 Câu Cá thay vì +4 nếu nấu cùng Gia Vị Qi. Vật phẩm này tự động được sử dụng khi nấu ăn nếu nằm trong túi đồ, tủ lạnh hoặc ⟦6⟧Tủ Lạnh Mini⟦/6⟧. Khi dùng hết Gia Vị Qi, game sẽ hiển thị thông báo: \"Anh/chị đã dùng hết Gia Vị Qi rồi.\"",
+"vi": "⟦1⟧Gia Vị Qi⟦/1⟧, có thể mua tại ⟦2⟧Phòng Óc Chó Của Qi⟦/2⟧ với giá ⟦3/⟧ cho mỗi xấp 10 gói, giúp món ăn nấu ra đạt phẩm chất Vàng, tăng 80% giá trị máu và năng lượng hồi phục cùng 50% giá bán. Nó cũng tăng thêm một cấp cho các hiệu ứng của món ăn (trừ hiệu ứng ⟦4⟧Tốc Độ⟦/4⟧). Ví dụ, ⟦5⟧Bánh Pudding Bọt Biển⟦/5⟧ sẽ cộng +5 Câu Cá thay vì +4 nếu nấu cùng Gia Vị Qi. Vật phẩm này tự động được sử dụng khi nấu ăn nếu nằm trong túi đồ, tủ lạnh hoặc ⟦6⟧Tủ Lạnh Mini⟦/6⟧. Khi dùng hết Gia Vị Qi, game sẽ hiển thị thông báo: \"Anh/chị đã dùng hết Gia Vị Qi rồi.\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -566,7 +566,7 @@
 },
 "666c6f8d76": {
 "src": "20-32% chance of a ⟦1⟧Lost Book⟦/1⟧.⟦2/⟧  Not possible on ⟦3⟧the Farm⟦/3⟧. Note that once all Lost Books are found, any potential Lost Book is replaced by ⟦4⟧Mixed Seeds⟦/4⟧.",
-"vi": "20–32% tỷ lệ ra ⟦1⟧Cuốn Sách Mất Tích⟦/1⟧.⟦2/⟧ Không xuất hiện tại ⟦3⟧Nông Trại⟦/3⟧. Lưu ý rằng sau khi đã tìm đủ toàn bộ Cuốn Sách Mất Tích, mọi Cuốn Sách Mất Tích tiềm năng sẽ được thay thế bằng ⟦4⟧Hạt Giống Hỗn Hợp⟦/4⟧.",
+"vi": "20–32% tỷ lệ ra ⟦1⟧Sách Thất Lạc⟦/1⟧.⟦2/⟧ Không xuất hiện tại ⟦3⟧Nông Trại⟦/3⟧. Lưu ý rằng sau khi đã tìm đủ toàn bộ Sách Thất Lạc, mọi Sách Thất Lạc tiềm năng sẽ được thay thế bằng ⟦4⟧Hạt Giống Hỗn Hợp⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -91,7 +91,7 @@
 },
 "a01b0aa2c2": {
 "src": "The Sardine is used in the ⟦1/⟧.",
-"vi": "Cá Trích được dùng trong ⟦1/⟧.",
+"vi": "Cá Mòi được dùng trong ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -101,7 +101,7 @@
 },
 "a01b8cf63a": {
 "src": "Since both sunflowers and their seeds can be processed into oil using an ⟦1⟧Oil Maker⟦/1⟧, when processing sunflowers into oil it is more profitable to first process the crop into ⟦2⟧Sunflower Seeds⟦/2⟧ using a ⟦3⟧Seed Maker⟦/3⟧. This will yield on average 2 seeds, producing on average 2 oil for 1 sunflower instead of only 1 oil.",
-"vi": "Vì cả Hoa Hướng Dương lẫn hạt của nó đều có thể ép thành dầu bằng ⟦1⟧Máy Ép Dầu⟦/1⟧, nên khi làm dầu từ Hoa Hướng Dương sẽ có lợi hơn nếu trước tiên chế biến hoa thành ⟦2⟧Hạt Giống Hướng Dương⟦/2⟧ bằng ⟦3⟧Máy Tạo Hạt Giống⟦/3⟧. Cách này cho trung bình 2 hạt, qua đó tạo ra trung bình 2 chai dầu từ 1 bông hoa thay vì chỉ 1 chai.",
+"vi": "Vì cả Hoa Hướng Dương lẫn hạt của nó đều có thể ép thành dầu bằng ⟦1⟧Máy Ép Dầu⟦/1⟧, nên khi làm dầu từ Hoa Hướng Dương sẽ có lợi hơn nếu trước tiên chế biến hoa thành ⟦2⟧Hạt Giống Hướng Dương⟦/2⟧ bằng ⟦3⟧Máy Ép Hạt Giống⟦/3⟧. Cách này cho trung bình 2 hạt, qua đó tạo ra trung bình 2 chai dầu từ 1 bông hoa thay vì chỉ 1 chai.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -161,7 +161,7 @@
 },
 "a02b861a47": {
 "src": "⟦1⟧All ⟦2⟧Universal Dislikes⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Dinosaur Egg⟦/4⟧, ⟦5⟧Field Snack⟦/5⟧, ⟦6⟧Frog Egg⟦/6⟧, ⟦7/⟧ ⟦8⟧Parrot Egg⟦/8⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Không thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Trứng Khủng Long⟦/4⟧, ⟦5⟧Đồ Ăn Nhẹ Dã Ngoại⟦/5⟧, ⟦6⟧Trứng Ếch⟦/6⟧, ⟦7/⟧ ⟦8⟧Trứng Vẹt⟦/8⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Không thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Trứng Khủng Long⟦/4⟧, ⟦5⟧Bánh Ăn Nhẹ⟦/5⟧, ⟦6⟧Trứng Ếch⟦/6⟧, ⟦7/⟧ ⟦8⟧Trứng Vẹt⟦/8⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -710,7 +710,7 @@
 },
 "a078b066b8": {
 "src": "On rainy mornings, Haley may offer you something sweet for breakfast:  ⟦1⟧Cookie⟦/1⟧, ⟦2⟧Blueberry Tart⟦/2⟧, ⟦3⟧Pancakes⟦/3⟧, ⟦4⟧Poppyseed Muffin⟦/4⟧, or ⟦5⟧Maple Bar⟦/5⟧.  On mornings when Haley stays inside the farmhouse all day, she may offer you ⟦6⟧Fried Egg⟦/6⟧, ⟦7⟧Omelet⟦/7⟧, ⟦8⟧Hashbrowns⟦/8⟧, ⟦9⟧Pancakes⟦/9⟧, or ⟦10⟧Bread⟦/10⟧ for breakfast.  On rainy nights she may offer you dinner:  ⟦11⟧Chowder⟦/11⟧, ⟦12⟧Eggplant Parmesan⟦/12⟧, ⟦13⟧Bean Hotpot⟦/13⟧, or ⟦14⟧Parsnip Soup⟦/14⟧.",
-"vi": "Vào những buổi sáng mưa, Haley có thể mời anh/chị đồ ngọt cho bữa sáng: ⟦1⟧Bánh Quy⟦/1⟧, ⟦2⟧Bánh Tart Việt Quất⟦/2⟧, ⟦3⟧Bánh Kếp⟦/3⟧, ⟦4⟧Bánh Muffin Hạt Anh Túc⟦/4⟧ hoặc ⟦5⟧Bánh Dài Phong⟦/5⟧. Vào những buổi sáng Haley ở trong nhà nông trại cả ngày, cô có thể làm ⟦6⟧Trứng Ốp La⟦/6⟧, ⟦7⟧Trứng Chiên⟦/7⟧, ⟦8⟧Khoai Tây Chiên Giòn⟦/8⟧, ⟦9⟧Bánh Kếp⟦/9⟧ hoặc ⟦10⟧Bánh Mỳ⟦/10⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối: ⟦11⟧Súp Đặc⟦/11⟧, ⟦12⟧Cà Tím Parmesan⟦/12⟧, ⟦13⟧Lẩu Đậu⟦/13⟧ hoặc ⟦14⟧Súp Parsnip⟦/14⟧.",
+"vi": "Vào những buổi sáng mưa, Haley có thể mời anh/chị đồ ngọt cho bữa sáng: ⟦1⟧Bánh Quy⟦/1⟧, ⟦2⟧Bánh Tart Việt Quất⟦/2⟧, ⟦3⟧Bánh Kếp⟦/3⟧, ⟦4⟧Muffin Hạt Anh Túc⟦/4⟧ hoặc ⟦5⟧Bánh Dài Phong⟦/5⟧. Vào những buổi sáng Haley ở trong nhà nông trại cả ngày, cô có thể làm ⟦6⟧Trứng Ốp La⟦/6⟧, ⟦7⟧Trứng Chiên⟦/7⟧, ⟦8⟧Khoai Tây Bào⟦/8⟧, ⟦9⟧Bánh Kếp⟦/9⟧ hoặc ⟦10⟧Bánh Mì⟦/10⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối: ⟦11⟧Súp Đặc⟦/11⟧, ⟦12⟧Cà Tím Parmesan⟦/12⟧, ⟦13⟧Lẩu Đậu⟦/13⟧ hoặc ⟦14⟧Súp Parsnip⟦/14⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -740,7 +740,7 @@
 },
 "a07d153d1d": {
 "src": "⟦1⟧Mayor's Manor⟦/1⟧ • ⟦2⟧Bookseller⟦/2⟧",
-"vi": "⟦1⟧Trang Viên Của Thị Trưởng⟦/1⟧ • ⟦2⟧Người Bán Sách⟦/2⟧",
+"vi": "⟦1⟧Dinh Thự Thị Trưởng⟦/1⟧ • ⟦2⟧Người Bán Sách⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -822,7 +822,7 @@
 },
 "a0856a61ad": {
 "src": "⟦1/⟧ ⟦2⟧Solar Panel⟦/2⟧ recipe",
-"vi": "⟦1/⟧ Công thức ⟦2⟧Tấm Năng Lượng Mặt Trời⟦/2⟧",
+"vi": "⟦1/⟧ Công thức ⟦2⟧Tấm Pin Mặt Trời⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1295,7 +1295,7 @@
 },
 "a0eaed28c0": {
 "src": "The Lost Book ⟦1⟧⟦2⟧A Study on Diamond Yields⟦/2⟧⟦/1⟧ contains information about the chances of finding diamond nodes in the mines on a given floor.",
-"vi": "Cuốn Sách Mất Tích ⟦1⟧⟦2⟧Nghiên Cứu Về Sản Lượng Kim Cương⟦/2⟧⟦/1⟧ cung cấp thông tin về tỷ lệ tìm thấy mỏ Kim Cương ở từng tầng trong Hầm mỏ.",
+"vi": "Sách Thất Lạc ⟦1⟧⟦2⟧Nghiên Cứu Về Sản Lượng Kim Cương⟦/2⟧⟦/1⟧ cung cấp thông tin về tỷ lệ tìm thấy mỏ Kim Cương ở từng tầng trong Hầm mỏ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

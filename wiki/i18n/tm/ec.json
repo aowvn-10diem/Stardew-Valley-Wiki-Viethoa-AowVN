@@ -195,7 +195,7 @@
 },
 "ec24638f08": {
 "src": "⟦1⟧Bait⟦/1⟧ (x1), ⟦2⟧Wild Bait⟦/2⟧ (x5), ⟦3⟧Sturdy Ring⟦/3⟧ (x25), ⟦4⟧Bug Steak⟦/4⟧ (x10), ⟦5⟧Magic Bait⟦/5⟧ (x3)",
-"vi": "⟦1⟧Mồi⟦/1⟧ (x1), ⟦2⟧Mồi Hoang Dã⟦/2⟧ (x5), ⟦3⟧Nhẫn Vững Chắc⟦/3⟧ (x25), ⟦4⟧Bít Tết Côn Trùng⟦/4⟧ (x10), ⟦5⟧Mồi Ma Thuật⟦/5⟧ (x3)",
+"vi": "⟦1⟧Mồi⟦/1⟧ (x1), ⟦2⟧Mồi Hoang Dã⟦/2⟧ (x5), ⟦3⟧Nhẫn Vững Chắc⟦/3⟧ (x25), ⟦4⟧Thịt Bọ Nướng⟦/4⟧ (x10), ⟦5⟧Mồi Ma Thuật⟦/5⟧ (x3)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -489,7 +489,7 @@
 },
 "ec698ae576": {
 "src": "⟦1⟧\"Prismatic Jelly\"⟦/1⟧: On the Special Orders board in front of the ⟦2⟧Mayor's Manor⟦/2⟧, the Wizard may randomly request that the player obtain and bring him a ⟦3⟧Prismatic Jelly⟦/3⟧. The reward is ⟦4/⟧ and the ⟦5⟧Monster Musk⟦/5⟧ recipe.",
-"vi": "⟦1⟧\"Thạch Ngũ Sắc\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Trang Viên Của Thị Trưởng⟦/2⟧, Phù Thủy có thể ngẫu nhiên yêu cầu người chơi tìm và mang đến một ⟦3⟧Thạch Ngũ Sắc⟦/3⟧. Phần thưởng là ⟦4/⟧ và công thức ⟦5⟧Xạ Hương Quái Vật⟦/5⟧.",
+"vi": "⟦1⟧\"Thạch Ngũ Sắc\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Phù Thủy có thể ngẫu nhiên yêu cầu người chơi tìm và mang đến một ⟦3⟧Thạch Ngũ Sắc⟦/3⟧. Phần thưởng là ⟦4/⟧ và công thức ⟦5⟧Xạ Hương Quái Vật⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -569,7 +569,7 @@
 },
 "ec7e3816b4": {
 "src": "Bring ⟦1⟧Gus⟦/1⟧ an ⟦2⟧Albacore⟦/2⟧.",
-"vi": "Mang cho ⟦1⟧Gus⟦/1⟧ một con ⟦2⟧Cá Ngừ Albacore⟦/2⟧.",
+"vi": "Mang cho ⟦1⟧Gus⟦/1⟧ một con ⟦2⟧Cá Ngừ Trắng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -834,7 +834,7 @@
 },
 "ecb2ffee02": {
 "src": "The Skeletal Tail can be turned into ⟦1⟧Quality Fertilizer⟦/1⟧, ⟦2⟧Speed-Gro⟦/2⟧, ⟦3⟧Deluxe Speed-Gro⟦/3⟧ or ⟦4⟧Tree Fertilizer⟦/4⟧ in the ⟦5⟧Bone Mill⟦/5⟧.",
-"vi": "Đuôi Xương có thể chuyển hóa thành ⟦1⟧Phân Bón Chất Lượng Cao⟦/1⟧, ⟦2⟧Phân Bón Nhanh⟦/2⟧, ⟦3⟧Phân Bón Nhanh Cao Cấp⟦/3⟧ hoặc ⟦4⟧Phân Bón Cây⟦/4⟧ trong ⟦5⟧Máy Nghiền Xương⟦/5⟧.",
+"vi": "Đuôi Xương có thể chuyển hóa thành ⟦1⟧Phân Bón Chất Lượng Cao⟦/1⟧, ⟦2⟧Phân Bón Nhanh⟦/2⟧, ⟦3⟧Phân Bón Nhanh Cao Cấp⟦/3⟧ hoặc ⟦4⟧Phân Bón Cây⟦/4⟧ trong ⟦5⟧Cối Xay Xương⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -919,7 +919,7 @@
 },
 "ecbb191c98": {
 "src": "⟦1⟧Quality Sprinkler⟦/1⟧",
-"vi": "⟦1⟧Vòi Tưới Chất Lượng Cao⟦/1⟧",
+"vi": "⟦1⟧Béc Tưới Chất Lượng Cao⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -1224,7 +1224,7 @@
 },
 "eced40eaf1": {
 "src": "⟦1⟧All ⟦2⟧Cooking⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Bread⟦/4⟧, ⟦5⟧Fried Egg⟦/5⟧, ⟦6⟧Seafoam Pudding⟦/6⟧, ⟦7/⟧ ⟦8⟧Strange Bun⟦/8⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Món ăn⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Bánh Mỳ⟦/4⟧, ⟦5⟧Trứng Ốp La⟦/5⟧, ⟦6⟧Bánh Pudding Bọt Biển⟦/6⟧ ⟦7/⟧ ⟦8⟧Bánh Lạ⟦/8⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Món ăn⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Bánh Mì⟦/4⟧, ⟦5⟧Trứng Ốp La⟦/5⟧, ⟦6⟧Bánh Pudding Bọt Biển⟦/6⟧ ⟦7/⟧ ⟦8⟧Bánh Lạ⟦/8⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

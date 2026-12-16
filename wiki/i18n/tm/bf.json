@@ -155,7 +155,7 @@
 },
 "bf19ed78b3": {
 "src": "An ⟦1⟧Ice Pip⟦/1⟧ ⟦2⟧Fish Pond⟦/2⟧ can produce 5 Iron Ore when the population of the pond reaches 3.",
-"vi": "Một ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Băng⟦/1⟧ có thể tạo ra 5 Quặng Sắt khi số lượng cá trong ao đạt từ 3 con trở lên.",
+"vi": "Một ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Băng Nhỏ⟦/1⟧ có thể tạo ra 5 Quặng Sắt khi số lượng cá trong ao đạt từ 3 con trở lên.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -297,7 +297,7 @@
 },
 "bf2bcca7ed": {
 "src": "The Wizard does not leave the ⟦1⟧Wizard's Tower⟦/1⟧ (except for certain ⟦2⟧Festival⟦/2⟧ days), and can be found there when the tower is accessible (6am to 11pm).  After the player has unlocked the ⟦3⟧Witch's Hut⟦/3⟧, he can be found in his tower after 11pm by using the warp spot in the ⟦4⟧Witch's Hut⟦/4⟧. The Wizard never visits the ⟦5⟧Beach Resort⟦/5⟧ on Ginger Island.",
-"vi": "Phù Thủy không rời khỏi ⟦1⟧Tháp Phù Thủy⟦/1⟧ (ngoại trừ một số ngày ⟦2⟧Lễ hội⟦/2⟧) và có thể gặp ông tại đó trong khung giờ mở cửa của tháp (6:00 sáng đến 11:00 tối). Sau khi người chơi mở khóa ⟦3⟧Lều Mụ Phù Thủy⟦/3⟧, có thể gặp ông trong tháp sau 11:00 tối bằng điểm dịch chuyển bên trong ⟦4⟧Lều Mụ Phù Thủy⟦/4⟧. Phù Thủy không bao giờ ghé ⟦5⟧Khu Nghỉ Dưỡng Bãi biển⟦/5⟧ trên Đảo Gừng.",
+"vi": "Phù Thủy không rời khỏi ⟦1⟧Tháp Phù Thủy⟦/1⟧ (ngoại trừ một số ngày ⟦2⟧Lễ hội⟦/2⟧) và có thể gặp ông tại đó trong khung giờ mở cửa của tháp (6:00 sáng đến 11:00 tối). Sau khi người chơi mở khóa ⟦3⟧Lều Mụ Phù Thủy⟦/3⟧, có thể gặp ông trong tháp sau 11:00 tối bằng điểm dịch chuyển bên trong ⟦4⟧Lều Mụ Phù Thủy⟦/4⟧. Phù Thủy không bao giờ ghé ⟦5⟧Khu Nghỉ Mát Bãi biển⟦/5⟧ trên Đảo Gừng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -461,7 +461,7 @@
 },
 "bf42e6fa15": {
 "src": "⟦1⟧Holly⟦/1⟧",
-"vi": "⟦1⟧Cây Nhựa Ruồi⟦/1⟧",
+"vi": "⟦1⟧Nhựa Ruồi⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 36,
@@ -751,7 +751,7 @@
 },
 "bf701154ff": {
 "src": "⟦1⟧Hyper Speed-Gro⟦/1⟧ is a ⟦2⟧Fertilizer⟦/2⟧ that speeds crop growth by 33% (or a total of 43% with the ⟦3⟧Agriculturist Profession⟦/3⟧)⟦4/⟧. It can be ⟦5⟧crafted⟦/5⟧ after purchasing the recipe from ⟦6⟧Qi's Walnut Room⟦/6⟧ for ⟦7/⟧.",
-"vi": "⟦1⟧Phân Bón Tăng Tốc Cực Đại⟦/1⟧ là một loại ⟦2⟧phân bón⟦/2⟧ giúp tăng tốc độ phát triển của cây trồng thêm 33% (hoặc tổng cộng 43% với ⟦3⟧nghề Nhà Nông Học⟦/3⟧)⟦4/⟧. Vật phẩm có thể ⟦5⟧chế tạo⟦/5⟧ sau khi mua công thức tại ⟦6⟧Phòng Hạt Óc Chó Của Qi⟦/6⟧ với giá ⟦7/⟧.",
+"vi": "⟦1⟧Phân Bón Nhanh Siêu Cấp⟦/1⟧ là một loại ⟦2⟧phân bón⟦/2⟧ giúp tăng tốc độ phát triển của cây trồng thêm 33% (hoặc tổng cộng 43% với ⟦3⟧nghề Nhà Nông Học⟦/3⟧)⟦4/⟧. Vật phẩm có thể ⟦5⟧chế tạo⟦/5⟧ sau khi mua công thức tại ⟦6⟧Phòng Óc Chó Của Qi⟦/6⟧ với giá ⟦7/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1101,7 +1101,7 @@
 },
 "bfa4e0e9a5": {
 "src": "Bug Killer",
-"vi": "Tuyệt Diệt Sâu Bọ",
+"vi": "Diệt Sâu Bọ",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

@@ -21,7 +21,7 @@
 },
 "04032eb197": {
 "src": "Two Emeralds may be requested by ⟦1⟧Octopus⟦/1⟧, ⟦2⟧Rainbow Trout⟦/2⟧, ⟦3⟧Spook Fish⟦/3⟧, or ⟦4⟧Super Cucumber⟦/4⟧ in a ⟦5⟧Fish Pond quest⟦/5⟧ to increase the capacity of the pond from 5 to 7.",
-"vi": "Hai viên Ngọc Lục Bảo có thể được ⟦1⟧Bạch Tuộc⟦/1⟧, ⟦2⟧Cá Hồi Vân⟦/2⟧, ⟦3⟧Cá Ma⟦/3⟧ hoặc ⟦4⟧Dưa Chuột Siêu Cấp⟦/4⟧ yêu cầu trong ⟦5⟧nhiệm vụ Ao Cá⟦/5⟧ để tăng sức chứa của ao từ 5 lên 7 con.",
+"vi": "Hai viên Ngọc Lục Bảo có thể được ⟦1⟧Bạch Tuộc⟦/1⟧, ⟦2⟧Cá Hồi Vân⟦/2⟧, ⟦3⟧Cá Ma Quái⟦/3⟧ hoặc ⟦4⟧Dưa Chuột Siêu Cấp⟦/4⟧ yêu cầu trong ⟦5⟧nhiệm vụ Ao Cá⟦/5⟧ để tăng sức chứa của ao từ 5 lên 7 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -371,7 +371,7 @@
 },
 "04406a3406": {
 "src": "The ⟦1⟧Hopper⟦/1⟧ is a ⟦2⟧craftable item⟦/2⟧ that can be purchased from ⟦3⟧Qi's Walnut Room⟦/3⟧ for ⟦4/⟧ ⟦5⟧Qi Gem⟦/5⟧s.  The recipe can also be purchased from ⟦6⟧Qi's Walnut Room⟦/6⟧ for ⟦7/⟧ ⟦8⟧Qi Gem⟦/8⟧s.",
-"vi": "⟦1⟧Phễu⟦/1⟧ là một ⟦2⟧vật phẩm có thể chế tạo⟦/2⟧, có thể mua tại ⟦3⟧Phòng Hạt Óc Chó Của Qi⟦/3⟧ với giá ⟦4/⟧ ⟦5⟧Đá Quý Qi⟦/5⟧. Công thức chế tạo cũng có thể mua tại ⟦6⟧Phòng Hạt Óc Chó Của Qi⟦/6⟧ với giá ⟦7/⟧ ⟦8⟧Đá Quý Qi⟦/8⟧.",
+"vi": "⟦1⟧Phễu⟦/1⟧ là một ⟦2⟧vật phẩm có thể chế tạo⟦/2⟧, có thể mua tại ⟦3⟧Phòng Óc Chó Của Qi⟦/3⟧ với giá ⟦4/⟧ ⟦5⟧Đá Quý Qi⟦/5⟧. Công thức chế tạo cũng có thể mua tại ⟦6⟧Phòng Óc Chó Của Qi⟦/6⟧ với giá ⟦7/⟧ ⟦8⟧Đá Quý Qi⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -864,7 +864,7 @@
 },
 "0499ec0acc": {
 "src": "⟦1⟧Fireworks (Red)⟦/1⟧ are an item that can be purchased from ⟦2⟧Qi's Walnut Room⟦/2⟧ for ⟦3/⟧ or from the ⟦4⟧Casino⟦/4⟧ for ⟦5/⟧. When used, the firework is placed on the ground. After a short delay, it goes into the air and creates red sparkles in the shape of a heart. The player's screen is also briefly tinted red.",
-"vi": "⟦1⟧Pháo Hoa (Đỏ)⟦/1⟧ là vật phẩm có thể mua tại ⟦2⟧Phòng Hạt Óc Chó Của Qi⟦/2⟧ với giá ⟦3/⟧ hoặc tại ⟦4⟧Sòng Bạc⟦/4⟧ với giá ⟦5/⟧. Khi sử dụng, quả pháo được đặt xuống đất. Sau một thoáng trễ, pháo bay lên không trung và tạo ra các tia sáng đỏ hình trái tim. Màn hình của người chơi cũng ánh đỏ trong chốc lát.",
+"vi": "⟦1⟧Pháo Hoa (Đỏ)⟦/1⟧ là vật phẩm có thể mua tại ⟦2⟧Phòng Óc Chó Của Qi⟦/2⟧ với giá ⟦3/⟧ hoặc tại ⟦4⟧Sòng Bạc⟦/4⟧ với giá ⟦5/⟧. Khi sử dụng, quả pháo được đặt xuống đất. Sau một thoáng trễ, pháo bay lên không trung và tạo ra các tia sáng đỏ hình trái tim. Màn hình của người chơi cũng ánh đỏ trong chốc lát.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1279,7 +1279,7 @@
 },
 "04ed5137a6": {
 "src": "The many possibilities yield various optimal sprinkler placements that cover the soil tiles while using the fewest possible sprinklers in plantable locations. Some sprinklers are inevitably placed on the wooden border. With ⟦1⟧iridium sprinklers⟦/1⟧, only 4 crop spaces (≈3.3%) must be taken, while with ⟦2⟧quality sprinklers⟦/2⟧, 12 crop spaces (10%) are occupied.",
-"vi": "Có nhiều cách bố trí béc tưới tối ưu giúp phủ kín các ô đất trong khi chiếm ít ô trồng nhất. Một số béc tưới tất yếu sẽ được đặt trên viền gỗ. Với ⟦1⟧Hệ Thống Tưới Iridium⟦/1⟧, chỉ cần chiếm 4 ô trồng (≈3.3%), trong khi với ⟦2⟧Vòi Tưới Chất Lượng Cao⟦/2⟧, sẽ mất 12 ô trồng (10%).",
+"vi": "Có nhiều cách bố trí béc tưới tối ưu giúp phủ kín các ô đất trong khi chiếm ít ô trồng nhất. Một số béc tưới tất yếu sẽ được đặt trên viền gỗ. Với ⟦1⟧Béc Tưới Iridium⟦/1⟧, chỉ cần chiếm 4 ô trồng (≈3.3%), trong khi với ⟦2⟧Béc Tưới Chất Lượng Cao⟦/2⟧, sẽ mất 12 ô trồng (10%).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

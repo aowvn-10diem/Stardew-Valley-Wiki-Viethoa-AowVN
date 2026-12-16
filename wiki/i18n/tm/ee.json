@@ -11,7 +11,7 @@
 },
 "ee01c1ee0a": {
 "src": "⟦1⟧Dark Sign⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Biển Báo Bóng Tối⟦/1⟧",
+"vi": "Công thức ⟦1⟧Biển Báo Đen⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -286,7 +286,7 @@
 },
 "ee3039fe12": {
 "src": "Hyper Speed-Gro is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Phân Bón Tăng Tốc Cực Đại không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Phân Bón Nhanh Siêu Cấp không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -306,7 +306,7 @@
 },
 "ee3262ef90": {
 "src": "It can be crafted after purchasing the recipe from the ⟦1⟧Fish Shop⟦/1⟧ for ⟦2/⟧. It is also a possible reward as the 12th prize from the ⟦3⟧Prize Machine⟦/3⟧ in the Mayor's Manor (50% chance). Players on the ⟦4⟧Riverland Farm⟦/4⟧ start with one Fish Smoker.",
-"vi": "Có thể chế tạo sau khi mua công thức từ ⟦1⟧Hàng Cá⟦/1⟧ với giá ⟦2/⟧. Đây cũng là phần thưởng có thể nhận ở giải thứ 12 của ⟦3⟧Máy Đổi Thưởng⟦/3⟧ trong Trang Viên Của Thị Trưởng (tỉ lệ 50%). Người chơi chọn ⟦4⟧Nông Trại Sông Nước⟦/4⟧ sẽ có sẵn một Lò Hun Cá khi bắt đầu.",
+"vi": "Có thể chế tạo sau khi mua công thức từ ⟦1⟧Hàng Cá⟦/1⟧ với giá ⟦2/⟧. Đây cũng là phần thưởng có thể nhận ở giải thứ 12 của ⟦3⟧Máy Đổi Thưởng⟦/3⟧ trong Dinh Thự Thị Trưởng (tỉ lệ 50%). Người chơi chọn ⟦4⟧Nông Trại Sông Nước⟦/4⟧ sẽ có sẵn một Lò Hun Cá khi bắt đầu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -725,7 +725,7 @@
 },
 "ee719852a5": {
 "src": "The Iridium Sprinkler is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Hệ Thống Tưới Iridium không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Béc Tưới Iridium không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -990,7 +990,7 @@
 },
 "eeb9692902": {
 "src": "⟦1⟧\"Mayor's Need\"⟦/1⟧: Lewis will send the player a letter on the 21st of ⟦2⟧Summer⟦/2⟧ in year 2 asking them to bring him a bottle of ⟦3⟧Truffle Oil⟦/3⟧. The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧\"Nhu Cầu Của Thị Trưởng\"⟦/1⟧: Lewis sẽ gửi thư vào ngày 21 ⟦2⟧Mùa Hè⟦/2⟧, Năm thứ 2 nhờ mang cho ông một chai ⟦3⟧Dầu Nấm Truffle⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "⟦1⟧\"Lời Nhờ Thị Trưởng\"⟦/1⟧: Lewis sẽ gửi thư vào ngày 21 ⟦2⟧Mùa Hè⟦/2⟧, Năm thứ 2 nhờ mang cho ông một chai ⟦3⟧Dầu Nấm Truffle⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1102,7 +1102,7 @@
 },
 "eec294451a": {
 "src": "⟦1⟧Mines⟦/1⟧ fish, other than ⟦2⟧Ghostfish⟦/2⟧, do not make use of the standard fishing algorithm at all, and so are unaffected by the usual effects of Targeted Bait. Instead, Targeted Bait provides a flat bonus to their hook chance. This is 10% for ⟦3⟧Stonefish⟦/3⟧, 9% for ⟦4⟧Ice Pip⟦/4⟧, and 8% for ⟦5⟧Lava Eel⟦/5⟧.⟦6/⟧",
-"vi": "Các loài cá trong ⟦1⟧Hầm Mỏ⟦/1⟧, ngoại trừ ⟦2⟧Cá Ma⟦/2⟧, hoàn toàn không dùng thuật toán câu cá tiêu chuẩn nên không chịu tác động từ các hiệu ứng thông thường của Mồi Chuyên Dụng. Thay vào đó, Mồi Chuyên Dụng cộng thẳng một tỷ lệ cố định vào xác suất câu trúng chúng: 10% cho ⟦3⟧Cá Đá⟦/3⟧, 9% cho ⟦4⟧Cá Băng⟦/4⟧ và 8% cho ⟦5⟧Lươn Dung Nham⟦/5⟧.⟦6/⟧",
+"vi": "Các loài cá trong ⟦1⟧Hầm Mỏ⟦/1⟧, ngoại trừ ⟦2⟧Cá Ma⟦/2⟧, hoàn toàn không dùng thuật toán câu cá tiêu chuẩn nên không chịu tác động từ các hiệu ứng thông thường của Mồi Chuyên Dụng. Thay vào đó, Mồi Chuyên Dụng cộng thẳng một tỷ lệ cố định vào xác suất câu trúng chúng: 10% cho ⟦3⟧Cá Đá⟦/3⟧, 9% cho ⟦4⟧Cá Băng Nhỏ⟦/4⟧ và 8% cho ⟦5⟧Lươn Dung Nham⟦/5⟧.⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

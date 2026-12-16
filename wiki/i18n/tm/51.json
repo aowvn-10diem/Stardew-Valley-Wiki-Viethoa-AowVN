@@ -178,7 +178,7 @@
 },
 "51282d16cb": {
 "src": "2 ⟦1⟧Dressed Spinner⟦/1⟧s: Reduces maximum delay before a nibble by 15 seconds, double the amount of time as with 1 Dressed Spinner.",
-"vi": "2 ⟦1⟧Con Quay Trang Trí⟦/1⟧: Giảm thời gian chờ tối đa trước khi cá cắn câu đi 15 giây, gấp đôi so với khi dùng 1 Con Quay Trang Trí.",
+"vi": "2 ⟦1⟧Mồi Xoay Trang Trí⟦/1⟧: Giảm thời gian chờ tối đa trước khi cá cắn câu đi 15 giây, gấp đôi so với khi dùng 1 Mồi Xoay Trang Trí.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -590,7 +590,7 @@
 },
 "51738a8efc": {
 "src": "The first time the player hooks a fish, a tutorial will pop up explaining the controls of the fishing minigame. Only the following fish can be selected by the game for the first-catch tutorial: ⟦1⟧Pufferfish⟦/1⟧, ⟦2⟧Anchovy⟦/2⟧, ⟦3⟧Tuna⟦/3⟧, ⟦4⟧Sardine⟦/4⟧, ⟦5⟧Bream⟦/5⟧, ⟦6⟧Largemouth Bass⟦/6⟧, ⟦7⟧Smallmouth Bass⟦/7⟧, ⟦8⟧Rainbow Trout⟦/8⟧, ⟦9⟧Salmon⟦/9⟧, ⟦10⟧Walleye⟦/10⟧, ⟦11⟧Perch⟦/11⟧, ⟦12⟧Carp⟦/12⟧, ⟦13⟧Catfish⟦/13⟧, ⟦14⟧Pike⟦/14⟧, ⟦15⟧Sunfish⟦/15⟧, ⟦16⟧Red Mullet⟦/16⟧, ⟦17⟧Herring⟦/17⟧, ⟦18⟧Eel⟦/18⟧, ⟦19⟧Octopus⟦/19⟧, ⟦20⟧Red Snapper⟦/20⟧, and ⟦21⟧Squid⟦/21⟧. If the player hooks anything not on this list (⟦22/⟧, Jelly, ⟦23⟧Trash⟦/23⟧, etc.), a ⟦24⟧Sunfish⟦/24⟧ will be hooked instead for the tutorial. This can happen regardless of time, weather, season, or location.",
-"vi": "Lần đầu tiên người chơi móc trúng cá, một hướng dẫn sẽ hiện lên giải thích cách điều khiển trò chơi nhỏ câu cá. Chỉ các loài cá sau đây mới có thể được trò chơi chọn cho lần câu hướng dẫn đầu tiên: ⟦1⟧Cá Nóc⟦/1⟧, ⟦2⟧Cá Trích⟦/2⟧, ⟦3⟧Cá Ngừ⟦/3⟧, ⟦4⟧Cá Trích⟦/4⟧, ⟦5⟧Cá Bream⟦/5⟧, ⟦6⟧Cá Bass Miệng Lớn⟦/6⟧, ⟦7⟧Cá Bass Miệng Nhỏ⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Hồi⟦/9⟧, ⟦10⟧Cá Walleye⟦/10⟧, ⟦11⟧Cá Rô⟦/11⟧, ⟦12⟧Cá Chép⟦/12⟧, ⟦13⟧Cá Trê⟦/13⟧, ⟦14⟧Cá Chó⟦/14⟧, ⟦15⟧Cá Hoàng Hôn⟦/15⟧, ⟦16⟧Cá Đối Đỏ⟦/16⟧, ⟦17⟧Cá Trích⟦/17⟧, ⟦18⟧Cá Chình⟦/18⟧, ⟦19⟧Bạch Tuộc⟦/19⟧, ⟦20⟧Cá Hồng Đỏ⟦/20⟧ và ⟦21⟧Mực Ống⟦/21⟧. Nếu người chơi móc trúng bất kỳ thứ gì ngoài danh sách này (⟦22/⟧, Thạch, ⟦23⟧Rác⟦/23⟧, v.v.), một con ⟦24⟧Cá Hoàng Hôn⟦/24⟧ sẽ được thay thế cho lượt câu hướng dẫn. Điều này có thể xảy ra bất kể thời gian, thời tiết, mùa hay địa điểm.",
+"vi": "Lần đầu tiên người chơi móc trúng cá, một hướng dẫn sẽ hiện lên giải thích cách điều khiển trò chơi nhỏ câu cá. Chỉ các loài cá sau đây mới có thể được trò chơi chọn cho lần câu hướng dẫn đầu tiên: ⟦1⟧Cá Nóc⟦/1⟧, ⟦2⟧Cá Cơm⟦/2⟧, ⟦3⟧Cá Ngừ⟦/3⟧, ⟦4⟧Cá Mòi⟦/4⟧, ⟦5⟧Cá Bream⟦/5⟧, ⟦6⟧Cá Bass Miệng Lớn⟦/6⟧, ⟦7⟧Cá Bass Miệng Nhỏ⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Hồi⟦/9⟧, ⟦10⟧Cá Walleye⟦/10⟧, ⟦11⟧Cá Rô⟦/11⟧, ⟦12⟧Cá Chép⟦/12⟧, ⟦13⟧Cá Trê⟦/13⟧, ⟦14⟧Cá Chó⟦/14⟧, ⟦15⟧Cá Hoàng Hôn⟦/15⟧, ⟦16⟧Cá Đối Đỏ⟦/16⟧, ⟦17⟧Cá Trích⟦/17⟧, ⟦18⟧Cá Chình⟦/18⟧, ⟦19⟧Bạch Tuộc⟦/19⟧, ⟦20⟧Cá Hồng Đỏ⟦/20⟧ và ⟦21⟧Mực Ống⟦/21⟧. Nếu người chơi móc trúng bất kỳ thứ gì ngoài danh sách này (⟦22/⟧, Thạch, ⟦23⟧Rác⟦/23⟧, v.v.), một con ⟦24⟧Cá Hoàng Hôn⟦/24⟧ sẽ được thay thế cho lượt câu hướng dẫn. Điều này có thể xảy ra bất kể thời gian, thời tiết, mùa hay địa điểm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -712,7 +712,7 @@
 },
 "5191f323bd": {
 "src": "Gray Baggy Pants and Gray Relaxed Fit Pants may be dropped by ⟦1⟧Haunted Skull⟦/1⟧s.",
-"vi": "Quần Rộng Thùng Thình màu xám và Quần Ống Rộng Thoải Mái màu xám có thể rơi ra từ ⟦1⟧Đầu Lâu Ma Ám⟦/1⟧.",
+"vi": "Quần Ống Rộng màu xám và Quần Ống Rộng Thoải Mái màu xám có thể rơi ra từ ⟦1⟧Đầu Lâu Ma Ám⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1157,7 +1157,7 @@
 },
 "51dd78781e": {
 "src": "If Pam is unavailable for the day, she leaves a ⟦1⟧Text Sign⟦/1⟧ in front of the bus telling the player why she is out and that they can drive the bus themself. This allows the player to drive to the Calico Desert on Spring 25, when Pam usually has an appointment at ⟦2⟧Harvey's Clinic⟦/2⟧, or when she is on vacation at the ⟦3⟧Ginger Island Resort⟦/3⟧. The player still has to pay ⟦4/⟧ to use the bus.",
-"vi": "Nếu Pam vắng mặt trong ngày, bà sẽ để lại một ⟦1⟧Bảng Chữ⟦/1⟧ trước xe buýt báo lý do vắng mặt và cho biết người chơi có thể tự lái xe. Điều này cho phép người chơi tự lái tới Sa Mạc Calico vào ngày 25 Mùa Xuân, khi Pam thường có lịch hẹn tại ⟦2⟧Trạm Xá Của Harvey⟦/2⟧, hoặc khi bà đi nghỉ tại ⟦3⟧Khu Nghỉ Dưỡng Đảo Gừng⟦/3⟧. Người chơi vẫn phải trả ⟦4/⟧ để sử dụng xe buýt.",
+"vi": "Nếu Pam vắng mặt trong ngày, bà sẽ để lại một ⟦1⟧Bảng Chữ⟦/1⟧ trước xe buýt báo lý do vắng mặt và cho biết người chơi có thể tự lái xe. Điều này cho phép người chơi tự lái tới Sa Mạc Calico vào ngày 25 Mùa Xuân, khi Pam thường có lịch hẹn tại ⟦2⟧Trạm Xá Của Harvey⟦/2⟧, hoặc khi bà đi nghỉ tại ⟦3⟧Khu Nghỉ Mát Đảo Gừng⟦/3⟧. Người chơi vẫn phải trả ⟦4/⟧ để sử dụng xe buýt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

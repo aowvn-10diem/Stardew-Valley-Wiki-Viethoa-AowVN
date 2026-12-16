@@ -241,7 +241,7 @@
 },
 "863a6987d7": {
 "src": "Attack the Magma Duggy once when it appears from behind, then keep moving. This prevents it from appearing directly under you and dealing unavoidable damage. Standing on the edge of a dirt patch and quickly stepping into the dirt and back to bait a duggy out is another good strategy to kill them. Damage can be negated by blocking with a sword.",
-"vi": "Hãy tấn công Dung Nham Đột Kích một đòn khi nó trồi lên phía sau rồi tiếp tục di chuyển. Cách này giúp tránh việc nó trồi lên ngay dưới chân và gây sát thương không thể né. Đứng ở mép mảng đất mềm rồi nhanh chóng bước vào và lùi ra để dụ Sâu Đất trồi lên cũng là một chiến thuật hiệu quả để tiêu diệt chúng. Có thể chặn sát thương bằng động tác đỡ kiếm.",
+"vi": "Hãy tấn công Duggy Dung Nham một đòn khi nó trồi lên phía sau rồi tiếp tục di chuyển. Cách này giúp tránh việc nó trồi lên ngay dưới chân và gây sát thương không thể né. Đứng ở mép mảng đất mềm rồi nhanh chóng bước vào và lùi ra để dụ Sâu Đất trồi lên cũng là một chiến thuật hiệu quả để tiêu diệt chúng. Có thể chặn sát thương bằng động tác đỡ kiếm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -301,7 +301,7 @@
 },
 "8648834bea": {
 "src": "⟦1⟧Qi's Walnut Room⟦/1⟧ (⟦2⟧Island⟦/2⟧)",
-"vi": "⟦1⟧Phòng Hạt Óc Chó Của Qi⟦/1⟧ (⟦2⟧Đảo⟦/2⟧)",
+"vi": "⟦1⟧Phòng Óc Chó Của Qi⟦/1⟧ (⟦2⟧Đảo⟦/2⟧)",
 "status": "DA_DICH",
 "kind": "param:infobox villager.address",
 "n": 1,
@@ -718,7 +718,7 @@
 },
 "8690d243b1": {
 "src": "The ⟦1⟧Small Junimo Plush⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ that can be won in the Crane Game inside the ⟦3⟧Movie Theater⟦/3⟧, during any season. There are four differently colored versions with small differences in positioning of limbs.",
-"vi": "⟦1⟧Thú Nhồi Bông Junimo Nhỏ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có thể gắp được trong Máy Gắp Quà tại ⟦3⟧Rạp Chiếu Phim⟦/3⟧ vào bất kỳ mùa nào. Có bốn phiên bản màu sắc khác nhau với đôi chút khác biệt ở tư thế tay chân.",
+"vi": "⟦1⟧Thú Bông Junimo Nhỏ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có thể gắp được trong Máy Gắp Quà tại ⟦3⟧Rạp Chiếu Phim⟦/3⟧ vào bất kỳ mùa nào. Có bốn phiên bản màu sắc khác nhau với đôi chút khác biệt ở tư thế tay chân.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -728,7 +728,7 @@
 },
 "8692c7c0fd": {
 "src": "The Shrine of Challenge is unlocked after unlocking ⟦1⟧Qi's Walnut Room⟦/1⟧ and completing the \"⟦2⟧Danger In The Deep⟦/2⟧\" quest. It is located on floor 120 of the Mines and acts as a toggle switch, alternating the strengths of enemies between normal variants and \"dangerous\" variants. ⟦3⟧The toggle does not change monster variants until the following day.⟦/3⟧",
-"vi": "Đền Thờ Thử Thách được mở khóa sau khi mở ⟦1⟧Phòng Hạt Óc Chó Của Qi⟦/1⟧ và hoàn thành nhiệm vụ \"⟦2⟧Hiểm Nguy Dưới Lòng Đất⟦/2⟧\". Đền nằm tại tầng 120 của Hầm Mỏ và hoạt động như công tắc chuyển đổi qua lại sức mạnh quái vật giữa phiên bản thường và phiên bản \"nguy hiểm\". ⟦3⟧Việc chuyển đổi chỉ có hiệu lực đối với quái vật từ ngày hôm sau.⟦/3⟧",
+"vi": "Đền Thờ Thử Thách được mở khóa sau khi mở ⟦1⟧Phòng Óc Chó Của Qi⟦/1⟧ và hoàn thành nhiệm vụ \"⟦2⟧Hiểm Nguy Dưới Lòng Đất⟦/2⟧\". Đền nằm tại tầng 120 của Hầm Mỏ và hoạt động như công tắc chuyển đổi qua lại sức mạnh quái vật giữa phiên bản thường và phiên bản \"nguy hiểm\". ⟦3⟧Việc chuyển đổi chỉ có hiệu lực đối với quái vật từ ngày hôm sau.⟦/3⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1168,7 +1168,7 @@
 },
 "86dd452e88": {
 "src": "The ⟦1⟧Cask⟦/1⟧ is a type of ⟦2⟧Artisan Equipment⟦/2⟧ used to age ⟦3⟧Artisan Goods⟦/3⟧. It takes ⟦4⟧Beer⟦/4⟧, ⟦5⟧Cheese⟦/5⟧, ⟦6⟧Goat Cheese⟦/6⟧, ⟦7⟧Mead⟦/7⟧, ⟦8⟧Pale Ale⟦/8⟧, and ⟦9⟧Wine⟦/9⟧, and ages them to increase their quality and value.",
-"vi": "⟦1⟧Thùng Rượu⟦/1⟧ là một loại ⟦2⟧Thiết Bị Thủ Công⟦/2⟧ dùng để ủ ⟦3⟧Hàng Thủ Công⟦/3⟧. Thùng có thể ủ ⟦4⟧Bia⟦/4⟧, ⟦5⟧Phô Mai⟦/5⟧, ⟦6⟧Phô Mai Dê⟦/6⟧, ⟦7⟧Rượu Mật Ong⟦/7⟧, ⟦8⟧Bia Nhạt⟦/8⟧ và ⟦9⟧Rượu⟦/9⟧ nhằm nâng cao chất lượng và giá trị của chúng.",
+"vi": "⟦1⟧Thùng Rượu⟦/1⟧ là một loại ⟦2⟧Thiết Bị Thủ Công⟦/2⟧ dùng để ủ ⟦3⟧Hàng Thủ Công⟦/3⟧. Thùng có thể ủ ⟦4⟧Bia⟦/4⟧, ⟦5⟧Phô Mai⟦/5⟧, ⟦6⟧Phô Mai Dê⟦/6⟧, ⟦7⟧Rượu Mật⟦/7⟧, ⟦8⟧Bia Nhạt⟦/8⟧ và ⟦9⟧Rượu⟦/9⟧ nhằm nâng cao chất lượng và giá trị của chúng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1270,7 +1270,7 @@
 },
 "86ea5b93af": {
 "src": "Although it is called \"House Plant\" in the game's UI, it is also referred to as \"Fancy House Plant\" in the game's code.",
-"vi": "Dù được gọi là \"Cây Cảnh Trong Nhà\" trong giao diện game, vật phẩm này cũng được đặt tên là \"Fancy House Plant\" trong mã nguồn trò chơi.",
+"vi": "Dù được gọi là \"Cây Cảnh Nội Thất\" trong giao diện game, vật phẩm này cũng được đặt tên là \"Fancy House Plant\" trong mã nguồn trò chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1330,7 +1330,7 @@
 },
 "86f2b23fec": {
 "src": "The ⟦1⟧Void Ghost Pendant⟦/1⟧ is an item that can be purchased from the ⟦2⟧Desert Trader⟦/2⟧ for 200 ⟦3⟧Void Essence⟦/3⟧ after the player has obtained all ten hearts with ⟦4⟧Krobus⟦/4⟧. It can also be dropped by ⟦5⟧monsters⟦/5⟧ in the ⟦6⟧Skull Cavern⟦/6⟧ and ⟦7⟧Quarry Mine⟦/7⟧.",
-"vi": "⟦1⟧Mặt Dây Chuyền Bóng Ma Hư Không⟦/1⟧ là vật phẩm có thể mua từ ⟦2⟧Thương Nhân Sa Mạc⟦/2⟧ với giá 200 ⟦3⟧Tinh Chất Hư Không⟦/3⟧ sau khi đạt đủ mười tim với ⟦4⟧Krobus⟦/4⟧. Cũng có thể rơi ra từ ⟦5⟧quái vật⟦/5⟧ trong ⟦6⟧Hang Đầu Lâu⟦/6⟧ và ⟦7⟧Mỏ Bãi Đá⟦/7⟧.",
+"vi": "⟦1⟧Dây Chuyền Ma Hư Không⟦/1⟧ là vật phẩm có thể mua từ ⟦2⟧Thương Nhân Sa Mạc⟦/2⟧ với giá 200 ⟦3⟧Tinh Chất Hư Không⟦/3⟧ sau khi đạt đủ mười tim với ⟦4⟧Krobus⟦/4⟧. Cũng có thể rơi ra từ ⟦5⟧quái vật⟦/5⟧ trong ⟦6⟧Hang Đầu Lâu⟦/6⟧ và ⟦7⟧Mỏ Bãi Đá⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

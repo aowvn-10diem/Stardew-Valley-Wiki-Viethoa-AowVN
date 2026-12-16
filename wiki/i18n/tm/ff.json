@@ -508,7 +508,7 @@
 },
 "ff6c048a67": {
 "src": "The ⟦1⟧Aluminum Can⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Trash Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Lon Nhôm⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có trong ⟦3⟧Catalogue Rác⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Lon Nhôm⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có trong ⟦3⟧Danh Mục Rác⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -649,7 +649,7 @@
 },
 "ff8108a793": {
 "src": "⟦1⟧Pine Tar⟦/1⟧ is a ⟦2⟧Tree⟦/2⟧ sap made from a ⟦3⟧Tapper⟦/3⟧ placed on a ⟦4⟧Pine Tree⟦/4⟧. The process takes ⟦5/⟧, or ⟦6/⟧ with the ⟦7⟧Heavy Tapper⟦/7⟧.",
-"vi": "⟦1⟧Nhựa Thông⟦/1⟧ là một loại nhựa ⟦2⟧cây⟦/2⟧ thu được từ ⟦3⟧Thợ Cạo Mủ⟦/3⟧ gắn trên ⟦4⟧Cây Thông⟦/4⟧. Quá trình này mất ⟦5/⟧, hoặc ⟦6/⟧ nếu dùng ⟦7⟧Vòi Lấy Nhựa Hạng Nặng⟦/7⟧.",
+"vi": "⟦1⟧Nhựa Thông⟦/1⟧ là một loại nhựa ⟦2⟧cây⟦/2⟧ thu được từ ⟦3⟧Vòi Lấy Nhựa⟦/3⟧ gắn trên ⟦4⟧Cây Thông⟦/4⟧. Quá trình này mất ⟦5/⟧, hoặc ⟦6/⟧ nếu dùng ⟦7⟧Vòi Lấy Nhựa Hạng Nặng⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -904,7 +904,7 @@
 },
 "ffb983298d": {
 "src": "The Seed Maker can produce 1-3 seeds of the same variety as the input crop (97.51% chance, average of 2 seeds), 1-4 ⟦1⟧Mixed Seeds⟦/1⟧ (1.99% chance), or 1 packet of ⟦2⟧Ancient Seeds⟦/2⟧ (0.5% chance).",
-"vi": "Máy Tạo Hạt Giống có thể tạo ra 1–3 hạt giống cùng loại với cây đầu vào (tỷ lệ 97,51%, trung bình 2 hạt), 1–4 ⟦1⟧Hạt Giống Hỗn Hợp⟦/1⟧ (tỷ lệ 1,99%) hoặc 1 gói ⟦2⟧Hạt Giống Cổ Đại⟦/2⟧ (tỷ lệ 0,5%).",
+"vi": "Máy Ép Hạt Giống có thể tạo ra 1–3 hạt giống cùng loại với cây đầu vào (tỷ lệ 97,51%, trung bình 2 hạt), 1–4 ⟦1⟧Hạt Giống Hỗn Hợp⟦/1⟧ (tỷ lệ 1,99%) hoặc 1 gói ⟦2⟧Hạt Giống Cổ Đại⟦/2⟧ (tỷ lệ 0,5%).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1065,7 +1065,7 @@
 },
 "ffd8d32ad8": {
 "src": "Neat Bow Shirt",
-"vi": "Áo Sơ Mi Nơ Thanh Lịch",
+"vi": "Áo Sơ Mi Nơ Gọn",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1085,7 +1085,7 @@
 },
 "ffe5feaeca": {
 "src": "The ⟦1⟧Dark Piano⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can be purchased from the ⟦3⟧Desert Trader⟦/3⟧ for 999 ⟦4⟧Coal⟦/4⟧.",
-"vi": "⟦1⟧Đàn Piano Tối Màu⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Có thể đổi tại ⟦3⟧Thương Nhân Sa Mạc⟦/3⟧ với giá 999 ⟦4⟧Than⟦/4⟧.",
+"vi": "⟦1⟧Đàn Piano Đen⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Có thể đổi tại ⟦3⟧Thương Nhân Sa Mạc⟦/3⟧ với giá 999 ⟦4⟧Than⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1278,7 +1278,7 @@
 },
 "fffbd06346": {
 "src": "Gifting a Void Mayonnaise to the Henchman outside the ⟦1⟧Witch's Hut⟦/1⟧ will allow players to pass during the quest ⟦2⟧Goblin Problem⟦/2⟧.",
-"vi": "Tặng một lọ Sốt Mayonnaise Hư Không cho Tay Sai bên ngoài ⟦1⟧Lều Mụ Phù Thủy⟦/1⟧ sẽ cho phép người chơi đi qua trong nhiệm vụ ⟦2⟧Vấn Đề Yêu Tinh⟦/2⟧.",
+"vi": "Tặng một lọ Mayonnaise Hư Không cho Tay Sai bên ngoài ⟦1⟧Lều Mụ Phù Thủy⟦/1⟧ sẽ cho phép người chơi đi qua trong nhiệm vụ ⟦2⟧Vấn Đề Yêu Tinh⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

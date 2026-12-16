@@ -441,7 +441,7 @@
 },
 "b7596901f8": {
 "src": "For example, drinking an alcoholic beverage makes the player \"Tipsy\". Drinking another alcoholic beverage replaces the first \"Tipsy\" effect with a new one (the magnitude remains -1 speed, but the duration is reset). Consuming any other drink or food (including ones with buffs) will not remove the \"Tipsy\" effect -- at best, +1 Speed buff (⟦1⟧e.g.,⟦/1⟧ from Coffee) can be used to counteract the -1 Speed.",
-"vi": "Ví dụ, uống đồ uống có cồn sẽ khiến người chơi bị \"Chếnh Choáng\". Uống thêm một thức uống có cồn khác sẽ thay thế trạng thái \"Chếnh Choáng\" cũ bằng trạng thái mới (mức giảm vẫn là -1 tốc độ, nhưng thời lượng được đặt lại). Tiêu thụ bất kỳ món ăn hay thức uống nào khác (kể cả món có hiệu ứng) đều không xóa được trạng thái \"Chếnh Choáng\" — tối đa chỉ có thể dùng hiệu ứng +1 Tốc Độ (⟦1⟧ví dụ:⟦/1⟧ từ Cà Phê) để bù trừ mức -1 Tốc Độ.",
+"vi": "Ví dụ, uống đồ uống có cồn sẽ khiến người chơi bị \"Ngà Ngà Say\". Uống thêm một thức uống có cồn khác sẽ thay thế trạng thái \"Ngà Ngà Say\" cũ bằng trạng thái mới (mức giảm vẫn là -1 tốc độ, nhưng thời lượng được đặt lại). Tiêu thụ bất kỳ món ăn hay thức uống nào khác (kể cả món có hiệu ứng) đều không xóa được trạng thái \"Ngà Ngà Say\" — tối đa chỉ có thể dùng hiệu ứng +1 Tốc Độ (⟦1⟧ví dụ:⟦/1⟧ từ Cà Phê) để bù trừ mức -1 Tốc Độ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -905,7 +905,7 @@
 },
 "b7a4ab2639": {
 "src": "⟦1⟧Totem Mask⟦/1⟧",
-"vi": "⟦1⟧Mặt Nạ Dịch Chuyển⟦/1⟧",
+"vi": "⟦1⟧Mặt Nạ Vật Tổ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,

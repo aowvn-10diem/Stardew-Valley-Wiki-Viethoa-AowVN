@@ -1,7 +1,7 @@
 {
 "5b00249aaf": {
 "src": "⟦1⟧Dragonscale Boots⟦/1⟧ are a ⟦2⟧footwear⟦/2⟧ item obtained from ⟦3⟧Volcano Dungeon⟦/3⟧ treasure chests.",
-"vi": "⟦1⟧Ủng Nanh Rồng⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ nhận được từ các rương báu trong ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧.",
+"vi": "⟦1⟧Ủng Vảy Rồng⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ nhận được từ các rương báu trong ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -11,7 +11,7 @@
 },
 "5b00b29967": {
 "src": "It's also possible to fish in the pool of water on the southern edge of the map, if the player's ⟦1⟧Fishing⟦/1⟧ skill is high enough for the bobber to reach the water. However, the fish quality will always be minimal in the southern pond, as the ⟦2⟧distance from land⟦/2⟧ is 0 for the entire pond. ⟦3/⟧ The ⟦4⟧Pyramid Decal⟦/4⟧ can be fished here (10% chance).",
-"vi": "Cũng có thể câu cá tại vũng nước ở rìa phía nam bản đồ nếu cấp độ ⟦1⟧Câu Cá⟦/1⟧ của người chơi đủ cao để ném phao tới mặt nước. Tuy nhiên, chất lượng cá ở ao phía nam luôn ở mức tối thiểu vì ⟦2⟧khoảng cách từ bờ⟦/2⟧ của toàn bộ ao này bằng 0.⟦3/⟧ ⟦4⟧Hình Dán Kim Tự Tháp⟦/4⟧ có thể câu được tại đây (tỷ lệ 10%).",
+"vi": "Cũng có thể câu cá tại vũng nước ở rìa phía nam bản đồ nếu cấp độ ⟦1⟧Câu Cá⟦/1⟧ của người chơi đủ cao để ném phao tới mặt nước. Tuy nhiên, chất lượng cá ở ao phía nam luôn ở mức tối thiểu vì ⟦2⟧khoảng cách từ bờ⟦/2⟧ của toàn bộ ao này bằng 0.⟦3/⟧ ⟦4⟧Đề Can Kim Tự Tháp⟦/4⟧ có thể câu được tại đây (tỷ lệ 10%).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "5b00f3050f": {
 "src": "⟦1⟧\"Juicy Bugs Wanted!\"⟦/1⟧: On the Special Orders board in front of the ⟦2⟧Mayor's Manor⟦/2⟧, Willy may randomly request that the player collect 100 ⟦3⟧Bug Meat⟦/3⟧ and place it in the bin next to the ⟦4⟧Fish Shop⟦/4⟧. The reward is ⟦5/⟧ and the ⟦6⟧Quality Bobber⟦/6⟧ recipe.",
-"vi": "⟦1⟧\"Cần Mua Bọ Mọng Nước!\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Trang Viên Của Thị Trưởng⟦/2⟧, Willy có thể ngẫu nhiên yêu cầu thu thập 100 ⟦3⟧Thịt Côn Trùng⟦/3⟧ và bỏ vào thùng cạnh ⟦4⟧Hàng Cá⟦/4⟧. Phần thưởng là ⟦5/⟧ và công thức ⟦6⟧Phao Câu Chất Lượng⟦/6⟧.",
+"vi": "⟦1⟧\"Cần Mua Bọ Mọng Nước!\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Willy có thể ngẫu nhiên yêu cầu thu thập 100 ⟦3⟧Thịt Côn Trùng⟦/3⟧ và bỏ vào thùng cạnh ⟦4⟧Hàng Cá⟦/4⟧. Phần thưởng là ⟦5/⟧ và công thức ⟦6⟧Phao Câu Chất Lượng⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -275,7 +275,7 @@
 },
 "5b32017852": {
 "src": "⟦1⟧Void Mayonnaise⟦/1⟧",
-"vi": "⟦1⟧Sốt Mayonnaise Hư Không⟦/1⟧",
+"vi": "⟦1⟧Mayonnaise Hư Không⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -533,7 +533,7 @@
 },
 "5b5e50a2c1": {
 "src": "The duration of the ⟦1⟧Golden Spur⟦/1⟧'s speed boost can be changed by the Anvil. The time ranges from 5 to 10 seconds, and this time is determined to the second. Each of the six possible values is equally likely, with a ≈16.67% chance to be rolled.⟦2/⟧",
-"vi": "Thời lượng tăng tốc của ⟦1⟧Đinh Thúc Ngựa Vàng⟦/1⟧ có thể thay đổi bằng Đe. Thời gian dao động từ 5 đến 10 giây, tính theo từng giây nguyên. Cả sáu giá trị khả dĩ đều có xác suất ngang nhau, khoảng ≈16,67% cho mỗi mức.⟦2/⟧",
+"vi": "Thời lượng tăng tốc của ⟦1⟧Cựa Thúc Vàng⟦/1⟧ có thể thay đổi bằng Đe. Thời gian dao động từ 5 đến 10 giây, tính theo từng giây nguyên. Cả sáu giá trị khả dĩ đều có xác suất ngang nhau, khoảng ≈16,67% cho mỗi mức.⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1077,7 +1077,7 @@
 },
 "5bb921d9fa": {
 "src": "Tunnelers Jersey",
-"vi": "Áo Jersey Của Thợ Đào Hầm",
+"vi": "Áo Đấu Đội Tunnelers",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1198,7 +1198,7 @@
 },
 "5bc90e7158": {
 "src": "⟦1⟧⟦2⟧All Sprinklers⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧⟦2⟧Tất cả Vòi tưới tự động⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧⟦2⟧Tất cả Béc Tưới⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

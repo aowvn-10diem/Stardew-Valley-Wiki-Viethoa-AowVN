@@ -293,7 +293,7 @@
 },
 "012fb8bf08": {
 "src": "⟦1⟧Periwinkle⟦/1⟧",
-"vi": "⟦1⟧Ốc Pê-ri-vin-cồ⟦/1⟧",
+"vi": "⟦1⟧Ốc Periwinkle⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -395,7 +395,7 @@
 },
 "013f7422b1": {
 "src": "0.3% chance from a ⟦1⟧Spook Fish⟦/1⟧ ⟦2⟧Fish Pond⟦/2⟧ with a population of at least 9.",
-"vi": "0,3% tỷ lệ từ ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Ma⟦/1⟧ với số lượng ít nhất 9 con.",
+"vi": "0,3% tỷ lệ từ ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Ma Quái⟦/1⟧ với số lượng ít nhất 9 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -542,7 +542,7 @@
 },
 "01516a06e0": {
 "src": "1-3 Amethyst may be requested by ⟦1⟧Catfish⟦/1⟧, ⟦2⟧Spook Fish⟦/2⟧, or ⟦3⟧Sunfish⟦/3⟧ in ⟦4⟧Fish Pond quests⟦/4⟧.",
-"vi": "1–3 viên Thạch Anh Tím có thể được ⟦1⟧Cá Trê⟦/1⟧, ⟦2⟧Cá Ma⟦/2⟧ hoặc ⟦3⟧Cá Hoàng Hôn⟦/3⟧ yêu cầu trong các ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧.",
+"vi": "1–3 viên Thạch Anh Tím có thể được ⟦1⟧Cá Trê⟦/1⟧, ⟦2⟧Cá Ma Quái⟦/2⟧ hoặc ⟦3⟧Cá Hoàng Hôn⟦/3⟧ yêu cầu trong các ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -552,7 +552,7 @@
 },
 "0156489e8b": {
 "src": "Tipsy",
-"vi": "Chếnh Choáng",
+"vi": "Ngà Ngà Say",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -977,7 +977,7 @@
 },
 "019db58af2": {
 "src": "The Magic Hair Gel cannot be re-forged on an ⟦1⟧Anvil⟦/1⟧.",
-"vi": "Không thể rèn lại Gel Nhuộm Tóc Ma Thuật trên ⟦1⟧Đe⟦/1⟧.",
+"vi": "Không thể rèn lại Gel Tóc Ma Thuật trên ⟦1⟧Đe⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1109,7 +1109,7 @@
 },
 "01c2bbf781": {
 "src": "⟦1⟧Bone Flute⟦/1⟧ and all fossil (including ⟦2⟧Trilobite⟦/2⟧), prehistoric (excluding ⟦3⟧Prehistoric Handaxe⟦/3⟧ and ⟦4⟧Prehistoric Tool⟦/4⟧), and skeletal artifacts may be processed in the ⟦5⟧Bone Mill⟦/5⟧ to obtain ⟦6⟧Fertilizer⟦/6⟧.",
-"vi": "⟦1⟧Sáo Xương⟦/1⟧ và tất cả các cổ vật hóa thạch (bao gồm ⟦2⟧Hóa Thạch Ba Thùy⟦/2⟧), tiền sử (ngoại trừ ⟦3⟧Rìu Cầm Tay Tiền Sử⟦/3⟧ và ⟦4⟧Công Cụ Tiền Sử⟦/4⟧) và xương đều có thể xử lý trong ⟦5⟧Máy Nghiền Xương⟦/5⟧ để thu được ⟦6⟧Phân bón⟦/6⟧.",
+"vi": "⟦1⟧Sáo Xương⟦/1⟧ và tất cả các cổ vật hóa thạch (bao gồm ⟦2⟧Bọ Ba Thùy⟦/2⟧), tiền sử (ngoại trừ ⟦3⟧Rìu Cầm Tay Tiền Sử⟦/3⟧ và ⟦4⟧Công Cụ Tiền Sử⟦/4⟧) và xương đều có thể xử lý trong ⟦5⟧Cối Xay Xương⟦/5⟧ để thu được ⟦6⟧Phân bón⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1386,7 +1386,7 @@
 },
 "01ff2d0e53": {
 "src": "Hyper Speed-Gro can be placed on tilled soil ⟦1⟧before or after⟦/1⟧ planting a seed, or at any stage of crop growth. It does not reduce time between harvests for multi-harvest crops.",
-"vi": "Phân Bón Tăng Tốc Cực Đại có thể rắc lên đất đã cuốc ⟦1⟧trước hoặc sau⟦/1⟧ khi gieo hạt, hoặc ở bất kỳ giai đoạn phát triển nào của cây trồng. Nó không làm giảm thời gian giữa các đợt thu hoạch đối với cây trồng thu hoạch nhiều lần.",
+"vi": "Phân Bón Nhanh Siêu Cấp có thể rắc lên đất đã cuốc ⟦1⟧trước hoặc sau⟦/1⟧ khi gieo hạt, hoặc ở bất kỳ giai đoạn phát triển nào của cây trồng. Nó không làm giảm thời gian giữa các đợt thu hoạch đối với cây trồng thu hoạch nhiều lần.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

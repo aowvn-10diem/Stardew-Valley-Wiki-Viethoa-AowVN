@@ -11,7 +11,7 @@
 },
 "0c0195ec02": {
 "src": "⟦1⟧Deluxe Retaining Soil⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Đất Giữ Nước Cao Cấp⟦/1⟧",
+"vi": "Công thức ⟦1⟧Đất Giữ Ẩm Cao Cấp⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -840,7 +840,7 @@
 },
 "0cae520975": {
 "src": "⟦1⟧Foraging⟦/1⟧ • ⟦2⟧False Magma Cap⟦/2⟧ • ⟦3⟧Stingray⟦/3⟧ ⟦4⟧Fish Pond⟦/4⟧",
-"vi": "⟦1⟧Hái Lượm⟦/1⟧ • ⟦2⟧Nấm Nham Thạch Giả Mạo⟦/2⟧ • ⟦4⟧Ao Cá⟦/4⟧ ⟦3⟧Cá Đuối Gai Độc⟦/3⟧",
+"vi": "⟦1⟧Hái Lượm⟦/1⟧ • ⟦2⟧Nấm Dung Nham Giả⟦/2⟧ • ⟦4⟧Ao Cá⟦/4⟧ ⟦3⟧Cá Đuối Gai⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -1152,7 +1152,7 @@
 },
 "0cdcea3fa5": {
 "src": "Loot dropped when a Lava Lurk is killed does NOT go directly into the player's inventory.",
-"vi": "Chiến lợi phẩm rơi ra khi tiêu diệt Rồng Lặn Dung Nham KHÔNG tự động đi vào túi đồ của người chơi.",
+"vi": "Chiến lợi phẩm rơi ra khi tiêu diệt Quái Dung Nham KHÔNG tự động đi vào túi đồ của người chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

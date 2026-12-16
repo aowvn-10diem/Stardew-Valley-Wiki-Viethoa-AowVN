@@ -253,7 +253,7 @@
 },
 "fa300f300a": {
 "src": "Squid Ink Ravioli is not used in any ⟦1⟧tailoring⟦/1⟧.",
-"vi": "Mỳ Ravioli Mực Đen không được dùng trong ⟦1⟧may vá⟦/1⟧.",
+"vi": "Mì Ravioli Mực Đen không được dùng trong ⟦1⟧may vá⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -408,7 +408,7 @@
 },
 "fa44f72940": {
 "src": "The ⟦1⟧Fancy House Plant⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧. There a number of varieties of Fancy House Plant, which are named in the game's UI as either \"Fancy House Plants\" or \"House Plants\", as shown below.",
-"vi": "⟦1⟧Cây Cảnh Sang Trọng⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí. Có nhiều biến thể của Cây Cảnh Sang Trọng, được đặt tên trong giao diện game là \"Cây Cảnh Sang Trọng\" hoặc \"Cây Cảnh Trong Nhà\" như liệt kê bên dưới.",
+"vi": "⟦1⟧Cây Cảnh Sang Trọng⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí. Có nhiều biến thể của Cây Cảnh Sang Trọng, được đặt tên trong giao diện game là \"Cây Cảnh Sang Trọng\" hoặc \"Cây Cảnh Nội Thất\" như liệt kê bên dưới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -734,7 +734,7 @@
 },
 "fa70727eb2": {
 "src": "⟦1⟧Qi's Walnut Room⟦/1⟧ for ⟦2/⟧",
-"vi": "⟦1⟧Phòng Hạt Óc Chó Của Qi⟦/1⟧ với giá ⟦2/⟧",
+"vi": "⟦1⟧Phòng Óc Chó Của Qi⟦/1⟧ với giá ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 18,
@@ -1109,7 +1109,7 @@
 },
 "fab4ece2fd": {
 "src": "⟦1⟧\"Robin's Resource Rush\"⟦/1⟧: On the Special Orders board in front of the ⟦2⟧Mayor's Manor⟦/2⟧, Robin may randomly request that the player collect 1000 ⟦3⟧Wood⟦/3⟧ or 1000 ⟦4⟧Stone⟦/4⟧. The reward is ⟦5/⟧ and the ⟦6⟧Stone Chest⟦/6⟧ recipe.",
-"vi": "⟦1⟧\"Cuộc Đua Tài Nguyên Của Robin\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Trang Viên Của Thị Trưởng⟦/2⟧, Robin có thể ngẫu nhiên yêu cầu thu thập 1000 ⟦3⟧Gỗ⟦/3⟧ hoặc 1000 ⟦4⟧Đá⟦/4⟧. Phần thưởng là ⟦5/⟧ và công thức ⟦6⟧Rương Đá⟦/6⟧.",
+"vi": "⟦1⟧\"Cuộc Đua Tài Nguyên Của Robin\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Robin có thể ngẫu nhiên yêu cầu thu thập 1000 ⟦3⟧Gỗ⟦/3⟧ hoặc 1000 ⟦4⟧Đá⟦/4⟧. Phần thưởng là ⟦5/⟧ và công thức ⟦6⟧Rương Đá⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1220,7 +1220,7 @@
 },
 "fac644b22b": {
 "src": "in an ⟦1⟧Ice Pip⟦/1⟧ ⟦2⟧Fish Pond⟦/2⟧, which may produce 5 Frozen Tears when the population of the pond reaches 9.",
-"vi": "trong ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Băng⟦/1⟧, có thể tạo ra 5 Giọt Lệ Băng khi số lượng cá trong ao đạt 9 con.",
+"vi": "trong ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Băng Nhỏ⟦/1⟧, có thể tạo ra 5 Giọt Lệ Băng khi số lượng cá trong ao đạt 9 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1230,7 +1230,7 @@
 },
 "fac70041bf": {
 "src": "Sardines can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is blue Sardine ⟦2⟧Roe⟦/2⟧.",
-"vi": "Có thể thả Cá Trích vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con và có thể mở rộng lên 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất tạo ra là ⟦2⟧Trứng Cá⟦/2⟧ Trích màu xanh dương.",
+"vi": "Có thể thả Cá Mòi vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con và có thể mở rộng lên 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất tạo ra là ⟦2⟧Trứng Cá⟦/2⟧ Trích màu xanh dương.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

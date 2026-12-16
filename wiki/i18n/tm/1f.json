@@ -71,7 +71,7 @@
 },
 "1f094c8c9d": {
 "src": "⟦1/⟧ Spring Foraging Bundle",
-"vi": "⟦1/⟧ Gói Sản Phẩm Hái Lượm Mùa Xuân",
+"vi": "⟦1/⟧ Gói Hái Lượm Mùa Xuân",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "1f1047f1e9": {
 "src": "The ⟦1⟧Birch Dresser⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Tủ Ngăn Kéo Gỗ Bạch Dương⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong danh mục hàng hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ trong khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Tủ Kéo Gỗ Bạch Dương⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong danh mục hàng hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ trong khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -171,7 +171,7 @@
 },
 "1f1d1b63bc": {
 "src": "The fish bite time measures the amount of time that passes before a fish bites once the fishing rod is in the water. This base time is a random number between 0.6 and 30 seconds. Each increase in fishing level decreases the maximum amount of time it takes for a fish to bite by 0.25 seconds. Each ⟦1⟧Spinner⟦/1⟧ used decreases the maximum amount of time it takes for a fish to bite by 3.75 seconds and each ⟦2⟧Dressed Spinner⟦/2⟧ used decreases the maximum amount of time it takes for a fish to bite by 7.5 seconds.",
-"vi": "Thời gian cá cắn câu là khoảng thời gian trôi qua trước khi cá cắn câu kể từ lúc cần câu chạm nước. Thời gian gốc này là một số ngẫu nhiên từ 0,6 đến 30 giây. Mỗi cấp Câu Cá tăng thêm sẽ giảm thời gian chờ tối đa đi 0,25 giây. Mỗi ⟦1⟧Mồi Giả Xoay⟦/1⟧ làm giảm thời gian chờ tối đa đi 3,75 giây và mỗi ⟦2⟧Con Quay Trang Trí⟦/2⟧ làm giảm thời gian chờ tối đa đi 7,5 giây.",
+"vi": "Thời gian cá cắn câu là khoảng thời gian trôi qua trước khi cá cắn câu kể từ lúc cần câu chạm nước. Thời gian gốc này là một số ngẫu nhiên từ 0,6 đến 30 giây. Mỗi cấp Câu Cá tăng thêm sẽ giảm thời gian chờ tối đa đi 0,25 giây. Mỗi ⟦1⟧Mồi Giả Xoay⟦/1⟧ làm giảm thời gian chờ tối đa đi 3,75 giây và mỗi ⟦2⟧Mồi Xoay Trang Trí⟦/2⟧ làm giảm thời gian chờ tối đa đi 7,5 giây.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -809,7 +809,7 @@
 },
 "1f89f74924": {
 "src": "⟦1⟧Willy⟦/1⟧ may request 5 Lionfish to be caught at the ⟦2⟧Special Orders board⟦/2⟧ outside the ⟦3⟧Mayor's Manor⟦/3⟧ after ⟦4⟧Ginger Island⟦/4⟧ is unlocked as part of the \"Tropical Fish\" special order.",
-"vi": "⟦1⟧Willy⟦/1⟧ có thể yêu cầu câu 5 con Cá Sư Tử trên ⟦2⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/2⟧ bên ngoài ⟦3⟧Trang Viên Của Thị Trưởng⟦/3⟧ sau khi mở khóa ⟦4⟧Đảo Gừng⟦/4⟧ trong đơn đặt hàng đặc biệt \"Hải Sản Nhiệt Đới\".",
+"vi": "⟦1⟧Willy⟦/1⟧ có thể yêu cầu câu 5 con Cá Sư Tử trên ⟦2⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/2⟧ bên ngoài ⟦3⟧Dinh Thự Thị Trưởng⟦/3⟧ sau khi mở khóa ⟦4⟧Đảo Gừng⟦/4⟧ trong đơn đặt hàng đặc biệt \"Hải Sản Nhiệt Đới\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -899,7 +899,7 @@
 },
 "1f9a7b0eeb": {
 "src": "Ten Coal may be requested by ⟦1⟧Ice Pip⟦/1⟧ or ⟦2⟧Stonefish⟦/2⟧ in a ⟦3⟧Fish Pond quest⟦/3⟧ to increase the capacity of the pond from 5 to 7.",
-"vi": "10 Than có thể được ⟦1⟧Cá Băng⟦/1⟧ hoặc ⟦2⟧Cá Đá⟦/2⟧ yêu cầu trong ⟦3⟧nhiệm vụ Ao Cá⟦/3⟧ để tăng sức chứa của ao từ 5 lên 7.",
+"vi": "10 Than có thể được ⟦1⟧Cá Băng Nhỏ⟦/1⟧ hoặc ⟦2⟧Cá Đá⟦/2⟧ yêu cầu trong ⟦3⟧nhiệm vụ Ao Cá⟦/3⟧ để tăng sức chứa của ao từ 5 lên 7.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

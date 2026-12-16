@@ -223,7 +223,7 @@
 },
 "721c044bd2": {
 "src": "⟦1⟧Lightning Rod⟦/1⟧, ⟦2⟧Solar Panel⟦/2⟧",
-"vi": "⟦1⟧Cột Thu Lôi⟦/1⟧, ⟦2⟧Tấm Năng Lượng Mặt Trời⟦/2⟧",
+"vi": "⟦1⟧Cột Thu Lôi⟦/1⟧, ⟦2⟧Tấm Pin Mặt Trời⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -264,7 +264,7 @@
 },
 "7224017416": {
 "src": "Shoots 4 fireballs that will travel through walls. May drop ⟦1⟧Bone Fragment⟦/1⟧ or ⟦2⟧Dragon Tooth⟦/2⟧ on death. Possible to kill when the Lava Lurk is within two spaces of the edge of the lava pool.",
-"vi": "Bắn 4 quả cầu lửa xuyên tường. Có thể rơi ⟦1⟧Mảnh Xương⟦/1⟧ hoặc ⟦2⟧Răng Rồng⟦/2⟧ khi bị tiêu diệt. Có thể tiêu diệt khi Rồng Lặn Dung Nham ở cách bờ hồ dung nham trong vòng 2 ô.",
+"vi": "Bắn 4 quả cầu lửa xuyên tường. Có thể rơi ⟦1⟧Mảnh Xương⟦/1⟧ hoặc ⟦2⟧Răng Rồng⟦/2⟧ khi bị tiêu diệt. Có thể tiêu diệt khi Quái Dung Nham ở cách bờ hồ dung nham trong vòng 2 ô.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -395,7 +395,7 @@
 },
 "723df35c10": {
 "src": "After the ⟦1⟧Beach Resort⟦/1⟧ on Ginger Island is unlocked, Elliott may randomly spend the day there. After leaving the Island at 6pm, Elliott will immediately go home to bed. Elliott never visits the Resort on ⟦2⟧Festival⟦/2⟧ days or his checkup day at ⟦3⟧Harvey's Clinic⟦/3⟧.",
-"vi": "Sau khi mở khóa ⟦1⟧Khu Nghỉ Dưỡng Bãi Biển⟦/1⟧ trên Đảo Gừng, Elliott có thể ngẫu nhiên dành cả ngày ở đó. Sau khi rời đảo lúc 6 giờ tối, Elliott sẽ về thẳng nhà đi ngủ. Elliott không bao giờ đến Khu Nghỉ Dưỡng vào ngày ⟦2⟧Lễ hội⟦/2⟧ hoặc ngày khám định kỳ tại ⟦3⟧Trạm Xá Của Harvey⟦/3⟧.",
+"vi": "Sau khi mở khóa ⟦1⟧Khu Nghỉ Mát Bãi Biển⟦/1⟧ trên Đảo Gừng, Elliott có thể ngẫu nhiên dành cả ngày ở đó. Sau khi rời đảo lúc 6 giờ tối, Elliott sẽ về thẳng nhà đi ngủ. Elliott không bao giờ đến Khu Nghỉ Mát vào ngày ⟦2⟧Lễ hội⟦/2⟧ hoặc ngày khám định kỳ tại ⟦3⟧Trạm Xá Của Harvey⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -475,7 +475,7 @@
 },
 "724858c1c8": {
 "src": "The ⟦1⟧Elixir Bundle⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Bó Thuốc⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Bộ Lọ Thuốc⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -668,7 +668,7 @@
 },
 "726becfe51": {
 "src": "Walk up past ⟦1⟧Qi's Walnut Room⟦/1⟧ through the ocean water to find a walnut bush.",
-"vi": "Đi qua ⟦1⟧Phòng Hạt Óc Chó Của Qi⟦/1⟧ lội qua làn nước biển để tìm một bụi óc chó.",
+"vi": "Đi qua ⟦1⟧Phòng Óc Chó Của Qi⟦/1⟧ lội qua làn nước biển để tìm một bụi óc chó.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1035,7 +1035,7 @@
 },
 "72bdcf12d1": {
 "src": "5 Frozen Tears may be requested by ⟦1⟧Ice Pip⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 3 to 5.",
-"vi": "5 Giọt Lệ Băng có thể được ⟦1⟧Cá Băng⟦/1⟧ yêu cầu trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 3 lên 5 con.",
+"vi": "5 Giọt Lệ Băng có thể được ⟦1⟧Cá Băng Nhỏ⟦/1⟧ yêu cầu trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 3 lên 5 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1107,7 +1107,7 @@
 },
 "72d1b27e31": {
 "src": "⟦1⟧\"Gus' Famous Omelet\"⟦/1⟧: On the Special Orders board in front of the ⟦2⟧Mayor's Manor⟦/2⟧, Gus may randomly request that the player collect and deliver 24 ⟦3⟧Egg⟦/3⟧s to the fridge in ⟦4⟧the Stardrop Saloon⟦/4⟧. The reward is ⟦5/⟧ and a ⟦6⟧Mini-Fridge⟦/6⟧.",
-"vi": "⟦1⟧\"Ốp La Trứ Danh Của Gus\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Trang Viên Của Thị Trưởng⟦/2⟧, Gus có thể ngẫu nhiên yêu cầu người chơi thu thập và giao 24 quả ⟦3⟧Trứng⟦/3⟧ vào tủ lạnh trong ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Phần thưởng là ⟦5/⟧ và một ⟦6⟧Tủ Lạnh Mini⟦/6⟧.",
+"vi": "⟦1⟧\"Ốp La Trứ Danh Của Gus\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Gus có thể ngẫu nhiên yêu cầu người chơi thu thập và giao 24 quả ⟦3⟧Trứng⟦/3⟧ vào tủ lạnh trong ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Phần thưởng là ⟦5/⟧ và một ⟦6⟧Tủ Lạnh Mini⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1117,7 +1117,7 @@
 },
 "72d1e5f8e9": {
 "src": "The ⟦1⟧movie⟦/1⟧ \"The Zuzu City Express\" also references Zuzu City.",
-"vi": "Bộ ⟦1⟧phim⟦/1⟧ \"Tuyến Tàu Tốc Hành Thành Phố Zuzu\" cũng nhắc đến Thành Phố Zuzu.",
+"vi": "Bộ ⟦1⟧phim⟦/1⟧ \"Tàu Tốc Hành Thành Phố Zuzu\" cũng nhắc đến Thành Phố Zuzu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

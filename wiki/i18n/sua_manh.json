@@ -60,10 +60,10 @@
 "Crafts Room": "Phòng Thủ Công",
 "Forest Bundle": "Gói Rừng",
 "Crafts Room (Remixed)": "Phòng Thủ Công (phối lại)",
-"Sticky Bundle": "Gói Chất Dính"
+"Sticky Bundle": "Gói Keo Dính"
 },
 "A recipe to make Deluxe Retaining Soil": {
-"A recipe to make Deluxe Retaining Soil": "Công thức chế tạo Đất Giữ Nước Cao Cấp"
+"A recipe to make Deluxe Retaining Soil": "Công thức chế tạo Đất Giữ Ẩm Cao Cấp"
 },
 "(if made with homemade": {
 "(if made with homemade": "(nếu tự làm"
@@ -113,7 +113,7 @@
 "MaxHealth calculations in the game code.": "(phần tính MaxHealth) trong mã nguồn game."
 },
 "(1%, only if a|has been built)|(10%, only in": {
-"Green Slime Egg": "Trứng Slime Xanh",
+"Green Slime Egg": "Trứng Slime Xanh Lá",
 "(1%, only if a": "(1%, chỉ khi đã xây",
 "has been built)": "xong)",
 "(10%, only in": "(10%, chỉ ở"
@@ -323,7 +323,7 @@
 ". It Checks whether the player has not moved in 800ms and at least 100ms has passed and increases health and energy by 1.": ". Mã kiểm tra xem người chơi có đứng yên trong 800ms và đã qua ít nhất 100ms hay chưa, rồi tăng máu và năng lượng thêm 1."
 },
 "An Enricher applied to each type of sprinkler": {
-"An Enricher applied to each type of sprinkler": "Thiết Bị Bón Phân gắn trên từng loại béc tưới"
+"An Enricher applied to each type of sprinkler": "Máy Bón Phân gắn trên từng loại béc tưới"
 },
 "in the game code for where it appears to check for a mature fairy rose using an internal flag, see|where it tries to set that flag, but incorrectly uses|and all of Crop to see that|is only ever set to true for a regrowable crop or a forage crop spawned outside the farm.": {
 "See": "Xem",
@@ -496,8 +496,8 @@
 "in the game code. While|suggests that a fishing level of 5 is needed to hook an Ice Pip, the data in|, which does not have any level conditions, overrides it. This means that there is no fishing level requirement to hook an Ice Pip.": {
 "See": "Xem",
 "in the game code. While": "trong mã nguồn game. Dù",
-"suggests that a fishing level of 5 is needed to hook an Ice Pip, the data in": "cho thấy cần cấp câu cá 5 để câu được Cá Băng, dữ liệu trong",
-", which does not have any level conditions, overrides it. This means that there is no fishing level requirement to hook an Ice Pip.": ", vốn không có điều kiện cấp độ nào, sẽ ghi đè lên. Điều này có nghĩa là không cần cấp câu cá nào để câu được Cá Băng."
+"suggests that a fishing level of 5 is needed to hook an Ice Pip, the data in": "cho thấy cần cấp câu cá 5 để câu được Cá Băng Nhỏ, dữ liệu trong",
+", which does not have any level conditions, overrides it. This means that there is no fishing level requirement to hook an Ice Pip.": ", vốn không có điều kiện cấp độ nào, sẽ ghi đè lên. Điều này có nghĩa là không cần cấp câu cá nào để câu được Cá Băng Nhỏ."
 },
 "variety of other ways": {
 "variety of other ways": "nhiều cách khác"
@@ -907,7 +907,7 @@
 "The character creation screen.": "Màn hình tạo nhân vật."
 },
 "A recipe to make Hashbrowns": {
-"A recipe to make Hashbrowns": "Công thức nấu Khoai Tây Chiên Giòn"
+"A recipe to make Hashbrowns": "Công thức nấu Khoai Tây Bào"
 },
 "A recipe to make Pancakes": {
 "A recipe to make Pancakes": "Công thức nấu Bánh Kếp"
@@ -1103,9 +1103,9 @@
 "Apricot Tree hit by lightning": "Cây Mơ bị sét đánh"
 },
 "All locations (other than the Farm) have a fixed 20% chance of spawning a lost book. Although|does this check after scanning for artifacts from|, a Lost Book overrides any previously-found artifact and therefore is effectively given precedence. Most locations also have a secondary check for a Lost Book based on the data in": {
-"All locations (other than the Farm) have a fixed 20% chance of spawning a lost book. Although": "Mọi địa điểm (trừ nông trại) đều có tỉ lệ cố định 20% xuất hiện Cuốn Sách Mất Tích. Mặc dù",
+"All locations (other than the Farm) have a fixed 20% chance of spawning a lost book. Although": "Mọi địa điểm (trừ nông trại) đều có tỉ lệ cố định 20% xuất hiện Sách Thất Lạc. Mặc dù",
 "does this check after scanning for artifacts from": "thực hiện kiểm tra này sau khi quét cổ vật từ",
-", a Lost Book overrides any previously-found artifact and therefore is effectively given precedence. Most locations also have a secondary check for a Lost Book based on the data in": ", Cuốn Sách Mất Tích sẽ ghi đè mọi cổ vật đã tìm thấy trước đó nên thực chất được ưu tiên hơn. Hầu hết địa điểm còn có thêm một lần kiểm tra phụ cho Cuốn Sách Mất Tích dựa trên dữ liệu trong"
+", a Lost Book overrides any previously-found artifact and therefore is effectively given precedence. Most locations also have a secondary check for a Lost Book based on the data in": ", Sách Thất Lạc sẽ ghi đè mọi cổ vật đã tìm thấy trước đó nên thực chất được ưu tiên hơn. Hầu hết địa điểm còn có thêm một lần kiểm tra phụ cho Sách Thất Lạc dựa trên dữ liệu trong"
 },
 "in the game code, and|in the game files.": {
 "See": "Xem",
@@ -1115,7 +1115,7 @@
 "The contents of an artifact spot are calculated by|; the primary data source is|. 20% of the time a Lost Book is found (except on the Farm). Otherwise, each artifact is checked sequentially to see whether a random number is less than the chance specified by the input file; the first artifact that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given artifact is smaller than the value in the input file, because it can only be found if the Lost Book check failed and all previous artifacts failed their tests.": {
 "The contents of an artifact spot are calculated by": "Nội dung của một Điểm Cổ Vật được tính bởi",
 "; the primary data source is": "; nguồn dữ liệu chính là",
-". 20% of the time a Lost Book is found (except on the Farm). Otherwise, each artifact is checked sequentially to see whether a random number is less than the chance specified by the input file; the first artifact that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given artifact is smaller than the value in the input file, because it can only be found if the Lost Book check failed and all previous artifacts failed their tests.": ". 20% số lần sẽ tìm thấy Cuốn Sách Mất Tích (trừ ở nông trại). Nếu không, từng cổ vật được kiểm tra lần lượt xem một số ngẫu nhiên có nhỏ hơn tỉ lệ ghi trong tệp đầu vào hay không; cổ vật đầu tiên thỏa mãn là cổ vật tìm được. Một hệ quả của thuật toán này là tỉ lệ thực tế tìm được một cổ vật nhất định nhỏ hơn giá trị trong tệp đầu vào, vì nó chỉ được tìm thấy khi lần kiểm tra Cuốn Sách Mất Tích thất bại và mọi cổ vật đứng trước đều trượt."
+". 20% of the time a Lost Book is found (except on the Farm). Otherwise, each artifact is checked sequentially to see whether a random number is less than the chance specified by the input file; the first artifact that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given artifact is smaller than the value in the input file, because it can only be found if the Lost Book check failed and all previous artifacts failed their tests.": ". 20% số lần sẽ tìm thấy Sách Thất Lạc (trừ ở nông trại). Nếu không, từng cổ vật được kiểm tra lần lượt xem một số ngẫu nhiên có nhỏ hơn tỉ lệ ghi trong tệp đầu vào hay không; cổ vật đầu tiên thỏa mãn là cổ vật tìm được. Một hệ quả của thuật toán này là tỉ lệ thực tế tìm được một cổ vật nhất định nhỏ hơn giá trị trong tệp đầu vào, vì nó chỉ được tìm thấy khi lần kiểm tra Sách Thất Lạc thất bại và mọi cổ vật đứng trước đều trượt."
 },
 "Locations in the Backwoods where forageable items can spawn.": {
 "Locations in the Backwoods where forageable items can spawn.": "Các vị trí ở Rừng Sâu nơi vật phẩm hái lượm có thể xuất hiện."
@@ -1885,7 +1885,7 @@
 "A recipe to make Omelet": "Công thức nấu Trứng Chiên"
 },
 "A recipe to make Bread": {
-"A recipe to make Bread": "Công thức nấu Bánh Mỳ"
+"A recipe to make Bread": "Công thức nấu Bánh Mì"
 },
 "A recipe to make Pizza": {
 "A recipe to make Pizza": "Công thức nấu Pizza"

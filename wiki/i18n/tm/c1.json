@@ -967,7 +967,7 @@
 },
 "c1a851b580": {
 "src": "A ⟦1⟧Torch⟦/1⟧ can be placed on a Quality Sprinkler to provide minimal lighting in the dark.",
-"vi": "Có thể đặt một cây ⟦1⟧Đuốc⟦/1⟧ lên trên Vòi Tưới Chất Lượng Cao để tạo nguồn sáng nhẹ trong bóng tối.",
+"vi": "Có thể đặt một cây ⟦1⟧Đuốc⟦/1⟧ lên trên Béc Tưới Chất Lượng Cao để tạo nguồn sáng nhẹ trong bóng tối.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -997,7 +997,7 @@
 },
 "c1aa0645e1": {
 "src": "This effect can be cancelled out by the use of an ⟦1⟧Auto-Petter⟦/1⟧.",
-"vi": "Hiệu ứng này có thể được bù đắp bằng cách sử dụng ⟦1⟧Máy Vuốt Ve Tự Động⟦/1⟧.",
+"vi": "Hiệu ứng này có thể được bù đắp bằng cách sử dụng ⟦1⟧Máy Nựng Tự Động⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1118,7 +1118,7 @@
 },
 "c1baffa324": {
 "src": "At 12:00 PM, on day 28 of any season, interact with the bush located above the playground to obtain a ⟦1⟧Junimo Plush⟦/1⟧.",
-"vi": "Vào đúng 12:00 trưa ngày thứ 28 của bất kỳ mùa nào, tương tác với bụi cây phía trên sân chơi để nhận ⟦1⟧Thú Nhồi Bông Junimo⟦/1⟧.",
+"vi": "Vào đúng 12:00 trưa ngày thứ 28 của bất kỳ mùa nào, tương tác với bụi cây phía trên sân chơi để nhận ⟦1⟧Thú Bông Junimo⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1310,7 +1310,7 @@
 },
 "c1d3b78858": {
 "src": "The chances of hooking an Ice Pip depends on fishing level and on the distance from land of the spot fished, increasing by 4.5% if a ⟦1⟧Curiosity Lure⟦/1⟧ is equipped and by 9% if ⟦2⟧Ice Pip Bait⟦/2⟧ is equipped. For example, at level 10 fishing and distance of 5, the chances of hooking an Ice Pip is 6.45%. This increases to 10.95% with a Curiosity Lure equipped, to 15.45% with Ice Pip Bait equipped, and to 19.95% with both a Curiosity Lure and Ice Pip Bait equipped.⟦3/⟧",
-"vi": "Tỷ lệ cắn câu Cá Băng phụ thuộc vào cấp độ Câu Cá và khoảng cách từ vị trí câu đến bờ, tăng thêm 4,5% khi trang bị ⟦1⟧Mồi Nhử Kỳ Lạ⟦/1⟧ và thêm 9% khi dùng ⟦2⟧Mồi Cá Băng⟦/2⟧. Ví dụ, ở Câu Cá cấp 10 và khoảng cách 5, tỷ lệ cắn câu Cá Băng là 6,45%. Tỷ lệ này tăng lên 10,95% khi gắn Mồi Nhử Kỳ Lạ, lên 15,45% khi dùng Mồi Cá Băng, và lên 19,95% khi dùng cả hai cùng lúc.⟦3/⟧",
+"vi": "Tỷ lệ cắn câu Cá Băng Nhỏ phụ thuộc vào cấp độ Câu Cá và khoảng cách từ vị trí câu đến bờ, tăng thêm 4,5% khi trang bị ⟦1⟧Mồi Nhử Kỳ Lạ⟦/1⟧ và thêm 9% khi dùng ⟦2⟧Mồi Cá Băng Nhỏ⟦/2⟧. Ví dụ, ở Câu Cá cấp 10 và khoảng cách 5, tỷ lệ cắn câu Cá Băng Nhỏ là 6,45%. Tỷ lệ này tăng lên 10,95% khi gắn Mồi Nhử Kỳ Lạ, lên 15,45% khi dùng Mồi Cá Băng Nhỏ, và lên 19,95% khi dùng cả hai cùng lúc.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1410,7 +1410,7 @@
 },
 "c1e5b79765": {
 "src": "y = 0.2% if the monster is classified as a \"Glider\" (flying enemy) and its max health ≥ 150. This condition is applied to ⟦1⟧Iridium Bats, Bats (dangerous), Lava Bats (dangerous)⟦/1⟧, ⟦2⟧Haunted Skull⟦/2⟧s, ⟦3⟧Haunted Skulls (dangerous)⟦/3⟧, ⟦4⟧Cave Flies (dangerous)⟦/4⟧, ⟦5⟧Carbon Ghost⟦/5⟧s, ⟦6⟧Putrid Ghost⟦/6⟧s, ⟦7⟧Squid Kids (dangerous)⟦/7⟧, ⟦8⟧Bugs (dangerous)⟦/8⟧, ⟦9⟧Armored Bugs (dangerous)⟦/9⟧, ⟦10⟧Serpent⟦/10⟧s, ⟦11⟧Royal Serpent⟦/11⟧s, ⟦12⟧Magma Sprite⟦/12⟧s, ⟦13⟧Magma Sparker⟦/13⟧s, ⟦14⟧Dwarvish Sentries⟦/14⟧, and ⟦15⟧Blue Squid⟦/15⟧s.⟦16/⟧",
-"vi": "y = 0.2% nếu quái vật thuộc nhóm \"Kẻ lượn\" (kẻ địch bay) và có máu tối đa ≥ 150. Điều kiện này áp dụng cho ⟦1⟧Dơi Iridium, Dơi (nguy hiểm), Dơi Dung Nham (nguy hiểm)⟦/1⟧, ⟦2⟧Đầu Lâu Ma Ám⟦/2⟧, ⟦3⟧Đầu Lâu Ma Ám (nguy hiểm)⟦/3⟧, ⟦4⟧Ruồi Hang (nguy hiểm)⟦/4⟧, ⟦5⟧Ma Carbon⟦/5⟧, ⟦6⟧Ma Thối Rữa⟦/6⟧, ⟦7⟧Mực Con (nguy hiểm)⟦/7⟧, ⟦8⟧Bọ (nguy hiểm)⟦/8⟧, ⟦9⟧Bọ Bọc Giáp (nguy hiểm)⟦/9⟧, ⟦10⟧Rắn Bay⟦/10⟧, ⟦11⟧Rắn Bay Hoàng Gia⟦/11⟧, ⟦12⟧Ma Trơi Dung Nham⟦/12⟧, ⟦13⟧Ma Trơi Dung Nham (Lớn)⟦/13⟧, ⟦14⟧Hộ Vệ Người Lùn⟦/14⟧ và ⟦15⟧Mực Xanh Dương⟦/15⟧.⟦16/⟧",
+"vi": "y = 0.2% nếu quái vật thuộc nhóm \"Kẻ lượn\" (kẻ địch bay) và có máu tối đa ≥ 150. Điều kiện này áp dụng cho ⟦1⟧Dơi Iridium, Dơi (nguy hiểm), Dơi Dung Nham (nguy hiểm)⟦/1⟧, ⟦2⟧Đầu Lâu Ma Ám⟦/2⟧, ⟦3⟧Đầu Lâu Ma Ám (nguy hiểm)⟦/3⟧, ⟦4⟧Ruồi Hang (nguy hiểm)⟦/4⟧, ⟦5⟧Ma Carbon⟦/5⟧, ⟦6⟧Ma Thối Rữa⟦/6⟧, ⟦7⟧Mực Con (nguy hiểm)⟦/7⟧, ⟦8⟧Bọ (nguy hiểm)⟦/8⟧, ⟦9⟧Bọ Bọc Giáp (nguy hiểm)⟦/9⟧, ⟦10⟧Rắn Bay⟦/10⟧, ⟦11⟧Rắn Bay Hoàng Gia⟦/11⟧, ⟦12⟧Ma Trơi Dung Nham⟦/12⟧, ⟦13⟧Ma Trơi Tia Lửa⟦/13⟧, ⟦14⟧Hộ Vệ Người Lùn⟦/14⟧ và ⟦15⟧Mực Xanh Dương⟦/15⟧.⟦16/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1450,7 +1450,7 @@
 },
 "c1e6652b77": {
 "src": "The ⟦1⟧Exotic Double Bed⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that can be purchased for ⟦3/⟧ from ⟦4⟧Qi's Walnut Room⟦/4⟧.",
-"vi": "⟦1⟧Giường Đôi Kỳ Lạ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể mua với giá ⟦3/⟧ tại ⟦4⟧Phòng Hạt Óc Chó Của Qi⟦/4⟧.",
+"vi": "⟦1⟧Giường Đôi Kỳ Lạ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể mua với giá ⟦3/⟧ tại ⟦4⟧Phòng Óc Chó Của Qi⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

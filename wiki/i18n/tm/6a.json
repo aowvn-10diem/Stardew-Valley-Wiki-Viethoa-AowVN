@@ -235,7 +235,7 @@
 },
 "6a31f07f24": {
 "src": "Bug Killer: Do more damage to bugs.",
-"vi": "Tuyệt Diệt Sâu Bọ: Gây thêm sát thương lên sâu bọ.",
+"vi": "Diệt Sâu Bọ: Gây thêm sát thương lên sâu bọ.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -265,7 +265,7 @@
 },
 "6a36bd24ca": {
 "src": "A ⟦1⟧Magma Duggy⟦/1⟧ is an ⟦2⟧enemy⟦/2⟧ found in the ⟦3⟧Volcano Dungeon⟦/3⟧. 30 Duggies (any type) need to be killed for the ⟦4⟧Monster Eradication Goal⟦/4⟧ at the ⟦5⟧Adventurer's Guild⟦/5⟧.",
-"vi": "⟦1⟧Dung Nham Đột Kích⟦/1⟧ là một loài ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧. Cần tiêu diệt 30 Sâu Đất (bất kỳ loại nào) để hoàn thành ⟦4⟧Mục Tiêu Tiêu Diệt Quái Vật⟦/4⟧ tại ⟦5⟧Hội Thám Hiểm⟦/5⟧.",
+"vi": "⟦1⟧Duggy Dung Nham⟦/1⟧ là một loài ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧. Cần tiêu diệt 30 Sâu Đất (bất kỳ loại nào) để hoàn thành ⟦4⟧Mục Tiêu Tiêu Diệt Quái Vật⟦/4⟧ tại ⟦5⟧Hội Thám Hiểm⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -467,7 +467,7 @@
 },
 "6a559e9468": {
 "src": "If Caviar processing is started at 6am it finishes at 2am three days later, making it impossible to collect that day. It is ready four days later at the start of the day if processing begins before 12:40 pm. If it were to be started at 1:50am (the latest time it could be started), it would be finished at 7:10pm four days later.",
-"vi": "Nếu bắt đầu làm Trứng Cá Muối lúc 6 giờ sáng, sản phẩm sẽ xong lúc 2 giờ sáng ba ngày sau nên không thể thu hoạch trong ngày hôm đó. Sản phẩm sẽ sẵn sàng vào đầu ngày bốn ngày sau nếu bắt đầu trước 12:40 chiều. Nếu bắt đầu lúc 1:50 sáng (thời điểm muộn nhất có thể), sản phẩm sẽ hoàn thành lúc 7:10 tối bốn ngày sau.",
+"vi": "Nếu bắt đầu làm Trứng Cá Tầm Muối lúc 6 giờ sáng, sản phẩm sẽ xong lúc 2 giờ sáng ba ngày sau nên không thể thu hoạch trong ngày hôm đó. Sản phẩm sẽ sẵn sàng vào đầu ngày bốn ngày sau nếu bắt đầu trước 12:40 chiều. Nếu bắt đầu lúc 1:50 sáng (thời điểm muộn nhất có thể), sản phẩm sẽ hoàn thành lúc 7:10 tối bốn ngày sau.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -732,7 +732,7 @@
 },
 "6a8a62d5af": {
 "src": "After having interacted with the \"Perfection Tracker\" statue in ⟦1⟧Qi's Walnut Room⟦/1⟧ on ⟦2⟧Ginger Island⟦/2⟧ for the first time, ⟦3⟧Fizz⟦/3⟧, a Joja employee working in the \"Joja Special Services Division\", will send the player a letter inviting them to meet him in the \"watery cave\" on Ginger Island.",
-"vi": "Sau khi tương tác lần đầu với tượng \"Bảng Theo Dõi Hoàn Hảo\" trong ⟦1⟧Phòng Hạt Óc Chó Của Qi⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧, ⟦3⟧Fizz⟦/3⟧—một nhân viên Joja thuộc \"Bộ phận Dịch vụ Đặc biệt Joja\"—sẽ gửi thư mời người chơi gặp ông tại \"hang động ẩm ướt\" trên Đảo Gừng.",
+"vi": "Sau khi tương tác lần đầu với tượng \"Bảng Theo Dõi Hoàn Hảo\" trong ⟦1⟧Phòng Óc Chó Của Qi⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧, ⟦3⟧Fizz⟦/3⟧—một nhân viên Joja thuộc \"Bộ phận Dịch vụ Đặc biệt Joja\"—sẽ gửi thư mời người chơi gặp ông tại \"hang động ẩm ướt\" trên Đảo Gừng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -782,7 +782,7 @@
 },
 "6a970584ef": {
 "src": "⟦1⟧Mining⟦/1⟧ skill is increased by breaking rocks. Different rock types give different numbers of mining experience points. Experience points are awarded when rocks are destroyed -- it doesn't matter if this is done by ⟦2⟧Pickaxe⟦/2⟧, ⟦3⟧Bombs⟦/3⟧, or by the action of ⟦4⟧Monsters⟦/4⟧. Reading ⟦5⟧Mining Monthly⟦/5⟧ or the ⟦6⟧Book Of Stars⟦/6⟧ also gives Mining experience. Each level adds +1 to ⟦7⟧Pickaxe⟦/7⟧ ⟦8/⟧.",
-"vi": "Kỹ năng ⟦1⟧Khai Khoáng⟦/1⟧ tăng bằng cách đập vỡ đá. Các loại đá khác nhau cho lượng điểm kinh nghiệm khai khoáng khác nhau. Điểm kinh nghiệm được cộng ngay khi đá bị phá vỡ — không phân biệt do ⟦2⟧Cuốc Chim⟦/2⟧, ⟦3⟧Bom⟦/3⟧ hay hành động của ⟦4⟧Quái vật⟦/4⟧. Đọc ⟦5⟧Tạp Chí Khai Thác Mỏ Hàng Tháng⟦/5⟧ hoặc ⟦6⟧Sách Ngôi Sao⟦/6⟧ cũng tăng kinh nghiệm Khai Khoáng. Mỗi cấp cộng +1 ⟦8/⟧ cho ⟦7⟧Cuốc Chim⟦/7⟧.",
+"vi": "Kỹ năng ⟦1⟧Khai Khoáng⟦/1⟧ tăng bằng cách đập vỡ đá. Các loại đá khác nhau cho lượng điểm kinh nghiệm khai khoáng khác nhau. Điểm kinh nghiệm được cộng ngay khi đá bị phá vỡ — không phân biệt do ⟦2⟧Cuốc Chim⟦/2⟧, ⟦3⟧Bom⟦/3⟧ hay hành động của ⟦4⟧Quái vật⟦/4⟧. Đọc ⟦5⟧Nguyệt San Khai Mỏ⟦/5⟧ hoặc ⟦6⟧Sách Ngôi Sao⟦/6⟧ cũng tăng kinh nghiệm Khai Khoáng. Mỗi cấp cộng +1 ⟦8/⟧ cho ⟦7⟧Cuốc Chim⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -994,7 +994,7 @@
 },
 "6abc09fa0e": {
 "src": "When all of these requirements are met, each cast has a 20% chance of hooking an Angler (25% if using a ⟦1⟧Curiosity Lure⟦/1⟧).",
-"vi": "Khi đáp ứng đầy đủ các điều kiện trên, mỗi lần quăng cần có 20% cơ hội câu trúng Ngư Phủ (25% nếu dùng ⟦1⟧Mồi Nhử Kỳ Lạ⟦/1⟧).",
+"vi": "Khi đáp ứng đầy đủ các điều kiện trên, mỗi lần quăng cần có 20% cơ hội câu trúng Cá Cần Câu (25% nếu dùng ⟦1⟧Mồi Nhử Kỳ Lạ⟦/1⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
