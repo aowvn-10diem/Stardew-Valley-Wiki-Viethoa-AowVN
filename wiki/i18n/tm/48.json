@@ -284,7 +284,7 @@
 },
 "4835d24a32": {
 "src": "⟦1⟧Bats⟦/1⟧ are ⟦2⟧enemies⟦/2⟧ that can be found at different floors inside ⟦3⟧The Mines⟦/3⟧ and ⟦4⟧Skull Cavern⟦/4⟧.  200 Bats (any type) need to be killed for the ⟦5⟧Monster Eradication Goal⟦/5⟧ at the ⟦6⟧Adventurer's Guild⟦/6⟧.",
-"vi": "⟦1⟧Dơi⟦/1⟧ là ⟦2⟧kẻ địch⟦/2⟧ xuất hiện ở nhiều tầng khác nhau trong ⟦3⟧Hầm mỏ⟦/3⟧ và ⟦4⟧Hang Đầu lâu⟦/4⟧. Cần tiêu diệt 200 con Dơi (bất kỳ loại nào) để hoàn thành ⟦5⟧Mục Tiêu Tiêu Diệt Quái Vật⟦/5⟧ tại ⟦6⟧Hội Thám Hiểm⟦/6⟧.",
+"vi": "⟦1⟧Dơi⟦/1⟧ là ⟦2⟧kẻ địch⟦/2⟧ xuất hiện ở nhiều tầng khác nhau trong ⟦3⟧Hầm Mỏ⟦/3⟧ và ⟦4⟧Hang Đầu lâu⟦/4⟧. Cần tiêu diệt 200 con Dơi (bất kỳ loại nào) để hoàn thành ⟦5⟧Mục Tiêu Tiêu Diệt Quái Vật⟦/5⟧ tại ⟦6⟧Hội Thám Hiểm⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -396,7 +396,7 @@
 },
 "484ac2057a": {
 "src": "An ⟦1⟧Incubator⟦/1⟧ will hatch a brown chicken from a ⟦2⟧Brown Egg⟦/2⟧ and a white chicken from a regular Egg (or the corresponding Large variants). This means blue chickens cannot be obtained using an Incubator.⟦3⟧See ⟦4⟧Data/FarmAnimals.xnb⟦/4⟧ in the game files, specifically ⟦5⟧EggItemIds⟦/5⟧, which are the valid egg items for each animal type.⟦/3⟧",
-"vi": "⟦1⟧Lồng ấp⟦/1⟧ sẽ nở ra Gà Nâu từ ⟦2⟧Trứng Nâu⟦/2⟧ và Gà Trắng từ Trứng thường (hoặc các loại Trứng Lớn tương ứng). Điều này đồng nghĩa không thể có Gà Xanh thông qua Lồng ấp.⟦3⟧Xem ⟦4⟧Data/FarmAnimals.xnb⟦/4⟧ trong tệp trò chơi, cụ thể là mục ⟦5⟧EggItemIds⟦/5⟧ quy định các loại trứng hợp lệ cho từng loài vật nuôi.⟦/3⟧",
+"vi": "⟦1⟧Lồng Ấp⟦/1⟧ sẽ nở ra Gà Nâu từ ⟦2⟧Trứng Nâu⟦/2⟧ và Gà Trắng từ Trứng thường (hoặc các loại Trứng Lớn tương ứng). Điều này đồng nghĩa không thể có Gà Xanh thông qua Lồng Ấp.⟦3⟧Xem ⟦4⟧Data/FarmAnimals.xnb⟦/4⟧ trong tệp trò chơi, cụ thể là mục ⟦5⟧EggItemIds⟦/5⟧ quy định các loại trứng hợp lệ cho từng loài vật nuôi.⟦/3⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -706,7 +706,7 @@
 },
 "48864fa147": {
 "src": "Killing ⟦1⟧Dust Sprite⟦/1⟧s between Floors 41-79 of the Mines (50% chance of dropping Coal).",
-"vi": "Tiêu diệt ⟦1⟧Bồ Hóng⟦/1⟧ từ tầng 41-79 của Hầm mỏ (tỷ lệ 50% rơi Than).",
+"vi": "Tiêu diệt ⟦1⟧Bồ Hóng⟦/1⟧ từ tầng 41-79 của Hầm Mỏ (tỷ lệ 50% rơi Than).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -716,7 +716,7 @@
 },
 "4886d94eb8": {
 "src": "Wheat may be randomly requested in ⟦1⟧Summer⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Lúa mì có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧.",
+"vi": "Lúa Mì có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -746,7 +746,7 @@
 },
 "4889797515": {
 "src": "The Parrot Express is a site-to-site transportation system on the island that can take the player to and from any of five sites: Volcano, Farm, Dig Site, Jungle, and Docks. The Dig Site is unavailable to the express until the bridge to the site has been repaired, after which its inclusion is automatic.",
-"vi": "Vẹt Tốc Hành là hệ thống di chuyển liên điểm trên đảo giúp đưa người chơi qua lại giữa năm địa điểm: Núi lửa, Nông trại, Khu Khai Quật, Rừng rậm và Cầu cảng. Trạm Khu Khai Quật chỉ khả dụng sau khi cây cầu dẫn sang đó được sửa, khi ấy điểm này sẽ tự động mở.",
+"vi": "Vẹt Tốc Hành là hệ thống di chuyển liên điểm trên đảo giúp đưa người chơi qua lại giữa năm địa điểm: Núi Lửa, Nông trại, Khu Khai Quật, Rừng rậm và Cầu cảng. Trạm Khu Khai Quật chỉ khả dụng sau khi cây cầu dẫn sang đó được sửa, khi ấy điểm này sẽ tự động mở.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -890,7 +890,7 @@
 },
 "489da03bcc": {
 "src": "The Joja Cola slogan is \"Fuel your life.\"",
-"vi": "Khẩu hiệu của Nước ngọt Joja là \"Tiếp nhiên liệu cho cuộc sống của bạn.\"",
+"vi": "Khẩu hiệu của Nước Ngọt Joja là \"Tiếp nhiên liệu cho cuộc sống của bạn.\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -900,7 +900,7 @@
 },
 "489dbc571f": {
 "src": "Trout Soup is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Ranger Uniform⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as an orange dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Súp Cá Hồi được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Đồng phục Kiểm lâm⟦/2⟧. ⟦3/⟧ Món này cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm cam tại các hũ thuốc nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Súp Cá Hồi được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Đồng Phục Kiểm Lâm⟦/2⟧. ⟦3/⟧ Món này cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm cam tại các hũ thuốc nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -950,7 +950,7 @@
 },
 "48a68461f0": {
 "src": "The watering can can also be upgraded on the 27th day of any season, since most ⟦1⟧crops⟦/1⟧ don't need to be watered on the last day (28th) of the month, as they will wither and die when the new season comes. The watering can will be ready on the 1st day of the next season. This does not apply to multi-season crops (⟦2⟧i.e.,⟦/2⟧ ⟦3⟧Ancient Fruit⟦/3⟧, ⟦4⟧Coffee Bean⟦/4⟧, ⟦5⟧Corn⟦/5⟧, ⟦6⟧Sunflower⟦/6⟧, and ⟦7⟧Wheat⟦/7⟧).",
-"vi": "Cũng có thể nâng cấp Bình Tưới vào ngày thứ 27 của bất kỳ mùa nào, vì hầu hết ⟦1⟧cây trồng⟦/1⟧ không cần tưới vào ngày cuối cùng (ngày 28) do chúng sẽ héo chết khi sang mùa mới. Bình Tưới sẽ hoàn thành vào ngày mùng 1 của mùa kế tiếp. Mẹo này không áp dụng cho cây trồng nhiều mùa (⟦2⟧tức là⟦/2⟧ ⟦3⟧Trái Cây Cổ Đại⟦/3⟧, ⟦4⟧Hạt Cà Phê⟦/4⟧, ⟦5⟧Ngô⟦/5⟧, ⟦6⟧Hoa Hướng Dương⟦/6⟧ và ⟦7⟧Lúa mì⟦/7⟧).",
+"vi": "Cũng có thể nâng cấp Bình Tưới vào ngày thứ 27 của bất kỳ mùa nào, vì hầu hết ⟦1⟧cây trồng⟦/1⟧ không cần tưới vào ngày cuối cùng (ngày 28) do chúng sẽ héo chết khi sang mùa mới. Bình Tưới sẽ hoàn thành vào ngày mùng 1 của mùa kế tiếp. Mẹo này không áp dụng cho cây trồng nhiều mùa (⟦2⟧tức là⟦/2⟧ ⟦3⟧Trái Cây Cổ Đại⟦/3⟧, ⟦4⟧Hạt Cà Phê⟦/4⟧, ⟦5⟧Ngô⟦/5⟧, ⟦6⟧Hoa Hướng Dương⟦/6⟧ và ⟦7⟧Lúa Mì⟦/7⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -991,7 +991,7 @@
 },
 "48b04529b3": {
 "src": "⟦1⟧Stardew Valley Fair⟦/1⟧",
-"vi": "⟦1⟧Hội chợ Thung lũng Stardew⟦/1⟧",
+"vi": "⟦1⟧Hội Chợ Thung Lũng Stardew⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,

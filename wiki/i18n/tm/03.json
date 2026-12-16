@@ -21,7 +21,7 @@
 },
 "03045a6b5a": {
 "src": "Players must purchase a ⟦1⟧Movie Ticket⟦/1⟧ for ⟦2/⟧ to enter the Movie Theater. A second Movie Ticket can also be purchased for ⟦3/⟧ and given to a villager in the same way a gift is given. This will invite the villager to attend the movie with the player. To see the movie with the villager, enter the theater on the same day the ticket is gifted; otherwise, the ticket is forgotten.",
-"vi": "Người chơi phải mua một ⟦1⟧Vé Xem Phim⟦/1⟧ giá ⟦2/⟧ để vào Rạp chiếu phim. Có thể mua thêm một Vé Xem Phim thứ hai giá ⟦3/⟧ và tặng cho một dân làng giống như tặng quà để mời họ đi xem cùng. Muốn xem phim cùng dân làng đó, phải vào rạp ngay trong ngày tặng vé; nếu không, vé mời sẽ mất hiệu lực.",
+"vi": "Người chơi phải mua một ⟦1⟧Vé Xem Phim⟦/1⟧ giá ⟦2/⟧ để vào Rạp Chiếu Phim. Có thể mua thêm một Vé Xem Phim thứ hai giá ⟦3/⟧ và tặng cho một dân làng giống như tặng quà để mời họ đi xem cùng. Muốn xem phim cùng dân làng đó, phải vào rạp ngay trong ngày tặng vé; nếu không, vé mời sẽ mất hiệu lực.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -91,7 +91,7 @@
 },
 "0310adbece": {
 "src": "⟦1/⟧ ⟦2⟧Wizard⟦/2⟧ dislikes ⟦3⟧Slime⟦/3⟧",
-"vi": "⟦1/⟧ ⟦2⟧Pháp sư⟦/2⟧ không thích ⟦3⟧Chất Nhờn⟦/3⟧",
+"vi": "⟦1/⟧ ⟦2⟧Phù Thủy⟦/2⟧ không thích ⟦3⟧Chất Nhờn⟦/3⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -201,7 +201,7 @@
 },
 "032bbf7bda": {
 "src": "The ⟦1⟧Big Stone Chest⟦/1⟧ is a storage item that holds up to 70 different types of items, which is nearly double that of the regular ⟦2⟧stone chest⟦/2⟧ which holds 36 different items. Using it on a regular ⟦3⟧chest⟦/3⟧ or stone chest replaces it, keeping the contents inside and dropping the old chest. The crafting recipe can be purchased from the ⟦4⟧Dwarf⟦/4⟧ in ⟦5⟧the Mines⟦/5⟧ after acquiring the crafting recipe for the ⟦6⟧stone chest⟦/6⟧ from ⟦7⟧Robin⟦/7⟧ by completing the ⟦8⟧special order⟦/8⟧ \"Robin's Resource Rush\".",
-"vi": "⟦1⟧Rương Đá Lớn⟦/1⟧ là vật phẩm lưu trữ chứa được tối đa 70 loại vật phẩm khác nhau, gần gấp đôi sức chứa 36 ô của ⟦2⟧Rương Đá⟦/2⟧ thường. Khi đặt đè lên một chiếc ⟦3⟧rương⟦/3⟧ thường hoặc Rương Đá, nó sẽ thay thế chiếc rương cũ, giữ nguyên đồ bên trong và làm rơi chiếc rương cũ ra ngoài. Công thức chế tạo có thể mua từ ⟦4⟧Dwarf⟦/4⟧ trong ⟦5⟧Hầm mỏ⟦/5⟧ sau khi đã học công thức chế tạo ⟦6⟧Rương Đá⟦/6⟧ từ ⟦7⟧Robin⟦/7⟧ thông qua ⟦8⟧đơn đặt hàng đặc biệt⟦/8⟧ \"Cuộc Đua Tài Nguyên Của Robin\".",
+"vi": "⟦1⟧Rương Đá Lớn⟦/1⟧ là vật phẩm lưu trữ chứa được tối đa 70 loại vật phẩm khác nhau, gần gấp đôi sức chứa 36 ô của ⟦2⟧Rương Đá⟦/2⟧ thường. Khi đặt đè lên một chiếc ⟦3⟧rương⟦/3⟧ thường hoặc Rương Đá, nó sẽ thay thế chiếc rương cũ, giữ nguyên đồ bên trong và làm rơi chiếc rương cũ ra ngoài. Công thức chế tạo có thể mua từ ⟦4⟧Dwarf⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧ sau khi đã học công thức chế tạo ⟦6⟧Rương Đá⟦/6⟧ từ ⟦7⟧Robin⟦/7⟧ thông qua ⟦8⟧đơn đặt hàng đặc biệt⟦/8⟧ \"Cuộc Đua Tài Nguyên Của Robin\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -364,7 +364,7 @@
 },
 "035c294cf3": {
 "src": "Shaking a Cherry Tree planted inside the ⟦1⟧Greenhouse⟦/1⟧ during spring may produce pink leaves falling down, even though the tree itself is displayed in its green, summer variant.",
-"vi": "Rung Cây Anh đào trồng bên trong ⟦1⟧Nhà Kính⟦/1⟧ vào Mùa Xuân có thể làm rơi lá màu hồng, dù bản thân cây đang hiển thị ở dạng lá xanh của Mùa Hè.",
+"vi": "Rung Cây Anh Đào trồng bên trong ⟦1⟧Nhà Kính⟦/1⟧ vào Mùa Xuân có thể làm rơi lá màu hồng, dù bản thân cây đang hiển thị ở dạng lá xanh của Mùa Hè.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -485,7 +485,7 @@
 },
 "03833d96f3": {
 "src": "After completing the ⟦1⟧Community Center⟦/1⟧, the first night before a rainy or stormy day, a cutscene will trigger in which a bolt of lightning strikes the abandoned ⟦2⟧JojaMart⟦/2⟧, opening its doors.  Inside, the Missing Bundle can be found.",
-"vi": "Sau khi hoàn thành ⟦1⟧Nhà Văn Hóa⟦/1⟧, vào đêm đầu tiên trước một ngày mưa hoặc bão, một đoạn cắt cảnh sẽ kích hoạt cho thấy tia sét đánh trúng ⟦2⟧Siêu thị Joja⟦/2⟧ bỏ hoang, làm bật mở cánh cửa. Bên trong có thể tìm thấy Gói Bị Thất Lạc.",
+"vi": "Sau khi hoàn thành ⟦1⟧Nhà Văn Hóa⟦/1⟧, vào đêm đầu tiên trước một ngày mưa hoặc bão, một đoạn cắt cảnh sẽ kích hoạt cho thấy tia sét đánh trúng ⟦2⟧Siêu Thị Joja⟦/2⟧ bỏ hoang, làm bật mở cánh cửa. Bên trong có thể tìm thấy Gói Bị Thất Lạc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -545,7 +545,7 @@
 },
 "038e7ffc22": {
 "src": "⟦1/⟧ 2,500 Bundle",
-"vi": "⟦1/⟧ Gói 2,500",
+"vi": "⟦1/⟧ Gói 2.500",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -758,7 +758,7 @@
 },
 "03b66a2a82": {
 "src": "There are four types of fish that are given separate increases and are not part of the global effect described above: ⟦1⟧Legendary fish⟦/1⟧, the fish in ⟦2⟧the Mines⟦/2⟧, ⟦3⟧Night Market fish⟦/3⟧, and Waterfalls fish. This is because the spawn requirements for these fish are ignored in ⟦4⟧Data\\Locations.xnb⟦/4⟧, or in the case of the Mines fish, the chances of hooking those fish are handled in the game code.",
-"vi": "Có bốn nhóm cá nhận mức tăng riêng và không nằm trong hiệu ứng chung kể trên: ⟦1⟧Cá Huyền Thoại⟦/1⟧, cá trong ⟦2⟧Hầm mỏ⟦/2⟧, ⟦3⟧cá Chợ Đêm⟦/3⟧ và cá Thác nước. Nguyên nhân là vì điều kiện xuất hiện của chúng bị bỏ qua trong ⟦4⟧Data\\Locations.xnb⟦/4⟧, hoặc với cá Hầm mỏ thì xác suất câu trúng được xử lý trực tiếp trong mã nguồn trò chơi.",
+"vi": "Có bốn nhóm cá nhận mức tăng riêng và không nằm trong hiệu ứng chung kể trên: ⟦1⟧Cá Huyền Thoại⟦/1⟧, cá trong ⟦2⟧Hầm Mỏ⟦/2⟧, ⟦3⟧cá Chợ Đêm⟦/3⟧ và cá Thác nước. Nguyên nhân là vì điều kiện xuất hiện của chúng bị bỏ qua trong ⟦4⟧Data\\Locations.xnb⟦/4⟧, hoặc với cá Hầm Mỏ thì xác suất câu trúng được xử lý trực tiếp trong mã nguồn trò chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -788,7 +788,7 @@
 },
 "03ba8c5326": {
 "src": "The ⟦1⟧Morel⟦/1⟧ is a mushroom found in the ⟦2⟧Spring⟦/2⟧ via ⟦3⟧foraging⟦/3⟧ in the ⟦4⟧Secret Woods⟦/4⟧ or on the ⟦5⟧Forest Farm⟦/5⟧. It can also be found in ⟦6⟧the Farm Cave⟦/6⟧ after choosing the mushroom option, or produced by a ⟦7⟧Mushroom Log⟦/7⟧. One Morel may be purchased from ⟦8⟧George⟦/8⟧'s ⟦9⟧shop⟦/9⟧ at the ⟦10⟧Desert Festival⟦/10⟧ for ⟦11/⟧ ⟦12⟧Calico Egg⟦/12⟧s.",
-"vi": "⟦1⟧Nấm Morel⟦/1⟧ là một loại nấm tìm thấy vào ⟦2⟧Mùa Xuân⟦/2⟧ thông qua ⟦3⟧hái lượm⟦/3⟧ trong ⟦4⟧Khu rừng Bí mật⟦/4⟧ hoặc trên ⟦5⟧Nông Trại Rừng⟦/5⟧. Nó cũng có thể xuất hiện trong ⟦6⟧Hang Nông Trại⟦/6⟧ sau khi chọn phương án nấm, hoặc được tạo ra từ ⟦7⟧Khúc Gỗ Nấm⟦/7⟧. Có thể mua một cây Nấm Morel từ ⟦9⟧gian hàng⟦/9⟧ của ⟦8⟧George⟦/8⟧ tại ⟦10⟧Lễ Hội Sa Mạc⟦/10⟧ với giá ⟦11/⟧ ⟦12⟧Trứng Calico⟦/12⟧.",
+"vi": "⟦1⟧Nấm Morel⟦/1⟧ là một loại nấm tìm thấy vào ⟦2⟧Mùa Xuân⟦/2⟧ thông qua ⟦3⟧hái lượm⟦/3⟧ trong ⟦4⟧Khu Rừng Bí Mật⟦/4⟧ hoặc trên ⟦5⟧Nông Trại Rừng⟦/5⟧. Nó cũng có thể xuất hiện trong ⟦6⟧Hang Nông Trại⟦/6⟧ sau khi chọn phương án nấm, hoặc được tạo ra từ ⟦7⟧Khúc Gỗ Nấm⟦/7⟧. Có thể mua một cây Nấm Morel từ ⟦9⟧gian hàng⟦/9⟧ của ⟦8⟧George⟦/8⟧ tại ⟦10⟧Lễ Hội Sa Mạc⟦/10⟧ với giá ⟦11/⟧ ⟦12⟧Trứng Calico⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -911,7 +911,7 @@
 },
 "03d6531181": {
 "src": "The statue is one of the most expensive items in the game but also one of the easiest ways to obtain ⟦1⟧Iridium Bar⟦/1⟧s.",
-"vi": "Bức tượng này là một trong những vật phẩm đắt đỏ nhất trò chơi, nhưng cũng là một trong những cách dễ nhất để có được ⟦1⟧Thanh Iridium⟦/1⟧.",
+"vi": "Bức tượng này là một trong những vật phẩm đắt đỏ nhất trò chơi, nhưng cũng là một trong những cách dễ nhất để có được ⟦1⟧Thỏi Iridium⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -951,7 +951,7 @@
 },
 "03e650b421": {
 "src": "⟦1/⟧: ⟦2⟧Bream⟦/2⟧, ⟦3⟧Bullhead⟦/3⟧, ⟦4⟧Chub⟦/4⟧, ⟦5⟧Flounder⟦/5⟧, ⟦6⟧Ghostfish⟦/6⟧, ⟦7⟧Largemouth Bass⟦/7⟧, ⟦8⟧Rainbow Trout⟦/8⟧, ⟦9⟧Red Mullet⟦/9⟧, ⟦10⟧Shad⟦/10⟧, ⟦11⟧Tilapia⟦/11⟧, or ⟦12⟧Tuna⟦/12⟧",
-"vi": "⟦1/⟧: ⟦2⟧Cá Bream⟦/2⟧, ⟦3⟧Cá Trê Bò⟦/3⟧, ⟦4⟧Cá Vây⟦/4⟧, ⟦5⟧Cá bơn⟦/5⟧, ⟦6⟧Cá Ma⟦/6⟧, ⟦7⟧Cá Bass Miệng Lớn⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Đối Đỏ⟦/9⟧, ⟦10⟧Cá Diếc⟦/10⟧, ⟦11⟧Cá Rô Phi⟦/11⟧, hoặc ⟦12⟧Cá Ngừ⟦/12⟧",
+"vi": "⟦1/⟧: ⟦2⟧Cá Bream⟦/2⟧, ⟦3⟧Cá Trê Bò⟦/3⟧, ⟦4⟧Cá Vây⟦/4⟧, ⟦5⟧Cá Bơn⟦/5⟧, ⟦6⟧Cá Ma⟦/6⟧, ⟦7⟧Cá Bass Miệng Lớn⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Đối Đỏ⟦/9⟧, ⟦10⟧Cá Diếc⟦/10⟧, ⟦11⟧Cá Rô Phi⟦/11⟧, hoặc ⟦12⟧Cá Ngừ⟦/12⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1003,7 +1003,7 @@
 },
 "03eea0c963": {
 "src": "⟦1⟧v1.4 or v1.5⟦/1⟧: Green Slimes in the Secret Woods now count towards the \"Initiation\" story quest.",
-"vi": "⟦1⟧v1.4 hoặc v1.5⟦/1⟧: Slime Xanh Lá trong Khu rừng Bí mật nay đã được tính vào nhiệm vụ cốt truyện \"Nhập Môn\".",
+"vi": "⟦1⟧v1.4 hoặc v1.5⟦/1⟧: Slime Xanh Lá trong Khu Rừng Bí Mật nay đã được tính vào nhiệm vụ cốt truyện \"Nhập Môn\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

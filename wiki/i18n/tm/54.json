@@ -33,7 +33,7 @@
 },
 "5406ee0cb3": {
 "src": "⟦1⟧Desert Festival⟦/1⟧ days, ⟦2⟧Fall⟦/2⟧ 15 after 1pm",
-"vi": "Ngày ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, Ngày 15 ⟦2⟧Mùa Thu⟦/2⟧ sau 1:00 CH",
+"vi": "Ngày ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, Ngày 15 ⟦2⟧Mùa Thu⟦/2⟧ sau 13:00",
 "status": "DA_DICH",
 "kind": "param:infobox location.closed",
 "n": 1,
@@ -156,7 +156,7 @@
 },
 "5418347e91": {
 "src": "⟦1⟧Gold Bar⟦/1⟧",
-"vi": "⟦1⟧Thanh Vàng⟦/1⟧",
+"vi": "⟦1⟧Thỏi Vàng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 9,
@@ -258,7 +258,7 @@
 },
 "5424a62b76": {
 "src": "⟦1⟧\"A Dark Reagent\"⟦/1⟧: The Wizard will send you a letter on the 12th of ⟦2⟧Winter⟦/2⟧ requesting that you bring him a ⟦3⟧Void Essence⟦/3⟧.  The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧\"Dẫn Xuất Hắc Ám\"⟦/1⟧: Pháp sư sẽ gửi thư cho anh/chị vào ngày 12 ⟦2⟧Mùa Đông⟦/2⟧ yêu cầu mang đến cho ông một ⟦3⟧Tinh Chất Hư Không⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "⟦1⟧\"Dẫn Xuất Hắc Ám\"⟦/1⟧: Phù Thủy sẽ gửi thư cho anh/chị vào ngày 12 ⟦2⟧Mùa Đông⟦/2⟧ yêu cầu mang đến cho ông một ⟦3⟧Tinh Chất Hư Không⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -360,7 +360,7 @@
 },
 "543f5dfb21": {
 "src": "Found in the Ocean, 12pm – 4pm, ⟦1⟧Summer⟦/1⟧ during sunny weather",
-"vi": "Câu ở Biển, 12pm – 4pm, ⟦1⟧Mùa Hè⟦/1⟧ khi trời nắng",
+"vi": "Câu ở Biển, 12:00 – 16:00, ⟦1⟧Mùa Hè⟦/1⟧ khi trời nắng",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -381,7 +381,7 @@
 },
 "544231a875": {
 "src": "Six ⟦1⟧Large Stump⟦/1⟧s respawn daily in the ⟦2⟧Secret Woods⟦/2⟧, making it possible to obtain 12 Hardwood per day. Eight Large Stumps respawn daily on the left side of the ⟦3⟧Forest Farm Map⟦/3⟧, and one Large Stump respawns daily in the top left corner of the ⟦4⟧Four Corners Farm Map⟦/4⟧. These yield an additional 16 and 2 Hardwood per day, respectively.",
-"vi": "Sáu ⟦1⟧Gốc Cây Lớn⟦/1⟧ mọc lại mỗi ngày trong ⟦2⟧Khu rừng Bí mật⟦/2⟧, giúp thu được 12 Gỗ cứng mỗi ngày. Tám Gốc Cây Lớn mọc lại mỗi ngày ở phía bên trái ⟦3⟧Bản Đồ Nông Trại Rừng⟦/3⟧ và một Gốc Cây Lớn mọc lại mỗi ngày ở góc trên bên trái ⟦4⟧Bản Đồ Nông Trại Bốn Góc⟦/4⟧, mang lại thêm lần lượt 16 và 2 Gỗ cứng mỗi ngày.",
+"vi": "Sáu ⟦1⟧Gốc Cây Lớn⟦/1⟧ mọc lại mỗi ngày trong ⟦2⟧Khu Rừng Bí Mật⟦/2⟧, giúp thu được 12 Gỗ Cứng mỗi ngày. Tám Gốc Cây Lớn mọc lại mỗi ngày ở phía bên trái ⟦3⟧Bản Đồ Nông Trại Rừng⟦/3⟧ và một Gốc Cây Lớn mọc lại mỗi ngày ở góc trên bên trái ⟦4⟧Bản Đồ Nông Trại Bốn Góc⟦/4⟧, mang lại thêm lần lượt 16 và 2 Gỗ Cứng mỗi ngày.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -441,7 +441,7 @@
 },
 "544bb4a8e6": {
 "src": "The Herring can be found in the ocean.",
-"vi": "Cá trích có thể tìm thấy ngoài biển.",
+"vi": "Cá Trích có thể tìm thấy ngoài biển.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -451,7 +451,7 @@
 },
 "544d7372c7": {
 "src": "The Lost & Found Box can be used to retrieve items donated to failed ⟦1⟧special orders⟦/1⟧, lost quest items and tools, items from offline players, hats from children that have been ⟦2⟧turned into doves⟦/2⟧, and items left behind in the ⟦3⟧Stardew Valley Fair⟦/3⟧ grange display.",
-"vi": "Hộp Đồ Thất Lạc dùng để nhận lại vật phẩm đã nộp cho các ⟦1⟧Đơn Đặt Hàng Đặc Biệt⟦/1⟧ thất bại, vật phẩm nhiệm vụ và công cụ bị mất, đồ từ người chơi đã thoát mạng, mũ của những đứa trẻ đã bị ⟦2⟧biến thành chim bồ câu⟦/2⟧, cùng các vật phẩm bỏ quên trong quầy trưng bày ⟦3⟧Hội chợ Thung lũng Stardew⟦/3⟧.",
+"vi": "Hộp Đồ Thất Lạc dùng để nhận lại vật phẩm đã nộp cho các ⟦1⟧Đơn Đặt Hàng Đặc Biệt⟦/1⟧ thất bại, vật phẩm nhiệm vụ và công cụ bị mất, đồ từ người chơi đã thoát mạng, mũ của những đứa trẻ đã bị ⟦2⟧biến thành chim bồ câu⟦/2⟧, cùng các vật phẩm bỏ quên trong quầy trưng bày ⟦3⟧Hội Chợ Thung Lũng Stardew⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -501,7 +501,7 @@
 },
 "5454367dec": {
 "src": "Dropped by killing ⟦1⟧Skeletons⟦/1⟧ in ⟦2⟧The Mines⟦/2⟧.",
-"vi": "Rơi ra khi tiêu diệt ⟦1⟧Xương Khô⟦/1⟧ trong ⟦2⟧Hầm mỏ⟦/2⟧.",
+"vi": "Rơi ra khi tiêu diệt ⟦1⟧Xương Khô⟦/1⟧ trong ⟦2⟧Hầm Mỏ⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -705,7 +705,7 @@
 },
 "546f1d80dc": {
 "src": "Gold Slimes are a variation that can be found in all mines (⟦1⟧The Mines⟦/1⟧, ⟦2⟧Skull Cavern⟦/2⟧, the ⟦3⟧Quarry Mine⟦/3⟧ and the ⟦4⟧Volcano Dungeon⟦/4⟧) and the ⟦5⟧Secret Woods⟦/5⟧. Slimes have a 0.1% chance of being turned into a Gold Slime, which sees their color turned yellow (RGB value ⟦6⟧(255, 255, 50)⟦/6⟧). In addition to the regular drops of the slime it replaces, a Gold Slime is guaranteed to drop at least one gold coin worth ⟦7/⟧. It can sometimes drop more than one gold coin: the game rolls a chance for one extra gold coin to be dropped. That chance starts at 1%, climbs by 0.8% for each month that has passed in this save file, and caps at 6.5%. The roll is repeated as long as it is successful. ⟦8⟧Luck⟦/8⟧ does not affect odds of encountering Gold Slimes, nor does it affect the odds of them dropping extra gold coins.⟦9/⟧",
-"vi": "Slime Vàng là một biến thể có thể xuất hiện ở tất cả các hầm mỏ (⟦1⟧Hầm mỏ⟦/1⟧, ⟦2⟧Hang Đầu lâu⟦/2⟧, ⟦3⟧Mỏ Bãi Đá⟦/3⟧ và ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧) cùng ⟦5⟧Khu rừng Bí mật⟦/5⟧. Slime có 0.1% cơ hội biến thành Slime Vàng, khiến cơ thể chuyển sang màu vàng (giá trị RGB ⟦6⟧(255, 255, 50)⟦/6⟧). Ngoài các vật phẩm rơi thông thường của con slime bị thay thế, Slime Vàng chắc chắn rơi ra ít nhất một Đồng Tiền Vàng trị giá ⟦7/⟧. Đôi khi nó có thể rơi nhiều hơn một Đồng Tiền Vàng: trò chơi sẽ tung xác suất rơi thêm một đồng tiền vàng phụ. Tỷ lệ này khởi đầu ở mức 1%, tăng thêm 0.8% cho mỗi tháng đã trôi qua trong tệp lưu và tối đa ở mức 6.5%. Vòng quay xác suất lặp lại chừng nào còn thành công. ⟦8⟧Vận may⟦/8⟧ không ảnh hưởng đến tỷ lệ gặp Slime Vàng cũng như tỷ lệ rơi thêm đồng tiền vàng.⟦9/⟧",
+"vi": "Slime Vàng là một biến thể có thể xuất hiện ở tất cả các Hầm Mỏ (⟦1⟧Hầm Mỏ⟦/1⟧, ⟦2⟧Hang Đầu lâu⟦/2⟧, ⟦3⟧Mỏ Bãi Đá⟦/3⟧ và ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧) cùng ⟦5⟧Khu Rừng Bí Mật⟦/5⟧. Slime có 0.1% cơ hội biến thành Slime Vàng, khiến cơ thể chuyển sang màu vàng (giá trị RGB ⟦6⟧(255, 255, 50)⟦/6⟧). Ngoài các vật phẩm rơi thông thường của con slime bị thay thế, Slime Vàng chắc chắn rơi ra ít nhất một Đồng Tiền Vàng trị giá ⟦7/⟧. Đôi khi nó có thể rơi nhiều hơn một Đồng Tiền Vàng: trò chơi sẽ tung xác suất rơi thêm một đồng tiền vàng phụ. Tỷ lệ này khởi đầu ở mức 1%, tăng thêm 0.8% cho mỗi tháng đã trôi qua trong tệp lưu và tối đa ở mức 6.5%. Vòng quay xác suất lặp lại chừng nào còn thành công. ⟦8⟧Vận may⟦/8⟧ không ảnh hưởng đến tỷ lệ gặp Slime Vàng cũng như tỷ lệ rơi thêm đồng tiền vàng.⟦9/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -815,7 +815,7 @@
 },
 "547c28f88e": {
 "src": "⟦1⟧The Mines⟦/1⟧, ⟦2⟧Skull Cavern⟦/2⟧, ⟦3⟧Quarry Mine⟦/3⟧, ⟦4⟧Secret Woods⟦/4⟧, ⟦5⟧Tiger Slime Grove⟦/5⟧, and ⟦6⟧Volcano Dungeon⟦/6⟧",
-"vi": "⟦1⟧Hầm mỏ⟦/1⟧, ⟦2⟧Hang Đầu lâu⟦/2⟧, ⟦3⟧Mỏ Bãi Đá⟦/3⟧, ⟦4⟧Khu rừng Bí mật⟦/4⟧, ⟦5⟧Rừng Slime Hổ⟦/5⟧ và ⟦6⟧Hầm Ngục Núi Lửa⟦/6⟧",
+"vi": "⟦1⟧Hầm Mỏ⟦/1⟧, ⟦2⟧Hang Đầu lâu⟦/2⟧, ⟦3⟧Mỏ Bãi Đá⟦/3⟧, ⟦4⟧Khu Rừng Bí Mật⟦/4⟧, ⟦5⟧Rừng Slime Hổ⟦/5⟧ và ⟦6⟧Hầm Ngục Núi Lửa⟦/6⟧",
 "status": "DA_DICH",
 "kind": "param:infobox monster.location",
 "n": 1,
@@ -825,7 +825,7 @@
 },
 "547f980d66": {
 "src": "Many hats can also be ⟦1⟧tailored⟦/1⟧ at the sewing machine in ⟦2⟧Emily's house⟦/2⟧ or the ⟦3⟧Sewing Machine⟦/3⟧ received as a reward for the ⟦4⟧\"Rock Rejuvenation\"⟦/4⟧ special order.",
-"vi": "Nhiều loại mũ cũng có thể ⟦1⟧may vá⟦/1⟧ bằng máy may tại ⟦2⟧nhà Emily⟦/2⟧ hoặc ⟦3⟧Máy May⟦/3⟧ nhận làm phần thưởng từ đơn đặt hàng đặc biệt ⟦4⟧\"Tái Tạo Đá Quý\"⟦/4⟧.",
+"vi": "Nhiều loại mũ cũng có thể ⟦1⟧may vá⟦/1⟧ bằng Máy May tại ⟦2⟧nhà Emily⟦/2⟧ hoặc ⟦3⟧Máy May⟦/3⟧ nhận làm phần thưởng từ đơn đặt hàng đặc biệt ⟦4⟧\"Tái Tạo Đá Quý\"⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -935,7 +935,7 @@
 },
 "54990ce016": {
 "src": "A Prismatic Slime will always drop the ⟦1⟧Prismatic Jelly⟦/1⟧ that must be delivered to the Wizard in order to complete the Special Order.",
-"vi": "Một con Slime Ngũ Sắc luôn rơi ra ⟦1⟧Thạch Ngũ Sắc⟦/1⟧ cần giao cho Pháp sư để hoàn thành Đơn Đặt Hàng Đặc Biệt.",
+"vi": "Một con Slime Ngũ Sắc luôn rơi ra ⟦1⟧Thạch Ngũ Sắc⟦/1⟧ cần giao cho Phù Thủy để hoàn thành Đơn Đặt Hàng Đặc Biệt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1109,7 +1109,7 @@
 },
 "54bf497b98": {
 "src": "The Fruit Salad Rug is one of only four rugs that cannot be purchased via the ⟦1⟧Furniture Catalogue⟦/1⟧, ⟦2⟧Joja Furniture Catalogue⟦/2⟧, ⟦3⟧Wizard Catalogue⟦/3⟧, ⟦4⟧Junimo Catalogue⟦/4⟧, or ⟦5⟧Retro Catalogue⟦/5⟧. The other three are the ⟦6⟧Pirate Rug⟦/6⟧, the ⟦7⟧Sandy Rug⟦/7⟧, and the ⟦8⟧Desert Rug⟦/8⟧.",
-"vi": "Thảm Salad Hoa Quả là một trong bốn tấm thảm duy nhất không thể mua qua ⟦1⟧Danh Mục Đồ Nội Thất⟦/1⟧, ⟦2⟧Danh Mục Nội Thất Joja⟦/2⟧, ⟦3⟧Danh mục Pháp Sư⟦/3⟧, ⟦4⟧Danh Mục Junimo⟦/4⟧ hay ⟦5⟧Danh Mục Cổ Điển⟦/5⟧. Ba tấm còn lại là ⟦6⟧Thảm Hải Tặc⟦/6⟧, ⟦7⟧Thảm Cát⟦/7⟧ và ⟦8⟧Thảm Sa Mạc⟦/8⟧.",
+"vi": "Thảm Salad Hoa Quả là một trong bốn tấm thảm duy nhất không thể mua qua ⟦1⟧Danh Mục Đồ Nội Thất⟦/1⟧, ⟦2⟧Danh Mục Nội Thất Joja⟦/2⟧, ⟦3⟧Danh Mục Phù Thủy⟦/3⟧, ⟦4⟧Danh Mục Junimo⟦/4⟧ hay ⟦5⟧Danh Mục Cổ Điển⟦/5⟧. Ba tấm còn lại là ⟦6⟧Thảm Hải Tặc⟦/6⟧, ⟦7⟧Thảm Cát⟦/7⟧ và ⟦8⟧Thảm Sa Mạc⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1290,7 +1290,7 @@
 },
 "54e463c7dd": {
 "src": "Now that you've built a furnace, you can smelt some metal. According to Clint's instructions, if you place 5 ⟦1⟧copper ore⟦/1⟧ and 1 piece of ⟦2⟧coal⟦/2⟧ in the furnace, it should produce a ⟦3⟧copper bar⟦/3⟧.",
-"vi": "Giờ đã có lò nung, anh/chị có thể nung chảy kim loại. Theo hướng dẫn của Clint, đặt 5 ⟦1⟧Quặng Đồng⟦/1⟧ và 1 viên ⟦2⟧than⟦/2⟧ vào lò nung sẽ tạo ra một ⟦3⟧Thanh Đồng⟦/3⟧.",
+"vi": "Giờ đã có lò nung, anh/chị có thể nung chảy kim loại. Theo hướng dẫn của Clint, đặt 5 ⟦1⟧Quặng Đồng⟦/1⟧ và 1 viên ⟦2⟧than⟦/2⟧ vào lò nung sẽ tạo ra một ⟦3⟧Thỏi Đồng⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1340,7 +1340,7 @@
 },
 "54f27f95d3": {
 "src": "Opening Volcano chests⟦1/⟧",
-"vi": "Mở rương trong Núi lửa⟦1/⟧",
+"vi": "Mở rương trong Núi Lửa⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

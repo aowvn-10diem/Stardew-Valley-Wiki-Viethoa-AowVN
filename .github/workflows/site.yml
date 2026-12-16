@@ -6,7 +6,7 @@ name: Wiki - dung site va dua len repo cong khai
 on:
   workflow_dispatch:
   pull_request:
-    paths: ["wiki/site/**", "wiki/tools/site/**", ".github/workflows/site.yml"]
+    paths: ["wiki/i18n/**", "wiki/site/**", "wiki/tools/site/**", "wiki/tools/prune*", "wiki/tools/wikiseg.py", ".github/workflows/site.yml"]
   push:
     branches: [claude/project-thread-xi5cml]
     paths: ["wiki/i18n/**", "wiki/site/**", "wiki/tools/site/**", "wiki/tools/prune*", "wiki/tools/wikiseg.py", ".github/workflows/site.yml"]
@@ -51,3 +51,11 @@ jobs:
         run: |
           if [ -z "$TOKEN" ]; then echo "Chua co SITE_REPO_TOKEN, bo qua buoc day."; exit 0; fi
           wiki/tools/site/deploy.sh "$RUNNER_TEMP/dist" "https://x-access-token:${TOKEN}@github.com/${SITE_REPO}.git" main
+      - name: Ban xem truoc cho PR (nhanh xem-truoc cua repo site, khong dung ten mien, khong dung nhanh main)
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          TOKEN: ${{ secrets.SITE_REPO_TOKEN }}
+          SITE_DOMAIN: ""
+        run: |
+          if [ -z "$TOKEN" ]; then echo "Chua co SITE_REPO_TOKEN, bo qua ban xem truoc."; exit 0; fi
+          wiki/tools/site/deploy.sh "$RUNNER_TEMP/dist" "https://x-access-token:${TOKEN}@github.com/${SITE_REPO}.git" xem-truoc

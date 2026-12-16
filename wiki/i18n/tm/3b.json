@@ -11,7 +11,7 @@
 },
 "3b02b81173": {
 "src": "This is a farming task.⟦1/⟧ The Gourmand Frog asks the player to grow three crops, one crop at a time: first ⟦2⟧Melon⟦/2⟧, then ⟦3⟧Wheat⟦/3⟧, then ⟦4⟧Garlic⟦/4⟧. For each crop, grow at least one plant on the Island Farm until it is mature, but do not harvest it. Interact with the frog and tell it the crop is ready. That triggers a cutscene in which the frog gives the player 5 Golden Walnuts but does not take the crop. The crops can be grown at any time, including all at once, but each plant, before it is harvested, must be presented to the frog individually in the order of the requests.",
-"vi": "Đây là một nhiệm vụ trồng trọt.⟦1/⟧ Ếch Sành ăn yêu cầu trồng lần lượt từng loại trong ba loại cây: đầu tiên là ⟦2⟧Dưa Hấu⟦/2⟧, tiếp theo là ⟦3⟧Lúa mì⟦/3⟧, cuối cùng là ⟦4⟧Tỏi⟦/4⟧. Với mỗi loại, hãy trồng ít nhất một cây trên Nông trại Đảo đến khi trưởng thành nhưng không thu hoạch, sau đó nói chuyện với con ếch và báo rằng cây đã sẵn sàng. Một đoạn cắt cảnh sẽ diễn ra, con ếch thưởng 5 Quả Óc Chó Vàng và không lấy đi cây trồng. Có thể trồng các loại cây này vào bất kỳ lúc nào (kể cả trồng cùng lúc), nhưng trước khi thu hoạch phải trình từng cây cho con ếch theo đúng thứ tự yêu cầu.",
+"vi": "Đây là một nhiệm vụ trồng trọt.⟦1/⟧ Ếch Sành Ăn yêu cầu trồng lần lượt từng loại trong ba loại cây: đầu tiên là ⟦2⟧Dưa Hấu⟦/2⟧, tiếp theo là ⟦3⟧Lúa Mì⟦/3⟧, cuối cùng là ⟦4⟧Tỏi⟦/4⟧. Với mỗi loại, hãy trồng ít nhất một cây trên Nông trại Đảo đến khi trưởng thành nhưng không thu hoạch, sau đó nói chuyện với con ếch và báo rằng cây đã sẵn sàng. Một đoạn cắt cảnh sẽ diễn ra, con ếch thưởng 5 Quả Óc Chó Vàng và không lấy đi cây trồng. Có thể trồng các loại cây này vào bất kỳ lúc nào (kể cả trồng cùng lúc), nhưng trước khi thu hoạch phải trình từng cây cho con ếch theo đúng thứ tự yêu cầu.",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -61,7 +61,7 @@
 },
 "3b0a61bc5c": {
 "src": "Befriend ⟦1⟧coop animals⟦/1⟧ quicker. Incubation time (for ⟦2⟧Incubator⟦/2⟧, ⟦3⟧Ostrich Incubator⟦/3⟧, and ⟦4⟧Slime Incubator⟦/4⟧) cut in half.",
-"vi": "Tăng tình cảm với ⟦1⟧vật nuôi Chuồng Gà⟦/1⟧ nhanh hơn. Thời gian ấp (cho ⟦2⟧Lồng ấp⟦/2⟧, ⟦3⟧Lồng Ấp Đà Điểu⟦/3⟧ và ⟦4⟧Lồng Ấp Slime⟦/4⟧) giảm một nửa.",
+"vi": "Tăng tình cảm với ⟦1⟧vật nuôi Chuồng Gà⟦/1⟧ nhanh hơn. Thời gian ấp (cho ⟦2⟧Lồng Ấp⟦/2⟧, ⟦3⟧Lồng Ấp Đà Điểu⟦/3⟧ và ⟦4⟧Lồng Ấp Slime⟦/4⟧) giảm một nửa.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -446,7 +446,7 @@
 },
 "3b6abb86f4": {
 "src": "⟦1⟧Tomato Seeds⟦/1⟧ are a type of seed. Mature plants yield ⟦2⟧Tomato⟦/2⟧es.",
-"vi": "⟦1⟧Hạt Cà Chua⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Cà Chua⟦/2⟧.",
+"vi": "⟦1⟧Hạt Giống Cà Chua⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Cà Chua⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -487,7 +487,7 @@
 },
 "3b7413b36c": {
 "src": "Boulders in the Mines",
-"vi": "Đá tảng trong Hầm mỏ",
+"vi": "Đá tảng trong Hầm Mỏ",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -598,7 +598,7 @@
 },
 "3b842b9472": {
 "src": "⟦1⟧Special Item⟦/1⟧ drops on Floors 41-79 of ⟦2⟧The Mines⟦/2⟧",
-"vi": "Rơi từ ⟦1⟧Vật phẩm Đặc biệt⟦/1⟧ ở Tầng 41–79 của ⟦2⟧Hầm mỏ⟦/2⟧",
+"vi": "Rơi từ ⟦1⟧Vật phẩm Đặc biệt⟦/1⟧ ở Tầng 41–79 của ⟦2⟧Hầm Mỏ⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -792,7 +792,7 @@
 },
 "3badc38be8": {
 "src": "Five Hops are one of the options in the ⟦1/⟧.",
-"vi": "5 Hoa bia là một trong các lựa chọn cho ⟦1/⟧.",
+"vi": "5 Hoa Bia là một trong các lựa chọn cho ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -842,7 +842,7 @@
 },
 "3bb7aca5b0": {
 "src": "The ⟦1⟧Lead Rod⟦/1⟧ is a ⟦2⟧club weapon⟦/2⟧ that can be obtained by ⟦3⟧breaking boxes and barrels⟦/3⟧, or as a ⟦4⟧special monster drop⟦/4⟧, on levels 40-120 in ⟦5⟧The Mines⟦/5⟧ and on levels 1-39 in the ⟦6⟧Skull Cavern⟦/6⟧.",
-"vi": "⟦1⟧Gậy Chì⟦/1⟧ là một ⟦2⟧vũ khí chùy⟦/2⟧ có thể tìm thấy bằng cách ⟦3⟧đập thùng gỗ và thùng phuy⟦/3⟧, hoặc rơi ra dưới dạng ⟦4⟧vật phẩm đặc biệt từ quái vật⟦/4⟧, từ tầng 40–120 trong ⟦5⟧Hầm mỏ⟦/5⟧ và từ tầng 1–39 trong ⟦6⟧Hang Đầu lâu⟦/6⟧.",
+"vi": "⟦1⟧Gậy Chì⟦/1⟧ là một ⟦2⟧vũ khí chùy⟦/2⟧ có thể tìm thấy bằng cách ⟦3⟧đập thùng gỗ và thùng phuy⟦/3⟧, hoặc rơi ra dưới dạng ⟦4⟧vật phẩm đặc biệt từ quái vật⟦/4⟧, từ tầng 40–120 trong ⟦5⟧Hầm Mỏ⟦/5⟧ và từ tầng 1–39 trong ⟦6⟧Hang Đầu lâu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -852,7 +852,7 @@
 },
 "3bb8e05ee8": {
 "src": "It can be won from the Crane Game inside the ⟦1⟧Movie Theater⟦/1⟧, during any season.",
-"vi": "Cũng có thể thắng được món đồ này từ Máy Gắp Thú bên trong ⟦1⟧Rạp chiếu phim⟦/1⟧ vào bất kỳ mùa nào.",
+"vi": "Cũng có thể thắng được món đồ này từ Máy Gắp Thú bên trong ⟦1⟧Rạp Chiếu Phim⟦/1⟧ vào bất kỳ mùa nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -862,7 +862,7 @@
 },
 "3bb8f6d8b4": {
 "src": "Leaves Pierre's to go to work at ⟦1⟧the Stardrop Saloon⟦/1⟧.",
-"vi": "Rời cửa hàng Pierre đi làm việc tại ⟦1⟧Quán rượu Stardrop⟦/1⟧.",
+"vi": "Rời cửa hàng Pierre đi làm việc tại ⟦1⟧Quán Rượu Stardrop⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1094,7 +1094,7 @@
 },
 "3bdf3f949a": {
 "src": "⟦1⟧Morris⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who works at ⟦3⟧JojaMart⟦/3⟧ in ⟦4⟧Pelican Town⟦/4⟧. He's the manager and also acts as the customer service representative. He'll offer to sell the player a ⟦5⟧JojaMart⟦/5⟧ membership for ⟦6/⟧. If the player chooses to purchase this membership a ⟦7⟧Joja Warehouse⟦/7⟧ will replace the abandoned ⟦8⟧Community Center⟦/8⟧.",
-"vi": "⟦1⟧Morris⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ làm việc tại ⟦3⟧Siêu thị Joja⟦/3⟧ ở ⟦4⟧Thị trấn Pelican⟦/4⟧. Ông ta là quản lý kiêm đại diện chăm sóc khách hàng, và sẽ đề nghị bán cho anh/chị thẻ thành viên ⟦5⟧Siêu thị Joja⟦/5⟧ với giá ⟦6/⟧. Nếu chọn mua thẻ thành viên này, ⟦7⟧Nhà Kho Joja⟦/7⟧ sẽ thay thế cho ⟦8⟧Nhà Văn Hóa⟦/8⟧ bỏ hoang.",
+"vi": "⟦1⟧Morris⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ làm việc tại ⟦3⟧Siêu Thị Joja⟦/3⟧ ở ⟦4⟧Thị trấn Pelican⟦/4⟧. Ông ta là quản lý kiêm đại diện chăm sóc khách hàng, và sẽ đề nghị bán cho anh/chị thẻ thành viên ⟦5⟧Siêu Thị Joja⟦/5⟧ với giá ⟦6/⟧. Nếu chọn mua thẻ thành viên này, ⟦7⟧Nhà Kho Joja⟦/7⟧ sẽ thay thế cho ⟦8⟧Nhà Văn Hóa⟦/8⟧ bỏ hoang.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1114,7 +1114,7 @@
 },
 "3be4258a7c": {
 "src": "purchasing a snack for them at the Movie Theater (+50 if loved, +25 if liked) (⟦1⟧see ⟦2⟧Movie Theater⟦/2⟧⟦/1⟧)",
-"vi": "mua đồ ăn vặt cho họ tại Rạp chiếu phim (+50 nếu yêu thích, +25 nếu thích) (⟦1⟧xem ⟦2⟧Rạp chiếu phim⟦/2⟧⟦/1⟧)",
+"vi": "mua đồ ăn vặt cho họ tại Rạp Chiếu Phim (+50 nếu yêu thích, +25 nếu thích) (⟦1⟧xem ⟦2⟧Rạp Chiếu Phim⟦/2⟧⟦/1⟧)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1215,7 +1215,7 @@
 },
 "3bf27e5381": {
 "src": "6:00am to 8:00pm ⟦1⟧Friday⟦/1⟧ and ⟦2⟧Sunday⟦/2⟧ ⟦3/⟧5:00pm to 2:00am during ⟦4⟧Night Market⟦/4⟧ ⟦5/⟧12:00pm to 2:00am during ⟦6⟧Desert Festival⟦/6⟧",
-"vi": "6:00 SA đến 8:00 CH ⟦1⟧Thứ Sáu⟦/1⟧ và ⟦2⟧Chủ Nhật⟦/2⟧ ⟦3/⟧5:00 CH đến 2:00 SA trong ⟦4⟧Chợ Đêm⟦/4⟧ ⟦5/⟧12:00 CH đến 2:00 SA trong ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧",
+"vi": "6:00 đến 20:00 ⟦1⟧Thứ Sáu⟦/1⟧ và ⟦2⟧Chủ Nhật⟦/2⟧ ⟦3/⟧17:00 đến 2:00 trong ⟦4⟧Chợ Đêm⟦/4⟧ ⟦5/⟧12:00 đến 2:00 trong ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧",
 "status": "DA_DICH",
 "kind": "param:infobox location.openhours",
 "n": 1,

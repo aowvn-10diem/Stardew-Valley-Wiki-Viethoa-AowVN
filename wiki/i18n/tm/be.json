@@ -113,7 +113,7 @@
 },
 "be1208e780": {
 "src": "Appears on Mummy floors. Needs to be finished with a ⟦1⟧bomb⟦/1⟧ of any type after being knocked out with other weapons. If a bomb does enough damage to knock the Mummy out, it will also destroy it. Using a weapon with the ⟦2⟧Crusader enchantment⟦/2⟧ stops them from reviving. Frequently drops ⟦3⟧Solar Essence⟦/3⟧ when slain, and occasionally drops ⟦4⟧Cloth⟦/4⟧.",
-"vi": "Xuất hiện ở các tầng Xác Ướp. Cần kết liễu bằng bất kỳ loại ⟦1⟧bom⟦/1⟧ nào sau khi hạ gục bằng vũ khí khác. Nếu bom gây đủ sát thương để hạ gục Xác Ướp, nó cũng sẽ tiêu diệt luôn. Dùng vũ khí có ⟦2⟧phù phép Thập Tự Chinh⟦/2⟧ sẽ ngăn chúng hồi sinh. Thường rơi ⟦3⟧Tinh chất Mặt Trời⟦/3⟧ khi bị tiêu diệt và thỉnh thoảng rơi ⟦4⟧Vải⟦/4⟧.",
+"vi": "Xuất hiện ở các tầng Xác Ướp. Cần kết liễu bằng bất kỳ loại ⟦1⟧bom⟦/1⟧ nào sau khi hạ gục bằng vũ khí khác. Nếu bom gây đủ sát thương để hạ gục Xác Ướp, nó cũng sẽ tiêu diệt luôn. Dùng vũ khí có ⟦2⟧phù phép Thập Tự Chinh⟦/2⟧ sẽ ngăn chúng hồi sinh. Thường rơi ⟦3⟧Tinh Chất Mặt Trời⟦/3⟧ khi bị tiêu diệt và thỉnh thoảng rơi ⟦4⟧Vải⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -206,7 +206,7 @@
 },
 "be1f054f47": {
 "src": "Anytime during Night Market Submarine Ride (5pm - 2am)",
-"vi": "Bất kỳ lúc nào khi đi tàu ngầm Chợ Đêm (5:00 CH – 2:00 SA)",
+"vi": "Bất kỳ lúc nào khi đi tàu ngầm Chợ Đêm (17:00 – 2:00)",
 "status": "DA_DICH",
 "kind": "param:infobox fish.time",
 "n": 1,
@@ -238,7 +238,7 @@
 },
 "be21f7635c": {
 "src": "⟦1⟧Dark Talisman⟦/1⟧: After the ⟦2⟧Wizard⟦/2⟧ requests his ⟦3⟧Magic Ink⟦/3⟧, the player must talk to Krobus, who will open the force field blocking the passage to the ⟦4⟧Mutant Bug Lair⟦/4⟧, where the talisman can be found.",
-"vi": "⟦1⟧Bùa Bóng Tối⟦/1⟧: Sau khi ⟦2⟧Pháp sư⟦/2⟧ yêu cầu tìm ⟦3⟧Mực Ma Thuật⟦/3⟧, người chơi phải nói chuyện với Krobus để cậu mở lớp kết giới chặn lối vào ⟦4⟧Hang Bọ Đột Biến⟦/4⟧, nơi cất giữ lá bùa.",
+"vi": "⟦1⟧Bùa Bóng Tối⟦/1⟧: Sau khi ⟦2⟧Phù Thủy⟦/2⟧ yêu cầu tìm ⟦3⟧Mực Ma Thuật⟦/3⟧, người chơi phải nói chuyện với Krobus để cậu mở lớp kết giới chặn lối vào ⟦4⟧Hang Bọ Đột Biến⟦/4⟧, nơi cất giữ lá bùa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -380,7 +380,7 @@
 },
 "be3cf1d6e9": {
 "src": "⟦1⟧Keg⟦/1⟧ • ⟦2⟧Pierre's General Store⟦/2⟧ • ⟦3⟧Desert Festival⟦/3⟧",
-"vi": "⟦1⟧Thùng ủ⟦/1⟧ • ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ • ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧",
+"vi": "⟦1⟧Thùng Ủ⟦/1⟧ • ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ • ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -444,7 +444,7 @@
 },
 "be448849d8": {
 "src": "A ⟦1⟧crop⟦/1⟧, ⟦2⟧forageable⟦/2⟧, or ⟦3⟧fish⟦/3⟧ from the current season. Items the player does not have access to will not be requested. For example, ⟦4⟧Sandfish⟦/4⟧ will never be requested until the player has unlocked ⟦5⟧the Desert⟦/5⟧. ⟦6⟧Purple Mushroom⟦/6⟧s will not be requested until the player has reached floor 40 of ⟦7⟧the Mines⟦/7⟧. However, weather-dependent fish can be requested in any weather.",
-"vi": "Một loại ⟦1⟧nông sản⟦/1⟧, ⟦2⟧vật phẩm hái lượm⟦/2⟧ hoặc ⟦3⟧cá⟦/3⟧ của mùa hiện tại. Những vật phẩm người chơi chưa tiếp cận được sẽ không bị yêu cầu. Ví dụ, ⟦4⟧Cá Cát⟦/4⟧ sẽ không bao giờ được yêu cầu cho đến khi mở khóa ⟦5⟧Sa mạc⟦/5⟧. ⟦6⟧Nấm Tím⟦/6⟧ sẽ không được yêu cầu cho đến khi đạt tầng 40 của ⟦7⟧Hầm mỏ⟦/7⟧. Tuy nhiên, các loài cá phụ thuộc thời tiết vẫn có thể bị yêu cầu trong bất kỳ thời tiết nào.",
+"vi": "Một loại ⟦1⟧nông sản⟦/1⟧, ⟦2⟧vật phẩm hái lượm⟦/2⟧ hoặc ⟦3⟧cá⟦/3⟧ của mùa hiện tại. Những vật phẩm người chơi chưa tiếp cận được sẽ không bị yêu cầu. Ví dụ, ⟦4⟧Cá Cát⟦/4⟧ sẽ không bao giờ được yêu cầu cho đến khi mở khóa ⟦5⟧Sa mạc⟦/5⟧. ⟦6⟧Nấm Tím⟦/6⟧ sẽ không được yêu cầu cho đến khi đạt tầng 40 của ⟦7⟧Hầm Mỏ⟦/7⟧. Tuy nhiên, các loài cá phụ thuộc thời tiết vẫn có thể bị yêu cầu trong bất kỳ thời tiết nào.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -504,7 +504,7 @@
 },
 "be4d0654b5": {
 "src": "The ⟦1⟧Dark Sword⟦/1⟧ is a ⟦2⟧sword weapon⟦/2⟧ that can be obtained as a ⟦3⟧Monster⟦/3⟧ drop from ⟦4⟧Haunted Skull⟦/4⟧s in the ⟦5⟧Quarry Mine⟦/5⟧ or dungeon floors in ⟦6⟧The Mines⟦/6⟧. It is the slowest sword in the game, at −5 ⟦7/⟧.",
-"vi": "⟦1⟧Kiếm Bóng Đêm⟦/1⟧ là một ⟦2⟧vũ khí dạng kiếm⟦/2⟧ có thể nhận được từ chiến lợi phẩm ⟦3⟧Quái vật⟦/3⟧ khi tiêu diệt ⟦4⟧Đầu Lâu Ma Ám⟦/4⟧ trong ⟦5⟧Mỏ Bãi Đá⟦/5⟧ hoặc các tầng hầm ngục của ⟦6⟧Hầm mỏ⟦/6⟧. Đây là thanh kiếm chậm nhất trong game, với −5 ⟦7/⟧.",
+"vi": "⟦1⟧Kiếm Bóng Đêm⟦/1⟧ là một ⟦2⟧vũ khí dạng kiếm⟦/2⟧ có thể nhận được từ chiến lợi phẩm ⟦3⟧Quái vật⟦/3⟧ khi tiêu diệt ⟦4⟧Đầu Lâu Ma Ám⟦/4⟧ trong ⟦5⟧Mỏ Bãi Đá⟦/5⟧ hoặc các tầng hầm ngục của ⟦6⟧Hầm Mỏ⟦/6⟧. Đây là thanh kiếm chậm nhất trong game, với −5 ⟦7/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -554,7 +554,7 @@
 },
 "be52cebb56": {
 "src": "⟦1⟧The Slammer⟦/1⟧ is a ⟦2⟧club weapon⟦/2⟧ that can be obtained as a ⟦3⟧special item drop⟦/3⟧ on Floors 81-99 of ⟦4⟧The Mines⟦/4⟧, in the ⟦5⟧Skull Cavern⟦/5⟧⟦6/⟧, or in the ⟦7⟧Quarry Mine⟦/7⟧ by killing ⟦8⟧special monsters⟦/8⟧ or by breaking ⟦9⟧crates and barrels⟦/9⟧. It is a possible reward for the chest on floor 110 of the Mines if \"remixed\" mine rewards are selected in the ⟦10⟧Advanced Options⟦/10⟧ menu when starting a new game.",
-"vi": "⟦1⟧Búa Đập Mạnh⟦/1⟧ là một loại ⟦2⟧vũ khí chùy⟦/2⟧ có thể nhận dưới dạng ⟦3⟧vật phẩm rơi đặc biệt⟦/3⟧ ở tầng 81–99 của ⟦4⟧Hầm mỏ⟦/4⟧, trong ⟦5⟧Hang Đầu lâu⟦/5⟧⟦6/⟧ hoặc trong ⟦7⟧Mỏ Bãi Đá⟦/7⟧ khi tiêu diệt ⟦8⟧quái vật đặc biệt⟦/8⟧ hay đập ⟦9⟧thùng và hộp gỗ⟦/9⟧. Đây cũng là phần thưởng có thể xuất hiện trong rương ở tầng 110 của Hầm mỏ nếu chọn phần thưởng hầm mỏ \"ngẫu nhiên\" trong menu ⟦10⟧Tùy Chọn Nâng Cao⟦/10⟧ khi bắt đầu màn chơi mới.",
+"vi": "⟦1⟧Búa Đập Mạnh⟦/1⟧ là một loại ⟦2⟧vũ khí chùy⟦/2⟧ có thể nhận dưới dạng ⟦3⟧vật phẩm rơi đặc biệt⟦/3⟧ ở tầng 81–99 của ⟦4⟧Hầm Mỏ⟦/4⟧, trong ⟦5⟧Hang Đầu lâu⟦/5⟧⟦6/⟧ hoặc trong ⟦7⟧Mỏ Bãi Đá⟦/7⟧ khi tiêu diệt ⟦8⟧quái vật đặc biệt⟦/8⟧ hay đập ⟦9⟧thùng và hộp gỗ⟦/9⟧. Đây cũng là phần thưởng có thể xuất hiện trong rương ở tầng 110 của Hầm Mỏ nếu chọn phần thưởng Hầm Mỏ \"ngẫu nhiên\" trong menu ⟦10⟧Tùy Chọn Nâng Cao⟦/10⟧ khi bắt đầu màn chơi mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -574,7 +574,7 @@
 },
 "be552cd74d": {
 "src": "A ⟦1⟧Wood Chipper⟦/1⟧ can be used to convert Hardwood into ⟦2⟧Wood⟦/2⟧, ⟦3⟧Maple Syrup⟦/3⟧, ⟦4⟧Oak Resin⟦/4⟧, or ⟦5⟧Pine Tar⟦/5⟧.",
-"vi": "Có thể dùng ⟦1⟧Máy Băm Gỗ⟦/1⟧ để chuyển Gỗ cứng thành ⟦2⟧Gỗ⟦/2⟧, ⟦3⟧Xi-rô Phong⟦/3⟧, ⟦4⟧Nhựa Gỗ Sồi⟦/4⟧ hoặc ⟦5⟧Nhựa Thông⟦/5⟧.",
+"vi": "Có thể dùng ⟦1⟧Máy Băm Gỗ⟦/1⟧ để chuyển Gỗ Cứng thành ⟦2⟧Gỗ⟦/2⟧, ⟦3⟧Xi-rô Phong⟦/3⟧, ⟦4⟧Nhựa Gỗ Sồi⟦/4⟧ hoặc ⟦5⟧Nhựa Thông⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -664,7 +664,7 @@
 },
 "be6269879f": {
 "src": "⟦1⟧Jazz Seeds⟦/1⟧ are a type of seed. Mature plants yield ⟦2⟧Blue Jazz⟦/2⟧ flowers.",
-"vi": "⟦1⟧Hạt giống Jazz⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Hoa Đô-rê-mi Xanh⟦/2⟧.",
+"vi": "⟦1⟧Hạt Giống Jazz⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Hoa Đô-rê-mi Xanh⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -734,7 +734,7 @@
 },
 "be6f9f57ba": {
 "src": "Closed when Robin working on your farm.⟦1/⟧Closes at 4pm on ⟦2⟧Fridays⟦/2⟧.",
-"vi": "Đóng cửa khi Robin đang xây dựng trên nông trại.⟦1/⟧Đóng cửa lúc 4pm vào ⟦2⟧Thứ Sáu⟦/2⟧.",
+"vi": "Đóng cửa khi Robin đang xây dựng trên nông trại.⟦1/⟧Đóng cửa lúc 16:00 vào ⟦2⟧Thứ Sáu⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -754,7 +754,7 @@
 },
 "be732cc94f": {
 "src": "Below is a list of ⟦1⟧Fruits⟦/1⟧ from the game, where to obtain them and how much they sell for when processed into ⟦2⟧Jelly⟦/2⟧ using the ⟦3⟧Preserves Jar⟦/3⟧, into ⟦4⟧Wine⟦/4⟧ using the ⟦5⟧Keg⟦/5⟧, or into ⟦6⟧Dried Fruit⟦/6⟧ or ⟦7⟧Raisins⟦/7⟧ using the ⟦8⟧Dehydrator⟦/8⟧. Note that ⟦9⟧five⟦/9⟧ matching Fruits are required to make one Dried Fruit (five Grapes to make Raisins).",
-"vi": "Dưới đây là danh sách các loại ⟦1⟧Trái Cây⟦/1⟧ trong game, nơi tìm thấy và giá bán khi chế biến thành ⟦2⟧Thạch⟦/2⟧ bằng ⟦3⟧Hũ Đồ Ngâm⟦/3⟧, thành ⟦4⟧Rượu⟦/4⟧ bằng ⟦5⟧Thùng ủ⟦/5⟧, hoặc thành ⟦6⟧Trái Cây Sấy Khô⟦/6⟧ hay ⟦7⟧Nho Khô⟦/7⟧ bằng ⟦8⟧Máy Sấy Khô⟦/8⟧. Lưu ý rằng cần ⟦9⟧năm⟦/9⟧ quả Trái Cây cùng loại để làm một phần Trái Cây Sấy Khô (năm quả Nho để làm Nho Khô).",
+"vi": "Dưới đây là danh sách các loại ⟦1⟧Trái Cây⟦/1⟧ trong game, nơi tìm thấy và giá bán khi chế biến thành ⟦2⟧Thạch⟦/2⟧ bằng ⟦3⟧Hũ Đồ Ngâm⟦/3⟧, thành ⟦4⟧Rượu⟦/4⟧ bằng ⟦5⟧Thùng Ủ⟦/5⟧, hoặc thành ⟦6⟧Trái Cây Sấy Khô⟦/6⟧ hay ⟦7⟧Nho Khô⟦/7⟧ bằng ⟦8⟧Máy Sấy Khô⟦/8⟧. Lưu ý rằng cần ⟦9⟧năm⟦/9⟧ quả Trái Cây cùng loại để làm một phần Trái Cây Sấy Khô (năm quả Nho để làm Nho Khô).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -981,7 +981,7 @@
 },
 "be93e5915d": {
 "src": "Reach Floor 90 of ⟦1⟧the Mines⟦/1⟧.",
-"vi": "Đến tầng 90 của ⟦1⟧Hầm mỏ⟦/1⟧.",
+"vi": "Đến tầng 90 của ⟦1⟧Hầm Mỏ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1023,7 +1023,7 @@
 },
 "be9a10e53b": {
 "src": "⟦1⟧Mountain⟦/1⟧ Lake, ⟦2⟧Forest⟦/2⟧ Pond, ⟦3⟧Sewers⟦/3⟧, ⟦4⟧Secret Woods⟦/4⟧, ⟦5⟧Mutant Bug Lair⟦/5⟧",
-"vi": "Hồ ⟦1⟧Dãy Núi⟦/1⟧, ao ⟦2⟧Rừng⟦/2⟧, ⟦3⟧Cống Ngầm⟦/3⟧, ⟦4⟧Khu rừng Bí mật⟦/4⟧, ⟦5⟧Hang Bọ Đột Biến⟦/5⟧",
+"vi": "Hồ ⟦1⟧Dãy Núi⟦/1⟧, ao ⟦2⟧Rừng⟦/2⟧, ⟦3⟧Cống Ngầm⟦/3⟧, ⟦4⟧Khu Rừng Bí Mật⟦/4⟧, ⟦5⟧Hang Bọ Đột Biến⟦/5⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1113,7 +1113,7 @@
 },
 "bea4de568f": {
 "src": "⟦1/⟧ ⟦2⟧Farm Computer⟦/2⟧ recipe",
-"vi": "⟦1/⟧ Công thức ⟦2⟧Máy tính Nông Trại⟦/2⟧",
+"vi": "⟦1/⟧ Công thức ⟦2⟧Máy Tính Nông Trại⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1303,7 +1303,7 @@
 },
 "bec8740724": {
 "src": "Found in Rivers, 6am – 7pm, ⟦1⟧Fall⟦/1⟧ and ⟦2⟧Winter⟦/2⟧. Can be found in any ⟦3⟧weather⟦/3⟧",
-"vi": "Câu ở Sông, 6am – 7pm, ⟦1⟧Mùa Thu⟦/1⟧ và ⟦2⟧Mùa Đông⟦/2⟧. Câu được trong mọi ⟦3⟧thời tiết⟦/3⟧",
+"vi": "Câu ở Sông, 6:00 – 19:00, ⟦1⟧Mùa Thu⟦/1⟧ và ⟦2⟧Mùa Đông⟦/2⟧. Câu được trong mọi ⟦3⟧thời tiết⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1363,7 +1363,7 @@
 },
 "bed5f978b8": {
 "src": "To use the Anvil, the player must interact with it while holding a re-forgeable trinket. Each re-roll consumes 3 ⟦1⟧Iridium Bar⟦/1⟧s in the player's inventory and takes ⟦2/⟧ to process.⟦3/⟧",
-"vi": "Để sử dụng Đe, người chơi cần tương tác với nó khi đang cầm trên tay một phụ kiện có thể rèn lại. Mỗi lần quay chỉ số tiêu tốn 3 ⟦1⟧Thanh Iridium⟦/1⟧ trong túi đồ và mất ⟦2/⟧ để xử lý.⟦3/⟧",
+"vi": "Để sử dụng Đe, người chơi cần tương tác với nó khi đang cầm trên tay một phụ kiện có thể rèn lại. Mỗi lần quay chỉ số tiêu tốn 3 ⟦1⟧Thỏi Iridium⟦/1⟧ trong túi đồ và mất ⟦2/⟧ để xử lý.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1455,7 +1455,7 @@
 },
 "bee86dcc08": {
 "src": "The ⟦1⟧Shadow Dagger⟦/1⟧ is a ⟦2⟧dagger weapon⟦/2⟧ that is a possible reward from the chest on floor 80 of ⟦3⟧the Mines⟦/3⟧ if \"remixed\" mine rewards are selected in the ⟦4⟧Advanced Options⟦/4⟧ menu when starting a new game. It is also a possible drop when ⟦5⟧breaking boxes and barrels⟦/5⟧ on floors 60-79, and on floors 100 and lower.",
-"vi": "⟦1⟧Dao Găm Bóng Tối⟦/1⟧ là một loại ⟦2⟧vũ khí dao găm⟦/2⟧ có thể xuất hiện làm phần thưởng trong rương ở tầng 80 của ⟦3⟧Hầm mỏ⟦/3⟧ nếu chọn phần thưởng hầm mỏ \"ngẫu nhiên\" trong menu ⟦4⟧Tùy Chọn Nâng Cao⟦/4⟧ khi bắt đầu màn chơi mới. Nó cũng có thể rơi ra khi ⟦5⟧đập thùng và hộp gỗ⟦/5⟧ ở tầng 60–79 và từ tầng 100 trở xuống.",
+"vi": "⟦1⟧Dao Găm Bóng Tối⟦/1⟧ là một loại ⟦2⟧vũ khí dao găm⟦/2⟧ có thể xuất hiện làm phần thưởng trong rương ở tầng 80 của ⟦3⟧Hầm Mỏ⟦/3⟧ nếu chọn phần thưởng Hầm Mỏ \"ngẫu nhiên\" trong menu ⟦4⟧Tùy Chọn Nâng Cao⟦/4⟧ khi bắt đầu màn chơi mới. Nó cũng có thể rơi ra khi ⟦5⟧đập thùng và hộp gỗ⟦/5⟧ ở tầng 60–79 và từ tầng 100 trở xuống.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

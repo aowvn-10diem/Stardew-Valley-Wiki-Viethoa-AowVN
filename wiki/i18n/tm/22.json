@@ -11,7 +11,7 @@
 },
 "220b6b21a8": {
 "src": "⟦1⟧Haunted Skulls⟦/1⟧ are a flying ⟦2⟧enemy⟦/2⟧ found in the ⟦3⟧Quarry Mine⟦/3⟧ and in dungeon floors in ⟦4⟧The Mines⟦/4⟧.",
-"vi": "⟦1⟧Đầu Lâu Ma Ám⟦/1⟧ là một ⟦2⟧kẻ địch⟦/2⟧ biết bay xuất hiện trong ⟦3⟧Mỏ Bãi Đá⟦/3⟧ và các tầng ngục tối của ⟦4⟧Hầm mỏ⟦/4⟧.",
+"vi": "⟦1⟧Đầu Lâu Ma Ám⟦/1⟧ là một ⟦2⟧kẻ địch⟦/2⟧ biết bay xuất hiện trong ⟦3⟧Mỏ Bãi Đá⟦/3⟧ và các tầng ngục tối của ⟦4⟧Hầm Mỏ⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -101,7 +101,7 @@
 },
 "22168254c5": {
 "src": "⟦1⟧Wheat Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Lúa Mì⟦/1⟧",
+"vi": "⟦1⟧Hạt Giống Lúa Mì⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 7,
@@ -113,7 +113,7 @@
 },
 "2217e7b7e1": {
 "src": "⟦1⟧\"Island Ingredients\"⟦/1⟧: On the Special Orders board in front of the ⟦2⟧Mayor's Manor⟦/2⟧, Caroline may randomly request that the player grow and ship 100 ⟦3⟧Ginger⟦/3⟧, ⟦4⟧Pineapple⟦/4⟧, or ⟦5⟧Taro Root⟦/5⟧. The reward is ⟦6⟧gold⟦/6⟧ equivalent to 50% of the crop's base sell price and the ⟦7⟧Solar Panel⟦/7⟧ recipe. This special order requires ⟦8⟧Ginger Island⟦/8⟧ to be unlocked.",
-"vi": "⟦1⟧\"Nguyên Liệu Đảo\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Trang Viên Của Thị Trưởng⟦/2⟧, Caroline có thể ngẫu nhiên yêu cầu trồng và vận chuyển 100 ⟦3⟧Gừng⟦/3⟧, ⟦4⟧Quả dứa⟦/4⟧ hoặc ⟦5⟧Khoai Môn⟦/5⟧. Phần thưởng là số ⟦6⟧đồng⟦/6⟧ bằng 50% giá bán gốc của loại nông sản đó và công thức ⟦7⟧Tấm Năng Lượng Mặt Trời⟦/7⟧. Đơn hàng yêu cầu đã mở khóa ⟦8⟧Đảo Gừng⟦/8⟧.",
+"vi": "⟦1⟧\"Nguyên Liệu Đảo\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Trang Viên Của Thị Trưởng⟦/2⟧, Caroline có thể ngẫu nhiên yêu cầu trồng và vận chuyển 100 ⟦3⟧Gừng⟦/3⟧, ⟦4⟧Quả Dứa⟦/4⟧ hoặc ⟦5⟧Khoai Môn⟦/5⟧. Phần thưởng là số ⟦6⟧đồng⟦/6⟧ bằng 50% giá bán gốc của loại nông sản đó và công thức ⟦7⟧Tấm Năng Lượng Mặt Trời⟦/7⟧. Đơn hàng yêu cầu đã mở khóa ⟦8⟧Đảo Gừng⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -233,7 +233,7 @@
 },
 "223257e913": {
 "src": "⟦1⟧Weeds⟦/1⟧",
-"vi": "⟦1⟧Cỏ dại⟦/1⟧",
+"vi": "⟦1⟧Cỏ Dại⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 3,
@@ -295,7 +295,7 @@
 },
 "223d5e21a9": {
 "src": "Any ⟦1⟧Slimes⟦/1⟧ in a ⟦2⟧Slime Hutch⟦/2⟧",
-"vi": "Bất kỳ ⟦1⟧Slime⟦/1⟧ nào bên trong ⟦2⟧Nhà Nuôi Slime⟦/2⟧",
+"vi": "Bất kỳ ⟦1⟧Chất Nhờn⟦/1⟧ nào bên trong ⟦2⟧Nhà Nuôi Slime⟦/2⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -305,7 +305,7 @@
 },
 "223f94f529": {
 "src": "It is also possible to achieve similar rates when fishing in either ⟦1⟧Desert⟦/1⟧ pond, although either ⟦2⟧Green Algae⟦/2⟧ or ⟦3⟧Pyramid Decal⟦/3⟧ instead of Snake Skulls will be the alternative drop. Fishing in the Desert does not require use of the Training Rod if done after 8 pm or in the lower pond, as there are no fish to be caught. However, this also means that there is no convenient way to refresh the Jelly's random value once it changes to a failing value.",
-"vi": "Cũng có thể đạt tỷ lệ tương tự khi câu tại một trong hai ao ở ⟦1⟧Sa mạc Calico⟦/1⟧, tuy nhiên vật phẩm rơi thay thế sẽ là ⟦2⟧Tảo xanh⟦/2⟧ hoặc ⟦3⟧Hình Dán Kim Tự Tháp⟦/3⟧ thay vì Hộp sọ rắn. Câu cá ở Sa mạc không cần dùng Cần Câu Tập nếu câu sau 8 giờ tối hoặc câu ở ao phía dưới, vì không có cá nào có thể câu được. Tuy nhiên, điều này cũng đồng nghĩa không có cách thuận tiện để làm mới giá trị ngẫu nhiên của Sứa một khi nó chuyển sang giá trị trượt.",
+"vi": "Cũng có thể đạt tỷ lệ tương tự khi câu tại một trong hai ao ở ⟦1⟧Sa mạc Calico⟦/1⟧, tuy nhiên vật phẩm rơi thay thế sẽ là ⟦2⟧Tảo Xanh⟦/2⟧ hoặc ⟦3⟧Hình Dán Kim Tự Tháp⟦/3⟧ thay vì Hộp sọ rắn. Câu cá ở Sa mạc không cần dùng Cần Câu Tập nếu câu sau 8 giờ tối hoặc câu ở ao phía dưới, vì không có cá nào có thể câu được. Tuy nhiên, điều này cũng đồng nghĩa không có cách thuận tiện để làm mới giá trị ngẫu nhiên của Sứa một khi nó chuyển sang giá trị trượt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -335,7 +335,7 @@
 },
 "2247688984": {
 "src": "To obtain Golden Eggs and Golden Chickens, ⟦1⟧Perfection⟦/1⟧ must have been achieved. Progress can be tracked in ⟦2⟧Qi's Walnut Room⟦/2⟧.",
-"vi": "Để có được Trứng Vàng và Gà Vàng, anh/chị phải đạt được ⟦1⟧Hoàn Hảo⟦/1⟧. Có thể theo dõi tiến độ tại ⟦2⟧Phòng Hạt óc chó của Qi⟦/2⟧.",
+"vi": "Để có được Trứng Vàng và Gà Vàng, anh/chị phải đạt được ⟦1⟧Hoàn Hảo⟦/1⟧. Có thể theo dõi tiến độ tại ⟦2⟧Phòng Hạt Óc Chó Của Qi⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -435,7 +435,7 @@
 },
 "2259d0f5af": {
 "src": "Mines: 100-119",
-"vi": "Hầm mỏ: 100-119",
+"vi": "Hầm Mỏ: 100-119",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -680,7 +680,7 @@
 },
 "2280abcd18": {
 "src": "Reward from Chest on Floor 50 of ⟦1⟧The Mines⟦/1⟧",
-"vi": "Phần thưởng từ Rương ở Tầng 50 của ⟦1⟧Hầm mỏ⟦/1⟧",
+"vi": "Phần thưởng từ Rương ở Tầng 50 của ⟦1⟧Hầm Mỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -720,7 +720,7 @@
 },
 "2284913110": {
 "src": "⟦1⟧Jungle Decals⟦/1⟧ are ⟦2⟧furniture⟦/2⟧ items that can be purchased for ⟦3/⟧ from ⟦4⟧Pierre⟦/4⟧'s booth at the ⟦5⟧Luau⟦/5⟧. There are 4 different variants, and  are as follows:",
-"vi": "⟦1⟧Đề Can Rừng Rậm⟦/1⟧ là các món ⟦2⟧nội thất⟦/2⟧ có thể mua với giá ⟦3/⟧ tại gian hàng của ⟦4⟧Pierre⟦/4⟧ ở ⟦5⟧tiệc Luau⟦/5⟧. Có 4 biến thể khác nhau như sau:",
+"vi": "⟦1⟧Đề Can Rừng Rậm⟦/1⟧ là các món ⟦2⟧nội thất⟦/2⟧ có thể mua với giá ⟦3/⟧ tại gian hàng của ⟦4⟧Pierre⟦/4⟧ ở ⟦5⟧Tiệc Luau⟦/5⟧. Có 4 biến thể khác nhau như sau:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -840,7 +840,7 @@
 },
 "2296d85d84": {
 "src": "Humans make up the majority of ⟦1⟧Stardew Valley⟦/1⟧'s population. Most humans live normal lives, however ⟦2⟧Wizard⟦/2⟧s and Witches still exist and study ancient arcane energies.",
-"vi": "Con người chiếm phần lớn dân số của ⟦1⟧Thung lũng Stardew⟦/1⟧. Hầu hết con người sống cuộc sống bình thường, tuy nhiên các ⟦2⟧Pháp sư⟦/2⟧ và Phù thủy vẫn tồn tại và nghiên cứu những nguồn năng lượng ma pháp cổ xưa.",
+"vi": "Con người chiếm phần lớn dân số của ⟦1⟧Thung lũng Stardew⟦/1⟧. Hầu hết con người sống cuộc sống bình thường, tuy nhiên các ⟦2⟧Phù Thủy⟦/2⟧ và Phù Thủy vẫn tồn tại và nghiên cứu những nguồn năng lượng ma pháp cổ xưa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1279,7 +1279,7 @@
 },
 "22db4965d9": {
 "src": "⟦1/⟧ 10,000 Bundle",
-"vi": "⟦1/⟧ Gói 10,000",
+"vi": "⟦1/⟧ Gói 10.000",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1341,7 +1341,7 @@
 },
 "22e3da2563": {
 "src": "Finshes work at ⟦1⟧JojaMart⟦/1⟧ (or ⟦2⟧Museum⟦/2⟧ if Community Center is restored) and walks ⟦3⟧home⟦/3⟧.",
-"vi": "Tan làm tại ⟦1⟧Siêu thị Joja⟦/1⟧ (hoặc ⟦2⟧Bảo tàng⟦/2⟧ nếu Nhà Văn Hóa đã khôi phục) và đi bộ về ⟦3⟧nhà⟦/3⟧.",
+"vi": "Tan làm tại ⟦1⟧Siêu Thị Joja⟦/1⟧ (hoặc ⟦2⟧Bảo tàng⟦/2⟧ nếu Nhà Văn Hóa đã khôi phục) và đi bộ về ⟦3⟧nhà⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1415,7 +1415,7 @@
 },
 "22f36e2381": {
 "src": "⟦1⟧Qi's Walnut Room⟦/1⟧⟦2/⟧⟦3/⟧ for 4 Enrichers",
-"vi": "⟦1⟧Phòng Hạt óc chó của Qi⟦/1⟧⟦2/⟧⟦3/⟧ cho 4 Thiết Bị Bón Phân",
+"vi": "⟦1⟧Phòng Hạt Óc Chó Của Qi⟦/1⟧⟦2/⟧⟦3/⟧ cho 4 Thiết Bị Bón Phân",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,

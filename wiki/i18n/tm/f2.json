@@ -204,7 +204,7 @@
 },
 "f229ba8b1d": {
 "src": "⟦1⟧For cabin/farmhouse storage, see ⟦2⟧Keg⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧Về không gian chứa đồ trong nhà chòi/nhà nông trại, xem ⟦2⟧Thùng ủ⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧Về không gian chứa đồ trong nhà chòi/nhà nông trại, xem ⟦2⟧Thùng Ủ⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -442,7 +442,7 @@
 },
 "f256c43064": {
 "src": "⟦1⟧Dwarf⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Krobus⟦/3⟧, ⟦4⟧Pam⟦/4⟧, ⟦5⟧Sam⟦/5⟧, ⟦6⟧Sebastian⟦/6⟧, ⟦7⟧Shane⟦/7⟧, ⟦8⟧Willy⟦/8⟧, ⟦9⟧Wizard⟦/9⟧",
-"vi": "⟦1⟧Dwarf⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Krobus⟦/3⟧, ⟦4⟧Pam⟦/4⟧, ⟦5⟧Sam⟦/5⟧, ⟦6⟧Sebastian⟦/6⟧, ⟦7⟧Shane⟦/7⟧, ⟦8⟧Willy⟦/8⟧, ⟦9⟧Pháp sư⟦/9⟧",
+"vi": "⟦1⟧Dwarf⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Krobus⟦/3⟧, ⟦4⟧Pam⟦/4⟧, ⟦5⟧Sam⟦/5⟧, ⟦6⟧Sebastian⟦/6⟧, ⟦7⟧Shane⟦/7⟧, ⟦8⟧Willy⟦/8⟧, ⟦9⟧Phù Thủy⟦/9⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -495,7 +495,7 @@
 },
 "f25ee2063a": {
 "src": "⟦1⟧Wizard Bookcase⟦/1⟧",
-"vi": "⟦1⟧Kệ Sách Pháp Sư⟦/1⟧",
+"vi": "⟦1⟧Kệ Sách Phù Thủy⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -597,7 +597,7 @@
 },
 "f27511f466": {
 "src": "Using a ⟦1⟧Keg⟦/1⟧, ⟦2⟧Hops⟦/2⟧ can be processed into ⟦3⟧Pale Ale⟦/3⟧, ⟦4⟧Wheat⟦/4⟧ into ⟦5⟧Beer⟦/5⟧, ⟦6⟧Coffee Bean⟦/6⟧s into ⟦7⟧Coffee⟦/7⟧, and ⟦8⟧Tea Leaves⟦/8⟧ into ⟦9⟧Green Tea⟦/9⟧.",
-"vi": "Dùng ⟦1⟧Thùng ủ⟦/1⟧, có thể chế biến ⟦2⟧Hoa bia⟦/2⟧ thành ⟦3⟧Bia Nhạt⟦/3⟧, ⟦4⟧Lúa mì⟦/4⟧ thành ⟦5⟧Bia⟦/5⟧, ⟦6⟧Hạt Cà Phê⟦/6⟧ thành ⟦7⟧Cà Phê⟦/7⟧ và ⟦8⟧Lá Trà⟦/8⟧ thành ⟦9⟧Trà xanh⟦/9⟧.",
+"vi": "Dùng ⟦1⟧Thùng Ủ⟦/1⟧, có thể chế biến ⟦2⟧Hoa Bia⟦/2⟧ thành ⟦3⟧Bia Nhạt⟦/3⟧, ⟦4⟧Lúa Mì⟦/4⟧ thành ⟦5⟧Bia⟦/5⟧, ⟦6⟧Hạt Cà Phê⟦/6⟧ thành ⟦7⟧Cà Phê⟦/7⟧ và ⟦8⟧Lá Trà⟦/8⟧ thành ⟦9⟧Trà Xanh⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -647,7 +647,7 @@
 },
 "f27d0b0f60": {
 "src": "At the end of the cave is a statue of the Grim Reaper, which initially holds the ⟦1⟧Golden Scythe⟦/1⟧. Right-clicking the statue adds the scythe to inventory if that is not full. If it is full, an \"inventory full\" message is displayed. It is then necessary to free up an inventory space in order to receive the Golden Scythe. Clicking the statue any time after receiving the Golden Scythe transports the player back to the entrance of the quarry mine.",
-"vi": "Ở cuối hang là bức tượng Thần Chết ban đầu đang cầm ⟦1⟧Lưỡi Hái Vàng⟦/1⟧. Nhấp chuột phải vào bức tượng sẽ thêm lưỡi hái vào túi đồ nếu túi chưa đầy. Nếu túi đã đầy, thông báo \"túi đồ đầy\" sẽ hiện ra và anh/chị cần dọn trống một ô túi đồ để nhận Lưỡi Hái Vàng. Nhấp vào bức tượng bất cứ lúc nào sau khi đã nhận Lưỡi Hái Vàng sẽ dịch chuyển anh/chị trở lại lối vào Mỏ Bãi Đá.",
+"vi": "Ở cuối hang là bức tượng Thần Chết ban đầu đang cầm ⟦1⟧Lưỡi Hái Vàng⟦/1⟧. Nhấp chuột phải vào bức tượng sẽ thêm Lưỡi Hái vào túi đồ nếu túi chưa đầy. Nếu túi đã đầy, thông báo \"túi đồ đầy\" sẽ hiện ra và anh/chị cần dọn trống một ô túi đồ để nhận Lưỡi Hái Vàng. Nhấp vào bức tượng bất cứ lúc nào sau khi đã nhận Lưỡi Hái Vàng sẽ dịch chuyển anh/chị trở lại lối vào Mỏ Bãi Đá.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -872,7 +872,7 @@
 },
 "f2abd47704": {
 "src": "Abigail's top can be tailored using 1 ⟦1⟧Cloth⟦/1⟧ and 1 ⟦2⟧Bone Flute⟦/2⟧, creating the ⟦3⟧Blue Long Vest⟦/3⟧.",
-"vi": "Áo của Abigail có thể may từ 1 ⟦1⟧Vải⟦/1⟧ và 1 ⟦2⟧Sáo Xương⟦/2⟧, tạo ra ⟦3⟧Áo Ghi lê Dài Xanh⟦/3⟧.",
+"vi": "Áo của Abigail có thể may từ 1 ⟦1⟧Vải⟦/1⟧ và 1 ⟦2⟧Sáo Xương⟦/2⟧, tạo ra ⟦3⟧Áo Ghi Lê Dài Xanh⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1188,7 +1188,7 @@
 },
 "f2f045891a": {
 "src": "Farm animals require a building to house them. These may be obtained from ⟦1⟧Robin⟦/1⟧ at the ⟦2⟧Carpenter's Shop⟦/2⟧, and usually require three days each to build. Baby farm animals (and related equipment needed for harvesting produce) can then be purchased from ⟦3⟧Marnie's Ranch⟦/3⟧. Animals may also be hatched from an ⟦4⟧Incubator⟦/4⟧. As soon as an animal is acquired, it must be assigned to an existing farm building of the right type, which is designated as its home. Each building has a limit to the number of animals it can house. Animals can be assigned to a different building by first petting it and then interacting with it a second time. A pop-up box appears that allows the reassignment to be made.",
-"vi": "Vật nuôi nông trại cần có công trình để ở. Có thể thuê ⟦1⟧Robin⟦/1⟧ xây tại ⟦2⟧Cửa Hàng Mộc⟦/2⟧, thường mất ba ngày mỗi công trình. Sau đó có thể mua vật nuôi con (và dụng cụ cần thiết để thu hoạch sản phẩm) tại ⟦3⟧Trang trại của Marnie⟦/3⟧. Vật nuôi cũng có thể ấp nở từ ⟦4⟧Lồng ấp⟦/4⟧. Ngay khi có vật nuôi, anh/chị phải phân bổ nó vào một chuồng trại phù hợp đã xây làm nơi ở. Mỗi công trình có giới hạn số lượng vật nuôi. Có thể chuyển vật nuôi sang chuồng khác bằng cách vuốt ve trước rồi tương tác lần thứ hai; một hộp thoại sẽ hiện ra để chuyển chuồng.",
+"vi": "Vật nuôi nông trại cần có công trình để ở. Có thể thuê ⟦1⟧Robin⟦/1⟧ xây tại ⟦2⟧Cửa Hàng Mộc⟦/2⟧, thường mất ba ngày mỗi công trình. Sau đó có thể mua vật nuôi con (và dụng cụ cần thiết để thu hoạch sản phẩm) tại ⟦3⟧Trang trại của Marnie⟦/3⟧. Vật nuôi cũng có thể ấp nở từ ⟦4⟧Lồng Ấp⟦/4⟧. Ngay khi có vật nuôi, anh/chị phải phân bổ nó vào một chuồng trại phù hợp đã xây làm nơi ở. Mỗi công trình có giới hạn số lượng vật nuôi. Có thể chuyển vật nuôi sang chuồng khác bằng cách vuốt ve trước rồi tương tác lần thứ hai; một hộp thoại sẽ hiện ra để chuyển chuồng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1198,7 +1198,7 @@
 },
 "f2f16c95e6": {
 "src": "A chance to split into smaller ⟦1⟧Slimes⟦/1⟧ when killed. ⟦2⟧Big Slimes⟦/2⟧ are purple in the Skull Cavern.",
-"vi": "Có khả năng tách thành các ⟦1⟧Slime⟦/1⟧ nhỏ hơn khi bị tiêu diệt. ⟦2⟧Slime Lớn⟦/2⟧ có màu tím trong Hang Đầu lâu.",
+"vi": "Có khả năng tách thành các ⟦1⟧Chất Nhờn⟦/1⟧ nhỏ hơn khi bị tiêu diệt. ⟦2⟧Slime Lớn⟦/2⟧ có màu tím trong Hang Đầu lâu.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1228,7 +1228,7 @@
 },
 "f2f443eb1d": {
 "src": "Mines: 80-99",
-"vi": "Hầm mỏ: 80-99",
+"vi": "Hầm Mỏ: 80-99",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1258,7 +1258,7 @@
 },
 "f2f62f3480": {
 "src": "⟦1⟧The Mines⟦/1⟧ floor 60 chest reward (remixed mine rewards only)⟦2/⟧⟦3⟧The Mines⟦/3⟧ (Floors 81+)⟦4/⟧⟦5⟧Skull Cavern⟦/5⟧",
-"vi": "Rương thưởng tầng 60 ⟦1⟧Hầm mỏ⟦/1⟧ (chỉ có ở phần thưởng hầm mỏ xáo trộn)⟦2/⟧⟦3⟧Hầm mỏ⟦/3⟧ (Tầng 81+)⟦4/⟧⟦5⟧Hang Đầu lâu⟦/5⟧",
+"vi": "Rương thưởng tầng 60 ⟦1⟧Hầm Mỏ⟦/1⟧ (chỉ có ở phần thưởng Hầm Mỏ xáo trộn)⟦2/⟧⟦3⟧Hầm Mỏ⟦/3⟧ (Tầng 81+)⟦4/⟧⟦5⟧Hang Đầu lâu⟦/5⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1288,7 +1288,7 @@
 },
 "f2fb78fdb3": {
 "src": "The ⟦1⟧Small Crystal⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧. It's also available from the ⟦7⟧Furniture Catalogue⟦/7⟧ for ⟦8/⟧.",
-"vi": "⟦1⟧Pha lê nhỏ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm này có thể xoay vòng vào hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá khoảng ⟦6/⟧. Ngoài ra cũng có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧.",
+"vi": "⟦1⟧Pha Lê Nhỏ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm này có thể xoay vòng vào hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá khoảng ⟦6/⟧. Ngoài ra cũng có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

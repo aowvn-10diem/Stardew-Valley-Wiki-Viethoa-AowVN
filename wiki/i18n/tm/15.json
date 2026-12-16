@@ -71,7 +71,7 @@
 },
 "150c6c8782": {
 "src": "Dropped by ⟦1⟧Slimes⟦/1⟧",
-"vi": "Rơi ra từ ⟦1⟧Slime⟦/1⟧",
+"vi": "Rơi ra từ ⟦1⟧Chất Nhờn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -132,7 +132,7 @@
 },
 "15198ffba6": {
 "src": "For purposes of processing times of items like ⟦1⟧Keg⟦/1⟧s, ⟦2⟧Furnace⟦/2⟧s, ⟦3⟧Oil Maker⟦/3⟧s, etc. a full day of 20 hours counts as 1200 minutes, but time passes differently from 2am to 6am, with each hour counting as 100 minutes. This means that processing activities that normally take longer than 240 minutes (4 hours), but less than 400 minutes, like making oil (360 minutes) or smelting gold (300 minutes), will still be completed by 6am if started at 1:50am. This also means that each full 24 hour time period counts as 1600 minutes instead of 1440 minutes.",
-"vi": "Để tính thời gian xử lý của các thiết bị như ⟦1⟧Thùng ủ⟦/1⟧, ⟦2⟧Lò Nung⟦/2⟧, ⟦3⟧Máy Ép Dầu⟦/3⟧, v.v., một ngày đủ 20 giờ được tính là 1200 phút, nhưng thời gian từ 2 giờ sáng đến 6 giờ sáng trôi qua khác biệt khi mỗi giờ tính bằng 100 phút. Điều này có nghĩa các quy trình bình thường tốn trên 240 phút (4 giờ) nhưng dưới 400 phút, như ép dầu (360 phút) hay nung vàng (300 phút), vẫn sẽ hoàn thành vào lúc 6 giờ sáng nếu bắt đầu từ 1:50 sáng. Do đó, mỗi chu kỳ 24 giờ đầy đủ được tính là 1600 phút thay vì 1440 phút.",
+"vi": "Để tính thời gian xử lý của các thiết bị như ⟦1⟧Thùng Ủ⟦/1⟧, ⟦2⟧Lò Nung⟦/2⟧, ⟦3⟧Máy Ép Dầu⟦/3⟧, v.v., một ngày đủ 20 giờ được tính là 1200 phút, nhưng thời gian từ 2 giờ sáng đến 6 giờ sáng trôi qua khác biệt khi mỗi giờ tính bằng 100 phút. Điều này có nghĩa các quy trình bình thường tốn trên 240 phút (4 giờ) nhưng dưới 400 phút, như ép dầu (360 phút) hay nung vàng (300 phút), vẫn sẽ hoàn thành vào lúc 6 giờ sáng nếu bắt đầu từ 1:50 sáng. Do đó, mỗi chu kỳ 24 giờ đầy đủ được tính là 1600 phút thay vì 1440 phút.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -384,7 +384,7 @@
 },
 "15408a77a8": {
 "src": "Increases ⟦1⟧Slime⟦/1⟧ Dropped from ⟦2⟧Slimes⟦/2⟧ by ⟦3⟧1 + random(0, sqrt(slime's max health / 3))⟦/3⟧. Also triggers when killing Big Slimes. The amount of slime dropped is not affected by any loot-modifying buffs.",
-"vi": "Tăng lượng ⟦1⟧Chất Nhờn⟦/1⟧ rơi ra từ ⟦2⟧Slime⟦/2⟧ thêm ⟦3⟧1 + random(0, sqrt(máu tối đa của slime / 3))⟦/3⟧. Cũng kích hoạt khi hạ Slime Lớn. Lượng chất nhờn rơi ra không bị ảnh hưởng bởi các hiệu ứng tăng vật phẩm rơi.",
+"vi": "Tăng lượng ⟦1⟧Chất Nhờn⟦/1⟧ rơi ra từ ⟦2⟧Chất Nhờn⟦/2⟧ thêm ⟦3⟧1 + random(0, sqrt(máu tối đa của slime / 3))⟦/3⟧. Cũng kích hoạt khi hạ Slime Lớn. Lượng Chất Nhờn rơi ra không bị ảnh hưởng bởi các hiệu ứng tăng vật phẩm rơi.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -404,7 +404,7 @@
 },
 "1541dfe6c5": {
 "src": "⟦1⟧Genie Shoes⟦/1⟧ are a ⟦2⟧footwear⟦/2⟧ item in Stardew Valley. They can be obtained from ⟦3⟧Fishing Treasure Chests⟦/3⟧.  They can be found as a ⟦4⟧special item⟦/4⟧ on floors 81-119 of ⟦5⟧The Mines⟦/5⟧, in the ⟦6⟧Skull Cavern⟦/6⟧, or in the ⟦7⟧Quarry Mine⟦/7⟧ by killing ⟦8⟧special monsters⟦/8⟧ or by breaking ⟦9⟧crates and barrels⟦/9⟧.",
-"vi": "⟦1⟧Giày Thần Đèn⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ trong Stardew Valley. Có thể nhận được từ ⟦3⟧Rương Kho Báu Câu Cá⟦/3⟧, hoặc tìm thấy dưới dạng ⟦4⟧vật phẩm đặc biệt⟦/4⟧ tại các tầng 81-119 của ⟦5⟧Hầm mỏ⟦/5⟧, trong ⟦6⟧Hang Đầu lâu⟦/6⟧ hoặc ⟦7⟧Mỏ Bãi Đá⟦/7⟧ khi tiêu diệt ⟦8⟧quái vật đặc biệt⟦/8⟧ hay phá vỡ ⟦9⟧thùng gỗ và thùng phi⟦/9⟧.",
+"vi": "⟦1⟧Giày Thần Đèn⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ trong Stardew Valley. Có thể nhận được từ ⟦3⟧Rương Kho Báu Câu Cá⟦/3⟧, hoặc tìm thấy dưới dạng ⟦4⟧vật phẩm đặc biệt⟦/4⟧ tại các tầng 81-119 của ⟦5⟧Hầm Mỏ⟦/5⟧, trong ⟦6⟧Hang Đầu lâu⟦/6⟧ hoặc ⟦7⟧Mỏ Bãi Đá⟦/7⟧ khi tiêu diệt ⟦8⟧quái vật đặc biệt⟦/8⟧ hay phá vỡ ⟦9⟧thùng gỗ và thùng phi⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -676,7 +676,7 @@
 },
 "157ad56f0e": {
 "src": "⟦1⟧Rarecrow #1⟦/1⟧",
-"vi": "⟦1⟧Bù nhìn hiếm #1⟦/1⟧",
+"vi": "⟦1⟧Bù Nhìn Hiếm #1⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1062,7 +1062,7 @@
 },
 "15d6483a2a": {
 "src": "⟦1⟧Sandy⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who lives in ⟦3⟧the Calico Desert⟦/3⟧ where she runs the store, the ⟦4⟧Oasis⟦/4⟧.  Players won't meet her until they've repaired the bus by completing ⟦5⟧the vault bundle⟦/5⟧ or purchasing \"Bus\" for ⟦6/⟧ through the ⟦7⟧Joja Community Development Form⟦/7⟧.",
-"vi": "⟦1⟧Sandy⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Sa mạc Calico⟦/3⟧, nơi cô điều hành cửa hàng ⟦4⟧Ốc Đảo⟦/4⟧. Người chơi sẽ chưa thể gặp cô cho đến khi sửa xong xe buýt bằng cách hoàn thành ⟦5⟧gói Két Sắt⟦/5⟧ hoặc mua mục \"Xe Buýt\" với giá ⟦6/⟧ qua ⟦7⟧Biểu Mẫu Phát Triển Cộng Đồng Joja⟦/7⟧.",
+"vi": "⟦1⟧Sandy⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Sa mạc Calico⟦/3⟧, nơi cô điều hành cửa hàng ⟦4⟧Ốc Đảo⟦/4⟧. Người chơi sẽ chưa thể gặp cô cho đến khi sửa xong xe buýt bằng cách hoàn thành ⟦5⟧gói Két Sắt⟦/5⟧ hoặc mua mục \"Xe Buýt\" với giá ⟦6/⟧ qua ⟦7⟧Đơn Phát Triển Cộng Đồng Joja⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

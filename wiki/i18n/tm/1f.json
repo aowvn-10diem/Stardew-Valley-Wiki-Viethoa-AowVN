@@ -11,7 +11,7 @@
 },
 "1f021da8a0": {
 "src": "A ⟦1⟧Random Event⟦/1⟧ can occur whereby a ⟦2⟧Witch⟦/2⟧ turns all the slimes in a hutch into Black/Transparent ⟦3⟧Slimes⟦/3⟧.",
-"vi": "Một ⟦1⟧Sự kiện Ngẫu nhiên⟦/1⟧ có thể xảy ra, trong đó ⟦2⟧Phù thủy⟦/2⟧ sẽ biến toàn bộ Slime trong nhà nuôi thành ⟦3⟧Slime⟦/3⟧ Đen/Trong suốt.",
+"vi": "Một ⟦1⟧Sự kiện Ngẫu nhiên⟦/1⟧ có thể xảy ra, trong đó ⟦2⟧Phù thủy⟦/2⟧ sẽ biến toàn bộ Slime trong nhà nuôi thành ⟦3⟧Chất Nhờn⟦/3⟧ Đen/Trong suốt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "1f04db8568": {
 "src": "The ⟦1⟧Upright Piano⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that can be purchased from the ⟦3⟧Magic Shop Boat⟦/3⟧ at the ⟦4⟧Night Market⟦/4⟧ for ⟦5/⟧.",
-"vi": "⟦1⟧Đàn piano đứng⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể mua tại ⟦3⟧Thuyền Phép Thuật⟦/3⟧ trong ⟦4⟧Chợ Đêm⟦/4⟧ với giá ⟦5/⟧.",
+"vi": "⟦1⟧Đàn Piano Đứng⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể mua tại ⟦3⟧Thuyền Phép Thuật⟦/3⟧ trong ⟦4⟧Chợ Đêm⟦/4⟧ với giá ⟦5/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -101,7 +101,7 @@
 },
 "1f0ce40899": {
 "src": "⟦1⟧Small Window⟦/1⟧",
-"vi": "⟦1⟧Cửa sổ nhỏ⟦/1⟧",
+"vi": "⟦1⟧Cửa Sổ Nhỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -111,7 +111,7 @@
 },
 "1f0eeb34e3": {
 "src": "A fully-grown and unharvested Garlic is required for ⟦1⟧Gourmand Frog's puzzle⟦/1⟧ on ⟦2⟧Ginger Island⟦/2⟧.",
-"vi": "Cần một cây Tỏi đã chín hoàn toàn và chưa thu hoạch cho ⟦1⟧câu đố của Ếch Sành ăn⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧.",
+"vi": "Cần một cây Tỏi đã chín hoàn toàn và chưa thu hoạch cho ⟦1⟧câu đố của Ếch Sành Ăn⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -121,7 +121,7 @@
 },
 "1f0ff72479": {
 "src": "1pm to 5pm during ⟦1⟧Summer⟦/1⟧",
-"vi": "1:00 CH đến 5:00 CH trong ⟦1⟧Mùa Hè⟦/1⟧",
+"vi": "13:00 đến 17:00 trong ⟦1⟧Mùa Hè⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox location.openhours",
 "n": 1,
@@ -231,7 +231,7 @@
 },
 "1f24a7b48b": {
 "src": "The ⟦1⟧Metal Window⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Cửa sổ kim loại⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm này có thể xoay vòng vào hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Cửa Sổ Kim Loại⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm này có thể xoay vòng vào hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -293,7 +293,7 @@
 },
 "1f2f9df2ff": {
 "src": "If the player enters ⟦1⟧Town⟦/1⟧ from ⟦2⟧the Beach⟦/2⟧, ⟦3⟧the Sewers⟦/3⟧, or by exiting the ⟦4⟧Blacksmith⟦/4⟧, the ⟦5⟧Community Center⟦/5⟧, ⟦6⟧Harvey's Clinic⟦/6⟧, ⟦7⟧JojaMart⟦/7⟧, the ⟦8⟧Movie Theater⟦/8⟧ or the ⟦9⟧Museum⟦/9⟧, the Town theme will be triggered (given the weather, season and time conditions are met). It will also be triggered when exiting any town building if no music was previously playing.",
-"vi": "Nếu người chơi đi vào ⟦1⟧Thị trấn⟦/1⟧ từ ⟦2⟧Bãi Biển⟦/2⟧, ⟦3⟧Cống Ngầm⟦/3⟧, hoặc bước ra từ ⟦4⟧Tiệm rèn⟦/4⟧, ⟦5⟧Nhà Văn Hóa⟦/5⟧, ⟦6⟧Trạm Xá của Harvey⟦/6⟧, ⟦7⟧Siêu thị Joja⟦/7⟧, ⟦8⟧Rạp chiếu phim⟦/8⟧ hay ⟦9⟧Bảo tàng⟦/9⟧, nhạc nền Thị trấn sẽ kích hoạt (nếu đáp ứng điều kiện thời tiết, mùa và thời gian). Nhạc cũng sẽ phát khi bước ra khỏi bất kỳ công trình nào trong thị trấn nếu trước đó không có nhạc.",
+"vi": "Nếu người chơi đi vào ⟦1⟧Thị trấn⟦/1⟧ từ ⟦2⟧Bãi Biển⟦/2⟧, ⟦3⟧Cống Ngầm⟦/3⟧, hoặc bước ra từ ⟦4⟧Tiệm rèn⟦/4⟧, ⟦5⟧Nhà Văn Hóa⟦/5⟧, ⟦6⟧Trạm Xá của Harvey⟦/6⟧, ⟦7⟧Siêu Thị Joja⟦/7⟧, ⟦8⟧Rạp Chiếu Phim⟦/8⟧ hay ⟦9⟧Bảo tàng⟦/9⟧, nhạc nền Thị trấn sẽ kích hoạt (nếu đáp ứng điều kiện thời tiết, mùa và thời gian). Nhạc cũng sẽ phát khi bước ra khỏi bất kỳ công trình nào trong thị trấn nếu trước đó không có nhạc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -939,7 +939,7 @@
 },
 "1f9f2af582": {
 "src": "Floor 80 of ⟦1⟧The Mines⟦/1⟧ (remixed)",
-"vi": "Tầng 80 ⟦1⟧Hầm mỏ⟦/1⟧ (trộn lại)",
+"vi": "Tầng 80 ⟦1⟧Hầm Mỏ⟦/1⟧ (trộn lại)",
 "status": "DA_DICH",
 "kind": "param:infobox clothing.source",
 "n": 1,
@@ -989,7 +989,7 @@
 },
 "1fb2d19225": {
 "src": "⟦1/⟧ ⟦2⟧Professor Snail⟦/2⟧ after completing the fossil collection and surveys at the ⟦3⟧Island Field Office⟦/3⟧",
-"vi": "⟦1/⟧ ⟦2⟧Giáo sư Ốc Sên⟦/2⟧ sau khi hoàn thành bộ sưu tập hóa thạch và khảo sát tại ⟦3⟧Văn Phòng Dã Chiến Đảo⟦/3⟧",
+"vi": "⟦1/⟧ ⟦2⟧Giáo Sư Ốc Sên⟦/2⟧ sau khi hoàn thành bộ sưu tập hóa thạch và khảo sát tại ⟦3⟧Văn Phòng Dã Chiến Đảo⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1019,7 +1019,7 @@
 },
 "1fb7bb2c29": {
 "src": "Cheese Cauliflower may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. One Cheese Cauliflower may be received from opening a ⟦5⟧Mystery Box⟦/5⟧.",
-"vi": "Súp lơ phô mai có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong danh mục hàng luân phiên của ⟦4⟧Quán rượu Stardrop⟦/4⟧. Mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧ cũng có thể nhận được một đĩa Súp lơ phô mai.",
+"vi": "Súp Lơ Phô Mai có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong danh mục hàng luân phiên của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧ cũng có thể nhận được một đĩa Súp Lơ Phô Mai.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

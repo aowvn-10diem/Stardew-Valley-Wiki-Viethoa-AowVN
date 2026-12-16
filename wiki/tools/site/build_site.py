@@ -199,7 +199,67 @@ class Site:
         for tb in root.xpath("//table"):
             self.table(tb)
         self.apply_text(root)
+        self.quy_uoc(root, title)
         return root
+
+    # ---- quy uoc trinh bay (12/2026): so 1.000, gio 24h, tien "g"; bo qua muc Lich su (giu tieng Anh, TN26) ----
+    TRANG_LICH_SU = ("Version History", "Mobile Version History", "Console Version History")
+    RX_THAP_PHAN = re.compile(r"(?<![\d.,])(\d+)\.(\d{1,2})(?=\s?(?:%|x\b|×))")
+    RX_NGHIN = re.compile(r"(?<![\d.,\w])([1-9]\d{0,2})((?:,\d{3})+)(?![\d,]|\.\d)")
+    RX_GIO = re.compile(r"\b(\d{1,2})(?::(\d\d))? ?(SA|CH|AM|PM|am|pm|a\.m\.|p\.m\.)(?![\w.])")
+    RX_DONG = re.compile(r"(\d[\d.,]*)\s?đ(?![\wÀ-ỹ])")
+
+    @staticmethod
+    def _gio24(m):
+        h = int(m.group(1)); mi = m.group(2) or "00"; ap = m.group(3).upper().replace(".", "")
+        if h > 12:
+            return m.group(0)
+        pm = ap in ("PM", "CH")
+        if pm and h != 12:
+            h += 12
+        if not pm and h == 12:
+            h = 0
+        return "%d:%s" % (h, mi)
+
+    def _qu(self, s):
+        if not s or not any(ch.isdigit() for ch in s):
+            return s
+        t = self.RX_THAP_PHAN.sub(r"\1,\2", s)
+        t = self.RX_NGHIN.sub(lambda m: m.group(1) + m.group(2).replace(",", "."), t)
+        t = self.RX_GIO.sub(self._gio24, t)
+        t = self.RX_DONG.sub(r"\1g", t)
+        if t != s:
+            self.stat["quy_uoc"] += 1
+        return t
+
+    def quy_uoc(self, root, title):
+        if title in self.TRANG_LICH_SU:
+            return
+        skip = False
+        for top in list(root):
+            if not isinstance(top.tag, str):
+                continue
+            if top.tag == "h2":
+                txt = re.sub(r"\s+", " ", top.text_content()).strip().lower()
+                skip = txt in ("lịch sử", "history", "lịch sử phiên bản", "lịch sử cập nhật")
+            if skip:
+                continue
+            for el in top.iter():
+                if not isinstance(el.tag, str):
+                    continue
+                if el.tag in ("script", "style", "code", "pre", "kbd") or el.get("lang") == "en" \
+                        or el.xpath("ancestor::code|ancestor::pre|ancestor::*[@lang='en']"):
+                    el_tail_only = True
+                else:
+                    el_tail_only = False
+                if not el_tail_only:
+                    el.text = self._qu(el.text)
+                if el is not top:
+                    par = el.getparent()
+                    if par is not None and not (par.tag in ("code", "pre", "kbd") or par.get("lang") == "en"
+                                                or par.xpath("ancestor-or-self::code|ancestor-or-self::pre|ancestor-or-self::*[@lang='en']")):
+                        el.tail = self._qu(el.tail)
+        root.text = self._qu(root.text)
 
     # ---- nhan / cau sua (labels.json, sua_cau.json) tren nut chu va ca khoi ----
     BLOCKS = ("p", "li", "td", "th", "dd", "dt", "caption", "div", "blockquote", "span")

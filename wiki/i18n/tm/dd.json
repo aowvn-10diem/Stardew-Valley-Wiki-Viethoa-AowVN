@@ -21,7 +21,7 @@
 },
 "dd08ea43cf": {
 "src": "⟦1⟧Tomato Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Cà Chua⟦/1⟧",
+"vi": "⟦1⟧Hạt Giống Cà Chua⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -279,7 +279,7 @@
 },
 "dd2ad8105d": {
 "src": "Two Sandfish may be requested by ⟦1⟧Dorado⟦/1⟧, ⟦2⟧Lingcod⟦/2⟧, or ⟦3⟧Pike⟦/3⟧ in a ⟦4⟧Fish Pond quest⟦/4⟧ to increase the capacity of the pond from 7 to 10.",
-"vi": "Hai con Cá Cát có thể được ⟦1⟧Cá Dorado⟦/1⟧, ⟦2⟧Cá Lingcod⟦/2⟧ hoặc ⟦3⟧Cá chó⟦/3⟧ yêu cầu trong một ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 7 lên 10 con.",
+"vi": "Hai con Cá Cát có thể được ⟦1⟧Cá Dorado⟦/1⟧, ⟦2⟧Cá Lingcod⟦/2⟧ hoặc ⟦3⟧Cá Chó⟦/3⟧ yêu cầu trong một ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 7 lên 10 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -329,7 +329,7 @@
 },
 "dd333f8714": {
 "src": "⟦1⟧The Farm⟦/1⟧ • ⟦2⟧Secret Woods⟦/2⟧ • ⟦3⟧The Mines (Shrine ON)⟦/3⟧",
-"vi": "⟦1⟧Nông trại⟦/1⟧ • ⟦2⟧Khu rừng Bí mật⟦/2⟧ • ⟦3⟧Hầm mỏ (Bật Đền Thờ)⟦/3⟧",
+"vi": "⟦1⟧Nông trại⟦/1⟧ • ⟦2⟧Khu Rừng Bí Mật⟦/2⟧ • ⟦3⟧Hầm Mỏ (Bật Đền Thờ)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -411,7 +411,7 @@
 },
 "dd42278cbc": {
 "src": "⟦1⟧Wizard Dresser⟦/1⟧",
-"vi": "⟦1⟧Tủ Ngăn Kéo Pháp Sư⟦/1⟧",
+"vi": "⟦1⟧Tủ Ngăn Kéo Phù Thủy⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -562,7 +562,7 @@
 },
 "dd63d1d017": {
 "src": "2.38% (if Volcano Shortcut is open)⟦1/⟧0% (if Volcano Shortcut isn't open)⟦2/⟧",
-"vi": "2.38% (nếu đã mở Lối tắt Núi lửa)⟦1/⟧0% (nếu chưa mở Lối tắt Núi lửa)⟦2/⟧",
+"vi": "2.38% (nếu đã mở Lối tắt Núi Lửa)⟦1/⟧0% (nếu chưa mở Lối tắt Núi Lửa)⟦2/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -652,7 +652,7 @@
 },
 "dd77824fd7": {
 "src": "Amount of ⟦1⟧gold⟦/1⟧ and items lost when dying in the Mines or ⟦2⟧Skull Cavern⟦/2⟧.",
-"vi": "Lượng ⟦1⟧tiền⟦/1⟧ và vật phẩm bị mất khi bất tỉnh trong Hầm mỏ hoặc ⟦2⟧Hang Đầu lâu⟦/2⟧.",
+"vi": "Lượng ⟦1⟧tiền⟦/1⟧ và vật phẩm bị mất khi bất tỉnh trong Hầm Mỏ hoặc ⟦2⟧Hang Đầu lâu⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -806,7 +806,7 @@
 },
 "dd9b5cecc9": {
 "src": "⟦1⟧Dangerous Mines⟦/1⟧",
-"vi": "⟦1⟧Hầm mỏ Nguy hiểm⟦/1⟧",
+"vi": "⟦1⟧Hầm Mỏ Nguy hiểm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox monster.location",
 "n": 12,
@@ -888,7 +888,7 @@
 },
 "dd9f52e40a": {
 "src": "Chest on Floor 70 of ⟦1⟧The Mines⟦/1⟧",
-"vi": "Rương ở Tầng 70 ⟦1⟧Hầm mỏ⟦/1⟧",
+"vi": "Rương ở Tầng 70 ⟦1⟧Hầm Mỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox weapon.source",
 "n": 1,
@@ -990,7 +990,7 @@
 },
 "ddbafd48ad": {
 "src": "Joja Cola",
-"vi": "Nước ngọt Joja",
+"vi": "Nước Ngọt Joja",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1200,7 +1200,7 @@
 },
 "dddb07e03d": {
 "src": "⟦1⟧Bait And Bobber⟦/1⟧, ⟦2⟧Combat Quarterly⟦/2⟧, ⟦3⟧Mining Monthly⟦/3⟧, ⟦4⟧Stardew Valley Almanac⟦/4⟧, or ⟦5⟧Woodcutter's Weekly⟦/5⟧",
-"vi": "⟦1⟧Mồi và Phao⟦/1⟧, ⟦2⟧Tạp chí Chiến đấu hàng quý⟦/2⟧, ⟦3⟧Tạp chí Khai thác mỏ hàng tháng⟦/3⟧, ⟦4⟧Niên giám Stardew Valley⟦/4⟧ hoặc ⟦5⟧Tuần báo của Thợ đốn củi⟦/5⟧",
+"vi": "⟦1⟧Mồi Và Phao⟦/1⟧, ⟦2⟧Tạp Chí Chiến Đấu Hàng Quý⟦/2⟧, ⟦3⟧Tạp Chí Khai Thác Mỏ Hàng Tháng⟦/3⟧, ⟦4⟧Niên Giám Stardew Valley⟦/4⟧ hoặc ⟦5⟧Tuần Báo Của Thợ Đốn Củi⟦/5⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1220,7 +1220,7 @@
 },
 "dddd09c4b1": {
 "src": "The Dark Ballcap outfit also includes the ⟦1/⟧ ⟦2⟧Skeleton Shirt⟦/2⟧ and ⟦3/⟧ ⟦4⟧Tight Pants⟦/4⟧ (dyed RGB value ⟦5⟧223,213,183⟦/5⟧).⟦6/⟧",
-"vi": "Bộ trang phục Mũ Lưỡi Trai Tối Màu còn bao gồm ⟦1/⟧ ⟦2⟧Áo Xương⟦/2⟧ và ⟦3/⟧ ⟦4⟧Quần Bó Sát⟦/4⟧ (nhuộm màu RGB ⟦5⟧223,213,183⟦/5⟧).⟦6/⟧",
+"vi": "Bộ trang phục Mũ Lưỡi Trai Tối Màu còn bao gồm ⟦1/⟧ ⟦2⟧Áo Xương⟦/2⟧ và ⟦3/⟧ ⟦4⟧Quần Bó Sát⟦/4⟧ (nhuộm màu RGB ⟦5⟧223.213.183⟦/5⟧).⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1240,7 +1240,7 @@
 },
 "ddde59cc95": {
 "src": "All ⟦1⟧Fruit⟦/1⟧ ⟦2⟧(except ⟦3⟧Strawberry⟦/3⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Dâu tây⟦/3⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Dâu Tây⟦/3⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1310,7 +1310,7 @@
 },
 "ddf78c9537": {
 "src": "⟦1⟧The Mines⟦/1⟧ random dungeon floors",
-"vi": "Các tầng ngục ngẫu nhiên trong ⟦1⟧Hầm mỏ⟦/1⟧",
+"vi": "Các tầng ngục ngẫu nhiên trong ⟦1⟧Hầm Mỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox monster.location",
 "n": 1,

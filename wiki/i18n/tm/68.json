@@ -344,7 +344,7 @@
 },
 "68296539c2": {
 "src": "Any floor after reaching the bottom of ⟦1⟧the Mines⟦/1⟧; floor 80+ otherwise",
-"vi": "Mọi tầng sau khi xuống đáy ⟦1⟧Hầm mỏ⟦/1⟧; nếu chưa thì từ tầng 80+",
+"vi": "Mọi tầng sau khi xuống đáy ⟦1⟧Hầm Mỏ⟦/1⟧; nếu chưa thì từ tầng 80+",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -495,7 +495,7 @@
 },
 "683cc652de": {
 "src": "Trout Soup! There's something about ⟦1⟧fresh-caught trout⟦/1⟧ that just gets me buzzing. Maybe it's the subtle taste of the river. At any rate, I've got a wonderful trout soup recipe to share with you today...",
-"vi": "Súp Cá Hồi! Có điều gì đó ở ⟦1⟧cá hồi mới câu⟦/1⟧ luôn khiến tôi phấn khích. Có lẽ là hương vị dịu nhẹ của dòng sông chăng. Dù sao thì hôm nay tôi có một công thức súp cá hồi tuyệt vời muốn chia sẻ với anh/chị...",
+"vi": "Súp Cá Hồi! Có điều gì đó ở ⟦1⟧cá hồi mới câu⟦/1⟧ luôn khiến tôi phấn khích. Có lẽ là hương vị dịu nhẹ của dòng sông chăng. Dù sao thì hôm nay tôi có một công thức Súp Cá Hồi tuyệt vời muốn chia sẻ với anh/chị...",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -839,7 +839,7 @@
 },
 "6877534d00": {
 "src": "Purchased from ⟦1⟧Adventurer's Guild⟦/1⟧ after reaching Floor 50 in ⟦2⟧The Mines⟦/2⟧",
-"vi": "Mua tại ⟦1⟧Hội Thám Hiểm⟦/1⟧ sau khi đến Tầng 50 trong ⟦2⟧Hầm mỏ⟦/2⟧",
+"vi": "Mua tại ⟦1⟧Hội Thám Hiểm⟦/1⟧ sau khi đến Tầng 50 trong ⟦2⟧Hầm Mỏ⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -930,7 +930,7 @@
 },
 "68887b5ac3": {
 "src": "\"House Plants\" can be obtained from differing locations depending on which of the 5 varieties ⟦1⟧the Player⟦/1⟧ is trying to acquire. The 1st, 2nd, and 3rd \"House Plant\" varieties can be obtained from the ⟦2⟧Prize Machine⟦/2⟧ in the ⟦3⟧Mayor's Manor⟦/3⟧, while the 4th and 5th \"House Plant\" varieties can be obtained from the ⟦4⟧Crane Game⟦/4⟧ in the ⟦5⟧Movie Theater⟦/5⟧.",
-"vi": "\"Cây cảnh trong nhà\" có thể nhận từ các địa điểm khác nhau tùy thuộc vào biến thể nào trong 5 biến thể mà ⟦1⟧Người Chơi⟦/1⟧ muốn sở hữu. Biến thể thứ 1, 2 và 3 nhận được từ ⟦2⟧Máy Đổi Thưởng⟦/2⟧ trong ⟦3⟧Trang Viên Của Thị Trưởng⟦/3⟧, còn biến thể thứ 4 và 5 nhận được từ ⟦4⟧Máy Gắp Thú⟦/4⟧ trong ⟦5⟧Rạp chiếu phim⟦/5⟧.",
+"vi": "\"Cây Cảnh Trong Nhà\" có thể nhận từ các địa điểm khác nhau tùy thuộc vào biến thể nào trong 5 biến thể mà ⟦1⟧Người Chơi⟦/1⟧ muốn sở hữu. Biến thể thứ 1, 2 và 3 nhận được từ ⟦2⟧Máy Đổi Thưởng⟦/2⟧ trong ⟦3⟧Trang Viên Của Thị Trưởng⟦/3⟧, còn biến thể thứ 4 và 5 nhận được từ ⟦4⟧Máy Gắp Thú⟦/4⟧ trong ⟦5⟧Rạp Chiếu Phim⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1092,7 +1092,7 @@
 },
 "68a96dd817": {
 "src": "⟦1⟧Plastic Plant⟦/1⟧",
-"vi": "⟦1⟧Cây nhựa⟦/1⟧",
+"vi": "⟦1⟧Cây Nhựa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1152,7 +1152,7 @@
 },
 "68bee705c4": {
 "src": "⟦1⟧Mushroom Tree⟦/1⟧s grow from ⟦2/⟧. Mushroom Trees are a rare occurrence on the farm.   Each ⟦3⟧Fall⟦/3⟧, there is a chance for a fully grown untapped common tree (or stump) to change into a Mushroom Tree (or stump) during the night. A Mushroom Tree can also be grown from a ⟦4⟧Mushroom Tree Seed⟦/4⟧. These seeds do not fall from Mushroom Trees when shaken or chopped - they can only be obtained from ⟦5⟧Qi's Walnut Room⟦/5⟧ or from seeds spread from them. They yield ⟦6⟧Red⟦/6⟧ or ⟦7⟧Purple Mushroom⟦/7⟧s when chopped down.  They can be ⟦8⟧tapped⟦/8⟧ and will yield ⟦9/⟧, ⟦10/⟧, and ⟦11/⟧ mushrooms over time.",
-"vi": "⟦1⟧Cây Nấm⟦/1⟧ mọc từ ⟦2/⟧. Cây Nấm là hiện tượng hiếm gặp trên nông trại. Mỗi ⟦3⟧Mùa Thu⟦/3⟧, một cây thường trưởng thành chưa gắn vòi lấy nhựa (hoặc gốc cây) có cơ hội biến thành Cây Nấm (hoặc gốc Cây Nấm) qua đêm. Cây Nấm cũng có thể trồng từ ⟦4⟧Hạt Cây Nấm⟦/4⟧. Hạt này không rơi từ Cây Nấm khi rung hay chặt — chỉ có thể mua từ ⟦5⟧Phòng Hạt óc chó của Qi⟦/5⟧ hoặc đào từ hạt do cây tự phát tán. Khi chặt hạ, cây cho ra ⟦6⟧Nấm Đỏ⟦/6⟧ hoặc ⟦7⟧Nấm Tím⟦/7⟧. Có thể ⟦8⟧gắn vòi lấy nhựa⟦/8⟧ để thu hoạch ⟦9/⟧, ⟦10/⟧ và ⟦11/⟧ theo thời gian.",
+"vi": "⟦1⟧Cây Nấm⟦/1⟧ mọc từ ⟦2/⟧. Cây Nấm là hiện tượng hiếm gặp trên nông trại. Mỗi ⟦3⟧Mùa Thu⟦/3⟧, một cây thường trưởng thành chưa gắn vòi lấy nhựa (hoặc gốc cây) có cơ hội biến thành Cây Nấm (hoặc gốc Cây Nấm) qua đêm. Cây Nấm cũng có thể trồng từ ⟦4⟧Hạt Cây Nấm⟦/4⟧. Hạt này không rơi từ Cây Nấm khi rung hay chặt — chỉ có thể mua từ ⟦5⟧Phòng Hạt Óc Chó Của Qi⟦/5⟧ hoặc đào từ hạt do cây tự phát tán. Khi chặt hạ, cây cho ra ⟦6⟧Nấm Đỏ⟦/6⟧ hoặc ⟦7⟧Nấm Tím⟦/7⟧. Có thể ⟦8⟧gắn vòi lấy nhựa⟦/8⟧ để thu hoạch ⟦9/⟧, ⟦10/⟧ và ⟦11/⟧ theo thời gian.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1252,7 +1252,7 @@
 },
 "68cccdea72": {
 "src": "⟦1⟧Dried Sunflowers⟦/1⟧",
-"vi": "⟦1⟧Hoa hướng dương khô⟦/1⟧",
+"vi": "⟦1⟧Hoa Hướng Dương Khô⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1333,7 +1333,7 @@
 },
 "68d9b1d065": {
 "src": "River • ⟦1⟧Secret Woods⟦/1⟧ • ⟦2⟧Witch's Swamp⟦/2⟧",
-"vi": "Sông • ⟦1⟧Khu rừng Bí mật⟦/1⟧ • ⟦2⟧Đầm Lầy Phù Thủy⟦/2⟧",
+"vi": "Sông • ⟦1⟧Khu Rừng Bí Mật⟦/1⟧ • ⟦2⟧Đầm Lầy Phù Thủy⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox fish.location",
 "n": 1,
@@ -1353,7 +1353,7 @@
 },
 "68dc643607": {
 "src": "The ⟦1⟧Elf Blade⟦/1⟧ is a ⟦2⟧dagger weapon⟦/2⟧ that can be purchased for ⟦3/⟧ from the ⟦4⟧Adventurer's Guild⟦/4⟧ after reaching floor 20 in ⟦5⟧The Mines⟦/5⟧. It is a possible reward for the chest on floor 20 of the Mines if \"remixed\" mine rewards are selected in the ⟦6⟧Advanced Options⟦/6⟧ menu when starting a new game.",
-"vi": "⟦1⟧Lưỡi Kiếm Tiên Tộc⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có thể mua với giá ⟦3/⟧ tại ⟦4⟧Hội Thám Hiểm⟦/4⟧ sau khi đạt tầng 20 trong ⟦5⟧Hầm mỏ⟦/5⟧. Đây cũng có thể là phần thưởng từ rương ở tầng 20 của Hầm mỏ nếu chọn phần thưởng hầm mỏ \"ngẫu nhiên\" trong menu ⟦6⟧Tùy Chọn Nâng Cao⟦/6⟧ khi tạo lượt chơi mới.",
+"vi": "⟦1⟧Lưỡi Kiếm Tiên Tộc⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có thể mua với giá ⟦3/⟧ tại ⟦4⟧Hội Thám Hiểm⟦/4⟧ sau khi đạt tầng 20 trong ⟦5⟧Hầm Mỏ⟦/5⟧. Đây cũng có thể là phần thưởng từ rương ở tầng 20 của Hầm Mỏ nếu chọn phần thưởng Hầm Mỏ \"ngẫu nhiên\" trong menu ⟦6⟧Tùy Chọn Nâng Cao⟦/6⟧ khi tạo lượt chơi mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

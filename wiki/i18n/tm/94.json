@@ -115,7 +115,7 @@
 },
 "94124d0f61": {
 "src": "Breaking containers in ⟦1⟧the Mines⟦/1⟧, ⟦2⟧Skull Cavern⟦/2⟧, and ⟦3⟧Volcano Dungeon⟦/3⟧ ⟦4/⟧",
-"vi": "Đập thùng chứa trong ⟦1⟧Hầm mỏ⟦/1⟧, ⟦2⟧Hang Đầu lâu⟦/2⟧ và ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧ ⟦4/⟧",
+"vi": "Đập thùng chứa trong ⟦1⟧Hầm Mỏ⟦/1⟧, ⟦2⟧Hang Đầu lâu⟦/2⟧ và ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧ ⟦4/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -206,7 +206,7 @@
 },
 "941b0105bf": {
 "src": "The ⟦1⟧Monster Rug⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Furniture Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Thảm quái vật⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Đồ Nội Thất⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Thảm Quái Vật⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Đồ Nội Thất⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -326,7 +326,7 @@
 },
 "944031ea5c": {
 "src": "Reach Floor 50 of ⟦1⟧the Mines⟦/1⟧.",
-"vi": "Đến tầng 50 của ⟦1⟧Hầm mỏ⟦/1⟧.",
+"vi": "Đến tầng 50 của ⟦1⟧Hầm Mỏ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -346,7 +346,7 @@
 },
 "94417963c1": {
 "src": "Reward from Chest on Floor 10 of ⟦1⟧The Mines⟦/1⟧",
-"vi": "Phần thưởng từ Rương ở Tầng 10 của ⟦1⟧Hầm mỏ⟦/1⟧",
+"vi": "Phần thưởng từ Rương ở Tầng 10 của ⟦1⟧Hầm Mỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -416,7 +416,7 @@
 },
 "944ee1a847": {
 "src": "The ⟦1⟧Wizard Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Bàn Phù Thủy⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh mục Pháp Sư⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Bàn Phù Thủy⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -489,7 +489,7 @@
 },
 "94614444de": {
 "src": "The following tables lists all vegetables, where to obtain them, how much they sell for, and the prices of the artisan goods produced using a ⟦1⟧Preserves Jar⟦/1⟧ or ⟦2⟧Keg⟦/2⟧.",
-"vi": "Các bảng dưới đây liệt kê toàn bộ rau củ, nơi tìm thấy, giá bán cũng như giá các sản phẩm thủ công chế biến bằng ⟦1⟧Hũ Đồ Ngâm⟦/1⟧ hoặc ⟦2⟧Thùng ủ⟦/2⟧.",
+"vi": "Các bảng dưới đây liệt kê toàn bộ rau củ, nơi tìm thấy, giá bán cũng như giá các sản phẩm thủ công chế biến bằng ⟦1⟧Hũ Đồ Ngâm⟦/1⟧ hoặc ⟦2⟧Thùng Ủ⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -683,7 +683,7 @@
 },
 "946f37e091": {
 "src": "The ⟦1⟧Deluxe Scarecrow⟦/1⟧ is a craftable ⟦2⟧scarecrow⟦/2⟧ that prevents crows from eating a player's crops. The player can obtain the recipe for a Deluxe Scarecrow only after obtaining all 8 ⟦3⟧rarecrows⟦/3⟧, which will trigger the \"Z.C. Rarecrow Society\" to send the player a letter containing the recipe with a 90.5% probability each night until it is delivered.⟦4/⟧",
-"vi": "⟦1⟧Bù nhìn Cao Cấp⟦/1⟧ là một loại ⟦2⟧bù nhìn⟦/2⟧ có thể chế tạo giúp ngăn quạ ăn cây trồng. Người chơi chỉ nhận được công thức chế tạo Bù nhìn Cao Cấp sau khi thu thập đủ cả 8 ⟦3⟧bù nhìn hiếm⟦/3⟧; khi đó, \"Hội Bù Nhìn Hiếm Z.C.\" sẽ gửi thư đính kèm công thức với xác suất 90,5% mỗi đêm cho đến khi thư được gửi tới.⟦4/⟧",
+"vi": "⟦1⟧Bù Nhìn Cao Cấp⟦/1⟧ là một loại ⟦2⟧Bù Nhìn⟦/2⟧ có thể chế tạo giúp ngăn quạ ăn cây trồng. Người chơi chỉ nhận được công thức chế tạo Bù Nhìn Cao Cấp sau khi thu thập đủ cả 8 ⟦3⟧Bù Nhìn Hiếm⟦/3⟧; khi đó, \"Hội Bù Nhìn Hiếm Z.C.\" sẽ gửi thư đính kèm công thức với xác suất 90,5% mỗi đêm cho đến khi thư được gửi tới.⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -856,7 +856,7 @@
 },
 "948f11380c": {
 "src": "Gifting Pickles",
-"vi": "Tặng Dưa muối",
+"vi": "Tặng Dưa Muối",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -968,7 +968,7 @@
 },
 "94aaaf9fd4": {
 "src": "Sam is an outgoing and energetic young man with a passion for music. He works part-time at ⟦1⟧JojaMart⟦/1⟧. In his free time, he plays guitar. Despite his description in Dev Update 12, he does not actually ever play drums. He also skateboards and can be found playing videogames.",
-"vi": "Sam là một chàng trai cởi mở, năng động và đam mê âm nhạc. Anh làm việc bán thời gian tại ⟦1⟧Siêu thị Joja⟦/1⟧. Khi rảnh rỗi, anh chơi đàn guitar. Dù phần mô tả trong Dev Update 12 có nhắc đến, thực tế anh không bao giờ chơi trống. Anh cũng trượt ván và thường chơi trò chơi điện tử.",
+"vi": "Sam là một chàng trai cởi mở, năng động và đam mê âm nhạc. Anh làm việc bán thời gian tại ⟦1⟧Siêu Thị Joja⟦/1⟧. Khi rảnh rỗi, anh chơi đàn guitar. Dù phần mô tả trong Dev Update 12 có nhắc đến, thực tế anh không bao giờ chơi trống. Anh cũng trượt ván và thường chơi trò chơi điện tử.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1119,7 +1119,7 @@
 },
 "94c005c54b": {
 "src": "Leaves ⟦1⟧JojaMart⟦/1⟧ and heads to ⟦2⟧the saloon⟦/2⟧.",
-"vi": "Rời ⟦1⟧Siêu thị Joja⟦/1⟧ và đến ⟦2⟧quán rượu⟦/2⟧.",
+"vi": "Rời ⟦1⟧Siêu Thị Joja⟦/1⟧ và đến ⟦2⟧quán rượu⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1149,7 +1149,7 @@
 },
 "94c5f2a77d": {
 "src": "All ⟦1⟧Fish⟦/1⟧ ⟦2⟧(except ⟦3⟧Carp⟦/3⟧, ⟦4⟧Lobster⟦/4⟧, ⟦5⟧Octopus⟦/5⟧, ⟦6⟧Sea Cucumber⟦/6⟧, ⟦7⟧Snail⟦/7⟧s ⟦8/⟧ ⟦9⟧Squid⟦/9⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Cá⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Cá Chép⟦/3⟧, ⟦4⟧Tôm Hùm⟦/4⟧, ⟦5⟧Bạch Tuộc⟦/5⟧, ⟦6⟧Hải Sâm⟦/6⟧, ⟦7⟧Ốc sên⟦/7⟧ ⟦8/⟧ ⟦9⟧Mực Ống⟦/9⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Cá⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Cá Chép⟦/3⟧, ⟦4⟧Tôm Hùm⟦/4⟧, ⟦5⟧Bạch Tuộc⟦/5⟧, ⟦6⟧Hải Sâm⟦/6⟧, ⟦7⟧Ốc Sên⟦/7⟧ ⟦8/⟧ ⟦9⟧Mực Ống⟦/9⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1339,7 +1339,7 @@
 },
 "94e80c1f9d": {
 "src": "⟦1⟧Mines (Levels 1-39)⟦/1⟧⟦2/⟧⟦3/⟧ ⟦4⟧Junimo Kart (Crumble Cavern)⟦/4⟧",
-"vi": "⟦1⟧Hầm mỏ (Tầng 1–39)⟦/1⟧⟦2/⟧⟦3/⟧ ⟦4⟧Junimo Kart (Hang Động Sụp Đổ)⟦/4⟧",
+"vi": "⟦1⟧Hầm Mỏ (Tầng 1–39)⟦/1⟧⟦2/⟧⟦3/⟧ ⟦4⟧Junimo Kart (Hang Động Sụp Đổ)⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1419,7 +1419,7 @@
 },
 "94f7516f9f": {
 "src": "⟦1⟧All ⟦2⟧Universal Neutrals⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Combat Quarterly⟦/4⟧ ⟦5/⟧ ⟦6⟧Monster Compendium⟦/6⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Tạp chí Chiến đấu hàng quý⟦/4⟧ ⟦5/⟧ ⟦6⟧Sách Quái Vật⟦/6⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Tạp Chí Chiến Đấu Hàng Quý⟦/4⟧ ⟦5/⟧ ⟦6⟧Sách Quái Vật⟦/6⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

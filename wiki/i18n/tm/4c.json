@@ -227,7 +227,7 @@
 },
 "4c2977492e": {
 "src": "⟦1⟧The Mines⟦/1⟧ floor 80 chest reward (remixed mine rewards only)⟦2/⟧⟦3⟧The Mines⟦/3⟧ (Floors 101+)",
-"vi": "Phần thưởng rương tầng 80 ⟦1⟧Hầm mỏ⟦/1⟧ (chỉ phần thưởng hầm mỏ trộn)⟦2/⟧⟦3⟧Hầm mỏ⟦/3⟧ (Tầng 101+)",
+"vi": "Phần thưởng rương tầng 80 ⟦1⟧Hầm Mỏ⟦/1⟧ (chỉ phần thưởng Hầm Mỏ trộn)⟦2/⟧⟦3⟧Hầm Mỏ⟦/3⟧ (Tầng 101+)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -328,7 +328,7 @@
 },
 "4c4218215e": {
 "src": "Note that ⟦1⟧Gold Ore⟦/1⟧ is available in the Frozen Geode only after the player has reached floor 76 of ⟦2⟧the Mines⟦/2⟧. Before reaching floor 76, Iron Ore is substituted when breaking open a Frozen Geode. Except for clay and stone, the following items will be obtained in the following amounts: 30% for 1, 30% for 3, 30% for 5, 9% for 10, and 1% for 20. Stone has a 50% chance to use those values and a 50% chance to give only 1. Only 1 clay can be obtained from a single geode.",
-"vi": "Lưu ý rằng ⟦1⟧Quặng Vàng⟦/1⟧ chỉ xuất hiện trong Hốc Tinh Băng sau khi anh/chị đã đặt chân đến tầng 76 của ⟦2⟧Hầm mỏ⟦/2⟧. Trước khi đến tầng 76, Quặng Sắt sẽ thay thế khi đập Hốc Tinh Băng. Ngoại trừ Đất Sét và Đá, các vật phẩm sau có tỷ lệ số lượng: 30% ra 1, 30% ra 3, 30% ra 5, 9% ra 10 và 1% ra 20. Đá có 50% cơ hội áp dụng các tỷ lệ trên và 50% cơ hội chỉ cho 1 viên. Mỗi hốc tinh chỉ cho tối đa 1 Đất Sét.",
+"vi": "Lưu ý rằng ⟦1⟧Quặng Vàng⟦/1⟧ chỉ xuất hiện trong Hốc Tinh Băng sau khi anh/chị đã đặt chân đến tầng 76 của ⟦2⟧Hầm Mỏ⟦/2⟧. Trước khi đến tầng 76, Quặng Sắt sẽ thay thế khi đập Hốc Tinh Băng. Ngoại trừ Đất Sét và Đá, các vật phẩm sau có tỷ lệ số lượng: 30% ra 1, 30% ra 3, 30% ra 5, 9% ra 10 và 1% ra 20. Đá có 50% cơ hội áp dụng các tỷ lệ trên và 50% cơ hội chỉ cho 1 viên. Mỗi Hốc Tinh chỉ cho tối đa 1 Đất Sét.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -432,7 +432,7 @@
 },
 "4c52bdd272": {
 "src": "⟦1⟧The Dangerous Mines⟦/1⟧",
-"vi": "⟦1⟧Hầm mỏ Nguy hiểm⟦/1⟧",
+"vi": "⟦1⟧Hầm Mỏ Nguy hiểm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox monster.location",
 "n": 5,
@@ -545,7 +545,7 @@
 },
 "4c625a2e79": {
 "src": "The ⟦1⟧Pineapple⟦/1⟧ is a ⟦2⟧fruit⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Pineapple Seeds⟦/4⟧ after 14 days and continues to produce every 7 days after maturity.",
-"vi": "⟦1⟧Quả dứa⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧trái cây⟦/2⟧ phát triển từ ⟦4⟧Hạt dứa⟦/4⟧ sau 14 ngày và tiếp tục cho thu hoạch mỗi 7 ngày sau khi trưởng thành.",
+"vi": "⟦1⟧Quả Dứa⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧trái cây⟦/2⟧ phát triển từ ⟦4⟧Hạt Giống Dứa⟦/4⟧ sau 14 ngày và tiếp tục cho thu hoạch mỗi 7 ngày sau khi trưởng thành.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -555,7 +555,7 @@
 },
 "4c6308003b": {
 "src": "⟦1⟧Pierre's Missing Stocklist⟦/1⟧ lets ⟦2⟧Pierre⟦/2⟧ sell seeds from all seasons year-round in ⟦3⟧his shop⟦/3⟧. It can be purchased from ⟦4⟧Qi's Walnut Room⟦/4⟧ for ⟦5/⟧.",
-"vi": "⟦1⟧Danh sách hàng thất lạc của Pierre⟦/1⟧ cho phép ⟦2⟧Pierre⟦/2⟧ bán hạt giống của tất cả các mùa quanh năm tại ⟦3⟧cửa hàng của ông⟦/3⟧. Có thể mua vật phẩm này tại ⟦4⟧Phòng Hạt óc chó của Qi⟦/4⟧ với giá ⟦5/⟧.",
+"vi": "⟦1⟧Danh Sách Hàng Thất Lạc Của Pierre⟦/1⟧ cho phép ⟦2⟧Pierre⟦/2⟧ bán hạt giống của tất cả các mùa quanh năm tại ⟦3⟧cửa hàng của ông⟦/3⟧. Có thể mua vật phẩm này tại ⟦4⟧Phòng Hạt Óc Chó Của Qi⟦/4⟧ với giá ⟦5/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -565,7 +565,7 @@
 },
 "4c64e7df25": {
 "src": "Leaves ⟦1⟧the Stardrop Saloon⟦/1⟧ and heads back home.",
-"vi": "Rời ⟦1⟧Quán rượu Stardrop⟦/1⟧ và về nhà.",
+"vi": "Rời ⟦1⟧Quán Rượu Stardrop⟦/1⟧ và về nhà.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -687,7 +687,7 @@
 },
 "4c7e1fbfb9": {
 "src": "⟦1⟧Vinegar⟦/1⟧ is a cooking ingredient that can be used in a variety of recipes. It can be purchased for ⟦2/⟧ at ⟦3⟧Pierre's General Store⟦/3⟧. It can also be purchased from ⟦4⟧George⟦/4⟧'s ⟦5⟧shop⟦/5⟧ at the ⟦6⟧Desert Festival⟦/6⟧ for ⟦7/⟧ ⟦8⟧Calico Egg⟦/8⟧s. Two Vinegar can also be made by putting ⟦9⟧Rice⟦/9⟧ into a ⟦10⟧Keg⟦/10⟧.",
-"vi": "⟦1⟧Giấm⟦/1⟧ là một nguyên liệu nấu ăn được dùng trong nhiều công thức. Có thể mua với giá ⟦2/⟧ tại ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧. Cũng có thể mua tại ⟦5⟧gian hàng⟦/5⟧ của ⟦4⟧George⟦/4⟧ ở ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧ với giá ⟦7/⟧ ⟦8⟧Trứng Calico⟦/8⟧. Ngoài ra, có thể làm hai chai Giấm bằng cách cho ⟦9⟧Gạo⟦/9⟧ vào ⟦10⟧Thùng ủ⟦/10⟧.",
+"vi": "⟦1⟧Giấm⟦/1⟧ là một nguyên liệu nấu ăn được dùng trong nhiều công thức. Có thể mua với giá ⟦2/⟧ tại ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧. Cũng có thể mua tại ⟦5⟧gian hàng⟦/5⟧ của ⟦4⟧George⟦/4⟧ ở ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧ với giá ⟦7/⟧ ⟦8⟧Trứng Calico⟦/8⟧. Ngoài ra, có thể làm hai chai Giấm bằng cách cho ⟦9⟧Gạo⟦/9⟧ vào ⟦10⟧Thùng Ủ⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1137,7 +1137,7 @@
 },
 "4ccf31df44": {
 "src": "inviting them to the ⟦1⟧Movie Theater⟦/1⟧ (+200 if loved, +100 if liked)",
-"vi": "mời họ đến ⟦1⟧Rạp chiếu phim⟦/1⟧ (+200 nếu yêu thích, +100 nếu thích)",
+"vi": "mời họ đến ⟦1⟧Rạp Chiếu Phim⟦/1⟧ (+200 nếu yêu thích, +100 nếu thích)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1297,7 +1297,7 @@
 },
 "4cece318f2": {
 "src": "Unlock the ⟦1⟧Island Trader⟦/1⟧ shop.",
-"vi": "Mở khóa cửa hàng ⟦1⟧Thương nhân Đảo⟦/1⟧.",
+"vi": "Mở khóa cửa hàng ⟦1⟧Thương Nhân Đảo⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
