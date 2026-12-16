@@ -1,0 +1,56 @@
+# Kiểm bản Việt hóa mod (mods/<slug>/) và hỏi bản mới của mod ở nguồn mỗi tuần.
+name: Kiem Viet hoa mod
+on:
+  push:
+    branches: ["claude/project-thread-xi5cml"]
+    paths: ["mods/**", "tools/mods/**", ".github/workflows/mods.yml"]
+  pull_request:
+    paths: ["mods/**", "tools/mods/**", ".github/workflows/mods.yml"]
+  schedule:
+    - cron: "0 2 * * 1"   # thứ Hai 09:00 giờ Việt Nam
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  kiem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      NEXUS_API_KEY: ${{ secrets.NEXUS_API_KEY }}
+      TIEU_DE: "[Mod] Có việc Việt hóa mod cần làm"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kiem
+        id: kiem
+        run: |
+          MANG=""; [ "${{ github.event_name }}" != "pull_request" ] && MANG="--mang"
+          set +e
+          python3 -I tools/mods/kiem_mod.py --mods mods --ra _bao_cao_mod $MANG
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+          set -e
+          cat _bao_cao_mod/bao_cao.md >> "$GITHUB_STEP_SUMMARY"
+          python3 -c "import json;t=json.load(open('_bao_cao_mod/ket_qua.json'))['tong'];print('viec=%d'%(t['can_lam']+t['loi']+len(t['ban_moi'])))" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bao-cao-mod
+          path: _bao_cao_mod
+      - name: Mo hoac cap nhat issue
+        if: github.event_name != 'pull_request'
+        run: |
+          so=$(gh issue list --state open --search "in:title \"$TIEU_DE\"" --json number -q '.[0].number')
+          if [ "${{ steps.kiem.outputs.viec }}" != "0" ]; then
+            if [ -n "$so" ]; then gh issue edit "$so" --body-file _bao_cao_mod/bao_cao.md
+            else gh issue create --title "$TIEU_DE" --body-file _bao_cao_mod/bao_cao.md; fi
+          elif [ -n "$so" ]; then
+            gh issue close "$so" --comment "Hết việc cần làm ở lần kiểm ${{ github.run_id }}."
+          fi
+      - name: Loi token thi dung
+        if: steps.kiem.outputs.rc != '0'
+        run: |
+          echo "Có câu dịch sai token {{...}}, xem báo cáo."
+          exit 1
