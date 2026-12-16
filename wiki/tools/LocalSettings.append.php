@@ -14,4 +14,6 @@ $wgPFEnableStringFunctions = true;
 $wgUseInstantCommons = false;
 $wgMainCacheType = CACHE_NONE;
 $wgParserCacheType = CACHE_NONE;
-$wgMaxArticleSize = 4096;
+// Bang diem Hoi Cho (Stardew Valley Fair) goi Lua hang tram lan, may CI cham thi vuot gioi han 7 giay mac dinh
+// va in "The time allocated for running scripts has expired." vao o bang. Noi gioi han de render du.
+$wgScribuntoEngineConf['luastandalone']['cpuLimit'] = 120;
