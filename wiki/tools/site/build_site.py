@@ -236,7 +236,9 @@ class Site:
         if title in self.TRANG_LICH_SU:
             return
         skip = False
-        for top in list(root):
+        box = root.xpath("//div[contains(concat(' ', @class, ' '), ' mw-parser-output ')]")
+        box = box[0] if box else root
+        for top in list(box):
             if not isinstance(top.tag, str):
                 continue
             if top.tag == "h2":
@@ -247,8 +249,7 @@ class Site:
             for el in top.iter():
                 if not isinstance(el.tag, str):
                     continue
-                if el.tag in ("script", "style", "code", "pre", "kbd") or el.get("lang") == "en" \
-                        or el.xpath("ancestor::code|ancestor::pre|ancestor::*[@lang='en']"):
+                if el.tag in ("script", "style", "code", "pre", "kbd") or el.xpath("ancestor::code|ancestor::pre|ancestor::kbd"):
                     el_tail_only = True
                 else:
                     el_tail_only = False
@@ -256,10 +257,9 @@ class Site:
                     el.text = self._qu(el.text)
                 if el is not top:
                     par = el.getparent()
-                    if par is not None and not (par.tag in ("code", "pre", "kbd") or par.get("lang") == "en"
-                                                or par.xpath("ancestor-or-self::code|ancestor-or-self::pre|ancestor-or-self::*[@lang='en']")):
+                    if par is not None and not par.xpath("ancestor-or-self::code|ancestor-or-self::pre|ancestor-or-self::kbd"):
                         el.tail = self._qu(el.tail)
-        root.text = self._qu(root.text)
+        box.text = self._qu(box.text)
 
     # ---- nhan / cau sua (labels.json, sua_cau.json) tren nut chu va ca khoi ----
     BLOCKS = ("p", "li", "td", "th", "dd", "dt", "caption", "div", "blockquote", "span")
