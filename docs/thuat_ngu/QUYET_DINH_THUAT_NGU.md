@@ -107,7 +107,7 @@ Muốn đổi lại tên nào: sửa luật tương ứng trong `quyet_dinh.py`,
 | Mr. Qi (người) | Kỳ Tiên Sinh | Wiki dùng 66 lần, NPC trong game cũng tên này. Vật phẩm mang tên Qi dùng "Qi". |
 | Book Stack và Book Pile | Chồng Sách và Đống Sách | Là hai món khác nhau trong game, giữ tách riêng. |
 
-Lưu ý: Golem Iridium trong dữ liệu gốc mượn chính chuỗi tên Wilderness Golem, nên tên hiển thị của nó cũng thành "Golem Hoang Dã". Đây là cách game gốc dựng dữ liệu, không phải lỗi dịch.
+Golem Iridium: dữ liệu gốc của game mượn chuỗi tên "Wilderness Golem" cho Golem Iridium. Bản Việt hóa đặt riêng tên hiển thị là "Golem Iridium" cho khớp trang wiki cùng tên (sửa ngày 17/12/2026). Công cụ đồng bộ đã được chặn để không lan tên này sang các câu wiki nói về Golem Hoang Dã.
 
 ## Xưng hô và các mục mở trong báo cáo phần 1
 

@@ -140,11 +140,21 @@ def diff_names(old, now):
 
 
 # ---------- 2. lan truyền đổi tên ----------
-def propagate(wiki, doi_vi):
+def propagate(wiki, doi_vi, now=None):
     sua, can_xem = [], []
+    # Tên cũ vẫn là tên game của một mục khác cùng chữ EN (vd Iridium Golem mượn chuỗi
+    # "Wilderness Golem"): không lan, vì câu wiki có thể đang nói về mục kia.
+    con_dung = collections.defaultdict(set)
+    for k2, v2 in (now or {}).items():
+        con_dung[(v2["en"], v2["vi"])].add(k2)
     # tên cũ dài trước để "Cá Ma Quái" không bị bắt bởi "Cá Ma"
     for k, en, old, new in sorted(doi_vi, key=lambda r: -len(r[2])):
         if len(old) < 3 or old == new:
+            continue
+        khac = con_dung.get((en, old), set()) - {k}
+        if khac:
+            can_xem.append(("(game)", k, en, old, new, "",
+                            "tên cũ vẫn là tên game của %s, không tự lan" % ", ".join(sorted(khac))))
             continue
         for where, key, src, vi, pages in list(wiki.units()):
             if old not in vi:
@@ -246,7 +256,7 @@ def main():
     doi_vi, doi_en, moi, xoa = diff_names(old, now)
 
     wiki = Wiki(a.i18n)
-    sua, can_xem = propagate(wiki, doi_vi)
+    sua, can_xem = propagate(wiki, doi_vi, now)
     names, mo_ho = lint_names(now)
     lech = scan(wiki, names)
     base = jload(a.ngoai_le, {}) or {}
