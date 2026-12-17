@@ -38,9 +38,11 @@ def read_tex(path):
     p += 1  # type id
     fmt, w, h, mips = struct.unpack('<iiii', body[p:p + 16]); p += 16
     sz = struct.unpack('<i', body[p:p + 4])[0]; p += 4
-    if not (fmt == 0 and sz == w * h * 4):   # một số bản Android ghi sai w/h, suy từ cỡ dữ liệu
-        assert fmt == 0 and sz == 512 * 1024 * 4, (fmt, w, h, sz)
-        w, h = 512, 1024
+    if not (fmt == 0 and sz == w * h * 4):
+        # Bản Android ghi mỗi trường w/h là 2 số 16 bit: cỡ texture (lũy thừa 2) và cỡ ảnh thật.
+        assert fmt == 0, fmt
+        w, h = w & 0xFFFF, h & 0xFFFF
+        assert sz == w * h * 4, (w, h, sz)
     return body, Image.frombytes('RGBA', (w, h), body[p:p + sz])
 
 
@@ -48,7 +50,10 @@ def write_tex(body, img, plat):
     rd, sh, p = xnb.header(body)
     out = bytearray(body[:p + 1])
     data = img.tobytes()
-    out += struct.pack('<iiii', 0, img.width, img.height, 1) + struct.pack('<i', len(data)) + data
+    if plat == 'a':   # giữ nguyên trường w/h gốc của bản Android (dạng 16+16 bit)
+        out += body[p + 1:p + 13] + struct.pack('<i', 1) + struct.pack('<i', len(data)) + data
+    else:
+        out += struct.pack('<iiii', 0, img.width, img.height, 1) + struct.pack('<i', len(data)) + data
     return pack(bytes(out), plat)
 
 

@@ -58,3 +58,20 @@ Còn chặn:
 - APK: thư mục dự án `apk-viet-hoa/com.chucklefish.stardewvalley_1.6.15.3-vi-v5.apk` (chi tiết THONG_TIN_APK.md).
 - PC: `ban-test/pc-v2/pc-viet-hoa-1.6.15-test2.zip`.
 - Chưa chạy trên máy thật.
+
+## Co-op trên Android (17/12, bản vi-v6-coop)
+
+- Bản Android CÓ mã chơi mạng (TitleMenu thêm nút "Co-op" khi `Game1.UnlockedMultiplayer`; menu `CoopMenu` có tab Host/Join).
+- Nút bị ẩn mặc định. Game đọc `unlocked_multiplayer` từ SharedPreferences mặc định của app lúc khởi động.
+  Mở thủ công: trên màn hình tiêu đề, bấm các lá cây trên logo theo thứ tự U U D D L R L R
+  (lá 0 = D, 1 = U, 2 = R, 3 và 4 = L), game phát tiếng "wand" và hiện nút Co-op, nhớ vĩnh viễn.
+- Mở mặc định: `tools/apk_dex/va_mainactivity.py` chèn vào `MainActivity.onCreate` (Java, trước khi game chạy)
+  lệnh ghi `unlocked_multiplayer = true`. Không đụng DLL nên không vướng AOT.
+- Cùng lúc gỡ mã do gói APK Award chèn vào `onCreate`: toast "APKAWARD.COM", hộp thoại "MOD Update Available"
+  mở https://an1build.com/, và `com.savegame.SavesRestoringPortable`. Các lớp đó vẫn nằm trong dex nhưng không còn được gọi.
+- PC: nút Co-op vốn hiện sẵn.
+- Rủi ro: chưa chạy máy thật. Nếu bản v6 không mở được, quay về v5 (chỉ khác classes.dex).
+
+## Texture Android
+Trường width/height của Texture2D trong XNB Android là hai số 16 bit: cỡ texture (lũy thừa 2) và cỡ ảnh thật
+(LanguageButtons: 512/348 và 1024/546). `language_buttons.py` giữ nguyên hai trường này khi ghi bản Android.
