@@ -22,15 +22,15 @@
         "Id": "BlueChicken",
         "Condition": "RANDOM 0.25, PLAYER_HAS_SEEN_EVENT Current 3900074",
         "AnimalIds": [
-          "Gà Xanh"
+          "Blue Chicken"
         ]
       },
       {
         "Id": "Default",
         "Condition": null,
         "AnimalIds": [
-          "Gà Nâu",
-          "Gà Trắng"
+          "Brown Chicken",
+          "White Chicken"
         ]
       }
     ],
@@ -517,7 +517,7 @@
     "ShopDisplayName": "[LocalizedText Strings\\StringsFromCSFiles:Utility.cs.5937]",
     "ShopDescription": "[LocalizedText Strings\\StringsFromCSFiles:PurchaseAnimalsMenu.cs.11337]\\n[LocalizedText Strings\\StringsFromCSFiles:PurchaseAnimalsMenu.cs.11335]",
     "ShopMissingBuildingDescription": "[LocalizedText Strings\\StringsFromCSFiles:Utility.cs.5940]",
-    "RequiredBuilding": "Chuồng Gà Lớn",
+    "RequiredBuilding": "Big Coop",
     "UnlockCondition": null,
     "AlternatePurchaseTypes": null,
     "EggItemIds": [
@@ -617,7 +617,7 @@
     "ShopDisplayName": "[LocalizedText Strings\\StringsFromCSFiles:Utility.cs.5945]",
     "ShopDescription": "[LocalizedText Strings\\StringsFromCSFiles:PurchaseAnimalsMenu.cs.11340]\\n[LocalizedText Strings\\StringsFromCSFiles:PurchaseAnimalsMenu.cs.11335]",
     "ShopMissingBuildingDescription": "[LocalizedText Strings\\StringsFromCSFiles:Utility.cs.5947]",
-    "RequiredBuilding": "Chuồng Gà Cao Cấp",
+    "RequiredBuilding": "Deluxe Coop",
     "UnlockCondition": null,
     "AlternatePurchaseTypes": null,
     "EggItemIds": null,
@@ -804,8 +804,8 @@
         "Id": "Default",
         "Condition": null,
         "AnimalIds": [
-          "Bò Trắng",
-          "Bò Nâu"
+          "White Cow",
+          "Brown Cow"
         ]
       }
     ],
@@ -817,7 +817,7 @@
     "CanGetPregnant": true,
     "DaysToProduce": 1,
     "HarvestType": "HarvestWithTool",
-    "HarvestTool": "Xô Vắt Sữa",
+    "HarvestTool": "Milk Pail",
     "ProduceItemIds": [
       {
         "Id": "Default",
@@ -917,7 +917,7 @@
     "CanGetPregnant": true,
     "DaysToProduce": 1,
     "HarvestType": "HarvestWithTool",
-    "HarvestTool": "Xô Vắt Sữa",
+    "HarvestTool": "Milk Pail",
     "ProduceItemIds": [
       {
         "Id": "Default",
@@ -1006,7 +1006,7 @@
     "ShopDisplayName": "[LocalizedText Strings\\StringsFromCSFiles:Utility.cs.5933]",
     "ShopDescription": "[LocalizedText Strings\\StringsFromCSFiles:PurchaseAnimalsMenu.cs.11349]\\n[LocalizedText Strings\\StringsFromCSFiles:PurchaseAnimalsMenu.cs.11344]",
     "ShopMissingBuildingDescription": "[LocalizedText Strings\\StringsFromCSFiles:Utility.cs.5936]",
-    "RequiredBuilding": "Chuồng Bò Lớn",
+    "RequiredBuilding": "Big Barn",
     "UnlockCondition": null,
     "AlternatePurchaseTypes": null,
     "EggItemIds": null,
@@ -1017,7 +1017,7 @@
     "CanGetPregnant": true,
     "DaysToProduce": 2,
     "HarvestType": "HarvestWithTool",
-    "HarvestTool": "Xô Vắt Sữa",
+    "HarvestTool": "Milk Pail",
     "ProduceItemIds": [
       {
         "Id": "Default",
@@ -1106,7 +1106,7 @@
     "ShopDisplayName": "[LocalizedText Strings\\StringsFromCSFiles:Utility.cs.5942]",
     "ShopDescription": "[LocalizedText Strings\\StringsFromCSFiles:PurchaseAnimalsMenu.cs.11352]\\n[LocalizedText Strings\\StringsFromCSFiles:PurchaseAnimalsMenu.cs.11344]",
     "ShopMissingBuildingDescription": "[LocalizedText Strings\\StringsFromCSFiles:Utility.cs.5944]",
-    "RequiredBuilding": "Chuồng Bò Cao Cấp",
+    "RequiredBuilding": "Deluxe Barn",
     "UnlockCondition": null,
     "AlternatePurchaseTypes": null,
     "EggItemIds": null,
@@ -1199,7 +1199,7 @@
     "ShopDisplayName": "[LocalizedText Strings\\StringsFromCSFiles:Utility.cs.5948]",
     "ShopDescription": "[LocalizedText Strings\\StringsFromCSFiles:PurchaseAnimalsMenu.cs.11346]\\n[LocalizedText Strings\\StringsFromCSFiles:PurchaseAnimalsMenu.cs.11344]",
     "ShopMissingBuildingDescription": "[LocalizedText Strings\\StringsFromCSFiles:Utility.cs.5950]",
-    "RequiredBuilding": "Chuồng Bò Cao Cấp",
+    "RequiredBuilding": "Deluxe Barn",
     "UnlockCondition": null,
     "AlternatePurchaseTypes": null,
     "EggItemIds": null,
