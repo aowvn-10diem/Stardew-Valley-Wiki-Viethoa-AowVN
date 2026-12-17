@@ -1,4 +1,7 @@
-:root{--ink:#3a2418;--muted:#6a4c3a;--wood:#5a3b32;--wood-d:#38231c;--cream:#ffe9b2;--cream2:#fff6d4;--cream3:#f6d98f;--gold:#f6c335;--grass:#3f9b2b;--grass-d:#27701b;--link:#8f3b12;--link-h:#5e2208;--line:#d8b66a;--hd:'Stardew Pixel','Nunito',system-ui,sans-serif}
+:root{--ink:#3a2418;--muted:#6a4c3a;--wood:#5a3b32;--wood-d:#38231c;--cream:#ffe9b2;--cream2:#fff6d4;--cream3:#f6d98f;--gold:#f6c335;--grass:#3f9b2b;--grass-d:#27701b;--link:#8f3b12;--link-h:#5e2208;--line:#d8b66a;--hd:'Stardew Valley VN','Stardew Pixel','Nunito',system-ui,sans-serif}
+/* [17/12] font chu moi StardewValley-Regular (du dau Viet, dung chung voi game). O pixel = 1/16 em: net sac o co 16/32/48px, co 24px sac tren man hinh DPR>=2.
+   SpriteFont1 giu lam du phong cho ky tu font moi thieu (vd gach ngang dai -). */
+@font-face{font-family:'Stardew Valley VN';src:url(fonts/StardewValley-Regular.woff2) format('woff2');font-display:swap}
 @font-face{font-family:'Stardew Pixel';src:url(fonts/SpriteFont1.woff2) format('woff2');font-display:swap}
 *{box-sizing:border-box}
 html{scroll-padding-top:84px}
@@ -11,12 +14,12 @@ a:hover{color:var(--link-h);text-decoration-color:currentColor}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
 h1,h2,h3,h4{font-family:var(--hd);font-weight:400;font-synthesis:none;line-height:1.3;color:var(--ink)}
 .bar{background:var(--wood);color:var(--cream);box-shadow:0 4px 0 0 var(--wood-d);display:flex;align-items:center;gap:18px;padding:10px 24px;position:sticky;top:0;z-index:10}
-.logo{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font-family:var(--hd);font-size:25px;white-space:nowrap;line-height:1.2}
+.logo{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font-family:var(--hd);font-size:24px;white-space:nowrap;line-height:1.2}
 .logo em{font-style:normal;color:var(--gold)}
 .chk{width:32px;height:32px;flex:none;image-rendering:pixelated;filter:drop-shadow(2px 2px 0 var(--wood-d))}
-/* font pixel khong co ban dam: lam dam bang bong lech 1px cung mau (giu net pixel) */
-.logo span{text-shadow:1px 0 0 currentColor,0 1px 0 rgba(0,0,0,.25)}
-.logo em{text-shadow:1px 0 0 var(--gold)}
+/* [17/12] font moi khoang chu hep: bo lam dam bang bong lech 1px (dinh chu); chi giu bong do nhe cho logo */
+.logo span{text-shadow:0 2px 0 rgba(0,0,0,.25)}
+.logo em{text-shadow:0 2px 0 rgba(0,0,0,.25)}
 .upd{display:flex;flex-direction:column;align-items:flex-end;line-height:1.15;font-size:12.5px;color:#e9cf9a;white-space:nowrap;font-weight:700}
 .upd b{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--gold);font-weight:800}
 .upd time{font-variant-numeric:tabular-nums}
@@ -38,14 +41,13 @@ body::before{content:'';position:fixed;inset:0;z-index:-1;background:#1d5a3a url
 /* [sua GD 12/2026 #4] cot trai phai cao bang ca bai thi .toc sticky moi dinh khi cuon (truoc: align-items:start lam cot chi cao bang muc luc) */
 .side{align-self:stretch}
 .content{background:var(--cream2);padding:26px 30px 34px;box-shadow:0 0 0 4px var(--wood),inset 0 0 0 4px var(--cream3);min-width:0;overflow-wrap:anywhere}
-.pg-title{font-size:33.333px;margin:0 0 14px;padding-bottom:10px;border-bottom:4px solid var(--wood)}
-.k-home .pg-title{border:0;font-size:50px}.k-home .pg-title span{color:var(--grass-d);font-size:.667em}
-.pg-title strong{font-weight:400;text-shadow:2px 0 0 currentColor}
+.pg-title{font-size:48px;margin:0 0 14px;padding-bottom:10px;border-bottom:4px solid var(--wood)}
+.k-home .pg-title{border:0;font-size:64px}.k-home .pg-title span{color:var(--grass-d);font-size:.667em}
+.pg-title strong{font-weight:400;text-shadow:.0625em 0 0 currentColor}
 .lead{font-weight:600;color:var(--muted);font-size:17.5px}
-.pg-title,.content h2,.content h3,.content h4{text-shadow:1px 0 0 currentColor}
-.content h2{font-size:25px;margin:30px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--line)}
-.content h3{font-size:25px;margin:22px 0 8px}
-.content h4{font-size:18px;margin:16px 0 6px}
+.content h2{font-size:32px;margin:30px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--line)}
+.content h3{font-size:24px;margin:22px 0 8px}
+.content h4{font-size:20px;margin:16px 0 6px}
 .content img{max-width:100%;height:auto}
 .content img.spr{image-rendering:pixelated;vertical-align:middle}
 .content img.gone{display:none}
@@ -70,7 +72,7 @@ td#infoboxdetail{background:#fffdf0}
 /* [sua GD 12/2026 #6] ban do vi tri co dinh 400x244px (ghim dat theo px) rong hon khung 350px: cho khung vua ban do tren PC,
    tren dien thoai hep thu nho ca ban do bang zoom (ghim van dung cho) */
 #infoboxtable:has(.mapcontainer){max-width:412px}
-td#infoboxheader{text-align:center;font-family:var(--hd);font-size:25px;padding:5px;background:var(--cream3)}
+td#infoboxheader{text-align:center;font-family:var(--hd);font-size:24px;padding:5px;background:var(--cream3)}
 td#infoboxsection{vertical-align:top;padding:4px 8px 4px 12px;width:105px}
 td#infoboxdetail{vertical-align:top;padding:3px 8px 3px 6px}
 #infoboxdetail p{margin:0}#infoboxdetail ul{margin:0;padding-left:1em}
@@ -85,7 +87,7 @@ td#infoboxdetail{vertical-align:top;padding:3px 8px 3px 6px}
 .toc{position:sticky;top:84px;background:var(--cream2);box-shadow:0 0 0 4px var(--wood);font-size:14.5px;max-height:calc(100vh - 110px);display:flex;flex-direction:column}
 /* [GD 15/12] muc luc kieu wiki: thanh tieu de go + nut an/hien, danh so 1 / 1.1, duong ke cap con, muc dang doc to sang */
 .toc-h{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--wood);color:var(--cream);padding:6px 10px 6px 14px;flex:none}
-.toc .toc-t{display:block;font-family:var(--hd);font-weight:400;font-size:25px;line-height:1.2;text-shadow:1px 0 0 currentColor}
+.toc .toc-t{display:block;font-family:var(--hd);font-weight:400;font-size:24px;line-height:1.2}
 .toc-tg{border:0;background:var(--wood-d);color:var(--gold);font:inherit;font-size:12.5px;font-weight:800;padding:3px 9px;cursor:pointer}
 .toc-tg:hover{background:var(--gold);color:var(--wood-d)}
 .toc>ol{list-style:none;margin:0;padding:8px 6px 10px;overflow:auto;flex:1;min-height:0}
@@ -106,22 +108,22 @@ td#infoboxdetail{vertical-align:top;padding:3px 8px 3px 6px}
 .btn:hover{color:#fff;filter:brightness(1.08)}
 .btn[aria-disabled=true]{background:#9a8a6a;box-shadow:0 0 0 4px #6e6046;pointer-events:none;color:#fff8e0}
 .dlbox{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:var(--cream);padding:16px 20px;margin:18px 0;box-shadow:0 0 0 4px var(--wood),inset 4px 4px 0 0 var(--cream2)}
-.dlbox h2{margin:0 0 4px;font-size:25px;border:0;padding:0}.dlbox p{margin:0}
-.sec{font-size:25px;margin:26px 0 12px}
+.dlbox h2{margin:0 0 4px;font-size:24px;border:0;padding:0}.dlbox p{margin:0}
+.sec{font-size:24px;margin:26px 0 12px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
 .tile{display:flex;align-items:center;gap:14px;padding:14px 16px;text-decoration:none;color:var(--ink);background:var(--cream);box-shadow:0 0 0 4px var(--wood),inset -4px -4px 0 0 var(--cream3);min-height:84px}
 .tile:hover{background:#fff;box-shadow:0 0 0 4px var(--gold),inset -4px -4px 0 0 var(--cream3)}
-.tile div{min-width:0}.tile b{display:block;font-family:var(--hd);font-weight:400;font-size:25px;line-height:1.3}
+.tile div{min-width:0}.tile b{display:block;font-family:var(--hd);font-weight:400;font-size:24px;line-height:1.3}
 .tile span{color:var(--muted);font-size:14px;font-weight:600}
 .azbar{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.azbar a{background:var(--cream3);padding:4px 11px;font-weight:800;text-decoration:none;color:var(--ink)}
 .azlist{columns:3 220px;list-style:none;padding:0}.azlist li{break-inside:avoid;padding:2px 0}
 .res{display:block;padding:12px 14px;margin:10px 0;background:var(--cream);text-decoration:none;color:var(--ink);box-shadow:0 0 0 3px var(--wood)}
-.res:hover{background:#fff}.res b{font-family:var(--hd);font-weight:400;font-size:25px;display:block}.res span{color:var(--muted);font-size:14.5px}
+.res:hover{background:#fff}.res b{font-family:var(--hd);font-weight:400;font-size:24px;display:block}.res span{color:var(--muted);font-size:14.5px}
 .res mark{background:var(--gold);padding:0 1px}
-.sg{font-family:var(--hd);font-size:21px;margin:22px 0 4px}
+.sg{font-family:var(--hd);font-size:20px;margin:22px 0 4px}
 .tabs-m{display:none}
 details.acc{margin:10px 0;background:var(--cream);box-shadow:0 0 0 3px var(--wood)}
-details.acc>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:52px;padding:6px 14px;font-family:var(--hd);font-size:22px;line-height:1.3}
+details.acc>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:52px;padding:6px 14px;font-family:var(--hd);font-size:24px;line-height:1.3}
 details.acc>summary::-webkit-details-marker{display:none}
 details.acc>summary::after{content:'▾';transition:transform .15s}
 details.acc[open]>summary{background:var(--wood);color:var(--cream)}details.acc[open]>summary::after{transform:rotate(180deg)}
@@ -149,7 +151,7 @@ body.k-home .bar .search{display:none}
  .nav{display:none}
  .wrap{margin:14px auto 20px;padding:0 10px}
  .content{padding:16px 14px 24px}
- .pg-title{font-size:25px}.k-home .pg-title{font-size:33.333px}
+ .pg-title{font-size:32px}.k-home .pg-title{font-size:48px}
  #infoboxborder{float:none;margin:0 0 14px;min-width:0}
  .tabs-m{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--wood);box-shadow:0 -4px 0 0 var(--wood-d)}
  .tabs-m a,.tabs-m button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;min-height:58px;color:var(--cream);text-decoration:none;font:inherit;font-size:11.5px;font-weight:800;background:none;border:0;cursor:pointer;padding:0}

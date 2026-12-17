@@ -6,7 +6,7 @@
 var VER = '{{VER}}';
 var CORE = 'core-' + VER, PAGES = 'pages-' + VER, IMG = 'img-v1', IMG_MAX = 600, PAGES_MAX = 400;
 var PRE = ['./', 'index.html', 'tim-kiem.html', 'tat-ca.html', 'assets/site.css?v=' + VER, 'assets/site.js?v=' + VER,
-  'assets/fonts/SpriteFont1.woff2', 'assets/game/chicken.png', 'assets/game/sky.png', 'assets/game/icons.png', 'assets/suggest.json'];
+  'assets/fonts/StardewValley-Regular.woff2', 'assets/game/chicken.png', 'assets/game/sky.png', 'assets/game/icons.png', 'assets/suggest.json'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CORE).then(function (c) { return c.addAll(PRE) }).catch(function () {}).then(function () { return self.skipWaiting() }));
