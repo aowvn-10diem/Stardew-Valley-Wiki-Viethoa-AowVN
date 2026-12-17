@@ -12,6 +12,7 @@ Giải mã bằng ilspycmd 8.2. Không đưa DLL hay mã giải mã vào repo.
   86/94 ký tự ASCII trùng khít từng pixel với font gốc. 7 ký tự là biểu tượng game (`$` đồng vàng, `<` tim,
   `=` sao, `@`, `*`, `+`, `` ` ``) giữ glyph gốc. Dấu cách và chữ Latin-1 không có trong TTF giữ từ XNB nền.
 - Thay 226 glyph, trong đó toàn bộ chữ có dấu tiếng Việt (dấu vẽ tay thay cho dấu ghép tự động của bản v4).
+- Lỗi trong TTF gốc: chữ Ệ (hoa) vẽ y hệt Ẹ, thiếu dấu mũ. Công cụ tự ghép Ệ từ Ê và Ẹ (bảng `GHEP`). Đã quét toàn bộ 234 ký tự, không còn chữ nào thiếu dấu.
 - Công cụ: `tools/apk_font/ttf_font.py <ttf> <xnb_nen> <2|3> <xnb_ra> [a|w] [preview.png]`.
 - Chưa đổi: `tinyFont`, `font_bold`, `font_colored` (kiểu chữ khác TTF này), giữ bản v4.
 - Wiki dùng chung font: thread wiki cần sinh lại webfont từ cùng TTF.

@@ -27,6 +27,8 @@ from fontTools.pens.recordingPen import RecordingPen
 UNIT = 64          # đơn vị TTF cho 1 pixel
 BASELINE = 12      # hàng pixel của đường chân chữ, tính từ đỉnh ô (đo trên font gốc)
 GIU_GOC = set('$*+<=@` ')   # biểu tượng game + dấu cách: giữ glyph nền
+# Lỗi trong TTF gốc: Ệ vẽ y hệt Ẹ (thiếu dấu mũ). Ghép lại từ Ê (dấu mũ) và Ẹ (dấu nặng).
+GHEP = {'Ệ': ('Ê', 'Ẹ')}
 
 
 class Glyph:
@@ -61,6 +63,16 @@ def raster_ttf(tt, ch):
     return out, x0, y1, adv
 
 
+def raster_ghep(tt, parts):
+    rs = [raster_ttf(tt, c) for c in parts]
+    left = min(r[1] for r in rs); right = max(r[1] + r[0].width for r in rs)
+    top = max(r[2] for r in rs); bottom = min(r[2] - r[0].height for r in rs)
+    out = Image.new('L', (right - left, top - bottom), 0)
+    for im, x0, t, _ in rs:
+        out.paste(255, (x0 - left, top - t), im)
+    return out, left, top, max(r[3] for r in rs)
+
+
 def load_base(path):
     pl, ver, fl, body = xnb.load(path)
     f = F.parse_font(body)
@@ -84,7 +96,7 @@ def build(ttf, base, scale):
         c = chr(code)
         if c in GIU_GOC:
             continue
-        r = raster_ttf(tt, c)
+        r = raster_ghep(tt, GHEP[c]) if c in GHEP else raster_ttf(tt, c)
         if r is None:
             continue
         im1, x0, top, adv = r
