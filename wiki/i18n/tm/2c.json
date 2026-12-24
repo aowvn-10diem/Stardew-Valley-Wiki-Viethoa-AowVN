@@ -51,7 +51,7 @@
 },
 "2c0869d2d1": {
 "src": "The ⟦1⟧Blue Armchair⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Ghế Bành Xanh Dương⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧, có thể xuất hiện luân phiên trong danh sách bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Ghế Bành Xanh Biển⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧, có thể xuất hiện luân phiên trong danh sách bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -103,7 +103,7 @@
 },
 "2c0e732477": {
 "src": "I spent all morning doing my hair... now the rain could mess it up. *sigh* ... Life is hard sometimes.",
-"vi": "Em tốn cả buổi sáng làm tóc... giờ mà dính mưa thì hỏng bét. *thở dài*... Đời đôi lúc thật biết trêu ngươi.",
+"vi": "Em dành cả buổi sáng để làm tóc... giờ thì mưa có thể làm hỏng hết mất. *thở dài* ... Cuộc đời đôi lúc cũng khó khăn quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -133,7 +133,7 @@
 },
 "2c0ff87b9f": {
 "src": "Only applies to low-level melee weapons (can't be applied to Galaxy/Infinity weapons, any weapons with a level of at least 15, or a ⟦1⟧slingshot⟦/1⟧). There are 2 sets of innate enchantments. A weapon can have at most one enchantment from each set.",
-"vi": "Chỉ áp dụng cho vũ khí cận chiến cấp thấp (không áp dụng cho vũ khí Ngân Hà/Vô Cực, bất kỳ vũ khí nào từ cấp 15 trở lên hoặc ⟦1⟧ná cao su⟦/1⟧). Có 2 nhóm phù phép bẩm sinh; một vũ khí chỉ có thể mang tối đa một phù phép từ mỗi nhóm.",
+"vi": "Chỉ áp dụng cho vũ khí cận chiến cấp thấp (không áp dụng cho vũ khí Ngân Hà/Vô Cực, bất kỳ vũ khí nào từ cấp 15 trở lên hoặc ⟦1⟧súng cao su⟦/1⟧). Có 2 nhóm phù phép bẩm sinh; một vũ khí chỉ có thể mang tối đa một phù phép từ mỗi nhóm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -143,7 +143,7 @@
 },
 "2c130d9044": {
 "src": "Secret Note #25",
-"vi": "Ghi Chú Bí Mật #25",
+"vi": "Mật Thư #25",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -183,7 +183,7 @@
 },
 "2c2004857e": {
 "src": "⟦1⟧Salmonberry⟦/1⟧",
-"vi": "⟦1⟧Mâm Xôi⟦/1⟧",
+"vi": "⟦1⟧Quả Ngấy⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 25,
@@ -195,7 +195,7 @@
 },
 "2c205a1b09": {
 "src": "All Seasonal Plants are sold at the ⟦1⟧Night Market⟦/1⟧ for ⟦2/⟧ each.  Other vendors and shops sell Seasonal Plants throughout the year.  The table below shows where to purchase Seasonal Plants outside of the Night Market.",
-"vi": "Tất cả các loại Cây Trồng Theo Mùa đều được bán tại ⟦1⟧Chợ Đêm⟦/1⟧ với giá ⟦2/⟧ mỗi chậu. Nhiều người bán và cửa hàng khác cũng bán Cây Trồng Theo Mùa trong năm. Bảng dưới đây liệt kê nơi mua Cây Trồng Theo Mùa ngoài dịp Chợ Đêm.",
+"vi": "Tất cả các loại Cây Theo Mùa đều được bán tại ⟦1⟧Chợ Đêm⟦/1⟧ với giá ⟦2/⟧ mỗi chậu. Nhiều người bán và cửa hàng khác cũng bán Cây Theo Mùa trong năm. Bảng dưới đây liệt kê nơi mua Cây Theo Mùa ngoài dịp Chợ Đêm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -245,7 +245,7 @@
 },
 "2c2963c689": {
 "src": "In the regular mines, ⟦1⟧Frozen Tear⟦/1⟧s begin to appear. ⟦2/⟧",
-"vi": "Trong hầm mỏ thường, ⟦1⟧Giọt Lệ Băng⟦/1⟧ bắt đầu xuất hiện. ⟦2/⟧",
+"vi": "Trong hầm mỏ thường, ⟦1⟧Giọt Lệ Băng Giá⟦/1⟧ bắt đầu xuất hiện. ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -336,7 +336,7 @@
 },
 "2c36635fe1": {
 "src": "How was your day, honey? I spent my afternoon reading a novel.",
-"vi": "Hôm nay của anh/chị thế nào? Em ngồi đọc tiểu thuyết suốt cả buổi chiều.",
+"vi": "Ngày hôm nay thế nào, anh/chị yêu? Em thì dành cả buổi chiều để đọc cuốn tiểu thuyết này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -418,7 +418,7 @@
 },
 "2c442ee0cf": {
 "src": "Hey, if I ever seem cranky, just ignore it. I get in weird moods sometimes, but it's not about you... okay?",
-"vi": "Này, có lúc thấy em/anh gắt gỏng thì cứ mặc kệ nhé. Thỉnh thoảng tâm trạng em/anh tự dưng dở chứng thế thôi, không phải tại anh/em đâu... nhé?",
+"vi": "Anh/Em yêu, nếu thấy em/anh có vẻ cáu kỉnh, cứ mặc kệ nó. Thỉnh thoảng em/anh hay có tâm trạng kỳ lạ, nhưng không phải do anh/em... nhé?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -481,7 +481,7 @@
 },
 "2c53e63da3": {
 "src": "Truffle Oil is used to make the following items:",
-"vi": "Dầu Nấm Truffle được dùng để chế tạo các vật phẩm sau:",
+"vi": "Dầu Nấm được dùng để chế tạo các vật phẩm sau:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -491,7 +491,7 @@
 },
 "2c567907d6": {
 "src": "⟦1⟧Heavy Tapper⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Vòi Lấy Nhựa Hạng Nặng⟦/1⟧",
+"vi": "Công thức ⟦1⟧Chén Hứng Nhựa Cỡ Đại⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -501,7 +501,7 @@
 },
 "2c5717afb4": {
 "src": "⟦1/⟧ ⟦2⟧Stardrop⟦/2⟧ (+ ⟦3⟧A Complete Collection Achievement⟦/3⟧)",
-"vi": "⟦1/⟧ ⟦2⟧Stardrop⟦/2⟧ (+ ⟦3⟧Thành tựu Bộ Sưu Tập Hoàn Chỉnh⟦/3⟧)",
+"vi": "⟦1/⟧ ⟦2⟧Sao Sa⟦/2⟧ (+ ⟦3⟧Thành tựu Bộ Sưu Tập Hoàn Chỉnh⟦/3⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -521,7 +521,7 @@
 },
 "2c5aa4a4bc": {
 "src": "Hey, I'm glad you stopped by. How have you been coping with this heat?",
-"vi": "Ồ, vui là cậu ghé chơi đấy. Cậu chịu đựng cái nóng này kiểu gì vậy?",
+"vi": "Chào, tớ rất vui vì cậu ghé qua. Sao cậu có thể đương đầu với cái nóng này nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -531,7 +531,7 @@
 },
 "2c5d0b5ba1": {
 "src": "The ⟦1⟧Red Cowboy Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be obtained from ⟦3⟧treasure rooms⟦/3⟧ in the ⟦4⟧Skull Cavern⟦/4⟧ (≈1.92% chance).⟦5/⟧ It can also rarely be found in ⟦6⟧the Mines⟦/6⟧ as a ⟦7⟧special item⟦/7⟧, from special monster drops or crates and barrels, during the ⟦8⟧'Danger In The Deep'⟦/8⟧ quest or after activating the ⟦9⟧Shrine of Challenge⟦/9⟧.⟦10/⟧",
-"vi": "⟦1⟧Mũ Cao Bồi Đỏ⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể tìm thấy trong ⟦3⟧phòng kho báu⟦/3⟧ của ⟦4⟧Hang Đầu Lâu⟦/4⟧ (tỷ lệ ≈1,92%).⟦5/⟧ Nó cũng hiếm khi xuất hiện trong ⟦6⟧Hầm Mỏ⟦/6⟧ dưới dạng ⟦7⟧vật phẩm đặc biệt⟦/7⟧ từ quái vật đặc biệt hoặc Thùng Gỗ và Thùng Phuy, trong lúc làm nhiệm vụ ⟦8⟧'Hiểm Nguy Dưới Lòng Đất'⟦/8⟧ hoặc sau khi kích hoạt ⟦9⟧Đền Thờ Thử Thách⟦/9⟧.⟦10/⟧",
+"vi": "⟦1⟧Mũ Cao Bồi Đỏ⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể tìm thấy trong ⟦3⟧phòng kho báu⟦/3⟧ của ⟦4⟧Hang Đầu Lâu⟦/4⟧ (tỷ lệ ≈1,92%).⟦5/⟧ Nó cũng hiếm khi xuất hiện trong ⟦6⟧Hầm Mỏ⟦/6⟧ dưới dạng ⟦7⟧vật phẩm đặc biệt⟦/7⟧ từ quái vật đặc biệt hoặc Thùng Gỗ và Thùng Gỗ, trong lúc làm nhiệm vụ ⟦8⟧'Nguy Hiểm Trong Vực Sâu'⟦/8⟧ hoặc sau khi kích hoạt ⟦9⟧Đền Thờ Thử Thách⟦/9⟧.⟦10/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -551,7 +551,7 @@
 },
 "2c61ca6f69": {
 "src": "I cooked dinner last night. It actually turned out okay! But I did make a huge mess in the kitchen...",
-"vi": "Hôm qua em nấu bữa tối. Hóa ra cũng không đến nỗi! Có điều em bày bừa cả cái bếp...",
+"vi": "Hôm qua em nấu bữa tối. Hóa ra cũng không đến nỗi nào! Nhưng cái đống hỗn độn em để lại trong bếp thì...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -591,7 +591,7 @@
 },
 "2c69f607c0": {
 "src": "⟦1⟧Halibut⟦/1⟧",
-"vi": "⟦1⟧Cá Bơn Lớn⟦/1⟧",
+"vi": "⟦1⟧Cá Bơn Lưỡi Ngựa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -602,7 +602,7 @@
 },
 "2c6d333ad1": {
 "src": "⟦1⟧All ⟦2⟧Universal Likes⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Piña Colada⟦/4⟧, ⟦5⟧Triple Shot Espresso⟦/5⟧, ⟦6⟧⟦7⟧Vegetables⟦/7⟧⟦/6⟧ and ⟦8⟧⟦9⟧Artisan Goods⟦/9⟧⟦/8⟧ other than ⟦10⟧Honey⟦/10⟧, ⟦11⟧Jelly⟦/11⟧, ⟦12/⟧ ⟦13⟧Oil⟦/13⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Piña Colada⟦/4⟧, ⟦5⟧Espresso Ba Cú⟦/5⟧, ⟦6⟧⟦7⟧Rau củ⟦/7⟧⟦/6⟧ và ⟦8⟧⟦9⟧Hàng Thủ Công⟦/9⟧⟦/8⟧ ngoại trừ ⟦10⟧Mật Ong⟦/10⟧, ⟦11⟧Thạch⟦/11⟧, ⟦12/⟧ ⟦13⟧Dầu Ăn⟦/13⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Piña Colada⟦/4⟧, ⟦5⟧Espresso Ba Cú⟦/5⟧, ⟦6⟧⟦7⟧Rau củ⟦/7⟧⟦/6⟧ và ⟦8⟧⟦9⟧Hàng Thủ Công⟦/9⟧⟦/8⟧ ngoại trừ ⟦10⟧Mật Ong⟦/10⟧, ⟦11⟧Mứt⟦/11⟧, ⟦12/⟧ ⟦13⟧Dầu⟦/13⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -673,7 +673,7 @@
 },
 "2c85b7ebf2": {
 "src": "Did you watch the game last night?",
-"vi": "Tối qua cậu xem trận đấu không?",
+"vi": "Cậu có xem trận tối qua không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -723,7 +723,7 @@
 },
 "2c8d566eb2": {
 "src": "I'll admit, the spirit's eve festival usually gives me intestinal pain... but I'll do my best to be brave.",
-"vi": "Phải thừa nhận, Đêm Hội Linh Hồn năm nào cũng làm bụng em/anh quặn lên... nhưng em/anh sẽ cố mà dũng cảm.",
+"vi": "Thú thật, cứ tới Đêm Hội Linh Hồn là em/anh lại đau bụng... nhưng em/anh sẽ cố hết sức tỏ ra can đảm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -743,7 +743,7 @@
 },
 "2c918543ff": {
 "src": "Red Mullet can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Sailor Shirt⟦/2⟧.  ⟦3/⟧ It can also be used as a red dye in the dye pots, located in ⟦4⟧Haley⟦/4⟧'s and ⟦5⟧Emily⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Có thể dùng Cá Đối Đỏ trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Thủy Thủ⟦/2⟧ có thể nhuộm màu. ⟦3/⟧ Loài cá này cũng dùng được làm thuốc nhuộm đỏ tại các hũ thuốc nhuộm đặt ở nhà của ⟦4⟧Haley⟦/4⟧ và ⟦5⟧Emily⟦/5⟧ tại ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Có thể dùng Cá Phèn trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Thủy Thủ⟦/2⟧ có thể nhuộm màu. ⟦3/⟧ Loài cá này cũng dùng được làm thuốc nhuộm đỏ tại các hũ thuốc nhuộm đặt ở nhà của ⟦4⟧Haley⟦/4⟧ và ⟦5⟧Emily⟦/5⟧ tại ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -785,7 +785,7 @@
 },
 "2c94cb4904": {
 "src": "All ⟦1⟧Coop⟦/1⟧-dwelling and ⟦2⟧Barn⟦/2⟧-dwelling Animals eat 1 Hay per day as ⟦3⟧food⟦/3⟧ whenever there is no fresh ⟦4⟧Grass⟦/4⟧ available. This Hay must manually be placed on the feeding bench in the animal's home building; the ⟦5⟧Hopper⟦/5⟧ in the building facilitates withdrawing Hay from the Silos to place on the bench, although the Hay can come from any source. The autofeeder in Deluxe Barns and Coops automatically fills the feeding bench. If unfed, animals will not die, but they will be ⟦6⟧unhappy⟦/6⟧.",
-"vi": "Tất cả vật nuôi trong ⟦1⟧Chuồng Gà⟦/1⟧ và ⟦2⟧Chuồng Bò⟦/2⟧ đều ăn 1 Cỏ Khô mỗi ngày làm ⟦3⟧thức ăn⟦/3⟧ khi không có ⟦4⟧Cỏ⟦/4⟧ tươi bên ngoài. Lượng Cỏ Khô này phải đặt thủ công lên máng ăn trong chuồng; ⟦5⟧Phễu⟦/5⟧ trong chuồng giúp lấy Cỏ Khô từ Kho Thức Ăn để đặt lên máng, dù anh/chị có thể dùng Cỏ Khô từ bất kỳ nguồn nào. Hệ thống cho ăn tự động trong Chuồng Bò Cao Cấp và Chuồng Gà Cao Cấp sẽ tự động lấp đầy máng ăn. Nếu không được cho ăn, vật nuôi sẽ không chết nhưng sẽ ⟦6⟧không vui⟦/6⟧.",
+"vi": "Tất cả vật nuôi trong ⟦1⟧Chuồng Gà⟦/1⟧ và ⟦2⟧Chuồng Gia Súc⟦/2⟧ đều ăn 1 Cỏ Khô mỗi ngày làm ⟦3⟧thức ăn⟦/3⟧ khi không có ⟦4⟧Cỏ⟦/4⟧ tươi bên ngoài. Lượng Cỏ Khô này phải đặt thủ công lên máng ăn trong chuồng; ⟦5⟧Phễu⟦/5⟧ trong chuồng giúp lấy Cỏ Khô từ Kho Chứa Cỏ để đặt lên máng, dù anh/chị có thể dùng Cỏ Khô từ bất kỳ nguồn nào. Hệ thống cho ăn tự động trong Chuồng Gia Súc Cao Cấp và Chuồng Gà Cao Cấp sẽ tự động lấp đầy máng ăn. Nếu không được cho ăn, vật nuôi sẽ không chết nhưng sẽ ⟦6⟧không vui⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -805,7 +805,7 @@
 },
 "2c99949edb": {
 "src": "⟦1/⟧ ⟦2⟧Slimejack⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Slime⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Nhờn⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -847,7 +847,7 @@
 },
 "2ca0dbd657": {
 "src": "I don't think there are any good hills nearby.",
-"vi": "Quanh đây chẳng thấy con dốc nào ra hồn cả.",
+"vi": "Tớ không nghĩ ra ngọn đồi nào thích hợp ở quanh đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -917,7 +917,7 @@
 },
 "2ca8b3894f": {
 "src": "May drop ⟦1⟧Tiger Hat⟦/1⟧, ⟦2⟧Ginger⟦/2⟧, ⟦3⟧Taro Tuber⟦/3⟧, ⟦4⟧Pineapple Seeds⟦/4⟧, ⟦5⟧Mango Sapling⟦/5⟧ or ⟦6⟧Tiger Slime's Egg⟦/6⟧ (only if player has ⟦7⟧Slime Hutch⟦/7⟧) on death.",
-"vi": "Có thể rơi ⟦1⟧Nón Hổ⟦/1⟧, ⟦2⟧Gừng⟦/2⟧, ⟦3⟧Củ Khoai Môn⟦/3⟧, ⟦4⟧Hạt Giống Dứa⟦/4⟧, ⟦5⟧Cây Xoài Con⟦/5⟧ hoặc ⟦6⟧Trứng Slime Vằn⟦/6⟧ (chỉ khi người chơi có ⟦7⟧Nhà Nuôi Slime⟦/7⟧) khi bị tiêu diệt.",
+"vi": "Có thể rơi ⟦1⟧Mũ Cọp⟦/1⟧, ⟦2⟧Gừng⟦/2⟧, ⟦3⟧Củ Giống Khoai Môn⟦/3⟧, ⟦4⟧Hạt Dứa⟦/4⟧, ⟦5⟧Cây Xoài Non⟦/5⟧ hoặc ⟦6⟧Trứng Slime Vằn⟦/6⟧ (chỉ khi người chơi có ⟦7⟧Chòi Nuôi Slime⟦/7⟧) khi bị tiêu diệt.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -937,7 +937,7 @@
 },
 "2ca99bbc24": {
 "src": "⟦1⟧Animals⟦/1⟧ will leave their ⟦2⟧coop⟦/2⟧ or ⟦3⟧barn⟦/3⟧ at the start of the day if it is possible to do so (the ⟦4⟧weather⟦/4⟧ is sunny and the building's animal door is left open). This allows them to eat ⟦5⟧grass⟦/5⟧. In the evening they will return to the building to sleep.",
-"vi": "⟦1⟧Vật nuôi⟦/1⟧ sẽ rời khỏi ⟦2⟧chuồng gà⟦/2⟧ hoặc ⟦3⟧chuồng bò⟦/3⟧ vào đầu ngày nếu điều kiện cho phép (⟦4⟧thời tiết⟦/4⟧ nắng và cửa chuồng được mở). Nhờ đó chúng có thể ra ăn ⟦5⟧cỏ⟦/5⟧. Đến tối, chúng sẽ quay lại chuồng để ngủ.",
+"vi": "⟦1⟧Vật nuôi⟦/1⟧ sẽ rời khỏi ⟦2⟧chuồng gà⟦/2⟧ hoặc ⟦3⟧chuồng gia súc⟦/3⟧ vào đầu ngày nếu điều kiện cho phép (⟦4⟧thời tiết⟦/4⟧ nắng và cửa chuồng được mở). Nhờ đó chúng có thể ra ăn ⟦5⟧cỏ⟦/5⟧. Đến tối, chúng sẽ quay lại chuồng để ngủ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -977,7 +977,7 @@
 },
 "2cafe7fba7": {
 "src": "Dropped by ⟦1⟧Ghost⟦/1⟧s, ⟦2⟧Squid Kid⟦/2⟧s, or ⟦3⟧Metal Head⟦/3⟧s in ⟦4⟧The Mines⟦/4⟧, dropped by ⟦5⟧Mummies⟦/5⟧ or ⟦6⟧Iridium Bats⟦/6⟧ in the ⟦7⟧Skull Cavern⟦/7⟧; produced by ⟦8⟧Sunfish⟦/8⟧ in ⟦9⟧Fish Pond⟦/9⟧s; buy from ⟦10⟧Krobus⟦/10⟧",
-"vi": "Rơi ra từ ⟦1⟧Ma⟦/1⟧, ⟦2⟧Mực Con⟦/2⟧ hoặc ⟦3⟧Đầu Sắt⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧, rơi ra từ ⟦5⟧Xác Ướp⟦/5⟧ hoặc ⟦6⟧Dơi Iridium⟦/6⟧ trong ⟦7⟧Hang Đầu Lâu⟦/7⟧; do ⟦8⟧Cá Hoàng Hôn⟦/8⟧ tạo ra trong ⟦9⟧Ao Cá⟦/9⟧; mua từ ⟦10⟧Krobus⟦/10⟧",
+"vi": "Rơi ra từ ⟦1⟧Ma⟦/1⟧, ⟦2⟧Mực Con⟦/2⟧ hoặc ⟦3⟧Đầu Sắt⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧, rơi ra từ ⟦5⟧Xác Ướp⟦/5⟧ hoặc ⟦6⟧Dơi Iridium⟦/6⟧ trong ⟦7⟧Hang Đầu Lâu⟦/7⟧; do ⟦8⟧Cá Thái Dương⟦/8⟧ tạo ra trong ⟦9⟧Ao Cá⟦/9⟧; mua từ ⟦10⟧Krobus⟦/10⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -987,7 +987,7 @@
 },
 "2cb170cb73": {
 "src": "⟦1/⟧ ⟦2⟧Woodskip⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Gỗ⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Nhảy⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1108,7 +1108,7 @@
 },
 "2cce06eaec": {
 "src": "The ⟦1⟧Large Wizard Bookcase⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Kệ Sách Phù Thủy Lớn⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
+"vi": "⟦1⟧Giá Sách Phù Thủy Lớn⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1148,7 +1148,7 @@
 },
 "2cde32cbe5": {
 "src": "Oh, hi there, farmer. I don't often chit-chat with strangers.",
-"vi": "Ồ, chào người làm nông. Cô không hay tán gẫu với người lạ đâu.",
+"vi": "Ô kìa, chào anh/cô nông dân. Cô không hay tán chuyện với người lạ lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1188,7 +1188,7 @@
 },
 "2ce65bb39d": {
 "src": "That was great! The narrative was very loose, but I think it was intended to speak to the emotions, not the intellect.",
-"vi": "Tuyệt thật! Cốt truyện tuy lỏng lẻo, nhưng em nghĩ phim muốn chạm tới cảm xúc chứ không phải lý trí đâu anh/chị.",
+"vi": "Hay thật! Cốt truyện khá lỏng lẻo, nhưng chị nghĩ phim muốn chạm vào cảm xúc chứ không phải lý trí.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1238,7 +1238,7 @@
 },
 "2cf0403951": {
 "src": "I've got sand in my shoe...",
-"vi": "Có cát trong giày của cháu...",
+"vi": "Có cát trong giày của em...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1248,7 +1248,7 @@
 },
 "2cf5065369": {
 "src": "All ⟦1⟧Fruit⟦/1⟧ ⟦2⟧(except ⟦3⟧Fruit Tree Fruit⟦/3⟧ ⟦4/⟧ ⟦5⟧Salmonberry⟦/5⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Trái cây từ cây ăn quả⟦/3⟧ ⟦4/⟧ ⟦5⟧Mâm Xôi⟦/5⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Trái cây từ cây ăn quả⟦/3⟧ ⟦4/⟧ ⟦5⟧Quả Ngấy⟦/5⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 13,

@@ -145,7 +145,7 @@
 },
 "bf19617bf9": {
 "src": "The pool of potential items contained within artifact spots is checked against a list, in the order listed below. The chances to find items later in the list vary depending upon the details of which earlier items still remain possible. The percentages provided are valid for a hoe without the Archaeologist enchantment (values are 20-40% smaller with the enchantment, except for lost books), and - with the exception for the season specific drops - for summer and fall (values are generally 60% smaller in winter and 6.25% smaller in spring, with the exception of Qi Beans in spring and lost books in both).",
-"vi": "Danh sách vật phẩm tiềm năng trong Điểm Cổ Vật được kiểm tra lần lượt theo thứ tự liệt kê bên dưới. Tỷ lệ tìm thấy các vật phẩm ở phía sau danh sách sẽ thay đổi tùy vào việc những vật phẩm phía trước còn khả năng xuất hiện hay không. Các tỷ lệ phần trăm dưới đây áp dụng cho cuốc không có phù phép Khảo Cổ (các giá trị nhỏ hơn 20–40% nếu có phù phép, ngoại trừ Sách Thất Lạc), và — ngoại trừ các vật phẩm rơi theo mùa — áp dụng cho Mùa Hè và Mùa Thu (các giá trị nhìn chung nhỏ hơn 60% vào Mùa Đông và nhỏ hơn 6,25% vào Mùa Xuân, trừ Đậu Qi vào Mùa Xuân và Sách Thất Lạc ở cả hai mùa).",
+"vi": "Danh sách vật phẩm tiềm năng trong Điểm Cổ Vật được kiểm tra lần lượt theo thứ tự liệt kê bên dưới. Tỷ lệ tìm thấy các vật phẩm ở phía sau danh sách sẽ thay đổi tùy vào việc những vật phẩm phía trước còn khả năng xuất hiện hay không. Các tỷ lệ phần trăm dưới đây áp dụng cho cuốc không có phù phép Khảo Cổ (các giá trị nhỏ hơn 20–40% nếu có phù phép, ngoại trừ Sách Thất Lạc), và — ngoại trừ các vật phẩm rơi theo mùa — áp dụng cho Mùa Hè và Mùa Thu (các giá trị nhìn chung nhỏ hơn 60% vào Mùa Đông và nhỏ hơn 6,25% vào Mùa Xuân, trừ Đậu Kỳ vào Mùa Xuân và Sách Thất Lạc ở cả hai mùa).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -155,7 +155,7 @@
 },
 "bf19ed78b3": {
 "src": "An ⟦1⟧Ice Pip⟦/1⟧ ⟦2⟧Fish Pond⟦/2⟧ can produce 5 Iron Ore when the population of the pond reaches 3.",
-"vi": "Một ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Băng Nhỏ⟦/1⟧ có thể tạo ra 5 Quặng Sắt khi số lượng cá trong ao đạt từ 3 con trở lên.",
+"vi": "Một ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Băng⟦/1⟧ có thể tạo ra 5 Quặng Sắt khi số lượng cá trong ao đạt từ 3 con trở lên.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -185,7 +185,7 @@
 },
 "bf1c573350": {
 "src": "Was I shy when we first met? It's funny to think about, now that we've come so far.",
-"vi": "Hồi mới gặp nhau em nhút nhát lắm phải không? Giờ nghĩ lại buồn cười thật, hai đứa mình đã đi cùng nhau xa đến thế này rồi.",
+"vi": "Em đã khá ngại ngùng khi chúng ta gặp nhau lần đầu tiên nhỉ? Thật buồn cười khi nghĩ về lúc đó, giờ thì chúng ta đã cùng một nhà rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -205,7 +205,7 @@
 },
 "bf1f1c8d77": {
 "src": "The Player can hit Junimos with a ⟦1⟧Slingshot⟦/1⟧ or ⟦2⟧Master Slingshot⟦/2⟧, but they will not show a hate bubble. The ammo will hit the Junimo and a bursting animation will appear.",
-"vi": "Người chơi có thể bắn Junimo bằng ⟦1⟧Ná Cao Su⟦/1⟧ hoặc ⟦2⟧Ná Cao Su Bậc Thầy⟦/2⟧, nhưng chúng sẽ không hiện bong bóng giận dữ. Đạn sẽ trúng Junimo kèm hoạt ảnh vỡ tan.",
+"vi": "Người chơi có thể bắn Junimo bằng ⟦1⟧Súng Cao Su⟦/1⟧ hoặc ⟦2⟧Súng Cao Su Xịn⟦/2⟧, nhưng chúng sẽ không hiện bong bóng giận dữ. Đạn sẽ trúng Junimo kèm hoạt ảnh vỡ tan.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -307,7 +307,7 @@
 },
 "bf2df74a59": {
 "src": "⟦1⟧⟦2⟧All Vegetables⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Hops⟦/4⟧, ⟦5⟧Pumpkin⟦/5⟧, ⟦6⟧Tea Leaves⟦/6⟧, & ⟦7⟧Wheat⟦/7⟧)⟦/3⟧",
-"vi": "⟦1⟧⟦2⟧Tất cả Rau củ⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Hoa Bia⟦/4⟧, ⟦5⟧Bí Ngô⟦/5⟧, ⟦6⟧Lá Trà⟦/6⟧, & ⟦7⟧Lúa Mì⟦/7⟧)⟦/3⟧",
+"vi": "⟦1⟧⟦2⟧Tất cả Rau củ⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Hoa Bia⟦/4⟧, ⟦5⟧Bí Ngô⟦/5⟧, ⟦6⟧Lá Trà⟦/6⟧, & ⟦7⟧Lúa Mỳ⟦/7⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -317,7 +317,7 @@
 },
 "bf301a61f5": {
 "src": "Players have the ability to craft Sugar from ⟦1⟧Beet⟦/1⟧s by using a ⟦2⟧Mill⟦/2⟧. Once placed in the mill, one ⟦3⟧Beet⟦/3⟧ will make three Sugar. ⟦4⟧Beet⟦/4⟧s placed inside will appear as Sugar in the box beside the ⟦5⟧Mill⟦/5⟧ the next morning.",
-"vi": "Người chơi có thể chế biến Đường từ ⟦1⟧Củ Dền⟦/1⟧ bằng ⟦2⟧Cối Xay⟦/2⟧. Khi cho vào cối xay, một ⟦3⟧Củ Dền⟦/3⟧ sẽ cho ra ba Đường. ⟦4⟧Củ Dền⟦/4⟧ bỏ vào sẽ xuất hiện dưới dạng Đường trong thùng bên cạnh ⟦5⟧Cối Xay⟦/5⟧ vào sáng hôm sau.",
+"vi": "Người chơi có thể chế biến Đường từ ⟦1⟧Cải Đỏ⟦/1⟧ bằng ⟦2⟧Cối Xay⟦/2⟧. Khi cho vào cối xay, một ⟦3⟧Cải Đỏ⟦/3⟧ sẽ cho ra ba Đường. ⟦4⟧Cải Đỏ⟦/4⟧ bỏ vào sẽ xuất hiện dưới dạng Đường trong thùng bên cạnh ⟦5⟧Cối Xay⟦/5⟧ vào sáng hôm sau.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -337,7 +337,7 @@
 },
 "bf3212c11b": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Bean Starter⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Đậu⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Mầm Đậu⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -680,7 +680,7 @@
 },
 "bf60a29c1a": {
 "src": "Hey, tell me a story about farming.",
-"vi": "Kể em nghe chuyện làm nông đi.",
+"vi": "Này, kể cho em nghe chuyện làm nông đi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -690,7 +690,7 @@
 },
 "bf61809075": {
 "src": "Opal is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create a ⟦2⟧Shirt⟦/2⟧. ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a blue dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Opal được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Nó có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm xanh dương tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ ở ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Mắt Mèo được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Nó có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm xanh dương tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ ở ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -751,7 +751,7 @@
 },
 "bf701154ff": {
 "src": "⟦1⟧Hyper Speed-Gro⟦/1⟧ is a ⟦2⟧Fertilizer⟦/2⟧ that speeds crop growth by 33% (or a total of 43% with the ⟦3⟧Agriculturist Profession⟦/3⟧)⟦4/⟧. It can be ⟦5⟧crafted⟦/5⟧ after purchasing the recipe from ⟦6⟧Qi's Walnut Room⟦/6⟧ for ⟦7/⟧.",
-"vi": "⟦1⟧Phân Bón Nhanh Siêu Cấp⟦/1⟧ là một loại ⟦2⟧phân bón⟦/2⟧ giúp tăng tốc độ phát triển của cây trồng thêm 33% (hoặc tổng cộng 43% với ⟦3⟧nghề Nhà Nông Học⟦/3⟧)⟦4/⟧. Vật phẩm có thể ⟦5⟧chế tạo⟦/5⟧ sau khi mua công thức tại ⟦6⟧Phòng Óc Chó Của Qi⟦/6⟧ với giá ⟦7/⟧.",
+"vi": "⟦1⟧Phân Bón Thúc Siêu Tốc⟦/1⟧ là một loại ⟦2⟧phân bón⟦/2⟧ giúp tăng tốc độ phát triển của cây trồng thêm 33% (hoặc tổng cộng 43% với ⟦3⟧nghề Nhà Nông Học⟦/3⟧)⟦4/⟧. Vật phẩm có thể ⟦5⟧chế tạo⟦/5⟧ sau khi mua công thức tại ⟦6⟧Phòng Óc Chó Của Kỳ⟦/6⟧ với giá ⟦7/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -771,7 +771,7 @@
 },
 "bf70d068ff": {
 "src": "Placing ⟦1⟧hops⟦/1⟧ in a keg will produced the beloved '⟦2⟧Pale Ale⟦/2⟧'",
-"vi": "Cho ⟦1⟧hoa bia⟦/1⟧ vào thùng ủ sẽ tạo ra món '⟦2⟧Bia Nhạt⟦/2⟧' được yêu thích",
+"vi": "Cho ⟦1⟧hoa bia⟦/1⟧ vào thùng chứa sẽ tạo ra món '⟦2⟧Bia Nhẹ⟦/2⟧' được yêu thích",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -891,7 +891,7 @@
 },
 "bf82383402": {
 "src": "Sugar made using the mill is profitable when using regular or silver quality beets, at ⟦1/⟧ for 3 sugar it has a higher sell price than 1 beet at regular or silver quality, even with the ⟦2⟧Tiller Profession⟦/2⟧. However, this is far less than the ⟦3/⟧ sell price of beet pickles made using the ⟦4⟧Preserves Jar⟦/4⟧.",
-"vi": "Làm Đường bằng Cối Xay sẽ có lãi khi dùng Củ Dền chất lượng thường hoặc bạc, bởi mức giá ⟦1/⟧ cho 3 Đường cao hơn giá bán 1 Củ Dền chất lượng thường hoặc bạc, kể cả khi có ⟦2⟧nghề Nhà Canh Tác⟦/2⟧. Tuy nhiên, mức này vẫn thấp hơn nhiều so với giá bán ⟦3/⟧ của dưa muối Củ Dền làm bằng ⟦4⟧Hũ Đồ Ngâm⟦/4⟧.",
+"vi": "Làm Đường bằng Cối Xay sẽ có lãi khi dùng Cải Đỏ chất lượng thường hoặc bạc, bởi mức giá ⟦1/⟧ cho 3 Đường cao hơn giá bán 1 Cải Đỏ chất lượng thường hoặc bạc, kể cả khi có ⟦2⟧nghề Nhà Canh Tác⟦/2⟧. Tuy nhiên, mức này vẫn thấp hơn nhiều so với giá bán ⟦3/⟧ của dưa muối Cải Đỏ làm bằng ⟦4⟧Vại Bảo Quản⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -931,7 +931,7 @@
 },
 "bf89ef8d94": {
 "src": "In order to make ⟦1⟧Coffee⟦/1⟧, 5 Coffee Beans ⟦2⟧from one stack⟦/2⟧ must be put into the Keg. It is not possible, for example, to place 3 Coffee Beans of silver quality and 2 of gold quality into a Keg, because the different quality levels are not stackable with each other, and the Keg will only accept 5 Coffee Beans at a time.",
-"vi": "Để làm ⟦1⟧Cà Phê⟦/1⟧, phải cho 5 Hạt Cà Phê ⟦2⟧từ cùng một ô xếp chồng⟦/2⟧ vào Thùng Ủ. Ví dụ, không thể bỏ 3 Hạt Cà Phê chất lượng bạc và 2 hạt chất lượng vàng vào Thùng Ủ vì các mức chất lượng khác nhau không thể xếp chồng chung, trong khi Thùng Ủ chỉ nhận đúng 5 Hạt Cà Phê cùng lúc.",
+"vi": "Để làm ⟦1⟧Cà-phê⟦/1⟧, phải cho 5 Hạt Cà-phê ⟦2⟧từ cùng một ô xếp chồng⟦/2⟧ vào Thùng Chứa. Ví dụ, không thể bỏ 3 Hạt Cà-phê chất lượng bạc và 2 hạt chất lượng vàng vào Thùng Chứa vì các mức chất lượng khác nhau không thể xếp chồng chung, trong khi Thùng Chứa chỉ nhận đúng 5 Hạt Cà-phê cùng lúc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1031,7 +1031,7 @@
 },
 "bf9d9bdd16": {
 "src": "Pine Cones can be planted in tillable ground outside ⟦1⟧The Farm⟦/1⟧. The ground must be un-tilled to plant the seed.",
-"vi": "Hạt Thông có thể trồng trên đất cày được bên ngoài ⟦1⟧Nông Trại⟦/1⟧. Đất phải ở trạng thái chưa cuốc mới trồng được hạt.",
+"vi": "Quả Thông có thể trồng trên đất cày được bên ngoài ⟦1⟧Nông Trại⟦/1⟧. Đất phải ở trạng thái chưa cuốc mới trồng được hạt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1121,7 +1121,7 @@
 },
 "bfa6cd3b3b": {
 "src": "One, two, or five Cave Carrots may be requested by several fish in ⟦1⟧Fish Pond quests⟦/1⟧.",
-"vi": "Một, hai hoặc năm củ Cà Rốt Hang Động có thể được một số loài cá yêu cầu trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
+"vi": "Một, hai hoặc năm củ Cà-rốt Hang có thể được một số loài cá yêu cầu trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1131,7 +1131,7 @@
 },
 "bfaeadc9ea": {
 "src": "There's something special in the air... *sniff*... what is that? Oh... It's just this old corn chip I put in my pocket a few weeks ago. *crunch*",
-"vi": "Có gì đó lạ trong không khí... *khịt*... mùi gì thế nhỉ? Ồ... Chỉ là miếng bánh ngô cũ anh đút túi mấy tuần trước thôi. *rôm rốp*",
+"vi": "Trong không khí có gì đó đặc biệt... *khịt khịt*... cái gì thế nhỉ? À... Chỉ là miếng bim bim ngô cũ em/anh nhét trong túi từ mấy tuần trước. *rộp rộp*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1141,7 +1141,7 @@
 },
 "bfafdc6f2a": {
 "src": "Hey... I think I can trust you. You can keep a secret, right? *whisper* That guy in the back... it's some kind of exclusive club. I've never been inside myself, but they pay me a generous monthly rent so I don't ask any questions. SOOOOoo! How's that Stardew Valley weather right now?",
-"vi": "Ê... chị nghĩ em đáng tin đấy. Em giữ bí mật được chứ? *thì thầm* Gã ở phía sau kia... đó là một dạng câu lạc bộ kín. Chị chưa vào trong lần nào, nhưng họ trả tiền thuê hàng tháng rất đậm nên chị cũng chẳng hỏi gì. VẬYYYyyy! Thời tiết Thung Lũng Stardew bây giờ thế nào rồi?",
+"vi": "Này... chị nghĩ chị tin được em. Em có thể giữ bí mật, đúng không nào? *thì thầm* Ông già ở nhà sau kia... đó là một dạng câu lạc bộ riêng tư. Chị chưa vào trong đó lần nào, nhưng họ trả tiền thuê hàng tháng rất đậm nên chị cũng không hỏi thêm gì. VẬYYYYyyy! Tình hình thời tiết ở Thung Lũng Stardew bây giờ thế nào?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1223,7 +1223,7 @@
 },
 "bfbbd11610": {
 "src": "Jelly sold by the ⟦1⟧Traveling Cart⟦/1⟧ will not be of any fruit type and will sell for ⟦2/⟧ (⟦3/⟧ with the ⟦4⟧Artisan Profession⟦/4⟧).",
-"vi": "Thạch bán tại ⟦1⟧Xe Hàng Lưu Động⟦/1⟧ sẽ không thuộc loại trái cây nào và có giá bán ⟦2/⟧ (⟦3/⟧ nếu có nghề ⟦4⟧Thợ Thủ Công⟦/4⟧).",
+"vi": "Mứt bán tại ⟦1⟧Xe Hàng Lưu Động⟦/1⟧ sẽ không thuộc loại trái cây nào và có giá bán ⟦2/⟧ (⟦3/⟧ nếu có nghề ⟦4⟧Thợ Thủ Công⟦/4⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1363,7 +1363,7 @@
 },
 "bfd6617cf3": {
 "src": "'⟦1⟧Jade Hills Extended'⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It is a wider version of ⟦3⟧'Jade Hills'⟦/3⟧, featuring an extra mountain and more trees. It can be purchased from the ⟦4⟧Oasis⟦/4⟧ on Wednesdays for ⟦5/⟧.",
-"vi": "'⟦1⟧Đồi Ngọc Mở Rộng'⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ treo tường. Đây là phiên bản rộng hơn của bức ⟦3⟧'Đồi Ngọc Bích'⟦/3⟧, có thêm một ngọn núi và nhiều cây hơn. Có thể mua tại ⟦4⟧Ốc Đảo⟦/4⟧ vào các ngày thứ Tư với giá ⟦5/⟧.",
+"vi": "'⟦1⟧Đồi Ngọc Mở Rộng'⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ treo tường. Đây là phiên bản rộng hơn của bức ⟦3⟧'Đồi Ngọc'⟦/3⟧, có thêm một ngọn núi và nhiều cây hơn. Có thể mua tại ⟦4⟧Ốc Đảo⟦/4⟧ vào các ngày thứ Tư với giá ⟦5/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1383,7 +1383,7 @@
 },
 "bfdaa0c06c": {
 "src": "Jasper is not used in any recipes.",
-"vi": "Jasper không được dùng trong bất kỳ công thức nào.",
+"vi": "Ngọc Thạch Anh không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1403,7 +1403,7 @@
 },
 "bfdd17bebf": {
 "src": "Foraging in ⟦1⟧The Mines⟦/1⟧ after activating the ⟦2⟧Shrine of Challenge⟦/2⟧ or during the ⟦3⟧Danger In The Deep⟦/3⟧ quest.",
-"vi": "Hái lượm trong ⟦1⟧Hầm Mỏ⟦/1⟧ sau khi kích hoạt ⟦2⟧Đền Thử Thách⟦/2⟧ hoặc trong nhiệm vụ ⟦3⟧Hiểm Nguy Dưới Lòng Đất⟦/3⟧.",
+"vi": "Hái lượm trong ⟦1⟧Hầm Mỏ⟦/1⟧ sau khi kích hoạt ⟦2⟧Đền Thử Thách⟦/2⟧ hoặc trong nhiệm vụ ⟦3⟧Nguy Hiểm Trong Vực Sâu⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1433,7 +1433,7 @@
 },
 "bfde846940": {
 "src": "⟦1⟧Wicked Statue⟦/1⟧",
-"vi": "⟦1⟧Tượng Quỷ Quái⟦/1⟧",
+"vi": "⟦1⟧Bức Tượng Gớm Ghiếc⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,

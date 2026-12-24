@@ -1,7 +1,7 @@
 {
 "b300b8948a": {
 "src": "⟦1⟧Large Stump⟦/1⟧ • ⟦2⟧Large Log⟦/2⟧ • ⟦3⟧Mahogany Tree⟦/3⟧ • ⟦4⟧Mystic Tree⟦/4⟧ • ⟦5⟧Mystery Box⟦/5⟧ • ⟦6⟧Woodskip⟦/6⟧ ⟦7⟧Fish Pond⟦/7⟧ • ⟦8⟧Bookseller⟦/8⟧",
-"vi": "⟦1⟧Gốc Cây Lớn⟦/1⟧ • ⟦2⟧Khúc Gỗ Lớn⟦/2⟧ • ⟦3⟧Cây Gỗ Gụ⟦/3⟧ • ⟦4⟧Cây Huyền Bí⟦/4⟧ • ⟦5⟧Hộp Bí Ẩn⟦/5⟧ • ⟦7⟧Ao Cá⟦/7⟧ ⟦6⟧Cá Gỗ⟦/6⟧ • ⟦8⟧Người Bán Sách⟦/8⟧",
+"vi": "⟦1⟧Gốc Cây Lớn⟦/1⟧ • ⟦2⟧Khúc Gỗ Lớn⟦/2⟧ • ⟦3⟧Cây Gỗ Gụ⟦/3⟧ • ⟦4⟧Cây Huyền Bí⟦/4⟧ • ⟦5⟧Hộp Bí Ẩn⟦/5⟧ • ⟦7⟧Ao Cá⟦/7⟧ ⟦6⟧Cá Nhảy⟦/6⟧ • ⟦8⟧Người Bán Sách⟦/8⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -102,7 +102,7 @@
 },
 "b3146bdaf1": {
 "src": "5 Omni Geodes are the reward for completing the ⟦1/⟧.",
-"vi": "5 Hốc Tinh Vạn Năng là phần thưởng khi hoàn thành ⟦1/⟧.",
+"vi": "5 Hốc Tinh Toàn Năng là phần thưởng khi hoàn thành ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -172,7 +172,7 @@
 },
 "b31e10b127": {
 "src": "1 ⟦1⟧Green Algae⟦/1⟧",
-"vi": "1 ⟦1⟧Tảo Xanh⟦/1⟧",
+"vi": "1 ⟦1⟧Tảo Lục⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -243,7 +243,7 @@
 },
 "b32b14f940": {
 "src": "I can't seem to find the inspiration to begin writing my novel...",
-"vi": "Anh mãi chẳng tìm thấy nguồn cảm hứng để đặt những dòng đầu tiên cho cuốn tiểu thuyết của mình...",
+"vi": "Anh không thể tìm được nguồn cảm hứng để bắt tay vào viết cuốn tiểu thuyết của mình...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -345,7 +345,7 @@
 },
 "b33ca51772": {
 "src": "The ⟦1⟧Squire's Helmet⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be obtained as a monster drop from ⟦3⟧Metal Head⟦/3⟧s, ⟦4⟧Hot Head⟦/4⟧s and ⟦5⟧Metal Head (dangerous)⟦/5⟧. The Squire's Helmet will drop when the number of Metal Heads / Hot Heads / Metal Heads (dangerous) killed + a unique ID assigned to the save file can divide evenly by 100, with no remainder. In the worst case scenario, 99 Metal Heads must be slain to obtain the first Helmet. ⟦6/⟧",
-"vi": "⟦1⟧Mũ Cận Binh⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể rơi ra từ ⟦3⟧Đầu Sắt⟦/3⟧, ⟦4⟧Đầu Nóng Hổi⟦/4⟧ và ⟦5⟧Đầu Sắt (nguy hiểm)⟦/5⟧. Mũ Cận Binh sẽ rơi khi tổng số Đầu Sắt / Đầu Nóng Hổi / Đầu Sắt (nguy hiểm) đã tiêu diệt cộng với một mã ID riêng của tệp lưu chia hết cho 100. Trong trường hợp xấu nhất, cần tiêu diệt 99 Đầu Sắt để nhận được chiếc mũ đầu tiên. ⟦6/⟧",
+"vi": "⟦1⟧Mũ Cận Binh⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể rơi ra từ ⟦3⟧Đầu Sắt⟦/3⟧, ⟦4⟧Đầu Nóng⟦/4⟧ và ⟦5⟧Đầu Sắt (nguy hiểm)⟦/5⟧. Mũ Cận Binh sẽ rơi khi tổng số Đầu Sắt / Đầu Nóng / Đầu Sắt (nguy hiểm) đã tiêu diệt cộng với một mã ID riêng của tệp lưu chia hết cho 100. Trong trường hợp xấu nhất, cần tiêu diệt 99 Đầu Sắt để nhận được chiếc mũ đầu tiên. ⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -469,7 +469,7 @@
 },
 "b345676e64": {
 "src": "The ⟦1⟧Legend II⟦/1⟧ is one of the five ⟦2⟧Legendary Fish⟦/2⟧ that must be caught for ⟦3⟧Mr. Qi⟦/3⟧'s ⟦4⟧Extended Family Quest⟦/4⟧. It has the same sell price, healing effect, location, and chance of hooking as the ⟦5⟧Legend⟦/5⟧. It can only be caught when the quest is active, but more than one can be caught per quest.",
-"vi": "⟦1⟧Cá Huyền Thoại II⟦/1⟧ là một trong năm loài ⟦2⟧Cá Huyền Thoại⟦/2⟧ cần câu cho nhiệm vụ ⟦4⟧Đại Gia Đình⟦/4⟧ của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧. Nó có cùng giá bán, hiệu quả hồi phục, địa điểm và tỷ lệ cắn câu với ⟦5⟧Cá Huyền Thoại⟦/5⟧. Chỉ có thể câu được khi nhiệm vụ đang kích hoạt, nhưng có thể câu nhiều hơn một con trong mỗi lần làm nhiệm vụ.",
+"vi": "⟦1⟧Huyền Thoại Đệ Nhị⟦/1⟧ là một trong năm loài ⟦2⟧Huyền Thoại⟦/2⟧ cần câu cho nhiệm vụ ⟦4⟧Mở Rộng Gia Đình⟦/4⟧ của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧. Nó có cùng giá bán, hiệu quả hồi phục, địa điểm và tỷ lệ cắn câu với ⟦5⟧Huyền Thoại⟦/5⟧. Chỉ có thể câu được khi nhiệm vụ đang kích hoạt, nhưng có thể câu nhiều hơn một con trong mỗi lần làm nhiệm vụ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -499,7 +499,7 @@
 },
 "b34b0c3d54": {
 "src": "If you stay in the sun a lot it will make your hair lighter... But you don't want to get sunburnt, either. I just want a healthy amount of sunlight. Everything in moderation, right?",
-"vi": "Phơi nắng nhiều thì tóc sẽ sáng màu hơn đấy... Nhưng cũng đừng để cháy nắng nhé. Em chỉ muốn một lượng nắng vừa đủ thôi. Cái gì cũng nên vừa phải, phải không?",
+"vi": "Ra nắng nhiều sẽ khiến tóc anh/chị sáng hơn... Nhưng anh/chị sẽ không muốn bị cháy nắng đâu. Em chỉ muốn một lượng vừa đủ ánh sáng mặt trời thôi. Mọi thứ đều cần điều độ, đúng chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -579,7 +579,7 @@
 },
 "b358b6e587": {
 "src": "Three Driftwood may be requested by several fish in ⟦1⟧Fish Pond quests⟦/1⟧.",
-"vi": "Ba khúc Gỗ Trôi có thể được nhiều loài cá yêu cầu trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
+"vi": "Ba khúc Gỗ Trôi Giạt có thể được nhiều loài cá yêu cầu trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -639,7 +639,7 @@
 },
 "b35db5324e": {
 "src": "% ⟦1⟧Chanterelle⟦/1⟧ ⟦2/⟧ ⟦3/⟧(⟦4⟧Pine Tree⟦/4⟧)",
-"vi": "% ⟦1⟧Nấm Chanterelle⟦/1⟧ ⟦2/⟧ ⟦3/⟧(⟦4⟧Cây Thông⟦/4⟧)",
+"vi": "% ⟦1⟧Nấm Mồng Gà⟦/1⟧ ⟦2/⟧ ⟦3/⟧(⟦4⟧Cây Thông⟦/4⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -691,7 +691,7 @@
 },
 "b3678a00c1": {
 "src": "The ⟦1⟧Birch End Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧. It's also available from the ⟦7⟧Furniture Catalogue⟦/7⟧ for ⟦8/⟧.",
-"vi": "⟦1⟧Bàn Phụ Gỗ Bạch Dương⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm có thể xuất hiện xoay vòng trong Danh Mục bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧. Nó cũng có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧.",
+"vi": "⟦1⟧Bàn Nhỏ Gỗ Bạch Dương⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm có thể xuất hiện xoay vòng trong Danh Mục bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧. Nó cũng có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -741,7 +741,7 @@
 },
 "b36ef2b2c3": {
 "src": "The ⟦1⟧Wallflower Pal⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall.  It can rotate into stock at the ⟦3⟧Traveling Cart⟦/3⟧ for between ⟦4/⟧.",
-"vi": "⟦1⟧Bạn Hoa Tường⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Nó có thể xuất hiện luân phiên tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧ với giá trong khoảng ⟦4/⟧.",
+"vi": "⟦1⟧'Người Bạn Bên Lề'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Nó có thể xuất hiện luân phiên tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧ với giá trong khoảng ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -761,7 +761,7 @@
 },
 "b370917ef2": {
 "src": "The ⟦1⟧Pickaxe⟦/1⟧ is a ⟦2⟧tool⟦/2⟧ obtained at the beginning of the game. It is used mainly for breaking ⟦3⟧stone⟦/3⟧s, particularly when ⟦4⟧Mining⟦/4⟧, although it has other uses and can also remove certain objects. For example, the pickaxe can be used to pick up placed items, such as floor tiles, ⟦5⟧sprinklers⟦/5⟧, or ⟦6⟧artisan equipment⟦/6⟧, much like an ⟦7⟧axe⟦/7⟧. In a similar way, the pickaxe can also strike small plants like ⟦8⟧weeds⟦/8⟧ or other ⟦9⟧crops⟦/9⟧ on the farm to remove them.",
-"vi": "⟦1⟧Cuốc Chim⟦/1⟧ là một ⟦2⟧công cụ⟦/2⟧ được cấp sẵn từ đầu trò chơi. Công cụ này chủ yếu dùng để đập ⟦3⟧đá⟦/3⟧, đặc biệt khi ⟦4⟧Khai Khoáng⟦/4⟧, nhưng cũng có nhiều công dụng khác như tháo dỡ một số vật thể. Ví dụ, Cuốc Chim có thể dùng để nhặt lại các vật đã đặt như gạch lát sàn, ⟦5⟧béc tưới⟦/5⟧ hoặc ⟦6⟧máy làm đồ thủ công⟦/6⟧, tương tự như ⟦7⟧rìu⟦/7⟧. Ngoài ra, Cuốc Chim cũng có thể đập vào cây nhỏ như ⟦8⟧cỏ dại⟦/8⟧ hoặc ⟦9⟧cây trồng⟦/9⟧ trên nông trại để phá bỏ chúng.",
+"vi": "⟦1⟧Cuốc Chim⟦/1⟧ là một ⟦2⟧công cụ⟦/2⟧ được cấp sẵn từ đầu trò chơi. Công cụ này chủ yếu dùng để đập ⟦3⟧đá⟦/3⟧, đặc biệt khi ⟦4⟧Khai Khoáng⟦/4⟧, nhưng cũng có nhiều công dụng khác như tháo dỡ một số vật thể. Ví dụ, Cuốc Chim có thể dùng để nhặt lại các vật đã đặt như gạch lát sàn, ⟦5⟧vòi tưới cây⟦/5⟧ hoặc ⟦6⟧máy làm đồ thủ công⟦/6⟧, tương tự như ⟦7⟧rìu⟦/7⟧. Ngoài ra, Cuốc Chim cũng có thể đập vào cây nhỏ như ⟦8⟧cỏ dại⟦/8⟧ hoặc ⟦9⟧cây trồng⟦/9⟧ trên nông trại để phá bỏ chúng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -921,7 +921,7 @@
 },
 "b396a60be6": {
 "src": "There is unimplemented game code allowing the player to receive a \"Battered Sword\" through the mail as a reward for an unknown event.  This sword could be upgraded (by unknown means) 4 times, changing it into a \"Hero's Sword\", \"Holy Sword\", \"Dark Sword\", and finally \"Galaxy Sword.\"",
-"vi": "Trong mã nguồn game có đoạn mã chưa được triển khai cho phép người chơi nhận một thanh \"Battered Sword\" qua thư như phần thưởng của một sự kiện không rõ. Thanh kiếm này có thể nâng cấp (bằng cách chưa rõ) 4 lần, lần lượt biến thành \"Hero's Sword\", \"Holy Sword\", \"Kiếm Bóng Đêm\" và cuối cùng là \"Kiếm Thiên Hà\".",
+"vi": "Trong mã nguồn game có đoạn mã chưa được triển khai cho phép người chơi nhận một thanh \"Battered Sword\" qua thư như phần thưởng của một sự kiện không rõ. Thanh kiếm này có thể nâng cấp (bằng cách chưa rõ) 4 lần, lần lượt biến thành \"Hero's Sword\", \"Holy Sword\", \"Kiếm Bóng Tối\" và cuối cùng là \"Kiếm Ngân Hà\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -993,7 +993,7 @@
 },
 "b3a582973a": {
 "src": "The ⟦1⟧Galaxy Dagger⟦/1⟧ is a ⟦2⟧dagger weapon⟦/2⟧ that can be purchased at the ⟦3⟧Adventurer's Guild⟦/3⟧ for ⟦4/⟧ after obtaining a ⟦5⟧Galaxy Sword⟦/5⟧.",
-"vi": "⟦1⟧Dao Găm Thiên Hà⟦/1⟧ là một ⟦2⟧vũ khí dao găm⟦/2⟧ có thể mua tại ⟦3⟧Hội Thám Hiểm⟦/3⟧ với giá ⟦4/⟧ sau khi đã sở hữu ⟦5⟧Kiếm Thiên Hà⟦/5⟧.",
+"vi": "⟦1⟧Dao Găm Ngân Hà⟦/1⟧ là một ⟦2⟧vũ khí dao găm⟦/2⟧ có thể mua tại ⟦3⟧Hội Thám Hiểm⟦/3⟧ với giá ⟦4/⟧ sau khi đã sở hữu ⟦5⟧Kiếm Ngân Hà⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1043,7 +1043,7 @@
 },
 "b3aaf56161": {
 "src": "I had a nice time... It's good to stay in contact with everyone. Tell me about your day.",
-"vi": "Hôm nay em đi chơi vui lắm... giữ liên lạc với mọi người vẫn thật tốt. Kể em nghe một ngày của anh/chị đi.",
+"vi": "Em đi chơi vui lắm... Giữ liên lạc với mọi người thật là tốt. Kể em nghe về ngày hôm nay của anh/chị đi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1073,7 +1073,7 @@
 },
 "b3ac1d1904": {
 "src": "Hi. Need something?",
-"vi": "Chào cháu. Cần mua gì à?",
+"vi": "Chào. Cháu cần gì à?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1165,7 +1165,7 @@
 },
 "b3bd0ddfe0": {
 "src": "I'll admit... it takes me several hours each morning to make my hair look this good.",
-"vi": "Thú thật với em... sáng nào anh cũng mất mấy tiếng đồng hồ mới chăm chút cho mái tóc bồng bềnh được thế này đấy.",
+"vi": "Phải thừa nhận... mỗi sáng anh mất mấy tiếng mới làm được tóc đẹp đến thế này đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1175,7 +1175,7 @@
 },
 "b3bd6d2972": {
 "src": "⟦1/⟧ ⟦2⟧Cheese Press⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Máy Ép Phô Mai⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Máy Ép Pho-mát⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1249,7 +1249,7 @@
 },
 "b3cc6e04e9": {
 "src": "It's fun to explore the valley in winter! Everything is so different under a blanket of snow. And so quiet...",
-"vi": "Mùa đông đi khám phá thung lũng vui thật! Mọi thứ khác hẳn dưới lớp tuyết phủ. Và yên tĩnh nữa...",
+"vi": "Khám phá thung lũng vào mùa đông vui thật! Mọi thứ đều khác hẳn dưới một tấm thảm tuyết. Yên ắng nữa...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1340,7 +1340,7 @@
 },
 "b3d16e26e1": {
 "src": "The ⟦1⟧Sunflower⟦/1⟧ is a ⟦2⟧flower⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Sunflower Seeds⟦/4⟧ after 8 days.",
-"vi": "⟦1⟧Hoa Hướng Dương⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ ⟦2⟧hoa⟦/2⟧ lớn lên từ ⟦4⟧Hạt Giống Hướng Dương⟦/4⟧ sau 8 ngày.",
+"vi": "⟦1⟧Hướng Dương⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ ⟦2⟧hoa⟦/2⟧ lớn lên từ ⟦4⟧Hạt Hướng Dương⟦/4⟧ sau 8 ngày.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1350,7 +1350,7 @@
 },
 "b3d33da487": {
 "src": "The cool breeze feels nice. It reminds me of living by the river.",
-"vi": "Gió mát dễ chịu quá. Làm em nhớ hồi còn sống bên bờ sông.",
+"vi": "Gió mát dễ chịu quá. Nó làm em nhớ hồi còn sống cạnh con sông.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1370,7 +1370,7 @@
 },
 "b3d7b15d86": {
 "src": "Seasonal plants are not available in the ⟦1⟧Furniture Catalogue⟦/1⟧ and cannot be purchased from the ⟦2⟧Traveling Cart⟦/2⟧.",
-"vi": "Cây Trồng Theo Mùa không có trong ⟦1⟧Danh Mục Đồ Nội Thất⟦/1⟧ và không thể mua từ ⟦2⟧Xe Hàng Lưu Động⟦/2⟧.",
+"vi": "Cây Theo Mùa không có trong ⟦1⟧Danh Mục Đồ Nội Thất⟦/1⟧ và không thể mua từ ⟦2⟧Xe Hàng Lưu Động⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1390,7 +1390,7 @@
 },
 "b3da5c93ef": {
 "src": "Once found, a Secret Note can be read by selecting it in the top row of inventory and right-clicking (as if consuming food).  This will add the note to the player's collection, and enable the Secret Notes collection tab on the player menu.",
-"vi": "Sau khi tìm thấy, có thể đọc Ghi Chú Bí Mật bằng cách chọn nó ở hàng đầu tiên trong túi đồ và nhấp chuột phải (giống như ăn thực phẩm). Thao tác này sẽ thêm ghi chú vào bộ sưu tập và mở thẻ bộ sưu tập Ghi Chú Bí Mật trong menu người chơi.",
+"vi": "Sau khi tìm thấy, có thể đọc Mật Thư bằng cách chọn nó ở hàng đầu tiên trong túi đồ và nhấp chuột phải (giống như ăn thực phẩm). Thao tác này sẽ thêm ghi chú vào bộ sưu tập và mở thẻ bộ sưu tập Mật Thư trong menu người chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1451,7 +1451,7 @@
 },
 "b3edd9922f": {
 "src": "I like your hair just the way it is!",
-"vi": "Tóc em để như hiện tại đẹp rồi!",
+"vi": "Anh/Chị thích tóc em như nó vẫn thế!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1461,7 +1461,7 @@
 },
 "b3eed768c9": {
 "src": "I like being out here. It's a good place to think about new inventions. I'm still hoping to come up with something to help you out in your work.",
-"vi": "Em thích ở ngoài này. Chỗ này hợp để nghĩ ra phát minh mới lắm. Em vẫn hy vọng sẽ tạo ra thứ gì đó giúp anh/chị trong công việc.",
+"vi": "Em thích ngồi ở ngoài đây. Một nơi lý tưởng để suy nghĩ về những phát minh mới. Em vẫn hy vọng sẽ tạo ra một cái gì đó để giúp anh/chị trong công việc.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1491,7 +1491,7 @@
 },
 "b3f5d8f611": {
 "src": "⟦1⟧Glacierfish⟦/1⟧",
-"vi": "⟦1⟧Cá Băng⟦/1⟧",
+"vi": "⟦1⟧Cá Băng Hà⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1522,7 +1522,7 @@
 },
 "b3fbcf1838": {
 "src": "Joja Cola was featured in ⟦1⟧strip #33⟦/1⟧ of a series of webcomics called ⟦2⟧Wumbus World⟦/2⟧, created by ⟦3⟧ConcernedApe⟦/3⟧ in 2011. The newspaper ad it was featured in showed a pink can with a blue label and had the following text: \"TRY ⟦4⟧NEW⟦/4⟧ JOJA COLA! Now with 3x more ⟦5/⟧ for a sweet blast.\"",
-"vi": "Nước Ngọt Joja từng xuất hiện trong ⟦1⟧tập truyện số 33⟦/1⟧ của loạt truyện tranh mạng ⟦2⟧Wumbus World⟦/2⟧ do ⟦3⟧ConcernedApe⟦/3⟧ sáng tác năm 2011. Mẫu quảng cáo trên báo vẽ một lon màu hồng nhãn xanh dương kèm dòng chữ: \"HÃY THỬ Nước Ngọt Joja ⟦4⟧MỚI⟦/4⟧! Nay tăng gấp 3 lần ⟦5/⟧ cho vị ngọt bùng nổ.\"",
+"vi": "Joja Cola từng xuất hiện trong ⟦1⟧tập truyện số 33⟦/1⟧ của loạt truyện tranh mạng ⟦2⟧Wumbus World⟦/2⟧ do ⟦3⟧ConcernedApe⟦/3⟧ sáng tác năm 2011. Mẫu quảng cáo trên báo vẽ một lon màu hồng nhãn xanh dương kèm dòng chữ: \"HÃY THỬ Joja Cola ⟦4⟧MỚI⟦/4⟧! Nay tăng gấp 3 lần ⟦5/⟧ cho vị ngọt bùng nổ.\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

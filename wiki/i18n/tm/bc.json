@@ -1,7 +1,7 @@
 {
 "bc0027d351": {
 "src": "They can be purchased at ⟦1⟧Pierre's General Store⟦/1⟧ starting in year 2, from the Magic Shop Boat at the ⟦2⟧Night Market⟦/2⟧ on Winter 15 (starting in year 2), and occasionally from the ⟦3⟧Traveling Cart⟦/3⟧. They can also be obtained by using the ⟦4⟧Seed Maker⟦/4⟧.  Five to twenty Garlic Seeds may occasionally be found in ⟦5⟧treasure rooms⟦/5⟧ in the Skull Cavern.",
-"vi": "Có thể mua hạt tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ từ năm thứ 2, từ Thuyền Cửa Hàng Phép Thuật tại ⟦2⟧Chợ Đêm⟦/2⟧ vào ngày 15 Mùa Đông (từ năm thứ 2) và thỉnh thoảng tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧. Cũng có thể tạo hạt bằng ⟦4⟧Máy Tạo Hạt Giống⟦/4⟧. Đôi khi có thể tìm thấy 5 đến 20 Hạt Giống Tỏi trong các ⟦5⟧phòng kho báu⟦/5⟧ ở Hang Đầu Lâu.",
+"vi": "Có thể mua hạt tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ từ năm thứ 2, từ Thuyền Cửa Hàng Phép Thuật tại ⟦2⟧Chợ Đêm⟦/2⟧ vào ngày 15 Mùa Đông (từ năm thứ 2) và thỉnh thoảng tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧. Cũng có thể tạo hạt bằng ⟦4⟧Máy Tạo Hạt Giống⟦/4⟧. Đôi khi có thể tìm thấy 5 đến 20 Hạt Tỏi trong các ⟦5⟧phòng kho báu⟦/5⟧ ở Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -11,7 +11,7 @@
 },
 "bc00a344ef": {
 "src": "The Barn takes three days to initially construct. During this time, Robin is unreachable for ⟦1⟧dialogue or gifting⟦/1⟧.",
-"vi": "Chuồng Bò mất ba ngày để xây dựng ban đầu. Trong thời gian này, không thể tiếp cận Robin để ⟦1⟧trò chuyện hoặc tặng quà⟦/1⟧.",
+"vi": "Chuồng Gia Súc mất ba ngày để xây dựng ban đầu. Trong thời gian này, không thể tiếp cận Robin để ⟦1⟧trò chuyện hoặc tặng quà⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -21,7 +21,7 @@
 },
 "bc00f46eea": {
 "src": "I'm studying the local plants and animals from my home laboratory. Have you met my daughter Maru? She's interested to meet you.",
-"vi": "Chú đang nghiên cứu động thực vật quanh vùng tại phòng thí nghiệm ở nhà. Cháu gặp Maru con gái chú chưa? Con bé cũng muốn gặp cháu lắm đấy.",
+"vi": "Chú đang nghiên cứu động thực vật trong vùng ở phòng thí nghiệm tại gia. Cháu gặp Maru con gái chú chưa? Nó muốn gặp cháu lắm đấy.",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -41,7 +41,7 @@
 },
 "bc08198f34": {
 "src": "When I was younger I always had something interesting to do... now I find myself just wasting time whenever I'm not at work.",
-"vi": "Hồi trẻ lúc nào chú cũng có việc gì thú vị để làm... giờ thì cứ hễ rảnh là chú lại thấy mình đang phí thời gian.",
+"vi": "Khi còn trẻ chú luôn có việc gì đó thú vị để làm... giờ thì nếu không làm việc chú chỉ biết lãng phí thời gian không đâu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "bc09f66702": {
 "src": "*Sigh*... If only we could send the kids off to Joja work-camp for a season... I'm just kidding.",
-"vi": "*thở dài*... Giá mà gửi được bọn trẻ đi trại lao động Joja một mùa nhỉ... Em/Anh đùa thôi.",
+"vi": "*thở dài*... Giá như chúng ta có thể gửi bọn trẻ đến trại lao động Joja trong một mùa nhỉ... Em/Anh chỉ đùa thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -61,7 +61,7 @@
 },
 "bc0d08de81": {
 "src": "⟦1⟧Weathered Floor⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Sàn Gỗ Cũ⟦/1⟧",
+"vi": "Công thức ⟦1⟧Sàn Gỗ Trơn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -133,7 +133,7 @@
 },
 "bc20b23713": {
 "src": "The ⟦1⟧Galaxy Slingshot⟦/1⟧ is an ⟦2⟧unobtainable slingshot weapon⟦/2⟧.",
-"vi": "⟦1⟧Ná Cao Su Thiên Hà⟦/1⟧ là một ⟦2⟧vũ khí dạng ná cao su không thể sở hữu trong game⟦/2⟧.",
+"vi": "⟦1⟧Súng Ngân Hà⟦/1⟧ là một ⟦2⟧vũ khí dạng súng cao su không thể sở hữu trong game⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -203,7 +203,7 @@
 },
 "bc3282747e": {
 "src": "Well, well, well... Look who's made it to my secret walnut room. I'm truly impressed. Even though you only needed a fraction of the walnuts to gain full access to the island, you decided to push yourself further. Your desire to enter this secret door was so strong, that you went above and beyond to get inside. That drive is what sets you apart, kid. You've got a very special energy. That being said... You weren't under the impression that the challenge ended here, were you? No... Hah. Hah. Hah... In fact, the challenge has just begun. On your left, you'll find a board with some very interesting opportunities. These challenges, which I've designed just for you, will push you to your very limit. However, if you can successfully conquer my challenges, you'll earn an exclusive currency... I call them 'Qi Gems'. Just don't put 'em in your mouth, kid... They're highly radioactive. Heh. heh. heh... You can use the machine on your right to trade these Qi Gems for rare and powerful rewards. Sounds interesting, doesn't it? Yes... I have a feeling someone like you will enjoy this, very much... Now, if you'll excuse me... I have important business to attend to.",
-"vi": "Chà, chà, chà... Xem ai đã đặt chân được vào căn phòng hạt óc chó bí mật của ta này. Ta thực sự ấn tượng đấy. Dù cháu chỉ cần một phần nhỏ số quả óc chó để khám phá toàn bộ hòn đảo, cháu vẫn quyết định vượt qua giới hạn của bản thân. Khao khát bước qua cánh cửa bí mật này mạnh mẽ đến mức cháu đã nỗ lực vượt bậc để vào được đây. Chính động lực đó làm nên sự khác biệt của cháu, nhóc ạ. Cháu mang một nguồn năng lượng rất đặc biệt. Nói vậy nhưng... Cháu đâu có tưởng rằng thử thách đã kết thúc ở đây, đúng không? Không đâu... Ha. Ha. Ha... Thật ra, thử thách chỉ mới bắt đầu thôi. Ở bên trái cháu là một tấm bảng với vài cơ hội cực kỳ thú vị. Những thử thách này, do chính ta thiết kế riêng cho cháu, sẽ đẩy cháu đến tận cùng giới hạn. Tuy nhiên, nếu chinh phục thành công các thử thách của ta, cháu sẽ kiếm được một loại tiền tệ độc quyền... Ta gọi chúng là 'Đá Quý Qi'. Chỉ đừng có bỏ vào miệng nhé, nhóc... Chúng có tính phóng xạ cao lắm đấy. Hì. Hì. Hì... Cháu có thể dùng cỗ máy bên phải để đổi những viên Đá Quý Qi này lấy những phần thưởng hiếm có và quyền năng. Nghe thú vị lắm, phải không? Phải... Ta có linh cảm một người như cháu sẽ rất thích điều này... Giờ thì, xin thứ lỗi cho ta... Ta có việc quan trọng cần giải quyết.",
+"vi": "Chà, chà, chà... Xem ai đã đặt chân được vào căn phòng hạt óc chó bí mật của ta này. Ta thực sự ấn tượng đấy. Dù cháu chỉ cần một phần nhỏ số quả óc chó để khám phá toàn bộ hòn đảo, cháu vẫn quyết định vượt qua giới hạn của bản thân. Khao khát bước qua cánh cửa bí mật này mạnh mẽ đến mức cháu đã nỗ lực vượt bậc để vào được đây. Chính động lực đó làm nên sự khác biệt của cháu, nhóc ạ. Cháu mang một nguồn năng lượng rất đặc biệt. Nói vậy nhưng... Cháu đâu có tưởng rằng thử thách đã kết thúc ở đây, đúng không? Không đâu... Ha. Ha. Ha... Thật ra, thử thách chỉ mới bắt đầu thôi. Ở bên trái cháu là một tấm bảng với vài cơ hội cực kỳ thú vị. Những thử thách này, do chính ta thiết kế riêng cho cháu, sẽ đẩy cháu đến tận cùng giới hạn. Tuy nhiên, nếu chinh phục thành công các thử thách của ta, cháu sẽ kiếm được một loại tiền tệ độc quyền... Ta gọi chúng là 'Đá Quý Kỳ'. Chỉ đừng có bỏ vào miệng nhé, nhóc... Chúng có tính phóng xạ cao lắm đấy. Hì. Hì. Hì... Cháu có thể dùng cỗ máy bên phải để đổi những viên Ngọc Kỳ này lấy những phần thưởng hiếm có và quyền năng. Nghe thú vị lắm, phải không? Phải... Ta có linh cảm một người như cháu sẽ rất thích điều này... Giờ thì, xin thứ lỗi cho ta... Ta có việc quan trọng cần giải quyết.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -243,7 +243,7 @@
 },
 "bc3ab9bc9a": {
 "src": "Fish Taco is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Taco Cá không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Bánh Mỳ Kẹp Cá không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -283,7 +283,7 @@
 },
 "bc4bdfefd3": {
 "src": "Tulip can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Skirt⟦/2⟧. ⟦3/⟧  It can also be used as a red dye in the dye pots, located at ⟦4⟧Emily⟦/4⟧'s and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Hoa Tulip có thể dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Chân Váy⟦/2⟧ có thể nhuộm màu. ⟦3/⟧ Vật phẩm cũng có thể dùng làm thuốc nhuộm đỏ trong các chậu nhuộm đặt tại nhà ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧, ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Tu-lip có thể dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Chân Váy⟦/2⟧ có thể nhuộm màu. ⟦3/⟧ Vật phẩm cũng có thể dùng làm thuốc nhuộm đỏ trong các chậu nhuộm đặt tại nhà ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧, ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -313,7 +313,7 @@
 },
 "bc4f1f3012": {
 "src": "⟦1⟧Warp Totem: Desert⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Tượng Dịch Chuyển: Sa Mạc⟦/1⟧",
+"vi": "Công thức ⟦1⟧Cọc Dịch Chuyển: Sa Mạc⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -353,7 +353,7 @@
 },
 "bc57c8f093": {
 "src": "⟦1⟧Keg⟦/1⟧ product from ⟦2⟧Vegetables⟦/2⟧",
-"vi": "Sản phẩm ⟦1⟧Thùng Ủ⟦/1⟧ từ ⟦2⟧Rau củ⟦/2⟧",
+"vi": "Sản phẩm ⟦1⟧Thùng Chứa⟦/1⟧ từ ⟦2⟧Rau củ⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -363,7 +363,7 @@
 },
 "bc592edc78": {
 "src": "Rain is horrible for a photographer. The lighting is awful, and you can't go outside without ruining your equipment!",
-"vi": "Với nhiếp ảnh gia thì mưa là thảm họa. Ánh sáng tệ hại, mà ra ngoài là hỏng hết đồ nghề!",
+"vi": "Trời mưa thật kinh khủng với một nhiếp ảnh gia. Ánh sáng thật tệ hại, và em không thể ra ngoài trời mà không làm hỏng hết đồ nghề được!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -577,7 +577,7 @@
 },
 "bc6ff45911": {
 "src": "Marble is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Đá Cẩm Thạch không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Cẩm Thạch không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -597,7 +597,7 @@
 },
 "bc720676d8": {
 "src": "Stuffing is one of the options in the ⟦1/⟧.",
-"vi": "Nhân Nhồi là một trong các lựa chọn cho ⟦1/⟧.",
+"vi": "Món Nhồi là một trong các lựa chọn cho ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -709,7 +709,7 @@
 },
 "bc7a423cb5": {
 "src": "Cockles can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. Typical output includes light gray Cockle ⟦2⟧Roe⟦/2⟧, ⟦3⟧Seaweed⟦/3⟧, and various ⟦4⟧Trash⟦/4⟧ items, but more valuable items are possible starting at population 5.",
-"vi": "Ngao Vằn có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản sau mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm thường gặp gồm ⟦2⟧Trứng Cá⟦/2⟧ Ngao Vằn màu xám nhạt, ⟦3⟧Rong Biển⟦/3⟧ và các món ⟦4⟧Rác⟦/4⟧ khác nhau, nhưng từ mức dân số 5 trở lên có thể cho ra những vật phẩm giá trị hơn.",
+"vi": "Sò có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản sau mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm thường gặp gồm ⟦2⟧Trứng Cá⟦/2⟧ Sò màu xám nhạt, ⟦3⟧Rong Biển⟦/3⟧ và các món ⟦4⟧Rác⟦/4⟧ khác nhau, nhưng từ mức dân số 5 trở lên có thể cho ra những vật phẩm giá trị hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -719,7 +719,7 @@
 },
 "bc810bcaf6": {
 "src": "The ⟦1⟧Wind Spire⟦/1⟧ is a ⟦2⟧dagger weapon⟦/2⟧ that can be obtained by ⟦3⟧breaking boxes and barrels⟦/3⟧, or as a ⟦4⟧special monster drop⟦/4⟧, on floors 20-39 in ⟦5⟧The Mines⟦/5⟧. It is a possible reward for the chest on floor 10 of the Mines if \"remixed\" mine rewards are selected in the ⟦6⟧Advanced Options⟦/6⟧ menu when starting a new game.",
-"vi": "⟦1⟧Mũi Giáo Gió⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có thể nhận được khi ⟦3⟧đập vỡ Thùng Gỗ và Thùng Phuy⟦/3⟧, hoặc là ⟦4⟧vật phẩm rơi đặc biệt từ quái vật⟦/4⟧ tại các tầng 20–39 trong ⟦5⟧Hầm Mỏ⟦/5⟧. Đây cũng là một phần thưởng có thể xuất hiện trong rương ở tầng 10 của Hầm Mỏ nếu tùy chọn phần thưởng Hầm Mỏ \"trộn lại\" được bật trong menu ⟦6⟧Tùy Chọn Nâng Cao⟦/6⟧ khi tạo trò chơi mới.",
+"vi": "⟦1⟧Chóp Gió⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có thể nhận được khi ⟦3⟧đập vỡ Thùng Gỗ và Thùng Gỗ⟦/3⟧, hoặc là ⟦4⟧vật phẩm rơi đặc biệt từ quái vật⟦/4⟧ tại các tầng 20–39 trong ⟦5⟧Hầm Mỏ⟦/5⟧. Đây cũng là một phần thưởng có thể xuất hiện trong rương ở tầng 10 của Hầm Mỏ nếu tùy chọn phần thưởng Hầm Mỏ \"trộn lại\" được bật trong menu ⟦6⟧Tùy Chọn Nâng Cao⟦/6⟧ khi tạo trò chơi mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -895,7 +895,7 @@
 },
 "bc97bf8828": {
 "src": "Fruit, fish, and foraged food... It's a good diet! I feel as healthy as ever.",
-"vi": "Trái cây, cá và đồ hái lượm... Đó là một chế độ ăn uống rất hợp lý! Ta thấy mình vẫn khỏe như ngày nào.",
+"vi": "Trái cây, cá và đồ hái lượm... Ăn thế là tốt lắm! Bà thấy mình vẫn khỏe như ngày nào.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1015,7 +1015,7 @@
 },
 "bcac927ab7": {
 "src": "Emerald is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create a ⟦2⟧Shirt⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a green dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Ngọc Lục Bảo được dùng trong cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Vật phẩm cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, tạo ra màu xanh lá tại các chậu nhuộm đặt trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Lục Bảo được dùng trong cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Vật phẩm cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, tạo ra màu xanh lá tại các chậu nhuộm đặt trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1145,7 +1145,7 @@
 },
 "bcb738ce92": {
 "src": "The ⟦1⟧Crimsonfish⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the ocean at ⟦3⟧The Beach⟦/3⟧ during ⟦4⟧Summer⟦/4⟧. It is one of the five ⟦5⟧Legendary Fish⟦/5⟧, so it can only be caught once per ⟦6⟧save file⟦/6⟧, or once per player in ⟦7⟧Multiplayer⟦/7⟧.",
-"vi": "⟦1⟧Cá Đỏ Thẫm⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ trong ⟦4⟧Mùa Hè⟦/4⟧. Đây là một trong năm loài ⟦5⟧Cá Huyền Thoại⟦/5⟧, nên chỉ có thể câu được một lần duy nhất trên mỗi ⟦6⟧tệp lưu game⟦/6⟧, hoặc một lần cho mỗi người chơi trong chế độ ⟦7⟧Chơi Nhiều Người⟦/7⟧.",
+"vi": "⟦1⟧Cá Phi Hồng⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ trong ⟦4⟧Mùa Hè⟦/4⟧. Đây là một trong năm loài ⟦5⟧Cá Huyền Thoại⟦/5⟧, nên chỉ có thể câu được một lần duy nhất trên mỗi ⟦6⟧tệp lưu game⟦/6⟧, hoặc một lần cho mỗi người chơi trong chế độ ⟦7⟧Chơi Nhiều Người⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1175,7 +1175,7 @@
 },
 "bcbd263077": {
 "src": "To play the Mermaid's song, place a ⟦1⟧Flute Block⟦/1⟧ on top or below each set of stones on the shore, then tune each block by the amount of stones. A large stone symbolizes 5, and a small stone symbolizes 1. After tuning all 5 blocks, simply run past each one from left-to-right.",
-"vi": "Để chơi bài hát của Nàng Tiên Cá, đặt một ⟦1⟧Khối Sáo⟦/1⟧ phía trên hoặc phía dưới mỗi cụm đá ven bờ rồi chỉnh nốt cho từng khối theo số viên đá: đá lớn đại diện cho 5, đá nhỏ đại diện cho 1. Sau khi chỉnh xong cả 5 khối, chỉ cần chạy ngang qua chúng từ trái sang phải.",
+"vi": "Để chơi bài hát của Nàng Tiên Cá, đặt một ⟦1⟧Gạch Sáo⟦/1⟧ phía trên hoặc phía dưới mỗi cụm đá ven bờ rồi chỉnh nốt cho từng khối theo số viên đá: đá lớn đại diện cho 5, đá nhỏ đại diện cho 1. Sau khi chỉnh xong cả 5 khối, chỉ cần chạy ngang qua chúng từ trái sang phải.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1245,7 +1245,7 @@
 },
 "bccef0c5ae": {
 "src": "On rainy days, Sam may offer you a gift that he found \"rolling around in the back of a drawer\":  ⟦1⟧Cactus Fruit⟦/1⟧, ⟦2⟧Coconut⟦/2⟧, ⟦3⟧Earth Crystal⟦/3⟧, or ⟦4⟧Geode⟦/4⟧.  On rainy nights, he may offer you ⟦5⟧Pizza⟦/5⟧.  On days when Sam stays inside the farmhouse all day, he may offer you instant ⟦6⟧Pancakes⟦/6⟧, explaining that he never learned to cook.",
-"vi": "Vào những ngày mưa, Sam có thể tặng anh/chị một món quà anh tìm thấy \"lăn lóc trong góc ngăn kéo\": ⟦1⟧Quả Xương Rồng⟦/1⟧, ⟦2⟧Dừa⟦/2⟧, ⟦3⟧Pha Lê Đất⟦/3⟧ hoặc ⟦4⟧Hốc Tinh⟦/4⟧. Vào những tối mưa, anh có thể mời anh/chị ⟦5⟧Pizza⟦/5⟧. Vào những ngày Sam ở trong nhà nông trại cả ngày, anh có thể mời ⟦6⟧Bánh Kếp⟦/6⟧ ăn liền và giải thích rằng mình chưa từng học nấu ăn.",
+"vi": "Vào những ngày mưa, Sam có thể tặng anh/chị một món quà anh tìm thấy \"lăn lóc trong góc ngăn kéo\": ⟦1⟧Quả Xương Rồng⟦/1⟧, ⟦2⟧Dừa⟦/2⟧, ⟦3⟧Tinh Thể Đất⟦/3⟧ hoặc ⟦4⟧Hốc Tinh⟦/4⟧. Vào những tối mưa, anh có thể mời anh/chị ⟦5⟧Pizza⟦/5⟧. Vào những ngày Sam ở trong nhà nông trại cả ngày, anh có thể mời ⟦6⟧Bánh Kếp⟦/6⟧ ăn liền và giải thích rằng mình chưa từng học nấu ăn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1255,7 +1255,7 @@
 },
 "bcd070cb94": {
 "src": "George is always a little less grumpy in the summer. The warm weather softens his bones. You might not be able to tell, but I can. I've known him for sixty years!",
-"vi": "Vào hè là ông George bớt gắt gỏng hẳn. Trời ấm áp giúp xương khớp đỡ đau nhức hơn. Cháu nhìn ngoài chắc khó thấy, nhưng bà biết tỏng. Chung sống với nhau sáu mươi năm trời rồi còn gì!",
+"vi": "George luôn bớt gắt gỏng vào mùa hè. Thời tiết ấm làm dịu cơn đau trong xương ông ấy. Chắc cháu không nhận ra được, nhưng bà có thể. Bà đã biết ông ấy sáu mươi năm rồi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1265,7 +1265,7 @@
 },
 "bcd0cbec9c": {
 "src": "⟦1⟧Leek⟦/1⟧",
-"vi": "⟦1⟧Hành Ba-rô⟦/1⟧",
+"vi": "⟦1⟧Tỏi Tây⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 37,
@@ -1300,7 +1300,7 @@
 },
 "bcd80fc515": {
 "src": "Prehistoric Skull is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ with ⟦2⟧Cloth⟦/2⟧ in the feed to create a ⟦3/⟧. It is a white dye when used in the spool of the Sewing Machine with a dyeable clothing item in the feed.",
-"vi": "Hộp Sọ Tiền Sử được đặt vào suốt chỉ của ⟦1⟧Máy May⟦/1⟧ cùng ⟦2⟧Vải⟦/2⟧ ở khay nạp để tạo ra ⟦3/⟧. Khi đặt vào suốt chỉ của Máy May cùng một món trang phục có thể nhuộm màu ở khay nạp, vật phẩm này đóng vai trò thuốc nhuộm màu trắng.",
+"vi": "Đầu Lâu Tiền Sử được đặt vào suốt chỉ của ⟦1⟧Máy May⟦/1⟧ cùng ⟦2⟧Vải⟦/2⟧ ở khay nạp để tạo ra ⟦3/⟧. Khi đặt vào suốt chỉ của Máy May cùng một món trang phục có thể nhuộm màu ở khay nạp, vật phẩm này đóng vai trò thuốc nhuộm màu trắng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1330,7 +1330,7 @@
 },
 "bcddcffaa8": {
 "src": "Gooey, spicy cheese on top of freshly fried tortilla chips.",
-"vi": "Phô mai dẻo, cay trên những miếng bánh tortilla chiên giòn.",
+"vi": "Pho-mát dẻo, cay trên những miếng bánh tortilla chiên giòn.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1392,7 +1392,7 @@
 },
 "bcef1edce1": {
 "src": "Snow Yam is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create a light blue ⟦2⟧Shirt⟦/2⟧ ⟦3/⟧ with a horizontal white stripe in the middle.",
-"vi": "Khoai Từ Tuyết được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧ ⟦3/⟧ màu xanh dương nhạt có sọc ngang màu trắng ở giữa.",
+"vi": "Khoai Lang Tuyết được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧ ⟦3/⟧ màu xanh dương nhạt có sọc ngang màu trắng ở giữa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

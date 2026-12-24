@@ -11,7 +11,7 @@
 },
 "2906541d70": {
 "src": "Winter: ⟦1⟧Lingcod⟦/1⟧, ⟦2⟧Perch⟦/2⟧, ⟦3⟧Squid⟦/3⟧",
-"vi": "Mùa Đông: ⟦1⟧Cá Lingcod⟦/1⟧, ⟦2⟧Cá Rô⟦/2⟧, ⟦3⟧Mực Ống⟦/3⟧",
+"vi": "Mùa Đông: ⟦1⟧Cá Tuyết Trâu⟦/1⟧, ⟦2⟧Cá Rô⟦/2⟧, ⟦3⟧Mực⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -41,7 +41,7 @@
 },
 "290a089227": {
 "src": "It gets pretty cold in my little cabin. I just snuggle up under a huge blanket, and I'm okay.",
-"vi": "Căn nhà nhỏ của em bây giờ khá lạnh. Em cứ rúc vào một cái chăn to, thế là xong.",
+"vi": "Căn nhà nhỏ của chị bây giờ khá lạnh. Chị cứ rúc vào một cái chăn to, thế là xong.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "290d4a3b84": {
 "src": "It was our destiny to be together... I believe that with all my heart!",
-"vi": "Ở bên nhau đúng là định mệnh của hai đứa mình... Em tin điều đó bằng cả trái tim!",
+"vi": "Định mệnh của chúng ta là phải ở bên nhau... Em tin vào điều đó với cả trái tim mình!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -351,7 +351,7 @@
 },
 "294779668b": {
 "src": "I hope Dad's doing okay... he can get depressed in winter, when there's less opportunity for field research.",
-"vi": "Em mong bố vẫn ổn... mùa đông bố hay buồn vì ít có cơ hội đi nghiên cứu thực địa.",
+"vi": "Em hy vọng bố em vẫn ổn... ông có thể bị trầm cảm vào mùa đông, khi ông có ít cơ hội nghiên cứu thực địa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -361,7 +361,7 @@
 },
 "29477b62c9": {
 "src": "The ⟦1⟧Joja Couch⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It is available from the ⟦3⟧Joja Furniture Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Ghế Sofa Joja⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm có sẵn trong ⟦3⟧Danh Mục Nội Thất Joja⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Đi-văng Joja⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm có sẵn trong ⟦3⟧Danh Mục Nội Thất Joja⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -391,7 +391,7 @@
 },
 "294be79c45": {
 "src": "Found All ⟦1⟧Stardrop⟦/1⟧s",
-"vi": "Tìm được tất cả ⟦1⟧Stardrop⟦/1⟧",
+"vi": "Tìm được tất cả ⟦1⟧Sao Sa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -413,7 +413,7 @@
 },
 "294d7d8147": {
 "src": "The ⟦1⟧Small Magnet Ring⟦/1⟧ is a ⟦2⟧ring⟦/2⟧ that can be obtained by breaking ⟦3⟧boxes and barrels⟦/3⟧, or as a ⟦4⟧special monster drop⟦/4⟧, on floors 1-39 of ⟦5⟧The Mines⟦/5⟧.",
-"vi": "⟦1⟧Nhẫn Hút Đồ Nhỏ⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể nhận được khi đập vỡ ⟦3⟧thùng gỗ và thùng phuy⟦/3⟧, hoặc là ⟦4⟧vật phẩm rơi đặc biệt từ quái vật⟦/4⟧ tại các tầng 1–39 của ⟦5⟧Hầm Mỏ⟦/5⟧.",
+"vi": "⟦1⟧Nhẫn Từ Trường Nhỏ⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể nhận được khi đập vỡ ⟦3⟧thùng gỗ và thùng phuy⟦/3⟧, hoặc là ⟦4⟧vật phẩm rơi đặc biệt từ quái vật⟦/4⟧ tại các tầng 1–39 của ⟦5⟧Hầm Mỏ⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -423,7 +423,7 @@
 },
 "294e08fc3b": {
 "src": "The ⟦1⟧Blueberry⟦/1⟧ is a ⟦2⟧fruit⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Blueberry Seeds⟦/4⟧ after 13 days and continues to produce every 4 days after maturity.",
-"vi": "⟦1⟧Quả Việt Quất⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ lấy ⟦2⟧trái cây⟦/2⟧ phát triển từ ⟦4⟧Hạt Giống Việt Quất⟦/4⟧ sau 13 ngày và tiếp tục cho thu hoạch mỗi 4 ngày sau khi trưởng thành.",
+"vi": "⟦1⟧Việt Quất⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ lấy ⟦2⟧trái cây⟦/2⟧ phát triển từ ⟦4⟧Hạt Việt Quất⟦/4⟧ sau 13 ngày và tiếp tục cho thu hoạch mỗi 4 ngày sau khi trưởng thành.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -585,7 +585,7 @@
 },
 "29746d0187": {
 "src": "Ah... Fall. The warm sun drifts low in the sky, casting long shadows over waving fields of gold. It's a beautiful time of year, don't you think?",
-"vi": "A... Mùa thu. Vầng dương ấm áp trôi thấp trên trời, đổ bóng dài trên những cánh đồng vàng rực sóng sánh. Đẹp nhất năm rồi, anh/em có thấy không?",
+"vi": "Ah... Mùa thu. Mặt trời ấm áp, đổ bóng dài trên những cánh đồng vàng gợn sóng. Đây là thời điểm đẹp nhất trong năm, anh/em có thấy thế không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -625,7 +625,7 @@
 },
 "297779f809": {
 "src": "⟦1⟧Cooking:⟦/1⟧ ⟦2⟧Algae Soup⟦/2⟧, ⟦3⟧Pale Broth⟦/3⟧",
-"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Súp Tảo⟦/2⟧, ⟦3⟧Nước Hầm Nhạt⟦/3⟧",
+"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Súp Tảo Biển⟦/2⟧, ⟦3⟧Nước Cốt Nhạt⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -635,7 +635,7 @@
 },
 "29793185ba": {
 "src": "Chance of hooking a ⟦1⟧Woodskip⟦/1⟧ on the ⟦2⟧Forest Farm⟦/2⟧.",
-"vi": "Tỷ lệ câu trúng ⟦1⟧Cá Gỗ⟦/1⟧ tại ⟦2⟧Nông trại Rừng⟦/2⟧.",
+"vi": "Tỷ lệ câu trúng ⟦1⟧Cá Nhảy⟦/1⟧ tại ⟦2⟧Nông trại Rừng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -665,7 +665,7 @@
 },
 "297b90407b": {
 "src": "Having Qi Seasoning in the ⟦1⟧Inventory⟦/1⟧, the refrigerator, or a ⟦2⟧Mini-Fridge⟦/2⟧ will cause any dishes that the player ⟦3⟧cooks⟦/3⟧ to become gold quality. The Qi Seasoning will be consumed on use.",
-"vi": "Khi có Gia Vị Qi trong ⟦1⟧Hành Trang⟦/1⟧, tủ lạnh hoặc ⟦2⟧Tủ Lạnh Mini⟦/2⟧, mọi món ăn người chơi ⟦3⟧nấu⟦/3⟧ đều đạt chất lượng vàng. Gia Vị Qi sẽ bị tiêu hao khi sử dụng.",
+"vi": "Khi có Gia Vị Của Kỳ trong ⟦1⟧Hành Trang⟦/1⟧, tủ lạnh hoặc ⟦2⟧Tủ Lạnh Mini⟦/2⟧, mọi món ăn người chơi ⟦3⟧nấu⟦/3⟧ đều đạt chất lượng vàng. Gia Vị Của Kỳ sẽ bị tiêu hao khi sử dụng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -715,7 +715,7 @@
 },
 "2981fe75e0": {
 "src": "All ⟦1⟧Cooking⟦/1⟧ ⟦2⟧except for ⟦3⟧Bread⟦/3⟧, ⟦4⟧Fried Egg⟦/4⟧, ⟦5⟧Strange Bun⟦/5⟧; the fish dishes he is neutral towards: ⟦6⟧Dish O' The Sea⟦/6⟧, ⟦7⟧Maki Roll⟦/7⟧, & ⟦8⟧Sashimi⟦/8⟧; and the fish dishes he likes: ⟦9⟧Baked Fish⟦/9⟧, ⟦10⟧Carp Surprise⟦/10⟧, ⟦11⟧Chowder⟦/11⟧, ⟦12⟧Crab Cakes⟦/12⟧, ⟦13⟧Crispy Bass⟦/13⟧, ⟦14⟧Escargot⟦/14⟧, ⟦15⟧Fish Stew⟦/15⟧, ⟦16⟧Fish Taco⟦/16⟧, ⟦17⟧Fried Calamari⟦/17⟧, ⟦18⟧Fried Eel⟦/18⟧, ⟦19⟧Lobster Bisque⟦/19⟧, ⟦20⟧Salmon Dinner⟦/20⟧, ⟦21⟧Seafoam Pudding⟦/21⟧, ⟦22/⟧ ⟦23⟧Trout Soup⟦/23⟧⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Món ăn⟦/1⟧ ⟦2⟧trừ ⟦3⟧Bánh Mì⟦/3⟧, ⟦4⟧Trứng Ốp La⟦/4⟧, ⟦5⟧Bánh Lạ⟦/5⟧; các món cá bình thường: ⟦6⟧Món Ăn Biển Cả⟦/6⟧, ⟦7⟧Maki Cuộn⟦/7⟧ và ⟦8⟧Sashimi⟦/8⟧; cùng các món cá thích: ⟦9⟧Cá Nướng⟦/9⟧, ⟦10⟧Cá Chép Bất Ngờ⟦/10⟧, ⟦11⟧Súp Đặc⟦/11⟧, ⟦12⟧Bánh Cua⟦/12⟧, ⟦13⟧Cá Vược Giòn⟦/13⟧, ⟦14⟧Escargot⟦/14⟧, ⟦15⟧Cá Hầm⟦/15⟧, ⟦16⟧Taco Cá⟦/16⟧, ⟦17⟧Mực Chiên Giòn⟦/17⟧, ⟦18⟧Lươn Chiên⟦/18⟧, ⟦19⟧Súp Tôm Hùm⟦/19⟧, ⟦20⟧Bữa Tối Cá Hồi⟦/20⟧, ⟦21⟧Bánh Pudding Bọt Biển⟦/21⟧, ⟦22/⟧ ⟦23⟧Súp Cá Hồi⟦/23⟧⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Món ăn⟦/1⟧ ⟦2⟧trừ ⟦3⟧Bánh Mỳ⟦/3⟧, ⟦4⟧Trứng Rán⟦/4⟧, ⟦5⟧Bánh Bao Kỳ Lạ⟦/5⟧; các món cá bình thường: ⟦6⟧Đĩa Ăn Của Biển⟦/6⟧, ⟦7⟧Cơm Cuộn Rong Biển⟦/7⟧ và ⟦8⟧Gỏi Cá Sống⟦/8⟧; cùng các món cá thích: ⟦9⟧Cá Nướng⟦/9⟧, ⟦10⟧Cá Chép Bất Ngờ⟦/10⟧, ⟦11⟧Súp Nghêu⟦/11⟧, ⟦12⟧Bánh Cua⟦/12⟧, ⟦13⟧Cá Vược Chiên Giòn⟦/13⟧, ⟦14⟧Ốc Sên Tẩm Bơ⟦/14⟧, ⟦15⟧Hải Sản Hầm⟦/15⟧, ⟦16⟧Bánh Mỳ Kẹp Cá⟦/16⟧, ⟦17⟧Mực Ống Chiên Giòn⟦/17⟧, ⟦18⟧Lươn Chiên Giòn⟦/18⟧, ⟦19⟧Súp Tôm Hùm⟦/19⟧, ⟦20⟧Bữa Tối Cá Hồi⟦/20⟧, ⟦21⟧Bánh Pudding Bọt Biển⟦/21⟧, ⟦22/⟧ ⟦23⟧Súp Cá Hồi⟦/23⟧⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -735,7 +735,7 @@
 },
 "298579b388": {
 "src": "When it's raining he'll often stay home all day, or visit ⟦1⟧the Stardrop Saloon⟦/1⟧ for a few hours.",
-"vi": "Khi trời mưa, anh thường ở nhà cả ngày hoặc ghé ⟦1⟧Quán Rượu Stardrop⟦/1⟧ vài tiếng.",
+"vi": "Khi trời mưa, anh thường ở nhà cả ngày hoặc ghé ⟦1⟧Quán Rượu Sao Sa⟦/1⟧ vài tiếng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -775,7 +775,7 @@
 },
 "298ec1bb61": {
 "src": "Fruit Salad is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Gỏi Trái Cây không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Hoa Quả Trộn không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -825,7 +825,7 @@
 },
 "299a9d9813": {
 "src": "⟦1⟧Furnace⟦/1⟧",
-"vi": "⟦1⟧Lò Nung⟦/1⟧",
+"vi": "⟦1⟧Lò Lửa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 27,
@@ -857,7 +857,7 @@
 },
 "299bfb8232": {
 "src": "On Wednesdays in Winter, Haley may say \"I wish someone would bring me a peppermint coffee. Don't even bother, I know you won't be able to make one.\"  This may lead players to believe that Peppermint Coffee is available, and is one of Haley's loved or liked gifts.  In fact, Peppermint Coffee cannot be crafted, cooked, or brewed, and is not available in-game anywhere.  In early game development, Haley would say \"The only thing I like about winter is peppermint coffee... hey, are you even listening?\"",
-"vi": "Vào các ngày Thứ Tư Mùa Đông, Haley có thể nói: \"Ước gì có ai mang cho tôi một ly cà phê bạc hà. Thôi khỏi mất công, tôi biết anh/chị chẳng pha nổi đâu.\" Câu này dễ khiến người chơi tưởng rằng Cà Phê Bạc Hà có tồn tại và là món quà Haley thích. Thực tế, Cà Phê Bạc Hà không thể chế tạo, nấu hay pha và không hề tồn tại trong trò chơi. Ở giai đoạn phát triển sớm, Haley từng nói: \"Thứ duy nhất tôi thích ở Mùa Đông là cà phê bạc hà... này, anh/chị có đang nghe không đấy?\"",
+"vi": "Vào các ngày Thứ Tư Mùa Đông, Haley có thể nói: \"Ước gì có ai mang cho tôi một ly cà-phê bạc hà. Thôi khỏi mất công, tôi biết anh/chị chẳng pha nổi đâu.\" Câu này dễ khiến người chơi tưởng rằng Cà-phê Bạc Hà có tồn tại và là món quà Haley thích. Thực tế, Cà-phê Bạc Hà không thể chế tạo, nấu hay pha và không hề tồn tại trong trò chơi. Ở giai đoạn phát triển sớm, Haley từng nói: \"Thứ duy nhất tôi thích ở Mùa Đông là cà-phê bạc hà... này, anh/chị có đang nghe không đấy?\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -938,7 +938,7 @@
 },
 "29a3120a9b": {
 "src": "⟦1/⟧ ⟦2⟧Linus⟦/2⟧ likes ⟦3⟧Spring Onion⟦/3⟧; is neutral toward ⟦4⟧⟦5⟧All Fish⟦/5⟧⟦/4⟧ (except ⟦6⟧Snail⟦/6⟧)",
-"vi": "⟦1/⟧ ⟦2⟧Linus⟦/2⟧ thích ⟦3⟧Hành Lá⟦/3⟧; bình thường với ⟦4⟧⟦5⟧Tất cả các loại cá⟦/5⟧⟦/4⟧ (ngoại trừ ⟦6⟧Ốc Sên⟦/6⟧)",
+"vi": "⟦1/⟧ ⟦2⟧Linus⟦/2⟧ thích ⟦3⟧Hành Ta⟦/3⟧; bình thường với ⟦4⟧⟦5⟧Tất cả các loại cá⟦/5⟧⟦/4⟧ (ngoại trừ ⟦6⟧Ốc Sên⟦/6⟧)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1088,7 +1088,7 @@
 },
 "29c232afd5": {
 "src": "⟦1⟧Heavy Furnace⟦/1⟧",
-"vi": "⟦1⟧Lò Nung Hạng Nặng⟦/1⟧",
+"vi": "⟦1⟧Lò Lửa Cỡ Đại⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -1120,7 +1120,7 @@
 },
 "29c371ca10": {
 "src": "You know, I should probably start exercising more... this youthful metabolism won't last forever.",
-"vi": "Anh/Chị biết không, chắc em nên chăm tập thể dục hơn... chứ sức trẻ này đâu giữ được mãi.",
+"vi": "Anh/Chị biết không, có lẽ em nên bắt đầu tập thể dục nhiều hơn... cơ thể trẻ trung này đâu có tồn tại mãi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1130,7 +1130,7 @@
 },
 "29c664f5d8": {
 "src": "Where did all these plants come from? It's a surprise, but I'm not complaining...",
-"vi": "Mấy cây này ở đâu ra vậy nhỉ? Bất ngờ thật, nhưng em chẳng phàn nàn đâu...",
+"vi": "Mấy cây này ở đâu ra vậy nhỉ? Bất ngờ thật, nhưng chị chẳng phàn nàn đâu...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1202,7 +1202,7 @@
 },
 "29d342a28c": {
 "src": "⟦1/⟧ ⟦2⟧Mini-Obelisk⟦/2⟧s transport you between two places on the Farm.  They are not consumed on use.",
-"vi": "⟦1/⟧ ⟦2⟧Tháp Đá Mini⟦/2⟧ giúp dịch chuyển qua lại giữa hai vị trí trong Nông Trại. Không bị tiêu hao khi dùng.",
+"vi": "⟦1/⟧ ⟦2⟧Trụ Mini⟦/2⟧ giúp dịch chuyển qua lại giữa hai vị trí trong Nông Trại. Không bị tiêu hao khi dùng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1242,7 +1242,7 @@
 },
 "29e54e9b38": {
 "src": "From repairing old bridges, to fixing buses, to turning piles of rubble into a greenhouse, we've really turned this city around!",
-"vi": "Từ sửa cầu cũ, khôi phục xe buýt, cho đến biến đống đổ nát thành nhà kính, chúng tôi đã thực sự thay da đổi thịt cho nơi này!",
+"vi": "Từ sửa lại cây cầu cũ, nối lại tuyến xe buýt, cho tới biến một đống gạch vụn thành nhà kính, chúng ta thực sự đã thay đổi cả thành phố này!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -1292,7 +1292,7 @@
 },
 "29eb68960c": {
 "src": "Note that placing Seasonal Plants outside ⟦1⟧The Farm⟦/1⟧ in an NPC's path will result in the plant being destroyed.  Refer to the ⟦2⟧Crafting⟦/2⟧ page for maps of safe areas in which to place plants.",
-"vi": "Lưu ý rằng đặt Cây Trồng Theo Mùa bên ngoài ⟦1⟧Nông Trại⟦/1⟧ ngay trên đường đi của NPC sẽ khiến chậu cây bị phá hủy. Tham khảo trang ⟦2⟧Chế Tạo⟦/2⟧ để xem bản đồ các khu vực an toàn khi đặt cây.",
+"vi": "Lưu ý rằng đặt Cây Theo Mùa bên ngoài ⟦1⟧Nông Trại⟦/1⟧ ngay trên đường đi của NPC sẽ khiến chậu cây bị phá hủy. Tham khảo trang ⟦2⟧Chế Tạo⟦/2⟧ để xem bản đồ các khu vực an toàn khi đặt cây.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1302,7 +1302,7 @@
 },
 "29ebc0e48c": {
 "src": "I just saw a songbird flying due west. In Stardew Valley that's a very good omen.",
-"vi": "Em vừa thấy một chú chim hót bay thẳng về hướng tây. Ở Thung Lũng Stardew thì đó là điềm lành lắm đấy.",
+"vi": "Em vừa nhìn thấy một con chim biết hót bay về phía tây. Ở Stardew Valley, đó là một điềm tốt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1392,7 +1392,7 @@
 },
 "29fb43f778": {
 "src": "Radish Salad is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Gỏi Củ Cải không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Rau Trộn Củ Cải không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

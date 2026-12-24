@@ -33,7 +33,7 @@
 },
 "7c05be0c9f": {
 "src": "⟦1⟧Rice Pudding⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.",
-"vi": "⟦1⟧Pudding Gạo⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến trong bếp của ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
+"vi": "⟦1⟧Chè Gạo⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến trong bếp của ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -85,7 +85,7 @@
 },
 "7c0cfed42c": {
 "src": "One Mayonnaise may be requested by ⟦1⟧Blobfish⟦/1⟧, ⟦2⟧Catfish⟦/2⟧, or ⟦3⟧Spook Fish⟦/3⟧ in ⟦4⟧Fish Pond quests⟦/4⟧.",
-"vi": "Một Sốt Mayonnaise có thể được ⟦1⟧Cá Blob⟦/1⟧, ⟦2⟧Cá Trê⟦/2⟧ hoặc ⟦3⟧Cá Ma Quái⟦/3⟧ yêu cầu trong các ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧.",
+"vi": "Một Sốt Mayonnaise có thể được ⟦1⟧Cá Giọt Nước⟦/1⟧, ⟦2⟧Cá Trê⟦/2⟧ hoặc ⟦3⟧Cá Ma Quái⟦/3⟧ yêu cầu trong các ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -125,7 +125,7 @@
 },
 "7c11260373": {
 "src": "It's a jersey for the Zuzu City Tunnelers.",
-"vi": "Áo đấu của đội Tunnelers thành phố Zuzu.",
+"vi": "Áo đấu của đội Tunnelers Thành Phố Zuzu.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -175,7 +175,7 @@
 },
 "7c1eaa1f30": {
 "src": "Any fish caught using a ⟦1⟧Training Rod⟦/1⟧ has its size set to the minimum and its quality set to normal, overriding the above procedure.⟦2/⟧",
-"vi": "Mọi con cá câu bằng ⟦1⟧Cần Câu Tập⟦/1⟧ đều bị ấn định kích thước tối thiểu và chất lượng thường, ghi đè toàn bộ cơ chế tính ở trên.⟦2/⟧",
+"vi": "Mọi con cá câu bằng ⟦1⟧Cần Câu Tập Sự⟦/1⟧ đều bị ấn định kích thước tối thiểu và chất lượng thường, ghi đè toàn bộ cơ chế tính ở trên.⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -265,7 +265,7 @@
 },
 "7c3c5dca0c": {
 "src": "⟦1⟧Blobfish⟦/1⟧",
-"vi": "⟦1⟧Cá Blob⟦/1⟧",
+"vi": "⟦1⟧Cá Giọt Nước⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -347,7 +347,7 @@
 },
 "7c4c725166": {
 "src": "⟦1⟧Krobus⟦/1⟧ in ⟦2⟧The Sewers⟦/2⟧ sells a limited quantity (50) ⟦3⟧Slime⟦/3⟧s for ⟦4/⟧ each.",
-"vi": "⟦1⟧Krobus⟦/1⟧ trong ⟦2⟧Cống Ngầm⟦/2⟧ bán số lượng giới hạn (50) ⟦3⟧Chất Nhờn⟦/3⟧ với giá ⟦4/⟧ mỗi cái.",
+"vi": "⟦1⟧Krobus⟦/1⟧ trong ⟦2⟧Cống Ngầm⟦/2⟧ bán số lượng giới hạn (50) ⟦3⟧Slime⟦/3⟧ với giá ⟦4/⟧ mỗi cái.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -357,7 +357,7 @@
 },
 "7c4dbdb654": {
 "src": "Copper ore can be smelted in a ⟦1⟧Furnace⟦/1⟧ to create a ⟦2⟧Copper Bar⟦/2⟧. The smelting requires 5 copper ore and 1 ⟦3⟧coal⟦/3⟧ to begin and takes 30 in-game minutes to complete.",
-"vi": "Quặng Đồng có thể nung trong ⟦1⟧Lò Nung⟦/1⟧ để tạo thành ⟦2⟧Thỏi Đồng⟦/2⟧. Quá trình nung cần 5 Quặng Đồng cùng 1 ⟦3⟧Than⟦/3⟧ và mất 30 phút trong game để hoàn thành.",
+"vi": "Quặng Đồng có thể nung trong ⟦1⟧Lò Lửa⟦/1⟧ để tạo thành ⟦2⟧Thỏi Đồng⟦/2⟧. Quá trình nung cần 5 Quặng Đồng cùng 1 ⟦3⟧Than Đá⟦/3⟧ và mất 30 phút trong game để hoàn thành.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -377,7 +377,7 @@
 },
 "7c51eeaf43": {
 "src": "Pike can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 3 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The primary output is yellow Pike ⟦2⟧Roe⟦/2⟧ (⟦3/⟧), but ⟦4⟧Bug Meat⟦/4⟧ is also possible starting at population 9.",
-"vi": "Có thể thả Cá Chó vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sẽ sinh sản sau mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ Chó màu vàng (⟦3/⟧), nhưng từ mốc 9 con trở lên ao cũng có thể tạo ra ⟦4⟧Thịt Côn Trùng⟦/4⟧.",
+"vi": "Có thể thả Cá Măng vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sẽ sinh sản sau mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ Chó màu vàng (⟦3/⟧), nhưng từ mốc 9 con trở lên ao cũng có thể tạo ra ⟦4⟧Thịt Côn Trùng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -407,7 +407,7 @@
 },
 "7c56b7b8e3": {
 "src": "Ah... that smell of fresh dirt. There's nothing quite like it. You can just tell the air is clean here... it feels good in the lungs.",
-"vi": "A... mùi đất mới. Chẳng gì sánh được. Hít một hơi là biết ngay không khí ở đây trong lành cỡ nào... sảng khoái cả người.",
+"vi": "A... mùi đất mới xới. Chẳng có gì giống được nó. Ở đây không khí trong lành thấy rõ... hít vào phổi thật dễ chịu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -427,7 +427,7 @@
 },
 "7c5b11c8f7": {
 "src": "Certain ⟦1⟧cooked dishes⟦/1⟧ will temporarily increase fishing level. ⟦2⟧Qi Seasoning⟦/2⟧ can be applied to further increase the stat buff for dishes cooked by the player.",
-"vi": "Một số ⟦1⟧món ăn nấu chín⟦/1⟧ sẽ tạm thời tăng cấp Câu Cá. Có thể dùng ⟦2⟧Gia Vị Qi⟦/2⟧ để tăng thêm hiệu ứng chỉ số cho các món do người chơi tự nấu.",
+"vi": "Một số ⟦1⟧món ăn nấu chín⟦/1⟧ sẽ tạm thời tăng cấp Câu Cá. Có thể dùng ⟦2⟧Gia Vị Của Kỳ⟦/2⟧ để tăng thêm hiệu ứng chỉ số cho các món do người chơi tự nấu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -529,7 +529,7 @@
 },
 "7c6ce97006": {
 "src": "Spring Onion is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧ ⟦3⟧Spring Shirt⟦/3⟧.",
-"vi": "Hành Lá được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Mùa Xuân⟦/3⟧.",
+"vi": "Hành Ta được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Mùa Xuân⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -549,7 +549,7 @@
 },
 "7c6e759535": {
 "src": "I have to go into town today. Don't work too hard, and eat something good for lunch!",
-"vi": "Hôm nay em phải vào thị trấn. Mình đừng làm quá sức, trưa nhớ ăn gì ngon ngon nhé!",
+"vi": "Em phải đi vào thị trấn chút. Đừng làm việc quá sức, và ăn một cái gì đó tốt cho bữa trưa nhé anh yêu/chị yêu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -589,7 +589,7 @@
 },
 "7c78c72f52": {
 "src": "The special requirements necessary to hook an Angler are:⟦1/⟧",
-"vi": "Các điều kiện đặc biệt cần thiết để câu được Cá Cần Câu gồm:⟦1/⟧",
+"vi": "Các điều kiện đặc biệt cần thiết để câu được Cá Lồng Đèn gồm:⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -804,7 +804,7 @@
 },
 "7c8ec1dc51": {
 "src": "Despite being listed as \"A gourmet cooking ingredient\" there are no cooking recipes that use it, but it is used to make the ⟦1⟧Rain Totem⟦/1⟧.",
-"vi": "Dù được mô tả là \"Một nguyên liệu nấu ăn thượng hạng\", không có công thức nấu ăn nào dùng vật phẩm này, nhưng nó được dùng để chế tạo ⟦1⟧Vật Tổ Cầu Mưa⟦/1⟧.",
+"vi": "Dù được mô tả là \"Một nguyên liệu nấu ăn thượng hạng\", không có công thức nấu ăn nào dùng vật phẩm này, nhưng nó được dùng để chế tạo ⟦1⟧Cọc Mưa⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -856,7 +856,7 @@
 },
 "7c9a304a5b": {
 "src": "Dear <player>,⟦1/⟧⟦2/⟧Thank you so much for the leeks. They look fresh and delicious. George will love them.⟦3/⟧⟦4/⟧Today, I'm going to surprise him with 12 little gift-wrapped treasures (thanks to you!). Stop by if you want to be there!⟦5/⟧⟦6/⟧-Evelyn⟦7/⟧⟦8/⟧P.S. Please accept this gift. I think you'll enjoy it!",
-"vi": "Gửi [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn cháu rất nhiều về đống hành ba-rô. Chúng rất tươi ngon. George nhất định sẽ thích nó.⟦3/⟧⟦4/⟧Hôm nay, ta sẽ tạo bất ngờ cho ông ấy bằng 12 gói quà kho báu nhỏ nhắn xinh xắn (nhờ có cháu đấy!). Nếu được thì cháu hãy ghé qua chỗ bà nhé!⟦5/⟧⟦6/⟧-Evelyn⟦7/⟧⟦8/⟧P.S. Mong cháu sẽ thích món quà này!",
+"vi": "Gửi [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn cháu rất nhiều về đống tỏi tây. Chúng rất tươi ngon. George nhất định sẽ thích nó.⟦3/⟧⟦4/⟧Hôm nay, ta sẽ tạo bất ngờ cho ông ấy bằng 12 gói quà kho báu nhỏ nhắn xinh xắn (nhờ có cháu đấy!). Nếu được thì cháu hãy ghé qua chỗ bà nhé!⟦5/⟧⟦6/⟧-Evelyn⟦7/⟧⟦8/⟧P.S. Mong cháu sẽ thích món quà này!",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -969,7 +969,7 @@
 },
 "7cab2e5ca3": {
 "src": "Five Warp Totem: Beach are the reward for completing the ⟦1/⟧.",
-"vi": "5 Tượng Dịch Chuyển: Biển là phần thưởng khi hoàn thành ⟦1/⟧.",
+"vi": "5 Cọc Dịch Chuyển: Biển là phần thưởng khi hoàn thành ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -979,7 +979,7 @@
 },
 "7cab30bcc9": {
 "src": "Rotten Plant can be used in ⟦1⟧dyeing⟦/1⟧, serving as an orange dye at the dye pots, located in ⟦2⟧Emily⟦/2⟧'s and ⟦3⟧Haley⟦/3⟧'s house, ⟦4⟧2 Willow Lane⟦/4⟧.",
-"vi": "Thực Vật Thối Rữa có thể dùng trong việc ⟦1⟧nhuộm màu⟦/1⟧, đóng vai trò thuốc nhuộm màu cam tại các hũ thuốc nhuộm trong nhà của ⟦2⟧Emily⟦/2⟧ và ⟦3⟧Haley⟦/3⟧, tại ⟦4⟧Số 2 Đường Cây Liễu⟦/4⟧.",
+"vi": "Cây Thối có thể dùng trong việc ⟦1⟧nhuộm màu⟦/1⟧, đóng vai trò thuốc nhuộm màu cam tại các hũ thuốc nhuộm trong nhà của ⟦2⟧Emily⟦/2⟧ và ⟦3⟧Haley⟦/3⟧, tại ⟦4⟧Số 2 Đường Cây Liễu⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1029,7 +1029,7 @@
 },
 "7cb456dfb5": {
 "src": "After becoming the player's spouse or roommate, the villager moves into the player's house and their friendship meter expands to fourteen hearts. After reaching 12.5 hearts (3125 points), the villager will give the player a ⟦1⟧stardrop⟦/1⟧ if the player has not received a stardrop in this manner previously.",
-"vi": "Sau khi trở thành vợ/chồng hoặc bạn cùng phòng, dân làng sẽ chuyển vào nhà của người chơi và thanh tình bạn của họ được mở rộng lên 14 tim. Sau khi đạt 12,5 tim (3125 điểm), dân làng đó sẽ tặng người chơi một quả ⟦1⟧Stardrop⟦/1⟧ nếu trước đây chưa từng nhận Stardrop theo cách này.",
+"vi": "Sau khi trở thành vợ/chồng hoặc bạn cùng phòng, dân làng sẽ chuyển vào nhà của người chơi và thanh tình bạn của họ được mở rộng lên 14 tim. Sau khi đạt 12,5 tim (3125 điểm), dân làng đó sẽ tặng người chơi một quả ⟦1⟧Sao Sa⟦/1⟧ nếu trước đây chưa từng nhận Sao Sa theo cách này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1059,7 +1059,7 @@
 },
 "7cbf42a3ea": {
 "src": "⟦1/⟧ (if using ⟦2⟧Rice⟦/2⟧ from the ⟦3⟧Mill⟦/3⟧ and ⟦4⟧Vinegar⟦/4⟧ from a ⟦5⟧keg⟦/5⟧)",
-"vi": "⟦1/⟧ (nếu dùng ⟦2⟧Gạo⟦/2⟧ từ ⟦3⟧Cối Xay⟦/3⟧ và ⟦4⟧Giấm⟦/4⟧ từ ⟦5⟧Thùng Ủ⟦/5⟧)",
+"vi": "⟦1/⟧ (nếu dùng ⟦2⟧Gạo⟦/2⟧ từ ⟦3⟧Cối Xay⟦/3⟧ và ⟦4⟧Giấm⟦/4⟧ từ ⟦5⟧Thùng Chứa⟦/5⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1089,7 +1089,7 @@
 },
 "7cc24d0f5f": {
 "src": "⟦1⟧Bok Choy Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Cải Thìa⟦/1⟧",
+"vi": "⟦1⟧Hạt Cải Thìa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1192,7 +1192,7 @@
 },
 "7cd6ad3f6a": {
 "src": "Glass Shards are used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Officer Uniform⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a blue dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Mảnh Vỡ Thủy Tinh được đặt vào suốt chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Đồng Phục Cảnh Sát⟦/2⟧. ⟦3/⟧ Vật phẩm này có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm xanh dương tại các hũ nhuộm trong nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ ở ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Mảnh Thủy Tinh được đặt vào suốt chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Đồng Phục Cảnh Sát⟦/2⟧. ⟦3/⟧ Vật phẩm này có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm xanh dương tại các hũ nhuộm trong nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ ở ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1282,7 +1282,7 @@
 },
 "7ce7c667de": {
 "src": "Because it is a \"cooked\" item, it cannot be added to the ⟦1⟧Luau⟦/1⟧ soup.",
-"vi": "Vì được tính là món \"đã nấu\", vật phẩm này không thể bỏ vào nồi súp tại ⟦1⟧Tiệc Luau⟦/1⟧.",
+"vi": "Vì được tính là món \"đã nấu\", vật phẩm này không thể bỏ vào nồi súp tại ⟦1⟧Tiệc Bãi Biển⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -1363,7 +1363,7 @@
 },
 "7cf66ebfd9": {
 "src": "The ⟦1⟧Chub⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in ⟦3⟧the mountain lake⟦/3⟧ and the ⟦4⟧Cindersap Forest River⟦/4⟧ during all seasons.  Unlike most fish found in the Forest River, it cannot be caught in ⟦5⟧Pelican Town⟦/5⟧. It can also be gifted by a ⟦6⟧pet⟦/6⟧ cat with max ⟦7⟧friendship⟦/7⟧. It may also randomly appear in ⟦8⟧Krobus⟦/8⟧' shop on ⟦9⟧Wednesdays⟦/9⟧ for ⟦10/⟧, or at the ⟦11⟧Traveling Cart⟦/11⟧ for ⟦12/⟧.",
-"vi": "⟦1⟧Cá Vây⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu tại ⟦3⟧hồ trên núi⟦/3⟧ và ⟦4⟧sông Rừng Cindersap⟦/4⟧ vào tất cả các mùa. Khác với hầu hết các loài cá ở sông Rừng, loài này không thể câu ở ⟦5⟧Thị Trấn Pelican⟦/5⟧. Nó cũng có thể được mèo ⟦6⟧thú cưng⟦/6⟧ đạt tối đa ⟦7⟧độ thân thiện⟦/7⟧ tặng. Ngoài ra còn có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦8⟧Krobus⟦/8⟧ vào ⟦9⟧Thứ Tư⟦/9⟧ với giá ⟦10/⟧, hoặc tại ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ với giá ⟦12/⟧.",
+"vi": "⟦1⟧Cá Bống⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu tại ⟦3⟧hồ trên núi⟦/3⟧ và ⟦4⟧sông Rừng Cindersap⟦/4⟧ vào tất cả các mùa. Khác với hầu hết các loài cá ở sông Rừng, loài này không thể câu ở ⟦5⟧Thị Trấn Pelican⟦/5⟧. Nó cũng có thể được mèo ⟦6⟧thú cưng⟦/6⟧ đạt tối đa ⟦7⟧độ thân thiện⟦/7⟧ tặng. Ngoài ra còn có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦8⟧Krobus⟦/8⟧ vào ⟦9⟧Thứ Tư⟦/9⟧ với giá ⟦10/⟧, hoặc tại ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ với giá ⟦12/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1373,7 +1373,7 @@
 },
 "7cf7f165bf": {
 "src": "⟦1⟧Jodi⟦/1⟧ requests a Largemouth Bass in the ⟦2⟧\"Fish Casserole\" quest⟦/2⟧ once you've reached 4 hearts with her.  The reward is a cutscene at Jodi's house.",
-"vi": "⟦1⟧Jodi⟦/1⟧ yêu cầu một con Cá Bass Miệng Lớn trong ⟦2⟧nhiệm vụ \"Cá Hầm\"⟦/2⟧ khi anh/chị đạt 4 tim với cô ấy. Phần thưởng là một hoạt cảnh tại nhà Jodi.",
+"vi": "⟦1⟧Jodi⟦/1⟧ yêu cầu một con Cá Vược Miệng Rộng trong ⟦2⟧nhiệm vụ \"Cá Hầm\"⟦/2⟧ khi anh/chị đạt 4 tim với cô ấy. Phần thưởng là một hoạt cảnh tại nhà Jodi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

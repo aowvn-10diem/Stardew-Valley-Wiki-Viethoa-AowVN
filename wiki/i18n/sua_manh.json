@@ -34,7 +34,7 @@
 "Boiler Room (Remixed)": "Phòng Súp-de (phối lại)"
 },
 "Houses 8 barn-dwelling animals. Allows animals to give birth. Unlocks goats.": {
-"Houses 8 barn-dwelling animals. Allows animals to give birth. Unlocks goats.": "Chứa 8 loài vật nuôi trong chuồng bò. Cho phép vật nuôi sinh sản. Mở khóa dê."
+"Houses 8 barn-dwelling animals. Allows animals to give birth. Unlocks goats.": "Chứa 8 loài vật nuôi trong chuồng gia súc. Cho phép vật nuôi sinh sản. Mở khóa dê."
 },
 "; +1% to overall monster spawn chance": {
 "15% more": "Thêm 15%",
@@ -63,7 +63,7 @@
 "Sticky Bundle": "Gói Keo Dính"
 },
 "A recipe to make Deluxe Retaining Soil": {
-"A recipe to make Deluxe Retaining Soil": "Công thức chế tạo Đất Giữ Ẩm Cao Cấp"
+"A recipe to make Deluxe Retaining Soil": "Công thức chế tạo Phân Bón Giữ Nước Cao Cấp"
 },
 "(if made with homemade": {
 "(if made with homemade": "(nếu tự làm"
@@ -142,13 +142,13 @@
 "The contents of an Artifact Spot are determined by": "Vật phẩm tại Điểm Cổ Vật được xác định bởi",
 ", using data from": ", dùng dữ liệu từ",
 "(for artifacts) and": "(cho cổ vật) và",
-"(for extra items). The random number generator is seeded by the save game ID, the days played, the location and the number of treasure totems used. However, the number of treasure totems used is not used for the seed to check for Calico Eggs and the first round on Ginger Island. Each item is checked sequentially to see whether a random number is less than the item's specified chance; the first item that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given item is smaller than the value in the input file, because it can only be found if all previous artifacts failed their tests. Extra items are affected the most strongly, because they are checked last, and therefore they are less likely in winter (by 50%) and in spring (by 6.25%).": "(cho vật phẩm phụ). Bộ sinh số ngẫu nhiên được khởi tạo (seed) theo ID tệp lưu, số ngày đã chơi, địa điểm và số Tượng Thần Kho Báu đã dùng. Tuy nhiên, số Tượng Thần Kho Báu đã dùng không được tính vào seed khi kiểm tra Trứng Calico và lượt đầu tiên trên Đảo Gừng. Từng vật phẩm được kiểm tra lần lượt xem một số ngẫu nhiên có nhỏ hơn tỷ lệ quy định của vật phẩm đó hay không; vật phẩm đầu tiên đạt sẽ là vật phẩm tìm được. Hệ quả của thuật toán này là tỷ lệ thực tế tìm được một vật phẩm nhỏ hơn giá trị trong tệp đầu vào, vì vật phẩm đó chỉ có thể xuất hiện khi mọi cổ vật đứng trước đều không đạt. Vật phẩm phụ bị ảnh hưởng nhiều nhất vì được kiểm tra sau cùng, do đó chúng ít xuất hiện hơn vào Mùa Đông (giảm 50%) và Mùa Xuân (giảm 6.25%)."
+"(for extra items). The random number generator is seeded by the save game ID, the days played, the location and the number of treasure totems used. However, the number of treasure totems used is not used for the seed to check for Calico Eggs and the first round on Ginger Island. Each item is checked sequentially to see whether a random number is less than the item's specified chance; the first item that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given item is smaller than the value in the input file, because it can only be found if all previous artifacts failed their tests. Extra items are affected the most strongly, because they are checked last, and therefore they are less likely in winter (by 50%) and in spring (by 6.25%).": "(cho vật phẩm phụ). Bộ sinh số ngẫu nhiên được khởi tạo (seed) theo ID tệp lưu, số ngày đã chơi, địa điểm và số Cọc Kho Báu đã dùng. Tuy nhiên, số Cọc Kho Báu đã dùng không được tính vào seed khi kiểm tra Trứng Calico và lượt đầu tiên trên Đảo Gừng. Từng vật phẩm được kiểm tra lần lượt xem một số ngẫu nhiên có nhỏ hơn tỷ lệ quy định của vật phẩm đó hay không; vật phẩm đầu tiên đạt sẽ là vật phẩm tìm được. Hệ quả của thuật toán này là tỷ lệ thực tế tìm được một vật phẩm nhỏ hơn giá trị trong tệp đầu vào, vì vật phẩm đó chỉ có thể xuất hiện khi mọi cổ vật đứng trước đều không đạt. Vật phẩm phụ bị ảnh hưởng nhiều nhất vì được kiểm tra sau cùng, do đó chúng ít xuất hiện hơn vào Mùa Đông (giảm 50%) và Mùa Xuân (giảm 6.25%)."
 },
 "Once the player has a|, they have the chance to dig up an unseen|. If the player has seen all possible secret notes, or doesn't have the magnifying glass, or the random check to produce a note fails, they will instead receive a|. The chance for the random check succeeding and providing a secret note ranges from 12% to 80% depending upon how many notes have been seen, giving a 1.32 to 8.8% chance for this step to give a secret note. See|in the game code, and|in the game files.": {
 "Once the player has a": "Khi người chơi đã có",
 "Magnifying Glass": "Kính Lúp",
 ", they have the chance to dig up an unseen": ", sẽ có cơ hội đào được một tờ chưa từng thấy trong số các",
-"Secret Note": "Ghi Chú Bí Mật",
+"Secret Note": "Mật Thư",
 ". If the player has seen all possible secret notes, or doesn't have the magnifying glass, or the random check to produce a note fails, they will instead receive a": ". Nếu người chơi đã xem hết mọi ghi chú bí mật có thể có, chưa có kính lúp, hoặc lượt kiểm tra ngẫu nhiên để tạo ghi chú thất bại, người chơi sẽ nhận được",
 ". The chance for the random check succeeding and providing a secret note ranges from 12% to 80% depending upon how many notes have been seen, giving a 1.32 to 8.8% chance for this step to give a secret note. See": ". Tỷ lệ lượt kiểm tra ngẫu nhiên thành công và cho ra ghi chú bí mật dao động từ 12% đến 80% tùy theo số ghi chú đã thấy, tức bước này có 1.32 đến 8.8% cơ hội cho ra ghi chú bí mật. Xem",
 "in the game code, and": "trong mã nguồn game, và",
@@ -216,9 +216,9 @@
 "in the game code.": "trong mã nguồn game."
 },
 "Crab pot contents are determined by|. For mariners, there is no chance of junk, and all creatures are equally likely. For non-mariners, there is a 20% chance of junk, then each creature is checked sequentially using the chances specified in|. One result of this algorithm is that the actual chance of finding a given creature is smaller than the value in the input file, because it can only be found if junk items and all previous creatures failed their tests. If no creature is found, the code falls back to trash; this adds 18% more chance of trash (for both ocean and freshwater crab pots). Note that the order in which catches are checked is not the same as the order in the|table (see Discussion for more details).": {
-"Crab pot contents are determined by": "Vật phẩm trong Lồng Cua được xác định bởi",
+"Crab pot contents are determined by": "Vật phẩm trong Bẫy Cua được xác định bởi",
 ". For mariners, there is no chance of junk, and all creatures are equally likely. For non-mariners, there is a 20% chance of junk, then each creature is checked sequentially using the chances specified in": ". Với nghề Thợ Lặn, không có tỷ lệ ra rác và mọi sinh vật có khả năng như nhau. Nếu không có nghề Thợ Lặn, có 20% tỷ lệ ra rác, sau đó từng sinh vật được kiểm tra lần lượt theo tỷ lệ quy định trong",
-". One result of this algorithm is that the actual chance of finding a given creature is smaller than the value in the input file, because it can only be found if junk items and all previous creatures failed their tests. If no creature is found, the code falls back to trash; this adds 18% more chance of trash (for both ocean and freshwater crab pots). Note that the order in which catches are checked is not the same as the order in the": ". Hệ quả của thuật toán này là tỷ lệ thực tế bắt được một sinh vật nhỏ hơn giá trị trong tệp đầu vào, vì sinh vật đó chỉ xuất hiện khi lượt rác và mọi sinh vật đứng trước đều không đạt. Nếu không có sinh vật nào, mã sẽ trả về rác; điều này cộng thêm 18% tỷ lệ ra rác (cho cả lồng cua nước mặn lẫn nước ngọt). Lưu ý rằng thứ tự kiểm tra các loại bắt được không giống thứ tự trong bảng",
+". One result of this algorithm is that the actual chance of finding a given creature is smaller than the value in the input file, because it can only be found if junk items and all previous creatures failed their tests. If no creature is found, the code falls back to trash; this adds 18% more chance of trash (for both ocean and freshwater crab pots). Note that the order in which catches are checked is not the same as the order in the": ". Hệ quả của thuật toán này là tỷ lệ thực tế bắt được một sinh vật nhỏ hơn giá trị trong tệp đầu vào, vì sinh vật đó chỉ xuất hiện khi lượt rác và mọi sinh vật đứng trước đều không đạt. Nếu không có sinh vật nào, mã sẽ trả về rác; điều này cộng thêm 18% tỷ lệ ra rác (cho cả bẫy cua nước mặn lẫn nước ngọt). Lưu ý rằng thứ tự kiểm tra các loại bắt được không giống thứ tự trong bảng",
 "table (see Discussion for more details).": "(xem trang Thảo luận để biết thêm chi tiết)."
 },
 "in the game files. The value of|is 0.45 for the Beach Farm pond while it is 0.2 everywhere else.": {
@@ -323,7 +323,7 @@
 ". It Checks whether the player has not moved in 800ms and at least 100ms has passed and increases health and energy by 1.": ". Mã kiểm tra xem người chơi có đứng yên trong 800ms và đã qua ít nhất 100ms hay chưa, rồi tăng máu và năng lượng thêm 1."
 },
 "An Enricher applied to each type of sprinkler": {
-"An Enricher applied to each type of sprinkler": "Máy Bón Phân gắn trên từng loại béc tưới"
+"An Enricher applied to each type of sprinkler": "Máy Bón Phân gắn trên từng loại vòi tưới cây"
 },
 "in the game code for where it appears to check for a mature fairy rose using an internal flag, see|where it tries to set that flag, but incorrectly uses|and all of Crop to see that|is only ever set to true for a regrowable crop or a forage crop spawned outside the farm.": {
 "See": "Xem",
@@ -336,17 +336,17 @@
 "The selection area for maps at character creation.": "Khu vực chọn bản đồ khi tạo nhân vật."
 },
 "Farm Pond with Crab Pots": {
-"Farm Pond with Crab Pots": "Ao nông trại có đặt Lồng Cua"
+"Farm Pond with Crab Pots": "Ao nông trại có đặt Bẫy Cua"
 },
 ", Sunflower Seeds are substituted for Sunflowers before XP is calculated. Therefore, the price of Sunflower Seeds is used.": {
 "In": "Trong",
-", Sunflower Seeds are substituted for Sunflowers before XP is calculated. Therefore, the price of Sunflower Seeds is used.": ", Hạt Giống Hướng Dương được thay cho Hoa Hướng Dương trước khi tính XP. Vì vậy, giá của Hạt Giống Hướng Dương được dùng để tính."
+", Sunflower Seeds are substituted for Sunflowers before XP is calculated. Therefore, the price of Sunflower Seeds is used.": ", Hạt Hướng Dương được thay cho Hướng Dương trước khi tính XP. Vì vậy, giá của Hạt Hướng Dương được dùng để tính."
 },
 "(Saturday only)": {
 "(Saturday only)": "(chỉ vào Thứ Bảy)"
 },
 "Soil with Basic Fertilizer": {
-"Soil with Basic Fertilizer": "Đất bón Phân Bón Cơ Bản"
+"Soil with Basic Fertilizer": "Đất bón Phân Bón Thường"
 },
 "Soil with Deluxe Fertilizer": {
 "Soil with Deluxe Fertilizer": "Đất bón Phân Bón Cao Cấp"
@@ -439,7 +439,7 @@
 "adds": "sẽ thêm",
 "to active dialogue events, while completing the Greenhouse via the": "vào các sự kiện hội thoại đang hoạt động, còn việc hoàn thành Nhà Kính qua",
 "does not. The cutscene in which": "thì không. Đoạn cắt cảnh trong đó",
-"gives the player the Garden Pot (and recipe) specifies that the active dialogue event": "tặng người chơi Chậu Trồng Cây (kèm công thức) yêu cầu sự kiện hội thoại",
+"gives the player the Garden Pot (and recipe) specifies that the active dialogue event": "tặng người chơi Chậu Cây (kèm công thức) yêu cầu sự kiện hội thoại",
 "not be in progress. Therefore, the Joja route skips that requirement, so the cutscene can take place immediately.": "không đang diễn ra. Vì vậy, lộ trình Joja bỏ qua yêu cầu đó và đoạn cắt cảnh có thể diễn ra ngay."
 },
 "Gift from Mayor Lewis": {
@@ -466,7 +466,7 @@
 },
 "In the game data (|) the type assigned to Green Algae is \"Fish\", but it is not assigned the Fish category (|). The label displayed in-game and most uses are controlled by the category.": {
 "In the game data (": "Trong dữ liệu game (",
-") the type assigned to Green Algae is \"Fish\", but it is not assigned the Fish category (": ") loại được gán cho Tảo Xanh là \"Fish\", nhưng nó không được gán danh mục Thủy sản (",
+") the type assigned to Green Algae is \"Fish\", but it is not assigned the Fish category (": ") loại được gán cho Tảo Lục là \"Fish\", nhưng nó không được gán danh mục Thủy sản (",
 "). The label displayed in-game and most uses are controlled by the category.": "). Nhãn hiển thị trong game và phần lớn công dụng đều do danh mục quyết định."
 },
 "You can give Haley up to two gifts per week (plus one on her birthday), which will raise or lower her|with you. Gifts on her birthday (|) will have 8× effect and show a unique dialogue.|For loved gifts, Haley responds": {
@@ -478,7 +478,7 @@
 },
 "Screenshot from": {
 "Screenshot from": "Ảnh chụp màn hình từ",
-"Dev Update 13 referencing peppermint coffee": "Dev Update 13 nhắc đến cà phê bạc hà"
+"Dev Update 13 referencing peppermint coffee": "Dev Update 13 nhắc đến cà-phê bạc hà"
 },
 "The hat shop in": {
 "The hat shop in": "Cửa hàng mũ vào",
@@ -496,8 +496,8 @@
 "in the game code. While|suggests that a fishing level of 5 is needed to hook an Ice Pip, the data in|, which does not have any level conditions, overrides it. This means that there is no fishing level requirement to hook an Ice Pip.": {
 "See": "Xem",
 "in the game code. While": "trong mã nguồn game. Dù",
-"suggests that a fishing level of 5 is needed to hook an Ice Pip, the data in": "cho thấy cần cấp câu cá 5 để câu được Cá Băng Nhỏ, dữ liệu trong",
-", which does not have any level conditions, overrides it. This means that there is no fishing level requirement to hook an Ice Pip.": ", vốn không có điều kiện cấp độ nào, sẽ ghi đè lên. Điều này có nghĩa là không cần cấp câu cá nào để câu được Cá Băng Nhỏ."
+"suggests that a fishing level of 5 is needed to hook an Ice Pip, the data in": "cho thấy cần cấp câu cá 5 để câu được Cá Băng, dữ liệu trong",
+", which does not have any level conditions, overrides it. This means that there is no fishing level requirement to hook an Ice Pip.": ", vốn không có điều kiện cấp độ nào, sẽ ghi đè lên. Điều này có nghĩa là không cần cấp câu cá nào để câu được Cá Băng."
 },
 "variety of other ways": {
 "variety of other ways": "nhiều cách khác"
@@ -597,7 +597,7 @@
 "in the game code. The Mushroom Tree type is 7. Mushroom types indexes are listed in": "trong mã nguồn game. Loại của Cây Nấm là 7. Chỉ mục các loại nấm được liệt kê trong"
 },
 "The statue when it is gifted a sweet gem berry": {
-"The statue when it is gifted a sweet gem berry": "Bức tượng khi được tặng một Quả Ngọc Ngọt"
+"The statue when it is gifted a sweet gem berry": "Bức tượng khi được tặng một Dâu Ngọc Ngọt Ngào"
 },
 "Orange Tree hit by lightning": {
 "Orange Tree hit by lightning": "Cây cam bị sét đánh"
@@ -637,7 +637,7 @@
 "Pomegranate Tree hit by lightning": "Cây lựu bị sét đánh"
 },
 "A Pressure Nozzle applied to each type of sprinkler": {
-"A Pressure Nozzle applied to each type of sprinkler": "Đầu Phun Áp Lực gắn trên từng loại béc tưới"
+"A Pressure Nozzle applied to each type of sprinkler": "Đầu Phun Áp Lực gắn trên từng loại vòi tưới cây"
 },
 "A prize ticket machine on prize 13": {
 "A prize ticket machine on prize 13": "Máy Vé Đổi Thưởng đang ở phần thưởng thứ 13"
@@ -756,7 +756,7 @@
 },
 "Similarly to|, the game generates a random number between 0 and 1, and if it is less than 0.33, then a Petrified Slime will spawn. This repeats until the random number is greater than or equal to 0.33, at which point the chance for an extra Petrified Slime ends. See game code in": {
 "Similarly to": "Tương tự",
-", the game generates a random number between 0 and 1, and if it is less than 0.33, then a Petrified Slime will spawn. This repeats until the random number is greater than or equal to 0.33, at which point the chance for an extra Petrified Slime ends. See game code in": ", game tạo một số ngẫu nhiên từ 0 đến 1, nếu số này nhỏ hơn 0.33 thì sẽ có thêm một Chất Nhờn Hóa Đá. Quá trình lặp lại cho đến khi số ngẫu nhiên lớn hơn hoặc bằng 0.33, khi đó cơ hội nhận thêm Chất Nhờn Hóa Đá kết thúc. Xem mã nguồn game tại"
+", the game generates a random number between 0 and 1, and if it is less than 0.33, then a Petrified Slime will spawn. This repeats until the random number is greater than or equal to 0.33, at which point the chance for an extra Petrified Slime ends. See game code in": ", game tạo một số ngẫu nhiên từ 0 đến 1, nếu số này nhỏ hơn 0.33 thì sẽ có thêm một Slime Bị Hóa Đá. Quá trình lặp lại cho đến khi số ngẫu nhiên lớn hơn hoặc bằng 0.33, khi đó cơ hội nhận thêm Slime Bị Hóa Đá kết thúc. Xem mã nguồn game tại"
 },
 "(1%, only if a|has been built)": {
 "Red Slime Egg": "Trứng Slime Đỏ",
@@ -765,7 +765,7 @@
 },
 "(10% for first, repeats a 50% for each one after until fail)|(1%, only if a|has been built)": {
 "(10% for first, repeats a 50% for each one after until fail)": "(10% cho củ đầu tiên, sau đó mỗi củ tiếp theo có 50% cho đến khi thất bại)",
-"Tiger Slime Egg": "Trứng Slime Hổ",
+"Tiger Slime Egg": "Trứng Slime Cọp",
 "(1%, only if a": "(1%, chỉ khi đã xây",
 "has been built)": "xong)"
 },
@@ -784,7 +784,7 @@
 "Settling In": "Định Cư"
 },
 "Journey of the Prairie King (Các trận đấu trùm)": {
-"Journey of the Prairie King (Các trận đấu trùm)": "Hành Trình Của Vua Đồng Cỏ (Các trận đấu trùm)"
+"Journey of the Prairie King (Các trận đấu trùm)": "Hành Trình Của Vua Thảo Nguyên (Các trận đấu trùm)"
 },
 "During Winter, the weather can either be|(no rain, no storm, no wind). This track can be played during either of those two.": {
 "During Winter, the weather can either be": "Vào Mùa Đông, thời tiết chỉ có thể là",
@@ -807,7 +807,7 @@
 "in the game code. There are 30 possible initial velocities. Assuming the Wheel starts from position of 0 (pointing straight up) and is given the constant rate of deceleration (with no re-acceleration by Luck), their final position can be precalculated. Of these 30 velocities, only 8 result in Orange being selected, compared to 22 for Green.": "trong mã nguồn game. Có 30 vận tốc ban đầu khả dĩ. Giả sử Vòng Quay bắt đầu từ vị trí 0 (chỉ thẳng lên) và giảm tốc với tốc độ không đổi (không được May Mắn tăng tốc lại), vị trí dừng cuối cùng có thể tính trước. Trong 30 vận tốc này, chỉ 8 cho kết quả Cam, so với 22 cho Xanh lá."
 },
 "just checks to see if the player is wearing a Sturdy Ring.": {
-"just checks to see if the player is wearing a Sturdy Ring.": "chỉ kiểm tra xem người chơi có đang đeo Nhẫn Vững Chắc hay không."
+"just checks to see if the player is wearing a Sturdy Ring.": "chỉ kiểm tra xem người chơi có đang đeo Nhẫn Cứng Cáp hay không."
 },
 "Drops are determined by|in the game code.": {
 "Drops are determined by": "Vật phẩm rơi ra được xác định bởi",
@@ -907,23 +907,23 @@
 "The character creation screen.": "Màn hình tạo nhân vật."
 },
 "A recipe to make Hashbrowns": {
-"A recipe to make Hashbrowns": "Công thức nấu Khoai Tây Bào"
+"A recipe to make Hashbrowns": "Công thức nấu Khoai Tây Chiên"
 },
 "A recipe to make Pancakes": {
 "A recipe to make Pancakes": "Công thức nấu Bánh Kếp"
 },
 "A recipe to make Tortilla": {
-"A recipe to make Tortilla": "Công thức nấu Bánh Tortilla"
+"A recipe to make Tortilla": "Công thức nấu Bánh Ngô"
 },
 "A recipe to make Maki Roll": {
-"A recipe to make Maki Roll": "Công thức nấu Maki Cuộn"
+"A recipe to make Maki Roll": "Công thức nấu Cơm Cuộn Rong Biển"
 },
 "A recipe to make Cookie": {
 "A recipe to make Cookie": "Công thức nấu Bánh Quy"
 },
 "The game code initializes|, then decrements it for each traveling cart visit. Red Cabbage Seeds are guaranteed when the value reaches zero, after which it's decremented to -1 and no longer applies.": {
 "The game code initializes": "Mã game khởi tạo",
-", then decrements it for each traveling cart visit. Red Cabbage Seeds are guaranteed when the value reaches zero, after which it's decremented to -1 and no longer applies.": ", sau đó giảm giá trị này sau mỗi lần xe hàng rong ghé. Hạt Giống Bắp Cải Đỏ được bảo đảm có bán khi giá trị về 0, sau đó giá trị bị giảm xuống -1 và không còn tác dụng."
+", then decrements it for each traveling cart visit. Red Cabbage Seeds are guaranteed when the value reaches zero, after which it's decremented to -1 and no longer applies.": ", sau đó giảm giá trị này sau mỗi lần xe hàng rong ghé. Hạt Cải Bắp Đỏ được bảo đảm có bán khi giá trị về 0, sau đó giá trị bị giảm xuống -1 và không còn tác dụng."
 },
 "Ghosts are coded as gliders in": {
 "Ghosts are coded as gliders in": "Ma được lập trình là loại bay lượn (glider) trong"
@@ -950,10 +950,10 @@
 },
 ". The Wicked Statue is": {
 "See": "Xem",
-". The Wicked Statue is": ". Tượng Quỷ Quái có mã"
+". The Wicked Statue is": ". Bức Tượng Gớm Ghiếc có mã"
 },
 "Rice Shoots are added to Wilderness Golem drops by|, only in Spring.": {
-"Rice Shoots are added to Wilderness Golem drops by": "Mạ Gạo được thêm vào vật phẩm rơi của Golem Hoang Dã bởi",
+"Rice Shoots are added to Wilderness Golem drops by": "Mạ Lúa được thêm vào vật phẩm rơi của Golem Hoang Dã bởi",
 ", only in Spring.": ", chỉ vào Mùa Xuân."
 },
 "Calculating the sum of all percentages listed in|for Winter": {
@@ -1034,7 +1034,7 @@
 "in the game code. The spawn position starts at point (65,11) on the beach map.": "trong mã nguồn game. Vị trí xuất hiện bắt đầu tại điểm (65,11) trên bản đồ bãi biển."
 },
 "The edibility of a crab pot fish that is normally inedible is calculated as|in the game code.": {
-"The edibility of a crab pot fish that is normally inedible is calculated as": "Độ ăn được của một loài cá Lồng Cua vốn không ăn được sẽ được tính bằng",
+"The edibility of a crab pot fish that is normally inedible is calculated as": "Độ ăn được của một loài cá Bẫy Cua vốn không ăn được sẽ được tính bằng",
 "Sell Price × 0.3": "Giá bán × 0.3",
 ". See": ". Xem",
 "in the game code.": "trong mã nguồn game."
@@ -1172,7 +1172,7 @@
 },
 "in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20.2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": {
 "See": "Xem",
-"in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20.2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": "trong mã nguồn game. Tỉ lệ ra đồ phế thải ban đầu với Mồi Cao Cấp, Mồi Hoang Dã và mồi câu theo loài cá là 10%, nếu không trúng tỉ lệ này, mã sẽ chuyển sang rác, cộng thêm 20.2% tỉ lệ ra rác. Tỉ lệ này thấp hơn nếu dùng mồi câu theo loài cá dành cho cá Lồng Cua."
+"in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20.2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": "trong mã nguồn game. Tỉ lệ ra đồ phế thải ban đầu với Mồi Cao Cấp, Mồi Vạn Năng và mồi câu theo loài cá là 10%, nếu không trúng tỉ lệ này, mã sẽ chuyển sang rác, cộng thêm 20.2% tỉ lệ ra rác. Tỉ lệ này thấp hơn nếu dùng mồi câu theo loài cá dành cho cá Bẫy Cua."
 },
 "in the game code. Each creature is checked in the same way as normal, but the chance specified in|is increased for the targeted fish. Specifically, it is quadrupled if the value is less than 0.1, tripled if the value is less than 0.2, and doubled otherwise. This code is skipped if the player has the Mariner profession.": {
 "See": "Xem",
@@ -1307,7 +1307,7 @@
 "The fishing mini-game": "Trò chơi phụ khi câu cá"
 },
 "Crab pot contents are determined by|. For mariners, there is no chance of junk, and all creatures are equally likely. For non-mariners, there is a 20% chance of junk, then each creature is checked sequentially using the chances specified in|. One result of this algorithm is that the actual chance of finding a given creature is smaller than the value in the input file, because it can only be found if junk items and all previous creatures failed their tests.": {
-"Crab pot contents are determined by": "Vật phẩm trong Lồng Cua được xác định bởi",
+"Crab pot contents are determined by": "Vật phẩm trong Bẫy Cua được xác định bởi",
 ". For mariners, there is no chance of junk, and all creatures are equally likely. For non-mariners, there is a 20% chance of junk, then each creature is checked sequentially using the chances specified in": ". Với người có nghề Thợ Lặn, không có tỉ lệ ra đồ phế thải và mọi sinh vật có khả năng như nhau. Với người không có nghề Thợ Lặn, có 20% tỉ lệ ra đồ phế thải, sau đó từng sinh vật được kiểm tra lần lượt theo tỉ lệ ghi trong",
 ". One result of this algorithm is that the actual chance of finding a given creature is smaller than the value in the input file, because it can only be found if junk items and all previous creatures failed their tests.": ". Một hệ quả của thuật toán này là tỉ lệ thực tế bắt được một sinh vật nhất định nhỏ hơn giá trị trong tệp đầu vào, vì nó chỉ được bắt khi lượt đồ phế thải và mọi sinh vật đứng trước đều trượt."
 },
@@ -1331,7 +1331,7 @@
 "in the game code": "trong mã nguồn game"
 },
 "The effect of the Training Rod on Fish Size and Quality is determined in|in the game code.": {
-"The effect of the Training Rod on Fish Size and Quality is determined in": "Ảnh hưởng của Cần Câu Tập lên kích thước và chất lượng cá được xác định trong",
+"The effect of the Training Rod on Fish Size and Quality is determined in": "Ảnh hưởng của Cần Câu Tập Sự lên kích thước và chất lượng cá được xác định trong",
 "in the game code.": "trong mã nguồn game."
 },
 "The bubbles, or 'fishSplashPoint' is placed in": {
@@ -1535,7 +1535,7 @@
 "Letter from Mom": "Thư của Mẹ"
 },
 "A screenshot of multiplayer showing two cabins and two players.": {
-"A screenshot of multiplayer showing two cabins and two players.": "Ảnh chụp màn hình chơi mạng với hai Nhà Chòi và hai người chơi."
+"A screenshot of multiplayer showing two cabins and two players.": "Ảnh chụp màn hình chơi mạng với hai Cabin và hai người chơi."
 },
 "Weeds that drop the Mummified Frog": {
 "Weeds that drop the Mummified Frog": "Cỏ Dại rơi ra Ếch Ướp Xác"
@@ -1600,7 +1600,7 @@
 "is not used in prior text.": "không được dùng ở phần văn bản phía trước."
 },
 "All Sprinklers with and without Pressure Nozzles": {
-"All Sprinklers with and without Pressure Nozzles": "Các loại béc tưới khi có và không có Đầu Phun Áp Lực"
+"All Sprinklers with and without Pressure Nozzles": "Các loại vòi tưới cây khi có và không có Đầu Phun Áp Lực"
 },
 "This is from the cat's chance to give the player a random fish. See|in the game files.": {
 "This is from the cat's chance to give the player a random fish. See": "Đây là từ tỉ lệ mèo tặng người chơi một con cá ngẫu nhiên. Xem",
@@ -1634,7 +1634,7 @@
 "in the game code, taking into account the specialNumber % 4 == 0 condition.": "trong mã nguồn game, có xét đến điều kiện specialNumber % 4 == 0."
 },
 "just checks to see if a Ring of Yoba is equipped.": {
-"just checks to see if a Ring of Yoba is equipped.": "chỉ kiểm tra xem có đang đeo Nhẫn Yoba hay không."
+"just checks to see if a Ring of Yoba is equipped.": "chỉ kiểm tra xem có đang đeo Nhẫn Của Yoba hay không."
 },
 "You can give Robin up to two gifts per week (plus one on her birthday), which will raise or lower her|with you. Gifts on her birthday (|) will have 8× effect and show a unique dialogue.|For loved or liked gifts, Robin responds": {
 "friendship": "tình bạn",
@@ -1872,7 +1872,7 @@
 },
 "resilience calculations in the game code. Note that Shadow Snipers, Putrid Ghosts, and Spiders have a base difficulty of 1 rather than 0, so their resilience is base at difficulty level 1 and doubled at difficulty level 2.": {
 "See": "Xem",
-"resilience calculations in the game code. Note that Shadow Snipers, Putrid Ghosts, and Spiders have a base difficulty of 1 rather than 0, so their resilience is base at difficulty level 1 and doubled at difficulty level 2.": "(phần tính phòng thủ) trong mã nguồn game. Lưu ý rằng Người Bóng Bắn Tỉa, Ma Thối Rữa và Nhện có độ khó cơ bản là 1 thay vì 0, nên phòng thủ của chúng ở mức cơ bản tại độ khó cấp 1 và nhân đôi tại độ khó cấp 2."
+"resilience calculations in the game code. Note that Shadow Snipers, Putrid Ghosts, and Spiders have a base difficulty of 1 rather than 0, so their resilience is base at difficulty level 1 and doubled at difficulty level 2.": "(phần tính phòng thủ) trong mã nguồn game. Lưu ý rằng Xạ Thủ Bóng Tối, Ma Thối và Nhện có độ khó cơ bản là 1 thay vì 0, nên phòng thủ của chúng ở mức cơ bản tại độ khó cấp 1 và nhân đôi tại độ khó cấp 2."
 },
 "Distances from land|in the Mountain Lake.": {
 "Distances from land": "Khoảng cách tới bờ",
@@ -1882,10 +1882,10 @@
 "Statue of Uncertainty": "Tượng Bất Định"
 },
 "A recipe to make Omelet": {
-"A recipe to make Omelet": "Công thức nấu Trứng Chiên"
+"A recipe to make Omelet": "Công thức nấu Trứng Ốp-lết"
 },
 "A recipe to make Bread": {
-"A recipe to make Bread": "Công thức nấu Bánh Mì"
+"A recipe to make Bread": "Công thức nấu Bánh Mỳ"
 },
 "A recipe to make Pizza": {
 "A recipe to make Pizza": "Công thức nấu Pizza"
@@ -1895,7 +1895,7 @@
 },
 ". In the Traveler's section, the condition for the Tea Set to appear is": {
 "See": "Xem",
-". In the Traveler's section, the condition for the Tea Set to appear is": ". Trong mục Traveler, điều kiện để Bộ Ấm Trà xuất hiện là"
+". In the Traveler's section, the condition for the Tea Set to appear is": ". Trong mục Traveler, điều kiện để Đồ Uống Trà xuất hiện là"
 },
 "Base health and glider categorization can be found in": {
 "Base health and glider categorization can be found in": "Máu cơ bản và việc phân loại quái bay lượn có thể tìm thấy trong"
@@ -1918,7 +1918,7 @@
 },
 "In the game data (|) the type assigned to White Algae is \"Fish\", but it is not assigned the Fish category (|). The label displayed in-game and most uses are controlled by the category.": {
 "In the game data (": "Trong dữ liệu game (",
-") the type assigned to White Algae is \"Fish\", but it is not assigned the Fish category (": ") loại được gán cho Tảo Trắng là \"Fish\", nhưng nó không được gán danh mục Cá (",
+") the type assigned to White Algae is \"Fish\", but it is not assigned the Fish category (": ") loại được gán cho Tảo Bạch là \"Fish\", nhưng nó không được gán danh mục Cá (",
 "). The label displayed in-game and most uses are controlled by the category.": "). Nhãn hiển thị trong game và hầu hết cách dùng đều do danh mục quyết định."
 },
 "The value specified in|is 5XP. However, monsters killed on|the Farm|give 1/3 of the normal XP value, which is then truncated. So Wilderness Golems on the farm grant 1XP. See|in the game code.": {
@@ -1955,14 +1955,14 @@
 "See": "Xem",
 "in the game code. The exact chance is equal to": "trong mã nguồn game. Tỉ lệ chính xác bằng",
 "0.05 + Daily": "0.05 + chỉ số",
-"meaning there is no chance of hooking a Woodskip if daily luck is at or below -0.05. Maximum chance occurs with a natural daily luck of 0.1 and having the": "hằng ngày, nghĩa là không thể câu được Cá Gỗ nếu may mắn hằng ngày bằng hoặc thấp hơn -0.05. Tỉ lệ tối đa đạt được khi may mắn hằng ngày tự nhiên là 0.1 và có",
+"meaning there is no chance of hooking a Woodskip if daily luck is at or below -0.05. Maximum chance occurs with a natural daily luck of 0.1 and having the": "hằng ngày, nghĩa là không thể câu được Cá Nhảy nếu may mắn hằng ngày bằng hoặc thấp hơn -0.05. Tỉ lệ tối đa đạt được khi may mắn hằng ngày tự nhiên là 0.1 và có",
 "Special Charm": "Bùa Đặc Biệt"
 },
 "The contents of an Artifact Spot are determined by|, using data from|(for artifacts) and|(for extra items). The random number generator is seeded by the save game ID, the days played, the location and the number of treasure totems used. However, the number of treasure totems used is not used for the seed to check for Calico Eggs and the first round on Ginger Island. Each item is checked sequentially to see whether a random number is less than the item's specified chance; the first item that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given item is smaller than the value in the input file, because it can only be found if all previous artifacts failed their tests. Extra items are affected the most strongly, because they are checked last, and therefore they are less likely in winter (by 50%) and in spring (by 6,25%).": {
 "The contents of an Artifact Spot are determined by": "Vật phẩm trong Điểm Cổ Vật được quyết định bởi",
 ", using data from": ", dùng dữ liệu từ",
 "(for artifacts) and": "(cho cổ vật) và",
-"(for extra items). The random number generator is seeded by the save game ID, the days played, the location and the number of treasure totems used. However, the number of treasure totems used is not used for the seed to check for Calico Eggs and the first round on Ginger Island. Each item is checked sequentially to see whether a random number is less than the item's specified chance; the first item that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given item is smaller than the value in the input file, because it can only be found if all previous artifacts failed their tests. Extra items are affected the most strongly, because they are checked last, and therefore they are less likely in winter (by 50%) and in spring (by 6,25%).": "(cho vật phẩm thêm). Bộ sinh số ngẫu nhiên lấy hạt giống từ mã tệp lưu, số ngày đã chơi, địa điểm và số Tượng Thần Kho Báu đã dùng. Tuy vậy, số Tượng Thần Kho Báu đã dùng không được tính vào hạt giống khi xét Trứng Calico và lượt đầu tiên trên Đảo Gừng. Từng vật phẩm được xét lần lượt xem số ngẫu nhiên có nhỏ hơn tỷ lệ đã định của vật phẩm đó không; vật phẩm đầu tiên đạt sẽ là vật phẩm đào được. Theo cách tính này, tỷ lệ thực tế để đào được một vật phẩm thấp hơn giá trị trong tệp dữ liệu, vì nó chỉ ra khi mọi cổ vật xét trước đều trượt. Vật phẩm thêm bị ảnh hưởng nặng nhất vì được xét sau cùng, nên chúng hiếm hơn vào mùa đông (giảm 50%) và mùa xuân (giảm 6,25%)."
+"(for extra items). The random number generator is seeded by the save game ID, the days played, the location and the number of treasure totems used. However, the number of treasure totems used is not used for the seed to check for Calico Eggs and the first round on Ginger Island. Each item is checked sequentially to see whether a random number is less than the item's specified chance; the first item that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given item is smaller than the value in the input file, because it can only be found if all previous artifacts failed their tests. Extra items are affected the most strongly, because they are checked last, and therefore they are less likely in winter (by 50%) and in spring (by 6,25%).": "(cho vật phẩm thêm). Bộ sinh số ngẫu nhiên lấy hạt giống từ mã tệp lưu, số ngày đã chơi, địa điểm và số Cọc Kho Báu đã dùng. Tuy vậy, số Cọc Kho Báu đã dùng không được tính vào hạt giống khi xét Trứng Calico và lượt đầu tiên trên Đảo Gừng. Từng vật phẩm được xét lần lượt xem số ngẫu nhiên có nhỏ hơn tỷ lệ đã định của vật phẩm đó không; vật phẩm đầu tiên đạt sẽ là vật phẩm đào được. Theo cách tính này, tỷ lệ thực tế để đào được một vật phẩm thấp hơn giá trị trong tệp dữ liệu, vì nó chỉ ra khi mọi cổ vật xét trước đều trượt. Vật phẩm thêm bị ảnh hưởng nặng nhất vì được xét sau cùng, nên chúng hiếm hơn vào mùa đông (giảm 50%) và mùa xuân (giảm 6,25%)."
 },
 "Once the player has a|, they have the chance to dig up an unseen|. If the player has seen all possible secret notes, or doesn't have the magnifying glass, or the random check to produce a note fails, they will instead receive a|. The chance for the random check succeeding and providing a secret note ranges from 12% to 80% depending upon how many notes have been seen, giving a 1.32 to 8,8% chance for this step to give a secret note. See|in the game code, and|in the game files.": {
 "Once the player has a": "Khi người chơi đã có",
@@ -1975,7 +1975,7 @@
 },
 "in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20,2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": {
 "See": "Xem",
-"in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20,2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": "trong mã nguồn game. Với Mồi Cao Cấp, Mồi Hoang Dã và Mồi Nhử Mục Tiêu, tỷ lệ ra rác ban đầu là 10%; nếu không trúng, mã sẽ quay về nhánh rác, cộng thêm 20,2% tỷ lệ ra rác. Tỷ lệ này thấp hơn nếu dùng Mồi Nhử Mục Tiêu dành cho cá của Lồng Cua."
+"in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20,2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": "trong mã nguồn game. Với Mồi Cao Cấp, Mồi Vạn Năng và Mồi Nhử Mục Tiêu, tỷ lệ ra rác ban đầu là 10%; nếu không trúng, mã sẽ quay về nhánh rác, cộng thêm 20,2% tỷ lệ ra rác. Tỷ lệ này thấp hơn nếu dùng Mồi Nhử Mục Tiêu dành cho cá của Bẫy Cua."
 },
 "There are 2 different code sections to assign coal to a rock outside the Mines. One is|, a chance of 5% * (1 + DailyLuck/2 + 0.005*MiningSkill) for a rock giving coal which does give the +5 bonus. The other is|, a 3,5% chance for a coal that doesn't give bonus XP. From a player's view, the game will randomly give 6 XP sometimes for coal-dropping rocks, and sometimes just 1 randomly. Prospector causes|to roll twice for the coal drop (but the extra roll grants no XP), while doubling the chances for": {
 "There are 2 different code sections to assign coal to a rock outside the Mines. One is": "Có 2 đoạn mã khác nhau gán than cho đá bên ngoài Hầm Mỏ. Đoạn thứ nhất là",

@@ -1,7 +1,7 @@
 {
 "4a03d5374e": {
 "src": "Floors 15, 55, 95 in the Mines have tillable soil near the entrance to the floor. The player can repeatedly revisit these floors via the elevator to till the soil and farm for Dwarf Scrolls I and IV.",
-"vi": "Các tầng 15, 55 và 95 trong Hầm Mỏ có đất có thể cuốc ngay gần lối vào tầng. Người chơi có thể đi thang máy quay lại các tầng này nhiều lần để cuốc đất và tìm Cuộn Thư Người Lùn I và IV.",
+"vi": "Các tầng 15, 55 và 95 trong Hầm Mỏ có đất có thể cuốc ngay gần lối vào tầng. Người chơi có thể đi thang máy quay lại các tầng này nhiều lần để cuốc đất và tìm Cuộn Giấy Người Lùn I và IV.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -42,7 +42,7 @@
 },
 "4a07db01ac": {
 "src": "⟦1⟧Lingcod⟦/1⟧",
-"vi": "⟦1⟧Cá Lingcod⟦/1⟧",
+"vi": "⟦1⟧Cá Tuyết Trâu⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -64,7 +64,7 @@
 },
 "4a0a7daaa1": {
 "src": "The ⟦1⟧Jungle Tank⟦/1⟧ is a 4 tile wide piece of ⟦2⟧furniture⟦/2⟧. One is given as a reward by the Raccoon at the ⟦3⟧Giant Stump⟦/3⟧ for completing the ⟦4⟧fifth request⟦/4⟧. Afterward, it can be traded from the ⟦5⟧Raccoon's Wife Shop⟦/5⟧ for 5 ⟦6⟧Broken Glasses⟦/6⟧ each.",
-"vi": "⟦1⟧Bể Cá Rừng Rậm⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ rộng 4 ô. Gấu Mèo tại ⟦3⟧Gốc Cây Khổng Lồ⟦/3⟧ sẽ tặng một chiếc làm phần thưởng khi hoàn thành ⟦4⟧yêu cầu thứ năm⟦/4⟧. Sau đó, có thể đổi thêm tại ⟦5⟧Cửa Hàng của Vợ Gấu Mèo⟦/5⟧ với giá 5 ⟦6⟧Kính Vỡ⟦/6⟧ mỗi chiếc.",
+"vi": "⟦1⟧Bể Cá Rừng Rậm⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ rộng 4 ô. Gấu Mèo tại ⟦3⟧Gốc Cây Khổng Lồ⟦/3⟧ sẽ tặng một chiếc làm phần thưởng khi hoàn thành ⟦4⟧yêu cầu thứ năm⟦/4⟧. Sau đó, có thể đổi thêm tại ⟦5⟧Cửa Hàng của Vợ Gấu Mèo⟦/5⟧ với giá 5 ⟦6⟧Kính Gãy Gọng⟦/6⟧ mỗi chiếc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -84,7 +84,7 @@
 },
 "4a0c319edd": {
 "src": "⟦1/⟧ ⟦2⟧Warp Totem: Farm⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Tượng Dịch Chuyển: Nông Trại⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Cọc Dịch Chuyển: Nông Trại⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -145,7 +145,7 @@
 },
 "4a1a2cc598": {
 "src": "What do you want? I've got more important things to do right now.",
-"vi": "Cậu muốn gì? Tớ còn khối việc quan trọng hơn phải làm ngay bây giờ.",
+"vi": "Anh/Chị muốn gì? Em còn những vấn đề quan trọng hơn cần làm ngay.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -205,7 +205,7 @@
 },
 "4a28143c84": {
 "src": "⟦1/⟧ ⟦2⟧Sunflower⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Hoa Hướng Dương⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Hướng Dương⟦/2⟧",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -275,7 +275,7 @@
 },
 "4a35008369": {
 "src": "The Worm Bin automatically creates 4-5 pieces of bait every morning.",
-"vi": "Thùng Giun tự động tạo ra 4-5 mồi câu vào mỗi buổi sáng.",
+"vi": "Thùng Sâu tự động tạo ra 4-5 mồi câu vào mỗi buổi sáng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -369,7 +369,7 @@
 },
 "4a4a5ff307": {
 "src": "The Dwarvish Helm is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Mũ Giáp Người Lùn không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Mũ Sắt Người Lùn không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -521,7 +521,7 @@
 },
 "4a65b5a14a": {
 "src": "It's good weather for a picnic, isn't it?",
-"vi": "Trời này đi dã ngoại thì tuyệt phải biết, đúng không?",
+"vi": "Thời tiết này rất thích hợp để đi dã ngoại, đúng không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -531,7 +531,7 @@
 },
 "4a65c2ec99": {
 "src": "Donating the ⟦1⟧Rare Disc⟦/1⟧ and ⟦2⟧Dwarf Gadget⟦/2⟧, along with at least 9 other artifacts, rewards the player with the ⟦3⟧'Burnt Offering'⟦/3⟧ painting.",
-"vi": "Quyên góp ⟦1⟧Đĩa Hiếm⟦/1⟧ và ⟦2⟧Thiết Bị Người Lùn⟦/2⟧ cùng ít nhất 9 cổ vật khác sẽ thưởng bức tranh ⟦3⟧'Lễ Vật Thiêu Đốt'⟦/3⟧.",
+"vi": "Quyên góp ⟦1⟧Đĩa Quý Hiếm⟦/1⟧ và ⟦2⟧Máy Của Người Lùn⟦/2⟧ cùng ít nhất 9 cổ vật khác sẽ thưởng bức tranh ⟦3⟧'Vàng Mã'⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -593,7 +593,7 @@
 },
 "4a6d0855f9": {
 "src": "You're always welcome to visit us, even if you aren't shopping, you know. It can get pretty lonely up here in the mountains.",
-"vi": "Cháu luôn được chào đón ở nhà cô, cho dù cháu có không mua gì đi chăng nữa. Sống ở vùng núi này đôi lúc cô đơn lắm.",
+"vi": "Cháu luôn được chào đón ở nhà cô, kể cả nếu cháu không mua gì, cháu biết mà. Sống ở vùng núi này đôi khi khá cô quạnh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -603,7 +603,7 @@
 },
 "4a6d87c921": {
 "src": "middle pond gives you ⟦1⟧Crayfish⟦/1⟧",
-"vi": "ao ở giữa cho ra ⟦1⟧Tôm Sông⟦/1⟧",
+"vi": "ao ở giữa cho ra ⟦1⟧Tôm Đất⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -623,7 +623,7 @@
 },
 "4a6e6e1561": {
 "src": "One Warp Totem: Beach may be received from opening a ⟦1⟧Mystery Box⟦/1⟧.",
-"vi": "Có thể nhận 1 Tượng Dịch Chuyển: Biển khi mở ⟦1⟧Hộp Bí Ẩn⟦/1⟧.",
+"vi": "Có thể nhận 1 Cọc Dịch Chuyển: Biển khi mở ⟦1⟧Hộp Bí Ẩn⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -673,7 +673,7 @@
 },
 "4a7b2a3f01": {
 "src": "This table does not take into account the effects of Tiller or Artisan ⟦1⟧professions⟦/1⟧, which reduce and increase the profit from a ⟦2⟧Keg⟦/2⟧, respectively.  To view the profitability for those professions, use the links at the top of the page.",
-"vi": "Bảng này chưa tính đến ảnh hưởng của nghề Nhà Canh Tác hay Thợ Thủ Công trong hệ thống ⟦1⟧nghề nghiệp⟦/1⟧, vốn lần lượt làm giảm và tăng lợi nhuận từ ⟦2⟧Thùng Ủ⟦/2⟧. Để xem mức lợi nhuận ứng với các nghề đó, hãy dùng các liên kết ở đầu trang.",
+"vi": "Bảng này chưa tính đến ảnh hưởng của nghề Nhà Canh Tác hay Thợ Thủ Công trong hệ thống ⟦1⟧nghề nghiệp⟦/1⟧, vốn lần lượt làm giảm và tăng lợi nhuận từ ⟦2⟧Thùng Chứa⟦/2⟧. Để xem mức lợi nhuận ứng với các nghề đó, hãy dùng các liên kết ở đầu trang.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -683,7 +683,7 @@
 },
 "4a7db8ac96": {
 "src": "1 Blue Grass Starter per craft",
-"vi": "1 Hạt Giống Cỏ Xanh mỗi lần chế tạo",
+"vi": "1 Cỏ Xanh Giống mỗi lần chế tạo",
 "status": "DA_DICH",
 "kind": "param:infobox seed.produces",
 "n": 1,
@@ -794,7 +794,7 @@
 },
 "4a89e7b20f": {
 "src": "I never thought I'd receive a mermaid's pendant so soon after moving here! I'm happy about it, though.",
-"vi": "Em chưa từng nghĩ mình sẽ nhận được Dây Chuyền Tiên Cá sớm thế sau khi chuyển về đây! Nhưng em hạnh phúc lắm.",
+"vi": "Em chưa từng nghĩ mình sẽ nhận được một sợi dây chuyền tiên cá sau khi tới đây sớm như vậy! Nhưng em vui lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -814,7 +814,7 @@
 },
 "4a8cf38bf0": {
 "src": "⟦1⟧Minerals⟦/1⟧ are items that can be found in ⟦2⟧the Mines⟦/2⟧ and the ⟦3⟧Skull Cavern⟦/3⟧. Most minerals are acquired from ⟦4⟧geodes⟦/4⟧ after having ⟦5⟧Clint⟦/5⟧ ⟦6⟧process⟦/6⟧ them. Some are found on the ground and some ⟦7⟧can be mined⟦/7⟧ from nodes, which are also found in the ⟦8⟧Quarry⟦/8⟧. They can also sometimes be acquired as ⟦9⟧Monster Drops⟦/9⟧, as gifts from ⟦10⟧Villagers⟦/10⟧, or from the ⟦11⟧Statue of Endless Fortune⟦/11⟧. Minerals (other than geode minerals) are also possible items found in ⟦12⟧Fishing Treasure Chest⟦/12⟧s.",
-"vi": "⟦1⟧Khoáng sản⟦/1⟧ là các vật phẩm có thể tìm thấy trong ⟦2⟧Hầm Mỏ⟦/2⟧ và ⟦3⟧Hang Đầu Lâu⟦/3⟧. Hầu hết khoáng sản thu được từ ⟦4⟧Hốc Tinh⟦/4⟧ sau khi nhờ ⟦5⟧Clint⟦/5⟧ ⟦6⟧đập mở⟦/6⟧. Một số nằm trên mặt đất và một số ⟦7⟧có thể khai thác⟦/7⟧ từ các mạch khoáng, vốn cũng xuất hiện ở ⟦8⟧Bãi Đá⟦/8⟧. Đôi khi chúng cũng rơi ra từ ⟦9⟧Quái vật⟦/9⟧, nhận được làm quà từ ⟦10⟧Dân làng⟦/10⟧ hoặc từ ⟦11⟧Tượng Phú Quý Vô Tận⟦/11⟧. Khoáng sản (không phải khoáng sản Hốc Tinh) cũng có thể xuất hiện trong ⟦12⟧Rương Báu Câu Cá⟦/12⟧.",
+"vi": "⟦1⟧Khoáng sản⟦/1⟧ là các vật phẩm có thể tìm thấy trong ⟦2⟧Hầm Mỏ⟦/2⟧ và ⟦3⟧Hang Đầu Lâu⟦/3⟧. Hầu hết khoáng sản thu được từ ⟦4⟧Hốc Tinh⟦/4⟧ sau khi nhờ ⟦5⟧Clint⟦/5⟧ ⟦6⟧đập mở⟦/6⟧. Một số nằm trên mặt đất và một số ⟦7⟧có thể khai thác⟦/7⟧ từ các mạch khoáng, vốn cũng xuất hiện ở ⟦8⟧Bãi Đá⟦/8⟧. Đôi khi chúng cũng rơi ra từ ⟦9⟧Quái vật⟦/9⟧, nhận được làm quà từ ⟦10⟧Dân làng⟦/10⟧ hoặc từ ⟦11⟧Tượng Tài Phú Vô Biên⟦/11⟧. Khoáng sản (không phải khoáng sản Hốc Tinh) cũng có thể xuất hiện trong ⟦12⟧Rương Báu Câu Cá⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1037,7 +1037,7 @@
 },
 "4ac91f87c7": {
 "src": "⟦1⟧Squid Kid⟦/1⟧ drop; ⟦2⟧Fish Pond⟦/2⟧ product from ⟦3⟧Squid⟦/3⟧ and ⟦4⟧Midnight Squid⟦/4⟧",
-"vi": "Rơi từ ⟦1⟧Mực Con⟦/1⟧; sản phẩm ⟦2⟧Ao Cá⟦/2⟧ từ ⟦3⟧Mực Ống⟦/3⟧ và ⟦4⟧Mực Nửa Đêm⟦/4⟧",
+"vi": "Rơi từ ⟦1⟧Mực Con⟦/1⟧; sản phẩm ⟦2⟧Ao Cá⟦/2⟧ từ ⟦3⟧Mực⟦/3⟧ và ⟦4⟧Mực Nửa Đêm⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1087,7 +1087,7 @@
 },
 "4ace4b85b7": {
 "src": "Snow Yam can also randomly be found in ⟦1⟧Garbage Can⟦/1⟧s during Winter.",
-"vi": "Khoai Từ Tuyết cũng có thể xuất hiện ngẫu nhiên trong các ⟦1⟧Thùng Rác⟦/1⟧ vào Mùa Đông.",
+"vi": "Khoai Lang Tuyết cũng có thể xuất hiện ngẫu nhiên trong các ⟦1⟧Thùng Rác⟦/1⟧ vào Mùa Đông.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1127,7 +1127,7 @@
 },
 "4ad561b65e": {
 "src": "Note that ⟦1⟧Rice Shoot⟦/1⟧s are never found at the Beach (neither in Artifact Spots nor in ⟦2⟧Fishing Treasure Chests⟦/2⟧).",
-"vi": "Lưu ý rằng ⟦1⟧Mạ Gạo⟦/1⟧ không bao giờ xuất hiện ở Bãi Biển (cả trong Điểm Cổ Vật lẫn ⟦2⟧Rương Báu Câu Cá⟦/2⟧).",
+"vi": "Lưu ý rằng ⟦1⟧Mạ Lúa⟦/1⟧ không bao giờ xuất hiện ở Bãi Biển (cả trong Điểm Cổ Vật lẫn ⟦2⟧Rương Báu Câu Cá⟦/2⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1167,7 +1167,7 @@
 },
 "4ae0f49f2c": {
 "src": "The ⟦1⟧Tapper⟦/1⟧ is a type of ⟦2⟧Refining Equipment⟦/2⟧ that can be placed on a ⟦3⟧tree⟦/3⟧ to produce ⟦4⟧Maple Syrup⟦/4⟧, ⟦5⟧Oak Resin⟦/5⟧, ⟦6⟧Pine Tar⟦/6⟧, ⟦7⟧Sap⟦/7⟧, or ⟦8⟧Mystic Syrup⟦/8⟧. It can also be placed on a ⟦9⟧Mushroom Tree⟦/9⟧ to produce different mushrooms. It can also be placed on a ⟦10⟧Green Rain Tree (Type 3)⟦/10⟧ to produce ⟦11⟧Fiddlehead Fern⟦/11⟧s. Other types of Green Rain Tree cannot be tapped.",
-"vi": "⟦1⟧Vòi Lấy Nhựa⟦/1⟧ là một loại ⟦2⟧Thiết Bị Tinh Chế⟦/2⟧ có thể gắn lên ⟦3⟧cây⟦/3⟧ để thu ⟦4⟧Xi-rô Phong⟦/4⟧, ⟦5⟧Nhựa Gỗ Sồi⟦/5⟧, ⟦6⟧Nhựa Thông⟦/6⟧, ⟦7⟧Nhựa Cây⟦/7⟧ hoặc ⟦8⟧Xi-rô Huyền Bí⟦/8⟧. Nó cũng có thể gắn lên ⟦9⟧Cây Nấm⟦/9⟧ để thu các loại nấm khác nhau, hoặc gắn lên ⟦10⟧Cây Mưa Xanh (Loại 3)⟦/10⟧ để thu ⟦11⟧Dương Xỉ Cuộn⟦/11⟧. Các loại Cây Mưa Xanh khác không thể gắn thiết bị lấy nhựa.",
+"vi": "⟦1⟧Chén Hứng Nhựa Cây⟦/1⟧ là một loại ⟦2⟧Thiết Bị Tinh Chế⟦/2⟧ có thể gắn lên ⟦3⟧cây⟦/3⟧ để thu ⟦4⟧Nhựa Phong⟦/4⟧, ⟦5⟧Nhựa Sồi⟦/5⟧, ⟦6⟧Nhựa Thông⟦/6⟧, ⟦7⟧Nhựa Cây⟦/7⟧ hoặc ⟦8⟧Nhựa Huyền Bí⟦/8⟧. Nó cũng có thể gắn lên ⟦9⟧Cây Nấm⟦/9⟧ để thu các loại nấm khác nhau, hoặc gắn lên ⟦10⟧Cây Mưa Xanh (Loại 3)⟦/10⟧ để thu ⟦11⟧Rau Dớn⟦/11⟧. Các loại Cây Mưa Xanh khác không thể gắn thiết bị lấy nhựa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1259,7 +1259,7 @@
 },
 "4aecab7043": {
 "src": "A fully-grown and unharvested Wheat is required for ⟦1⟧Gourmand Frog's puzzle⟦/1⟧ on ⟦2⟧Ginger Island⟦/2⟧.",
-"vi": "Cần một cây Lúa Mì đã chín và chưa thu hoạch cho ⟦1⟧câu đố của Ếch Sành Ăn⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧.",
+"vi": "Cần một cây Lúa Mỳ đã chín và chưa thu hoạch cho ⟦1⟧câu đố của Ếch Sành Ăn⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1269,7 +1269,7 @@
 },
 "4aeda6ff3b": {
 "src": "The ⟦1⟧Broken Television⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Trash Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧TV Hỏng⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có trong ⟦3⟧Danh Mục Rác⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Tivi Hỏng⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có trong ⟦3⟧Danh Mục Hàng Rác⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1309,7 +1309,7 @@
 },
 "4af0d10af5": {
 "src": "Periwinkle will never sell for more than ⟦1/⟧ under any circumstances, making it more profitable to turn them into ⟦2⟧Sashimi⟦/2⟧ (worth ⟦3/⟧) before selling them.",
-"vi": "Ốc Periwinkle không bao giờ bán được quá ⟦1/⟧ trong mọi trường hợp, nên chế biến thành ⟦2⟧Sashimi⟦/2⟧ (giá ⟦3/⟧) trước khi bán sẽ có lợi nhuận cao hơn.",
+"vi": "Ốc Mỡ không bao giờ bán được quá ⟦1/⟧ trong mọi trường hợp, nên chế biến thành ⟦2⟧Gỏi Cá Sống⟦/2⟧ (giá ⟦3/⟧) trước khi bán sẽ có lợi nhuận cao hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1339,7 +1339,7 @@
 },
 "4af86e407a": {
 "src": "Super Cucumber is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Hải Sâm Siêu Cấp không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Siêu Hải Sâm không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1379,7 +1379,7 @@
 },
 "4afc5df75c": {
 "src": "⟦1⟧Warp Totem: Island⟦/1⟧",
-"vi": "⟦1⟧Tượng Dịch Chuyển: Đảo⟦/1⟧",
+"vi": "⟦1⟧Cọc Dịch Chuyển: Đảo⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,

@@ -74,7 +74,7 @@
 },
 "510eef9ff9": {
 "src": "Beet is one of the options for the ⟦1/⟧.",
-"vi": "Củ Dền là một trong các lựa chọn cho ⟦1/⟧.",
+"vi": "Cải Đỏ là một trong các lựa chọn cho ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -116,7 +116,7 @@
 },
 "51179c552b": {
 "src": "When ⟦1⟧the Player⟦/1⟧ has hay in their inventory, hay can be added to the silo by left- or right-clicking on the silo while holding the hay.",
-"vi": "Khi ⟦1⟧người chơi⟦/1⟧ có Cỏ Khô trong túi đồ, có thể nạp vào Kho Thức Ăn bằng cách cầm Cỏ Khô rồi nhấp chuột trái hoặc phải vào kho.",
+"vi": "Khi ⟦1⟧người chơi⟦/1⟧ có Cỏ Khô trong túi đồ, có thể nạp vào Kho Chứa Cỏ bằng cách cầm Cỏ Khô rồi nhấp chuột trái hoặc phải vào kho.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -168,7 +168,7 @@
 },
 "5127ddb3ec": {
 "src": "Breathe deeply. Do you notice it? That's the smell of the sea. How does it make you feel?",
-"vi": "Hãy hít một hơi thật sâu nào. Em có nhận ra không? Là hương vị của biển cả đấy. Cảm giác trong lòng em lúc này thế nào?",
+"vi": "Hít thở sâu vào. Em có để ý không? Là mùi của biển đấy. Em thấy thế nào?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -178,7 +178,7 @@
 },
 "51282d16cb": {
 "src": "2 ⟦1⟧Dressed Spinner⟦/1⟧s: Reduces maximum delay before a nibble by 15 seconds, double the amount of time as with 1 Dressed Spinner.",
-"vi": "2 ⟦1⟧Mồi Xoay Trang Trí⟦/1⟧: Giảm thời gian chờ tối đa trước khi cá cắn câu đi 15 giây, gấp đôi so với khi dùng 1 Mồi Xoay Trang Trí.",
+"vi": "2 ⟦1⟧Mồi Giả Có Trang Trí⟦/1⟧: Giảm thời gian chờ tối đa trước khi cá cắn câu đi 15 giây, gấp đôi so với khi dùng 1 Mồi Giả Có Trang Trí.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -228,7 +228,7 @@
 },
 "513784825e": {
 "src": "⟦1⟧Omni Geode⟦/1⟧",
-"vi": "⟦1⟧Hốc Tinh Vạn Năng⟦/1⟧",
+"vi": "⟦1⟧Hốc Tinh Toàn Năng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 9,
@@ -250,7 +250,7 @@
 },
 "513836c638": {
 "src": "The Wild Seeds used for crafting do not have to be from the same season.",
-"vi": "Hạt Giống Dại dùng để chế tạo không nhất thiết phải thuộc cùng một mùa.",
+"vi": "Hạt Giống Hoang Dã dùng để chế tạo không nhất thiết phải thuộc cùng một mùa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -320,7 +320,7 @@
 },
 "5144273565": {
 "src": "Nothing surprises me anymore... nothing makes me laugh. Yeah, I know... I'm being a little dramatic.",
-"vi": "Chẳng còn gì làm tớ bất ngờ nữa... cũng chẳng gì khiến tớ bật cười nổi. Ừ, biết rồi... tớ hơi làm quá chút.",
+"vi": "Không gì làm tớ bất ngờ nữa... không gì khiến tớ cười nữa. Ừ, tớ biết... tớ hơi cường điệu quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -410,7 +410,7 @@
 },
 "515433a319": {
 "src": "⟦1⟧Fiber⟦/1⟧ is a ⟦2/⟧ obtained by destroying ⟦3⟧Weeds⟦/3⟧ or harvesting fully-grown ⟦4⟧Fiber Seeds⟦/4⟧. Each weed has a 50% chance to drop 1 Fiber when cut with a ⟦5⟧Scythe⟦/5⟧, ⟦6⟧Axe⟦/6⟧, ⟦7⟧Pickaxe⟦/7⟧, ⟦8⟧Hoe⟦/8⟧, or ⟦9⟧Sword⟦/9⟧, or blown up by a ⟦10⟧bomb⟦/10⟧. The ⟦11⟧Desert Trader⟦/11⟧ will also exchange five ⟦12⟧stone⟦/12⟧ for one fiber on ⟦13⟧Tuesdays⟦/13⟧. ⟦14⟧Vincent⟦/14⟧ sells Fiber in his ⟦15⟧shop⟦/15⟧ at the ⟦16⟧Desert Festival⟦/16⟧ for ⟦17/⟧ ⟦18⟧Calico Egg⟦/18⟧s per set of 10.",
-"vi": "⟦1⟧Sợi⟦/1⟧ là một loại ⟦2/⟧ thu được khi dọn ⟦3⟧Cỏ Dại⟦/3⟧ hoặc thu hoạch ⟦4⟧Hạt Giống Sợi⟦/4⟧ đã trưởng thành. Mỗi bụi Cỏ Dại có 50% tỷ lệ rơi 1 Sợi khi cắt bằng ⟦5⟧Lưỡi Hái⟦/5⟧, ⟦6⟧Rìu⟦/6⟧, ⟦7⟧Cuốc Chim⟦/7⟧, ⟦8⟧Cuốc⟦/8⟧, ⟦9⟧Kiếm⟦/9⟧ hoặc phá hủy bằng ⟦10⟧bom⟦/10⟧. ⟦11⟧Thương Nhân Sa Mạc⟦/11⟧ cũng đổi năm viên ⟦12⟧đá⟦/12⟧ lấy một Sợi vào các ngày ⟦13⟧Thứ Ba⟦/13⟧. ⟦14⟧Vincent⟦/14⟧ bán Sợi tại ⟦15⟧gian hàng⟦/15⟧ của cậu trong ⟦16⟧Lễ Hội Sa Mạc⟦/16⟧ với giá ⟦17/⟧ ⟦18⟧Trứng Calico⟦/18⟧ cho mỗi bó 10 Sợi.",
+"vi": "⟦1⟧Sợi⟦/1⟧ là một loại ⟦2/⟧ thu được khi dọn ⟦3⟧Cỏ Dại⟦/3⟧ hoặc thu hoạch ⟦4⟧Hạt Sợi⟦/4⟧ đã trưởng thành. Mỗi bụi Cỏ Dại có 50% tỷ lệ rơi 1 Sợi khi cắt bằng ⟦5⟧Liềm⟦/5⟧, ⟦6⟧Rìu⟦/6⟧, ⟦7⟧Cuốc Chim⟦/7⟧, ⟦8⟧Cuốc⟦/8⟧, ⟦9⟧Kiếm⟦/9⟧ hoặc phá hủy bằng ⟦10⟧bom⟦/10⟧. ⟦11⟧Thương Nhân Sa Mạc⟦/11⟧ cũng đổi năm viên ⟦12⟧đá⟦/12⟧ lấy một Sợi vào các ngày ⟦13⟧Thứ Ba⟦/13⟧. ⟦14⟧Vincent⟦/14⟧ bán Sợi tại ⟦15⟧gian hàng⟦/15⟧ của cậu trong ⟦16⟧Lễ Hội Sa Mạc⟦/16⟧ với giá ⟦17/⟧ ⟦18⟧Trứng Calico⟦/18⟧ cho mỗi bó 10 Sợi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -420,7 +420,7 @@
 },
 "5159b5b9ec": {
 "src": "The ⟦1⟧Goblin Mask⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"Full Shipment\" ⟦5⟧Achievement⟦/5⟧ (⟦6⟧ship⟦/6⟧ every item).",
-"vi": "⟦1⟧Mặt Nạ Goblin⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Gói Hàng Đầy Đủ\" (⟦6⟧vận chuyển⟦/6⟧ mọi vật phẩm).",
+"vi": "⟦1⟧Mặt Nạ Yêu Tinh⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Gói Hàng Đầy Đủ\" (⟦6⟧vận chuyển⟦/6⟧ mọi vật phẩm).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -440,7 +440,7 @@
 },
 "515bd9d2a3": {
 "src": "Two or three Acorns may be requested by several fish in ⟦1⟧Fish Pond quests⟦/1⟧.",
-"vi": "Hai hoặc ba Hạt Sồi có thể được một số loài cá yêu cầu trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
+"vi": "Hai hoặc ba Quả Sồi có thể được một số loài cá yêu cầu trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -450,7 +450,7 @@
 },
 "515d4445c3": {
 "src": "I mainly deal in edibles, so if you've got any ores or wood you'd better try selling them somewhere else.",
-"vi": "Chủ yếu chú buôn những thứ ăn được, nên nếu cháu có quặng hay gỗ thì mang đi chỗ khác mà bán nhé.",
+"vi": "Chủ yếu chú buôn những thứ ăn được, thế nên nếu cháu có quặng hay gỗ gì đó cháu nên thử bán chúng cho người khác.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -560,7 +560,7 @@
 },
 "516f03758c": {
 "src": "Due to the small size of the Submarine pond limiting its tiles' ⟦1⟧distance from land⟦/1⟧, the Blobfish can only be caught at its maximum ⟦2⟧Size⟦/2⟧ of 26\" when fishing on the Beach using Magic Bait.",
-"vi": "Do kích thước nhỏ của vùng nước Tàu ngầm giới hạn ⟦1⟧khoảng cách tới bờ⟦/1⟧ của các ô nước, Cá Blob chỉ có thể đạt ⟦2⟧Kích thước⟦/2⟧ tối đa 26\" khi câu ngoài Bãi Biển bằng Mồi Ma Thuật.",
+"vi": "Do kích thước nhỏ của vùng nước Tàu ngầm giới hạn ⟦1⟧khoảng cách tới bờ⟦/1⟧ của các ô nước, Cá Giọt Nước chỉ có thể đạt ⟦2⟧Kích thước⟦/2⟧ tối đa 26\" khi câu ngoài Bãi Biển bằng Mồi Ma Thuật.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -570,7 +570,7 @@
 },
 "516f52f469": {
 "src": "Hey, sorry if I seem cranky... I'm a little sore from work yesterday. I had to sort patient records for four hours straight!",
-"vi": "Xin lỗi nếu trông em hơi gắt nhé... hôm qua làm việc quá sức nên nay ê ẩm cả người. Em phải ngồi phân loại bệnh án suốt bốn tiếng liền!",
+"vi": "Chào, xin lỗi nếu em có vẻ uể oải nhé... em đang đau hết người vì công việc hôm qua. Em phải sắp xếp hồ sơ bệnh nhân trong bốn tiếng liền!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -590,7 +590,7 @@
 },
 "51738a8efc": {
 "src": "The first time the player hooks a fish, a tutorial will pop up explaining the controls of the fishing minigame. Only the following fish can be selected by the game for the first-catch tutorial: ⟦1⟧Pufferfish⟦/1⟧, ⟦2⟧Anchovy⟦/2⟧, ⟦3⟧Tuna⟦/3⟧, ⟦4⟧Sardine⟦/4⟧, ⟦5⟧Bream⟦/5⟧, ⟦6⟧Largemouth Bass⟦/6⟧, ⟦7⟧Smallmouth Bass⟦/7⟧, ⟦8⟧Rainbow Trout⟦/8⟧, ⟦9⟧Salmon⟦/9⟧, ⟦10⟧Walleye⟦/10⟧, ⟦11⟧Perch⟦/11⟧, ⟦12⟧Carp⟦/12⟧, ⟦13⟧Catfish⟦/13⟧, ⟦14⟧Pike⟦/14⟧, ⟦15⟧Sunfish⟦/15⟧, ⟦16⟧Red Mullet⟦/16⟧, ⟦17⟧Herring⟦/17⟧, ⟦18⟧Eel⟦/18⟧, ⟦19⟧Octopus⟦/19⟧, ⟦20⟧Red Snapper⟦/20⟧, and ⟦21⟧Squid⟦/21⟧. If the player hooks anything not on this list (⟦22/⟧, Jelly, ⟦23⟧Trash⟦/23⟧, etc.), a ⟦24⟧Sunfish⟦/24⟧ will be hooked instead for the tutorial. This can happen regardless of time, weather, season, or location.",
-"vi": "Lần đầu tiên người chơi móc trúng cá, một hướng dẫn sẽ hiện lên giải thích cách điều khiển trò chơi nhỏ câu cá. Chỉ các loài cá sau đây mới có thể được trò chơi chọn cho lần câu hướng dẫn đầu tiên: ⟦1⟧Cá Nóc⟦/1⟧, ⟦2⟧Cá Cơm⟦/2⟧, ⟦3⟧Cá Ngừ⟦/3⟧, ⟦4⟧Cá Mòi⟦/4⟧, ⟦5⟧Cá Bream⟦/5⟧, ⟦6⟧Cá Bass Miệng Lớn⟦/6⟧, ⟦7⟧Cá Bass Miệng Nhỏ⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Hồi⟦/9⟧, ⟦10⟧Cá Walleye⟦/10⟧, ⟦11⟧Cá Rô⟦/11⟧, ⟦12⟧Cá Chép⟦/12⟧, ⟦13⟧Cá Trê⟦/13⟧, ⟦14⟧Cá Chó⟦/14⟧, ⟦15⟧Cá Hoàng Hôn⟦/15⟧, ⟦16⟧Cá Đối Đỏ⟦/16⟧, ⟦17⟧Cá Trích⟦/17⟧, ⟦18⟧Cá Chình⟦/18⟧, ⟦19⟧Bạch Tuộc⟦/19⟧, ⟦20⟧Cá Hồng Đỏ⟦/20⟧ và ⟦21⟧Mực Ống⟦/21⟧. Nếu người chơi móc trúng bất kỳ thứ gì ngoài danh sách này (⟦22/⟧, Thạch, ⟦23⟧Rác⟦/23⟧, v.v.), một con ⟦24⟧Cá Hoàng Hôn⟦/24⟧ sẽ được thay thế cho lượt câu hướng dẫn. Điều này có thể xảy ra bất kể thời gian, thời tiết, mùa hay địa điểm.",
+"vi": "Lần đầu tiên người chơi móc trúng cá, một hướng dẫn sẽ hiện lên giải thích cách điều khiển trò chơi nhỏ câu cá. Chỉ các loài cá sau đây mới có thể được trò chơi chọn cho lần câu hướng dẫn đầu tiên: ⟦1⟧Cá Nóc⟦/1⟧, ⟦2⟧Cá Cơm⟦/2⟧, ⟦3⟧Cá Ngừ⟦/3⟧, ⟦4⟧Cá Mòi⟦/4⟧, ⟦5⟧Cá Vền⟦/5⟧, ⟦6⟧Cá Vược Miệng Rộng⟦/6⟧, ⟦7⟧Cá Vược Miệng Nhỏ⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Hồi⟦/9⟧, ⟦10⟧Cá Mắt To⟦/10⟧, ⟦11⟧Cá Rô⟦/11⟧, ⟦12⟧Cá Chép⟦/12⟧, ⟦13⟧Cá Trê⟦/13⟧, ⟦14⟧Cá Măng⟦/14⟧, ⟦15⟧Cá Thái Dương⟦/15⟧, ⟦16⟧Cá Phèn⟦/16⟧, ⟦17⟧Cá Trích⟦/17⟧, ⟦18⟧Lươn⟦/18⟧, ⟦19⟧Bạch Tuộc⟦/19⟧, ⟦20⟧Cá Hồng⟦/20⟧ và ⟦21⟧Mực⟦/21⟧. Nếu người chơi móc trúng bất kỳ thứ gì ngoài danh sách này (⟦22/⟧, Mứt, ⟦23⟧Rác⟦/23⟧, v.v.), một con ⟦24⟧Cá Thái Dương⟦/24⟧ sẽ được thay thế cho lượt câu hướng dẫn. Điều này có thể xảy ra bất kể thời gian, thời tiết, mùa hay địa điểm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -670,7 +670,7 @@
 },
 "518a18c697": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Jazz Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Jazz⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Jazz⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -690,7 +690,7 @@
 },
 "5190a5afe3": {
 "src": "Should we go to the Spirit's Eve festival tomorrow night?",
-"vi": "Tối mai mình có đi Đêm Hội Linh Hồn không?",
+"vi": "Chúng ta có nên đến Đêm Hội Linh Hồn tối mai không, anh yêu/em yêu?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 3,
@@ -732,7 +732,7 @@
 },
 "51980cd7ee": {
 "src": "The ⟦1⟧Artist Bookcase⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Kệ Sách Nghệ Sĩ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong danh mục hàng hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ trong khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Giá Sách Nghệ Thuật⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong danh mục hàng hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ trong khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -912,7 +912,7 @@
 },
 "51ad496997": {
 "src": "⟦1⟧Spiders⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in ⟦3⟧the Mines⟦/3⟧ after activating the ⟦4⟧Shrine of Challenge⟦/4⟧ or during the ⟦5⟧Danger In The Deep⟦/5⟧ quest.",
-"vi": "⟦1⟧Nhện⟦/1⟧ là một loại ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Mỏ⟦/3⟧ sau khi kích hoạt ⟦4⟧Đền Thờ Thử Thách⟦/4⟧ hoặc trong nhiệm vụ ⟦5⟧Hiểm Nguy Dưới Lòng Đất⟦/5⟧.",
+"vi": "⟦1⟧Nhện⟦/1⟧ là một loại ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Mỏ⟦/3⟧ sau khi kích hoạt ⟦4⟧Đền Thờ Thử Thách⟦/4⟧ hoặc trong nhiệm vụ ⟦5⟧Nguy Hiểm Trong Vực Sâu⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -974,7 +974,7 @@
 },
 "51c6e4f260": {
 "src": "Soggy Newspaper can be ⟦1⟧recycled⟦/1⟧ into ⟦2⟧Torch⟦/2⟧es or ⟦3⟧Cloth⟦/3⟧.",
-"vi": "Báo Ẩm có thể ⟦1⟧tái chế⟦/1⟧ thành ⟦2⟧Đuốc⟦/2⟧ hoặc ⟦3⟧Vải⟦/3⟧.",
+"vi": "Nhật Báo Sũng Nước có thể ⟦1⟧tái chế⟦/1⟧ thành ⟦2⟧Đuốc⟦/2⟧ hoặc ⟦3⟧Vải⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1014,7 +1014,7 @@
 },
 "51ce627948": {
 "src": "I've hidden ⟦1⟧Qi Beans⟦/1⟧ throughout the world. Find them, grow them, propagate them, and ship 500 Qi Fruit within the time limit.",
-"vi": "Ta đã giấu ⟦1⟧Đậu Qi⟦/1⟧ khắp thế giới. Hãy tìm, trồng, nhân giống chúng và vận chuyển bán 500 Quả Qi trong thời hạn.",
+"vi": "Ta đã giấu ⟦1⟧Đậu Kỳ⟦/1⟧ khắp thế giới. Hãy tìm, trồng, nhân giống chúng và vận chuyển bán 500 Quả Kỳ trong thời hạn.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1054,7 +1054,7 @@
 },
 "51d0444cb7": {
 "src": "The city is so hot with all that concrete.",
-"vi": "Trên kia toàn bê-tông cốt thép, nắng lên hầm hập chịu chẳng nổi.",
+"vi": "Trên thành phố quá nóng vì nhiều bê-tông.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1086,7 +1086,7 @@
 },
 "51d4add74c": {
 "src": "The ⟦1⟧Return Scepter⟦/1⟧ is a non-consumable ⟦2⟧Warp Totem⟦/2⟧. It warps ⟦3⟧the Player⟦/3⟧ directly outside of their ⟦4⟧Farmhouse⟦/4⟧.",
-"vi": "⟦1⟧Trượng Hồi Nguyên⟦/1⟧ là một loại ⟦2⟧Tượng Dịch Chuyển⟦/2⟧ không bị tiêu hao, giúp dịch chuyển ⟦3⟧người chơi⟦/3⟧ thẳng ra trước cửa ⟦4⟧Nhà Nông Trại⟦/4⟧.",
+"vi": "⟦1⟧Trượng Hồi Nguyên⟦/1⟧ là một loại ⟦2⟧Cọc Dịch Chuyển⟦/2⟧ không bị tiêu hao, giúp dịch chuyển ⟦3⟧người chơi⟦/3⟧ thẳng ra trước cửa ⟦4⟧Nhà Nông Trại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1157,7 +1157,7 @@
 },
 "51dd78781e": {
 "src": "If Pam is unavailable for the day, she leaves a ⟦1⟧Text Sign⟦/1⟧ in front of the bus telling the player why she is out and that they can drive the bus themself. This allows the player to drive to the Calico Desert on Spring 25, when Pam usually has an appointment at ⟦2⟧Harvey's Clinic⟦/2⟧, or when she is on vacation at the ⟦3⟧Ginger Island Resort⟦/3⟧. The player still has to pay ⟦4/⟧ to use the bus.",
-"vi": "Nếu Pam vắng mặt trong ngày, bà sẽ để lại một ⟦1⟧Bảng Chữ⟦/1⟧ trước xe buýt báo lý do vắng mặt và cho biết người chơi có thể tự lái xe. Điều này cho phép người chơi tự lái tới Sa Mạc Calico vào ngày 25 Mùa Xuân, khi Pam thường có lịch hẹn tại ⟦2⟧Trạm Xá Của Harvey⟦/2⟧, hoặc khi bà đi nghỉ tại ⟦3⟧Khu Nghỉ Mát Đảo Gừng⟦/3⟧. Người chơi vẫn phải trả ⟦4/⟧ để sử dụng xe buýt.",
+"vi": "Nếu Pam vắng mặt trong ngày, bà sẽ để lại một ⟦1⟧Biển Chữ⟦/1⟧ trước xe buýt báo lý do vắng mặt và cho biết người chơi có thể tự lái xe. Điều này cho phép người chơi tự lái tới Sa Mạc Calico vào ngày 25 Mùa Xuân, khi Pam thường có lịch hẹn tại ⟦2⟧Trạm Xá Của Harvey⟦/2⟧, hoặc khi bà đi nghỉ tại ⟦3⟧Khu Nghỉ Mát Đảo Gừng⟦/3⟧. Người chơi vẫn phải trả ⟦4/⟧ để sử dụng xe buýt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1167,7 +1167,7 @@
 },
 "51dfd409c6": {
 "src": "Can harvest items grown on tilled soil within its swing range, including regular ⟦1⟧crops⟦/1⟧, those grown in ⟦2⟧Garden Pot⟦/2⟧s, ⟦3⟧Spring Onion⟦/3⟧s, and other forageables grown from ⟦4⟧Wild Seeds⟦/4⟧.",
-"vi": "Có thể thu hoạch mọi thứ trồng trên đất cuốc trong tầm vung lưỡi hái, bao gồm ⟦1⟧cây trồng⟦/1⟧ thông thường, cây trồng trong ⟦2⟧Chậu Trồng Cây⟦/2⟧, ⟦3⟧Hành Lá⟦/3⟧ và các vật phẩm hái lượm trồng từ ⟦4⟧Hạt Giống Hoang Dã⟦/4⟧.",
+"vi": "Có thể thu hoạch mọi thứ trồng trên đất cuốc trong tầm vung lưỡi hái, bao gồm ⟦1⟧cây trồng⟦/1⟧ thông thường, cây trồng trong ⟦2⟧Chậu Cây⟦/2⟧, ⟦3⟧Hành Ta⟦/3⟧ và các vật phẩm hái lượm trồng từ ⟦4⟧Hạt Giống Hoang Dã⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1237,7 +1237,7 @@
 },
 "51ec7f600b": {
 "src": "Blue Grass Starter is not used in any ⟦1⟧tailoring⟦/1⟧. It can be used in ⟦2⟧dyeing⟦/2⟧, serving as a blue dye at the dye pots located in ⟦3⟧Emily⟦/3⟧'s and ⟦4⟧Haley⟦/4⟧'s house, ⟦5⟧2 Willow Lane⟦/5⟧. It can also be used as a blue dye when used in the spool of the ⟦6⟧Sewing Machine⟦/6⟧ with a dyeable clothing item in the feed.",
-"vi": "Hạt Giống Cỏ Xanh không được dùng trong ⟦1⟧may vá⟦/1⟧. Vật phẩm này có thể dùng để ⟦2⟧nhuộm màu⟦/2⟧ như thuốc nhuộm xanh lam tại các hũ nhuộm trong nhà của ⟦3⟧Emily⟦/3⟧ và ⟦4⟧Haley⟦/4⟧ tại ⟦5⟧Số 2 Đường Cây Liễu⟦/5⟧, hoặc đặt vào ống chỉ của ⟦6⟧Máy May⟦/6⟧ cùng một món trang phục có thể nhuộm ở khay nạp.",
+"vi": "Cỏ Xanh Giống không được dùng trong ⟦1⟧may vá⟦/1⟧. Vật phẩm này có thể dùng để ⟦2⟧nhuộm màu⟦/2⟧ như thuốc nhuộm xanh lam tại các hũ nhuộm trong nhà của ⟦3⟧Emily⟦/3⟧ và ⟦4⟧Haley⟦/4⟧ tại ⟦5⟧Số 2 Đường Cây Liễu⟦/5⟧, hoặc đặt vào ống chỉ của ⟦6⟧Máy May⟦/6⟧ cùng một món trang phục có thể nhuộm ở khay nạp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1277,7 +1277,7 @@
 },
 "51f476ac15": {
 "src": "Hi, honey. It's nice of you to visit me at work.",
-"vi": "Chào anh/chị yêu. Anh/Chị chu đáo quá, ghé thăm em tận chỗ làm thế này.",
+"vi": "Chào anh/chị yêu. Anh/Chị thật tốt khi đến tận nơi em làm việc thế này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1297,7 +1297,7 @@
 },
 "51f4da6e3b": {
 "src": "⟦1/⟧ ⟦2⟧Tulip⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Hoa Tulip⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Tu-lip⟦/2⟧",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -1317,7 +1317,7 @@
 },
 "51f58b5df8": {
 "src": "Slime Eggs take ⟦1/⟧ to incubate.⟦2/⟧ The ⟦3⟧Coopmaster Profession⟦/3⟧ cuts this time in half, but ⟦4⟧Fairy Dust⟦/4⟧ does not work on Slime Incubators. If an incubator finishes processing during the day, then a Slime will hatch the next morning.⟦5/⟧",
-"vi": "Trứng Slime mất ⟦1/⟧ để ấp nở.⟦2/⟧ ⟦3⟧Nghề Bậc Thầy Gia Cầm⟦/3⟧ giảm một nửa thời gian này, nhưng ⟦4⟧Bụi Tiên⟦/4⟧ không có tác dụng lên Lồng Ấp Slime. Nếu lồng ấp hoàn tất quá trình vào ban ngày, Slime sẽ nở vào sáng hôm sau.⟦5/⟧",
+"vi": "Trứng Slime mất ⟦1/⟧ để ấp nở.⟦2/⟧ ⟦3⟧Nghề Bậc Thầy Gia Cầm⟦/3⟧ giảm một nửa thời gian này, nhưng ⟦4⟧Bụi Tiên⟦/4⟧ không có tác dụng lên Lò Ấp Slime. Nếu lồng ấp hoàn tất quá trình vào ban ngày, Slime sẽ nở vào sáng hôm sau.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

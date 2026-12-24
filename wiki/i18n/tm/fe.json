@@ -13,7 +13,7 @@
 },
 "fe032aebd4": {
 "src": "⟦1⟧Pineapple Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Dứa⟦/1⟧",
+"vi": "⟦1⟧Hạt Dứa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -24,7 +24,7 @@
 },
 "fe05956375": {
 "src": "You look fresh today. I guess it's that crisp winter air.",
-"vi": "Hôm nay trông anh sảng khoái/chị tươi tắn hẳn lên. Chắc nhờ cái không khí mùa đông lạnh khô này đấy.",
+"vi": "Hôm nay trông anh/chị có vẻ sảng khoái/tươi tắn. Có lẽ là do cái tiết trời lạnh khô này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -44,7 +44,7 @@
 },
 "fe068125a9": {
 "src": "The ⟦1⟧Catfish⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the river (in ⟦3⟧Pelican Town⟦/3⟧ or ⟦4⟧Cindersap Forest⟦/4⟧), and the ⟦5⟧Riverlands Farm⟦/5⟧, ⟦6⟧Forest Farm⟦/6⟧, or ⟦7⟧Hill-Top Farm⟦/7⟧ during ⟦8⟧Spring⟦/8⟧ and ⟦9⟧Fall⟦/9⟧ when raining, or in the ⟦10⟧Secret Woods⟦/10⟧ or ⟦11⟧Witch's Swamp⟦/11⟧ during ⟦12⟧Spring⟦/12⟧, ⟦13⟧Summer⟦/13⟧, and ⟦14⟧Fall⟦/14⟧ when raining. It can also be caught in ⟦15⟧Winter⟦/15⟧ at these locations if a ⟦16⟧Rain Totem⟦/16⟧ is used.",
-"vi": "⟦1⟧Cá Trê⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ở sông (tại ⟦3⟧Thị Trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧) và trên ⟦5⟧Nông Trại Sông Nước⟦/5⟧, ⟦6⟧Nông Trại Rừng⟦/6⟧, hoặc ⟦7⟧Nông Trại Đỉnh Đồi⟦/7⟧ vào ⟦8⟧Mùa Xuân⟦/8⟧ và ⟦9⟧Mùa Thu⟦/9⟧ khi trời mưa, hoặc tại ⟦10⟧Khu Rừng Bí Mật⟦/10⟧ hay ⟦11⟧Đầm Lầy Mụ Phù Thủy⟦/11⟧ vào ⟦12⟧Mùa Xuân⟦/12⟧, ⟦13⟧Mùa Hè⟦/13⟧ và ⟦14⟧Mùa Thu⟦/14⟧ khi trời mưa. Loài cá này cũng có thể câu được vào ⟦15⟧Mùa Đông⟦/15⟧ tại các địa điểm trên nếu sử dụng ⟦16⟧Vật Tổ Cầu Mưa⟦/16⟧.",
+"vi": "⟦1⟧Cá Trê⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ở sông (tại ⟦3⟧Thị Trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧) và trên ⟦5⟧Nông Trại Sông Nước⟦/5⟧, ⟦6⟧Nông Trại Rừng⟦/6⟧, hoặc ⟦7⟧Nông Trại Đỉnh Đồi⟦/7⟧ vào ⟦8⟧Mùa Xuân⟦/8⟧ và ⟦9⟧Mùa Thu⟦/9⟧ khi trời mưa, hoặc tại ⟦10⟧Khu Rừng Bí Mật⟦/10⟧ hay ⟦11⟧Đầm Lầy Mụ Phù Thủy⟦/11⟧ vào ⟦12⟧Mùa Xuân⟦/12⟧, ⟦13⟧Mùa Hè⟦/13⟧ và ⟦14⟧Mùa Thu⟦/14⟧ khi trời mưa. Loài cá này cũng có thể câu được vào ⟦15⟧Mùa Đông⟦/15⟧ tại các địa điểm trên nếu sử dụng ⟦16⟧Cọc Mưa⟦/16⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -54,7 +54,7 @@
 },
 "fe08e94e3c": {
 "src": "⟦1/⟧ ⟦2⟧Green Bean⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Đậu Que⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Đậu Xanh⟦/2⟧",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -64,7 +64,7 @@
 },
 "fe09ac6000": {
 "src": "Mossy Seed is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Hạt Giống Rêu không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Hạt Rêu không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -198,7 +198,7 @@
 },
 "fe1fb8d848": {
 "src": "Obsidian is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Đá Obsidian không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Đá Vỏ Chai không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -228,7 +228,7 @@
 },
 "fe2384e2e8": {
 "src": "⟦1⟧Crafting⟦/1⟧ • ⟦2⟧Furnace⟦/2⟧ • ⟦3⟧Tilling⟦/3⟧ in ⟦4⟧The Mines⟦/4⟧ • ⟦5⟧Monster⟦/5⟧ drop",
-"vi": "⟦1⟧Chế tạo⟦/1⟧ • ⟦2⟧Lò Nung⟦/2⟧ • ⟦3⟧Cuốc đất⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧ • Rơi từ ⟦5⟧Quái vật⟦/5⟧",
+"vi": "⟦1⟧Chế tạo⟦/1⟧ • ⟦2⟧Lò Lửa⟦/2⟧ • ⟦3⟧Cuốc đất⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧ • Rơi từ ⟦5⟧Quái vật⟦/5⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -248,7 +248,7 @@
 },
 "fe243ec803": {
 "src": "⟦1/⟧ ⟦2⟧Ice Pip⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Băng Nhỏ⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Băng⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -258,7 +258,7 @@
 },
 "fe248d7778": {
 "src": "Ugh... I'm not in a good mood right now.",
-"vi": "Hừ... Tâm trạng em đang chán ngắt đây.",
+"vi": "Ugh... Giờ em đang không có tâm trạng tốt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -268,7 +268,7 @@
 },
 "fe276f5bf3": {
 "src": "The channel states that ⟦1⟧Halibut⟦/1⟧ can be caught during 6am-11am during Summer, which is true. However, it can also be caught during nighttime, from 7pm-2am.",
-"vi": "Kênh cho biết ⟦1⟧Cá Bơn Lớn⟦/1⟧ câu được từ 6:00 đến 11:00 vào Mùa Hè, điều này đúng. Tuy nhiên, loài cá này cũng có thể câu vào ban đêm, từ 19:00 đến 2:00.",
+"vi": "Kênh cho biết ⟦1⟧Cá Bơn Lưỡi Ngựa⟦/1⟧ câu được từ 6:00 đến 11:00 vào Mùa Hè, điều này đúng. Tuy nhiên, loài cá này cũng có thể câu vào ban đêm, từ 19:00 đến 2:00.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -298,7 +298,7 @@
 },
 "fe2e9f02d0": {
 "src": "⟦1/⟧ ⟦2⟧Smallmouth Bass⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Bass Miệng Nhỏ⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Vược Miệng Nhỏ⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -330,7 +330,7 @@
 },
 "fe33ae10f7": {
 "src": "My day wasn't all that exciting... I stayed inside because of the weather. It was relaxing, though. I kicked back with the latest 'Schematics Weekly'.",
-"vi": "Hôm nay của em chẳng có gì đặc biệt... mưa gió nên em ở nhà suốt. Nhưng cũng thư giãn lắm. Em ngồi đọc số mới nhất của tuần san 'Bản Vẽ Kỹ Thuật'.",
+"vi": "Ngày hôm nay của em không thú vị lắm... Em đã ở nhà vì trời mưa. Dù vậy, nó khá thư giãn. Em đã nằm khểnh đọc số mới nhất của tạp chí 'Sơ Đồ Hàng Tuần'.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -410,7 +410,7 @@
 },
 "fe3fe3461a": {
 "src": "Could these still grow?",
-"vi": "Liệu chúng có thể nảy mầm không?",
+"vi": "Liệu chúng có nảy mầm được nữa không?",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -440,7 +440,7 @@
 },
 "fe4586a49d": {
 "src": "One Crayfish may be requested by several fish in ⟦1⟧Fish Pond quests⟦/1⟧.",
-"vi": "Một số loài cá có thể yêu cầu một con Tôm Sông trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
+"vi": "Một số loài cá có thể yêu cầu một con Tôm Đất trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -460,7 +460,7 @@
 },
 "fe47200c99": {
 "src": "Milk can be placed in a ⟦1⟧Cheese Press⟦/1⟧ to produce ⟦2⟧Cheese⟦/2⟧, which sells for ⟦3/⟧ or ⟦4/⟧ depending on quality.",
-"vi": "Sữa có thể cho vào ⟦1⟧Máy Ép Phô Mai⟦/1⟧ để làm ⟦2⟧Phô Mai⟦/2⟧, bán với giá ⟦3/⟧ hoặc ⟦4/⟧ tùy chất lượng.",
+"vi": "Sữa có thể cho vào ⟦1⟧Máy Ép Pho-mát⟦/1⟧ để làm ⟦2⟧Pho-mát⟦/2⟧, bán với giá ⟦3/⟧ hoặc ⟦4/⟧ tùy chất lượng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -480,7 +480,7 @@
 },
 "fe4a229d4a": {
 "src": "The player can warp to the beach using a ⟦1⟧Warp Totem: Beach⟦/1⟧ (consumed on use) or a ⟦2⟧Water Obelisk⟦/2⟧ (reusable). Both methods warp the player to the same location.",
-"vi": "Có thể dịch chuyển tới bãi biển bằng ⟦1⟧Tượng Dịch Chuyển: Biển⟦/1⟧ (tiêu hao khi dùng) hoặc ⟦2⟧Đài Tháp Nước⟦/2⟧ (dùng lại được). Cả hai cách đều đưa người chơi tới cùng một vị trí.",
+"vi": "Có thể dịch chuyển tới bãi biển bằng ⟦1⟧Cọc Dịch Chuyển: Biển⟦/1⟧ (tiêu hao khi dùng) hoặc ⟦2⟧Trụ Nước⟦/2⟧ (dùng lại được). Cả hai cách đều đưa người chơi tới cùng một vị trí.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -522,7 +522,7 @@
 },
 "fe50cc968b": {
 "src": "In game versions prior to 1.3, the Brick Fireplace was the default fireplace included with each ⟦1⟧Farmhouse⟦/1⟧.  It could not be moved, but it could be turned on or off.",
-"vi": "Trong các phiên bản trước 1.3, Lò Sưởi Gạch là lò sưởi mặc định đi kèm với mọi ⟦1⟧Nhà Nông Trại⟦/1⟧. Khi đó không thể di chuyển nó, nhưng vẫn có thể bật hoặc tắt lửa.",
+"vi": "Trong các phiên bản trước 1.3, Lò Sưởi Bằng Gạch là lò sưởi mặc định đi kèm với mọi ⟦1⟧Nhà Nông Trại⟦/1⟧. Khi đó không thể di chuyển nó, nhưng vẫn có thể bật hoặc tắt lửa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -592,7 +592,7 @@
 },
 "fe5cc53af3": {
 "src": "It's summer... that means the house is full of flies and ants... yuck.",
-"vi": "Hè đến rồi... nghĩa là nhà lại đầy ruồi và kiến... ặc.",
+"vi": "Mùa hè rồi... nghĩa là trong nhà sẽ đầy ruồi và kiến... ặc.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -632,7 +632,7 @@
 },
 "fe64172d3e": {
 "src": "⟦1⟧Super Meal⟦/1⟧",
-"vi": "⟦1⟧Bữa Ăn Siêu Cấp⟦/1⟧",
+"vi": "⟦1⟧Bữa Ăn Thượng Hạng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -735,7 +735,7 @@
 },
 "fe77de52fb": {
 "src": "Summer Seeds: 2 ⟦1⟧Foraging XP⟦/1⟧ and 3 ⟦2⟧Farming XP⟦/2⟧⟦3/⟧Foraging: 7 ⟦4⟧Foraging XP⟦/4⟧⟦5/⟧Grape Starter: 14 ⟦6⟧Farming XP⟦/6⟧",
-"vi": "Hạt Giống Mùa Hè: 2 ⟦1⟧XP Hái Lượm⟦/1⟧ và 3 ⟦2⟧XP Trồng Trọt⟦/2⟧⟦3/⟧Hái Lượm: 7 ⟦4⟧XP Hái Lượm⟦/4⟧⟦5/⟧Hạt Giống Nho: 14 ⟦6⟧XP Trồng Trọt⟦/6⟧",
+"vi": "Hạt Giống Mùa Hè: 2 ⟦1⟧XP Hái Lượm⟦/1⟧ và 3 ⟦2⟧XP Trồng Trọt⟦/2⟧⟦3/⟧Hái Lượm: 7 ⟦4⟧XP Hái Lượm⟦/4⟧⟦5/⟧Giống Nho: 14 ⟦6⟧XP Trồng Trọt⟦/6⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.xp",
 "n": 1,
@@ -805,7 +805,7 @@
 },
 "fe851f9540": {
 "src": "You have a really healthy glow. That's good.",
-"vi": "Da dẻ em hồng hào ghê. Tốt lắm.",
+"vi": "Em có làn da hồng hào đấy. Rất tốt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -876,7 +876,7 @@
 },
 "fe8f7f088c": {
 "src": "With all this space, I can really achieve a full body workout.",
-"vi": "Nhà rộng rãi thế này thì em/anh tập trọn bài toàn thân mới đã.",
+"vi": "Với chừng này không gian, em/anh có thể thực sự rèn luyện cơ bắp toàn thân rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1018,7 +1018,7 @@
 },
 "fea0ad13d7": {
 "src": "Honey... you're worth more to me than a chest full of quartz. Now, a chest full of amethyst? Hmm... I'd have to think about that one.",
-"vi": "Mình ơi... với em, anh/chị quý hơn cả một rương đầy thạch anh. Còn cả rương thạch anh tím á? Hừm... vụ đó thì để em cân nhắc lại đã.",
+"vi": "Cưng à... với em anh/chị có giá hơn cả một rương đầy thạch anh. Một rương đầy thạch anh tím á? Hừm... cái đó em phải nghĩ xem đã.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1129,7 +1129,7 @@
 },
 "feaa1c8f0e": {
 "src": "Plank Cabin",
-"vi": "Nhà Chòi Ván",
+"vi": "Cabin Ván",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1272,7 +1272,7 @@
 },
 "fec7974c5d": {
 "src": "This area is reached by walking east from the dock on Island South. It contains a jungle where ⟦1⟧Fiddlehead Fern⟦/1⟧s can spawn, and a hut where a boy named ⟦2⟧Leo⟦/2⟧ lives with a talking parrot. This parrot will give the player ⟦3⟧hints⟦/3⟧ as to how many ⟦4⟧Golden Walnut⟦/4⟧s they have left to find in areas. Outside of the hut is a Banana Shrine. Additionally, the jungle contains a package with 3 ⟦5⟧Tent Kit⟦/5⟧s.",
-"vi": "Khu vực này nằm về phía đông tính từ cầu cảng Nam Đảo, gồm một khu rừng rậm nơi ⟦1⟧Dương Xỉ Cuộn⟦/1⟧ có thể mọc và một túp lều nơi cậu bé ⟦2⟧Leo⟦/2⟧ sống cùng một con vẹt biết nói. Con vẹt này sẽ đưa ra ⟦3⟧gợi ý⟦/3⟧ về số ⟦4⟧Quả Óc Chó Vàng⟦/4⟧ còn sót lại ở các khu vực. Bên ngoài túp lều có một Đền Thờ Chuối. Ngoài ra, trong rừng còn có một kiện hàng chứa 3 ⟦5⟧Bộ Lều⟦/5⟧.",
+"vi": "Khu vực này nằm về phía đông tính từ cầu cảng Nam Đảo, gồm một khu rừng rậm nơi ⟦1⟧Rau Dớn⟦/1⟧ có thể mọc và một túp lều nơi cậu bé ⟦2⟧Leo⟦/2⟧ sống cùng một con vẹt biết nói. Con vẹt này sẽ đưa ra ⟦3⟧gợi ý⟦/3⟧ về số ⟦4⟧Quả Óc Chó Vàng⟦/4⟧ còn sót lại ở các khu vực. Bên ngoài túp lều có một Đền Thờ Chuối. Ngoài ra, trong rừng còn có một kiện hàng chứa 3 ⟦5⟧Bộ Lều⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1362,7 +1362,7 @@
 },
 "fed2e95e1d": {
 "src": "I had a dream that I had complete freedom, no obligation to anyone but myself...",
-"vi": "Cô mơ thấy mình được tự do hoàn toàn, không nghĩa vụ với ai ngoài bản thân...",
+"vi": "Cô mơ thấy mình được tự do hoàn toàn, không có nghĩa vụ gì với bất kỳ ai trừ bản thân...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1372,7 +1372,7 @@
 },
 "fed4a5730a": {
 "src": "Bait cannot be used with the ⟦1⟧Training Rod⟦/1⟧ or the ⟦2⟧Bamboo Pole⟦/2⟧. Only the ⟦3⟧Fiberglass Rod⟦/3⟧, the ⟦4⟧Iridium Rod⟦/4⟧, and the ⟦5⟧Advanced Iridium Rod⟦/5⟧ can use bait. Bait can also be used with ⟦6⟧Crab Pot⟦/6⟧s.",
-"vi": "Không thể gắn Mồi vào ⟦1⟧Cần Câu Tập⟦/1⟧ hoặc ⟦2⟧Cần Câu Trúc⟦/2⟧. Chỉ ⟦3⟧Cần Câu Sợi Thủy Tinh⟦/3⟧, ⟦4⟧Cần Câu Iridium⟦/4⟧ và ⟦5⟧Cần Câu Iridium Nâng Cao⟦/5⟧ mới có thể dùng mồi. Mồi cũng có thể dùng cho ⟦6⟧Lồng Cua⟦/6⟧.",
+"vi": "Không thể gắn Mồi vào ⟦1⟧Cần Câu Tập Sự⟦/1⟧ hoặc ⟦2⟧Cần Trúc⟦/2⟧. Chỉ ⟦3⟧Cần Sợi Thủy Tinh⟦/3⟧, ⟦4⟧Cần Iridium⟦/4⟧ và ⟦5⟧Cần Iridium Nâng Cao⟦/5⟧ mới có thể dùng mồi. Mồi cũng có thể dùng cho ⟦6⟧Bẫy Cua⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1424,7 +1424,7 @@
 },
 "fed8f7c265": {
 "src": "You'd better go find more eggs so you can buy all my stuff!",
-"vi": "Anh/Chị đi tìm thêm trứng đi để mua hết đồ của em!",
+"vi": "Anh/Chị đi tìm thêm trứng đi, rồi mới mua hết được đồ của em chứ!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1454,7 +1454,7 @@
 },
 "fee00e9f49": {
 "src": "I see you've entered the Skull Cavern. Well done.⟦1/⟧I've got a better challenge for you, kid. Make it at least 25 levels deep. I've got a mountain of $ to send if you can do it.⟦2/⟧Your friend, Mr. Qi",
-"vi": "Ta thấy cháu đã vào Hang Đầu Lâu. Làm tốt lắm.⟦1/⟧Ta có một thử thách hay hơn cho cháu đây, nhóc. Xuống ít nhất tầng 25 đi. Ta sẽ gửi cho cháu cả núi tiền nếu cháu làm được.⟦2/⟧Bạn của cháu, ngài Qi",
+"vi": "Ta thấy cháu đã vào Hang Đầu Lâu. Làm tốt lắm.⟦1/⟧Ta có một thử thách hay hơn cho cháu đây, nhóc. Xuống ít nhất tầng 25 đi. Ta sẽ gửi cho cháu cả núi tiền nếu cháu làm được.⟦2/⟧Bạn của cháu, ngài Kỳ",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1464,7 +1464,7 @@
 },
 "fee2d75f3b": {
 "src": "Good evening, honey. Did you accomplish everything you wanted to today? If not, that's okay. We've got all the time in the world!",
-"vi": "Chào buổi tối, anh/chị yêu. Hôm nay anh/chị làm xong hết những việc dự định chưa? Chưa cũng không sao đâu. Hai đứa mình còn cả đời bên nhau mà!",
+"vi": "Buổi tối an lành, anh/chị yêu. Anh/Chị có hoàn thành được kế hoạch của mình vào hôm nay không? Nếu không, đừng lo lắng nhé. Thời gian chúng ta bên nhau là mãi mãi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1484,7 +1484,7 @@
 },
 "fee389ad18": {
 "src": "Garden Pots cannot be watered with ⟦1⟧sprinklers⟦/1⟧. As a result, players must water crops in Garden Pots on a daily basis with a ⟦2⟧Watering Can⟦/2⟧, or less often if they use a type of Retaining Soil. If the player fertilizes the Garden Pot with ⟦3⟧Deluxe Retaining Soil⟦/3⟧, the crop needs to be watered only once. Crops that don’t need to be watered such as ⟦4⟧Tea Sapling⟦/4⟧s and ⟦5⟧Fiber Seeds⟦/5⟧ don’t need to be watered in the Garden Pot.",
-"vi": "Không thể tưới Chậu Trồng Cây bằng ⟦1⟧béc tưới⟦/1⟧. Do đó, người chơi phải tưới cây trong Chậu Trồng Cây hằng ngày bằng ⟦2⟧Bình Tưới⟦/2⟧, hoặc ít thường xuyên hơn nếu dùng các loại Đất Giữ Ẩm. Nếu bón ⟦3⟧Đất Giữ Ẩm Cao Cấp⟦/3⟧ cho Chậu Trồng Cây, chỉ cần tưới cây một lần duy nhất. Các loại cây không cần tưới như ⟦4⟧Cây Chè Con⟦/4⟧ và ⟦5⟧Hạt Giống Sợi⟦/5⟧ cũng không cần tưới khi trồng trong Chậu Trồng Cây.",
+"vi": "Không thể tưới Chậu Cây bằng ⟦1⟧vòi tưới cây⟦/1⟧. Do đó, người chơi phải tưới cây trong Chậu Cây hằng ngày bằng ⟦2⟧Bình Tưới⟦/2⟧, hoặc ít thường xuyên hơn nếu dùng các loại Phân Bón Giữ Nước. Nếu bón ⟦3⟧Phân Bón Giữ Nước Cao Cấp⟦/3⟧ cho Chậu Cây, chỉ cần tưới cây một lần duy nhất. Các loại cây không cần tưới như ⟦4⟧Cây Trà Non⟦/4⟧ và ⟦5⟧Hạt Sợi⟦/5⟧ cũng không cần tưới khi trồng trong Chậu Cây.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1504,7 +1504,7 @@
 },
 "fee770b99f": {
 "src": "Now you can enjoy 'Journey Of The Prairie King' from the comfort of your own home.",
-"vi": "Giờ bạn có thể thưởng thức 'Cuộc Phiêu Lưu Của Vua Đồng Cỏ' ngay tại nhà.",
+"vi": "Giờ bạn có thể thưởng thức 'Hành Trình Của Vua Thảo Nguyên' ngay tại nhà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -1597,7 +1597,7 @@
 },
 "fef8f181af": {
 "src": "Complete ⟦1⟧The Pirate's Wife⟦/1⟧ Quest to receive 5 walnuts as part of the reward.",
-"vi": "Hoàn thành nhiệm vụ ⟦1⟧Vợ Người Hải Tặc⟦/1⟧ để nhận 5 quả óc chó trong phần thưởng.",
+"vi": "Hoàn thành nhiệm vụ ⟦1⟧Vợ Của Cướp Biển⟦/1⟧ để nhận 5 quả óc chó trong phần thưởng.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

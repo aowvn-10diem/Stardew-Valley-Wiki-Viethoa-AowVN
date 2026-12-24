@@ -1,7 +1,7 @@
 {
 "060281c630": {
 "src": "I'm really starting to love this old house. It's so cozy at night. Mom's done a great job improving the place.",
-"vi": "Em càng ngày càng mê căn nhà cũ này rồi đấy. Đêm xuống ấm cúng ghê. Mẹ em sửa sang lại khéo tay thật.",
+"vi": "Em đã thực sự bắt đầu yêu ngôi nhà cũ này. Thật ấm cúng vào ban đêm. Mẹ đã sửa sang nơi này tuyệt thật.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "0606648c62": {
 "src": "Hi, [Player]. I always knew we'd become close like this...",
-"vi": "Chào anh/chị, [Tên người chơi]. Em đoán trước thế nào tụi mình cũng thân thiết thế này mà...",
+"vi": "Chào anh/chị, [Tên người chơi]. Chị luôn biết rằng chúng ta sẽ trở nên thân thiết như lúc này mà...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -41,7 +41,7 @@
 },
 "060770521a": {
 "src": "⟦1⟧Wood Path⟦/1⟧",
-"vi": "⟦1⟧Lối Đi Gỗ⟦/1⟧",
+"vi": "⟦1⟧Đường Gỗ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -84,7 +84,7 @@
 },
 "06138be259": {
 "src": "⟦1⟧Bream⟦/1⟧⟦2/⟧⟦3⟧Bullhead⟦/3⟧⟦4/⟧⟦5⟧Chub⟦/5⟧⟦6/⟧⟦7⟧Goby⟦/7⟧⟦8/⟧⟦9⟧Largemouth Bass⟦/9⟧⟦10/⟧⟦11⟧Perch⟦/11⟧⟦12/⟧⟦13⟧Salmon⟦/13⟧⟦14/⟧⟦15⟧Shad⟦/15⟧⟦16/⟧⟦17⟧Smallmouth Bass⟦/17⟧⟦18/⟧⟦19⟧Walleye⟦/19⟧",
-"vi": "⟦1⟧Cá Bream⟦/1⟧⟦2/⟧⟦3⟧Cá Trê Bò⟦/3⟧⟦4/⟧⟦5⟧Cá Vây⟦/5⟧⟦6/⟧⟦7⟧Cá Bống⟦/7⟧⟦8/⟧⟦9⟧Cá Bass Miệng Lớn⟦/9⟧⟦10/⟧⟦11⟧Cá Rô⟦/11⟧⟦12/⟧⟦13⟧Cá Hồi⟦/13⟧⟦14/⟧⟦15⟧Cá Cháy⟦/15⟧⟦16/⟧⟦17⟧Cá Bass Miệng Nhỏ⟦/17⟧⟦18/⟧⟦19⟧Cá Walleye⟦/19⟧",
+"vi": "⟦1⟧Cá Vền⟦/1⟧⟦2/⟧⟦3⟧Cá Đầu Trâu⟦/3⟧⟦4/⟧⟦5⟧Cá Bống⟦/5⟧⟦6/⟧⟦7⟧Cá Bống Trắng⟦/7⟧⟦8/⟧⟦9⟧Cá Vược Miệng Rộng⟦/9⟧⟦10/⟧⟦11⟧Cá Rô⟦/11⟧⟦12/⟧⟦13⟧Cá Hồi⟦/13⟧⟦14/⟧⟦15⟧Cá Trích Dày Mình⟦/15⟧⟦16/⟧⟦17⟧Cá Vược Miệng Nhỏ⟦/17⟧⟦18/⟧⟦19⟧Cá Mắt To⟦/19⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -134,7 +134,7 @@
 },
 "061ce4aa9b": {
 "src": "...And a ramekin of cave carrot brulee to sweeten the night.",
-"vi": "...Thêm một chén kem cháy cà rốt hang động cho đêm thêm ngọt ngào.",
+"vi": "...Thêm một chén kem cháy cà-rốt hang để làm ngọt đêm khuya nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -206,7 +206,7 @@
 },
 "062df596db": {
 "src": "⟦1⟧Autumn's Bounty⟦/1⟧",
-"vi": "⟦1⟧Sản Vật Mùa Thu⟦/1⟧",
+"vi": "⟦1⟧Quà Tặng Mùa Thu⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -238,7 +238,7 @@
 },
 "0633527ff8": {
 "src": "⟦1⟧Tuna⟦/1⟧ Bait, ⟦2⟧Sardine⟦/2⟧ Bait, ⟦3⟧Bream⟦/3⟧ Bait, ⟦4⟧Largemouth Bass⟦/4⟧ Bait, ⟦5⟧Walleye⟦/5⟧ Bait, ⟦6⟧Perch⟦/6⟧ Bait, ⟦7⟧Catfish⟦/7⟧ Bait, ⟦8⟧Pike⟦/8⟧ Bait, ⟦9⟧Red Mullet⟦/9⟧ Bait, ⟦10⟧Squid⟦/10⟧ Bait, ⟦11⟧Super Cucumber⟦/11⟧ Bait, ⟦12⟧Midnight Carp⟦/12⟧ Bait, ⟦13⟧Sturgeon⟦/13⟧ Bait, ⟦14⟧Albacore⟦/14⟧ Bait, ⟦15⟧Lingcod⟦/15⟧ Bait, ⟦16⟧Stonefish⟦/16⟧ Bait, ⟦17⟧Ice Pip⟦/17⟧ Bait, ⟦18⟧Lava Eel⟦/18⟧ Bait",
-"vi": "Mồi ⟦1⟧Cá Ngừ⟦/1⟧, Mồi ⟦2⟧Cá Mòi⟦/2⟧, Mồi ⟦3⟧Cá Bream⟦/3⟧, Mồi ⟦4⟧Cá Bass Miệng Lớn⟦/4⟧, Mồi ⟦5⟧Cá Walleye⟦/5⟧, Mồi ⟦6⟧Cá Rô⟦/6⟧, Mồi ⟦7⟧Cá Trê⟦/7⟧, Mồi ⟦8⟧Cá Chó⟦/8⟧, Mồi ⟦9⟧Cá Đối Đỏ⟦/9⟧, Mồi ⟦10⟧Mực Ống⟦/10⟧, Mồi ⟦11⟧Hải Sâm Siêu Cấp⟦/11⟧, Mồi ⟦12⟧Cá Chép Nửa Đêm⟦/12⟧, Mồi ⟦13⟧Cá Tầm⟦/13⟧, Mồi ⟦14⟧Cá Ngừ Trắng⟦/14⟧, Mồi ⟦15⟧Cá Lingcod⟦/15⟧, Mồi ⟦16⟧Cá Đá⟦/16⟧, Mồi ⟦17⟧Cá Băng Nhỏ⟦/17⟧, Mồi ⟦18⟧Lươn Dung Nham⟦/18⟧",
+"vi": "Mồi ⟦1⟧Cá Ngừ⟦/1⟧, Mồi ⟦2⟧Cá Mòi⟦/2⟧, Mồi ⟦3⟧Cá Vền⟦/3⟧, Mồi ⟦4⟧Cá Vược Miệng Rộng⟦/4⟧, Mồi ⟦5⟧Cá Mắt To⟦/5⟧, Mồi ⟦6⟧Cá Rô⟦/6⟧, Mồi ⟦7⟧Cá Trê⟦/7⟧, Mồi ⟦8⟧Cá Măng⟦/8⟧, Mồi ⟦9⟧Cá Phèn⟦/9⟧, Mồi ⟦10⟧Mực⟦/10⟧, Mồi ⟦11⟧Siêu Hải Sâm⟦/11⟧, Mồi ⟦12⟧Cá Chép Nửa Đêm⟦/12⟧, Mồi ⟦13⟧Cá Tầm⟦/13⟧, Mồi ⟦14⟧Cá Ngừ Trắng⟦/14⟧, Mồi ⟦15⟧Cá Tuyết Trâu⟦/15⟧, Mồi ⟦16⟧Cá Đá⟦/16⟧, Mồi ⟦17⟧Cá Băng⟦/17⟧, Mồi ⟦18⟧Lươn Dung Nham⟦/18⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -328,7 +328,7 @@
 },
 "0642225b02": {
 "src": "⟦1⟧Artichoke Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Atisô⟦/1⟧",
+"vi": "⟦1⟧Hạt Ác-ti-sô⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -380,7 +380,7 @@
 },
 "064680197e": {
 "src": "1.7-1.9% chance from a ⟦1⟧Blobfish⟦/1⟧ ⟦2⟧Fish Pond⟦/2⟧ with a population of at least 9.",
-"vi": "1.7-1.9% cơ hội từ ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Blob⟦/1⟧ có số lượng tối thiểu 9 con.",
+"vi": "1.7-1.9% cơ hội từ ⟦2⟧Ao Cá⟦/2⟧ nuôi ⟦1⟧Cá Giọt Nước⟦/1⟧ có số lượng tối thiểu 9 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -424,7 +424,7 @@
 },
 "064e75ab2c": {
 "src": "This house is a lot nicer than my old cabin! I don't miss it.",
-"vi": "Căn nhà này đẹp hơn ngôi nhà gỗ cũ của em nhiều! Em chẳng thấy nhớ nó đâu.",
+"vi": "Ngôi nhà này đẹp hơn căn nhà gỗ của em nhiều! Em chẳng nhớ nó đâu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -434,7 +434,7 @@
 },
 "064f58f927": {
 "src": "It's situations like this where a person's true character is put to the test. I'll keep Em... I mean, I'll keep everyone safe from the toxic rain!",
-"vi": "Chính những lúc thế này mới thử thách bản lĩnh con người. Tôi sẽ bảo vệ Em... à không, bảo vệ tất cả mọi người khỏi cơn mưa độc này!",
+"vi": "Chính những lúc thế này mới thử thách bản lĩnh con người. Tôi/Anh sẽ bảo vệ Em... à không, bảo vệ tất cả mọi người khỏi cơn mưa độc này!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -485,7 +485,7 @@
 },
 "0656048ef8": {
 "src": "⟦1⟧Slimes⟦/1⟧ produce ⟦2⟧Slime Balls⟦/2⟧ in a ⟦3⟧Slime Hutch⟦/3⟧ daily, but only if there are enough slimes present and the water troughs are filled. Up to four slime balls per day are possible in one Slime Hutch, and the types of slimes present have no impact on spawning.",
-"vi": "⟦1⟧Slime⟦/1⟧ tạo ra ⟦2⟧Khối Chất Nhờn⟦/2⟧ mỗi ngày trong ⟦3⟧Nhà Nuôi Slime⟦/3⟧, nhưng chỉ khi có đủ slime và các máng nước đã được đổ đầy. Một Nhà Nuôi Slime có thể xuất hiện tối đa bốn Khối Chất Nhờn mỗi ngày, và chủng loại slime không ảnh hưởng đến việc sinh ra chúng.",
+"vi": "⟦1⟧Slime⟦/1⟧ tạo ra ⟦2⟧Bóng Nhờn⟦/2⟧ mỗi ngày trong ⟦3⟧Chòi Nuôi Slime⟦/3⟧, nhưng chỉ khi có đủ slime và các máng nước đã được đổ đầy. Một Nhà Nuôi Slime có thể xuất hiện tối đa bốn Bóng Nhờn mỗi ngày, và chủng loại slime không ảnh hưởng đến việc sinh ra chúng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -516,7 +516,7 @@
 },
 "065a01079a": {
 "src": "0.1% chance of dropping from ⟦1⟧Tiger Slimes⟦/1⟧.",
-"vi": "Tỉ lệ 0.1% rơi ra từ ⟦1⟧Slime Vằn⟦/1⟧.",
+"vi": "Tỉ lệ 0.1% rơi ra từ ⟦1⟧Slime Cọp⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -536,7 +536,7 @@
 },
 "065b7f4973": {
 "src": "You've been here a while, now... how's your farm doing? Taking care of animals is easy as long as you don't forget about them!",
-"vi": "Cháu đã ở đây được một thời gian rồi đấy nhỉ... nông trại bên cháu thế nào rồi? Chăm sóc vật nuôi là công việc dễ dàng miễn là cháu đừng bỏ quên chúng!",
+"vi": "Cháu đã ở đây được một thời gian rồi đấy nhỉ... nông trại bên cháu thế nào rồi? Chăm sóc vật nuôi là công việc dễ dàng chừng nào cháu đừng quên hẳn chúng!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -576,7 +576,7 @@
 },
 "0668cd2988": {
 "src": "Retaining Soil",
-"vi": "Đất Giữ Ẩm",
+"vi": "Phân Bón Giữ Nước",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -586,7 +586,7 @@
 },
 "0668f773f7": {
 "src": "The ⟦1⟧Pine Cone⟦/1⟧ is a seed that grows into a ⟦2⟧Pine Tree⟦/2⟧.  It can be obtained by shaking/chopping down a ⟦3⟧Pine Tree⟦/3⟧ at ⟦4⟧Foraging⟦/4⟧ level 1, in ⟦5⟧Garbage Can⟦/5⟧s, or by using an ⟦6⟧Axe⟦/6⟧ or ⟦7⟧Pickaxe⟦/7⟧ to dig up a Pine Cone dropped by a fully grown ⟦8⟧Pine Tree⟦/8⟧ on ⟦9⟧The Farm⟦/9⟧.  One to five Pine Cones may be produced in a ⟦10⟧Woodskip⟦/10⟧ ⟦11⟧Fish Pond⟦/11⟧ when the population reaches 9.",
-"vi": "⟦1⟧Hạt Thông⟦/1⟧ là hạt giống mọc thành ⟦2⟧Cây Thông⟦/2⟧. Có thể thu được bằng cách rung hoặc chặt ⟦3⟧Cây Thông⟦/3⟧ khi đạt ⟦4⟧Hái Lượm⟦/4⟧ cấp 1, tìm trong các ⟦5⟧Thùng Rác⟦/5⟧, hoặc dùng ⟦6⟧Rìu⟦/6⟧ hay ⟦7⟧Cuốc Chim⟦/7⟧ đào Hạt Thông rơi từ ⟦8⟧Cây Thông⟦/8⟧ trưởng thành trên ⟦9⟧Nông Trại⟦/9⟧. Ngoài ra, ⟦11⟧Ao Cá⟦/11⟧ nuôi ⟦10⟧Cá Gỗ⟦/10⟧ có thể tạo ra từ một đến năm Hạt Thông khi số lượng cá đạt 9 con.",
+"vi": "⟦1⟧Quả Thông⟦/1⟧ là hạt giống mọc thành ⟦2⟧Cây Thông⟦/2⟧. Có thể thu được bằng cách rung hoặc chặt ⟦3⟧Cây Thông⟦/3⟧ khi đạt ⟦4⟧Hái Lượm⟦/4⟧ cấp 1, tìm trong các ⟦5⟧Thùng Rác⟦/5⟧, hoặc dùng ⟦6⟧Rìu⟦/6⟧ hay ⟦7⟧Cuốc Chim⟦/7⟧ đào Quả Thông rơi từ ⟦8⟧Cây Thông⟦/8⟧ trưởng thành trên ⟦9⟧Nông Trại⟦/9⟧. Ngoài ra, ⟦11⟧Ao Cá⟦/11⟧ nuôi ⟦10⟧Cá Nhảy⟦/10⟧ có thể tạo ra từ một đến năm Quả Thông khi số lượng cá đạt 9 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -596,7 +596,7 @@
 },
 "066a062dff": {
 "src": "⟦1⟧\"Gus' Famous Omelet\"⟦/1⟧ Special Order",
-"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Ốp La Trứ Danh Của Gus\"⟦/1⟧",
+"vi": "Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Trứng Ốp-lết Trứ Danh Của Gus\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -667,7 +667,7 @@
 },
 "067a61d5d2": {
 "src": "The ⟦1⟧Watermelon Band⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"Mother Catch\" ⟦5⟧Achievement⟦/5⟧ (catch 100 ⟦6⟧fish⟦/6⟧). It can also be obtained from ⟦7⟧Emily's outfit services⟦/7⟧ at the ⟦8⟧Desert Festival⟦/8⟧. Female players have a ≈2% chance⟦9/⟧ to receive the outfit with the Watermelon Band.",
-"vi": "⟦1⟧Băng Đô Dưa Hấu⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Bắt Lớn\" (câu được 100 con ⟦6⟧cá⟦/6⟧). Cũng có thể nhận từ ⟦7⟧dịch vụ phối đồ của Emily⟦/7⟧ tại ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧; người chơi nữ có tỷ lệ ≈2%⟦9/⟧ nhận được bộ trang phục kèm Băng Đô Dưa Hấu.",
+"vi": "⟦1⟧Bờm Dưa Hấu⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Bắt Lớn\" (câu được 100 con ⟦6⟧cá⟦/6⟧). Cũng có thể nhận từ ⟦7⟧dịch vụ phối đồ của Emily⟦/7⟧ tại ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧; người chơi nữ có tỷ lệ ≈2%⟦9/⟧ nhận được bộ trang phục kèm Bờm Dưa Hấu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -727,7 +727,7 @@
 },
 "06816b3a53": {
 "src": "The ⟦1⟧Red Snapper⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the ocean at ⟦3⟧The Beach⟦/3⟧ and on the ⟦4⟧Beach Farm⟦/4⟧ during ⟦5⟧Summer⟦/5⟧ and ⟦6⟧Fall⟦/6⟧ during ⟦7⟧rainy⟦/7⟧ weather. It can also be caught during ⟦8⟧Winter⟦/8⟧ if a ⟦9⟧Rain Totem⟦/9⟧ is used. It can also randomly be found in ⟦10⟧Garbage Can⟦/10⟧s during ⟦11⟧Summer⟦/11⟧, ⟦12⟧Fall⟦/12⟧, or ⟦13⟧Winter⟦/13⟧, or at the ⟦14⟧Traveling Cart⟦/14⟧ for ⟦15/⟧.",
-"vi": "⟦1⟧Cá Hồng Đỏ⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ và trên ⟦4⟧Nông Trại Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Hè⟦/5⟧ và ⟦6⟧Mùa Thu⟦/6⟧ khi ⟦7⟧trời mưa⟦/7⟧. Loài cá này cũng câu được vào ⟦8⟧Mùa Đông⟦/8⟧ nếu dùng ⟦9⟧Vật Tổ Cầu Mưa⟦/9⟧. Ngoài ra, Cá Hồng Đỏ còn có thể tìm thấy ngẫu nhiên trong các ⟦10⟧Thùng Rác⟦/10⟧ vào ⟦11⟧Mùa Hè⟦/11⟧, ⟦12⟧Mùa Thu⟦/12⟧ hoặc ⟦13⟧Mùa Đông⟦/13⟧, hay mua tại ⟦14⟧Xe Hàng Lưu Động⟦/14⟧ với giá ⟦15/⟧.",
+"vi": "⟦1⟧Cá Hồng⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ và trên ⟦4⟧Nông Trại Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Hè⟦/5⟧ và ⟦6⟧Mùa Thu⟦/6⟧ khi ⟦7⟧trời mưa⟦/7⟧. Loài cá này cũng câu được vào ⟦8⟧Mùa Đông⟦/8⟧ nếu dùng ⟦9⟧Cọc Mưa⟦/9⟧. Ngoài ra, Cá Hồng còn có thể tìm thấy ngẫu nhiên trong các ⟦10⟧Thùng Rác⟦/10⟧ vào ⟦11⟧Mùa Hè⟦/11⟧, ⟦12⟧Mùa Thu⟦/12⟧ hoặc ⟦13⟧Mùa Đông⟦/13⟧, hay mua tại ⟦14⟧Xe Hàng Lưu Động⟦/14⟧ với giá ⟦15/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -827,7 +827,7 @@
 },
 "069c18fcfe": {
 "src": "⟦1⟧Metal Heads (dangerous)⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in ⟦3⟧the Mines⟦/3⟧ after activating the ⟦4⟧Shrine of Challenge⟦/4⟧ or during the ⟦5⟧Danger In The Deep⟦/5⟧ quest.",
-"vi": "⟦1⟧Đầu Sắt (nguy hiểm)⟦/1⟧ là một loài ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Mỏ⟦/3⟧ sau khi kích hoạt ⟦4⟧Đền Thử Thách⟦/4⟧ hoặc trong nhiệm vụ ⟦5⟧Hiểm Nguy Dưới Lòng Đất⟦/5⟧.",
+"vi": "⟦1⟧Đầu Sắt (nguy hiểm)⟦/1⟧ là một loài ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Mỏ⟦/3⟧ sau khi kích hoạt ⟦4⟧Đền Thử Thách⟦/4⟧ hoặc trong nhiệm vụ ⟦5⟧Nguy Hiểm Trong Vực Sâu⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -887,7 +887,7 @@
 },
 "06a67c3600": {
 "src": "Broken Glasses can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Trash Can Shirt⟦/2⟧. ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a blue dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Kính Vỡ có thể dùng trong cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Thùng Rác⟦/2⟧. ⟦3/⟧ Vật phẩm cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, tạo ra màu xanh lam tại các chậu nhuộm đặt trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Kính Gãy Gọng có thể dùng trong cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Thùng Rác⟦/2⟧. ⟦3/⟧ Vật phẩm cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, tạo ra màu xanh lam tại các chậu nhuộm đặt trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -917,7 +917,7 @@
 },
 "06ac43445a": {
 "src": "The Scythe cannot be upgraded at the ⟦1⟧Blacksmith⟦/1⟧, but better scythes may be found. The ⟦2⟧Golden Scythe⟦/2⟧, a more powerful scythe, is found in the ⟦3⟧Quarry Mine⟦/3⟧, accessible after the ⟦4⟧Quarry⟦/4⟧ is unlocked. The most powerful scythe, the ⟦5⟧Iridium Scythe⟦/5⟧, is received once ⟦6⟧the Player⟦/6⟧ has obtained ⟦7⟧Farming Mastery⟦/7⟧.",
-"vi": "Không thể nâng cấp Lưỡi Hái tại ⟦1⟧Tiệm Rèn⟦/1⟧, nhưng có thể tìm được các loại Lưỡi Hái tốt hơn. ⟦2⟧Lưỡi Hái Vàng⟦/2⟧ mạnh hơn nằm trong ⟦3⟧Mỏ Bãi Đá⟦/3⟧, mở đường sau khi khai thông ⟦4⟧Bãi Đá⟦/4⟧. Loại mạnh nhất là ⟦5⟧Lưỡi Hái Iridium⟦/5⟧, nhận được khi ⟦6⟧anh/chị⟦/6⟧ đạt ⟦7⟧Tinh Thông Trồng Trọt⟦/7⟧.",
+"vi": "Không thể nâng cấp Liềm tại ⟦1⟧Tiệm Rèn⟦/1⟧, nhưng có thể tìm được các loại Liềm tốt hơn. ⟦2⟧Liềm Vàng⟦/2⟧ mạnh hơn nằm trong ⟦3⟧Mỏ Bãi Đá⟦/3⟧, mở đường sau khi khai thông ⟦4⟧Bãi Đá⟦/4⟧. Loại mạnh nhất là ⟦5⟧Liềm Iridium⟦/5⟧, nhận được khi ⟦6⟧anh/chị⟦/6⟧ đạt ⟦7⟧Tinh Thông Trồng Trọt⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -927,7 +927,7 @@
 },
 "06b02d16c1": {
 "src": "⟦1⟧⟦2⟧Apple⟦/2⟧⟦/1⟧ • ⟦3⟧Bait⟦/3⟧ • ⟦4⟧⟦5⟧Baryte⟦/5⟧⟦/4⟧ • ⟦6⟧Bouquet⟦/6⟧ • ⟦7⟧⟦8⟧Bruschetta⟦/8⟧⟦/7⟧ • ⟦9⟧Bug Steak⟦/9⟧ • ⟦10⟧⟦11⟧Cave Jelly⟦/11⟧⟦/10⟧ • ⟦12⟧⟦13⟧Cherry⟦/13⟧⟦/12⟧ • ⟦14⟧⟦15⟧Cherry Bomb⟦/15⟧⟦/14⟧ • ⟦16⟧⟦17⟧Combat Quarterly⟦/17⟧⟦/16⟧ • ⟦18⟧⟦19⟧Coral⟦/19⟧⟦/18⟧ • ⟦20⟧⟦21⟧Crab⟦/21⟧⟦/20⟧ • ⟦22⟧⟦23⟧Cranberries⟦/23⟧⟦/22⟧ • ⟦24⟧⟦25⟧Cranberry Candy⟦/25⟧⟦/24⟧ • ⟦26⟧⟦27⟧Cranberry Sauce⟦/27⟧⟦/26⟧ • ⟦28⟧⟦29⟧Crimsonfish⟦/29⟧⟦/28⟧ • ⟦30⟧Dolomite⟦/30⟧ • ⟦31⟧⟦32⟧Dwarf Scroll I⟦/32⟧⟦/31⟧ • ⟦33⟧⟦34⟧Dwarvish Safety Manual⟦/34⟧⟦/33⟧ • ⟦35⟧⟦36⟧Eggplant Parmesan⟦/36⟧⟦/35⟧ • ⟦37⟧⟦38⟧Fireworks (Red)⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Energy Tonic⟦/40⟧⟦/39⟧ • ⟦41⟧⟦42⟧Explosive Ammo⟦/42⟧⟦/41⟧ • ⟦43⟧Fairy Rose⟦/43⟧ • ⟦44⟧⟦45⟧Fire Quartz⟦/45⟧⟦/44⟧ • ⟦46⟧Friendship 101⟦/46⟧  • ⟦47⟧⟦48⟧Helvite⟦/48⟧⟦/47⟧ • ⟦49⟧⟦50⟧Holly⟦/50⟧⟦/49⟧ • ⟦51⟧⟦52⟧Hot Pepper⟦/52⟧⟦/51⟧ • ⟦53⟧⟦54⟧Jasper⟦/54⟧⟦/53⟧ • ⟦55⟧⟦56⟧Jelly⟦/56⟧ (⟦57⟧Traveling Cart⟦/57⟧)⟦/55⟧ • ⟦58⟧⟦59⟧Lava Eel⟦/59⟧⟦/58⟧ • ⟦60⟧⟦61⟧Lobster⟦/61⟧⟦/60⟧ • ⟦62⟧⟦63⟧Magma Geode⟦/63⟧⟦/62⟧ • ⟦64⟧⟦65⟧Mega Bomb⟦/65⟧⟦/64⟧ • ⟦66⟧Melon⟦/66⟧ • ⟦67⟧⟦68⟧Miner's Treat⟦/68⟧⟦/67⟧ • ⟦69⟧Ms. Angler⟦/69⟧ • ⟦70⟧⟦71⟧Mushroom Tree Seed⟦/71⟧⟦/70⟧ • ⟦72⟧Nekoite⟦/72⟧ • ⟦73⟧Peach⟦/73⟧ • ⟦74⟧Pink Cake⟦/74⟧ • ⟦75⟧⟦76⟧Pizza⟦/76⟧⟦/75⟧ • ⟦77⟧Poi⟦/77⟧ • ⟦78⟧⟦79⟧Prize Ticket⟦/79⟧⟦/78⟧ • ⟦80⟧⟦81⟧Radish⟦/81⟧⟦/80⟧ • ⟦82⟧⟦83⟧Radish Salad⟦/83⟧⟦/82⟧ • ⟦84⟧⟦85⟧Red Mullet⟦/85⟧⟦/84⟧ • ⟦86⟧⟦87⟧Red Mushroom⟦/87⟧⟦/86⟧ • ⟦88⟧⟦89⟧Red Plate⟦/89⟧⟦/88⟧ • ⟦90⟧⟦91⟧Red Slime Egg⟦/91⟧⟦/90⟧ • ⟦92⟧⟦93⟧Red Snapper⟦/93⟧⟦/92⟧ • ⟦94⟧⟦95⟧Rhubarb⟦/95⟧⟦/94⟧ • ⟦96⟧⟦97⟧Rhubarb Pie⟦/97⟧⟦/96⟧ • ⟦98⟧⟦99⟧Ruby⟦/99⟧⟦/98⟧ • ⟦100⟧⟦101⟧Ruby Ring⟦/101⟧⟦/100⟧ • ⟦102⟧Salmon⟦/102⟧ • ⟦103⟧Salmon Dinner⟦/103⟧ • ⟦104⟧⟦105⟧Salmonberry⟦/105⟧⟦/104⟧ • ⟦106⟧Sashimi⟦/106⟧ • ⟦107⟧Shrimp⟦/107⟧ • ⟦108⟧Shrimp Cocktail⟦/108⟧ • ⟦109⟧⟦110⟧Son of Crimsonfish⟦/110⟧⟦/109⟧ • ⟦111⟧⟦112⟧Spaghetti⟦/112⟧⟦/111⟧ • ⟦113⟧⟦114⟧Spicy Eel⟦/114⟧⟦/113⟧ • ⟦115⟧Star Shards⟦/115⟧ • ⟦116⟧Strange Bun⟦/116⟧ • ⟦117⟧⟦118⟧Strawberry⟦/118⟧⟦/117⟧ • ⟦119⟧⟦120⟧Sweet Gem Berry⟦/120⟧⟦/119⟧ • ⟦121⟧⟦122⟧Tomato⟦/122⟧⟦/121⟧ • ⟦123⟧⟦124⟧Tulip⟦/124⟧⟦/123⟧ • ⟦125⟧⟦126⟧Vampire Ring⟦/126⟧⟦/125⟧ • ⟦127⟧⟦128⟧Void Mayonnaise⟦/128⟧⟦/127⟧",
-"vi": "⟦1⟧⟦2⟧Táo⟦/2⟧⟦/1⟧ • ⟦3⟧Mồi⟦/3⟧ • ⟦4⟧⟦5⟧Baryt⟦/5⟧⟦/4⟧ • ⟦6⟧Bó Hoa⟦/6⟧ • ⟦7⟧⟦8⟧Bruschetta⟦/8⟧⟦/7⟧ • ⟦9⟧Thịt Bọ Nướng⟦/9⟧ • ⟦10⟧⟦11⟧Sứa Hang Động⟦/11⟧⟦/10⟧ • ⟦12⟧⟦13⟧Anh Đào⟦/13⟧⟦/12⟧ • ⟦14⟧⟦15⟧Bom Anh Đào⟦/15⟧⟦/14⟧ • ⟦16⟧⟦17⟧Quý San Chiến Đấu⟦/17⟧⟦/16⟧ • ⟦18⟧⟦19⟧San Hô⟦/19⟧⟦/18⟧ • ⟦20⟧⟦21⟧Cua⟦/21⟧⟦/20⟧ • ⟦22⟧⟦23⟧Nam Việt Quất⟦/23⟧⟦/22⟧ • ⟦24⟧⟦25⟧Kẹo Nam Việt Quất⟦/25⟧⟦/24⟧ • ⟦26⟧⟦27⟧Sốt Nam Việt Quất⟦/27⟧⟦/26⟧ • ⟦28⟧⟦29⟧Cá Đỏ Thẫm⟦/29⟧⟦/28⟧ • ⟦30⟧Dolomit⟦/30⟧ • ⟦31⟧⟦32⟧Cuộn Thư Người Lùn I⟦/32⟧⟦/31⟧ • ⟦33⟧⟦34⟧Sổ Tay An Toàn Của Người Lùn⟦/34⟧⟦/33⟧ • ⟦35⟧⟦36⟧Cà Tím Parmesan⟦/36⟧⟦/35⟧ • ⟦37⟧⟦38⟧Pháo Hoa (Đỏ)⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Thuốc Tăng Thể Lực⟦/40⟧⟦/39⟧ • ⟦41⟧⟦42⟧Đạn Nổ⟦/42⟧⟦/41⟧ • ⟦43⟧Hoa Hồng Tiên⟦/43⟧ • ⟦44⟧⟦45⟧Thạch Anh Lửa⟦/45⟧⟦/44⟧ • ⟦46⟧Tình Bạn 101⟦/46⟧ • ⟦47⟧⟦48⟧Helvit⟦/48⟧⟦/47⟧ • ⟦49⟧⟦50⟧Nhựa Ruồi⟦/50⟧⟦/49⟧ • ⟦51⟧⟦52⟧Ớt Cay⟦/52⟧⟦/51⟧ • ⟦53⟧⟦54⟧Jasper⟦/54⟧⟦/53⟧ • ⟦55⟧⟦56⟧Thạch⟦/56⟧ (⟦57⟧Xe Hàng Lưu Động⟦/57⟧)⟦/55⟧ • ⟦58⟧⟦59⟧Lươn Dung Nham⟦/59⟧⟦/58⟧ • ⟦60⟧⟦61⟧Tôm Hùm⟦/61⟧⟦/60⟧ • ⟦62⟧⟦63⟧Hốc Tinh Dung Nham⟦/63⟧⟦/62⟧ • ⟦64⟧⟦65⟧Bom Cực Lớn⟦/65⟧⟦/64⟧ • ⟦66⟧Dưa Hấu⟦/66⟧ • ⟦67⟧⟦68⟧Thức Ăn Thợ Mỏ⟦/68⟧⟦/67⟧ • ⟦69⟧Cá Nàng Câu⟦/69⟧ • ⟦70⟧⟦71⟧Hạt Giống Cây Nấm⟦/71⟧⟦/70⟧ • ⟦72⟧Nekoit⟦/72⟧ • ⟦73⟧Đào⟦/73⟧ • ⟦74⟧Bánh Kem Hồng⟦/74⟧ • ⟦75⟧⟦76⟧Pizza⟦/76⟧⟦/75⟧ • ⟦77⟧Poi⟦/77⟧ • ⟦78⟧⟦79⟧Vé Đổi Thưởng⟦/79⟧⟦/78⟧ • ⟦80⟧⟦81⟧Củ Cải⟦/81⟧⟦/80⟧ • ⟦82⟧⟦83⟧Gỏi Củ Cải⟦/83⟧⟦/82⟧ • ⟦84⟧⟦85⟧Cá Đối Đỏ⟦/85⟧⟦/84⟧ • ⟦86⟧⟦87⟧Nấm Đỏ⟦/87⟧⟦/86⟧ • ⟦88⟧⟦89⟧Đĩa Đỏ⟦/89⟧⟦/88⟧ • ⟦90⟧⟦91⟧Trứng Slime Đỏ⟦/91⟧⟦/90⟧ • ⟦92⟧⟦93⟧Cá Hồng Đỏ⟦/93⟧⟦/92⟧ • ⟦94⟧⟦95⟧Đại Hoàng⟦/95⟧⟦/94⟧ • ⟦96⟧⟦97⟧Bánh Đại Hoàng⟦/97⟧⟦/96⟧ • ⟦98⟧⟦99⟧Hồng Ngọc⟦/99⟧⟦/98⟧ • ⟦100⟧⟦101⟧Nhẫn Hồng Ngọc⟦/101⟧⟦/100⟧ • ⟦102⟧Cá Hồi⟦/102⟧ • ⟦103⟧Bữa Tối Cá Hồi⟦/103⟧ • ⟦104⟧⟦105⟧Mâm Xôi⟦/105⟧⟦/104⟧ • ⟦106⟧Sashimi⟦/106⟧ • ⟦107⟧Tôm⟦/107⟧ • ⟦108⟧Tôm Cocktail⟦/108⟧ • ⟦109⟧⟦110⟧Con Trai Của Cá Đỏ Thẫm⟦/110⟧⟦/109⟧ • ⟦111⟧⟦112⟧Mì Ý⟦/112⟧⟦/111⟧ • ⟦113⟧⟦114⟧Lươn Cay⟦/114⟧⟦/113⟧ • ⟦115⟧Mảnh Sao⟦/115⟧ • ⟦116⟧Bánh Lạ⟦/116⟧ • ⟦117⟧⟦118⟧Dâu Tây⟦/118⟧⟦/117⟧ • ⟦119⟧⟦120⟧Quả Ngọc Ngọt⟦/120⟧⟦/119⟧ • ⟦121⟧⟦122⟧Cà Chua⟦/122⟧⟦/121⟧ • ⟦123⟧⟦124⟧Hoa Tulip⟦/124⟧⟦/123⟧ • ⟦125⟧⟦126⟧Nhẫn Ma Cà Rồng⟦/126⟧⟦/125⟧ • ⟦127⟧⟦128⟧Mayonnaise Hư Không⟦/128⟧⟦/127⟧",
+"vi": "⟦1⟧⟦2⟧Táo⟦/2⟧⟦/1⟧ • ⟦3⟧Mồi⟦/3⟧ • ⟦4⟧⟦5⟧Baryt⟦/5⟧⟦/4⟧ • ⟦6⟧Bó Hoa⟦/6⟧ • ⟦7⟧⟦8⟧Bánh Mỳ Bơ Tỏi⟦/8⟧⟦/7⟧ • ⟦9⟧Thịt Bọ Nướng⟦/9⟧ • ⟦10⟧⟦11⟧Sứa Hang Động⟦/11⟧⟦/10⟧ • ⟦12⟧⟦13⟧Anh Đào⟦/13⟧⟦/12⟧ • ⟦14⟧⟦15⟧Bom Anh Đào⟦/15⟧⟦/14⟧ • ⟦16⟧⟦17⟧Quý San Chiến Đấu⟦/17⟧⟦/16⟧ • ⟦18⟧⟦19⟧San Hô⟦/19⟧⟦/18⟧ • ⟦20⟧⟦21⟧Cua⟦/21⟧⟦/20⟧ • ⟦22⟧⟦23⟧Nam Việt Quất⟦/23⟧⟦/22⟧ • ⟦24⟧⟦25⟧Nam Việt Quất Tẩm Đường⟦/25⟧⟦/24⟧ • ⟦26⟧⟦27⟧Xốt Nam Việt Quất⟦/27⟧⟦/26⟧ • ⟦28⟧⟦29⟧Cá Phi Hồng⟦/29⟧⟦/28⟧ • ⟦30⟧Dolomit⟦/30⟧ • ⟦31⟧⟦32⟧Cuộn Giấy Người Lùn I⟦/32⟧⟦/31⟧ • ⟦33⟧⟦34⟧Sổ Tay An Toàn Của Người Lùn⟦/34⟧⟦/33⟧ • ⟦35⟧⟦36⟧Cà Tím Nướng Pho-mát⟦/36⟧⟦/35⟧ • ⟦37⟧⟦38⟧Pháo Hoa (Đỏ)⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Nước Tăng Lực⟦/40⟧⟦/39⟧ • ⟦41⟧⟦42⟧Đạn Nổ⟦/42⟧⟦/41⟧ • ⟦43⟧Hoa Hồng Tiên⟦/43⟧ • ⟦44⟧⟦45⟧Thạch Anh Lửa⟦/45⟧⟦/44⟧ • ⟦46⟧Tình Bạn 101⟦/46⟧ • ⟦47⟧⟦48⟧Helvit⟦/48⟧⟦/47⟧ • ⟦49⟧⟦50⟧Nhựa Ruồi⟦/50⟧⟦/49⟧ • ⟦51⟧⟦52⟧Ớt Hiểm⟦/52⟧⟦/51⟧ • ⟦53⟧⟦54⟧Ngọc Thạch Anh⟦/54⟧⟦/53⟧ • ⟦55⟧⟦56⟧Mứt⟦/56⟧ (⟦57⟧Xe Hàng Lưu Động⟦/57⟧)⟦/55⟧ • ⟦58⟧⟦59⟧Lươn Dung Nham⟦/59⟧⟦/58⟧ • ⟦60⟧⟦61⟧Tôm Hùm⟦/61⟧⟦/60⟧ • ⟦62⟧⟦63⟧Hốc Tinh Lửa⟦/63⟧⟦/62⟧ • ⟦64⟧⟦65⟧Bom Tấn⟦/65⟧⟦/64⟧ • ⟦66⟧Dưa⟦/66⟧ • ⟦67⟧⟦68⟧Bữa Tiệc Của Thợ Mỏ⟦/68⟧⟦/67⟧ • ⟦69⟧Cô Nàng Lồng Đèn⟦/69⟧ • ⟦70⟧⟦71⟧Hạt Cây Nấm⟦/71⟧⟦/70⟧ • ⟦72⟧Nekoit⟦/72⟧ • ⟦73⟧Đào⟦/73⟧ • ⟦74⟧Bánh Hồng⟦/74⟧ • ⟦75⟧⟦76⟧Pizza⟦/76⟧⟦/75⟧ • ⟦77⟧Poi⟦/77⟧ • ⟦78⟧⟦79⟧Vé Đổi Thưởng⟦/79⟧⟦/78⟧ • ⟦80⟧⟦81⟧Củ Cải⟦/81⟧⟦/80⟧ • ⟦82⟧⟦83⟧Rau Trộn Củ Cải⟦/83⟧⟦/82⟧ • ⟦84⟧⟦85⟧Cá Phèn⟦/85⟧⟦/84⟧ • ⟦86⟧⟦87⟧Nấm Đỏ⟦/87⟧⟦/86⟧ • ⟦88⟧⟦89⟧Đĩa Ăn Màu Đỏ⟦/89⟧⟦/88⟧ • ⟦90⟧⟦91⟧Trứng Slime Đỏ⟦/91⟧⟦/90⟧ • ⟦92⟧⟦93⟧Cá Hồng⟦/93⟧⟦/92⟧ • ⟦94⟧⟦95⟧Đại Hoàng⟦/95⟧⟦/94⟧ • ⟦96⟧⟦97⟧Bánh Nướng Nhân Đại Hoàng⟦/97⟧⟦/96⟧ • ⟦98⟧⟦99⟧Hồng Ngọc⟦/99⟧⟦/98⟧ • ⟦100⟧⟦101⟧Nhẫn Hồng Ngọc⟦/101⟧⟦/100⟧ • ⟦102⟧Cá Hồi⟦/102⟧ • ⟦103⟧Bữa Tối Cá Hồi⟦/103⟧ • ⟦104⟧⟦105⟧Quả Ngấy⟦/105⟧⟦/104⟧ • ⟦106⟧Gỏi Cá Sống⟦/106⟧ • ⟦107⟧Tôm⟦/107⟧ • ⟦108⟧Tôm Cocktail⟦/108⟧ • ⟦109⟧⟦110⟧Quý Tử Cá Phi Hồng⟦/110⟧⟦/109⟧ • ⟦111⟧⟦112⟧Mỳ Ý⟦/112⟧⟦/111⟧ • ⟦113⟧⟦114⟧Lươn Xào Ớt⟦/114⟧⟦/113⟧ • ⟦115⟧Mảnh Sao⟦/115⟧ • ⟦116⟧Bánh Bao Kỳ Lạ⟦/116⟧ • ⟦117⟧⟦118⟧Dâu Tây⟦/118⟧⟦/117⟧ • ⟦119⟧⟦120⟧Dâu Ngọc Ngọt Ngào⟦/120⟧⟦/119⟧ • ⟦121⟧⟦122⟧Cà Chua⟦/122⟧⟦/121⟧ • ⟦123⟧⟦124⟧Tu-lip⟦/124⟧⟦/123⟧ • ⟦125⟧⟦126⟧Nhẫn Ma-cà-rồng⟦/126⟧⟦/125⟧ • ⟦127⟧⟦128⟧Sốt Mayonnaise Hư Không⟦/128⟧⟦/127⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -957,7 +957,7 @@
 },
 "06b521de00": {
 "src": "The Galaxy Sword can be combined with ⟦1/⟧ and ⟦2/⟧ in the ⟦3⟧Forge⟦/3⟧ to create an ⟦4/⟧.",
-"vi": "Kiếm Thiên Hà có thể kết hợp với ⟦1/⟧ và ⟦2/⟧ tại ⟦3⟧Lò Rèn⟦/3⟧ để tạo thành ⟦4/⟧.",
+"vi": "Kiếm Ngân Hà có thể kết hợp với ⟦1/⟧ và ⟦2/⟧ tại ⟦3⟧Lò Rèn⟦/3⟧ để tạo thành ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -977,7 +977,7 @@
 },
 "06b9830e6e": {
 "src": "⟦1⟧'1000 Years From Now'⟦/1⟧",
-"vi": "⟦1⟧'1000 Năm Sau'⟦/1⟧",
+"vi": "⟦1⟧'Thiên Niên Chi Hậu'⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1027,7 +1027,7 @@
 },
 "06c387462e": {
 "src": "Preset locations of cabins can be found at ⟦1⟧Cabin Locations⟦/1⟧.",
-"vi": "Có thể xem các vị trí đặt sẵn của nhà chòi tại ⟦1⟧Vị Trí Nhà Chòi⟦/1⟧.",
+"vi": "Có thể xem các vị trí đặt sẵn của nhà chòi tại ⟦1⟧Vị Trí Cabin⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1097,7 +1097,7 @@
 },
 "06d4e3cf54": {
 "src": "Sorry about the smell... I was sweating all night in the heat.",
-"vi": "Xin lỗi vì cái mùi này... trời nóng quá, em đổ mồ hôi suốt đêm.",
+"vi": "Xin lỗi vì cái mùi này... trời nóng quá nên em đổ mồ hôi suốt đêm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1127,7 +1127,7 @@
 },
 "06dc33cd8a": {
 "src": "⟦1⟧Willy⟦/1⟧ requests a Lingcod by mail on the 13th of ⟦2⟧Winter⟦/2⟧ (year 2) in the ⟦3⟧\"Catch a Lingcod\" Quest⟦/3⟧.  The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart. Note that you can use a Lingcod caught before the quest was accepted.",
-"vi": "⟦1⟧Willy⟦/1⟧ gửi thư yêu cầu 1 Cá Lingcod vào ngày 13 ⟦2⟧Mùa Đông⟦/2⟧ (năm thứ 2) trong ⟦3⟧nhiệm vụ \"Câu Cá Lingcod\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình Bạn⟦/5⟧. Lưu ý rằng anh/chị có thể nộp Cá Lingcod đã câu từ trước khi nhận nhiệm vụ.",
+"vi": "⟦1⟧Willy⟦/1⟧ gửi thư yêu cầu 1 Cá Tuyết Trâu vào ngày 13 ⟦2⟧Mùa Đông⟦/2⟧ (năm thứ 2) trong ⟦3⟧nhiệm vụ \"Câu Cá Tuyết Trâu\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình Bạn⟦/5⟧. Lưu ý rằng anh/chị có thể nộp Cá Tuyết Trâu đã câu từ trước khi nhận nhiệm vụ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1137,7 +1137,7 @@
 },
 "06e1a182b3": {
 "src": "Why am I grinning? I guess I've been unusually happy lately...",
-"vi": "Sao em/anh lại cười tủm tỉm à? Chắc dạo này em/anh vui lạ thường...",
+"vi": "Sao em/anh lại cười á? Em/Anh nghĩ dạo gần đây em/anh vui hơn thường lệ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1197,7 +1197,7 @@
 },
 "06e80e19fa": {
 "src": "The ⟦1⟧Green Couch⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Ghế Sofa Xanh Lá⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
+"vi": "⟦1⟧Đi-văng Xanh Lá⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1267,7 +1267,7 @@
 },
 "06f7fa46ad": {
 "src": "Although Maple Syrup is labeled \"Artisan Good\" in-game, it does not benefit from the ⟦1⟧Artisan Profession⟦/1⟧, but instead from the ⟦2⟧Tapper Profession⟦/2⟧ (+25% sell price).",
-"vi": "Mặc dù Xi-rô Phong được gắn nhãn \"Hàng Thủ Công\" trong game, nó không hưởng lợi từ ⟦1⟧nghề Thợ Thủ Công⟦/1⟧ mà hưởng lợi từ ⟦2⟧nghề Thợ Cạo Mủ⟦/2⟧ (+25% giá bán).",
+"vi": "Mặc dù Nhựa Phong được gắn nhãn \"Hàng Thủ Công\" trong game, nó không hưởng lợi từ ⟦1⟧nghề Thợ Thủ Công⟦/1⟧ mà hưởng lợi từ ⟦2⟧nghề Thợ Cạo Mủ⟦/2⟧ (+25% giá bán).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1277,7 +1277,7 @@
 },
 "06f80c87d5": {
 "src": "Hi. Do you feel like everything seems unreal lately? Not in a bad way, though.",
-"vi": "Chào. Dạo này anh/chị có thấy mọi thứ cứ như không có thật không? Nhưng không phải theo nghĩa xấu đâu.",
+"vi": "Chào. Dạo này anh/chị có cảm thấy mọi chuyện cứ lâng lâng không? Nhưng không tệ chút nào.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

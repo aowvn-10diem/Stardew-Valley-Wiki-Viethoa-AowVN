@@ -32,7 +32,7 @@
 },
 "9707235a42": {
 "src": "Placing quality ⟦1⟧Wool⟦/1⟧ into a ⟦2⟧Loom⟦/2⟧ gives a chance to produce 2 Cloth.  Silver gives a 10% chance, gold gives a 50% chance, and iridium gives a 100% chance.",
-"vi": "Đặt ⟦1⟧Len⟦/1⟧ có phẩm chất cao vào ⟦2⟧Máy Dệt⟦/2⟧ sẽ mang lại cơ hội dệt ra 2 cuộn Vải: phẩm chất bạc có tỷ lệ 10%, phẩm chất vàng 50% và phẩm chất iridium là 100%.",
+"vi": "Đặt ⟦1⟧Len⟦/1⟧ có phẩm chất cao vào ⟦2⟧Khung Cửi⟦/2⟧ sẽ mang lại cơ hội dệt ra 2 cuộn Vải: phẩm chất bạc có tỷ lệ 10%, phẩm chất vàng 50% và phẩm chất iridium là 100%.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -84,7 +84,7 @@
 },
 "970d540dcc": {
 "src": "⟦1/⟧ ⟦2⟧Deluxe Speed-Gro⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Phân Bón Nhanh Cao Cấp⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Phân Bón Thúc Cao Cấp⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 52,
@@ -125,7 +125,7 @@
 },
 "9711d452b3": {
 "src": "⟦1⟧During the ⟦2⟧\"Qi's Crop\"⟦/2⟧ special order:⟦/1⟧",
-"vi": "⟦1⟧Trong đơn đặt hàng đặc biệt ⟦2⟧\"Hoa Màu Của Qi\"⟦/2⟧:⟦/1⟧",
+"vi": "⟦1⟧Trong đơn đặt hàng đặc biệt ⟦2⟧\"Hoa Màu Của Kỳ\"⟦/2⟧:⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -165,7 +165,7 @@
 },
 "972101979c": {
 "src": "Mixed Seeds are a type of seed that can be planted in any season, except Winter, to grow into a random crop specific to that season. They can be randomly found when cutting ⟦1⟧weeds⟦/1⟧ with a ⟦2⟧scythe⟦/2⟧, by digging up dirt or sand with a ⟦3⟧hoe⟦/3⟧, or from a ⟦4⟧Seed Maker⟦/4⟧. The ⟦5⟧Forest Farm⟦/5⟧ has a unique type of weed which always drops Mixed Seeds when destroyed.",
-"vi": "Hạt Giống Hỗn Hợp là loại hạt có thể gieo ở mọi mùa trừ Mùa Đông để mọc thành một loại cây trồng ngẫu nhiên của mùa đó. Có thể tìm thấy ngẫu nhiên khi cắt ⟦1⟧cỏ dại⟦/1⟧ bằng ⟦2⟧Lưỡi Hái⟦/2⟧, đào đất hoặc cát bằng ⟦3⟧Cuốc⟦/3⟧, hoặc từ ⟦4⟧Máy Tạo Hạt Giống⟦/4⟧. ⟦5⟧Nông Trại Rừng⟦/5⟧ có một loại cỏ dại đặc biệt luôn rơi Hạt Giống Hỗn Hợp khi bị dọn.",
+"vi": "Hạt Giống Tổng Hợp là loại hạt có thể gieo ở mọi mùa trừ Mùa Đông để mọc thành một loại cây trồng ngẫu nhiên của mùa đó. Có thể tìm thấy ngẫu nhiên khi cắt ⟦1⟧cỏ dại⟦/1⟧ bằng ⟦2⟧Liềm⟦/2⟧, đào đất hoặc cát bằng ⟦3⟧Cuốc⟦/3⟧, hoặc từ ⟦4⟧Máy Tạo Hạt Giống⟦/4⟧. ⟦5⟧Nông Trại Rừng⟦/5⟧ có một loại cỏ dại đặc biệt luôn rơi Hạt Giống Tổng Hợp khi bị dọn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -175,7 +175,7 @@
 },
 "97218af6e2": {
 "src": "The sun is coming out less and less these days... wonderful.",
-"vi": "Dạo này nắng ngày càng thưa dần... quá sướng.",
+"vi": "Dạo này mặt trời ngày càng ít xuất hiện... tuyệt vời.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -266,7 +266,7 @@
 },
 "973b295a31": {
 "src": "Using a ⟦1⟧slingshot⟦/1⟧ on children at any stage (including in the crib) will decrease friendship by 30 points, just like with normal villagers.",
-"vi": "Bắn ⟦1⟧Ná Cao Su⟦/1⟧ vào con ở bất kỳ giai đoạn nào (kể cả trong nôi) sẽ làm giảm 30 điểm tình bạn, tương tự với dân làng bình thường.",
+"vi": "Bắn ⟦1⟧Súng Cao Su⟦/1⟧ vào con ở bất kỳ giai đoạn nào (kể cả trong nôi) sẽ làm giảm 30 điểm tình bạn, tương tự với dân làng bình thường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -296,7 +296,7 @@
 },
 "9740713f63": {
 "src": "Just as with other obelisks it is not consumed on use. However, it cannot be moved.",
-"vi": "Giống như các tháp đá khác, công trình này không bị tiêu hao khi sử dụng, nhưng không thể di chuyển.",
+"vi": "Giống như các trụ khác, công trình này không bị tiêu hao khi sử dụng, nhưng không thể di chuyển.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -316,7 +316,7 @@
 },
 "9740a48742": {
 "src": "⟦1⟧All ⟦2⟧Universal Neutrals⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Duck Feather⟦/4⟧, ⟦5⟧Hops⟦/5⟧, ⟦6⟧Nautilus Shell⟦/6⟧, & ⟦7⟧Rainbow Shell⟦/7⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Lông Vịt⟦/4⟧, ⟦5⟧Hoa Bia⟦/5⟧, ⟦6⟧Vỏ Ốc Anh Vũ⟦/6⟧ & ⟦7⟧Vỏ Sò Cầu Vồng⟦/7⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Lông Vịt⟦/4⟧, ⟦5⟧Hoa Bia⟦/5⟧, ⟦6⟧Vỏ Ốc⟦/6⟧ & ⟦7⟧Vỏ Ốc Bảy Màu⟦/7⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -418,7 +418,7 @@
 },
 "974d2821bf": {
 "src": "I'm actually enjoying myself this summer. It's funny how quickly one's outlook can change.",
-"vi": "Thực ra hè này em thấy vui phết. Lạ thật, cách nhìn của một người có thể đổi nhanh đến vậy.",
+"vi": "Thực ra em lại thích mùa hè năm nay. Thật lạ khi thế giới quan của một người có thể thay đổi nhanh đến thế nhỉ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -530,7 +530,7 @@
 },
 "9756ac7dfc": {
 "src": "The ⟦1⟧Green Bean⟦/1⟧ is a ⟦2⟧vegetable⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Bean Starter⟦/4⟧ after 10 days and continues to produce every 3 days after maturity.",
-"vi": "⟦1⟧Đậu Que⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧ mọc từ ⟦4⟧Hạt Giống Đậu⟦/4⟧ sau 10 ngày và tiếp tục cho thu hoạch mỗi 3 ngày sau khi trưởng thành.",
+"vi": "⟦1⟧Đậu Xanh⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧ mọc từ ⟦4⟧Mầm Đậu⟦/4⟧ sau 10 ngày và tiếp tục cho thu hoạch mỗi 3 ngày sau khi trưởng thành.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -560,7 +560,7 @@
 },
 "975b2cffd5": {
 "src": "It can be purchased for ⟦1/⟧ from ⟦2⟧JojaMart⟦/2⟧ or from the ⟦3⟧Vending Machine⟦/3⟧ in ⟦4⟧The Stardrop Saloon⟦/4⟧. ⟦5⟧Sam⟦/5⟧ sells Joja Cola in his ⟦6⟧shop⟦/6⟧ at the ⟦7⟧Desert Festival⟦/7⟧ for ⟦8/⟧ ⟦9⟧Calico Egg⟦/9⟧s. It can be found in any ⟦10⟧Garbage Can⟦/10⟧, with a higher chance in the JojaMart Garbage Can. It can also be gifted by a ⟦11⟧pet⟦/11⟧ cat with max ⟦12⟧friendship⟦/12⟧.",
-"vi": "Có thể mua với giá ⟦1/⟧ tại ⟦2⟧Siêu Thị Joja⟦/2⟧ hoặc từ ⟦3⟧Máy Bán Hàng Tự Động⟦/3⟧ trong ⟦4⟧Quán Rượu Stardrop⟦/4⟧. ⟦5⟧Sam⟦/5⟧ bán Nước Ngọt Joja tại ⟦6⟧gian hàng⟦/6⟧ của cậu trong ⟦7⟧Lễ Hội Sa Mạc⟦/7⟧ với giá ⟦8/⟧ ⟦9⟧Trứng Calico⟦/9⟧. Vật phẩm này cũng có thể tìm thấy trong bất kỳ ⟦10⟧Thùng Rác⟦/10⟧ nào, với tỷ lệ cao hơn tại Thùng Rác của Siêu Thị Joja. Ngoài ra, ⟦11⟧thú cưng⟦/11⟧ là mèo đạt tối đa điểm ⟦12⟧tình bạn⟦/12⟧ cũng có thể tặng món này.",
+"vi": "Có thể mua với giá ⟦1/⟧ tại ⟦2⟧Siêu Thị Joja⟦/2⟧ hoặc từ ⟦3⟧Máy Bán Hàng Tự Động⟦/3⟧ trong ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. ⟦5⟧Sam⟦/5⟧ bán Joja Cola tại ⟦6⟧gian hàng⟦/6⟧ của cậu trong ⟦7⟧Lễ Hội Sa Mạc⟦/7⟧ với giá ⟦8/⟧ ⟦9⟧Trứng Calico⟦/9⟧. Vật phẩm này cũng có thể tìm thấy trong bất kỳ ⟦10⟧Thùng Rác⟦/10⟧ nào, với tỷ lệ cao hơn tại Thùng Rác của Siêu Thị Joja. Ngoài ra, ⟦11⟧thú cưng⟦/11⟧ là mèo đạt tối đa điểm ⟦12⟧tình bạn⟦/12⟧ cũng có thể tặng món này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -621,7 +621,7 @@
 },
 "9769c13ebc": {
 "src": "⟦1⟧Plastic Lawn End Table⟦/1⟧",
-"vi": "⟦1⟧Bàn Phụ Sân Vườn Nhựa⟦/1⟧",
+"vi": "⟦1⟧Bàn Nhỏ Sân Vườn Nhựa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -641,7 +641,7 @@
 },
 "976d1deca8": {
 "src": "Wearing a ⟦1⟧Napalm Ring⟦/1⟧ will ⟦2⟧not⟦/2⟧ automatically kill Mummies after knocking them down, and the explosions triggered by killing nearby ⟦3⟧Serpent⟦/3⟧s and ⟦4⟧Carbon Ghost⟦/4⟧s are too small to be reliable, so manual bombing is usually required.",
-"vi": "Đeo ⟦1⟧Nhẫn Napalm⟦/1⟧ sẽ ⟦2⟧không⟦/2⟧ tự động kết liễu Xác Ướp sau khi đánh gục chúng, và vụ nổ kích hoạt khi hạ gục ⟦3⟧Rắn Bay⟦/3⟧ hay ⟦4⟧Ma Carbon⟦/4⟧ gần đó quá nhỏ để đảm bảo trúng, nên thường vẫn cần đặt bom thủ công.",
+"vi": "Đeo ⟦1⟧Nhẫn Napalm⟦/1⟧ sẽ ⟦2⟧không⟦/2⟧ tự động kết liễu Xác Ướp sau khi đánh gục chúng, và vụ nổ kích hoạt khi hạ gục ⟦3⟧Rồng⟦/3⟧ hay ⟦4⟧Ma Carbon⟦/4⟧ gần đó quá nhỏ để đảm bảo trúng, nên thường vẫn cần đặt bom thủ công.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -671,7 +671,7 @@
 },
 "97732b65fb": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Pumpkin Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Bí Ngô⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Bí Ngô⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -854,7 +854,7 @@
 },
 "9798301b6e": {
 "src": "Hardwood can also be received as loot by breaking ⟦1⟧barrels and boxes⟦/1⟧ in ⟦2⟧the Mines⟦/2⟧ or ⟦3⟧Skull Cavern⟦/3⟧. ⟦4⟧Robin⟦/4⟧ may gift the player 25 Hardwood at the ⟦5⟧Feast of the Winter Star⟦/5⟧. It can also be gifted by a ⟦6⟧pet⟦/6⟧ dog with max ⟦7⟧friendship⟦/7⟧. A ⟦8⟧Woodskip⟦/8⟧ ⟦9⟧Fish Pond⟦/9⟧ may produce 5 Hardwood when the population of the pond reaches 6. Ten Hardwood may be received from opening a ⟦10⟧Mystery Box⟦/10⟧. Up to 100 Hardwood can be purchased from ⟦11⟧Leah⟦/11⟧'s ⟦12⟧shop⟦/12⟧ at the ⟦13⟧Desert Festival⟦/13⟧ for ⟦14/⟧ ⟦15⟧Calico Egg⟦/15⟧s each. The ⟦16⟧Bookseller⟦/16⟧ trades 20 Hardwood for 1 ⟦17⟧Woody's Secret⟦/17⟧, provided the player has already obtained the power from that book.",
-"vi": "Gỗ Cứng cũng có thể nhặt được khi phá vỡ ⟦1⟧thùng phuy và thùng gỗ⟦/1⟧ trong ⟦2⟧Hầm Mỏ⟦/2⟧ hoặc ⟦3⟧Hang Đầu Lâu⟦/3⟧. ⟦4⟧Robin⟦/4⟧ có thể tặng người chơi 25 Gỗ Cứng vào dịp ⟦5⟧Lễ Hội Ngôi Sao Mùa Đông⟦/5⟧. Chó ⟦6⟧thú cưng⟦/6⟧ đạt mức ⟦7⟧độ thân thiện⟦/7⟧ tối đa cũng có thể tặng vật phẩm này. ⟦9⟧Ao Cá⟦/9⟧ nuôi ⟦8⟧Cá Gỗ⟦/8⟧ có thể tạo ra 5 Gỗ Cứng khi số lượng trong ao đạt 6 con. Mở ⟦10⟧Hộp Bí Ẩn⟦/10⟧ có thể nhận được 10 Gỗ Cứng. Có thể mua tối đa 100 Gỗ Cứng tại ⟦12⟧gian hàng⟦/12⟧ của ⟦11⟧Leah⟦/11⟧ trong ⟦13⟧Lễ Hội Sa Mạc⟦/13⟧ với giá ⟦14/⟧ ⟦15⟧Trứng Calico⟦/15⟧ mỗi khúc. ⟦16⟧Người Bán Sách⟦/16⟧ đổi 20 Gỗ Cứng lấy 1 cuốn ⟦17⟧Bí Mật Của Woody⟦/17⟧, với điều kiện người chơi đã nhận sức mạnh từ cuốn sách đó.",
+"vi": "Gỗ Cứng cũng có thể nhặt được khi phá vỡ ⟦1⟧thùng phuy và thùng gỗ⟦/1⟧ trong ⟦2⟧Hầm Mỏ⟦/2⟧ hoặc ⟦3⟧Hang Đầu Lâu⟦/3⟧. ⟦4⟧Robin⟦/4⟧ có thể tặng người chơi 25 Gỗ Cứng vào dịp ⟦5⟧Lễ Hội Ngôi Sao Mùa Đông⟦/5⟧. Chó ⟦6⟧thú cưng⟦/6⟧ đạt mức ⟦7⟧độ thân thiện⟦/7⟧ tối đa cũng có thể tặng vật phẩm này. ⟦9⟧Ao Cá⟦/9⟧ nuôi ⟦8⟧Cá Nhảy⟦/8⟧ có thể tạo ra 5 Gỗ Cứng khi số lượng trong ao đạt 6 con. Mở ⟦10⟧Hộp Bí Ẩn⟦/10⟧ có thể nhận được 10 Gỗ Cứng. Có thể mua tối đa 100 Gỗ Cứng tại ⟦12⟧gian hàng⟦/12⟧ của ⟦11⟧Leah⟦/11⟧ trong ⟦13⟧Lễ Hội Sa Mạc⟦/13⟧ với giá ⟦14/⟧ ⟦15⟧Trứng Calico⟦/15⟧ mỗi khúc. ⟦16⟧Người Bán Sách⟦/16⟧ đổi 20 Gỗ Cứng lấy 1 cuốn ⟦17⟧Bí Mật Của Woody⟦/17⟧, với điều kiện người chơi đã nhận sức mạnh từ cuốn sách đó.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -896,7 +896,7 @@
 },
 "97a172ad3f": {
 "src": "A bouquet can be used to create a ⟦1⟧Wilted Bouquet⟦/1⟧, which is used to break up with a girlfriend or boyfriend. The Wilted Bouquet is created by placing a bouquet in a ⟦2⟧furnace⟦/2⟧ along with one ⟦3⟧coal⟦/3⟧.",
-"vi": "Có thể dùng Bó Hoa để tạo ra ⟦1⟧Bó Hoa Héo⟦/1⟧ nhằm chia tay bạn gái hoặc bạn trai. Để tạo Bó Hoa Héo, hãy cho Bó Hoa vào ⟦2⟧Lò Nung⟦/2⟧ cùng với một viên ⟦3⟧Than⟦/3⟧.",
+"vi": "Có thể dùng Bó Hoa để tạo ra ⟦1⟧Bó Hoa Héo⟦/1⟧ nhằm chia tay bạn gái hoặc bạn trai. Để tạo Bó Hoa Héo, hãy cho Bó Hoa vào ⟦2⟧Lò Lửa⟦/2⟧ cùng với một viên ⟦3⟧Than Đá⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1051,7 +1051,7 @@
 },
 "97b665cf71": {
 "src": "Reward for eradicating 250 ⟦1⟧Serpent⟦/1⟧s at the ⟦2⟧Adventurer's Guild⟦/2⟧",
-"vi": "Phần thưởng khi diệt 250 ⟦1⟧Rắn Bay⟦/1⟧ tại ⟦2⟧Hội Thám Hiểm⟦/2⟧",
+"vi": "Phần thưởng khi diệt 250 ⟦1⟧Rồng⟦/1⟧ tại ⟦2⟧Hội Thám Hiểm⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1185,7 +1185,7 @@
 },
 "97cd288589": {
 "src": "I'm just working at Gus' to make ends meet... but my real passion is tailoring. I made these clothes from scratch, see?",
-"vi": "Em làm ở quán chú Gus chỉ để trang trải thôi... chứ niềm đam mê lớn nhất của em là may vá cơ. Bộ này em tự tay cắt may từ đầu đấy, anh/chị thấy sao?",
+"vi": "Chị chỉ làm việc ở quán chú Gus để trang trải cuộc sống thôi... đam mê thực sự của chị là làm thợ may. Chị tự tay may bộ quần áo này từ đầu đến cuối đấy, thấy không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1215,7 +1215,7 @@
 },
 "97d28455c6": {
 "src": "The Legend can be caught regardless of weather or season using ⟦1⟧Magic Bait⟦/1⟧.",
-"vi": "Có thể câu Cá Huyền Thoại bất kể thời tiết hay mùa nào bằng ⟦1⟧Mồi Ma Thuật⟦/1⟧.",
+"vi": "Có thể câu Huyền Thoại bất kể thời tiết hay mùa nào bằng ⟦1⟧Mồi Ma Thuật⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1315,7 +1315,7 @@
 },
 "97dba7526e": {
 "src": "2 to 5 Rice Shoots+",
-"vi": "2 đến 5 Mạ Gạo+",
+"vi": "2 đến 5 Mạ Lúa+",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1345,7 +1345,7 @@
 },
 "97e8b5902e": {
 "src": "The game will check the given crafting item's ingredients and compare their selling price in the ⟦1⟧Shipping Bin⟦/1⟧. It will return 100% of the highest value material.⟦2/⟧ It takes ⟦3/⟧ to process.⟦4/⟧",
-"vi": "Trò chơi sẽ kiểm tra các nguyên liệu chế tạo của vật phẩm được cho vào và so sánh giá bán của chúng trong ⟦1⟧Thùng Vận Chuyển⟦/1⟧. Máy sẽ hoàn trả 100% nguyên liệu có giá trị cao nhất.⟦2/⟧ Thời gian xử lý là ⟦3/⟧.⟦4/⟧",
+"vi": "Trò chơi sẽ kiểm tra các nguyên liệu chế tạo của vật phẩm được cho vào và so sánh giá bán của chúng trong ⟦1⟧Thùng Bán Hàng⟦/1⟧. Máy sẽ hoàn trả 100% nguyên liệu có giá trị cao nhất.⟦2/⟧ Thời gian xử lý là ⟦3/⟧.⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1425,7 +1425,7 @@
 },
 "97f391758f": {
 "src": "I can't get me a good night's sleep with that night market going on... eh, but that's okay. I'm flexible.",
-"vi": "Chợ Đêm họp ồn ào thế kia làm lão chẳng tài nào ngủ yên giấc được... ờ, nhưng không sao. Lão dễ tính mà.",
+"vi": "Chú không thể có được một đêm yên giấc chừng nào cái chợ đêm đó còn hoạt động... ờ, nhưng không sao. Chú cũng linh động mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1435,7 +1435,7 @@
 },
 "97f3de9ea2": {
 "src": "Rhubarb Pie is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create a ⟦2⟧Shirt⟦/2⟧. ⟦3/⟧ It can also be used as a red dye in the dye pots, located in ⟦4⟧Haley⟦/4⟧'s and ⟦5⟧Emily⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Bánh Đại Hoàng được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Nó cũng có thể dùng làm thuốc nhuộm đỏ trong các chậu nhuộm tại nhà ⟦4⟧Haley⟦/4⟧ và ⟦5⟧Emily⟦/5⟧ ở ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Bánh Nướng Nhân Đại Hoàng được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Nó cũng có thể dùng làm thuốc nhuộm đỏ trong các chậu nhuộm tại nhà ⟦4⟧Haley⟦/4⟧ và ⟦5⟧Emily⟦/5⟧ ở ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -1,7 +1,7 @@
 {
 "0b01506bc8": {
 "src": "When you meet him there, he says he's glad you came and that something should be happening very soon. A man in a hot air balloon, Marcello, lands nearby, says the balloon is yours for the next two hours, and heads into town for ⟦1⟧the Stardrop Saloon⟦/1⟧. Harvey tells you that he saw the hot air balloon rental advertised in the newspaper and thought it was a perfect thing to do together. Before hopping in, you can either immediately get to it or ask him why he did this since you know about his incredible fear of heights. If you opt to ask him, he bashfully explains that while his fear is still a major factor, he admires you and your courage and says that it should be more than enough for the both of you.",
-"vi": "Khi gặp anh ở đó, Harvey nói anh rất vui vì anh/chị đã đến và sắp có điều thú vị diễn ra. Một người đàn ông đi khinh khí cầu tên là Marcello hạ cánh gần đó, nói chiếc khinh khí cầu sẽ thuộc về hai người trong hai giờ tới rồi đi bộ vào thị trấn hướng về ⟦1⟧Quán Rượu Stardrop⟦/1⟧. Harvey kể rằng anh thấy quảng cáo cho thuê khinh khí cầu trên báo và nghĩ đây là hoạt động tuyệt vời để cả hai cùng trải nghiệm. Trước khi bước lên, anh/chị có thể lên luôn hoặc hỏi vì sao anh lại làm vậy khi anh sợ độ cao đến thế. Nếu chọn hỏi, anh ngại ngùng giải thích rằng dù nỗi sợ vẫn là trở ngại lớn, anh rất ngưỡng mộ anh/chị và lòng dũng cảm của anh/chị, và điều đó chắc chắn đủ cho cả hai người.",
+"vi": "Khi gặp anh ở đó, Harvey nói anh rất vui vì anh/chị đã đến và sắp có điều thú vị diễn ra. Một người đàn ông đi khinh khí cầu tên là Marcello hạ cánh gần đó, nói chiếc khinh khí cầu sẽ thuộc về hai người trong hai giờ tới rồi đi bộ vào thị trấn hướng về ⟦1⟧Quán Rượu Sao Sa⟦/1⟧. Harvey kể rằng anh thấy quảng cáo cho thuê khinh khí cầu trên báo và nghĩ đây là hoạt động tuyệt vời để cả hai cùng trải nghiệm. Trước khi bước lên, anh/chị có thể lên luôn hoặc hỏi vì sao anh lại làm vậy khi anh sợ độ cao đến thế. Nếu chọn hỏi, anh ngại ngùng giải thích rằng dù nỗi sợ vẫn là trở ngại lớn, anh rất ngưỡng mộ anh/chị và lòng dũng cảm của anh/chị, và điều đó chắc chắn đủ cho cả hai người.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "0b04cb1d8c": {
 "src": "Oh no, is it cave carrot tacos night? ...*groan*",
-"vi": "Ôi không, tối nay lại là tối bánh taco Cà Rốt Hang Động à? ...*rên rỉ*",
+"vi": "Ôi không, tối nay lại là tối bánh taco Cà-rốt Hang à? ...*rên rỉ*",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -72,7 +72,7 @@
 },
 "0b11ee4577": {
 "src": "Oh, [Player]! Is there anything you want to talk to me about?",
-"vi": "Ồ, [Tên người chơi]! Anh/Chị có chuyện gì muốn nói với em không?",
+"vi": "Ơ, [Tên người chơi]! Anh/Chị có gì muốn nói với em à?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -102,7 +102,7 @@
 },
 "0b13dd0e6c": {
 "src": "Bring a ⟦1⟧Cave Carrot⟦/1⟧ into ⟦2⟧Marnie's shop⟦/2⟧.",
-"vi": "Mang một củ ⟦1⟧Cà Rốt Hang Động⟦/1⟧ đến ⟦2⟧cửa hàng của bác Marnie⟦/2⟧.",
+"vi": "Mang một củ ⟦1⟧Cà-rốt Hang⟦/1⟧ đến ⟦2⟧cửa hàng của bác Marnie⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -162,7 +162,7 @@
 },
 "0b1b5b7fa0": {
 "src": "⟦1/⟧The witch flying over a pre 1.6 slime hutch.",
-"vi": "⟦1/⟧Mụ phù thủy bay qua Nhà Nuôi Slime trước bản 1.6.",
+"vi": "⟦1/⟧Mụ phù thủy bay qua Chòi Nuôi Slime trước bản 1.6.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -182,7 +182,7 @@
 },
 "0b24eb55e1": {
 "src": "The Dwarvish Helm is not used in any recipes.",
-"vi": "Mũ Giáp Người Lùn không được dùng trong bất kỳ công thức nào.",
+"vi": "Mũ Sắt Người Lùn không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -262,7 +262,7 @@
 },
 "0b31e311d0": {
 "src": "My legs are stiff from sitting at my writing desk all night. Sometimes I envy you, [Player].",
-"vi": "Chân anh tê cứng cả vì ngồi bên bàn viết suốt đêm qua. Đôi lúc anh cũng thấy ghen tị với em lắm, [Tên người chơi] ạ.",
+"vi": "Chân anh vẫn còn tê vì ngồi ở bàn viết suốt đêm. Đôi khi anh ngưỡng mộ em lắm, [Tên người chơi] ạ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -343,7 +343,7 @@
 },
 "0b3d936577": {
 "src": "⟦1⟧Joja Bookcase⟦/1⟧",
-"vi": "⟦1⟧Kệ Sách Joja⟦/1⟧",
+"vi": "⟦1⟧Giá Sách Joja⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -353,7 +353,7 @@
 },
 "0b3e4c78a1": {
 "src": "⟦1⟧Foraging⟦/1⟧ on floors 41-79 of ⟦2⟧The Mines⟦/2⟧, ⟦3⟧Frozen Geode⟦/3⟧s, ⟦4⟧Omni Geode⟦/4⟧s, drop from ⟦5⟧Dust Sprite⟦/5⟧s in the Mines (floors 41-79)",
-"vi": "⟦1⟧Hái Lượm⟦/1⟧ ở tầng 41-79 của ⟦2⟧Hầm Mỏ⟦/2⟧, ⟦3⟧Hốc Tinh Băng⟦/3⟧, ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧, rơi ra từ ⟦5⟧Bồ Hóng⟦/5⟧ trong Hầm Mỏ (tầng 41-79)",
+"vi": "⟦1⟧Hái Lượm⟦/1⟧ ở tầng 41-79 của ⟦2⟧Hầm Mỏ⟦/2⟧, ⟦3⟧Hốc Tinh Băng⟦/3⟧, ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧, rơi ra từ ⟦5⟧Tinh Linh Bụi⟦/5⟧ trong Hầm Mỏ (tầng 41-79)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -373,7 +373,7 @@
 },
 "0b3fdbc801": {
 "src": "Three Warp Totem: Farm may be received from opening a ⟦1⟧Golden Mystery Box⟦/1⟧.",
-"vi": "Có thể nhận được ba Tượng Dịch Chuyển: Nông Trại khi mở ⟦1⟧Hộp Bí Ẩn Vàng⟦/1⟧.",
+"vi": "Có thể nhận được ba Cọc Dịch Chuyển: Nông Trại khi mở ⟦1⟧Hộp Bí Ẩn Vàng⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -436,7 +436,7 @@
 },
 "0b4ade1f4f": {
 "src": "There is also a small chance for the dealer to draw a card with an image of a Qi Fruit. When drawn, the area next to the dealer will then display \"!!!\" and automatically make the dealer bust and results in the bet being tripled instead of doubled.",
-"vi": "Cũng có một tỷ lệ nhỏ nhà cái rút phải lá bài có hình Quả Qi. Khi rút trúng lá này, khu vực bên cạnh nhà cái sẽ hiện \"!!!\", khiến nhà cái tự động bị quắc và tiền cược được nhân ba thay vì nhân đôi.",
+"vi": "Cũng có một tỷ lệ nhỏ nhà cái rút phải lá bài có hình Quả Kỳ. Khi rút trúng lá này, khu vực bên cạnh nhà cái sẽ hiện \"!!!\", khiến nhà cái tự động bị quắc và tiền cược được nhân ba thay vì nhân đôi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -466,7 +466,7 @@
 },
 "0b4d0353c5": {
 "src": "Hello [Player]. Make sure and take breaks from your work now and then.",
-"vi": "Chào [Tên người chơi]. Thi thoảng nhớ nghỉ tay đôi chút kẻo lao lực nhé em.",
+"vi": "Chào [Tên người chơi]. Nhớ chú ý đôi khi cũng phải nghỉ giải lao nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -569,7 +569,7 @@
 },
 "0b5b28ddc7": {
 "src": "I found an ashtray in Sebastian's room, and it smelled really weird. Should I be worried about this?",
-"vi": "Cô thấy cái gạt tàn trong phòng Sebastian, mùi khét lạ lắm. Có đáng lo không cháu nhỉ?",
+"vi": "Cô tìm thấy một cái gạt tàn trong phòng Sebastian, nó có mùi lạ lắm. Cô có nên lo lắng về thứ này không nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -589,7 +589,7 @@
 },
 "0b600a7535": {
 "src": "Hi! Welcome to Sandy's Oasis, the number one destination in Calico Desert!",
-"vi": "Chào! Chào mừng tới Ốc đảo của Sandy, điểm đến hàng đầu của Sa Mạc Calico!",
+"vi": "Chào mừng tới Ốc đảo của Sandy, điểm đến hàng đầu trên khắp Sa mạc!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -639,7 +639,7 @@
 },
 "0b6673ce91": {
 "src": "⟦1⟧Qi's Walnut Room⟦/1⟧",
-"vi": "⟦1⟧Phòng Óc Chó Của Qi⟦/1⟧",
+"vi": "⟦1⟧Phòng Óc Chó Của Kỳ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 6,
@@ -703,7 +703,7 @@
 },
 "0b712e35a6": {
 "src": "Bleh... I don't feel like working tomorrow.",
-"vi": "Xì... Mai em chẳng muốn đi làm tí nào.",
+"vi": "Bleh... Em chẳng muốn đi làm vào ngày mai tí nào.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -805,7 +805,7 @@
 },
 "0b7b456e5e": {
 "src": "⟦1⟧Winter⟦/1⟧ ⟦2⟧Foraging⟦/2⟧, dropped by ⟦3⟧Dust Sprite⟦/3⟧s on floors 41-79 of ⟦4⟧The Mines⟦/4⟧",
-"vi": "⟦2⟧Hái Lượm⟦/2⟧ ⟦1⟧Mùa Đông⟦/1⟧, rơi ra từ ⟦3⟧Bồ Hóng⟦/3⟧ ở tầng 41-79 của ⟦4⟧Hầm Mỏ⟦/4⟧",
+"vi": "⟦2⟧Hái Lượm⟦/2⟧ ⟦1⟧Mùa Đông⟦/1⟧, rơi ra từ ⟦3⟧Tinh Linh Bụi⟦/3⟧ ở tầng 41-79 của ⟦4⟧Hầm Mỏ⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -847,7 +847,7 @@
 },
 "0b7e524b1f": {
 "src": "When this power is active, the player is immune to all damage from ⟦1⟧Cherry Bombs⟦/1⟧, ⟦2⟧Bombs⟦/2⟧, ⟦3⟧Mega Bombs⟦/3⟧⟦4/⟧, and ⟦5⟧Explosive Ammo⟦/5⟧ inside and outside of the mines. The player is also immune to explosive damage from ⟦6⟧Hot Head⟦/6⟧s in the ⟦7⟧Volcano Dungeon⟦/7⟧.",
-"vi": "Khi sức mạnh này kích hoạt, người chơi miễn nhiễm toàn bộ sát thương từ ⟦1⟧Bom Anh Đào⟦/1⟧, ⟦2⟧Bom⟦/2⟧, ⟦3⟧Bom Cực Lớn⟦/3⟧⟦4/⟧ và ⟦5⟧Đạn Nổ⟦/5⟧ cả trong lẫn ngoài hầm mỏ, đồng thời miễn nhiễm sát thương nổ từ ⟦6⟧Đầu Nóng Hổi⟦/6⟧ trong ⟦7⟧Hầm Ngục Núi Lửa⟦/7⟧.",
+"vi": "Khi sức mạnh này kích hoạt, người chơi miễn nhiễm toàn bộ sát thương từ ⟦1⟧Bom Anh Đào⟦/1⟧, ⟦2⟧Bom⟦/2⟧, ⟦3⟧Bom Tấn⟦/3⟧⟦4/⟧ và ⟦5⟧Đạn Nổ⟦/5⟧ cả trong lẫn ngoài hầm mỏ, đồng thời miễn nhiễm sát thương nổ từ ⟦6⟧Đầu Nóng⟦/6⟧ trong ⟦7⟧Hầm Ngục Núi Lửa⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -877,7 +877,7 @@
 },
 "0b82182b32": {
 "src": "The ⟦1⟧clipping glitch⟦/1⟧ that allows the player to enter the normally unreachable space around a map area does not work with slingshots.",
-"vi": "⟦1⟧Lỗi xuyên bản đồ⟦/1⟧ giúp người chơi đi vào vùng ngoài rìa vốn không thể tới của bản đồ sẽ không hoạt động với ná cao su.",
+"vi": "⟦1⟧Lỗi xuyên bản đồ⟦/1⟧ giúp người chơi đi vào vùng ngoài rìa vốn không thể tới của bản đồ sẽ không hoạt động với súng cao su.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -898,7 +898,7 @@
 },
 "0b855a5ad1": {
 "src": "Hi... Um, nice weather, isn't it?",
-"vi": "Chào... ừm, trời đẹp nhỉ?",
+"vi": "Chào... ừm, trời đẹp, phải không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -908,7 +908,7 @@
 },
 "0b85b52757": {
 "src": "Cranberry Sauce is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Sốt Nam Việt Quất không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Xốt Nam Việt Quất không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -928,7 +928,7 @@
 },
 "0b8811bf0e": {
 "src": "Need something? I'll just be over here working on my bike for a while.",
-"vi": "Cần gì à? Em/Anh ngồi đây sửa xe máy một lúc đây.",
+"vi": "Cần gì sao anh/em yêu? Em/Anh sẽ chỉ ngồi đây sửa cái xe máy thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -938,7 +938,7 @@
 },
 "0b88d31360": {
 "src": "The weather's starting to cool off. It feels great. Should we go to the festival tomorrow night? It's actually a tradition I kind of enjoy.",
-"vi": "Trời bắt đầu mát rồi. Thích thật. Tối mai mình đi lễ hội chứ? Đó là một truyền thống em/anh cũng khá thích.",
+"vi": "Trời bắt đầu lạnh dần. Cảm giác thật tuyệt. Chúng ta sẽ đến lễ hội tối mai chứ? Đó thực sự là một truyền thống mà em/anh rất thích.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -998,7 +998,7 @@
 },
 "0b8f5542f7": {
 "src": "If the player somehow loses the ⟦1⟧Scythe⟦/1⟧, ⟦2⟧Axe⟦/2⟧, ⟦3⟧Pickaxe⟦/3⟧, or ⟦4⟧Watering Can⟦/4⟧ (by dying in ⟦5⟧the Mines⟦/5⟧ for example), the next day a basic version of the tool will appear next to the player's bed, in the player's refrigerator (if the player has a ⟦6⟧kitchen⟦/6⟧), or in the Lost and Found box in the ⟦7⟧Mayor's Manor⟦/7⟧. ⟦8⟧Mayor Lewis⟦/8⟧ may send a letter in the mail saying he found them and returned them.",
-"vi": "Nếu người chơi bằng cách nào đó làm mất ⟦1⟧Lưỡi Hái⟦/1⟧, ⟦2⟧Rìu⟦/2⟧, ⟦3⟧Cuốc Chim⟦/3⟧ hoặc ⟦4⟧Bình Tưới⟦/4⟧ (ví dụ như bị hạ gục trong ⟦5⟧Hầm Mỏ⟦/5⟧), ngày hôm sau một phiên bản cơ bản của công cụ sẽ xuất hiện cạnh giường, trong tủ lạnh (nếu nhà đã có ⟦6⟧bếp⟦/6⟧) hoặc trong hộp Đồ Thất Lạc tại ⟦7⟧Dinh Thự Thị Trưởng⟦/7⟧. ⟦8⟧Thị trưởng Lewis⟦/8⟧ có thể gửi thư báo rằng ông đã tìm thấy và trả lại chúng.",
+"vi": "Nếu người chơi bằng cách nào đó làm mất ⟦1⟧Liềm⟦/1⟧, ⟦2⟧Rìu⟦/2⟧, ⟦3⟧Cuốc Chim⟦/3⟧ hoặc ⟦4⟧Bình Tưới⟦/4⟧ (ví dụ như bị hạ gục trong ⟦5⟧Hầm Mỏ⟦/5⟧), ngày hôm sau một phiên bản cơ bản của công cụ sẽ xuất hiện cạnh giường, trong tủ lạnh (nếu nhà đã có ⟦6⟧bếp⟦/6⟧) hoặc trong hộp Đồ Thất Lạc tại ⟦7⟧Dinh Thự Thị Trưởng⟦/7⟧. ⟦8⟧Thị trưởng Lewis⟦/8⟧ có thể gửi thư báo rằng ông đã tìm thấy và trả lại chúng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1109,7 +1109,7 @@
 },
 "0ba4eb282a": {
 "src": "I got up a little before you and fed David Jr. He's very active this morning. I hope you don't mind the guinea pig smell.",
-"vi": "Em dậy sớm hơn anh/chị tí, cho David Jr ăn rồi. Sáng nay nó quậy lắm. Mong anh/chị không phiền mùi chuột lang nhé.",
+"vi": "Em dậy sớm một chút và cho David Jr ăn rồi. Sáng nay trông nó nhanh nhẹn lắm. Hi vọng anh/chị không phiền với mùi chuột lang.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1119,7 +1119,7 @@
 },
 "0bab67b523": {
 "src": "Greetings! It is I, the queen of sauce... here to teach you a new mouth-watering recipe from my secret cookbook. This week's dish...",
-"vi": "Xin chào! Chính là tôi, Nữ Hoàng Nước Sốt đây... tôi sẽ hướng dẫn các bạn một món ngon chảy nước miếng từ cuốn sách nấu ăn bí mật của mình. Món ăn tuần này là...",
+"vi": "Xin chào! Là tôi, Nữ Hoàng Nước Sốt đây... tôi sẽ hướng dẫn các bạn làm một món thèm chảy nước miếng từ cuốn sách dạy nấu ăn bí mật của mình. Món ăn tuần này là...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -1269,7 +1269,7 @@
 },
 "0bcc9c035b": {
 "src": "The Luau ends automatically after the Governor tastes the soup.",
-"vi": "Tiệc Luau tự động kết thúc sau khi Thống đốc nếm súp.",
+"vi": "Tiệc Bãi Biển tự động kết thúc sau khi Thủ Hiến nếm súp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1279,7 +1279,7 @@
 },
 "0bd367c208": {
 "src": "Spice Berry can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2/⟧ ⟦3⟧Green Buttoned Vest⟦/3⟧. It can be used in ⟦4⟧dyeing⟦/4⟧, serving as an orange dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Quả Gia Vị có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra chiếc ⟦2/⟧ ⟦3⟧Áo Ghi Lê Nút Xanh Lá⟦/3⟧ có thể nhuộm màu. Vật phẩm này cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm màu cam tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Hương Liệu có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra chiếc ⟦2/⟧ ⟦3⟧Áo Ghi Lê Nút Xanh Lá⟦/3⟧ có thể nhuộm màu. Vật phẩm này cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm màu cam tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1319,7 +1319,7 @@
 },
 "0bdc9c8fcf": {
 "src": "The ⟦1⟧Flounder⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the ocean at ⟦3⟧The Beach⟦/3⟧ or on the ⟦4⟧Beach Farm⟦/4⟧ during ⟦5⟧Spring⟦/5⟧ and ⟦6⟧Summer⟦/6⟧.  It can also be caught during any season on ⟦7⟧Ginger Island⟦/7⟧ West (ocean), South, Southeast, and in the Pirate Cove. It may also randomly appear at the ⟦8⟧Traveling Cart⟦/8⟧ for ⟦9/⟧ or in ⟦10⟧Garbage Can⟦/10⟧s during Spring or Summer.",
-"vi": "⟦1⟧Cá Bơn⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ hoặc trên ⟦4⟧Nông Trại Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Xuân⟦/5⟧ và ⟦6⟧Mùa Hè⟦/6⟧. Loài cá này cũng có thể câu được vào mọi mùa tại phía Tây (biển), phía Nam, Đông Nam của ⟦7⟧Đảo Gừng⟦/7⟧ và trong Vịnh Hải Tặc. Ngoài ra, Cá Bơn có thể xuất hiện ngẫu nhiên tại ⟦8⟧Xe Hàng Lưu Động⟦/8⟧ với giá ⟦9/⟧ hoặc trong các ⟦10⟧Thùng Rác⟦/10⟧ vào Mùa Xuân hoặc Mùa Hè.",
+"vi": "⟦1⟧Cá Bơn⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ hoặc trên ⟦4⟧Nông Trại Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Xuân⟦/5⟧ và ⟦6⟧Mùa Hè⟦/6⟧. Loài cá này cũng có thể câu được vào mọi mùa tại phía Tây (biển), phía Nam, Đông Nam của ⟦7⟧Đảo Gừng⟦/7⟧ và trong Vịnh Cướp Biển. Ngoài ra, Cá Bơn có thể xuất hiện ngẫu nhiên tại ⟦8⟧Xe Hàng Lưu Động⟦/8⟧ với giá ⟦9/⟧ hoặc trong các ⟦10⟧Thùng Rác⟦/10⟧ vào Mùa Xuân hoặc Mùa Hè.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1379,7 +1379,7 @@
 },
 "0be78a491c": {
 "src": "⟦1⟧Seasonal Plants⟦/1⟧ are ⟦2⟧decorative plants⟦/2⟧ that change appearance with each ⟦3⟧season⟦/3⟧.  They can be placed anywhere in Stardew Valley, indoors or outdoors.",
-"vi": "⟦1⟧Cây Trồng Theo Mùa⟦/1⟧ là các loại ⟦2⟧cây cảnh trang trí⟦/2⟧ thay đổi ngoại hình theo từng ⟦3⟧mùa⟦/3⟧. Có thể đặt chúng ở bất cứ đâu trong Thung Lũng Stardew, cả trong nhà lẫn ngoài trời.",
+"vi": "⟦1⟧Cây Theo Mùa⟦/1⟧ là các loại ⟦2⟧cây cảnh trang trí⟦/2⟧ thay đổi ngoại hình theo từng ⟦3⟧mùa⟦/3⟧. Có thể đặt chúng ở bất cứ đâu trong Thung Lũng Stardew, cả trong nhà lẫn ngoài trời.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1389,7 +1389,7 @@
 },
 "0be875425b": {
 "src": "Wow, tastes just like golden walnuts! This is great!",
-"vi": "Chà, vị giống hệt quả óc chó vàng! Cái này ngon tuyệt!",
+"vi": "Chà, vị giống hệt Quả Óc Chó Vàng! Cái này ngon tuyệt!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1460,7 +1460,7 @@
 },
 "0bf34bddd0": {
 "src": "⟦1/⟧ Hummus Snack Pack⟦2/⟧⟦3/⟧ Joja Cola⟦4/⟧⟦5/⟧ JojaCorn⟦6/⟧⟦7/⟧ Nachos⟦8/⟧⟦9/⟧ Personal Pizza⟦10/⟧⟦11/⟧ Stardrop Sorbet",
-"vi": "⟦1/⟧ Gói Ăn Vặt Hummus⟦2/⟧⟦3/⟧ Nước Ngọt Joja⟦4/⟧⟦5/⟧ Ngô Joja⟦6/⟧⟦7/⟧ Nachos⟦8/⟧⟦9/⟧ Pizza Cá Nhân⟦10/⟧⟦11/⟧ Kem Sorbet Stardrop",
+"vi": "⟦1/⟧ Gói Ăn Vặt Hummus⟦2/⟧⟦3/⟧ Joja Cola⟦4/⟧⟦5/⟧ Ngô Joja⟦6/⟧⟦7/⟧ Nachos⟦8/⟧⟦9/⟧ Pizza Cá Nhân⟦10/⟧⟦11/⟧ Kem Sorbet Sao Sa",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1470,7 +1470,7 @@
 },
 "0bf444d959": {
 "src": "The reward for completing the ⟦1/⟧, ⟦2/⟧, or ⟦3/⟧ is 5 Dish O' The Sea.",
-"vi": "Phần thưởng khi hoàn thành ⟦1/⟧, ⟦2/⟧ hoặc ⟦3/⟧ là 5 Món Ăn Biển Cả.",
+"vi": "Phần thưởng khi hoàn thành ⟦1/⟧, ⟦2/⟧ hoặc ⟦3/⟧ là 5 Đĩa Ăn Của Biển.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

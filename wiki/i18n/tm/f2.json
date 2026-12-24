@@ -1,7 +1,7 @@
 {
 "f200a8bf76": {
 "src": "I only ever dreamed of living in such a beautiful place, and now it's come true. I was so miserable back home.",
-"vi": "Em chỉ từng mơ được sống ở một nơi đẹp thế này, vậy mà giờ thành hiện thực rồi. Hồi ở nhà cũ, em buồn khổ lắm.",
+"vi": "Em chỉ mơ ước được sống ở một nơi tuyệt đẹp như vậy, và bây giờ điều đó trở thành sự thật. Hồi còn ở nhà cũ, em khổ sở lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "f210b11ed3": {
 "src": "Prehistoric Skull is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Hộp Sọ Tiền Sử không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Đầu Lâu Tiền Sử không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -122,7 +122,7 @@
 },
 "f21bdbab2c": {
 "src": "Mystic Tree Seed is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Hạt Giống Cây Huyền Bí không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Hạt Cây Huyền Bí không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -194,7 +194,7 @@
 },
 "f2287fb063": {
 "src": "The SquidFest takes place during Winter 12-13 on ⟦1⟧the Beach⟦/1⟧. It starts at 6:10am and ends at 2am. Players can catch ⟦2⟧Squid⟦/2⟧ all day long. Each day, players can earn copper, iron, gold, and iridium tier prizes depending on how much Squid they caught. The counter for the amount of squids caught will reset on the beginning of the 13th. In addition, the prizes for each day are different.",
-"vi": "Lễ Hội Mực diễn ra vào ngày 12–13 Mùa Đông tại ⟦1⟧Bãi Biển⟦/1⟧. Sự kiện bắt đầu lúc 6:10 và kết thúc lúc 2:00 sáng. Người chơi có thể câu ⟦2⟧Mực Ống⟦/2⟧ suốt cả ngày. Mỗi ngày, người chơi có thể nhận các mốc thưởng đồng, sắt, vàng và iridium tùy vào số lượng Mực Ống câu được. Bộ đếm số mực câu được sẽ đặt lại vào đầu ngày thứ 13. Ngoài ra, phần thưởng của mỗi ngày cũng khác nhau.",
+"vi": "Lễ Hội Mực diễn ra vào ngày 12–13 Mùa Đông tại ⟦1⟧Bãi Biển⟦/1⟧. Sự kiện bắt đầu lúc 6:10 và kết thúc lúc 2:00 sáng. Người chơi có thể câu ⟦2⟧Mực⟦/2⟧ suốt cả ngày. Mỗi ngày, người chơi có thể nhận các mốc thưởng đồng, sắt, vàng và iridium tùy vào số lượng Mực câu được. Bộ đếm số mực câu được sẽ đặt lại vào đầu ngày thứ 13. Ngoài ra, phần thưởng của mỗi ngày cũng khác nhau.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -204,7 +204,7 @@
 },
 "f229ba8b1d": {
 "src": "⟦1⟧For cabin/farmhouse storage, see ⟦2⟧Keg⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧Về không gian chứa đồ trong nhà chòi/nhà nông trại, xem ⟦2⟧Thùng Ủ⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧Về không gian chứa đồ trong nhà chòi/nhà nông trại, xem ⟦2⟧Thùng Chứa⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -234,7 +234,7 @@
 },
 "f22ff3eb15": {
 "src": "⟦1⟧Seaweed⟦/1⟧ is an item that can be caught using a ⟦2⟧Fishing Pole⟦/2⟧ in the ocean or the ⟦3⟧Beach⟦/3⟧ farm during all ⟦4⟧seasons⟦/4⟧, including a 41% chance to catch Seaweed while fishing in the deep-sea ⟦5⟧submarine⟦/5⟧ ride at the ⟦6⟧Night Market⟦/6⟧. It is never caught in ⟦7⟧Crab Pot⟦/7⟧s.",
-"vi": "⟦1⟧Rong Biển⟦/1⟧ là vật phẩm có thể câu bằng ⟦2⟧Cần Câu⟦/2⟧ ngoài đại dương hoặc tại nông trại ⟦3⟧Bãi Biển⟦/3⟧ trong mọi ⟦4⟧mùa⟦/4⟧, bao gồm 41% cơ hội câu được khi tham gia chuyến ⟦5⟧tàu ngầm⟦/5⟧ lặn biển sâu tại ⟦6⟧Chợ Đêm⟦/6⟧. Rong Biển không bao giờ mắc vào ⟦7⟧Lồng Cua⟦/7⟧.",
+"vi": "⟦1⟧Rong Biển⟦/1⟧ là vật phẩm có thể câu bằng ⟦2⟧Cần Câu⟦/2⟧ ngoài đại dương hoặc tại nông trại ⟦3⟧Bãi Biển⟦/3⟧ trong mọi ⟦4⟧mùa⟦/4⟧, bao gồm 41% cơ hội câu được khi tham gia chuyến ⟦5⟧tàu ngầm⟦/5⟧ lặn biển sâu tại ⟦6⟧Chợ Đêm⟦/6⟧. Rong Biển không bao giờ mắc vào ⟦7⟧Bẫy Cua⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -275,7 +275,7 @@
 },
 "f23ace8bef": {
 "src": "⟦1⟧Grape Starter⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Nho⟦/1⟧",
+"vi": "⟦1⟧Giống Nho⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -287,7 +287,7 @@
 },
 "f23e5f2f76": {
 "src": "Complete Breakfast is not used in any recipes.",
-"vi": "Bữa Sáng Thịnh Soạn không được dùng trong bất kỳ công thức nào.",
+"vi": "Bữa Sáng Hoàn Chỉnh không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -318,7 +318,7 @@
 },
 "f244102e24": {
 "src": "One Iridium Ore may be requested by ⟦1⟧Rainbow Trout⟦/1⟧, ⟦2⟧Spook Fish⟦/2⟧, ⟦3⟧Super Cucumber⟦/3⟧, or ⟦4⟧Void Salmon⟦/4⟧ in a ⟦5⟧Fish Pond quest⟦/5⟧ to increase the capacity of the pond from 7 to 10.",
-"vi": "1 Quặng Iridium có thể được ⟦1⟧Cá Hồi Vân⟦/1⟧, ⟦2⟧Cá Ma Quái⟦/2⟧, ⟦3⟧Hải Sâm Siêu Cấp⟦/3⟧ hoặc ⟦4⟧Cá Hồi Hư Không⟦/4⟧ yêu cầu trong ⟦5⟧nhiệm vụ Ao Cá⟦/5⟧ để tăng sức chứa của ao từ 7 lên 10.",
+"vi": "1 Quặng Iridium có thể được ⟦1⟧Cá Hồi Vân⟦/1⟧, ⟦2⟧Cá Ma Quái⟦/2⟧, ⟦3⟧Siêu Hải Sâm⟦/3⟧ hoặc ⟦4⟧Cá Hồi Hư Không⟦/4⟧ yêu cầu trong ⟦5⟧nhiệm vụ Ao Cá⟦/5⟧ để tăng sức chứa của ao từ 7 lên 10.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -360,7 +360,7 @@
 },
 "f24acb1e8a": {
 "src": "⟦1⟧Vampire Ring⟦/1⟧",
-"vi": "⟦1⟧Nhẫn Ma Cà Rồng⟦/1⟧",
+"vi": "⟦1⟧Nhẫn Ma-cà-rồng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -392,7 +392,7 @@
 },
 "f253b73582": {
 "src": "Wood Signs can be placed anywhere in Stardew Valley, indoors or outdoors. If placed in a villager's path, the sign will be destroyed. See \"⟦1⟧Crafted goods outside the farm⟦/1⟧\" for maps of areas safe from villager pathing.",
-"vi": "Có thể đặt Biển Báo Gỗ ở bất cứ đâu trong Thung Lũng Stardew, trong nhà hay ngoài trời. Nếu đặt chắn đường đi của dân làng, biển sẽ bị phá hủy. Xem mục \"⟦1⟧Đồ chế tạo ngoài nông trại⟦/1⟧\" để xem bản đồ các khu vực an toàn khỏi lối đi của dân làng.",
+"vi": "Có thể đặt Biển Gỗ ở bất cứ đâu trong Thung Lũng Stardew, trong nhà hay ngoài trời. Nếu đặt chắn đường đi của dân làng, biển sẽ bị phá hủy. Xem mục \"⟦1⟧Đồ chế tạo ngoài nông trại⟦/1⟧\" để xem bản đồ các khu vực an toàn khỏi lối đi của dân làng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -473,7 +473,7 @@
 },
 "f25d398b4d": {
 "src": "1 ⟦1⟧Basalt⟦/1⟧, 2 ⟦2⟧Diamond⟦/2⟧s, or 1 ⟦3⟧Dwarf Scroll III⟦/3⟧",
-"vi": "1 ⟦1⟧Đá Bazan⟦/1⟧, 2 ⟦2⟧Kim Cương⟦/2⟧ hoặc 1 ⟦3⟧Cuộn Thư Người Lùn III⟦/3⟧",
+"vi": "1 ⟦1⟧Đá Bazan⟦/1⟧, 2 ⟦2⟧Kim Cương⟦/2⟧ hoặc 1 ⟦3⟧Cuộn Giấy Người Lùn III⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -495,7 +495,7 @@
 },
 "f25ee2063a": {
 "src": "⟦1⟧Wizard Bookcase⟦/1⟧",
-"vi": "⟦1⟧Kệ Sách Phù Thủy⟦/1⟧",
+"vi": "⟦1⟧Giá Sách Phù Thủy⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -527,7 +527,7 @@
 },
 "f26441143e": {
 "src": "The ⟦1⟧Fruit Salad Rug⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧. It is obtained by finishing ⟦3⟧Penny⟦/3⟧'s ⟦4⟧14-Heart⟦/4⟧ event (and choosing the Strawberry Home option).",
-"vi": "⟦1⟧Thảm Salad Hoa Quả⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí, nhận được sau khi hoàn thành sự kiện ⟦4⟧14 tim⟦/4⟧ của ⟦3⟧Penny⟦/3⟧ (và chọn phương án Ngôi Nhà Dâu Tây).",
+"vi": "⟦1⟧Thảm Hoa Quả Trộn⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí, nhận được sau khi hoàn thành sự kiện ⟦4⟧14 tim⟦/4⟧ của ⟦3⟧Penny⟦/3⟧ (và chọn phương án Ngôi Nhà Dâu Tây).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -567,7 +567,7 @@
 },
 "f26bcd8bde": {
 "src": "On the west side of the beach there is a shack which is where ⟦1⟧Birdie⟦/1⟧ lives. Upon meeting her she will give the player the quest ⟦2⟧\"The Pirate's Wife\"⟦/2⟧. After the quest is complete, she no longer has any quests, but will speak with the player.",
-"vi": "Ở phía tây bãi biển có một túp lều nơi ⟦1⟧Birdie⟦/1⟧ sinh sống. Khi gặp lần đầu, bà sẽ giao nhiệm vụ ⟦2⟧\"Vợ Người Hải Tặc\"⟦/2⟧. Sau khi hoàn thành, bà không còn nhiệm vụ nào khác nhưng vẫn trò chuyện với người chơi.",
+"vi": "Ở phía tây bãi biển có một túp lều nơi ⟦1⟧Birdie⟦/1⟧ sinh sống. Khi gặp lần đầu, bà sẽ giao nhiệm vụ ⟦2⟧\"Vợ Của Cướp Biển\"⟦/2⟧. Sau khi hoàn thành, bà không còn nhiệm vụ nào khác nhưng vẫn trò chuyện với người chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -597,7 +597,7 @@
 },
 "f27511f466": {
 "src": "Using a ⟦1⟧Keg⟦/1⟧, ⟦2⟧Hops⟦/2⟧ can be processed into ⟦3⟧Pale Ale⟦/3⟧, ⟦4⟧Wheat⟦/4⟧ into ⟦5⟧Beer⟦/5⟧, ⟦6⟧Coffee Bean⟦/6⟧s into ⟦7⟧Coffee⟦/7⟧, and ⟦8⟧Tea Leaves⟦/8⟧ into ⟦9⟧Green Tea⟦/9⟧.",
-"vi": "Dùng ⟦1⟧Thùng Ủ⟦/1⟧, có thể chế biến ⟦2⟧Hoa Bia⟦/2⟧ thành ⟦3⟧Bia Nhạt⟦/3⟧, ⟦4⟧Lúa Mì⟦/4⟧ thành ⟦5⟧Bia⟦/5⟧, ⟦6⟧Hạt Cà Phê⟦/6⟧ thành ⟦7⟧Cà Phê⟦/7⟧ và ⟦8⟧Lá Trà⟦/8⟧ thành ⟦9⟧Trà Xanh⟦/9⟧.",
+"vi": "Dùng ⟦1⟧Thùng Chứa⟦/1⟧, có thể chế biến ⟦2⟧Hoa Bia⟦/2⟧ thành ⟦3⟧Bia Nhẹ⟦/3⟧, ⟦4⟧Lúa Mỳ⟦/4⟧ thành ⟦5⟧Bia⟦/5⟧, ⟦6⟧Hạt Cà-phê⟦/6⟧ thành ⟦7⟧Cà-phê⟦/7⟧ và ⟦8⟧Lá Trà⟦/8⟧ thành ⟦9⟧Trà Xanh⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -647,7 +647,7 @@
 },
 "f27d0b0f60": {
 "src": "At the end of the cave is a statue of the Grim Reaper, which initially holds the ⟦1⟧Golden Scythe⟦/1⟧. Right-clicking the statue adds the scythe to inventory if that is not full. If it is full, an \"inventory full\" message is displayed. It is then necessary to free up an inventory space in order to receive the Golden Scythe. Clicking the statue any time after receiving the Golden Scythe transports the player back to the entrance of the quarry mine.",
-"vi": "Ở cuối hang là bức tượng Thần Chết ban đầu đang cầm ⟦1⟧Lưỡi Hái Vàng⟦/1⟧. Nhấp chuột phải vào bức tượng sẽ thêm Lưỡi Hái vào túi đồ nếu túi chưa đầy. Nếu túi đã đầy, thông báo \"túi đồ đầy\" sẽ hiện ra và anh/chị cần dọn trống một ô túi đồ để nhận Lưỡi Hái Vàng. Nhấp vào bức tượng bất cứ lúc nào sau khi đã nhận Lưỡi Hái Vàng sẽ dịch chuyển anh/chị trở lại lối vào Mỏ Bãi Đá.",
+"vi": "Ở cuối hang là bức tượng Thần Chết ban đầu đang cầm ⟦1⟧Liềm Vàng⟦/1⟧. Nhấp chuột phải vào bức tượng sẽ thêm Liềm vào túi đồ nếu túi chưa đầy. Nếu túi đã đầy, thông báo \"túi đồ đầy\" sẽ hiện ra và anh/chị cần dọn trống một ô túi đồ để nhận Liềm Vàng. Nhấp vào bức tượng bất cứ lúc nào sau khi đã nhận Liềm Vàng sẽ dịch chuyển anh/chị trở lại lối vào Mỏ Bãi Đá.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -689,7 +689,7 @@
 },
 "f282195483": {
 "src": "⟦1/⟧ ⟦2⟧'A Night On Eco-Hill'⟦/2⟧ Painting",
-"vi": "⟦1/⟧ Tranh ⟦2⟧'Một Đêm Trên Đồi Sinh Thái'⟦/2⟧",
+"vi": "⟦1/⟧ Tranh ⟦2⟧'Một Đêm Trên Đồi Vắng'⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -699,7 +699,7 @@
 },
 "f2840bc073": {
 "src": "The ⟦1⟧Fiberglass Rod⟦/1⟧ is a ⟦2⟧tool⟦/2⟧ used to catch ⟦3⟧fish⟦/3⟧. It can be purchased at ⟦4⟧Willy's Fish Shop⟦/4⟧ for ⟦5/⟧ upon reaching level 2 ⟦6⟧Fishing⟦/6⟧. It can have ⟦7⟧bait⟦/7⟧ but not ⟦8⟧tackle⟦/8⟧ attached to it.",
-"vi": "⟦1⟧Cần Câu Sợi Thủy Tinh⟦/1⟧ là một ⟦2⟧công cụ⟦/2⟧ dùng để ⟦3⟧câu cá⟦/3⟧. Có thể mua tại ⟦4⟧Hàng Cá của Willy⟦/4⟧ với giá ⟦5/⟧ khi đạt ⟦6⟧Câu Cá⟦/6⟧ cấp 2. Cần này có thể gắn ⟦7⟧mồi câu⟦/7⟧ nhưng không thể gắn ⟦8⟧đồ câu⟦/8⟧.",
+"vi": "⟦1⟧Cần Sợi Thủy Tinh⟦/1⟧ là một ⟦2⟧công cụ⟦/2⟧ dùng để ⟦3⟧câu cá⟦/3⟧. Có thể mua tại ⟦4⟧Hàng Cá của Willy⟦/4⟧ với giá ⟦5/⟧ khi đạt ⟦6⟧Câu Cá⟦/6⟧ cấp 2. Cần này có thể gắn ⟦7⟧mồi câu⟦/7⟧ nhưng không thể gắn ⟦8⟧đồ câu⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -719,7 +719,7 @@
 },
 "f284ab8487": {
 "src": "⟦1/⟧ Added new fish: ⟦2⟧Goby⟦/2⟧. ⟦3⟧Salmon⟦/3⟧ can now be caught beneath the Waterfalls.",
-"vi": "⟦1/⟧ Thêm loài cá mới: ⟦2⟧Cá Bống⟦/2⟧. ⟦3⟧Cá Hồi⟦/3⟧ nay có thể câu được dưới chân Thác Nước.",
+"vi": "⟦1/⟧ Thêm loài cá mới: ⟦2⟧Cá Bống Trắng⟦/2⟧. ⟦3⟧Cá Hồi⟦/3⟧ nay có thể câu được dưới chân Thác Nước.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -780,7 +780,7 @@
 },
 "f291c5c04f": {
 "src": "Summer's here. It's not really my favorite season. The air is so muggy I feel like I'm floating in soup.",
-"vi": "Hè tới rồi. Em chẳng ưa mùa này lắm. Trời oi bức tới mức em thấy như đang bơi trong nồi súp vậy.",
+"vi": "Hè tới rồi. Không thực sự là mùa em thích. Trời oi nồm khiến em cảm thấy như đang bơi trong nồi súp vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -862,7 +862,7 @@
 },
 "f2a64422e8": {
 "src": "Below is the table detailing the chances for obtaining items with Crab Pot Targeted Bait (in saltwater) without the Mariner profession:",
-"vi": "Bên dưới là bảng chi tiết tỷ lệ thu được vật phẩm khi dùng Mồi Chuyên Dụng cho Lồng Cua (ở nước mặn) khi không có nghề Thợ Lặn:",
+"vi": "Bên dưới là bảng chi tiết tỷ lệ thu được vật phẩm khi dùng Mồi Chuyên Dụng cho Bẫy Cua (ở nước mặn) khi không có nghề Thợ Lặn:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -892,7 +892,7 @@
 },
 "f2b06b9c51": {
 "src": "...!!! I accept!! ... I'll set everything up. We'll have the ceremony in 3 days, okay?",
-"vi": "...!!! Đồng ý!! ... Tôi sẽ lo liệu mọi thứ. Chúng ta sẽ tổ chức lễ cưới sau 3 ngày nữa nhé?",
+"vi": "...!!! Em/Anh đồng ý!! ... Em/Anh sẽ chuẩn bị mọi thứ. Chúng ta sẽ có lễ cưới trong 3 ngày nữa nhé?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 3,
@@ -1098,7 +1098,7 @@
 },
 "f2d61ba47c": {
 "src": "I should start reading some books instead of magazines. It's good to learn things, isn't it? I only ever look at the pictures.",
-"vi": "Chắc em nên tập đọc sách thay vì chỉ xem tạp chí. Mở mang kiến thức cũng tốt mà, đúng không? Chứ trước giờ em toàn xem mỗi hình.",
+"vi": "Em nên bắt đầu đọc sách thay vì tạp chí. Học được thứ này thứ kia cũng tốt, đúng không? Em chỉ toàn xem tranh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1138,7 +1138,7 @@
 },
 "f2e0d82912": {
 "src": "The ⟦1⟧Orange Office Stool⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Ghế Đẩu Văn Phòng Cam⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện luân phiên trong danh sách bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Ghế Văn Phòng Cam⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện luân phiên trong danh sách bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1158,7 +1158,7 @@
 },
 "f2e6408f31": {
 "src": "He even gives me free beer on my birthday.",
-"vi": "Sinh nhật cô năm nào cũng được đãi bia miễn phí đấy.",
+"vi": "Chú ấy còn tặng cô bia miễn phí vào ngày sinh nhật đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1188,7 +1188,7 @@
 },
 "f2f045891a": {
 "src": "Farm animals require a building to house them. These may be obtained from ⟦1⟧Robin⟦/1⟧ at the ⟦2⟧Carpenter's Shop⟦/2⟧, and usually require three days each to build. Baby farm animals (and related equipment needed for harvesting produce) can then be purchased from ⟦3⟧Marnie's Ranch⟦/3⟧. Animals may also be hatched from an ⟦4⟧Incubator⟦/4⟧. As soon as an animal is acquired, it must be assigned to an existing farm building of the right type, which is designated as its home. Each building has a limit to the number of animals it can house. Animals can be assigned to a different building by first petting it and then interacting with it a second time. A pop-up box appears that allows the reassignment to be made.",
-"vi": "Vật nuôi nông trại cần có công trình để ở. Có thể thuê ⟦1⟧Robin⟦/1⟧ xây tại ⟦2⟧Cửa Hàng Mộc⟦/2⟧, thường mất ba ngày mỗi công trình. Sau đó có thể mua vật nuôi con (và dụng cụ cần thiết để thu hoạch sản phẩm) tại ⟦3⟧Trang Trại Của Marnie⟦/3⟧. Vật nuôi cũng có thể ấp nở từ ⟦4⟧Lồng Ấp⟦/4⟧. Ngay khi có vật nuôi, anh/chị phải phân bổ nó vào một chuồng trại phù hợp đã xây làm nơi ở. Mỗi công trình có giới hạn số lượng vật nuôi. Có thể chuyển vật nuôi sang chuồng khác bằng cách vuốt ve trước rồi tương tác lần thứ hai; một hộp thoại sẽ hiện ra để chuyển chuồng.",
+"vi": "Vật nuôi nông trại cần có công trình để ở. Có thể thuê ⟦1⟧Robin⟦/1⟧ xây tại ⟦2⟧Cửa Hàng Mộc⟦/2⟧, thường mất ba ngày mỗi công trình. Sau đó có thể mua vật nuôi con (và dụng cụ cần thiết để thu hoạch sản phẩm) tại ⟦3⟧Trang Trại Của Marnie⟦/3⟧. Vật nuôi cũng có thể ấp nở từ ⟦4⟧Lò Ấp Trứng⟦/4⟧. Ngay khi có vật nuôi, anh/chị phải phân bổ nó vào một chuồng trại phù hợp đã xây làm nơi ở. Mỗi công trình có giới hạn số lượng vật nuôi. Có thể chuyển vật nuôi sang chuồng khác bằng cách vuốt ve trước rồi tương tác lần thứ hai; một hộp thoại sẽ hiện ra để chuyển chuồng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1268,7 +1268,7 @@
 },
 "f2f89300a9": {
 "src": "I'm sorry, [Player]. I don't think I can still be your friend.",
-"vi": "Tôi xin lỗi, [Tên người chơi]. Tôi không nghĩ mình còn làm bạn với cậu được nữa.",
+"vi": "Tớ xin lỗi, [Tên người chơi]. Tớ không nghĩ tớ có thể tiếp tục làm bạn với cậu được.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1288,7 +1288,7 @@
 },
 "f2fb78fdb3": {
 "src": "The ⟦1⟧Small Crystal⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧. It's also available from the ⟦7⟧Furniture Catalogue⟦/7⟧ for ⟦8/⟧.",
-"vi": "⟦1⟧Pha Lê Nhỏ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm này có thể xoay vòng vào hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá khoảng ⟦6/⟧. Ngoài ra cũng có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧.",
+"vi": "⟦1⟧Viên Pha Lê Nhỏ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm này có thể xoay vòng vào hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá khoảng ⟦6/⟧. Ngoài ra cũng có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

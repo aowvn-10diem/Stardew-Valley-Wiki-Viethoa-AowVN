@@ -144,7 +144,7 @@
 },
 "dc1f4596af": {
 "src": "Dear <player>,⟦1/⟧I'd like to surprise my husband with a gift. He's a big fan of leeks. Could you bring me one?⟦2/⟧ -Granny Evelyn",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧Bà muốn tặng ông nhà một món quà bất ngờ. Ông ấy rất thích hành ba-rô. Cháu mang cho bà một cây được không?⟦2/⟧ -Bà Evelyn",
+"vi": "[Tên người chơi] thân mến,⟦1/⟧Bà muốn tặng ông nhà một món quà bất ngờ. Ông ấy rất thích tỏi tây. Cháu mang cho bà một cây được không?⟦2/⟧ -Bà Evelyn",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -164,7 +164,7 @@
 },
 "dc281dcc01": {
 "src": "The ⟦1⟧Iron Lamp-post⟦/1⟧ is a ⟦2⟧crafted lighting item⟦/2⟧ that can be held or placed to provide light. The recipe can be purchased from the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Đèn Đường Sắt⟦/1⟧ là một ⟦2⟧vật phẩm chiếu sáng chế tạo được⟦/2⟧, có thể cầm trên tay hoặc đặt xuống để chiếu sáng. Công thức mua tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Cột Đèn Sắt⟦/1⟧ là một ⟦2⟧vật phẩm chiếu sáng chế tạo được⟦/2⟧, có thể cầm trên tay hoặc đặt xuống để chiếu sáng. Công thức mua tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -204,7 +204,7 @@
 },
 "dc2e7d1775": {
 "src": "The raindrops are really loud on the metal roof of our trailer. ...It's soothing, though.",
-"vi": "Tiếng mưa gõ lên mái tôn căn nhà di động ồn thật. ...Nhưng nghe lại thấy dịu êm lạ.",
+"vi": "Tiếng mưa va vào mái tôn nhà mình ồn thật. ...Nhưng nghe cũng dễ chịu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -214,7 +214,7 @@
 },
 "dc33686255": {
 "src": "I have to say, now that Haley's gone I've had a much easier time keeping things in order.",
-"vi": "Nói thật, từ hồi Haley đi thì nhà cửa ngăn nắp hẳn.",
+"vi": "Chị phải nói là giờ đây khi Haley đã đi rồi, chị giữ mọi thứ ngăn nắp dễ dàng hơn nhiều.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -224,7 +224,7 @@
 },
 "dc3709d43e": {
 "src": "⟦1/⟧ Rock Candy⟦2/⟧⟦3/⟧ Stardrop Sorbet",
-"vi": "⟦1/⟧ Kẹo Đá⟦2/⟧⟦3/⟧ Kem Sorbet Stardrop",
+"vi": "⟦1/⟧ Kẹo Đá⟦2/⟧⟦3/⟧ Kem Sorbet Sao Sa",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -245,7 +245,7 @@
 },
 "dc38a08882": {
 "src": "I was *this* close to moping in bed the entire day. Kinda wish I had, now.",
-"vi": "Tớ suýt nữa là đã nằm ủ rũ trên giường cả ngày. Giờ lại ước gì mình đã làm thế thật.",
+"vi": "Còn một *tí* nữa là tớ quyết nằm trên giường cả ngày rồi. Giờ thì tớ ước gì mình làm vậy thật.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -265,7 +265,7 @@
 },
 "dc3b91581d": {
 "src": "⟦1⟧All ⟦2⟧Universal Likes⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Coleslaw⟦/4⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Gỏi Bắp Cải⟦/4⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Bắp Cải Trộn⟦/4⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -275,7 +275,7 @@
 },
 "dc3b959d82": {
 "src": "Make sure you stay warm this winter. I worry about your delicate skin.",
-"vi": "Mùa đông này anh/em nhớ giữ ấm nhé. Em/Anh lo cho làn da mỏng manh của anh/em lắm.",
+"vi": "Anh/Em nhớ giữ ấm vào mùa đông này đấy. Em/Anh lo cho làn da mong manh của anh/em.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -336,7 +336,7 @@
 },
 "dc44e91aa3": {
 "src": "⟦1/⟧ Black Licorice⟦2/⟧⟦3/⟧ Fries⟦4/⟧⟦5/⟧ Joja Cola⟦6/⟧⟦7/⟧ JojaCorn⟦8/⟧⟦9/⟧ Nachos⟦10/⟧⟦11/⟧ Salted Peanuts⟦12/⟧⟦13/⟧ Truffle Popcorn",
-"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Khoai Chiên⟦4/⟧⟦5/⟧ Nước Ngọt Joja⟦6/⟧⟦7/⟧ Ngô Joja⟦8/⟧⟦9/⟧ Nachos⟦10/⟧⟦11/⟧ Đậu Phộng Rang Muối⟦12/⟧⟦13/⟧ Bắp Rang Nấm Truffle",
+"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Khoai Chiên⟦4/⟧⟦5/⟧ Joja Cola⟦6/⟧⟦7/⟧ Ngô Joja⟦8/⟧⟦9/⟧ Nachos⟦10/⟧⟦11/⟧ Đậu Phộng Rang Muối⟦12/⟧⟦13/⟧ Bắp Rang Nấm Cục",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -376,7 +376,7 @@
 },
 "dc535b4768": {
 "src": "⟦1⟧Big Shed⟦/1⟧",
-"vi": "⟦1⟧Nhà Kho Lớn⟦/1⟧",
+"vi": "⟦1⟧Nhà Trống Lớn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -439,7 +439,7 @@
 },
 "dc5baff1bc": {
 "src": "It's good to take a break from work every now and then. I guess that's kind of difficult when you live on a farm, though. Hey, at least in the winter you don't have to worry about crops.",
-"vi": "Thi thoảng nghỉ tay khỏi công việc cũng tốt. Nhưng chú đoán làm nông trại như cháu thì khó mà rảnh tay được. Dù sao mùa đông cháu cũng đỡ phải lo chuyện cây cối.",
+"vi": "Thi thoảng dứt ra khỏi công việc một chút cũng tốt. Nhưng chú đoán là khi cháu sống ở một nông trại thì việc đó không dễ dàng gì. Này, chí ít thì vào mùa đông cháu cũng không phải lo về cây trồng nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -449,7 +449,7 @@
 },
 "dc5bd88fa0": {
 "src": "Hot Pepper may be randomly requested in ⟦1⟧Summer⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Ớt Cay có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "Ớt Hiểm có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -469,7 +469,7 @@
 },
 "dc5ec8c997": {
 "src": "1 ⟦1⟧Taro Tuber⟦/1⟧ for 2 Bone Fragments",
-"vi": "1 ⟦1⟧Củ Khoai Môn⟦/1⟧ đổi lấy 2 Mảnh Xương",
+"vi": "1 ⟦1⟧Củ Giống Khoai Môn⟦/1⟧ đổi lấy 2 Mảnh Xương",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -489,7 +489,7 @@
 },
 "dc60779e94": {
 "src": "Should I let Sam win for once? ...nah.",
-"vi": "Có nên nhường Sam thắng một lần không nhỉ?... Thôi khỏi.",
+"vi": "Mình có nên để Sam thắng một lần không nhỉ? ...không.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -589,7 +589,7 @@
 },
 "dc7853b90b": {
 "src": "If you have any suggestions for the town, just drop a note into my suggestion box. Oh, that's right... I don't have a suggestion box.",
-"vi": "Nếu có góp ý gì cho thị trấn, cháu cứ viết giấy bỏ vào hòm thư góp ý của ta. Ờ, quên mất... ta làm gì có hòm thư góp ý nào đâu.",
+"vi": "Nếu cháu có đề xuất gì cho thị trấn, cứ viết rồi bỏ vào hộp thư góp ý của ta. Ờ, đúng rồi... ta làm gì có hộp thư góp ý.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -629,7 +629,7 @@
 },
 "dc7f217c6c": {
 "src": "The trees go to sleep during the winter. It makes it a bit lonely out here. But I wouldn't deny them their beauty sleep.",
-"vi": "Mùa đông đến, cây cối đều chìm vào giấc ngủ. Ngoài này đâm ra có phần hiu quạnh. Nhưng chú nào nỡ phá quấy lúc chúng đang dưỡng sức.",
+"vi": "Cây cối đi ngủ suốt mùa đông. Thế là ngoài này có phần hiu quạnh. Nhưng chú sẽ không ngăn giấc ngủ tuyệt vời của chúng đâu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -689,7 +689,7 @@
 },
 "dc87886ae7": {
 "src": "They can be purchased at ⟦1⟧Pierre's General Store⟦/1⟧ starting in year 2, from the Magic Shop Boat at the ⟦2⟧Night Market⟦/2⟧ on Winter 17 (starting in year 2), and occasionally from the ⟦3⟧Traveling Cart⟦/3⟧. They can also be obtained by using the ⟦4⟧Seed Maker⟦/4⟧, as well as having a chance of being planted when using ⟦5⟧Mixed Seeds⟦/5⟧.  Five to twenty Artichoke Seeds may occasionally be found in ⟦6⟧treasure rooms⟦/6⟧ in the Skull Cavern. Eight to twenty Artichoke Seeds may be received from opening a ⟦7⟧Mystery Box⟦/7⟧ or ⟦8⟧Golden Mystery Box⟦/8⟧.",
-"vi": "Có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ từ Năm thứ 2 trở đi, tại Thuyền Cửa Hàng Phép Thuật ở ⟦2⟧Chợ Đêm⟦/2⟧ vào ngày 17 Mùa Đông (từ Năm thứ 2 trở đi), và thỉnh thoảng tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧. Cũng có thể thu được bằng ⟦4⟧Máy Tạo Hạt Giống⟦/4⟧ hoặc có tỉ lệ mọc ra khi gieo ⟦5⟧Hạt Giống Hỗn Hợp⟦/5⟧. Đôi khi có thể tìm thấy 5 đến 20 Hạt Giống Atisô trong ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu, hoặc nhận được 8 đến 20 hạt khi mở ⟦7⟧Hộp Bí Ẩn⟦/7⟧ hay ⟦8⟧Hộp Bí Ẩn Vàng⟦/8⟧.",
+"vi": "Có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ từ Năm thứ 2 trở đi, tại Thuyền Cửa Hàng Phép Thuật ở ⟦2⟧Chợ Đêm⟦/2⟧ vào ngày 17 Mùa Đông (từ Năm thứ 2 trở đi), và thỉnh thoảng tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧. Cũng có thể thu được bằng ⟦4⟧Máy Tạo Hạt Giống⟦/4⟧ hoặc có tỉ lệ mọc ra khi gieo ⟦5⟧Hạt Giống Tổng Hợp⟦/5⟧. Đôi khi có thể tìm thấy 5 đến 20 Hạt Ác-ti-sô trong ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu, hoặc nhận được 8 đến 20 hạt khi mở ⟦7⟧Hộp Bí Ẩn⟦/7⟧ hay ⟦8⟧Hộp Bí Ẩn Vàng⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -741,7 +741,7 @@
 },
 "dc9431b4dd": {
 "src": "⟦1⟧Stardew Valley Almanac⟦/1⟧",
-"vi": "⟦1⟧Niên Giám Stardew Valley⟦/1⟧",
+"vi": "⟦1⟧Niên Giám Thung Lũng Stardew⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -773,7 +773,7 @@
 },
 "dc962793d8": {
 "src": "A ⟦1⟧Pine Tree⟦/1⟧ is a common ⟦2⟧Tree⟦/2⟧ that grows from a ⟦3⟧Pine Cone⟦/3⟧. It yields ⟦4⟧Pine Tar⟦/4⟧ every 5 days when ⟦5⟧tapped⟦/5⟧ (2 days with a ⟦6⟧Heavy Tapper⟦/6⟧). It can be chopped down with an axe, producing ⟦7⟧Wood⟦/7⟧, ⟦8⟧Sap⟦/8⟧, possible Pine Cones, and possible ⟦9⟧Hardwood⟦/9⟧ (if the player is a ⟦10⟧Lumberjack⟦/10⟧).",
-"vi": "⟦1⟧Cây Thông⟦/1⟧ là một loài ⟦2⟧Cây⟦/2⟧ phổ biến mọc từ ⟦3⟧Hạt Thông⟦/3⟧. Cây cho thu hoạch ⟦4⟧Nhựa Thông⟦/4⟧ mỗi 5 ngày khi ⟦5⟧gắn vòi lấy nhựa⟦/5⟧ (2 ngày với ⟦6⟧Vòi Lấy Nhựa Hạng Nặng⟦/6⟧). Có thể chặt hạ cây bằng rìu để thu ⟦7⟧Gỗ⟦/7⟧, ⟦8⟧Nhựa Cây⟦/8⟧, có thể có thêm Hạt Thông và ⟦9⟧Gỗ Cứng⟦/9⟧ (nếu người chơi chọn nghề ⟦10⟧Tiều Phu⟦/10⟧).",
+"vi": "⟦1⟧Cây Thông⟦/1⟧ là một loài ⟦2⟧Cây⟦/2⟧ phổ biến mọc từ ⟦3⟧Quả Thông⟦/3⟧. Cây cho thu hoạch ⟦4⟧Nhựa Thông⟦/4⟧ mỗi 5 ngày khi ⟦5⟧gắn chén hứng nhựa cây⟦/5⟧ (2 ngày với ⟦6⟧Chén Hứng Nhựa Cỡ Đại⟦/6⟧). Có thể chặt hạ cây bằng rìu để thu ⟦7⟧Gỗ⟦/7⟧, ⟦8⟧Nhựa Cây⟦/8⟧, có thể có thêm Quả Thông và ⟦9⟧Gỗ Cứng⟦/9⟧ (nếu người chơi chọn nghề ⟦10⟧Tiều Phu⟦/10⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -783,7 +783,7 @@
 },
 "dc96d49068": {
 "src": "Leaves ⟦1⟧his bedroom⟦/1⟧ and walks to ⟦2⟧The Stardrop Saloon⟦/2⟧. \"Nothing like an ice cold Joja Cola on a sopping wet day, huh? Just kidding. Hehehe.\"",
-"vi": "Rời ⟦1⟧phòng ngủ⟦/1⟧ và đi bộ đến ⟦2⟧Quán Rượu Stardrop⟦/2⟧. \"Chẳng gì tuyệt bằng một lon Nước Ngọt Joja mát lạnh vào ngày mưa tầm tã nhỉ? Đùa thôi. Hehehe.\"",
+"vi": "Rời ⟦1⟧phòng ngủ⟦/1⟧ và đi bộ đến ⟦2⟧Quán Rượu Sao Sa⟦/2⟧. \"Chẳng gì tuyệt bằng một lon Joja Cola mát lạnh vào ngày mưa tầm tã nhỉ? Đùa thôi. Hehehe.\"",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -793,7 +793,7 @@
 },
 "dc99b099fc": {
 "src": "⟦1/⟧ Black Licorice⟦2/⟧⟦3/⟧ Cotton Candy⟦4/⟧⟦5/⟧ Fries⟦6/⟧⟦7/⟧ Jawbreaker⟦8/⟧⟦9/⟧ Joja Cola⟦10/⟧⟦11/⟧ JojaCorn⟦12/⟧⟦13/⟧ Nachos⟦14/⟧⟦15/⟧ Personal Pizza⟦16/⟧⟦17/⟧ Rock Candy⟦18/⟧⟦19/⟧ Sour Slimes",
-"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Kẹo Bông Gòn⟦4/⟧⟦5/⟧ Khoai Chiên⟦6/⟧⟦7/⟧ Kẹo Cứng Lớn⟦8/⟧⟦9/⟧ Nước Ngọt Joja⟦10/⟧⟦11/⟧ Ngô Joja⟦12/⟧⟦13/⟧ Nachos⟦14/⟧⟦15/⟧ Pizza Cá Nhân⟦16/⟧⟦17/⟧ Kẹo Đá⟦18/⟧⟦19/⟧ Kẹo Slime Chua",
+"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Kẹo Bông Gòn⟦4/⟧⟦5/⟧ Khoai Chiên⟦6/⟧⟦7/⟧ Kẹo Cứng Lớn⟦8/⟧⟦9/⟧ Joja Cola⟦10/⟧⟦11/⟧ Ngô Joja⟦12/⟧⟦13/⟧ Nachos⟦14/⟧⟦15/⟧ Pizza Cá Nhân⟦16/⟧⟦17/⟧ Kẹo Đá⟦18/⟧⟦19/⟧ Kẹo Slime Chua",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -903,7 +903,7 @@
 },
 "dcb41e4165": {
 "src": "⟦1⟧Fire Opal⟦/1⟧",
-"vi": "⟦1⟧Đá Opal Lửa⟦/1⟧",
+"vi": "⟦1⟧Mắt Mèo Lửa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -925,7 +925,7 @@
 },
 "dcb98fc3af": {
 "src": "However, during storms, fruit trees can be struck by ⟦1⟧lightning⟦/1⟧, causing them to become burnt for 4 days. During this time, they will not produce fruit, but will instead produce ⟦2⟧coal⟦/2⟧. After the 4 days are up, they will return to normal. Shown below are fruit trees after being struck by lightning.",
-"vi": "Tuy nhiên, trong những ngày bão, cây ăn quả có thể bị ⟦1⟧sét đánh⟦/1⟧ và bị cháy sém trong 4 ngày. Trong thời gian này, cây không ra trái mà thay vào đó cho ra ⟦2⟧Than⟦/2⟧. Sau 4 ngày, cây sẽ trở lại bình thường. Hình dưới đây là các cây ăn quả sau khi bị sét đánh.",
+"vi": "Tuy nhiên, trong những ngày bão, cây ăn quả có thể bị ⟦1⟧sét đánh⟦/1⟧ và bị cháy sém trong 4 ngày. Trong thời gian này, cây không ra trái mà thay vào đó cho ra ⟦2⟧Than Đá⟦/2⟧. Sau 4 ngày, cây sẽ trở lại bình thường. Hình dưới đây là các cây ăn quả sau khi bị sét đánh.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1028,7 +1028,7 @@
 },
 "dcc6f85de9": {
 "src": "When harvested, each plant gives four beans every 2 days, with a 2% chance for more beans.  ⟦1⟧Basic Fertilizer⟦/1⟧ and ⟦2⟧Quality Fertilizer⟦/2⟧ affect only the first bean from every harvest.",
-"vi": "Khi thu hoạch, mỗi cây cho 4 hạt sau mỗi 2 ngày, với 2% cơ hội nhận thêm hạt. ⟦1⟧Phân Bón Cơ Bản⟦/1⟧ và ⟦2⟧Phân Bón Chất Lượng Cao⟦/2⟧ chỉ có tác dụng lên hạt đầu tiên của mỗi lần thu hoạch.",
+"vi": "Khi thu hoạch, mỗi cây cho 4 hạt sau mỗi 2 ngày, với 2% cơ hội nhận thêm hạt. ⟦1⟧Phân Bón Thường⟦/1⟧ và ⟦2⟧Phân Bón Chất Lượng Cao⟦/2⟧ chỉ có tác dụng lên hạt đầu tiên của mỗi lần thu hoạch.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1038,7 +1038,7 @@
 },
 "dcc91462b2": {
 "src": "⟦1⟧Glass Shards⟦/1⟧",
-"vi": "⟦1⟧Mảnh Vỡ Thủy Tinh⟦/1⟧",
+"vi": "⟦1⟧Mảnh Thủy Tinh⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1221,7 +1221,7 @@
 },
 "dcff1c0844": {
 "src": "1-3 ⟦1⟧Wild Bait⟦/1⟧ (10%)",
-"vi": "1–3 ⟦1⟧Mồi Hoang Dã⟦/1⟧ (10%)",
+"vi": "1–3 ⟦1⟧Mồi Vạn Năng⟦/1⟧ (10%)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

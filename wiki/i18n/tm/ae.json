@@ -52,7 +52,7 @@
 },
 "ae091330c7": {
 "src": "⟦1⟧Cooking:⟦/1⟧ ⟦2⟧Dish O' The Sea⟦/2⟧, ⟦3⟧Maki Roll⟦/3⟧, & ⟦4⟧Sashimi⟦/4⟧",
-"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Món Ăn Biển Cả⟦/2⟧, ⟦3⟧Maki Cuộn⟦/3⟧ & ⟦4⟧Sashimi⟦/4⟧",
+"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Đĩa Ăn Của Biển⟦/2⟧, ⟦3⟧Cơm Cuộn Rong Biển⟦/3⟧ & ⟦4⟧Gỏi Cá Sống⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -132,7 +132,7 @@
 },
 "ae1744ba6a": {
 "src": "I wonder how Penny is doing? Maybe I'll give her a call later today.",
-"vi": "Không biết Penny dạo này thế nào nhỉ? Lát nữa em sẽ gọi điện hỏi thăm cậu ấy.",
+"vi": "Em tự hỏi Penny đang làm gì? Có lẽ em nên gọi cho cô ấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -152,7 +152,7 @@
 },
 "ae17c8c7f1": {
 "src": "The player's movement speed buff (described below) is also applied to weapons,⟦1/⟧ and effectively stacks with the Weapon Speed buff. For example, a weapon with speed +2 would be just as fast as a weapon with speed +1 while under the effects of ⟦2⟧Coffee⟦/2⟧ for an additional +1.",
-"vi": "Hiệu ứng tăng tốc độ di chuyển của người chơi (mô tả bên dưới) cũng áp dụng cho vũ khí⟦1/⟧ và cộng dồn hiệu quả với hiệu ứng Tốc Độ Vũ Khí. Ví dụ, một vũ khí có tốc độ +2 sẽ nhanh tương đương vũ khí có tốc độ +1 khi đang chịu ảnh hưởng của ⟦2⟧Cà Phê⟦/2⟧ (+1 tốc độ).",
+"vi": "Hiệu ứng tăng tốc độ di chuyển của người chơi (mô tả bên dưới) cũng áp dụng cho vũ khí⟦1/⟧ và cộng dồn hiệu quả với hiệu ứng Tốc Độ Vũ Khí. Ví dụ, một vũ khí có tốc độ +2 sẽ nhanh tương đương vũ khí có tốc độ +1 khi đang chịu ảnh hưởng của ⟦2⟧Cà-phê⟦/2⟧ (+1 tốc độ).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -162,7 +162,7 @@
 },
 "ae1803ff55": {
 "src": "⟦1⟧Artichoke Seeds⟦/1⟧ are available from year 2+.",
-"vi": "⟦1⟧Hạt Giống Atisô⟦/1⟧ được mở bán từ năm thứ 2 trở đi.",
+"vi": "⟦1⟧Hạt Ác-ti-sô⟦/1⟧ được mở bán từ năm thứ 2 trở đi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -172,7 +172,7 @@
 },
 "ae18979ae8": {
 "src": "⟦1/⟧ ⟦2⟧Crimsonfish⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Đỏ Thẫm⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Phi Hồng⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -233,7 +233,7 @@
 },
 "ae20a53505": {
 "src": "The Prehistoric Tibia is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Xương Chày Tiền Sử không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Xương Ống Tiền Sử không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -243,7 +243,7 @@
 },
 "ae22331e56": {
 "src": "Hay can be stored in a ⟦1⟧chest⟦/1⟧ instead of a ⟦2⟧silo⟦/2⟧.  In order to store hay that is cut from ⟦3⟧grass⟦/3⟧ on the farm in a chest, simply withdraw hay from the Hay Hopper and place it in a chest.  This requires at least one barn or coop that has vacant spaces on the feeding bench. Deluxe barns/coops automatically fill the bench, but the hay can be destroyed with ⟦4⟧bombs⟦/4⟧, re-enabling withdrawal.",
-"vi": "Có thể cất giữ cỏ khô trong ⟦1⟧Rương⟦/1⟧ thay vì ⟦2⟧Kho Thức Ăn⟦/2⟧. Để lưu trữ cỏ khô cắt từ ⟦3⟧cỏ⟦/3⟧ trong nông trại vào rương, chỉ cần rút cỏ khô từ Phễu Cỏ Khô rồi bỏ vào rương. Cách này đòi hỏi ít nhất một Chuồng Bò hoặc Chuồng Gà còn chỗ trống trên máng ăn. Chuồng Bò/Chuồng Gà Cao Cấp tự động lấp đầy máng, nhưng có thể dùng ⟦4⟧bom⟦/4⟧ phá hủy cỏ trên máng để rút lại được.",
+"vi": "Có thể cất giữ cỏ khô trong ⟦1⟧Rương⟦/1⟧ thay vì ⟦2⟧Kho Chứa Cỏ⟦/2⟧. Để lưu trữ cỏ khô cắt từ ⟦3⟧cỏ⟦/3⟧ trong nông trại vào rương, chỉ cần rút cỏ khô từ Phễu Cỏ Khô rồi bỏ vào rương. Cách này đòi hỏi ít nhất một Chuồng Gia Súc hoặc Chuồng Gà còn chỗ trống trên máng ăn. Chuồng Gia Súc/Chuồng Gà Cao Cấp tự động lấp đầy máng, nhưng có thể dùng ⟦4⟧bom⟦/4⟧ phá hủy cỏ trên máng để rút lại được.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -253,7 +253,7 @@
 },
 "ae241a5c7b": {
 "src": "They can be purchased  at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 16, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. They can also be obtained by using the ⟦5⟧Seed Maker⟦/5⟧, as well as having a chance of being planted when using ⟦6⟧Mixed Seeds⟦/6⟧. Five to twenty Radish Seeds may occasionally be found in ⟦7⟧treasure rooms⟦/7⟧ in the Skull Cavern. Eight to twenty Radish Seeds may be received from opening a ⟦8⟧Mystery Box⟦/8⟧ or ⟦9⟧Golden Mystery Box⟦/9⟧.",
-"vi": "Có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể nhận bằng cách dùng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧ hoặc có tỷ lệ mọc ra khi gieo ⟦6⟧Hạt Giống Hỗn Hợp⟦/6⟧. Thỉnh thoảng có thể tìm thấy 5–20 Hạt Giống Củ Cải trong ⟦7⟧phòng kho báu⟦/7⟧ ở Hang Đầu Lâu, hoặc nhận 8–20 Hạt Giống Củ Cải khi mở ⟦8⟧Hộp Bí Ẩn⟦/8⟧ hay ⟦9⟧Hộp Bí Ẩn Vàng⟦/9⟧.",
+"vi": "Có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể nhận bằng cách dùng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧ hoặc có tỷ lệ mọc ra khi gieo ⟦6⟧Hạt Giống Tổng Hợp⟦/6⟧. Thỉnh thoảng có thể tìm thấy 5–20 Hạt Củ Cải trong ⟦7⟧phòng kho báu⟦/7⟧ ở Hang Đầu Lâu, hoặc nhận 8–20 Hạt Củ Cải khi mở ⟦8⟧Hộp Bí Ẩn⟦/8⟧ hay ⟦9⟧Hộp Bí Ẩn Vàng⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -303,7 +303,7 @@
 },
 "ae324b7ac9": {
 "src": "A normal attack using the ⟦1⟧Lava Katana⟦/1⟧ can do 55-64 damage. Assume an attack rolls 60 damage.",
-"vi": "Đòn đánh thường bằng ⟦1⟧Katana Dung Nham⟦/1⟧ gây 55-64 sát thương. Giả sử đòn đánh tung ra 60 sát thương.",
+"vi": "Đòn đánh thường bằng ⟦1⟧Kiếm Nham Thạch⟦/1⟧ gây 55-64 sát thương. Giả sử đòn đánh tung ra 60 sát thương.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -456,7 +456,7 @@
 },
 "ae4aed1f3d": {
 "src": "During the spring onion mastery cutscene, Vincent says \"sp...spwing onion\", suggesting he is unable to say his R's. This is the only time in the game he speaks like this.",
-"vi": "Trong đoạn cắt cảnh Cao Thủ Hành Lá, Vincent nói ngọng \"h...hành ta\" (trong bản gốc là \"sp...spwing onion\", cho thấy cậu bé không phát âm được âm R). Đây là lần duy nhất trong game cậu bé nói kiểu này.",
+"vi": "Trong đoạn cắt cảnh Cao Thủ Hành Ta, Vincent nói ngọng \"h...hành ta\" (trong bản gốc là \"sp...spwing onion\", cho thấy cậu bé không phát âm được âm R). Đây là lần duy nhất trong game cậu bé nói kiểu này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -477,7 +477,7 @@
 },
 "ae4e0ff220": {
 "src": "⟦1⟧Junimo Dresser⟦/1⟧",
-"vi": "⟦1⟧Tủ Ngăn Kéo Junimo⟦/1⟧",
+"vi": "⟦1⟧Tủ Junimo⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -507,7 +507,7 @@
 },
 "ae51839250": {
 "src": "A 1000 year war between my people and the dwarves recently ended. There's still a lot of resentment on both sides.",
-"vi": "Cuộc chiến nghìn năm giữa tộc tôi và người lùn vừa kết thúc. Hai bên vẫn còn nhiều hiềm khích.",
+"vi": "Một cuộc chiến kéo dài 1000 năm giữa chúng tôi và người lùn vừa kết thúc. Vẫn còn nhiều thù oán ở cả hai bên.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -527,7 +527,7 @@
 },
 "ae532fecac": {
 "src": "Squid is not used in any bundles.",
-"vi": "Mực Ống không được dùng trong bất kỳ gói vật phẩm nào.",
+"vi": "Mực không được dùng trong bất kỳ gói vật phẩm nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -557,7 +557,7 @@
 },
 "ae5a4ce42b": {
 "src": "Life Elixir is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Thuốc Trường Sinh không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Thần Dược Sự Sống không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -629,7 +629,7 @@
 },
 "ae64145e9f": {
 "src": "⟦1⟧Sprinklers⟦/1⟧ don't work in the sandy soil.",
-"vi": "⟦1⟧Béc Tưới⟦/1⟧ không hoạt động trên đất cát.",
+"vi": "⟦1⟧Vòi Tưới Cây⟦/1⟧ không hoạt động trên đất cát.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -659,7 +659,7 @@
 },
 "ae6744984c": {
 "src": "A Rain Totem can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧. It can be used in ⟦3⟧dyeing⟦/3⟧, serving as an orange dye at the dye pots, located in ⟦4⟧Emily⟦/4⟧'s and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Vật Tổ Cầu Mưa có thể dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧. Vật phẩm cũng dùng được trong ⟦3⟧nhuộm màu⟦/3⟧ như thuốc nhuộm cam tại các chậu nhuộm đặt ở nhà ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧, ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Cọc Mưa có thể dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧. Vật phẩm cũng dùng được trong ⟦3⟧nhuộm màu⟦/3⟧ như thuốc nhuộm cam tại các chậu nhuộm đặt ở nhà ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧, ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -729,7 +729,7 @@
 },
 "ae73bd55c8": {
 "src": "⟦1/⟧ ⟦2⟧Monster Musk⟦/2⟧ recipe",
-"vi": "⟦1/⟧ Công thức ⟦2⟧Xạ Hương Quái Vật⟦/2⟧",
+"vi": "⟦1/⟧ Công thức ⟦2⟧Nước Hoa Quái Vật⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -839,7 +839,7 @@
 },
 "ae847a3963": {
 "src": "⟦1⟧Woodcutter's Weekly⟦/1⟧",
-"vi": "⟦1⟧Tuần Báo Của Thợ Đốn Củi⟦/1⟧",
+"vi": "⟦1⟧Tuần Báo Đốn Củi⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -991,7 +991,7 @@
 },
 "ae9532e3c4": {
 "src": "⟦1⟧Cooking:⟦/1⟧ ⟦2⟧Escargot⟦/2⟧, ⟦3⟧Fish Taco⟦/3⟧, ⟦4⟧Tropical Curry⟦/4⟧⟦5/⟧⟦6⟧Fruit Tree Fruit:⟦/6⟧ ⟦7⟧Orange⟦/7⟧⟦8/⟧⟦9⟧Gems:⟦/9⟧ ⟦10⟧Diamond⟦/10⟧",
-"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Escargot⟦/2⟧, ⟦3⟧Taco Cá⟦/3⟧, ⟦4⟧Cà Ri Nhiệt Đới⟦/4⟧⟦5/⟧⟦6⟧Quả cây ăn quả:⟦/6⟧ ⟦7⟧Cam⟦/7⟧⟦8/⟧⟦9⟧Đá quý:⟦/9⟧ ⟦10⟧Kim Cương⟦/10⟧",
+"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Ốc Sên Tẩm Bơ⟦/2⟧, ⟦3⟧Bánh Mỳ Kẹp Cá⟦/3⟧, ⟦4⟧Cà Ri Nhiệt Đới⟦/4⟧⟦5/⟧⟦6⟧Quả cây ăn quả:⟦/6⟧ ⟦7⟧Cam⟦/7⟧⟦8/⟧⟦9⟧Đá quý:⟦/9⟧ ⟦10⟧Kim Cương⟦/10⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1021,7 +1021,7 @@
 },
 "ae9aeafb9d": {
 "src": "This is rare. The spirits feel absolutely neutral today.",
-"vi": "Hiếm gặp đấy. Hôm nay các linh hồn hoàn toàn trung lập.",
+"vi": "Trường hợp này hiếm gặp đấy. Hôm nay các linh hồn cảm thấy tuyệt đối không buồn không vui.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1061,7 +1061,7 @@
 },
 "aea08c94e4": {
 "src": "The ⟦1⟧Slimejack⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the ⟦3⟧Mutant Bug Lair⟦/3⟧ during all seasons.",
-"vi": "⟦1⟧Cá Slime⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được trong ⟦3⟧Hang Bọ Đột Biến⟦/3⟧ vào mọi mùa.",
+"vi": "⟦1⟧Cá Nhờn⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được trong ⟦3⟧Hang Bọ Đột Biến⟦/3⟧ vào mọi mùa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1081,7 +1081,7 @@
 },
 "aea7409a3f": {
 "src": "I made us a nice healthy dinner. Only fresh, wholesome ingredients from the valley! Just make sure to eat a reasonable portion, dear.",
-"vi": "Em/Anh nấu cho hai đứa mình một bữa tối thật bổ dưỡng đây. Toàn nguyên liệu tươi sạch của thung lũng cả đấy! Nhưng nhớ ăn lượng vừa phải thôi nhé, anh yêu/em yêu.",
+"vi": "Em/Anh đã làm cho chúng ta một bữa tối tốt cho sức khỏe. Chỉ sử dụng các nguyên liệu tươi, đảm bảo từ thung lũng! Hãy đảm bảo khẩu phần ăn hợp lý cho mình nhé, anh/em yêu.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1312,7 +1312,7 @@
 },
 "aedfb572c9": {
 "src": "Autumn's Bounty may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧The Stardrop Saloon⟦/4⟧'s rotating stock.  Five Autumn's Bounties may occasionally be found in a ⟦5⟧treasure room⟦/5⟧ in the Skull Cavern. One Autumn's Bounty may be received from opening a ⟦6⟧Mystery Box⟦/6⟧.",
-"vi": "Sản Vật Mùa Thu có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Thỉnh thoảng có thể tìm thấy năm phần Sản Vật Mùa Thu trong một ⟦5⟧phòng kho báu⟦/5⟧ ở Hang Đầu Lâu. Cũng có thể nhận được một phần Sản Vật Mùa Thu khi mở ⟦6⟧Hộp Bí Ẩn⟦/6⟧.",
+"vi": "Quà Tặng Mùa Thu có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. Thỉnh thoảng có thể tìm thấy năm phần Quà Tặng Mùa Thu trong một ⟦5⟧phòng kho báu⟦/5⟧ ở Hang Đầu Lâu. Cũng có thể nhận được một phần Quà Tặng Mùa Thu khi mở ⟦6⟧Hộp Bí Ẩn⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1354,7 +1354,7 @@
 },
 "aee7b6c306": {
 "src": "Ghost Crystal is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Pha Lê Ma không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
+"vi": "Tinh Thạch Ma không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1364,7 +1364,7 @@
 },
 "aee8dbe7ed": {
 "src": "Leaves ⟦1⟧JojaMart⟦/1⟧ and heads for ⟦2⟧the Stardrop Saloon⟦/2⟧.",
-"vi": "Rời ⟦1⟧Siêu Thị Joja⟦/1⟧ và đi đến ⟦2⟧Quán Rượu Stardrop⟦/2⟧.",
+"vi": "Rời ⟦1⟧Siêu Thị Joja⟦/1⟧ và đi đến ⟦2⟧Quán Rượu Sao Sa⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1434,7 +1434,7 @@
 },
 "aef3c0d093": {
 "src": "If the player has a ⟦1⟧Silo⟦/1⟧, they can use a scythe to harvest hay from the grass outside Marnie's Ranch, as long as it has grown close enough to the fence to reach.",
-"vi": "Nếu có ⟦1⟧Kho Thức Ăn⟦/1⟧, anh/chị có thể dùng lưỡi hái cắt cỏ bên ngoài Trang Trại Của Marnie để thu Cỏ Khô, miễn là cỏ mọc đủ sát hàng rào để với tới.",
+"vi": "Nếu có ⟦1⟧Kho Chứa Cỏ⟦/1⟧, anh/chị có thể dùng lưỡi hái cắt cỏ bên ngoài Trang Trại Của Marnie để thu Cỏ Khô, miễn là cỏ mọc đủ sát hàng rào để với tới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1494,7 +1494,7 @@
 },
 "aefaccae46": {
 "src": "⟦1⟧Dust Sprites:⟦/1⟧⟦2/⟧⟦3/⟧",
-"vi": "⟦1⟧Bồ Hóng:⟦/1⟧⟦2/⟧⟦3/⟧",
+"vi": "⟦1⟧Tinh Linh Bụi:⟦/1⟧⟦2/⟧⟦3/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

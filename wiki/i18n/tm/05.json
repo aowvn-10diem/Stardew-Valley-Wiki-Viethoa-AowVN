@@ -21,7 +21,7 @@
 },
 "05058cb374": {
 "src": "Random ⟦1⟧House Plant⟦/1⟧",
-"vi": "⟦1⟧Cây Cảnh Nội Thất⟦/1⟧ ngẫu nhiên",
+"vi": "⟦1⟧Cây Cảnh⟦/1⟧ ngẫu nhiên",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -61,7 +61,7 @@
 },
 "051149cb57": {
 "src": "Magma Geode",
-"vi": "Hốc Tinh Dung Nham",
+"vi": "Hốc Tinh Lửa",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "051781ed6f": {
 "src": "I had another dream about us last night. We had climbed to the top of a crystal tree, looking down on the most lush and beautiful meadow. I keep having this dream. I don't know what it means, but I feel that it's a good omen.",
-"vi": "Đêm qua em lại mơ về hai đứa mình. Tụi mình trèo lên đỉnh một cây pha lê, phóng tầm mắt xuống đồng cỏ xanh mướt đẹp nhất đời. Em cứ mơ giấc này hoài. Em không biết nó mang ý nghĩa gì, nhưng em cảm nhận đó là điềm lành.",
+"vi": "Đêm qua em lại có một giấc mơ khác về đôi ta. Chúng ta leo được lên ngọn một cái cây bằng pha lê, rồi phóng tầm mắt nhìn xuống đồng cỏ tươi tốt nhất, đẹp nhất. Em cứ mơ thấy giấc mơ này suốt. Em không biết thế nghĩa là sao, nhưng em cảm thấy đó là một điềm tốt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -111,7 +111,7 @@
 },
 "051d103d3d": {
 "src": "You find Pam praying before a ⟦1⟧Sign of the Vessel⟦/1⟧ statue. She confesses that she loves the new house, but hasn't been able to cut back on her drinking.  She says she thought the new house would change everything, but it didn't, so she ordered the statue. She then turns to the player for a response.",
-"vi": "Anh/chị bắt gặp Pam đang cầu nguyện trước bức tượng ⟦1⟧Dấu Hiệu Của Bình Chứa⟦/1⟧. Bà thú nhận mình rất thích ngôi nhà mới nhưng vẫn chưa bỏ được thói quen uống rượu. Bà từng nghĩ căn nhà mới sẽ thay đổi mọi thứ nhưng không phải vậy, nên bà đã đặt mua bức tượng. Sau đó bà quay sang hỏi ý kiến người chơi.",
+"vi": "Anh/chị bắt gặp Pam đang cầu nguyện trước bức tượng ⟦1⟧Dấu Hiệu Của Sứ Giả⟦/1⟧. Bà thú nhận mình rất thích ngôi nhà mới nhưng vẫn chưa bỏ được thói quen uống rượu. Bà từng nghĩ căn nhà mới sẽ thay đổi mọi thứ nhưng không phải vậy, nên bà đã đặt mua bức tượng. Sau đó bà quay sang hỏi ý kiến người chơi.",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -172,7 +172,7 @@
 },
 "052d13e836": {
 "src": "Stuffing is not used in any recipes.",
-"vi": "Nhân Nhồi không được sử dụng trong bất kỳ công thức nào.",
+"vi": "Món Nhồi không được sử dụng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -192,7 +192,7 @@
 },
 "053141714f": {
 "src": "Below are the times it takes to hatch an egg using the Incubator.",
-"vi": "Dưới đây là thời gian cần thiết để ấp nở một quả trứng bằng Lồng Ấp.",
+"vi": "Dưới đây là thời gian cần thiết để ấp nở một quả trứng bằng Lò Ấp Trứng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -295,7 +295,7 @@
 },
 "05435774fa": {
 "src": "Somehow, the water here looks so different... I can hardly believe this is the same ocean I've been gazing at my entire life.",
-"vi": "Lạ thật, nước biển ở đây trông khác hẳn... Em khó tin nổi đây vẫn là đại dương em ngắm từ bé tới giờ.",
+"vi": "Lạ thật, nước biển ở đây trông khác hẳn... Mình khó tin nổi đây vẫn là đại dương mình ngắm từ bé tới giờ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -447,7 +447,7 @@
 },
 "0557c8ad76": {
 "src": "You have a leaf in your hair. Let me get it for you.",
-"vi": "Có cái lá vướng trên tóc anh/chị kìa. Để em gỡ ra cho.",
+"vi": "Có cái lá vướng trên tóc anh/chị kìa. Để em lấy nó ra cho.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -477,7 +477,7 @@
 },
 "055eb15d89": {
 "src": "It's okay to get a moderate amount of sunlight. Just don't get burnt. Okay. Take care! Stay healthy.",
-"vi": "Tắm nắng vừa phải thì rất tốt. Chỉ đừng để da bị cháy nắng nhé. Thôi, em bảo trọng nhé! Nhớ giữ gìn sức khỏe.",
+"vi": "Nhận một lượng ánh sáng mặt trời vừa phải là tốt. Đừng để bị cháy nắng. Được rồi. Bảo trọng nhé! Nhớ giữ gìn sức khỏe.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -507,7 +507,7 @@
 },
 "0563c16969": {
 "src": "Bullheads can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is dark brown Bullhead ⟦2⟧Roe⟦/2⟧.",
-"vi": "Cá Trê Bò có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản sau mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, có thể mở rộng tối đa 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Cá Trê Bò màu nâu đậm.",
+"vi": "Cá Đầu Trâu có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản sau mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, có thể mở rộng tối đa 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Cá Đầu Trâu màu nâu đậm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -517,7 +517,7 @@
 },
 "05641a3366": {
 "src": "Hey, got any eggs?",
-"vi": "Ê, cậu có trứng không?",
+"vi": "Chào anh/chị, có trứng không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -537,7 +537,7 @@
 },
 "0566e1a04f": {
 "src": "The Dwarvish Helm can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧. It can be used in ⟦3⟧dyeing⟦/3⟧, serving as an orange dye at the dye pots, located in ⟦4⟧Emily⟦/4⟧'s and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Mũ Giáp Người Lùn có thể dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧. Vật phẩm này cũng dùng để ⟦3⟧nhuộm màu⟦/3⟧ với vai trò thuốc nhuộm cam tại các chậu thuốc nhuộm trong nhà của ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ ở ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Mũ Sắt Người Lùn có thể dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧. Vật phẩm này cũng dùng để ⟦3⟧nhuộm màu⟦/3⟧ với vai trò thuốc nhuộm cam tại các chậu thuốc nhuộm trong nhà của ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ ở ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -559,7 +559,7 @@
 },
 "0567e3b1f8": {
 "src": "Normal, silver, and gold quality Pale Ale can be prematurely removed from a cask at any time by striking the cask with an ⟦1⟧Axe⟦/1⟧, ⟦2⟧Hoe⟦/2⟧, or ⟦3⟧Pickaxe⟦/3⟧.",
-"vi": "Có thể lấy Bia Nhạt phẩm chất thường, bạc hoặc vàng ra khỏi thùng rượu sớm bất cứ lúc nào bằng cách đập vào thùng bằng ⟦1⟧Rìu⟦/1⟧, ⟦2⟧Cuốc⟦/2⟧ hoặc ⟦3⟧Cuốc Chim⟦/3⟧.",
+"vi": "Có thể lấy Bia Nhẹ phẩm chất thường, bạc hoặc vàng ra khỏi thùng rượu sớm bất cứ lúc nào bằng cách đập vào thùng bằng ⟦1⟧Rìu⟦/1⟧, ⟦2⟧Cuốc⟦/2⟧ hoặc ⟦3⟧Cuốc Chim⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -579,7 +579,7 @@
 },
 "056a3ef67d": {
 "src": "The ⟦1⟧Burglar's Shank⟦/1⟧ is a ⟦2⟧dagger weapon⟦/2⟧ that can be found as a ⟦3⟧special item drop⟦/3⟧ on Floors 81-119 of ⟦4⟧The Mines⟦/4⟧, in the ⟦5⟧Skull Cavern⟦/5⟧⟦6/⟧, or in the ⟦7⟧Quarry Mine⟦/7⟧ by killing ⟦8⟧special monsters⟦/8⟧ or by breaking ⟦9⟧crates and barrels⟦/9⟧. It is a possible reward for the chest on floor 60 of the Mines if \"remixed\" mine rewards are selected in the ⟦10⟧Advanced Options⟦/10⟧ menu when starting a new game.",
-"vi": "⟦1⟧Dao Găm Kẻ Trộm⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có thể tìm thấy dưới dạng ⟦3⟧vật phẩm rơi đặc biệt⟦/3⟧ ở tầng 81-119 của ⟦4⟧Hầm Mỏ⟦/4⟧, trong ⟦5⟧Hang Đầu Lâu⟦/5⟧⟦6/⟧ hoặc ⟦7⟧Mỏ Bãi Đá⟦/7⟧ khi tiêu diệt ⟦8⟧quái vật đặc biệt⟦/8⟧ hoặc đập ⟦9⟧Thùng Gỗ và Thùng Phuy⟦/9⟧. Đây cũng là một phần thưởng có thể có trong rương tầng 60 Hầm Mỏ nếu chọn phần thưởng Hầm Mỏ \"pha trộn\" trong menu ⟦10⟧Tùy chọn Nâng cao⟦/10⟧ khi bắt đầu lượt chơi mới.",
+"vi": "⟦1⟧Dao Găm Đạo Tặc⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có thể tìm thấy dưới dạng ⟦3⟧vật phẩm rơi đặc biệt⟦/3⟧ ở tầng 81-119 của ⟦4⟧Hầm Mỏ⟦/4⟧, trong ⟦5⟧Hang Đầu Lâu⟦/5⟧⟦6/⟧ hoặc ⟦7⟧Mỏ Bãi Đá⟦/7⟧ khi tiêu diệt ⟦8⟧quái vật đặc biệt⟦/8⟧ hoặc đập ⟦9⟧Thùng Gỗ và Thùng Gỗ⟦/9⟧. Đây cũng là một phần thưởng có thể có trong rương tầng 60 Hầm Mỏ nếu chọn phần thưởng Hầm Mỏ \"pha trộn\" trong menu ⟦10⟧Tùy chọn Nâng cao⟦/10⟧ khi bắt đầu lượt chơi mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -589,7 +589,7 @@
 },
 "056d8952e6": {
 "src": "⟦1⟧Mixed Flower Seeds⟦/1⟧ are seeds capable of producing a specific set of ⟦2⟧crops⟦/2⟧ (listed below). The specific crop that grows from one Mixed Flower Seed is randomly chosen when it is planted. The choice is normally limited to crops of the current season, even indoors in the ⟦3⟧Greenhouse⟦/3⟧ and in the ⟦4⟧Garden Pot⟦/4⟧. Mixed Flower Seeds cannot be planted outside in winter. If they are planted indoors in winter, then the type of crop is randomly chosen from crops of all seasons. Mixed Flower Seeds planted on ⟦5⟧Ginger Island⟦/5⟧ will always produce summer crops.",
-"vi": "⟦1⟧Hạt Giống Hoa Hỗn Hợp⟦/1⟧ là loại hạt giống có thể mọc ra một nhóm ⟦2⟧cây trồng⟦/2⟧ nhất định (liệt kê bên dưới). Loại cây cụ thể mọc lên từ một Hạt Giống Hoa Hỗn Hợp được chọn ngẫu nhiên ngay khi gieo. Lựa chọn thường bị giới hạn trong các cây thuộc mùa hiện tại, kể cả khi trồng trong nhà tại ⟦3⟧Nhà Kính⟦/3⟧ và trong ⟦4⟧Chậu Trồng Cây⟦/4⟧. Không thể trồng Hạt Giống Hoa Hỗn Hợp ngoài trời vào Mùa Đông. Nếu trồng trong nhà vào Mùa Đông, loại cây sẽ được chọn ngẫu nhiên từ cây trồng của tất cả các mùa. Hạt Giống Hoa Hỗn Hợp trồng trên ⟦5⟧Đảo Gừng⟦/5⟧ luôn cho ra cây trồng Mùa Hè.",
+"vi": "⟦1⟧Hạt Giống Hoa Tổng Hợp⟦/1⟧ là loại hạt giống có thể mọc ra một nhóm ⟦2⟧cây trồng⟦/2⟧ nhất định (liệt kê bên dưới). Loại cây cụ thể mọc lên từ một Hạt Giống Hoa Tổng Hợp được chọn ngẫu nhiên ngay khi gieo. Lựa chọn thường bị giới hạn trong các cây thuộc mùa hiện tại, kể cả khi trồng trong nhà tại ⟦3⟧Nhà Kính⟦/3⟧ và trong ⟦4⟧Chậu Cây⟦/4⟧. Không thể trồng Hạt Giống Hoa Tổng Hợp ngoài trời vào Mùa Đông. Nếu trồng trong nhà vào Mùa Đông, loại cây sẽ được chọn ngẫu nhiên từ cây trồng của tất cả các mùa. Hạt Giống Hoa Tổng Hợp trồng trên ⟦5⟧Đảo Gừng⟦/5⟧ luôn cho ra cây trồng Mùa Hè.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -651,7 +651,7 @@
 },
 "05793d488a": {
 "src": "Forage items that are dug up with a hoe, such as the ⟦1⟧Snow Yam⟦/1⟧ and the ⟦2⟧Winter Root⟦/2⟧ (in the wild).",
-"vi": "Vật phẩm hái lượm đào lên bằng cuốc, như ⟦1⟧Khoai Từ Tuyết⟦/1⟧ và ⟦2⟧Củ Mùa Đông⟦/2⟧ (ngoài tự nhiên).",
+"vi": "Vật phẩm hái lượm đào lên bằng cuốc, như ⟦1⟧Khoai Lang Tuyết⟦/1⟧ và ⟦2⟧Rễ Cây Mùa Đông⟦/2⟧ (ngoài tự nhiên).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -661,7 +661,7 @@
 },
 "05794cc92c": {
 "src": "⟦1⟧Fiddlehead Fern⟦/1⟧",
-"vi": "⟦1⟧Dương Xỉ Cuộn⟦/1⟧",
+"vi": "⟦1⟧Rau Dớn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -743,7 +743,7 @@
 },
 "0587b291df": {
 "src": "[Player]? I just want to say that I appreciate all the hard work you do for our household.",
-"vi": "[Tên người chơi]? Em/Anh chỉ muốn nói... cảm ơn mình, vì tất cả những vất vả mình lặng lẽ gánh vác cho tổ ấm này.",
+"vi": "[Tên người chơi]? Em/Anh chỉ muốn nói rằng em/anh luôn cảm kích về tất cả những công việc khó khăn anh/em đã làm cho gia đình của chúng ta.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -773,7 +773,7 @@
 },
 "058ae0f9bc": {
 "src": "⟦1⟧Sou'wester⟦/1⟧",
-"vi": "⟦1⟧Mũ Đi Mưa⟦/1⟧",
+"vi": "⟦1⟧Mũ Mưa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -784,7 +784,7 @@
 },
 "058ba008df": {
 "src": "The ⟦1⟧Burglar's Ring⟦/1⟧ is a ⟦2⟧ring⟦/2⟧ that can be obtained as a reward from ⟦3⟧Gil⟦/3⟧ at the ⟦4⟧Adventurer's Guild⟦/4⟧ after completing the Monster Eradication Goal of killing 500 ⟦5⟧Dust Sprite⟦/5⟧s.  After that, it can be purchased from ⟦6⟧Marlon⟦/6⟧ for ⟦7/⟧.",
-"vi": "⟦1⟧Nhẫn Kẻ Trộm⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể nhận làm phần thưởng từ ⟦3⟧Gil⟦/3⟧ tại ⟦4⟧Hội Thám Hiểm⟦/4⟧ sau khi hoàn thành Mục Tiêu Tiêu Diệt Quái Vật với 500 ⟦5⟧Bồ Hóng⟦/5⟧. Sau đó, có thể mua thêm từ ⟦6⟧Marlon⟦/6⟧ với giá ⟦7/⟧.",
+"vi": "⟦1⟧Nhẫn Đạo Tặc⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể nhận làm phần thưởng từ ⟦3⟧Gil⟦/3⟧ tại ⟦4⟧Hội Thám Hiểm⟦/4⟧ sau khi hoàn thành Mục Tiêu Tiêu Diệt Quái Vật với 500 ⟦5⟧Tinh Linh Bụi⟦/5⟧. Sau đó, có thể mua thêm từ ⟦6⟧Marlon⟦/6⟧ với giá ⟦7/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -814,7 +814,7 @@
 },
 "0596125c59": {
 "src": "Note that on the day of the ⟦1⟧Luau⟦/1⟧ and ⟦2⟧Dance of the Moonlight Jellies⟦/2⟧, the ⟦3⟧Warp Totem: Beach⟦/3⟧ will be consumed upon use, but will not transport the player to ⟦4⟧the Beach⟦/4⟧ outside of festival time. During festival time, the totem will be consumed, and will transport the player to the festival, as if they had entered the beach via the bridge from ⟦5⟧Pelican Town⟦/5⟧.",
-"vi": "Lưu ý rằng vào ngày diễn ra ⟦1⟧Tiệc Luau⟦/1⟧ và ⟦2⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/2⟧, ⟦3⟧Tượng Dịch Chuyển: Biển⟦/3⟧ vẫn bị tiêu hao khi sử dụng nhưng sẽ không đưa anh/chị đến ⟦4⟧Bãi Biển⟦/4⟧ ngoài khung giờ lễ hội. Trong khung giờ lễ hội, tượng vẫn bị tiêu hao và đưa anh/chị trực tiếp vào lễ hội, giống như khi đi qua cầu từ ⟦5⟧Thị Trấn Pelican⟦/5⟧.",
+"vi": "Lưu ý rằng vào ngày diễn ra ⟦1⟧Tiệc Bãi Biển⟦/1⟧ và ⟦2⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/2⟧, ⟦3⟧Cọc Dịch Chuyển: Biển⟦/3⟧ vẫn bị tiêu hao khi sử dụng nhưng sẽ không đưa anh/chị đến ⟦4⟧Bãi Biển⟦/4⟧ ngoài khung giờ lễ hội. Trong khung giờ lễ hội, tượng vẫn bị tiêu hao và đưa anh/chị trực tiếp vào lễ hội, giống như khi đi qua cầu từ ⟦5⟧Thị Trấn Pelican⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -836,7 +836,7 @@
 },
 "0597b6664d": {
 "src": "Complete the ⟦1⟧Simon Says⟦/1⟧ puzzle in the cave north of ⟦2⟧Tiger Slime Grove⟦/2⟧ to receive 3 walnuts. Image shows directions from the farm's ⟦3⟧Parrot Express⟦/3⟧ station.",
-"vi": "Hoàn thành câu đố ⟦1⟧Simon Says⟦/1⟧ trong hang phía bắc ⟦2⟧Rừng Slime Hổ⟦/2⟧ để nhận 3 quả óc chó. Hình minh họa chỉ đường từ trạm ⟦3⟧Vẹt Tốc Hành⟦/3⟧ ở nông trại.",
+"vi": "Hoàn thành câu đố ⟦1⟧Simon Says⟦/1⟧ trong hang phía bắc ⟦2⟧Rừng Slime Cọp⟦/2⟧ để nhận 3 quả óc chó. Hình minh họa chỉ đường từ trạm ⟦3⟧Vẹt Tốc Hành⟦/3⟧ ở nông trại.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -846,7 +846,7 @@
 },
 "0598d40d2d": {
 "src": "Fiddlehead Risotto is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Blacksmith Apron⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a green dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Cơm Risotto Dương Xỉ được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Tạp Dề Thợ Rèn⟦/2⟧. ⟦3/⟧ Nó cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, làm thuốc nhuộm xanh lá tại các chậu nhuộm ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Cơm Trộn Rau Dớn được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Tạp Dề Thợ Rèn⟦/2⟧. ⟦3/⟧ Nó cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, làm thuốc nhuộm xanh lá tại các chậu nhuộm ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -927,7 +927,7 @@
 },
 "05a4f505e8": {
 "src": "⟦1⟧Mayor Lewis⟦/1⟧ wants truffle oil. He won't explain what it's for. Maybe it's none of your business.",
-"vi": "⟦1⟧Thị trưởng Lewis⟦/1⟧ cần Dầu Nấm Truffle. Ông không chịu nói sẽ dùng nó làm gì. Có lẽ đó không phải việc của anh/chị.",
+"vi": "⟦1⟧Thị trưởng Lewis⟦/1⟧ cần Dầu Nấm. Ông không chịu nói sẽ dùng nó làm gì. Có lẽ đó không phải việc của anh/chị.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -979,7 +979,7 @@
 },
 "05ad14ac0d": {
 "src": "Sign of the Vessel",
-"vi": "Dấu Hiệu Của Bình Chứa",
+"vi": "Dấu Hiệu Của Sứ Giả",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1041,7 +1041,7 @@
 },
 "05ba6256dc": {
 "src": "An exploit to get the Rainbow Shell is to wait until Demetrius sends a gift in the mail, then reload the game until the shell is received.",
-"vi": "Một mẹo để lấy Vỏ Sò Cầu Vồng là đợi đến ngày Demetrius gửi quà qua thư, sau đó tải lại game cho đến khi nhận được vỏ sò này.",
+"vi": "Một mẹo để lấy Vỏ Ốc Bảy Màu là đợi đến ngày Demetrius gửi quà qua thư, sau đó tải lại game cho đến khi nhận được vỏ sò này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1163,7 +1163,7 @@
 },
 "05d2c39966": {
 "src": "Now that winter's over, we've got lots of sunny weather to look forward to. I'm excited.",
-"vi": "Mùa đông qua rồi, phía trước là bao ngày nắng đẹp để mong chờ. Em háo hức quá.",
+"vi": "Mùa đông qua rồi, giờ chúng ta có đầy những ngày nắng phía trước. Em phấn khích quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1293,7 +1293,7 @@
 },
 "05e69993c2": {
 "src": "1 ⟦1⟧Diamond⟦/1⟧, 3 ⟦2⟧Gold Bar⟦/2⟧, 1 ⟦3⟧Iridium Ore⟦/3⟧, 1 ⟦4⟧Jelly⟦/4⟧, 1 ⟦5⟧Pickles⟦/5⟧, or 2 ⟦6⟧Sea Urchin⟦/6⟧",
-"vi": "1 ⟦1⟧Kim Cương⟦/1⟧, 3 ⟦2⟧Thỏi Vàng⟦/2⟧, 1 ⟦3⟧Quặng Iridium⟦/3⟧, 1 ⟦4⟧Thạch⟦/4⟧, 1 ⟦5⟧Dưa Muối⟦/5⟧ hoặc 2 ⟦6⟧Nhím Biển⟦/6⟧",
+"vi": "1 ⟦1⟧Kim Cương⟦/1⟧, 3 ⟦2⟧Thỏi Vàng⟦/2⟧, 1 ⟦3⟧Quặng Iridium⟦/3⟧, 1 ⟦4⟧Mứt⟦/4⟧, 1 ⟦5⟧Dưa Muối⟦/5⟧ hoặc 2 ⟦6⟧Nhím Biển⟦/6⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1323,7 +1323,7 @@
 },
 "05eb0fd74e": {
 "src": "⟦1/⟧ Salmon Burger⟦2/⟧⟦3/⟧ Stardrop Sorbet",
-"vi": "⟦1/⟧ Burger Cá Hồi⟦2/⟧⟦3/⟧ Kem Sorbet Stardrop",
+"vi": "⟦1/⟧ Burger Cá Hồi⟦2/⟧⟦3/⟧ Kem Sorbet Sao Sa",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1425,7 +1425,7 @@
 },
 "05fbc48676": {
 "src": "⟦1⟧Goat Cheese⟦/1⟧",
-"vi": "⟦1⟧Phô Mai Dê⟦/1⟧",
+"vi": "⟦1⟧Pho-mát Sữa Dê⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 8,

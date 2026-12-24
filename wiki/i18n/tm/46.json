@@ -1,7 +1,7 @@
 {
 "4605e0d62f": {
 "src": "Squid can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Sailor Shirt⟦/2⟧.  ⟦3/⟧",
-"vi": "Mực Ống có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Thủy Thủ⟦/2⟧ có thể nhuộm màu. ⟦3/⟧",
+"vi": "Mực có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Thủy Thủ⟦/2⟧ có thể nhuộm màu. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "460ab96bf0": {
 "src": "⟦1⟧Misc:⟦/1⟧ ⟦2⟧Maple Syrup⟦/2⟧",
-"vi": "⟦1⟧Linh tinh:⟦/1⟧ ⟦2⟧Xi-rô Phong⟦/2⟧",
+"vi": "⟦1⟧Linh tinh:⟦/1⟧ ⟦2⟧Nhựa Phong⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -193,7 +193,7 @@
 },
 "461cbf758d": {
 "src": "The ⟦1⟧Pirate Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be ⟦3⟧tailored⟦/3⟧ using ⟦4⟧Cloth⟦/4⟧ and a ⟦5⟧Treasure Chest⟦/5⟧ at the sewing machine inside ⟦6⟧Emily's house⟦/6⟧ or the ⟦7⟧Sewing Machine⟦/7⟧ received as a reward for the ⟦8⟧\"Rock Rejuvenation\"⟦/8⟧ special order.",
-"vi": "⟦1⟧Mũ Hải Tặc⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ và một ⟦5⟧Rương Báu⟦/5⟧ tại Máy May trong ⟦6⟧nhà của Emily⟦/6⟧ hoặc bằng ⟦7⟧Máy May⟦/7⟧ nhận được làm phần thưởng từ đơn hàng đặc biệt ⟦8⟧\"Khoáng Thạch Hồi Xuân\"⟦/8⟧.",
+"vi": "⟦1⟧Mũ Cướp Biển⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ và một ⟦5⟧Rương Báu⟦/5⟧ tại Máy May trong ⟦6⟧nhà của Emily⟦/6⟧ hoặc bằng ⟦7⟧Máy May⟦/7⟧ nhận được làm phần thưởng từ đơn hàng đặc biệt ⟦8⟧\"Khoáng Thạch Hồi Xuân\"⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -213,7 +213,7 @@
 },
 "4629d95ed0": {
 "src": "The Crimsonfish can be found in the ocean at the beach around the eastern pier.",
-"vi": "Cá Đỏ Thẫm xuất hiện ngoài biển tại bãi biển quanh khu vực cầu tàu phía đông.",
+"vi": "Cá Phi Hồng xuất hiện ngoài biển tại bãi biển quanh khu vực cầu tàu phía đông.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -275,7 +275,7 @@
 },
 "46337e7288": {
 "src": "⟦1/⟧ ⟦2⟧Melon⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Dưa Hấu⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Dưa⟦/2⟧",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -305,7 +305,7 @@
 },
 "4637028936": {
 "src": "Don't overwork yourself or you might end up in Harvey's clinic!",
-"vi": "Đừng làm việc quá sức kẻo lại phải vào Trạm Xá Của Harvey đấy!",
+"vi": "Đừng làm việc quá sức không là em sẽ được tới thăm trạm xá của Harvey đấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -315,7 +315,7 @@
 },
 "46373dbf8c": {
 "src": "⟦1⟧Tulip⟦/1⟧",
-"vi": "⟦1⟧Hoa Tulip⟦/1⟧",
+"vi": "⟦1⟧Tu-lip⟦/1⟧",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 4,
@@ -337,7 +337,7 @@
 },
 "463ae5fec7": {
 "src": "Vegetable Medley may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. One Vegetable Medley may be received from opening a ⟦5⟧Mystery Box⟦/5⟧. The ⟦6⟧Statue Of Endless Fortune⟦/6⟧ produces one Vegetable Medley per year on ⟦7⟧Lewis⟦/7⟧' birthday, ⟦8⟧Spring 7⟦/8⟧.",
-"vi": "Rau Thập Cẩm có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong danh mục hàng xoay vòng của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Cũng có thể nhận được một phần Rau Thập Cẩm khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧. ⟦6⟧Tượng Phú Quý Vô Tận⟦/6⟧ tạo ra một phần Rau Thập Cẩm mỗi năm vào sinh nhật của ⟦7⟧Lewis⟦/7⟧, ngày 7 ⟦8⟧Mùa Xuân⟦/8⟧.",
+"vi": "Rau Hầm có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong danh mục hàng xoay vòng của ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. Cũng có thể nhận được một phần Rau Hầm khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧. ⟦6⟧Tượng Tài Phú Vô Biên⟦/6⟧ tạo ra một phần Rau Hầm mỗi năm vào sinh nhật của ⟦7⟧Lewis⟦/7⟧, ngày 7 ⟦8⟧Mùa Xuân⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -347,7 +347,7 @@
 },
 "463c23c015": {
 "src": "The Preserves Jar increases the profit of a crop using the following equation: (2 ⟦1/⟧ Base ⟦2⟧Crop⟦/2⟧ Value + 50); while the ⟦3⟧Keg⟦/3⟧ multiplies the base value of ⟦4⟧Fruits⟦/4⟧ by 3, and ⟦5⟧Vegetables⟦/5⟧ & ⟦6⟧Foraged items⟦/6⟧ by 2.25. Because of this, low-value, high-yield crops like ⟦7⟧Corn⟦/7⟧ or ⟦8⟧Tomato⟦/8⟧es are more valuable in the preserves jar. The ⟦9⟧keg⟦/9⟧, on the other hand, favors crops with a much higher base value, such as ⟦10⟧Ancient Fruit⟦/10⟧ or ⟦11⟧Melon⟦/11⟧s. The breakpoint is ⟦12/⟧ for fruits and ⟦13/⟧ for vegetables.",
-"vi": "Hũ Đồ Ngâm tăng lợi nhuận nông sản theo công thức: (2 ⟦1/⟧ Giá trị gốc của ⟦2⟧nông sản⟦/2⟧ + 50); trong khi ⟦3⟧Thùng Ủ⟦/3⟧ nhân giá trị gốc của ⟦4⟧Trái cây⟦/4⟧ với 3, còn ⟦5⟧Rau củ⟦/5⟧ & ⟦6⟧Vật phẩm hái lượm⟦/6⟧ với 2,25. Do đó, các cây trồng giá trị thấp nhưng năng suất cao như ⟦7⟧Ngô⟦/7⟧ hoặc ⟦8⟧Cà Chua⟦/8⟧ sẽ có giá trị hơn khi cho vào Hũ Đồ Ngâm. Ngược lại, ⟦9⟧Thùng Ủ⟦/9⟧ phù hợp hơn với các cây trồng có giá trị gốc cao hơn nhiều, chẳng hạn như ⟦10⟧Trái Cây Cổ Đại⟦/10⟧ hoặc ⟦11⟧Dưa Hấu⟦/11⟧. Ngưỡng hòa vốn là ⟦12/⟧ đối với trái cây và ⟦13/⟧ đối với rau củ.",
+"vi": "Vại Bảo Quản tăng lợi nhuận nông sản theo công thức: (2 ⟦1/⟧ Giá trị gốc của ⟦2⟧nông sản⟦/2⟧ + 50); trong khi ⟦3⟧Thùng Chứa⟦/3⟧ nhân giá trị gốc của ⟦4⟧Trái cây⟦/4⟧ với 3, còn ⟦5⟧Rau củ⟦/5⟧ & ⟦6⟧Vật phẩm hái lượm⟦/6⟧ với 2,25. Do đó, các cây trồng giá trị thấp nhưng năng suất cao như ⟦7⟧Ngô⟦/7⟧ hoặc ⟦8⟧Cà Chua⟦/8⟧ sẽ có giá trị hơn khi cho vào Vại Bảo Quản. Ngược lại, ⟦9⟧Thùng Chứa⟦/9⟧ phù hợp hơn với các cây trồng có giá trị gốc cao hơn nhiều, chẳng hạn như ⟦10⟧Trái Cây Cổ Đại⟦/10⟧ hoặc ⟦11⟧Dưa⟦/11⟧. Ngưỡng hòa vốn là ⟦12/⟧ đối với trái cây và ⟦13/⟧ đối với rau củ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -427,7 +427,7 @@
 },
 "46438e5945": {
 "src": "I'm going to study the medical literature today. It's important for me to keep up-to-date so I can give my patients the best care possible!",
-"vi": "Hôm nay em/anh sẽ nghiên cứu tài liệu y học. Em/Anh phải luôn cập nhật để chăm sóc bệnh nhân tốt nhất có thể!",
+"vi": "Hôm nay em/anh sẽ nghiên cứu các tài liệu y tế. Luôn cập nhật để có thể chăm sóc tốt nhất cho bệnh nhân là một điều quan trọng của một bác sĩ!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -457,7 +457,7 @@
 },
 "464a2f5fe2": {
 "src": "Each silo can store up to 240 ⟦1⟧hay⟦/1⟧. The current amount stored can be checked by interacting with it. If the player owns multiple silos, it shows the combined total storage and capacity of all silos on ⟦2⟧The Farm⟦/2⟧.",
-"vi": "Mỗi Kho Thức Ăn chứa được tối đa 240 ⟦1⟧Cỏ Khô⟦/1⟧. Có thể kiểm tra lượng cỏ khô hiện có bằng cách tương tác với kho. Nếu sở hữu nhiều Kho Thức Ăn, thông báo sẽ hiển thị tổng lượng đang chứa và tổng sức chứa của tất cả các kho trên ⟦2⟧Nông Trại⟦/2⟧.",
+"vi": "Mỗi Kho Thức Ăn chứa được tối đa 240 ⟦1⟧Cỏ Khô⟦/1⟧. Có thể kiểm tra lượng cỏ khô hiện có bằng cách tương tác với kho. Nếu sở hữu nhiều Kho Chứa Cỏ, thông báo sẽ hiển thị tổng lượng đang chứa và tổng sức chứa của tất cả các kho trên ⟦2⟧Nông Trại⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -538,7 +538,7 @@
 },
 "46552ef92b": {
 "src": "⟦1⟧Cauliflower⟦/1⟧",
-"vi": "⟦1⟧Bông Cải Trắng⟦/1⟧",
+"vi": "⟦1⟧Súp-lơ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -550,7 +550,7 @@
 },
 "465be3b98c": {
 "src": "Before obtaining a ⟦1⟧Stardrop⟦/1⟧ from the statue, the statue reads:",
-"vi": "Trước khi nhận được ⟦1⟧Stardrop⟦/1⟧ từ bức tượng, dòng chữ trên tượng ghi:",
+"vi": "Trước khi nhận được ⟦1⟧Sao Sa⟦/1⟧ từ bức tượng, dòng chữ trên tượng ghi:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -570,7 +570,7 @@
 },
 "46606ce43a": {
 "src": "The Slime Hutch contains 4 water troughs which must be filled in order for the Slimes to produce ⟦1⟧Slime Ball⟦/1⟧s.  The troughs can be filled by the player using a ⟦2⟧Watering Can⟦/2⟧ or by placing ⟦3⟧Sprinklers⟦/3⟧ within range.",
-"vi": "Nhà Nuôi Slime có 4 máng nước cần được đổ đầy để Slime tạo ra ⟦1⟧Khối Chất Nhờn⟦/1⟧. Có thể đổ đầy máng bằng ⟦2⟧Bình Tưới⟦/2⟧ hoặc đặt ⟦3⟧Béc Tưới⟦/3⟧ trong phạm vi tưới.",
+"vi": "Chòi Nuôi Slime có 4 máng nước cần được đổ đầy để Slime tạo ra ⟦1⟧Bóng Nhờn⟦/1⟧. Có thể đổ đầy máng bằng ⟦2⟧Bình Tưới⟦/2⟧ hoặc đặt ⟦3⟧Vòi Tưới Cây⟦/3⟧ trong phạm vi tưới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -600,7 +600,7 @@
 },
 "4661ff7998": {
 "src": "⟦1⟧Galaxy Hammer⟦/1⟧",
-"vi": "⟦1⟧Búa Thiên Hà⟦/1⟧",
+"vi": "⟦1⟧Búa Ngân Hà⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -784,7 +784,7 @@
 },
 "467d9c37e3": {
 "src": "That was simple, but good... It's like the comfort food of cinema.",
-"vi": "Phim đơn giản nhưng mà hay... Giống như món ăn chữa lành của điện ảnh vậy anh/chị.",
+"vi": "Đơn giản mà hay... Kiểu như cơm nhà của điện ảnh vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -804,7 +804,7 @@
 },
 "467ef00943": {
 "src": "An ⟦1⟧Artifact Spot⟦/1⟧ (also known as ⟦2⟧worms⟦/2⟧, ⟦3⟧stems⟦/3⟧, or ⟦4⟧twigs⟦/4⟧) is a tile that is guaranteed to provide an item when dug up with a ⟦5⟧Hoe⟦/5⟧ (other tools do not work). Artifact Spots can be found in various tillable (but fallow) tiles on maps all over Stardew Valley (including Ginger Island). Up to 16 can also be created in a given area by using a ⟦6⟧Treasure Totem⟦/6⟧.",
-"vi": "⟦1⟧Điểm Cổ Vật⟦/1⟧ (còn gọi là ⟦2⟧giun⟦/2⟧, ⟦3⟧cọng cỏ⟦/3⟧ hoặc ⟦4⟧cành cây nhỏ⟦/4⟧) là một ô đất chắc chắn sẽ cho ra vật phẩm khi đào lên bằng ⟦5⟧Cuốc⟦/5⟧ (các công cụ khác không có tác dụng). Điểm Cổ Vật xuất hiện trên nhiều ô đất có thể cuốc (nhưng đang để trống) trên các bản đồ khắp Thung Lũng Stardew (bao gồm cả Đảo Gừng). Cũng có thể tạo ra tối đa 16 điểm tại một khu vực bằng cách sử dụng ⟦6⟧Tượng Thần Kho Báu⟦/6⟧.",
+"vi": "⟦1⟧Điểm Cổ Vật⟦/1⟧ (còn gọi là ⟦2⟧giun⟦/2⟧, ⟦3⟧cọng cỏ⟦/3⟧ hoặc ⟦4⟧cành cây nhỏ⟦/4⟧) là một ô đất chắc chắn sẽ cho ra vật phẩm khi đào lên bằng ⟦5⟧Cuốc⟦/5⟧ (các công cụ khác không có tác dụng). Điểm Cổ Vật xuất hiện trên nhiều ô đất có thể cuốc (nhưng đang để trống) trên các bản đồ khắp Thung Lũng Stardew (bao gồm cả Đảo Gừng). Cũng có thể tạo ra tối đa 16 điểm tại một khu vực bằng cách sử dụng ⟦6⟧Cọc Kho Báu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -814,7 +814,7 @@
 },
 "467f2f4273": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Corn Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Ngô⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Ngô⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -896,7 +896,7 @@
 },
 "468a9d1392": {
 "src": "I've been reading a book about a farmer. Reminds me a lot of you, actually. Sorry if that creeps you out.",
-"vi": "Dạo này tớ đang đọc một cuốn sách về người làm nông. Thực ra đọc cứ nhớ tới cậu suốt. Xin lỗi nếu nghe hơi kỳ nhé.",
+"vi": "Tớ mới đọc một cuốn sách về một nông dân. Thực ra, nó khiến tớ liên tưởng khá nhiều đến cậu. Xin lỗi nếu điều đó làm cậu sợ nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -926,7 +926,7 @@
 },
 "468e00e2c3": {
 "src": "I don't often show it, but I'm really happy that I'm your husband. Marrying you was the best decision I ever made.",
-"vi": "Em/Anh ít khi nói ra, nhưng em/anh vô cùng hạnh phúc khi được làm chồng anh/em. Cưới anh/em là quyết định đúng đắn nhất đời em/anh.",
+"vi": "Em/Anh thường không thể hiện, nhưng em/anh thực sự rất vui khi là chồng của anh/em. Kết hôn với anh/em là quyết định đúng đắn nhất đời em/anh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1061,7 +1061,7 @@
 },
 "46adbb926d": {
 "src": "⟦1⟧Wood Sign⟦/1⟧",
-"vi": "⟦1⟧Biển Báo Gỗ⟦/1⟧",
+"vi": "⟦1⟧Biển Gỗ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1183,7 +1183,7 @@
 },
 "46bf840565": {
 "src": "The ⟦1⟧Slime Hutch⟦/1⟧ is a ⟦2⟧farm building⟦/2⟧ purchasable from ⟦3⟧Robin⟦/3⟧ at the ⟦4⟧Carpenter's Shop⟦/4⟧ that stores up to 20 ⟦5⟧Slimes⟦/5⟧.",
-"vi": "⟦1⟧Nhà Nuôi Slime⟦/1⟧ là một ⟦2⟧công trình nông trại⟦/2⟧ có thể mua từ ⟦3⟧Robin⟦/3⟧ tại ⟦4⟧Cửa Hàng Mộc⟦/4⟧, có sức chứa tối đa 20 con ⟦5⟧Slime⟦/5⟧.",
+"vi": "⟦1⟧Chòi Nuôi Slime⟦/1⟧ là một ⟦2⟧công trình nông trại⟦/2⟧ có thể mua từ ⟦3⟧Robin⟦/3⟧ tại ⟦4⟧Cửa Hàng Mộc⟦/4⟧, có sức chứa tối đa 20 con ⟦5⟧Slime⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1213,7 +1213,7 @@
 },
 "46c9fd462b": {
 "src": "Fiber Seeds can be planted during the last week of ⟦1⟧Fall⟦/1⟧ to prevent ⟦2⟧fertilizer⟦/2⟧s from disappearing on the first day of ⟦3⟧Winter⟦/3⟧.",
-"vi": "Có thể trồng Hạt Giống Sợi vào tuần cuối của ⟦1⟧Mùa Thu⟦/1⟧ để giữ cho các loại ⟦2⟧phân bón⟦/2⟧ không bị biến mất vào ngày đầu tiên của ⟦3⟧Mùa Đông⟦/3⟧.",
+"vi": "Có thể trồng Hạt Sợi vào tuần cuối của ⟦1⟧Mùa Thu⟦/1⟧ để giữ cho các loại ⟦2⟧phân bón⟦/2⟧ không bị biến mất vào ngày đầu tiên của ⟦3⟧Mùa Đông⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1223,7 +1223,7 @@
 },
 "46cce92d77": {
 "src": "Fried Calamari may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. ⟦5⟧Linus⟦/5⟧ may randomly send Fried Calamari in the mail as a gift. One Fried Calamari may be received from opening a ⟦6⟧Mystery Box⟦/6⟧. The ⟦7⟧Statue Of Endless Fortune⟦/7⟧ produces one Fried Calamari per year on ⟦8⟧Pierre⟦/8⟧'s birthday, ⟦9⟧Spring 26⟦/9⟧.",
-"vi": "Mực Chiên Giòn có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu hoặc trong danh sách món xoay vòng của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. ⟦5⟧Linus⟦/5⟧ cũng có thể ngẫu nhiên gửi tặng Mực Chiên Giòn qua thư. Có thể nhận một đĩa Mực Chiên Giòn khi mở ⟦6⟧Hộp Bí Ẩn⟦/6⟧. ⟦7⟧Tượng Phú Quý Vô Tận⟦/7⟧ tạo ra một đĩa Mực Chiên Giòn mỗi năm vào ngày sinh nhật của ⟦8⟧Pierre⟦/8⟧, tức ngày 26 ⟦9⟧Mùa Xuân⟦/9⟧.",
+"vi": "Mực Ống Chiên Giòn có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu hoặc trong danh sách món xoay vòng của ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. ⟦5⟧Linus⟦/5⟧ cũng có thể ngẫu nhiên gửi tặng Mực Ống Chiên Giòn qua thư. Có thể nhận một đĩa Mực Ống Chiên Giòn khi mở ⟦6⟧Hộp Bí Ẩn⟦/6⟧. ⟦7⟧Tượng Tài Phú Vô Biên⟦/7⟧ tạo ra một đĩa Mực Ống Chiên Giòn mỗi năm vào ngày sinh nhật của ⟦8⟧Pierre⟦/8⟧, tức ngày 26 ⟦9⟧Mùa Xuân⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1233,7 +1233,7 @@
 },
 "46cd4136b4": {
 "src": "Stone Signs can be placed anywhere in Stardew Valley, indoors or outdoors. If placed in a ⟦1⟧villager⟦/1⟧'s path, the sign will be destroyed. See \"⟦2⟧Crafted goods outside the farm⟦/2⟧\" for maps of areas safe from villager pathing.",
-"vi": "Biển Báo Đá có thể đặt ở bất cứ đâu trong Thung Lũng Stardew, cả trong nhà lẫn ngoài trời. Nếu đặt chắn đường đi của ⟦1⟧dân làng⟦/1⟧, biển báo sẽ bị phá hủy. Xem mục \"⟦2⟧Vật phẩm chế tạo ngoài nông trại⟦/2⟧\" để biết bản đồ các khu vực an toàn tránh đường đi của dân làng.",
+"vi": "Biển Đá có thể đặt ở bất cứ đâu trong Thung Lũng Stardew, cả trong nhà lẫn ngoài trời. Nếu đặt chắn đường đi của ⟦1⟧dân làng⟦/1⟧, biển báo sẽ bị phá hủy. Xem mục \"⟦2⟧Vật phẩm chế tạo ngoài nông trại⟦/2⟧\" để biết bản đồ các khu vực an toàn tránh đường đi của dân làng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1263,7 +1263,7 @@
 },
 "46d0575086": {
 "src": "Fossilized Ribs can be turned into ⟦1⟧Quality Fertilizer⟦/1⟧, ⟦2⟧Speed-Gro⟦/2⟧, ⟦3⟧Deluxe Speed-Gro⟦/3⟧ or ⟦4⟧Tree Fertilizer⟦/4⟧ in the ⟦5⟧Bone Mill⟦/5⟧.",
-"vi": "Xương Sườn Hóa Thạch có thể nghiền thành ⟦1⟧Phân Bón Chất Lượng Cao⟦/1⟧, ⟦2⟧Phân Bón Nhanh⟦/2⟧, ⟦3⟧Phân Bón Nhanh Cao Cấp⟦/3⟧ hoặc ⟦4⟧Phân Bón Cây⟦/4⟧ trong ⟦5⟧Cối Xay Xương⟦/5⟧.",
+"vi": "Xương Sườn Hóa Thạch có thể nghiền thành ⟦1⟧Phân Bón Chất Lượng Cao⟦/1⟧, ⟦2⟧Phân Bón Thúc⟦/2⟧, ⟦3⟧Phân Bón Thúc Cao Cấp⟦/3⟧ hoặc ⟦4⟧Phân Bón Cây Rừng⟦/4⟧ trong ⟦5⟧Cối Xay Xương⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1284,7 +1284,7 @@
 },
 "46d0bbc71b": {
 "src": "I had an interesting dream last night, with you in it. It was a good dream.",
-"vi": "Đêm qua em nằm mơ lạ lắm, trong mơ có cả anh/chị nữa. Một giấc mơ đẹp.",
+"vi": "Đêm qua em có một giấc mơ thú vị, có anh/chị trong đó. Một giấc mơ đẹp.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1356,7 +1356,7 @@
 },
 "46dc6f155f": {
 "src": "You're here to see the doctor too? What happened?",
-"vi": "Cháu cũng tới khám à? Có chuyện gì thế?",
+"vi": "Cháu cũng tới gặp bác sĩ à? Đã có chuyện gì thế?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1428,7 +1428,7 @@
 },
 "46ebbe8ed7": {
 "src": "I have no idea.",
-"vi": "Chẳng biết nữa.",
+"vi": "Anh/Chị cũng không biết nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1448,7 +1448,7 @@
 },
 "46f095f138": {
 "src": "I know harvest season is a busy time for you. I'll try and help out as much as I can.",
-"vi": "Em biết mùa thu hoạch là lúc anh/chị bận rộn nhất. Em sẽ cố gắng phụ anh/chị hết sức có thể.",
+"vi": "Em biết mùa thu hoạch rất bận rộn với anh/chị. Em sẽ cố gắng hỗ trợ anh/chị hết mức có thể, như một nụ hôn chẳng hạn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1458,7 +1458,7 @@
 },
 "46f367f357": {
 "src": "Cave Loaf + Rich Marinara",
-"vi": "Bánh Mì Hang Động + Sốt Marinara Đậm Đà",
+"vi": "Bánh Mỳ Hang Động + Sốt Marinara Đậm Đà",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1479,7 +1479,7 @@
 },
 "46f3d428db": {
 "src": "Fish Taco is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Taco Cá không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
+"vi": "Bánh Mỳ Kẹp Cá không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1499,7 +1499,7 @@
 },
 "46f5306665": {
 "src": "The ⟦1⟧Messy Shorts⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Trash Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Quần Đùi Bẩn⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh Mục Rác⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Quần Đùi Bẩn⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh Mục Hàng Rác⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1509,7 +1509,7 @@
 },
 "46f54c6c3a": {
 "src": "The ⟦1⟧Sturdy Ring⟦/1⟧ is a ⟦2⟧ring⟦/2⟧ that can be ⟦3⟧crafted⟦/3⟧ after earning the recipe at ⟦4/⟧ ⟦5⟧Combat⟦/5⟧ level 1. It can also be found in ⟦6⟧Mystery Box⟦/6⟧es. While wearing it, it reduces the duration of ⟦7⟧debuffs⟦/7⟧ (⟦8⟧e.g.,⟦/8⟧ Tipsy, Jinxed, Slimed) by 50%.⟦9/⟧",
-"vi": "⟦1⟧Nhẫn Vững Chắc⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể ⟦3⟧chế tạo⟦/3⟧ sau khi mở khóa công thức ở ⟦4/⟧ ⟦5⟧Chiến Đấu⟦/5⟧ cấp 1. Vật phẩm cũng có thể tìm thấy trong ⟦6⟧Hộp Bí Ẩn⟦/6⟧. Khi đeo, nhẫn giúp giảm 50% thời gian hiệu lực của các ⟦7⟧hiệu ứng bất lợi⟦/7⟧ (⟦8⟧ví dụ:⟦/8⟧ Ngà Ngà Say, Đen Đủi, Nhớp Nháp).⟦9/⟧",
+"vi": "⟦1⟧Nhẫn Cứng Cáp⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể ⟦3⟧chế tạo⟦/3⟧ sau khi mở khóa công thức ở ⟦4/⟧ ⟦5⟧Chiến Đấu⟦/5⟧ cấp 1. Vật phẩm cũng có thể tìm thấy trong ⟦6⟧Hộp Bí Ẩn⟦/6⟧. Khi đeo, nhẫn giúp giảm 50% thời gian hiệu lực của các ⟦7⟧hiệu ứng bất lợi⟦/7⟧ (⟦8⟧ví dụ:⟦/8⟧ Ngà Ngà Say, Đen Đủi, Nhớp Nháp).⟦9/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1529,7 +1529,7 @@
 },
 "46fdcd4bbe": {
 "src": "⟦1/⟧⟦2⟧Orange Sapling⟦/2⟧",
-"vi": "⟦1/⟧⟦2⟧Cây Cam Con⟦/2⟧",
+"vi": "⟦1/⟧⟦2⟧Cây Cam Non⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1549,7 +1549,7 @@
 },
 "46ffeec001": {
 "src": "Unlock a beach resort. NPCs from the town will occasionally come to visit the resort. This also unlocks Island Southeast and the ⟦1⟧Pirate Cove⟦/1⟧.",
-"vi": "Mở khóa khu nghỉ dưỡng bãi biển. Dân làng trong thị trấn thỉnh thoảng sẽ ghé thăm. Việc này cũng mở khóa Phía Đông Nam Đảo và ⟦1⟧Vịnh Hải Tặc⟦/1⟧.",
+"vi": "Mở khóa khu nghỉ dưỡng bãi biển. Dân làng trong thị trấn thỉnh thoảng sẽ ghé thăm. Việc này cũng mở khóa Phía Đông Nam Đảo và ⟦1⟧Vịnh Cướp Biển⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

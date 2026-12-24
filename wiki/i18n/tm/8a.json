@@ -1,7 +1,7 @@
 {
 "8a00f4ac27": {
 "src": "It's weird, when I was younger I swore I'd never have a kid. I wonder what happened to me?",
-"vi": "Kỳ lạ thật, hồi trẻ em/anh từng thề không bao giờ có con. Không biết mình đã đổi từ lúc nào nhỉ?",
+"vi": "Thật kỳ lạ, khi còn trẻ, em/anh đã thề sẽ không bao giờ có con. Anh/Em đã dùng ma thuật gì lên em/anh vậy?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "8a04661a78": {
 "src": "To sell a coop or barn animal, right-click the animal after petting. The friendship/mood interface appears. Move the cursor over the gold coin button at the right to see how much you can sell the animal for. Click that button and the confirmation that follows to complete the sale.",
-"vi": "Để bán vật nuôi trong chuồng gà hoặc chuồng bò, nhấp chuột phải vào con vật sau khi đã vuốt ve nó. Giao diện độ thân thiện/tâm trạng sẽ hiện ra. Di chuột vào nút Đồng Tiền Vàng ở bên phải để xem giá bán, sau đó nhấp vào nút đó và xác nhận để hoàn tất việc bán.",
+"vi": "Để bán vật nuôi trong chuồng gà hoặc chuồng gia súc, nhấp chuột phải vào con vật sau khi đã vuốt ve nó. Giao diện độ thân thiện/tâm trạng sẽ hiện ra. Di chuột vào nút Đồng Tiền Vàng ở bên phải để xem giá bán, sau đó nhấp vào nút đó và xác nhận để hoàn tất việc bán.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 7,
@@ -63,7 +63,7 @@
 },
 "8a053545c0": {
 "src": "The ⟦1⟧Pomegranate⟦/1⟧ is a ⟦2⟧fruit⟦/2⟧ grown by planting a ⟦3⟧Pomegranate Sapling⟦/3⟧, waiting 28 days for it to grow into a ⟦4⟧Pomegranate Tree⟦/4⟧, and harvesting the tree during the ⟦5⟧Fall⟦/5⟧.",
-"vi": "⟦1⟧Lựu⟦/1⟧ là một loại ⟦2⟧trái cây⟦/2⟧ thu được bằng cách trồng ⟦3⟧Cây Lựu Con⟦/3⟧, chờ 28 ngày để cây trưởng thành thành ⟦4⟧Cây Lựu⟦/4⟧ và thu hoạch trong ⟦5⟧Mùa Thu⟦/5⟧.",
+"vi": "⟦1⟧Lựu⟦/1⟧ là một loại ⟦2⟧trái cây⟦/2⟧ thu được bằng cách trồng ⟦3⟧Cây Lựu Non⟦/3⟧, chờ 28 ngày để cây trưởng thành thành ⟦4⟧Cây Lựu⟦/4⟧ và thu hoạch trong ⟦5⟧Mùa Thu⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -84,7 +84,7 @@
 },
 "8a0a87c1d4": {
 "src": "The ⟦1⟧Glacierfish⟦/1⟧, which only appears in ⟦2⟧winter⟦/2⟧, can be caught off the southern tip of arrowhead island in ⟦3⟧Cindersap Forest⟦/3⟧... near where the river meets the ocean.",
-"vi": "⟦1⟧Cá Băng⟦/1⟧ chỉ xuất hiện vào ⟦2⟧Mùa Đông⟦/2⟧, có thể câu ở mũi phía nam của đảo đầu mũi tên trong ⟦3⟧Rừng Cindersap⟦/3⟧... gần nơi sông đổ ra biển.",
+"vi": "⟦1⟧Cá Băng Hà⟦/1⟧ chỉ xuất hiện vào ⟦2⟧Mùa Đông⟦/2⟧, có thể câu ở mũi phía nam của đảo đầu mũi tên trong ⟦3⟧Rừng Cindersap⟦/3⟧... gần nơi sông đổ ra biển.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -94,7 +94,7 @@
 },
 "8a0ecd9ae9": {
 "src": "I hope you're farming in a sustainable way. The valley's ecosystem is fragile! How do I know? I have a strong gut-feeling!",
-"vi": "Em mong anh/chị đang canh tác theo hướng bền vững. Hệ sinh thái trong thung lũng mong manh lắm! Sao em biết á? Linh cảm của em mách bảo chuẩn lắm đấy!",
+"vi": "Chị hi vọng em đang canh tác theo cách bền vững. Hệ sinh thái trong thung lũng mong manh lắm! Làm sao chị biết á? Chị có linh cảm tốt mà!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -124,7 +124,7 @@
 },
 "8a1024f86b": {
 "src": "8 crab pot items",
-"vi": "8 vật phẩm từ Lồng Cua",
+"vi": "8 vật phẩm từ Bẫy Cua",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -134,7 +134,7 @@
 },
 "8a10b3f5d5": {
 "src": "This looks delicious... Thank you! There's nothing quite like a fresh, wild salad.",
-"vi": "Trông ngon quá... Cảm ơn anh/chị! Chẳng gì bằng một đĩa sa-lát dại tươi rói.",
+"vi": "Trông ngon quá... Cảm ơn em! Chẳng gì bằng một đĩa sa-lát dại tươi rói.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -205,7 +205,7 @@
 },
 "8a1ccf0b66": {
 "src": "The ⟦1⟧Scorpion Carp⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the pond at ⟦3⟧The Desert⟦/3⟧ during all seasons. It can also randomly be found in ⟦4⟧Garbage Can⟦/4⟧s after unlocking The Desert, or at the ⟦5⟧Traveling Cart⟦/5⟧ for ⟦6/⟧. The only other fish that can be caught in the Desert is the ⟦7⟧Sandfish⟦/7⟧.",
-"vi": "⟦1⟧Cá Chép Bọ Cạp⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ở ao nước tại ⟦3⟧Sa Mạc⟦/3⟧ trong mọi mùa. Nó cũng có thể xuất hiện ngẫu nhiên trong các ⟦4⟧Thùng Rác⟦/4⟧ sau khi mở khóa Sa Mạc, hoặc mua tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá ⟦6/⟧. Loài cá duy nhất khác câu được ở Sa Mạc là ⟦7⟧Cá Cát⟦/7⟧.",
+"vi": "⟦1⟧Cá Chép Bò Cạp⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ở ao nước tại ⟦3⟧Sa Mạc⟦/3⟧ trong mọi mùa. Nó cũng có thể xuất hiện ngẫu nhiên trong các ⟦4⟧Thùng Rác⟦/4⟧ sau khi mở khóa Sa Mạc, hoặc mua tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá ⟦6/⟧. Loài cá duy nhất khác câu được ở Sa Mạc là ⟦7⟧Cá Cát⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -245,7 +245,7 @@
 },
 "8a261d7951": {
 "src": "⟦1⟧Steel Smallsword⟦/1⟧",
-"vi": "⟦1⟧Kiếm Nhỏ Thép⟦/1⟧",
+"vi": "⟦1⟧Đoản Kiếm Thép⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -277,7 +277,7 @@
 },
 "8a2aced313": {
 "src": "Hey. What, you wanna talk to me? I'm busy.",
-"vi": "Chào. Gì cơ, cậu muốn nói chuyện với tớ à? Tớ đang bận.",
+"vi": "Chào. Gì cơ, anh/chị muốn nói chuyện với em à? Em bận rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -299,7 +299,7 @@
 },
 "8a2d8eb60d": {
 "src": "These people are travelers, like me... I feel a connection. But I'm okay just staying here to listen and watch.",
-"vi": "Những người này cũng là lữ khách, giống như chú vậy... Chú thấy có sự đồng điệu. Nhưng đứng đây lắng nghe và ngắm nhìn thôi với chú cũng đủ rồi.",
+"vi": "Những người này đều là lữ khách, giống chú... Chú cảm nhận được mối liên kết. Nhưng với chú ở lại đây để quan sát và lắng nghe là đủ rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -340,7 +340,7 @@
 },
 "8a2fd8ba28": {
 "src": "⟦1⟧Fish Taco⟦/1⟧",
-"vi": "⟦1⟧Taco Cá⟦/1⟧",
+"vi": "⟦1⟧Bánh Mỳ Kẹp Cá⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 7,
@@ -544,7 +544,7 @@
 },
 "8a4a2d9446": {
 "src": "This is the area where the player first lands. It contains the dock, a small beach with the ruins of a building, and three paths each leading to the other island areas -- Island East, North, and West. Additionally, the warp location for a ⟦1⟧Warp Totem: Island⟦/1⟧ or ⟦2⟧Island Obelisk⟦/2⟧ is located in this part of the island. Warping to the island is the only way to access it when Willy's shop is closed.",
-"vi": "Đây là khu vực đầu tiên người chơi đặt chân tới, gồm cầu cảng, một bãi biển nhỏ có tàn tích công trình, và ba lối đi dẫn sang các khu vực khác của đảo — Đông Đảo, Bắc Đảo và Tây Đảo. Ngoài ra, điểm dịch chuyển của ⟦1⟧Tượng Dịch Chuyển: Đảo⟦/1⟧ hoặc ⟦2⟧Đài Tháp Đảo⟦/2⟧ cũng nằm tại đây. Dịch chuyển là cách duy nhất để ra đảo khi cửa hàng của Willy đóng cửa.",
+"vi": "Đây là khu vực đầu tiên người chơi đặt chân tới, gồm cầu cảng, một bãi biển nhỏ có tàn tích công trình, và ba lối đi dẫn sang các khu vực khác của đảo — Đông Đảo, Bắc Đảo và Tây Đảo. Ngoài ra, điểm dịch chuyển của ⟦1⟧Cọc Dịch Chuyển: Đảo⟦/1⟧ hoặc ⟦2⟧Trụ Đảo⟦/2⟧ cũng nằm tại đây. Dịch chuyển là cách duy nhất để ra đảo khi cửa hàng của Willy đóng cửa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -564,7 +564,7 @@
 },
 "8a508e6a6c": {
 "src": "Three Maple Seeds may be requested by several fish in ⟦1⟧Fish Pond quests⟦/1⟧.",
-"vi": "Một số loài cá có thể yêu cầu 3 Hạt Giống Phong trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
+"vi": "Một số loài cá có thể yêu cầu 3 Hạt Phong trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -634,7 +634,7 @@
 },
 "8a60147ed6": {
 "src": "⟦1⟧Soapstone⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Frozen Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.",
-"vi": "⟦1⟧Đá Xà Phòng⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Băng⟦/3⟧ và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧.",
+"vi": "⟦1⟧Đá Xà Phòng⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Băng⟦/3⟧ và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -736,7 +736,7 @@
 },
 "8a78fb0077": {
 "src": "⟦1⟧Fall Seeds⟦/1⟧ are a type of ⟦2⟧Crafted⟦/2⟧ seed. The crafting recipe is labeled \"Wild Seeds (Fa)\", but when crafted, the result is \"Fall Seeds.\"  Mature plants yield, at random, a ⟦3⟧Blackberry⟦/3⟧, ⟦4⟧Common Mushroom⟦/4⟧, ⟦5⟧Hazelnut⟦/5⟧, or ⟦6⟧Wild Plum⟦/6⟧.",
-"vi": "⟦1⟧Hạt Giống Mùa Thu⟦/1⟧ là một loại hạt giống ⟦2⟧Chế Tạo⟦/2⟧. Công thức chế tạo có tên là \"Hạt Giống Hoang Dã (Thu)\", nhưng khi chế tạo xong sẽ cho ra \"Hạt Giống Mùa Thu\". Cây trưởng thành sẽ cho thu hoạch ngẫu nhiên ⟦3⟧Quả Mâm Xôi Đen⟦/3⟧, ⟦4⟧Nấm Thường⟦/4⟧, ⟦5⟧Hạt Phỉ⟦/5⟧ hoặc ⟦6⟧Mận Dại⟦/6⟧.",
+"vi": "⟦1⟧Hạt Giống Mùa Thu⟦/1⟧ là một loại hạt giống ⟦2⟧Chế Tạo⟦/2⟧. Công thức chế tạo có tên là \"Hạt Giống Hoang Dã (Thu)\", nhưng khi chế tạo xong sẽ cho ra \"Hạt Giống Mùa Thu\". Cây trưởng thành sẽ cho thu hoạch ngẫu nhiên ⟦3⟧Mâm Xôi⟦/3⟧, ⟦4⟧Nấm Thường⟦/4⟧, ⟦5⟧Hạt Phỉ⟦/5⟧ hoặc ⟦6⟧Mận Dại⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -746,7 +746,7 @@
 },
 "8a790bc0e2": {
 "src": "Are you done with your work for the day? I'm ready to have some fun. But if you're tired I understand.",
-"vi": "Mình xong việc hôm nay chưa? Em/Anh đang muốn xả hơi tí đây. Còn nếu mình mệt thì em/anh hiểu mà.",
+"vi": "Công việc hôm nay ổn chứ anh yêu/em yêu? Em/Anh đã sẵn sàng để có một số niềm vui trong đêm nay. Nhưng nếu anh/em đang cảm thấy mệt, em/anh có thể hiểu được.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -756,7 +756,7 @@
 },
 "8a795c2571": {
 "src": "⟦1⟧Sloth Skeleton L⟦/1⟧",
-"vi": "⟦1⟧Bộ Xương Lười L⟦/1⟧",
+"vi": "⟦1⟧Xương Lười L⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -846,7 +846,7 @@
 },
 "8a8cfce2e3": {
 "src": "⟦1⟧Warp Totem: Island⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Tượng Dịch Chuyển: Đảo⟦/1⟧",
+"vi": "Công thức ⟦1⟧Cọc Dịch Chuyển: Đảo⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -856,7 +856,7 @@
 },
 "8a8e743a56": {
 "src": "⟦1⟧Large Egg⟦/1⟧ (white or brown)",
-"vi": "⟦1⟧Trứng Trắng Lớn⟦/1⟧ (trắng hoặc nâu)",
+"vi": "⟦1⟧Trứng Lớn⟦/1⟧ (trắng hoặc nâu)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -979,7 +979,7 @@
 },
 "8a9f4ec000": {
 "src": "Lingcod can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Fishing Vest⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as an orange dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Cá Lingcod có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Ghi Lê Câu Cá⟦/2⟧. ⟦3/⟧ Vật phẩm này cũng dùng trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm màu cam tại các chậu nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ở ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Cá Tuyết Trâu có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Ghi Lê Câu Cá⟦/2⟧. ⟦3/⟧ Vật phẩm này cũng dùng trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm màu cam tại các chậu nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ở ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1049,7 +1049,7 @@
 },
 "8aa5dcff80": {
 "src": "Soggy Newspaper is not used in any recipes.",
-"vi": "Báo Ẩm không được dùng trong bất kỳ công thức nào.",
+"vi": "Nhật Báo Sũng Nước không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1069,7 +1069,7 @@
 },
 "8aa7572b12": {
 "src": "Salad is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Sa Lát không được sử dụng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Rau Trộn không được sử dụng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1089,7 +1089,7 @@
 },
 "8aa9a71a10": {
 "src": "Breaking ⟦1⟧Geodes⟦/1⟧, ⟦2⟧Artifact Trove⟦/2⟧s, or ⟦3⟧Golden Coconut⟦/3⟧s - each one has a 7.5% chance of dropping one Qi Bean, and a 2.5% chance of dropping 5⟦4/⟧",
-"vi": "Đập ⟦1⟧Hốc Tinh⟦/1⟧, ⟦2⟧Kho Báu Cổ Vật⟦/2⟧ hoặc ⟦3⟧Dừa Vàng⟦/3⟧ – mỗi vật phẩm có 7,5% tỷ lệ rơi ra 1 Đậu Qi và 2,5% tỷ lệ rơi ra 5 Đậu Qi⟦4/⟧",
+"vi": "Đập ⟦1⟧Hốc Tinh⟦/1⟧, ⟦2⟧Kho Báu Cổ Vật⟦/2⟧ hoặc ⟦3⟧Dừa Vàng⟦/3⟧ – mỗi vật phẩm có 7,5% tỷ lệ rơi ra 1 Đậu Kỳ và 2,5% tỷ lệ rơi ra 5 Đậu Kỳ⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1139,7 +1139,7 @@
 },
 "8aafb6ae32": {
 "src": "The ⟦1⟧Holy Blade⟦/1⟧ is a ⟦2⟧sword⟦/2⟧ that can be found as a ⟦3⟧special item⟦/3⟧ in ⟦4⟧the Mines⟦/4⟧. When wielded, it grants +4 Speed and +2 Defense and is enchanted with ⟦5⟧Crusader⟦/5⟧.",
-"vi": "⟦1⟧Lưỡi Kiếm Thánh⟦/1⟧ là một thanh ⟦2⟧kiếm⟦/2⟧ có thể tìm thấy dưới dạng ⟦3⟧vật phẩm đặc biệt⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧. Khi trang bị, nó cộng +4 Tốc độ, +2 Phòng thủ và có sẵn phù phép ⟦5⟧Thập Tự Chinh⟦/5⟧.",
+"vi": "⟦1⟧Kiếm Thánh⟦/1⟧ là một thanh ⟦2⟧kiếm⟦/2⟧ có thể tìm thấy dưới dạng ⟦3⟧vật phẩm đặc biệt⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧. Khi trang bị, nó cộng +4 Tốc độ, +2 Phòng thủ và có sẵn phù phép ⟦5⟧Thập Tự Chinh⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1159,7 +1159,7 @@
 },
 "8aba725e28": {
 "src": "⟦1⟧Note:⟦/1⟧ The Napalm Ring is non-destructive on the farm and inside the ⟦2⟧Slime Hutch⟦/2⟧. It will only damage ⟦3⟧monsters⟦/3⟧.",
-"vi": "⟦1⟧Lưu ý:⟦/1⟧ Nhẫn Napalm không phá hủy đồ vật trên nông trại và bên trong ⟦2⟧Nhà Nuôi Slime⟦/2⟧. Nó chỉ gây sát thương lên ⟦3⟧quái vật⟦/3⟧.",
+"vi": "⟦1⟧Lưu ý:⟦/1⟧ Nhẫn Napalm không phá hủy đồ vật trên nông trại và bên trong ⟦2⟧Chòi Nuôi Slime⟦/2⟧. Nó chỉ gây sát thương lên ⟦3⟧quái vật⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1271,7 +1271,7 @@
 },
 "8ace47fc1b": {
 "src": "This is fun, but I wish I had an ice cream...",
-"vi": "Vui thì vui đó, nhưng cháu ước gì có kem ăn...",
+"vi": "Vui thì vui đó, nhưng em ước gì có kem ăn...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1293,7 +1293,7 @@
 },
 "8ad989b7e8": {
 "src": "The Mini-Obelisk will not function on ⟦1⟧Ginger Island⟦/1⟧.",
-"vi": "Tháp Đá Mini không hoạt động trên ⟦1⟧Đảo Gừng⟦/1⟧.",
+"vi": "Trụ Mini không hoạt động trên ⟦1⟧Đảo Gừng⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1313,7 +1313,7 @@
 },
 "8adba23b3d": {
 "src": "Placing quality Wool into a Loom gives a chance to produce 2 Cloth. Silver gives a 10% chance, gold gives a 50% chance, and iridium gives a 100% chance. This makes cloth one of the only artisan goods in the game that is actually affected by the quality level of its input.",
-"vi": "Cho Len có chất lượng sao vào Máy Dệt sẽ có tỷ lệ tạo ra 2 Vải: chất lượng bạc cho 10%, vàng cho 50% và iridium cho 100%. Điều này khiến Vải trở thành một trong số ít hàng thủ công trong game chịu ảnh hưởng trực tiếp từ chất lượng nguyên liệu đầu vào.",
+"vi": "Cho Len có chất lượng sao vào Khung Cửi sẽ có tỷ lệ tạo ra 2 Vải: chất lượng bạc cho 10%, vàng cho 50% và iridium cho 100%. Điều này khiến Vải trở thành một trong số ít hàng thủ công trong game chịu ảnh hưởng trực tiếp từ chất lượng nguyên liệu đầu vào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1323,7 +1323,7 @@
 },
 "8add4a10ce": {
 "src": "Maki Roll is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ with ⟦2⟧Cloth⟦/2⟧ in the feed to create a ⟦3/⟧. It is a black dye when used in the spool of the Sewing Machine with a dyeable clothing item in the feed.",
-"vi": "Maki Cuộn được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ cùng với ⟦2⟧Vải⟦/2⟧ ở khay nạp để tạo ra ⟦3/⟧. Nó đóng vai trò thuốc nhuộm màu đen khi đặt vào ống chỉ của Máy May cùng một trang phục có thể nhuộm ở khay nạp.",
+"vi": "Cơm Cuộn Rong Biển được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ cùng với ⟦2⟧Vải⟦/2⟧ ở khay nạp để tạo ra ⟦3/⟧. Nó đóng vai trò thuốc nhuộm màu đen khi đặt vào ống chỉ của Máy May cùng một trang phục có thể nhuộm ở khay nạp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1353,7 +1353,7 @@
 },
 "8ae01a0491": {
 "src": "2 to 5 Qi Beans*",
-"vi": "2 đến 5 Đậu Qi*",
+"vi": "2 đến 5 Đậu Kỳ*",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 7,
@@ -1373,7 +1373,7 @@
 },
 "8ae35d593e": {
 "src": "Hay stored in the silo is accessible through the ⟦1⟧hay hoppers⟦/1⟧ located inside ⟦2⟧Coop⟦/2⟧s and ⟦3⟧Barn⟦/3⟧s to be used for feeding their respective animals. The distance between the silo and the animal buildings does not affect the operation of the ⟦4⟧hay hoppers⟦/4⟧.",
-"vi": "Cỏ Khô lưu trong Kho Thức Ăn có thể lấy ra qua ⟦1⟧máng thức ăn⟦/1⟧ bên trong ⟦2⟧Chuồng Gà⟦/2⟧ và ⟦3⟧Chuồng Bò⟦/3⟧ để cho vật nuôi ăn. Khoảng cách giữa Kho Thức Ăn và các chuồng trại không ảnh hưởng đến hoạt động của ⟦4⟧máng thức ăn⟦/4⟧.",
+"vi": "Cỏ Khô lưu trong Kho Chứa Cỏ có thể lấy ra qua ⟦1⟧máng thức ăn⟦/1⟧ bên trong ⟦2⟧Chuồng Gà⟦/2⟧ và ⟦3⟧Chuồng Gia Súc⟦/3⟧ để cho vật nuôi ăn. Khoảng cách giữa Kho Chứa Cỏ và các chuồng trại không ảnh hưởng đến hoạt động của ⟦4⟧máng thức ăn⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

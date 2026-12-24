@@ -1,7 +1,7 @@
 {
 "a800ffc47d": {
 "src": "⟦1⟧Deluxe Barn⟦/1⟧",
-"vi": "⟦1⟧Chuồng Bò Cao Cấp⟦/1⟧",
+"vi": "⟦1⟧Chuồng Gia Súc Cao Cấp⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -13,7 +13,7 @@
 },
 "a8023023fb": {
 "src": "Fishing Skill is increased by catching items with a Fishing Rod/Pole, harvesting ⟦1⟧Crab Pot⟦/1⟧s, collecting items from ⟦2⟧Fish Pond⟦/2⟧s, or reading the ⟦3⟧Bait And Bobber⟦/3⟧ or ⟦4⟧Book Of Stars⟦/4⟧.",
-"vi": "Kỹ năng Câu Cá tăng lên khi câu vật phẩm bằng Cần Câu, thu hoạch ⟦1⟧Lồng Cua⟦/1⟧, thu vật phẩm từ ⟦2⟧Ao Cá⟦/2⟧ hoặc đọc ⟦3⟧Mồi Và Phao⟦/3⟧ hay ⟦4⟧Sách Ngôi Sao⟦/4⟧.",
+"vi": "Kỹ năng Câu Cá tăng lên khi câu vật phẩm bằng Cần Câu, thu hoạch ⟦1⟧Bẫy Cua⟦/1⟧, thu vật phẩm từ ⟦2⟧Ao Cá⟦/2⟧ hoặc đọc ⟦3⟧Mồi Và Phao⟦/3⟧ hay ⟦4⟧Sách Ngôi Sao⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -23,7 +23,7 @@
 },
 "a8036c09d9": {
 "src": "The ⟦1⟧Skeleton⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that can be obtained only by donating 15 ⟦3⟧Artifacts⟦/3⟧ to the ⟦4⟧Museum⟦/4⟧.",
-"vi": "⟦1⟧Bộ Xương⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ chỉ có thể nhận được bằng cách quyên góp 15 ⟦3⟧Cổ vật⟦/3⟧ cho ⟦4⟧Bảo Tàng⟦/4⟧.",
+"vi": "⟦1⟧Xương Khô⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ chỉ có thể nhận được bằng cách quyên góp 15 ⟦3⟧Cổ vật⟦/3⟧ cho ⟦4⟧Bảo Tàng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -43,7 +43,7 @@
 },
 "a8071b46df": {
 "src": "So you're a farmer, huh? Interesting. I've never met a farmer before. Maybe some day you can teach me how to grow vegetables.",
-"vi": "Hóa ra cháu làm nông à? Thú vị thật đấy. Trước giờ cô chưa quen bác nông dân nào cả. Biết đâu hôm nào cháu chỉ cho cô cách trồng rau nhé.",
+"vi": "Vậy cháu là nông dân à? Thú vị đấy. Cô chưa từng gặp nông dân nào trước đây. Biết đâu ngày nào đó cháu có thể dạy cô cách trồng rau.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -83,7 +83,7 @@
 },
 "a80e81aab9": {
 "src": "Goat Cheese can be placed inside a ⟦1⟧Cask⟦/1⟧ to age from normal quality to silver, gold, and eventually iridium quality. Iridium quality doubles the base sell price of Goat Cheese.",
-"vi": "Phô Mai Dê có thể đặt vào ⟦1⟧Thùng Rượu⟦/1⟧ để ủ từ phẩm chất thường lên bạc, vàng và cuối cùng là iridium. Phẩm chất iridium nhân đôi giá bán gốc của Phô Mai Dê.",
+"vi": "Pho-mát Sữa Dê có thể đặt vào ⟦1⟧Thùng Tô Nô⟦/1⟧ để ủ từ phẩm chất thường lên bạc, vàng và cuối cùng là iridium. Phẩm chất iridium nhân đôi giá bán gốc của Pho-mát Sữa Dê.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -207,7 +207,7 @@
 },
 "a820b04380": {
 "src": "The ⟦1⟧Stump Seat⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Ghế Gốc Cây⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm này có thể xuất hiện xoay vòng trong kho hàng hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Ghế Hình Gốc Cây⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm này có thể xuất hiện xoay vòng trong kho hàng hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -299,7 +299,7 @@
 },
 "a82c2bbee9": {
 "src": "For a combined ring, unforge splits it back into the original rings.",
-"vi": "Đối với Nhẫn Hợp Nhất, hủy rèn sẽ tách nó trở lại thành hai chiếc nhẫn ban đầu.",
+"vi": "Đối với Nhẫn Ghép, hủy rèn sẽ tách nó trở lại thành hai chiếc nhẫn ban đầu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -319,7 +319,7 @@
 },
 "a83280462d": {
 "src": "The ⟦1⟧Oak End Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧. It's also available from the ⟦7⟧Furniture Catalogue⟦/7⟧ for ⟦8/⟧.",
-"vi": "⟦1⟧Bàn Phụ Gỗ Sồi⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Món đồ này có thể xuất hiện luân phiên trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧. Bàn cũng có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧.",
+"vi": "⟦1⟧Bàn Nhỏ Gỗ Sồi⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Món đồ này có thể xuất hiện luân phiên trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧. Bàn cũng có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -369,7 +369,7 @@
 },
 "a838ead52a": {
 "src": "I don't have to work tomorrow! I've never been so happy.",
-"vi": "Mai tớ được nghỉ làm rồi! Đời chưa bao giờ sướng thế này.",
+"vi": "Mai tớ không phải làm việc rồi! Tớ chưa từng vui thế này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -419,7 +419,7 @@
 },
 "a83ef623dd": {
 "src": "Hey. I just hung out around the house, today. Nothing interesting... The view from our house is perfect. You can see the sun setting over Pelican Town from the front porch.",
-"vi": "Hôm nay em/anh chỉ lông nhông quanh nhà thôi. Chẳng có gì thú vị... Tầm nhìn từ nhà mình tuyệt thật. Từ hiên trước có thể thấy mặt trời lặn xuống Thị Trấn Pelican.",
+"vi": "Hôm nay em/anh chỉ đi chơi quanh nhà chút. Không có gì thú vị cho lắm... Góc nhìn từ nhà của chúng ta thật hoàn hảo. Anh/Em có thể thấy mặt trời lặn trên Thị Trấn Pelican từ hiên trước.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -439,7 +439,7 @@
 },
 "a83f920d64": {
 "src": "The trees have been begging for this rain... I'm happy for them.",
-"vi": "Cây cối mong cơn mưa này lắm rồi... Em thấy mừng cho chúng.",
+"vi": "Cây cối đang khẩn cầu cơn mưa này... Em thấy vui cho chúng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -461,7 +461,7 @@
 },
 "a84255b3f9": {
 "src": "Wild Bait cannot be used with the ⟦1⟧Training Rod⟦/1⟧ or the ⟦2⟧Bamboo Pole⟦/2⟧. Only the ⟦3⟧Fiberglass Rod⟦/3⟧, the ⟦4⟧Iridium Rod⟦/4⟧, and the ⟦5⟧Advanced Iridium Rod⟦/5⟧ can use bait.",
-"vi": "Không thể gắn Mồi Hoang Dã vào ⟦1⟧Cần Câu Tập⟦/1⟧ hay ⟦2⟧Cần Câu Trúc⟦/2⟧. Chỉ ⟦3⟧Cần Câu Sợi Thủy Tinh⟦/3⟧, ⟦4⟧Cần Câu Iridium⟦/4⟧ và ⟦5⟧Cần Câu Iridium Nâng Cao⟦/5⟧ mới dùng được mồi.",
+"vi": "Không thể gắn Mồi Vạn Năng vào ⟦1⟧Cần Câu Tập Sự⟦/1⟧ hay ⟦2⟧Cần Trúc⟦/2⟧. Chỉ ⟦3⟧Cần Sợi Thủy Tinh⟦/3⟧, ⟦4⟧Cần Iridium⟦/4⟧ và ⟦5⟧Cần Iridium Nâng Cao⟦/5⟧ mới dùng được mồi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -471,7 +471,7 @@
 },
 "a84345d2d7": {
 "src": "Seeds/saplings already sprinkled with Tree Fertilizer take on a red hue until fully grown. Most fertilized trees advance one stage of growth each night until stage 4, reaching the final stage of growth after two nights. The exceptions are the ⟦1⟧Mahogany Tree⟦/1⟧, which has only a 60% chance to advance to the next stage each night if fertilized, and the ⟦2⟧Mystic Tree⟦/2⟧, which only has a 30% chance each night when fertilized.",
-"vi": "Hạt giống hoặc cây non đã rải Phân Bón Cây sẽ có sắc đỏ cho đến khi trưởng thành hoàn toàn. Hầu hết cây được bón phân sẽ lớn thêm một giai đoạn mỗi đêm cho đến giai đoạn 4, và đạt giai đoạn trưởng thành cuối cùng sau hai đêm. Ngoại lệ là ⟦1⟧Cây Gỗ Gụ⟦/1⟧ chỉ có 60% cơ hội tiến sang giai đoạn tiếp theo mỗi đêm khi được bón phân, còn ⟦2⟧Cây Huyền Bí⟦/2⟧ chỉ có 30% cơ hội mỗi đêm.",
+"vi": "Hạt giống hoặc cây non đã rải Phân Bón Cây Rừng sẽ có sắc đỏ cho đến khi trưởng thành hoàn toàn. Hầu hết cây được bón phân sẽ lớn thêm một giai đoạn mỗi đêm cho đến giai đoạn 4, và đạt giai đoạn trưởng thành cuối cùng sau hai đêm. Ngoại lệ là ⟦1⟧Cây Gỗ Gụ⟦/1⟧ chỉ có 60% cơ hội tiến sang giai đoạn tiếp theo mỗi đêm khi được bón phân, còn ⟦2⟧Cây Huyền Bí⟦/2⟧ chỉ có 30% cơ hội mỗi đêm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -491,7 +491,7 @@
 },
 "a844bf89c2": {
 "src": "The Warp Totem: Mountains is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Tượng Dịch Chuyển: Núi không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Cọc Dịch Chuyển: Núi không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -623,7 +623,7 @@
 },
 "a860d86693": {
 "src": "Dinosaurs are born mature. A mature and fed dinosaur produces a ⟦1⟧Dinosaur Egg⟦/1⟧ every 7 days, which can be placed in an ⟦2⟧Incubator⟦/2⟧ to hatch another dinosaur, or sold for ⟦3/⟧. If you have used the ⟦4/⟧ ⟦5⟧Treasure Appraisal Guide⟦/5⟧ the egg instead sells for ⟦6/⟧.",
-"vi": "Khủng Long sinh ra đã ở trạng thái trưởng thành. Một con khủng long trưởng thành và được cho ăn sẽ đẻ một quả ⟦1⟧Trứng Khủng Long⟦/1⟧ mỗi 7 ngày; có thể đặt trứng vào ⟦2⟧Lồng Ấp⟦/2⟧ để ấp thêm khủng long mới hoặc bán với giá ⟦3/⟧. Nếu đã đọc cuốn ⟦4/⟧ ⟦5⟧Cẩm Nang Định Giá Cổ Vật⟦/5⟧, quả trứng sẽ bán được với giá ⟦6/⟧.",
+"vi": "Khủng Long sinh ra đã ở trạng thái trưởng thành. Một con khủng long trưởng thành và được cho ăn sẽ đẻ một quả ⟦1⟧Trứng Khủng Long⟦/1⟧ mỗi 7 ngày; có thể đặt trứng vào ⟦2⟧Lò Ấp Trứng⟦/2⟧ để ấp thêm khủng long mới hoặc bán với giá ⟦3/⟧. Nếu đã đọc cuốn ⟦4/⟧ ⟦5⟧Cẩm Nang Định Giá Cổ Vật⟦/5⟧, quả trứng sẽ bán được với giá ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -633,7 +633,7 @@
 },
 "a865170711": {
 "src": "The ⟦1⟧Walnut Room⟦/1⟧ is located on the West side of ⟦2⟧Ginger Island⟦/2⟧. It can be opened once the player obtains a total of 100 ⟦3⟧golden walnuts⟦/3⟧ (see ⟦4/⟧ below). Inside is a ⟦5⟧Perfection⟦/5⟧ Tracker, a Special Order Board, and a Vending Machine that sells items in exchange for ⟦6⟧Qi Gem⟦/6⟧s.",
-"vi": "⟦1⟧Phòng Óc Chó Của Qi⟦/1⟧ nằm ở phía Tây ⟦2⟧Đảo Gừng⟦/2⟧. Căn phòng có thể mở sau khi người chơi thu thập đủ 100 ⟦3⟧Quả Óc Chó Vàng⟦/3⟧ (xem ⟦4/⟧ bên dưới). Bên trong có Bảng Theo Dõi ⟦5⟧Hoàn Hảo⟦/5⟧, bảng \"Đơn Đặt Hàng Đặc Biệt\" và Máy Bán Hàng Tự Động bán vật phẩm đổi bằng ⟦6⟧Đá Quý Qi⟦/6⟧.",
+"vi": "⟦1⟧Phòng Óc Chó Của Kỳ⟦/1⟧ nằm ở phía Tây ⟦2⟧Đảo Gừng⟦/2⟧. Căn phòng có thể mở sau khi người chơi thu thập đủ 100 ⟦3⟧Quả Óc Chó Vàng⟦/3⟧ (xem ⟦4/⟧ bên dưới). Bên trong có Bảng Theo Dõi ⟦5⟧Hoàn Hảo⟦/5⟧, bảng \"Đơn Đặt Hàng Đặc Biệt\" và Máy Bán Hàng Tự Động bán vật phẩm đổi bằng ⟦6⟧Ngọc Kỳ⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -736,7 +736,7 @@
 },
 "a8711aeee6": {
 "src": "I wonder if we'll live here our entire lives? I might get bored.",
-"vi": "Liệu tụi mình có sống ở đây cả đời không nhỉ? Không khéo em lại thấy chán mất.",
+"vi": "Liệu chúng ta có sống ở đây cả đời không nhỉ? Có thể em sẽ thấy chán.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -777,7 +777,7 @@
 },
 "a876cf71ec": {
 "src": "Cauliflower may be randomly requested in ⟦1⟧Spring⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points. It will never be requested before the 8th day of the season.",
-"vi": "Bông Cải Trắng có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Vật phẩm này sẽ không bao giờ được yêu cầu trước ngày thứ 8 của mùa.",
+"vi": "Súp-lơ có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Vật phẩm này sẽ không bao giờ được yêu cầu trước ngày thứ 8 của mùa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -847,7 +847,7 @@
 },
 "a8961c6e8d": {
 "src": "Hmm... skirt or pants tomorrow? Oh, who am I kidding... I always go with the skirt.",
-"vi": "Hừm... mai mặc váy hay quần nhỉ? Ôi, em tự hỏi làm gì chứ... lúc nào em chẳng chọn váy.",
+"vi": "Hmm... mai nên mặc váy hay quần nhỉ? Oh, em đang đùa ai chứ... Em luôn mặc váy mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -948,7 +948,7 @@
 },
 "a8a6b9f65c": {
 "src": "We are the Junimos... Keepers of the forest.",
-"vi": "Chúng tôi là Junimo... Vệ Thần Rừng Xanh.",
+"vi": "Chúng ta là Junimo... Vệ thần Rừng xanh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -958,7 +958,7 @@
 },
 "a8a8ae36e7": {
 "src": "⟦1⟧Rhubarb Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Đại Hoàng⟦/1⟧",
+"vi": "⟦1⟧Hạt Đại Hoàng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -969,7 +969,7 @@
 },
 "a8a98dcafd": {
 "src": "⟦1⟧Bruschetta⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.",
-"vi": "⟦1⟧Bruschetta⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
+"vi": "⟦1⟧Bánh Mỳ Bơ Tỏi⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -979,7 +979,7 @@
 },
 "a8af393152": {
 "src": "Using Sturgeon Roe in a Preserves Jar produces ⟦1⟧Caviar⟦/1⟧ instead of Aged Roe.",
-"vi": "Đặt Trứng Cá Tầm vào Hũ Đồ Ngâm sẽ tạo ra ⟦1⟧Trứng Cá Tầm Muối⟦/1⟧ thay vì Trứng Cá Muối thông thường.",
+"vi": "Đặt Trứng Cá Tầm vào Vại Bảo Quản sẽ tạo ra ⟦1⟧Trứng Cá Tầm Muối⟦/1⟧ thay vì Trứng Cá Muối thông thường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -999,7 +999,7 @@
 },
 "a8b11bec4c": {
 "src": "Hello, this is Gus from the Stardrop Saloon. We're currently closed. Please stop in between 12PM and 12AM if you'd like some of our delicious food and drink. *beep*",
-"vi": "Xin chào, đây là Gus ở Quán Rượu Stardrop. Hiện quán đang đóng cửa. Mời bạn ghé quán từ 12 giờ đến 24 giờ để thưởng thức đồ ăn thức uống ngon tuyệt của chúng tôi. *bíp*",
+"vi": "Xin chào, đây là Gus ở Quán Rượu Sao Sa. Hiện quán đang đóng cửa. Mời bạn ghé quán từ 12 giờ đến 24 giờ để thưởng thức đồ ăn thức uống ngon tuyệt của chúng tôi. *bíp*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1121,7 +1121,7 @@
 },
 "a8c4504333": {
 "src": "Vegetable Medley is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ with ⟦2⟧Cloth⟦/2⟧ in the feed to create a ⟦3/⟧. It is a green dye when used in the spool of the Sewing Machine with a dyeable clothing item in the feed. It can be placed in the green dye pot at Emily's and Haley's house for use in ⟦4⟧dyeing⟦/4⟧.",
-"vi": "Rau Thập Cẩm được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ cùng ⟦2⟧Vải⟦/2⟧ trong khay nạp để tạo ra ⟦3/⟧. Nó đóng vai trò là thuốc nhuộm xanh lá khi đặt vào ống chỉ của Máy May cùng một món trang phục có thể nhuộm trong khay nạp. Cũng có thể đặt vào hũ nhuộm màu xanh lá tại nhà của Emily và Haley để dùng trong ⟦4⟧nhuộm màu⟦/4⟧.",
+"vi": "Rau Hầm được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ cùng ⟦2⟧Vải⟦/2⟧ trong khay nạp để tạo ra ⟦3/⟧. Nó đóng vai trò là thuốc nhuộm xanh lá khi đặt vào ống chỉ của Máy May cùng một món trang phục có thể nhuộm trong khay nạp. Cũng có thể đặt vào hũ nhuộm màu xanh lá tại nhà của Emily và Haley để dùng trong ⟦4⟧nhuộm màu⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1131,7 +1131,7 @@
 },
 "a8c4ddd8a4": {
 "src": "Fish Stew is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Cá Hầm không được dùng trong bất kỳ ⟦1⟧Gói⟦/1⟧ nào.",
+"vi": "Hải Sản Hầm không được dùng trong bất kỳ ⟦1⟧Gói⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1203,7 +1203,7 @@
 },
 "a8d135ced0": {
 "src": "On a non-rainy night after 8 PM on an even day, go to the ⟦1⟧Pirate Cove⟦/1⟧, which is accessible after the beach resort is built. Winning a round of darts will yield a prize of a walnut up to 3 times.",
-"vi": "Vào đêm không mưa sau 8:00 tối của ngày chẵn, đi tới ⟦1⟧Vịnh Hải Tặc⟦/1⟧ (mở khóa sau khi xây Khu nghỉ dưỡng bãi biển). Thắng một ván phi tiêu sẽ nhận thưởng 1 quả óc chó, tối đa 3 lần.",
+"vi": "Vào đêm không mưa sau 8:00 tối của ngày chẵn, đi tới ⟦1⟧Vịnh Cướp Biển⟦/1⟧ (mở khóa sau khi xây Khu nghỉ dưỡng bãi biển). Thắng một ván phi tiêu sẽ nhận thưởng 1 quả óc chó, tối đa 3 lần.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1283,7 +1283,7 @@
 },
 "a8d38eb31d": {
 "src": "Crops must be harvested while quest is active. ⟦1⟧Ginger⟦/1⟧ dropped by ⟦2⟧Tiger Slimes⟦/2⟧ counts toward the total.",
-"vi": "Nông sản phải được thu hoạch khi nhiệm vụ đang kích hoạt. ⟦1⟧Gừng⟦/1⟧ rơi ra từ ⟦2⟧Slime Vằn⟦/2⟧ cũng được tính vào tổng số.",
+"vi": "Nông sản phải được thu hoạch khi nhiệm vụ đang kích hoạt. ⟦1⟧Gừng⟦/1⟧ rơi ra từ ⟦2⟧Slime Cọp⟦/2⟧ cũng được tính vào tổng số.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1293,7 +1293,7 @@
 },
 "a8d39f94b1": {
 "src": "I should learn how to cook. That would be useful.",
-"vi": "Tớ nên học nấu ăn. Kiểu gì cũng có ích.",
+"vi": "Tớ nên học nấu ăn. Sẽ hữu dụng đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1345,7 +1345,7 @@
 },
 "a8df171f88": {
 "src": "The ⟦1⟧Catalogue⟦/1⟧ is a piece of ⟦2⟧Furniture⟦/2⟧ that can be purchased from ⟦3⟧Pierre's General Store⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Danh Mục⟦/1⟧ là một món ⟦2⟧Nội thất⟦/2⟧ có thể mua tại ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Danh Mục Hàng Hóa⟦/1⟧ là một món ⟦2⟧Nội thất⟦/2⟧ có thể mua tại ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1415,7 +1415,7 @@
 },
 "a8ee3898bf": {
 "src": "⟦1⟧Fishing⟦/1⟧ at the ⟦2⟧Pirate Cove⟦/2⟧",
-"vi": "⟦1⟧Câu Cá⟦/1⟧ tại ⟦2⟧Vịnh Hải Tặc⟦/2⟧",
+"vi": "⟦1⟧Câu Cá⟦/1⟧ tại ⟦2⟧Vịnh Cướp Biển⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1435,7 +1435,7 @@
 },
 "a8efb7e7de": {
 "src": "⟦1⟧Boulders⟦/1⟧ are oversized rocks, occupying 4 tiles, found on ⟦2⟧The Farm⟦/2⟧, in ⟦3⟧The Mines⟦/3⟧, ⟦4⟧Skull Cavern⟦/4⟧ and ⟦5⟧Quarry Mine⟦/5⟧. They are one of the main sources of ⟦6⟧stone⟦/6⟧ in the game. However, no ⟦7⟧Mining⟦/7⟧ Experience points are gained by destroying boulders.",
-"vi": "⟦1⟧Đá Tảng⟦/1⟧ là những khối đá cỡ lớn chiếm 4 ô, xuất hiện trên ⟦2⟧Nông Trại⟦/2⟧, trong ⟦3⟧Hầm Mỏ⟦/3⟧, ⟦4⟧Hang Đầu Lâu⟦/4⟧ và ⟦5⟧Mỏ Bãi Đá⟦/5⟧. Đây là một trong những nguồn ⟦6⟧đá⟦/6⟧ chính trong trò chơi. Tuy nhiên, phá hủy Đá Tảng không mang lại điểm kinh nghiệm ⟦7⟧Khai Khoáng⟦/7⟧.",
+"vi": "⟦1⟧Tảng Đá⟦/1⟧ là những khối đá cỡ lớn chiếm 4 ô, xuất hiện trên ⟦2⟧Nông Trại⟦/2⟧, trong ⟦3⟧Hầm Mỏ⟦/3⟧, ⟦4⟧Hang Đầu Lâu⟦/4⟧ và ⟦5⟧Mỏ Bãi Đá⟦/5⟧. Đây là một trong những nguồn ⟦6⟧đá⟦/6⟧ chính trong trò chơi. Tuy nhiên, phá hủy Tảng Đá không mang lại điểm kinh nghiệm ⟦7⟧Khai Khoáng⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1445,7 +1445,7 @@
 },
 "a8f05e3b80": {
 "src": "Eating healthy is very important to me. I want to live a long and active life.",
-"vi": "Ăn uống lành mạnh với em rất quan trọng. Em muốn sống thật lâu và luôn năng động.",
+"vi": "Ăn uống lành mạnh rất quan trọng đối với chị. Chị muốn sống một cuộc đời dài và năng động.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1455,7 +1455,7 @@
 },
 "a8f1cce495": {
 "src": "⟦1⟧Auto-Grabber⟦/1⟧",
-"vi": "⟦1⟧Máy Hút Tự Động⟦/1⟧",
+"vi": "⟦1⟧Máy Tự Nhặt⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1499,7 +1499,7 @@
 },
 "a8f8a8cc1b": {
 "src": "The ⟦1⟧Basilisk Paw⟦/1⟧ is a ⟦2⟧trinket⟦/2⟧ item obtainable after claiming ⟦3⟧Combat Mastery⟦/3⟧. It can be obtained by slaying ⟦4⟧monsters⟦/4⟧ or breaking ⟦5⟧crates and barrels⟦/5⟧ in ⟦6⟧the Mines⟦/6⟧, ⟦7⟧Skull Cavern⟦/7⟧, or ⟦8⟧Quarry Mine⟦/8⟧. Drop chances from both methods are affected by ⟦9⟧daily luck⟦/9⟧ and ⟦10⟧luck buffs⟦/10⟧, among other factors. The ⟦11⟧Burglar's Ring⟦/11⟧ and ⟦12⟧Monster Compendium⟦/12⟧ do not impact the chance to obtain it from monsters.⟦13/⟧ There is also a ≈0.6% chance to obtain a Basilisk Paw from a ⟦14⟧treasure chest⟦/14⟧ in the ⟦15⟧Skull Cavern⟦/15⟧.⟦16/⟧",
-"vi": "⟦1⟧Chân Tử Xà⟦/1⟧ là một món ⟦2⟧phụ kiện⟦/2⟧ có thể nhận được sau khi mở khóa ⟦3⟧Tinh Thông Chiến Đấu⟦/3⟧. Vật phẩm có thể rơi ra khi tiêu diệt ⟦4⟧quái vật⟦/4⟧ hoặc đập vỡ ⟦5⟧thùng gỗ và thùng phuy⟦/5⟧ trong ⟦6⟧Hầm Mỏ⟦/6⟧, ⟦7⟧Hang Đầu Lâu⟦/7⟧ hoặc ⟦8⟧Mỏ Bãi Đá⟦/8⟧. Tỉ lệ rơi từ cả hai cách đều chịu ảnh hưởng bởi ⟦9⟧vận may hằng ngày⟦/9⟧ và ⟦10⟧hiệu ứng tăng may mắn⟦/10⟧, cùng một số yếu tố khác. ⟦11⟧Nhẫn Kẻ Trộm⟦/11⟧ và ⟦12⟧Sách Quái Vật⟦/12⟧ không làm tăng tỉ lệ rơi vật phẩm này từ quái vật.⟦13/⟧ Ngoài ra còn có ≈0,6% cơ hội tìm thấy Chân Tử Xà trong ⟦14⟧rương báu⟦/14⟧ ở ⟦15⟧Hang Đầu Lâu⟦/15⟧.⟦16/⟧",
+"vi": "⟦1⟧Chân Tử Xà⟦/1⟧ là một món ⟦2⟧phụ kiện⟦/2⟧ có thể nhận được sau khi mở khóa ⟦3⟧Tinh Thông Chiến Đấu⟦/3⟧. Vật phẩm có thể rơi ra khi tiêu diệt ⟦4⟧quái vật⟦/4⟧ hoặc đập vỡ ⟦5⟧thùng gỗ và thùng phuy⟦/5⟧ trong ⟦6⟧Hầm Mỏ⟦/6⟧, ⟦7⟧Hang Đầu Lâu⟦/7⟧ hoặc ⟦8⟧Mỏ Bãi Đá⟦/8⟧. Tỉ lệ rơi từ cả hai cách đều chịu ảnh hưởng bởi ⟦9⟧vận may hằng ngày⟦/9⟧ và ⟦10⟧hiệu ứng tăng may mắn⟦/10⟧, cùng một số yếu tố khác. ⟦11⟧Nhẫn Đạo Tặc⟦/11⟧ và ⟦12⟧Đại Toàn Quái Vật⟦/12⟧ không làm tăng tỉ lệ rơi vật phẩm này từ quái vật.⟦13/⟧ Ngoài ra còn có ≈0,6% cơ hội tìm thấy Chân Tử Xà trong ⟦14⟧rương báu⟦/14⟧ ở ⟦15⟧Hang Đầu Lâu⟦/15⟧.⟦16/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

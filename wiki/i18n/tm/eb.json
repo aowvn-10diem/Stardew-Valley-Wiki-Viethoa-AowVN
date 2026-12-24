@@ -55,7 +55,7 @@
 },
 "eb0cd308ca": {
 "src": "Welcome back to 'Welwick's Oracle'... If you seek hidden knowledge of the future, well you've come to the right place.",
-"vi": "Chào mừng trở lại với 'Lời Sấm Của Welwick'... Nếu các bạn đang tìm kiếm những tri thức bị giấu kín về tương lai, thì các bạn đã đến đúng chỗ rồi.",
+"vi": "Chào mừng trở lại với 'Lời Sấm của Welwick'... Nếu các bạn đang tìm kiếm những tri thức bị giấu kín về tương lai, thì bạn đã đến đúng chỗ rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -175,7 +175,7 @@
 },
 "eb196c666b": {
 "src": "I'm looking forward to seeing what your farm looks like in the spring. It's going to be so fresh and beautiful.",
-"vi": "Em mong tới lúc được thấy nông trại của anh/chị vào mùa xuân lắm. Chắc sẽ tươi mới và đẹp lắm đây.",
+"vi": "Mình mong được trông thấy nông trại của bạn sẽ thế nào vào mùa xuân. Nó sẽ tươi đẹp lắm đấy nhỉ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -275,7 +275,7 @@
 },
 "eb24e82002": {
 "src": "My back has been hurting, doctor... you know, with all the hunching over to write my novel.",
-"vi": "Lưng tôi dạo này đau quá bác sĩ ạ... cứ phải khom lưng viết tiểu thuyết suốt mà.",
+"vi": "Lưng tôi đau quá bác sĩ ạ... anh biết đấy, vì phải ngồi để viết tiểu thuyết.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -285,7 +285,7 @@
 },
 "eb286289d6": {
 "src": "Destroying ⟦1⟧Weeds⟦/1⟧ or harvesting ⟦2⟧Fiber Seeds⟦/2⟧",
-"vi": "Dọn ⟦1⟧Cỏ Dại⟦/1⟧ hoặc thu hoạch ⟦2⟧Hạt Giống Sợi⟦/2⟧",
+"vi": "Dọn ⟦1⟧Cỏ Dại⟦/1⟧ hoặc thu hoạch ⟦2⟧Hạt Sợi⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -295,7 +295,7 @@
 },
 "eb2d892cf7": {
 "src": "Made from ⟦1⟧Truffle⟦/1⟧s using an ⟦2⟧Oil Maker⟦/2⟧",
-"vi": "Làm từ ⟦1⟧Nấm Truffle⟦/1⟧ bằng ⟦2⟧Máy Ép Dầu⟦/2⟧",
+"vi": "Làm từ ⟦1⟧Nấm Cục⟦/1⟧ bằng ⟦2⟧Máy Ép Dầu⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -375,7 +375,7 @@
 },
 "eb3a9b5116": {
 "src": "With 2 Quality Bobbers",
-"vi": "Có 2 Phao Câu Chất Lượng",
+"vi": "Có 2 Phao Xịn",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -415,7 +415,7 @@
 },
 "eb3bedf965": {
 "src": "A Warp Totem: Farm can be won from the Crane Game inside the ⟦1⟧Movie Theater⟦/1⟧ during any season.",
-"vi": "Có thể thắng được một Tượng Dịch Chuyển: Nông Trại từ Máy Gắp Quà bên trong ⟦1⟧Rạp Chiếu Phim⟦/1⟧ vào bất kỳ mùa nào.",
+"vi": "Có thể thắng được một Cọc Dịch Chuyển: Nông Trại từ Máy Gắp Quà bên trong ⟦1⟧Rạp Chiếu Phim⟦/1⟧ vào bất kỳ mùa nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -425,7 +425,7 @@
 },
 "eb3d0a852b": {
 "src": "The ⟦1⟧Mushroom Tree Seed⟦/1⟧ is a seed that grows into a ⟦2⟧Mushroom Tree⟦/2⟧.  It's purchasable from ⟦3⟧Mr. Qi⟦/3⟧'s shop in  ⟦4⟧Qi's Walnut Room⟦/4⟧, for ⟦5/⟧ ⟦6⟧Qi Gems⟦/6⟧. They can also be obtained from the natural seed spread near a Mushroom Tree. They ⟦7⟧cannot⟦/7⟧ be obtained by shaking Mushroom Trees.",
-"vi": "⟦1⟧Hạt Giống Cây Nấm⟦/1⟧ là loại hạt giống mọc thành ⟦2⟧Cây Nấm⟦/2⟧. Có thể mua tại cửa hàng của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧ trong ⟦4⟧Phòng Óc Chó Của Qi⟦/4⟧ với giá ⟦5/⟧ ⟦6⟧Đá Quý Qi⟦/6⟧, hoặc thu thập từ hạt rụng tự nhiên xung quanh Cây Nấm. ⟦7⟧Không thể⟦/7⟧ lấy hạt bằng cách rung Cây Nấm.",
+"vi": "⟦1⟧Hạt Cây Nấm⟦/1⟧ là loại hạt giống mọc thành ⟦2⟧Cây Nấm⟦/2⟧. Có thể mua tại cửa hàng của ⟦3⟧Kỳ Tiên Sinh⟦/3⟧ trong ⟦4⟧Phòng Óc Chó Của Kỳ⟦/4⟧ với giá ⟦5/⟧ ⟦6⟧Ngọc Kỳ⟦/6⟧, hoặc thu thập từ hạt rụng tự nhiên xung quanh Cây Nấm. ⟦7⟧Không thể⟦/7⟧ lấy hạt bằng cách rung Cây Nấm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -465,7 +465,7 @@
 },
 "eb409ba169": {
 "src": "The products produced usually sell for more than the raw input items, so using a Keg is almost always profitable. Items that lose gold are highlighted in red, and items whose net increase in value is zero are highlighted in orange. The profit made from processing items is lowest when using iridium quality and highest when using regular quality items.  ⟦1⟧Beer⟦/1⟧, ⟦2⟧Mead⟦/2⟧, ⟦3⟧Pale Ale⟦/3⟧, and ⟦4⟧Wine⟦/4⟧ can be aged in a ⟦5⟧Cask⟦/5⟧ to further increase their profit.  The table below shows profit for regular quality processed items only.",
-"vi": "Thành phẩm tạo ra thường có giá bán cao hơn nguyên liệu thô, nên việc sử dụng Thùng Ủ hầu như luôn mang lại lợi nhuận. Các vật phẩm bị lỗ được tô đỏ, còn các vật phẩm có mức tăng giá trị ròng bằng 0 được tô cam. Lợi nhuận thu được từ việc chế biến là thấp nhất khi dùng nguyên liệu phẩm chất iridium và cao nhất khi dùng nguyên liệu phẩm chất thường. ⟦1⟧Bia⟦/1⟧, ⟦2⟧Rượu Mật⟦/2⟧, ⟦3⟧Bia Nhạt⟦/3⟧ và ⟦4⟧Rượu⟦/4⟧ có thể ủ thêm trong ⟦5⟧Thùng Rượu⟦/5⟧ để tăng thêm lợi nhuận. Bảng bên dưới chỉ hiển thị lợi nhuận cho các vật phẩm chế biến phẩm chất thường.",
+"vi": "Thành phẩm tạo ra thường có giá bán cao hơn nguyên liệu thô, nên việc sử dụng Thùng Chứa hầu như luôn mang lại lợi nhuận. Các vật phẩm bị lỗ được tô đỏ, còn các vật phẩm có mức tăng giá trị ròng bằng 0 được tô cam. Lợi nhuận thu được từ việc chế biến là thấp nhất khi dùng nguyên liệu phẩm chất iridium và cao nhất khi dùng nguyên liệu phẩm chất thường. ⟦1⟧Bia⟦/1⟧, ⟦2⟧Rượu Mật⟦/2⟧, ⟦3⟧Bia Nhẹ⟦/3⟧ và ⟦4⟧Rượu⟦/4⟧ có thể ủ thêm trong ⟦5⟧Thùng Tô Nô⟦/5⟧ để tăng thêm lợi nhuận. Bảng bên dưới chỉ hiển thị lợi nhuận cho các vật phẩm chế biến phẩm chất thường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -476,7 +476,7 @@
 },
 "eb415497ab": {
 "src": "Unlike with human NPCs, ignoring a pet or using a ⟦1⟧slingshot⟦/1⟧ on it will not decrease friendship. Each night a pet does not have its own Pet Bowl, it will lose 10 friendship points the next morning.⟦2/⟧",
-"vi": "Khác với NPC con người, phớt lờ thú cưng hoặc bắn ⟦1⟧Ná Cao Su⟦/1⟧ vào chúng không làm giảm điểm tình bạn. Mỗi đêm một thú cưng không có Bát Thú Cưng riêng, nó sẽ mất 10 điểm tình bạn vào sáng hôm sau.⟦2/⟧",
+"vi": "Khác với NPC con người, phớt lờ thú cưng hoặc bắn ⟦1⟧Súng Cao Su⟦/1⟧ vào chúng không làm giảm điểm tình bạn. Mỗi đêm một thú cưng không có Bát Thú Cưng riêng, nó sẽ mất 10 điểm tình bạn vào sáng hôm sau.⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -486,7 +486,7 @@
 },
 "eb49c0d703": {
 "src": "⟦1⟧Solar Essence⟦/1⟧ is a ⟦2⟧Monster Loot⟦/2⟧ item which is dropped from the ⟦3⟧Ghost⟦/3⟧, ⟦4⟧Iridium Bat⟦/4⟧, ⟦5⟧Metal Head⟦/5⟧, ⟦6⟧Metal Head (dangerous)⟦/6⟧, ⟦7⟧Haunted Skull⟦/7⟧, ⟦8⟧Squid Kid⟦/8⟧, ⟦9⟧Squid Kid (dangerous)⟦/9⟧, ⟦10⟧Mummy⟦/10⟧, ⟦11⟧Hot Head⟦/11⟧, and ⟦12⟧Blue Squid⟦/12⟧. ⟦13⟧Krobus⟦/13⟧ also sells 10 a day for ⟦14/⟧ each. ⟦15⟧Sunfish⟦/15⟧ may randomly produce a Solar Essence in a ⟦16⟧Fish Pond⟦/16⟧ when the pond population reaches 10 fish.",
-"vi": "⟦1⟧Tinh Chất Mặt Trời⟦/1⟧ là một vật phẩm ⟦2⟧Chiến lợi phẩm Quái vật⟦/2⟧ rơi ra từ ⟦3⟧Ma⟦/3⟧, ⟦4⟧Dơi Iridium⟦/4⟧, ⟦5⟧Đầu Sắt⟦/5⟧, ⟦6⟧Đầu Sắt (nguy hiểm)⟦/6⟧, ⟦7⟧Đầu Lâu Ma Ám⟦/7⟧, ⟦8⟧Mực Con⟦/8⟧, ⟦9⟧Mực Con (nguy hiểm)⟦/9⟧, ⟦10⟧Xác Ướp⟦/10⟧, ⟦11⟧Đầu Nóng Hổi⟦/11⟧ và ⟦12⟧Mực Xanh Dương⟦/12⟧. ⟦13⟧Krobus⟦/13⟧ cũng bán 10 cái mỗi ngày với giá ⟦14/⟧ mỗi cái. ⟦15⟧Cá Hoàng Hôn⟦/15⟧ có thể ngẫu nhiên tạo ra Tinh Chất Mặt Trời trong ⟦16⟧Ao Cá⟦/16⟧ khi số lượng cá đạt 10 con.",
+"vi": "⟦1⟧Tinh Chất Mặt Trời⟦/1⟧ là một vật phẩm ⟦2⟧Chiến lợi phẩm Quái vật⟦/2⟧ rơi ra từ ⟦3⟧Ma⟦/3⟧, ⟦4⟧Dơi Iridium⟦/4⟧, ⟦5⟧Đầu Sắt⟦/5⟧, ⟦6⟧Đầu Sắt (nguy hiểm)⟦/6⟧, ⟦7⟧Đầu Lâu Ma Ám⟦/7⟧, ⟦8⟧Mực Con⟦/8⟧, ⟦9⟧Mực Con (nguy hiểm)⟦/9⟧, ⟦10⟧Xác Ướp⟦/10⟧, ⟦11⟧Đầu Nóng⟦/11⟧ và ⟦12⟧Mực Xanh⟦/12⟧. ⟦13⟧Krobus⟦/13⟧ cũng bán 10 cái mỗi ngày với giá ⟦14/⟧ mỗi cái. ⟦15⟧Cá Thái Dương⟦/15⟧ có thể ngẫu nhiên tạo ra Tinh Chất Mặt Trời trong ⟦16⟧Ao Cá⟦/16⟧ khi số lượng cá đạt 10 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -496,7 +496,7 @@
 },
 "eb533a1e91": {
 "src": "⟦1⟧Blueberry⟦/1⟧",
-"vi": "⟦1⟧Quả Việt Quất⟦/1⟧",
+"vi": "⟦1⟧Việt Quất⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -639,7 +639,7 @@
 },
 "eb6bfe71e5": {
 "src": "Hi there, honey. Ready to spend a quiet evening at home?",
-"vi": "Chào anh/chị yêu. Mình cùng tận hưởng một buổi tối yên bình ở nhà nhé?",
+"vi": "Chào, anh/chị yêu. Sẵn sàng dành một buổi tối yên bình ở nhà chưa?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -789,7 +789,7 @@
 },
 "eb9383de66": {
 "src": "Good evening. My day was fine, thanks! How was yours? Jas and Vincent weren't behaving very well today. I'm still all wound up...",
-"vi": "Chào buổi tối. Một ngày của em êm xuôi cả, cảm ơn anh/chị hỏi thăm! Còn anh/chị thì sao? Hôm nay Jas với Vincent hơi nghịch. Giờ em vẫn còn hơi căng thẳng...",
+"vi": "Buổi tối vui vẻ anh/chị yêu. Hôm nay em ổn, cảm ơn anh/chị! Còn anh/chị thì sao? Hôm nay Jas và Vincent khá nghịch ngợm. Em khá đau đầu vì hai nhóc này...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -809,7 +809,7 @@
 },
 "eb95d588ae": {
 "src": "Jodi tells me you've really become a part of this community. I'm glad to hear it.",
-"vi": "Jodi kể với chú là cháu đã hòa nhập với bà con ở đây rồi. Nghe vậy chú mừng lắm.",
+"vi": "Jodi kể với chú cháu đã thực sự trở thành một phần của cộng đồng này. Chú rất vui khi nghe chuyện đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -829,7 +829,7 @@
 },
 "eb986e3472": {
 "src": "It's too cold to get out of bed.",
-"vi": "Trời lạnh thế này sao mà chui ra khỏi giường nổi.",
+"vi": "Trời quá lạnh để bước ra khỏi giường.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -869,7 +869,7 @@
 },
 "eb9d5f7f2d": {
 "src": "The Angler is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Cá Cần Câu không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Cá Lồng Đèn không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -919,7 +919,7 @@
 },
 "eba5a68b1d": {
 "src": "Maple Seeds can be planted in tillable ground outside ⟦1⟧The Farm⟦/1⟧. The ground must be un-tilled to plant the seed.",
-"vi": "Hạt Giống Phong có thể trồng trên nền đất cuốc được bên ngoài ⟦1⟧Nông Trại⟦/1⟧. Đất phải ở trạng thái chưa cuốc mới gieo hạt được.",
+"vi": "Hạt Phong có thể trồng trên nền đất cuốc được bên ngoài ⟦1⟧Nông Trại⟦/1⟧. Đất phải ở trạng thái chưa cuốc mới gieo hạt được.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -939,7 +939,7 @@
 },
 "eba8a699c4": {
 "src": "I wish the season lasted a little longer. When the wind really picks up, I almost feel like a kid again.",
-"vi": "Ước gì mùa này dài thêm chút nữa. Mỗi lúc gió thổi mạnh lên, em cứ thấy như mình bé lại vậy.",
+"vi": "Ước gì mùa này dài thêm chút nữa. Khi gió đông thực sự kéo về, em thấy như mình lại trở thành một đứa bé vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -949,7 +949,7 @@
 },
 "ebaab2377f": {
 "src": "Flowers planted in Garden Pots will enable nearby ⟦1⟧Bee House⟦/1⟧s to produce flower ⟦2⟧honey⟦/2⟧.",
-"vi": "Hoa trồng trong Chậu Trồng Cây giúp các ⟦1⟧Nhà Ong⟦/1⟧ lân cận sản xuất ⟦2⟧mật ong⟦/2⟧ hoa.",
+"vi": "Hoa trồng trong Chậu Cây giúp các ⟦1⟧Nhà Ong⟦/1⟧ lân cận sản xuất ⟦2⟧mật ong⟦/2⟧ hoa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -969,7 +969,7 @@
 },
 "ebaf3c00be": {
 "src": "If the player is ⟦1⟧Combat⟦/1⟧ Level 10, Serpents can spawn on the ⟦2⟧Wilderness farm⟦/2⟧ by default. This is true for any farm type if the player has activated the ⟦3⟧Dark Shrine of Night Terrors⟦/3⟧ or enabled monsters in ⟦4⟧advanced options⟦/4⟧ when starting a new game. Serpents slain on the Farm will only yield 1/3 of their normal experience points.⟦5/⟧",
-"vi": "Nếu anh/chị đạt cấp 10 ⟦1⟧Chiến Đấu⟦/1⟧, Rắn Bay có thể mặc định xuất hiện trên ⟦2⟧Nông Trại Hoang Dã⟦/2⟧. Điều này cũng áp dụng cho mọi loại nông trại nếu đã kích hoạt ⟦3⟧Đền Thờ Hắc Ám Của Nỗi Kinh Hoàng Đêm Tối⟦/3⟧ hoặc bật quái vật trong ⟦4⟧tùy chọn nâng cao⟦/4⟧ khi tạo màn chơi mới. Rắn Bay bị tiêu diệt trên Nông Trại chỉ cho 1/3 lượng điểm kinh nghiệm thông thường.⟦5/⟧",
+"vi": "Nếu anh/chị đạt cấp 10 ⟦1⟧Chiến Đấu⟦/1⟧, Rồng có thể mặc định xuất hiện trên ⟦2⟧Nông Trại Hoang Dã⟦/2⟧. Điều này cũng áp dụng cho mọi loại nông trại nếu đã kích hoạt ⟦3⟧Đền Thờ Hắc Ám Của Nỗi Kinh Hoàng Đêm Tối⟦/3⟧ hoặc bật quái vật trong ⟦4⟧tùy chọn nâng cao⟦/4⟧ khi tạo màn chơi mới. Rồng bị tiêu diệt trên Nông Trại chỉ cho 1/3 lượng điểm kinh nghiệm thông thường.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -990,7 +990,7 @@
 },
 "ebb1d498f2": {
 "src": "It doesn't seem like you have anything to donate to the museum. Better get out there and do some treasure hunting, huh?",
-"vi": "Có vẻ cháu đâu có thứ gì để tặng cho bảo tàng. Tốt hơn cháu nên ra ngoài đó săn kho báu đi, ha?",
+"vi": "Có vẻ cháu đâu có thứ gì để hiến cho bảo tàng. Tốt hơn cháu nên ra ngoài đó săn kho báu đi, ha?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1090,7 +1090,7 @@
 },
 "ebbe172731": {
 "src": "Chocolate Cake may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. One Chocolate Cake may be received from opening a ⟦5⟧Mystery Box⟦/5⟧.",
-"vi": "Bánh Sô-cô-la có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Cũng có thể nhận một chiếc Bánh Sô-cô-la khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧.",
+"vi": "Bánh Sô-cô-la có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. Cũng có thể nhận một chiếc Bánh Sô-cô-la khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1100,7 +1100,7 @@
 },
 "ebbf0ded81": {
 "src": "Honey... I wanted to give you that fruit as a symbol of my love.",
-"vi": "Mình à... em/anh muốn tặng anh/em chỗ trái cây đó như biểu tượng tình yêu của em/anh.",
+"vi": "Anh/Em yêu... Em/Anh muốn tặng anh/em quả đó để làm biểu tượng cho tình yêu của em/anh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1110,7 +1110,7 @@
 },
 "ebc1892968": {
 "src": "Dr. Harvey? He's nice, but not really my type...",
-"vi": "Bác sĩ Harvey á? Anh ấy tốt, nhưng không phải kiểu của em...",
+"vi": "Bác sĩ Harvey á? Anh ấy rất tốt, nhưng không thật sự là kiểu người em thích...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1142,7 +1142,7 @@
 },
 "ebca2df122": {
 "src": "The base percentage chance to catch each fish depends on ⟦1⟧distance from land⟦/1⟧ and fishing level. The Curiosity Lure adds a static percentage increase to the chance to catch the fish. For the ⟦2⟧Stonefish⟦/2⟧, the chance increases by 5%. For the ⟦3⟧Ice Pip⟦/3⟧, the chance increases by 4.5%. For the ⟦4⟧Lava Eel⟦/4⟧, the chance increases by 4%.⟦5/⟧",
-"vi": "Tỷ lệ phần trăm cơ bản để câu từng loài cá phụ thuộc vào ⟦1⟧khoảng cách tới bờ⟦/1⟧ và cấp độ Câu Cá. Mồi Nhử Kỳ Lạ cộng thêm một mức phần trăm cố định vào tỷ lệ câu trúng: với ⟦2⟧Cá Đá⟦/2⟧ tăng thêm 5%, với ⟦3⟧Cá Băng Nhỏ⟦/3⟧ tăng thêm 4.5% và với ⟦4⟧Lươn Dung Nham⟦/4⟧ tăng thêm 4%.⟦5/⟧",
+"vi": "Tỷ lệ phần trăm cơ bản để câu từng loài cá phụ thuộc vào ⟦1⟧khoảng cách tới bờ⟦/1⟧ và cấp độ Câu Cá. Mồi Nhử Kỳ Lạ cộng thêm một mức phần trăm cố định vào tỷ lệ câu trúng: với ⟦2⟧Cá Đá⟦/2⟧ tăng thêm 5%, với ⟦3⟧Cá Băng⟦/3⟧ tăng thêm 4.5% và với ⟦4⟧Lươn Dung Nham⟦/4⟧ tăng thêm 4%.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1162,7 +1162,7 @@
 },
 "ebcee88c2f": {
 "src": "Auto-Petters cannot be sold or ⟦1⟧deconstructed⟦/1⟧.",
-"vi": "Máy Nựng Tự Động không thể bán hoặc ⟦1⟧phân rã⟦/1⟧.",
+"vi": "Máy Tự Nựng không thể bán hoặc ⟦1⟧phân rã⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1182,7 +1182,7 @@
 },
 "ebd4354b4e": {
 "src": "Did you sleep okay? You were snoring a little. I've got some chores to do in here. Have a good day.",
-"vi": "Anh/Chị ngủ ngon không? Đêm qua anh/chị hơi ngáy đấy nhé. Em có mấy việc cần làm trong nhà. Chúc anh/chị một ngày tốt lành.",
+"vi": "Anh/Chị ngủ được không? Em thấy anh/chị ngáy hơi nhiều. Em phải làm chút việc nhà. Chúc một ngày tốt lành.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1192,7 +1192,7 @@
 },
 "ebd4700105": {
 "src": "So how are your tools holding up?",
-"vi": "Thế nông cụ của cậu dùng vẫn ổn chứ?",
+"vi": "Thế công cụ của cậu/em dạo này thế nào rồi?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1242,7 +1242,7 @@
 },
 "ebdb17d8e0": {
 "src": "⟦1⟧Luau⟦/1⟧ (Best response)",
-"vi": "⟦1⟧Tiệc Luau⟦/1⟧ (Phản hồi tốt nhất)",
+"vi": "⟦1⟧Tiệc Bãi Biển⟦/1⟧ (Phản hồi tốt nhất)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1292,7 +1292,7 @@
 },
 "ebe1ff3206": {
 "src": "I'm glad you showed up. I was starting to get bored. Now I feel a lot more energetic, believe it or not.",
-"vi": "May mà cậu ghé qua. Tớ đang bắt đầu thấy chán đây. Giờ tự dưng thấy có sức hẳn ra, tin hay không tùy cậu.",
+"vi": "Thật vui khi thấy cậu xuất hiện. Tớ đang bắt đầu chán đây. Giờ thì tớ tràn trề sinh lực rồi, cậu tin hay không thì tùy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1344,7 +1344,7 @@
 },
 "ebea95dc6e": {
 "src": "All ⟦1⟧Foraged Minerals⟦/1⟧ ⟦2⟧(except ⟦3⟧Earth Crystal⟦/3⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Khoáng vật hái lượm⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Pha Lê Đất⟦/3⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Khoáng vật hái lượm⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Tinh Thể Đất⟦/3⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1434,7 +1434,7 @@
 },
 "ebf9a51b61": {
 "src": "The ⟦1⟧Manicured Pine⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧. It can also be purchased from ⟦7⟧Pierre⟦/7⟧'s booth at the ⟦8⟧Feast of the Winter Star⟦/8⟧ for ⟦9/⟧.",
-"vi": "⟦1⟧Cây Thông Cảnh⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧. Cũng có thể mua tại gian hàng của ⟦7⟧Pierre⟦/7⟧ trong ⟦8⟧Lễ Hội Ngôi Sao Mùa Đông⟦/8⟧ với giá ⟦9/⟧.",
+"vi": "⟦1⟧Cây Thông Được Cắt Tỉa⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧. Cũng có thể mua tại gian hàng của ⟦7⟧Pierre⟦/7⟧ trong ⟦8⟧Lễ Hội Ngôi Sao Mùa Đông⟦/8⟧ với giá ⟦9/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

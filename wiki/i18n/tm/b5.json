@@ -31,7 +31,7 @@
 },
 "b509e06f97": {
 "src": "3 Coconuts may be requested by ⟦1⟧Sandfish⟦/1⟧ or ⟦2⟧Scorpion Carp⟦/2⟧ in a ⟦3⟧Fish Pond quest⟦/3⟧ to increase the capacity of the pond from 3 to 5.",
-"vi": "⟦1⟧Cá Cát⟦/1⟧ hoặc ⟦2⟧Cá Chép Bọ Cạp⟦/2⟧ có thể yêu cầu 3 quả Dừa trong một ⟦3⟧nhiệm vụ Ao Cá⟦/3⟧ để tăng sức chứa của ao từ 3 lên 5 con.",
+"vi": "⟦1⟧Cá Cát⟦/1⟧ hoặc ⟦2⟧Cá Chép Bò Cạp⟦/2⟧ có thể yêu cầu 3 quả Dừa trong một ⟦3⟧nhiệm vụ Ao Cá⟦/3⟧ để tăng sức chứa của ao từ 3 lên 5 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -151,7 +151,7 @@
 },
 "b52654e556": {
 "src": "⟦1⟧Largemouth Bass⟦/1⟧",
-"vi": "⟦1⟧Cá Bass Miệng Lớn⟦/1⟧",
+"vi": "⟦1⟧Cá Vược Miệng Rộng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -233,7 +233,7 @@
 },
 "b533162eb1": {
 "src": "Don't worry, I'll take care of it all.",
-"vi": "Đừng lo, em/anh sẽ lo hết.",
+"vi": "Đừng lo, em/anh sẽ lo liệu việc đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -243,7 +243,7 @@
 },
 "b536bf5d96": {
 "src": "Even though Salmonberries are a foraged fruit, they benefit from the +10% ⟦1⟧Tiller⟦/1⟧ profession price bonus, but the bonus is too small to have an effect unless the player also has the Botanist profession (iridium quality) or ⟦2⟧Bear's Knowledge⟦/2⟧. The only exception is Salmonberries found in the Farm Cave, which do not receive the Tiller bonus unless they are combined in a stack with bush Salmonberries (see ⟦3⟧the fruit page⟦/3⟧ for details.)",
-"vi": "Dù Mâm Xôi là trái cây hái lượm, nó vẫn hưởng mức tăng giá +10% của nghề ⟦1⟧Nhà Canh Tác⟦/1⟧, nhưng mức tăng này quá nhỏ nên không tạo khác biệt trừ khi có thêm nghề Nhà Thực Vật (chất lượng Iridium) hoặc ⟦2⟧Tri Thức Loài Gấu⟦/2⟧. Ngoại lệ duy nhất là Mâm Xôi nhặt trong Hang Nông Trại sẽ không nhận thưởng Nhà Canh Tác trừ khi gộp chung một ô với Mâm Xôi hái từ bụi cây (xem ⟦3⟧trang trái cây⟦/3⟧ để biết chi tiết).",
+"vi": "Dù Mâm Xôi là trái cây hái lượm, nó vẫn hưởng mức tăng giá +10% của nghề ⟦1⟧Nhà Canh Tác⟦/1⟧, nhưng mức tăng này quá nhỏ nên không tạo khác biệt trừ khi có thêm nghề Nhà Thực Vật (chất lượng Iridium) hoặc ⟦2⟧Tri Thức Loài Gấu⟦/2⟧. Ngoại lệ duy nhất là Quả Ngấy nhặt trong Hang Nông Trại sẽ không nhận thưởng Nhà Canh Tác trừ khi gộp chung một ô với Quả Ngấy hái từ bụi cây (xem ⟦3⟧trang trái cây⟦/3⟧ để biết chi tiết).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -313,7 +313,7 @@
 },
 "b54535c9e3": {
 "src": "Sure, it's getting colder... But it's still warm enough for sports! That's all I care about.",
-"vi": "Công nhận trời bắt đầu se lạnh rồi... Nhưng vẫn thừa ấm để chơi thể thao! Tớ chỉ cần có thế thôi.",
+"vi": "Tất nhiên, trời có lạnh hơn một chút... Nhưng vẫn đủ ấm cho hoạt động thể thao! Đó là tất cả những gì em quan tâm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -334,7 +334,7 @@
 },
 "b54e4b846e": {
 "src": "⟦1⟧Mr. Qi's Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from ⟦3⟧Qi's Walnut Room⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Mũ Của Kỳ Tiên Sinh⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua từ ⟦3⟧Phòng Óc Chó Của Qi⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Mũ Của Kỳ Tiên Sinh⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua từ ⟦3⟧Phòng Óc Chó Của Kỳ⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -364,7 +364,7 @@
 },
 "b553741564": {
 "src": "Heads into ⟦1⟧the Stardrop Saloon⟦/1⟧.",
-"vi": "Đi vào ⟦1⟧Quán Rượu Stardrop⟦/1⟧.",
+"vi": "Đi vào ⟦1⟧Quán Rượu Sao Sa⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -374,7 +374,7 @@
 },
 "b554520eb2": {
 "src": "Ostriches who eat every day mature after 7 nights have passed. A mature and fed Ostrich produces an ⟦1⟧Ostrich Egg⟦/1⟧ every 7 days. An Ostrich Egg can be placed in an ⟦2⟧Ostrich Incubator⟦/2⟧ to hatch another ostrich, or sold for ⟦3/⟧.",
-"vi": "Đà Điểu được cho ăn mỗi ngày sẽ trưởng thành sau 7 đêm. Một con Đà Điểu trưởng thành và được cho ăn sẽ đẻ một quả ⟦1⟧Trứng Đà Điểu⟦/1⟧ mỗi 7 ngày. Trứng Đà Điểu có thể đặt vào ⟦2⟧Lồng Ấp Đà Điểu⟦/2⟧ để ấp thêm một con mới, hoặc bán với giá ⟦3/⟧.",
+"vi": "Đà Điểu được cho ăn mỗi ngày sẽ trưởng thành sau 7 đêm. Một con Đà Điểu trưởng thành và được cho ăn sẽ đẻ một quả ⟦1⟧Trứng Đà Điểu⟦/1⟧ mỗi 7 ngày. Trứng Đà Điểu có thể đặt vào ⟦2⟧Lò Ấp Đà Điểu⟦/2⟧ để ấp thêm một con mới, hoặc bán với giá ⟦3/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -404,7 +404,7 @@
 },
 "b555fb94c0": {
 "src": "This is one of the newer traditions in Pelican Town... but we've taken to it rather quickly. Haven't we, George?",
-"vi": "Đây là một trong những truyền thống mới ở Thị Trấn Pelican... nhưng mọi người thích nghi nhanh đấy chứ. Phải không ông George?",
+"vi": "Đây là một trong những truyền thống mới ở Thị Trấn Pelican... nhưng chúng ta hòa nhập với nó khá nhanh đấy chứ. Phải không ông George?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -474,7 +474,7 @@
 },
 "b55d36173c": {
 "src": "I'm glad you're home... It's a good night to get under the covers and stay warm.",
-"vi": "Mừng anh/chị đã về... Đêm thế này chui vào chăn ủ ấm thì còn gì bằng.",
+"vi": "Thật mừng anh/chị đã về... Đêm thế này chui vào chăn cho ấm thì tuyệt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -514,7 +514,7 @@
 },
 "b563e08867": {
 "src": "⟦1⟧Slime Incubator⟦/1⟧ (x100), ⟦2⟧Oil Maker⟦/2⟧ (x50), ⟦3⟧Cork Bobber⟦/3⟧ (x10), ⟦4⟧Wild Bait⟦/4⟧ (x5), ⟦5⟧Sturdy Ring⟦/5⟧ (x25), ⟦6⟧Monster Musk⟦/6⟧ (x30)",
-"vi": "⟦1⟧Lồng Ấp Slime⟦/1⟧ (x100), ⟦2⟧Máy Ép Dầu⟦/2⟧ (x50), ⟦3⟧Phao Câu Bần⟦/3⟧ (x10), ⟦4⟧Mồi Hoang Dã⟦/4⟧ (x5), ⟦5⟧Nhẫn Vững Chắc⟦/5⟧ (x25), ⟦6⟧Xạ Hương Quái Vật⟦/6⟧ (x30)",
+"vi": "⟦1⟧Lò Ấp Slime⟦/1⟧ (x100), ⟦2⟧Máy Ép Dầu⟦/2⟧ (x50), ⟦3⟧Phao Bần⟦/3⟧ (x10), ⟦4⟧Mồi Vạn Năng⟦/4⟧ (x5), ⟦5⟧Nhẫn Cứng Cáp⟦/5⟧ (x25), ⟦6⟧Nước Hoa Quái Vật⟦/6⟧ (x30)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -567,7 +567,7 @@
 },
 "b568e973f8": {
 "src": "All 7 Crab Pot fish are equally likely to be chosen (in all seasons).",
-"vi": "Cả 7 loài cá từ Lồng Cua đều có xác suất được chọn như nhau (trong mọi mùa).",
+"vi": "Cả 7 loài cá từ Bẫy Cua đều có xác suất được chọn như nhau (trong mọi mùa).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -648,7 +648,7 @@
 },
 "b57216b1e8": {
 "src": "⟦1⟧Artisan Goods:⟦/1⟧ ⟦2⟧Green Tea⟦/2⟧⟦3/⟧⟦4⟧Cooking:⟦/4⟧ ⟦5⟧Fish Taco⟦/5⟧, ⟦6⟧Tropical Curry⟦/6⟧⟦7/⟧⟦8⟧Flowers:⟦/8⟧ ⟦9⟧Summer Spangle⟦/9⟧",
-"vi": "⟦1⟧Hàng thủ công:⟦/1⟧ ⟦2⟧Trà Xanh⟦/2⟧⟦3/⟧⟦4⟧Món ăn:⟦/4⟧ ⟦5⟧Taco Cá⟦/5⟧, ⟦6⟧Cà Ri Nhiệt Đới⟦/6⟧⟦7/⟧⟦8⟧Hoa:⟦/8⟧ ⟦9⟧Hoa Spangle Mùa Hè⟦/9⟧",
+"vi": "⟦1⟧Hàng thủ công:⟦/1⟧ ⟦2⟧Trà Xanh⟦/2⟧⟦3/⟧⟦4⟧Món ăn:⟦/4⟧ ⟦5⟧Bánh Mỳ Kẹp Cá⟦/5⟧, ⟦6⟧Cà Ri Nhiệt Đới⟦/6⟧⟦7/⟧⟦8⟧Hoa:⟦/8⟧ ⟦9⟧Trang Kim⟦/9⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -678,7 +678,7 @@
 },
 "b577688580": {
 "src": "Stardrop Tea does not count towards the daily or weekly gift limits, and can be freely gifted even if the limits have been reached. Players can also give multiple Stardrop Teas to the same person on a single day.⟦1/⟧",
-"vi": "Trà Stardrop không tính vào giới hạn tặng quà theo ngày hoặc theo tuần, và có thể thoải mái tặng ngay cả khi đã chạm giới hạn. Anh/chị cũng có thể tặng nhiều tách Trà Stardrop cho cùng một người trong một ngày.⟦1/⟧",
+"vi": "Trà Sao Sa không tính vào giới hạn tặng quà theo ngày hoặc theo tuần, và có thể thoải mái tặng ngay cả khi đã chạm giới hạn. Anh/chị cũng có thể tặng nhiều tách Trà Sao Sa cho cùng một người trong một ngày.⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -708,7 +708,7 @@
 },
 "b57f48f0f4": {
 "src": "The ⟦1⟧Jukebox Ring⟦/1⟧ is an unobtainable ⟦2⟧ring⟦/2⟧.  The title and description suggest it would, as long as ⟦3⟧The Player⟦/3⟧ was wearing the ring, consistently play a random assortment of songs the player had already heard.",
-"vi": "⟦1⟧Nhẫn Jukebox⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ không thể sở hữu trong game. Tên gọi và mô tả cho thấy miễn là ⟦3⟧Người chơi⟦/3⟧ đeo chiếc nhẫn này, nó sẽ liên tục phát ngẫu nhiên các bản nhạc mà người chơi từng nghe.",
+"vi": "⟦1⟧Nhẫn Hộp Nhạc⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ không thể sở hữu trong game. Tên gọi và mô tả cho thấy miễn là ⟦3⟧Người chơi⟦/3⟧ đeo chiếc nhẫn này, nó sẽ liên tục phát ngẫu nhiên các bản nhạc mà người chơi từng nghe.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -718,7 +718,7 @@
 },
 "b584867996": {
 "src": "I'm just here for my annual check-up! Don't worry, I'm not preg... I mean, I'm not sick! Heh.",
-"vi": "Em chỉ tới khám sức khỏe định kỳ thôi! Đừng lo, em đâu có mang tha... ý em là, không bị ốm đau gì đâu! Hì.",
+"vi": "Em chỉ tới khám sức khỏe định kỳ thôi! Đừng lo, em không có tha... ý em là, em không bị ốm đâu! Hì.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -827,7 +827,7 @@
 },
 "b59104d147": {
 "src": "'How can I cheat the system for my own benefit?', you thought.",
-"vi": "'Làm sao để lách luật trục lợi cho bản thân đây?', ngươi đã nghĩ thế chứ gì.",
+"vi": "'Làm sao để lách luật trục lợi cho bản thân đây?', nhóc đã nghĩ thế chứ gì.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -867,7 +867,7 @@
 },
 "b598ca6786": {
 "src": "⟦1⟧All ⟦2⟧Universal Likes⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Amaranth⟦/4⟧, ⟦5⟧Pizza⟦/5⟧, ⟦6/⟧ ⟦7⟧Rainbow Shell⟦/7⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Dền⟦/4⟧, ⟦5⟧Pizza⟦/5⟧, ⟦6/⟧ ⟦7⟧Vỏ Sò Cầu Vồng⟦/7⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Rau Dền⟦/4⟧, ⟦5⟧Pizza⟦/5⟧, ⟦6/⟧ ⟦7⟧Vỏ Ốc Bảy Màu⟦/7⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -877,7 +877,7 @@
 },
 "b598ce4728": {
 "src": "⟦1⟧Rusty Spur⟦/1⟧",
-"vi": "⟦1⟧Cựa Rỉ Sét⟦/1⟧",
+"vi": "⟦1⟧Đinh Thúc Ngựa Rỉ Sét⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -958,7 +958,7 @@
 },
 "b5a83f7df0": {
 "src": "The shop closes at 4:00pm on Fridays, when ⟦1⟧Robin⟦/1⟧ and ⟦2⟧Demetrius⟦/2⟧ go to ⟦3⟧the Stardrop Saloon⟦/3⟧. By entering the house before 4:00pm and missing her during open hours, it is possible to still shop by catching her as she passes the sales counter on the way out, just as on Tuesday mornings.",
-"vi": "Cửa hàng đóng cửa lúc 16:00 vào Thứ Sáu, khi ⟦1⟧Robin⟦/1⟧ và ⟦2⟧Demetrius⟦/2⟧ đến ⟦3⟧Quán Rượu Stardrop⟦/3⟧. Nếu vào nhà trước 16:00 nhưng lỡ giờ mở cửa, anh/chị vẫn có thể mua hàng bằng cách đón đúng lúc bà đi ngang qua quầy trên đường ra ngoài, tương tự như sáng Thứ Ba.",
+"vi": "Cửa hàng đóng cửa lúc 16:00 vào Thứ Sáu, khi ⟦1⟧Robin⟦/1⟧ và ⟦2⟧Demetrius⟦/2⟧ đến ⟦3⟧Quán Rượu Sao Sa⟦/3⟧. Nếu vào nhà trước 16:00 nhưng lỡ giờ mở cửa, anh/chị vẫn có thể mua hàng bằng cách đón đúng lúc bà đi ngang qua quầy trên đường ra ngoài, tương tự như sáng Thứ Ba.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -968,7 +968,7 @@
 },
 "b5aa6f6dde": {
 "src": "Cauliflower can become a ⟦1⟧Giant Crop⟦/1⟧.",
-"vi": "Bông Cải Trắng có thể phát triển thành ⟦1⟧Cây Trồng Khổng Lồ⟦/1⟧.",
+"vi": "Súp-lơ có thể phát triển thành ⟦1⟧Cây Trồng Khổng Lồ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -979,7 +979,7 @@
 },
 "b5aaa2581c": {
 "src": "I've got a new item in stock... It's called the \"Auto-Grabber\".",
-"vi": "Cô vừa nhập một món đồ mới... Nó tên là \"Máy Thu Hoạch Tự Động\".",
+"vi": "Cô vừa nhập một món đồ mới... Nó tên là \"Máy Tự Nhặt\".",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -1099,7 +1099,7 @@
 },
 "b5bbddd50c": {
 "src": "⟦1/⟧: ⟦2⟧Apple⟦/2⟧, ⟦3⟧Blackberry⟦/3⟧, ⟦4⟧Cactus Fruit⟦/4⟧, ⟦5⟧Coconut⟦/5⟧, ⟦6⟧Cranberries⟦/6⟧, ⟦7⟧Pomegranate⟦/7⟧, or ⟦8⟧Wild Plum⟦/8⟧",
-"vi": "⟦1/⟧: ⟦2⟧Táo⟦/2⟧, ⟦3⟧Quả Mâm Xôi Đen⟦/3⟧, ⟦4⟧Quả Xương Rồng⟦/4⟧, ⟦5⟧Dừa⟦/5⟧, ⟦6⟧Nam Việt Quất⟦/6⟧, ⟦7⟧Lựu⟦/7⟧, hoặc ⟦8⟧Mận Dại⟦/8⟧",
+"vi": "⟦1/⟧: ⟦2⟧Táo⟦/2⟧, ⟦3⟧Mâm Xôi⟦/3⟧, ⟦4⟧Quả Xương Rồng⟦/4⟧, ⟦5⟧Dừa⟦/5⟧, ⟦6⟧Nam Việt Quất⟦/6⟧, ⟦7⟧Lựu⟦/7⟧, hoặc ⟦8⟧Mận Dại⟦/8⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1129,7 +1129,7 @@
 },
 "b5bfe337ee": {
 "src": "My shoes always seem to wear out this time of year. Look, my toe's poking through!",
-"vi": "Cứ tới mùa này là giày tớ lại rách te tua. Nhìn này, lòi cả ngón chân ra rồi!",
+"vi": "Mùa này giày của tớ lúc nào cũng như sắp rách ấy. Nhìn này, ngón chân tớ lòi cả ra!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1242,7 +1242,7 @@
 },
 "b5d25857ac": {
 "src": "The day after beating \"Progress Mode\" in ⟦1⟧The Stardrop Saloon⟦/1⟧, the player will receive a letter with their own Junimo Kart Arcade System attached.  The arcade machine can be placed anywhere, indoors or outdoors.",
-"vi": "Vào ngày sau khi phá đảo \"Chế độ Tiến trình\" tại ⟦1⟧Quán Rượu Stardrop⟦/1⟧, người chơi sẽ nhận được thư đính kèm Máy Arcade Junimo Kart của riêng mình. Máy có thể đặt ở bất kỳ đâu, trong nhà lẫn ngoài trời.",
+"vi": "Vào ngày sau khi phá đảo \"Chế độ Tiến trình\" tại ⟦1⟧Quán Rượu Sao Sa⟦/1⟧, người chơi sẽ nhận được thư đính kèm Máy Junimo Kart của riêng mình. Máy có thể đặt ở bất kỳ đâu, trong nhà lẫn ngoài trời.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1282,7 +1282,7 @@
 },
 "b5d9d95c73": {
 "src": "Returns ⟦1⟧home⟦/1⟧ from ⟦2⟧the Stardrop Saloon⟦/2⟧.",
-"vi": "Từ ⟦2⟧Quán Rượu Stardrop⟦/2⟧ trở về ⟦1⟧nhà⟦/1⟧.",
+"vi": "Từ ⟦2⟧Quán Rượu Sao Sa⟦/2⟧ trở về ⟦1⟧nhà⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1332,7 +1332,7 @@
 },
 "b5e531c79d": {
 "src": "⟦1⟧Red Cabbage⟦/1⟧ is a ⟦2⟧vegetable⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Red Cabbage Seeds⟦/4⟧ after 9 days. The seeds are available at ⟦5⟧Pierre's General Store⟦/5⟧ starting in Year 2, or can be found starting in Year 1 in the ⟦6⟧Skull Cavern⟦/6⟧ or ⟦7⟧Traveling Cart⟦/7⟧.",
-"vi": "⟦1⟧Bắp Cải Đỏ⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧, lớn lên từ ⟦4⟧Hạt Giống Bắp Cải Đỏ⟦/4⟧ sau 9 ngày. Hạt giống được bán tại ⟦5⟧Cửa Hàng Bách Hóa Pierre⟦/5⟧ từ Năm thứ 2, hoặc có thể tìm thấy ngay từ Năm thứ 1 trong ⟦6⟧Hang Đầu Lâu⟦/6⟧ hay ⟦7⟧Xe Hàng Lưu Động⟦/7⟧.",
+"vi": "⟦1⟧Cải Bắp Đỏ⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧, lớn lên từ ⟦4⟧Hạt Cải Bắp Đỏ⟦/4⟧ sau 9 ngày. Hạt giống được bán tại ⟦5⟧Cửa Hàng Bách Hóa Pierre⟦/5⟧ từ Năm thứ 2, hoặc có thể tìm thấy ngay từ Năm thứ 1 trong ⟦6⟧Hang Đầu Lâu⟦/6⟧ hay ⟦7⟧Xe Hàng Lưu Động⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1342,7 +1342,7 @@
 },
 "b5e67294e3": {
 "src": "Aye...  A timeless classic. Brings a tear to me eye, with every read. A fisherman can never have too many copies! Thank ye.",
-"vi": "Ài... Đúng là tác phẩm kinh điển vượt thời gian. Lần nào đọc lão cũng thấy rưng rưng. Dân chài lưới thì giữ bao nhiêu bản cũng chẳng thấy thừa! Cảm ơn cậu nhé.",
+"vi": "Ài... Đúng là tác phẩm kinh điển vượt thời gian. Lần nào đọc chú cũng thấy rưng rưng. Dân chài lưới thì giữ bao nhiêu bản cũng chẳng thấy thừa! Cảm ơn cháu nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1394,7 +1394,7 @@
 },
 "b5f3a3e0f6": {
 "src": "⟦1⟧Piña Colada⟦/1⟧⟦2/⟧⟦3⟧Artisan Goods:⟦/3⟧ ⟦4⟧Beer⟦/4⟧, ⟦5⟧Mead⟦/5⟧, ⟦6⟧Pale Ale⟦/6⟧⟦7/⟧⟦8⟧Cooking:⟦/8⟧ ⟦9⟧Glazed Yams⟦/9⟧, ⟦10⟧Parsnip Soup⟦/10⟧⟦11/⟧⟦12⟧Vegetables:⟦/12⟧ ⟦13⟧Parsnip⟦/13⟧",
-"vi": "⟦1⟧Piña Colada⟦/1⟧⟦2/⟧⟦3⟧Hàng thủ công:⟦/3⟧ ⟦4⟧Bia⟦/4⟧, ⟦5⟧Rượu Mật⟦/5⟧, ⟦6⟧Bia Nhạt⟦/6⟧⟦7/⟧⟦8⟧Món ăn:⟦/8⟧ ⟦9⟧Khoai Mỡ Mật⟦/9⟧, ⟦10⟧Súp Parsnip⟦/10⟧⟦11/⟧⟦12⟧Rau củ:⟦/12⟧ ⟦13⟧Củ Parsnip⟦/13⟧",
+"vi": "⟦1⟧Piña Colada⟦/1⟧⟦2/⟧⟦3⟧Hàng thủ công:⟦/3⟧ ⟦4⟧Bia⟦/4⟧, ⟦5⟧Rượu Mật⟦/5⟧, ⟦6⟧Bia Nhẹ⟦/6⟧⟦7/⟧⟦8⟧Món ăn:⟦/8⟧ ⟦9⟧Khoai Lang Bọc Đường⟦/9⟧, ⟦10⟧Súp Cải Vàng⟦/10⟧⟦11/⟧⟦12⟧Rau củ:⟦/12⟧ ⟦13⟧Cải Vàng⟦/13⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1456,7 +1456,7 @@
 },
 "b5f945e5e8": {
 "src": "|data-sort-value=\"Mountain fish\"|Any currently catchable ⟦1⟧Mountain fish⟦/1⟧* (1), excluding the ⟦2⟧Legend⟦/2⟧ and ⟦3⟧Legend II⟦/3⟧",
-"vi": "|data-sort-value=\"Mountain fish\"|Bất kỳ ⟦1⟧cá Dãy Núi⟦/1⟧* nào câu được vào thời điểm đó (1), trừ ⟦2⟧Cá Huyền Thoại⟦/2⟧ và ⟦3⟧Cá Huyền Thoại II⟦/3⟧",
+"vi": "|data-sort-value=\"Mountain fish\"|Bất kỳ ⟦1⟧cá Dãy Núi⟦/1⟧* nào câu được vào thời điểm đó (1), trừ ⟦2⟧Huyền Thoại⟦/2⟧ và ⟦3⟧Huyền Thoại Đệ Nhị⟦/3⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

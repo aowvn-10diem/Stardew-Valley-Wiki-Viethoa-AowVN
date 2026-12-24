@@ -21,7 +21,7 @@
 },
 "ef02c2db03": {
 "src": "250 Farming XP is gained for reading a copy of the ⟦1⟧Stardew Valley Almanac⟦/1⟧ or ⟦2⟧Book Of Stars⟦/2⟧.",
-"vi": "Đọc một cuốn ⟦1⟧Niên Giám Stardew Valley⟦/1⟧ hoặc ⟦2⟧Sách Ngôi Sao⟦/2⟧ mang lại 250 XP Trồng Trọt.",
+"vi": "Đọc một cuốn ⟦1⟧Niên Giám Thung Lũng Stardew⟦/1⟧ hoặc ⟦2⟧Sách Ngôi Sao⟦/2⟧ mang lại 250 XP Trồng Trọt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -171,7 +171,7 @@
 },
 "ef1a79db0f": {
 "src": "Hot Pepper is used in the ⟦1/⟧.",
-"vi": "Ớt Cay được dùng trong ⟦1/⟧.",
+"vi": "Ớt Hiểm được dùng trong ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -181,7 +181,7 @@
 },
 "ef24502d32": {
 "src": "The ⟦1⟧Merpeople⟦/1⟧ are creatures that live in the ⟦2⟧Ocean⟦/2⟧. The ⟦3⟧Wizard⟦/3⟧ refers to them in his dialogue at the ⟦4⟧Luau⟦/4⟧.",
-"vi": "⟦1⟧Người Cá⟦/1⟧ là những sinh vật sống dưới ⟦2⟧Đại dương⟦/2⟧. ⟦3⟧Phù Thủy⟦/3⟧ có nhắc đến họ trong lời thoại tại ⟦4⟧Tiệc Luau⟦/4⟧.",
+"vi": "⟦1⟧Người Cá⟦/1⟧ là những sinh vật sống dưới ⟦2⟧Đại dương⟦/2⟧. ⟦3⟧Phù Thủy⟦/3⟧ có nhắc đến họ trong lời thoại tại ⟦4⟧Tiệc Bãi Biển⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -191,7 +191,7 @@
 },
 "ef2660aa9e": {
 "src": "Burger Shirt",
-"vi": "Áo In Bánh Kẹp",
+"vi": "Áo Bánh Kẹp",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -251,7 +251,7 @@
 },
 "ef316b9e3e": {
 "src": "The Gold Bar may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points. A Gold Bar will never be requested until you have the ⟦5⟧Furnace⟦/5⟧ blueprints.",
-"vi": "Thỏi Vàng có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧tình bạn⟦/4⟧. Thỏi Vàng sẽ không bao giờ được yêu cầu cho đến khi anh/chị có bản thiết kế ⟦5⟧Lò Nung⟦/5⟧.",
+"vi": "Thỏi Vàng có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧tình bạn⟦/4⟧. Thỏi Vàng sẽ không bao giờ được yêu cầu cho đến khi anh/chị có bản thiết kế ⟦5⟧Lò Lửa⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -341,7 +341,7 @@
 },
 "ef408d468c": {
 "src": "Hey. I know you're smart, but I still worry about you sometimes. The world is full of monsters. Just promise me you'll be careful. I don't want to lose you.",
-"vi": "Nghe này. Em biết anh/chị thông minh, nhưng đôi khi em vẫn lo. Ngoài kia đầy quái vật. Hứa với em là sẽ cẩn thận nhé. Em không muốn mất anh/chị đâu.",
+"vi": "Này. Em biết anh/chị thông minh, nhưng đôi khi em vẫn lo. Thế giới này có đủ thứ quái vật. Hứa với em anh/chị sẽ cẩn thận nhé. Em không muốn mất anh/chị.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -403,7 +403,7 @@
 },
 "ef4b23c37c": {
 "src": "⟦1⟧Treasure Hunter⟦/1⟧",
-"vi": "⟦1⟧Thợ Săn Kho Báu⟦/1⟧",
+"vi": "⟦1⟧Thợ Săn Báu Vật⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -415,7 +415,7 @@
 },
 "ef4b9af7a1": {
 "src": "The barn houses ⟦1⟧cow⟦/1⟧s, ⟦2⟧goat⟦/2⟧s, ⟦3⟧sheep⟦/3⟧, ⟦4⟧pig⟦/4⟧s, and ⟦5⟧ostrich⟦/5⟧es. Once you have unlocked an animal by building the barn needed to house it, that animal can be placed in any other non-upgraded barns you have built as well.",
-"vi": "Chuồng Bò nuôi được ⟦1⟧bò⟦/1⟧, ⟦2⟧dê⟦/2⟧, ⟦3⟧cừu⟦/3⟧, ⟦4⟧lợn⟦/4⟧ và ⟦5⟧đà điểu⟦/5⟧. Sau khi mở khóa một loài vật bằng cách xây chuồng phù hợp, anh/chị có thể đưa loài vật đó vào bất kỳ chuồng chưa nâng cấp nào khác đã xây.",
+"vi": "Chuồng Gia Súc nuôi được ⟦1⟧bò⟦/1⟧, ⟦2⟧dê⟦/2⟧, ⟦3⟧cừu⟦/3⟧, ⟦4⟧lợn⟦/4⟧ và ⟦5⟧đà điểu⟦/5⟧. Sau khi mở khóa một loài vật bằng cách xây chuồng phù hợp, anh/chị có thể đưa loài vật đó vào bất kỳ chuồng chưa nâng cấp nào khác đã xây.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -425,7 +425,7 @@
 },
 "ef4befff5e": {
 "src": "What... you want me to clean? Make you a sandwich? *sigh*...",
-"vi": "Gì cơ... anh/em muốn em/anh dọn nhà? Làm bánh kẹp cho anh/em à? *thở dài*...",
+"vi": "Cái gì... anh/em muốn em/anh dọn dẹp? Làm bánh sandwich cho anh/em? *buồn*...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -495,7 +495,7 @@
 },
 "ef5c8e683b": {
 "src": "⟦1⟧Neptune's Glaive⟦/1⟧ is a ⟦2⟧sword weapon⟦/2⟧ that can be obtained from ⟦3⟧Fishing Treasure Chests⟦/3⟧ after reaching ⟦4⟧Fishing level 2⟦/4⟧.",
-"vi": "⟦1⟧Đao Hải Vương⟦/1⟧ là một ⟦2⟧vũ khí dạng kiếm⟦/2⟧ có thể tìm thấy trong ⟦3⟧Rương Báu Câu Cá⟦/3⟧ sau khi đạt ⟦4⟧Câu Cá cấp 2⟦/4⟧.",
+"vi": "⟦1⟧Gươm Thủy Thần⟦/1⟧ là một ⟦2⟧vũ khí dạng kiếm⟦/2⟧ có thể tìm thấy trong ⟦3⟧Rương Báu Câu Cá⟦/3⟧ sau khi đạt ⟦4⟧Câu Cá cấp 2⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -556,7 +556,7 @@
 },
 "ef6ca35097": {
 "src": "Sometimes I stop and realize that I'm nothing more than a bag of juicy, squishy flesh. But hey... that's just fine... what's life, anyway?",
-"vi": "Đôi khi em/anh dừng lại và nhận ra mình chẳng qua là một túi thịt mềm nhũn biết đi. Nhưng mà... cũng chẳng sao... đời là gì chứ?",
+"vi": "Nhiều khi em/anh dừng lại và nhận ra rằng, mình chẳng khác gì một cục thịt biết đi. Nhưng... điều đó ổn... dù gì đây cũng là cuộc sống nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -616,7 +616,7 @@
 },
 "ef74153e27": {
 "src": "⟦1⟧Wind Spire⟦/1⟧",
-"vi": "⟦1⟧Mũi Giáo Gió⟦/1⟧",
+"vi": "⟦1⟧Chóp Gió⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -628,7 +628,7 @@
 },
 "ef74a591d5": {
 "src": "Since it is more valuable than the Sandfish, it is more difficult to catch and also has a lower bite rate. Catching the Scorpion Carp requires ⟦1⟧Fishing level 4⟦/1⟧, either naturally or by using fishing ⟦2⟧Buffs⟦/2⟧.",
-"vi": "Vì có giá trị cao hơn Cá Cát, Cá Chép Bọ Cạp khó câu hơn và tỷ lệ cắn câu cũng thấp hơn. Để câu được Cá Chép Bọ Cạp, cần đạt ⟦1⟧Câu Cá cấp 4⟦/1⟧, bằng cấp độ tự nhiên hoặc nhờ ⟦2⟧Hiệu ứng⟦/2⟧ tăng Câu Cá.",
+"vi": "Vì có giá trị cao hơn Cá Cát, Cá Chép Bò Cạp khó câu hơn và tỷ lệ cắn câu cũng thấp hơn. Để câu được Cá Chép Bò Cạp, cần đạt ⟦1⟧Câu Cá cấp 4⟦/1⟧, bằng cấp độ tự nhiên hoặc nhờ ⟦2⟧Hiệu ứng⟦/2⟧ tăng Câu Cá.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -638,7 +638,7 @@
 },
 "ef750deedd": {
 "src": "The Warp Totem: Desert is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Tượng Dịch Chuyển: Sa Mạc không được sử dụng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Cọc Dịch Chuyển: Sa Mạc không được sử dụng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -658,7 +658,7 @@
 },
 "ef76e4b188": {
 "src": "(Could these be the fabled dwarf-men, mentioned by M. Jasper in his 'Famous Journeys'?)",
-"vi": "(Chẳng lẽ đây là tộc người lùn trong truyền thuyết mà M. Jasper từng nhắc đến trong cuốn 'Những Chuyến Du Hành Trứ Danh'?)",
+"vi": "(Chẳng lẽ đây là tộc người lùn trong truyền thuyết mà M. Ngọc Thạch Anh từng nhắc đến trong cuốn 'Những Chuyến Du Hành Trứ Danh'?)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -759,7 +759,7 @@
 },
 "ef89353f13": {
 "src": "What's going on out there? Any action? I gotta stay here with my grandparents...",
-"vi": "Ngoài kia có chuyện gì thế? Có gì gay cấn không? Tớ phải ở nhà trông ông bà rồi...",
+"vi": "Ngoài kia có chuyện gì thế? Có gì gay cấn không? Em phải ở nhà trông ông bà rồi...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -811,7 +811,7 @@
 },
 "ef913425b3": {
 "src": "Increases fire rate and movement speed, and causes three bullets to be fired at once in a cone. Effectively a combination of the machine gun, shotgun and coffee (although fire-rate and movement speed bonuses are slightly lower than from coffee/machine gun). With max boots/gun upgrades, this item is only a minor buff.  Lasts about 24 seconds.",
-"vi": "Tăng tốc độ bắn, tốc độ di chuyển và bắn 3 viên đạn cùng lúc theo hình nón. Về cơ bản là sự kết hợp của Súng Máy, Súng Săn và Cà Phê (dù mức tăng tốc độ bắn và di chuyển thấp hơn một chút so với Cà Phê/Súng Máy). Khi đã nâng cấp tối đa giày và súng, vật phẩm này chỉ mang lại hiệu quả tăng cường nhỏ. Kéo dài khoảng 24 giây.",
+"vi": "Tăng tốc độ bắn, tốc độ di chuyển và bắn 3 viên đạn cùng lúc theo hình nón. Về cơ bản là sự kết hợp của Súng Máy, Súng Săn và Cà-phê (dù mức tăng tốc độ bắn và di chuyển thấp hơn một chút so với Cà-phê/Súng Máy). Khi đã nâng cấp tối đa giày và súng, vật phẩm này chỉ mang lại hiệu quả tăng cường nhỏ. Kéo dài khoảng 24 giây.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -881,7 +881,7 @@
 },
 "ef9a16ec6a": {
 "src": "Sashimi may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. ⟦5⟧Linus⟦/5⟧ may randomly send one Sashimi in the mail as a gift. One Sashimi may be received from opening a ⟦6⟧Mystery Box⟦/6⟧.",
-"vi": "Sashimi có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. ⟦5⟧Linus⟦/5⟧ đôi khi gửi tặng một phần Sashimi qua thư. Cũng có thể nhận được một phần Sashimi khi mở ⟦6⟧Hộp Bí Ẩn⟦/6⟧.",
+"vi": "Gỏi Cá Sống có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. ⟦5⟧Linus⟦/5⟧ đôi khi gửi tặng một phần Gỏi Cá Sống qua thư. Cũng có thể nhận được một phần Gỏi Cá Sống khi mở ⟦6⟧Hộp Bí Ẩn⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -911,7 +911,7 @@
 },
 "ef9ce435bb": {
 "src": "Starting ⟦1⟧Summer⟦/1⟧ 1 of year 1 there is a 10% chance for a Warp Totem: Farm to replace ⟦2⟧Clay⟦/2⟧ in an ⟦3⟧Artifact Spot⟦/3⟧.",
-"vi": "Từ ngày 1 ⟦1⟧Mùa Hè⟦/1⟧, Năm thứ 1 trở đi, có 10% cơ hội Tượng Dịch Chuyển: Nông Trại thay thế ⟦2⟧Đất Sét⟦/2⟧ tại một ⟦3⟧Điểm Cổ Vật⟦/3⟧.",
+"vi": "Từ ngày 1 ⟦1⟧Mùa Hè⟦/1⟧, Năm thứ 1 trở đi, có 10% cơ hội Cọc Dịch Chuyển: Nông Trại thay thế ⟦2⟧Đất Sét⟦/2⟧ tại một ⟦3⟧Điểm Cổ Vật⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -971,7 +971,7 @@
 },
 "efac4263da": {
 "src": "⟦1⟧Abby's Planchette⟦/1⟧",
-"vi": "⟦1⟧Bàn Cầu Cơ Của Abby⟦/1⟧",
+"vi": "⟦1⟧Quân Cầu Cơ Của Abby⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1001,7 +1001,7 @@
 },
 "efaf01f16b": {
 "src": "Driftwood may be ⟦1⟧recycled⟦/1⟧ into ⟦2⟧Wood⟦/2⟧ or ⟦3⟧Coal⟦/3⟧, or ⟦4⟧chipped⟦/4⟧ into ⟦5⟧Wood⟦/5⟧.",
-"vi": "Gỗ Trôi có thể ⟦1⟧tái chế⟦/1⟧ thành ⟦2⟧Gỗ⟦/2⟧ hoặc ⟦3⟧Than⟦/3⟧, hoặc ⟦4⟧băm vụn⟦/4⟧ thành ⟦5⟧Gỗ⟦/5⟧.",
+"vi": "Gỗ Trôi Giạt có thể ⟦1⟧tái chế⟦/1⟧ thành ⟦2⟧Gỗ⟦/2⟧ hoặc ⟦3⟧Than Đá⟦/3⟧, hoặc ⟦4⟧băm vụn⟦/4⟧ thành ⟦5⟧Gỗ⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1021,7 +1021,7 @@
 },
 "efb724fe45": {
 "src": "Shadow people are beings that cannot stand the light. They fought in the Elemental Wars when the Dwarves invaded their ancestral home deep underground. ⟦1⟧Krobus⟦/1⟧ is a shadow person who can be found living in ⟦2⟧The Sewers⟦/2⟧. Most of the shadow people encountered in the game are ⟦3⟧monsters⟦/3⟧ found in ⟦4⟧the Mines⟦/4⟧, known as ⟦5⟧Shadow Brute⟦/5⟧s and ⟦6⟧Shadow Shaman⟦/6⟧s. Humans also call them Void Spirits.",
-"vi": "Người Bóng Tối là những sinh vật không thể chịu được ánh sáng. Họ đã tham chiến trong Cuộc chiến Nguyên tố khi Người Lùn xâm chiếm quê hương tổ tiên sâu dưới lòng đất của họ. ⟦1⟧Krobus⟦/1⟧ là một người bóng tối sống tại ⟦2⟧Cống Ngầm⟦/2⟧. Hầu hết người bóng tối gặp trong game là ⟦3⟧quái vật⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧, được gọi là ⟦5⟧Du Côn Bóng Tối⟦/5⟧ và ⟦6⟧Pháp Sư Bóng Tối⟦/6⟧. Con người cũng gọi họ là Tinh Linh Hư Không.",
+"vi": "Người Bóng là những sinh vật không thể chịu được ánh sáng. Họ đã tham chiến trong Cuộc chiến Nguyên tố khi Người Lùn xâm chiếm quê hương tổ tiên sâu dưới lòng đất của họ. ⟦1⟧Krobus⟦/1⟧ là một người bóng tối sống tại ⟦2⟧Cống Ngầm⟦/2⟧. Hầu hết người bóng tối gặp trong game là ⟦3⟧quái vật⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧, được gọi là ⟦5⟧Du Côn Bóng Tối⟦/5⟧ và ⟦6⟧Pháp Sư Bóng Tối⟦/6⟧. Con người cũng gọi họ là Tinh Linh Hư Không.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1051,7 +1051,7 @@
 },
 "efbcb6f1a5": {
 "src": "Winter is a great time to read books and play the piano. Remember to pause and enjoy a quiet moment or two.",
-"vi": "Đông là mùa tuyệt để đọc sách và chơi dương cầm. Nhớ dừng lại tận hưởng một hai khoảnh khắc tĩnh lặng nhé.",
+"vi": "Mùa đông là quãng thời gian tuyệt vời để đọc sách và chơi dương cầm. Nhớ ngừng lại để tận hưởng một vài khoảnh khắc tĩnh lặng nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1071,7 +1071,7 @@
 },
 "efc3c0f85e": {
 "src": "It's a quiet little town, so it's very exciting when someone new moves in! Having a farmer around could really change things.",
-"vi": "Thị trấn này nhỏ bé yên bình lắm, nên hễ có người mới dọn về là cả làng rộn ràng hẳn lên! Có thêm nông dân chắc mọi thứ sẽ đổi khác nhiều đấy.",
+"vi": "Đây vốn là một thị trấn nhỏ bình yên, nên mọi người rất hào hứng mỗi khi có người mới chuyển đến! Thêm một nông dân thực sự có thể thay đổi mọi thứ đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1173,7 +1173,7 @@
 },
 "efd3b4252b": {
 "src": "⟦1⟧Qi's Secret Walnut Room⟦/1⟧ for ⟦2/⟧",
-"vi": "⟦1⟧Phòng Hạt Óc Chó Bí Mật Của Qi⟦/1⟧ với giá ⟦2/⟧",
+"vi": "⟦1⟧Phòng Hạt Óc Chó Bí Mật Của Kỳ⟦/1⟧ với giá ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,
@@ -1213,7 +1213,7 @@
 },
 "efd90685df": {
 "src": "The ⟦1⟧Stump Brazier⟦/1⟧ is a ⟦2⟧crafted lighting item⟦/2⟧ that can be placed indoors or outdoors.  Right-clicking on the brazier toggles the fire on and off. When toggled on, the brazier influences a radius of approximately 7 tiles with a moderate amount of light.",
-"vi": "⟦1⟧Lò Than Gốc Cây⟦/1⟧ là một ⟦2⟧vật phẩm chiếu sáng chế tạo⟦/2⟧ có thể đặt trong nhà hoặc ngoài trời. Nhấp chuột phải vào lò để bật hoặc tắt lửa. Khi bật, lò tỏa ánh sáng dịu trong bán kính khoảng 7 ô.",
+"vi": "⟦1⟧Bệ Lửa Từ Gốc Cây⟦/1⟧ là một ⟦2⟧vật phẩm chiếu sáng chế tạo⟦/2⟧ có thể đặt trong nhà hoặc ngoài trời. Nhấp chuột phải vào lò để bật hoặc tắt lửa. Khi bật, lò tỏa ánh sáng dịu trong bán kính khoảng 7 ô.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1274,7 +1274,7 @@
 },
 "efe35682b7": {
 "src": "All ⟦1⟧Cooking⟦/1⟧ ⟦2⟧(except ⟦3⟧Bread⟦/3⟧, ⟦4⟧Fried Egg⟦/4⟧, ⟦5⟧Seafoam Pudding⟦/5⟧ ⟦6/⟧ ⟦7⟧Strange Bun⟦/7⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Món ăn⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Bánh Mì⟦/3⟧, ⟦4⟧Trứng Ốp La⟦/4⟧, ⟦5⟧Bánh Pudding Bọt Biển⟦/5⟧ ⟦6/⟧ ⟦7⟧Bánh Lạ⟦/7⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Món ăn⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Bánh Mỳ⟦/3⟧, ⟦4⟧Trứng Rán⟦/4⟧, ⟦5⟧Bánh Pudding Bọt Biển⟦/5⟧ ⟦6/⟧ ⟦7⟧Bánh Bao Kỳ Lạ⟦/7⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1364,7 +1364,7 @@
 },
 "efed60c0a1": {
 "src": "Crab pots make on average ⟦1/⟧/day in freshwater and ⟦2/⟧/day in the ocean, assuming all ⟦3⟧trash⟦/3⟧ is ⟦4⟧recycled⟦/4⟧ and sold. This number can be increased to about ⟦5/⟧/day for freshwater or ⟦6/⟧/day for the ocean if all ⟦7⟧fish⟦/7⟧ that are worth less than ⟦8/⟧ are converted into ⟦9⟧Sashimi⟦/9⟧ and the ⟦10⟧Mariner⟦/10⟧ profession is chosen. Note that all of these numbers are multiplied by 1.25 if the player has the power obtained from ⟦11⟧The Art O' Crabbing⟦/11⟧.⟦12/⟧",
-"vi": "Lồng Cua mang lại trung bình ⟦1/⟧/ngày ở nước ngọt và ⟦2/⟧/ngày ở biển, giả sử toàn bộ ⟦3⟧rác⟦/3⟧ đều được ⟦4⟧tái chế⟦/4⟧ và đem bán. Con số này có thể tăng lên khoảng ⟦5/⟧/ngày ở nước ngọt hoặc ⟦6/⟧/ngày ở biển nếu tất cả ⟦7⟧cá⟦/7⟧ có giá trị dưới ⟦8/⟧ được chế biến thành ⟦9⟧Sashimi⟦/9⟧ và người chơi chọn nghề ⟦10⟧Thợ Lặn⟦/10⟧. Lưu ý rằng toàn bộ các con số trên sẽ được nhân thêm 1,25 nếu người chơi có năng lực từ cuốn sách ⟦11⟧Nghệ Thuật Bắt Cua⟦/11⟧.⟦12/⟧",
+"vi": "Bẫy Cua mang lại trung bình ⟦1/⟧/ngày ở nước ngọt và ⟦2/⟧/ngày ở biển, giả sử toàn bộ ⟦3⟧rác⟦/3⟧ đều được ⟦4⟧tái chế⟦/4⟧ và đem bán. Con số này có thể tăng lên khoảng ⟦5/⟧/ngày ở nước ngọt hoặc ⟦6/⟧/ngày ở biển nếu tất cả ⟦7⟧cá⟦/7⟧ có giá trị dưới ⟦8/⟧ được chế biến thành ⟦9⟧Gỏi Cá Sống⟦/9⟧ và người chơi chọn nghề ⟦10⟧Thợ Lặn⟦/10⟧. Lưu ý rằng toàn bộ các con số trên sẽ được nhân thêm 1,25 nếu người chơi có năng lực từ cuốn sách ⟦11⟧Nghệ Thuật Bắt Cua⟦/11⟧.⟦12/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1404,7 +1404,7 @@
 },
 "eff3b29a18": {
 "src": "⟦1/⟧ ⟦2⟧Leah⟦/2⟧ likes ⟦3⟧Driftwood⟦/3⟧, ⟦4⟧Spring Onion⟦/4⟧; hates ⟦5⟧Void Egg⟦/5⟧",
-"vi": "⟦1/⟧ ⟦2⟧Leah⟦/2⟧ thích ⟦3⟧Gỗ Trôi⟦/3⟧, ⟦4⟧Hành Lá⟦/4⟧; ghét ⟦5⟧Trứng Hư Không⟦/5⟧",
+"vi": "⟦1/⟧ ⟦2⟧Leah⟦/2⟧ thích ⟦3⟧Gỗ Trôi Giạt⟦/3⟧, ⟦4⟧Hành Ta⟦/4⟧; ghét ⟦5⟧Trứng Hư Không⟦/5⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1414,7 +1414,7 @@
 },
 "eff4c6b669": {
 "src": "The green rectangle increases in size with higher fishing skill level. The total number of pixels of the entire rectangle is 568. At Fishing level 0, the bar size has a length of 96 pixels. This is increased by 8 pixels for every increase in fishing level, so that at level 10, the bar size has a length of 176 pixels. The bar size can be further increased by using either the ⟦1⟧Cork Bobber⟦/1⟧ or ⟦2⟧Deluxe Bait⟦/2⟧ or increasing the fishing level past level 10 by using an enchant at the ⟦3⟧Forge⟦/3⟧ or with food ⟦4⟧buffs⟦/4⟧. The maximum possible bar size is therefore 308 pixels, which can be achieved using the ⟦5⟧Advanced Iridium Rod⟦/5⟧ and having level 10 fishing, using 2 cork bobbers, using deluxe bait, using the Master Enchant at the Forge, and eating ⟦6⟧Seafoam Pudding⟦/6⟧ with ⟦7⟧Qi Seasoning⟦/7⟧ and a dish with the Shrimp ingredient from the ⟦8⟧Chef⟦/8⟧ at the Desert Festival. Outside of the ⟦9⟧Desert Festival⟦/9⟧, the maximum possible bar size is 284 pixels, exactly half of the total number of pixels of the rectangle.",
-"vi": "Thanh chữ nhật xanh lá sẽ dài ra khi cấp kỹ năng Câu Cá tăng lên. Tổng chiều cao của toàn bộ khung chữ nhật là 568 pixel. Ở cấp Câu Cá 0, thanh câu dài 96 pixel. Mỗi cấp Câu Cá tăng thêm 8 pixel, nên ở cấp 10 thanh câu dài 176 pixel. Có thể tăng thêm độ dài thanh câu bằng cách dùng ⟦1⟧Phao Câu Bần⟦/1⟧ hoặc ⟦2⟧Mồi Cao Cấp⟦/2⟧, hoặc đẩy cấp Câu Cá vượt quá cấp 10 bằng phù phép tại ⟦3⟧Lò Rèn⟦/3⟧ hay dùng ⟦4⟧hiệu ứng⟦/4⟧ từ thức ăn. Vì vậy, độ dài thanh câu tối đa có thể đạt là 308 pixel, khi dùng ⟦5⟧Cần Câu Iridium Nâng Cao⟦/5⟧ ở cấp Câu Cá 10, gắn 2 Phao Câu Bần, dùng Mồi Cao Cấp, phù phép Bậc Thầy tại Lò Rèn, và ăn ⟦6⟧Bánh Pudding Bọt Biển⟦/6⟧ kèm ⟦7⟧Gia Vị Qi⟦/7⟧ cùng một món có nguyên liệu Tôm từ ⟦8⟧Đầu bếp⟦/8⟧ tại Lễ Hội Sa Mạc. Ngoài dịp ⟦9⟧Lễ Hội Sa Mạc⟦/9⟧, độ dài thanh câu tối đa là 284 pixel, đúng bằng một nửa tổng chiều cao của khung chữ nhật.",
+"vi": "Thanh chữ nhật xanh lá sẽ dài ra khi cấp kỹ năng Câu Cá tăng lên. Tổng chiều cao của toàn bộ khung chữ nhật là 568 pixel. Ở cấp Câu Cá 0, thanh câu dài 96 pixel. Mỗi cấp Câu Cá tăng thêm 8 pixel, nên ở cấp 10 thanh câu dài 176 pixel. Có thể tăng thêm độ dài thanh câu bằng cách dùng ⟦1⟧Phao Bần⟦/1⟧ hoặc ⟦2⟧Mồi Cao Cấp⟦/2⟧, hoặc đẩy cấp Câu Cá vượt quá cấp 10 bằng phù phép tại ⟦3⟧Lò Rèn⟦/3⟧ hay dùng ⟦4⟧hiệu ứng⟦/4⟧ từ thức ăn. Vì vậy, độ dài thanh câu tối đa có thể đạt là 308 pixel, khi dùng ⟦5⟧Cần Iridium Nâng Cao⟦/5⟧ ở cấp Câu Cá 10, gắn 2 Phao Bần, dùng Mồi Cao Cấp, phù phép Bậc Thầy tại Lò Rèn, và ăn ⟦6⟧Bánh Pudding Bọt Biển⟦/6⟧ kèm ⟦7⟧Gia Vị Của Kỳ⟦/7⟧ cùng một món có nguyên liệu Tôm từ ⟦8⟧Đầu bếp⟦/8⟧ tại Lễ Hội Sa Mạc. Ngoài dịp ⟦9⟧Lễ Hội Sa Mạc⟦/9⟧, độ dài thanh câu tối đa là 284 pixel, đúng bằng một nửa tổng chiều cao của khung chữ nhật.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1444,7 +1444,7 @@
 },
 "effae4a3ea": {
 "src": "I don't mind the rain. Sure, I can't watch the planes go by, but I can still listen to the radio chatter. It makes the whole thing a little more mysterious.",
-"vi": "Em/Anh chẳng ngại mưa đâu. Đúng là không ngắm máy bay bay qua được, nhưng vẫn nghe sóng liên lạc trên đài mà. Như thế mọi thứ càng thêm phần bí ẩn.",
+"vi": "Em/Anh không ngại trời mưa đâu. Đúng là không ngắm được máy bay bay qua, nhưng ít nhất em/anh vẫn nghe được tiếng đàm thoại trên radio. Nghe trong ngày mưa khiến mọi thứ huyền bí hơn một chút.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

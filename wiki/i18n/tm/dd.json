@@ -1,7 +1,7 @@
 {
 "dd0196b22f": {
 "src": "Note that item quality, base sell price, and edibility (healing effect) are the three determining factors of the Governor's reaction. ⟦1⟧Profession bonuses⟦/1⟧ that increase the sell price of items (such as ⟦2⟧Rancher⟦/2⟧, ⟦3⟧Angler⟦/3⟧, etc.) are not considered in the game's calculations.⟦4/⟧",
-"vi": "Lưu ý rằng chất lượng vật phẩm, giá bán cơ bản và độ ăn được (hiệu quả hồi phục) là ba yếu tố quyết định phản ứng của Thống đốc. Các ⟦1⟧phần thưởng nghề nghiệp⟦/1⟧ giúp tăng giá bán vật phẩm (như ⟦2⟧Nhà Chăn Nuôi⟦/2⟧, ⟦3⟧Cá Cần Câu⟦/3⟧, v.v.) không được tính vào phép tính của trò chơi.⟦4/⟧",
+"vi": "Lưu ý rằng chất lượng vật phẩm, giá bán cơ bản và độ ăn được (hiệu quả hồi phục) là ba yếu tố quyết định phản ứng của Thủ Hiến. Các ⟦1⟧phần thưởng nghề nghiệp⟦/1⟧ giúp tăng giá bán vật phẩm (như ⟦2⟧Nhà Chăn Nuôi⟦/2⟧, ⟦3⟧Cá Lồng Đèn⟦/3⟧, v.v.) không được tính vào phép tính của trò chơi.⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -21,7 +21,7 @@
 },
 "dd08ea43cf": {
 "src": "⟦1⟧Tomato Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Cà Chua⟦/1⟧",
+"vi": "⟦1⟧Hạt Cà Chua⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -43,7 +43,7 @@
 },
 "dd0b3417b0": {
 "src": "If I watch more TV maybe I can forget about life. That would be relaxing.",
-"vi": "Xem TV nhiều vào biết đâu anh quên được đời. Thế cũng nhàn.",
+"vi": "Nếu anh xem TV nhiều hơn có lẽ anh sẽ quên được cuộc đời thực. Như thế thật thoải mái.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -85,7 +85,7 @@
 },
 "dd1083c32f": {
 "src": "The ⟦1⟧Amphibian Fossil⟦/1⟧ is an ⟦2⟧Artifact⟦/2⟧ that can be found from:",
-"vi": "⟦1⟧Hóa Thạch Lưỡng Cư⟦/1⟧ là một ⟦2⟧Cổ Vật⟦/2⟧ có thể tìm thấy từ:",
+"vi": "⟦1⟧Hóa Thạch Loài Lưỡng Cư⟦/1⟧ là một ⟦2⟧Cổ Vật⟦/2⟧ có thể tìm thấy từ:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -117,7 +117,7 @@
 },
 "dd13ec1712": {
 "src": "⟦1⟧Algae Soup⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.  It may also be dropped by a ⟦5⟧Mutant Grub⟦/5⟧ (10% chance).",
-"vi": "⟦1⟧Súp Tảo⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Có thể chế biến bằng gian bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Món này cũng có thể rơi ra từ ⟦5⟧Ấu Trùng Đột Biến⟦/5⟧ (tỉ lệ 10%).",
+"vi": "⟦1⟧Súp Tảo Biển⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Có thể chế biến bằng gian bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Món này cũng có thể rơi ra từ ⟦5⟧Ấu Trùng Đột Biến⟦/5⟧ (tỉ lệ 10%).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -127,7 +127,7 @@
 },
 "dd14311201": {
 "src": "⟦1⟧Mussel⟦/1⟧",
-"vi": "⟦1⟧Vẹm⟦/1⟧",
+"vi": "⟦1⟧Trai⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 8,
@@ -279,7 +279,7 @@
 },
 "dd2ad8105d": {
 "src": "Two Sandfish may be requested by ⟦1⟧Dorado⟦/1⟧, ⟦2⟧Lingcod⟦/2⟧, or ⟦3⟧Pike⟦/3⟧ in a ⟦4⟧Fish Pond quest⟦/4⟧ to increase the capacity of the pond from 7 to 10.",
-"vi": "Hai con Cá Cát có thể được ⟦1⟧Cá Dorado⟦/1⟧, ⟦2⟧Cá Lingcod⟦/2⟧ hoặc ⟦3⟧Cá Chó⟦/3⟧ yêu cầu trong một ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 7 lên 10 con.",
+"vi": "Hai con Cá Cát có thể được ⟦1⟧Cá Dorado⟦/1⟧, ⟦2⟧Cá Tuyết Trâu⟦/2⟧ hoặc ⟦3⟧Cá Măng⟦/3⟧ yêu cầu trong một ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 7 lên 10 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -299,7 +299,7 @@
 },
 "dd2b520732": {
 "src": "The Santa Hat outfit also includes the ⟦1/⟧ ⟦2⟧Fancy Red Blouse⟦/2⟧ and ⟦3/⟧ ⟦4⟧Shorts⟦/4⟧ (dyed RGB value ⟦5⟧139,255,99⟦/5⟧).⟦6/⟧",
-"vi": "Bộ trang phục Mũ Giáng Sinh còn đi kèm ⟦1/⟧ ⟦2⟧Áo Kiểu Đỏ Sang Trọng⟦/2⟧ và ⟦3/⟧ ⟦4⟧Quần Short⟦/4⟧ (nhuộm mã màu RGB ⟦5⟧139,255,99⟦/5⟧).⟦6/⟧",
+"vi": "Bộ trang phục Mũ Ông Già Tuyết còn đi kèm ⟦1/⟧ ⟦2⟧Áo Kiểu Đỏ Sang Trọng⟦/2⟧ và ⟦3/⟧ ⟦4⟧Quần Short⟦/4⟧ (nhuộm mã màu RGB ⟦5⟧139,255,99⟦/5⟧).⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -411,7 +411,7 @@
 },
 "dd42278cbc": {
 "src": "⟦1⟧Wizard Dresser⟦/1⟧",
-"vi": "⟦1⟧Tủ Ngăn Kéo Phù Thủy⟦/1⟧",
+"vi": "⟦1⟧Tủ Phù Thủy⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -441,7 +441,7 @@
 },
 "dd48392c35": {
 "src": "...Hmm? Do you want something from me?",
-"vi": "...Hừm? Cháu cần gì ở chú à?",
+"vi": "...Hừm? Cháu muốn gì từ chú à?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -451,7 +451,7 @@
 },
 "dd4e921d13": {
 "src": "⟦1⟧Complete Breakfast⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.",
-"vi": "⟦1⟧Bữa Sáng Thịnh Soạn⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến trong bếp của ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
+"vi": "⟦1⟧Bữa Sáng Hoàn Chỉnh⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến trong bếp của ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -572,7 +572,7 @@
 },
 "dd6440877c": {
 "src": "⟦1⟧Sloth Skeleton R⟦/1⟧",
-"vi": "⟦1⟧Bộ Xương Lười R⟦/1⟧",
+"vi": "⟦1⟧Xương Lười R⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -592,7 +592,7 @@
 },
 "dd675025b3": {
 "src": "The Galaxy Soul is used in the ⟦1⟧Forge⟦/1⟧ to upgrade a Galaxy Weapon into an Infinity Weapon. The player must upgrade a Galaxy Weapon 3 times, consuming 3 Galaxy Souls and 60 ⟦2⟧Cinder Shard⟦/2⟧s in total.",
-"vi": "Hồn Thiên Hà được dùng tại ⟦1⟧Lò Rèn⟦/1⟧ để nâng cấp Vũ Khí Thiên Hà thành Vũ Khí Vô Cực. Người chơi phải nâng cấp Vũ Khí Thiên Hà 3 lần, tiêu tốn tổng cộng 3 Hồn Thiên Hà và 60 ⟦2⟧Mảnh Than Xỉ⟦/2⟧.",
+"vi": "Hồn Ngân Hà được dùng tại ⟦1⟧Lò Rèn⟦/1⟧ để nâng cấp Vũ Khí Ngân Hà thành Vũ Khí Vô Cực. Người chơi phải nâng cấp Vũ Khí Ngân Hà 3 lần, tiêu tốn tổng cộng 3 Hồn Ngân Hà và 60 ⟦2⟧Mảnh Than Xỉ⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -622,7 +622,7 @@
 },
 "dd7052f7e5": {
 "src": "Chowder is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Fringed Vest⟦/2⟧.  ⟦3/⟧",
-"vi": "Súp Đặc được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra chiếc ⟦2⟧Áo Ghi Lê Tua Rua⟦/2⟧ có thể nhuộm màu. ⟦3/⟧",
+"vi": "Súp Nghêu được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra chiếc ⟦2⟧Áo Ghi Lê Tua Rua⟦/2⟧ có thể nhuộm màu. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -693,7 +693,7 @@
 },
 "dd7a65635e": {
 "src": "The countryside looks more interesting on a day like this, don't you think?",
-"vi": "Đồng quê những ngày thế này trông thú vị hơn hẳn, anh/chị có thấy vậy không?",
+"vi": "Đồng quê trông thú vị hơn vào những ngày thế này, anh/chị có nghĩ thế không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -776,7 +776,7 @@
 },
 "dd8fec077f": {
 "src": "⟦1/⟧ ⟦2⟧Amaranth⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Dền⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Rau Dền⟦/2⟧",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -848,7 +848,7 @@
 },
 "dd9de933c4": {
 "src": "The forest encroaches on the land, limiting farming space. However, there are renewable stumps on the west edge of the map, and seasonal ⟦1⟧forage⟦/1⟧ items spawn there as well. There is a type of ⟦2⟧weed⟦/2⟧ which spawns on this farm, which looks unique and will always drop ⟦3⟧mixed seeds⟦/3⟧ when cut.",
-"vi": "Rừng lấn vào đất nông trại làm thu hẹp diện tích canh tác. Tuy nhiên, có các gốc cây tái tạo ở rìa phía tây bản đồ cùng vật phẩm ⟦1⟧hái lượm⟦/1⟧ theo mùa xuất hiện tại đó. Có một loại ⟦2⟧cỏ dại⟦/2⟧ đặc trưng mọc trên nông trại này, khi cắt sẽ luôn rơi ra ⟦3⟧Hạt Giống Hỗn Hợp⟦/3⟧.",
+"vi": "Rừng lấn vào đất nông trại làm thu hẹp diện tích canh tác. Tuy nhiên, có các gốc cây tái tạo ở rìa phía tây bản đồ cùng vật phẩm ⟦1⟧hái lượm⟦/1⟧ theo mùa xuất hiện tại đó. Có một loại ⟦2⟧cỏ dại⟦/2⟧ đặc trưng mọc trên nông trại này, khi cắt sẽ luôn rơi ra ⟦3⟧Hạt Giống Tổng Hợp⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -878,7 +878,7 @@
 },
 "dd9eef4b8d": {
 "src": "Placing a ⟦1⟧Wicked Statue⟦/1⟧ inside the slime hutch prevents the Witch from cursing it.",
-"vi": "Đặt một ⟦1⟧Tượng Quỷ Quái⟦/1⟧ bên trong Nhà Nuôi Slime sẽ ngăn Mụ Phù Thủy yểm bùa lên nhà nuôi.",
+"vi": "Đặt một ⟦1⟧Bức Tượng Gớm Ghiếc⟦/1⟧ bên trong Chòi Nuôi Slime sẽ ngăn Mụ Phù Thủy yểm bùa lên nhà nuôi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -898,7 +898,7 @@
 },
 "dda3aa3ecb": {
 "src": "I'll be honest. I don't want to dance with you.",
-"vi": "Em nói thật nhé. Em không muốn nhảy với anh/chị đâu.",
+"vi": "Chị nói thật nhé. Chị không muốn nhảy với em.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -918,7 +918,7 @@
 },
 "dda7e909bd": {
 "src": "⟦1⟧Fried Egg⟦/1⟧",
-"vi": "⟦1⟧Trứng Ốp La⟦/1⟧",
+"vi": "⟦1⟧Trứng Rán⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -990,7 +990,7 @@
 },
 "ddbafd48ad": {
 "src": "Joja Cola",
-"vi": "Nước Ngọt Joja",
+"vi": "Joja Cola",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1050,7 +1050,7 @@
 },
 "ddc140b2bb": {
 "src": "I guess winter is a good time to work on my gadgets.",
-"vi": "Chắc mùa đông là lúc hợp để em vùi đầu vào mấy món đồ.",
+"vi": "Em đoán mùa đông là khoảng thời gian tốt để chú tâm vào đống đồ điện tử của em.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1070,7 +1070,7 @@
 },
 "ddc326a0b5": {
 "src": "The path will lead the player around the house, through town, and ultimately to a secret ⟦1⟧Solid Gold Lewis⟦/1⟧ statue hidden behind ⟦2⟧Mayor Lewis'⟦/2⟧ house.  To find the statue and take it into the player's inventory, simply stand on the destination tile and right-click on the ground.",
-"vi": "Lộ trình này sẽ dẫn người chơi vòng quanh ngôi nhà, xuyên qua thị trấn và cuối cùng tới bức tượng bí mật ⟦1⟧Lewis Vàng Khối⟦/1⟧ giấu sau nhà ⟦2⟧Thị trưởng Lewis⟦/2⟧. Để tìm và cất tượng vào túi đồ, chỉ cần đứng tại ô đích và nhấp chuột phải xuống mặt đất.",
+"vi": "Lộ trình này sẽ dẫn người chơi vòng quanh ngôi nhà, xuyên qua thị trấn và cuối cùng tới bức tượng bí mật ⟦1⟧Tượng Lewis Bằng Vàng Ròng⟦/1⟧ giấu sau nhà ⟦2⟧Thị trưởng Lewis⟦/2⟧. Để tìm và cất tượng vào túi đồ, chỉ cần đứng tại ô đích và nhấp chuột phải xuống mặt đất.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1080,7 +1080,7 @@
 },
 "ddc553edeb": {
 "src": "Once per day from the ⟦1⟧Statue Of True Perfection⟦/1⟧.",
-"vi": "Một mảnh mỗi ngày từ ⟦1⟧Tượng Hoàn Hảo Đích Thực⟦/1⟧.",
+"vi": "Một mảnh mỗi ngày từ ⟦1⟧Tượng Chân Hoàn Mỹ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1100,7 +1100,7 @@
 },
 "ddc75bb769": {
 "src": "⟦1⟧Maple Bar⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧. It may rotate into stock at the ⟦5⟧Traveling Cart⟦/5⟧ and is sold for ⟦6/⟧. It can be purchased from ⟦7⟧Sam⟦/7⟧'s ⟦8⟧shop⟦/8⟧ at the ⟦9⟧Desert Festival⟦/9⟧ for ⟦10/⟧ ⟦11⟧Calico Egg⟦/11⟧s. One Maple Bar may be received from opening a ⟦12⟧Mystery Box⟦/12⟧.",
-"vi": "⟦1⟧Bánh Rán Phong⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧, được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Món này có thể xuất hiện xoay vòng tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá ⟦6/⟧, hoặc mua tại ⟦8⟧cửa hàng⟦/8⟧ của ⟦7⟧Sam⟦/7⟧ trong ⟦9⟧Lễ Hội Sa Mạc⟦/9⟧ với giá ⟦10/⟧ ⟦11⟧Trứng Calico⟦/11⟧. Cũng có thể nhận một chiếc Bánh Rán Phong khi mở ⟦12⟧Hộp Bí Ẩn⟦/12⟧.",
+"vi": "⟦1⟧Bánh Mật Cây Phong⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧, được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Món này có thể xuất hiện xoay vòng tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá ⟦6/⟧, hoặc mua tại ⟦8⟧cửa hàng⟦/8⟧ của ⟦7⟧Sam⟦/7⟧ trong ⟦9⟧Lễ Hội Sa Mạc⟦/9⟧ với giá ⟦10/⟧ ⟦11⟧Trứng Calico⟦/11⟧. Cũng có thể nhận một chiếc Bánh Mật Cây Phong khi mở ⟦12⟧Hộp Bí Ẩn⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1140,7 +1140,7 @@
 },
 "ddcca0a4d6": {
 "src": "You can place a series of drum blocks and ⟦1⟧flute blocks⟦/1⟧ to create music as you walk along them.",
-"vi": "Anh/chị có thể đặt một dãy Khối Trống cùng ⟦1⟧Khối Sáo⟦/1⟧ để tạo thành bản nhạc khi đi dọc qua chúng.",
+"vi": "Anh/chị có thể đặt một dãy Gạch Trống cùng ⟦1⟧Gạch Sáo⟦/1⟧ để tạo thành bản nhạc khi đi dọc qua chúng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1150,7 +1150,7 @@
 },
 "ddd10a228e": {
 "src": "I'm going to visit town today, and later on I'm going to help out at the saloon. Have a nice day.",
-"vi": "Hôm nay em vào thị trấn chơi, rồi lát qua phụ quán rượu một chút. Chúc anh/chị ngày mới vui vẻ nhé.",
+"vi": "Hôm nay em sẽ vào thị trấn, rồi sẽ qua phụ việc ở quán rượu một chút. Chúc anh/chị một ngày tốt lành.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1200,7 +1200,7 @@
 },
 "dddb07e03d": {
 "src": "⟦1⟧Bait And Bobber⟦/1⟧, ⟦2⟧Combat Quarterly⟦/2⟧, ⟦3⟧Mining Monthly⟦/3⟧, ⟦4⟧Stardew Valley Almanac⟦/4⟧, or ⟦5⟧Woodcutter's Weekly⟦/5⟧",
-"vi": "⟦1⟧Mồi Và Phao⟦/1⟧, ⟦2⟧Quý San Chiến Đấu⟦/2⟧, ⟦3⟧Nguyệt San Khai Mỏ⟦/3⟧, ⟦4⟧Niên Giám Stardew Valley⟦/4⟧ hoặc ⟦5⟧Tuần Báo Của Thợ Đốn Củi⟦/5⟧",
+"vi": "⟦1⟧Mồi Và Phao⟦/1⟧, ⟦2⟧Quý San Chiến Đấu⟦/2⟧, ⟦3⟧Nguyệt San Khai Mỏ⟦/3⟧, ⟦4⟧Niên Giám Thung Lũng Stardew⟦/4⟧ hoặc ⟦5⟧Tuần Báo Đốn Củi⟦/5⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1300,7 +1300,7 @@
 },
 "ddef9d5c84": {
 "src": "⟦1⟧The first time a ⟦2⟧parsnip⟦/2⟧ is ready to harvest⟦/1⟧",
-"vi": "⟦1⟧Lần đầu tiên một ⟦2⟧Củ Parsnip⟦/2⟧ sẵn sàng thu hoạch⟦/1⟧",
+"vi": "⟦1⟧Lần đầu tiên một ⟦2⟧Cải Vàng⟦/2⟧ sẵn sàng thu hoạch⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1340,7 +1340,7 @@
 },
 "ddf98bc74a": {
 "src": "Good morning! Can you smell the sweet scent of these dew-lilies?",
-"vi": "Chào buổi sáng! Cháu có ngửi thấy hương thơm ngọt ngào từ mấy bông loa kèn này không?",
+"vi": "Chào buổi sáng! Cháu có ngửi thấy mùi hương ngọt ngào từ chỗ hoa ly này không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

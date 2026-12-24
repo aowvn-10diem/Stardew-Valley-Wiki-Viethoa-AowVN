@@ -31,7 +31,7 @@
 },
 "da073937bb": {
 "src": "⟦1⟧All ⟦2⟧Universal Neutrals⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Truffle⟦/4⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Nấm Truffle⟦/4⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Nấm Cục⟦/4⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -52,7 +52,7 @@
 },
 "da07eb39f4": {
 "src": "⟦1⟧Leah's Sculpture⟦/1⟧",
-"vi": "⟦1⟧Tượng Của Leah⟦/1⟧",
+"vi": "⟦1⟧Tác Phẩm Của Leah⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -62,7 +62,7 @@
 },
 "da0f22bca0": {
 "src": "Oh no... I forgot to clip my toenails.",
-"vi": "Ôi chết... Tôi quên cắt móng chân rồi.",
+"vi": "Ôi chết... Tôi/Anh quên cắt móng chân rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -145,7 +145,7 @@
 },
 "da15cbda97": {
 "src": "Instead of buying multiple silos, hay can be stored in a ⟦1⟧chest⟦/1⟧ (when received as a gift in the mail from ⟦2⟧Marnie⟦/2⟧ or withdrawn from the ⟦3⟧Hay Hopper⟦/3⟧ before a Coop or Barn is fully upgraded).  Hay can be moved from the chest to the Silo when necessary.",
-"vi": "Thay vì xây nhiều Kho Thức Ăn, có thể cất Cỏ Khô trong ⟦1⟧rương⟦/1⟧ (khi nhận quà qua thư từ ⟦2⟧Marnie⟦/2⟧ hoặc rút ra từ ⟦3⟧Máng Thức Ăn⟦/3⟧ trước khi Chuồng Gà hay Chuồng Bò nâng cấp tối đa), rồi chuyển từ rương sang Kho Thức Ăn khi cần.",
+"vi": "Thay vì xây nhiều Kho Chứa Cỏ, có thể cất Cỏ Khô trong ⟦1⟧rương⟦/1⟧ (khi nhận quà qua thư từ ⟦2⟧Marnie⟦/2⟧ hoặc rút ra từ ⟦3⟧Máng Thức Ăn⟦/3⟧ trước khi Chuồng Gà hay Chuồng Gia Súc nâng cấp tối đa), rồi chuyển từ rương sang Kho Chứa Cỏ khi cần.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -155,7 +155,7 @@
 },
 "da1c85f06b": {
 "src": "⟦1⟧Weathered Floor⟦/1⟧",
-"vi": "⟦1⟧Sàn Gỗ Cũ⟦/1⟧",
+"vi": "⟦1⟧Sàn Gỗ Trơn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -248,7 +248,7 @@
 },
 "da21d0075a": {
 "src": "⟦1⟧Santa Hat⟦/1⟧",
-"vi": "⟦1⟧Mũ Giáng Sinh⟦/1⟧",
+"vi": "⟦1⟧Mũ Ông Già Tuyết⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -291,7 +291,7 @@
 },
 "da2279e0c1": {
 "src": "There are no special requirements necessary to hook a Mutant Carp; every cast in the sewers has a 10% chance of hooking one (20% chance if using a ⟦1⟧Curiosity Lure⟦/1⟧).⟦2/⟧",
-"vi": "Không có điều kiện đặc biệt nào để câu Cá Chép Đột Biến; mỗi lần quăng cần trong Cống Ngầm có 10% cơ hội câu trúng (20% nếu dùng ⟦1⟧Mồi Nhử Kỳ Lạ⟦/1⟧).⟦2/⟧",
+"vi": "Không có điều kiện đặc biệt nào để câu Cá Chép Biến Dị; mỗi lần quăng cần trong Cống Ngầm có 10% cơ hội câu trúng (20% nếu dùng ⟦1⟧Mồi Nhử Kỳ Lạ⟦/1⟧).⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -301,7 +301,7 @@
 },
 "da2558d24a": {
 "src": "The saloon can get pretty lively at night. Sometimes we even put a coin in the jukebox *chuckle* I like to visit once a week or so to catch up on things, anyway.",
-"vi": "Quán Rượu thường khá sôi động vào buổi tối. Đôi khi mọi người còn bỏ cả tiền vào hộp nhạc nữa *cười* Ta thích tới đó mỗi tuần một hai lần để nắm bắt tình hình thị trấn.",
+"vi": "Quán rượu thường khá sôi động vào buổi tối. Đôi khi mọi người còn bỏ cả tiền vào hộp nhạc nữa *cười* Ta thích tới đó mỗi tuần một hai lần để nắm bắt tình hình thị trấn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -404,7 +404,7 @@
 },
 "da35a480f2": {
 "src": "Five Coffee Beans may be requested by ⟦1⟧Blobfish⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 3 to 5.",
-"vi": "⟦1⟧Cá Blob⟦/1⟧ có thể yêu cầu 5 Hạt Cà Phê trong một ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa ao từ 3 lên 5.",
+"vi": "⟦1⟧Cá Giọt Nước⟦/1⟧ có thể yêu cầu 5 Hạt Cà-phê trong một ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa ao từ 3 lên 5.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -444,7 +444,7 @@
 },
 "da40257e2e": {
 "src": "Some day I'm going to be a world-class inventor. You're lucky to be friends with me!",
-"vi": "Ngày nào đó em sẽ thành nhà phát minh tầm cỡ thế giới. Anh/Chị may mới được làm bạn với em đấy!",
+"vi": "Ngày nào đó em sẽ là một nhà phát minh đẳng cấp quốc tế. Anh/Chị may mắn được làm bạn với em đấy!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -496,7 +496,7 @@
 },
 "da437a457f": {
 "src": "|⟦1⟧Keg⟦/1⟧",
-"vi": "|⟦1⟧Thùng Ủ⟦/1⟧",
+"vi": "|⟦1⟧Thùng Chứa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -537,7 +537,7 @@
 },
 "da4dd26a63": {
 "src": "Hey, I found one of these rolling around in the back of a drawer. I thought you might be able to use it.",
-"vi": "Ê, em/anh mới lôi được thứ này lăn lóc tận đáy ngăn kéo. Chắc anh/em dùng được đấy.",
+"vi": "Em/Anh đi ngang qua AowVN và có thứ này cho anh/em này. Em/Anh nghĩ nó có thể hữu ích đối với anh/em.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -557,7 +557,7 @@
 },
 "da54a18c5e": {
 "src": "5 Hardwood may be requested by ⟦1⟧Crayfish⟦/1⟧, ⟦2⟧Periwinkle⟦/2⟧, or ⟦3⟧Snail⟦/3⟧ in a ⟦4⟧Fish Pond quest⟦/4⟧ to increase the capacity of the pond from 5 to 7.",
-"vi": "5 Gỗ Cứng có thể được ⟦1⟧Tôm Sông⟦/1⟧, ⟦2⟧Ốc Periwinkle⟦/2⟧ hoặc ⟦3⟧Ốc Sên⟦/3⟧ yêu cầu trong ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 5 lên 7.",
+"vi": "5 Gỗ Cứng có thể được ⟦1⟧Tôm Đất⟦/1⟧, ⟦2⟧Ốc Mỡ⟦/2⟧ hoặc ⟦3⟧Ốc Sên⟦/3⟧ yêu cầu trong ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 5 lên 7.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -587,7 +587,7 @@
 },
 "da58a98c51": {
 "src": "It seems like the whole valley's changed overnight... I guess fall's finally here.",
-"vi": "Cả thung lũng như đổi thay sau một đêm... chắc thu đến thật rồi.",
+"vi": "Có vẻ như cả thung lũng thay đổi chỉ sau một đêm... Em/Anh đoán là đến mùa thu rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -608,7 +608,7 @@
 },
 "da5f50022d": {
 "src": "Fiddlehead Fern is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Dương Xỉ Cuộn không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Rau Dớn không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -668,7 +668,7 @@
 },
 "da69ce68df": {
 "src": "It was the previous owners who built the altar room. We aren't religious, but we let the other townsfolk use it if they want.",
-"vi": "Chủ cũ của căn nhà đã xây gian thờ này. Nhà cô không theo đạo, nhưng vẫn để bà con trong thị trấn ghé vào cầu nguyện nếu muốn.",
+"vi": "Chủ trước của căn nhà đã xây gian thờ này. Nhà cô không theo đạo nhưng vẫn để mọi người trong thị trấn sử dụng nó nếu họ có nhu cầu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -688,7 +688,7 @@
 },
 "da6a8a0a53": {
 "src": "The description of the ⟦1⟧Preserves Jar⟦/1⟧ states that it makes Jam, but it actually produces Jelly.",
-"vi": "Phần mô tả của ⟦1⟧Hũ Đồ Ngâm⟦/1⟧ ghi rằng nó làm ra Mứt, nhưng thực tế nó tạo ra Thạch.",
+"vi": "Phần mô tả của ⟦1⟧Vại Bảo Quản⟦/1⟧ ghi rằng nó làm ra Mứt, nhưng thực tế nó tạo ra Mứt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -709,7 +709,7 @@
 },
 "da705a3187": {
 "src": "Normal, silver, and gold quality Cheese can be prematurely removed from a cask at any time by striking the cask with an ⟦1⟧Axe⟦/1⟧, ⟦2⟧Hoe⟦/2⟧, or ⟦3⟧Pickaxe⟦/3⟧.",
-"vi": "Có thể lấy Phô Mai chất lượng thường, bạc hoặc vàng ra khỏi Thùng Rượu sớm hơn bất cứ lúc nào bằng cách đập vào thùng bằng ⟦1⟧Rìu⟦/1⟧, ⟦2⟧Cuốc⟦/2⟧ hoặc ⟦3⟧Cuốc Chim⟦/3⟧.",
+"vi": "Có thể lấy Pho-mát chất lượng thường, bạc hoặc vàng ra khỏi Thùng Tô Nô sớm hơn bất cứ lúc nào bằng cách đập vào thùng bằng ⟦1⟧Rìu⟦/1⟧, ⟦2⟧Cuốc⟦/2⟧ hoặc ⟦3⟧Cuốc Chim⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -719,7 +719,7 @@
 },
 "da70e9e45b": {
 "src": "⟦1⟧Lemon Stone⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Magma Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧. The ⟦5⟧Statue Of Endless Fortune⟦/5⟧ produces one Lemon Stone per year on the ⟦6⟧Dwarf⟦/6⟧'s birthday, ⟦7⟧Summer 22⟦/7⟧.",
-"vi": "⟦1⟧Đá Chanh⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Dung Nham⟦/3⟧ và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧. ⟦5⟧Tượng Phú Quý Vô Tận⟦/5⟧ tạo ra một viên Đá Chanh mỗi năm vào sinh nhật của ⟦6⟧Dwarf⟦/6⟧, tức ngày 22 ⟦7⟧Mùa Hè⟦/7⟧.",
+"vi": "⟦1⟧Đá Chanh⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Lửa⟦/3⟧ và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧. ⟦5⟧Tượng Tài Phú Vô Biên⟦/5⟧ tạo ra một viên Đá Chanh mỗi năm vào sinh nhật của ⟦6⟧Dwarf⟦/6⟧, tức ngày 22 ⟦7⟧Mùa Hè⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -790,7 +790,7 @@
 },
 "da8545477a": {
 "src": "A ⟦1⟧Radioactive Bar⟦/1⟧ is crafted by smelting 5 ⟦2⟧Radioactive Ore⟦/2⟧ and 1 ⟦3⟧Coal⟦/3⟧ in a ⟦4⟧Furnace⟦/4⟧.",
-"vi": "⟦1⟧Thỏi Phóng Xạ⟦/1⟧ được chế tạo bằng cách nung 5 ⟦2⟧Quặng Phóng Xạ⟦/2⟧ và 1 ⟦3⟧Than⟦/3⟧ trong ⟦4⟧Lò Nung⟦/4⟧.",
+"vi": "⟦1⟧Thỏi Phóng Xạ⟦/1⟧ được chế tạo bằng cách nung 5 ⟦2⟧Quặng Phóng Xạ⟦/2⟧ và 1 ⟦3⟧Than Đá⟦/3⟧ trong ⟦4⟧Lò Lửa⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -821,7 +821,7 @@
 },
 "da89232f30": {
 "src": "The flow of time is so delicate... even the tiniest decision changes the future forever.",
-"vi": "Dòng chảy thời gian thật mong manh... chỉ một quyết định nhỏ xíu thôi cũng đủ xoay chuyển cả tương lai mãi mãi.",
+"vi": "Dòng chảy thời gian cực kỳ mong manh... ngay cả những thay đổi nhỏ nhất cũng làm thay đổi tương lai mãi mãi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -831,7 +831,7 @@
 },
 "da8bc101e4": {
 "src": "It is more profitable to sell Copper Bars than to transmute them into ⟦1⟧Iron Bar⟦/1⟧s and sell the Iron Bars. However, it is even more profitable to craft them into ⟦2⟧Trap Bobber⟦/2⟧s to sell.",
-"vi": "Bán trực tiếp Thỏi Đồng sẽ lời hơn là chuyển hóa chúng thành ⟦1⟧Thỏi Sắt⟦/1⟧ rồi bán. Tuy nhiên, chế tạo chúng thành ⟦2⟧Phao Bẫy⟦/2⟧ để bán còn sinh lời cao hơn nữa.",
+"vi": "Bán trực tiếp Thỏi Đồng sẽ lời hơn là chuyển hóa chúng thành ⟦1⟧Thỏi Sắt⟦/1⟧ rồi bán. Tuy nhiên, chế tạo chúng thành ⟦2⟧Lưỡi Móc⟦/2⟧ để bán còn sinh lời cao hơn nữa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -991,7 +991,7 @@
 },
 "daa8fa8af5": {
 "src": "⟦1/⟧Emerald -- Speed",
-"vi": "⟦1/⟧Ngọc Lục Bảo -- Tốc Độ",
+"vi": "⟦1/⟧Lục Bảo -- Tốc Độ",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1246,7 +1246,7 @@
 },
 "dacb2bfc8a": {
 "src": "On Ginger Island, two extra items can be received: the ⟦1⟧Fossilized Tail⟦/1⟧ with a 20% chance (only in the ⟦2⟧Dig Site river⟦/2⟧) or ⟦3⟧Taro Tuber⟦/3⟧s with a 20% chance (everywhere else).",
-"vi": "Trên Đảo Gừng, có thể nhận thêm hai vật phẩm bổ sung: ⟦1⟧Đuôi Hóa Thạch⟦/1⟧ với tỷ lệ 20% (chỉ ở ⟦2⟧con sông Khu Khai Quật⟦/2⟧) hoặc ⟦3⟧Củ Khoai Môn⟦/3⟧ với tỷ lệ 20% (ở mọi nơi khác).",
+"vi": "Trên Đảo Gừng, có thể nhận thêm hai vật phẩm bổ sung: ⟦1⟧Đuôi Hóa Thạch⟦/1⟧ với tỷ lệ 20% (chỉ ở ⟦2⟧con sông Khu Khai Quật⟦/2⟧) hoặc ⟦3⟧Củ Giống Khoai Môn⟦/3⟧ với tỷ lệ 20% (ở mọi nơi khác).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1286,7 +1286,7 @@
 },
 "dad186149d": {
 "src": "Red Mullet can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is red-colored Red Mullet ⟦2⟧Roe⟦/2⟧.",
-"vi": "Có thể thả Cá Đối Đỏ vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sẽ sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng Cá⟦/2⟧ Đối Đỏ màu đỏ.",
+"vi": "Có thể thả Cá Phèn vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sẽ sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng Cá⟦/2⟧ Đối Đỏ màu đỏ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1316,7 +1316,7 @@
 },
 "dade4a72cd": {
 "src": "If a Coffee Bean plant (of any growth stage) is in the ground on the 28th of Spring, it will continue growing on the 1st of Summer as though nothing had changed. Fertilizer in the ground underneath a Coffee Bean plant on Spring 28 will not disappear on Summer 1.",
-"vi": "Nếu cây Hạt Cà Phê (ở bất kỳ giai đoạn phát triển nào) đang trồng dưới đất vào ngày 28 Mùa Xuân, nó sẽ tiếp tục lớn bình thường sang ngày 1 Mùa Hè. Phân bón dưới gốc cây Hạt Cà Phê vào ngày 28 Mùa Xuân cũng sẽ không biến mất vào ngày 1 Mùa Hè.",
+"vi": "Nếu cây Hạt Cà-phê (ở bất kỳ giai đoạn phát triển nào) đang trồng dưới đất vào ngày 28 Mùa Xuân, nó sẽ tiếp tục lớn bình thường sang ngày 1 Mùa Hè. Phân bón dưới gốc cây Hạt Cà-phê vào ngày 28 Mùa Xuân cũng sẽ không biến mất vào ngày 1 Mùa Hè.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1346,7 +1346,7 @@
 },
 "dae4e2075b": {
 "src": "In ⟦1⟧Spring⟦/1⟧ only: 4-5% chance of 1-5 ⟦2⟧Rice Shoot⟦/2⟧s. Not possible in ⟦3⟧the Desert⟦/3⟧ or ⟦4⟧Beach⟦/4⟧.",
-"vi": "Chỉ trong ⟦1⟧Mùa Xuân⟦/1⟧: 4–5% tỷ lệ ra 1–5 ⟦2⟧Mạ Gạo⟦/2⟧. Không xuất hiện tại ⟦3⟧Sa mạc⟦/3⟧ hoặc ⟦4⟧Bãi Biển⟦/4⟧.",
+"vi": "Chỉ trong ⟦1⟧Mùa Xuân⟦/1⟧: 4–5% tỷ lệ ra 1–5 ⟦2⟧Mạ Lúa⟦/2⟧. Không xuất hiện tại ⟦3⟧Sa mạc⟦/3⟧ hoặc ⟦4⟧Bãi Biển⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1436,7 +1436,7 @@
 },
 "daf1a99910": {
 "src": "⟦1⟧Jodi⟦/1⟧ will request a fresh cauliflower by mail on ⟦2⟧Spring⟦/2⟧ 19th, for the ⟦3⟧\"Jodi's Request\" Quest⟦/3⟧.  The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧Jodi⟦/1⟧ sẽ gửi thư yêu cầu 1 Bông Cải Trắng tươi vào ngày 19 ⟦2⟧Mùa Xuân⟦/2⟧ cho ⟦3⟧nhiệm vụ \"Yêu Cầu Của Jodi\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình Bạn⟦/5⟧.",
+"vi": "⟦1⟧Jodi⟦/1⟧ sẽ gửi thư yêu cầu 1 Súp-lơ tươi vào ngày 19 ⟦2⟧Mùa Xuân⟦/2⟧ cho ⟦3⟧nhiệm vụ \"Yêu Cầu Của Jodi\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình Bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1446,7 +1446,7 @@
 },
 "daf39c9abd": {
 "src": "Oh, it's a festival tomorrow, isn't it? Large crowds, activities... *gulp*",
-"vi": "Ồ, ngày mai có lễ hội phải không? Đông người, rồi bao nhiêu hoạt động náo nhiệt... *ực*",
+"vi": "Oh, ngày mai có lễ hội nhỉ? Những đám đông, các hoạt động... *ực*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1466,7 +1466,7 @@
 },
 "dafc867113": {
 "src": "Cactus Fruit may also be grown from ⟦1⟧Cactus Seeds⟦/1⟧. Cactus Fruit grown from Cactus Seeds benefits from the ⟦2⟧Tiller Profession⟦/2⟧ bonus. Cactus Fruit plants mature after 12 days and continue to produce every 3 days after maturity.",
-"vi": "Quả Xương Rồng cũng có thể trồng từ ⟦1⟧Hạt Giống Xương Rồng⟦/1⟧. Quả Xương Rồng trồng từ Hạt Giống Xương Rồng được hưởng tiền thưởng từ ⟦2⟧nghề Nhà Canh Tác⟦/2⟧. Cây Quả Xương Rồng trưởng thành sau 12 ngày và tiếp tục cho thu hoạch mỗi 3 ngày sau đó.",
+"vi": "Quả Xương Rồng cũng có thể trồng từ ⟦1⟧Hạt Xương Rồng⟦/1⟧. Quả Xương Rồng trồng từ Hạt Xương Rồng được hưởng tiền thưởng từ ⟦2⟧nghề Nhà Canh Tác⟦/2⟧. Cây Quả Xương Rồng trưởng thành sau 12 ngày và tiếp tục cho thu hoạch mỗi 3 ngày sau đó.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1496,7 +1496,7 @@
 },
 "daff876ecf": {
 "src": "⟦1⟧Hay⟦/1⟧ can be added to the silo in a number of ways:",
-"vi": "Có thể thêm ⟦1⟧Cỏ Khô⟦/1⟧ vào Kho Thức Ăn theo nhiều cách:",
+"vi": "Có thể thêm ⟦1⟧Cỏ Khô⟦/1⟧ vào Kho Chứa Cỏ theo nhiều cách:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -1,7 +1,7 @@
 {
 "4402a980dc": {
 "src": "The day after beating the game in ⟦1⟧The Stardrop Saloon⟦/1⟧, the player will receive a letter with their own Prairie King Arcade System attached.  The arcade machine can be placed anywhere, indoors or out.",
-"vi": "Vào ngày sau khi phá đảo trò chơi tại ⟦1⟧Quán Rượu Stardrop⟦/1⟧, người chơi sẽ nhận được thư đính kèm Máy Arcade Vua Đồng Cỏ của riêng mình. Máy có thể đặt ở bất kỳ đâu, trong nhà lẫn ngoài trời.",
+"vi": "Vào ngày sau khi phá đảo trò chơi tại ⟦1⟧Quán Rượu Sao Sa⟦/1⟧, người chơi sẽ nhận được thư đính kèm Máy Vua Thảo Nguyên của riêng mình. Máy có thể đặt ở bất kỳ đâu, trong nhà lẫn ngoài trời.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -43,7 +43,7 @@
 },
 "440815b174": {
 "src": "Taro Tubers planted in most farm tiles take 10 days to mature with watering each day, as with other crops. However, Taro Tubers planted approximately within 3 tiles of a water source (such as a ⟦1⟧Farm Pond⟦/1⟧ or a river) in any direction are considered to be irrigated, as in a paddy field. Paddies need not be continuous with each other or adjacent to water in order to count as irrigated. Irrigated Taro Tubers mature in 7 days and do not require watering.",
-"vi": "Củ Khoai Môn trồng trên đa số ô đất nông trại cần 10 ngày tưới nước mỗi ngày để trưởng thành, giống các loại cây trồng khác. Tuy nhiên, Củ Khoai Môn trồng trong phạm vi khoảng 3 ô tính từ nguồn nước (như ⟦1⟧Ao Nông Trại⟦/1⟧ hoặc sông) theo bất kỳ hướng nào sẽ được tính là đất ngập nước như ruộng lúa. Các ô ruộng không cần liền kề nhau hay sát mép nước để được tính là có tưới tự động. Củ Khoai Môn được tưới tự động sẽ trưởng thành sau 7 ngày mà không cần tưới tay.",
+"vi": "Củ Giống Khoai Môn trồng trên đa số ô đất nông trại cần 10 ngày tưới nước mỗi ngày để trưởng thành, giống các loại cây trồng khác. Tuy nhiên, Củ Giống Khoai Môn trồng trong phạm vi khoảng 3 ô tính từ nguồn nước (như ⟦1⟧Ao Nông Trại⟦/1⟧ hoặc sông) theo bất kỳ hướng nào sẽ được tính là đất ngập nước như ruộng lúa. Các ô ruộng không cần liền kề nhau hay sát mép nước để được tính là có tưới tự động. Củ Giống Khoai Môn được tưới tự động sẽ trưởng thành sau 7 ngày mà không cần tưới tay.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -53,7 +53,7 @@
 },
 "4408743c94": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Taro Tuber⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Củ Khoai Môn⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Củ Giống Khoai Môn⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -73,7 +73,7 @@
 },
 "440bed6159": {
 "src": "Combine the ⟦1⟧Galaxy Hammer⟦/1⟧ with ⟦2/⟧ and ⟦3/⟧ in the ⟦4⟧Forge⟦/4⟧",
-"vi": "Kết hợp ⟦1⟧Búa Thiên Hà⟦/1⟧ với ⟦2/⟧ và ⟦3/⟧ tại ⟦4⟧Lò Rèn⟦/4⟧",
+"vi": "Kết hợp ⟦1⟧Búa Ngân Hà⟦/1⟧ với ⟦2/⟧ và ⟦3/⟧ tại ⟦4⟧Lò Rèn⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -93,7 +93,7 @@
 },
 "441472d328": {
 "src": "Oh, wow... I had a sip of this stuff when I was a kid, and I've never forgotten the taste.",
-"vi": "Ồ, chà... Hồi bé em từng nhấp thử một ngụm thứ này, đến giờ vẫn không quên được vị của nó.",
+"vi": "Ồ, chà... Hồi bé chị từng nhấp thử một ngụm thứ này, đến giờ vẫn không quên được vị của nó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -143,7 +143,7 @@
 },
 "442682e1f1": {
 "src": "⟦1⟧⟦2⟧The Luau⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧⟦2⟧Tiệc Luau⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧⟦2⟧Tiệc Bãi Biển⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 20,
@@ -225,7 +225,7 @@
 },
 "442efb86fc": {
 "src": "⟦1⟧Winter End Table⟦/1⟧",
-"vi": "⟦1⟧Bàn Phụ Mùa Đông⟦/1⟧",
+"vi": "⟦1⟧Bàn Nhỏ Mùa Đông⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -369,7 +369,7 @@
 },
 "44479a4467": {
 "src": "...But I would miss Mom's fish casserole, so I dunno...",
-"vi": "...Cơ mà tớ sẽ nhớ món cá hầm của mẹ lắm, nên chẳng biết sao nữa...",
+"vi": "...Nhưng tớ sẽ nhớ món cá hầm của Mẹ lắm, nên chẳng biết nữa...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -409,7 +409,7 @@
 },
 "444e1b1b49": {
 "src": "Abby was taking online classes here, but I don't think her heart was really in it... She's a free spirit, like I was before I met Pierre. She's probably having the time of her life on your farm.",
-"vi": "Abby trước cũng học mấy lớp trực tuyến ở nhà, nhưng mẹ thấy con bé chẳng mấy mặn mà... Tính nó phóng khoáng, giống hệt mẹ hồi chưa gặp bố Pierre. Về nông trại với con chắc nó đang vui như tết ấy nhỉ.",
+"vi": "Abby tham gia các lớp học trực tuyến ở đây, nhưng mẹ không nghĩ nó thực sự chú tâm vào việc đó... Nó có một tâm hồn phóng khoáng, giống mẹ lúc chưa gặp bố Pierre. Có lẽ nó sẽ được sung sướng ở nông trại của con.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -419,7 +419,7 @@
 },
 "4450298e24": {
 "src": "Furnace recipe obtained",
-"vi": "Đã có công thức Lò Nung",
+"vi": "Đã có công thức Lò Lửa",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -429,7 +429,7 @@
 },
 "44509d6e6e": {
 "src": "[Player]... I'm so proud of all your hard work. I'm very lucky to have you.",
-"vi": "[Tên người chơi]... Em/Anh tự hào về mọi công sức anh/em bỏ ra lắm. Có được anh/em là may mắn lớn nhất đời em/anh.",
+"vi": "[Tên người chơi]... Em/Anh thật tự hào vì công sức anh/em bỏ ra. Em/Anh rất may mắn khi có được anh/em.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -439,7 +439,7 @@
 },
 "4450d4ac72": {
 "src": "Linus has been teaching me about all the wild food in the valley. There's a lot of good stuff out here! Though... I do kind of miss having golden walnuts for breakfast every morning...",
-"vi": "Bác Linus đã chỉ cho em về tất cả những nguồn đồ ăn hoang dã ở thung lũng này. Ở đây có nhiều món ngon lắm! Mà... em có hơi nhớ món óc chó vàng ăn vào mỗi bữa sáng...",
+"vi": "Chú Linus đã chỉ cho em về tất cả những nguồn đồ ăn hoang dã ở thung lũng này. Ở đây có nhiều món ngon lắm! Mà... em có hơi nhớ món Quả Óc Chó Vàng ăn vào mỗi bữa sáng...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -459,7 +459,7 @@
 },
 "4457ee63a6": {
 "src": "⟦1/⟧ ⟦2⟧Coffee Bean⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Hạt Cà Phê⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Hạt Cà-phê⟦/2⟧",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -580,7 +580,7 @@
 },
 "447129bf79": {
 "src": "Basic Fertilizer is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Phân Bón Cơ Bản không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Phân Bón Thường không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -610,7 +610,7 @@
 },
 "44747c9977": {
 "src": "The table below shows the chance of catching each item while fishing in the submarine normally, with a Curiosity Lure, or with the Training Rod. Note that if the player is using ⟦1⟧Targeted Bait⟦/1⟧, the chance of catching that fish will also increase significantly, lowering the chances of catching other items.",
-"vi": "Bảng dưới đây cho biết tỷ lệ câu trúng từng vật phẩm khi câu trong tàu ngầm theo cách thường, khi dùng Mồi Nhử Kỳ Lạ, hoặc khi dùng Cần Câu Tập. Lưu ý rằng nếu người chơi dùng ⟦1⟧Mồi Chuyên Dụng⟦/1⟧, tỷ lệ câu trúng loài cá tương ứng cũng sẽ tăng mạnh, làm giảm tỷ lệ câu trúng các vật phẩm khác.",
+"vi": "Bảng dưới đây cho biết tỷ lệ câu trúng từng vật phẩm khi câu trong tàu ngầm theo cách thường, khi dùng Mồi Nhử Kỳ Lạ, hoặc khi dùng Cần Câu Tập Sự. Lưu ý rằng nếu người chơi dùng ⟦1⟧Mồi Chuyên Dụng⟦/1⟧, tỷ lệ câu trúng loài cá tương ứng cũng sẽ tăng mạnh, làm giảm tỷ lệ câu trúng các vật phẩm khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -620,7 +620,7 @@
 },
 "4474a777de": {
 "src": "⟦1⟧George⟦/1⟧ requests a Hot Pepper by mail on the 25th of ⟦2⟧Summer⟦/2⟧ in the ⟦3⟧\"Knee Therapy\" Quest⟦/3⟧.  The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧George⟦/1⟧ gửi thư yêu cầu một quả Ớt Cay vào ngày 25 ⟦2⟧Mùa Hè⟦/2⟧ trong ⟦3⟧nhiệm vụ \"Điều Trị Đầu Gối\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "⟦1⟧George⟦/1⟧ gửi thư yêu cầu một quả Ớt Hiểm vào ngày 25 ⟦2⟧Mùa Hè⟦/2⟧ trong ⟦3⟧nhiệm vụ \"Điều Trị Đầu Gối\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -640,7 +640,7 @@
 },
 "4478ec4699": {
 "src": "⟦1⟧\"Crop Order\"⟦/1⟧: On the Special Orders board in front of the ⟦2⟧Mayor's Manor⟦/2⟧, Lewis may randomly request that the player harvest and ship 100 season-dependent ⟦3⟧crops⟦/3⟧. The reward is ⟦4⟧gold⟦/4⟧ equal to 50% of the sell price of the crop and a ⟦5⟧Mini-Shipping Bin⟦/5⟧.",
-"vi": "⟦1⟧\"Đơn Nông Sản\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Lewis có thể ngẫu nhiên yêu cầu thu hoạch và vận chuyển 100 ⟦3⟧cây trồng⟦/3⟧ theo mùa. Phần thưởng là số ⟦4⟧đồng⟦/4⟧ bằng 50% giá bán của loại cây trồng đó và một ⟦5⟧Thùng Vận Chuyển Mini⟦/5⟧.",
+"vi": "⟦1⟧\"Đơn Nông Sản\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Lewis có thể ngẫu nhiên yêu cầu thu hoạch và vận chuyển 100 ⟦3⟧cây trồng⟦/3⟧ theo mùa. Phần thưởng là số ⟦4⟧đồng⟦/4⟧ bằng 50% giá bán của loại cây trồng đó và một ⟦5⟧Thùng Bán Hàng Mini⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -650,7 +650,7 @@
 },
 "447a0c24c9": {
 "src": "Fizz can always be found at the ⟦1⟧Mushroom Cave⟦/1⟧ on ⟦2⟧Ginger Island⟦/2⟧ from the day after interacting with the ⟦3⟧Perfection Tracker⟦/3⟧ in Qi's Walnut Room.",
-"vi": "Luôn có thể tìm thấy Fizz tại ⟦1⟧Hang Nấm⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧ kể từ ngày tiếp theo sau khi tương tác với ⟦3⟧Bảng Theo Dõi Hoàn Hảo⟦/3⟧ trong Phòng Óc Chó Của Qi.",
+"vi": "Luôn có thể tìm thấy Fizz tại ⟦1⟧Hang Nấm⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧ kể từ ngày tiếp theo sau khi tương tác với ⟦3⟧Bảng Theo Dõi Hoàn Hảo⟦/3⟧ trong Phòng Óc Chó Của Kỳ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -670,7 +670,7 @@
 },
 "447e0c1ee6": {
 "src": "Deluxe Bait cannot be used with the ⟦1⟧Training Rod⟦/1⟧ or the ⟦2⟧Bamboo Pole⟦/2⟧. Only the ⟦3⟧Fiberglass Rod⟦/3⟧, the ⟦4⟧Iridium Rod⟦/4⟧, and the ⟦5⟧Advanced Iridium Rod⟦/5⟧ can use bait.",
-"vi": "Mồi Cao Cấp không thể gắn vào ⟦1⟧Cần Câu Tập⟦/1⟧ hoặc ⟦2⟧Cần Câu Trúc⟦/2⟧. Chỉ ⟦3⟧Cần Câu Sợi Thủy Tinh⟦/3⟧, ⟦4⟧Cần Câu Iridium⟦/4⟧ và ⟦5⟧Cần Câu Iridium Nâng Cao⟦/5⟧ mới dùng được mồi.",
+"vi": "Mồi Cao Cấp không thể gắn vào ⟦1⟧Cần Câu Tập Sự⟦/1⟧ hoặc ⟦2⟧Cần Trúc⟦/2⟧. Chỉ ⟦3⟧Cần Sợi Thủy Tinh⟦/3⟧, ⟦4⟧Cần Iridium⟦/4⟧ và ⟦5⟧Cần Iridium Nâng Cao⟦/5⟧ mới dùng được mồi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -704,7 +704,7 @@
 },
 "4483c92b30": {
 "src": "Items produced this way will still have to be manually removed from the machine. A Hopper will not start processing again until the finished item is removed. On the other hand, multiple possible input items can be loaded at the same time, and it also works with two different input items at the same time. For instance, one could load ⟦1⟧Coal⟦/1⟧ and an array of different ores into a Hopper connected to a ⟦2⟧Furnace⟦/2⟧, which will have the Furnace auto-smelt the ores from left to right.",
-"vi": "Thành phẩm tạo ra theo cách này vẫn cần được lấy ra khỏi máy thủ công; Phễu sẽ không tiếp tục nạp cho đến khi thành phẩm đã được lấy ra. Mặt khác, có thể nạp nhiều loại nguyên liệu đầu vào khác nhau cùng lúc, kể cả các máy cần hai nguyên liệu. Ví dụ, có thể cho ⟦1⟧Than⟦/1⟧ và nhiều loại quặng vào Phễu nối với ⟦2⟧Lò Nung⟦/2⟧ để Lò Nung tự động nung chảy quặng theo thứ tự từ trái sang phải.",
+"vi": "Thành phẩm tạo ra theo cách này vẫn cần được lấy ra khỏi máy thủ công; Phễu sẽ không tiếp tục nạp cho đến khi thành phẩm đã được lấy ra. Mặt khác, có thể nạp nhiều loại nguyên liệu đầu vào khác nhau cùng lúc, kể cả các máy cần hai nguyên liệu. Ví dụ, có thể cho ⟦1⟧Than Đá⟦/1⟧ và nhiều loại quặng vào Phễu nối với ⟦2⟧Lò Lửa⟦/2⟧ để Lò Lửa tự động nung chảy quặng theo thứ tự từ trái sang phải.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -724,7 +724,7 @@
 },
 "44870ff8f0": {
 "src": "The Special Orders Board in ⟦1⟧Pelican Town⟦/1⟧ and in ⟦2⟧Qi's Walnut Room⟦/2⟧ refreshes each Monday, with two new quests to choose from.",
-"vi": "Bảng Đơn Đặt Hàng Đặc Biệt ở ⟦1⟧Thị Trấn Pelican⟦/1⟧ và trong ⟦2⟧Phòng Óc Chó Của Qi⟦/2⟧ làm mới vào mỗi Thứ Hai, với hai nhiệm vụ mới để lựa chọn.",
+"vi": "Bảng Đơn Đặt Hàng Đặc Biệt ở ⟦1⟧Thị Trấn Pelican⟦/1⟧ và trong ⟦2⟧Phòng Óc Chó Của Kỳ⟦/2⟧ làm mới vào mỗi Thứ Hai, với hai nhiệm vụ mới để lựa chọn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -777,7 +777,7 @@
 },
 "448f647bfa": {
 "src": "Secret Note #16",
-"vi": "Ghi Chú Bí Mật #16",
+"vi": "Mật Thư #16",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -787,7 +787,7 @@
 },
 "44915647e3": {
 "src": "Have you seen the mermaid show? It's my favorite...",
-"vi": "Cậu xem màn biểu diễn tiên cá chưa? Tiết mục yêu thích của tớ đấy...",
+"vi": "Anh/Chị xem màn biểu diễn của tiên cá chưa? Tiết mục yêu thích của em đấy...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -847,7 +847,7 @@
 },
 "44a3ccb425": {
 "src": "⟦1⟧Roots Platter⟦/1⟧",
-"vi": "⟦1⟧Đĩa Củ Quả⟦/1⟧",
+"vi": "⟦1⟧Rau Củ Xào⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -889,7 +889,7 @@
 },
 "44a60acba0": {
 "src": "⟦1⟧'It Howls In The Rain'⟦/1⟧",
-"vi": "⟦1⟧'Nó Gầm Gừ Trong Mưa'⟦/1⟧",
+"vi": "⟦1⟧'Nó Gào Thét Trong Mưa'⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -899,7 +899,7 @@
 },
 "44aa910da5": {
 "src": "Pink Cake is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create a ⟦2⟧Shirt⟦/2⟧. ⟦3/⟧ It can also be used in the dye pots to fill the red pot, found in ⟦4⟧Emily⟦/4⟧'s and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Bánh Kem Hồng được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Vật phẩm này cũng có thể bỏ vào hũ thuốc nhuộm màu đỏ trong nhà của ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ tại ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Bánh Hồng được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Vật phẩm này cũng có thể bỏ vào hũ thuốc nhuộm màu đỏ trong nhà của ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ tại ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -909,7 +909,7 @@
 },
 "44ad2fabeb": {
 "src": "The ⟦1⟧Spilled Beverage⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Trash Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Đồ Uống Bị Đổ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh Mục Rác⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Đồ Uống Bị Đổ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh Mục Hàng Rác⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1045,7 +1045,7 @@
 },
 "44c8fe56db": {
 "src": "Note that using two Curiosity Lures on an ⟦1⟧Advanced Iridium Rod⟦/1⟧ provides no additional benefit as opposed to only using one.",
-"vi": "Lưu ý rằng gắn hai Mồi Nhử Kỳ Lạ lên ⟦1⟧Cần Câu Iridium Nâng Cao⟦/1⟧ không mang lại thêm lợi ích nào so với chỉ gắn một cái.",
+"vi": "Lưu ý rằng gắn hai Mồi Nhử Kỳ Lạ lên ⟦1⟧Cần Iridium Nâng Cao⟦/1⟧ không mang lại thêm lợi ích nào so với chỉ gắn một cái.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1177,7 +1177,7 @@
 },
 "44e99ad774": {
 "src": "I'm going to stay inside as much as possible this summer.",
-"vi": "Hè này chắc em/anh sẽ ở trong nhà nhiều nhất có thể.",
+"vi": "Có lẽ em/anh sẽ chôn chân trong nhà trong mùa hè này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1187,7 +1187,7 @@
 },
 "44ee440a6d": {
 "src": "⟦1⟧Eel⟦/1⟧...... 4:00pm-2:00am, rainy days, ocean",
-"vi": "⟦1⟧Cá Chình⟦/1⟧...... 16:00-2:00, ngày mưa, biển",
+"vi": "⟦1⟧Lươn⟦/1⟧...... 16:00-2:00, ngày mưa, biển",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1229,7 +1229,7 @@
 },
 "44f8e43975": {
 "src": "⟦1⟧Flute Block⟦/1⟧",
-"vi": "⟦1⟧Khối Sáo⟦/1⟧",
+"vi": "⟦1⟧Gạch Sáo⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -1261,7 +1261,7 @@
 },
 "44feb3ba09": {
 "src": "Placed ⟦1⟧Solid Gold Lewis⟦/1⟧ in town",
-"vi": "Đặt ⟦1⟧Lewis Vàng Khối⟦/1⟧ trong thị trấn",
+"vi": "Đặt ⟦1⟧Tượng Lewis Bằng Vàng Ròng⟦/1⟧ trong thị trấn",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

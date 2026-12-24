@@ -1,7 +1,7 @@
 {
 "e6009cea9d": {
 "src": "Last night, I saw a group of bats flying around near the lake. I guess maybe they are feeding on the mosquitoes this time of year?",
-"vi": "Đêm qua tớ thấy một đàn dơi bay quanh gần hồ. Chắc mùa này chúng ăn muỗi hay sao ấy?",
+"vi": "Đêm qua, tớ thấy một đàn dơi bay quanh hồ. Tớ đoán có lẽ chúng đang ăn bọn muỗi vào mùa này trong năm?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -11,7 +11,7 @@
 },
 "e6026f4a38": {
 "src": "Uh... I don't really know you.",
-"vi": "Ừm... Tớ chẳng quen cậu lắm.",
+"vi": "Uh... Chúng ta không thật sự quen nhau.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -21,7 +21,7 @@
 },
 "e603eb17a4": {
 "src": "Beating ⟦1⟧Journey of the Prairie King⟦/1⟧",
-"vi": "Phá đảo ⟦1⟧Hành Trình Của Vua Đồng Cỏ⟦/1⟧",
+"vi": "Phá đảo ⟦1⟧Hành Trình Của Vua Thảo Nguyên⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -41,7 +41,7 @@
 },
 "e604fb5d75": {
 "src": "⟦1⟧Angler⟦/1⟧",
-"vi": "⟦1⟧Cá Cần Câu⟦/1⟧",
+"vi": "⟦1⟧Cá Lồng Đèn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -143,7 +143,7 @@
 },
 "e6193f2df5": {
 "src": "Blackberry is used in the ⟦1/⟧.",
-"vi": "Quả Mâm Xôi Đen được dùng trong ⟦1/⟧.",
+"vi": "Mâm Xôi được dùng trong ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -153,7 +153,7 @@
 },
 "e61cd4aac4": {
 "src": "They can be activated in the same way as ⟦1⟧Secret Notes⟦/1⟧, by selecting it in the top row of inventory and right-clicking (as if consuming food). This will add the scrap to the player's collection.",
-"vi": "Có thể kích hoạt chúng tương tự như ⟦1⟧Ghi Chú Bí Mật⟦/1⟧ bằng cách chọn ở hàng trên cùng của túi đồ rồi nhấp chuột phải (như khi ăn thức ăn). Thao tác này sẽ thêm mảnh nhật ký vào bộ sưu tập.",
+"vi": "Có thể kích hoạt chúng tương tự như ⟦1⟧Mật Thư⟦/1⟧ bằng cách chọn ở hàng trên cùng của túi đồ rồi nhấp chuột phải (như khi ăn thức ăn). Thao tác này sẽ thêm mảnh nhật ký vào bộ sưu tập.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -263,7 +263,7 @@
 },
 "e62a62c36c": {
 "src": "Make sure you don't get sunburnt, honey... That can really damage your skin.",
-"vi": "Đừng để cháy nắng nhé, cưng... da sẽ tổn thương nghiêm trọng đấy.",
+"vi": "Đừng để bị cháy nắng nhé anh yêu/em yêu, nó không tốt cho da của anh/em.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -283,7 +283,7 @@
 },
 "e630314e9c": {
 "src": "⟦1⟧Cauliflower⟦/1⟧ (5)",
-"vi": "⟦1⟧Bông Cải Trắng⟦/1⟧ (5)",
+"vi": "⟦1⟧Súp-lơ⟦/1⟧ (5)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -396,7 +396,7 @@
 },
 "e64a9520c9": {
 "src": "Once an item is inserted, it will replicate that item an infinite number of times. Once a gem or mineral has been inserted into the Crystalarium, it can be retrieved at any time by removing the Crystalarium with a tool.",
-"vi": "Sau khi đưa vật phẩm vào, máy sẽ nhân bản vật phẩm đó vô hạn lần. Khi đá quý hoặc khoáng sản đã nằm trong Máy Tạo Pha Lê, có thể lấy lại bất cứ lúc nào bằng cách dùng công cụ đập tháo máy.",
+"vi": "Sau khi đưa vật phẩm vào, máy sẽ nhân bản vật phẩm đó vô hạn lần. Khi đá quý hoặc khoáng sản đã nằm trong Máy Sao Chép Ngọc, có thể lấy lại bất cứ lúc nào bằng cách dùng công cụ đập tháo máy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -406,7 +406,7 @@
 },
 "e64d0355b9": {
 "src": "⟦1/⟧ ⟦2⟧Sam⟦/2⟧ loves ⟦3⟧Tigerseye⟦/3⟧; hates ⟦4⟧All Misc. Mined/Metal Goods⟦/4⟧",
-"vi": "⟦1/⟧ ⟦2⟧Sam⟦/2⟧ yêu thích ⟦3⟧Mắt Hổ⟦/3⟧; ghét ⟦4⟧Tất cả Vật phẩm khai thác/kim loại khác⟦/4⟧",
+"vi": "⟦1/⟧ ⟦2⟧Sam⟦/2⟧ yêu thích ⟦3⟧Mắt Cọp⟦/3⟧; ghét ⟦4⟧Tất cả Vật phẩm khai thác/kim loại khác⟦/4⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -536,7 +536,7 @@
 },
 "e6637a7f58": {
 "src": "⟦1⟧Secret Note #14⟦/1⟧ leads the player to find a ⟦2⟧Stone Junimo⟦/2⟧ statue.",
-"vi": "⟦1⟧Ghi Chú Bí Mật #14⟦/1⟧ dẫn người chơi đến nơi tìm thấy tượng ⟦2⟧Junimo Đá⟦/2⟧.",
+"vi": "⟦1⟧Mật Thư #14⟦/1⟧ dẫn người chơi đến nơi tìm thấy tượng ⟦2⟧Junimo Đá⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -556,7 +556,7 @@
 },
 "e6657320ce": {
 "src": "Damn it, I'm too old to do anything exciting anymore. All I have to look forward to is years and years of sweaty, hot furnace-work.",
-"vi": "Chết tiệt, tôi già quá rồi, chẳng còn làm được chuyện gì thú vị nữa. Trước mắt chỉ toàn là chuỗi ngày mồ hôi nhễ nhại bên lò rèn năm này qua năm khác.",
+"vi": "Chết tiệt, tôi/anh quá già để làm chuyện gì đó thú vị rồi. Mọi thứ đợi tôi/anh phía trước chỉ là làm việc năm này qua năm khác bên lò lửa mà thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -566,7 +566,7 @@
 },
 "e667e2cc3a": {
 "src": "All ⟦1⟧Artisan Goods⟦/1⟧ ⟦2⟧(except ⟦3⟧Coffee⟦/3⟧, ⟦4⟧Green Tea⟦/4⟧, ⟦5/⟧ ⟦6⟧Oil⟦/6⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Hàng thủ công⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Cà Phê⟦/3⟧, ⟦4⟧Trà Xanh⟦/4⟧, ⟦5/⟧ ⟦6⟧Dầu Ăn⟦/6⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Hàng thủ công⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Cà-phê⟦/3⟧, ⟦4⟧Trà Xanh⟦/4⟧, ⟦5/⟧ ⟦6⟧Dầu⟦/6⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -606,7 +606,7 @@
 },
 "e66edb61f7": {
 "src": "333 Omni Geodes can be traded to the ⟦1⟧Desert Trader⟦/1⟧ for 1 ⟦2⟧Magic Cowboy Hat⟦/2⟧ on odd-numbered days.",
-"vi": "Có thể đổi 333 Hốc Tinh Vạn Năng tại ⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ để lấy 1 ⟦2⟧Mũ Cao Bồi Ma Thuật⟦/2⟧ vào các ngày lẻ.",
+"vi": "Có thể đổi 333 Hốc Tinh Toàn Năng tại ⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ để lấy 1 ⟦2⟧Mũ Cao Bồi Ma Thuật⟦/2⟧ vào các ngày lẻ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -616,7 +616,7 @@
 },
 "e6712940db": {
 "src": "Stardrop Tea is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Trà Stardrop không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Trà Sao Sa không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -626,7 +626,7 @@
 },
 "e67138792f": {
 "src": "⟦1⟧Orpiment⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.",
-"vi": "⟦1⟧Orpiment⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh⟦/3⟧ và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧.",
+"vi": "⟦1⟧Orpiment⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh⟦/3⟧ và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -656,7 +656,7 @@
 },
 "e6800efd0f": {
 "src": "The player can bet either 10 or 100 Qi coins when using a slot machine. If the results match one of the winning lines, the player receives a multiple of their bet. If there is no match the player loses their bet.",
-"vi": "Người chơi có thể đặt cược 10 hoặc 100 xu Qi khi chơi máy đánh bạc. Nếu kết quả khớp với một trong các dòng thắng, người chơi sẽ nhận được số xu nhân theo mức cược. Nếu không khớp, người chơi sẽ mất số xu đã cược.",
+"vi": "Người chơi có thể đặt cược 10 hoặc 100 Xèng khi chơi máy đánh bạc. Nếu kết quả khớp với một trong các dòng thắng, người chơi sẽ nhận được số xu nhân theo mức cược. Nếu không khớp, người chơi sẽ mất số xu đã cược.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -686,7 +686,7 @@
 },
 "e684c2e0f4": {
 "src": "It's just too cold to go outside much. But I do enjoy building a snowgoon.",
-"vi": "Lạnh thế này thì ngại ra ngoài lắm. Nhưng em khoái đắp người tuyết.",
+"vi": "Trời quá lạnh để đi ra ngoài nhiều. Nhưng em thích làm người tuyết.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -706,7 +706,7 @@
 },
 "e68c6b30ef": {
 "src": "The ⟦1⟧Frozen Tear⟦/1⟧ is a ⟦2⟧Mineral⟦/2⟧ that can be found:",
-"vi": "⟦1⟧Giọt Lệ Băng⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧ có thể tìm thấy:",
+"vi": "⟦1⟧Giọt Lệ Băng Giá⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧ có thể tìm thấy:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -776,7 +776,7 @@
 },
 "e6a0d3545b": {
 "src": "That was a beautiful wedding. I know Maru will make you very happy, she's a great person.",
-"vi": "Đám cưới hôm ấy đẹp lắm. Em tin Maru sẽ mang lại thật nhiều hạnh phúc cho anh/chị, cậu ấy tốt tính lắm mà.",
+"vi": "Đám cưới hôm ấy đẹp lắm. Mình tin Maru sẽ mang lại thật nhiều hạnh phúc cho bạn, cậu ấy tốt tính lắm mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -806,7 +806,7 @@
 },
 "e6a41fc325": {
 "src": "I love to decorate for the different seasons.",
-"vi": "Em thích trang trí nhà theo mỗi mùa khác nhau.",
+"vi": "Chị thích trang trí nhà theo mỗi mùa khác nhau.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -826,7 +826,7 @@
 },
 "e6a7b36692": {
 "src": "⟦1⟧Strange Bun⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Bánh Lạ⟦/1⟧",
+"vi": "Công thức ⟦1⟧Bánh Bao Kỳ Lạ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -898,7 +898,7 @@
 },
 "e6b29bf673": {
 "src": "...I found you unconscious in the mines. I was hunting for minerals and I almost stepped on your head! Be a little more careful next time, okay?",
-"vi": "...Em tìm thấy anh/chị bất tỉnh trong mỏ. Em đang đi tìm khoáng sản thì suýt giẫm lên đầu anh/chị đấy! Lần sau nhớ cẩn thận hơn nhé, được không?",
+"vi": "...Em tìm thấy anh/chị nằm bất tỉnh trong mỏ. Em đang đi tìm quặng và chút nữa đã giẫm phải anh/chị rồi! Lần sau nhớ cẩn thận hơn một chút, được chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -908,7 +908,7 @@
 },
 "e6b7b033c6": {
 "src": "Stir Fry is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Món Xào không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Rau Xào Gừng Tỏi không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -968,7 +968,7 @@
 },
 "e6c720f87b": {
 "src": "Super Meal may randomly appear in the ⟦1⟧Volcano Dungeon shop⟦/1⟧, ⟦2⟧Krobus⟦/2⟧' shop on ⟦3⟧Saturdays⟦/3⟧, in the ⟦4⟧Garbage Can⟦/4⟧ outside the saloon, or in the ⟦5⟧Stardrop Saloon's⟦/5⟧ rotating stock. 5 Super Meals may occasionally be found in a ⟦6⟧treasure room⟦/6⟧ in the Skull Cavern. 1-2 Super Meals may occasionally be found in ⟦7⟧Supply Crate⟦/7⟧s on the ⟦8⟧Beach Farm⟦/8⟧ provided the player has upgraded the ⟦9⟧Farmhouse⟦/9⟧ exactly once. One Super Meal may be received from opening a ⟦10⟧Mystery Box⟦/10⟧.",
-"vi": "Bữa Ăn Siêu Cấp có thể xuất hiện ngẫu nhiên tại ⟦1⟧cửa hàng Hầm Ngục Núi Lửa⟦/1⟧, cửa hàng của ⟦2⟧Krobus⟦/2⟧ vào các ngày ⟦3⟧Thứ Bảy⟦/3⟧, trong ⟦4⟧Thùng Rác⟦/4⟧ bên ngoài quán rượu, hoặc trong danh sách hàng luân phiên của ⟦5⟧Quán Rượu Stardrop⟦/5⟧. Đôi khi có thể tìm thấy 5 Bữa Ăn Siêu Cấp trong một ⟦6⟧phòng kho báu⟦/6⟧ tại Hang Đầu Lâu. Cũng có thể tìm thấy 1–2 Bữa Ăn Siêu Cấp trong ⟦7⟧Thùng Tiếp Tế⟦/7⟧ trên ⟦8⟧Nông Trại Bãi Biển⟦/8⟧ với điều kiện người chơi đã nâng cấp ⟦9⟧Nhà nông trại⟦/9⟧ đúng một lần. Một Bữa Ăn Siêu Cấp cũng có thể nhận được khi mở ⟦10⟧Hộp Bí Ẩn⟦/10⟧.",
+"vi": "Bữa Ăn Thượng Hạng có thể xuất hiện ngẫu nhiên tại ⟦1⟧cửa hàng Hầm Ngục Núi Lửa⟦/1⟧, cửa hàng của ⟦2⟧Krobus⟦/2⟧ vào các ngày ⟦3⟧Thứ Bảy⟦/3⟧, trong ⟦4⟧Thùng Rác⟦/4⟧ bên ngoài quán rượu, hoặc trong danh sách hàng luân phiên của ⟦5⟧Quán Rượu Sao Sa⟦/5⟧. Đôi khi có thể tìm thấy 5 Bữa Ăn Thượng Hạng trong một ⟦6⟧phòng kho báu⟦/6⟧ tại Hang Đầu Lâu. Cũng có thể tìm thấy 1–2 Bữa Ăn Thượng Hạng trong ⟦7⟧Thùng Tiếp Tế⟦/7⟧ trên ⟦8⟧Nông Trại Bãi Biển⟦/8⟧ với điều kiện người chơi đã nâng cấp ⟦9⟧Nhà nông trại⟦/9⟧ đúng một lần. Một Bữa Ăn Siêu Cấp cũng có thể nhận được khi mở ⟦10⟧Hộp Bí Ẩn⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -978,7 +978,7 @@
 },
 "e6c816e062": {
 "src": "Doesn't a steaming hot cup of cocoa sound good right now?",
-"vi": "Giờ mà có cốc ca-cao nóng bốc khói nghi ngút thì hết sảy nhỉ?",
+"vi": "Bây giờ có một cốc ca-cao nóng bốc khói nghi ngút chẳng tuyệt lắm sao?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -988,7 +988,7 @@
 },
 "e6c88d36a5": {
 "src": "⟦1/⟧ ⟦2⟧Abigail⟦/2⟧ loves ⟦3⟧Monster Compendium⟦/3⟧, likes ⟦4⟧Combat Quarterly⟦/4⟧.",
-"vi": "⟦1/⟧ ⟦2⟧Abigail⟦/2⟧ yêu thích ⟦3⟧Sách Quái Vật⟦/3⟧, thích ⟦4⟧Quý San Chiến Đấu⟦/4⟧.",
+"vi": "⟦1/⟧ ⟦2⟧Abigail⟦/2⟧ yêu thích ⟦3⟧Đại Toàn Quái Vật⟦/3⟧, thích ⟦4⟧Quý San Chiến Đấu⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1028,7 +1028,7 @@
 },
 "e6d0dc18bc": {
 "src": "Fire Opal is not used in any ⟦1⟧recipes⟦/1⟧.",
-"vi": "Đá Opal Lửa không được dùng trong bất kỳ ⟦1⟧công thức⟦/1⟧ nào.",
+"vi": "Mắt Mèo Lửa không được dùng trong bất kỳ ⟦1⟧công thức⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1038,7 +1038,7 @@
 },
 "e6d2f1b826": {
 "src": "Note that the calculated chance for the first part of the formula ranges from 0.1% (⟦1⟧Spider⟦/1⟧) to 1.65% (⟦2⟧Royal Serpent⟦/2⟧ with 18 tail segments), so forcing the maximum to be 2.5% has no effect.",
-"vi": "Lưu ý rằng tỷ lệ tính ra ở phần đầu công thức nằm trong khoảng từ 0.1% (⟦1⟧Nhện⟦/1⟧) đến 1.65% (⟦2⟧Rắn Bay Hoàng Gia⟦/2⟧ có 18 đốt đuôi), nên mức trần tối đa 2.5% không có tác dụng.",
+"vi": "Lưu ý rằng tỷ lệ tính ra ở phần đầu công thức nằm trong khoảng từ 0.1% (⟦1⟧Nhện⟦/1⟧) đến 1.65% (⟦2⟧Rồng Hoàng Gia⟦/2⟧ có 18 đốt đuôi), nên mức trần tối đa 2.5% không có tác dụng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1068,7 +1068,7 @@
 },
 "e6d6282de0": {
 "src": "Tom Kha Soup is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Súp Tom Kha không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Súp Gà Nước Dừa không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1098,7 +1098,7 @@
 },
 "e6e468a2c7": {
 "src": "Hey. Look at me. Never forget that I love you... you're everything to me. Now go make us some money.",
-"vi": "Này. Nhìn em/anh đây. Đừng bao giờ quên em/anh yêu anh/em... Anh/Em là tất cả với em/anh. Giờ thì đi kiếm tiền về cho hai đứa đi.",
+"vi": "Nè. Nhìn em/anh đi. Đừng bao giờ quên rằng em/anh yêu anh/em... Anh/Em là mọi thứ đối với em/anh. Giờ thì đi kiếm tiền nào.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1180,7 +1180,7 @@
 },
 "e6f72c68d2": {
 "src": "Of course, my love. I've been looking forward to this!",
-"vi": "Tất nhiên rồi, anh/chị yêu. Em mong khoảnh khắc này lâu lắm rồi!",
+"vi": "Tất nhiên rồi, tình yêu của em. Em chờ dịp này mãi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -11,7 +11,7 @@
 },
 "07024ee4b6": {
 "src": "A Void Egg can be placed in the ⟦1⟧Mayonnaise Machine⟦/1⟧ to produce ⟦2⟧Void Mayonnaise⟦/2⟧, which sells for ⟦3/⟧.",
-"vi": "Có thể cho Trứng Hư Không vào ⟦1⟧Máy Làm Sốt Mayonnaise⟦/1⟧ để làm ⟦2⟧Mayonnaise Hư Không⟦/2⟧, bán được với giá ⟦3/⟧.",
+"vi": "Có thể cho Trứng Hư Không vào ⟦1⟧Máy Làm Sốt Mayonnaise⟦/1⟧ để làm ⟦2⟧Sốt Mayonnaise Hư Không⟦/2⟧, bán được với giá ⟦3/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -21,7 +21,7 @@
 },
 "0702aa39ab": {
 "src": "⟦1⟧Red Cabbage Seeds⟦/1⟧ are a type of seed that can be found:",
-"vi": "⟦1⟧Hạt Giống Bắp Cải Đỏ⟦/1⟧ là một loại hạt giống có thể tìm thấy:",
+"vi": "⟦1⟧Hạt Cải Bắp Đỏ⟦/1⟧ là một loại hạt giống có thể tìm thấy:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -91,7 +91,7 @@
 },
 "070764861e": {
 "src": "A ⟦1⟧Coffee Bean⟦/1⟧ is a plantable seed that is also the ⟦2⟧crop⟦/2⟧ harvested from the plants. Coffee Beans grow after 10 days and continue to produce every 2 days after maturity in ⟦3⟧Spring⟦/3⟧ and ⟦4⟧Summer⟦/4⟧. The primary source of Coffee Beans is ⟦5⟧Dust Sprite⟦/5⟧s, but they are only rarely dropped (1% chance). They may also randomly appear in the ⟦6⟧Traveling Cart⟦/6⟧'s Special Stock for ⟦7/⟧ (25% chance in Fall/Winter) or Standard Stock for ⟦8/⟧ (during all seasons). Coffee Beans cannot be purchased from any other stores.",
-"vi": "⟦1⟧Hạt Cà Phê⟦/1⟧ vừa là hạt giống để gieo trồng, vừa là ⟦2⟧nông sản⟦/2⟧ thu hoạch từ cây. Hạt Cà Phê trưởng thành sau 10 ngày và tiếp tục cho thu hoạch mỗi 2 ngày trong ⟦3⟧Mùa Xuân⟦/3⟧ và ⟦4⟧Mùa Hè⟦/4⟧. Nguồn chính để kiếm Hạt Cà Phê là từ ⟦5⟧Bồ Hóng⟦/5⟧, nhưng tỷ lệ rơi rất hiếm (1%). Hạt Cà Phê cũng có thể xuất hiện ngẫu nhiên tại gian hàng đặc biệt của ⟦6⟧Xe Hàng Lưu Động⟦/6⟧ với giá ⟦7/⟧ (25% cơ hội vào Mùa Thu/Mùa Đông) hoặc gian hàng thường với giá ⟦8/⟧ (mọi mùa). Không thể mua Hạt Cà Phê tại bất kỳ cửa hàng nào khác.",
+"vi": "⟦1⟧Hạt Cà-phê⟦/1⟧ vừa là hạt giống để gieo trồng, vừa là ⟦2⟧nông sản⟦/2⟧ thu hoạch từ cây. Hạt Cà-phê trưởng thành sau 10 ngày và tiếp tục cho thu hoạch mỗi 2 ngày trong ⟦3⟧Mùa Xuân⟦/3⟧ và ⟦4⟧Mùa Hè⟦/4⟧. Nguồn chính để kiếm Hạt Cà-phê là từ ⟦5⟧Tinh Linh Bụi⟦/5⟧, nhưng tỷ lệ rơi rất hiếm (1%). Hạt Cà-phê cũng có thể xuất hiện ngẫu nhiên tại gian hàng đặc biệt của ⟦6⟧Xe Hàng Lưu Động⟦/6⟧ với giá ⟦7/⟧ (25% cơ hội vào Mùa Thu/Mùa Đông) hoặc gian hàng thường với giá ⟦8/⟧ (mọi mùa). Không thể mua Hạt Cà-phê tại bất kỳ cửa hàng nào khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -133,7 +133,7 @@
 },
 "070bc15f7d": {
 "src": "⟦1⟧Complete Breakfast⟦/1⟧",
-"vi": "⟦1⟧Bữa Sáng Thịnh Soạn⟦/1⟧",
+"vi": "⟦1⟧Bữa Sáng Hoàn Chỉnh⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -175,7 +175,7 @@
 },
 "07115b0408": {
 "src": "⟦1⟧Clam⟦/1⟧⟦2/⟧⟦3⟧Cockle⟦/3⟧⟦4/⟧⟦5⟧Oyster⟦/5⟧⟦6/⟧⟦7⟧Shrimp⟦/7⟧",
-"vi": "⟦1⟧Nghêu⟦/1⟧⟦2/⟧⟦3⟧Ngao Vằn⟦/3⟧⟦4/⟧⟦5⟧Hàu⟦/5⟧⟦6/⟧⟦7⟧Tôm⟦/7⟧",
+"vi": "⟦1⟧Nghêu⟦/1⟧⟦2/⟧⟦3⟧Sò⟦/3⟧⟦4/⟧⟦5⟧Hàu⟦/5⟧⟦6/⟧⟦7⟧Tôm⟦/7⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -258,7 +258,7 @@
 },
 "07267c6dcf": {
 "src": "I do all my grocery shopping here.",
-"vi": "Ta mua hết đồ ăn thức uống ở đây cả.",
+"vi": "Rau quả ta đều mua ở đây cả.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -318,7 +318,7 @@
 },
 "072ee2399b": {
 "src": "5 ⟦1⟧Cave Carrot⟦/1⟧",
-"vi": "5 ⟦1⟧Cà Rốt Hang Động⟦/1⟧",
+"vi": "5 ⟦1⟧Cà-rốt Hang⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -368,7 +368,7 @@
 },
 "0732c03759": {
 "src": "It is possible to get three harvests from strawberry plants during Spring of year 1. This requires using ⟦1⟧Speed-Gro⟦/1⟧ and planting on Spring 13, and the easiest way to do this is to complete the ⟦2⟧spring crops bundle⟦/2⟧; this requires planting ⟦3⟧cauliflower⟦/3⟧ on Spring 1 as well as visiting the ⟦4⟧Community Center⟦/4⟧ after the ⟦5⟧Egg Festival⟦/5⟧ and before planting the strawberries.",
-"vi": "Có thể thu hoạch Dâu Tây ba lần ngay trong Mùa Xuân năm thứ 1. Việc này đòi hỏi phải dùng ⟦1⟧Phân Bón Nhanh⟦/1⟧ và gieo hạt vào ngày 13 Mùa Xuân; cách dễ nhất là hoàn thành ⟦2⟧Gói Nông Sản Mùa Xuân⟦/2⟧, đòi hỏi trồng ⟦3⟧Bông Cải Trắng⟦/3⟧ vào ngày 1 Mùa Xuân đồng thời ghé ⟦4⟧Nhà Văn Hóa⟦/4⟧ sau ⟦5⟧Lễ Hội Trứng⟦/5⟧ và trước khi gieo hạt dâu tây.",
+"vi": "Có thể thu hoạch Dâu Tây ba lần ngay trong Mùa Xuân năm thứ 1. Việc này đòi hỏi phải dùng ⟦1⟧Phân Bón Thúc⟦/1⟧ và gieo hạt vào ngày 13 Mùa Xuân; cách dễ nhất là hoàn thành ⟦2⟧Gói Nông Sản Mùa Xuân⟦/2⟧, đòi hỏi trồng ⟦3⟧Súp-lơ⟦/3⟧ vào ngày 1 Mùa Xuân đồng thời ghé ⟦4⟧Nhà Văn Hóa⟦/4⟧ sau ⟦5⟧Lễ Hội Trứng⟦/5⟧ và trước khi gieo hạt dâu tây.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -448,7 +448,7 @@
 },
 "0749bfef2d": {
 "src": "⟦1⟧\"Knee Therapy\"⟦/1⟧: George will send you a letter on the 25th of ⟦2⟧Summer⟦/2⟧ requesting a ⟦3⟧Hot Pepper⟦/3⟧.  The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧\"Điều Trị Đầu Gối\"⟦/1⟧: George sẽ gửi thư vào ngày 25 ⟦2⟧Mùa Hè⟦/2⟧ để nhờ tìm một quả ⟦3⟧Ớt Cay⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "⟦1⟧\"Điều Trị Đầu Gối\"⟦/1⟧: George sẽ gửi thư vào ngày 25 ⟦2⟧Mùa Hè⟦/2⟧ để nhờ tìm một quả ⟦3⟧Ớt Hiểm⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -458,7 +458,7 @@
 },
 "074a5c0a78": {
 "src": "Crab pots can be ⟦1⟧crafted⟦/1⟧ or purchased from ⟦2⟧Willy's Fish Shop⟦/2⟧ for ⟦3/⟧ after reaching ⟦4⟧Fishing level 3⟦/4⟧. Three crab pots are rewarded for completing the ⟦5/⟧. 1 Crab Pot is also one of the prizes from the ⟦6⟧Trout Derby⟦/6⟧ festival.",
-"vi": "Lồng Cua có thể ⟦1⟧chế tạo⟦/1⟧ hoặc mua tại ⟦2⟧Hàng Cá của Willy⟦/2⟧ với giá ⟦3/⟧ sau khi đạt ⟦4⟧Câu Cá cấp 3⟦/4⟧. Hoàn thành ⟦5/⟧ sẽ thưởng 3 Lồng Cua. 1 Lồng Cua cũng nằm trong danh sách phần thưởng của ⟦6⟧Lễ Hội Đua Cá Hồi⟦/6⟧.",
+"vi": "Bẫy Cua có thể ⟦1⟧chế tạo⟦/1⟧ hoặc mua tại ⟦2⟧Hàng Cá của Willy⟦/2⟧ với giá ⟦3/⟧ sau khi đạt ⟦4⟧Câu Cá cấp 3⟦/4⟧. Hoàn thành ⟦5/⟧ sẽ thưởng 3 Bẫy Cua. 1 Bẫy Cua cũng nằm trong danh sách phần thưởng của ⟦6⟧Lễ Hội Đua Cá Hồi⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -600,7 +600,7 @@
 },
 "075ba553f6": {
 "src": "They can be purchased at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 15, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. They can also be obtained by using the ⟦5⟧Seed Maker⟦/5⟧.  Five to twenty Kale Seeds may occasionally be found in ⟦6⟧treasure rooms⟦/6⟧ in the Skull Cavern.",
-"vi": "Có thể mua hạt tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 15 Mùa Đông và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể tạo hạt bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧. Đôi khi có thể tìm thấy 5 đến 20 Hạt Giống Cải Xoăn trong các ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu.",
+"vi": "Có thể mua hạt tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 15 Mùa Đông và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể tạo hạt bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧. Đôi khi có thể tìm thấy 5 đến 20 Hạt Cải Xoăn trong các ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -660,7 +660,7 @@
 },
 "0766499dc0": {
 "src": "⟦1⟧Tiger Hat⟦/1⟧",
-"vi": "⟦1⟧Nón Hổ⟦/1⟧",
+"vi": "⟦1⟧Mũ Cọp⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -712,7 +712,7 @@
 },
 "077156603a": {
 "src": "⟦1⟧Glacierfish⟦/1⟧⟦2/⟧⟦3⟧Glacierfish Jr.⟦/3⟧",
-"vi": "⟦1⟧Cá Băng⟦/1⟧⟦2/⟧⟦3⟧Cá Băng Con⟦/3⟧",
+"vi": "⟦1⟧Cá Băng Hà⟦/1⟧⟦2/⟧⟦3⟧Cá Băng Hà Con⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -802,7 +802,7 @@
 },
 "077c81c3a0": {
 "src": "Son of Crimsonfish must be caught for the ⟦1⟧Extended Family Quest⟦/1⟧.",
-"vi": "Con Trai Của Cá Đỏ Thẫm là loài cá cần câu cho ⟦1⟧nhiệm vụ Mở Rộng Gia Đình⟦/1⟧.",
+"vi": "Quý Tử Cá Phi Hồng là loài cá cần câu cho ⟦1⟧nhiệm vụ Mở Rộng Gia Đình⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -895,7 +895,7 @@
 },
 "0788cb7e6b": {
 "src": "*smooch*... Mmm, it tastes like someone's been nibbling on pizza rolls.",
-"vi": "*chụt*... Mmm, vị này như ai đó vừa ăn bánh pizza cuộn nhỉ.",
+"vi": "*chụt*... Mmm, vị cứ như ai đó vừa nhấm nháp pizza cuộn vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -905,7 +905,7 @@
 },
 "078a0119ec": {
 "src": "Kill 250 ⟦1⟧Serpent⟦/1⟧s",
-"vi": "Tiêu diệt 250 ⟦1⟧Rắn Bay⟦/1⟧",
+"vi": "Tiêu diệt 250 ⟦1⟧Rồng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -937,7 +937,7 @@
 },
 "0790196cba": {
 "src": "The ⟦1⟧flooring⟦/1⟧ of the Slime Hutch can be changed.",
-"vi": "Có thể thay đổi ⟦1⟧sàn nhà⟦/1⟧ của Nhà Nuôi Slime.",
+"vi": "Có thể thay đổi ⟦1⟧sàn nhà⟦/1⟧ của Chòi Nuôi Slime.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -987,7 +987,7 @@
 },
 "079b4cc4e1": {
 "src": "The Barn can also be used in a manner similar to the ⟦1⟧Shed⟦/1⟧ for storing ⟦2⟧Chests⟦/2⟧, ⟦3⟧Artisan Equipment⟦/3⟧, ⟦4⟧Furniture⟦/4⟧, etc.. The animals are undisturbed by the clutter, even if their paths are blocked.",
-"vi": "Chuồng Bò cũng có thể dùng tương tự ⟦1⟧Nhà Kho⟦/1⟧ để đặt ⟦2⟧Rương⟦/2⟧, ⟦3⟧Thiết Bị Thủ Công⟦/3⟧, ⟦4⟧Nội thất⟦/4⟧, v.v. Vật nuôi không bị ảnh hưởng bởi đồ đạc bày biện, ngay cả khi lối đi của chúng bị chặn.",
+"vi": "Chuồng Gia Súc cũng có thể dùng tương tự ⟦1⟧Nhà Trống⟦/1⟧ để đặt ⟦2⟧Rương⟦/2⟧, ⟦3⟧Thiết Bị Thủ Công⟦/3⟧, ⟦4⟧Nội thất⟦/4⟧, v.v. Vật nuôi không bị ảnh hưởng bởi đồ đạc bày biện, ngay cả khi lối đi của chúng bị chặn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -997,7 +997,7 @@
 },
 "079d294c49": {
 "src": "The Crimsonfish can be caught regardless of season using ⟦1⟧Magic Bait⟦/1⟧.",
-"vi": "Có thể câu Cá Đỏ Thẫm bất kể mùa nào nếu sử dụng ⟦1⟧Mồi Ma Thuật⟦/1⟧.",
+"vi": "Có thể câu Cá Phi Hồng bất kể mùa nào nếu sử dụng ⟦1⟧Mồi Ma Thuật⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1067,7 +1067,7 @@
 },
 "07a7a6d2f5": {
 "src": "⟦1⟧Firewalker Boots⟦/1⟧ are a ⟦2⟧footwear⟦/2⟧ item in Stardew Valley. They can be obtained from the chest at floor 80 of ⟦3⟧The Mines⟦/3⟧, found in ⟦4⟧Fishing Treasure Chests⟦/4⟧ after reaching ⟦5⟧Fishing level 2⟦/5⟧, or purchased from the ⟦6⟧Adventurer's Guild⟦/6⟧ for ⟦7/⟧ after reaching floor 80 of The Mines.",
-"vi": "⟦1⟧Ủng Vượt Lửa⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ trong Stardew Valley. Có thể lấy từ rương ở tầng 80 của ⟦3⟧Hầm Mỏ⟦/3⟧, tìm thấy trong ⟦4⟧Rương Báu Câu Cá⟦/4⟧ sau khi đạt ⟦5⟧Câu Cá cấp 2⟦/5⟧, hoặc mua tại ⟦6⟧Hội Thám Hiểm⟦/6⟧ với giá ⟦7/⟧ sau khi đến tầng 80 của Hầm Mỏ.",
+"vi": "⟦1⟧Ủng Đi Trên Lửa⟦/1⟧ là một món ⟦2⟧giày dép⟦/2⟧ trong Stardew Valley. Có thể lấy từ rương ở tầng 80 của ⟦3⟧Hầm Mỏ⟦/3⟧, tìm thấy trong ⟦4⟧Rương Báu Câu Cá⟦/4⟧ sau khi đạt ⟦5⟧Câu Cá cấp 2⟦/5⟧, hoặc mua tại ⟦6⟧Hội Thám Hiểm⟦/6⟧ với giá ⟦7/⟧ sau khi đến tầng 80 của Hầm Mỏ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1087,7 +1087,7 @@
 },
 "07a8de59d6": {
 "src": "⟦1⟧Lava Lurks⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in the ⟦3⟧Volcano Dungeon⟦/3⟧.",
-"vi": "⟦1⟧Quái Dung Nham⟦/1⟧ là một loại ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧.",
+"vi": "⟦1⟧Quái Rình Dung Nham⟦/1⟧ là một loại ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1107,7 +1107,7 @@
 },
 "07af773b56": {
 "src": "The ⟦1⟧House Plant⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧.",
-"vi": "⟦1⟧Cây Cảnh Nội Thất⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ dùng để trang trí.",
+"vi": "⟦1⟧Cây Cảnh⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ dùng để trang trí.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1188,7 +1188,7 @@
 },
 "07c4d69e78": {
 "src": "I like making my own clothes, but it's not easy to get cloth. And it's such a long trip to the city.",
-"vi": "Em thích tự may quần áo cho mình, nhưng ở đây khó kiếm vải lắm. Còn lên thành phố thì xa quá.",
+"vi": "Chị thích tự may quần áo cho mình, nhưng kiếm vải ở đây không dễ. Còn lên thành phố thì xa quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1260,7 +1260,7 @@
 },
 "07caee0b4e": {
 "src": "Chowder is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Súp Đặc không được sử dụng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Súp Nghêu không được sử dụng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1312,7 +1312,7 @@
 },
 "07d4b95842": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Radish Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Củ Cải⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Củ Cải⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1372,7 +1372,7 @@
 },
 "07dac0b718": {
 "src": "I like living on the farm... my favorite is the fresh ice cream from our cows' milk.",
-"vi": "Cháu thích sống ở nông trại... món cháu khoái nhất là kem tươi làm từ sữa bò nhà mình.",
+"vi": "Em thích được sống trong nông trại... món khoái khẩu của em là kem tươi làm từ sữa bò.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1382,7 +1382,7 @@
 },
 "07dadbb90f": {
 "src": "I'd like to stay in Stardew Valley for a while. I'm finally starting to feel involved in the community. It feels good to know that you're useful.",
-"vi": "Anh muốn ở lại Thung Lũng Stardew thêm một thời gian. Cuối cùng anh cũng thấy mình hòa nhập được với cộng đồng. Cảm giác mình có ích thật dễ chịu.",
+"vi": "Anh muốn ở lại Thung Lũng Stardew một thời gian nữa. Cuối cùng anh cũng bắt đầu cảm thấy hòa nhập với cộng đồng. Thật tuyệt khi biết bạn là người có ích.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1412,7 +1412,7 @@
 },
 "07e38a3b89": {
 "src": "⟦1⟧Weeds⟦/1⟧ are wild plants which are spawned randomly and may spread if not cleared. Weeds have a 50% chance to drop 1 ⟦2⟧Fiber⟦/2⟧ when cut with a ⟦3⟧Scythe⟦/3⟧, ⟦4⟧Axe⟦/4⟧, ⟦5⟧Pickaxe⟦/5⟧, ⟦6⟧Hoe⟦/6⟧, ⟦7⟧Dagger⟦/7⟧, ⟦8⟧Club⟦/8⟧ or ⟦9⟧Sword⟦/9⟧, or blown up by a ⟦10⟧bomb⟦/10⟧.  If a weed does not drop Fiber, there is a 5% chance it will drop ⟦11⟧Mixed Seeds⟦/11⟧. If a weed drops neither Fiber nor Mixed Seeds during ⟦12⟧Summer⟦/12⟧, there is a 5% chance it will drop ⟦13⟧Mixed Flower Seeds⟦/13⟧.⟦14/⟧ Both the Mixed Seeds and Mixed Flower Seeds chances are increased to 9% if the player has read the ⟦15⟧Raccoon Journal⟦/15⟧.",
-"vi": "⟦1⟧Cỏ Dại⟦/1⟧ là loài thực vật mọc hoang xuất hiện ngẫu nhiên và có thể lan rộng nếu không được dọn sạch. Cỏ Dại có 50% tỷ lệ rơi 1 ⟦2⟧Sợi⟦/2⟧ khi cắt bằng ⟦3⟧Lưỡi Hái⟦/3⟧, ⟦4⟧Rìu⟦/4⟧, ⟦5⟧Cuốc Chim⟦/5⟧, ⟦6⟧Cuốc⟦/6⟧, ⟦7⟧Dao Găm⟦/7⟧, ⟦8⟧Chùy⟦/8⟧ hoặc ⟦9⟧Kiếm⟦/9⟧, hay khi bị phá bằng ⟦10⟧Bom⟦/10⟧. Nếu Cỏ Dại không rơi Sợi, có 5% tỷ lệ rơi ⟦11⟧Hạt Giống Hỗn Hợp⟦/11⟧. Nếu Cỏ Dại không rơi cả Sợi lẫn Hạt Giống Hỗn Hợp trong ⟦12⟧Mùa Hè⟦/12⟧, có 5% tỷ lệ rơi ⟦13⟧Hạt Giống Hoa Hỗn Hợp⟦/13⟧.⟦14/⟧ Cả hai tỷ lệ rơi Hạt Giống Hỗn Hợp và Hạt Giống Hoa Hỗn Hợp đều tăng lên 9% nếu người chơi đã đọc ⟦15⟧Nhật Ký Gấu Mèo⟦/15⟧.",
+"vi": "⟦1⟧Cỏ Dại⟦/1⟧ là loài thực vật mọc hoang xuất hiện ngẫu nhiên và có thể lan rộng nếu không được dọn sạch. Cỏ Dại có 50% tỷ lệ rơi 1 ⟦2⟧Sợi⟦/2⟧ khi cắt bằng ⟦3⟧Liềm⟦/3⟧, ⟦4⟧Rìu⟦/4⟧, ⟦5⟧Cuốc Chim⟦/5⟧, ⟦6⟧Cuốc⟦/6⟧, ⟦7⟧Dao Găm⟦/7⟧, ⟦8⟧Chùy⟦/8⟧ hoặc ⟦9⟧Kiếm⟦/9⟧, hay khi bị phá bằng ⟦10⟧Bom⟦/10⟧. Nếu Cỏ Dại không rơi Sợi, có 5% tỷ lệ rơi ⟦11⟧Hạt Giống Tổng Hợp⟦/11⟧. Nếu Cỏ Dại không rơi cả Sợi lẫn Hạt Giống Tổng Hợp trong ⟦12⟧Mùa Hè⟦/12⟧, có 5% tỷ lệ rơi ⟦13⟧Hạt Giống Hoa Tổng Hợp⟦/13⟧.⟦14/⟧ Cả hai tỷ lệ rơi Hạt Giống Tổng Hợp và Hạt Giống Hoa Tổng Hợp đều tăng lên 9% nếu người chơi đã đọc ⟦15⟧Nhật Ký Gấu Mèo⟦/15⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1482,7 +1482,7 @@
 },
 "07eb1412a8": {
 "src": "Has a 10% chance of yielding more unmilled rice when harvested.",
-"vi": "Có 10% tỷ lệ rơi thêm Gạo Lứt khi thu hoạch.",
+"vi": "Có 10% tỷ lệ rơi thêm Thóc khi thu hoạch.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1522,7 +1522,7 @@
 },
 "07f10ecbc0": {
 "src": "I'll just watch you from here. I enjoy watching you.",
-"vi": "Em/Anh đứng đây ngắm anh/em thôi. Em/Anh thích ngắm anh/em.",
+"vi": "Em/Anh đang đứng đây ngắm anh/em. Ngắm anh/em cả ngày cũng tuyệt đó chứ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

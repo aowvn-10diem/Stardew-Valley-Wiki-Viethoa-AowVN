@@ -62,7 +62,7 @@
 },
 "f70aaa63ea": {
 "src": "⟦1⟧Aquamarine⟦/1⟧ is a ⟦2⟧Mineral⟦/2⟧. It can be obtained from ⟦3⟧Aquamarine Node⟦/3⟧s and ⟦4⟧Gem Node⟦/4⟧s in ⟦5⟧the Mines⟦/5⟧ (floors 40+), from ⟦6⟧panning⟦/6⟧, from a ⟦7⟧Gem Bird⟦/7⟧ on ⟦8⟧Ginger Island⟦/8⟧ during ⟦9⟧rainy days⟦/9⟧, and from ⟦10⟧Fishing Treasure Chests⟦/10⟧. It has a 10% chance to be dropped by a slain ⟦11⟧Dwarvish Sentry⟦/11⟧ in the ⟦12⟧Volcano Dungeon⟦/12⟧. It may occasionally be found in a ⟦13⟧Garbage Can⟦/13⟧ after the player has reached level 40 of the mines.",
-"vi": "⟦1⟧Lam Ngọc⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧. Vật phẩm này thu được từ ⟦3⟧Mỏ Lam Ngọc⟦/3⟧ và ⟦4⟧Mỏ Đá Quý⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧ (từ tầng 40 trở đi), từ việc ⟦6⟧sàng đãi quặng⟦/6⟧, từ ⟦7⟧Chim Đá Quý⟦/7⟧ trên ⟦8⟧Đảo Gừng⟦/8⟧ vào những ⟦9⟧ngày mưa⟦/9⟧ và từ ⟦10⟧Rương Báu Câu Cá⟦/10⟧. Lam Ngọc còn có 10% tỷ lệ rơi ra khi tiêu diệt ⟦11⟧Hộ Vệ Người Lùn⟦/11⟧ trong ⟦12⟧Hầm Ngục Núi Lửa⟦/12⟧, và đôi khi xuất hiện trong ⟦13⟧Thùng Rác⟦/13⟧ sau khi anh/chị đã chạm đến tầng 40 của Hầm Mỏ.",
+"vi": "⟦1⟧Lam Ngọc⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧. Vật phẩm này thu được từ ⟦3⟧Mỏ Lam Ngọc⟦/3⟧ và ⟦4⟧Mỏ Đá Quý⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧ (từ tầng 40 trở đi), từ việc ⟦6⟧sàng đãi quặng⟦/6⟧, từ ⟦7⟧Chim Đá Quý⟦/7⟧ trên ⟦8⟧Đảo Gừng⟦/8⟧ vào những ⟦9⟧ngày mưa⟦/9⟧ và từ ⟦10⟧Rương Báu Câu Cá⟦/10⟧. Lam Ngọc còn có 10% tỷ lệ rơi ra khi tiêu diệt ⟦11⟧Lính Gác Người Lùn⟦/11⟧ trong ⟦12⟧Hầm Ngục Núi Lửa⟦/12⟧, và đôi khi xuất hiện trong ⟦13⟧Thùng Rác⟦/13⟧ sau khi anh/chị đã chạm đến tầng 40 của Hầm Mỏ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -192,7 +192,7 @@
 },
 "f71fd22dad": {
 "src": "⟦1⟧Gray Joja Dresser⟦/1⟧",
-"vi": "⟦1⟧Tủ Ngăn Kéo Joja Xám⟦/1⟧",
+"vi": "⟦1⟧Tủ Joja Xám⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -202,7 +202,7 @@
 },
 "f71fdca4c7": {
 "src": "Ah, so you finally snagged the Glacierfish... That's one of the slipperiest fish I've ever encountered! How many tries did it take ya?",
-"vi": "À, cuối cùng cậu cũng kéo được Cá Băng lên bờ rồi... Đó là một trong những loài cá trơn tuột khó nhằn nhất lão từng gặp đấy! Cậu mất mấy bận mới khuất phục được nó thế?",
+"vi": "À, cuối cùng cháu cũng kéo được Cá Băng Hà lên bờ rồi... Đó là một trong những loài cá trơn tuột khó nhằn nhất chú từng gặp đấy! Cháu mất mấy bận mới khuất phục được nó thế?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -212,7 +212,7 @@
 },
 "f7217a0e96": {
 "src": "Field Snack is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧ ⟦3⟧Denim Jacket⟦/3⟧. It can be used in ⟦4⟧dyeing⟦/4⟧, serving as an orange dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Bánh Ăn Nhẹ được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Khoác Jean⟦/3⟧. Nó có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm màu cam tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ ở ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Đồ Ăn Vặt được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Khoác Jean⟦/3⟧. Nó có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm màu cam tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ ở ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -242,7 +242,7 @@
 },
 "f7261a7550": {
 "src": "⟦1/⟧ Black Licorice⟦2/⟧⟦3/⟧ Cappuccino Mousse Cake⟦4/⟧⟦5/⟧ Joja Cola⟦6/⟧⟦7/⟧ JojaCorn⟦8/⟧⟦9/⟧ Kale Smoothie⟦10/⟧⟦11/⟧ Panzanella Salad",
-"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Bánh Mousse Cappuccino⟦4/⟧⟦5/⟧ Nước Ngọt Joja⟦6/⟧⟦7/⟧ Ngô Joja⟦8/⟧⟦9/⟧ Sinh Tố Cải Xoăn⟦10/⟧⟦11/⟧ Salad Panzanella",
+"vi": "⟦1/⟧ Kẹo Cam Thảo Đen⟦2/⟧⟦3/⟧ Bánh Mousse Cappuccino⟦4/⟧⟦5/⟧ Joja Cola⟦6/⟧⟦7/⟧ Ngô Joja⟦8/⟧⟦9/⟧ Sinh Tố Cải Xoăn⟦10/⟧⟦11/⟧ Salad Panzanella",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -312,7 +312,7 @@
 },
 "f7320def84": {
 "src": "⟦1⟧Luau Skirt⟦/1⟧",
-"vi": "⟦1⟧Váy Tiệc Luau⟦/1⟧",
+"vi": "⟦1⟧Váy Tiệc Bãi Biển⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -353,7 +353,7 @@
 },
 "f73fd54933": {
 "src": "I don't always understand why others act the way they do, but that's fine.",
-"vi": "Không phải lúc nào tớ cũng hiểu sao họ cư xử như vậy, nhưng thế cũng ổn thôi.",
+"vi": "Không phải lúc nào em cũng hiểu sao họ lại cư xử như vậy, nhưng có sao đâu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -363,7 +363,7 @@
 },
 "f742c4eef5": {
 "src": "The Fossilized Tail can be turned into ⟦1⟧Quality Fertilizer⟦/1⟧, ⟦2⟧Speed-Gro⟦/2⟧, ⟦3⟧Deluxe Speed-Gro⟦/3⟧, or ⟦4⟧Tree Fertilizer⟦/4⟧ in the ⟦5⟧Bone Mill⟦/5⟧.",
-"vi": "Có thể cho Đuôi Hóa Thạch vào ⟦5⟧Cối Xay Xương⟦/5⟧ để chuyển hóa thành ⟦1⟧Phân Bón Chất Lượng Cao⟦/1⟧, ⟦2⟧Phân Bón Nhanh⟦/2⟧, ⟦3⟧Phân Bón Nhanh Cao Cấp⟦/3⟧ hoặc ⟦4⟧Phân Bón Cây⟦/4⟧.",
+"vi": "Có thể cho Đuôi Hóa Thạch vào ⟦5⟧Cối Xay Xương⟦/5⟧ để chuyển hóa thành ⟦1⟧Phân Bón Chất Lượng Cao⟦/1⟧, ⟦2⟧Phân Bón Thúc⟦/2⟧, ⟦3⟧Phân Bón Thúc Cao Cấp⟦/3⟧ hoặc ⟦4⟧Phân Bón Cây Rừng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -373,7 +373,7 @@
 },
 "f742ea696e": {
 "src": "The ⟦1⟧Coffee Maker⟦/1⟧ is a piece of equipment that automatically brews a single cup of ⟦2⟧Coffee⟦/2⟧ in the morning. It is received in the mail after completing ⟦3⟧Evelyn⟦/3⟧'s ⟦4⟧\"Gifts for George\"⟦/4⟧ Special Order.",
-"vi": "⟦1⟧Máy Pha Cà Phê⟦/1⟧ là một thiết bị tự động pha một tách ⟦2⟧Cà Phê⟦/2⟧ vào mỗi buổi sáng. Máy được gửi qua thư sau khi hoàn thành Đơn Đặt Hàng Đặc Biệt ⟦4⟧\"Món Quà Cho George\"⟦/4⟧ của ⟦3⟧Evelyn⟦/3⟧.",
+"vi": "⟦1⟧Máy Pha Cà-phê⟦/1⟧ là một thiết bị tự động pha một tách ⟦2⟧Cà-phê⟦/2⟧ vào mỗi buổi sáng. Máy được gửi qua thư sau khi hoàn thành Đơn Đặt Hàng Đặc Biệt ⟦4⟧\"Món Quà Cho George\"⟦/4⟧ của ⟦3⟧Evelyn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -383,7 +383,7 @@
 },
 "f743574b60": {
 "src": "When chopped down with an axe, they drop ⟦1⟧Fiddlehead Fern⟦/1⟧s. When ⟦2⟧tapped⟦/2⟧, they yield ⟦3/⟧ every 2 days (or 1 day with the ⟦4⟧Heavy Tapper⟦/4⟧).",
-"vi": "Khi chặt hạ bằng rìu, cây rơi ra ⟦1⟧Dương Xỉ Cuộn⟦/1⟧. Khi ⟦2⟧gắn vòi lấy nhựa⟦/2⟧, cây cho ra ⟦3/⟧ mỗi 2 ngày (hoặc 1 ngày với ⟦4⟧Vòi Lấy Nhựa Hạng Nặng⟦/4⟧).",
+"vi": "Khi chặt hạ bằng rìu, cây rơi ra ⟦1⟧Rau Dớn⟦/1⟧. Khi ⟦2⟧gắn chén hứng nhựa cây⟦/2⟧, cây cho ra ⟦3/⟧ mỗi 2 ngày (hoặc 1 ngày với ⟦4⟧Chén Hứng Nhựa Cỡ Đại⟦/4⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -393,7 +393,7 @@
 },
 "f743f1666c": {
 "src": "1 ⟦1⟧Warp Totem: Beach⟦/1⟧",
-"vi": "1 ⟦1⟧Tượng Dịch Chuyển: Biển⟦/1⟧",
+"vi": "1 ⟦1⟧Cọc Dịch Chuyển: Biển⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -413,7 +413,7 @@
 },
 "f748b1a244": {
 "src": "I was going to grab an extra bottle of ink from my cabin today, but then I remembered the Luau is tomorrow. I'll just do it then.",
-"vi": "Em/Anh định qua nhà cũ lấy thêm chai mực hôm nay, nhưng rồi nhớ ra mai đã là Tiệc Luau. Thôi để mai tiện thể lấy luôn vậy.",
+"vi": "Hôm nay em/anh định qua nhà cũ lấy thêm chai mực, nhưng rồi em/anh nhớ ra mai đã là Tiệc Bãi Biển rồi. Em/Anh sẽ làm việc đó sau vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -455,7 +455,7 @@
 },
 "f74b81772a": {
 "src": "Taro Tubers can be obtained from ⟦1⟧Common Chests⟦/1⟧, ⟦2⟧Tiger Slimes⟦/2⟧, or ⟦3⟧Magma Duggies⟦/3⟧ in the ⟦4⟧Volcano Dungeon⟦/4⟧, from Tiger Slimes in the ⟦5⟧Tiger Slime Grove⟦/5⟧, from ⟦6⟧Seed Maker⟦/6⟧s using ⟦7⟧Taro Root⟦/7⟧s, by breaking open ⟦8⟧Golden Coconut⟦/8⟧s, from the ⟦9⟧Island Trader⟦/9⟧ for 2 ⟦10⟧Bone Fragment⟦/10⟧s, from cutting ⟦11⟧weeds⟦/11⟧ in ⟦12⟧ Ginger Island Jungle⟦/12⟧, from ⟦13⟧Lionfish⟦/13⟧ ⟦14⟧Fish Pond⟦/14⟧s when the population reaches 4, or from ⟦15⟧Ginger Island⟦/15⟧ ⟦16⟧artifact spots⟦/16⟧ and ⟦17⟧panning⟦/17⟧.",
-"vi": "Củ Khoai Môn có thể thu được từ ⟦1⟧Rương Thường⟦/1⟧, ⟦2⟧Slime Vằn⟦/2⟧ hoặc ⟦3⟧Sâu Đất Dung Nham⟦/3⟧ trong ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧; từ Slime Vằn tại ⟦5⟧Rừng Slime Hổ⟦/5⟧; từ ⟦6⟧Máy Tạo Hạt Giống⟦/6⟧ khi cho ⟦7⟧Khoai Môn⟦/7⟧ vào; từ việc đập mở ⟦8⟧Dừa Vàng⟦/8⟧; đổi tại ⟦9⟧Thương Nhân Đảo⟦/9⟧ với giá 2 ⟦10⟧Mảnh Xương⟦/10⟧; cắt ⟦11⟧Cỏ dại⟦/11⟧ ở ⟦12⟧Rừng rậm Đảo Gừng⟦/12⟧; từ ⟦14⟧Ao Cá⟦/14⟧ nuôi ⟦13⟧Cá Sư Tử⟦/13⟧ khi số lượng đạt 4; hoặc từ ⟦16⟧Điểm Cổ Vật⟦/16⟧ và hoạt động ⟦17⟧sàng đãi⟦/17⟧ trên ⟦15⟧Đảo Gừng⟦/15⟧.",
+"vi": "Củ Giống Khoai Môn có thể thu được từ ⟦1⟧Rương Thường⟦/1⟧, ⟦2⟧Slime Cọp⟦/2⟧ hoặc ⟦3⟧Sâu Đất Dung Nham⟦/3⟧ trong ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧; từ Slime Cọp tại ⟦5⟧Rừng Slime Cọp⟦/5⟧; từ ⟦6⟧Máy Tạo Hạt Giống⟦/6⟧ khi cho ⟦7⟧Khoai Môn⟦/7⟧ vào; từ việc đập mở ⟦8⟧Dừa Vàng⟦/8⟧; đổi tại ⟦9⟧Thương Nhân Đảo⟦/9⟧ với giá 2 ⟦10⟧Mảnh Xương⟦/10⟧; cắt ⟦11⟧Cỏ dại⟦/11⟧ ở ⟦12⟧Rừng rậm Đảo Gừng⟦/12⟧; từ ⟦14⟧Ao Cá⟦/14⟧ nuôi ⟦13⟧Cá Sư Tử⟦/13⟧ khi số lượng đạt 4; hoặc từ ⟦16⟧Điểm Cổ Vật⟦/16⟧ và hoạt động ⟦17⟧sàng đãi⟦/17⟧ trên ⟦15⟧Đảo Gừng⟦/15⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -475,7 +475,7 @@
 },
 "f74f9589b4": {
 "src": "Crab Pot Items",
-"vi": "Vật phẩm Lồng Cua",
+"vi": "Vật phẩm Bẫy Cua",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -485,7 +485,7 @@
 },
 "f754eb91c4": {
 "src": "The rain doesn't stop me from getting a job done! Although soggy wood isn't a joy to work with.",
-"vi": "Cơn mưa không thể ngăn cô hoàn thành công việc! Có điều làm việc với gỗ ẩm thì chẳng sướng gì.",
+"vi": "Cơn mưa không ngăn cô hoàn thành công việc! Dù vậy làm việc với gỗ ẩm cũng không thích lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -525,7 +525,7 @@
 },
 "f75b754640": {
 "src": "The ⟦1⟧Salmonberry⟦/1⟧ is a ⟦2⟧foraged⟦/2⟧ ⟦3⟧fruit⟦/3⟧ found on bushes in Stardew Valley during Salmonberry Season (⟦4⟧Spring⟦/4⟧ 15-18).  Bushes can be shaken to knock berries loose by using the ⟦5⟧⟦6⟧Check⟦/6⟧ action⟦/5⟧ or by using a ⟦7⟧Scythe⟦/7⟧. It won't be found in the wild outside those days.  It can be found at any time (randomly) in ⟦8⟧the Farm Cave⟦/8⟧ if the fruit bat option is chosen.",
-"vi": "⟦1⟧Mâm Xôi⟦/1⟧ là một loại ⟦3⟧trái cây⟦/3⟧ ⟦2⟧hái lượm⟦/2⟧ mọc trên các bụi cây khắp Thung Lũng Stardew trong Mùa Mâm Xôi (Ngày 15–18 ⟦4⟧Mùa Xuân⟦/4⟧). Có thể rung bụi cây để làm rơi quả bằng ⟦5⟧thao tác ⟦6⟧Kiểm tra⟦/6⟧⟦/5⟧ hoặc dùng ⟦7⟧Lưỡi Hái⟦/7⟧. Không thể tìm thấy Mâm Xôi ngoài tự nhiên ngoài những ngày này, nhưng có thể xuất hiện ngẫu nhiên bất cứ lúc nào trong ⟦8⟧Hang Nông Trại⟦/8⟧ nếu chọn dơi ăn quả.",
+"vi": "⟦1⟧Quả Ngấy⟦/1⟧ là một loại ⟦3⟧trái cây⟦/3⟧ ⟦2⟧hái lượm⟦/2⟧ mọc trên các bụi cây khắp Thung Lũng Stardew trong Mùa Mâm Xôi (Ngày 15–18 ⟦4⟧Mùa Xuân⟦/4⟧). Có thể rung bụi cây để làm rơi quả bằng ⟦5⟧thao tác ⟦6⟧Kiểm tra⟦/6⟧⟦/5⟧ hoặc dùng ⟦7⟧Liềm⟦/7⟧. Không thể tìm thấy Quả Ngấy ngoài tự nhiên ngoài những ngày này, nhưng có thể xuất hiện ngẫu nhiên bất cứ lúc nào trong ⟦8⟧Hang Nông Trại⟦/8⟧ nếu chọn dơi ăn quả.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -555,7 +555,7 @@
 },
 "f760ed04b2": {
 "src": "Ah, my flowers are growing wonderfully!",
-"vi": "À, vườn hoa của ta đang lên đẹp quá!",
+"vi": "A, hoa của mình mọc đẹp quá!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -565,7 +565,7 @@
 },
 "f764bccede": {
 "src": "The player must learn each recipe before it is unlocked for cooking, with the exception of Fried Egg, which is known by the player upon starting a new save file. Locked recipes are displayed as a black silhouette of the recipe icon, with a tooltip description that says \"???\". Unlocked recipe icons will appear greyed-out if any of the ingredients are missing, but the tooltip will provide information regarding the recipe. Any missing ingredients will be highlighted in red. If all the ingredients required for a recipe are present either in the player's inventory or the refrigerator (or a combination of the two) the recipe icon will become fully highlighted.",
-"vi": "Người chơi phải học từng công thức trước khi mở khóa để nấu, ngoại trừ Trứng Ốp La đã có sẵn khi bắt đầu tệp lưu mới. Các công thức chưa mở khóa hiển thị dưới dạng bóng đen của biểu tượng món ăn với dòng mô tả \"???\". Biểu tượng công thức đã mở khóa sẽ bị làm mờ nếu thiếu bất kỳ nguyên liệu nào, nhưng bảng chú giải vẫn hiển thị thông tin về công thức. Các nguyên liệu còn thiếu được tô màu đỏ. Khi tất cả nguyên liệu cần thiết đều có trong túi đồ hoặc tủ lạnh (hoặc kết hợp cả hai), biểu tượng công thức sẽ sáng rõ hoàn toàn.",
+"vi": "Người chơi phải học từng công thức trước khi mở khóa để nấu, ngoại trừ Trứng Rán đã có sẵn khi bắt đầu tệp lưu mới. Các công thức chưa mở khóa hiển thị dưới dạng bóng đen của biểu tượng món ăn với dòng mô tả \"???\". Biểu tượng công thức đã mở khóa sẽ bị làm mờ nếu thiếu bất kỳ nguyên liệu nào, nhưng bảng chú giải vẫn hiển thị thông tin về công thức. Các nguyên liệu còn thiếu được tô màu đỏ. Khi tất cả nguyên liệu cần thiết đều có trong túi đồ hoặc tủ lạnh (hoặc kết hợp cả hai), biểu tượng công thức sẽ sáng rõ hoàn toàn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -595,7 +595,7 @@
 },
 "f76bc293ca": {
 "src": "⟦1⟧Fried Calamari⟦/1⟧",
-"vi": "⟦1⟧Mực Chiên Giòn⟦/1⟧",
+"vi": "⟦1⟧Mực Ống Chiên Giòn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -617,7 +617,7 @@
 },
 "f7719a4502": {
 "src": "Kill 500 ⟦1⟧Dust Sprite⟦/1⟧s",
-"vi": "Tiêu diệt 500 ⟦1⟧Bồ Hóng⟦/1⟧",
+"vi": "Tiêu diệt 500 ⟦1⟧Tinh Linh Bụi⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -651,7 +651,7 @@
 },
 "f775391add": {
 "src": "⟦1⟧Rhubarb⟦/1⟧ is a ⟦2⟧fruit⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Rhubarb Seeds⟦/4⟧ after 13 days.",
-"vi": "⟦1⟧Đại Hoàng⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧trái cây⟦/2⟧ mọc từ ⟦4⟧Hạt Giống Đại Hoàng⟦/4⟧ sau 13 ngày.",
+"vi": "⟦1⟧Đại Hoàng⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧trái cây⟦/2⟧ mọc từ ⟦4⟧Hạt Đại Hoàng⟦/4⟧ sau 13 ngày.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -751,7 +751,7 @@
 },
 "f7878b1fd2": {
 "src": "The ⟦1⟧Golden Chicken⟦/1⟧ is an ⟦2⟧animal⟦/2⟧ that lives in a ⟦3⟧Big Coop⟦/3⟧. Golden Chickens can be hatched by placing a ⟦4⟧Golden Egg⟦/4⟧ into an ⟦5⟧Incubator⟦/5⟧, taking ⟦6/⟧ to incubate, or ⟦7/⟧ with the ⟦8⟧Coopmaster Profession⟦/8⟧.",
-"vi": "⟦1⟧Gà Vàng⟦/1⟧ là một loài ⟦2⟧vật nuôi⟦/2⟧ sống trong ⟦3⟧Chuồng Gà Lớn⟦/3⟧. Có thể ấp Gà Vàng bằng cách đặt một quả ⟦4⟧Trứng Vàng⟦/4⟧ vào ⟦5⟧Lồng Ấp⟦/5⟧, mất ⟦6/⟧ để nở, hoặc ⟦7/⟧ nếu có ⟦8⟧nghề Bậc Thầy Gia Cầm⟦/8⟧.",
+"vi": "⟦1⟧Gà Vàng⟦/1⟧ là một loài ⟦2⟧vật nuôi⟦/2⟧ sống trong ⟦3⟧Chuồng Gà Lớn⟦/3⟧. Có thể ấp Gà Vàng bằng cách đặt một quả ⟦4⟧Trứng Vàng⟦/4⟧ vào ⟦5⟧Lò Ấp Trứng⟦/5⟧, mất ⟦6/⟧ để nở, hoặc ⟦7/⟧ nếu có ⟦8⟧nghề Bậc Thầy Gia Cầm⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -771,7 +771,7 @@
 },
 "f78ee8b98d": {
 "src": "Neither daily ⟦1⟧luck⟦/1⟧ nor luck ⟦2⟧buffs⟦/2⟧ affect the contents of a Magma Geode.",
-"vi": "Cả chỉ số ⟦1⟧may mắn⟦/1⟧ hằng ngày lẫn các ⟦2⟧hiệu ứng⟦/2⟧ tăng may mắn đều không ảnh hưởng đến vật phẩm bên trong Hốc Tinh Dung Nham.",
+"vi": "Cả chỉ số ⟦1⟧may mắn⟦/1⟧ hằng ngày lẫn các ⟦2⟧hiệu ứng⟦/2⟧ tăng may mắn đều không ảnh hưởng đến vật phẩm bên trong Hốc Tinh Lửa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -791,7 +791,7 @@
 },
 "f792624b13": {
 "src": "⟦1⟧Luau⟦/1⟧ for ⟦2/⟧⟦3/⟧⟦4⟧Night Market⟦/4⟧ for ⟦5/⟧",
-"vi": "⟦1⟧Tiệc Luau⟦/1⟧ với giá ⟦2/⟧⟦3/⟧⟦4⟧Chợ Đêm⟦/4⟧ với giá ⟦5/⟧",
+"vi": "⟦1⟧Tiệc Bãi Biển⟦/1⟧ với giá ⟦2/⟧⟦3/⟧⟦4⟧Chợ Đêm⟦/4⟧ với giá ⟦5/⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,
@@ -841,7 +841,7 @@
 },
 "f7991021ea": {
 "src": "The view from this window is inspiring, don't you think?",
-"vi": "Khung cảnh ngoài cửa sổ này gợi bao cảm hứng, mình có thấy vậy không?",
+"vi": "Phong cảnh nhìn từ cửa sổ này đem lại cho em rất nhiều cảm hứng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -881,7 +881,7 @@
 },
 "f79e240b73": {
 "src": "There are 7 types of fish tanks. The ⟦1⟧Small Fish Tank⟦/1⟧, ⟦2⟧Modern Fish Tank⟦/2⟧, ⟦3⟧Large Fish Tank⟦/3⟧, and ⟦4⟧Deluxe Fish Tank⟦/4⟧ are available from the ⟦5⟧Furniture Catalogue⟦/5⟧ and the Deluxe Fish Tank is available in Willy's shop only after completing the ⟦6⟧Tropical Fish⟦/6⟧ special order. The ⟦7⟧Jungle Tank⟦/7⟧ is only available from the ⟦8⟧Raccoon⟦/8⟧ after its 5th request. The ⟦9⟧Community Center Fish Tank⟦/9⟧ is only available after the Fish Tank bundles are completed (which turns the broken fish tank into a working fish tank) and cannot be obtained in any other way, nor can it be picked up to change the location or appearance of static decor placed in it. The ⟦10⟧Aquatic Sanctuary⟦/10⟧ is only available from ⟦11⟧Qi's Walnut Room⟦/11⟧.",
-"vi": "Có 7 loại bể cá. ⟦1⟧Bể Cá Nhỏ⟦/1⟧, ⟦2⟧Bể Cá Hiện Đại⟦/2⟧, ⟦3⟧Bể Cá Lớn⟦/3⟧ và ⟦4⟧Bể Cá Cao Cấp⟦/4⟧ có sẵn trong ⟦5⟧Danh Mục Đồ Nội Thất⟦/5⟧; ngoài ra Bể Cá Cao Cấp còn được bán tại cửa hàng của Willy sau khi hoàn thành nhiệm vụ đặt hàng đặc biệt ⟦6⟧Cá Nhiệt Đới⟦/6⟧. ⟦7⟧Bể Cá Rừng Rậm⟦/7⟧ chỉ nhận được từ ⟦8⟧Gấu Mèo⟦/8⟧ sau yêu cầu thứ 5 của nó. ⟦9⟧Bể Cá Nhà Văn Hóa⟦/9⟧ chỉ khả dụng sau khi hoàn thành các gói Bể Cá (biến bể cá bị hỏng thành bể cá hoạt động), không thể sở hữu theo cách khác và cũng không thể nhấc lên để thay đổi vị trí hay hình dáng đồ trang trí cố định bên trong. ⟦10⟧Thủy Cung⟦/10⟧ chỉ có thể mua tại ⟦11⟧Phòng Óc Chó Của Qi⟦/11⟧.",
+"vi": "Có 7 loại bể cá. ⟦1⟧Bể Cá Nhỏ⟦/1⟧, ⟦2⟧Bể Cá Hiện Đại⟦/2⟧, ⟦3⟧Bể Cá Lớn⟦/3⟧ và ⟦4⟧Bể Cá Cao Cấp⟦/4⟧ có sẵn trong ⟦5⟧Danh Mục Đồ Nội Thất⟦/5⟧; ngoài ra Bể Cá Cao Cấp còn được bán tại cửa hàng của Willy sau khi hoàn thành nhiệm vụ đặt hàng đặc biệt ⟦6⟧Cá Nhiệt Đới⟦/6⟧. ⟦7⟧Bể Cá Rừng Rậm⟦/7⟧ chỉ nhận được từ ⟦8⟧Gấu Mèo⟦/8⟧ sau yêu cầu thứ 5 của nó. ⟦9⟧Bể Cá Nhà Văn Hóa⟦/9⟧ chỉ khả dụng sau khi hoàn thành các gói Bể Cá (biến bể cá bị hỏng thành bể cá hoạt động), không thể sở hữu theo cách khác và cũng không thể nhấc lên để thay đổi vị trí hay hình dáng đồ trang trí cố định bên trong. ⟦10⟧Thủy Cung⟦/10⟧ chỉ có thể mua tại ⟦11⟧Phòng Óc Chó Của Kỳ⟦/11⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -923,7 +923,7 @@
 },
 "f7a502cebc": {
 "src": "⟦1⟧Fish Stew⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧. It may also randomly appear at the ⟦5⟧Traveling Cart⟦/5⟧ for ⟦6/⟧. It can also be found in ⟦7⟧Golden Fishing Treasure Chests⟦/7⟧ (7% chance).⟦8/⟧ One Fish Stew may be received from opening a ⟦9⟧Mystery Box⟦/9⟧.",
-"vi": "⟦1⟧Cá Hầm⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến trong bếp của ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Món này cũng có thể xuất hiện ngẫu nhiên tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá ⟦6/⟧, hoặc tìm thấy trong ⟦7⟧Rương Báu Câu Cá Vàng⟦/7⟧ (tỷ lệ 7%).⟦8/⟧ Cũng có thể nhận được một phần Cá Hầm khi mở ⟦9⟧Hộp Bí Ẩn⟦/9⟧.",
+"vi": "⟦1⟧Hải Sản Hầm⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến trong bếp của ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Món này cũng có thể xuất hiện ngẫu nhiên tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá ⟦6/⟧, hoặc tìm thấy trong ⟦7⟧Rương Báu Câu Cá Vàng⟦/7⟧ (tỷ lệ 7%).⟦8/⟧ Cũng có thể nhận được một phần Hải Sản Hầm khi mở ⟦9⟧Hộp Bí Ẩn⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -953,7 +953,7 @@
 },
 "f7a9f480cb": {
 "src": "There is a 5% chance of catching a Void Mayonnaise, but only if the \"Goblin Problem\" quest is active and the player does not have any Void Mayonnaise in their inventory.⟦1/⟧",
-"vi": "Có 5% cơ hội câu được Mayonnaise Hư Không, nhưng chỉ khi nhiệm vụ \"Vấn Đề Yêu Tinh\" đang hoạt động và trong túi đồ không có sẵn Mayonnaise Hư Không nào.⟦1/⟧",
+"vi": "Có 5% cơ hội câu được Sốt Mayonnaise Hư Không, nhưng chỉ khi nhiệm vụ \"Vấn Đề Yêu Tinh\" đang hoạt động và trong túi đồ không có sẵn Sốt Mayonnaise Hư Không nào.⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -963,7 +963,7 @@
 },
 "f7aa026018": {
 "src": "Craftable seasonal wild seeds will grow the fruits/vegetables/flowers normally found as forage during the season. Craftable ⟦1⟧Ancient Seeds⟦/1⟧ will grow ⟦2⟧Ancient Fruit⟦/2⟧. Craftable ⟦3⟧Grass Starter⟦/3⟧ acts the same as that purchased from ⟦4⟧Pierre's General Store⟦/4⟧; once planted, it will grow and spread grass on ⟦5⟧the Farm⟦/5⟧.",
-"vi": "Các loại hạt giống hoang dã theo mùa tự chế tạo sẽ trồng ra các loại quả/rau/hoa thường gặp khi hái lượm trong mùa đó. ⟦1⟧Hạt Giống Cổ Đại⟦/1⟧ chế tạo được sẽ mọc ra ⟦2⟧Trái Cây Cổ Đại⟦/2⟧. ⟦3⟧Hạt Giống Cỏ⟦/3⟧ tự chế tạo hoạt động giống hệt loại mua tại ⟦4⟧Cửa Hàng Bách Hóa Pierre⟦/4⟧; sau khi trồng, cỏ sẽ mọc và lan rộng trên ⟦5⟧Nông Trại⟦/5⟧.",
+"vi": "Các loại hạt giống hoang dã theo mùa tự chế tạo sẽ trồng ra các loại quả/rau/hoa thường gặp khi hái lượm trong mùa đó. ⟦1⟧Hạt Giống Cổ Đại⟦/1⟧ chế tạo được sẽ mọc ra ⟦2⟧Trái Cây Cổ Đại⟦/2⟧. ⟦3⟧Cỏ Giống⟦/3⟧ tự chế tạo hoạt động giống hệt loại mua tại ⟦4⟧Cửa Hàng Bách Hóa Pierre⟦/4⟧; sau khi trồng, cỏ sẽ mọc và lan rộng trên ⟦5⟧Nông Trại⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1005,7 +1005,7 @@
 },
 "f7b2c19625": {
 "src": "I'm so energized during summer I hardly have to sleep!",
-"vi": "Mùa hè tớ hừng hực năng lượng, chả mấy khi cần ngủ luôn!",
+"vi": "Trong mùa hè tớ tràn đầy năng lượng nên chả mấy khi phải ngủ!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1025,7 +1025,7 @@
 },
 "f7badbf0ef": {
 "src": "I like the jungle island and the tiger.",
-"vi": "Thích bức đảo rừng với con hổ.",
+"vi": "Anh/Chị thích bức có hòn đảo và con hổ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1065,7 +1065,7 @@
 },
 "f7bf961ed7": {
 "src": "Hey, you look like you could use a beverage.",
-"vi": "Trông cháu như đang cần uống gì đấy.",
+"vi": "Này, trông cháu như đang cần uống gì đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1115,7 +1115,7 @@
 },
 "f7c287cded": {
 "src": "⟦1⟧Sprinklers⟦/1⟧ cannot be used to water ⟦2⟧Garden Pot⟦/2⟧s or the ⟦3⟧pet's⟦/3⟧ water bowl. Sprinklers cannot be placed on sand.",
-"vi": "⟦1⟧Béc Tưới⟦/1⟧ không thể dùng để tưới cho ⟦2⟧Chậu Trồng Cây⟦/2⟧ hoặc bát nước của ⟦3⟧thú cưng⟦/3⟧. Không thể đặt béc tưới trên cát.",
+"vi": "⟦1⟧Vòi Tưới Cây⟦/1⟧ không thể dùng để tưới cho ⟦2⟧Chậu Cây⟦/2⟧ hoặc bát nước của ⟦3⟧thú cưng⟦/3⟧. Không thể đặt vòi tưới cây trên cát.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1247,7 +1247,7 @@
 },
 "f7ddc92834": {
 "src": "The ⟦1⟧Walleye⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the river (in ⟦3⟧Pelican Town⟦/3⟧ or ⟦4⟧Cindersap Forest⟦/4⟧), the ⟦5⟧mountain Lake⟦/5⟧, and the ⟦6⟧Cindersap Forest⟦/6⟧ pond during ⟦7⟧Fall⟦/7⟧ when it is ⟦8⟧raining⟦/8⟧. It can also be caught in ⟦9⟧Winter⟦/9⟧ if a ⟦10⟧Rain Totem⟦/10⟧ is used. It can also be gifted by a ⟦11⟧pet⟦/11⟧ cat with max ⟦12⟧friendship⟦/12⟧. It can randomly be found in ⟦13⟧Garbage Can⟦/13⟧s during Fall and Winter, or at the ⟦14⟧Traveling Cart⟦/14⟧ for ⟦15/⟧. If the player chooses the ⟦16⟧Riverland Farm⟦/16⟧ or the ⟦17⟧Forest Farm⟦/17⟧, Walleye can also be caught in the farm pond.",
-"vi": "⟦1⟧Cá Walleye⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ở sông (tại ⟦3⟧Thị Trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧), ⟦5⟧Hồ Trên Núi⟦/5⟧ và ao trong ⟦6⟧Rừng Cindersap⟦/6⟧ vào ⟦7⟧Mùa Thu⟦/7⟧ khi ⟦8⟧trời mưa⟦/8⟧. Loài cá này cũng câu được vào ⟦9⟧Mùa Đông⟦/9⟧ nếu dùng ⟦10⟧Vật Tổ Cầu Mưa⟦/10⟧, hoặc được mèo ⟦11⟧thú cưng⟦/11⟧ đạt tối đa ⟦12⟧độ thân thiện⟦/12⟧ tặng. Cá Walleye còn có thể tìm thấy ngẫu nhiên trong các ⟦13⟧Thùng Rác⟦/13⟧ vào Mùa Thu và Mùa Đông, hoặc mua tại ⟦14⟧Xe Hàng Lưu Động⟦/14⟧ với giá ⟦15/⟧. Nếu chọn ⟦16⟧Nông Trại Sông Nước⟦/16⟧ hoặc ⟦17⟧Nông Trại Rừng⟦/17⟧, anh/chị cũng có thể câu Cá Walleye tại ao trên nông trại.",
+"vi": "⟦1⟧Cá Mắt To⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ở sông (tại ⟦3⟧Thị Trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧), ⟦5⟧Hồ Trên Núi⟦/5⟧ và ao trong ⟦6⟧Rừng Cindersap⟦/6⟧ vào ⟦7⟧Mùa Thu⟦/7⟧ khi ⟦8⟧trời mưa⟦/8⟧. Loài cá này cũng câu được vào ⟦9⟧Mùa Đông⟦/9⟧ nếu dùng ⟦10⟧Cọc Mưa⟦/10⟧, hoặc được mèo ⟦11⟧thú cưng⟦/11⟧ đạt tối đa ⟦12⟧độ thân thiện⟦/12⟧ tặng. Cá Mắt To còn có thể tìm thấy ngẫu nhiên trong các ⟦13⟧Thùng Rác⟦/13⟧ vào Mùa Thu và Mùa Đông, hoặc mua tại ⟦14⟧Xe Hàng Lưu Động⟦/14⟧ với giá ⟦15/⟧. Nếu chọn ⟦16⟧Nông Trại Sông Nước⟦/16⟧ hoặc ⟦17⟧Nông Trại Rừng⟦/17⟧, anh/chị cũng có thể câu Cá Mắt To tại ao trên nông trại.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1267,7 +1267,7 @@
 },
 "f7dee39542": {
 "src": "One Jelly is requested by the Raccoon at the ⟦1⟧Giant Stump⟦/1⟧ as part of his second request. It may also be requested as part of any request starting with the sixth.",
-"vi": "Gấu Mèo tại ⟦1⟧Gốc Cây Khổng Lồ⟦/1⟧ yêu cầu 1 hũ Thạch trong yêu cầu thứ hai, và cũng có thể yêu cầu trong bất kỳ yêu cầu nào từ lần thứ sáu trở đi.",
+"vi": "Gấu Mèo tại ⟦1⟧Gốc Cây Khổng Lồ⟦/1⟧ yêu cầu 1 hũ Mứt trong yêu cầu thứ hai, và cũng có thể yêu cầu trong bất kỳ yêu cầu nào từ lần thứ sáu trở đi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1318,7 +1318,7 @@
 },
 "f7ee08eb71": {
 "src": "Parsnip may be randomly requested in ⟦1⟧Spring⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Củ Parsnip có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "Cải Vàng có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
