@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Nối bản dịch vào một tệp DLL SMAPI có sẵn (bản chính thức hoặc bản cộng đồng), không cần dựng lại SMAPI từ mã nguồn. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>VaSmapi</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- dnlib thay vì Mono.Cecil: ghi lại DLL mà không cần có MonoGame/Stardew Valley.dll bên cạnh -->
+    <PackageReference Include="dnlib" Version="4.5.0" />
+  </ItemGroup>
+</Project>
