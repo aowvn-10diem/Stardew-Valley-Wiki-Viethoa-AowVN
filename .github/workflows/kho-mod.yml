@@ -1,0 +1,56 @@
+name: Kho mod - dung du lieu va dua len site
+
+# Moi ngay tai du lieu mod mo (Pathoschild/StardewModDataset, MIT), dung kho JSON + trang tra cuu, day vao sv.aow.vn/mod/.
+# 0 token AI. Can secret SITE_REPO_TOKEN (dang dung chung voi site.yml); khong co thi chi dung va luu artifact.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 20 * * *"   # 03:30 gio Viet Nam
+  push:
+    branches: [claude/project-thread-xi5cml]
+    paths: ["kho-mod/**", "mods/*/mod.json", ".github/workflows/kho-mod.yml"]
+  pull_request:
+    paths: ["kho-mod/**", "wiki/tools/site/deploy.sh", ".github/workflows/kho-mod.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kho-mod-${{ github.ref }}
+
+env:
+  SITE_REPO: aowvn-10diem/Stardew-Valley-Wiki-Viet-Nam
+
+jobs:
+  kho:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kiem thu
+        run: python3 -m unittest discover -s kho-mod -p "test_*.py" -v
+      - name: Tai du lieu nguon
+        run: |
+          git clone -q --depth 1 https://github.com/Pathoschild/SmapiCompatibilityList.git "$RUNNER_TEMP/tt"
+          git clone -q --depth 1 --branch nightly https://github.com/Pathoschild/StardewModDataset.git "$RUNNER_TEMP/dl" \
+            || git clone -q --depth 1 https://github.com/Pathoschild/StardewModDataset.git "$RUNNER_TEMP/dl"
+      - name: Dung kho
+        run: |
+          python3 -I kho-mod/xay_kho.py --du-lieu "$RUNNER_TEMP/dl" --tuong-thich "$RUNNER_TEMP/tt" --ra "$RUNNER_TEMP/mod" --bao-cao "$RUNNER_TEMP/bao-cao.md"
+          cat "$RUNNER_TEMP/bao-cao.md" >> "$GITHUB_STEP_SUMMARY"
+          tar czf "$RUNNER_TEMP/kho-mod.tar.gz" -C "$RUNNER_TEMP" mod bao-cao.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kho-mod
+          path: ${{ runner.temp }}/kho-mod.tar.gz
+          retention-days: 7
+      - name: Day vao site
+        if: github.event_name != 'pull_request'
+        env:
+          TOKEN: ${{ secrets.SITE_REPO_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "Chua co SITE_REPO_TOKEN, bo qua buoc day."; exit 0; fi
+          kho-mod/day_len.sh "$RUNNER_TEMP/mod" "https://x-access-token:${TOKEN}@github.com/${SITE_REPO}.git" main
