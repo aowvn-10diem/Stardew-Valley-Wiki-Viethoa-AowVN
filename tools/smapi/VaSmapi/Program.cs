@@ -43,7 +43,8 @@ if (args is ["--du", var dll, var thuMuc])
         if (t.Resolve() is null && t.Namespace != "System.Diagnostics" && !t.Name.String.EndsWith("Attribute") && !t.Name.String.EndsWith("Attributes"))
             thieu.Add(t.FullName);
     foreach (var r in d.GetMemberRefs())
-        if (r.DeclaringType is { } k && !k.Name.String.EndsWith("Attribute") && r.Resolve() is null)
+        if (r.DeclaringType is { } k && !k.Name.String.EndsWith("Attribute") && r.Resolve() is null
+            && r.FullName != "System.Void System.IO.Directory::Move(System.String,System.String)") // chỉ BatTatMod dùng, bộ cài không gọi tới
             thieu.Add(r.FullName);
     foreach (string x in thieu)
         Console.WriteLine(x);
@@ -103,6 +104,10 @@ if (mod.Find("StardewModdingAPI.Framework.Monitor", false) is { } mon && mon.Fie
             so++;
         }
 }
+
+// Menu MOD trong game ghi lại lựa chọn, SMAPI áp dụng ngay đầu lần chạy sau.
+if (mod.Find("StardewModdingAPI.Program", false)?.Methods.FirstOrDefault(m => m.Name == "Start" && m.HasBody) is { } batDau)
+    batDau.Body.Instructions.Insert(0, OpCodes.Call.ToInstruction(Ham("BatTatMod")));
 
 if (so == 0)
 {

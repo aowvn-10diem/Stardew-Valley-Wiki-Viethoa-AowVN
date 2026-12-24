@@ -41,6 +41,12 @@ iOS và Switch cố ý không vá console (`"console": false`): người chơi k
 
 Trình cài SMAPI mang theo .NET đã cắt gọn, nên DLL dịch chỉ được dùng hàm cơ bản (không Regex, không LINQ). `xuat` tự dừng nếu thiếu hàm.
 
+## Menu mod trong game (bản thử)
+
+`MenuMod/` là mod SMAPI thêm nút MOD ở màn hình chính và nút "Danh sách mod" đầu trang Tùy chọn: xem mod nào đang chạy hay lỗi, bật, tắt, và mở phần cấu hình nếu có [Generic Mod Config Menu](https://github.com/spacechase0/StardewValleyMods) (MIT). Bật tắt có hiệu lực khi mở lại game: menu ghi lựa chọn vào `smapi-internal/aowvn-bat-tat-mod.txt`, SMAPI Việt hóa đổi tên thư mục mod (thêm hoặc bỏ dấu chấm) ngay đầu lần chạy sau.
+
+Dựng: `dotnet build tools/smapi/MenuMod -c Release -p:Game=<thư mục game đã cài SMAPI>`. Cần DLL game nên không dựng trên CI. Chưa nằm trong gói `xuat`. Đã chạy trên Linux với bản PC; chưa thử nút Cấu hình, tay cầm, Windows, Android.
+
 ## Giới hạn
 
 - SMAPI luôn cảnh báo các tệp XNB Việt hóa là "đã bị sửa" vì chúng khác `Content/ContentHashes.json`. Game vẫn chạy. Muốn hết cảnh báo thì tính lại tệp đó khi xuất bản PC.

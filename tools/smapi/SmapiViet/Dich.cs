@@ -32,6 +32,33 @@ namespace AowVN.SmapiViet
         public static void Write(string s) { Console.Write(Cau(s)); }
         public static void SetTitle(string s) { Console.Title = Cau(s); }
 
+        /// <summary>Bật tắt mod theo lựa chọn ở menu MOD trong game. Làm lúc SMAPI vừa chạy vì sau đó Windows khóa DLL của mod.</summary>
+        public static void BatTatMod()
+        {
+            try
+            {
+                string tep = Path.Combine(Path.GetDirectoryName(typeof(Dich).Assembly.Location), "aowvn-bat-tat-mod.txt");
+                if (!File.Exists(tep))
+                    return;
+                string noiDung = File.ReadAllText(tep);
+                File.Delete(tep); // xóa trước để lỗi giữa chừng không lặp lại mãi
+                foreach (string d in noiDung.Split('\n'))
+                {
+                    int t = d.IndexOf('\t');
+                    if (t <= 0)
+                        continue;
+                    string tu = d.Substring(0, t), den = d.Substring(t + 1).Trim();
+                    try
+                    {
+                        if (Directory.Exists(tu) && !Directory.Exists(den))
+                            Directory.Move(tu, den);
+                    }
+                    catch (Exception e) { Console.WriteLine("[SMAPI] Không bật/tắt được mod " + tu + ": " + e.Message); }
+                }
+            }
+            catch { /* không để việc này chặn game */ }
+        }
+
         /// <summary>Dịch một thông báo (có thể nhiều dòng, có thể có tiền tố [SMAPI] hoặc [giờ mức nguồn]).</summary>
         public static string Cau(string s)
         {
