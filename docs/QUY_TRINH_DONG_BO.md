@@ -88,7 +88,7 @@ Tệp: `tools/ban_moi/trich_text.py`, `tools/ban_moi/so_sanh.py` (nhánh text ga
 
 ### Tự báo khi bản Switch có phiên bản mới
 
-`.github/workflows/bao-ban-moi-switch.yml` chạy 08:20 giờ VN mỗi ngày, đọc mục Switch của trang Console Version History (stardewvalleywiki.com) và blog stardewvalley.net. Có bản cao hơn bản đã biết thì mở issue nhãn `ban-moi`, mỗi phiên bản một lần. Luồng chỉ đọc chữ, không tải tệp game.
+`.github/workflows/bao-ban-moi-switch.yml` chạy 08:20 giờ VN mỗi ngày, đọc blog stardewvalley.net, thông báo của tác giả trên Steam và bài theo dõi bản cập nhật Switch của Perfectly Nintendo. Có tin mới thì mở issue nhãn `ban-moi`, mỗi tin một lần. Luồng chỉ đọc chữ, không tải tệp game. Số phiên bản chính xác thì mở trang Console Version History trên wiki để xem (wiki chặn máy tự động nên luồng không đọc).
 
 ### Sếp đưa bản mới vào đâu
 

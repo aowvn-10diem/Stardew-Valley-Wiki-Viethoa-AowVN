@@ -1,7 +1,7 @@
 name: Bao ban moi Stardew Switch
 
-# Mỗi ngày 08:20 giờ VN: đọc wiki chính thức + blog tác giả, có bản Switch mới thì mở issue nhãn "ban-moi".
-# Chỉ đọc chữ, không tải tệp game. Đã có issue cho phiên bản đó (kể cả đã đóng) thì không báo lại. 0 token Claude.
+# Mỗi ngày 08:20 giờ VN: đọc blog và Steam của tác giả + bài theo dõi bản Switch, có tin mới thì mở issue nhãn "ban-moi".
+# Chỉ đọc chữ, không tải tệp game. Đã có issue cho tin đó (kể cả đã đóng) thì không báo lại. 0 token Claude.
 # Đọc nguồn bị lỗi thì lượt chạy đỏ. Trên PR chỉ chạy thử, không mở issue.
 on:
   schedule:
@@ -30,7 +30,7 @@ jobs:
         run: python3 tools/bao_ban_moi/test_kiem_ban_moi.py
       - name: Issue da bao
         run: gh issue list --label ban-moi --state all --limit 500 --json body --jq '.[].body' > "$RUNNER_TEMP/da_bao.txt"
-      - name: Doc nguon chinh thuc
+      - name: Doc nguon tin
         run: python3 tools/bao_ban_moi/kiem_ban_moi.py --da-bao "$RUNNER_TEMP/da_bao.txt" --ra "$RUNNER_TEMP/tin.json"
       - name: Mo issue
         if: always() && github.event_name != 'pull_request'
