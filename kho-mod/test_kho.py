@@ -22,6 +22,7 @@ DU_LIEU = [
     trang(12, "Viet hoa linh tinh", None, mo_ta="https://www.nexusmods.com/stardewvalley/mods/10"),
     trang(13, "Big Farm Expansion - French", "A.BigFarm"),
     trang(20, "Needs New Smapi", "A.Moi", "Smapi", MinimumApiVersion="4.5.0"),
+    trang(27, "Needs Future Smapi", "A.TuongLai", "Smapi", MinimumApiVersion="99.0.0"),
     trang(21, "Needs New Patcher", "A.MoiCP", ContentPackFor={"UniqueId": "Pathoschild.ContentPatcher", "MinimumVersion": "9.0.0"}),
     trang(22, "Code Mod", "A.Ma", "Smapi", MinimumApiVersion="4.0.0"),
     trang(23, "Old Mod", "A.Cu", "Smapi", ngay="2020-01-01"),
@@ -87,8 +88,12 @@ class KhoMod(unittest.TestCase):
         self.assertEqual(self.ct["nexus-10"]["noi_khac"][0]["noi"], "CurseForge")
 
     def test_nhan_android(self):
-        mong = {20: "chua_duoc", 21: "chua_duoc", 22: "can_thu", 23: "cu", 24: "co_tep", 25: "can_thu", 10: "de_chay"}
+        mong = {20: "can_thu", 27: "chua_duoc", 21: "chua_duoc", 22: "can_thu", 23: "cu", 24: "co_tep", 25: "can_thu", 10: "de_chay"}
         self.assertEqual({k: self.ct["nexus-%d" % k]["android"] for k in mong}, mong)
+
+    def test_mod_doi_smapi_moi_hon_ban_nexus(self):
+        self.assertEqual([k for k in sorted(self.ct) if self.ct[k].get("android_can_smapi_moi")], ["nexus-20"])
+        self.assertTrue(self.id["a.moi"]["android_can_smapi_moi"])
 
     def test_nhan_pc(self):
         self.assertEqual((self.ct["nexus-26"]["pc"], self.ct["nexus-23"]["pc"], self.ct["nexus-22"]["pc"]), ("loi", "cu", "chua_ro"))

@@ -20,7 +20,7 @@
       co_tep: ['tot', 'Có nhắc Android', 'Tác giả nhắc tới Android ở mục tải về. Nhớ chọn đúng tệp ghi Android nếu có.'],
       de_chay: ['tot', 'Dễ chạy', 'Gói nội dung, yêu cầu không vượt quá SMAPI Android. Chưa ai ở AowVN chạy thử.'],
       can_thu: ['vua', 'Cần thử', 'Mod có mã riêng, phiên bản SMAPI đủ nhưng chưa chắc hợp với điện thoại.'],
-      chua_duoc: ['xau', 'Chưa chạy được', 'Đòi SMAPI hoặc mod nền mới hơn bản hiện có trên Android. Bản cũ của mod có thể vẫn dùng được.'],
+      chua_duoc: ['xau', 'Chưa chạy được', 'Đòi SMAPI hoặc mod nền mới hơn cả bản AowVN đang gắn. Bản cũ của mod có thể vẫn dùng được.'],
       xnb: ['xau', 'Thay tệp game', 'Mod kiểu cũ, ghi đè tệp game nên có thể làm mất phần Việt hóa.'],
       cu: ['kho', 'Quá cũ', 'Chưa cập nhật từ trước game 1.6, dễ lỗi.'],
       chua_ro: ['kho', 'Chưa rõ', 'Không đọc được yêu cầu của mod.']
@@ -115,6 +115,7 @@
     function hang(a, b) { var d = E('dd'); d.append(b); dl.append(E('dt', '', a), d); return d }
     if (m.loai !== 'ban_dich' && m.loai !== 'dich_game') {
       ['pc', 'android'].forEach(function (p) { var d = hang(p === 'pc' ? 'PC' : 'Android', nhan(p, m[p])); d.append((NHAN[p][m[p]] || NHAN[p].chua_ro)[2]) });
+      if (m.android_can_smapi_moi) hang('Lưu ý Android', 'Mod đòi SMAPI mới hơn bản Android trên Nexus. Chỉ thử với bản game AowVN gắn sẵn SMAPI.');
       if (m.hong_tu) hang('Hỏng từ', m.hong_tu);
       if (m.ban_va) hang('Bản vá', A('Tải bản vá không chính thức', m.ban_va));
     }
@@ -167,7 +168,7 @@
   lay(API + 'tom-tat.json').then(function (t) {
     var k = t.thong_ke;
     $('dan').textContent = 'Có ' + so(k.tong) + ' mod, trong đó ' + so(k.co_ban_dich) + ' mod đã có người dịch sang tiếng Việt. Xem mod nào chạy được trên máy của bạn và cần cài kèm gì.';
-    $('b-pc').textContent = 'SMAPI ' + t.smapi_pc; $('b-an').textContent = 'SMAPI ' + t.smapi_android;
+    $('b-pc').textContent = 'SMAPI ' + t.smapi_pc; $('b-an').textContent = 'SMAPI ' + t.smapi_android + ' trên Nexus. Bản game AowVN gắn sẵn ' + t.smapi_android_aowvn + ' (đang thử)';
   }).catch(function () {});
   lay(API + 'muc-luc.json').then(function (j) {
     ds = j.mod; dm = j.danh_muc;

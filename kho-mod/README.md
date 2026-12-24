@@ -40,7 +40,7 @@ Gốc: `https://sv.aow.vn/mod/api/v1/`. Trường đã có không đổi tên, k
 
 | Tệp | Nội dung |
 |---|---|
-| `tom-tat.json` | `phien_ban`, `ngay_nguon`, `smapi_pc`, `smapi_android`, số liệu, nguồn |
+| `tom-tat.json` | `phien_ban`, `ngay_nguon`, `smapi_pc`, `smapi_android` (bản trên Nexus), `smapi_android_aowvn` (bản gắn trong APK Việt hóa), số liệu, nguồn |
 | `viet-hoa.json` | Các mod đã có bản dịch hoặc có giới thiệu tiếng Việt, theo mã mod viết thường |
 | `id/<xx>.json` | Mọi mod, theo mã mod viết thường. `xx` là 2 ký tự hex đầu của SHA-1 (mã mod viết thường, UTF-8) |
 | `muc-luc.json` | Danh sách gọn cho trang tra cứu. Mỗi mod là một mảng, tên cột ở `cot`, danh mục là chỉ số trong `danh_muc` |
@@ -74,8 +74,10 @@ Gốc: `https://sv.aow.vn/mod/api/v1/`. Trường đã có không đổi tên, k
 | `co_tep` | Tác giả nhắc tới Android ở mục tải về |
 | `de_chay` | Gói nội dung, yêu cầu không vượt SMAPI Android |
 | `can_thu` | Có mã riêng, phiên bản SMAPI đủ |
-| `chua_duoc` | Đòi SMAPI hoặc mod nền mới hơn bản có trên Android |
+| `chua_duoc` | Đòi SMAPI hoặc mod nền mới hơn bản gắn trong APK Việt hóa |
 | `xnb`, `cu`, `chua_ro` | Như bên PC |
+
+Nhãn Android tính theo SMAPI gắn trong APK Việt hóa (`SMAPI_ANDROID_AOWVN` ở đầu `xay_kho.py`, đổi khi APK đổi bản). Mod có `android_can_smapi_moi: true` thì không chạy với SMAPI Android tải trên Nexus.
 
 Nhãn Android do máy suy ra từ manifest và lời tác giả, **không phải kết quả chạy thử**.
 

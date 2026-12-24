@@ -17,6 +17,7 @@ import argparse, collections, datetime, difflib, hashlib, html, json, os, re, sh
 HERE = os.path.dirname(os.path.abspath(__file__))
 PHIEN_BAN_API = 1
 NEXUS_SMAPI_PC, NEXUS_SMAPI_ANDROID = 2400, 44436
+SMAPI_ANDROID_AOWVN = "4.5.2.5"      # SMAPI gắn sẵn trong APK Việt hóa, tự dựng từ mã nguồn (tools/smapi). Đổi khi APK đổi bản
 NGAY_GAME_16 = "2024-03-19"          # Stardew Valley 1.6 trên PC
 NGAY_GAME_16_ANDROID = "2024-11-04"  # Stardew Valley 1.6 trên Android
 TOI_THIEU_TRANG = 20000              # nguồn hỏng/tải thiếu thì dừng, không đẩy kho rỗng lên
@@ -288,7 +289,10 @@ def dung(a):
     tt = doc_tuong_thich(a.tuong_thich)
     s_pc = theo_k["nexus-%d" % NEXUS_SMAPI_PC].ban
     s_an_day_du = max((w.get("Version") or "" for w in theo_k["nexus-%d" % NEXUS_SMAPI_ANDROID].tai), key=so)
-    s_an = ".".join(map(str, so(s_an_day_du)[:3]))  # 4.3.2.5: số cuối là bản đóng gói Android, API là 4.3.2
+    # Nhãn Android tính theo SMAPI gắn trong APK AowVN; bản tác giả đăng trên Nexus có thể cũ hơn nên tính riêng.
+    # 4.3.2.5: số cuối là bản đóng gói Android, API là 4.3.2
+    api = lambda v: ".".join(map(str, so(v)[:3]))
+    s_an_nexus, s_an = api(s_an_day_du), api(max(s_an_day_du, SMAPI_ANDROID_AOWVN, key=so))
 
     # chủ của mỗi mã mod: không phải bản dịch, có UpdateKeys trỏ về chính nó, trên Nexus, ID nhỏ nhất
     ung = collections.defaultdict(list)
@@ -325,13 +329,16 @@ def dung(a):
             g.ban_dich.append(t)
 
     # khung (Content Patcher...) mới nhất còn chạy được với SMAPI Android, để biết gói nội dung nào đòi bản quá mới
-    khung = {}
-    for u, t in chu.items():
-        if t.so_can:
-            bs = [m["Manifest"]["Version"] for _, m in t.mods if m.get("Manifest") and (m["Manifest"].get("UniqueId") or "").lower() == u
-                  and not lon_hon(m["Manifest"].get("MinimumApiVersion"), s_an)]
-            if bs:
-                khung[u] = max(bs, key=so)
+    def khung_cho(smapi):
+        ra = {}
+        for u, t in chu.items():
+            if t.so_can:
+                bs = [m["Manifest"]["Version"] for _, m in t.mods if m.get("Manifest") and (m["Manifest"].get("UniqueId") or "").lower() == u
+                      and not lon_hon(m["Manifest"].get("MinimumApiVersion"), smapi)]
+                if bs:
+                    ra[u] = max(bs, key=so)
+        return ra
+    khung, khung_nexus = khung_cho(s_an), khung_cho(s_an_nexus)
 
     lay = []
     for t in tatca:
@@ -360,6 +367,7 @@ def dung(a):
         vi_thua.discard(t.k)
         pc, e = tinh_pc(t, tt)
         an = v.get("android") or tinh_android(t, s_an, khung)
+        an_moi = not v.get("android") and an != "chua_duoc" and tinh_android(t, s_an_nexus, khung_nexus) == "chua_duoc"
         loai = "dich_game" if t.dich_game else "ban_dich" if t.viet else t.loai
         t.ban_dich.sort(key=lambda b: b.cap_nhat, reverse=True)
         bd = [{"ten": b.ten, "tac_gia": b.nguoi_dang, "ban": b.ban, "ngay": b.cap_nhat, "link": b.link} for b in t.ban_dich if not b.nguoi_lon and not b.an]
@@ -367,7 +375,7 @@ def dung(a):
         aw = aow.get(t.uid.lower()) if t.uid and chu[t.uid.lower()] is t else None
         ct = {"ten": t.ten, "ten_vi": v.get("ten_vi"), "tac_gia": t.tac_gia, "loai": loai, "danh_muc": dm or None, "id": t.uid or None,
               "ban": t.ban or (t.mf or {}).get("Version"), "ngay": t.cap_nhat, "link": t.link, "mo_ta_vi": v.get("mo_ta_vi"), "mo_ta_goc": t.mo_ta or None,
-              "ghi_chu_vi": v.get("ghi_chu_vi"), "pc": pc, "android": an, "hong_tu": (e or {}).get("hong_tu") if pc not in ("chay", "chua_ro") else None,
+              "ghi_chu_vi": v.get("ghi_chu_vi"), "pc": pc, "android": an, "android_can_smapi_moi": an_moi or None, "hong_tu": (e or {}).get("hong_tu") if pc not in ("chay", "chua_ro") else None,
               "ban_va": (e or {}).get("va"), "smapi_toi_thieu": (t.mf or {}).get("MinimumApiVersion"), "game_toi_thieu": (t.mf or {}).get("MinimumGameVersion"),
               "duoc_can": t.so_can or None, "ban_dich": bd, "nhac_viet": bool(not t.viet and NHAC_VIET.search(t.mo_ta_day_du)) or None, "aowvn": aw,
               "noi_khac": [{"noi": x.site, "link": x.link} for x in t.noi],
@@ -381,9 +389,10 @@ def dung(a):
         tk["loai_" + loai] += 1
         tk["pc_" + pc] += 1
         tk["android_" + an] += 1
+        tk["android_can_smapi_moi"] += an_moi
         tk["co_ban_dich"] += bool(bd or aw)
         tk["co_mo_ta_vi"] += bool(v.get("mo_ta_vi"))
-        gon_ = {k: ct[k] for k in ("ten", "ten_vi", "mo_ta_vi", "ghi_chu_vi", "ban", "link", "pc", "android", "ban_dich", "aowvn") if k in ct}
+        gon_ = {k: ct[k] for k in ("ten", "ten_vi", "mo_ta_vi", "ghi_chu_vi", "ban", "link", "pc", "android", "android_can_smapi_moi", "ban_dich", "aowvn") if k in ct}
         gon_["k"] = t.k
         for u, u0 in t.uids.items():
             if chu.get(u) is t:
@@ -411,7 +420,7 @@ def dung(a):
     ghi(os.path.join(api, "muc-luc.json"), {"cot": ["k", "ten", "tac_gia", "loai", "danh_muc", "ngay", "duoc_can", "pc", "android", "so_ban_dich", "ten_vi", "mo_ta_vi"],
                                             "danh_muc": danh_muc, "mod": muc})
     ghi(os.path.join(api, "tom-tat.json"), {
-        "phien_ban": PHIEN_BAN_API, "ngay_nguon": ngay_nguon, "smapi_pc": s_pc, "smapi_android": s_an_day_du,
+        "phien_ban": PHIEN_BAN_API, "ngay_nguon": ngay_nguon, "smapi_pc": s_pc, "smapi_android": s_an_day_du, "smapi_android_aowvn": SMAPI_ANDROID_AOWVN,
         "thong_ke": dict(tk),
         "nguon": [{"ten": "StardewModDataset", "tac_gia": "Pathoschild", "link": "https://github.com/Pathoschild/StardewModDataset", "giay_phep": "MIT"},
                   {"ten": "SMAPI compatibility list", "tac_gia": "Pathoschild và cộng đồng", "link": "https://github.com/Pathoschild/SmapiCompatibilityList", "giay_phep": "MIT; phần cũ CC BY-NC-SA 3.0"}]})
