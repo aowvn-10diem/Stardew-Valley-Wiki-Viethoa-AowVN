@@ -105,6 +105,26 @@ if (mod.Find("StardewModdingAPI.Framework.Monitor", false) is { } mon && mon.Fie
         }
 }
 
+// Bộ cài chỉ chép mod kèm theo có trong danh sách của nó, nên thêm menu MOD vào danh sách.
+if (mod.GetTypes().FirstOrDefault(t => t.Name == "InteractiveInstaller") is { } boCai)
+{
+    var lenh = boCai.Methods.Where(m => m.HasBody && m.IsConstructor).Select(m => m.Body.Instructions).Single(l => l.Any(i => i.Operand is "SMAPI.ConsoleCommands"));
+    int cuoi = -1, mang = -1;
+    for (int i = 0; i < lenh.Count; i++)
+    {
+        if (lenh[i].OpCode == OpCodes.Newarr && mang < 0) mang = i;
+        if (lenh[i].OpCode == OpCodes.Stelem_Ref) cuoi = i;
+    }
+    if (mang < 1 || !lenh[mang - 1].IsLdcI4() || lenh.Count(i => i.OpCode == OpCodes.Newarr) != 1)
+        throw new InvalidOperationException("Danh sách mod đi kèm trong bộ cài đã đổi cấu trúc.");
+    int n = lenh[mang - 1].GetLdcI4Value();
+    lenh[mang - 1] = Instruction.CreateLdcI4(n + 1);
+    lenh.Insert(cuoi + 1, OpCodes.Dup.ToInstruction());
+    lenh.Insert(cuoi + 2, Instruction.CreateLdcI4(n));
+    lenh.Insert(cuoi + 3, OpCodes.Ldstr.ToInstruction("AowVN.MenuMod"));
+    lenh.Insert(cuoi + 4, OpCodes.Stelem_Ref.ToInstruction());
+}
+
 // Menu MOD trong game ghi lại lựa chọn, SMAPI áp dụng ngay đầu lần chạy sau.
 if (mod.Find("StardewModdingAPI.Program", false)?.Methods.FirstOrDefault(m => m.Name == "Start" && m.HasBody) is { } batDau)
     batDau.Body.Instructions.Insert(0, OpCodes.Call.ToInstruction(Ham("BatTatMod")));

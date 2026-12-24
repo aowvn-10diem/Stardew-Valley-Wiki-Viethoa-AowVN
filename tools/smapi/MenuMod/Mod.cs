@@ -128,6 +128,7 @@ namespace AowVN.MenuMod
         private readonly List<MucMod> Ds;
         private readonly Action<List<MucMod>> Luu;
         private int Dau;
+        private string Nhac = "";
         private readonly int SoDong;
         private readonly ClickableTextureComponent Len, Xuong;
 
@@ -177,10 +178,11 @@ namespace AowVN.MenuMod
                 if (ChinhDuoc(m) && Chinh(r).Contains(x, y))
                 {
                     try { Mod.Gmcm!.OpenModMenu(m.DaTai!.Manifest); }
-                    catch { Game1.playSound("cancel"); } // mod này không có phần cấu hình
+                    catch { Game1.playSound("cancel"); this.Nhac = m.Ten + " không có phần cấu hình trong game."; }
                     return;
                 }
                 if (m.Khoa) { Game1.playSound("cancel"); return; }
+                this.Nhac = "";
                 m.MuonBat = !m.MuonBat;
                 this.Luu(this.Ds);
                 Game1.playSound("drumkit6");
@@ -233,7 +235,7 @@ namespace AowVN.MenuMod
             }
 
             bool doi = this.Ds.Any(m => m.MuonBat != m.DangBat);
-            b.DrawString(Game1.smallFont, doi ? "Đã ghi nhận. Đóng rồi mở lại game để áp dụng." : "Bấm vào mod để bật hoặc tắt.", new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + this.height - 68), doi ? Color.DarkGreen : Game1.textColor);
+            b.DrawString(Game1.smallFont, this.Nhac != "" ? this.Nhac : doi ? "Đã ghi nhận. Đóng rồi mở lại game để áp dụng." : "Bấm vào mod để bật hoặc tắt.", new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + this.height - 68), doi ? Color.DarkGreen : Game1.textColor);
             if (this.Dau > 0) this.Len.draw(b);
             if (this.Dau + this.SoDong < this.Ds.Count) this.Xuong.draw(b);
             this.upperRightCloseButton.draw(b);

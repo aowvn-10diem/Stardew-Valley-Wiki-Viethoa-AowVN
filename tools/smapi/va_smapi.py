@@ -20,6 +20,7 @@ GOC = os.path.dirname(os.path.dirname(HERE))
 CHU = os.path.join(GOC, "mods", "smapi")
 DEM = os.path.join(os.path.expanduser("~"), ".cache", "va_smapi")
 CHO = re.compile(r"\{\d\*?\}")
+GAME = "/mnt/project-files/pc-game/game"  # chỉ để tham chiếu khi dựng menu MOD, không đóng gói tệp nào của game
 DLL_DICH = "AowVN.SmapiViet.dll"
 
 
@@ -87,7 +88,22 @@ class May:
     def __init__(self, tam):
         self.tam = tam
         self.dll, self.va = dung_cong_cu(tam)
+        self.menu = None  # tệp của menu MOD, chỉ có ở gói PC
         self.i18n = open(os.path.join(CHU, "vi.json"), "rb").read()
+
+    def dung_menu(self, vao, game):
+        """Dựng menu MOD dựa trên DLL game và DLL SMAPI trong chính bộ cài."""
+        if not os.path.exists(os.path.join(game, "Stardew Valley.dll")):
+            sys.exit("LỖI: không thấy Stardew Valley.dll ở %s. Chỉ đường bằng --game, hoặc bỏ menu bằng --khong-menu." % game)
+        sm, ma = os.path.join(self.tam, "smapi"), os.path.join(self.tam, "MenuMod")
+        with zipfile.ZipFile(vao) as z:
+            dat = next(i for i in z.namelist() if i.endswith("internal/windows/install.dat"))
+            with zipfile.ZipFile(io.BytesIO(z.read(dat))) as y:
+                y.extractall(sm)
+        shutil.copytree(os.path.join(HERE, "MenuMod"), ma, ignore=shutil.ignore_patterns("bin", "obj"))
+        ra = os.path.join(self.tam, "menu")
+        chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:Game=" + game, "-p:Smapi=" + sm, "-o", ra)
+        self.menu = {t: open(p, "rb").read() for t, p in (("AowVN.MenuMod.dll", os.path.join(ra, "AowVN.MenuMod.dll")), ("manifest.json", os.path.join(ma, "manifest.json")))}
 
     def noi(self, data):
         a, b = os.path.join(self.tam, "vao.dll"), os.path.join(self.tam, "ra.dll")
@@ -120,11 +136,21 @@ class May:
                     d = self.i18n
                     dem["i18n"] += 1
                     goc_internal.add(ten[:-len("i18n/default.json")])
+                elif self.menu and ten.endswith("smapi-internal/config.json"):
+                    # menu MOD đi kèm SMAPI, không cần báo thiếu khóa cập nhật
+                    d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', rb'\1,\n        "AowVN.MenuMod"\2', d)
+                    if so != 1:
+                        sys.exit("LỖI: config.json của SMAPI đã đổi cấu trúc.")
                 elif them and goc in them:
                     d = them[goc]
                 o.writestr(n, d)
             for g in sorted(goc_internal):
-                for ten, p in ((g + "i18n/vi.json", self.i18n), (g + DLL_DICH, open(self.dll, "rb").read()))[:2 if console else 1]:
+                muc = [(g + "i18n/vi.json", self.i18n)]
+                if console:
+                    muc.append((g + DLL_DICH, open(self.dll, "rb").read()))
+                for t, p in (self.menu or {}).items():
+                    muc.append((g[:-len("smapi-internal/")] + "Mods/AowVN.MenuMod/" + t, p))
+                for ten, p in muc:
                     n = zipfile.ZipInfo(ten, (2026, 1, 1, 0, 0, 0))
                     n.external_attr, n.create_system, n.compress_type = 0o100644 << 16, 3, zipfile.ZIP_DEFLATED
                     o.writestr(n, p)
@@ -164,6 +190,9 @@ def xuat(a):
                 vao = tai(muc)
             else:
                 sys.exit("LỖI: %s chưa có link tải tự động. %s" % (he, muc["ghi_chu"]))
+            m.menu = None
+            if he == "pc" and not a.khong_menu:
+                m.dung_menu(vao, a.game)
             ra = os.path.join(a.ra, muc["ten_ra"])
             print("%s: %s" % (he, os.path.basename(vao)))
             dem = m.vao_zip(vao, ra, bo_cai if he == "pc" else None, muc["console"])
@@ -229,6 +258,8 @@ def main():
     x = s.add_parser("xuat")
     x.add_argument("he", nargs="+", choices=["pc", "android", "ios", "switch"])
     x.add_argument("--vao", help="dùng tệp SMAPI có sẵn thay cho bản tải tự động (chỉ khi xuất một hệ máy)")
+    x.add_argument("--game", default=GAME, help="thư mục game PC có Stardew Valley.dll, để dựng menu MOD (mặc định %(default)s)")
+    x.add_argument("--khong-menu", action="store_true", help="gói PC không kèm menu MOD trong game")
     x.add_argument("--ra", default="_smapi_viet")
     a = ap.parse_args()
     if a.viec == "kiem":

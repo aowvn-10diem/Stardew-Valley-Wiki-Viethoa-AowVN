@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- dotnet build -p:Game=<thư mục game đã cài SMAPI>. Chỉ tham chiếu DLL game khi dựng, không chép vào mod. -->
+  <!-- va_smapi.py dựng: Game = thư mục game, Smapi = thư mục có StardewModdingAPI.dll. Chỉ tham chiếu DLL game khi dựng, không chép vào mod. -->
   <PropertyGroup>
     <TargetFramework>net6.0</TargetFramework>
     <AssemblyName>AowVN.MenuMod</AssemblyName>
@@ -10,8 +10,8 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Stardew Valley;StardewModdingAPI;MonoGame.Framework;xTile;StardewValley.GameData" Private="false" />
-    <Reference Include="$(Game)/smapi-internal/SMAPI.Toolkit.CoreInterfaces.dll" Private="false" />
-    <Reference Include="$(Game)/smapi-internal/Newtonsoft.Json.dll" Private="false" />
+    <Reference Include="$(Smapi)/smapi-internal/SMAPI.Toolkit.CoreInterfaces.dll" Private="false" />
+    <Reference Include="$(Smapi)/smapi-internal/Newtonsoft.Json.dll" Private="false" />
   </ItemGroup>
-  <PropertyGroup><AssemblySearchPaths>$(AssemblySearchPaths);$(Game);$(Game)/smapi-internal</AssemblySearchPaths></PropertyGroup>
+  <PropertyGroup><AssemblySearchPaths>$(AssemblySearchPaths);$(Game);$(Smapi)</AssemblySearchPaths></PropertyGroup>
 </Project>
