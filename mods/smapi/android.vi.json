@@ -1,0 +1,260 @@
+{
+ "launcher": {
+  "UI/LauncherActivity.cs": {
+   "Home": "Trang chủ",
+   "Mods": "Mod",
+   "Log": "Nhật ký",
+   "Saves": "File lưu",
+   "Settings": "Cài đặt",
+   "Not support on device 32bit": "Game chỉ chạy trên máy 64 bit",
+   "Checking game version": "Đang kiểm tra bản game",
+   "Installing SMAPI": "Đang cài SMAPI",
+   "Launching game...": "Đang mở game...",
+   "SMAPI is not installed. Install SMAPI from the SMAPI card first.": "Chưa cài được SMAPI. Hãy cài lại game."
+  },
+  "UI/GameCloner.cs": {
+   "Game files need an update, this may take a minute": "Lần đầu mở game cần chuẩn bị dữ liệu, mất khoảng vài phút. Đừng tắt màn hình.",
+   "Game files are up to date": "Dữ liệu game đã sẵn sàng",
+   "Copying game assets": "Đang chép dữ liệu game",
+   "Copying game assemblies": "Đang chép chương trình game",
+   "Copying native libraries": "Đang chép thư viện",
+   "Patching StardewValley.dll": "Đang nối game với SMAPI",
+   "Saving patched assembly": "Đang ghi lại",
+   "Patched assembly verified": "Đã kiểm tra xong",
+   "Game files ready": "Dữ liệu game đã sẵn sàng"
+  },
+  "UI/BusyDialog.cs": {
+   "Failed": "Không thành công",
+   "Tap anywhere to close": "Chạm bất kỳ đâu để đóng"
+  },
+  "UI/Pages/HomePage.cs": {
+   "Home": "Trang chủ",
+   "Play Game": "Vào game"
+  },
+  "UI/Pages/LogPage.cs": {
+   "Log": "Nhật ký",
+   "Reload log": "Đọc lại nhật ký",
+   "Share log": "Chia sẻ nhật ký",
+   "No SMAPI log found": "Chưa có nhật ký SMAPI",
+   "No log file yet.": "Chưa có tệp nhật ký.",
+   "Launch the game once to generate a log.": "Vào game một lần để có nhật ký.",
+   "Failed to read log": "Không đọc được nhật ký",
+   "No lines match the filters.": "Không có dòng nào khớp bộ lọc.",
+   "Enable more log levels above.": "Bật thêm loại dòng ở phía trên."
+  },
+  "UI/Pages/ModManagerPage.cs": {
+   "Mods": "Mod",
+   "+ Add": "+ Thêm",
+   "Install mod": "Cài mod",
+   "Search mods": "Tìm mod",
+   "Clear search": "Xóa ô tìm",
+   "All ({0})": "Tất cả ({0})",
+   "Enable ({0})": "Bật ({0})",
+   "Disable ({0})": "Tắt ({0})",
+   "All": "Tất cả",
+   "Enable": "Bật",
+   "Disable": "Tắt",
+   "All mods are disabled": "Đang tắt toàn bộ mod",
+   "The game will start without loading any mods. Re-enable them in Settings.": "Game sẽ chạy không kèm mod nào. Bật lại trong Cài đặt.",
+   "No mods found.": "Chưa có mod nào.",
+   "Tap + to install your first mod.": "Bấm + để cài mod đầu tiên.",
+   "No enabled mods.": "Không có mod nào đang bật.",
+   "No disabled mods.": "Không có mod nào đang tắt.",
+   "Change the filter.": "Hãy đổi bộ lọc.",
+   "No mods match \\\"{0}\\\"": "Không có mod nào khớp \\\"{0}\\\"",
+   "Try a different name.": "Hãy thử tên khác.",
+   "Delete Mod!": "Xóa mod",
+   "Do you want delete \\\"{0}\\\"?": "Xóa \\\"{0}\\\"?",
+   "Delete": "Xóa",
+   "Cancel": "Thôi",
+   "Open Folder": "Mở thư mục",
+   "Edit JSON Files": "Sửa tệp JSON",
+   "Edit manifest.json": "Sửa manifest.json",
+   "Failed to open mod folder": "Không mở được thư mục mod"
+  },
+  "UI/ModInstaller.cs": {
+   "Can't check mod, please install SMAPI first!!": "Chưa có SMAPI nên chưa kiểm được mod. Hãy vào game một lần trước.",
+   "Not support for game version 1.6": "Mod này không hỗ trợ game 1.6",
+   "Installing Mods": "Đang cài mod",
+   "Done: {0} installed, {1} failed": "Xong: cài được {0}, lỗi {1}",
+   "Not found manifest.json": "Không thấy manifest.json, đây có thể không phải mod SMAPI",
+   "Unsupported file type: ": "Không hỗ trợ loại tệp: "
+  },
+  "UI/ModInstallResultDialog.cs": {
+   "Installed Mod": "Đã cài mod",
+   "Installed Mods": "Đã cài mod",
+   "Install Failed": "Cài không thành công",
+   "Failed": "Lỗi",
+   "{0} failed": "{0} lỗi",
+   "file": "tệp",
+   "OK": "Đóng"
+  },
+  "UI/ModInfo.cs": {
+   "Version: {0}": "Bản {0}"
+  },
+  "UI/PagerBar.cs": {
+   "First page": "Trang đầu",
+   "Last page": "Trang cuối",
+   "Next page": "Trang sau",
+   "Previous page": "Trang trước",
+   "Scroll to bottom of page": "Xuống cuối trang",
+   "Scroll to top of page": "Lên đầu trang"
+  },
+  "UI/Pages/SaveManagerPage.cs": {
+   "Saves": "File lưu",
+   "Import save": "Nhập file lưu",
+   "Export": "Xuất",
+   "No saves found.": "Chưa có file lưu nào.",
+   "Tap + to import a save (.zip / .rar).": "Bấm + để nhập file lưu (.zip hoặc .rar).",
+   "Spring": "Mùa Xuân",
+   "Summer": "Mùa Hè",
+   "Fall": "Mùa Thu",
+   "Winter": "Mùa Đông",
+   "Day {save.Day} · {SeasonNames[save.Season]} · Year {save.Year}": "Ngày {save.Day} {SeasonNames[save.Season]}, Năm thứ {save.Year}"
+  },
+  "UI/SaveManagerTool.cs": {
+   "Importing Saves": "Đang nhập file lưu",
+   "Exporting Save": "Đang xuất file lưu",
+   "Save Import": "Nhập file lưu",
+   "Successfully imported {0} save(s)": "Đã nhập {0} file lưu",
+   "Done: {0} saves, {1} failed": "Xong: {0} file lưu, lỗi {1}",
+   "Done: {0} files": "Xong: {0} tệp",
+   "Exported {0}": "Đã xuất {0}",
+   "Failed:": "Lỗi:",
+   "Failed: ": "Lỗi: ",
+   "Only .zip and .rar are supported": "Chỉ nhận tệp .zip và .rar",
+   "No save found: SaveGameInfo is missing": "Không thấy file lưu: thiếu SaveGameInfo",
+   "Invalid save name": "Tên file lưu không hợp lệ",
+   "Save folder is empty": "Thư mục file lưu trống",
+   "Cannot open export destination": "Không mở được nơi lưu"
+  },
+  "UI/Pages/ModJsonEditorPage.cs": {
+   "Save": "Lưu",
+   "Saved": "Đã lưu",
+   "Cancel": "Thôi",
+   "Discard": "Bỏ",
+   "Discard changes?": "Bỏ thay đổi?",
+   "This file has unsaved changes.": "Tệp này có thay đổi chưa lưu.",
+   "Form": "Bảng",
+   "Raw": "Thô",
+   "JSON Files · ": "Tệp JSON · ",
+   "No JSON files found.": "Không có tệp JSON nào.",
+   "Failed to list JSON files": "Không liệt kê được tệp JSON",
+   "Failed to read ": "Không đọc được ",
+   "Failed to save ": "Không lưu được ",
+   "Invalid JSON": "JSON sai cú pháp",
+   "Invalid number": "Số không hợp lệ",
+   "Root value is not an object or array. Switch to Raw mode to edit it.": "Tệp này chỉ sửa được ở chế độ Thô."
+  },
+  "UI/JsonTreeEditor.cs": {
+   "+ Add item": "+ Thêm mục",
+   "+ Add key": "+ Thêm khóa",
+   "Add item": "Thêm mục",
+   "Add key": "Thêm khóa",
+   "Add": "Thêm",
+   "Cancel": "Thôi",
+   "Delete": "Xóa",
+   "Rename": "Đổi tên",
+   "Rename key": "Đổi tên khóa",
+   "Undo": "Hoàn tác",
+   "Key already exists": "Khóa này đã có",
+   "Key cannot be empty": "Khóa không được để trống"
+  },
+  "UI/Pages/SettingsPage.cs": {
+   "Settings": "Cài đặt",
+   "Theme": "Giao diện",
+   "Dark": "Tối",
+   "Christmas": "Giáng sinh",
+   "Screen Orientation": "Hướng màn hình của trình quản lý",
+   "Auto": "Tự động",
+   "Portrait": "Dọc",
+   "Landscape": "Ngang",
+   "Play Game Shortcut": "Lối tắt vào game",
+   "Add to Home Screen": "Thêm vào màn hình chính",
+   "Install Debug Log": "Nhật ký cài mod",
+   "View Log": "Xem",
+   "SMAPI Settings": "Cài đặt SMAPI",
+   "Developer settings. If you are not a developer, do not edit these options.": "Phần này chủ yếu dành cho người làm mod. Không rõ thì để nguyên.",
+   "Disable All Mods": "Tắt toàn bộ mod",
+   "ADB Integration": "Kết nối ADB",
+   "Skip Intro": "Bỏ qua đoạn mở đầu",
+   "Rewrite Cache": "Lưu sẵn mod đã chuyển đổi",
+   "Failed to save SMAPI settings": "Không lưu được cài đặt SMAPI",
+   "SMAPI settings unavailable: settings.json not found.": "Chưa có cài đặt SMAPI. Hãy vào game một lần trước.",
+   "SMAPI settings unavailable: settings.json could not be read.": "Không đọc được cài đặt SMAPI (settings.json)."
+  },
+  "UI/Pages/SocialSection.cs": {
+   "Thanks for being such a great community!": "Lời cảm ơn",
+   "Made with love for the Stardew Valley Android modding community.\\n\\n": "Bản này dựa trên SMAPI của Pathoschild và SMAPI Android của NRTnarathip, AowVN Việt hóa và gắn vào game.\\n\\n",
+   "Huge thanks to Pathoschild and the SMAPI team, and to every mod author, ": "Cảm ơn Pathoschild, nhóm SMAPI và mọi người làm mod, ",
+   "translator, playtester and helper who keeps this project alive. ": "dịch mod, thử mod và hỗ trợ dự án. ",
+   "You are the reason Stardew Valley still feels like home.": "Nhờ mọi người mà Stardew Valley luôn là nhà.",
+   "SMAPI Download": "Trang tải SMAPI",
+   "Launcher Source Code": "Mã nguồn trình quản lý (bản gốc)",
+   "SMAPI Source Code": "Mã nguồn SMAPI Android (bản gốc)",
+   "No app can open this link": "Không có ứng dụng nào mở được liên kết này"
+  },
+  "Tool/TaskTool.cs": {
+   "Please wait, another task is still running": "Đang làm việc khác, đợi một chút",
+   "Starting...": "Đang chuẩn bị..."
+  },
+  "Tool/DialogTool.cs": {
+   "Cancel": "Thôi",
+   "OK": "Đồng ý"
+  },
+  "Tool/ErrorDialogTool.cs": {
+   "Exception Dialog": "Có lỗi"
+  },
+  "Tool/ShortcutTool.cs": {
+   "Play Game": "Vào game",
+   "Cannot create shortcut: ": "Không tạo được lối tắt: ",
+   "Home screen shortcuts need Android 8.0+": "Lối tắt cần Android 8.0 trở lên",
+   "Your launcher does not support home screen shortcuts": "Màn hình chính của máy không hỗ trợ lối tắt"
+  },
+  "Tool/SmapiLogTool.cs": {
+   "SMAPI Log Uploading...": "Đang tải nhật ký lên smapi.io...",
+   "SMAPI Log Error": "Lỗi nhật ký SMAPI",
+   "SMAPI Log Parser": "Nhật ký SMAPI",
+   "\\nyou can share link click 'paste' on discord": "\\nĐã chép liên kết, dán vào Discord hoặc nơi cần hỏi"
+  },
+  "Tool/FilePickerTool.cs": {
+   "Please Click Allow File Access Permission": "Hãy cho phép truy cập tệp",
+   "Please select zip file": "Chọn tệp zip"
+  },
+  "Tool/FileTool.cs": {
+   "Choose an app to open this file": "Chọn ứng dụng để mở"
+  }
+ },
+ "smapi": {
+  "Android/UI/LoadingOverlayRenderer.cs": {
+   "Preparing mods…": "Đang chuẩn bị mod…",
+   "Reading mod manifests and checking dependencies": "Đọc thông tin mod và kiểm tra mod phụ thuộc",
+   "Launching mods…": "Đang chạy mod…",
+   "Starting mods…": "Đang khởi động mod…",
+   "Loading game content…": "Đang tải dữ liệu game…",
+   "Audio cues {snapshot.AudioSettled} / {snapshot.AudioTotal}": "Âm thanh {snapshot.AudioSettled} / {snapshot.AudioTotal}",
+   "Loading assets and sounds": "Tải hình ảnh và âm thanh",
+   "Finishing audio…": "Sắp xong âm thanh…",
+   "Preparing remaining sound effects": "Chuẩn bị nốt hiệu ứng âm thanh",
+   "Almost ready…": "Sắp xong…",
+   "Waiting for the title screen": "Chờ màn hình chính",
+   "SMAPI Log": "Nhật ký SMAPI",
+   "Tap the close button to close": "Bấm nút đóng để thoát",
+   "Ready": "Xong",
+   "Opening the title screen": "Mở màn hình chính",
+   "LOG": "NHẬT KÝ",
+   "READY": "XONG",
+   "LOADING": "ĐANG TẢI",
+   "Latest error · {source}: {snapshot.LastErrorText}": "Lỗi mới nhất · {source}: {snapshot.LastErrorText}",
+   "Latest error · {snapshot.LastErrorText}": "Lỗi mới nhất · {snapshot.LastErrorText}",
+   "Mods {snapshot.ModsEntered}/{snapshot.ModsTotal} · Packs {snapshot.ContentPacks}": "Mod {snapshot.ModsEntered}/{snapshot.ModsTotal} · Gói {snapshot.ContentPacks}",
+   "Mods —": "Mod —",
+   " · Audio {snapshot.AudioSettled}/{snapshot.AudioTotal}": " · Âm thanh {snapshot.AudioSettled}/{snapshot.AudioTotal}",
+   " · Audio {snapshot.AudioTotal} cues": " · Âm thanh {snapshot.AudioTotal}",
+   " · Warnings {snapshot.Warnings} · Errors {snapshot.Errors}": " · Cảnh báo {snapshot.Warnings} · Lỗi {snapshot.Errors}"
+  },
+  "Android/UI/JoystickIconOptions.cs": {
+   "Joystick texture style": "Kiểu nút bấm ảo"
+  }
+ }
+}

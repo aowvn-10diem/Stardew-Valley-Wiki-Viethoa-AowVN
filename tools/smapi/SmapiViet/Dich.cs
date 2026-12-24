@@ -32,12 +32,29 @@ namespace AowVN.SmapiViet
         public static void Write(string s) { Console.Write(Cau(s)); }
         public static void SetTitle(string s) { Console.Title = Cau(s); }
 
-        /// <summary>Bật tắt mod theo lựa chọn ở menu MOD trong game. Làm lúc SMAPI vừa chạy vì sau đó Windows khóa DLL của mod.</summary>
+        [System.Runtime.InteropServices.DllImport("kernel32.dll")]
+        private static extern IntPtr GetConsoleWindow();
+        [System.Runtime.InteropServices.DllImport("user32.dll")]
+        private static extern bool ShowWindow(IntPtr cuaSo, int kieu);
+
+        /// <summary>Bản gắn thẳng vào game: thu cửa sổ console xuống thanh tác vụ cho gọn. Vẫn bấm mở lại được để đọc lỗi.</summary>
+        private static void ThuNhoConsole(string thuMuc)
+        {
+            if (Path.DirectorySeparatorChar != '\\' || !File.Exists(Path.Combine(thuMuc, "aowvn-tich-hop")))
+                return;
+            IntPtr c = GetConsoleWindow();
+            if (c != IntPtr.Zero)
+                ShowWindow(c, 6); // SW_MINIMIZE
+        }
+
+        /// <summary>SMAPI gọi hàm này đầu tiên khi chạy. Bật tắt mod theo lựa chọn ở menu MOD trong game. Làm lúc SMAPI vừa chạy vì sau đó Windows khóa DLL của mod.</summary>
         public static void BatTatMod()
         {
             try
             {
-                string tep = Path.Combine(Path.GetDirectoryName(typeof(Dich).Assembly.Location), "aowvn-bat-tat-mod.txt");
+                string thuMuc = Path.GetDirectoryName(typeof(Dich).Assembly.Location);
+                try { ThuNhoConsole(thuMuc); } catch { /* chỉ để cho gọn */ }
+                string tep = Path.Combine(thuMuc, "aowvn-bat-tat-mod.txt");
                 if (!File.Exists(tep))
                     return;
                 string noiDung = File.ReadAllText(tep);
