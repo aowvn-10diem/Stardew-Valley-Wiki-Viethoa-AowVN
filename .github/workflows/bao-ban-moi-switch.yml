@@ -1,0 +1,46 @@
+name: Bao ban moi Stardew Switch
+
+# Mỗi ngày 08:20 giờ VN: đọc wiki chính thức + blog tác giả, có bản Switch mới thì mở issue nhãn "ban-moi".
+# Chỉ đọc chữ, không tải tệp game. Đã có issue cho phiên bản đó (kể cả đã đóng) thì không báo lại. 0 token Claude.
+# Đọc nguồn bị lỗi thì lượt chạy đỏ. Trên PR chỉ chạy thử, không mở issue.
+on:
+  schedule:
+    - cron: "20 1 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths: ["tools/bao_ban_moi/**", ".github/workflows/bao-ban-moi-switch.yml"]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: bao-ban-moi-switch-${{ github.event_name == 'pull_request' && github.event.pull_request.number || 'chinh' }}
+
+jobs:
+  kiem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: python3 tools/bao_ban_moi/test_kiem_ban_moi.py
+      - name: Issue da bao
+        run: gh issue list --label ban-moi --state all --limit 500 --json body --jq '.[].body' > "$RUNNER_TEMP/da_bao.txt"
+      - name: Doc nguon chinh thuc
+        run: python3 tools/bao_ban_moi/kiem_ban_moi.py --da-bao "$RUNNER_TEMP/da_bao.txt" --ra "$RUNNER_TEMP/tin.json"
+      - name: Mo issue
+        if: always() && github.event_name != 'pull_request'
+        run: |
+          [ -s "$RUNNER_TEMP/tin.json" ] || exit 0
+          n=$(jq length "$RUNNER_TEMP/tin.json")
+          [ "$n" -gt 0 ] || exit 0
+          gh label create ban-moi --description "Game có bản mới" --color 0E8A16 --force
+          for i in $(seq 0 $((n-1))); do
+            jq -r ".[$i].noi_dung" "$RUNNER_TEMP/tin.json" > "$RUNNER_TEMP/nd.md"
+            gh issue create --label ban-moi --assignee vudoanbinhminh \
+              --title "$(jq -r ".[$i].tieu_de" "$RUNNER_TEMP/tin.json")" --body-file "$RUNNER_TEMP/nd.md"
+          done

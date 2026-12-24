@@ -86,6 +86,10 @@ Không tốn token, không cần mạng, cả ba chạy dưới 30 giây.
 
 Tệp: `tools/ban_moi/trich_text.py`, `tools/ban_moi/so_sanh.py` (nhánh text game). Hướng dẫn ngắn: `docs/ban-moi/README.md` ở nhánh đó.
 
+### Tự báo khi bản Switch có phiên bản mới
+
+`.github/workflows/bao-ban-moi-switch.yml` chạy 08:20 giờ VN mỗi ngày, đọc mục Switch của trang Console Version History (stardewvalleywiki.com) và blog stardewvalley.net. Có bản cao hơn bản đã biết thì mở issue nhãn `ban-moi`, mỗi phiên bản một lần. Luồng chỉ đọc chữ, không tải tệp game.
+
 ### Sếp đưa bản mới vào đâu
 
 Một trong các cách (không đưa lên GitHub):
