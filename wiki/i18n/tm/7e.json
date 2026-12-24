@@ -12,7 +12,7 @@
 },
 "7e004894ba": {
 "src": "Donating this item, along with the ⟦1⟧Prehistoric Vertebra⟦/1⟧, will reward the player with the ⟦2⟧Sloth Skeleton M⟦/2⟧ statue.",
-"vi": "Quyên góp vật phẩm này cùng với ⟦1⟧Đốt Sống Tiền Sử⟦/1⟧ sẽ thưởng cho người chơi bức tượng ⟦2⟧Bộ Xương Lười M⟦/2⟧.",
+"vi": "Quyên góp vật phẩm này cùng với ⟦1⟧Xương Sống Tiền Sử⟦/1⟧ sẽ thưởng cho người chơi bức tượng ⟦2⟧Xương Lười M⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -42,7 +42,7 @@
 },
 "7e09020422": {
 "src": "Emerald can be used at the ⟦1⟧Forge⟦/1⟧ to increase the speed of a melee weapon.",
-"vi": "Ngọc Lục Bảo có thể dùng tại ⟦1⟧Lò Rèn⟦/1⟧ để tăng tốc độ cho vũ khí cận chiến.",
+"vi": "Lục Bảo có thể dùng tại ⟦1⟧Lò Rèn⟦/1⟧ để tăng tốc độ cho vũ khí cận chiến.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -203,7 +203,7 @@
 },
 "7e20f486d1": {
 "src": "I'm in a great mood today... The Tunnelers won big last night.",
-"vi": "Hôm nay em/anh vui lắm... Tối qua đội Tunnelers thắng đậm.",
+"vi": "Hôm nay em/anh có tâm trạng rất tốt... Đội Tunnelers tối qua đã thắng lớn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -223,7 +223,7 @@
 },
 "7e22fb9403": {
 "src": "⟦1⟧Lava Katana⟦/1⟧",
-"vi": "⟦1⟧Katana Dung Nham⟦/1⟧",
+"vi": "⟦1⟧Kiếm Nham Thạch⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -245,7 +245,7 @@
 },
 "7e2497828c": {
 "src": "⟦1⟧Forest Sword⟦/1⟧",
-"vi": "⟦1⟧Kiếm Rừng⟦/1⟧",
+"vi": "⟦1⟧Kiếm Rừng Xanh⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -358,7 +358,7 @@
 },
 "7e312f268c": {
 "src": "3 ⟦1⟧Driftwood⟦/1⟧",
-"vi": "3 ⟦1⟧Gỗ Trôi⟦/1⟧",
+"vi": "3 ⟦1⟧Gỗ Trôi Giạt⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -369,7 +369,7 @@
 },
 "7e338d17ef": {
 "src": "⟦1⟧Spaghetti⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.",
-"vi": "⟦1⟧Mì Ý⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
+"vi": "⟦1⟧Mỳ Ý⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -399,7 +399,7 @@
 },
 "7e35c5a2bf": {
 "src": "Wheat may be placed in a ⟦1⟧Keg⟦/1⟧ to produce ⟦2⟧Beer⟦/2⟧.  Beer may be aged in ⟦3⟧Cask⟦/3⟧s to increase its quality.",
-"vi": "Có thể cho Lúa Mì vào ⟦1⟧Thùng Ủ⟦/1⟧ để làm ⟦2⟧Bia⟦/2⟧. Bia có thể ủ tiếp trong ⟦3⟧Thùng Rượu⟦/3⟧ để tăng phẩm chất.",
+"vi": "Có thể cho Lúa Mỳ vào ⟦1⟧Thùng Chứa⟦/1⟧ để làm ⟦2⟧Bia⟦/2⟧. Bia có thể ủ tiếp trong ⟦3⟧Thùng Tô Nô⟦/3⟧ để tăng phẩm chất.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -409,7 +409,7 @@
 },
 "7e361288b2": {
 "src": "Hi! I'm just shopping for some essentials, so I can continue to cook healthy meals for us.",
-"vi": "Chào em! Anh đang mua ít đồ thiết yếu để nấu những bữa ăn thật bổ dưỡng cho hai đứa mình.",
+"vi": "Chào anh/em! Em/Anh đang mua ít nhu yếu phẩm để còn tiếp tục nấu những bữa ăn tốt cho sức khỏe của chúng ta.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -419,7 +419,7 @@
 },
 "7e3b967300": {
 "src": "⟦1⟧\"In the night sky of winter, there is a bright star only visible from this valley. No one knows why this is... but in times of old people would come from far and wide to see it.*They believed that anyone who laid eyes on the Winter Star would be blessed with good fortune. Some even claim that the mysterious fruit known as ⟦2⟧Stardrop⟦/2⟧ is connected to the Winter Star in some way.\"⟦/1⟧",
-"vi": "⟦1⟧\"Trên bầu trời đêm mùa đông, có một ngôi sao sáng chỉ nhìn thấy được từ thung lũng này. Không ai rõ vì sao... nhưng thuở xưa người ta từ khắp nơi kéo về để ngắm nó.*Họ tin rằng bất cứ ai nhìn thấy Ngôi Sao Mùa Đông đều sẽ gặp nhiều may mắn. Thậm chí có người còn cho rằng loại quả bí ẩn gọi là ⟦2⟧Stardrop⟦/2⟧ có mối liên hệ nào đó với Ngôi Sao Mùa Đông.\"⟦/1⟧",
+"vi": "⟦1⟧\"Trên bầu trời đêm mùa đông, có một ngôi sao sáng chỉ nhìn thấy được từ thung lũng này. Không ai rõ vì sao... nhưng thuở xưa người ta từ khắp nơi kéo về để ngắm nó.*Họ tin rằng bất cứ ai nhìn thấy Ngôi Sao Mùa Đông đều sẽ gặp nhiều may mắn. Thậm chí có người còn cho rằng loại quả bí ẩn gọi là ⟦2⟧Sao Sa⟦/2⟧ có mối liên hệ nào đó với Ngôi Sao Mùa Đông.\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -531,7 +531,7 @@
 },
 "7e5877eecf": {
 "src": "[Player], come closer. I'm cold. My hands are so dry from the winter air. I'm sorry about that.",
-"vi": "[Tên người chơi], lại đây nào. Em lạnh quá. Tay em nẻ hết vì gió đông rồi. Xin lỗi anh/chị nhé.",
+"vi": "[Tên người chơi], lại gần đây nào. Em lạnh quá. Tay em nẻ hết vì trời mùa đông rồi. Xin lỗi về chuyện đó nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -591,7 +591,7 @@
 },
 "7e6646bd8d": {
 "src": "1 ⟦1⟧Broken Glasses⟦/1⟧",
-"vi": "1 ⟦1⟧Kính Vỡ⟦/1⟧",
+"vi": "1 ⟦1⟧Kính Gãy Gọng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -631,7 +631,7 @@
 },
 "7e6c93b444": {
 "src": "Fried Eel is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Lươn Chiên không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Lươn Chiên Giòn không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -661,7 +661,7 @@
 },
 "7e6ea47a5a": {
 "src": "all types of sprinklers",
-"vi": "tất cả các loại béc tưới",
+"vi": "tất cả các loại vòi tưới cây",
 "status": "DA_DICH",
 "kind": "param:for.1",
 "n": 1,
@@ -701,7 +701,7 @@
 },
 "7e727a9f53": {
 "src": "⟦1⟧Keg⟦/1⟧,⟦2/⟧⟦3⟧The Stardrop Saloon⟦/3⟧",
-"vi": "⟦1⟧Thùng Ủ⟦/1⟧,⟦2/⟧⟦3⟧Quán Rượu Stardrop⟦/3⟧",
+"vi": "⟦1⟧Thùng Chứa⟦/1⟧,⟦2/⟧⟦3⟧Quán Rượu Sao Sa⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -773,7 +773,7 @@
 },
 "7e7ae7d328": {
 "src": "The ⟦1⟧Walnut Dresser⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Tủ Ngăn Kéo Gỗ Óc Chó⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
+"vi": "⟦1⟧Tủ Gỗ Hồ Đào⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -853,7 +853,7 @@
 },
 "7e8081fd28": {
 "src": "⟦1⟧Spinner⟦/1⟧",
-"vi": "⟦1⟧Mồi Xoay⟦/1⟧",
+"vi": "⟦1⟧Mồi Giả⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -865,7 +865,7 @@
 },
 "7e81173ad5": {
 "src": "Oh... tomorrow's the flower dance, isn't it? Do we have to go? I hate wearing that ridiculous tight jumpsuit. Why does Lewis make us do this?",
-"vi": "Ồ... mai là Vũ Hội Hoa rồi nhỉ? Mình có nhất thiết phải đi không? Em/Anh ghét mặc cái bộ đồ liền thân bó sát lố bịch đó lắm. Sao ông Lewis lại bắt mọi người làm trò này chứ?",
+"vi": "Oh... Mai là Vũ Hội Hoa phải không? Chúng ta có phải đi không? Em/Anh ghét phải mặc bộ đồ liền thân bó sát kỳ cục đó. Tại sao Lewis lại bắt chúng ta làm như thế chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -875,7 +875,7 @@
 },
 "7e825aa373": {
 "src": "Me? I'm mostly interested in the food. Hehe.",
-"vi": "Còn tớ à? Tớ chủ yếu quan tâm tới đồ ăn thôi. Hehe.",
+"vi": "Tớ à? Chủ yếu tớ chỉ hứng thú với đồ ăn thôi. Hehe.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -937,7 +937,7 @@
 },
 "7e8e26eb79": {
 "src": "I hope you'll still like me when I'm old and shriveled. It's going to happen some day!",
-"vi": "Hy vọng tới lúc em già nua nhăn nheo rồi anh/chị vẫn thích em nhé. Kiểu gì cũng sẽ có ngày đó mà!",
+"vi": "Hi vọng anh/chị vẫn thích em khi em già và nhăn nheo. Sẽ có ngày chuyện đó tới thôi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -997,7 +997,7 @@
 },
 "7e97ab21ff": {
 "src": "[Player]...I still can't believe we're married...",
-"vi": "[Tên người chơi]... Em/Anh vẫn chưa tin là mình đã thành vợ chồng...",
+"vi": "[Tên người chơi]...Em/Anh vẫn không tin được là chúng ta đã lấy nhau...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1007,7 +1007,7 @@
 },
 "7e9a648eaa": {
 "src": "⟦1⟧3⟦/1⟧ ⟦2⟧Dust Sprite⟦/2⟧ / Harvested bean (2 seasons)",
-"vi": "⟦1⟧3⟦/1⟧ ⟦2⟧Bồ Hóng⟦/2⟧ / Hạt thu hoạch (2 mùa)",
+"vi": "⟦1⟧3⟦/1⟧ ⟦2⟧Tinh Linh Bụi⟦/2⟧ / Hạt thu hoạch (2 mùa)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1027,7 +1027,7 @@
 },
 "7e9de8bedc": {
 "src": "Vincent will explain how to clean ⟦1⟧Spring Onion⟦/1⟧s by removing insects.  Afterward, the player gains ⟦2⟧Spring Onion Mastery⟦/2⟧, which permanently increases the sell price of Spring Onions by 5x.",
-"vi": "Vincent sẽ giải thích cách làm sạch ⟦1⟧Hành Lá⟦/1⟧ bằng cách bắt bỏ côn trùng. Sau đó, anh/chị nhận được ⟦2⟧Cao Thủ Hành Lá⟦/2⟧, giúp tăng vĩnh viễn giá bán Hành Lá lên gấp 5 lần.",
+"vi": "Vincent sẽ giải thích cách làm sạch ⟦1⟧Hành Ta⟦/1⟧ bằng cách bắt bỏ côn trùng. Sau đó, anh/chị nhận được ⟦2⟧Cao Thủ Hành Ta⟦/2⟧, giúp tăng vĩnh viễn giá bán Hành Ta lên gấp 5 lần.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1087,7 +1087,7 @@
 },
 "7ea50321a8": {
 "src": "However, regardless of whether the player has ⟦1⟧Trapper profession⟦/1⟧, ⟦2⟧Crab Pot⟦/2⟧ would be deconstructed into 2 ⟦3⟧Copper Bars⟦/3⟧.",
-"vi": "Tuy nhiên, bất kể anh/chị có chọn ⟦1⟧nghề Thợ Săn Cua⟦/1⟧ hay không, ⟦2⟧Lồng Cua⟦/2⟧ vẫn luôn bị hủy thành 2 ⟦3⟧Thỏi Đồng⟦/3⟧.",
+"vi": "Tuy nhiên, bất kể anh/chị có chọn ⟦1⟧nghề Thợ Săn Cua⟦/1⟧ hay không, ⟦2⟧Bẫy Cua⟦/2⟧ vẫn luôn bị hủy thành 2 ⟦3⟧Thỏi Đồng⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1097,7 +1097,7 @@
 },
 "7ea57752a4": {
 "src": "Autumn's Bounty is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Sản Vật Mùa Thu không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Quà Tặng Mùa Thu không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1107,7 +1107,7 @@
 },
 "7ead6dce9b": {
 "src": "⟦1⟧Powdermelon Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Dưa Phấn⟦/1⟧",
+"vi": "⟦1⟧Hạt Dưa Phấn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1149,7 +1149,7 @@
 },
 "7eaff90d9a": {
 "src": "Winter is harsh, but you can dig up some roots if you're lucky. Foraging can be a fun way to earn some cash. Or you can use what you find as gifts or food.",
-"vi": "Mùa đông khắc nghiệt thật, nhưng may mắn thì cháu vẫn đào được ít củ đấy. Đi hái lượm vừa vui lại kiếm thêm chút tiền. Cháu còn dùng làm quà hay nấu ăn được nữa.",
+"vi": "Mùa đông rất khắc nghiệt, nhưng cháu vẫn có thể đào được một số loại củ nếu may mắn. Hái lượm là một cách để kiếm thêm chút tiền. Cháu cũng có thể dùng những thứ tìm được làm quà hoặc thức ăn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1179,7 +1179,7 @@
 },
 "7eb8e7f921": {
 "src": "Catfish may be requested in a ⟦1⟧Fishing⟦/1⟧ quest during Winter, requiring a ⟦2⟧Rain Totem⟦/2⟧ to be used, despite 1.4.4 version patch notes detailing its removal from the quest.",
-"vi": "Cá Trê vẫn có thể bị yêu cầu trong nhiệm vụ ⟦1⟧Câu Cá⟦/1⟧ vào Mùa Đông (đòi hỏi phải dùng ⟦2⟧Vật Tổ Cầu Mưa⟦/2⟧), mặc dù ghi chú bản cập nhật 1.4.4 nêu rõ đã loại bỏ nó khỏi nhiệm vụ này.",
+"vi": "Cá Trê vẫn có thể bị yêu cầu trong nhiệm vụ ⟦1⟧Câu Cá⟦/1⟧ vào Mùa Đông (đòi hỏi phải dùng ⟦2⟧Cọc Mưa⟦/2⟧), mặc dù ghi chú bản cập nhật 1.4.4 nêu rõ đã loại bỏ nó khỏi nhiệm vụ này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1189,7 +1189,7 @@
 },
 "7eb8e91aad": {
 "src": "⟦1⟧Glacierfish Jr.⟦/1⟧",
-"vi": "⟦1⟧Cá Băng Con⟦/1⟧",
+"vi": "⟦1⟧Cá Băng Hà Con⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1200,7 +1200,7 @@
 },
 "7ebab102e4": {
 "src": "right pond gives you ⟦1⟧Periwinkle⟦/1⟧",
-"vi": "ao bên phải cho ra ⟦1⟧Ốc Periwinkle⟦/1⟧",
+"vi": "ao bên phải cho ra ⟦1⟧Ốc Mỡ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1314,7 +1314,7 @@
 },
 "7ecfdfb868": {
 "src": "The ⟦1⟧Slime Incubator⟦/1⟧ is a piece of ⟦2⟧equipment⟦/2⟧ used to hatch ⟦3⟧Slime Egg⟦/3⟧s into actual ⟦4⟧Slimes⟦/4⟧. The crafting recipe is unlocked after reaching ⟦5⟧Combat⟦/5⟧ Level 8. One Slime Incubator comes with each ⟦6⟧Slime Hutch⟦/6⟧, and it can be moved. The ⟦7⟧Bookseller⟦/7⟧ may trade 1 Slime Incubator for 2 ⟦8⟧Monster Compendium⟦/8⟧s each, provided the player has already earned the power from that book.",
-"vi": "⟦1⟧Lồng Ấp Slime⟦/1⟧ là một ⟦2⟧thiết bị⟦/2⟧ dùng để ấp ⟦3⟧Trứng Slime⟦/3⟧ nở thành ⟦4⟧Slime⟦/4⟧ thực thụ. Công thức chế tạo mở khóa sau khi đạt ⟦5⟧Chiến Đấu⟦/5⟧ Cấp 8. Mỗi ⟦6⟧Nhà Nuôi Slime⟦/6⟧ đi kèm sẵn một Lồng Ấp Slime và có thể di chuyển được. ⟦7⟧Người Bán Sách⟦/7⟧ có thể đổi 1 Lồng Ấp Slime lấy 2 cuốn ⟦8⟧Sách Quái Vật⟦/8⟧ mỗi lần, miễn là anh/chị đã nhận sức mạnh từ cuốn sách đó trước rồi.",
+"vi": "⟦1⟧Lò Ấp Slime⟦/1⟧ là một ⟦2⟧thiết bị⟦/2⟧ dùng để ấp ⟦3⟧Trứng Slime⟦/3⟧ nở thành ⟦4⟧Slime⟦/4⟧ thực thụ. Công thức chế tạo mở khóa sau khi đạt ⟦5⟧Chiến Đấu⟦/5⟧ Cấp 8. Mỗi ⟦6⟧Chòi Nuôi Slime⟦/6⟧ đi kèm sẵn một Lò Ấp Slime và có thể di chuyển được. ⟦7⟧Người Bán Sách⟦/7⟧ có thể đổi 1 Lò Ấp Slime lấy 2 cuốn ⟦8⟧Đại Toàn Quái Vật⟦/8⟧ mỗi lần, miễn là anh/chị đã nhận sức mạnh từ cuốn sách đó trước rồi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1324,7 +1324,7 @@
 },
 "7ed3be3cb6": {
 "src": "Green Algae can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2/⟧ ⟦3⟧Collared Shirt⟦/3⟧. It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a green dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Tảo Xanh có thể dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Sơ Mi Cổ Bẻ⟦/3⟧ có thể nhuộm màu. Vật phẩm cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧ như thuốc nhuộm xanh lục tại các chậu nhuộm đặt ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Tảo Lục có thể dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Sơ Mi Cổ Bẻ⟦/3⟧ có thể nhuộm màu. Vật phẩm cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧ như thuốc nhuộm xanh lục tại các chậu nhuộm đặt ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1345,7 +1345,7 @@
 },
 "7ed6f6d125": {
 "src": "The highest possible rates for Cave Jelly are when fishing on Floor 100 of ⟦1⟧the Mines⟦/1⟧. When fishing in this location there are only 3 possible catches: Cave Jelly, ⟦2⟧Lava Eel⟦/2⟧, and ⟦3⟧Trash⟦/3⟧. Any rod other than the ⟦4⟧Training Rod⟦/4⟧ may be used, as the Training Rod removes both Cave Jelly and Lava Eel from the pool of possible catches. The chance of catching a Lava Eel can be reduced by fishing closer to the shore, marginally increasing the chance of catching a Cave Jelly.⟦5/⟧",
-"vi": "Tỷ lệ câu được Sứa Hang Động cao nhất là khi câu tại tầng 100 của ⟦1⟧Hầm Mỏ⟦/1⟧. Tại vị trí này chỉ có 3 thứ có thể câu lên: Sứa Hang Động, ⟦2⟧Lươn Dung Nham⟦/2⟧ và ⟦3⟧Rác⟦/3⟧. Có thể dùng bất kỳ cần câu nào ngoại trừ ⟦4⟧Cần Câu Tập⟦/4⟧, vì Cần Câu Tập loại bỏ cả Sứa Hang Động lẫn Lươn Dung Nham khỏi nhóm vật phẩm có thể câu được. Có thể giảm tỷ lệ câu trúng Lươn Dung Nham bằng cách quăng cần gần bờ hơn, qua đó tăng nhẹ cơ hội câu được Sứa Hang Động.⟦5/⟧",
+"vi": "Tỷ lệ câu được Sứa Hang Động cao nhất là khi câu tại tầng 100 của ⟦1⟧Hầm Mỏ⟦/1⟧. Tại vị trí này chỉ có 3 thứ có thể câu lên: Sứa Hang Động, ⟦2⟧Lươn Dung Nham⟦/2⟧ và ⟦3⟧Rác⟦/3⟧. Có thể dùng bất kỳ cần câu nào ngoại trừ ⟦4⟧Cần Câu Tập Sự⟦/4⟧, vì Cần Câu Tập Sự loại bỏ cả Sứa Hang Động lẫn Lươn Dung Nham khỏi nhóm vật phẩm có thể câu được. Có thể giảm tỷ lệ câu trúng Lươn Dung Nham bằng cách quăng cần gần bờ hơn, qua đó tăng nhẹ cơ hội câu được Sứa Hang Động.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1375,7 +1375,7 @@
 },
 "7edbadbdd7": {
 "src": "⟦1⟧Tailoring⟦/1⟧ them with a ⟦2⟧gold bar⟦/2⟧ produces Trimmed Lucky Purple Shorts. These are equivalent to the Lucky Purple Shorts for completing the quest or triggering some of the other secrets, but it can also be worn by the player for an amusing reaction from ⟦3⟧Marnie⟦/3⟧ and ⟦4⟧Lewis⟦/4⟧.",
-"vi": "⟦1⟧May vá⟦/1⟧ nó cùng với một ⟦2⟧Thỏi Vàng⟦/2⟧ sẽ tạo ra Quần Đùi Tím May Mắn Được Viền. Vật phẩm này có giá trị tương đương Quần Đùi Tím May Mắn khi hoàn thành nhiệm vụ hoặc kích hoạt một số bí mật khác, đồng thời người chơi còn có thể mặc lên người để xem phản ứng hài hước từ ⟦3⟧Marnie⟦/3⟧ và ⟦4⟧Lewis⟦/4⟧.",
+"vi": "⟦1⟧May vá⟦/1⟧ nó cùng với một ⟦2⟧Thỏi Vàng⟦/2⟧ sẽ tạo ra Quần Đùi Tím May Mắn Viền Vàng. Vật phẩm này có giá trị tương đương Quần Đùi Tím May Mắn khi hoàn thành nhiệm vụ hoặc kích hoạt một số bí mật khác, đồng thời người chơi còn có thể mặc lên người để xem phản ứng hài hước từ ⟦3⟧Marnie⟦/3⟧ và ⟦4⟧Lewis⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1426,7 +1426,7 @@
 },
 "7ee09a5ed8": {
 "src": "Red, Purple, Copper, or Iron ⟦1⟧Slime⟦/1⟧, ⟦2⟧Dwarvish Sentry⟦/2⟧, ⟦3⟧Duggy⟦/3⟧, ⟦4⟧Iridium Golem⟦/4⟧, or ⟦5⟧Wilderness Golem⟦/5⟧ drop.",
-"vi": "Rơi từ ⟦1⟧Chất Nhờn⟦/1⟧ Đỏ, Tím, Đồng hoặc Sắt, ⟦2⟧Hộ Vệ Người Lùn⟦/2⟧, ⟦3⟧Sâu Đất⟦/3⟧, ⟦4⟧Golem Iridium⟦/4⟧ hoặc ⟦5⟧Golem Hoang Dã⟦/5⟧.",
+"vi": "Rơi từ ⟦1⟧Slime⟦/1⟧ Đỏ, Tím, Đồng hoặc Sắt, ⟦2⟧Lính Gác Người Lùn⟦/2⟧, ⟦3⟧Sâu Đất⟦/3⟧, ⟦4⟧Golem Iridium⟦/4⟧ hoặc ⟦5⟧Golem Hoang Dã⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1446,7 +1446,7 @@
 },
 "7ee8102779": {
 "src": "With every season, a new section of the night sky becomes prominent. It's fascinating to witness.",
-"vi": "Mỗi mùa, một vùng trời đêm mới lại nổi bật lên. Được chứng kiến thú vị lắm.",
+"vi": "Với mỗi mùa, một phần của bầu trời đêm trở nên nổi bật. Thật thú vị khi chứng kiến điều đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1516,7 +1516,7 @@
 },
 "7ef70c7ecb": {
 "src": "If ⟦1⟧Masteries⟦/1⟧ have been unlocked, the ⟦2⟧Statue Of The Dwarf King⟦/2⟧ and ⟦3⟧Statue Of Blessings⟦/3⟧ can give useful bonuses.",
-"vi": "Nếu đã mở khóa ⟦1⟧Tinh thông⟦/1⟧, ⟦2⟧Tượng Vua Lùn⟦/2⟧ và ⟦3⟧Tượng Ban Phước⟦/3⟧ có thể mang lại nhiều hiệu ứng hỗ trợ hữu ích.",
+"vi": "Nếu đã mở khóa ⟦1⟧Tinh thông⟦/1⟧, ⟦2⟧Tượng Vua Lùn⟦/2⟧ và ⟦3⟧Tượng Ban Phúc⟦/3⟧ có thể mang lại nhiều hiệu ứng hỗ trợ hữu ích.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1526,7 +1526,7 @@
 },
 "7efa6dd6e8": {
 "src": "The Iridium Sprinkler is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Béc Tưới Iridium không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Vòi Tưới Cây Iridium không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1556,7 +1556,7 @@
 },
 "7efcfdf9ab": {
 "src": "⟦1⟧Amethyst⟦/1⟧ is a ⟦2⟧Mineral⟦/2⟧ that can be obtained from ⟦3⟧Amethyst Node⟦/3⟧s and ⟦4⟧Gem Node⟦/4⟧s in ⟦5⟧the Mines⟦/5⟧, from the purple ⟦6⟧Gem Bird⟦/6⟧ on ⟦7⟧Ginger Island⟦/7⟧ during ⟦8⟧rainy days⟦/8⟧, from ⟦9⟧panning⟦/9⟧, or as a rare drop from ⟦10⟧Green Slimes⟦/10⟧. It has a 10% chance to be dropped by a slain ⟦11⟧Dwarvish Sentry⟦/11⟧ in the ⟦12⟧Volcano Dungeon⟦/12⟧. It may also occasionally be found in ⟦13⟧Fishing Treasure Chests⟦/13⟧ or in a ⟦14⟧Garbage Can⟦/14⟧.  A ⟦15⟧Super Cucumber⟦/15⟧ ⟦16⟧Fish Pond⟦/16⟧ may produce 1-3 Amethyst when the population of the pond reaches 9. The ⟦17⟧Statue Of Endless Fortune⟦/17⟧ produces one Amethyst per year, on ⟦18⟧Abigail⟦/18⟧'s birthday, ⟦19⟧Fall 13⟦/19⟧.",
-"vi": "⟦1⟧Thạch Anh Tím⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧ có thể thu được từ ⟦3⟧Mỏ Thạch Anh Tím⟦/3⟧ và ⟦4⟧Mỏ Đá Quý⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧, từ ⟦6⟧Chim Đá Quý⟦/6⟧ màu tím trên ⟦7⟧Đảo Gừng⟦/7⟧ vào những ⟦8⟧ngày mưa⟦/8⟧, từ việc ⟦9⟧sàng lọc⟦/9⟧ hoặc rơi hiếm từ ⟦10⟧Slime Xanh Lá⟦/10⟧. Nó có 10% tỷ lệ rơi ra khi hạ gục ⟦11⟧Hộ Vệ Người Lùn⟦/11⟧ trong ⟦12⟧Hầm Ngục Núi Lửa⟦/12⟧, đồng thời thỉnh thoảng xuất hiện trong ⟦13⟧Rương Báu Câu Cá⟦/13⟧ hoặc ⟦14⟧Thùng Rác⟦/14⟧. Một ⟦16⟧Ao Cá⟦/16⟧ nuôi ⟦15⟧Hải Sâm Siêu Cấp⟦/15⟧ có thể tạo ra 1–3 Thạch Anh Tím khi số lượng cá trong ao đạt 9 con. ⟦17⟧Tượng Phú Quý Vô Tận⟦/17⟧ tạo ra một viên Thạch Anh Tím mỗi năm vào ngày sinh nhật của ⟦18⟧Abigail⟦/18⟧, tức ngày 13 ⟦19⟧Mùa Thu⟦/19⟧.",
+"vi": "⟦1⟧Thạch Anh Tím⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧ có thể thu được từ ⟦3⟧Mỏ Thạch Anh Tím⟦/3⟧ và ⟦4⟧Mỏ Đá Quý⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧, từ ⟦6⟧Chim Đá Quý⟦/6⟧ màu tím trên ⟦7⟧Đảo Gừng⟦/7⟧ vào những ⟦8⟧ngày mưa⟦/8⟧, từ việc ⟦9⟧sàng lọc⟦/9⟧ hoặc rơi hiếm từ ⟦10⟧Slime Xanh Lá⟦/10⟧. Nó có 10% tỷ lệ rơi ra khi hạ gục ⟦11⟧Lính Gác Người Lùn⟦/11⟧ trong ⟦12⟧Hầm Ngục Núi Lửa⟦/12⟧, đồng thời thỉnh thoảng xuất hiện trong ⟦13⟧Rương Báu Câu Cá⟦/13⟧ hoặc ⟦14⟧Thùng Rác⟦/14⟧. Một ⟦16⟧Ao Cá⟦/16⟧ nuôi ⟦15⟧Siêu Hải Sâm⟦/15⟧ có thể tạo ra 1–3 Thạch Anh Tím khi số lượng cá trong ao đạt 9 con. ⟦17⟧Tượng Tài Phú Vô Biên⟦/17⟧ tạo ra một viên Thạch Anh Tím mỗi năm vào ngày sinh nhật của ⟦18⟧Abigail⟦/18⟧, tức ngày 13 ⟦19⟧Mùa Thu⟦/19⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

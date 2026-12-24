@@ -72,7 +72,7 @@
 },
 "b714fc265d": {
 "src": "The Crystal Path recipe is sold at the ⟦1⟧Carpenter's Shop⟦/1⟧ for ⟦2/⟧.",
-"vi": "Công thức chế tạo Lối Đi Pha Lê được bán tại ⟦1⟧Cửa Hàng Mộc⟦/1⟧ với giá ⟦2/⟧.",
+"vi": "Công thức chế tạo Đường Pha Lê được bán tại ⟦1⟧Cửa Hàng Mộc⟦/1⟧ với giá ⟦2/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -134,7 +134,7 @@
 },
 "b71d54d90e": {
 "src": "⟦1⟧Fish Shop⟦/1⟧ • ⟦2⟧Crafting⟦/2⟧ • ⟦3⟧Fishing Treasure Chests⟦/3⟧ • ⟦4⟧Deluxe Worm Bin⟦/4⟧ • ⟦5⟧Bookseller⟦/5⟧ • ⟦6⟧Trout Derby⟦/6⟧ • ⟦7⟧SquidFest⟦/7⟧",
-"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Thùng Giun Cao Cấp⟦/4⟧ • ⟦5⟧Người Bán Sách⟦/5⟧ • ⟦6⟧Lễ Hội Đua Cá Hồi⟦/6⟧ • ⟦7⟧Lễ Hội Mực⟦/7⟧",
+"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Thùng Sâu Cao Cấp⟦/4⟧ • ⟦5⟧Người Bán Sách⟦/5⟧ • ⟦6⟧Lễ Hội Đua Cá Hồi⟦/6⟧ • ⟦7⟧Lễ Hội Mực⟦/7⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -164,7 +164,7 @@
 },
 "b725942b6d": {
 "src": "Mussel Node: 5 ⟦1⟧Mining XP⟦/1⟧",
-"vi": "Mỏ Vẹm: 5 ⟦1⟧XP Khai Khoáng⟦/1⟧",
+"vi": "Đá Trai: 5 ⟦1⟧XP Khai Khoáng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox fish.xp",
 "n": 1,
@@ -226,7 +226,7 @@
 },
 "b739cbb80b": {
 "src": "I guess people get sick less during summer.",
-"vi": "Chắc mùa hè mọi người ít ốm hơn.",
+"vi": "Em đoán mọi người bị ốm ít hơn vào mùa hè.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -370,7 +370,7 @@
 },
 "b747dbbb87": {
 "src": "Despite Parmesan being a kind of cheese, and the dish being described as 'cheesy', the recipe does not actually call for ⟦1⟧Cheese⟦/1⟧.",
-"vi": "Mặc dù Parmesan là một loại Phô Mai và món ăn được mô tả là \"béo ngậy vị Phô Mai\", công thức thực tế lại không hề cần ⟦1⟧Phô Mai⟦/1⟧.",
+"vi": "Mặc dù Parmesan là một loại Pho-mát và món ăn được mô tả là \"béo ngậy vị Pho-mát\", công thức thực tế lại không hề cần ⟦1⟧Pho-mát⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -441,7 +441,7 @@
 },
 "b7596901f8": {
 "src": "For example, drinking an alcoholic beverage makes the player \"Tipsy\". Drinking another alcoholic beverage replaces the first \"Tipsy\" effect with a new one (the magnitude remains -1 speed, but the duration is reset). Consuming any other drink or food (including ones with buffs) will not remove the \"Tipsy\" effect -- at best, +1 Speed buff (⟦1⟧e.g.,⟦/1⟧ from Coffee) can be used to counteract the -1 Speed.",
-"vi": "Ví dụ, uống đồ uống có cồn sẽ khiến người chơi bị \"Ngà Ngà Say\". Uống thêm một thức uống có cồn khác sẽ thay thế trạng thái \"Ngà Ngà Say\" cũ bằng trạng thái mới (mức giảm vẫn là -1 tốc độ, nhưng thời lượng được đặt lại). Tiêu thụ bất kỳ món ăn hay thức uống nào khác (kể cả món có hiệu ứng) đều không xóa được trạng thái \"Ngà Ngà Say\" — tối đa chỉ có thể dùng hiệu ứng +1 Tốc Độ (⟦1⟧ví dụ:⟦/1⟧ từ Cà Phê) để bù trừ mức -1 Tốc Độ.",
+"vi": "Ví dụ, uống đồ uống có cồn sẽ khiến người chơi bị \"Ngà Ngà Say\". Uống thêm một thức uống có cồn khác sẽ thay thế trạng thái \"Ngà Ngà Say\" cũ bằng trạng thái mới (mức giảm vẫn là -1 tốc độ, nhưng thời lượng được đặt lại). Tiêu thụ bất kỳ món ăn hay thức uống nào khác (kể cả món có hiệu ứng) đều không xóa được trạng thái \"Ngà Ngà Say\" — tối đa chỉ có thể dùng hiệu ứng +1 Tốc Độ (⟦1⟧ví dụ:⟦/1⟧ từ Cà-phê) để bù trừ mức -1 Tốc Độ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -481,7 +481,7 @@
 },
 "b75cf40f9d": {
 "src": "If the Bus at the ⟦1⟧Bus Stop⟦/1⟧ is repaired, ⟦2⟧Pam⟦/2⟧ will leave a Text Sign at the Bus Stop on days where she won't be driving the bus, with a message telling the player that they'll have to drive the bus themselves. She'll automatically get rid of the sign the following day, although the player can take it for themselves first.",
-"vi": "Nếu xe buýt tại ⟦1⟧Bến Xe⟦/1⟧ đã được sửa, ⟦2⟧Pam⟦/2⟧ sẽ để lại một Bảng Chữ tại Bến Xe vào những ngày cô không lái xe, nhắn rằng người chơi phải tự lái xe buýt. Cô sẽ tự động dọn chiếc bảng vào ngày hôm sau, nhưng người chơi có thể lấy chiếc bảng đó trước.",
+"vi": "Nếu xe buýt tại ⟦1⟧Bến Xe⟦/1⟧ đã được sửa, ⟦2⟧Pam⟦/2⟧ sẽ để lại một Biển Chữ tại Bến Xe vào những ngày cô không lái xe, nhắn rằng người chơi phải tự lái xe buýt. Cô sẽ tự động dọn chiếc bảng vào ngày hôm sau, nhưng người chơi có thể lấy chiếc bảng đó trước.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -491,7 +491,7 @@
 },
 "b760db1d89": {
 "src": "The Cork Bobber is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Phao Câu Bần không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
+"vi": "Phao Bần không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -511,7 +511,7 @@
 },
 "b7643a9ac9": {
 "src": "Chipped Amphora is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Bình Amphora Sứt Mẻ không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Vò Sứt không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -521,7 +521,7 @@
 },
 "b765068326": {
 "src": "An immature Tea Bush grows at any time, even outdoors, even in winter, without watering, the same as ⟦1⟧fruit trees⟦/1⟧. As with fruit trees, ⟦2⟧Tree Fertilizer⟦/2⟧ cannot be used on tea bushes.",
-"vi": "Bụi Trà chưa trưởng thành có thể lớn vào bất kỳ thời điểm nào, kể cả ngoài trời lẫn vào Mùa Đông mà không cần tưới nước, tương tự như ⟦1⟧cây ăn quả⟦/1⟧. Giống như cây ăn quả, không thể dùng ⟦2⟧Phân Bón Cây⟦/2⟧ lên bụi trà.",
+"vi": "Bụi Trà chưa trưởng thành có thể lớn vào bất kỳ thời điểm nào, kể cả ngoài trời lẫn vào Mùa Đông mà không cần tưới nước, tương tự như ⟦1⟧cây ăn quả⟦/1⟧. Giống như cây ăn quả, không thể dùng ⟦2⟧Phân Bón Cây Rừng⟦/2⟧ lên bụi trà.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -543,7 +543,7 @@
 },
 "b766516cd3": {
 "src": "I saw a heron wading gracefully through the morning mist. Such are the treasures of a quiet life.",
-"vi": "Chú vừa trông thấy một cánh diệc thong dong lội qua làn sương sớm. Ấy chính là báu vật của đời sống thanh tịnh.",
+"vi": "Chú vừa thấy một con diệc duyên dáng băng qua làn sương sớm. Đó là báu vật của một cuộc đời lặng lẽ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -553,7 +553,7 @@
 },
 "b767964ac7": {
 "src": "Some people are shy. Keep showing interest in them and they'll get comfortable around you. Everyone likes to have friends, even that grumpy blacksmith.",
-"vi": "Có những người vốn tính hay rụt rè. Cứ kiên trì bày tỏ sự quan tâm, rồi dần dà họ sẽ cởi mở với em thôi. Ai mà chẳng muốn có bạn bè, kể cả anh thợ rèn hay cau có kia.",
+"vi": "Có một số người nhút nhát. Cứ tiếp tục bày tỏ sự quan tâm rồi họ sẽ cảm thấy thoải mái bên cạnh em. Ai cũng muốn có nhiều bạn, kể cả tay thợ rèn cộc cằn đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -573,7 +573,7 @@
 },
 "b76cc7286d": {
 "src": "Oohh... my head. Happy new year...",
-"vi": "Ối... đầu em/anh. Chúc mừng năm mới...",
+"vi": "Oohh... Đầu em/anh. Chúc mừng năm mới...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -603,7 +603,7 @@
 },
 "b773d68f52": {
 "src": "Hay can be purchased, either from ⟦1⟧Marnie's Ranch⟦/1⟧ for ⟦2/⟧ or from the ⟦3⟧Desert Trader⟦/3⟧ who sells 3 Hay in exchange for 1 ⟦4⟧Omni Geode⟦/4⟧ on Mondays. ⟦5⟧Marnie⟦/5⟧ may randomly send the player 30 Hay in the mail. Marnie also sells Hay at her ⟦6⟧Desert Festival⟦/6⟧ ⟦7⟧shop⟦/7⟧ for ⟦8/⟧ ⟦9⟧Calico Egg⟦/9⟧. 100 Hay is sometimes sold at the ⟦10⟧Stardew Valley Fair⟦/10⟧ for ⟦11/⟧. Fifteen pieces of hay are provided by Mayor Lewis at the start of the game if the player has chosen the ⟦12⟧Meadowlands Farm⟦/12⟧.",
-"vi": "Có thể mua Cỏ Khô từ ⟦1⟧Trang Trại Của Marnie⟦/1⟧ với giá ⟦2/⟧ hoặc từ ⟦3⟧Thương Nhân Sa Mạc⟦/3⟧, người đổi 3 Cỏ Khô lấy 1 ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧ vào các ngày Thứ Hai. ⟦5⟧Marnie⟦/5⟧ có thể gửi ngẫu nhiên cho anh/chị 30 Cỏ Khô qua thư. Marnie cũng bán Cỏ Khô tại ⟦7⟧gian hàng⟦/7⟧ của bà ở ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧ với giá ⟦8/⟧ ⟦9⟧Trứng Calico⟦/9⟧. 100 Cỏ Khô đôi khi cũng được bán tại ⟦10⟧Hội Chợ Thung Lũng Stardew⟦/10⟧ với giá ⟦11/⟧. Thị trưởng Lewis sẽ tặng sẵn 15 bó Cỏ Khô ngay đầu game nếu anh/chị chọn ⟦12⟧Nông Trại Đồng Cỏ⟦/12⟧.",
+"vi": "Có thể mua Cỏ Khô từ ⟦1⟧Trang Trại Của Marnie⟦/1⟧ với giá ⟦2/⟧ hoặc từ ⟦3⟧Thương Nhân Sa Mạc⟦/3⟧, người đổi 3 Cỏ Khô lấy 1 ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧ vào các ngày Thứ Hai. ⟦5⟧Marnie⟦/5⟧ có thể gửi ngẫu nhiên cho anh/chị 30 Cỏ Khô qua thư. Marnie cũng bán Cỏ Khô tại ⟦7⟧gian hàng⟦/7⟧ của bà ở ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧ với giá ⟦8/⟧ ⟦9⟧Trứng Calico⟦/9⟧. 100 Cỏ Khô đôi khi cũng được bán tại ⟦10⟧Hội Chợ Thung Lũng Stardew⟦/10⟧ với giá ⟦11/⟧. Thị trưởng Lewis sẽ tặng sẵn 15 bó Cỏ Khô ngay đầu game nếu anh/chị chọn ⟦12⟧Nông Trại Đồng Cỏ⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -623,7 +623,7 @@
 },
 "b7752e704a": {
 "src": "Bean Hotpot may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. One Bean Hotpot may be received from opening a ⟦5⟧Mystery Box⟦/5⟧. The ⟦6⟧Statue Of Endless Fortune⟦/6⟧ produces one Bean Hotpot per year on ⟦7⟧Demetrius⟦/7⟧' birthday, ⟦8⟧Summer 19⟦/8⟧.",
-"vi": "Lẩu Đậu có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu hoặc trong thực đơn xoay vòng của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Có thể nhận 1 Lẩu Đậu khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧. ⟦6⟧Tượng Phú Quý Vô Tận⟦/6⟧ cũng tạo ra 1 Lẩu Đậu mỗi năm vào sinh nhật của ⟦7⟧Demetrius⟦/7⟧, tức ngày 19 ⟦8⟧Mùa Hè⟦/8⟧.",
+"vi": "Lẩu Đậu có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu hoặc trong thực đơn xoay vòng của ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. Có thể nhận 1 Lẩu Đậu khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧. ⟦6⟧Tượng Tài Phú Vô Biên⟦/6⟧ cũng tạo ra 1 Lẩu Đậu mỗi năm vào sinh nhật của ⟦7⟧Demetrius⟦/7⟧, tức ngày 19 ⟦8⟧Mùa Hè⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -633,7 +633,7 @@
 },
 "b779421253": {
 "src": "I'm so happy! It's just like I always dreamed.",
-"vi": "Em hạnh phúc quá! Mọi thứ đúng như em mơ ước.",
+"vi": "Em hạnh phúc quá! Mọi thứ đúng như em thường mơ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -674,7 +674,7 @@
 },
 "b77ba38ffe": {
 "src": "⟦1⟧Parsnip Soup⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.",
-"vi": "⟦1⟧Súp Parsnip⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
+"vi": "⟦1⟧Súp Cải Vàng⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -775,7 +775,7 @@
 },
 "b78f3f9e87": {
 "src": "Acorns can be planted in tillable ground outside ⟦1⟧The Farm⟦/1⟧. The ground must be un-tilled to plant the seed.",
-"vi": "Hạt Sồi có thể trồng trên đất cày được bên ngoài ⟦1⟧Nông Trại⟦/1⟧. Đất phải ở trạng thái chưa cuốc mới trồng được hạt.",
+"vi": "Quả Sồi có thể trồng trên đất cày được bên ngoài ⟦1⟧Nông Trại⟦/1⟧. Đất phải ở trạng thái chưa cuốc mới trồng được hạt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -785,7 +785,7 @@
 },
 "b790f34561": {
 "src": "A Sweet Pea is used in the ⟦1/⟧.",
-"vi": "Một bông Đậu Ngọt được dùng trong ⟦1/⟧.",
+"vi": "Một bông Đậu Hoa được dùng trong ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -815,7 +815,7 @@
 },
 "b79570e4ff": {
 "src": "Fried Eel may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. One Fried Eel may be received from opening a ⟦5⟧Mystery Box⟦/5⟧.",
-"vi": "Lươn Chiên có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Cũng có thể nhận một phần Lươn Chiên khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧.",
+"vi": "Lươn Chiên Giòn có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong thực đơn luân phiên của ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. Cũng có thể nhận một phần Lươn Chiên Giòn khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -885,7 +885,7 @@
 },
 "b7a238d559": {
 "src": "I got up early to do a little stargazing. I hope you don't mind if I spend some time on my projects today, honey.",
-"vi": "Em dậy sớm ngắm sao một chút. Mong anh/chị không phiền nếu hôm nay em dành chút thời gian cho mấy dự án riêng nhé, anh/chị yêu.",
+"vi": "Chào anh/chị yêu, em dậy sớm để ngắm sao một lát. Em hy vọng anh/chị không phiền nếu em dành thời gian cho các dự án của mình ngày hôm nay.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -895,7 +895,7 @@
 },
 "b7a309e1c0": {
 "src": "The following table lists the different actions that can spawn a secret note.",
-"vi": "Bảng sau liệt kê các hành động khác nhau có thể tạo ra một Ghi Chú Bí Mật.",
+"vi": "Bảng sau liệt kê các hành động khác nhau có thể tạo ra một Mật Thư.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1038,7 +1038,7 @@
 },
 "b7bd52786d": {
 "src": "Serpents will fly at the player at high velocities, dealing a fairly large amount of damage on hit. They are common, meaning that they can easily swarm the player if they do not have a strong enough weapon.",
-"vi": "Rắn Bay lao về phía người chơi với tốc độ cao và gây lượng sát thương khá lớn khi chạm trúng. Chúng xuất hiện rất phổ biến nên dễ dàng vây đánh nếu anh/chị không có vũ khí đủ mạnh.",
+"vi": "Rồng lao về phía người chơi với tốc độ cao và gây lượng sát thương khá lớn khi chạm trúng. Chúng xuất hiện rất phổ biến nên dễ dàng vây đánh nếu anh/chị không có vũ khí đủ mạnh.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1123,7 +1123,7 @@
 },
 "b7ca6b3096": {
 "src": "⟦1⟧Slingshots⟦/1⟧",
-"vi": "⟦1⟧Ná Cao Su⟦/1⟧",
+"vi": "⟦1⟧Súng Cao Su⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1143,7 +1143,7 @@
 },
 "b7cbac2cdd": {
 "src": "George spends the whole day in front of that darned television set. I wish he'd go outside more. Some fresh air would do him good.",
-"vi": "Ông George cứ ngồi lì cả ngày trước cái ti-vi khỉ gió đó. Bà mong ông ấy chịu ra ngoài nhiều hơn. Hít thở không khí trong lành sẽ tốt cho ông ấy lắm.",
+"vi": "George ngồi cả ngày trước cái ti-vi đó. Bà mong ông ấy ra ngoài nhiều hơn. Một chút không khí trong lành sẽ tốt cho ông ấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1173,7 +1173,7 @@
 },
 "b7cfc222e1": {
 "src": "Radish Salad! There's nothing like a fresh, peppery ⟦1⟧radish⟦/1⟧. It reminds me of the late spring... my mother would slice up our fresh radishes and serve them on grainy bread with a little salt and pepper. Ah, those were the days... but I digress. Now, watch closely...",
-"vi": "Gỏi Củ Cải! Chẳng gì sánh bằng những ⟦1⟧Củ Cải⟦/1⟧ tươi giòn cay nhẹ. Nó khiến tôi nhớ về những ngày cuối xuân... mẹ tôi thường thái lát Củ Cải tươi rồi xếp lên bánh mỳ ngũ cốc rắc chút muối tiêu. Ôi, kỷ niệm xưa... nhưng tôi lạc đề mất rồi. Nào, hãy xem kỹ nhé...",
+"vi": "Rau Trộn Củ Cải! Chẳng gì sánh bằng những ⟦1⟧Củ Cải⟦/1⟧ tươi giòn cay nhẹ. Nó khiến tôi nhớ về những ngày cuối xuân... mẹ tôi thường thái lát Củ Cải tươi rồi xếp lên bánh mỳ ngũ cốc rắc chút muối tiêu. Ôi, kỷ niệm xưa... nhưng tôi lạc đề mất rồi. Nào, hãy xem kỹ nhé...",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1213,7 +1213,7 @@
 },
 "b7d632dba3": {
 "src": "One method of gathering large quantities of stone is repeatedly entering and exiting the 1st level of ⟦1⟧the Mines⟦/1⟧ and only breaking ⟦2⟧boulder⟦/2⟧s and silver rocks.",
-"vi": "Một cách để gom nhanh số lượng lớn Đá là liên tục ra vào tầng 1 của ⟦1⟧Hầm Mỏ⟦/1⟧ và chỉ đập các ⟦2⟧Đá Tảng⟦/2⟧ cùng các tảng đá màu bạc.",
+"vi": "Một cách để gom nhanh số lượng lớn Đá là liên tục ra vào tầng 1 của ⟦1⟧Hầm Mỏ⟦/1⟧ và chỉ đập các ⟦2⟧Tảng Đá⟦/2⟧ cùng các tảng đá màu bạc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1367,7 +1367,7 @@
 },
 "b7e6a4dead": {
 "src": "There is a small chance to receive this hat from slaying ⟦1⟧monsters⟦/1⟧, breaking ⟦2⟧crates and barrels⟦/2⟧, chopping ⟦3⟧trees⟦/3⟧, shaking trees with seeds, digging ⟦4⟧Artifact Spot⟦/4⟧s, or ⟦5⟧panning⟦/5⟧.⟦6/⟧",
-"vi": "Có một tỷ lệ nhỏ nhận được chiếc mũ này khi tiêu diệt ⟦1⟧quái vật⟦/1⟧, đập ⟦2⟧Thùng Gỗ và Thùng Phuy⟦/2⟧, chặt ⟦3⟧cây⟦/3⟧, rung cây có hạt, đào ⟦4⟧Điểm Cổ Vật⟦/4⟧ hoặc ⟦5⟧đãi sàng⟦/5⟧.⟦6/⟧",
+"vi": "Có một tỷ lệ nhỏ nhận được chiếc mũ này khi tiêu diệt ⟦1⟧quái vật⟦/1⟧, đập ⟦2⟧Thùng Gỗ và Thùng Gỗ⟦/2⟧, chặt ⟦3⟧cây⟦/3⟧, rung cây có hạt, đào ⟦4⟧Điểm Cổ Vật⟦/4⟧ hoặc ⟦5⟧đãi sàng⟦/5⟧.⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 16,
@@ -1379,7 +1379,7 @@
 },
 "b7e7b85521": {
 "src": "The ⟦1⟧Statue Of Endless Fortune⟦/1⟧ produces one Parsnip per year on ⟦2⟧Pam⟦/2⟧'s birthday, ⟦3⟧Spring 18⟦/3⟧.",
-"vi": "⟦1⟧Tượng Phú Quý Vô Tận⟦/1⟧ tạo ra một Củ Parsnip mỗi năm vào sinh nhật của ⟦2⟧Pam⟦/2⟧, Ngày 18 ⟦3⟧Mùa Xuân⟦/3⟧.",
+"vi": "⟦1⟧Tượng Tài Phú Vô Biên⟦/1⟧ tạo ra một Cải Vàng mỗi năm vào sinh nhật của ⟦2⟧Pam⟦/2⟧, Ngày 18 ⟦3⟧Mùa Xuân⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1389,7 +1389,7 @@
 },
 "b7ea456ba5": {
 "src": "An unfertilised Mossy Seed has approximately a 20% chance to grow to the next stage each night during ⟦1⟧Spring⟦/1⟧, ⟦2⟧Summer⟦/2⟧, or ⟦3⟧Fall⟦/3⟧. There are 5 stages of growth in total. The median time to maturity is about 18 days, with over 90% of seeds maturing in less than 32 growing days.",
-"vi": "Một Hạt Giống Rêu không bón phân có khoảng 20% xác suất phát triển sang giai đoạn tiếp theo mỗi đêm trong ⟦1⟧Mùa Xuân⟦/1⟧, ⟦2⟧Mùa Hè⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧. Cây có tổng cộng 5 giai đoạn sinh trưởng. Thời gian trung vị để trưởng thành là khoảng 18 ngày, và hơn 90% hạt sẽ trưởng thành trong dưới 32 ngày sinh trưởng.",
+"vi": "Một Hạt Rêu không bón phân có khoảng 20% xác suất phát triển sang giai đoạn tiếp theo mỗi đêm trong ⟦1⟧Mùa Xuân⟦/1⟧, ⟦2⟧Mùa Hè⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧. Cây có tổng cộng 5 giai đoạn sinh trưởng. Thời gian trung vị để trưởng thành là khoảng 18 ngày, và hơn 90% hạt sẽ trưởng thành trong dưới 32 ngày sinh trưởng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1399,7 +1399,7 @@
 },
 "b7eadc8b09": {
 "src": "⟦1⟧Cranberries⟦/1⟧ are a ⟦2⟧fruit⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grow from ⟦4⟧Cranberry Seeds⟦/4⟧ after 7 days and continue to produce every 5 days after maturity.",
-"vi": "⟦1⟧Nam Việt Quất⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ ⟦2⟧trái cây⟦/2⟧ lớn lên từ ⟦4⟧Hạt Giống Nam Việt Quất⟦/4⟧ sau 7 ngày và tiếp tục cho thu hoạch sau mỗi 5 ngày khi đã trưởng thành.",
+"vi": "⟦1⟧Nam Việt Quất⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ ⟦2⟧trái cây⟦/2⟧ lớn lên từ ⟦4⟧Hạt Nam Việt Quất⟦/4⟧ sau 7 ngày và tiếp tục cho thu hoạch sau mỗi 5 ngày khi đã trưởng thành.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

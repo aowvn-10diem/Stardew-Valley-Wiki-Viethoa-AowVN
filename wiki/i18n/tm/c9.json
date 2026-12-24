@@ -11,7 +11,7 @@
 },
 "c902191e88": {
 "src": "The Cave Carrot may be randomly requested during any ⟦1⟧season⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Cà Rốt Hang Động có thể được yêu cầu ngẫu nhiên vào bất kỳ ⟦1⟧mùa⟦/1⟧ nào trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "Cà-rốt Hang có thể được yêu cầu ngẫu nhiên vào bất kỳ ⟦1⟧mùa⟦/1⟧ nào trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "c90adcad5d": {
 "src": "⟦1⟧Fish Taco⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Taco Cá⟦/1⟧",
+"vi": "Công thức ⟦1⟧Bánh Mỳ Kẹp Cá⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -104,7 +104,7 @@
 },
 "c9165dd85f": {
 "src": "⟦1⟧Aquatic Overpopulation:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ may request 10 Halibut to be caught in ⟦3⟧Spring⟦/3⟧ at the ⟦4⟧Special Orders board⟦/4⟧ outside the ⟦5⟧Mayor's Manor⟦/5⟧ for a reward of gold equivalent to selling the fish and the ⟦6⟧Farm Computer⟦/6⟧ recipe.",
-"vi": "⟦1⟧Bùng Nổ Thủy Sinh:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ có thể yêu cầu câu 10 con Cá Bơn Lớn vào ⟦3⟧Mùa Xuân⟦/3⟧ trên ⟦4⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/4⟧ bên ngoài ⟦5⟧Dinh Thự Thị Trưởng⟦/5⟧ với phần thưởng là số tiền tương đương giá bán số cá đó cùng công thức ⟦6⟧Máy Tính Nông Trại⟦/6⟧.",
+"vi": "⟦1⟧Bùng Nổ Thủy Sinh:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ có thể yêu cầu câu 10 con Cá Bơn Lưỡi Ngựa vào ⟦3⟧Mùa Xuân⟦/3⟧ trên ⟦4⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/4⟧ bên ngoài ⟦5⟧Dinh Thự Thị Trưởng⟦/5⟧ với phần thưởng là số tiền tương đương giá bán số cá đó cùng công thức ⟦6⟧Máy Tính Nông Trại⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -114,7 +114,7 @@
 },
 "c9185b5907": {
 "src": "The ⟦1⟧Carved Window⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Cửa Sổ Chạm Khắc⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện luân phiên trong danh sách bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Cửa Sổ Được Điêu Khắc⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện luân phiên trong danh sách bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -124,7 +124,7 @@
 },
 "c91c47ee01": {
 "src": "Come visit me if you need a break from your labors. I'm usually at my house.",
-"vi": "Khi nào mệt nhoài với công việc đồng áng, cứ ghé chỗ anh nghỉ chân nhé. Anh thường ở nhà cả ngày.",
+"vi": "Cứ tới gặp anh nếu em cần thư giãn sau khi làm việc. Anh thường ở nhà mình.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -134,7 +134,7 @@
 },
 "c91d7389d4": {
 "src": "⟦1⟧Arrowhead⟦/1⟧",
-"vi": "⟦1⟧Mũi Tên⟦/1⟧",
+"vi": "⟦1⟧Mũi Mác⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -235,7 +235,7 @@
 },
 "c92d83c436": {
 "src": "The ⟦1⟧Dark Couch⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Ghế Sofa Tối Màu⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Ghế có thể xuất hiện luân phiên trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Đi-văng Tối Màu⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Ghế có thể xuất hiện luân phiên trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -245,7 +245,7 @@
 },
 "c92e2224aa": {
 "src": "Leaves clinic to work at ⟦1⟧The Stardrop Saloon⟦/1⟧.",
-"vi": "Rời trạm xá đi làm việc tại ⟦1⟧Quán Rượu Stardrop⟦/1⟧.",
+"vi": "Rời trạm xá đi làm việc tại ⟦1⟧Quán Rượu Sao Sa⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -255,7 +255,7 @@
 },
 "c92e61a788": {
 "src": "Joja Cola may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points. Ironically, ⟦5⟧Pierre⟦/5⟧ may request this item.",
-"vi": "Nước Ngọt Joja có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình bạn⟦/4⟧. Trớ trêu thay, chính ⟦5⟧Pierre⟦/5⟧ cũng có thể yêu cầu vật phẩm này.",
+"vi": "Joja Cola có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình bạn⟦/4⟧. Trớ trêu thay, chính ⟦5⟧Pierre⟦/5⟧ cũng có thể yêu cầu vật phẩm này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -265,7 +265,7 @@
 },
 "c9304c286b": {
 "src": "Two Mega Bombs are requested by ⟦1⟧Lava Eel⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 5 to 7.",
-"vi": "Hai quả Bom Cực Lớn được ⟦1⟧Lươn Dung Nham⟦/1⟧ yêu cầu trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa ao từ 5 lên 7 con.",
+"vi": "Hai quả Bom Tấn được ⟦1⟧Lươn Dung Nham⟦/1⟧ yêu cầu trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa ao từ 5 lên 7 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -295,7 +295,7 @@
 },
 "c93ffa5460": {
 "src": "⟦1⟧Treasure Totem⟦/1⟧ (Recipe)",
-"vi": "⟦1⟧Tượng Thần Kho Báu⟦/1⟧ (Công thức)",
+"vi": "⟦1⟧Cọc Kho Báu⟦/1⟧ (Công thức)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -335,7 +335,7 @@
 },
 "c945b9b52c": {
 "src": "Well, it was just another boring day at the clinic. Hey. Did you have a more exciting day than me? I hope so. Well, it's time to kick back and relax. Did you leave me any dinner? I'm just looking forward to bed-time.",
-"vi": "Ừm, lại một ngày đều đều ở trạm xá thôi. Này, hôm nay của anh/chị có gì thú vị hơn em không? Mong là có nhé. Cuối cùng cũng được ngả lưng nghỉ ngơi. Anh/Chị có chừa cơm tối cho em không đấy? Giờ em chỉ mong được chui vào chăn thôi.",
+"vi": "Hmm, vẫn là một ngày tẻ nhạt ở trạm xá. Này, hôm nay của anh/chị có thú vị hơn của em không? Em mong là có. Phù, tới lúc ngả lưng thư giãn rồi. Anh/Chị có chừa bữa tối cho em không đấy? Em chỉ mong tới giờ đi ngủ thôi.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -355,7 +355,7 @@
 },
 "c94ba654db": {
 "src": "⟦1/⟧ ⟦2⟧Sebastian⟦/2⟧ likes ⟦3⟧Combat Quarterly⟦/3⟧ and ⟦4⟧Monster Compendium⟦/4⟧.",
-"vi": "⟦1/⟧ ⟦2⟧Sebastian⟦/2⟧ thích ⟦3⟧Quý San Chiến Đấu⟦/3⟧ và ⟦4⟧Sách Quái Vật⟦/4⟧.",
+"vi": "⟦1/⟧ ⟦2⟧Sebastian⟦/2⟧ thích ⟦3⟧Quý San Chiến Đấu⟦/3⟧ và ⟦4⟧Đại Toàn Quái Vật⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -365,7 +365,7 @@
 },
 "c94e54820a": {
 "src": "Crops can be processed into ⟦1⟧Artisan Goods⟦/1⟧ to increase their sell value. Most ⟦2⟧Fruits⟦/2⟧ and ⟦3⟧Vegetables⟦/3⟧ can be processed into ⟦4⟧Jellies and Pickles⟦/4⟧ via a ⟦5⟧Preserves Jar⟦/5⟧, or ⟦6⟧Wine⟦/6⟧ and ⟦7⟧Juice⟦/7⟧ via a ⟦8⟧Keg⟦/8⟧. Five matching ⟦9⟧Fruits⟦/9⟧ can be processed into ⟦10⟧Dried Fruit⟦/10⟧ using a ⟦11⟧Dehydrator⟦/11⟧.",
-"vi": "Cây trồng có thể chế biến thành ⟦1⟧Hàng thủ công⟦/1⟧ để tăng giá bán. Hầu hết ⟦2⟧Trái cây⟦/2⟧ và ⟦3⟧Rau củ⟦/3⟧ có thể chế biến thành ⟦4⟧Thạch và Dưa Muối⟦/4⟧ bằng ⟦5⟧Hũ Đồ Ngâm⟦/5⟧, hoặc ⟦6⟧Rượu⟦/6⟧ và ⟦7⟧Nước Ép⟦/7⟧ bằng ⟦8⟧Thùng Ủ⟦/8⟧. Năm ⟦9⟧Trái cây⟦/9⟧ cùng loại có thể sấy thành ⟦10⟧Trái cây sấy khô⟦/10⟧ bằng ⟦11⟧Máy Sấy Khô⟦/11⟧.",
+"vi": "Cây trồng có thể chế biến thành ⟦1⟧Hàng thủ công⟦/1⟧ để tăng giá bán. Hầu hết ⟦2⟧Trái cây⟦/2⟧ và ⟦3⟧Rau củ⟦/3⟧ có thể chế biến thành ⟦4⟧Mứt và Dưa Muối⟦/4⟧ bằng ⟦5⟧Vại Bảo Quản⟦/5⟧, hoặc ⟦6⟧Rượu⟦/6⟧ và ⟦7⟧Nước Ép⟦/7⟧ bằng ⟦8⟧Thùng Chứa⟦/8⟧. Năm ⟦9⟧Trái cây⟦/9⟧ cùng loại có thể sấy thành ⟦10⟧Trái cây sấy khô⟦/10⟧ bằng ⟦11⟧Máy Sấy Khô⟦/11⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -375,7 +375,7 @@
 },
 "c94ffe122f": {
 "src": "The Iridium Band combines the effects of the ⟦1⟧Glow Ring⟦/1⟧, ⟦2⟧Magnet Ring⟦/2⟧, and ⟦3⟧Ruby Ring⟦/3⟧.  Its effects stack with another Iridium Band, a ⟦4⟧Glow Ring⟦/4⟧, a ⟦5⟧Glowstone Ring⟦/5⟧, a ⟦6⟧Magnet Ring⟦/6⟧, or a ⟦7⟧Ruby Ring⟦/7⟧.",
-"vi": "Vòng Iridium kết hợp hiệu ứng của ⟦1⟧Nhẫn Phát Sáng⟦/1⟧, ⟦2⟧Nhẫn Hút⟦/2⟧ và ⟦3⟧Nhẫn Hồng Ngọc⟦/3⟧. Hiệu ứng của nó cộng dồn với một chiếc Vòng Iridium khác, ⟦4⟧Nhẫn Phát Sáng⟦/4⟧, ⟦5⟧Nhẫn Đá Phát Sáng⟦/5⟧, ⟦6⟧Nhẫn Hút⟦/6⟧ hoặc ⟦7⟧Nhẫn Hồng Ngọc⟦/7⟧.",
+"vi": "Vòng Iridium kết hợp hiệu ứng của ⟦1⟧Nhẫn Phát Sáng⟦/1⟧, ⟦2⟧Nhẫn Từ Trường⟦/2⟧ và ⟦3⟧Nhẫn Hồng Ngọc⟦/3⟧. Hiệu ứng của nó cộng dồn với một chiếc Vòng Iridium khác, ⟦4⟧Nhẫn Phát Sáng⟦/4⟧, ⟦5⟧Nhẫn Đá Phát Sáng⟦/5⟧, ⟦6⟧Nhẫn Từ Trường⟦/6⟧ hoặc ⟦7⟧Nhẫn Hồng Ngọc⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -455,7 +455,7 @@
 },
 "c95b4fb302": {
 "src": "Fixed selected tool lost in some cases when obtaining a stardrop.",
-"vi": "Sửa lỗi mất công cụ đang chọn trong một số trường hợp khi nhận Stardrop.",
+"vi": "Sửa lỗi mất công cụ đang chọn trong một số trường hợp khi nhận Sao Sa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -561,7 +561,7 @@
 },
 "c971413e18": {
 "src": "If a slime hutch has 20 slimes, the ⟦1⟧Slime Incubator⟦/1⟧ will continue to incubate eggs indefinitely but the player will not get a notification that the slime egg cannot hatch for lack of space.",
-"vi": "Nếu Nhà Nuôi Slime đã có đủ 20 con Slime, ⟦1⟧Lồng Ấp Slime⟦/1⟧ sẽ tiếp tục ấp trứng vô thời hạn nhưng anh/chị sẽ không nhận được thông báo rằng trứng Slime không thể nở do thiếu chỗ.",
+"vi": "Nếu Nhà Nuôi Slime đã có đủ 20 con Slime, ⟦1⟧Lò Ấp Slime⟦/1⟧ sẽ tiếp tục ấp trứng vô thời hạn nhưng anh/chị sẽ không nhận được thông báo rằng trứng Slime không thể nở do thiếu chỗ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -581,7 +581,7 @@
 },
 "c97839f507": {
 "src": "⟦1/⟧ Ice Cream Sandwich⟦2/⟧⟦3/⟧ Stardrop Sorbet",
-"vi": "⟦1/⟧ Bánh Kẹp Kem⟦2/⟧⟦3/⟧ Kem Sorbet Stardrop",
+"vi": "⟦1/⟧ Bánh Kẹp Kem⟦2/⟧⟦3/⟧ Kem Sorbet Sao Sa",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -641,7 +641,7 @@
 },
 "c982e9372b": {
 "src": "Targeted Bait also works with ⟦1⟧Crab Pot⟦/1⟧s, provided the player does not have the Mariner profession. Its effect depends on the base chance of the targeted fish, which is the chance to hook the fish provided all of the fish listed earlier in ⟦2⟧Data\\Fish.xnb⟦/2⟧ wasn't selected first. Specifically:⟦3/⟧",
-"vi": "Mồi Chuyên Dụng cũng hoạt động với ⟦1⟧Lồng Cua⟦/1⟧, miễn là anh/chị không chọn nghề Thợ Lặn. Hiệu quả của nó phụ thuộc vào tỷ lệ cơ bản của loài mục tiêu, tức là xác suất bắt được loài đó nếu tất cả các loài đứng trước trong ⟦2⟧Data\\Fish.xnb⟦/2⟧ không được chọn trước. Cụ thể:⟦3/⟧",
+"vi": "Mồi Chuyên Dụng cũng hoạt động với ⟦1⟧Bẫy Cua⟦/1⟧, miễn là anh/chị không chọn nghề Thợ Lặn. Hiệu quả của nó phụ thuộc vào tỷ lệ cơ bản của loài mục tiêu, tức là xác suất bắt được loài đó nếu tất cả các loài đứng trước trong ⟦2⟧Data\\Fish.xnb⟦/2⟧ không được chọn trước. Cụ thể:⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -651,7 +651,7 @@
 },
 "c98323a10b": {
 "src": "I'm just gonna have a couple more beers before closing my eyes for the night.",
-"vi": "Em/Anh làm thêm vài lon bia nữa rồi mới đi ngủ.",
+"vi": "Có lẽ em/anh sẽ làm thêm vài ly bia trước khi đi ngủ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -661,7 +661,7 @@
 },
 "c9832d66c2": {
 "src": "⟦1⟧Iridium Sprinkler⟦/1⟧",
-"vi": "⟦1⟧Béc Tưới Iridium⟦/1⟧",
+"vi": "⟦1⟧Vòi Tưới Cây Iridium⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 7,
@@ -673,7 +673,7 @@
 },
 "c983b0835a": {
 "src": "Farmer's Lunch is not used in any recipes.",
-"vi": "Bữa Trưa Nông Dân không được dùng trong bất kỳ công thức nào.",
+"vi": "Bữa Trưa Của Nông Dân không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -764,7 +764,7 @@
 },
 "c9a323de6e": {
 "src": "Hi, [Player]. I've actually been having a pretty good day so far.",
-"vi": "Chào cậu/em, [Tên người chơi]. Thực ra tới giờ hôm nay của anh khá ổn đấy.",
+"vi": "Chào cậu/em [Tên người chơi]. Thực ra đến giờ thì ngày hôm nay của anh khá ổn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -774,7 +774,7 @@
 },
 "c9a3e09605": {
 "src": "The ⟦1⟧Walnut Bench⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Ghế Dài Gỗ Óc Chó⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm có thể xuất hiện xoay vòng trong danh mục bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Ghế Băng Gỗ Hồ Đào⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm có thể xuất hiện xoay vòng trong danh mục bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -784,7 +784,7 @@
 },
 "c9a6f587cb": {
 "src": "⟦1⟧Monsters⟦/1⟧ • ⟦2⟧Crates and Barrels⟦/2⟧ • ⟦3⟧Skull Cavern Treasure Rooms⟦/3⟧",
-"vi": "⟦1⟧Quái vật⟦/1⟧ • ⟦2⟧Thùng Gỗ và Thùng Phuy⟦/2⟧ • ⟦3⟧Phòng Kho Báu Hang Đầu Lâu⟦/3⟧",
+"vi": "⟦1⟧Quái vật⟦/1⟧ • ⟦2⟧Thùng Gỗ và Thùng Gỗ⟦/2⟧ • ⟦3⟧Phòng Kho Báu Hang Đầu Lâu⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:infobox clothing.source",
 "n": 7,
@@ -976,7 +976,7 @@
 },
 "c9d18cad4f": {
 "src": "The ⟦1⟧Clam⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught using a ⟦3⟧Crab Pot⟦/3⟧ in any ⟦4⟧saltwater⟦/4⟧ body of water. It can also be ⟦5⟧foraged⟦/5⟧ from ⟦6⟧The Beach⟦/6⟧, gifted by a ⟦7⟧pet⟦/7⟧ turtle with max ⟦8⟧friendship⟦/8⟧, or randomly found at the ⟦9⟧Traveling Cart⟦/9⟧ for ⟦10/⟧. One Clam can sometimes be purchased for ⟦11/⟧ from ⟦12⟧Pierre⟦/12⟧'s booth at the ⟦13⟧Feast of the Winter Star⟦/13⟧. It may also be found foraging on levels 1-29 of ⟦14⟧the Mines⟦/14⟧ while the ⟦15⟧Shrine of Challenge⟦/15⟧ is enabled, or the ⟦16⟧Danger in The Deep⟦/16⟧ quest is active. Like all fish caught from the crab pot, it cannot be eaten unless it is used in a ⟦17⟧Cooking⟦/17⟧ recipe or ⟦18⟧smoked⟦/18⟧.",
-"vi": "⟦1⟧Nghêu⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể bắt bằng ⟦3⟧Lồng Cua⟦/3⟧ ở bất kỳ vùng ⟦4⟧nước mặn⟦/4⟧ nào. Cũng có thể ⟦5⟧hái lượm⟦/5⟧ trên ⟦6⟧Bãi Biển⟦/6⟧, nhận làm quà từ rùa ⟦7⟧thú cưng⟦/7⟧ đạt tối đa ⟦8⟧độ thân thiện⟦/8⟧, hoặc gặp ngẫu nhiên tại ⟦9⟧Xe Hàng Lưu Động⟦/9⟧ với giá ⟦10/⟧. Đôi khi có thể mua một con Nghêu với giá ⟦11/⟧ tại gian hàng của ⟦12⟧Pierre⟦/12⟧ ở ⟦13⟧Lễ Hội Ngôi Sao Mùa Đông⟦/13⟧. Nghêu cũng có thể nhặt được ở tầng 1–29 của ⟦14⟧Hầm Mỏ⟦/14⟧ khi ⟦15⟧Đền Thử Thách⟦/15⟧ đang bật hoặc nhiệm vụ ⟦16⟧Hiểm Nguy Dưới Lòng Đất⟦/16⟧ đang kích hoạt. Giống mọi loài bắt từ Lồng Cua, Nghêu không thể ăn sống trừ khi dùng trong công thức ⟦17⟧Nấu ăn⟦/17⟧ hoặc đem ⟦18⟧hun khói⟦/18⟧.",
+"vi": "⟦1⟧Nghêu⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể bắt bằng ⟦3⟧Bẫy Cua⟦/3⟧ ở bất kỳ vùng ⟦4⟧nước mặn⟦/4⟧ nào. Cũng có thể ⟦5⟧hái lượm⟦/5⟧ trên ⟦6⟧Bãi Biển⟦/6⟧, nhận làm quà từ rùa ⟦7⟧thú cưng⟦/7⟧ đạt tối đa ⟦8⟧độ thân thiện⟦/8⟧, hoặc gặp ngẫu nhiên tại ⟦9⟧Xe Hàng Lưu Động⟦/9⟧ với giá ⟦10/⟧. Đôi khi có thể mua một con Nghêu với giá ⟦11/⟧ tại gian hàng của ⟦12⟧Pierre⟦/12⟧ ở ⟦13⟧Lễ Hội Ngôi Sao Mùa Đông⟦/13⟧. Nghêu cũng có thể nhặt được ở tầng 1–29 của ⟦14⟧Hầm Mỏ⟦/14⟧ khi ⟦15⟧Đền Thử Thách⟦/15⟧ đang bật hoặc nhiệm vụ ⟦16⟧Nguy Hiểm Trong Vực Sâu⟦/16⟧ đang kích hoạt. Giống mọi loài bắt từ Bẫy Cua, Nghêu không thể ăn sống trừ khi dùng trong công thức ⟦17⟧Nấu ăn⟦/17⟧ hoặc đem ⟦18⟧hun khói⟦/18⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -986,7 +986,7 @@
 },
 "c9d18f805f": {
 "src": "I never told you this... but when you first moved here I had a dream about you. I knew right then that our life-paths would intertwine.",
-"vi": "Em chưa từng kể anh/chị chuyện này... nhưng hồi anh/chị mới chuyển đến, em đã mơ thấy anh/chị đấy. Lúc đó em biết ngay đường đời của hai đứa mình sẽ giao nhau.",
+"vi": "Em chưa từng kể cho anh/chị chuyện này... nhưng khi anh/chị mới chuyển đến em đã mơ thấy anh/chị đấy. Lúc đó em đã biết ngay đường đời của chúng ta sẽ gặp nhau.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -996,7 +996,7 @@
 },
 "c9d3140534": {
 "src": "Gordy: I call this fish... 'The ⟦1⟧Legend⟦/1⟧'. He was a huge beast... And the harder I tugged on the line, the harder he tugged back. I let my guard down for a moment and he snapped my boat in two. I've never fished since.",
-"vi": "Gordy: Ta gọi con cá này là... '⟦1⟧Cá Huyền Thoại⟦/1⟧'. Nó là một quái vật khổng lồ... Ta càng giật mạnh dây câu, nó lại càng kéo ngược lại dữ dội hơn. Ta chỉ lơ là một thoáng mà nó đã bẻ đôi chiếc thuyền của ta. Từ đó ta không bao giờ đi câu nữa.",
+"vi": "Gordy: Ta gọi con cá này là... '⟦1⟧Huyền Thoại⟦/1⟧'. Nó là một quái vật khổng lồ... Ta càng giật mạnh dây câu, nó lại càng kéo ngược lại dữ dội hơn. Ta chỉ lơ là một thoáng mà nó đã bẻ đôi chiếc thuyền của ta. Từ đó ta không bao giờ đi câu nữa.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1108,7 +1108,7 @@
 },
 "c9e70414df": {
 "src": "These times are cut in half with the ⟦1⟧Coopmaster Profession⟦/1⟧. ⟦2⟧Fairy Dust⟦/2⟧ does not work on Incubators.",
-"vi": "Thời gian này giảm đi một nửa với ⟦1⟧Nghề Bậc Thầy Gia Cầm⟦/1⟧. ⟦2⟧Bụi Tiên⟦/2⟧ không có tác dụng lên Lồng Ấp.",
+"vi": "Thời gian này giảm đi một nửa với ⟦1⟧Nghề Bậc Thầy Gia Cầm⟦/1⟧. ⟦2⟧Bụi Tiên⟦/2⟧ không có tác dụng lên Lò Ấp Trứng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1178,7 +1178,7 @@
 },
 "c9ec06af43": {
 "src": "⟦1⟧Trap Bobber⟦/1⟧",
-"vi": "⟦1⟧Phao Bẫy⟦/1⟧",
+"vi": "⟦1⟧Lưỡi Móc⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -1220,7 +1220,7 @@
 },
 "c9ef515140": {
 "src": "The air is so thick with honey and nectar all summer. I almost feel dizzy.",
-"vi": "Cả mùa hè không khí đặc mùi mật ong với phấn hoa. Em thấy hơi chóng mặt.",
+"vi": "Suốt mùa hè không khí luôn đặc mùi mật ong với phấn hoa. Em sắp hoa hết cả mắt rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1313,7 +1313,7 @@
 },
 "c9fdb7cae1": {
 "src": "⟦1/⟧ ⟦2⟧Harvey⟦/2⟧ likes ⟦3⟧Duck Feather⟦/3⟧, dislikes ⟦4⟧Bread⟦/4⟧, hates ⟦5⟧Coral⟦/5⟧ and ⟦6⟧Nautilus Shell⟦/6⟧.",
-"vi": "⟦1/⟧ ⟦2⟧Harvey⟦/2⟧ thích ⟦3⟧Lông Vịt⟦/3⟧, không thích ⟦4⟧Bánh Mì⟦/4⟧, ghét ⟦5⟧San Hô⟦/5⟧ và ⟦6⟧Vỏ Ốc Anh Vũ⟦/6⟧.",
+"vi": "⟦1/⟧ ⟦2⟧Harvey⟦/2⟧ thích ⟦3⟧Lông Vịt⟦/3⟧, không thích ⟦4⟧Bánh Mỳ⟦/4⟧, ghét ⟦5⟧San Hô⟦/5⟧ và ⟦6⟧Vỏ Ốc⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1343,7 +1343,7 @@
 },
 "c9ff3f9727": {
 "src": "⟦1⟧\"Cow's Delight\"⟦/1⟧: On the 3rd of ⟦2⟧Fall⟦/2⟧, Marnie will send you a letter requesting a single bunch of ⟦3⟧Amaranth⟦/3⟧.  The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧\"Niềm Vui Của Bò\"⟦/1⟧: Vào ngày 3 ⟦2⟧Mùa Thu⟦/2⟧, Marnie sẽ gửi thư cho anh/chị yêu cầu một bó ⟦3⟧Dền⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "⟦1⟧\"Niềm Vui Của Bò\"⟦/1⟧: Vào ngày 3 ⟦2⟧Mùa Thu⟦/2⟧, Marnie sẽ gửi thư cho anh/chị yêu cầu một bó ⟦3⟧Rau Dền⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

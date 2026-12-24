@@ -11,7 +11,7 @@
 },
 "ba0341f263": {
 "src": "Dammit... I almost forgot. I have to go see Doctor Harvey today.",
-"vi": "Chết tiệt... suýt nữa thì quên mất. Hôm nay tớ phải đi gặp Bác sĩ Harvey.",
+"vi": "Chết tiệt... suýt nữa thì quên. Hôm nay tớ phải tới gặp bác sĩ Harvey.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -42,7 +42,7 @@
 },
 "ba0b796318": {
 "src": "I wonder if Mr. Lewis gets lonely in that big house of his... It seems so empty in there, doesn't it?",
-"vi": "Không biết ông Lewis sống một mình trong căn nhà to đùng đó có thấy cô đơn không nhỉ... Trong ấy trông cứ trống trải thế nào ấy, phải không cháu?",
+"vi": "Liệu ông Lewis có cảm thấy cô đơn trong cái nhà to đùng ấy không nhỉ... Trong đó dường như rất trống trải, đúng không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -52,7 +52,7 @@
 },
 "ba0e1e048f": {
 "src": "Spicy Eel can be traded from the ⟦1⟧Desert Trader⟦/1⟧ for 1 ⟦2⟧Ruby⟦/2⟧ each. It may also randomly appear in ⟦3⟧Krobus⟦/3⟧' shop on ⟦4⟧Saturdays⟦/4⟧, in the ⟦5⟧Garbage Can⟦/5⟧ outside the saloon, or in ⟦6⟧the Stardrop Saloon⟦/6⟧'s rotating stock. The ⟦7⟧Bookseller⟦/7⟧ may trade 3 Spicy Eel for 1 ⟦8⟧Treasure Appraisal Guide⟦/8⟧, provided the player has already obtained the power from that book. Up to 5 Spicy Eel may be sold by the ⟦9⟧Calico Egg Merchant⟦/9⟧ in the ⟦10⟧Desert Festival⟦/10⟧ for ⟦11/⟧ ⟦12⟧Calico Egg⟦/12⟧s each.",
-"vi": "Lươn Cay có thể đổi tại ⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ với giá 1 ⟦2⟧Hồng Ngọc⟦/2⟧ mỗi đĩa. Món này cũng có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦3⟧Krobus⟦/3⟧ vào các ngày ⟦4⟧Thứ Bảy⟦/4⟧, trong ⟦5⟧Thùng Rác⟦/5⟧ bên ngoài quán rượu hoặc trong thực đơn xoay vòng của ⟦6⟧Quán Rượu Stardrop⟦/6⟧. ⟦7⟧Người Bán Sách⟦/7⟧ có thể đổi 3 Lươn Cay lấy 1 cuốn ⟦8⟧Cẩm Nang Định Giá Cổ Vật⟦/8⟧, miễn là anh/chị đã nhận sức mạnh từ cuốn sách đó. Ngoài ra, ⟦9⟧Thương Nhân Trứng Calico⟦/9⟧ tại ⟦10⟧Lễ Hội Sa Mạc⟦/10⟧ có thể bán tối đa 5 Lươn Cay với giá ⟦11/⟧ ⟦12⟧Trứng Calico⟦/12⟧ mỗi đĩa.",
+"vi": "Lươn Xào Ớt có thể đổi tại ⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ với giá 1 ⟦2⟧Hồng Ngọc⟦/2⟧ mỗi đĩa. Món này cũng có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦3⟧Krobus⟦/3⟧ vào các ngày ⟦4⟧Thứ Bảy⟦/4⟧, trong ⟦5⟧Thùng Rác⟦/5⟧ bên ngoài quán rượu hoặc trong thực đơn xoay vòng của ⟦6⟧Quán Rượu Sao Sa⟦/6⟧. ⟦7⟧Người Bán Sách⟦/7⟧ có thể đổi 3 Lươn Xào Ớt lấy 1 cuốn ⟦8⟧Cẩm Nang Định Giá Cổ Vật⟦/8⟧, miễn là anh/chị đã nhận sức mạnh từ cuốn sách đó. Ngoài ra, ⟦9⟧Thương Nhân Trứng Calico⟦/9⟧ tại ⟦10⟧Lễ Hội Sa Mạc⟦/10⟧ có thể bán tối đa 5 Lươn Xào Ớt với giá ⟦11/⟧ ⟦12⟧Trứng Calico⟦/12⟧ mỗi đĩa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -122,7 +122,7 @@
 },
 "ba1fe32158": {
 "src": "Building a Slime Hutch unlocks the ability for slimes to occasionally drop ⟦1⟧Slime Egg⟦/1⟧s. These can be used in the Slime Hutch to hatch into Slimes. There are currently 5 kinds of ⟦2⟧Slime Egg⟦/2⟧s which will hatch into their respective slime colors/patterns: green, blue, red, purple, and tiger.",
-"vi": "Xây dựng Nhà Nuôi Slime sẽ mở khóa khả năng Slime thỉnh thoảng rơi ra ⟦1⟧Trứng Slime⟦/1⟧. Có thể dùng chúng trong Nhà Nuôi Slime để ấp nở ra Slime. Hiện có 5 loại ⟦2⟧Trứng Slime⟦/2⟧ nở ra các màu/hoa văn Slime tương ứng: xanh lá, xanh dương, đỏ, tím và vằn.",
+"vi": "Xây dựng Chòi Nuôi Slime sẽ mở khóa khả năng Slime thỉnh thoảng rơi ra ⟦1⟧Trứng Slime⟦/1⟧. Có thể dùng chúng trong Chòi Nuôi Slime để ấp nở ra Slime. Hiện có 5 loại ⟦2⟧Trứng Slime⟦/2⟧ nở ra các màu/hoa văn Slime tương ứng: xanh lá, xanh dương, đỏ, tím và vằn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -182,7 +182,7 @@
 },
 "ba22822b21": {
 "src": "I bet you're growing some interesting crops right now. Dad says a lot of exotic plants grow in the valley this time of year.",
-"vi": "Em cá là lúc này anh/chị đang trồng loại cây gì đó thú vị lắm. Bố bảo tầm này trong năm có nhiều loài thực vật kỳ lạ mọc trong thung lũng.",
+"vi": "Em cá là ngay lúc này anh/chị đang trồng loại cây gì đó thú vị. Bố nói có rất nhiều loài thực vật kỳ lạ mọc trong thung lũng vào quãng thời gian này trong năm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -202,7 +202,7 @@
 },
 "ba273a6b2f": {
 "src": "I found some wild mushrooms over the weekend! I had a huge plate of wild mushrooms and eggs for breakfast today... I'm still full. Keep your nose to the ground and you'll find some mushrooms yourself... I'm sure of it.",
-"vi": "Cuối tuần rồi em hái được một mớ nấm dại! Sáng nay em làm hẳn đĩa nấm xào trứng bự chảng... giờ vẫn còn no. Chịu khó dòm xuống đất là anh/chị cũng tự tìm được nấm thôi... Em đảm bảo.",
+"vi": "Chị tìm được một ít nấm dại trong dịp cuối tuần! Chị nấu một đĩa nấm xào trứng khổng lồ cho bữa sáng nay... đến giờ vẫn còn no. Cứ dí mũi xuống đất là em cũng sẽ tự tìm được nấm thôi... Chị đảm bảo.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -352,7 +352,7 @@
 },
 "ba4c864eef": {
 "src": "The ⟦1⟧Lead Bobber⟦/1⟧ is a ⟦2⟧tackle⟦/2⟧ that helps ⟦3⟧fishing⟦/3⟧ by preventing the bar from bouncing. It can be purchased from ⟦4⟧Willy's Fish Shop⟦/4⟧ for ⟦5/⟧ after reaching ⟦6⟧Fishing level 6⟦/6⟧. It may also randomly appear at the ⟦7⟧Traveling Cart⟦/7⟧ for ⟦8/⟧. It is one of two fishing tackle that cannot be ⟦9⟧crafted⟦/9⟧, along with the ⟦10⟧Curiosity Lure⟦/10⟧.",
-"vi": "⟦1⟧Phao Chì⟦/1⟧ là một loại ⟦2⟧đồ câu⟦/2⟧ hỗ trợ ⟦3⟧câu cá⟦/3⟧ bằng cách ngăn thanh câu bị nảy lên. Có thể mua tại ⟦4⟧Hàng Cá của Willy⟦/4⟧ với giá ⟦5/⟧ sau khi đạt ⟦6⟧Câu Cá cấp 6⟦/6⟧, hoặc xuất hiện ngẫu nhiên tại ⟦7⟧Xe Hàng Lưu Động⟦/7⟧ với giá ⟦8/⟧. Đây là một trong hai loại đồ câu không thể ⟦9⟧chế tạo⟦/9⟧, cùng với ⟦10⟧Mồi Nhử Kỳ Lạ⟦/10⟧.",
+"vi": "⟦1⟧Lưỡi Chì⟦/1⟧ là một loại ⟦2⟧đồ câu⟦/2⟧ hỗ trợ ⟦3⟧câu cá⟦/3⟧ bằng cách ngăn thanh câu bị nảy lên. Có thể mua tại ⟦4⟧Hàng Cá của Willy⟦/4⟧ với giá ⟦5/⟧ sau khi đạt ⟦6⟧Câu Cá cấp 6⟦/6⟧, hoặc xuất hiện ngẫu nhiên tại ⟦7⟧Xe Hàng Lưu Động⟦/7⟧ với giá ⟦8/⟧. Đây là một trong hai loại đồ câu không thể ⟦9⟧chế tạo⟦/9⟧, cùng với ⟦10⟧Mồi Nhử Kỳ Lạ⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -382,7 +382,7 @@
 },
 "ba4eb9a309": {
 "src": "⟦1⟧Tapper⟦/1⟧",
-"vi": "⟦1⟧Vòi Lấy Nhựa⟦/1⟧",
+"vi": "⟦1⟧Chén Hứng Nhựa Cây⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 9,
@@ -424,7 +424,7 @@
 },
 "ba550a8096": {
 "src": "Each time you craft ⟦1⟧Speed-Gro⟦/1⟧ or ⟦2⟧Deluxe Speed-Gro⟦/2⟧, you receive 5 fertilizers.  Each time you craft ⟦3⟧Quality Retaining Soil⟦/3⟧, you receive 2 fertilizers, though crafting just one would still be cheaper than purchasing it.",
-"vi": "Mỗi lần chế tạo ⟦1⟧Phân Bón Nhanh⟦/1⟧ hoặc ⟦2⟧Phân Bón Nhanh Cao Cấp⟦/2⟧ sẽ nhận được 5 gói phân bón. Mỗi lần chế tạo ⟦3⟧Đất Giữ Ẩm Chất Lượng Cao⟦/3⟧ sẽ nhận được 2 gói, dù ngay cả chế tạo một gói cũng đã rẻ hơn mua.",
+"vi": "Mỗi lần chế tạo ⟦1⟧Phân Bón Thúc⟦/1⟧ hoặc ⟦2⟧Phân Bón Thúc Cao Cấp⟦/2⟧ sẽ nhận được 5 gói phân bón. Mỗi lần chế tạo ⟦3⟧Phân Bón Giữ Nước Chất Lượng Cao⟦/3⟧ sẽ nhận được 2 gói, dù ngay cả chế tạo một gói cũng đã rẻ hơn mua.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -434,7 +434,7 @@
 },
 "ba57d07b3a": {
 "src": "Can you feel it? The ocean has a profound healing energy.",
-"vi": "Anh/Chị có cảm nhận được không? Đại dương mang một nguồn năng lượng chữa lành sâu thẳm.",
+"vi": "Em có cảm nhận được không? Đại dương mang một nguồn năng lượng chữa lành sâu thẳm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -525,7 +525,7 @@
 },
 "ba6afe45d8": {
 "src": "In addition to ⟦1⟧Beer⟦/1⟧, players have the ability to craft ⟦2⟧Wheat Flour⟦/2⟧ from Wheat by using a ⟦3⟧Mill⟦/3⟧. Once placed in the mill, one wheat will make one wheat flour. Wheat flour will appear in the box on the right side of the mill the following morning.",
-"vi": "Ngoài ⟦1⟧Bia⟦/1⟧, người chơi có thể xay Lúa Mì thành ⟦2⟧Bột Mì⟦/2⟧ bằng ⟦3⟧Cối Xay⟦/3⟧. Khi cho vào cối xay, một Lúa Mì sẽ tạo ra một Bột Mì. Bột Mì sẽ xuất hiện trong hộp bên phải cối xay vào sáng hôm sau.",
+"vi": "Ngoài ⟦1⟧Bia⟦/1⟧, người chơi có thể xay Lúa Mỳ thành ⟦2⟧Bột Mỳ⟦/2⟧ bằng ⟦3⟧Cối Xay⟦/3⟧. Khi cho vào cối xay, một Lúa Mỳ sẽ tạo ra một Bột Mỳ. Bột Mỳ sẽ xuất hiện trong hộp bên phải cối xay vào sáng hôm sau.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -565,7 +565,7 @@
 },
 "ba6f02a736": {
 "src": "One thing I've learned living here... everyone stares at you if you look different.",
-"vi": "Có một điều em nhận ra khi sống ở đây... cứ hơi khác người một chút là ai cũng nhìn chằm chằm.",
+"vi": "Có một điều em học được khi sống ở đây... ai cũng soi mói anh/chị nếu anh/chị tỏ ra khác biệt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -597,7 +597,7 @@
 },
 "ba73ba50b6": {
 "src": "I'm not sure what this is, yet... but it's fun to turn the old wrench now and then.",
-"vi": "Chưa biết món này sẽ ra hình thù gì... nhưng lâu lâu cầm mỏ lết vặn vẹo cũng vui tay lắm.",
+"vi": "Em cũng chưa biết cái này sẽ thành cái gì... nhưng thỉnh thoảng vặn cái mỏ lết cũ cũng vui.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -637,7 +637,7 @@
 },
 "ba78d5d296": {
 "src": "The ⟦1⟧Decorative Barrel⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that can be purchased for ⟦3/⟧ ⟦4⟧Calico Egg⟦/4⟧s from the ⟦5⟧Calico Egg Merchant⟦/5⟧ at the ⟦6⟧Desert Festival⟦/6⟧. It may be placed anywhere, indoors or out.",
-"vi": "⟦1⟧Thùng Phuy Trang Trí⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể mua với giá ⟦3/⟧ ⟦4⟧Trứng Calico⟦/4⟧ từ ⟦5⟧Thương Nhân Trứng Calico⟦/5⟧ tại ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧. Có thể đặt ở bất cứ đâu, trong nhà lẫn ngoài trời.",
+"vi": "⟦1⟧Thùng Gỗ Trang Trí⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể mua với giá ⟦3/⟧ ⟦4⟧Trứng Calico⟦/4⟧ từ ⟦5⟧Thương Nhân Trứng Calico⟦/5⟧ tại ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧. Có thể đặt ở bất cứ đâu, trong nhà lẫn ngoài trời.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -657,7 +657,7 @@
 },
 "ba7d04a4d5": {
 "src": "Tip-tappa-tip-tappa-tip... I'm starting to feel thirsty.",
-"vi": "Lộp độp... tí tách... Nghe mưa rơi tự dưng em/anh thấy khô cổ rồi đấy.",
+"vi": "Tạch-tách-tách-tách... Em/Anh bắt đầu thấy khát rồi đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -707,7 +707,7 @@
 },
 "ba829c880d": {
 "src": "⟦1⟧Island Obelisk⟦/1⟧",
-"vi": "⟦1⟧Đài Tháp Đảo⟦/1⟧",
+"vi": "⟦1⟧Trụ Đảo⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -789,7 +789,7 @@
 },
 "ba96f0e4af": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Pepper Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Ớt⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Ớt⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -821,7 +821,7 @@
 },
 "ba9ba3c5c8": {
 "src": "Hmm... My nose is telling me that snake spines might be found in the western region of the island.",
-"vi": "Hừm... Trực giác của ta mách bảo rằng xương sống rắn có thể được tìm thấy ở khu vực phía tây của hòn đảo.",
+"vi": "Hừm... Cái mũi của tôi mách bảo rằng xương sống rắn có thể nằm ở phía tây hòn đảo.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -841,7 +841,7 @@
 },
 "ba9d347ead": {
 "src": "⟦1⟧Heater⟦/1⟧s will be destroyed.",
-"vi": "⟦1⟧Máy Sưởi⟦/1⟧ sẽ bị phá hủy.",
+"vi": "⟦1⟧Lò Sưởi⟦/1⟧ sẽ bị phá hủy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -871,7 +871,7 @@
 },
 "baa34db32b": {
 "src": "A summer salad of bread and tomatoes.",
-"vi": "Món salad mùa hè gồm bánh mì và cà chua.",
+"vi": "Món salad mùa hè gồm bánh mỳ và cà chua.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1013,7 +1013,7 @@
 },
 "bac78dfde1": {
 "src": "It's strange, but I often have cravings for pomegranate in the spring.",
-"vi": "Kỳ lạ thật, cứ đến xuân là em/anh lại thèm lựu.",
+"vi": "Thật lạ, nhưng em/anh hay thèm ăn lựu vào mùa xuân.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1063,7 +1063,7 @@
 },
 "bace836154": {
 "src": "⟦1⟧Monster Loot⟦/1⟧ is dropped from slain ⟦2⟧Monsters⟦/2⟧ in ⟦3⟧The Mines⟦/3⟧ and ⟦4⟧Skull Cavern⟦/4⟧.  It can be sold at the ⟦5⟧Adventurer's Guild⟦/5⟧ or by depositing it in the ⟦6⟧Shipping⟦/6⟧ bins.  Monster Loot may also be ⟦7⟧gifted⟦/7⟧ (as an universal disliked or hated gift) or used for ⟦8⟧Crafting⟦/8⟧.",
-"vi": "⟦1⟧Chiến Lợi Phẩm Quái Vật⟦/1⟧ rơi ra khi tiêu diệt ⟦2⟧Quái vật⟦/2⟧ trong ⟦3⟧Hầm Mỏ⟦/3⟧ và ⟦4⟧Hang Đầu Lâu⟦/4⟧. Có thể bán tại ⟦5⟧Hội Thám Hiểm⟦/5⟧ hoặc bỏ vào ⟦6⟧Thùng Vận Chuyển⟦/6⟧. Chiến Lợi Phẩm Quái Vật cũng có thể ⟦7⟧tặng quà⟦/7⟧ (nhưng thuộc nhóm quà không thích hoặc bị ghét chung) hoặc dùng để ⟦8⟧Chế tạo⟦/8⟧.",
+"vi": "⟦1⟧Chiến Lợi Phẩm Quái Vật⟦/1⟧ rơi ra khi tiêu diệt ⟦2⟧Quái vật⟦/2⟧ trong ⟦3⟧Hầm Mỏ⟦/3⟧ và ⟦4⟧Hang Đầu Lâu⟦/4⟧. Có thể bán tại ⟦5⟧Hội Thám Hiểm⟦/5⟧ hoặc bỏ vào ⟦6⟧Thùng Bán Hàng⟦/6⟧. Chiến Lợi Phẩm Quái Vật cũng có thể ⟦7⟧tặng quà⟦/7⟧ (nhưng thuộc nhóm quà không thích hoặc bị ghét chung) hoặc dùng để ⟦8⟧Chế tạo⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1083,7 +1083,7 @@
 },
 "bad0642b7a": {
 "src": "⟦1/⟧ ⟦2⟧Emerald⟦/2⟧ Node",
-"vi": "⟦1/⟧ Mỏ ⟦2⟧Ngọc Lục Bảo⟦/2⟧",
+"vi": "⟦1/⟧ Mỏ ⟦2⟧Lục Bảo⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1115,7 +1115,7 @@
 },
 "bad33dd264": {
 "src": "With the exception of the two highest-value wines, cheeses give the best value compared to the processing time required to age them to iridium quality. The best value wines are included in the table below along with all unique ⟦1⟧cask⟦/1⟧ products.",
-"vi": "Ngoại trừ hai loại rượu có giá trị cao nhất, các loại phô mai mang lại giá trị tốt nhất so với thời gian cần thiết để ủ lên chất lượng iridium. Bảng dưới đây liệt kê các loại rượu có giá trị cao nhất cùng toàn bộ sản phẩm riêng biệt có thể ủ trong ⟦1⟧Thùng Rượu⟦/1⟧.",
+"vi": "Ngoại trừ hai loại rượu có giá trị cao nhất, các loại pho-mát mang lại giá trị tốt nhất so với thời gian cần thiết để ủ lên chất lượng iridium. Bảng dưới đây liệt kê các loại rượu có giá trị cao nhất cùng toàn bộ sản phẩm riêng biệt có thể ủ trong ⟦1⟧Thùng Tô Nô⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1135,7 +1135,7 @@
 },
 "bad67632f2": {
 "src": "Sebastian is good friends with ⟦1⟧Sam⟦/1⟧; the two can be found hanging out at Sam's house or at ⟦2⟧The Stardrop Saloon⟦/2⟧ playing pool. They also stand together at festivals, along with ⟦3⟧Abigail⟦/3⟧.",
-"vi": "Sebastian là bạn thân với ⟦1⟧Sam⟦/1⟧; hai người thường tụ tập ở nhà Sam hoặc chơi bi-a tại ⟦2⟧Quán Rượu Stardrop⟦/2⟧. Họ cũng đứng cùng nhau ở các lễ hội, bên cạnh ⟦3⟧Abigail⟦/3⟧.",
+"vi": "Sebastian là bạn thân với ⟦1⟧Sam⟦/1⟧; hai người thường tụ tập ở nhà Sam hoặc chơi bi-a tại ⟦2⟧Quán Rượu Sao Sa⟦/2⟧. Họ cũng đứng cùng nhau ở các lễ hội, bên cạnh ⟦3⟧Abigail⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1269,7 +1269,7 @@
 },
 "baeccbde79": {
 "src": "Garden Pots placed outside the farm are subject to being destroyed if placed in a villager's path.  See ⟦1⟧⟦2⟧Crafting⟦/2⟧⟦/1⟧ for maps of safe locations.",
-"vi": "Chậu Trồng Cây đặt bên ngoài nông trại có thể bị phá hủy nếu nằm trên đường đi của dân làng. Xem ⟦1⟧⟦2⟧Chế tạo⟦/2⟧⟦/1⟧ để xem bản đồ các vị trí an toàn.",
+"vi": "Chậu Cây đặt bên ngoài nông trại có thể bị phá hủy nếu nằm trên đường đi của dân làng. Xem ⟦1⟧⟦2⟧Chế tạo⟦/2⟧⟦/1⟧ để xem bản đồ các vị trí an toàn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1339,7 +1339,7 @@
 },
 "bafd3d9966": {
 "src": "⟦1⟧Giving ⟦2⟧Complete Breakfast⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧Khi tặng ⟦2⟧Bữa Sáng Thịnh Soạn⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧Khi tặng ⟦2⟧Bữa Sáng Hoàn Chỉnh⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1349,7 +1349,7 @@
 },
 "bafd85566d": {
 "src": "Magma Sprites will fly through walls towards the player at high velocities, dealing damage on hit. They are very common, meaning that they, with their stronger counterparts ⟦1⟧Magma Sparkers⟦/1⟧, can easily swarm a player who is not equipped with a strong enough weapon.",
-"vi": "Ma Trơi Dung Nham bay xuyên tường lao về phía người chơi với tốc độ cao, gây sát thương khi chạm phải. Chúng xuất hiện rất dày đặc, nên cùng với phiên bản mạnh hơn là ⟦1⟧Ma Trơi Tia Lửa⟦/1⟧, chúng dễ dàng áp đảo người chơi nếu không trang bị vũ khí đủ mạnh.",
+"vi": "Tinh Linh Dung Nham bay xuyên tường lao về phía người chơi với tốc độ cao, gây sát thương khi chạm phải. Chúng xuất hiện rất dày đặc, nên cùng với phiên bản mạnh hơn là ⟦1⟧Tinh Linh Tia Lửa⟦/1⟧, chúng dễ dàng áp đảo người chơi nếu không trang bị vũ khí đủ mạnh.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1359,7 +1359,7 @@
 },
 "bafdbe9765": {
 "src": "The ⟦1⟧Tiger Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be obtained as a monster drop from ⟦3⟧Tiger Slimes⟦/3⟧ (0.1% chance).⟦4/⟧",
-"vi": "⟦1⟧Nón Hổ⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể rơi ra từ ⟦3⟧Slime Vằn⟦/3⟧ (tỷ lệ 0,1%).⟦4/⟧",
+"vi": "⟦1⟧Mũ Cọp⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể rơi ra từ ⟦3⟧Slime Cọp⟦/3⟧ (tỷ lệ 0,1%).⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -12,7 +12,7 @@
 },
 "aa01b09fff": {
 "src": "Ghost Crystal is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ with ⟦2⟧Cloth⟦/2⟧ in the feed to create a ⟦3/⟧. It is a gray dye when used in the spool of the Sewing Machine with a dyeable clothing item in the feed.",
-"vi": "Pha Lê Ma được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ cùng ⟦2⟧Vải⟦/2⟧ trong khay nạp để tạo ra ⟦3/⟧. Nó đóng vai trò là thuốc nhuộm màu xám khi đặt vào ống chỉ của Máy May cùng một món trang phục có thể nhuộm trong khay nạp.",
+"vi": "Tinh Thạch Ma được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ cùng ⟦2⟧Vải⟦/2⟧ trong khay nạp để tạo ra ⟦3/⟧. Nó đóng vai trò là thuốc nhuộm màu xám khi đặt vào ống chỉ của Máy May cùng một món trang phục có thể nhuộm trong khay nạp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -32,7 +32,7 @@
 },
 "aa0ae1bd98": {
 "src": "⟦1⟧Cherry Sapling⟦/1⟧",
-"vi": "⟦1⟧Cây Anh Đào Con⟦/1⟧",
+"vi": "⟦1⟧Cây Anh Đào Non⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -63,7 +63,7 @@
 },
 "aa0cfed2ca": {
 "src": "⟦1/⟧ ⟦2⟧Basic Fertilizer⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Phân Bón Cơ Bản⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Phân Bón Thường⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -73,7 +73,7 @@
 },
 "aa0d9ba92c": {
 "src": "⟦1⟧Aquatic Overpopulation:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ may request 10 Lingcod to be caught in ⟦3⟧Winter⟦/3⟧ at the ⟦4⟧Special Orders board⟦/4⟧ outside the ⟦5⟧Mayor's Manor⟦/5⟧ for a reward of gold equivalent to selling the fish and the ⟦6⟧Farm Computer⟦/6⟧ recipe.",
-"vi": "⟦1⟧Bùng Nổ Thủy Sinh:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ có thể yêu cầu câu 10 Cá Lingcod vào ⟦3⟧Mùa Đông⟦/3⟧ trên ⟦4⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/4⟧ bên ngoài ⟦5⟧Dinh Thự Thị Trưởng⟦/5⟧ với phần thưởng là số tiền tương đương giá bán cá cùng công thức ⟦6⟧Máy Tính Nông Trại⟦/6⟧.",
+"vi": "⟦1⟧Bùng Nổ Thủy Sinh:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ có thể yêu cầu câu 10 Cá Tuyết Trâu vào ⟦3⟧Mùa Đông⟦/3⟧ trên ⟦4⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/4⟧ bên ngoài ⟦5⟧Dinh Thự Thị Trưởng⟦/5⟧ với phần thưởng là số tiền tương đương giá bán cá cùng công thức ⟦6⟧Máy Tính Nông Trại⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -165,7 +165,7 @@
 },
 "aa28b020d1": {
 "src": "When you eat certain foods you'll perform better. Eating a 'Farmer's Lunch' will give you the nutrition you need to water and harvest crops better!",
-"vi": "Ăn đúng món thì em sẽ làm việc hiệu quả hơn. Một suất 'Bữa Trưa Nông Dân' sẽ cho em đủ dinh dưỡng để tưới nước và thu hoạch tốt hơn!",
+"vi": "Khi ăn một vài món ăn nhất định em sẽ hoạt động có hiệu quả hơn. Ăn một 'Bữa Trưa Của Nông Dân' sẽ cho em lượng dinh dưỡng cần thiết để tưới nước và thu hoạch nông sản hiệu quả hơn!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -205,7 +205,7 @@
 },
 "aa2d0703e0": {
 "src": "The ⟦1⟧Dragon Tooth⟦/1⟧ is a special item that can be obtained in the ⟦2⟧Volcano Dungeon⟦/2⟧ within the skeletal remains of a dragon or by killing a ⟦3⟧Lava Lurk⟦/3⟧ (15% drop chance). They can also be acquired from a ⟦4⟧Stingray⟦/4⟧ ⟦5⟧Fish Pond⟦/5⟧ with a population of at least 9.",
-"vi": "⟦1⟧Răng Rồng⟦/1⟧ là vật phẩm đặc biệt có thể nhặt trong ⟦2⟧Hầm Ngục Núi Lửa⟦/2⟧ quanh bộ xương rồng hoặc thu được khi tiêu diệt ⟦3⟧Quái Dung Nham⟦/3⟧ (tỷ lệ rơi 15%). Cũng có thể thu được từ ⟦5⟧Ao Cá⟦/5⟧ nuôi ⟦4⟧Cá Đuối Gai⟦/4⟧ có ít nhất 9 con.",
+"vi": "⟦1⟧Răng Rồng⟦/1⟧ là vật phẩm đặc biệt có thể nhặt trong ⟦2⟧Hầm Ngục Núi Lửa⟦/2⟧ quanh bộ xương rồng hoặc thu được khi tiêu diệt ⟦3⟧Quái Rình Dung Nham⟦/3⟧ (tỷ lệ rơi 15%). Cũng có thể thu được từ ⟦5⟧Ao Cá⟦/5⟧ nuôi ⟦4⟧Cá Đuối Gai⟦/4⟧ có ít nhất 9 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -235,7 +235,7 @@
 },
 "aa30f41fad": {
 "src": "⟦1⟧⟦2⟧All Trash⟦/2⟧⟦/1⟧ (except ⟦3⟧Driftwood⟦/3⟧, which is disliked)",
-"vi": "⟦1⟧⟦2⟧Tất cả Rác⟦/2⟧⟦/1⟧ (ngoại trừ ⟦3⟧Gỗ Trôi⟦/3⟧ bị không thích)",
+"vi": "⟦1⟧⟦2⟧Tất cả Rác⟦/2⟧⟦/1⟧ (ngoại trừ ⟦3⟧Gỗ Trôi Giạt⟦/3⟧ bị không thích)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -275,7 +275,7 @@
 },
 "aa359067aa": {
 "src": "Dish O' The Sea is not used in any recipes.",
-"vi": "Món Ăn Biển Cả không được dùng trong bất kỳ công thức nào.",
+"vi": "Đĩa Ăn Của Biển không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -315,7 +315,7 @@
 },
 "aa3d3fa6d1": {
 "src": "Petrified Slime is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Chất Nhờn Hóa Đá không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Slime Bị Hóa Đá không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -325,7 +325,7 @@
 },
 "aa3d904a3e": {
 "src": "Maki Roll! The delicate flavor of the ocean, sealed within a pillowy cloud of ⟦1⟧rice⟦/1⟧. Maybe a bit of wasabi for the adventurous. My mouth is watering as we speak. Oh, how I love sushi...",
-"vi": "Maki Cuộn! Hương vị tinh tế của đại dương gói gọn trong lớp ⟦1⟧cơm⟦/1⟧ mềm xốp như mây. Thêm chút mù tạt wasabi cho ai thích cảm giác mạnh nữa nhé. Tôi đang chảy cả nước miếng đây này. Ôi, tôi mê sushi biết bao...",
+"vi": "Cơm Cuộn Rong Biển! Hương vị tinh tế của đại dương gói gọn trong lớp ⟦1⟧cơm⟦/1⟧ mềm xốp như mây. Thêm chút mù tạt wasabi cho ai thích cảm giác mạnh nữa nhé. Tôi đang chảy cả nước miếng đây này. Ôi, tôi mê sushi biết bao...",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -467,7 +467,7 @@
 },
 "aa4e1cf379": {
 "src": "We wouldn't be able to survive without nature. It's good to remember that.",
-"vi": "Thiếu thiên nhiên thì chúng ta chẳng sống nổi đâu. Nhớ vậy là tốt rồi.",
+"vi": "Chúng ta sẽ không thể tồn tại nếu thiếu thiên nhiên. Hãy ghi nhớ điều đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -528,7 +528,7 @@
 },
 "aa5ad71e8b": {
 "src": "I was reading the newspaper this morning but then I got depressed. It's a rotten world, kid. Keep your head screwed on right and you'll make it through in one piece... That's what my Pappy always used to say. Heh heh heh.",
-"vi": "Sáng nay mở tờ báo ra đọc mà chán hẳn. Đời này mục nát quá, nhóc ạ. Cứ giữ cái đầu tỉnh táo là cháu sẽ bình an vô sự vượt qua tất... Ông già cô hồi xưa toàn dặn thế. Hề hề.",
+"vi": "Sáng nay cô đang ngồi đọc báo thì chợt thấy chán nản quá. Đây là một thế giới sa đọa, nhóc ạ. Hãy cố giữ cái đầu lạnh rồi cháu sẽ toàn mạng vượt qua được thôi... Đó là điều ông già cô vẫn hay nói. Hờ hờ hờ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
@@ -538,7 +538,7 @@
 },
 "aa5eec729b": {
 "src": "Catch ⟦1⟧Ms. Angler⟦/1⟧, ⟦2⟧Glacierfish Jr.⟦/2⟧, ⟦3⟧Son of Crimsonfish⟦/3⟧, ⟦4⟧Radioactive Carp⟦/4⟧, and ⟦5⟧Legend II⟦/5⟧. They can be caught in the same locations as the older generation of fish but the fishing bar is not distinctly marked as it is with the original legendary fish. It does not have to be raining for Legend II to appear, as the original ⟦6⟧Legend⟦/6⟧.",
-"vi": "Câu ⟦1⟧Cá Nàng Câu⟦/1⟧, ⟦2⟧Cá Băng Con⟦/2⟧, ⟦3⟧Con Trai Của Cá Đỏ Thẫm⟦/3⟧, ⟦4⟧Cá Chép Phóng Xạ⟦/4⟧ và ⟦5⟧Cá Huyền Thoại II⟦/5⟧. Chúng có thể câu được tại cùng địa điểm với thế hệ cá cũ nhưng thanh câu cá không có biểu tượng đánh dấu riêng như cá huyền thoại gốc. Không cần trời mưa để Cá Huyền Thoại II xuất hiện như ⟦6⟧Cá Huyền Thoại⟦/6⟧ gốc.",
+"vi": "Câu ⟦1⟧Cô Nàng Lồng Đèn⟦/1⟧, ⟦2⟧Cá Băng Hà Con⟦/2⟧, ⟦3⟧Quý Tử Cá Phi Hồng⟦/3⟧, ⟦4⟧Cá Chép Phóng Xạ⟦/4⟧ và ⟦5⟧Huyền Thoại Đệ Nhị⟦/5⟧. Chúng có thể câu được tại cùng địa điểm với thế hệ cá cũ nhưng thanh câu cá không có biểu tượng đánh dấu riêng như cá huyền thoại gốc. Không cần trời mưa để Huyền Thoại Đệ Nhị xuất hiện như ⟦6⟧Huyền Thoại⟦/6⟧ gốc.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -671,7 +671,7 @@
 },
 "aa7911c3e9": {
 "src": "I think there might be a new species of fungus growing behind my mini-fridge. Ah well, 'tis the season, right?",
-"vi": "Em/Anh nghĩ sau cái tủ lạnh mini đang mọc một loài nấm mới. Thôi kệ, đúng mùa của nó mà, nhỉ?",
+"vi": "Em/Anh nghĩ rằng có thể có một loại nấm mới đang mọc đằng sau tủ lạnh mini của em/anh. À, đây là mùa đó mà nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -712,7 +712,7 @@
 },
 "aa7bc1d320": {
 "src": "Secret Note Sources",
-"vi": "Nguồn nhận Ghi Chú Bí Mật",
+"vi": "Nguồn nhận Mật Thư",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -743,7 +743,7 @@
 },
 "aa7fb7acb4": {
 "src": "Dropped by ⟦1⟧Ghost⟦/1⟧s, ⟦2⟧Squid Kid⟦/2⟧s, or ⟦3⟧Metal Head⟦/3⟧s in ⟦4⟧The Mines⟦/4⟧, or by ⟦5⟧Mummies⟦/5⟧ in the ⟦6⟧Skull Cavern⟦/6⟧; ⟦7⟧Fish Pond⟦/7⟧ product from ⟦8⟧Sunfish⟦/8⟧; buy from ⟦9⟧Krobus⟦/9⟧",
-"vi": "Rơi từ ⟦1⟧Ma⟦/1⟧, ⟦2⟧Mực Con⟦/2⟧ hoặc ⟦3⟧Đầu Sắt⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧, hoặc ⟦5⟧Xác Ướp⟦/5⟧ trong ⟦6⟧Hang Đầu Lâu⟦/6⟧; sản phẩm ⟦7⟧Ao Cá⟦/7⟧ từ ⟦8⟧Cá Hoàng Hôn⟦/8⟧; mua từ ⟦9⟧Krobus⟦/9⟧",
+"vi": "Rơi từ ⟦1⟧Ma⟦/1⟧, ⟦2⟧Mực Con⟦/2⟧ hoặc ⟦3⟧Đầu Sắt⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧, hoặc ⟦5⟧Xác Ướp⟦/5⟧ trong ⟦6⟧Hang Đầu Lâu⟦/6⟧; sản phẩm ⟦7⟧Ao Cá⟦/7⟧ từ ⟦8⟧Cá Thái Dương⟦/8⟧; mua từ ⟦9⟧Krobus⟦/9⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -753,7 +753,7 @@
 },
 "aa805e83ff": {
 "src": "Goat Cheese is not used in any recipes.",
-"vi": "Phô Mai Dê không được dùng trong bất kỳ công thức nào.",
+"vi": "Pho-mát Sữa Dê không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -773,7 +773,7 @@
 },
 "aa84d01f78": {
 "src": "Vincent called. He said he misses me and also to tell you hi.",
-"vi": "Vincent gọi điện đấy. Nó bảo nhớ em/anh, còn nhờ em/anh gửi lời chào tới anh/em nữa.",
+"vi": "Vincent gọi. Nó bảo nhớ em/anh và nhờ em/anh chào anh/em hộ nó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -783,7 +783,7 @@
 },
 "aa88013e69": {
 "src": "The Slime Ball can be right-clicked to release 10 to 21 ⟦1/⟧ items.  Slime balls also have a 33% chance to contain ⟦2⟧Petrified Slime⟦/2⟧.⟦3/⟧",
-"vi": "Có thể nhấp chuột phải vào Khối Chất Nhờn để thu được từ 10 đến 21 ⟦1/⟧. Khối Chất Nhờn cũng có 33% cơ hội chứa ⟦2⟧Chất Nhờn Hóa Đá⟦/2⟧.⟦3/⟧",
+"vi": "Có thể nhấp chuột phải vào Bóng Nhờn để thu được từ 10 đến 21 ⟦1/⟧. Bóng Nhờn cũng có 33% cơ hội chứa ⟦2⟧Slime Bị Hóa Đá⟦/2⟧.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -834,7 +834,7 @@
 },
 "aa9a85dca6": {
 "src": "I've never felt such an overwhelming pride in our community. You've done Pelican Town a great service, [Player].",
-"vi": "Ta chưa từng cảm thấy tự hào đến thế về cộng đồng của mình. Cháu đã làm một việc có ích lớn cho Thị Trấn Pelican đấy, [Tên người chơi].",
+"vi": "Ta chưa bao giờ cảm thấy sự tự hào lớn lao như thế trong cộng đồng chúng ta. Cháu đã làm một việc tuyệt vời cho Thị Trấn Pelican, [Tên người chơi].",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1015,7 +1015,7 @@
 },
 "aab057e013": {
 "src": "I don't actually drink very much myself. I'm mainly doing this to make a living. Although I do enjoy a taste of the Stardew Valley vintage from time to time.",
-"vi": "Thực ra chú không uống được nhiều lắm. Chú làm việc này chủ yếu để kiếm sống thôi. Dù vậy đôi lúc chú cũng thích nhấp một ly vang của Thung Lũng Stardew.",
+"vi": "Thực ra chú không uống được nhiều lắm. Chú làm việc này chủ yếu để kiếm sống thôi. Dù vậy đôi lúc chú cũng thích thưởng thức một ly rượu nho chính vụ của Thung Lũng Stardew.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1035,7 +1035,7 @@
 },
 "aab2527125": {
 "src": "⟦1⟧Corn Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Ngô⟦/1⟧",
+"vi": "⟦1⟧Hạt Ngô⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -1087,7 +1087,7 @@
 },
 "aab9ba65c0": {
 "src": "a detailed analysis of profit using the Keg",
-"vi": "phân tích chi tiết về lợi nhuận khi dùng Thùng Ủ",
+"vi": "phân tích chi tiết về lợi nhuận khi dùng Thùng Chứa",
 "status": "DA_DICH",
 "kind": "param:for.1",
 "n": 3,
@@ -1109,7 +1109,7 @@
 },
 "aabc23dbc6": {
 "src": "River, Mountain Lake, Forest Pond, or Forest Farm; when raining; Fall (or Winter w/ ⟦1⟧Rain Totem⟦/1⟧)",
-"vi": "Sông, Hồ trên núi, Ao trong rừng hoặc Nông Trại Rừng; khi trời mưa; Mùa Thu (hoặc Mùa Đông khi dùng ⟦1⟧Vật Tổ Cầu Mưa⟦/1⟧)",
+"vi": "Sông, Hồ trên núi, Ao trong rừng hoặc Nông Trại Rừng; khi trời mưa; Mùa Thu (hoặc Mùa Đông khi dùng ⟦1⟧Cọc Mưa⟦/1⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1149,7 +1149,7 @@
 },
 "aac8771649": {
 "src": "Hats cannot be sold through the ⟦1⟧Shipping Bin⟦/1⟧, to the ⟦2⟧Hat Mouse⟦/2⟧, or to any store/shop in the game.",
-"vi": "Mũ không thể bán qua ⟦1⟧Thùng Vận Chuyển⟦/1⟧, cho ⟦2⟧Chuột Bán Mũ⟦/2⟧ hay tại bất kỳ cửa hàng nào trong game.",
+"vi": "Mũ không thể bán qua ⟦1⟧Thùng Bán Hàng⟦/1⟧, cho ⟦2⟧Chuột Bán Mũ⟦/2⟧ hay tại bất kỳ cửa hàng nào trong game.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1169,7 +1169,7 @@
 },
 "aac98d7ff0": {
 "src": "This is so mysterious... I love it!",
-"vi": "Chỗ này bí ẩn ghê... Em mê tít luôn!",
+"vi": "Thứ này thật bí ẩn... Em thích nó!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1179,7 +1179,7 @@
 },
 "aaca3f3ac5": {
 "src": "Neither loading a ⟦1⟧Crab Pot⟦/1⟧ with ⟦2⟧Bait⟦/2⟧ nor harvesting it uses any energy, at any skill level.⟦3/⟧",
-"vi": "Việc bỏ ⟦2⟧Mồi⟦/2⟧ vào ⟦1⟧Lồng Cua⟦/1⟧ lẫn thu hoạch từ nó đều không tốn năng lượng ở bất kỳ cấp kỹ năng nào.⟦3/⟧",
+"vi": "Việc bỏ ⟦2⟧Mồi⟦/2⟧ vào ⟦1⟧Bẫy Cua⟦/1⟧ lẫn thu hoạch từ nó đều không tốn năng lượng ở bất kỳ cấp kỹ năng nào.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1199,7 +1199,7 @@
 },
 "aacc925a60": {
 "src": "⟦1⟧Autumn's Bounty⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧. Five Autumn's Bounties are the reward for completing the ⟦5/⟧.",
-"vi": "⟦1⟧Sản Vật Mùa Thu⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến tại căn bếp bên trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Năm phần Sản Vật Mùa Thu là phần thưởng khi hoàn thành ⟦5/⟧.",
+"vi": "⟦1⟧Quà Tặng Mùa Thu⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến tại căn bếp bên trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Năm phần Quà Tặng Mùa Thu là phần thưởng khi hoàn thành ⟦5/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1259,7 +1259,7 @@
 },
 "aad709b053": {
 "src": "Pink Cake is not used in any recipes.",
-"vi": "Bánh Kem Hồng không được dùng trong bất kỳ công thức nào.",
+"vi": "Bánh Hồng không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1289,7 +1289,7 @@
 },
 "aadcc51435": {
 "src": "Hi. Do you need something from me?",
-"vi": "Chào. Anh/Chị có việc gì cần em à?",
+"vi": "Chào. Anh/Chị cần gì từ em à?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1319,7 +1319,7 @@
 },
 "aade33d723": {
 "src": "If the player plans to buy the bus first, it may be more \"rewarding\" to complete the Community Center bundles instead for a total cost of ⟦1/⟧ (vs Joja's price of ⟦2/⟧) and receive 3 ⟦3⟧Chocolate Cake⟦/3⟧s, 30 ⟦4⟧Quality Fertilizer⟦/4⟧s, a ⟦5⟧Lightning Rod⟦/5⟧, and a ⟦6⟧Crystalarium⟦/6⟧.",
-"vi": "Nếu người chơi dự định mở khóa xe buýt trước, hoàn thành các gói tại Nhà Văn Hóa với tổng chi phí ⟦1/⟧ (so với mức giá ⟦2/⟧ của Joja) có thể \"hời\" hơn vì còn nhận thêm 3 ⟦3⟧Bánh Sô-cô-la⟦/3⟧, 30 ⟦4⟧Phân Bón Chất Lượng Cao⟦/4⟧, một ⟦5⟧Cột Thu Lôi⟦/5⟧ và một ⟦6⟧Máy Tạo Pha Lê⟦/6⟧.",
+"vi": "Nếu người chơi dự định mở khóa xe buýt trước, hoàn thành các gói tại Nhà Văn Hóa với tổng chi phí ⟦1/⟧ (so với mức giá ⟦2/⟧ của Joja) có thể \"hời\" hơn vì còn nhận thêm 3 ⟦3⟧Bánh Sô-cô-la⟦/3⟧, 30 ⟦4⟧Phân Bón Chất Lượng Cao⟦/4⟧, một ⟦5⟧Cột Thu Lôi⟦/5⟧ và một ⟦6⟧Máy Sao Chép Ngọc⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1349,7 +1349,7 @@
 },
 "aae26c4a47": {
 "src": "A combination of the Glow and Magnet rings: emits 10 radius circle of light and increases ⟦1/⟧ ⟦2⟧Magnetism⟦/2⟧ by two tiles.",
-"vi": "Kết hợp giữa Nhẫn Phát Sáng và Nhẫn Hút: phát sáng trong bán kính 10 ô và tăng ⟦1/⟧ ⟦2⟧Lực hút⟦/2⟧ thêm hai ô.",
+"vi": "Kết hợp giữa Nhẫn Phát Sáng và Nhẫn Từ Trường: phát sáng trong bán kính 10 ô và tăng ⟦1/⟧ ⟦2⟧Lực hút⟦/2⟧ thêm hai ô.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1359,7 +1359,7 @@
 },
 "aae4221fd5": {
 "src": "I got all this stuff from the surface. I just take it from your people during the night. Hmm? What is this concept you call \"private property\"?",
-"vi": "Đống đồ này tôi lấy hết từ trên mặt đất đấy. Ban đêm tôi cứ lẻn lên lấy của loài người thôi. Hửm? Cái khái niệm mà các vị gọi là \"tài sản riêng\" là cái gì thế?",
+"vi": "Tôi lấy tất cả những thứ này từ trên mặt đất. Tôi cứ lấy chúng từ con người vào ban đêm thôi. Hừm? Cái cậu/cô gọi là \"tài sản riêng\" có nghĩa gì thế?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1399,7 +1399,7 @@
 },
 "aaec0466d2": {
 "src": "On rainy mornings, Penny may offer you ⟦1⟧Large Milk⟦/1⟧, ⟦2⟧Egg⟦/2⟧, ⟦3⟧Mixed Seeds⟦/3⟧, or a ⟦4⟧Geode⟦/4⟧.  On mornings when Penny stays inside all day, she may offer you ⟦5⟧Omelet⟦/5⟧, ⟦6⟧Hashbrowns⟦/6⟧, or ⟦7⟧Pancakes⟦/7⟧ for breakfast. On rainy nights she may offer you dinner:  ⟦8⟧Salmon Dinner⟦/8⟧, ⟦9⟧Crispy Bass⟦/9⟧, ⟦10⟧Fried Eel⟦/10⟧, ⟦11⟧Carp Surprise⟦/11⟧, or ⟦12⟧Vegetable Medley⟦/12⟧.",
-"vi": "Vào những buổi sáng mưa, Penny có thể tặng anh/chị ⟦1⟧Sữa Lớn⟦/1⟧, ⟦2⟧Trứng⟦/2⟧, ⟦3⟧Hạt Giống Hỗn Hợp⟦/3⟧ hoặc một ⟦4⟧Hốc Tinh⟦/4⟧. Vào những buổi sáng Penny ở trong nhà cả ngày, cô có thể làm ⟦5⟧Trứng Chiên⟦/5⟧, ⟦6⟧Khoai Tây Bào⟦/6⟧ hoặc ⟦7⟧Bánh Kếp⟦/7⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối gồm: ⟦8⟧Bữa Tối Cá Hồi⟦/8⟧, ⟦9⟧Cá Vược Giòn⟦/9⟧, ⟦10⟧Lươn Chiên⟦/10⟧, ⟦11⟧Cá Chép Bất Ngờ⟦/11⟧ hoặc ⟦12⟧Rau Thập Cẩm⟦/12⟧.",
+"vi": "Vào những buổi sáng mưa, Penny có thể tặng anh/chị ⟦1⟧Sữa Lớn⟦/1⟧, ⟦2⟧Trứng⟦/2⟧, ⟦3⟧Hạt Giống Tổng Hợp⟦/3⟧ hoặc một ⟦4⟧Hốc Tinh⟦/4⟧. Vào những buổi sáng Penny ở trong nhà cả ngày, cô có thể làm ⟦5⟧Trứng Ốp-lết⟦/5⟧, ⟦6⟧Khoai Tây Chiên⟦/6⟧ hoặc ⟦7⟧Bánh Kếp⟦/7⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối gồm: ⟦8⟧Bữa Tối Cá Hồi⟦/8⟧, ⟦9⟧Cá Vược Chiên Giòn⟦/9⟧, ⟦10⟧Lươn Chiên Giòn⟦/10⟧, ⟦11⟧Cá Chép Bất Ngờ⟦/11⟧ hoặc ⟦12⟧Rau Hầm⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1419,7 +1419,7 @@
 },
 "aaedd92523": {
 "src": "After completing ⟦1⟧Journey of the Prairie King⟦/1⟧, the player has the option to start over in Hard Mode. All upgrades and coins are carried over into the new game, but lives reset to the default \"x3\", and held power-ups are removed. Enemies spawn in greater numbers, some move faster, and each has at least one extra hit point. Additionally, Imps now spawn in every level except boss stages, and extra lives drop far less often.",
-"vi": "Sau khi phá đảo ⟦1⟧Journey of the Prairie King⟦/1⟧, người chơi có tùy chọn chơi lại ở Chế độ Khó. Toàn bộ nâng cấp và xu được giữ nguyên sang lượt chơi mới, nhưng số mạng đặt lại về mặc định \"x3\" và vật phẩm tăng sức mạnh đang giữ bị xóa. Kẻ địch xuất hiện đông hơn, một số di chuyển nhanh hơn và mỗi con có thêm ít nhất một điểm máu. Ngoài ra, Tiểu Quỷ giờ sẽ xuất hiện ở mọi màn trừ màn đấu trùm, và mạng thêm rơi ra ít hơn nhiều.",
+"vi": "Sau khi phá đảo ⟦1⟧Hành Trình Của Vua Thảo Nguyên⟦/1⟧, người chơi có tùy chọn chơi lại ở Chế độ Khó. Toàn bộ nâng cấp và xu được giữ nguyên sang lượt chơi mới, nhưng số mạng đặt lại về mặc định \"x3\" và vật phẩm tăng sức mạnh đang giữ bị xóa. Kẻ địch xuất hiện đông hơn, một số di chuyển nhanh hơn và mỗi con có thêm ít nhất một điểm máu. Ngoài ra, Tiểu Quỷ giờ sẽ xuất hiện ở mọi màn trừ màn đấu trùm, và mạng thêm rơi ra ít hơn nhiều.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1459,7 +1459,7 @@
 },
 "aaf307470c": {
 "src": "This is so much nicer than being cooped up in the clinic all day. I love watching you on the farm... hehe",
-"vi": "Thế này đã hơn hẳn việc chôn chân trong phòng khám cả ngày. Em/Anh thích ngắm anh/em làm việc quanh nông trại... hì hì",
+"vi": "Nơi này tốt hơn việc chôn chân trong trạm xá rất nhiều. Em/Anh thích việc được ngắm anh/em quanh trang trại cả ngày... hehe",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1489,7 +1489,7 @@
 },
 "aafddd63af": {
 "src": "The table below details the chances of hooking fish of a certain size and base quality based on the distance from land and fishing level. Note that this Base Fish Quality does not take into account improvements in quality from perfect catches or from the Quality Bobber. Those adjustments are made after the Base Fish Quality is determined as described in the previous table.",
-"vi": "Bảng dưới đây liệt kê chi tiết tỷ lệ câu được cá ở từng mức kích thước và chất lượng gốc dựa trên khoảng cách từ đất liền và cấp Câu Cá. Lưu ý rằng Chất lượng cá gốc này chưa tính phần nâng bậc từ cú câu hoàn hảo hay từ Phao Câu Chất Lượng. Các điều chỉnh đó được áp dụng sau khi Chất lượng cá gốc đã được xác định như mô tả ở bảng trước.",
+"vi": "Bảng dưới đây liệt kê chi tiết tỷ lệ câu được cá ở từng mức kích thước và chất lượng gốc dựa trên khoảng cách từ đất liền và cấp Câu Cá. Lưu ý rằng Chất lượng cá gốc này chưa tính phần nâng bậc từ cú câu hoàn hảo hay từ Phao Xịn. Các điều chỉnh đó được áp dụng sau khi Chất lượng cá gốc đã được xác định như mô tả ở bảng trước.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

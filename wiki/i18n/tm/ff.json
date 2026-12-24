@@ -31,7 +31,7 @@
 },
 "ff0a331a15": {
 "src": "Note that the chances listed below add up to more than 100% as the Qi Beans (only available during the Quest) and the Bone Fragments (only available during or after completing Gunther's Special Order), indicated with a \"*\", will not stop the process resulting in an additional item spawning. With these removed, any row which does not add to 100% is due to rounding errors as all percentages are shown to 2 decimal places.",
-"vi": "Lưu ý rằng tổng xác suất dưới đây lớn hơn 100% vì Đậu Qi (chỉ xuất hiện trong thời gian làm Nhiệm Vụ) và Mảnh Xương (chỉ xuất hiện trong hoặc sau khi hoàn thành Đơn Đặt Hàng Đặc Biệt của Gunther), được đánh dấu \"*\", không làm dừng quá trình sinh vật phẩm nên tạo thêm một vật phẩm phụ. Khi loại bỏ các mục này, bất kỳ hàng nào không cộng tròn 100% đều do sai số làm tròn vì mọi tỷ lệ được hiển thị tới 2 chữ số thập phân.",
+"vi": "Lưu ý rằng tổng xác suất dưới đây lớn hơn 100% vì Đậu Kỳ (chỉ xuất hiện trong thời gian làm Nhiệm Vụ) và Mảnh Xương (chỉ xuất hiện trong hoặc sau khi hoàn thành Đơn Đặt Hàng Đặc Biệt của Gunther), được đánh dấu \"*\", không làm dừng quá trình sinh vật phẩm nên tạo thêm một vật phẩm phụ. Khi loại bỏ các mục này, bất kỳ hàng nào không cộng tròn 100% đều do sai số làm tròn vì mọi tỷ lệ được hiển thị tới 2 chữ số thập phân.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -83,7 +83,7 @@
 },
 "ff179a5eab": {
 "src": "Traveling to the entrance to the Mines will reset all floors.  Repeatedly farming frozen levels of the Mines, then exiting the mines will allow for repeated farming of Dust Sprites.",
-"vi": "Quay lại lối vào Hầm Mỏ sẽ đặt lại toàn bộ các tầng. Lặp lại việc quét các tầng băng giá của Hầm Mỏ rồi ra khỏi hầm cho phép săn Bồ Hóng liên tục.",
+"vi": "Quay lại lối vào Hầm Mỏ sẽ đặt lại toàn bộ các tầng. Lặp lại việc quét các tầng băng giá của Hầm Mỏ rồi ra khỏi hầm cho phép săn Tinh Linh Bụi liên tục.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -123,7 +123,7 @@
 },
 "ff2621324e": {
 "src": "⟦1⟧Willy⟦/1⟧ requests the player to catch 1 Scorpion Carp during the ⟦2⟧Desert Festival⟦/2⟧ for his ⟦3⟧fishing challenge⟦/3⟧ on Spring 16. The reward is ⟦4/⟧.",
-"vi": "⟦1⟧Willy⟦/1⟧ yêu cầu câu 1 con Cá Chép Bọ Cạp trong ⟦2⟧Lễ Hội Sa Mạc⟦/2⟧ cho ⟦3⟧thử thách câu cá⟦/3⟧ của ông vào ngày 16 Mùa Xuân. Phần thưởng là ⟦4/⟧.",
+"vi": "⟦1⟧Willy⟦/1⟧ yêu cầu câu 1 con Cá Chép Bò Cạp trong ⟦2⟧Lễ Hội Sa Mạc⟦/2⟧ cho ⟦3⟧thử thách câu cá⟦/3⟧ của ông vào ngày 16 Mùa Xuân. Phần thưởng là ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -133,7 +133,7 @@
 },
 "ff276f6c8c": {
 "src": "Extended Family",
-"vi": "Đại Gia Đình",
+"vi": "Mở Rộng Gia Đình",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -163,7 +163,7 @@
 },
 "ff2879a890": {
 "src": "Depending on the farm map selected by the player, different House Plants will appear inside of their starter house or cabin:",
-"vi": "Tùy vào bản đồ nông trại được chọn, các loại Cây Cảnh Nội Thất khác nhau sẽ xuất hiện sẵn bên trong ngôi nhà hoặc nhà chòi khởi đầu:",
+"vi": "Tùy vào bản đồ nông trại được chọn, các loại Cây Cảnh khác nhau sẽ xuất hiện sẵn bên trong ngôi nhà hoặc nhà chòi khởi đầu:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -253,7 +253,7 @@
 },
 "ff3ed38170": {
 "src": "*phew*... Building that slime hutch was a lot of work... I'll need a day at the spa to recuperate!",
-"vi": "*Phù*... Xây cái Nhà Nuôi Slime đó tốn công sức lắm... Cô cần một ngày đi spa để hồi phục mới được!",
+"vi": "*Phù*... Xây cái Chòi Nuôi Slime đó tốn công sức lắm... Cô phải ra Suối Nước Nóng ngâm một ngày cho lại sức mới được!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -263,7 +263,7 @@
 },
 "ff3fda977c": {
 "src": "When consumed, it grants the player +30 ⟦1⟧Max Energy⟦/1⟧ and +0.5 ⟦2⟧Speed⟦/2⟧ for 4m 12s. As a drink, its ⟦3⟧buff⟦/3⟧ stacks with any food buffs (including Max Energy), but replaces any other drink buffs (⟦4⟧i.e.,⟦/4⟧ from ⟦5⟧Coffee⟦/5⟧, ⟦6⟧Ginger Ale⟦/6⟧ or ⟦7⟧Triple Shot Espresso⟦/7⟧).",
-"vi": "Khi uống, Trà Xanh cộng cho người chơi +30 ⟦1⟧Thể Lực Tối Đa⟦/1⟧ và +0.5 ⟦2⟧Tốc độ⟦/2⟧ trong 4 phút 12 giây. Vì là đồ uống, ⟦3⟧hiệu ứng⟦/3⟧ của nó cộng dồn với mọi hiệu ứng từ thức ăn (kể cả Thể Lực Tối Đa), nhưng sẽ thay thế hiệu ứng của các đồ uống khác (⟦4⟧như⟦/4⟧ từ ⟦5⟧Cà Phê⟦/5⟧, ⟦6⟧Bia Gừng⟦/6⟧ hoặc ⟦7⟧Espresso Ba Cú⟦/7⟧).",
+"vi": "Khi uống, Trà Xanh cộng cho người chơi +30 ⟦1⟧Thể Lực Tối Đa⟦/1⟧ và +0.5 ⟦2⟧Tốc độ⟦/2⟧ trong 4 phút 12 giây. Vì là đồ uống, ⟦3⟧hiệu ứng⟦/3⟧ của nó cộng dồn với mọi hiệu ứng từ thức ăn (kể cả Thể Lực Tối Đa), nhưng sẽ thay thế hiệu ứng của các đồ uống khác (⟦4⟧như⟦/4⟧ từ ⟦5⟧Cà-phê⟦/5⟧, ⟦6⟧Bia Gừng⟦/6⟧ hoặc ⟦7⟧Espresso Ba Cú⟦/7⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -348,7 +348,7 @@
 },
 "ff4e2dba14": {
 "src": "Ten Wheat are used in the ⟦1/⟧.",
-"vi": "Cần mười Lúa Mì cho ⟦1/⟧.",
+"vi": "Cần mười Lúa Mỳ cho ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -398,7 +398,7 @@
 },
 "ff5585da08": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Rhubarb Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Đại Hoàng⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Đại Hoàng⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -418,7 +418,7 @@
 },
 "ff59e25374": {
 "src": "All ⟦1⟧Artisan Goods⟦/1⟧ ⟦2⟧(except ⟦3⟧Honey⟦/3⟧, ⟦4⟧Jelly⟦/4⟧, ⟦5/⟧ ⟦6⟧Oil⟦/6⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Hàng thủ công⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Mật Ong⟦/3⟧, ⟦4⟧Thạch⟦/4⟧, ⟦5/⟧ ⟦6⟧Dầu Ăn⟦/6⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Hàng thủ công⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Mật Ong⟦/3⟧, ⟦4⟧Mứt⟦/4⟧, ⟦5/⟧ ⟦6⟧Dầu⟦/6⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -438,7 +438,7 @@
 },
 "ff5d1c1910": {
 "src": "Tigerseye is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Mắt Hổ không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Mắt Cọp không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -458,7 +458,7 @@
 },
 "ff64816c36": {
 "src": "Monster Compendium is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Sách Quái Vật không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Đại Toàn Quái Vật không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -508,7 +508,7 @@
 },
 "ff6c048a67": {
 "src": "The ⟦1⟧Aluminum Can⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Trash Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Lon Nhôm⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có trong ⟦3⟧Danh Mục Rác⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Lon Nhôm⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có trong ⟦3⟧Danh Mục Hàng Rác⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -539,7 +539,7 @@
 },
 "ff7575b102": {
 "src": "A stranger?... Hello. Don't mind me. I just live out here alone.",
-"vi": "Một người lạ mặt...? Xin chào. Đừng để ý đến chú. Chú sống một mình ngoài này thôi.",
+"vi": "Một người lạ mặt?... Xin chào. Đừng để ý đến chú. Chú sống một mình ngoài này thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -599,7 +599,7 @@
 },
 "ff799c3d9c": {
 "src": "Evelyn requests 12 Leeks in the ⟦1⟧\"Gifts for George\"⟦/1⟧ Special Order. The rewards are ⟦2/⟧ and a ⟦3⟧Coffee Maker⟦/3⟧.",
-"vi": "Evelyn yêu cầu 12 cây Hành Ba-rô trong Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Quà Cho George\"⟦/1⟧. Phần thưởng là ⟦2/⟧ và một ⟦3⟧Máy Pha Cà Phê⟦/3⟧.",
+"vi": "Evelyn yêu cầu 12 cây Tỏi Tây trong Đơn Đặt Hàng Đặc Biệt ⟦1⟧\"Món Quà Cho George\"⟦/1⟧. Phần thưởng là ⟦2/⟧ và một ⟦3⟧Máy Pha Cà-phê⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -609,7 +609,7 @@
 },
 "ff7a8791a6": {
 "src": "Umm... I'm not supposed to drink this. Isn't it for adults?",
-"vi": "Ưm... Cháu không được phép uống thứ này đâu. Đây là đồ của người lớn mà, phải không ạ?",
+"vi": "Ưm... Em không được phép uống thứ này đâu. Đây là đồ của người lớn mà, phải không ạ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -649,7 +649,7 @@
 },
 "ff8108a793": {
 "src": "⟦1⟧Pine Tar⟦/1⟧ is a ⟦2⟧Tree⟦/2⟧ sap made from a ⟦3⟧Tapper⟦/3⟧ placed on a ⟦4⟧Pine Tree⟦/4⟧. The process takes ⟦5/⟧, or ⟦6/⟧ with the ⟦7⟧Heavy Tapper⟦/7⟧.",
-"vi": "⟦1⟧Nhựa Thông⟦/1⟧ là một loại nhựa ⟦2⟧cây⟦/2⟧ thu được từ ⟦3⟧Vòi Lấy Nhựa⟦/3⟧ gắn trên ⟦4⟧Cây Thông⟦/4⟧. Quá trình này mất ⟦5/⟧, hoặc ⟦6/⟧ nếu dùng ⟦7⟧Vòi Lấy Nhựa Hạng Nặng⟦/7⟧.",
+"vi": "⟦1⟧Nhựa Thông⟦/1⟧ là một loại nhựa ⟦2⟧cây⟦/2⟧ thu được từ ⟦3⟧Chén Hứng Nhựa Cây⟦/3⟧ gắn trên ⟦4⟧Cây Thông⟦/4⟧. Quá trình này mất ⟦5/⟧, hoặc ⟦6/⟧ nếu dùng ⟦7⟧Chén Hứng Nhựa Cỡ Đại⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -689,7 +689,7 @@
 },
 "ff85fda1ef": {
 "src": "Shad can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is green Shad ⟦2⟧Roe⟦/2⟧.",
-"vi": "Cá Cháy có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sinh sản sau mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng Cá⟦/2⟧ Diếc màu xanh lá.",
+"vi": "Cá Trích Dày Mình có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sinh sản sau mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng Cá⟦/2⟧ Diếc màu xanh lá.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -699,7 +699,7 @@
 },
 "ff86bb836d": {
 "src": "The ⟦1⟧Dwarvish Sentry⟦/1⟧ is an ⟦2⟧enemy⟦/2⟧ found in the ⟦3⟧Volcano Dungeon⟦/3⟧.  It has a 19% chance to spawn from a broken ⟦4⟧metal crate⟦/4⟧.⟦5/⟧",
-"vi": "⟦1⟧Hộ Vệ Người Lùn⟦/1⟧ là một ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧. Chúng có 19% cơ hội xuất hiện khi đập vỡ ⟦4⟧thùng kim loại⟦/4⟧.⟦5/⟧",
+"vi": "⟦1⟧Lính Gác Người Lùn⟦/1⟧ là một ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧. Chúng có 19% cơ hội xuất hiện khi đập vỡ ⟦4⟧thùng kim loại⟦/4⟧.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -729,7 +729,7 @@
 },
 "ff957c329a": {
 "src": "⟦1/⟧ ⟦2⟧Treasure Hunter⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Thợ Săn Kho Báu⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Thợ Săn Báu Vật⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -812,7 +812,7 @@
 },
 "ffaedf02d7": {
 "src": "Quality Retaining Soil can be placed on tilled soil ⟦1⟧before or after⟦/1⟧ planting a seed, or at any stage of crop growth. The chance for retaining water is about 66%.",
-"vi": "Có thể rải Đất Giữ Ẩm Chất Lượng Cao lên đất đã cuốc ⟦1⟧trước hoặc sau⟦/1⟧ khi gieo hạt, hay ở bất kỳ giai đoạn phát triển nào của cây trồng. Tỉ lệ giữ nước khoảng 66%.",
+"vi": "Có thể rải Phân Bón Giữ Nước Chất Lượng Cao lên đất đã cuốc ⟦1⟧trước hoặc sau⟦/1⟧ khi gieo hạt, hay ở bất kỳ giai đoạn phát triển nào của cây trồng. Tỉ lệ giữ nước khoảng 66%.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -844,7 +844,7 @@
 },
 "ffb06c0073": {
 "src": "Oooh! Ooh! I saw another one! I'm counting squirrels.",
-"vi": "Ồ! Ồ! Em vừa thấy thêm một con nữa! Em đang đếm sóc đấy.",
+"vi": "Oooh! Ooh! Em vừa thấy một con nữa! Em đang đếm sóc.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -864,7 +864,7 @@
 },
 "ffb3966fdf": {
 "src": "Since grass stops growing and provides less hay on average in Winter, and farm animals will entirely rely on hay for the whole season, it's advisable to cut as much grass as needed to fill the silo(s) near the end of fall, even if it takes all the grass left on the farm.",
-"vi": "Vì cỏ ngừng mọc và trung bình cho ít cỏ khô hơn vào Mùa Đông, đồng thời vật nuôi phụ thuộc hoàn toàn vào cỏ khô suốt mùa, nên cắt đủ cỏ để đổ đầy Kho Thức Ăn vào cuối Mùa Thu, kể cả khi phải cắt hết cỏ còn lại trên nông trại.",
+"vi": "Vì cỏ ngừng mọc và trung bình cho ít cỏ khô hơn vào Mùa Đông, đồng thời vật nuôi phụ thuộc hoàn toàn vào cỏ khô suốt mùa, nên cắt đủ cỏ để đổ đầy Kho Chứa Cỏ vào cuối Mùa Thu, kể cả khi phải cắt hết cỏ còn lại trên nông trại.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -904,7 +904,7 @@
 },
 "ffb983298d": {
 "src": "The Seed Maker can produce 1-3 seeds of the same variety as the input crop (97.51% chance, average of 2 seeds), 1-4 ⟦1⟧Mixed Seeds⟦/1⟧ (1.99% chance), or 1 packet of ⟦2⟧Ancient Seeds⟦/2⟧ (0.5% chance).",
-"vi": "Máy Tạo Hạt Giống có thể tạo ra 1–3 hạt giống cùng loại với cây đầu vào (tỷ lệ 97,51%, trung bình 2 hạt), 1–4 ⟦1⟧Hạt Giống Hỗn Hợp⟦/1⟧ (tỷ lệ 1,99%) hoặc 1 gói ⟦2⟧Hạt Giống Cổ Đại⟦/2⟧ (tỷ lệ 0,5%).",
+"vi": "Máy Tạo Hạt Giống có thể tạo ra 1–3 hạt giống cùng loại với cây đầu vào (tỷ lệ 97,51%, trung bình 2 hạt), 1–4 ⟦1⟧Hạt Giống Tổng Hợp⟦/1⟧ (tỷ lệ 1,99%) hoặc 1 gói ⟦2⟧Hạt Giống Cổ Đại⟦/2⟧ (tỷ lệ 0,5%).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -944,7 +944,7 @@
 },
 "ffbf11c5ae": {
 "src": "I have a good eye for wild fruit. Some day I'll make you a nice fruit salad.",
-"vi": "Em rất giỏi tìm quả dại. Hôm nào đó em sẽ làm cho anh/chị một đĩa sa-lát trái cây.",
+"vi": "Chị rất giỏi tìm quả dại. Hôm nào đó chị sẽ làm cho em một đĩa sa-lát trái cây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -995,7 +995,7 @@
 },
 "ffc92808ee": {
 "src": "⟦1⟧Retro Dresser⟦/1⟧",
-"vi": "⟦1⟧Tủ Ngăn Kéo Cổ Điển⟦/1⟧",
+"vi": "⟦1⟧Tủ Cổ Điển⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1015,7 +1015,7 @@
 },
 "ffcf08a61e": {
 "src": "All ⟦1⟧Fish⟦/1⟧ ⟦2⟧(except ⟦3⟧Carp⟦/3⟧, ⟦4⟧Catfish⟦/4⟧, ⟦5⟧Lingcod⟦/5⟧, ⟦6⟧Octopus⟦/6⟧, ⟦7⟧Sea Cucumber⟦/7⟧, ⟦8⟧Snail⟦/8⟧, ⟦9⟧Sturgeon⟦/9⟧ ⟦10/⟧ ⟦11⟧Tiger Trout⟦/11⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Cá⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Cá Chép⟦/3⟧, ⟦4⟧Cá Trê⟦/4⟧, ⟦5⟧Cá Lingcod⟦/5⟧, ⟦6⟧Bạch Tuộc⟦/6⟧, ⟦7⟧Hải Sâm⟦/7⟧, ⟦8⟧Ốc Sên⟦/8⟧, ⟦9⟧Cá Tầm⟦/9⟧ ⟦10/⟧ ⟦11⟧Cá Hồi Hổ⟦/11⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Cá⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Cá Chép⟦/3⟧, ⟦4⟧Cá Trê⟦/4⟧, ⟦5⟧Cá Tuyết Trâu⟦/5⟧, ⟦6⟧Bạch Tuộc⟦/6⟧, ⟦7⟧Hải Sâm⟦/7⟧, ⟦8⟧Ốc Sên⟦/8⟧, ⟦9⟧Cá Tầm⟦/9⟧ ⟦10/⟧ ⟦11⟧Cá Hồi Hổ⟦/11⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1045,7 +1045,7 @@
 },
 "ffd7870604": {
 "src": "⟦1⟧Cooking:⟦/1⟧ ⟦2⟧Pink Cake⟦/2⟧, ⟦3⟧Plum Pudding⟦/3⟧⟦4/⟧⟦5⟧Flowers:⟦/5⟧ ⟦6⟧Fairy Rose⟦/6⟧",
-"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Bánh Kem Hồng⟦/2⟧, ⟦3⟧Bánh Pudding Mận⟦/3⟧⟦4/⟧⟦5⟧Hoa:⟦/5⟧ ⟦6⟧Hoa Hồng Tiên⟦/6⟧",
+"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Bánh Hồng⟦/2⟧, ⟦3⟧Bánh Mận⟦/3⟧⟦4/⟧⟦5⟧Hoa:⟦/5⟧ ⟦6⟧Hoa Hồng Tiên⟦/6⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1085,7 +1085,7 @@
 },
 "ffe5feaeca": {
 "src": "The ⟦1⟧Dark Piano⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can be purchased from the ⟦3⟧Desert Trader⟦/3⟧ for 999 ⟦4⟧Coal⟦/4⟧.",
-"vi": "⟦1⟧Đàn Piano Đen⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Có thể đổi tại ⟦3⟧Thương Nhân Sa Mạc⟦/3⟧ với giá 999 ⟦4⟧Than⟦/4⟧.",
+"vi": "⟦1⟧Đàn Piano Đen⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Có thể đổi tại ⟦3⟧Thương Nhân Sa Mạc⟦/3⟧ với giá 999 ⟦4⟧Than Đá⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1095,7 +1095,7 @@
 },
 "ffe73d3a1a": {
 "src": "⟦1⟧250 XP⟦/1⟧ for reading a copy of the ⟦2⟧Woodcutter's Weekly⟦/2⟧ or ⟦3⟧Book Of Stars⟦/3⟧.",
-"vi": "⟦1⟧250 XP⟦/1⟧ khi đọc một cuốn ⟦2⟧Tuần Báo Của Thợ Đốn Củi⟦/2⟧ hoặc ⟦3⟧Sách Ngôi Sao⟦/3⟧.",
+"vi": "⟦1⟧250 XP⟦/1⟧ khi đọc một cuốn ⟦2⟧Tuần Báo Đốn Củi⟦/2⟧ hoặc ⟦3⟧Sách Ngôi Sao⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1145,7 +1145,7 @@
 },
 "ffea294ca0": {
 "src": "It's awful lonely at home all by myself...",
-"vi": "Ở nhà một mình thế này cô đơn quá con ạ...",
+"vi": "Mẹ ở một mình trong cái nhà lưu động đó thật cô đơn quá...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1205,7 +1205,7 @@
 },
 "fff12e763d": {
 "src": "The Far Away Stone can also be sold through the ⟦1⟧Shipping Bin⟦/1⟧ for ⟦2/⟧. It cannot be ⟦3⟧gifted⟦/3⟧ to ⟦4⟧villagers⟦/4⟧.",
-"vi": "Đá Xa Xôi cũng có thể bán qua ⟦1⟧Thùng Vận Chuyển⟦/1⟧ với giá ⟦2/⟧. Không thể ⟦3⟧tặng⟦/3⟧ vật phẩm này cho ⟦4⟧dân làng⟦/4⟧.",
+"vi": "Đá Xa Xôi cũng có thể bán qua ⟦1⟧Thùng Bán Hàng⟦/1⟧ với giá ⟦2/⟧. Không thể ⟦3⟧tặng⟦/3⟧ vật phẩm này cho ⟦4⟧dân làng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1246,7 +1246,7 @@
 },
 "fff50baf71": {
 "src": "⟦1/⟧⟦2/⟧⟦3/⟧⟦4/⟧⟦5/⟧ with ⟦6⟧Rain Totem⟦/6⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3/⟧⟦4/⟧⟦5/⟧ với ⟦6⟧Vật Tổ Cầu Mưa⟦/6⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3/⟧⟦4/⟧⟦5/⟧ với ⟦6⟧Cọc Mưa⟦/6⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1278,7 +1278,7 @@
 },
 "fffbd06346": {
 "src": "Gifting a Void Mayonnaise to the Henchman outside the ⟦1⟧Witch's Hut⟦/1⟧ will allow players to pass during the quest ⟦2⟧Goblin Problem⟦/2⟧.",
-"vi": "Tặng một lọ Mayonnaise Hư Không cho Tay Sai bên ngoài ⟦1⟧Lều Mụ Phù Thủy⟦/1⟧ sẽ cho phép người chơi đi qua trong nhiệm vụ ⟦2⟧Vấn Đề Yêu Tinh⟦/2⟧.",
+"vi": "Tặng một lọ Sốt Mayonnaise Hư Không cho Tay Sai bên ngoài ⟦1⟧Lều Mụ Phù Thủy⟦/1⟧ sẽ cho phép người chơi đi qua trong nhiệm vụ ⟦2⟧Vấn Đề Yêu Tinh⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

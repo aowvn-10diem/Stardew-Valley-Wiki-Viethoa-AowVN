@@ -71,7 +71,7 @@
 },
 "e2108c6cf8": {
 "src": "If the player has the Parrot Egg equipped while talking to the ⟦1⟧Pirate Cove⟦/1⟧ bartender on ⟦2⟧Ginger Island⟦/2⟧, they will receive one free ⟦3⟧Mead⟦/3⟧. This can be done once per night.",
-"vi": "Nếu người chơi đang trang bị Trứng Vẹt khi trò chuyện với người pha chế tại ⟦1⟧Vịnh Hải Tặc⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧, sẽ nhận được một ly ⟦3⟧Rượu Mật⟦/3⟧ miễn phí. Có thể thực hiện một lần mỗi đêm.",
+"vi": "Nếu người chơi đang trang bị Trứng Vẹt khi trò chuyện với người pha chế tại ⟦1⟧Vịnh Cướp Biển⟦/1⟧ trên ⟦2⟧Đảo Gừng⟦/2⟧, sẽ nhận được một ly ⟦3⟧Rượu Mật⟦/3⟧ miễn phí. Có thể thực hiện một lần mỗi đêm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -111,7 +111,7 @@
 },
 "e21d9ac487": {
 "src": "It would be nice if the townspeople could accept me for who I am. I like living out here in the open air. That's what they don't understand.",
-"vi": "Giá mà bà con trong thị trấn chấp nhận con người thật của chú thì hay biết mấy. Chú thích sống giữa trời đất thế này. Đó là điều họ chẳng thể hiểu được.",
+"vi": "Giá mà người dân trong thị trấn chấp nhận chú là chú thì tốt. Chú thích sống ngoài trời thế này. Đó là điều họ không hiểu được.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "e223c18c56": {
 "src": "Oh, hey. Taking a break from work?",
-"vi": "Ơ, anh/chị đó hả? Đang nghỉ giải lao à?",
+"vi": "Ơ, này. Anh/Chị đang nghỉ giải lao à?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -181,7 +181,7 @@
 },
 "e23317efdb": {
 "src": "It looks very fashionable.",
-"vi": "Trông rất thời thượng.",
+"vi": "Trông rất hợp thời trang.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -191,7 +191,7 @@
 },
 "e235bac1be": {
 "src": "Alternatively, the player may choose to use ⟦1⟧Wild Bait⟦/1⟧ for a chance to get two squids from one catch, as both contribute towards the catch count.",
-"vi": "Ngoài ra, người chơi có thể chọn dùng ⟦1⟧Mồi Hoang Dã⟦/1⟧ để có cơ hội câu được hai con mực trong một lần, vì cả hai con đều được tính vào bộ đếm.",
+"vi": "Ngoài ra, người chơi có thể chọn dùng ⟦1⟧Mồi Vạn Năng⟦/1⟧ để có cơ hội câu được hai con mực trong một lần, vì cả hai con đều được tính vào bộ đếm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -211,7 +211,7 @@
 },
 "e23801bc8b": {
 "src": "⟦1⟧Daffodil⟦/1⟧ (10)",
-"vi": "⟦1⟧Hoa Thủy Tiên⟦/1⟧ (10)",
+"vi": "⟦1⟧Thủy Tiên⟦/1⟧ (10)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -231,7 +231,7 @@
 },
 "e23d79ff64": {
 "src": "Hey... something smells good, like pizza.",
-"vi": "Ê... có mùi gì thơm lừng thế, giống mùi pizza.",
+"vi": "Này... có gì thơm quá, giống mùi pizza.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -251,7 +251,7 @@
 },
 "e2454fb5d1": {
 "src": "One of these days I'll have to do your portrait.",
-"vi": "Hôm nào em phải vẽ chân dung cho mình mới được.",
+"vi": "Em sẽ vẽ một bức chân dung về anh/chị, vào một ngày nào đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -271,7 +271,7 @@
 },
 "e250d811d0": {
 "src": "Hey, did you have a good day? I'm sure tomorrow will be even better.",
-"vi": "Anh/Em về rồi à! Hôm nay mọi chuyện ổn chứ? Em/Anh đảm bảo ngày mai sẽ còn tốt hơn nữa cơ.",
+"vi": "Này, hôm nay mọi chuyện ổn chứ? Em/Anh đảm bảo ngày mai sẽ còn tốt hơn nữa cơ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -311,7 +311,7 @@
 },
 "e253623bab": {
 "src": "⟦1⟧Lightning Rod⟦/1⟧ (x5), ⟦2⟧Monster Musk⟦/2⟧ (x30), ⟦3⟧Dark Sign⟦/3⟧ (x5)",
-"vi": "⟦1⟧Cột Thu Lôi⟦/1⟧ (x5), ⟦2⟧Xạ Hương Quái Vật⟦/2⟧ (x30), ⟦3⟧Biển Báo Đen⟦/3⟧ (x5)",
+"vi": "⟦1⟧Cột Thu Lôi⟦/1⟧ (x5), ⟦2⟧Nước Hoa Quái Vật⟦/2⟧ (x30), ⟦3⟧Biển Tối Màu⟦/3⟧ (x5)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -321,7 +321,7 @@
 },
 "e25474df43": {
 "src": "The ⟦1⟧Puzzle Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Bàn Ghép Hình⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
+"vi": "⟦1⟧Bàn Câu Đố⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -331,7 +331,7 @@
 },
 "e2547856d1": {
 "src": "Monster Musk can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2/⟧ ⟦3⟧Dark Highlight Shirt⟦/3⟧. It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a purple dye at the dye pots located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧. It can also be used as a purple dye when used in the spool of the Sewing Machine with a dyeable clothing item in the feed.",
-"vi": "Xạ Hương Quái Vật có thể dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Sọc Sáng Tối⟦/3⟧ có thể nhuộm màu. Nó cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm màu tím tại các bình nhuộm ở nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧. Ngoài ra còn có thể dùng làm thuốc nhuộm tím khi đặt vào ống chỉ của Máy May cùng một trang phục có thể nhuộm ở khay nguyên liệu.",
+"vi": "Nước Hoa Quái Vật có thể dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Sọc Sáng Tối⟦/3⟧ có thể nhuộm màu. Nó cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm màu tím tại các bình nhuộm ở nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧. Ngoài ra còn có thể dùng làm thuốc nhuộm tím khi đặt vào ống chỉ của Máy May cùng một trang phục có thể nhuộm ở khay nguyên liệu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -351,7 +351,7 @@
 },
 "e25ab97ee7": {
 "src": "The morning after reading the scroll, the player will receive a letter from the ⟦1⟧Wizard⟦/1⟧ saying he has information about the \"rat problem\" and that the player should pay him a visit.  Reading this letter unlocks the ⟦2⟧\"Meet the Wizard\" quest⟦/2⟧.  Visiting the Wizard at ⟦3⟧his tower⟦/3⟧ in the west of ⟦4⟧Cindersap Forest⟦/4⟧ will trigger a cutscene during which the Wizard gives the player a potion that grants the ⟦5⟧Forest Magic⟦/5⟧ power, allowing the player to read the language of the Junimos.",
-"vi": "Sáng hôm sau khi đọc cuộn giấy, người chơi sẽ nhận được thư từ ⟦1⟧Phù Thủy⟦/1⟧ nói rằng ông có thông tin về \"Vấn Đề Chuột\" và mời người chơi đến gặp. Đọc bức thư này mở khóa nhiệm vụ ⟦2⟧\"Gặp Gỡ Phù Thủy\"⟦/2⟧. Đến thăm Phù Thủy tại ⟦3⟧tháp của ông⟦/3⟧ ở phía tây ⟦4⟧Rừng Cindersap⟦/4⟧ sẽ kích hoạt một đoạn cắt cảnh, trong đó Phù Thủy cho người chơi uống một lọ thuốc ban năng lực ⟦5⟧Phép Thuật Rừng⟦/5⟧, giúp đọc được ngôn ngữ của các Junimo.",
+"vi": "Sáng hôm sau khi đọc cuộn giấy, người chơi sẽ nhận được thư từ ⟦1⟧Phù Thủy⟦/1⟧ nói rằng ông có thông tin về \"Vấn Đề \"Chuột\"\" và mời người chơi đến gặp. Đọc bức thư này mở khóa nhiệm vụ ⟦2⟧\"Gặp Gỡ Phù Thủy\"⟦/2⟧. Đến thăm Phù Thủy tại ⟦3⟧tháp của ông⟦/3⟧ ở phía tây ⟦4⟧Rừng Cindersap⟦/4⟧ sẽ kích hoạt một đoạn cắt cảnh, trong đó Phù Thủy cho người chơi uống một lọ thuốc ban năng lực ⟦5⟧Phép Thuật Rừng⟦/5⟧, giúp đọc được ngôn ngữ của các Junimo.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -441,7 +441,7 @@
 },
 "e267f48f33": {
 "src": "⟦1⟧Rabbit⟦/1⟧s, ⟦2⟧Serpent⟦/2⟧ drop in ⟦3⟧Skull Cavern⟦/3⟧ (0.8%)",
-"vi": "⟦1⟧Thỏ⟦/1⟧, rơi từ ⟦2⟧Rắn Bay⟦/2⟧ trong ⟦3⟧Hang Đầu Lâu⟦/3⟧ (0,8%)",
+"vi": "⟦1⟧Thỏ⟦/1⟧, rơi từ ⟦2⟧Rồng⟦/2⟧ trong ⟦3⟧Hang Đầu Lâu⟦/3⟧ (0,8%)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -461,7 +461,7 @@
 },
 "e26a958a4e": {
 "src": "When I woke up I heard dripping from somewhere... I think the roof might be leaking. In the old days, George would've scampered right up and fixed it... *sigh*",
-"vi": "Lúc tỉnh dậy bà nghe thấy tiếng nước nhỏ giọt... Chắc mái nhà bị dột rồi. Ngày trước, ông George đã thoăn thoắt trèo lên mái sửa ngay rồi... *thở dài*",
+"vi": "Khi tỉnh dậy bà nghe thấy tiếng nước nhỏ giọt... Bà nghĩ chắc mái nhà bị dột rồi. Ngày trước, ông George sẽ lao lên đó và sửa nó lại ngay... *thở dài*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -481,7 +481,7 @@
 },
 "e26c946b96": {
 "src": "The ⟦1⟧Slingshot⟦/1⟧ is a ⟦2⟧slingshot weapon⟦/2⟧ that can be obtained from the chest on floor 40 of ⟦3⟧The Mines⟦/3⟧. After that, it can be purchased at the Adventurer's Guild for ⟦4/⟧. Despite its description, many items other than ⟦5⟧Stone⟦/5⟧ can be used as Slingshot ammunition.",
-"vi": "⟦1⟧Ná Cao Su⟦/1⟧ là một loại ⟦2⟧vũ khí Ná Cao Su⟦/2⟧ có thể lấy từ rương ở tầng 40 của ⟦3⟧Hầm Mỏ⟦/3⟧. Sau đó, có thể mua tại Hội Thám Hiểm với giá ⟦4/⟧. Dù phần mô tả ghi khác, nhiều vật phẩm ngoài ⟦5⟧Đá⟦/5⟧ vẫn dùng được làm đạn cho Ná Cao Su.",
+"vi": "⟦1⟧Súng Cao Su⟦/1⟧ là một loại ⟦2⟧vũ khí Súng Cao Su⟦/2⟧ có thể lấy từ rương ở tầng 40 của ⟦3⟧Hầm Mỏ⟦/3⟧. Sau đó, có thể mua tại Hội Thám Hiểm với giá ⟦4/⟧. Dù phần mô tả ghi khác, nhiều vật phẩm ngoài ⟦5⟧Đá⟦/5⟧ vẫn dùng được làm đạn cho Súng Cao Su.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -502,7 +502,7 @@
 },
 "e26df72913": {
 "src": "⟦1⟧Dolomite⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Magma Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.  A ⟦5⟧Coral⟦/5⟧ ⟦6⟧Fish Pond⟦/6⟧ may produce 1 Dolomite when the population of the pond reaches 9.",
-"vi": "⟦1⟧Dolomit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Dung Nham⟦/3⟧ và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧. Một ⟦6⟧Ao Cá⟦/6⟧ nuôi ⟦5⟧San Hô⟦/5⟧ có thể sản xuất 1 Dolomit khi số lượng trong ao đạt 9.",
+"vi": "⟦1⟧Dolomit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Lửa⟦/3⟧ và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧. Một ⟦6⟧Ao Cá⟦/6⟧ nuôi ⟦5⟧San Hô⟦/5⟧ có thể sản xuất 1 Dolomit khi số lượng trong ao đạt 9.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -512,7 +512,7 @@
 },
 "e26f2ec71a": {
 "src": "Vincent hates going to the doctor more than anything, but he'll just have to deal with it.",
-"vi": "Vincent sợ đi khám bác sĩ nhất trên đời, nhưng đành phải chịu thôi.",
+"vi": "Vincent ghét đến gặp bác sĩ hơn bất cứ điều gì, nhưng nó sẽ phải chấp nhận thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -612,7 +612,7 @@
 },
 "e280da76ae": {
 "src": "The ⟦1⟧Oak Dresser⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Tủ Ngăn Kéo Gỗ Sồi⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
+"vi": "⟦1⟧Tủ Gỗ Sồi⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -663,7 +663,7 @@
 },
 "e2874125a8": {
 "src": "Bread is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Bánh Mì không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Bánh Mỳ không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -703,7 +703,7 @@
 },
 "e28b2575bf": {
 "src": "⟦1⟧Driftwood⟦/1⟧ is a type of ⟦2⟧trash⟦/2⟧ that can be caught when fishing during all seasons, in any location, using either a ⟦3⟧Fishing Pole⟦/3⟧ or a ⟦4⟧Crab Pot⟦/4⟧. Also, any crab pot fish may produce Driftwood when placed in a ⟦5⟧Fish Pond⟦/5⟧. It can also be gifted by a ⟦6⟧pet⟦/6⟧ cat or dog with max ⟦7⟧friendship⟦/7⟧.",
-"vi": "⟦1⟧Gỗ Trôi⟦/1⟧ là một loại ⟦2⟧rác⟦/2⟧ có thể câu được vào mọi mùa, ở bất kỳ địa điểm nào bằng ⟦3⟧Cần Câu⟦/3⟧ hoặc ⟦4⟧Lồng Cua⟦/4⟧. Ngoài ra, mọi loài bắt từ Lồng Cua đều có thể tạo ra Gỗ Trôi khi nuôi trong ⟦5⟧Ao Cá⟦/5⟧. Vật phẩm cũng có thể được mèo hoặc chó ⟦6⟧thú cưng⟦/6⟧ tặng khi đạt tối đa ⟦7⟧độ thân thiện⟦/7⟧.",
+"vi": "⟦1⟧Gỗ Trôi Giạt⟦/1⟧ là một loại ⟦2⟧rác⟦/2⟧ có thể câu được vào mọi mùa, ở bất kỳ địa điểm nào bằng ⟦3⟧Cần Câu⟦/3⟧ hoặc ⟦4⟧Bẫy Cua⟦/4⟧. Ngoài ra, mọi loài bắt từ Bẫy Cua đều có thể tạo ra Gỗ Trôi Giạt khi nuôi trong ⟦5⟧Ao Cá⟦/5⟧. Vật phẩm cũng có thể được mèo hoặc chó ⟦6⟧thú cưng⟦/6⟧ tặng khi đạt tối đa ⟦7⟧độ thân thiện⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -713,7 +713,7 @@
 },
 "e28e3072bb": {
 "src": "I've realized I'm happier by myself. So just leave me be.",
-"vi": "Tôi nhận ra mình hạnh phúc hơn khi ở một mình. Nên xin đừng làm phiền tôi nữa.",
+"vi": "Em đã nhận ra em hạnh phúc hơn khi sống một mình. Thế nên hãy để em được yên.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -775,7 +775,7 @@
 },
 "e2966acb14": {
 "src": "Basic stats (HP, damage, defense, speed, and XP) can be found in ⟦1⟧Content\\Data\\Monsters.xnb⟦/1⟧, ⟦2⟧MineShaft::getMonsterForThisLevel⟦/2⟧ and the constructor for ⟦3⟧Bat⟦/3⟧ in the game code.",
-"vi": "Các chỉ số cơ bản (máu, sát thương, phòng thủ, tốc độ và XP) có thể xem trong ⟦1⟧Content\\Data\\Monsters.xnb⟦/1⟧, ⟦2⟧MineShaft::getMonsterForThisLevel⟦/2⟧ và hàm khởi tạo của ⟦3⟧Bat⟦/3⟧ trong mã nguồn trò chơi.",
+"vi": "Các chỉ số cơ bản (máu, sát thương, phòng thủ, tốc độ và XP) có thể xem trong ⟦1⟧Content\\Data\\Monsters.xnb⟦/1⟧, ⟦2⟧MineShaft::getMonsterForThisLevel⟦/2⟧ và hàm khởi tạo của ⟦3⟧Dơi⟦/3⟧ trong mã nguồn trò chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -785,7 +785,7 @@
 },
 "e299c9ca9b": {
 "src": "I loved playing in the snow when I was a kid. The great thing about being a mother is that I get to enjoy it again.",
-"vi": "Hồi bé cô mê nghịch tuyết lắm. Làm mẹ rồi thích nhất là lại được cùng con tận hưởng niềm vui ấy thêm lần nữa.",
+"vi": "Cô thích nghịch tuyết khi còn bé. Một điều tuyệt vời khi làm mẹ là cô có thể làm thế một lần nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -815,7 +815,7 @@
 },
 "e2a5537d31": {
 "src": "⟦1/⟧ ⟦2⟧Marnie⟦/2⟧ likes ⟦3⟧Stardew Valley Almanac⟦/3⟧.",
-"vi": "⟦1/⟧ ⟦2⟧Marnie⟦/2⟧ thích ⟦3⟧Niên Giám Stardew Valley⟦/3⟧.",
+"vi": "⟦1/⟧ ⟦2⟧Marnie⟦/2⟧ thích ⟦3⟧Niên Giám Thung Lũng Stardew⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -875,7 +875,7 @@
 },
 "e2ae1bb271": {
 "src": "Flute Block is not used in any ⟦1⟧tailoring⟦/1⟧ or ⟦2⟧dyeing⟦/2⟧.",
-"vi": "Khối Sáo không được dùng trong bất kỳ hoạt động ⟦1⟧may vá⟦/1⟧ hay ⟦2⟧nhuộm màu⟦/2⟧ nào.",
+"vi": "Gạch Sáo không được dùng trong bất kỳ hoạt động ⟦1⟧may vá⟦/1⟧ hay ⟦2⟧nhuộm màu⟦/2⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -915,7 +915,7 @@
 },
 "e2bb4318ae": {
 "src": "Chanterelle is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Nấm Chanterelle không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Nấm Mồng Gà không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -935,7 +935,7 @@
 },
 "e2be39a369": {
 "src": "⟦1⟧All ⟦2⟧Universal Dislikes⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Ancient Doll⟦/4⟧, ⟦5⟧Clay⟦/5⟧, ⟦6⟧Fairy Box⟦/6⟧, ⟦7⟧Strange Doll (green)⟦/7⟧, ⟦8/⟧ ⟦9⟧Strange Doll (yellow)⟦/9⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Không thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Búp Bê Cổ⟦/4⟧, ⟦5⟧Đất Sét⟦/5⟧, ⟦6⟧Hộp Tiên⟦/6⟧, ⟦7⟧Búp Bê Lạ (xanh lá)⟦/7⟧, ⟦8/⟧ ⟦9⟧Búp Bê Lạ (vàng)⟦/9⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Không thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Búp Bê Cổ⟦/4⟧, ⟦5⟧Đất Sét⟦/5⟧, ⟦6⟧Hộp Tiên⟦/6⟧, ⟦7⟧Con Búp Bê Kỳ Lạ (xanh lá)⟦/7⟧, ⟦8/⟧ ⟦9⟧Con Búp Bê Kỳ Lạ (vàng)⟦/9⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -945,7 +945,7 @@
 },
 "e2bf9357c7": {
 "src": "Our vibrational energies are perfectly in tune. Can't you feel it?",
-"vi": "Tần số năng lượng của hai đứa mình hòa nhịp hoàn hảo luôn. Anh/Chị có cảm nhận được không?",
+"vi": "Năng lượng rung động của chúng ta hoàn toàn đồng điệu. Anh/Chị không cảm thấy thế sao?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -985,7 +985,7 @@
 },
 "e2c67ad634": {
 "src": "Cryptic Note",
-"vi": "Ghi Chú Bí Ẩn",
+"vi": "Mẩu Giấy Bí Ẩn",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -995,7 +995,7 @@
 },
 "e2c7750962": {
 "src": "Coconuts are used to construct ⟦1⟧Desert Obelisk⟦/1⟧s purchased from the ⟦2⟧Wizard's Tower⟦/2⟧.",
-"vi": "Dừa được dùng để xây dựng ⟦1⟧Đài Tháp Sa Mạc⟦/1⟧ mua tại ⟦2⟧Tháp Phù Thủy⟦/2⟧.",
+"vi": "Dừa được dùng để xây dựng ⟦1⟧Trụ Sa Mạc⟦/1⟧ mua tại ⟦2⟧Tháp Phù Thủy⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1065,7 +1065,7 @@
 },
 "e2d4fc5be2": {
 "src": "Oak Resin is one of the options for the ⟦1/⟧.",
-"vi": "Nhựa Gỗ Sồi là một trong các lựa chọn cho ⟦1/⟧.",
+"vi": "Nhựa Sồi là một trong các lựa chọn cho ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1095,7 +1095,7 @@
 },
 "e2d63fbf36": {
 "src": "⟦1⟧Trees⟦/1⟧ • ⟦2⟧Carpenter's Shop⟦/2⟧ • ⟦3⟧Bookseller⟦/3⟧ • ⟦4⟧Fishing Treasure Chest⟦/4⟧ • ⟦5⟧Woodskip⟦/5⟧ ⟦6⟧Fish Pond⟦/6⟧ • ⟦7⟧Wood Chipper⟦/7⟧",
-"vi": "⟦1⟧Cây cối⟦/1⟧ • ⟦2⟧Cửa Hàng Mộc⟦/2⟧ • ⟦3⟧Người Bán Sách⟦/3⟧ • ⟦4⟧Rương Báu Câu Cá⟦/4⟧ • ⟦6⟧Ao Cá⟦/6⟧ ⟦5⟧Cá Gỗ⟦/5⟧ • ⟦7⟧Máy Băm Gỗ⟦/7⟧",
+"vi": "⟦1⟧Cây cối⟦/1⟧ • ⟦2⟧Cửa Hàng Mộc⟦/2⟧ • ⟦3⟧Người Bán Sách⟦/3⟧ • ⟦4⟧Rương Báu Câu Cá⟦/4⟧ • ⟦6⟧Ao Cá⟦/6⟧ ⟦5⟧Cá Nhảy⟦/5⟧ • ⟦7⟧Máy Băm Gỗ⟦/7⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -1145,7 +1145,7 @@
 },
 "e2e2e1d270": {
 "src": "⟦1⟧George⟦/1⟧ needs a ⟦2⟧hot pepper⟦/2⟧ to soothe his aching knee.",
-"vi": "Ông ⟦1⟧George⟦/1⟧ cần một quả ⟦2⟧Ớt Cay⟦/2⟧ để xoa dịu cái đầu gối đang đau nhức.",
+"vi": "Ông ⟦1⟧George⟦/1⟧ cần một quả ⟦2⟧Ớt Hiểm⟦/2⟧ để xoa dịu cái đầu gối đang đau nhức.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1178,7 +1178,7 @@
 },
 "e2e93ec533": {
 "src": "⟦1⟧Roasted Hazelnuts⟦/1⟧",
-"vi": "⟦1⟧Hạt Phỉ Rang⟦/1⟧",
+"vi": "⟦1⟧Hạt Phỉ Nướng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1212,7 +1212,7 @@
 },
 "e2ee4e766b": {
 "src": "⟦1⟧Pale Broth⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Nước Hầm Nhạt⟦/1⟧",
+"vi": "Công thức ⟦1⟧Nước Cốt Nhạt⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1262,7 +1262,7 @@
 },
 "e2f2b0a423": {
 "src": "Today, I'm going to continue writing my new novel. What better place than our wonderful farm? This is perfect.",
-"vi": "Hôm nay em/anh sẽ viết tiếp cuốn tiểu thuyết mới. Còn nơi nào tuyệt hơn nông trại của mình chứ? Hoàn hảo.",
+"vi": "Em/Anh sẽ viết tiếp cuốn tiểu thuyết mới. Còn nơi nào tuyệt vời hơn nông trại của chúng ta chứ? Nơi này thật hoàn hảo.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

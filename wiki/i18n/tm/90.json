@@ -1,7 +1,7 @@
 {
 "900414f4d7": {
 "src": "An Omni Geode can contain any of the 41 ⟦1⟧Geode Minerals⟦/1⟧ in the game. Each has a 31/2750 chance to appear.",
-"vi": "Một viên Hốc Tinh Vạn Năng có thể chứa bất kỳ loại nào trong số 41 ⟦1⟧Khoáng sản Hốc Tinh⟦/1⟧ của trò chơi. Mỗi loại có tỷ lệ xuất hiện là 31/2750.",
+"vi": "Một viên Hốc Tinh Toàn Năng có thể chứa bất kỳ loại nào trong số 41 ⟦1⟧Khoáng sản Hốc Tinh⟦/1⟧ của trò chơi. Mỗi loại có tỷ lệ xuất hiện là 31/2750.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -11,7 +11,7 @@
 },
 "90075db3c6": {
 "src": "⟦1⟧Tropiclip⟦/1⟧",
-"vi": "⟦1⟧Kẹp Nhiệt Đới⟦/1⟧",
+"vi": "⟦1⟧Kẹp Tóc Nhiệt Đới⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -72,7 +72,7 @@
 },
 "9011f1a10a": {
 "src": "Oh! I'm sorry... I, er... have plans to ask someone else.",
-"vi": "Ôi! Anh xin lỗi... Anh, ơ... anh đã hẹn mời người khác nhảy rồi.",
+"vi": "Ồ! Tiếc quá... anh, ờ... có ý định mời người khác rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -82,7 +82,7 @@
 },
 "9012c54fa5": {
 "src": "Buh... sometimes life feels like a slow, gray blur... know what I mean?",
-"vi": "Hự... đôi khi cuộc đời cứ như một mảng xám xịt lờ mờ trôi qua chậm chạp... Anh/Em hiểu ý em/anh chứ?",
+"vi": "Hừm... đôi khi cuộc sống có vẻ ảm đạm thật... em/anh sẽ lên AowVN kiếm gì đó hay ho, anh/em có cần gì không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -92,7 +92,7 @@
 },
 "9017f7e8ae": {
 "src": "⟦1⟧Cooking:⟦/1⟧ ⟦2⟧Poppyseed Muffin⟦/2⟧, ⟦3⟧Red Plate⟦/3⟧, ⟦4⟧Roots Platter⟦/4⟧, ⟦5⟧Tom Kha Soup⟦/5⟧⟦6/⟧⟦7⟧Gems:⟦/7⟧ ⟦8⟧Diamond⟦/8⟧, ⟦9⟧Emerald⟦/9⟧",
-"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Muffin Hạt Anh Túc⟦/2⟧, ⟦3⟧Đĩa Đỏ⟦/3⟧, ⟦4⟧Đĩa Củ Quả⟦/4⟧, ⟦5⟧Súp Tom Kha⟦/5⟧⟦6/⟧⟦7⟧Đá quý:⟦/7⟧ ⟦8⟧Kim Cương⟦/8⟧, ⟦9⟧Ngọc Lục Bảo⟦/9⟧",
+"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Bánh Xốp Nhân Anh Túc⟦/2⟧, ⟦3⟧Đĩa Ăn Màu Đỏ⟦/3⟧, ⟦4⟧Rau Củ Xào⟦/4⟧, ⟦5⟧Súp Gà Nước Dừa⟦/5⟧⟦6/⟧⟦7⟧Đá quý:⟦/7⟧ ⟦8⟧Kim Cương⟦/8⟧, ⟦9⟧Lục Bảo⟦/9⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -112,7 +112,7 @@
 },
 "901d0c33d3": {
 "src": "Working at Joja was a drag, but at least I got to interact with people occasionally.",
-"vi": "Làm ở Joja chán ngắt thật, nhưng ít ra thỉnh thoảng em/anh còn được tiếp xúc với người này người kia.",
+"vi": "Làm việc tại Joja khá là mệt mỏi, nhưng ít nhất thỉnh thoảng em/anh còn được giao tiếp với mọi người.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -122,7 +122,7 @@
 },
 "901e52f8ac": {
 "src": "⟦1⟧Kale⟦/1⟧ is a ⟦2⟧vegetable⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Kale Seeds⟦/4⟧ after 6 days. Kale is harvested using a ⟦5⟧Scythe⟦/5⟧ or better.",
-"vi": "⟦1⟧Cải Xoăn⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧, phát triển từ ⟦4⟧Hạt Giống Cải Xoăn⟦/4⟧ sau 6 ngày. Cải Xoăn được thu hoạch bằng ⟦5⟧Lưỡi Hái⟦/5⟧ hoặc tốt hơn.",
+"vi": "⟦1⟧Cải Xoăn⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧, phát triển từ ⟦4⟧Hạt Cải Xoăn⟦/4⟧ sau 6 ngày. Cải Xoăn được thu hoạch bằng ⟦5⟧Liềm⟦/5⟧ hoặc tốt hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -203,7 +203,7 @@
 },
 "902d7f7ba1": {
 "src": "When I take walks I do my best to avoid everyone. I hate being pressured into small talk.",
-"vi": "Đi dạo là em/anh lại cố tránh hết mọi người. Em/Anh ghét bị ép phải nói chuyện xã giao.",
+"vi": "Khi em/anh đi dạo, em/anh tìm mọi cách để tránh né mọi người. Em/Anh ghét bị ép phải bắt chuyện xã giao.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -254,7 +254,7 @@
 },
 "90420f27c6": {
 "src": "Starfruit can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Genie Pants⟦/2⟧. ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a yellow dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Khế Sao có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để may ⟦2⟧Quần Thần Đèn⟦/2⟧ có thể nhuộm màu. ⟦3/⟧ Vật phẩm này cũng dùng trong ⟦4⟧nhuộm màu⟦/4⟧, làm thuốc nhuộm vàng tại các chậu nhuộm ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Khế có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để may ⟦2⟧Quần Thần Đèn⟦/2⟧ có thể nhuộm màu. ⟦3/⟧ Vật phẩm này cũng dùng trong ⟦4⟧nhuộm màu⟦/4⟧, làm thuốc nhuộm vàng tại các chậu nhuộm ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -274,7 +274,7 @@
 },
 "904397ca22": {
 "src": "\"Dust meep\"",
-"vi": "\"Tiếng kêu Bồ Hóng\"",
+"vi": "\"Tiếng kêu Tinh Linh Bụi\"",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -284,7 +284,7 @@
 },
 "904530da61": {
 "src": "Rice Pudding is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Light Blue Striped Shirt⟦/2⟧. ⟦3/⟧",
-"vi": "Pudding Gạo được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Sọc Xanh Nhạt⟦/2⟧. ⟦3/⟧",
+"vi": "Chè Gạo được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Sọc Xanh Nhạt⟦/2⟧. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -334,7 +334,7 @@
 },
 "9048917463": {
 "src": "1 ⟦1⟧Field Snack⟦/1⟧, 5 ⟦2⟧Solar Essence⟦/2⟧, or 1 ⟦3⟧Wild Bait⟦/3⟧",
-"vi": "1 ⟦1⟧Bánh Ăn Nhẹ⟦/1⟧, 5 ⟦2⟧Tinh Chất Mặt Trời⟦/2⟧, hoặc 1 ⟦3⟧Mồi Hoang Dã⟦/3⟧",
+"vi": "1 ⟦1⟧Đồ Ăn Vặt⟦/1⟧, 5 ⟦2⟧Tinh Chất Mặt Trời⟦/2⟧, hoặc 1 ⟦3⟧Mồi Vạn Năng⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -356,7 +356,7 @@
 },
 "904ad08b60": {
 "src": "In the late game, players will get the quest ⟦1⟧Dark Talisman⟦/1⟧, which sends them to speak with ⟦2⟧Krobus⟦/2⟧ in the sewers. Once spoken to he'll open a passage inside the sewers to a new small area, the ⟦3⟧Mutant Bug Lair⟦/3⟧. Inside players can gather the talisman for their quest, catch unique fish (⟦4⟧Slimejack⟦/4⟧) and fight swarms of bugs.",
-"vi": "Vào giai đoạn cuối game, người chơi sẽ nhận được nhiệm vụ ⟦1⟧Bùa Bóng Tối⟦/1⟧, yêu cầu đến nói chuyện với ⟦2⟧Krobus⟦/2⟧ trong cống ngầm. Sau khi trò chuyện, cậu sẽ mở một lối đi bên trong cống ngầm dẫn tới một khu vực nhỏ mới là ⟦3⟧Hang Bọ Đột Biến⟦/3⟧. Bên trong, người chơi có thể lấy lá bùa cho nhiệm vụ, câu loài cá đặc trưng (⟦4⟧Cá Slime⟦/4⟧) và chiến đấu với bầy bọ.",
+"vi": "Vào giai đoạn cuối game, người chơi sẽ nhận được nhiệm vụ ⟦1⟧Bùa Bóng Tối⟦/1⟧, yêu cầu đến nói chuyện với ⟦2⟧Krobus⟦/2⟧ trong cống ngầm. Sau khi trò chuyện, cậu sẽ mở một lối đi bên trong cống ngầm dẫn tới một khu vực nhỏ mới là ⟦3⟧Hang Bọ Đột Biến⟦/3⟧. Bên trong, người chơi có thể lấy lá bùa cho nhiệm vụ, câu loài cá đặc trưng (⟦4⟧Cá Nhờn⟦/4⟧) và chiến đấu với bầy bọ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -376,7 +376,7 @@
 },
 "904dcefbcc": {
 "src": "Being hit by a slime reduces ⟦1⟧health⟦/1⟧ and may cause the ⟦2⟧Slimed⟦/2⟧ debuff. These effects can be prevented by equipping a ⟦3⟧Slime Charmer Ring⟦/3⟧.",
-"vi": "Bị slime đánh trúng sẽ làm giảm ⟦1⟧máu⟦/1⟧ và có thể gây hiệu ứng bất lợi ⟦2⟧Nhớp Nháp⟦/2⟧. Có thể ngăn chặn hoàn toàn các tác động này bằng cách trang bị ⟦3⟧Nhẫn Hóa Giải Slime⟦/3⟧.",
+"vi": "Bị slime đánh trúng sẽ làm giảm ⟦1⟧máu⟦/1⟧ và có thể gây hiệu ứng bất lợi ⟦2⟧Nhớp Nháp⟦/2⟧. Có thể ngăn chặn hoàn toàn các tác động này bằng cách trang bị ⟦3⟧Nhẫn Mê Hoặc Slime⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -386,7 +386,7 @@
 },
 "904e1fc964": {
 "src": "⟦1⟧\"Rock Rejuvenation\"⟦/1⟧: On the Special Orders board in front of the ⟦2⟧Mayor's Manor⟦/2⟧, Emily may randomly request that the player deliver to her 1 each of ⟦3⟧Ruby⟦/3⟧, ⟦4⟧Topaz⟦/4⟧, ⟦5⟧Emerald⟦/5⟧, ⟦6⟧Jade⟦/6⟧, and ⟦7⟧Amethyst⟦/7⟧. The reward is ⟦8/⟧, 250 ⟦9⟧Friendship⟦/9⟧ points, and a ⟦10⟧Sewing Machine⟦/10⟧. The player must have access to the Sewing Machine in Emily's house for this quest to appear.",
-"vi": "⟦1⟧\"Khoáng Thạch Hồi Xuân\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Emily có thể ngẫu nhiên yêu cầu người chơi giao cho cô mỗi loại 1 viên gồm ⟦3⟧Hồng Ngọc⟦/3⟧, ⟦4⟧Hoàng Ngọc⟦/4⟧, ⟦5⟧Ngọc Lục Bảo⟦/5⟧, ⟦6⟧Ngọc Bích⟦/6⟧ và ⟦7⟧Thạch Anh Tím⟦/7⟧. Phần thưởng là ⟦8/⟧, 250 điểm ⟦9⟧Tình bạn⟦/9⟧ và một chiếc ⟦10⟧Máy May⟦/10⟧. Người chơi phải đã mở quyền dùng Máy May ở nhà Emily thì nhiệm vụ này mới xuất hiện.",
+"vi": "⟦1⟧\"Khoáng Thạch Hồi Xuân\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Emily có thể ngẫu nhiên yêu cầu người chơi giao cho cô mỗi loại 1 viên gồm ⟦3⟧Hồng Ngọc⟦/3⟧, ⟦4⟧Hoàng Ngọc⟦/4⟧, ⟦5⟧Lục Bảo⟦/5⟧, ⟦6⟧Ngọc Bích⟦/6⟧ và ⟦7⟧Thạch Anh Tím⟦/7⟧. Phần thưởng là ⟦8/⟧, 250 điểm ⟦9⟧Tình bạn⟦/9⟧ và một chiếc ⟦10⟧Máy May⟦/10⟧. Người chơi phải đã mở quyền dùng Máy May ở nhà Emily thì nhiệm vụ này mới xuất hiện.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -416,7 +416,7 @@
 },
 "90569b8e55": {
 "src": "⟦1⟧Wild Bait⟦/1⟧ is a type of ⟦2⟧bait⟦/2⟧ that makes it possible to catch two fish at the same time. The chance of two fish being caught at once is equal to ⟦3/⟧. It also reduces the delay before a nibble on a fishing rod by 62.5%, making fish bite slightly faster than with ⟦4⟧standard bait⟦/4⟧.⟦5/⟧ The chance of catching 2 fish does not apply to ⟦6⟧Legendary Fish⟦/6⟧. It can however, catch 2 of the ⟦7⟧Legendary Fish II⟦/7⟧ caught from the ⟦8⟧Extended Family⟦/8⟧ quest line.",
-"vi": "⟦1⟧Mồi Hoang Dã⟦/1⟧ là một loại ⟦2⟧mồi⟦/2⟧ giúp có cơ hội câu được hai con cá cùng lúc. Xác suất câu trúng hai con cá cùng lúc bằng ⟦3/⟧. Loại mồi này còn giảm 62,5% thời gian chờ cá cắn câu, khiến cá cắn nhanh hơn một chút so với ⟦4⟧mồi thường⟦/4⟧.⟦5/⟧ Khả năng câu đôi không áp dụng cho ⟦6⟧Cá Huyền Thoại⟦/6⟧, nhưng vẫn có thể câu đôi các loài ⟦7⟧Cá Huyền Thoại II⟦/7⟧ trong chuỗi nhiệm vụ ⟦8⟧Đại Gia Đình⟦/8⟧.",
+"vi": "⟦1⟧Mồi Vạn Năng⟦/1⟧ là một loại ⟦2⟧mồi⟦/2⟧ giúp có cơ hội câu được hai con cá cùng lúc. Xác suất câu trúng hai con cá cùng lúc bằng ⟦3/⟧. Loại mồi này còn giảm 62,5% thời gian chờ cá cắn câu, khiến cá cắn nhanh hơn một chút so với ⟦4⟧mồi thường⟦/4⟧.⟦5/⟧ Khả năng câu đôi không áp dụng cho ⟦6⟧Cá Huyền Thoại⟦/6⟧, nhưng vẫn có thể câu đôi các loài ⟦7⟧Cá Huyền Thoại II⟦/7⟧ trong chuỗi nhiệm vụ ⟦8⟧Mở Rộng Gia Đình⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -446,7 +446,7 @@
 },
 "905c56df78": {
 "src": "The name 'Shane' means 'Gift from Yoba'... What a joke.",
-"vi": "Cái tên 'Shane' nghĩa là 'Món quà từ Yoba'... Buồn cười thật.",
+"vi": "Cái tên 'Shane' nghĩa là 'Món quà từ Yoba'... Đúng là trò đùa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -536,7 +536,7 @@
 },
 "906f001baf": {
 "src": "Wear your heart on your sleeves with this extra soft garment.",
-"vi": "Cứ sống thật với cảm xúc cùng chiếc áo cực mềm này.",
+"vi": "Áo siêu mềm, để bạn khỏi giấu lòng mình.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -667,7 +667,7 @@
 },
 "9082fafd10": {
 "src": "⟦1⟧Fire Opal⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Magma Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.",
-"vi": "⟦1⟧Đá Opal Lửa⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Dung Nham⟦/3⟧ và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧.",
+"vi": "⟦1⟧Mắt Mèo Lửa⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Lửa⟦/3⟧ và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -709,7 +709,7 @@
 },
 "9086c4c019": {
 "src": "With ⟦1⟧Tree Fertilizer⟦/1⟧, trees will grow one stage every night, except at stage 4, which takes two days (Mahogany trees usually take longer).  In total, a fertilized non-Mahogany seed takes five days to reach maturity. Fertilized seeds and seedlings will grow even in ⟦2⟧Winter⟦/2⟧. Otherwise, with the exception of trees in ⟦3⟧the Desert⟦/3⟧ and on ⟦4⟧Ginger Island⟦/4⟧, trees do not grow at all in winter.",
-"vi": "Khi bón ⟦1⟧Phân Bón Cây⟦/1⟧, cây sẽ lớn thêm một giai đoạn mỗi đêm, ngoại trừ giai đoạn 4 cần hai ngày (Cây Gỗ Gụ thường mất nhiều thời gian hơn). Tổng cộng, hạt không phải Gỗ Gụ được bón phân mất năm ngày để trưởng thành. Hạt và cây non đã bón phân vẫn phát triển ngay cả trong ⟦2⟧Mùa Đông⟦/2⟧. Nếu không bón phân, ngoại trừ cây ở ⟦3⟧Sa mạc⟦/3⟧ và trên ⟦4⟧Đảo Gừng⟦/4⟧, cây hoàn toàn không phát triển vào mùa đông.",
+"vi": "Khi bón ⟦1⟧Phân Bón Cây Rừng⟦/1⟧, cây sẽ lớn thêm một giai đoạn mỗi đêm, ngoại trừ giai đoạn 4 cần hai ngày (Cây Gỗ Gụ thường mất nhiều thời gian hơn). Tổng cộng, hạt không phải Gỗ Gụ được bón phân mất năm ngày để trưởng thành. Hạt và cây non đã bón phân vẫn phát triển ngay cả trong ⟦2⟧Mùa Đông⟦/2⟧. Nếu không bón phân, ngoại trừ cây ở ⟦3⟧Sa mạc⟦/3⟧ và trên ⟦4⟧Đảo Gừng⟦/4⟧, cây hoàn toàn không phát triển vào mùa đông.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -729,7 +729,7 @@
 },
 "908dc4d031": {
 "src": "⟦1⟧Fairy Dust⟦/1⟧ is a single-use ⟦2⟧craftable item⟦/2⟧ that allows the player to make a machine immediately finish the process it is carrying out. The player receives the recipe after completing ⟦3⟧\"The Pirate's Wife\"⟦/3⟧ quest for ⟦4⟧Birdie⟦/4⟧.",
-"vi": "⟦1⟧Bụi Tiên⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo⟦/2⟧ dùng một lần giúp người chơi khiến một cỗ máy lập tức hoàn thành quá trình đang xử lý. Người chơi nhận được công thức sau khi hoàn thành nhiệm vụ ⟦3⟧\"Vợ Người Hải Tặc\"⟦/3⟧ cho ⟦4⟧Birdie⟦/4⟧.",
+"vi": "⟦1⟧Bụi Tiên⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo⟦/2⟧ dùng một lần giúp người chơi khiến một cỗ máy lập tức hoàn thành quá trình đang xử lý. Người chơi nhận được công thức sau khi hoàn thành nhiệm vụ ⟦3⟧\"Vợ Của Cướp Biển\"⟦/3⟧ cho ⟦4⟧Birdie⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -759,7 +759,7 @@
 },
 "9092c8c601": {
 "src": "⟦1⟧Cooking:⟦/1⟧ ⟦2⟧Cheese Cauliflower⟦/2⟧, ⟦3⟧Miner's Treat⟦/3⟧, ⟦4⟧Pepper Poppers⟦/4⟧, ⟦5⟧Rhubarb Pie⟦/5⟧⟦6/⟧⟦7⟧Gems:⟦/7⟧ ⟦8⟧Diamond⟦/8⟧⟦9/⟧⟦10⟧Vegetables:⟦/10⟧ ⟦11⟧Cauliflower⟦/11⟧",
-"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Bông Cải Trắng Phô Mai⟦/2⟧, ⟦3⟧Thức Ăn Thợ Mỏ⟦/3⟧, ⟦4⟧Ớt Chiên Giòn⟦/4⟧, ⟦5⟧Bánh Đại Hoàng⟦/5⟧⟦6/⟧⟦7⟧Đá quý:⟦/7⟧ ⟦8⟧Kim Cương⟦/8⟧⟦9/⟧⟦10⟧Rau củ:⟦/10⟧ ⟦11⟧Bông Cải Trắng⟦/11⟧",
+"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Súp-lơ Nấu Pho-mát⟦/2⟧, ⟦3⟧Bữa Tiệc Của Thợ Mỏ⟦/3⟧, ⟦4⟧Ớt Bung⟦/4⟧, ⟦5⟧Bánh Nướng Nhân Đại Hoàng⟦/5⟧⟦6/⟧⟦7⟧Đá quý:⟦/7⟧ ⟦8⟧Kim Cương⟦/8⟧⟦9/⟧⟦10⟧Rau củ:⟦/10⟧ ⟦11⟧Súp-lơ⟦/11⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -809,7 +809,7 @@
 },
 "9099bf14a2": {
 "src": "Qi's Challenge",
-"vi": "Thử Thách Của Qi",
+"vi": "Thử Thách Của Kỳ",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1053,7 +1053,7 @@
 },
 "90cf1180f8": {
 "src": "I hope I don't catch the flu this year.",
-"vi": "Hy vọng năm nay em không bị cúm.",
+"vi": "Hi vọng năm nay em không bị cúm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1063,7 +1063,7 @@
 },
 "90d5ac9308": {
 "src": "Stuffing is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Nhân Nhồi không được sử dụng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Món Nhồi không được sử dụng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1113,7 +1113,7 @@
 },
 "90e0da0298": {
 "src": "When using a Curiosity Lure, the chance of hooking a Goby increases by a static 15%.⟦1/⟧",
-"vi": "Khi dùng Mồi Nhử Kỳ Lạ, tỷ lệ câu trúng Cá Bống tăng thêm một mức cố định 15%.⟦1/⟧",
+"vi": "Khi dùng Mồi Nhử Kỳ Lạ, tỷ lệ câu trúng Cá Bống Trắng tăng thêm một mức cố định 15%.⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1123,7 +1123,7 @@
 },
 "90e11db0c8": {
 "src": "Monster Musk is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Xạ Hương Quái Vật không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Nước Hoa Quái Vật không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1143,7 +1143,7 @@
 },
 "90e3edbbfd": {
 "src": "⟦1⟧'Journey Of The Prairie King: The Motion Picture'⟦/1⟧",
-"vi": "⟦1⟧'Hành Trình Của Vua Đồng Cỏ: Phiên Bản Điện Ảnh'⟦/1⟧",
+"vi": "⟦1⟧'Hành Trình Của Vua Thảo Nguyên: Phiên Bản Điện Ảnh'⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1213,7 +1213,7 @@
 },
 "90eb57e1e4": {
 "src": "⟦1/⟧(Double order of high-fiber bread on the side)",
-"vi": "⟦1/⟧(Gọi thêm suất bánh mì nhiều chất xơ kèm theo)",
+"vi": "⟦1/⟧(Gọi thêm suất bánh mỳ nhiều chất xơ kèm theo)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1253,7 +1253,7 @@
 },
 "90efabc540": {
 "src": "2 Frozen Tears may be requested by ⟦1⟧Blobfish⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 1 to 3.",
-"vi": "2 Giọt Lệ Băng có thể được ⟦1⟧Cá Blob⟦/1⟧ yêu cầu trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 1 lên 3 con.",
+"vi": "2 Giọt Lệ Băng Giá có thể được ⟦1⟧Cá Giọt Nước⟦/1⟧ yêu cầu trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 1 lên 3 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1273,7 +1273,7 @@
 },
 "90f7fe8558": {
 "src": "⟦1⟧Tip:⟦/1⟧ ⟦2/⟧ + ⟦3/⟧ on an item in the ⟦4⟧Catalogue⟦/4⟧ or Furniture Catalogue to add it directly to inventory, instead of attaching it to the mouse cursor.",
-"vi": "⟦1⟧Mẹo:⟦/1⟧ Nhấn ⟦2/⟧ + ⟦3/⟧ vào một vật phẩm trong ⟦4⟧Danh Mục⟦/4⟧ hoặc Danh Mục Đồ Nội Thất để thêm thẳng vào túi đồ thay vì gắn vào con trỏ chuột.",
+"vi": "⟦1⟧Mẹo:⟦/1⟧ Nhấn ⟦2/⟧ + ⟦3/⟧ vào một vật phẩm trong ⟦4⟧Danh Mục Hàng Hóa⟦/4⟧ hoặc Danh Mục Đồ Nội Thất để thêm thẳng vào túi đồ thay vì gắn vào con trỏ chuột.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1293,7 +1293,7 @@
 },
 "90fd80a0bc": {
 "src": "Baby farm animals must first mature into adults before they are able to produce animal products. Each morning, adult animals that live in coops (chickens, ducks, rabbits and dinosaurs) and ostriches have a chance of producing products that can be gathered from the floor of their building. Cows and goats can be milked using the ⟦1⟧Milk Pail⟦/1⟧, sheep can be shorn with the ⟦2⟧Shears⟦/2⟧ when their wool grows in, and pigs can be let outside to dig up ⟦3⟧Truffle⟦/3⟧s that can then be picked up from the barnyard.",
-"vi": "Vật nuôi con phải lớn thành con trưởng thành trước khi tạo ra sản phẩm. Mỗi sáng, vật nuôi trưởng thành sống trong chuồng gà (gà, vịt, thỏ và khủng long) cùng đà điểu có tỷ lệ tạo sản phẩm nằm ngay trên sàn chuồng. Bò và dê có thể vắt sữa bằng ⟦1⟧Xô Vắt Sữa⟦/1⟧, cừu có thể xén lông bằng ⟦2⟧Kéo Xén Lông⟦/2⟧ khi lông mọc lại, còn heo có thể thả ra ngoài để đào ⟦3⟧Nấm Truffle⟦/3⟧ nhặt ngay trên sân chuồng.",
+"vi": "Vật nuôi con phải lớn thành con trưởng thành trước khi tạo ra sản phẩm. Mỗi sáng, vật nuôi trưởng thành sống trong chuồng gà (gà, vịt, thỏ và khủng long) cùng đà điểu có tỷ lệ tạo sản phẩm nằm ngay trên sàn chuồng. Bò và dê có thể vắt sữa bằng ⟦1⟧Xô Vắt Sữa⟦/1⟧, cừu có thể xén lông bằng ⟦2⟧Kéo Xén Lông⟦/2⟧ khi lông mọc lại, còn heo có thể thả ra ngoài để đào ⟦3⟧Nấm Cục⟦/3⟧ nhặt ngay trên sân chuồng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

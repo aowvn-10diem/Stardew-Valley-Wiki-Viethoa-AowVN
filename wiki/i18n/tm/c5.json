@@ -31,7 +31,7 @@
 },
 "c50e50b8fd": {
 "src": "Hmm... I'm thinking maybe a salad of fresh foraged greens for dinner tonight?",
-"vi": "Hừm... Em đang nghĩ tối nay mình làm món sa-lát rau dại mới hái nhé?",
+"vi": "Hừm... Em đang nghĩ có lẽ tối nay chúng ta sẽ làm món sa-lát từ chỗ rau xanh mới hái được?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -41,7 +41,7 @@
 },
 "c50f7258ab": {
 "src": "⟦1⟧\"A Curious Substance\"⟦/1⟧: On the Special Orders board in front of the ⟦2⟧Mayor's Manor⟦/2⟧, the Wizard may randomly request that the player obtain and bring him an ⟦3⟧Ectoplasm⟦/3⟧. The reward is ⟦4/⟧ and the ⟦5⟧Mini-Obelisk⟦/5⟧ recipe.",
-"vi": "⟦1⟧\"Chất Lạ Bí Ẩn\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Phù Thủy có thể ngẫu nhiên yêu cầu người chơi tìm và mang đến một ⟦3⟧Ngoại Chất⟦/3⟧. Phần thưởng là ⟦4/⟧ và công thức ⟦5⟧Tháp Đá Mini⟦/5⟧.",
+"vi": "⟦1⟧\"Chất Lạ Bí Ẩn\"⟦/1⟧: Trên bảng Đơn Đặt Hàng Đặc Biệt trước ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, Phù Thủy có thể ngẫu nhiên yêu cầu người chơi tìm và mang đến một ⟦3⟧Ngoại Chất⟦/3⟧. Phần thưởng là ⟦4/⟧ và công thức ⟦5⟧Trụ Mini⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "c5143d3d8a": {
 "src": "⟦1⟧Small Wizard Bookcase⟦/1⟧",
-"vi": "⟦1⟧Kệ Sách Phù Thủy Nhỏ⟦/1⟧",
+"vi": "⟦1⟧Giá Sách Phù Thủy Nhỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -121,7 +121,7 @@
 },
 "c51cf1c792": {
 "src": "⟦1⟧Qi's Walnut Room⟦/1⟧ for ⟦2/⟧.",
-"vi": "Mua tại ⟦1⟧Phòng Óc Chó Của Qi⟦/1⟧ với giá ⟦2/⟧.",
+"vi": "Mua tại ⟦1⟧Phòng Óc Chó Của Kỳ⟦/1⟧ với giá ⟦2/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "c51d7cc35b": {
 "src": "One or five Wild Bait may be requested by several fish in ⟦1⟧Fish Pond quests⟦/1⟧.",
-"vi": "Một số loài cá có thể yêu cầu 1 hoặc 5 Mồi Hoang Dã trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
+"vi": "Một số loài cá có thể yêu cầu 1 hoặc 5 Mồi Vạn Năng trong các ⟦1⟧nhiệm vụ Ao Cá⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -261,7 +261,7 @@
 },
 "c531a76a7c": {
 "src": "How's Abigail's health? She's always been such a pale girl. Hopefully the farm lifestyle puts a little color in her cheeks.",
-"vi": "Sức khỏe của Abigail thế nào? Lúc nào trông nó cũng nhợt nhạt. Hy vọng lối sống ở nông trại sẽ tô thêm lên má nó chút sắc màu.",
+"vi": "Sức khỏe của Abigail thế nào? Lúc nào trông nó cũng nhợt nhạt. Hi vọng lối sống ở nông trại sẽ tô thêm lên má nó chút sắc màu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -271,7 +271,7 @@
 },
 "c53312ce79": {
 "src": "Donating the ⟦1⟧Bone Flute⟦/1⟧, along with at least 2 other artifacts, rewards the player with a ⟦2⟧Flute Block⟦/2⟧.",
-"vi": "Quyên góp ⟦1⟧Sáo Xương⟦/1⟧ cùng ít nhất 2 cổ vật khác sẽ thưởng ⟦2⟧Khối Sáo⟦/2⟧.",
+"vi": "Quyên góp ⟦1⟧Sáo Xương⟦/1⟧ cùng ít nhất 2 cổ vật khác sẽ thưởng ⟦2⟧Gạch Sáo⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -373,7 +373,7 @@
 },
 "c54018ed15": {
 "src": "The ⟦1⟧Raccoon Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be obtained as the reward for the ⟦3⟧third request⟦/3⟧ from the Raccoon family at the ⟦4⟧Giant Stump⟦/4⟧. After fulfilling that request, the hat can also be purchased from the ⟦5⟧Raccoon Wife's Shop⟦/5⟧ for 10 ⟦6⟧Mixed Seeds⟦/6⟧.",
-"vi": "⟦1⟧Mũ Gấu Mèo⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ nhận được làm phần thưởng cho ⟦3⟧yêu cầu thứ ba⟦/3⟧ từ gia đình Gấu Mèo tại ⟦4⟧Gốc Cây Khổng Lồ⟦/4⟧. Sau khi hoàn thành yêu cầu đó, có thể mua thêm mũ tại ⟦5⟧Cửa Hàng của Vợ Gấu Mèo⟦/5⟧ với giá 10 ⟦6⟧Hạt Giống Hỗn Hợp⟦/6⟧.",
+"vi": "⟦1⟧Mũ Gấu Mèo⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ nhận được làm phần thưởng cho ⟦3⟧yêu cầu thứ ba⟦/3⟧ từ gia đình Gấu Mèo tại ⟦4⟧Gốc Cây Khổng Lồ⟦/4⟧. Sau khi hoàn thành yêu cầu đó, có thể mua thêm mũ tại ⟦5⟧Cửa Hàng của Vợ Gấu Mèo⟦/5⟧ với giá 10 ⟦6⟧Hạt Giống Tổng Hợp⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -515,7 +515,7 @@
 },
 "c5563771e8": {
 "src": "The one exception with tools is the scythe, which must be selected to use.",
-"vi": "Ngoại lệ duy nhất trong số các công cụ là Lưỡi Hái: cần tự chọn trước khi sử dụng.",
+"vi": "Ngoại lệ duy nhất trong số các công cụ là Liềm: cần tự chọn trước khi sử dụng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -535,7 +535,7 @@
 },
 "c556c39ba9": {
 "src": "⟦1⟧Autumn's Bounty⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Sản Vật Mùa Thu⟦/1⟧",
+"vi": "Công thức ⟦1⟧Quà Tặng Mùa Thu⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -555,7 +555,7 @@
 },
 "c5654d6d3d": {
 "src": "Whether the ⟦1⟧cabin⟦/1⟧s are placed closer or further away from one another",
-"vi": "Quyết định các ⟦1⟧Nhà Chòi⟦/1⟧ được đặt gần nhau hay cách xa nhau",
+"vi": "Quyết định các ⟦1⟧Cabin⟦/1⟧ được đặt gần nhau hay cách xa nhau",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -575,7 +575,7 @@
 },
 "c567be939e": {
 "src": "Hi, honey! I'm just doing some shopping.",
-"vi": "Chào anh/chị yêu! Em đang mua sắm ít đồ thôi.",
+"vi": "Chào anh/chị yêu! Em đang mua sắm ít đồ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -735,7 +735,7 @@
 },
 "c58285f2fa": {
 "src": "If I knew you better, I'd be more inclined to chat.",
-"vi": "Biết cháu rõ hơn thì cô mới muốn ngồi tán gẫu.",
+"vi": "Nếu biết cháu rõ hơn, cô sẽ muốn chuyện trò hơn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -805,7 +805,7 @@
 },
 "c58d4179e1": {
 "src": "Don't overwork yourself, dear. Make sure and take a break every now and then, or get something to eat.",
-"vi": "Đừng làm quá sức nhé, cưng. Nhớ thỉnh thoảng nghỉ tay, kiếm gì ăn vào đấy.",
+"vi": "Anh/Chị đừng làm việc quá sức quá. Nhớ thi thoảng phải nghỉ giải lao đấy, hoặc kiếm thứ gì ăn cũng được.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -835,7 +835,7 @@
 },
 "c594ab1f86": {
 "src": "The ⟦1⟧Small Plant⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧. It's also available from the ⟦7⟧Furniture Catalogue⟦/7⟧ for ⟦8/⟧.",
-"vi": "⟦1⟧Cây Cảnh Nhỏ⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ trang trí. Vật phẩm này có thể xuất hiện xoay vòng tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ trong khoảng giá ⟦6/⟧. Cũng có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧.",
+"vi": "⟦1⟧Cây Nhỏ⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ trang trí. Vật phẩm này có thể xuất hiện xoay vòng tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ trong khoảng giá ⟦6/⟧. Cũng có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -895,7 +895,7 @@
 },
 "c59c6f5905": {
 "src": "If the local fishing scene got a bit more lively, I might expand the shop's stock.",
-"vi": "Phong trào câu cá ở đây mà sôi nổi hơn, chắc lão sẽ nhập thêm đồ mở rộng tiệm.",
+"vi": "Nếu hoạt động câu cá ở đây sôi nổi hơn một chút, có thể chú sẽ mở rộng thêm cửa hàng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -965,7 +965,7 @@
 },
 "c5a960b9e2": {
 "src": "I bet you can't guess what my great-grandfather was...",
-"vi": "Đố cậu đoán được cụ tôi làm nghề gì...",
+"vi": "Tôi/Anh cá là cậu/em không đoán nổi cụ tôi/anh làm nghề gì đâu...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1015,7 +1015,7 @@
 },
 "c5b3e10876": {
 "src": "Scorpion Carp can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧. It can be used in ⟦3⟧dyeing⟦/3⟧, serving as an orange dye at the dye pots, located in ⟦4⟧Emily⟦/4⟧'s and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Cá Chép Bọ Cạp có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧. Nó cũng có thể dùng để ⟦3⟧nhuộm màu⟦/3⟧, làm thuốc nhuộm cam tại các chậu nhuộm ở nhà ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ tại ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Cá Chép Bò Cạp có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧. Nó cũng có thể dùng để ⟦3⟧nhuộm màu⟦/3⟧, làm thuốc nhuộm cam tại các chậu nhuộm ở nhà ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ tại ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1075,7 +1075,7 @@
 },
 "c5ba2c8d34": {
 "src": "⟦1⟧Jamborite⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.",
-"vi": "⟦1⟧Jamborit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh⟦/3⟧ và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧.",
+"vi": "⟦1⟧Jamborit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh⟦/3⟧ và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1105,7 +1105,7 @@
 },
 "c5bf5da4de": {
 "src": "⟦1/⟧ ⟦2⟧Leah⟦/2⟧ loves ⟦3⟧Truffle⟦/3⟧, dislikes ⟦4⟧Fried Egg⟦/4⟧, hates ⟦5⟧Bread⟦/5⟧.",
-"vi": "⟦1/⟧ ⟦2⟧Leah⟦/2⟧ yêu thích ⟦3⟧Nấm Truffle⟦/3⟧, không thích ⟦4⟧Trứng Ốp La⟦/4⟧, ghét ⟦5⟧Bánh Mì⟦/5⟧.",
+"vi": "⟦1/⟧ ⟦2⟧Leah⟦/2⟧ yêu thích ⟦3⟧Nấm Cục⟦/3⟧, không thích ⟦4⟧Trứng Rán⟦/4⟧, ghét ⟦5⟧Bánh Mỳ⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1135,7 +1135,7 @@
 },
 "c5c56f51ff": {
 "src": "Crayfish can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧ ⟦3⟧Rain Coat⟦/3⟧.",
-"vi": "Tôm Sông có thể dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để may ⟦2/⟧ ⟦3⟧Áo Mưa⟦/3⟧.",
+"vi": "Tôm Đất có thể dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để may ⟦2/⟧ ⟦3⟧Áo Mưa⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1145,7 +1145,7 @@
 },
 "c5c6eff8ba": {
 "src": "⟦1⟧Keg⟦/1⟧ product from ⟦2⟧Fruits⟦/2⟧",
-"vi": "Sản phẩm ⟦1⟧Thùng Ủ⟦/1⟧ từ ⟦2⟧Trái cây⟦/2⟧",
+"vi": "Sản phẩm ⟦1⟧Thùng Chứa⟦/1⟧ từ ⟦2⟧Trái cây⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1175,7 +1175,7 @@
 },
 "c5ca279547": {
 "src": "Because multiple harvest crops will never disappear at the end of season, this makes it especially profitable to plant ⟦1⟧Ancient Fruit⟦/1⟧, ⟦2⟧Strawberry⟦/2⟧, ⟦3⟧Blueberry⟦/3⟧, or ⟦4⟧Cranberries⟦/4⟧ inside the greenhouse. ⟦5⟧Corn⟦/5⟧, ⟦6⟧Eggplant⟦/6⟧s, and ⟦7⟧Hot Pepper⟦/7⟧s are also affected by this, as well as trellis crops including ⟦8⟧Green Bean⟦/8⟧, ⟦9⟧Hops⟦/9⟧, and ⟦10⟧Grape⟦/10⟧. However, these are slightly less profitable and in the case of trellises, it is slightly harder to place them as they cannot be walked over.",
-"vi": "Do cây trồng thu hoạch nhiều lần không bao giờ biến mất khi hết mùa, việc trồng ⟦1⟧Trái Cây Cổ Đại⟦/1⟧, ⟦2⟧Dâu Tây⟦/2⟧, ⟦3⟧Quả Việt Quất⟦/3⟧ hoặc ⟦4⟧Nam Việt Quất⟦/4⟧ trong Nhà Kính mang lại lợi nhuận đặc biệt cao. ⟦5⟧Ngô⟦/5⟧, ⟦6⟧Cà Tím⟦/6⟧ và ⟦7⟧Ớt Cay⟦/7⟧ cũng được hưởng lợi tương tự, cùng với các loại cây leo giàn gồm ⟦8⟧Đậu Que⟦/8⟧, ⟦9⟧Hoa Bia⟦/9⟧ và ⟦10⟧Nho⟦/10⟧. Tuy nhiên, nhóm này cho lợi nhuận thấp hơn một chút, và riêng cây leo giàn sẽ khó bố trí hơn vì không thể đi xuyên qua.",
+"vi": "Do cây trồng thu hoạch nhiều lần không bao giờ biến mất khi hết mùa, việc trồng ⟦1⟧Trái Cây Cổ Đại⟦/1⟧, ⟦2⟧Dâu Tây⟦/2⟧, ⟦3⟧Việt Quất⟦/3⟧ hoặc ⟦4⟧Nam Việt Quất⟦/4⟧ trong Nhà Kính mang lại lợi nhuận đặc biệt cao. ⟦5⟧Ngô⟦/5⟧, ⟦6⟧Cà Tím⟦/6⟧ và ⟦7⟧Ớt Hiểm⟦/7⟧ cũng được hưởng lợi tương tự, cùng với các loại cây leo giàn gồm ⟦8⟧Đậu Xanh⟦/8⟧, ⟦9⟧Hoa Bia⟦/9⟧ và ⟦10⟧Nho⟦/10⟧. Tuy nhiên, nhóm này cho lợi nhuận thấp hơn một chút, và riêng cây leo giàn sẽ khó bố trí hơn vì không thể đi xuyên qua.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1195,7 +1195,7 @@
 },
 "c5cb2ce416": {
 "src": "My grand-pap was a farmer. It's a respectable profession. If I wasn't so darned old I'd come to your farm and show you a thing or two...",
-"vi": "Ông nội ta ngày xưa cũng làm nông. Nghề ấy đáng trọng lắm. Giá mà ta không già yếu thế này, ta đã sang nông trại chỉ cho cháu vài đường cơ bản rồi...",
+"vi": "Ông của ông cũng là nông dân. Đó là một nghề đáng được tôn trọng. Nếu không già quá thế này thì ông cũng qua nông trại chỉ cho cháu vài đường đấy...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
@@ -1215,7 +1215,7 @@
 },
 "c5ce790c10": {
 "src": "The correct sequence of musical notes can be found in ⟦1⟧Secret Note #15⟦/1⟧, although finding the secret note is not required to complete the sequence. The tune played during the mermaid show also indicates the solution. Click below to see the solution and information about the special item awarded.",
-"vi": "Thứ tự đúng của các nốt nhạc có thể tìm thấy trong ⟦1⟧Ghi Chú Bí Mật #15⟦/1⟧, dù không nhất thiết phải tìm được ghi chú này mới giải được. Giai điệu phát trong màn trình diễn của tiên cá cũng gợi ý lời giải. Nhấp vào bên dưới để xem lời giải và thông tin về vật phẩm đặc biệt nhận được.",
+"vi": "Thứ tự đúng của các nốt nhạc có thể tìm thấy trong ⟦1⟧Mật Thư #15⟦/1⟧, dù không nhất thiết phải tìm được ghi chú này mới giải được. Giai điệu phát trong màn trình diễn của tiên cá cũng gợi ý lời giải. Nhấp vào bên dưới để xem lời giải và thông tin về vật phẩm đặc biệt nhận được.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1269,7 +1269,7 @@
 },
 "c5dc3d90ea": {
 "src": "We've got to make sure the farm is cute! That might be important... right, honey?",
-"vi": "Mình phải giữ cho nông trại thật xinh! Chuyện đó quan trọng lắm... đúng không, cưng?",
+"vi": "Chúng ta phải đảm bảo làm cho nông trại thật đáng yêu! Điều đó có thể sẽ quan trọng... phải không anh/chị?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1279,7 +1279,7 @@
 },
 "c5e0d27c1d": {
 "src": "⟦1⟧Heavy Furnace⟦/1⟧ (Recipe)",
-"vi": "⟦1⟧Lò Nung Hạng Nặng⟦/1⟧ (Công thức)",
+"vi": "⟦1⟧Lò Lửa Cỡ Đại⟦/1⟧ (Công thức)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1379,7 +1379,7 @@
 },
 "c5f08d39a2": {
 "src": "I'll be honest... two kids is enough for me.",
-"vi": "Nói thật nhé... với em/anh thì hai đứa là đủ rồi.",
+"vi": "Thật sự đó anh/em yêu... hai đứa trẻ là quá đủ với em/anh rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

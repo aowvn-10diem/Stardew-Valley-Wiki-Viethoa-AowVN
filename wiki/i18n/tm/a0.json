@@ -1,7 +1,7 @@
 {
 "a001cd3b27": {
 "src": "⟦1⟧See also: ⟦2⟧Keg storage options⟦/2⟧, ⟦3⟧Crafted goods outside the farm⟦/3⟧⟦/1⟧",
-"vi": "⟦1⟧Xem thêm: ⟦2⟧Các phương án đặt Thùng Ủ⟦/2⟧, ⟦3⟧Đồ chế tạo ngoài nông trại⟦/3⟧⟦/1⟧",
+"vi": "⟦1⟧Xem thêm: ⟦2⟧Các phương án đặt Thùng Chứa⟦/2⟧, ⟦3⟧Đồ chế tạo ngoài nông trại⟦/3⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -21,7 +21,7 @@
 },
 "a002d732c9": {
 "src": "I'm just pleased that Linus is doing well...",
-"vi": "Cháu chỉ mừng vì chú Linus đang sống ổn thôi...",
+"vi": "Cháu vui khi chú Linus đang sống tốt thôi...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -41,7 +41,7 @@
 },
 "a00736a2b4": {
 "src": "Spring Onion is not used in any recipes.",
-"vi": "Hành Lá không được dùng trong bất kỳ công thức nào.",
+"vi": "Hành Ta không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "a00b26a63d": {
 "src": "Summer always makes me want to eat more barbecue.",
-"vi": "Hè đến là em/anh lại thèm đồ nướng.",
+"vi": "Mùa hè luôn khiến em/anh muốn ăn thịt nướng hơn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -101,7 +101,7 @@
 },
 "a01b8cf63a": {
 "src": "Since both sunflowers and their seeds can be processed into oil using an ⟦1⟧Oil Maker⟦/1⟧, when processing sunflowers into oil it is more profitable to first process the crop into ⟦2⟧Sunflower Seeds⟦/2⟧ using a ⟦3⟧Seed Maker⟦/3⟧. This will yield on average 2 seeds, producing on average 2 oil for 1 sunflower instead of only 1 oil.",
-"vi": "Vì cả Hoa Hướng Dương lẫn hạt của nó đều có thể ép thành dầu bằng ⟦1⟧Máy Ép Dầu⟦/1⟧, nên khi làm dầu từ Hoa Hướng Dương sẽ có lợi hơn nếu trước tiên chế biến hoa thành ⟦2⟧Hạt Giống Hướng Dương⟦/2⟧ bằng ⟦3⟧Máy Tạo Hạt Giống⟦/3⟧. Cách này cho trung bình 2 hạt, qua đó tạo ra trung bình 2 chai dầu từ 1 bông hoa thay vì chỉ 1 chai.",
+"vi": "Vì cả Hướng Dương lẫn hạt của nó đều có thể ép thành dầu bằng ⟦1⟧Máy Ép Dầu⟦/1⟧, nên khi làm dầu từ Hướng Dương sẽ có lợi hơn nếu trước tiên chế biến hoa thành ⟦2⟧Hạt Hướng Dương⟦/2⟧ bằng ⟦3⟧Máy Tạo Hạt Giống⟦/3⟧. Cách này cho trung bình 2 hạt, qua đó tạo ra trung bình 2 chai dầu từ 1 bông hoa thay vì chỉ 1 chai.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "a02b036247": {
 "src": "Not even 10,000 bars, no.",
-"vi": "10.000 thỏi càng không nhé.",
+"vi": "Kể cả là 10,000 thỏi, không.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -161,7 +161,7 @@
 },
 "a02b861a47": {
 "src": "⟦1⟧All ⟦2⟧Universal Dislikes⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Dinosaur Egg⟦/4⟧, ⟦5⟧Field Snack⟦/5⟧, ⟦6⟧Frog Egg⟦/6⟧, ⟦7/⟧ ⟦8⟧Parrot Egg⟦/8⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Không thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Trứng Khủng Long⟦/4⟧, ⟦5⟧Bánh Ăn Nhẹ⟦/5⟧, ⟦6⟧Trứng Ếch⟦/6⟧, ⟦7/⟧ ⟦8⟧Trứng Vẹt⟦/8⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Không thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Trứng Khủng Long⟦/4⟧, ⟦5⟧Đồ Ăn Vặt⟦/5⟧, ⟦6⟧Trứng Ếch⟦/6⟧, ⟦7/⟧ ⟦8⟧Trứng Vẹt⟦/8⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -181,7 +181,7 @@
 },
 "a02d0493e5": {
 "src": "During the special order quest ⟦1⟧Community Cleanup⟦/1⟧ the player is tasked with gathering 20 trash items (except Joja Cola or Rotten Plants).",
-"vi": "Trong nhiệm vụ đặt hàng đặc biệt ⟦1⟧Dọn Dẹp Cộng Đồng⟦/1⟧, người chơi được yêu cầu thu gom 20 món rác (không tính Nước Ngọt Joja hay Thực Vật Thối Rữa).",
+"vi": "Trong nhiệm vụ đặt hàng đặc biệt ⟦1⟧Dọn Dẹp Cộng Đồng⟦/1⟧, người chơi được yêu cầu thu gom 20 món rác (không tính Joja Cola hay Cây Thối).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -211,7 +211,7 @@
 },
 "a030b96c7f": {
 "src": "It must be satisfying to follow your crop from seed to harvest. It's as if your essence is infused into the fruit.",
-"vi": "Được dõi theo mầm cây từ lúc gieo hạt đến ngày hái quả hẳn mãn nguyện lắm nhỉ. Cứ như em đã gửi trọn tâm huyết vào từng trái chín vậy.",
+"vi": "Được dõi theo nông sản của mình từ lúc gieo hạt tới khi thu hoạch hẳn là thỏa mãn lắm. Cứ như em dồn hết tinh hoa bản thân vào chúng vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -283,7 +283,7 @@
 },
 "a03b5944f4": {
 "src": "Basic Retaining Soil can be placed on tilled soil ⟦1⟧before or after⟦/1⟧ planting a seed, or at any stage of crop growth. The chance for retaining water is about 33%.",
-"vi": "Đất Giữ Ẩm Cơ Bản có thể rải lên đất đã cuốc ⟦1⟧trước hoặc sau⟦/1⟧ khi gieo hạt, hoặc ở bất kỳ giai đoạn phát triển nào của cây trồng. Tỷ lệ giữ nước là khoảng 33%.",
+"vi": "Phân Bón Giữ Nước Thường có thể rải lên đất đã cuốc ⟦1⟧trước hoặc sau⟦/1⟧ khi gieo hạt, hoặc ở bất kỳ giai đoạn phát triển nào của cây trồng. Tỷ lệ giữ nước là khoảng 33%.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -293,7 +293,7 @@
 },
 "a03c43431b": {
 "src": "⟦1⟧Fiddlehead Risotto⟦/1⟧",
-"vi": "⟦1⟧Cơm Risotto Dương Xỉ⟦/1⟧",
+"vi": "⟦1⟧Cơm Trộn Rau Dớn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -456,7 +456,7 @@
 },
 "a05724a095": {
 "src": "Coal is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ with ⟦2⟧Cloth⟦/2⟧ in the feed to create a ⟦3/⟧. It is a black ⟦4⟧dye⟦/4⟧ when used in the spool of the Sewing Machine with a dyeable clothing item in the feed.",
-"vi": "Than được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ cùng ⟦2⟧Vải⟦/2⟧ ở khay nạp để tạo ra ⟦3/⟧. Nó đóng vai trò thuốc ⟦4⟧nhuộm màu⟦/4⟧ đen khi đặt vào ống chỉ của Máy May cùng trang phục có thể nhuộm ở khay nạp.",
+"vi": "Than Đá được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ cùng ⟦2⟧Vải⟦/2⟧ ở khay nạp để tạo ra ⟦3/⟧. Nó đóng vai trò thuốc ⟦4⟧nhuộm màu⟦/4⟧ đen khi đặt vào ống chỉ của Máy May cùng trang phục có thể nhuộm ở khay nạp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -466,7 +466,7 @@
 },
 "a057bfd67c": {
 "src": "The ⟦1⟧Warp Totem: Mountains⟦/1⟧ is a ⟦2⟧Warp Totem⟦/2⟧ that transports the player to ⟦3⟧The Mountain⟦/3⟧ by selecting it in inventory and ⟦4/⟧. It can be ⟦5⟧crafted⟦/5⟧ when the recipe becomes available at ⟦6⟧Foraging⟦/6⟧ Level 7.",
-"vi": "⟦1⟧Tượng Dịch Chuyển: Núi⟦/1⟧ là một ⟦2⟧Tượng Dịch Chuyển⟦/2⟧ giúp đưa người chơi đến ⟦3⟧Dãy Núi⟦/3⟧ bằng cách chọn trong túi đồ và ⟦4/⟧. Có thể ⟦5⟧chế tạo⟦/5⟧ vật phẩm này khi mở khóa công thức ở ⟦6⟧Hái Lượm⟦/6⟧ cấp 7.",
+"vi": "⟦1⟧Cọc Dịch Chuyển: Núi⟦/1⟧ là một ⟦2⟧Cọc Dịch Chuyển⟦/2⟧ giúp đưa người chơi đến ⟦3⟧Dãy Núi⟦/3⟧ bằng cách chọn trong túi đồ và ⟦4/⟧. Có thể ⟦5⟧chế tạo⟦/5⟧ vật phẩm này khi mở khóa công thức ở ⟦6⟧Hái Lượm⟦/6⟧ cấp 7.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -518,7 +518,7 @@
 },
 "a05e125268": {
 "src": "Out of all the places you could live, you chose Pelican Town?",
-"vi": "Bao nhiêu nơi để sống, vậy mà cậu lại chọn Thị Trấn Pelican ư?",
+"vi": "Trong mọi nơi có thể sống, cậu lại chọn Thị Trấn Pelican?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -528,7 +528,7 @@
 },
 "a05f18ad4b": {
 "src": "⟦1⟧Oil⟦/1⟧",
-"vi": "⟦1⟧Dầu Ăn⟦/1⟧",
+"vi": "⟦1⟧Dầu⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 8,
@@ -540,7 +540,7 @@
 },
 "a05f2ee6cd": {
 "src": "Squid Ink is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Mực Đen không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Mực Của Mực không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -620,7 +620,7 @@
 },
 "a06b01e033": {
 "src": "The ⟦1⟧Flat Topped Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be ⟦3⟧tailored⟦/3⟧ using ⟦4⟧Cloth⟦/4⟧ and  either a ⟦5⟧Cranberry Sauce⟦/5⟧ or ⟦6⟧Stuffing⟦/6⟧ at the sewing machine inside ⟦7⟧Emily's house⟦/7⟧, or the ⟦8⟧Sewing Machine⟦/8⟧ received as a reward for the ⟦9⟧\"Rock Rejuvenation\"⟦/9⟧ special order.",
-"vi": "⟦1⟧Mũ Phẳng⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ kết hợp với ⟦5⟧Sốt Nam Việt Quất⟦/5⟧ hoặc ⟦6⟧Nhân Nhồi⟦/6⟧ tại Máy May trong ⟦7⟧nhà Emily⟦/7⟧, hoặc tại ⟦8⟧Máy May⟦/8⟧ nhận làm phần thưởng từ đơn đặt hàng đặc biệt ⟦9⟧\"Khoáng Thạch Hồi Xuân\"⟦/9⟧.",
+"vi": "⟦1⟧Mũ Phẳng⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể ⟦3⟧may vá⟦/3⟧ bằng ⟦4⟧Vải⟦/4⟧ kết hợp với ⟦5⟧Xốt Nam Việt Quất⟦/5⟧ hoặc ⟦6⟧Món Nhồi⟦/6⟧ tại Máy May trong ⟦7⟧nhà Emily⟦/7⟧, hoặc tại ⟦8⟧Máy May⟦/8⟧ nhận làm phần thưởng từ đơn đặt hàng đặc biệt ⟦9⟧\"Khoáng Thạch Hồi Xuân\"⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -630,7 +630,7 @@
 },
 "a06b9f067d": {
 "src": "Note that the prices of ⟦1⟧wood⟦/1⟧ and ⟦2⟧stone⟦/2⟧ increase in Year 2. The player will receive a letter in the mail on Spring 1 of Year 2 saying \"The price of raw materials at Robin's shop and ⟦3⟧Clint's shop⟦/3⟧ has increased.\" The gold obtained by selling wood or stone to Robin or through the ⟦4⟧Shipping Bin⟦/4⟧ remains unchanged in Year 2+.",
-"vi": "Lưu ý rằng giá ⟦1⟧gỗ⟦/1⟧ và ⟦2⟧đá⟦/2⟧ sẽ tăng vào Năm thứ 2. Người chơi sẽ nhận được thư vào ngày 1 Mùa Xuân, Năm thứ 2 với nội dung \"Giá nguyên vật liệu thô tại cửa hàng của Robin và ⟦3⟧cửa hàng của Clint⟦/3⟧ đã tăng.\" Số tiền nhận được khi bán gỗ hoặc đá cho Robin hay qua ⟦4⟧Thùng Vận Chuyển⟦/4⟧ vẫn giữ nguyên từ Năm thứ 2 trở đi.",
+"vi": "Lưu ý rằng giá ⟦1⟧gỗ⟦/1⟧ và ⟦2⟧đá⟦/2⟧ sẽ tăng vào Năm thứ 2. Người chơi sẽ nhận được thư vào ngày 1 Mùa Xuân, Năm thứ 2 với nội dung \"Giá nguyên vật liệu thô tại cửa hàng của Robin và ⟦3⟧cửa hàng của Clint⟦/3⟧ đã tăng.\" Số tiền nhận được khi bán gỗ hoặc đá cho Robin hay qua ⟦4⟧Thùng Bán Hàng⟦/4⟧ vẫn giữ nguyên từ Năm thứ 2 trở đi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -660,7 +660,7 @@
 },
 "a0705af524": {
 "src": "The ⟦1⟧Large Egg⟦/1⟧ and the ⟦2⟧Large Brown Egg⟦/2⟧ are ⟦3/⟧ obtained from ⟦4⟧Chicken⟦/4⟧s with sufficient ⟦5⟧friendship⟦/5⟧. Large Eggs produce Quality ⟦6⟧Mayonnaise⟦/6⟧ when used with a ⟦7⟧Mayonnaise Machine⟦/7⟧.",
-"vi": "⟦1⟧Trứng Trắng Lớn⟦/1⟧ và ⟦2⟧Trứng Nâu Lớn⟦/2⟧ là ⟦3/⟧ thu hoạch từ ⟦4⟧Gà⟦/4⟧ khi đạt đủ ⟦5⟧độ thân thiện⟦/5⟧. Trứng Lớn tạo ra ⟦6⟧Sốt Mayonnaise⟦/6⟧ chất lượng cao khi cho vào ⟦7⟧Máy Làm Sốt Mayonnaise⟦/7⟧.",
+"vi": "⟦1⟧Trứng Lớn⟦/1⟧ và ⟦2⟧Trứng Lớn⟦/2⟧ là ⟦3/⟧ thu hoạch từ ⟦4⟧Gà⟦/4⟧ khi đạt đủ ⟦5⟧độ thân thiện⟦/5⟧. Trứng Lớn tạo ra ⟦6⟧Sốt Mayonnaise⟦/6⟧ chất lượng cao khi cho vào ⟦7⟧Máy Làm Sốt Mayonnaise⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -670,7 +670,7 @@
 },
 "a070ccd577": {
 "src": "Mines (The Lava Dwellers)",
-"vi": "Hầm Mỏ (Người Sống Dưới Dung Nham)",
+"vi": "Hầm mỏ (Người Sống dưới Dung nham)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -680,7 +680,7 @@
 },
 "a075ddc54f": {
 "src": "The ⟦1⟧Pumpkin⟦/1⟧ is a ⟦2⟧vegetable⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Pumpkin Seeds⟦/4⟧ after 13 days. Pumpkin is one of only five crops that can grow into a ⟦5⟧giant crop⟦/5⟧. After ⟦6⟧Starfruit⟦/6⟧, it has the second-highest per-unit base price of all the normal crops.",
-"vi": "⟦1⟧Bí Ngô⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ nhóm ⟦2⟧rau củ⟦/2⟧ mọc từ ⟦4⟧Hạt Giống Bí Ngô⟦/4⟧ sau 13 ngày. Bí Ngô là một trong năm loại cây duy nhất có thể mọc thành ⟦5⟧cây khổng lồ⟦/5⟧. Chỉ sau ⟦6⟧Khế Sao⟦/6⟧, đây là loại cây trồng thông thường có giá bán gốc trên mỗi đơn vị cao thứ hai.",
+"vi": "⟦1⟧Bí Ngô⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ nhóm ⟦2⟧rau củ⟦/2⟧ mọc từ ⟦4⟧Hạt Bí Ngô⟦/4⟧ sau 13 ngày. Bí Ngô là một trong năm loại cây duy nhất có thể mọc thành ⟦5⟧cây khổng lồ⟦/5⟧. Chỉ sau ⟦6⟧Khế⟦/6⟧, đây là loại cây trồng thông thường có giá bán gốc trên mỗi đơn vị cao thứ hai.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -690,7 +690,7 @@
 },
 "a076590e6c": {
 "src": "Slimes killed in a ⟦1⟧Slime Hutch⟦/1⟧ don't provide XP or count towards eradication goals.",
-"vi": "Slime bị tiêu diệt bên trong ⟦1⟧Nhà Nuôi Slime⟦/1⟧ không mang lại XP và không được tính vào mục tiêu tiêu diệt quái vật.",
+"vi": "Slime bị tiêu diệt bên trong ⟦1⟧Chòi Nuôi Slime⟦/1⟧ không mang lại XP và không được tính vào mục tiêu tiêu diệt quái vật.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -700,7 +700,7 @@
 },
 "a078a574b7": {
 "src": "Sashimi is not used in any recipes.",
-"vi": "Sashimi không được dùng trong bất kỳ công thức nào.",
+"vi": "Gỏi Cá Sống không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -710,7 +710,7 @@
 },
 "a078b066b8": {
 "src": "On rainy mornings, Haley may offer you something sweet for breakfast:  ⟦1⟧Cookie⟦/1⟧, ⟦2⟧Blueberry Tart⟦/2⟧, ⟦3⟧Pancakes⟦/3⟧, ⟦4⟧Poppyseed Muffin⟦/4⟧, or ⟦5⟧Maple Bar⟦/5⟧.  On mornings when Haley stays inside the farmhouse all day, she may offer you ⟦6⟧Fried Egg⟦/6⟧, ⟦7⟧Omelet⟦/7⟧, ⟦8⟧Hashbrowns⟦/8⟧, ⟦9⟧Pancakes⟦/9⟧, or ⟦10⟧Bread⟦/10⟧ for breakfast.  On rainy nights she may offer you dinner:  ⟦11⟧Chowder⟦/11⟧, ⟦12⟧Eggplant Parmesan⟦/12⟧, ⟦13⟧Bean Hotpot⟦/13⟧, or ⟦14⟧Parsnip Soup⟦/14⟧.",
-"vi": "Vào những buổi sáng mưa, Haley có thể mời anh/chị đồ ngọt cho bữa sáng: ⟦1⟧Bánh Quy⟦/1⟧, ⟦2⟧Bánh Tart Việt Quất⟦/2⟧, ⟦3⟧Bánh Kếp⟦/3⟧, ⟦4⟧Muffin Hạt Anh Túc⟦/4⟧ hoặc ⟦5⟧Bánh Rán Phong⟦/5⟧. Vào những buổi sáng Haley ở trong nhà nông trại cả ngày, cô có thể làm ⟦6⟧Trứng Ốp La⟦/6⟧, ⟦7⟧Trứng Chiên⟦/7⟧, ⟦8⟧Khoai Tây Bào⟦/8⟧, ⟦9⟧Bánh Kếp⟦/9⟧ hoặc ⟦10⟧Bánh Mì⟦/10⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối: ⟦11⟧Súp Đặc⟦/11⟧, ⟦12⟧Cà Tím Parmesan⟦/12⟧, ⟦13⟧Lẩu Đậu⟦/13⟧ hoặc ⟦14⟧Súp Parsnip⟦/14⟧.",
+"vi": "Vào những buổi sáng mưa, Haley có thể mời anh/chị đồ ngọt cho bữa sáng: ⟦1⟧Bánh Quy⟦/1⟧, ⟦2⟧Bánh Tạc Nhân Việt Quất⟦/2⟧, ⟦3⟧Bánh Kếp⟦/3⟧, ⟦4⟧Bánh Xốp Nhân Anh Túc⟦/4⟧ hoặc ⟦5⟧Bánh Mật Cây Phong⟦/5⟧. Vào những buổi sáng Haley ở trong nhà nông trại cả ngày, cô có thể làm ⟦6⟧Trứng Rán⟦/6⟧, ⟦7⟧Trứng Ốp-lết⟦/7⟧, ⟦8⟧Khoai Tây Chiên⟦/8⟧, ⟦9⟧Bánh Kếp⟦/9⟧ hoặc ⟦10⟧Bánh Mỳ⟦/10⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối: ⟦11⟧Súp Nghêu⟦/11⟧, ⟦12⟧Cà Tím Nướng Pho-mát⟦/12⟧, ⟦13⟧Lẩu Đậu⟦/13⟧ hoặc ⟦14⟧Súp Cải Vàng⟦/14⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -730,7 +730,7 @@
 },
 "a07b9a3c43": {
 "src": "⟦1⟧Summer Seeds⟦/1⟧ are a type of ⟦2⟧Crafted⟦/2⟧ seed. The crafting recipe is labeled \"Wild Seeds (Su)\", but when crafted, the result is \"Summer Seeds.\"  Mature plants yield, at random, a ⟦3⟧Grape⟦/3⟧, ⟦4⟧Spice Berry⟦/4⟧, or ⟦5⟧Sweet Pea⟦/5⟧.",
-"vi": "⟦1⟧Hạt Giống Mùa Hè⟦/1⟧ là một loại hạt giống ⟦2⟧Chế Tạo⟦/2⟧. Công thức chế tạo có tên là \"Hạt Giống Hoang Dã (Hè)\", nhưng khi chế tạo xong, thành phẩm thu được là \"Hạt Giống Mùa Hè\". Cây trưởng thành sẽ cho ra ngẫu nhiên một ⟦3⟧Nho⟦/3⟧, ⟦4⟧Quả Gia Vị⟦/4⟧ hoặc ⟦5⟧Đậu Ngọt⟦/5⟧.",
+"vi": "⟦1⟧Hạt Giống Mùa Hè⟦/1⟧ là một loại hạt giống ⟦2⟧Chế Tạo⟦/2⟧. Công thức chế tạo có tên là \"Hạt Giống Hoang Dã (Hè)\", nhưng khi chế tạo xong, thành phẩm thu được là \"Hạt Giống Mùa Hè\". Cây trưởng thành sẽ cho ra ngẫu nhiên một ⟦3⟧Nho⟦/3⟧, ⟦4⟧Hương Liệu⟦/4⟧ hoặc ⟦5⟧Đậu Hoa⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -750,7 +750,7 @@
 },
 "a07e213918": {
 "src": "⟦1⟧Qi Fruit⟦/1⟧",
-"vi": "⟦1⟧Quả Qi⟦/1⟧",
+"vi": "⟦1⟧Quả Kỳ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 3,
@@ -762,7 +762,7 @@
 },
 "a080518e0f": {
 "src": "⟦1⟧Stardrop Saloon⟦/1⟧ Special Orders",
-"vi": "Món Đặt Riêng ở ⟦1⟧Quán Rượu Stardrop⟦/1⟧",
+"vi": "Món Đặt Riêng ở ⟦1⟧Quán Rượu Sao Sa⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -872,7 +872,7 @@
 },
 "a0922d2318": {
 "src": "A central feature of the Luau is the potluck soup. Villagers bring different ingredients to prepare this soup for the ⟦1⟧Governor⟦/1⟧, who tastes and judges it. The soup-tasting begins by talking to ⟦2⟧Mayor Lewis⟦/2⟧.",
-"vi": "Điểm nhấn của Tiệc Luau là nồi súp góp chung. Dân làng mang nhiều nguyên liệu khác nhau để nấu nồi súp này cho ⟦1⟧Thống đốc⟦/1⟧ nếm thử và đánh giá. Phần nếm súp bắt đầu bằng cách nói chuyện với ⟦2⟧Thị trưởng Lewis⟦/2⟧.",
+"vi": "Điểm nhấn của Tiệc Bãi Biển là nồi súp góp chung. Dân làng mang nhiều nguyên liệu khác nhau để nấu nồi súp này cho ⟦1⟧Thủ Hiến⟦/1⟧ nếm thử và đánh giá. Phần nếm súp bắt đầu bằng cách nói chuyện với ⟦2⟧Thị trưởng Lewis⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -902,7 +902,7 @@
 },
 "a098b3fc34": {
 "src": "The weather in ⟦1⟧Pelican Town⟦/1⟧ and ⟦2⟧Ginger Island⟦/2⟧ can be different, and the weather will only be changed in the region where the Rain Totem is activated.",
-"vi": "Thời tiết tại ⟦1⟧Thị Trấn Pelican⟦/1⟧ và ⟦2⟧Đảo Gừng⟦/2⟧ có thể khác nhau, và thời tiết sẽ chỉ thay đổi ở khu vực nơi Vật Tổ Cầu Mưa được kích hoạt.",
+"vi": "Thời tiết tại ⟦1⟧Thị Trấn Pelican⟦/1⟧ và ⟦2⟧Đảo Gừng⟦/2⟧ có thể khác nhau, và thời tiết sẽ chỉ thay đổi ở khu vực nơi Cọc Mưa được kích hoạt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -962,7 +962,7 @@
 },
 "a0a5e23add": {
 "src": "2-3 ⟦1⟧Common Mushroom⟦/1⟧s, 1-2 ⟦2⟧Earth Crystal⟦/2⟧s, or 1 ⟦3⟧Limestone⟦/3⟧",
-"vi": "2–3 ⟦1⟧Nấm Thường⟦/1⟧, 1–2 ⟦2⟧Pha Lê Đất⟦/2⟧, hoặc 1 ⟦3⟧Đá Vôi⟦/3⟧",
+"vi": "2–3 ⟦1⟧Nấm Thường⟦/1⟧, 1–2 ⟦2⟧Tinh Thể Đất⟦/2⟧, hoặc 1 ⟦3⟧Đá Vôi⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -983,7 +983,7 @@
 },
 "a0aaf5069e": {
 "src": "⟦1/⟧⟦2⟧Vincent⟦/2⟧: ⟦3⟧Grape⟦/3⟧, ⟦4⟧Cranberry Candy⟦/4⟧",
-"vi": "⟦1/⟧⟦2⟧Vincent⟦/2⟧: ⟦3⟧Nho⟦/3⟧, ⟦4⟧Kẹo Nam Việt Quất⟦/4⟧",
+"vi": "⟦1/⟧⟦2⟧Vincent⟦/2⟧: ⟦3⟧Nho⟦/3⟧, ⟦4⟧Nam Việt Quất Tẩm Đường⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1024,7 +1024,7 @@
 },
 "a0adb1cd7e": {
 "src": "1-2 Earth Crystal may be requested by ⟦1⟧Bullhead⟦/1⟧, ⟦2⟧Catfish⟦/2⟧, or ⟦3⟧Largemouth Bass⟦/3⟧ in a ⟦4⟧Fish Pond quest⟦/4⟧ to increase the capacity of the pond from 5 to 7.",
-"vi": "1–2 Pha Lê Đất có thể được ⟦1⟧Cá Trê Bò⟦/1⟧, ⟦2⟧Cá Trê⟦/2⟧ hoặc ⟦3⟧Cá Bass Miệng Lớn⟦/3⟧ yêu cầu trong một ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 5 lên 7.",
+"vi": "1–2 Tinh Thể Đất có thể được ⟦1⟧Cá Đầu Trâu⟦/1⟧, ⟦2⟧Cá Trê⟦/2⟧ hoặc ⟦3⟧Cá Vược Miệng Rộng⟦/3⟧ yêu cầu trong một ⟦4⟧nhiệm vụ Ao Cá⟦/4⟧ để tăng sức chứa của ao từ 5 lên 7.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1064,7 +1064,7 @@
 },
 "a0bbf2e7ea": {
 "src": "Let's see... If compounds in the rhizosphere contain sufficient levels of Carbon-13, then... Oh! Sorry. I was pondering some data and I didn't notice you there. Do you need anything?",
-"vi": "Xem nào... Nếu hợp chất trong vùng rễ chứa đủ hàm lượng Carbon-13, thì... Ồ! Xin lỗi. Chú đang xem xét ít dữ liệu nên không để ý cháu tới. Cháu cần gì không?",
+"vi": "Xem nào... Nếu hợp chất trong rễ chứa đủ hàm lượng Carbon-13, thì... Ồ! Xin lỗi. Chú đang xem xét ít dữ liệu nên không để ý cháu tới. Cháu cần gì không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1124,7 +1124,7 @@
 },
 "a0cb01f907": {
 "src": "A walnut is found behind a mahogany tree in the Tiger Slime Grove.",
-"vi": "Có 1 quả óc chó phía sau một cây gỗ gụ trong Rừng Slime Hổ.",
+"vi": "Có 1 quả óc chó phía sau một cây gỗ gụ trong Rừng Slime Cọp.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1144,7 +1144,7 @@
 },
 "a0cd7e8e46": {
 "src": "⟦1⟧\"Mayor's Shorts\"⟦/1⟧: Lewis will send the player a letter on the 3rd of ⟦2⟧Summer⟦/2⟧ explaining that he lost his shorts and offers a reward to anyone who can find and return them to him ⟦3⟧discreetly.⟦/3⟧ The player earns ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart for completing the quest.",
-"vi": "⟦1⟧\"Quần Đùi\" Thị Trưởng⟦/1⟧: Lewis sẽ gửi thư vào ngày 3 ⟦2⟧Mùa Hè⟦/2⟧ giải thích rằng ông bị mất quần đùi và treo thưởng cho ai tìm được rồi trả lại cho ông một cách ⟦3⟧kín đáo.⟦/3⟧ Phần thưởng hoàn thành là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "⟦1⟧\"Quần Đùi\" Của Thị Trưởng⟦/1⟧: Lewis sẽ gửi thư vào ngày 3 ⟦2⟧Mùa Hè⟦/2⟧ giải thích rằng ông bị mất quần đùi và treo thưởng cho ai tìm được rồi trả lại cho ông một cách ⟦3⟧kín đáo.⟦/3⟧ Phần thưởng hoàn thành là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1234,7 +1234,7 @@
 },
 "a0dd673b37": {
 "src": "Item Spotlight: ⟦1⟧Crab Pot⟦/1⟧. Experienced anglers know how to craft crab pots. Despite the name, the pots can be used to catch a wide variety of aquatic critters, in both fresh and salt water. Just place your crab pot in the water and load with ⟦2⟧bait⟦/2⟧. Come back the next day and check on it to see what you caught. You'll need to load it with ⟦3⟧bait⟦/3⟧ again to catch more.",
-"vi": "Tiêu điểm Vật phẩm: ⟦1⟧Lồng Cua⟦/1⟧. Những cần thủ lão luyện đều biết cách chế tạo Lồng Cua. Dù tên gọi là vậy, lồng có thể bắt đủ loại sinh vật dưới nước, cả nước ngọt lẫn nước mặn. Chỉ cần đặt lồng xuống nước và cho ⟦2⟧mồi⟦/2⟧ vào. Hôm sau quay lại kiểm tra xem bắt được gì, rồi nạp thêm ⟦3⟧mồi⟦/3⟧ để tiếp tục bắt.",
+"vi": "Tiêu điểm Vật phẩm: ⟦1⟧Bẫy Cua⟦/1⟧. Những cần thủ lão luyện đều biết cách chế tạo Bẫy Cua. Dù tên gọi là vậy, lồng có thể bắt đủ loại sinh vật dưới nước, cả nước ngọt lẫn nước mặn. Chỉ cần đặt lồng xuống nước và cho ⟦2⟧mồi⟦/2⟧ vào. Hôm sau quay lại kiểm tra xem bắt được gì, rồi nạp thêm ⟦3⟧mồi⟦/3⟧ để tiếp tục bắt.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1244,7 +1244,7 @@
 },
 "a0de00b2ff": {
 "src": "Note that finding Secret Note #22 is not required to start the Mysterious Qi quest.",
-"vi": "Lưu ý rằng không cần tìm thấy Ghi Chú Bí Mật #22 vẫn có thể bắt đầu nhiệm vụ Kỳ Bí.",
+"vi": "Lưu ý rằng không cần tìm thấy Mật Thư #22 vẫn có thể bắt đầu nhiệm vụ Kỳ Bí.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1274,7 +1274,7 @@
 },
 "a0e807e37a": {
 "src": "1 ⟦1⟧Jelly⟦/1⟧, 2 ⟦2⟧Maple Syrup⟦/2⟧, or 1 ⟦3⟧Pickles⟦/3⟧",
-"vi": "1 ⟦1⟧Thạch⟦/1⟧, 2 ⟦2⟧Xi-rô Phong⟦/2⟧ hoặc 1 ⟦3⟧Dưa Muối⟦/3⟧",
+"vi": "1 ⟦1⟧Mứt⟦/1⟧, 2 ⟦2⟧Nhựa Phong⟦/2⟧ hoặc 1 ⟦3⟧Dưa Muối⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,

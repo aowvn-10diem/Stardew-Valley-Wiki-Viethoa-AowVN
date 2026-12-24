@@ -1,7 +1,7 @@
 {
 "7401a68c1c": {
 "src": "⟦1⟧Emerald Ring⟦/1⟧",
-"vi": "⟦1⟧Nhẫn Ngọc Lục Bảo⟦/1⟧",
+"vi": "⟦1⟧Nhẫn Lục Bảo⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -23,7 +23,7 @@
 },
 "7403a9d4a3": {
 "src": "⟦1⟧Salad⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Sa Lát⟦/1⟧",
+"vi": "Công thức ⟦1⟧Rau Trộn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -33,7 +33,7 @@
 },
 "7406217d82": {
 "src": "Go to the ⟦1⟧Pirate Cove⟦/1⟧, which is accessible after the beach resort is built. Dig up the patch of exposed sand among the barrels east of the water.",
-"vi": "Đi tới ⟦1⟧Vịnh Hải Tặc⟦/1⟧ (mở khóa sau khi xây Khu nghỉ dưỡng bãi biển). Đào mảng cát lộ ra giữa các thùng gỗ phía đông mặt nước.",
+"vi": "Đi tới ⟦1⟧Vịnh Cướp Biển⟦/1⟧ (mở khóa sau khi xây Khu nghỉ dưỡng bãi biển). Đào mảng cát lộ ra giữa các thùng gỗ phía đông mặt nước.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -83,7 +83,7 @@
 },
 "740ae8e4c5": {
 "src": "The Treasure Hunter is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Thợ Săn Kho Báu không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Thợ Săn Báu Vật không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -103,7 +103,7 @@
 },
 "74102fd4bc": {
 "src": "Using ⟦1⟧Challenge Bait⟦/1⟧ and getting a perfect catch will almost guarantee getting a Golden Tag, as then 3 ⟦2⟧Rainbow Trout⟦/2⟧ are caught at once. The player can use ⟦3⟧Cork Bobber⟦/3⟧s or Fishing ⟦4⟧Buffs⟦/4⟧ to increase the size of the fishing bar, making it more likely to get a perfect.",
-"vi": "Sử dụng ⟦1⟧Mồi Câu Thử Thách⟦/1⟧ và đạt cú câu hoàn hảo gần như chắc chắn mang lại một Thẻ Vàng, vì khi đó sẽ câu được 3 con ⟦2⟧Cá Hồi Vân⟦/2⟧ cùng lúc. Có thể dùng ⟦3⟧Phao Câu Bần⟦/3⟧ hoặc các ⟦4⟧Hiệu ứng⟦/4⟧ Câu Cá để mở rộng thanh câu, giúp dễ đạt cú câu hoàn hảo hơn.",
+"vi": "Sử dụng ⟦1⟧Mồi Thử Thách⟦/1⟧ và đạt cú câu hoàn hảo gần như chắc chắn mang lại một Thẻ Vàng, vì khi đó sẽ câu được 3 con ⟦2⟧Cá Hồi Vân⟦/2⟧ cùng lúc. Có thể dùng ⟦3⟧Phao Bần⟦/3⟧ hoặc các ⟦4⟧Hiệu ứng⟦/4⟧ Câu Cá để mở rộng thanh câu, giúp dễ đạt cú câu hoàn hảo hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -164,7 +164,7 @@
 },
 "741ef7fa7f": {
 "src": "⟦1⟧Eggplant Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Cà Tím⟦/1⟧",
+"vi": "⟦1⟧Hạt Cà Tím⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -226,7 +226,7 @@
 },
 "742a18928b": {
 "src": "Hey, the gridball game is on today! This might be my favorite day of the week.",
-"vi": "Ê, hôm nay có trận gridball đấy! Có khi đây là ngày tớ khoái nhất trong tuần luôn.",
+"vi": "Này, hôm nay có một trận bóng lưới đấy! Chắc đây là ngày yêu thích trong tuần của em rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -277,7 +277,7 @@
 },
 "7435db298c": {
 "src": "Basic Fertilizer affects only the basic harvest, which means that extra crops gained at a single harvest (⟦1⟧i.e.,⟦/1⟧ ⟦2⟧Coffee Bean⟦/2⟧, ⟦3⟧Blueberry⟦/3⟧, ⟦4⟧Cranberries⟦/4⟧) will be regular quality.",
-"vi": "Phân Bón Cơ Bản chỉ tác dụng lên nông sản thu hoạch cơ bản, nghĩa là các sản phẩm thu thêm trong cùng một lượt thu hoạch (⟦1⟧tức là⟦/1⟧ ⟦2⟧Hạt Cà Phê⟦/2⟧, ⟦3⟧Quả Việt Quất⟦/3⟧, ⟦4⟧Nam Việt Quất⟦/4⟧) sẽ chỉ có chất lượng thường.",
+"vi": "Phân Bón Thường chỉ tác dụng lên nông sản thu hoạch cơ bản, nghĩa là các sản phẩm thu thêm trong cùng một lượt thu hoạch (⟦1⟧tức là⟦/1⟧ ⟦2⟧Hạt Cà-phê⟦/2⟧, ⟦3⟧Việt Quất⟦/3⟧, ⟦4⟧Nam Việt Quất⟦/4⟧) sẽ chỉ có chất lượng thường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -297,7 +297,7 @@
 },
 "7438584283": {
 "src": "The Deluxe Worm Bin automatically creates 4-5 pieces of deluxe bait every morning.",
-"vi": "Thùng Giun Cao Cấp tự động tạo ra 4–5 Mồi Cao Cấp vào mỗi buổi sáng.",
+"vi": "Thùng Sâu Cao Cấp tự động tạo ra 4–5 Mồi Cao Cấp vào mỗi buổi sáng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -318,7 +318,7 @@
 },
 "743c5a66ea": {
 "src": "I don't really feel like doing work today. Maybe I'll see what's on TV.",
-"vi": "Hôm nay em/anh chẳng muốn làm gì cả. Hay là xem TV có gì không.",
+"vi": "Em/Anh thực sự không muốn làm việc trong ngày hôm nay. Có lẽ em/anh sẽ xem TV.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -329,7 +329,7 @@
 },
 "743dd5a29f": {
 "src": "⟦1⟧Poppyseed Muffin⟦/1⟧",
-"vi": "⟦1⟧Muffin Hạt Anh Túc⟦/1⟧",
+"vi": "⟦1⟧Bánh Xốp Nhân Anh Túc⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -434,7 +434,7 @@
 },
 "744873dfc6": {
 "src": "Linus taught me how to make a special spice berry rubbed fish... He says if I eat enough of it it'll keep me warm this winter!",
-"vi": "Bác Linus đã dạy em cách làm món cá tẩm quả gia vị... Bác bảo rằng nếu như em ăn nhiều món đó thì mùa đông này sẽ không thấy lạnh nữa!",
+"vi": "Chú Linus đã dạy em cách làm món cá tẩm hương liệu... Chú bảo rằng nếu như em ăn nhiều món đó thì mùa đông này sẽ không thấy lạnh nữa!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -464,7 +464,7 @@
 },
 "744d0af5a0": {
 "src": "⟦1⟧Trash⟦/1⟧ is a ⟦2/⟧ of items in ⟦3⟧Stardew Valley⟦/3⟧. With the exception of the ⟦4⟧Rotten Plant⟦/4⟧, these items have a chance to be collected when ⟦5⟧fishing⟦/5⟧, or obtained from ⟦6⟧Garbage Can⟦/6⟧s. All except for ⟦7⟧Joja Cola⟦/7⟧ and the Rotten Plant can be collected from ⟦8⟧Crab Pot⟦/8⟧s. Trash is the less favorable alternative when fishing, as ⟦9⟧fish⟦/9⟧ are worth more to sell and have far more uses. However, trash items (other than Joja Cola and the Rotten Plant) can be used in a ⟦10⟧Recycling Machine⟦/10⟧ to create more useful materials.",
-"vi": "⟦1⟧Rác⟦/1⟧ là một ⟦2/⟧ vật phẩm trong ⟦3⟧Thung Lũng Stardew⟦/3⟧. Ngoại trừ ⟦4⟧Thực Vật Thối Rữa⟦/4⟧, các vật phẩm này có tỷ lệ xuất hiện khi ⟦5⟧câu cá⟦/5⟧ hoặc tìm thấy trong ⟦6⟧Thùng Rác⟦/6⟧. Tất cả ngoại trừ ⟦7⟧Nước Ngọt Joja⟦/7⟧ và Thực Vật Thối Rữa đều có thể thu được từ ⟦8⟧Lồng Cua⟦/8⟧. Rác là kết quả kém mong muốn hơn khi câu cá vì ⟦9⟧cá⟦/9⟧ có giá bán cao hơn và nhiều công dụng hơn hẳn. Tuy nhiên, các vật phẩm rác (trừ Nước Ngọt Joja và Thực Vật Thối Rữa) có thể cho vào ⟦10⟧Máy Tái Chế⟦/10⟧ để tạo ra nguyên liệu hữu ích hơn.",
+"vi": "⟦1⟧Rác⟦/1⟧ là một ⟦2/⟧ vật phẩm trong ⟦3⟧Thung Lũng Stardew⟦/3⟧. Ngoại trừ ⟦4⟧Cây Thối⟦/4⟧, các vật phẩm này có tỷ lệ xuất hiện khi ⟦5⟧câu cá⟦/5⟧ hoặc tìm thấy trong ⟦6⟧Thùng Rác⟦/6⟧. Tất cả ngoại trừ ⟦7⟧Joja Cola⟦/7⟧ và Cây Thối đều có thể thu được từ ⟦8⟧Bẫy Cua⟦/8⟧. Rác là kết quả kém mong muốn hơn khi câu cá vì ⟦9⟧cá⟦/9⟧ có giá bán cao hơn và nhiều công dụng hơn hẳn. Tuy nhiên, các vật phẩm rác (trừ Joja Cola và Cây Thối) có thể cho vào ⟦10⟧Máy Tái Chế⟦/10⟧ để tạo ra nguyên liệu hữu ích hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -484,7 +484,7 @@
 },
 "744f306c7c": {
 "src": "Hey, it's my skipper, [Player]! I'd give you a discount on bait if I could afford it.",
-"vi": "Kìa, thuyền trưởng của lão, [Tên người chơi] đây mà! Giá mà lão dư dả chút thì lão đã giảm giá mồi câu cho cậu rồi.",
+"vi": "Kìa, là hoa tiêu của chú, [Tên người chơi] đây mà! Chú sẽ giảm giá mồi câu cho cháu nếu chú dư dả.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -494,7 +494,7 @@
 },
 "744ffdb6ba": {
 "src": "Before scarecrows are unlocked, the only way to ensure no crows appear is to plant at most 15 crops at a time.  This implies that the initial 15 ⟦1⟧Parsnip Seeds⟦/1⟧ provided by ⟦2⟧Lewis⟦/2⟧ can all be safely planted; harvesting them gives the player enough experience to reach ⟦3⟧Farming⟦/3⟧ level 1 and unlock scarecrows. However, planting just one additional crop (even wild seeds, or a crop at the seed stage) can trigger crows.",
-"vi": "Trước khi mở khóa Bù Nhìn, cách duy nhất đảm bảo không có quạ xuất hiện là trồng tối đa 15 cây cùng lúc. Điều này đồng nghĩa 15 ⟦1⟧Hạt Giống Parsnip⟦/1⟧ ban đầu do ⟦2⟧Lewis⟦/2⟧ tặng đều có thể trồng an toàn; thu hoạch chúng giúp người chơi đủ kinh nghiệm lên cấp 1 ⟦3⟧Trồng Trọt⟦/3⟧ và mở khóa Bù Nhìn. Tuy nhiên, trồng thêm dù chỉ một cây nữa (kể cả hạt giống dại hay cây đang ở giai đoạn hạt) cũng có thể kích hoạt quạ xuất hiện.",
+"vi": "Trước khi mở khóa Bù Nhìn, cách duy nhất đảm bảo không có quạ xuất hiện là trồng tối đa 15 cây cùng lúc. Điều này đồng nghĩa 15 ⟦1⟧Hạt Cải Vàng⟦/1⟧ ban đầu do ⟦2⟧Lewis⟦/2⟧ tặng đều có thể trồng an toàn; thu hoạch chúng giúp người chơi đủ kinh nghiệm lên cấp 1 ⟦3⟧Trồng Trọt⟦/3⟧ và mở khóa Bù Nhìn. Tuy nhiên, trồng thêm dù chỉ một cây nữa (kể cả hạt giống dại hay cây đang ở giai đoạn hạt) cũng có thể kích hoạt quạ xuất hiện.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -586,7 +586,7 @@
 },
 "7456d87855": {
 "src": "The Ring of Yoba has a chance of giving the ⟦1/⟧ Yoba's Blessing ⟦2⟧buff⟦/2⟧ after the player takes damage. The Yoba's Blessing buff grants immunity to monster-based damage for 5 seconds. It does not protect against damage caused by falling down ⟦3⟧Skull Cavern⟦/3⟧ shafts.",
-"vi": "Nhẫn Yoba có tỉ lệ kích hoạt ⟦2⟧hiệu ứng⟦/2⟧ ⟦1/⟧ Yoba Ban Phúc sau khi người chơi chịu sát thương. Hiệu ứng Yoba Ban Phúc giúp miễn nhiễm sát thương từ quái vật trong 5 giây. Hiệu ứng này không bảo vệ khỏi sát thương khi nhảy xuống hố sụt trong ⟦3⟧Hang Đầu Lâu⟦/3⟧.",
+"vi": "Nhẫn Của Yoba có tỉ lệ kích hoạt ⟦2⟧hiệu ứng⟦/2⟧ ⟦1/⟧ Yoba Ban Phúc sau khi người chơi chịu sát thương. Hiệu ứng Yoba Ban Phúc giúp miễn nhiễm sát thương từ quái vật trong 5 giây. Hiệu ứng này không bảo vệ khỏi sát thương khi nhảy xuống hố sụt trong ⟦3⟧Hang Đầu Lâu⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -718,7 +718,7 @@
 },
 "746ed168c7": {
 "src": "Note: This recipe can be ⟦1⟧profitable⟦/1⟧ if using ⟦2⟧fish⟦/2⟧ worth less than ⟦3/⟧ (see ⟦4⟧When to turn fish into sashimi⟦/4⟧ for more info).  Saving fish worth less than ⟦5/⟧ for ⟦6⟧Help Wanted quests⟦/6⟧ may be a better option, though, since these quests generally pay triple the fish's base value.  (⟦7⟧Periwinkle⟦/7⟧ is an exception -- at ⟦8/⟧ base price it's more profitable to turn into Sashimi than save for quests).",
-"vi": "Lưu ý: Công thức này có thể ⟦1⟧sinh lời⟦/1⟧ nếu dùng các loài ⟦2⟧cá⟦/2⟧ có giá dưới ⟦3/⟧ (xem ⟦4⟧Khi nào nên chế biến cá thành Sashimi⟦/4⟧ để biết thêm chi tiết). Tuy nhiên, giữ lại các loài cá có giá dưới ⟦5/⟧ cho các ⟦6⟧nhiệm vụ Cần Giúp Đỡ⟦/6⟧ có thể là lựa chọn tốt hơn, vì các nhiệm vụ này thường trả gấp ba giá gốc của cá. (⟦7⟧Ốc Periwinkle⟦/7⟧ là ngoại lệ — với giá gốc ⟦8/⟧, chế biến thành Sashimi có lời hơn là giữ lại làm nhiệm vụ).",
+"vi": "Lưu ý: Công thức này có thể ⟦1⟧sinh lời⟦/1⟧ nếu dùng các loài ⟦2⟧cá⟦/2⟧ có giá dưới ⟦3/⟧ (xem ⟦4⟧Khi nào nên chế biến cá thành Gỏi Cá Sống⟦/4⟧ để biết thêm chi tiết). Tuy nhiên, giữ lại các loài cá có giá dưới ⟦5/⟧ cho các ⟦6⟧nhiệm vụ Cần Giúp Đỡ⟦/6⟧ có thể là lựa chọn tốt hơn, vì các nhiệm vụ này thường trả gấp ba giá gốc của cá. (⟦7⟧Ốc Mỡ⟦/7⟧ là ngoại lệ — với giá gốc ⟦8/⟧, chế biến thành Gỏi Cá Sống có lời hơn là giữ lại làm nhiệm vụ).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -728,7 +728,7 @@
 },
 "746f9211e8": {
 "src": "If you need to go see your friends in town, go ahead. I'm happy in the company of the TV and a couple of tall boys.",
-"vi": "Nếu anh/em cần vào thị trấn gặp bạn bè thì cứ đi. Em/Anh vui với cái TV và vài lon bia là đủ rồi.",
+"vi": "Nếu anh/em cần đi gặp bạn bè trong thị trấn, cứ tự nhiên. Em/Anh hạnh phúc bên cái TV cùng vài lon bia cỡ bự.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -778,7 +778,7 @@
 },
 "747924277d": {
 "src": "I was just admiring my wedding amulet... I'll cherish this treasure for the rest of my life.",
-"vi": "Em vừa ngắm lại sợi dây chuyền cưới của mình... Em sẽ trân trọng báu vật này suốt cả đời.",
+"vi": "Em vừa ngắm lại sợi dây chuyền cưới của mình... Em sẽ trân trọng báu vật này cả đời.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -820,7 +820,7 @@
 },
 "74808fc078": {
 "src": "Sometimes I worry about Sebastian... he doesn't have many friends and doesn't really seem to care about his future very much... I would talk to him about it but he never opens up to me.",
-"vi": "Đôi lúc cô lo cho thằng bé lắm... bạn bè chẳng có mấy ai, lại cứ hờ hững với tương lai... Cô muốn ngồi nói chuyện thẳng thắn nhưng nó chẳng chịu mở lòng bao giờ.",
+"vi": "Đôi khi cô lo cho Sebastian... nó không có nhiều bạn và dường như không thực sự quan tâm tới tương lai của mình lắm... Cô sẽ tâm sự với nó về chuyện này nhưng nó chẳng bao giờ mở lòng với cô cả.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -860,7 +860,7 @@
 },
 "7485e1590e": {
 "src": "That shady-looking guy in the back? I'm not supposed to talk about it.",
-"vi": "Cái gã trông mờ ám ở phía sau à? Chị không được nói về chuyện đó.",
+"vi": "Ông già có vẻ mờ ám ở nhà sau á? Chị không được nói về chuyện đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -891,7 +891,7 @@
 },
 "7487b01043": {
 "src": "May drop ⟦1⟧Taro Tuber⟦/1⟧, ⟦2⟧Cinder Shard⟦/2⟧, or ⟦3⟧Mega Bomb⟦/3⟧ on death.",
-"vi": "Có thể rơi ⟦1⟧Củ Khoai Môn⟦/1⟧, ⟦2⟧Mảnh Than Xỉ⟦/2⟧ hoặc ⟦3⟧Bom Cực Lớn⟦/3⟧ khi bị tiêu diệt.",
+"vi": "Có thể rơi ⟦1⟧Củ Giống Khoai Môn⟦/1⟧, ⟦2⟧Mảnh Than Xỉ⟦/2⟧ hoặc ⟦3⟧Bom Tấn⟦/3⟧ khi bị tiêu diệt.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -941,7 +941,7 @@
 },
 "749620c872": {
 "src": "The ⟦1⟧Tulip⟦/1⟧ is a ⟦2⟧flower⟦/2⟧ that can be ⟦3⟧grown⟦/3⟧ from ⟦4⟧Tulip Bulb⟦/4⟧s in 6 days.",
-"vi": "⟦1⟧Hoa Tulip⟦/1⟧ là một loài ⟦2⟧hoa⟦/2⟧ có thể ⟦3⟧trồng⟦/3⟧ từ ⟦4⟧Củ Hoa Tulip⟦/4⟧ trong 6 ngày.",
+"vi": "⟦1⟧Tu-lip⟦/1⟧ là một loài ⟦2⟧hoa⟦/2⟧ có thể ⟦3⟧trồng⟦/3⟧ từ ⟦4⟧Củ Mầm Tu-lip⟦/4⟧ trong 6 ngày.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -971,7 +971,7 @@
 },
 "74972d485d": {
 "src": "⟦1⟧Mead⟦/1⟧ is an ⟦2⟧Artisan Good⟦/2⟧ made from placing ⟦3⟧Honey⟦/3⟧ inside a ⟦4⟧Keg⟦/4⟧, taking 10 hours. It is also available at the ⟦5⟧Ginger Island Resort⟦/5⟧ for ⟦6/⟧. ⟦7⟧Pam⟦/7⟧ sells Mead in her ⟦8⟧shop⟦/8⟧ at the ⟦9⟧Desert Festival⟦/9⟧ for ⟦10/⟧ ⟦11⟧Calico Egg⟦/11⟧s. Unlike ⟦12⟧Wine⟦/12⟧ and ⟦13⟧Juice⟦/13⟧ however, the value of the Mead is ⟦14⟧not⟦/14⟧ affected by the type of honey used.  The sell price of Mead is ⟦15/⟧, and only ⟦16⟧aging⟦/16⟧ or the ⟦17⟧Artisan Profession⟦/17⟧ can increase it. Several types of ⟦18⟧Flower Honey⟦/18⟧ sell for more than Mead, so the player can actually lose gold by making Mead.",
-"vi": "⟦1⟧Rượu Mật⟦/1⟧ là một ⟦2⟧Hàng Thủ Công⟦/2⟧ được làm bằng cách đặt ⟦3⟧Mật Ong⟦/3⟧ vào ⟦4⟧Thùng Ủ⟦/4⟧ trong 10 giờ. Rượu cũng được bán tại ⟦5⟧Khu Nghỉ Mát Đảo Gừng⟦/5⟧ với giá ⟦6/⟧. ⟦7⟧Pam⟦/7⟧ bán Rượu Mật tại ⟦8⟧cửa hàng⟦/8⟧ của bà trong ⟦9⟧Lễ Hội Sa Mạc⟦/9⟧ với giá ⟦10/⟧ ⟦11⟧Trứng Calico⟦/11⟧. Tuy nhiên, khác với ⟦12⟧Rượu⟦/12⟧ và ⟦13⟧Nước Ép⟦/13⟧, giá trị của Rượu Mật ⟦14⟧không⟦/14⟧ bị ảnh hưởng bởi loại Mật Ong sử dụng. Giá bán của Rượu Mật là ⟦15/⟧ và chỉ có thể tăng bằng cách ⟦16⟧ủ rượu⟦/16⟧ hoặc có ⟦17⟧Nghề Thợ Thủ Công⟦/17⟧. Nhiều loại ⟦18⟧Mật Ong Hoa⟦/18⟧ có giá bán cao hơn cả Rượu Mật, nên việc ủ chúng thành Rượu Mật thực chất sẽ làm lỗ tiền.",
+"vi": "⟦1⟧Rượu Mật⟦/1⟧ là một ⟦2⟧Hàng Thủ Công⟦/2⟧ được làm bằng cách đặt ⟦3⟧Mật Ong⟦/3⟧ vào ⟦4⟧Thùng Chứa⟦/4⟧ trong 10 giờ. Rượu cũng được bán tại ⟦5⟧Khu Nghỉ Mát Đảo Gừng⟦/5⟧ với giá ⟦6/⟧. ⟦7⟧Pam⟦/7⟧ bán Rượu Mật tại ⟦8⟧cửa hàng⟦/8⟧ của bà trong ⟦9⟧Lễ Hội Sa Mạc⟦/9⟧ với giá ⟦10/⟧ ⟦11⟧Trứng Calico⟦/11⟧. Tuy nhiên, khác với ⟦12⟧Rượu⟦/12⟧ và ⟦13⟧Nước Ép⟦/13⟧, giá trị của Rượu Mật ⟦14⟧không⟦/14⟧ bị ảnh hưởng bởi loại Mật Ong sử dụng. Giá bán của Rượu Mật là ⟦15/⟧ và chỉ có thể tăng bằng cách ⟦16⟧ủ rượu⟦/16⟧ hoặc có ⟦17⟧Nghề Thợ Thủ Công⟦/17⟧. Nhiều loại ⟦18⟧Mật Ong Hoa⟦/18⟧ có giá bán cao hơn cả Rượu Mật, nên việc ủ chúng thành Rượu Mật thực chất sẽ làm lỗ tiền.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1053,7 +1053,7 @@
 },
 "74a6f1c219": {
 "src": "Wheat Flour is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Bột Mì không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Bột Mỳ không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1123,7 +1123,7 @@
 },
 "74b2f061b1": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Summer Squash Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Bí Mùa Hè⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Bí Mùa Hè⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1163,7 +1163,7 @@
 },
 "74bb0247de": {
 "src": "The first reading grants the player a power that increases the chances to receive ⟦1⟧Mixed Seeds⟦/1⟧ or ⟦2⟧Mixed Flower Seeds⟦/2⟧ from cutting ⟦3⟧Weeds⟦/3⟧ by 4%.⟦4/⟧ Once read, it can be found in ⟦5⟧the Player⟦/5⟧'s menu on the ⟦6⟧Special Items & Powers⟦/6⟧ tab. Each subsequent reading gives the player 100 ⟦7⟧Foraging⟦/7⟧ ⟦8⟧XP⟦/8⟧.",
-"vi": "Lần đọc đầu tiên ban cho người chơi sức mạnh tăng thêm 4% cơ hội nhận được ⟦1⟧Hạt Giống Hỗn Hợp⟦/1⟧ hoặc ⟦2⟧Hạt Giống Hoa Hỗn Hợp⟦/2⟧ khi cắt ⟦3⟧Cỏ Dại⟦/3⟧.⟦4/⟧ Sau khi đọc, sức mạnh này sẽ hiển thị trong menu của ⟦5⟧người chơi⟦/5⟧ tại thẻ ⟦6⟧Vật Phẩm & Sức Mạnh Đặc Biệt⟦/6⟧. Mỗi lần đọc tiếp theo tặng 100 ⟦8⟧XP⟦/8⟧ ⟦7⟧Hái Lượm⟦/7⟧.",
+"vi": "Lần đọc đầu tiên ban cho người chơi sức mạnh tăng thêm 4% cơ hội nhận được ⟦1⟧Hạt Giống Tổng Hợp⟦/1⟧ hoặc ⟦2⟧Hạt Giống Hoa Tổng Hợp⟦/2⟧ khi cắt ⟦3⟧Cỏ Dại⟦/3⟧.⟦4/⟧ Sau khi đọc, sức mạnh này sẽ hiển thị trong menu của ⟦5⟧người chơi⟦/5⟧ tại thẻ ⟦6⟧Vật Phẩm & Sức Mạnh Đặc Biệt⟦/6⟧. Mỗi lần đọc tiếp theo tặng 100 ⟦8⟧XP⟦/8⟧ ⟦7⟧Hái Lượm⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1245,7 +1245,7 @@
 },
 "74d36597f9": {
 "src": "⟦1⟧⟦2⟧All Fruit⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Fruit Tree fruit⟦/4⟧, ⟦5⟧Mango⟦/5⟧, ⟦6⟧Salmonberry⟦/6⟧, & ⟦7⟧Spice Berry⟦/7⟧)⟦/3⟧",
-"vi": "⟦1⟧⟦2⟧Tất cả Trái cây⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧quả từ Cây ăn quả⟦/4⟧, ⟦5⟧Xoài⟦/5⟧, ⟦6⟧Mâm Xôi⟦/6⟧ & ⟦7⟧Quả Gia Vị⟦/7⟧)⟦/3⟧",
+"vi": "⟦1⟧⟦2⟧Tất cả Trái cây⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧quả từ Cây ăn quả⟦/4⟧, ⟦5⟧Xoài⟦/5⟧, ⟦6⟧Quả Ngấy⟦/6⟧ & ⟦7⟧Hương Liệu⟦/7⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1265,7 +1265,7 @@
 },
 "74d667199b": {
 "src": "Mega Bombs can be ⟦1⟧crafted⟦/1⟧ or purchased from the ⟦2⟧Dwarf⟦/2⟧ (in ⟦3⟧The Mines⟦/3⟧ and in the ⟦4⟧Volcano Dungeon⟦/4⟧) for ⟦5/⟧. They are also offered by the ⟦6⟧Desert Trader⟦/6⟧, who will trade five ⟦7⟧Iridium Ore⟦/7⟧ for one Mega Bomb. They can be purchased from the ⟦8⟧Calico Egg Merchant⟦/8⟧ at the ⟦9⟧Desert Festival⟦/9⟧ for ⟦10/⟧ ⟦11⟧Calico Egg⟦/11⟧s. ⟦12⟧Squid Kid⟦/12⟧s, ⟦13⟧Iridium Bats⟦/13⟧, ⟦14⟧Haunted Skull⟦/14⟧s, and ⟦15⟧Magma Duggies⟦/15⟧ may also drop a Mega Bomb when slain. Mega Bombs can be won from the Crane Game inside the ⟦16⟧Movie Theater⟦/16⟧, during any season.  Five Mega Bombs may occasionally be found in ⟦17⟧Treasure Rooms⟦/17⟧ in the Skull Cavern. 3-5 Mega Bombs may occasionally be found in ⟦18⟧Supply Crate⟦/18⟧s on the ⟦19⟧Beach Farm⟦/19⟧ provided the player has upgraded the ⟦20⟧Farmhouse⟦/20⟧ at least two times. A Bomb may occasionally be purchased from the ⟦21⟧Traveling Cart⟦/21⟧ for ⟦22/⟧. Five Mega Bombs may be received from opening a ⟦23⟧Mystery Box⟦/23⟧ or ⟦24⟧Golden Mystery Box⟦/24⟧. Six or eight Mega Bombs can be given as a prize from the ⟦25⟧prize machine⟦/25⟧ in the Mayor's Manor. ⟦26⟧Kent⟦/26⟧ may randomly send one in the mail as a gift.",
-"vi": "Bom Cực Lớn có thể ⟦1⟧chế tạo⟦/1⟧ hoặc mua từ ⟦2⟧Dwarf⟦/2⟧ (trong ⟦3⟧Hầm Mỏ⟦/3⟧ và ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧) với giá ⟦5/⟧. ⟦6⟧Thương Nhân Sa Mạc⟦/6⟧ cũng đổi năm ⟦7⟧Quặng Iridium⟦/7⟧ lấy một Bom Cực Lớn. Ngoài ra có thể mua từ ⟦8⟧Thương Nhân Trứng Calico⟦/8⟧ tại ⟦9⟧Lễ Hội Sa Mạc⟦/9⟧ với giá ⟦10/⟧ ⟦11⟧Trứng Calico⟦/11⟧. ⟦12⟧Mực Con⟦/12⟧, ⟦13⟧Dơi Iridium⟦/13⟧, ⟦14⟧Đầu Lâu Ma Ám⟦/14⟧ và ⟦15⟧Sâu Đất Dung Nham⟦/15⟧ có thể rơi Bom Cực Lớn khi bị tiêu diệt. Có thể thắng Bom Cực Lớn từ Máy Gắp Quà trong ⟦16⟧Rạp Chiếu Phim⟦/16⟧ vào bất kỳ mùa nào. Năm Bom Cực Lớn đôi khi xuất hiện trong các ⟦17⟧Phòng Kho Báu⟦/17⟧ ở Hang Đầu Lâu. 3–5 Bom Cực Lớn đôi khi có trong các ⟦18⟧Thùng Tiếp Tế⟦/18⟧ trên ⟦19⟧Nông Trại Bãi Biển⟦/19⟧ nếu đã nâng cấp ⟦20⟧Nhà Nông Trại⟦/20⟧ ít nhất hai lần. Một quả Bom đôi khi được bán tại ⟦21⟧Xe Hàng Lưu Động⟦/21⟧ với giá ⟦22/⟧. Mở ⟦23⟧Hộp Bí Ẩn⟦/23⟧ hoặc ⟦24⟧Hộp Bí Ẩn Vàng⟦/24⟧ có thể nhận được năm Bom Cực Lớn. Sáu hoặc tám Bom Cực Lớn có thể là phần thưởng từ ⟦25⟧máy đổi thưởng⟦/25⟧ trong Dinh Thự Thị Trưởng. ⟦26⟧Kent⟦/26⟧ cũng có thể ngẫu nhiên gửi tặng một quả qua thư.",
+"vi": "Bom Tấn có thể ⟦1⟧chế tạo⟦/1⟧ hoặc mua từ ⟦2⟧Dwarf⟦/2⟧ (trong ⟦3⟧Hầm Mỏ⟦/3⟧ và ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧) với giá ⟦5/⟧. ⟦6⟧Thương Nhân Sa Mạc⟦/6⟧ cũng đổi năm ⟦7⟧Quặng Iridium⟦/7⟧ lấy một Bom Tấn. Ngoài ra có thể mua từ ⟦8⟧Thương Nhân Trứng Calico⟦/8⟧ tại ⟦9⟧Lễ Hội Sa Mạc⟦/9⟧ với giá ⟦10/⟧ ⟦11⟧Trứng Calico⟦/11⟧. ⟦12⟧Mực Con⟦/12⟧, ⟦13⟧Dơi Iridium⟦/13⟧, ⟦14⟧Đầu Lâu Ma Ám⟦/14⟧ và ⟦15⟧Sâu Đất Dung Nham⟦/15⟧ có thể rơi Bom Tấn khi bị tiêu diệt. Có thể thắng Bom Tấn từ Máy Gắp Quà trong ⟦16⟧Rạp Chiếu Phim⟦/16⟧ vào bất kỳ mùa nào. Năm Bom Cực Lớn đôi khi xuất hiện trong các ⟦17⟧Phòng Kho Báu⟦/17⟧ ở Hang Đầu Lâu. 3–5 Bom Tấn đôi khi có trong các ⟦18⟧Thùng Tiếp Tế⟦/18⟧ trên ⟦19⟧Nông Trại Bãi Biển⟦/19⟧ nếu đã nâng cấp ⟦20⟧Nhà Nông Trại⟦/20⟧ ít nhất hai lần. Một quả Bom đôi khi được bán tại ⟦21⟧Xe Hàng Lưu Động⟦/21⟧ với giá ⟦22/⟧. Mở ⟦23⟧Hộp Bí Ẩn⟦/23⟧ hoặc ⟦24⟧Hộp Bí Ẩn Vàng⟦/24⟧ có thể nhận được năm Bom Tấn. Sáu hoặc tám Bom Tấn có thể là phần thưởng từ ⟦25⟧máy đổi thưởng⟦/25⟧ trong Dinh Thự Thị Trưởng. ⟦26⟧Kent⟦/26⟧ cũng có thể ngẫu nhiên gửi tặng một quả qua thư.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1285,7 +1285,7 @@
 },
 "74e6d26387": {
 "src": "Professor R. J. Kutler, a leading researcher on strange fruit, says this: \"We've discovered traces of genetic material on meteorites that closely resemble the Stardrop, but it's not a proven match\".",
-"vi": "Giáo sư R. J. Kutler, nhà nghiên cứu hàng đầu về các loại trái cây kỳ lạ, cho biết: \"Chúng tôi đã phát hiện dấu vết vật chất di truyền trên các thiên thạch rất giống với Stardrop, nhưng vẫn chưa thể khẳng định chắc chắn\".",
+"vi": "Giáo sư R. J. Kutler, nhà nghiên cứu hàng đầu về các loại trái cây kỳ lạ, cho biết: \"Chúng tôi đã phát hiện dấu vết vật chất di truyền trên các thiên thạch rất giống với Sao Sa, nhưng vẫn chưa thể khẳng định chắc chắn\".",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1305,7 +1305,7 @@
 },
 "74ea2bae05": {
 "src": "This adjustment in timing has no effect upon other aspects of the game, such as ⟦1⟧equipment⟦/1⟧ processing times.  For example, ⟦2⟧Honey⟦/2⟧ placed in a ⟦3⟧Keg⟦/3⟧ at noon is ready with ⟦4⟧Mead⟦/4⟧ at 10 pm even if the player spends most of that time in the Skull Cavern.",
-"vi": "Sự điều chỉnh thời gian này không ảnh hưởng đến các cơ chế khác của trò chơi, chẳng hạn thời gian chế biến của ⟦1⟧máy móc⟦/1⟧. Ví dụ, ⟦2⟧Mật Ong⟦/2⟧ đặt vào ⟦3⟧Thùng Ủ⟦/3⟧ lúc 12:00 trưa vẫn sẽ hoàn thành ⟦4⟧Rượu Mật⟦/4⟧ vào 10:00 tối ngay cả khi người chơi ở trong Hang Đầu Lâu phần lớn thời gian đó.",
+"vi": "Sự điều chỉnh thời gian này không ảnh hưởng đến các cơ chế khác của trò chơi, chẳng hạn thời gian chế biến của ⟦1⟧máy móc⟦/1⟧. Ví dụ, ⟦2⟧Mật Ong⟦/2⟧ đặt vào ⟦3⟧Thùng Chứa⟦/3⟧ lúc 12:00 trưa vẫn sẽ hoàn thành ⟦4⟧Rượu Mật⟦/4⟧ vào 10:00 tối ngay cả khi người chơi ở trong Hang Đầu Lâu phần lớn thời gian đó.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1356,7 +1356,7 @@
 },
 "74f1f3cc05": {
 "src": "All ⟦1⟧Artisan Goods⟦/1⟧ ⟦2⟧(except ⟦3⟧Oil⟦/3⟧ ⟦4/⟧ ⟦5⟧Void Mayonnaise⟦/5⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Hàng thủ công⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Dầu Ăn⟦/3⟧ ⟦4/⟧ ⟦5⟧Mayonnaise Hư Không⟦/5⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Hàng thủ công⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Dầu⟦/3⟧ ⟦4/⟧ ⟦5⟧Sốt Mayonnaise Hư Không⟦/5⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1386,7 +1386,7 @@
 },
 "74f7136885": {
 "src": "Long ago, my people knew the secrets of advanced technology. The archaeological evidence proves that.",
-"vi": "Từ xa xưa, tộc tôi đã nắm được những công nghệ tiên tiến. Bằng chứng khảo cổ đã chứng minh điều đó.",
+"vi": "Từ xa xưa, người của tôi đã nắm được những công nghệ tiên tiến. Bằng chứng khảo cổ có thể chứng minh điều đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1396,7 +1396,7 @@
 },
 "74f823fad6": {
 "src": "Most wallpapers can be obtained from ⟦1⟧Catalogues⟦/1⟧, furniture items which can be interacted with to obtain a selection of wallpaper, ⟦2⟧flooring⟦/2⟧, and/or ⟦3⟧furniture⟦/3⟧ for ⟦4/⟧ wherever the object is placed. The wallpaper selection offered in these catalogues is constant, and does not rotate. They do not have unique names, so the tables below list wallpapers available from each catalogue in the order they are shown in-game.",
-"vi": "Hầu hết giấy dán tường có thể lấy từ các ⟦1⟧Danh Mục⟦/1⟧ — món nội thất cho phép tương tác để lấy giấy dán tường, ⟦2⟧sàn nhà⟦/2⟧ và/hoặc ⟦3⟧nội thất⟦/3⟧ với giá ⟦4/⟧ ở bất cứ nơi nào đặt vật phẩm đó. Bộ sưu tập giấy dán tường trong danh mục là cố định và không xoay vòng. Chúng không có tên riêng, nên các bảng dưới đây liệt kê giấy dán tường theo đúng thứ tự hiển thị trong game của từng danh mục.",
+"vi": "Hầu hết giấy dán tường có thể lấy từ các ⟦1⟧Danh Mục Hàng Hóa⟦/1⟧ — món nội thất cho phép tương tác để lấy giấy dán tường, ⟦2⟧sàn nhà⟦/2⟧ và/hoặc ⟦3⟧nội thất⟦/3⟧ với giá ⟦4/⟧ ở bất cứ nơi nào đặt vật phẩm đó. Bộ sưu tập giấy dán tường trong danh mục là cố định và không xoay vòng. Chúng không có tên riêng, nên các bảng dưới đây liệt kê giấy dán tường theo đúng thứ tự hiển thị trong game của từng danh mục.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1406,7 +1406,7 @@
 },
 "74f8aa1ad9": {
 "src": "Are you friends with Alex? Sometime he worries me sick.",
-"vi": "Cháu có chơi với Alex không? Đôi khi nó khiến bà lo đến phát ốm.",
+"vi": "Cháu có chơi với Alex không? Đôi khi nó khiến bà lo phát ốm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1416,7 +1416,7 @@
 },
 "74f941e358": {
 "src": "1 Rainbow Shell may be requested by ⟦1⟧Blobfish⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 7 to 10.",
-"vi": "1 Vỏ Sò Cầu Vồng có thể được ⟦1⟧Cá Blob⟦/1⟧ yêu cầu trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa ao từ 7 lên 10 con.",
+"vi": "1 Vỏ Ốc Bảy Màu có thể được ⟦1⟧Cá Giọt Nước⟦/1⟧ yêu cầu trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa ao từ 7 lên 10 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1426,7 +1426,7 @@
 },
 "74fd86a695": {
 "src": "Blue Squids will intermittently \"swim\" through walls towards the player, dealing damage on each hit, or may just stay still. There are many in their levels, meaning that they can easily swarm the player if they are not equipped with a strong enough weapon. They may also charge up a special attack, shooting an orb that will apply the ⟦1/⟧ ⟦2⟧Weakness⟦/2⟧ debuff, reducing the player's attack temporarily by 20.",
-"vi": "Mực Xanh Dương sẽ luân phiên \"bơi\" xuyên tường về phía người chơi, gây sát thương khi va chạm, hoặc đôi khi đứng yên tại chỗ. Chúng xuất hiện rất đông ở các tầng của mình, dễ dàng áp đảo người chơi nếu không trang bị vũ khí đủ mạnh. Chúng còn có thể tụ lực tung đòn đặc biệt, bắn ra quả cầu gây hiệu ứng bất lợi ⟦1/⟧ ⟦2⟧Yếu Đuối⟦/2⟧, tạm thời giảm 20 sức tấn công của người chơi.",
+"vi": "Mực Xanh sẽ luân phiên \"bơi\" xuyên tường về phía người chơi, gây sát thương khi va chạm, hoặc đôi khi đứng yên tại chỗ. Chúng xuất hiện rất đông ở các tầng của mình, dễ dàng áp đảo người chơi nếu không trang bị vũ khí đủ mạnh. Chúng còn có thể tụ lực tung đòn đặc biệt, bắn ra quả cầu gây hiệu ứng bất lợi ⟦1/⟧ ⟦2⟧Yếu Đuối⟦/2⟧, tạm thời giảm 20 sức tấn công của người chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

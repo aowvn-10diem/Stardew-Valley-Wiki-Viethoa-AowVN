@@ -21,7 +21,7 @@
 },
 "4200dc6190": {
 "src": "The ⟦1⟧Plastic Bag⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Trash Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Túi Nhựa⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh Mục Rác⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Túi Nhựa⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí có sẵn trong ⟦3⟧Danh Mục Hàng Rác⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "4201451fd2": {
 "src": "Without the Trapper profession, the total cost of buying materials to build a crab pot is ⟦1/⟧. With the profession, the total cost of materials is ⟦2/⟧. However, these prices more than double starting in Year 2 due to the rise in the cost of raw materials, while the purchase price from ⟦3⟧Willy's Fish Shop⟦/3⟧ remains fixed at ⟦4/⟧. This makes it much more cost-effective to buy crab pots from Willy's starting in Year 2 instead of buying the ingredients, even with the Trapper profession.",
-"vi": "Nếu không có nghề Thợ Săn Cua, tổng chi phí mua nguyên liệu để chế tạo một Lồng Cua là ⟦1/⟧; nếu có nghề này, chi phí nguyên liệu là ⟦2/⟧. Tuy nhiên, các mức giá này tăng hơn gấp đôi từ Năm thứ 2 do giá nguyên liệu thô tăng lên, trong khi giá mua tại ⟦3⟧Hàng Cá của Willy⟦/3⟧ vẫn giữ nguyên ở mức ⟦4/⟧. Vì vậy, từ Năm thứ 2 trở đi, mua thẳng Lồng Cua ở chỗ Willy tiết kiệm hơn nhiều so với mua nguyên liệu tự chế tạo, kể cả khi có nghề Thợ Săn Cua.",
+"vi": "Nếu không có nghề Thợ Săn Cua, tổng chi phí mua nguyên liệu để chế tạo một Bẫy Cua là ⟦1/⟧; nếu có nghề này, chi phí nguyên liệu là ⟦2/⟧. Tuy nhiên, các mức giá này tăng hơn gấp đôi từ Năm thứ 2 do giá nguyên liệu thô tăng lên, trong khi giá mua tại ⟦3⟧Hàng Cá của Willy⟦/3⟧ vẫn giữ nguyên ở mức ⟦4/⟧. Vì vậy, từ Năm thứ 2 trở đi, mua thẳng Bẫy Cua ở chỗ Willy tiết kiệm hơn nhiều so với mua nguyên liệu tự chế tạo, kể cả khi có nghề Thợ Săn Cua.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "4208759d7d": {
 "src": "Everyone has a unique and interesting perspective, whether they believe it or not. Don't you think so? Although, some people have opinions that I just can't respect.",
-"vi": "Ai cũng có góc nhìn độc đáo, thú vị của riêng mình, dù bản thân họ có nhận ra hay không. Anh/Chị thấy đúng không? Cơ mà vẫn có vài kiểu quan điểm em chẳng thể nào tôn trọng nổi.",
+"vi": "Ai cũng có một cách nghĩ độc đáo và thú vị, dù họ có tin vào nó hay không. Em thấy thế không? Dù vậy, một vài người có những quan điểm chị không thể tôn trọng được.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "420c7ad9dd": {
 "src": "I'm fine just watching you from a distance.",
-"vi": "Đứng xa nhìn cậu là đủ rồi.",
+"vi": "Tôi ngắm cậu từ xa là được rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 2,
@@ -171,7 +171,7 @@
 },
 "42155c95d9": {
 "src": "I walk the beach every day to see if anything new has washed ashore. There's a lot floating around out there!",
-"vi": "Ngày nào ta cũng đi dạo dọc bãi biển xem có thứ gì mới trôi dạt vào không. Ngoài kia có đủ thứ trôi lềnh bềnh lắm!",
+"vi": "Ngày nào bà cũng đi dạo dọc bãi biển xem có thứ gì mới trôi dạt vào không. Ngoài kia có đủ thứ trôi lềnh bềnh lắm!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -241,7 +241,7 @@
 },
 "42225b1d87": {
 "src": "⟦1⟧Trees⟦/1⟧ that do not yield fruit are of two types: ⟦2/⟧ and ⟦3/⟧.  Common trees (⟦4⟧Maple⟦/4⟧, ⟦5⟧Oak⟦/5⟧, ⟦6⟧Pine⟦/6⟧, and ⟦7⟧Mahogany⟦/7⟧) are valuable natural resources, being the primary source of multiple products: ⟦8⟧Wood⟦/8⟧ for construction and crafting, ⟦9⟧Sap⟦/9⟧, ⟦10⟧Maple Syrup⟦/10⟧, ⟦11⟧Oak Resin⟦/11⟧, and ⟦12⟧Pine Tar⟦/12⟧.  Special trees have their own unique characteristics.",
-"vi": "⟦1⟧Cây cối⟦/1⟧ không cho quả được chia làm hai loại: ⟦2/⟧ và ⟦3/⟧. Các cây thường (⟦4⟧Cây Phong⟦/4⟧, ⟦5⟧Cây Sồi⟦/5⟧, ⟦6⟧Cây Thông⟦/6⟧ và ⟦7⟧Cây Gỗ Gụ⟦/7⟧) là nguồn tài nguyên thiên nhiên quý giá, cung cấp chính cho nhiều sản phẩm: ⟦8⟧Gỗ⟦/8⟧ để xây dựng và chế tạo, ⟦9⟧Nhựa Cây⟦/9⟧, ⟦10⟧Xi-rô Phong⟦/10⟧, ⟦11⟧Nhựa Gỗ Sồi⟦/11⟧ và ⟦12⟧Nhựa Thông⟦/12⟧. Các cây đặc biệt có những đặc tính riêng biệt.",
+"vi": "⟦1⟧Cây cối⟦/1⟧ không cho quả được chia làm hai loại: ⟦2/⟧ và ⟦3/⟧. Các cây thường (⟦4⟧Cây Phong⟦/4⟧, ⟦5⟧Cây Sồi⟦/5⟧, ⟦6⟧Cây Thông⟦/6⟧ và ⟦7⟧Cây Gỗ Gụ⟦/7⟧) là nguồn tài nguyên thiên nhiên quý giá, cung cấp chính cho nhiều sản phẩm: ⟦8⟧Gỗ⟦/8⟧ để xây dựng và chế tạo, ⟦9⟧Nhựa Cây⟦/9⟧, ⟦10⟧Nhựa Phong⟦/10⟧, ⟦11⟧Nhựa Sồi⟦/11⟧ và ⟦12⟧Nhựa Thông⟦/12⟧. Các cây đặc biệt có những đặc tính riêng biệt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -341,7 +341,7 @@
 },
 "4231600c5c": {
 "src": "1 ⟦1⟧Dried Starfish⟦/1⟧, 2 ⟦2⟧Emerald⟦/2⟧, 1 ⟦3⟧Granite⟦/3⟧, 2-3 ⟦4⟧Omni Geode⟦/4⟧, or 2-3 ⟦5⟧Purple Mushroom⟦/5⟧",
-"vi": "1 ⟦1⟧Sao Biển Khô⟦/1⟧, 2 ⟦2⟧Ngọc Lục Bảo⟦/2⟧, 1 ⟦3⟧Đá Hoa Cương⟦/3⟧, 2-3 ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧ hoặc 2-3 ⟦5⟧Nấm Tím⟦/5⟧",
+"vi": "1 ⟦1⟧Xác Sao Biển Khô⟦/1⟧, 2 ⟦2⟧Lục Bảo⟦/2⟧, 1 ⟦3⟧Đá Hoa Cương⟦/3⟧, 2-3 ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧ hoặc 2-3 ⟦5⟧Nấm Tím⟦/5⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -422,7 +422,7 @@
 },
 "4242fa2c71": {
 "src": "⟦1⟧Fruit Trees⟦/1⟧ require 28 days to mature, after which they produce one ⟦2⟧fruit⟦/2⟧ per day when in season. Fruit can accumulate up to three days before harvesting. Fruit trees do not need to be watered, and will not die in the winter. Fruit saplings will grow during any season, allowing players to plant and prepare for upcoming seasons to bear fruit. ⟦3⟧Tree Fertilizer⟦/3⟧ cannot be used on Fruit Trees.",
-"vi": "⟦1⟧Cây ăn quả⟦/1⟧ cần 28 ngày để trưởng thành, sau đó cho ra một ⟦2⟧trái⟦/2⟧ mỗi ngày khi đúng mùa. Trái cây có thể tích trữ trên cây tối đa ba ngày trước khi thu hoạch. Cây ăn quả không cần tưới nước và không chết vào Mùa Đông. Cây non có thể lớn trong bất kỳ mùa nào, giúp anh/chị trồng trước để chuẩn bị cho mùa ra quả sắp tới. Không thể dùng ⟦3⟧Phân Bón Cây⟦/3⟧ cho Cây ăn quả.",
+"vi": "⟦1⟧Cây ăn quả⟦/1⟧ cần 28 ngày để trưởng thành, sau đó cho ra một ⟦2⟧trái⟦/2⟧ mỗi ngày khi đúng mùa. Trái cây có thể tích trữ trên cây tối đa ba ngày trước khi thu hoạch. Cây ăn quả không cần tưới nước và không chết vào Mùa Đông. Cây non có thể lớn trong bất kỳ mùa nào, giúp anh/chị trồng trước để chuẩn bị cho mùa ra quả sắp tới. Không thể dùng ⟦3⟧Phân Bón Cây Rừng⟦/3⟧ cho Cây ăn quả.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -472,7 +472,7 @@
 },
 "42492237ed": {
 "src": "⟦1⟧Cooking⟦/1⟧, ⟦2⟧The Stardrop Saloon⟦/2⟧",
-"vi": "⟦1⟧Nấu ăn⟦/1⟧, ⟦2⟧Quán Rượu Stardrop⟦/2⟧",
+"vi": "⟦1⟧Nấu ăn⟦/1⟧, ⟦2⟧Quán Rượu Sao Sa⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -484,7 +484,7 @@
 },
 "424af8393a": {
 "src": "Some resources obtained with the deconstructed items listed above are cheaper than the equivalent raw materials bought from a shop, namely: bars are cheaper than buying ⟦1⟧coal⟦/1⟧ and the respective ores at the ⟦2⟧Blacksmith⟦/2⟧, and ⟦3⟧wood⟦/3⟧ ⟦4⟧chipped⟦/4⟧ from hardwood is cheaper than buying it from the ⟦5⟧Carpenter's Shop⟦/5⟧ in year 2+.",
-"vi": "Một số tài nguyên thu được từ việc hủy các vật phẩm kể trên rẻ hơn so với mua nguyên liệu thô tương đương ở cửa hàng, cụ thể: các thỏi kim loại rẻ hơn so với mua ⟦1⟧Than⟦/1⟧ và quặng tương ứng tại ⟦2⟧Tiệm Rèn⟦/2⟧, còn ⟦3⟧gỗ⟦/3⟧ ⟦4⟧băm ra⟦/4⟧ từ gỗ cứng rẻ hơn so với mua tại ⟦5⟧Cửa Hàng Mộc⟦/5⟧ từ năm thứ 2 trở đi.",
+"vi": "Một số tài nguyên thu được từ việc hủy các vật phẩm kể trên rẻ hơn so với mua nguyên liệu thô tương đương ở cửa hàng, cụ thể: các thỏi kim loại rẻ hơn so với mua ⟦1⟧Than Đá⟦/1⟧ và quặng tương ứng tại ⟦2⟧Tiệm Rèn⟦/2⟧, còn ⟦3⟧gỗ⟦/3⟧ ⟦4⟧băm ra⟦/4⟧ từ gỗ cứng rẻ hơn so với mua tại ⟦5⟧Cửa Hàng Mộc⟦/5⟧ từ năm thứ 2 trở đi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -504,7 +504,7 @@
 },
 "4253dbb2ac": {
 "src": "⟦1⟧Iridium Fireplace⟦/1⟧",
-"vi": "⟦1⟧Lò Sưởi Iridium⟦/1⟧",
+"vi": "⟦1⟧Lò Sưởi Bằng Iridium⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -650,7 +650,7 @@
 },
 "4275d04cf0": {
 "src": "They can be purchased at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 16 and 17, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. They can also be obtained by using the ⟦5⟧Seed Maker⟦/5⟧, as well as having a chance of being planted when using ⟦6⟧Mixed Seeds⟦/6⟧.  Five to twenty Corn Seeds may occasionally be found in ⟦7⟧treasure rooms⟦/7⟧ in the Skull Cavern. Eight to twenty Corn Seeds may be received from opening a ⟦8⟧Mystery Box⟦/8⟧ or ⟦9⟧Golden Mystery Box⟦/9⟧.",
-"vi": "Có thể mua hạt giống này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 và 17 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể thu được bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧ hoặc có tỷ lệ mọc lên khi gieo ⟦6⟧Hạt Giống Hỗn Hợp⟦/6⟧. Đôi khi có 5 đến 20 Hạt Giống Ngô trong ⟦7⟧phòng kho báu⟦/7⟧ ở Hang Đầu Lâu, và có thể nhận 8 đến 20 Hạt Giống Ngô khi mở ⟦8⟧Hộp Bí Ẩn⟦/8⟧ hoặc ⟦9⟧Hộp Bí Ẩn Vàng⟦/9⟧.",
+"vi": "Có thể mua hạt giống này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 và 17 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể thu được bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧ hoặc có tỷ lệ mọc lên khi gieo ⟦6⟧Hạt Giống Tổng Hợp⟦/6⟧. Đôi khi có 5 đến 20 Hạt Ngô trong ⟦7⟧phòng kho báu⟦/7⟧ ở Hang Đầu Lâu, và có thể nhận 8 đến 20 Hạt Ngô khi mở ⟦8⟧Hộp Bí Ẩn⟦/8⟧ hoặc ⟦9⟧Hộp Bí Ẩn Vàng⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -732,7 +732,7 @@
 },
 "4282370c1c": {
 "src": "⟦1⟧Text Sign⟦/1⟧",
-"vi": "⟦1⟧Bảng Chữ⟦/1⟧",
+"vi": "⟦1⟧Biển Chữ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -804,7 +804,7 @@
 },
 "4295ae995a": {
 "src": "I wish it were warmer here in Stardew Valley. I could move somewhere else, but...",
-"vi": "Ước gì Thung Lũng Stardew này ấm áp hơn. Em cũng có thể chuyển đi nơi khác, nhưng mà...",
+"vi": "Ước gì Thung Lũng Stardew này ấm áp hơn. Em có thể chuyển đi nơi khác sống, nhưng mà...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -855,7 +855,7 @@
 },
 "429cca5474": {
 "src": "Goby is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Cá Bống không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
+"vi": "Cá Bống Trắng không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -886,7 +886,7 @@
 },
 "42a3ac707e": {
 "src": "When drinking Void Mayonnaise in front of Krobus, he will respond by saying \"Yummie!\"",
-"vi": "Khi uống Mayonnaise Hư Không trước mặt Krobus, cậu sẽ phản ứng bằng câu \"Ngon tuyệt!\"",
+"vi": "Khi uống Sốt Mayonnaise Hư Không trước mặt Krobus, cậu sẽ phản ứng bằng câu \"Ngon tuyệt!\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -906,7 +906,7 @@
 },
 "42a931a4a6": {
 "src": "⟦1/⟧⟦2⟧Mr. Mullner⟦/2⟧: ⟦3⟧Leek⟦/3⟧, ⟦4⟧Fried Mushroom⟦/4⟧",
-"vi": "⟦1/⟧⟦2⟧Ông Mullner⟦/2⟧: ⟦3⟧Hành Ba-rô⟦/3⟧, ⟦4⟧Nấm Chiên⟦/4⟧",
+"vi": "⟦1/⟧⟦2⟧Ông Mullner⟦/2⟧: ⟦3⟧Tỏi Tây⟦/3⟧, ⟦4⟧Nấm Chiên⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -916,7 +916,7 @@
 },
 "42a9f9c959": {
 "src": "Joja Cola is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Nước Ngọt Joja không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Joja Cola không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -976,7 +976,7 @@
 },
 "42b303dd06": {
 "src": "But only if you don't need it yourself.",
-"vi": "Nhưng chỉ khi anh/chị không dùng đến thôi đấy.",
+"vi": "Nhưng chỉ khi anh/chị không cần tới chúng nữa thôi nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -986,7 +986,7 @@
 },
 "42b557ccaf": {
 "src": "⟦1/⟧⟦2⟧Vincent⟦/2⟧: ⟦3⟧Pink Cake⟦/3⟧, ⟦4⟧Grape⟦/4⟧",
-"vi": "⟦1/⟧⟦2⟧Vincent⟦/2⟧: ⟦3⟧Bánh Kem Hồng⟦/3⟧, ⟦4⟧Nho⟦/4⟧",
+"vi": "⟦1/⟧⟦2⟧Vincent⟦/2⟧: ⟦3⟧Bánh Hồng⟦/3⟧, ⟦4⟧Nho⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1158,7 +1158,7 @@
 },
 "42d42bf86c": {
 "src": "The ⟦1⟧Warp Totem: Desert⟦/1⟧ is a ⟦2⟧Warp Totem⟦/2⟧ that transports the player to ⟦3⟧The Desert⟦/3⟧ by selecting it in inventory and ⟦4/⟧. It can be ⟦5⟧crafted⟦/5⟧ after purchasing the recipe from the ⟦6⟧Desert Trader⟦/6⟧ for 10 ⟦7⟧Iridium Bar⟦/7⟧s.  It can also be purchased from the ⟦8⟧Desert Trader⟦/8⟧ for 3 ⟦9⟧Omni Geode⟦/9⟧s.",
-"vi": "⟦1⟧Tượng Dịch Chuyển: Sa Mạc⟦/1⟧ là một loại ⟦2⟧Tượng Dịch Chuyển⟦/2⟧ giúp đưa anh/chị tới ⟦3⟧Sa Mạc⟦/3⟧ bằng cách chọn trong túi đồ rồi ⟦4/⟧. Có thể ⟦5⟧chế tạo⟦/5⟧ sau khi mua công thức từ ⟦6⟧Thương Nhân Sa Mạc⟦/6⟧ với giá 10 ⟦7⟧Thỏi Iridium⟦/7⟧, hoặc mua trực tiếp từ ⟦8⟧Thương Nhân Sa Mạc⟦/8⟧ bằng 3 ⟦9⟧Hốc Tinh Vạn Năng⟦/9⟧.",
+"vi": "⟦1⟧Cọc Dịch Chuyển: Sa Mạc⟦/1⟧ là một loại ⟦2⟧Cọc Dịch Chuyển⟦/2⟧ giúp đưa anh/chị tới ⟦3⟧Sa Mạc⟦/3⟧ bằng cách chọn trong túi đồ rồi ⟦4/⟧. Có thể ⟦5⟧chế tạo⟦/5⟧ sau khi mua công thức từ ⟦6⟧Thương Nhân Sa Mạc⟦/6⟧ với giá 10 ⟦7⟧Thỏi Iridium⟦/7⟧, hoặc mua trực tiếp từ ⟦8⟧Thương Nhân Sa Mạc⟦/8⟧ bằng 3 ⟦9⟧Hốc Tinh Toàn Năng⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1190,7 +1190,7 @@
 },
 "42d8562d8c": {
 "src": "A ⟦1⟧Stardrop⟦/1⟧ is a special item that permanently increases ⟦2⟧the player⟦/2⟧'s maximum ⟦3⟧energy⟦/3⟧ by 34 points. The player must immediately consume any Stardrop as soon as it is obtained; it is impossible to add a Stardrop to ⟦4⟧inventory⟦/4⟧ or save it to eat later.",
-"vi": "⟦1⟧Stardrop⟦/1⟧ là một vật phẩm đặc biệt giúp tăng vĩnh viễn ⟦3⟧năng lượng⟦/3⟧ tối đa của ⟦2⟧người chơi⟦/2⟧ thêm 34 điểm. Người chơi bắt buộc phải ăn ngay Stardrop khi vừa nhận được; không thể cất Stardrop vào ⟦4⟧túi đồ⟦/4⟧ hoặc để dành ăn sau.",
+"vi": "⟦1⟧Sao Sa⟦/1⟧ là một vật phẩm đặc biệt giúp tăng vĩnh viễn ⟦3⟧năng lượng⟦/3⟧ tối đa của ⟦2⟧người chơi⟦/2⟧ thêm 34 điểm. Người chơi bắt buộc phải ăn ngay Sao Sa khi vừa nhận được; không thể cất Sao Sa vào ⟦4⟧túi đồ⟦/4⟧ hoặc để dành ăn sau.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1270,7 +1270,7 @@
 },
 "42e2295602": {
 "src": "There's actually a lot of wild food in this area, if you know where to look. I've been having fresh salads almost every day.",
-"vi": "Thực ra quanh đây nhiều đồ ăn dại lắm, miễn là anh/chị biết chỗ tìm. Gần như ngày nào em cũng có sa-lát tươi để ăn.",
+"vi": "Thực ra có khá nhiều thực phẩm dại trong khu vực này, nếu em biết chỗ tìm. Gần như ngày nào chị cũng ăn sa-lát tươi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1332,7 +1332,7 @@
 },
 "42e703e4ee": {
 "src": "For crops that produce multiples at harvest (⟦1⟧i.e.,⟦/1⟧ ⟦2⟧Coffee Bean⟦/2⟧, ⟦3⟧Blueberry⟦/3⟧, ⟦4⟧Cranberries⟦/4⟧), ⟦5⟧Basic⟦/5⟧, ⟦6⟧Quality⟦/6⟧ and ⟦7⟧Deluxe⟦/7⟧ Fertilizers affect only the first crop produced. That is, only 1 out of 4 coffee beans is affected at each harvest; only 1 out of 3 blueberries is affected, etc.",
-"vi": "Với các loại cây cho nhiều sản phẩm mỗi lần thu hoạch (⟦1⟧tức là⟦/1⟧ ⟦2⟧Hạt Cà Phê⟦/2⟧, ⟦3⟧Quả Việt Quất⟦/3⟧, ⟦4⟧Nam Việt Quất⟦/4⟧), Phân Bón ⟦5⟧Cơ Bản⟦/5⟧, ⟦6⟧Chất Lượng Cao⟦/6⟧ và ⟦7⟧Cao Cấp⟦/7⟧ chỉ tác động lên sản phẩm đầu tiên. Nghĩa là chỉ 1 trong 4 Hạt Cà Phê hoặc 1 trong 3 Quả Việt Quất mỗi lần thu hoạch chịu ảnh hưởng, v.v.",
+"vi": "Với các loại cây cho nhiều sản phẩm mỗi lần thu hoạch (⟦1⟧tức là⟦/1⟧ ⟦2⟧Hạt Cà-phê⟦/2⟧, ⟦3⟧Việt Quất⟦/3⟧, ⟦4⟧Nam Việt Quất⟦/4⟧), Phân Bón ⟦5⟧Cơ Bản⟦/5⟧, ⟦6⟧Chất Lượng Cao⟦/6⟧ và ⟦7⟧Cao Cấp⟦/7⟧ chỉ tác động lên sản phẩm đầu tiên. Nghĩa là chỉ 1 trong 4 Hạt Cà-phê hoặc 1 trong 3 Việt Quất mỗi lần thu hoạch chịu ảnh hưởng, v.v.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1373,7 +1373,7 @@
 },
 "42eafc5140": {
 "src": "Shopping just doesn't sound as fun as it used to. What's happening to me? Hmm...",
-"vi": "Mua sắm giờ nghe chẳng còn hào hứng như trước nữa. Mình bị sao thế này nhỉ? Hừm...",
+"vi": "Việc mua sắm nghe chẳng còn vui như trước nữa. Chuyện gì đang xảy ra với mình thế nhỉ? Hừm...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1423,7 +1423,7 @@
 },
 "42f2137671": {
 "src": "⟦1⟧Dorado⟦/1⟧, ⟦2⟧Lingcod⟦/2⟧, or ⟦3⟧Pike⟦/3⟧ ⟦4⟧Fish Pond⟦/4⟧s may produce 20 Bug Meat when the population of the pond reaches 9.",
-"vi": "⟦4⟧Ao Cá⟦/4⟧ nuôi ⟦1⟧Cá Dorado⟦/1⟧, ⟦2⟧Cá Lingcod⟦/2⟧ hoặc ⟦3⟧Cá Chó⟦/3⟧ có thể tạo ra 20 Thịt Côn Trùng khi số lượng cá trong ao đạt 9 con.",
+"vi": "⟦4⟧Ao Cá⟦/4⟧ nuôi ⟦1⟧Cá Dorado⟦/1⟧, ⟦2⟧Cá Tuyết Trâu⟦/2⟧ hoặc ⟦3⟧Cá Măng⟦/3⟧ có thể tạo ra 20 Thịt Côn Trùng khi số lượng cá trong ao đạt 9 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1443,7 +1443,7 @@
 },
 "42f3507940": {
 "src": "The day after reaching ⟦1⟧Farming Level 10⟦/1⟧, the player will receive a letter in the mail from ⟦2⟧Marnie⟦/2⟧. It is not necessary to read this letter to be able to purchase Auto-Grabbers; they can be purchased as soon as Farming level 10 is achieved.",
-"vi": "Ngày hôm sau khi đạt ⟦1⟧Trồng Trọt cấp 10⟦/1⟧, anh/chị sẽ nhận được thư từ ⟦2⟧Marnie⟦/2⟧. Không cần đọc thư này mới mua được Máy Hút Tự Động; máy đã mở bán ngay khi đạt Trồng Trọt cấp 10.",
+"vi": "Ngày hôm sau khi đạt ⟦1⟧Trồng Trọt cấp 10⟦/1⟧, anh/chị sẽ nhận được thư từ ⟦2⟧Marnie⟦/2⟧. Không cần đọc thư này mới mua được Máy Tự Nhặt; máy đã mở bán ngay khi đạt Trồng Trọt cấp 10.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

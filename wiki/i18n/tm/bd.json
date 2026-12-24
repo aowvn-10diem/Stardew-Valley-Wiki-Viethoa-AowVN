@@ -1,7 +1,7 @@
 {
 "bd0521f4fc": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Garlic Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Tỏi⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Tỏi⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "bd087aeebe": {
 "src": "Oh, hi! Do you ever hang out at the cemetery? It's a peaceful place to spend some time alone.",
-"vi": "Ồ, chào! Anh/Chị có hay ra nghĩa địa ngồi không? Chỗ đó yên tĩnh, hợp để ở một mình lắm.",
+"vi": "Chào! Đã bao giờ anh/chị ra nghĩa trang chơi chưa? Đó là nơi bình yên để ở một mình.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -116,7 +116,7 @@
 },
 "bd1a93c063": {
 "src": "⟦1⟧Green Algae⟦/1⟧ is an item that can be caught using a ⟦2⟧Fishing Pole⟦/2⟧ during all seasons at any freshwater location, with the exception of the ⟦3⟧Farm Pond⟦/3⟧ on the ⟦4⟧Standard Farm⟦/4⟧. It is never caught in ⟦5⟧Crab Pot⟦/5⟧s.",
-"vi": "⟦1⟧Tảo Xanh⟦/1⟧ là vật phẩm có thể câu được bằng ⟦2⟧Cần Câu⟦/2⟧ vào mọi mùa tại bất kỳ vùng nước ngọt nào, ngoại trừ ⟦3⟧Ao Nông Trại⟦/3⟧ trên ⟦4⟧Nông Trại Tiêu Chuẩn⟦/4⟧. Không bao giờ bắt được bằng ⟦5⟧Lồng Cua⟦/5⟧.",
+"vi": "⟦1⟧Tảo Lục⟦/1⟧ là vật phẩm có thể câu được bằng ⟦2⟧Cần Câu⟦/2⟧ vào mọi mùa tại bất kỳ vùng nước ngọt nào, ngoại trừ ⟦3⟧Ao Nông Trại⟦/3⟧ trên ⟦4⟧Nông Trại Tiêu Chuẩn⟦/4⟧. Không bao giờ bắt được bằng ⟦5⟧Bẫy Cua⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -126,7 +126,7 @@
 },
 "bd1c02bdd0": {
 "src": "Players can view ⟦1⟧television⟦/1⟧ programs by ⟦2/⟧ on the Floor TV.",
-"vi": "Người chơi có thể xem các chương trình ⟦1⟧truyền hình⟦/1⟧ bằng cách ⟦2/⟧ vào TV Đặt Sàn.",
+"vi": "Người chơi có thể xem các chương trình ⟦1⟧truyền hình⟦/1⟧ bằng cách ⟦2/⟧ vào Tivi Để Sàn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -148,7 +148,7 @@
 },
 "bd1eec6d09": {
 "src": "If my brother wasn't such a hermit I'd invite him over for dinner sometime.",
-"vi": "Nếu anh trai em không sống khép kín như ẩn sĩ thế thì em đã mời anh ấy sang ăn tối rồi.",
+"vi": "Nếu anh trai em không phải là một tên neet, đôi khi em sẽ mời anh ấy đi ăn tối.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -188,7 +188,7 @@
 },
 "bd28e8a504": {
 "src": "Sloth Skeleton M",
-"vi": "Bộ Xương Lười M",
+"vi": "Xương Lười M",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -241,7 +241,7 @@
 },
 "bd336346df": {
 "src": "1 ⟦1⟧Diamond⟦/1⟧, 3 ⟦2⟧Gold Bar⟦/2⟧, 1 ⟦3⟧Iridium Ore⟦/3⟧, 1 ⟦4⟧Jelly⟦/4⟧, or 1 ⟦5⟧Pickles⟦/5⟧",
-"vi": "1 ⟦1⟧Kim Cương⟦/1⟧, 3 ⟦2⟧Thỏi Vàng⟦/2⟧, 1 ⟦3⟧Quặng Iridium⟦/3⟧, 1 ⟦4⟧Thạch⟦/4⟧ hoặc 1 ⟦5⟧Dưa Muối⟦/5⟧",
+"vi": "1 ⟦1⟧Kim Cương⟦/1⟧, 3 ⟦2⟧Thỏi Vàng⟦/2⟧, 1 ⟦3⟧Quặng Iridium⟦/3⟧, 1 ⟦4⟧Mứt⟦/4⟧ hoặc 1 ⟦5⟧Dưa Muối⟦/5⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -313,7 +313,7 @@
 },
 "bd496c3fa1": {
 "src": "For items that take less than a day to process (⟦1⟧e.g.,⟦/1⟧ Coffee), the table calculates maximum profit assuming the player continually harvests and refills the keg during a 1600 minute day. ⟦2⟧⟦3/⟧]⟦/2⟧",
-"vi": "Đối với các vật phẩm có thời gian chế biến dưới một ngày (⟦1⟧ví dụ:⟦/1⟧ Cà Phê), bảng tính lợi nhuận tối đa với giả định người chơi thu hoạch và nạp nguyên liệu liên tục vào Thùng Ủ trong suốt một ngày dài 1.600 phút. ⟦2⟧⟦3/⟧]⟦/2⟧",
+"vi": "Đối với các vật phẩm có thời gian chế biến dưới một ngày (⟦1⟧ví dụ:⟦/1⟧ Cà-phê), bảng tính lợi nhuận tối đa với giả định người chơi thu hoạch và nạp nguyên liệu liên tục vào Thùng Chứa trong suốt một ngày dài 1.600 phút. ⟦2⟧⟦3/⟧]⟦/2⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -344,7 +344,7 @@
 },
 "bd51184446": {
 "src": "Although Qi Fruit benefits from the ⟦1⟧Tiller Profession⟦/1⟧, its sell price with the extra 10% is ⟦2/⟧, which is truncated to ⟦3/⟧ in the game code.",
-"vi": "Mặc dù Quả Qi được hưởng lợi từ ⟦1⟧nghề Nhà Canh Tác⟦/1⟧, giá bán sau khi cộng thêm 10% là ⟦2/⟧ nhưng bị làm tròn xuống thành ⟦3/⟧ trong mã trò chơi.",
+"vi": "Mặc dù Quả Kỳ được hưởng lợi từ ⟦1⟧nghề Nhà Canh Tác⟦/1⟧, giá bán sau khi cộng thêm 10% là ⟦2/⟧ nhưng bị làm tròn xuống thành ⟦3/⟧ trong mã trò chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -406,7 +406,7 @@
 },
 "bd5b2ef5a4": {
 "src": "Ahh... It feels great to be outside. I could spend all day right here, observing every little thing.",
-"vi": "A... ra ngoài trời thích thật. Em có thể ngồi đây cả ngày, ngắm nhìn từng điều nhỏ bé xung quanh.",
+"vi": "Ahh... Thật tuyệt khi ra ngoài. Em có thể dành cả ngày ở đây, để quan sát mọi điều nhỏ nhặt nhất.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -416,7 +416,7 @@
 },
 "bd5b9d9d5a": {
 "src": "⟦1⟧Slimes⟦/1⟧ • ⟦2⟧Krobus⟦/2⟧ • ⟦3⟧Slime Ball⟦/3⟧ • ⟦4⟧Traveling Cart⟦/4⟧ • ⟦5⟧Fish Pond⟦/5⟧",
-"vi": "⟦1⟧Slime⟦/1⟧ • ⟦2⟧Krobus⟦/2⟧ • ⟦3⟧Khối Chất Nhờn⟦/3⟧ • ⟦4⟧Xe Hàng Lưu Động⟦/4⟧ • ⟦5⟧Ao Cá⟦/5⟧",
+"vi": "⟦1⟧Slime⟦/1⟧ • ⟦2⟧Krobus⟦/2⟧ • ⟦3⟧Bóng Nhờn⟦/3⟧ • ⟦4⟧Xe Hàng Lưu Động⟦/4⟧ • ⟦5⟧Ao Cá⟦/5⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -506,7 +506,7 @@
 },
 "bd7107487e": {
 "src": "⟦1⟧Carrot Seeds⟦/1⟧ are a type of seed. Mature plants yield ⟦2⟧Carrot⟦/2⟧s.",
-"vi": "⟦1⟧Hạt Giống Cà Rốt⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Cà Rốt⟦/2⟧.",
+"vi": "⟦1⟧Hạt Cà-rốt⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Cà-rốt⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -566,7 +566,7 @@
 },
 "bd7e7d3f58": {
 "src": "⟦1⟧Dish O' The Sea⟦/1⟧ is a guaranteed reward. The player will also earn exactly one of 15 ⟦2⟧Winter Seeds⟦/2⟧ or 3 ⟦3⟧Mystery Box⟦/3⟧es, chosen with equal probability.",
-"vi": "Chắc chắn nhận được ⟦1⟧Món Ăn Biển Cả⟦/1⟧. Ngoài ra sẽ nhận thêm đúng một trong hai món là 15 ⟦2⟧Hạt Giống Mùa Đông⟦/2⟧ hoặc 3 ⟦3⟧Hộp Bí Ẩn⟦/3⟧ với tỉ lệ ngang nhau.",
+"vi": "Chắc chắn nhận được ⟦1⟧Đĩa Ăn Của Biển⟦/1⟧. Ngoài ra sẽ nhận thêm đúng một trong hai món là 15 ⟦2⟧Hạt Giống Mùa Đông⟦/2⟧ hoặc 3 ⟦3⟧Hộp Bí Ẩn⟦/3⟧ với tỉ lệ ngang nhau.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -606,7 +606,7 @@
 },
 "bd8479005d": {
 "src": "The Mini-Obelisk cannot be used to transport the ⟦1⟧horse⟦/1⟧. The player cannot interact with the Mini-Obelisk while riding the horse.",
-"vi": "Không thể dùng Tháp Đá Mini để dịch chuyển cùng ⟦1⟧ngựa⟦/1⟧. Người chơi không thể tương tác với Tháp Đá Mini khi đang cưỡi ngựa.",
+"vi": "Không thể dùng Trụ Mini để dịch chuyển cùng ⟦1⟧ngựa⟦/1⟧. Người chơi không thể tương tác với Trụ Mini khi đang cưỡi ngựa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -636,7 +636,7 @@
 },
 "bd88340d7b": {
 "src": "Any of the 15 varieties of the House Plant can rotate into daily stock at the ⟦1⟧Carpenter's Shop⟦/1⟧ for ⟦2/⟧ or at the ⟦3⟧Traveling Cart⟦/3⟧ for between ⟦4/⟧.",
-"vi": "Cả 15 mẫu Cây Cảnh Nội Thất đều có thể xoay vòng bán hằng ngày tại ⟦1⟧Cửa Hàng Mộc⟦/1⟧ với giá ⟦2/⟧ hoặc tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧ với giá trong khoảng ⟦4/⟧.",
+"vi": "Cả 15 mẫu Cây Cảnh đều có thể xoay vòng bán hằng ngày tại ⟦1⟧Cửa Hàng Mộc⟦/1⟧ với giá ⟦2/⟧ hoặc tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧ với giá trong khoảng ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -656,7 +656,7 @@
 },
 "bd89f915b6": {
 "src": "You know, I shouldn't get too depressed about my legs. I should just be happy that I'm alive.",
-"vi": "Cháu biết không, nhẽ ra ông không nên quá u sầu về đôi chân của mình. Ông nên vui vì mình còn sống mới đúng.",
+"vi": "Cháu biết không, nhẽ ra ông không nên quá phiền muộn với đôi chân của mình. Ông nên vui vì mình còn sống mới đúng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -696,7 +696,7 @@
 },
 "bd8f30c1f3": {
 "src": "The resources needed to construct a Worm Bin will sell for ⟦1/⟧, without any professions. This means that it will take a Worm Bin about 42 days to pay for itself. If buying the materials (in Year 1), a single Worm Bin will instead cost ⟦2/⟧, and will take 267 days to pay for itself.",
-"vi": "Số nguyên liệu cần để chế tạo một Thùng Giun có giá bán là ⟦1/⟧ khi chưa có nghề nào, nghĩa là Thùng Giun mất khoảng 42 ngày để hoàn vốn. Nếu mua toàn bộ nguyên liệu (trong Năm thứ 1), chi phí cho một Thùng Giun sẽ là ⟦2/⟧ và mất 267 ngày để hoàn vốn.",
+"vi": "Số nguyên liệu cần để chế tạo một Thùng Sâu có giá bán là ⟦1/⟧ khi chưa có nghề nào, nghĩa là Thùng Sâu mất khoảng 42 ngày để hoàn vốn. Nếu mua toàn bộ nguyên liệu (trong Năm thứ 1), chi phí cho một Thùng Sâu sẽ là ⟦2/⟧ và mất 267 ngày để hoàn vốn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -716,7 +716,7 @@
 },
 "bd908c24d6": {
 "src": "If the Lava Katana was forged with 3 Jades, Crit. Power would be increased by 15, for a total of 40 (though it shows up as +39 ingame due to rounding errors).",
-"vi": "Nếu Katana Dung Nham được rèn với 3 viên Ngọc Bích, Sức Mạnh Chí Mạng sẽ tăng thêm 15, nâng tổng lên 40 (dù trong game hiển thị là +39 do sai số làm tròn).",
+"vi": "Nếu Kiếm Nham Thạch được rèn với 3 viên Ngọc Bích, Sức Mạnh Chí Mạng sẽ tăng thêm 15, nâng tổng lên 40 (dù trong game hiển thị là +39 do sai số làm tròn).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -846,7 +846,7 @@
 },
 "bd9f481431": {
 "src": "Poppyseed Muffin is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Muffin Hạt Anh Túc không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Bánh Xốp Nhân Anh Túc không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -928,7 +928,7 @@
 },
 "bda96f8731": {
 "src": "Fire Opal is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Đá Opal Lửa không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Mắt Mèo Lửa không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -971,7 +971,7 @@
 },
 "bdb2284930": {
 "src": "This is currently the ⟦1⟧melee weapon⟦/1⟧ that does the most damage per hit. A ⟦2⟧Master Slingshot⟦/2⟧ with ⟦3⟧Iridium Ore⟦/3⟧ as ammo does the most damage of all weapons.",
-"vi": "Đây hiện là ⟦1⟧vũ khí cận chiến⟦/1⟧ gây sát thương mỗi đòn đánh lớn nhất. Tính trên toàn bộ vũ khí, ⟦2⟧Ná Cao Su Bậc Thầy⟦/2⟧ bắn đạn ⟦3⟧Quặng Iridium⟦/3⟧ gây sát thương cao nhất.",
+"vi": "Đây hiện là ⟦1⟧vũ khí cận chiến⟦/1⟧ gây sát thương mỗi đòn đánh lớn nhất. Tính trên toàn bộ vũ khí, ⟦2⟧Súng Cao Su Xịn⟦/2⟧ bắn đạn ⟦3⟧Quặng Iridium⟦/3⟧ gây sát thương cao nhất.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -991,7 +991,7 @@
 },
 "bdb5374d3b": {
 "src": "Ten Salmonberries are an option in the ⟦1/⟧.",
-"vi": "10 quả Mâm Xôi là một lựa chọn trong ⟦1/⟧.",
+"vi": "10 quả Quả Ngấy là một lựa chọn trong ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1021,7 +1021,7 @@
 },
 "bdb700999a": {
 "src": "Rainbow Shell is not used in any ⟦1⟧Bundles⟦/1⟧.",
-"vi": "Vỏ Sò Cầu Vồng không được dùng trong bất kỳ ⟦1⟧Gói vật phẩm⟦/1⟧ nào.",
+"vi": "Vỏ Ốc Bảy Màu không được dùng trong bất kỳ ⟦1⟧Gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1113,7 +1113,7 @@
 },
 "bdc8fe6e3f": {
 "src": "I don't know what to do with myself now that I'm back. I'm used to having more structure in my day.",
-"vi": "Từ ngày trở về, chú vẫn chưa biết phải làm gì với bản thân mình nữa. Chú quen với nhịp sống có giờ giấc, kỷ luật hơn.",
+"vi": "Chú không biết phải làm gì với bản thân sau khi trở về nữa. Chú quen với việc nằm trong khuôn khổ rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1153,7 +1153,7 @@
 },
 "bdd0c80084": {
 "src": "⟦1⟧Dinosaur Mayonnaise⟦/1⟧ is an ⟦2⟧Artisan Good⟦/2⟧ made by placing a ⟦3⟧Dinosaur Egg⟦/3⟧ in the ⟦4⟧Mayonnaise Machine⟦/4⟧, taking 3 hours.",
-"vi": "⟦1⟧Sốt Mayonnaise Khủng Long⟦/1⟧ là một loại ⟦2⟧Hàng thủ công⟦/2⟧ được làm bằng cách cho một ⟦3⟧Trứng Khủng Long⟦/3⟧ vào ⟦4⟧Máy Làm Sốt Mayonnaise⟦/4⟧, mất 3 giờ.",
+"vi": "⟦1⟧Sốt Trứng Khủng Long⟦/1⟧ là một loại ⟦2⟧Hàng thủ công⟦/2⟧ được làm bằng cách cho một ⟦3⟧Trứng Khủng Long⟦/3⟧ vào ⟦4⟧Máy Làm Sốt Mayonnaise⟦/4⟧, mất 3 giờ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1183,7 +1183,7 @@
 },
 "bddf03a990": {
 "src": "Ms. Angler can be found in the river in ⟦1⟧Pelican Town⟦/1⟧ north of ⟦2⟧JojaMart⟦/2⟧.",
-"vi": "Cá Nàng Câu có thể tìm thấy ở con sông trong ⟦1⟧Thị Trấn Pelican⟦/1⟧ phía bắc ⟦2⟧Siêu Thị Joja⟦/2⟧.",
+"vi": "Cô Nàng Lồng Đèn có thể tìm thấy ở con sông trong ⟦1⟧Thị Trấn Pelican⟦/1⟧ phía bắc ⟦2⟧Siêu Thị Joja⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1233,7 +1233,7 @@
 },
 "bde327918a": {
 "src": "It's nice to have a friend in town.",
-"vi": "Có một người bạn trong thị trấn này thật vui.",
+"vi": "Thật tuyệt khi có một người bạn trong thị trấn này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1383,7 +1383,7 @@
 },
 "bdfefaaf3f": {
 "src": "The ⟦1⟧Slime Egg-Press⟦/1⟧ is a piece of ⟦2⟧equipment⟦/2⟧ used to create ⟦3⟧Slime Egg⟦/3⟧s from ⟦4⟧Slime⟦/4⟧. The crafting recipe is unlocked after reaching ⟦5⟧Combat⟦/5⟧ Level 6. The ⟦6⟧Bookseller⟦/6⟧ may trade 1 Slime Egg-Press for 2 ⟦7⟧Monster Compendium⟦/7⟧s each, provided the player has already earned the power from that book.",
-"vi": "⟦1⟧Máy Ép Trứng Slime⟦/1⟧ là một ⟦2⟧thiết bị⟦/2⟧ dùng để tạo ⟦3⟧Trứng Slime⟦/3⟧ từ ⟦4⟧Chất Nhờn⟦/4⟧. Công thức chế tạo mở khóa khi đạt cấp 6 ⟦5⟧Chiến Đấu⟦/5⟧. ⟦6⟧Người Bán Sách⟦/6⟧ có thể đổi 1 Máy Ép Trứng Slime lấy 2 cuốn ⟦7⟧Sách Quái Vật⟦/7⟧, miễn là người chơi đã nhận được sức mạnh từ cuốn sách đó.",
+"vi": "⟦1⟧Máy Ép Trứng Slime⟦/1⟧ là một ⟦2⟧thiết bị⟦/2⟧ dùng để tạo ⟦3⟧Trứng Slime⟦/3⟧ từ ⟦4⟧Slime⟦/4⟧. Công thức chế tạo mở khóa khi đạt cấp 6 ⟦5⟧Chiến Đấu⟦/5⟧. ⟦6⟧Người Bán Sách⟦/6⟧ có thể đổi 1 Máy Ép Trứng Slime lấy 2 cuốn ⟦7⟧Đại Toàn Quái Vật⟦/7⟧, miễn là người chơi đã nhận được sức mạnh từ cuốn sách đó.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

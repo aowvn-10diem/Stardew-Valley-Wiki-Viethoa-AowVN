@@ -1,7 +1,7 @@
 {
 "0301cee8ee": {
 "src": "⟦1⟧\"Pam is Thirsty\"⟦/1⟧: Pam will send you a letter on the 14th of ⟦2⟧Summer⟦/2⟧ requesting a ⟦3⟧Pale Ale⟦/3⟧. The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧\"Pam Đang Khát\"⟦/1⟧: Pam sẽ gửi thư vào ngày 14 ⟦2⟧Mùa Hè⟦/2⟧ nhờ mang cho bà một ly ⟦3⟧Bia Nhạt⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "⟦1⟧\"Pam Đang Khát\"⟦/1⟧: Pam sẽ gửi thư vào ngày 14 ⟦2⟧Mùa Hè⟦/2⟧ nhờ mang cho bà một ly ⟦3⟧Bia Nhẹ⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -11,7 +11,7 @@
 },
 "0303a5977e": {
 "src": "I... um... heard that you and Emily are together. Congratulations.",
-"vi": "Tôi... ừm... nghe nói cậu và Emily đang hẹn hò. Chúc mừng nhé.",
+"vi": "Tôi/Anh... ừm... nghe nói cậu/em và Emily đang hẹn hò. Chúc mừng nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "030b2ef87f": {
 "src": "I wonder how the old shop is doing? I should visit my parents again soon.",
-"vi": "Không biết tiệm tạp hóa nhà em dạo này ra sao nhỉ? Phải thu xếp về thăm bố mẹ sớm mới được.",
+"vi": "Không biết cửa hàng nhà em làm ăn thế nào rồi? Em nên về thăm bố mẹ sớm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -91,7 +91,7 @@
 },
 "0310adbece": {
 "src": "⟦1/⟧ ⟦2⟧Wizard⟦/2⟧ dislikes ⟦3⟧Slime⟦/3⟧",
-"vi": "⟦1/⟧ ⟦2⟧Phù Thủy⟦/2⟧ không thích ⟦3⟧Chất Nhờn⟦/3⟧",
+"vi": "⟦1/⟧ ⟦2⟧Phù Thủy⟦/2⟧ không thích ⟦3⟧Slime⟦/3⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -111,7 +111,7 @@
 },
 "0314f69570": {
 "src": "...Have you encountered others like me, in the mines? I'm sorry if they were hostile towards you. You see, we've learned to fear humans... there have been too many... unpleasant encounters.",
-"vi": "...Cậu/Cô có gặp những người giống tôi trong hầm mỏ không? Tôi xin lỗi nếu họ thù địch với cậu/cô. Cậu/Cô thấy đấy, chúng tôi đã học cách sợ hãi con người... đã có quá nhiều... cuộc chạm trán khó chịu.",
+"vi": "...Cậu/Cô đã gặp những người khác giống tôi chưa, dưới hầm mỏ ấy? Tôi xin lỗi nếu họ có thái độ thù địch với cậu/cô. Cậu/Cô thấy đấy, chúng tôi đã biết sợ con người... có quá nhiều lần chạm trán... không được dễ chịu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -161,7 +161,7 @@
 },
 "03251f098f": {
 "src": "⟦1⟧Penny's Fryer⟦/1⟧ is a ⟦2⟧Club weapon⟦/2⟧ sold by ⟦3⟧Penny⟦/3⟧ for ⟦4/⟧ ⟦5⟧Calico Egg⟦/5⟧s during the ⟦6⟧Desert Festival⟦/6⟧.",
-"vi": "⟦1⟧Chảo Chiên Của Penny⟦/1⟧ là một ⟦2⟧vũ khí dạng chùy⟦/2⟧ do ⟦3⟧Penny⟦/3⟧ bán với giá ⟦4/⟧ ⟦5⟧Trứng Calico⟦/5⟧ trong ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧.",
+"vi": "⟦1⟧Chảo Của Penny⟦/1⟧ là một ⟦2⟧vũ khí dạng chùy⟦/2⟧ do ⟦3⟧Penny⟦/3⟧ bán với giá ⟦4/⟧ ⟦5⟧Trứng Calico⟦/5⟧ trong ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -201,7 +201,7 @@
 },
 "032bbf7bda": {
 "src": "The ⟦1⟧Big Stone Chest⟦/1⟧ is a storage item that holds up to 70 different types of items, which is nearly double that of the regular ⟦2⟧stone chest⟦/2⟧ which holds 36 different items. Using it on a regular ⟦3⟧chest⟦/3⟧ or stone chest replaces it, keeping the contents inside and dropping the old chest. The crafting recipe can be purchased from the ⟦4⟧Dwarf⟦/4⟧ in ⟦5⟧the Mines⟦/5⟧ after acquiring the crafting recipe for the ⟦6⟧stone chest⟦/6⟧ from ⟦7⟧Robin⟦/7⟧ by completing the ⟦8⟧special order⟦/8⟧ \"Robin's Resource Rush\".",
-"vi": "⟦1⟧Rương Đá Lớn⟦/1⟧ là vật phẩm lưu trữ chứa được tối đa 70 loại vật phẩm khác nhau, gần gấp đôi sức chứa 36 ô của ⟦2⟧Rương Đá⟦/2⟧ thường. Khi đặt đè lên một chiếc ⟦3⟧rương⟦/3⟧ thường hoặc Rương Đá, nó sẽ thay thế chiếc rương cũ, giữ nguyên đồ bên trong và làm rơi chiếc rương cũ ra ngoài. Công thức chế tạo có thể mua từ ⟦4⟧Dwarf⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧ sau khi đã học công thức chế tạo ⟦6⟧Rương Đá⟦/6⟧ từ ⟦7⟧Robin⟦/7⟧ thông qua ⟦8⟧đơn đặt hàng đặc biệt⟦/8⟧ \"Cuộc Đua Tài Nguyên Của Robin\".",
+"vi": "⟦1⟧Rương Đá Lớn⟦/1⟧ là vật phẩm lưu trữ chứa được tối đa 70 loại vật phẩm khác nhau, gần gấp đôi sức chứa 36 ô của ⟦2⟧Rương Đá⟦/2⟧ thường. Khi đặt đè lên một chiếc ⟦3⟧rương⟦/3⟧ thường hoặc Rương Đá, nó sẽ thay thế chiếc rương cũ, giữ nguyên đồ bên trong và làm rơi chiếc rương cũ ra ngoài. Công thức chế tạo có thể mua từ ⟦4⟧Dwarf⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧ sau khi đã học công thức chế tạo ⟦6⟧Rương Đá⟦/6⟧ từ ⟦7⟧Robin⟦/7⟧ thông qua ⟦8⟧đơn đặt hàng đặc biệt⟦/8⟧ \"Cơn Sốt Nguyên Liệu Của Robin\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -221,7 +221,7 @@
 },
 "032ed8a960": {
 "src": "The Golden Scythe has the following benefits:",
-"vi": "Lưỡi Hái Vàng mang lại các lợi ích sau:",
+"vi": "Liềm Vàng mang lại các lợi ích sau:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -261,7 +261,7 @@
 },
 "03334d6c3d": {
 "src": "Wow, you look nice today. I mean, that summer air is really good for the complexion, isn't it?... heh...",
-"vi": "Chà, hôm nay trông anh/chị cuốn hút ghê. Ý em là, nắng gió mùa hè tốt cho làn da lắm nhỉ?... hì...",
+"vi": "Uao, hôm nay trông anh tuyệt/chị xinh quá. Ý em là, trời mùa hè rất tốt cho nước da, đúng chứ?... hờ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -281,7 +281,7 @@
 },
 "033cdafc60": {
 "src": "1 ⟦1⟧Amethyst⟦/1⟧ or 3 ⟦2⟧Mixed Seeds⟦/2⟧",
-"vi": "1 ⟦1⟧Thạch Anh Tím⟦/1⟧ hoặc 3 ⟦2⟧Hạt Giống Hỗn Hợp⟦/2⟧",
+"vi": "1 ⟦1⟧Thạch Anh Tím⟦/1⟧ hoặc 3 ⟦2⟧Hạt Giống Tổng Hợp⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -344,7 +344,7 @@
 },
 "035641b682": {
 "src": "Being hit by a ⟦1⟧Putrid Ghost⟦/1⟧",
-"vi": "Bị ⟦1⟧Ma Thối Rữa⟦/1⟧ đánh trúng",
+"vi": "Bị ⟦1⟧Ma Thối⟦/1⟧ đánh trúng",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -475,7 +475,7 @@
 },
 "037c7078dc": {
 "src": "Coffee Bean is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2/⟧ ⟦3⟧Flannel Shirt⟦/3⟧. It can be used in ⟦4⟧dyeing⟦/4⟧, serving as an orange dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Hạt Cà Phê được dùng ở ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Sơ Mi Flannel⟦/3⟧ (có thể nhuộm). Hạt cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm màu cam tại các chậu nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Hạt Cà-phê được dùng ở ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Sơ Mi Flannel⟦/3⟧ (có thể nhuộm). Hạt cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm màu cam tại các chậu nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -495,7 +495,7 @@
 },
 "0383a561fd": {
 "src": "For completing the Large Animal collection, the player is rewarded with 6 ⟦1⟧Golden Walnut⟦/1⟧s and 1 ⟦2⟧Banana Sapling⟦/2⟧.⟦3/⟧",
-"vi": "Khi hoàn thành bộ sưu tập Động Vật Lớn, phần thưởng là 6 ⟦1⟧Quả Óc Chó Vàng⟦/1⟧ và 1 ⟦2⟧Cây Chuối Con⟦/2⟧.⟦3/⟧",
+"vi": "Khi hoàn thành bộ sưu tập Động Vật Lớn, phần thưởng là 6 ⟦1⟧Quả Óc Chó Vàng⟦/1⟧ và 1 ⟦2⟧Cây Chuối Non⟦/2⟧.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -515,7 +515,7 @@
 },
 "0387bb3c62": {
 "src": "⟦1⟧Rice Pudding⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Pudding Gạo⟦/1⟧",
+"vi": "Công thức ⟦1⟧Chè Gạo⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -535,7 +535,7 @@
 },
 "038e384aa7": {
 "src": "To become engaged, the player must present a ⟦1⟧Mermaid's Pendant⟦/1⟧ to their intended partner. They will need to buy it for ⟦2/⟧ from the ⟦3⟧Old Mariner⟦/3⟧, who can be found on rainy days at ⟦4⟧the tidal pools on the beach⟦/4⟧ (which can only be reached either by repairing the bridge for 300 ⟦5⟧wood⟦/5⟧ or by purchasing the ⟦6⟧second community upgrade⟦/6⟧ from ⟦7⟧Robin⟦/7⟧). During ⟦8⟧Winter⟦/8⟧, he will only appear if a ⟦9⟧Rain Totem⟦/9⟧ is used. He will not sell the pendant unless the farmhouse has been upgraded at least once, the player is at 10 hearts with an eligible villager, and the player is not already married.",
-"vi": "Để đính hôn, người chơi phải trao ⟦1⟧Dây Chuyền Tiên Cá⟦/1⟧ cho đối tượng mong muốn. Vật phẩm này được mua với giá ⟦2/⟧ từ ⟦3⟧Thủy Thủ Già⟦/3⟧, người xuất hiện vào những ngày mưa tại ⟦4⟧khu vực vũng thủy triều trên bãi biển⟦/4⟧ (chỉ có thể đi tới bằng cách sửa cây cầu tốn 300 ⟦5⟧Gỗ⟦/5⟧ hoặc mua ⟦6⟧nâng cấp cộng đồng lần hai⟦/6⟧ từ ⟦7⟧Robin⟦/7⟧). Trong ⟦8⟧Mùa Đông⟦/8⟧, ông chỉ xuất hiện nếu sử dụng ⟦9⟧Vật Tổ Cầu Mưa⟦/9⟧. Ông sẽ không bán mặt dây chuyền nếu nhà nông trại chưa được nâng cấp ít nhất một lần, người chơi chưa đạt 10 tim với một dân làng đủ điều kiện, hoặc người chơi đã kết hôn.",
+"vi": "Để đính hôn, người chơi phải trao ⟦1⟧Dây Chuyền Tiên Cá⟦/1⟧ cho đối tượng mong muốn. Vật phẩm này được mua với giá ⟦2/⟧ từ ⟦3⟧Thủy Thủ Già⟦/3⟧, người xuất hiện vào những ngày mưa tại ⟦4⟧khu vực vũng thủy triều trên bãi biển⟦/4⟧ (chỉ có thể đi tới bằng cách sửa cây cầu tốn 300 ⟦5⟧Gỗ⟦/5⟧ hoặc mua ⟦6⟧nâng cấp cộng đồng lần hai⟦/6⟧ từ ⟦7⟧Robin⟦/7⟧). Trong ⟦8⟧Mùa Đông⟦/8⟧, ông chỉ xuất hiện nếu sử dụng ⟦9⟧Cọc Mưa⟦/9⟧. Ông sẽ không bán mặt dây chuyền nếu nhà nông trại chưa được nâng cấp ít nhất một lần, người chơi chưa đạt 10 tim với một dân làng đủ điều kiện, hoặc người chơi đã kết hôn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -556,7 +556,7 @@
 },
 "0391b11af3": {
 "src": "| Mystery Of The Stardrops",
-"vi": "| Bí Ẩn Của Stardrop",
+"vi": "| Bí Ẩn Của Sao Sa",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -566,7 +566,7 @@
 },
 "0391f1a183": {
 "src": "Emerald is one of the options for the ⟦1/⟧.",
-"vi": "Ngọc Lục Bảo là một trong những lựa chọn cho ⟦1/⟧.",
+"vi": "Lục Bảo là một trong những lựa chọn cho ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -637,7 +637,7 @@
 },
 "039814081e": {
 "src": "Jelly made from an inedible fruit will instead give ⟦1/⟧ 0.5 ⟦2/⟧ Base ⟦3⟧Fruit⟦/3⟧ Price and ⟦4/⟧ 0.225 ⟦5/⟧ Base ⟦6⟧Fruit⟦/6⟧ Price.⟦7/⟧",
-"vi": "Thạch làm từ trái cây không ăn được sẽ cho ⟦1/⟧ 0,5 ⟦2/⟧ Giá cơ bản của ⟦3⟧Trái cây⟦/3⟧ và ⟦4/⟧ 0,225 ⟦5/⟧ Giá cơ bản của ⟦6⟧Trái cây⟦/6⟧.⟦7/⟧",
+"vi": "Mứt làm từ trái cây không ăn được sẽ cho ⟦1/⟧ 0,5 ⟦2/⟧ Giá cơ bản của ⟦3⟧Trái cây⟦/3⟧ và ⟦4/⟧ 0,225 ⟦5/⟧ Giá cơ bản của ⟦6⟧Trái cây⟦/6⟧.⟦7/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -708,7 +708,7 @@
 },
 "03aaa7cf4a": {
 "src": "Broccoli Seeds are not used in any ⟦1⟧tailoring⟦/1⟧. They can be used in ⟦2⟧dyeing⟦/2⟧, serving as an orange dye at the dye pots located in ⟦3⟧Emily⟦/3⟧'s and ⟦4⟧Haley⟦/4⟧'s house, ⟦5⟧2 Willow Lane⟦/5⟧. They can also be used as a brown dye when used in the spool of the ⟦6⟧Sewing Machine⟦/6⟧ with a dyeable clothing item in the feed.",
-"vi": "Hạt Giống Bông Cải Xanh không được dùng trong ⟦1⟧may vá⟦/1⟧. Chúng có thể dùng trong ⟦2⟧nhuộm màu⟦/2⟧, làm thuốc nhuộm cam tại các chậu nhuộm ở nhà ⟦3⟧Emily⟦/3⟧ và ⟦4⟧Haley⟦/4⟧, ⟦5⟧Số 2 Đường Cây Liễu⟦/5⟧. Ngoài ra, chúng cũng làm thuốc nhuộm nâu khi đặt vào ống chỉ của ⟦6⟧Máy May⟦/6⟧ cùng một món trang phục nhuộm được ở khay nguyên liệu.",
+"vi": "Hạt Bông Cải Xanh không được dùng trong ⟦1⟧may vá⟦/1⟧. Chúng có thể dùng trong ⟦2⟧nhuộm màu⟦/2⟧, làm thuốc nhuộm cam tại các chậu nhuộm ở nhà ⟦3⟧Emily⟦/3⟧ và ⟦4⟧Haley⟦/4⟧, ⟦5⟧Số 2 Đường Cây Liễu⟦/5⟧. Ngoài ra, chúng cũng làm thuốc nhuộm nâu khi đặt vào ống chỉ của ⟦6⟧Máy May⟦/6⟧ cùng một món trang phục nhuộm được ở khay nguyên liệu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -728,7 +728,7 @@
 },
 "03b0fa276a": {
 "src": "⟦1⟧Crab pots⟦/1⟧ no longer produce ⟦2⟧junk items⟦/2⟧.",
-"vi": "⟦1⟧Lồng Cua⟦/1⟧ không còn bắt phải ⟦2⟧rác⟦/2⟧.",
+"vi": "⟦1⟧Bẫy Cua⟦/1⟧ không còn bắt phải ⟦2⟧rác⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -768,7 +768,7 @@
 },
 "03b79accfe": {
 "src": "Or wait, do you even have a TV set...?",
-"vi": "À khoan, nhà cậu có tivi không nhỉ...?",
+"vi": "À đợi đã, cậu có tivi không...?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -851,7 +851,7 @@
 },
 "03cbd4dcd2": {
 "src": "⟦1⟧Junimo Kart Arcade System⟦/1⟧",
-"vi": "⟦1⟧Máy Arcade Junimo Kart⟦/1⟧",
+"vi": "⟦1⟧Máy Junimo Kart⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -901,7 +901,7 @@
 },
 "03d570ff44": {
 "src": "If the statue is not destroyed by any ⟦1⟧villagers⟦/1⟧ walking through it, the next day it will be replaced with a ⟦2⟧Rotten Plant⟦/2⟧, and the player will receive an unsigned letter in the mail containing ⟦3/⟧:",
-"vi": "Nếu bức tượng không bị ⟦1⟧dân làng⟦/1⟧ nào đi ngang phá hủy, ngày hôm sau nó sẽ bị thay bằng ⟦2⟧Thực Vật Thối Rữa⟦/2⟧, và anh/chị sẽ nhận được một bức thư nặc danh kèm ⟦3/⟧:",
+"vi": "Nếu bức tượng không bị ⟦1⟧dân làng⟦/1⟧ nào đi ngang phá hủy, ngày hôm sau nó sẽ bị thay bằng ⟦2⟧Cây Thối⟦/2⟧, và anh/chị sẽ nhận được một bức thư nặc danh kèm ⟦3/⟧:",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -921,7 +921,7 @@
 },
 "03d681e727": {
 "src": "⟦1⟧Artisan goods⟦/1⟧ (wine, cheese, oil, etc.) worth 40% more.",
-"vi": "⟦1⟧Hàng thủ công⟦/1⟧ (rượu, phô mai, dầu ăn, v.v.) bán giá cao hơn 40%.",
+"vi": "⟦1⟧Hàng thủ công⟦/1⟧ (rượu, pho-mát, dầu ăn, v.v.) bán giá cao hơn 40%.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -951,7 +951,7 @@
 },
 "03e650b421": {
 "src": "⟦1/⟧: ⟦2⟧Bream⟦/2⟧, ⟦3⟧Bullhead⟦/3⟧, ⟦4⟧Chub⟦/4⟧, ⟦5⟧Flounder⟦/5⟧, ⟦6⟧Ghostfish⟦/6⟧, ⟦7⟧Largemouth Bass⟦/7⟧, ⟦8⟧Rainbow Trout⟦/8⟧, ⟦9⟧Red Mullet⟦/9⟧, ⟦10⟧Shad⟦/10⟧, ⟦11⟧Tilapia⟦/11⟧, or ⟦12⟧Tuna⟦/12⟧",
-"vi": "⟦1/⟧: ⟦2⟧Cá Bream⟦/2⟧, ⟦3⟧Cá Trê Bò⟦/3⟧, ⟦4⟧Cá Vây⟦/4⟧, ⟦5⟧Cá Bơn⟦/5⟧, ⟦6⟧Cá Ma⟦/6⟧, ⟦7⟧Cá Bass Miệng Lớn⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Đối Đỏ⟦/9⟧, ⟦10⟧Cá Cháy⟦/10⟧, ⟦11⟧Cá Rô Phi⟦/11⟧, hoặc ⟦12⟧Cá Ngừ⟦/12⟧",
+"vi": "⟦1/⟧: ⟦2⟧Cá Vền⟦/2⟧, ⟦3⟧Cá Đầu Trâu⟦/3⟧, ⟦4⟧Cá Bống⟦/4⟧, ⟦5⟧Cá Bơn⟦/5⟧, ⟦6⟧Cá Ma⟦/6⟧, ⟦7⟧Cá Vược Miệng Rộng⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Phèn⟦/9⟧, ⟦10⟧Cá Trích Dày Mình⟦/10⟧, ⟦11⟧Cá Rô Phi⟦/11⟧, hoặc ⟦12⟧Cá Ngừ⟦/12⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -981,7 +981,7 @@
 },
 "03e90b3f03": {
 "src": "The description of the Preserves Jar was not updated to include fish roe or caviar in ⟦1⟧v1.4⟦/1⟧.",
-"vi": "Phần mô tả của Hũ Đồ Ngâm chưa được cập nhật để bổ sung Trứng Cá hoặc Trứng Cá Muối trong bản ⟦1⟧v1.4⟦/1⟧.",
+"vi": "Phần mô tả của Vại Bảo Quản chưa được cập nhật để bổ sung Trứng Cá hoặc Trứng Cá Muối trong bản ⟦1⟧v1.4⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1013,7 +1013,7 @@
 },
 "03eed628e6": {
 "src": "Shaking ⟦1⟧Trees⟦/1⟧ - whenever shaking a tree drops a seed, there is a 50% chance it will also drop a Qi Bean⟦2/⟧",
-"vi": "Rung ⟦1⟧Cây⟦/1⟧ – mỗi khi rung cây rơi ra hạt giống, có 50% tỷ lệ rơi kèm thêm một Đậu Qi⟦2/⟧",
+"vi": "Rung ⟦1⟧Cây⟦/1⟧ – mỗi khi rung cây rơi ra hạt giống, có 50% tỷ lệ rơi kèm thêm một Đậu Kỳ⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1063,7 +1063,7 @@
 },
 "03f55f422b": {
 "src": "Rhubarb Pie is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Bánh Đại Hoàng không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Bánh Nướng Nhân Đại Hoàng không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1083,7 +1083,7 @@
 },
 "03fd125158": {
 "src": "They count as regular ⟦1⟧Dust Sprite⟦/1⟧s for ⟦2⟧Clint's Special Orders Quest⟦/2⟧.",
-"vi": "Chúng vẫn được tính như ⟦1⟧Bồ Hóng⟦/1⟧ thường cho ⟦2⟧nhiệm vụ Đơn Đặt Hàng Đặc Biệt của Clint⟦/2⟧.",
+"vi": "Chúng vẫn được tính như ⟦1⟧Tinh Linh Bụi⟦/1⟧ thường cho ⟦2⟧nhiệm vụ Đơn Đặt Hàng Đặc Biệt của Clint⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -41,7 +41,7 @@
 },
 "e90a3ec9c3": {
 "src": "Fishing is associated with successfully completing the ⟦1⟧fishing⟦/1⟧ mini-game or catching ⟦2⟧fish⟦/2⟧ in a ⟦3⟧Crab Pot⟦/3⟧, increasing the fishing skill. Each level grants +1 fishing rod proficiency.",
-"vi": "Câu Cá tăng khi hoàn thành trò chơi nhỏ ⟦1⟧câu cá⟦/1⟧ hoặc bắt ⟦2⟧cá⟦/2⟧ bằng ⟦3⟧Lồng Cua⟦/3⟧. Mỗi cấp tăng +1 độ thành thạo cần câu.",
+"vi": "Câu Cá tăng khi hoàn thành trò chơi nhỏ ⟦1⟧câu cá⟦/1⟧ hoặc bắt ⟦2⟧cá⟦/2⟧ bằng ⟦3⟧Bẫy Cua⟦/3⟧. Mỗi cấp tăng +1 độ thành thạo cần câu.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -81,7 +81,7 @@
 },
 "e912250fd9": {
 "src": "⟦1⟧Pale Broth⟦/1⟧",
-"vi": "⟦1⟧Nước Hầm Nhạt⟦/1⟧",
+"vi": "⟦1⟧Nước Cốt Nhạt⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -186,7 +186,7 @@
 },
 "e9343f47b3": {
 "src": "⟦1⟧Mini-Obelisk⟦/1⟧",
-"vi": "⟦1⟧Tháp Đá Mini⟦/1⟧",
+"vi": "⟦1⟧Trụ Mini⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -248,7 +248,7 @@
 },
 "e943d183d6": {
 "src": "Stone Cabin",
-"vi": "Nhà Chòi Đá",
+"vi": "Cabin Đá",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -258,7 +258,7 @@
 },
 "e9479be815": {
 "src": "Lost Book or Mixed Seeds",
-"vi": "Sách Thất Lạc hoặc Hạt Giống Hỗn Hợp",
+"vi": "Sách Thất Lạc hoặc Hạt Giống Tổng Hợp",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 7,
@@ -330,7 +330,7 @@
 },
 "e955ddb54c": {
 "src": "Place 100 x ⟦1⟧red⟦/1⟧, 100 x ⟦2⟧orange⟦/2⟧, 100 x ⟦3⟧yellow⟦/3⟧, 100 x ⟦4⟧green⟦/4⟧, 100 x ⟦5⟧blue⟦/5⟧, and 100 x ⟦6⟧purple⟦/6⟧ items into Qi's collection box.",
-"vi": "Đặt 100 vật phẩm ⟦1⟧đỏ⟦/1⟧, 100 ⟦2⟧cam⟦/2⟧, 100 ⟦3⟧vàng⟦/3⟧, 100 ⟦4⟧xanh lá⟦/4⟧, 100 ⟦5⟧xanh dương⟦/5⟧ và 100 ⟦6⟧tím⟦/6⟧ vào hộp thu thập của Qi.",
+"vi": "Đặt 100 vật phẩm ⟦1⟧đỏ⟦/1⟧, 100 ⟦2⟧cam⟦/2⟧, 100 ⟦3⟧vàng⟦/3⟧, 100 ⟦4⟧xanh lá⟦/4⟧, 100 ⟦5⟧xanh dương⟦/5⟧ và 100 ⟦6⟧tím⟦/6⟧ vào hộp thu thập của Kỳ.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -340,7 +340,7 @@
 },
 "e955ecfcff": {
 "src": "You know, I've been thinking... I wish I had a hobby. Something to do other than hanging around at that saloon every night. You got any ideas? ...Ehh. Maybe I'll play checkers against myself.",
-"vi": "Cháu biết không, cô cũng đang nghĩ... giá mà cô có thú vui gì đó. Việc gì khác ngoài chuyện tối nào cũng lê la ngoài quán rượu. Cháu có gợi ý gì không? ...Ờ. Chắc cô tự đánh cờ đam một mình vậy.",
+"vi": "Cháu biết không, cô đã nghĩ rồi... giá mà cô có một sở thích. Thứ gì đó để làm ngoài việc quanh quẩn ở quán rượu mỗi tối. Cháu có ý tưởng gì không? ...Ờ. Có lẽ cô sẽ tự chơi cờ đam với mình vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -360,7 +360,7 @@
 },
 "e956c61436": {
 "src": "Wild Bait can be ⟦1⟧crafted⟦/1⟧ after being taught the recipe by ⟦2⟧Linus⟦/2⟧ during his ⟦3⟧4-heart cutscene⟦/3⟧. Once the recipe is known it is also possible to obtain Wild Bait from regular ⟦4⟧Fishing Treasure Chests⟦/4⟧ and ⟦5⟧Golden Fishing Treasure Chests⟦/5⟧. It can also be found in ⟦6⟧artifact spots⟦/6⟧ on ⟦7⟧Ginger Island⟦/7⟧, even before triggering the cutscene with Linus.",
-"vi": "Mồi Hoang Dã có thể ⟦1⟧chế tạo⟦/1⟧ sau khi được ⟦2⟧Linus⟦/2⟧ dạy công thức trong ⟦3⟧sự kiện 4 tim⟦/3⟧ của ông. Khi đã biết công thức, anh/chị cũng có thể nhặt Mồi Hoang Dã từ ⟦4⟧Rương Báu Câu Cá⟦/4⟧ thường và ⟦5⟧Rương Báu Câu Cá Vàng⟦/5⟧. Ngoài ra, mồi còn xuất hiện trong các ⟦6⟧điểm cổ vật⟦/6⟧ trên ⟦7⟧Đảo Gừng⟦/7⟧ ngay cả trước khi kích hoạt sự kiện với Linus.",
+"vi": "Mồi Vạn Năng có thể ⟦1⟧chế tạo⟦/1⟧ sau khi được ⟦2⟧Linus⟦/2⟧ dạy công thức trong ⟦3⟧sự kiện 4 tim⟦/3⟧ của ông. Khi đã biết công thức, anh/chị cũng có thể nhặt Mồi Vạn Năng từ ⟦4⟧Rương Báu Câu Cá⟦/4⟧ thường và ⟦5⟧Rương Báu Câu Cá Vàng⟦/5⟧. Ngoài ra, mồi còn xuất hiện trong các ⟦6⟧điểm cổ vật⟦/6⟧ trên ⟦7⟧Đảo Gừng⟦/7⟧ ngay cả trước khi kích hoạt sự kiện với Linus.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -390,7 +390,7 @@
 },
 "e95bba2e3a": {
 "src": "⟦1⟧Banana Sapling⟦/1⟧",
-"vi": "⟦1⟧Cây Chuối Con⟦/1⟧",
+"vi": "⟦1⟧Cây Chuối Non⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -411,7 +411,7 @@
 },
 "e960c7c9d3": {
 "src": "If a mistake is made and the wrong item is put in the shipping bin, \"use\" the bin at any time during the same day to display the last item. Click on that item to add it back into inventory. Only the last item shipped can be retrieved.",
-"vi": "Nếu lỡ bỏ nhầm vật phẩm vào Thùng Vận Chuyển, hãy \"sử dụng\" thùng vào bất kỳ lúc nào trong cùng ngày đó để hiển thị vật phẩm cuối cùng vừa bỏ vào. Nhấp vào vật phẩm đó để lấy lại vào túi đồ. Chỉ có thể lấy lại vật phẩm được vận chuyển cuối cùng.",
+"vi": "Nếu lỡ bỏ nhầm vật phẩm vào Thùng Bán Hàng, hãy \"sử dụng\" thùng vào bất kỳ lúc nào trong cùng ngày đó để hiển thị vật phẩm cuối cùng vừa bỏ vào. Nhấp vào vật phẩm đó để lấy lại vào túi đồ. Chỉ có thể lấy lại vật phẩm được vận chuyển cuối cùng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -421,7 +421,7 @@
 },
 "e9619a9f07": {
 "src": "I kind of wish I had a cat. Unfortunately, my Dad is allergic to pretty much everything.",
-"vi": "Em cũng ước có một con mèo. Xui cái là bố em dị ứng với đủ thứ trên đời.",
+"vi": "Em cũng ước có một con mèo. Thật không may, Bố em dị ứng với đủ thứ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -472,7 +472,7 @@
 },
 "e96a26fc60": {
 "src": "⟦1⟧Cooking:⟦/1⟧ ⟦2⟧Cranberry Candy⟦/2⟧, ⟦3⟧Ginger Ale⟦/3⟧, ⟦4⟧Pink Cake⟦/4⟧",
-"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Kẹo Nam Việt Quất⟦/2⟧, ⟦3⟧Bia Gừng⟦/3⟧, ⟦4⟧Bánh Kem Hồng⟦/4⟧",
+"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Nam Việt Quất Tẩm Đường⟦/2⟧, ⟦3⟧Bia Gừng⟦/3⟧, ⟦4⟧Bánh Hồng⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -492,7 +492,7 @@
 },
 "e96d61653e": {
 "src": "Something smells earthy... Oh, right. You work on a farm.",
-"vi": "Có mùi gì như mùi đất ấy... À, đúng rồi. Anh/Chị làm nông mà.",
+"vi": "Có gì như mùi đất... À, phải rồi. Anh/Chị làm việc ở một nông trại mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -545,7 +545,7 @@
 },
 "e98307fc0f": {
 "src": "4 Fiber Seeds per craft",
-"vi": "4 Hạt Giống Sợi mỗi lần chế tạo",
+"vi": "4 Hạt Sợi mỗi lần chế tạo",
 "status": "DA_DICH",
 "kind": "param:infobox seed.produces",
 "n": 1,
@@ -565,7 +565,7 @@
 },
 "e987c67351": {
 "src": "The Tapper can be removed from a tree by hitting it once with an ⟦1⟧axe⟦/1⟧ or ⟦2⟧pickaxe⟦/2⟧. This leaves the Tapper intact and able to be reused. If the Tapper is on a tree when it is struck by ⟦3⟧lightning⟦/3⟧ or hit by an exploding ⟦4⟧bomb⟦/4⟧, both the Tapper and its contents are destroyed.",
-"vi": "Có thể tháo Vòi Lấy Nhựa khỏi cây bằng cách đánh một lần bằng ⟦1⟧rìu⟦/1⟧ hoặc ⟦2⟧cuốc chim⟦/2⟧. Cách này giữ nguyên vẹn thiết bị để tái sử dụng. Nếu Vòi Lấy Nhựa đang gắn trên cây bị ⟦3⟧sét⟦/3⟧ đánh hoặc trúng ⟦4⟧bom⟦/4⟧ nổ, cả thiết bị lẫn sản phẩm bên trong đều bị phá hủy.",
+"vi": "Có thể tháo Chén Hứng Nhựa Cây khỏi cây bằng cách đánh một lần bằng ⟦1⟧rìu⟦/1⟧ hoặc ⟦2⟧cuốc chim⟦/2⟧. Cách này giữ nguyên vẹn thiết bị để tái sử dụng. Nếu Chén Hứng Nhựa Cây đang gắn trên cây bị ⟦3⟧sét⟦/3⟧ đánh hoặc trúng ⟦4⟧bom⟦/4⟧ nổ, cả thiết bị lẫn sản phẩm bên trong đều bị phá hủy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -625,7 +625,7 @@
 },
 "e99762b482": {
 "src": "⟦1⟧Penny's Fryer⟦/1⟧",
-"vi": "⟦1⟧Chảo Chiên Của Penny⟦/1⟧",
+"vi": "⟦1⟧Chảo Của Penny⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -635,7 +635,7 @@
 },
 "e9986e1313": {
 "src": "Sunflower Seeds are not used in any recipes.",
-"vi": "Hạt Giống Hướng Dương không được dùng trong bất kỳ công thức nào.",
+"vi": "Hạt Hướng Dương không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -675,7 +675,7 @@
 },
 "e99e62e380": {
 "src": "It's my liver, isn't it Doctor? I can see it on your face. *Sigh*... I really need to cut back on that sweet, delicious Stardew Valley wine.",
-"vi": "Gan tôi có vấn đề rồi phải không bác sĩ? Nhìn nét mặt anh là tôi biết ngay. *Thở dài*... Chắc tôi phải bớt uống thứ rượu vang Thung Lũng Stardew ngon ngọt ấy lại thôi.",
+"vi": "Gan của tôi có vấn đề phải không bác sĩ? Tôi thấy nó trên mặt anh mà. *Thở dài*... Tôi thực sự cần phải cai loại rượu Stardew ngon ngọt đó thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -716,7 +716,7 @@
 },
 "e9a6c11722": {
 "src": "A Dinosaur Egg can be placed in a ⟦1⟧Mayonnaise Machine⟦/1⟧ to produce ⟦2⟧Dinosaur Mayonnaise⟦/2⟧, which sells for ⟦3/⟧.",
-"vi": "Trứng Khủng Long có thể cho vào ⟦1⟧Máy Làm Sốt Mayonnaise⟦/1⟧ để tạo ra ⟦2⟧Sốt Mayonnaise Khủng Long⟦/2⟧, bán được với giá ⟦3/⟧.",
+"vi": "Trứng Khủng Long có thể cho vào ⟦1⟧Máy Làm Sốt Mayonnaise⟦/1⟧ để tạo ra ⟦2⟧Sốt Trứng Khủng Long⟦/2⟧, bán được với giá ⟦3/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -800,7 +800,7 @@
 },
 "e9b5db2d07": {
 "src": "⟦1⟧Serpents⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in the ⟦3⟧Skull Cavern⟦/3⟧. 250 Serpents (any type) need to be killed for the ⟦4⟧Monster Eradication Goal⟦/4⟧ at the ⟦5⟧Adventurer's Guild⟦/5⟧.",
-"vi": "⟦1⟧Rắn Bay⟦/1⟧ là một loại ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trong ⟦3⟧Hang Đầu Lâu⟦/3⟧. Cần tiêu diệt 250 Rắn Bay (mọi loại) cho ⟦4⟧Mục Tiêu Diệt Quái Vật⟦/4⟧ tại ⟦5⟧Hội Thám Hiểm⟦/5⟧.",
+"vi": "⟦1⟧Rồng⟦/1⟧ là một loại ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trong ⟦3⟧Hang Đầu Lâu⟦/3⟧. Cần tiêu diệt 250 Rồng (mọi loại) cho ⟦4⟧Mục Tiêu Diệt Quái Vật⟦/4⟧ tại ⟦5⟧Hội Thám Hiểm⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -832,7 +832,7 @@
 },
 "e9b84255c6": {
 "src": "Shown below are complete lists of all items that dye pots will accept.  Items in ⟦1⟧boldface⟦/1⟧ indicate items accepted in the dropbox for Mr. Qi's ⟦2⟧Prismatic Grange quest⟦/2⟧.",
-"vi": "Dưới đây là danh sách đầy đủ tất cả các vật phẩm chậu nhuộm chấp nhận. Các vật phẩm ⟦1⟧in đậm⟦/1⟧ cũng là vật phẩm được chấp nhận trong thùng nộp của nhiệm vụ ⟦2⟧Gian Hàng Tán Sắc của Mr. Qi⟦/2⟧.",
+"vi": "Dưới đây là danh sách đầy đủ tất cả các vật phẩm chậu nhuộm chấp nhận. Các vật phẩm ⟦1⟧in đậm⟦/1⟧ cũng là vật phẩm được chấp nhận trong thùng nộp của nhiệm vụ ⟦2⟧Gian Hàng Tán Sắc của Kỳ Tiên Sinh⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -862,7 +862,7 @@
 },
 "e9bd7b968a": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Red Cabbage Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Bắp Cải Đỏ⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Cải Bắp Đỏ⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -872,7 +872,7 @@
 },
 "e9bff135d7": {
 "src": "⟦1/⟧ ⟦2⟧Krobus⟦/2⟧ loves ⟦3⟧Monster Compendium⟦/3⟧.",
-"vi": "⟦1/⟧ ⟦2⟧Krobus⟦/2⟧ yêu thích ⟦3⟧Sách Quái Vật⟦/3⟧.",
+"vi": "⟦1/⟧ ⟦2⟧Krobus⟦/2⟧ yêu thích ⟦3⟧Đại Toàn Quái Vật⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -882,7 +882,7 @@
 },
 "e9bff62f59": {
 "src": "⟦1⟧Stone Brazier⟦/1⟧",
-"vi": "⟦1⟧Lò Than Đá⟦/1⟧",
+"vi": "⟦1⟧Bệ Lửa Đá⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -957,7 +957,7 @@
 },
 "e9c809d635": {
 "src": "There are some truly wonderful people in the world...",
-"vi": "Trên đời này vẫn còn những tấm lòng thật đáng quý...",
+"vi": "Thế giới này có những con người thực sự tuyệt vời...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1027,7 +1027,7 @@
 },
 "e9d6e481df": {
 "src": "Red Cabbage can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Tank Top⟦/2⟧.",
-"vi": "Bắp Cải Đỏ có thể dùng ở ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Ba Lỗ⟦/2⟧ có thể nhuộm màu.",
+"vi": "Cải Bắp Đỏ có thể dùng ở ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Ba Lỗ⟦/2⟧ có thể nhuộm màu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1047,7 +1047,7 @@
 },
 "e9dc22662e": {
 "src": "Marble is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Toga Shirt⟦/2⟧.  ⟦3/⟧",
-"vi": "Đá Cẩm Thạch dùng ở ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Toga⟦/2⟧. ⟦3/⟧",
+"vi": "Cẩm Thạch dùng ở ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Toga⟦/2⟧. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1088,7 +1088,7 @@
 },
 "e9e3f51bf2": {
 "src": "The spirits are very happy today! They will do their best to shower everyone with good fortune.",
-"vi": "Hôm nay các linh hồn rất vui! Họ sẽ cố hết sức ban vận may cho mọi người.",
+"vi": "Hôm nay các linh hồn rất vui! Họ sẽ làm hết sức để mọi người đắm chìm trong vận may.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1109,7 +1109,7 @@
 },
 "e9e999952b": {
 "src": "⟦1⟧'Mysterium'⟦/1⟧",
-"vi": "⟦1⟧'Huyền Bí'⟦/1⟧",
+"vi": "⟦1⟧'Bí Ẩn Huyền Diệu'⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1179,7 +1179,7 @@
 },
 "e9f4d2e378": {
 "src": "Hey, don't look in there!",
-"vi": "Ê, đừng nhìn vào đó!",
+"vi": "Này, đừng nhìn vào đó!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1199,7 +1199,7 @@
 },
 "e9fa4cbdbc": {
 "src": "⟦1⟧Short Wizard Bookcase⟦/1⟧",
-"vi": "⟦1⟧Kệ Sách Phù Thủy Ngắn⟦/1⟧",
+"vi": "⟦1⟧Giá Sách Phù Thủy Ngắn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

@@ -101,7 +101,7 @@
 },
 "22168254c5": {
 "src": "⟦1⟧Wheat Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Lúa Mì⟦/1⟧",
+"vi": "⟦1⟧Hạt Lúa Mỳ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 7,
@@ -143,7 +143,7 @@
 },
 "221e6d8076": {
 "src": "1 Foraging XP is granted for each Blackberry collected this way. This XP stacks if multiple Blackberries drop from one bush.",
-"vi": "Nhận 1 XP Hái Lượm cho mỗi Quả Mâm Xôi Đen thu thập theo cách này. Lượng XP này cộng dồn nếu nhiều Quả Mâm Xôi Đen rơi ra từ cùng một bụi.",
+"vi": "Nhận 1 XP Hái Lượm cho mỗi Mâm Xôi thu thập theo cách này. Lượng XP này cộng dồn nếu nhiều Mâm Xôi rơi ra từ cùng một bụi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -245,7 +245,7 @@
 },
 "2233f5f3c4": {
 "src": "The ⟦1⟧Governor's Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"An Unforgettable Soup\" ⟦5⟧achievement⟦/5⟧ (⟦6⟧delight the Governor⟦/6⟧).",
-"vi": "⟦1⟧Mũ Thủ Hiến⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧thành tựu⟦/5⟧ \"Món Súp Khó Quên\" (⟦6⟧làm hài lòng Thống đốc⟦/6⟧).",
+"vi": "⟦1⟧Mũ Thủ Hiến⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧thành tựu⟦/5⟧ \"Món Súp Khó Quên\" (⟦6⟧làm hài lòng Thủ Hiến⟦/6⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -295,7 +295,7 @@
 },
 "223d5e21a9": {
 "src": "Any ⟦1⟧Slimes⟦/1⟧ in a ⟦2⟧Slime Hutch⟦/2⟧",
-"vi": "Bất kỳ ⟦1⟧Slime⟦/1⟧ nào bên trong ⟦2⟧Nhà Nuôi Slime⟦/2⟧",
+"vi": "Bất kỳ ⟦1⟧Slime⟦/1⟧ nào bên trong ⟦2⟧Chòi Nuôi Slime⟦/2⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -305,7 +305,7 @@
 },
 "223f94f529": {
 "src": "It is also possible to achieve similar rates when fishing in either ⟦1⟧Desert⟦/1⟧ pond, although either ⟦2⟧Green Algae⟦/2⟧ or ⟦3⟧Pyramid Decal⟦/3⟧ instead of Snake Skulls will be the alternative drop. Fishing in the Desert does not require use of the Training Rod if done after 8 pm or in the lower pond, as there are no fish to be caught. However, this also means that there is no convenient way to refresh the Jelly's random value once it changes to a failing value.",
-"vi": "Cũng có thể đạt tỷ lệ tương tự khi câu tại một trong hai ao ở ⟦1⟧Sa Mạc Calico⟦/1⟧, tuy nhiên vật phẩm rơi thay thế sẽ là ⟦2⟧Tảo Xanh⟦/2⟧ hoặc ⟦3⟧Đề Can Kim Tự Tháp⟦/3⟧ thay vì Hộp Sọ Rắn. Câu cá ở Sa mạc không cần dùng Cần Câu Tập nếu câu sau 8 giờ tối hoặc câu ở ao phía dưới, vì không có cá nào có thể câu được. Tuy nhiên, điều này cũng đồng nghĩa không có cách thuận tiện để làm mới giá trị ngẫu nhiên của Sứa một khi nó chuyển sang giá trị trượt.",
+"vi": "Cũng có thể đạt tỷ lệ tương tự khi câu tại một trong hai ao ở ⟦1⟧Sa Mạc Calico⟦/1⟧, tuy nhiên vật phẩm rơi thay thế sẽ là ⟦2⟧Tảo Lục⟦/2⟧ hoặc ⟦3⟧Đề Can Kim Tự Tháp⟦/3⟧ thay vì Hộp Sọ Rắn. Câu cá ở Sa mạc không cần dùng Cần Câu Tập Sự nếu câu sau 8 giờ tối hoặc câu ở ao phía dưới, vì không có cá nào có thể câu được. Tuy nhiên, điều này cũng đồng nghĩa không có cách thuận tiện để làm mới giá trị ngẫu nhiên của Sứa một khi nó chuyển sang giá trị trượt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -335,7 +335,7 @@
 },
 "2247688984": {
 "src": "To obtain Golden Eggs and Golden Chickens, ⟦1⟧Perfection⟦/1⟧ must have been achieved. Progress can be tracked in ⟦2⟧Qi's Walnut Room⟦/2⟧.",
-"vi": "Để có được Trứng Vàng và Gà Vàng, anh/chị phải đạt được ⟦1⟧Hoàn Hảo⟦/1⟧. Có thể theo dõi tiến độ tại ⟦2⟧Phòng Óc Chó Của Qi⟦/2⟧.",
+"vi": "Để có được Trứng Vàng và Gà Vàng, anh/chị phải đạt được ⟦1⟧Hoàn Hảo⟦/1⟧. Có thể theo dõi tiến độ tại ⟦2⟧Phòng Óc Chó Của Kỳ⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -445,7 +445,7 @@
 },
 "225fab92ac": {
 "src": "Hi, honey. How was your day? *Phew*... I'm exhausted... My patients are still healthy, so it was a good day.",
-"vi": "Em/Anh về rồi đây. Hôm nay anh/em có mệt không? *Phù*... rã rời cả người... Các bệnh nhân đều khỏe mạnh cả, thế là một ngày trọn vẹn rồi.",
+"vi": "Chào, anh/em yêu. Ngày hôm nay của anh/em thế nào? *Phù*... Em/Anh kiệt sức rồi... Bệnh nhân của em/anh vẫn khỏe mạnh, nên hôm nay là một ngày tốt lành.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -518,7 +518,7 @@
 },
 "2273730aa2": {
 "src": "Mmm... Back in the city, the veggies never tasted this fresh. I love it!",
-"vi": "Ưm... Hồi ở thành phố, rau củ chẳng bao giờ tươi được thế này. Em thích lắm!",
+"vi": "Ưm... Hồi ở thành phố, rau củ chẳng bao giờ tươi được thế này. Chị thích lắm!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -538,7 +538,7 @@
 },
 "2274ea943a": {
 "src": "The ⟦1⟧Tropiclip⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Abandoned House⟦/3⟧ for ⟦4/⟧ after earning the \"Moving Up\" ⟦5⟧Achievement⟦/5⟧ (upgrade your ⟦6⟧house⟦/6⟧).",
-"vi": "⟦1⟧Kẹp Nhiệt Đới⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Lên Đời\" (nâng cấp ⟦6⟧nhà⟦/6⟧).",
+"vi": "⟦1⟧Kẹp Tóc Nhiệt Đới⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua tại ⟦3⟧Ngôi Nhà Bỏ Hoang⟦/3⟧ với giá ⟦4/⟧ sau khi đạt ⟦5⟧Thành tựu⟦/5⟧ \"Lên Đời\" (nâng cấp ⟦6⟧nhà⟦/6⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -548,7 +548,7 @@
 },
 "22756e545e": {
 "src": "The number of ⟦1⟧Stardrop⟦/1⟧s the player has found.",
-"vi": "Số lượng ⟦1⟧Stardrop⟦/1⟧ đã tìm thấy.",
+"vi": "Số lượng ⟦1⟧Sao Sa⟦/1⟧ đã tìm thấy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -598,7 +598,7 @@
 },
 "22797f3e77": {
 "src": "Void Mayonnaise can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Polka Dot Shirt⟦/2⟧.  ⟦3/⟧  It can also be used as a red dye in the dye pots, located at ⟦4⟧Emily⟦/4⟧'s and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Mayonnaise Hư Không có thể dùng ở ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Chấm Bi⟦/2⟧ có thể nhuộm màu. ⟦3/⟧ Nó cũng có thể dùng làm thuốc nhuộm đỏ tại các hũ nhuộm trong nhà của ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ ở ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Sốt Mayonnaise Hư Không có thể dùng ở ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Chấm Bi⟦/2⟧ có thể nhuộm màu. ⟦3/⟧ Nó cũng có thể dùng làm thuốc nhuộm đỏ tại các hũ nhuộm trong nhà của ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧ ở ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -618,7 +618,7 @@
 },
 "227a55772e": {
 "src": "If you're looking for seeds, my shop is the place to go. I'll also buy produce from you for a good price! A little agriculture could really inject new life into the local economy!",
-"vi": "Cần hạt giống gì cứ ghé tiệm chú nhé. Chú cũng thu mua nông sản của cháu giá hời lắm! Có thêm bàn tay làm nông thì kinh tế vùng này khởi sắc ngay thôi!",
+"vi": "Nếu cháu muốn tìm mua hạt giống, tiệm của chú đúng là nơi cần đến rồi đấy. Chú cũng sẽ mua sản phẩm của cháu với giá tốt! Một chút nông nghiệp thực sự có thể thổi sức sống mới vào nền kinh tế nơi này!",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -700,7 +700,7 @@
 },
 "2282ff15d7": {
 "src": "Can be created by smelting 1 ⟦1⟧Fire Quartz⟦/1⟧ in a ⟦2⟧furnace⟦/2⟧ with 1 ⟦3⟧Coal⟦/3⟧, which produces 3 Refined Quartz. Smelting takes 1.5 in-game hours.",
-"vi": "Có thể tạo ra bằng cách nung 1 ⟦1⟧Thạch Anh Lửa⟦/1⟧ trong ⟦2⟧Lò Nung⟦/2⟧ với 1 ⟦3⟧Than⟦/3⟧, thu được 3 Thạch Anh Tinh Luyện. Quá trình nung mất 1,5 giờ trong game.",
+"vi": "Có thể tạo ra bằng cách nung 1 ⟦1⟧Thạch Anh Lửa⟦/1⟧ trong ⟦2⟧Lò Lửa⟦/2⟧ với 1 ⟦3⟧Than Đá⟦/3⟧, thu được 3 Thạch Anh Tinh Luyện. Quá trình nung mất 1,5 giờ trong game.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -720,7 +720,7 @@
 },
 "2284913110": {
 "src": "⟦1⟧Jungle Decals⟦/1⟧ are ⟦2⟧furniture⟦/2⟧ items that can be purchased for ⟦3/⟧ from ⟦4⟧Pierre⟦/4⟧'s booth at the ⟦5⟧Luau⟦/5⟧. There are 4 different variants, and  are as follows:",
-"vi": "⟦1⟧Đề Can Rừng Rậm⟦/1⟧ là các món ⟦2⟧nội thất⟦/2⟧ có thể mua với giá ⟦3/⟧ tại gian hàng của ⟦4⟧Pierre⟦/4⟧ ở ⟦5⟧Tiệc Luau⟦/5⟧. Có 4 biến thể khác nhau như sau:",
+"vi": "⟦1⟧Đề Can Rừng Rậm⟦/1⟧ là các món ⟦2⟧nội thất⟦/2⟧ có thể mua với giá ⟦3/⟧ tại gian hàng của ⟦4⟧Pierre⟦/4⟧ ở ⟦5⟧Tiệc Bãi Biển⟦/5⟧. Có 4 biến thể khác nhau như sau:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -780,7 +780,7 @@
 },
 "228e2fb7e0": {
 "src": "The Legend II is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Cá Huyền Thoại II không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Huyền Thoại Đệ Nhị không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -790,7 +790,7 @@
 },
 "228ebe3886": {
 "src": "Don't forget to look for wild horseradish, leeks and dandelions while you're out there!",
-"vi": "Đừng quên kiếm cải ngựa, hành ba-rô và bồ công anh khi ra ngoài đó nhé, cưng!",
+"vi": "Đừng quên tìm cải ngựa dại, tỏi tây và bồ công anh khi ở ngoài đó nhé anh yêu/chị yêu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -902,7 +902,7 @@
 },
 "229faa321c": {
 "src": "Kegs can be stored in farm buildings.",
-"vi": "Thùng Ủ có thể đặt bên trong các công trình nông trại.",
+"vi": "Thùng Chứa có thể đặt bên trong các công trình nông trại.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -912,7 +912,7 @@
 },
 "22a06b7360": {
 "src": "Hot Java Ring can be used in ⟦1⟧dyeing⟦/1⟧, serving as a yellow dye at the dye pots, located in ⟦2⟧Emily⟦/2⟧'s and ⟦3⟧Haley⟦/3⟧'s house, ⟦4⟧2 Willow Lane⟦/4⟧.",
-"vi": "Nhẫn Java Nóng có thể dùng để ⟦1⟧nhuộm màu⟦/1⟧ làm thuốc nhuộm vàng tại các hũ nhuộm trong nhà của ⟦2⟧Emily⟦/2⟧ và ⟦3⟧Haley⟦/3⟧ ở ⟦4⟧Số 2 Đường Cây Liễu⟦/4⟧.",
+"vi": "Nhẫn Cà-phê Nóng có thể dùng để ⟦1⟧nhuộm màu⟦/1⟧ làm thuốc nhuộm vàng tại các hũ nhuộm trong nhà của ⟦2⟧Emily⟦/2⟧ và ⟦3⟧Haley⟦/3⟧ ở ⟦4⟧Số 2 Đường Cây Liễu⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -974,7 +974,7 @@
 },
 "22af367617": {
 "src": "⟦1⟧Amaranth⟦/1⟧",
-"vi": "⟦1⟧Dền⟦/1⟧",
+"vi": "⟦1⟧Rau Dền⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -996,7 +996,7 @@
 },
 "22b4ce1d64": {
 "src": "The Tea Set is the only item labeled as “decor” besides the craft-able floors.",
-"vi": "Bộ Ấm Trà là vật phẩm duy nhất ngoài các loại sàn chế tạo mang nhãn \"đồ trang trí\".",
+"vi": "Đồ Uống Trà là vật phẩm duy nhất ngoài các loại sàn chế tạo mang nhãn \"đồ trang trí\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1216,7 +1216,7 @@
 },
 "22d483754a": {
 "src": "⟦1⟧Goblin Mask⟦/1⟧",
-"vi": "⟦1⟧Mặt Nạ Goblin⟦/1⟧",
+"vi": "⟦1⟧Mặt Nạ Yêu Tinh⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1249,7 +1249,7 @@
 },
 "22d93c3c18": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Cactus Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Xương Rồng⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Xương Rồng⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1351,7 +1351,7 @@
 },
 "22e45fca6d": {
 "src": "The ⟦1⟧Mahogany Lamp End Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that emits light at night. It is available from the ⟦3⟧Furniture Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Bàn Phụ Có Đèn Gỗ Gụ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ phát sáng vào ban đêm, có sẵn trong ⟦3⟧Danh Mục Đồ Nội Thất⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Bàn Nhỏ Có Đèn Gỗ Gụ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ phát sáng vào ban đêm, có sẵn trong ⟦3⟧Danh Mục Đồ Nội Thất⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1361,7 +1361,7 @@
 },
 "22e76564ec": {
 "src": "⟦1⟧Calcite⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.",
-"vi": "⟦1⟧Đá Canxit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh⟦/3⟧ và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧.",
+"vi": "⟦1⟧Đá Canxit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh⟦/3⟧ và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1415,7 +1415,7 @@
 },
 "22f36e2381": {
 "src": "⟦1⟧Qi's Walnut Room⟦/1⟧⟦2/⟧⟦3/⟧ for 4 Enrichers",
-"vi": "⟦1⟧Phòng Óc Chó Của Qi⟦/1⟧⟦2/⟧⟦3/⟧ cho 4 Máy Bón Phân",
+"vi": "⟦1⟧Phòng Óc Chó Của Kỳ⟦/1⟧⟦2/⟧⟦3/⟧ cho 4 Máy Bón Phân",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,

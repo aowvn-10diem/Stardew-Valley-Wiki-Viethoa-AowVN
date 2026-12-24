@@ -1,7 +1,7 @@
 {
 "d900b17d12": {
 "src": "Seasonal Decor is sold at ⟦1⟧Pierre⟦/1⟧'s stand at the ⟦2⟧Flower Dance⟦/2⟧ for ⟦3/⟧ and at the Decoration Boat during each night of the ⟦4⟧Night Market⟦/4⟧ for ⟦5/⟧.",
-"vi": "Trang Trí Theo Mùa được bán tại gian hàng của ⟦1⟧Pierre⟦/1⟧ ở ⟦2⟧Vũ Hội Hoa⟦/2⟧ với giá ⟦3/⟧ và tại Thuyền Trang Trí vào mỗi đêm của ⟦4⟧Chợ Đêm⟦/4⟧ với giá ⟦5/⟧.",
+"vi": "Đồ Trang Trí Theo Mùa được bán tại gian hàng của ⟦1⟧Pierre⟦/1⟧ ở ⟦2⟧Vũ Hội Hoa⟦/2⟧ với giá ⟦3/⟧ và tại Thuyền Trang Trí vào mỗi đêm của ⟦4⟧Chợ Đêm⟦/4⟧ với giá ⟦5/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -31,7 +31,7 @@
 },
 "d906f8f22b": {
 "src": "Hmm... I dunno. Maybe next year.",
-"vi": "Hừm... Tớ không biết nữa. Có lẽ năm sau đi.",
+"vi": "Hừm... tớ không biết nữa. Có lẽ để sang năm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -82,7 +82,7 @@
 },
 "d912c36c8f": {
 "src": "The Forge is the only floor of the ⟦1⟧Volcano Dungeon⟦/1⟧ where fishing can occur. It is one of two locations in the game where players can catch ⟦2⟧Lava Eel⟦/2⟧s. ⟦3⟧Crab pots⟦/3⟧ cannot be placed in the forge. There is a 5% chance the player can catch a present that contains the painting ⟦4⟧'Physics 101'⟦/4⟧. This painting can only be caught once per player per save file.⟦5/⟧",
-"vi": "Lò Rèn là tầng duy nhất trong ⟦1⟧Hầm Ngục Núi Lửa⟦/1⟧ có thể câu cá, và là một trong hai địa điểm duy nhất trong game có thể câu được ⟦2⟧Lươn Dung Nham⟦/2⟧. Không thể đặt ⟦3⟧Lồng Cua⟦/3⟧ tại lò rèn. Có 5% tỷ lệ người chơi câu được một hộp quà chứa bức tranh ⟦4⟧'Vật Lý Cơ Bản 101'⟦/4⟧; bức tranh này chỉ câu được một lần cho mỗi người chơi trên mỗi tệp lưu.⟦5/⟧",
+"vi": "Lò Rèn là tầng duy nhất trong ⟦1⟧Hầm Ngục Núi Lửa⟦/1⟧ có thể câu cá, và là một trong hai địa điểm duy nhất trong game có thể câu được ⟦2⟧Lươn Dung Nham⟦/2⟧. Không thể đặt ⟦3⟧Bẫy Cua⟦/3⟧ tại lò rèn. Có 5% tỷ lệ người chơi câu được một hộp quà chứa bức tranh ⟦4⟧'Vật Lý Cơ Bản 101'⟦/4⟧; bức tranh này chỉ câu được một lần cho mỗi người chơi trên mỗi tệp lưu.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -112,7 +112,7 @@
 },
 "d914f3623a": {
 "src": "I always see Clint here but he won't talk to anyone. He just glances over his shoulder now and then.",
-"vi": "Ngày nào bác cũng thấy Clint ở đây nhưng cậu ta chẳng nói chuyện với ai cả. Thỉnh thoảng chỉ liếc nhìn qua vai.",
+"vi": "Ngày nào bác cũng thấy Clint ở đây nhưng nó chẳng trò chuyện với ai cả. Đôi khi liếc qua liếc lại như tìm gì đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -172,7 +172,7 @@
 },
 "d91dd22110": {
 "src": "I have my own reasons for living alone like this. Some things are best left unsaid... I should do some foraging.",
-"vi": "Chú có lý do riêng để sống một mình thế này. Có những chuyện không nói ra thì tốt hơn... Chú nên đi kiếm thức ăn thôi.",
+"vi": "Chú có lí do riêng để sống một mình thế này. Có những chuyện không nói ra thì tốt hơn... Chú nên đi kiếm thức ăn thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -302,7 +302,7 @@
 },
 "d9330d19c5": {
 "src": "⟦1⟧Maru's Wrench⟦/1⟧ is a ⟦2⟧club weapon⟦/2⟧ sold by ⟦3⟧Maru⟦/3⟧ for ⟦4/⟧ 70 ⟦5⟧Calico Egg⟦/5⟧s during the ⟦6⟧Desert Festival⟦/6⟧.",
-"vi": "⟦1⟧Cờ Lê Của Maru⟦/1⟧ là một loại ⟦2⟧vũ khí chùy⟦/2⟧ do ⟦3⟧Maru⟦/3⟧ bán với giá ⟦4/⟧ 70 ⟦5⟧Trứng Calico⟦/5⟧ trong ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧.",
+"vi": "⟦1⟧Cờ-lê Của Maru⟦/1⟧ là một loại ⟦2⟧vũ khí chùy⟦/2⟧ do ⟦3⟧Maru⟦/3⟧ bán với giá ⟦4/⟧ 70 ⟦5⟧Trứng Calico⟦/5⟧ trong ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -382,7 +382,7 @@
 },
 "d94432308a": {
 "src": "⟦1⟧Starting Cabins⟦/1⟧: None/1/2/3/4/5/6/7",
-"vi": "⟦1⟧Nhà Chòi khởi đầu⟦/1⟧: Không có / 1 / 2 / 3 / 4 / 5 / 6 / 7",
+"vi": "⟦1⟧Cabin khởi đầu⟦/1⟧: Không có / 1 / 2 / 3 / 4 / 5 / 6 / 7",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -454,7 +454,7 @@
 },
 "d94d815990": {
 "src": "On a day like this, I have a craving for cinnamon, nutmeg, clove, and cardamom.",
-"vi": "Trời thế này tự dưng em thèm mùi quế, nhục đậu khấu, đinh hương với thảo quả quá.",
+"vi": "Trong một ngày như thế này, em lại thèm quế, nhục đậu khấu, đinh hương, và bạch đậu khấu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -474,7 +474,7 @@
 },
 "d94fe74454": {
 "src": "Mayor ⟦1⟧Lewis⟦/1⟧ requests Truffle Oil by mail on the 21st of ⟦2⟧Summer⟦/2⟧ (year 2) in the ⟦3⟧\"Mayor's Need\" Quest⟦/3⟧.  The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.⟦6/⟧Note that Lewis will send the letter triggering the quest regardless of whether or not the player owns a ⟦7⟧pig⟦/7⟧.",
-"vi": "Thị trưởng ⟦1⟧Lewis⟦/1⟧ gửi thư yêu cầu Dầu Nấm Truffle vào ngày 21 ⟦2⟧Mùa Hè⟦/2⟧ (năm thứ 2) trong ⟦3⟧nhiệm vụ \"Lời Nhờ Thị Trưởng\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧tình bạn⟦/5⟧.⟦6/⟧Lưu ý rằng Lewis sẽ vẫn gửi bức thư kích hoạt nhiệm vụ bất kể anh/chị có nuôi ⟦7⟧lợn⟦/7⟧ hay không.",
+"vi": "Thị trưởng ⟦1⟧Lewis⟦/1⟧ gửi thư yêu cầu Dầu Nấm vào ngày 21 ⟦2⟧Mùa Hè⟦/2⟧ (năm thứ 2) trong ⟦3⟧nhiệm vụ \"Nhu Cầu Của Thị Trưởng\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧tình bạn⟦/5⟧.⟦6/⟧Lưu ý rằng Lewis sẽ vẫn gửi bức thư kích hoạt nhiệm vụ bất kể anh/chị có nuôi ⟦7⟧lợn⟦/7⟧ hay không.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -484,7 +484,7 @@
 },
 "d9504f45e0": {
 "src": "⟦1/⟧ ⟦2⟧Hot Pepper⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Ớt Cay⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Ớt Hiểm⟦/2⟧",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -494,7 +494,7 @@
 },
 "d950b6e4b2": {
 "src": "I'll just play one more round...",
-"vi": "Anh chỉ chơi thêm một ván nữa thôi...",
+"vi": "Em/Anh chỉ chơi thêm một ván nữa thôi...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -504,7 +504,7 @@
 },
 "d9510280c4": {
 "src": "Ooo... my throbbing head. How many did I have last night?",
-"vi": "Ối... đầu em/anh đau nhói. Tối qua uống bao nhiêu ly nhỉ?",
+"vi": "Ooo... cái đầu của em/anh. Em/Anh đã uống bao nhiêu tối qua nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -524,7 +524,7 @@
 },
 "d95335e497": {
 "src": "⟦1⟧Trees⟦/1⟧ • ⟦2⟧Slimes⟦/2⟧",
-"vi": "⟦1⟧Cây cối⟦/1⟧ • ⟦2⟧Chất Nhờn⟦/2⟧",
+"vi": "⟦1⟧Cây cối⟦/1⟧ • ⟦2⟧Slime⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -564,7 +564,7 @@
 },
 "d959059258": {
 "src": "[Player], should I do something useful today?... or just nap forever?",
-"vi": "[Tên người chơi], hôm nay em/anh có nên làm việc gì có ích không... hay cứ ngủ nướng hết ngày?",
+"vi": "[Tên người chơi], em/anh có nên làm gì hữu ích trong hôm nay không?... hay ôm anh/em trên giường cả ngày nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -624,7 +624,7 @@
 },
 "d96357fd36": {
 "src": "⟦1/⟧ ⟦2⟧Mutant Carp⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Chép Đột Biến⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Chép Biến Dị⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -695,7 +695,7 @@
 },
 "d96eaf457e": {
 "src": "Does the sound of rain ever put you in a trance?",
-"vi": "Có bao giờ tiếng mưa làm anh/chị mê mẩn ngơ ngẩn không?",
+"vi": "Có bao giờ tiếng mưa làm anh/chị ngơ ngẩn không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -775,7 +775,7 @@
 },
 "d976ea9a7f": {
 "src": "The symbol of Yoba is the Anglo-Saxon rune called \"⟦1⟧ear⟦/1⟧\" (ᛠ), which can mean \"earth\" or \"grave.\" This could be taken to mean that the people of Pelican Town worship the Earth. In game, it is referred to as \"the sign of the vessel\".",
-"vi": "Biểu tượng của Yoba là chữ rune Anglo-Saxon có tên \"⟦1⟧ear⟦/1⟧\" (ᛠ), có nghĩa là \"đất\" hoặc \"mộ phần\". Điều này có thể hiểu là người dân Thị Trấn Pelican thờ phụng Đất Mẹ. Trong game, biểu tượng này được gọi là \"Dấu Hiệu Của Bình Chứa\".",
+"vi": "Biểu tượng của Yoba là chữ rune Anglo-Saxon có tên \"⟦1⟧ear⟦/1⟧\" (ᛠ), có nghĩa là \"đất\" hoặc \"mộ phần\". Điều này có thể hiểu là người dân Thị Trấn Pelican thờ phụng Đất Mẹ. Trong game, biểu tượng này được gọi là \"Dấu Hiệu Của Sứ Giả\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -805,7 +805,7 @@
 },
 "d97c07d8a6": {
 "src": "The ⟦1⟧Warrior Ring⟦/1⟧ is a ⟦2⟧ring⟦/2⟧ that can be ⟦3⟧crafted⟦/3⟧ after earning the recipe at ⟦4/⟧ ⟦5⟧Combat⟦/5⟧ Level 4.  The ingredients are:  10 ⟦6⟧Iron Bar⟦/6⟧s, 25 ⟦7⟧Coal⟦/7⟧, and 10 ⟦8⟧Frozen Tear⟦/8⟧s.",
-"vi": "⟦1⟧Nhẫn Chiến Binh⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể ⟦3⟧chế tạo⟦/3⟧ sau khi mở khóa công thức ở ⟦4/⟧ ⟦5⟧Chiến Đấu⟦/5⟧ cấp 4. Nguyên liệu gồm: 10 ⟦6⟧Thỏi Sắt⟦/6⟧, 25 ⟦7⟧Than⟦/7⟧ và 10 ⟦8⟧Giọt Lệ Băng⟦/8⟧.",
+"vi": "⟦1⟧Nhẫn Chiến Binh⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể ⟦3⟧chế tạo⟦/3⟧ sau khi mở khóa công thức ở ⟦4/⟧ ⟦5⟧Chiến Đấu⟦/5⟧ cấp 4. Nguyên liệu gồm: 10 ⟦6⟧Thỏi Sắt⟦/6⟧, 25 ⟦7⟧Than Đá⟦/7⟧ và 10 ⟦8⟧Giọt Lệ Băng Giá⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -857,7 +857,7 @@
 },
 "d9815e4b9b": {
 "src": "I used to complain about this town being so small, but I've grown to like it. If it was much bigger it wouldn't feel like a community.",
-"vi": "Trước em hay chê thị trấn này bé quá, nhưng giờ lại thấy thích rồi. Nếu nó to quá thì lại mất cái không khí gắn kết thế này.",
+"vi": "Em thường phàn nàn rằng thị trấn này quá nhỏ bé, nhưng em dần thích nó rồi. Nếu nó lớn hơn thì sẽ chẳng giống một cộng đồng như bây giờ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -899,7 +899,7 @@
 },
 "d985885920": {
 "src": "⟦1⟧Aquatic Overpopulation:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ may request 10 Largemouth Bass to be caught in ⟦3⟧Spring⟦/3⟧ at the ⟦4⟧Special Orders board⟦/4⟧ outside the ⟦5⟧Mayor's Manor⟦/5⟧ for a reward of gold equivalent to selling the fish and the ⟦6⟧Farm Computer⟦/6⟧ recipe.",
-"vi": "⟦1⟧Bùng Nổ Thủy Sinh:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ có thể yêu cầu câu 10 con Cá Bass Miệng Lớn vào ⟦3⟧Mùa Xuân⟦/3⟧ trên ⟦4⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/4⟧ bên ngoài ⟦5⟧Dinh Thự Thị Trưởng⟦/5⟧, với phần thưởng là số tiền tương đương giá bán cá cùng công thức chế tạo ⟦6⟧Máy Tính Nông Trại⟦/6⟧.",
+"vi": "⟦1⟧Bùng Nổ Thủy Sinh:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ có thể yêu cầu câu 10 con Cá Vược Miệng Rộng vào ⟦3⟧Mùa Xuân⟦/3⟧ trên ⟦4⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/4⟧ bên ngoài ⟦5⟧Dinh Thự Thị Trưởng⟦/5⟧, với phần thưởng là số tiền tương đương giá bán cá cùng công thức chế tạo ⟦6⟧Máy Tính Nông Trại⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -929,7 +929,7 @@
 },
 "d988d14384": {
 "src": "I like a good Romance",
-"vi": "Tớ chuộng tiểu thuyết lãng mạn",
+"vi": "Tớ thích tiểu thuyết Lãng mạn",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -969,7 +969,7 @@
 },
 "d9908521d7": {
 "src": "Although I could be biased... for a certain reason.",
-"vi": "Mà cũng có thể tớ thiên vị... vì một lý do nào đó thôi.",
+"vi": "Dù vậy đó có thể chỉ tại tớ thiên vị... vì một lí do nào đó thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1050,7 +1050,7 @@
 },
 "d9a057516d": {
 "src": "Business has been slow lately. You should upgrade your tools. I could use the cash.",
-"vi": "Dạo này tiệm ế ẩm quá. Cậu nâng cấp nông cụ đi. Tôi đang cần chút tiền trang trải.",
+"vi": "Dạo này việc kinh doanh kém quá. Cậu/Em nên nâng cấp chỗ công cụ của mình đi. Tôi/Anh đang cần tiền.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -1060,7 +1060,7 @@
 },
 "d9a1bb4cdb": {
 "src": "The ⟦1⟧Starry Double Bed⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ obtained from completing ⟦3⟧Penny's 14-Heart event⟦/3⟧ (and choosing the Forest and Moon: Peaceful Blue option).",
-"vi": "⟦1⟧Giường Đôi Thiên Hà⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ nhận được sau khi hoàn thành ⟦3⟧sự kiện 14 tim của Penny⟦/3⟧ (và chọn chủ đề Rừng và Trăng: Xanh Yên Bình).",
+"vi": "⟦1⟧Giường Đôi Đầy Sao⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ nhận được sau khi hoàn thành ⟦3⟧sự kiện 14 tim của Penny⟦/3⟧ (và chọn chủ đề Rừng và Trăng: Xanh Yên Bình).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1070,7 +1070,7 @@
 },
 "d9a391a58e": {
 "src": "⟦1⟧Bean Starter⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Đậu⟦/1⟧",
+"vi": "⟦1⟧Mầm Đậu⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1092,7 +1092,7 @@
 },
 "d9a8142785": {
 "src": "Chance of hooking a ⟦1⟧Woodskip⟦/1⟧ on the ⟦2⟧Forest Farm⟦/2⟧.⟦3/⟧",
-"vi": "Tỷ lệ câu trúng ⟦1⟧Cá Gỗ⟦/1⟧ tại ⟦2⟧Nông trại Rừng⟦/2⟧.⟦3/⟧",
+"vi": "Tỷ lệ câu trúng ⟦1⟧Cá Nhảy⟦/1⟧ tại ⟦2⟧Nông trại Rừng⟦/2⟧.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1102,7 +1102,7 @@
 },
 "d9aaabff04": {
 "src": "It is purchasable from ⟦1⟧Krobus⟦/1⟧ in ⟦2⟧the Sewers⟦/2⟧ for ⟦3/⟧, making it the most expensive inventory item in the game and second most expensive item, only behind the ⟦4⟧Gold Clock⟦/4⟧. It functions similarly to the ⟦5⟧Warp Totem: Farm⟦/5⟧, but is not consumed when used and teleports the player to the ⟦6⟧Farmhouse⟦/6⟧ door instead of the totem warp point. The Return Scepter also skips the warp totem animation.",
-"vi": "Có thể mua Trượng tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ trong ⟦2⟧Cống Ngầm⟦/2⟧ với giá ⟦3/⟧, trở thành vật phẩm túi đồ đắt nhất game và là vật phẩm đắt thứ hai toàn game, chỉ sau ⟦4⟧Đồng Hồ Vàng⟦/4⟧. Trượng có công dụng tương tự ⟦5⟧Tượng Dịch Chuyển: Nông Trại⟦/5⟧ nhưng không mất đi khi dùng và đưa người chơi về thẳng trước cửa ⟦6⟧Nhà Nông Trại⟦/6⟧ thay vì điểm dịch chuyển tượng. Trượng Hồi Nguyên cũng bỏ qua hoạt ảnh dịch chuyển của tượng.",
+"vi": "Có thể mua Trượng tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ trong ⟦2⟧Cống Ngầm⟦/2⟧ với giá ⟦3/⟧, trở thành vật phẩm túi đồ đắt nhất game và là vật phẩm đắt thứ hai toàn game, chỉ sau ⟦4⟧Đồng Hồ Vàng⟦/4⟧. Trượng có công dụng tương tự ⟦5⟧Cọc Dịch Chuyển: Nông Trại⟦/5⟧ nhưng không mất đi khi dùng và đưa người chơi về thẳng trước cửa ⟦6⟧Nhà Nông Trại⟦/6⟧ thay vì điểm dịch chuyển tượng. Trượng Hồi Nguyên cũng bỏ qua hoạt ảnh dịch chuyển của tượng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1152,7 +1152,7 @@
 },
 "d9b6967148": {
 "src": "One Ruby can be traded to the ⟦1⟧Desert Trader⟦/1⟧ for 1 ⟦2⟧Spicy Eel⟦/2⟧.",
-"vi": "Một viên Hồng Ngọc có thể đổi với ⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ để lấy 1 ⟦2⟧Lươn Cay⟦/2⟧.",
+"vi": "Một viên Hồng Ngọc có thể đổi với ⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ để lấy 1 ⟦2⟧Lươn Xào Ớt⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1345,7 +1345,7 @@
 },
 "d9e27f08ca": {
 "src": "Five Periwinkle may be requested by ⟦1⟧The Raccoon⟦/1⟧ as part of the first request or as part of the sixth request and beyond.",
-"vi": "⟦1⟧Gấu Mèo⟦/1⟧ có thể yêu cầu năm con Ốc Periwinkle trong lần yêu cầu đầu tiên hoặc từ lần yêu cầu thứ sáu trở đi.",
+"vi": "⟦1⟧Gấu Mèo⟦/1⟧ có thể yêu cầu năm con Ốc Mỡ trong lần yêu cầu đầu tiên hoặc từ lần yêu cầu thứ sáu trở đi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1355,7 +1355,7 @@
 },
 "d9e3c67e60": {
 "src": "⟦1⟧Life Elixir⟦/1⟧ is an ⟦2⟧edible crafted item⟦/2⟧. The recipe is earned at ⟦3⟧Combat⟦/3⟧ skill level 2. ⟦4⟧Iridium Bats⟦/4⟧ in the ⟦5⟧Skull Cavern⟦/5⟧ may drop a Life Elixir when slain (5% chance). The ⟦6⟧Dwarf⟦/6⟧ sells Life Elixir for ⟦7/⟧ each. Two to four Life Elixirs may occasionally be found in ⟦8⟧treasure rooms⟦/8⟧ in the Skull Cavern. Two Life Elixirs may be received from opening a ⟦9⟧Mystery Box⟦/9⟧ or ⟦10⟧Golden Mystery Box⟦/10⟧.",
-"vi": "⟦1⟧Thuốc Trường Sinh⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo ăn được⟦/2⟧. Công thức mở khóa ở cấp độ 2 kỹ năng ⟦3⟧Chiến Đấu⟦/3⟧. ⟦4⟧Dơi Iridium⟦/4⟧ trong ⟦5⟧Hang Đầu Lâu⟦/5⟧ có 5% tỉ lệ rơi ra Thuốc Trường Sinh khi bị tiêu diệt. ⟦6⟧Dwarf⟦/6⟧ bán Thuốc Trường Sinh với giá ⟦7/⟧ mỗi lọ. Đôi khi có thể tìm thấy từ hai đến bốn lọ trong các ⟦8⟧phòng kho báu⟦/8⟧ tại Hang Đầu Lâu. Cũng có thể nhận được hai lọ khi mở ⟦9⟧Hộp Bí Ẩn⟦/9⟧ hoặc ⟦10⟧Hộp Bí Ẩn Vàng⟦/10⟧.",
+"vi": "⟦1⟧Thần Dược Sự Sống⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo ăn được⟦/2⟧. Công thức mở khóa ở cấp độ 2 kỹ năng ⟦3⟧Chiến Đấu⟦/3⟧. ⟦4⟧Dơi Iridium⟦/4⟧ trong ⟦5⟧Hang Đầu Lâu⟦/5⟧ có 5% tỉ lệ rơi ra Thần Dược Sự Sống khi bị tiêu diệt. ⟦6⟧Dwarf⟦/6⟧ bán Thần Dược Sự Sống với giá ⟦7/⟧ mỗi lọ. Đôi khi có thể tìm thấy từ hai đến bốn lọ trong các ⟦8⟧phòng kho báu⟦/8⟧ tại Hang Đầu Lâu. Cũng có thể nhận được hai lọ khi mở ⟦9⟧Hộp Bí Ẩn⟦/9⟧ hoặc ⟦10⟧Hộp Bí Ẩn Vàng⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1428,7 +1428,7 @@
 },
 "d9f060f799": {
 "src": "⟦1⟧Shed⟦/1⟧",
-"vi": "⟦1⟧Nhà Kho⟦/1⟧",
+"vi": "⟦1⟧Nhà Trống⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1450,7 +1450,7 @@
 },
 "d9f6000fdf": {
 "src": "I always loved this place, long before you moved in. Now I can explore the farm whenever I want!",
-"vi": "Em mê nơi này từ lâu trước cả khi anh/chị dọn về cơ. Giờ thì muốn khám phá nông trại lúc nào cũng được!",
+"vi": "Em luôn yêu nơi này, từ lâu trước khi anh/chị chuyển tới cơ. Giờ thì em có thể thám hiểm nông trại bất cứ lúc nào mình muốn rồi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1460,7 +1460,7 @@
 },
 "d9f7b00672": {
 "src": "Certain ⟦1⟧Book Powers⟦/1⟧ may assist in exploring the Skull Cavern. ⟦2⟧Way Of The Wind pt. 1⟦/2⟧ and ⟦3⟧Way Of The Wind pt. 2⟦/3⟧ allow for faster navigation, ⟦4⟧Jack Be Nimble, Jack Be Thick⟦/4⟧ and ⟦5⟧Dwarvish Safety Manual⟦/5⟧ increase survivability, and ⟦6⟧Monster Compendium⟦/6⟧ and ⟦7⟧The Diamond Hunter⟦/7⟧ can increase rewards.",
-"vi": "Một số ⟦1⟧Năng lực Sách⟦/1⟧ hỗ trợ rất tốt khi khám phá Hang Đầu Lâu. ⟦2⟧Phong Chi Đạo, Phần 1⟦/2⟧ và ⟦3⟧Phong Chi Đạo, Phần 2⟦/3⟧ giúp di chuyển nhanh hơn; ⟦4⟧Jack Nhanh Nhẹn, Jack Vững Chắc⟦/4⟧ và ⟦5⟧Sổ Tay An Toàn Của Người Lùn⟦/5⟧ tăng khả năng sống sót; còn ⟦6⟧Sách Quái Vật⟦/6⟧ và ⟦7⟧Thợ Săn Kim Cương⟦/7⟧ giúp tăng phần thưởng thu được.",
+"vi": "Một số ⟦1⟧Năng lực Sách⟦/1⟧ hỗ trợ rất tốt khi khám phá Hang Đầu Lâu. ⟦2⟧Phong Chi Đạo, Phần 1⟦/2⟧ và ⟦3⟧Phong Chi Đạo, Phần 2⟦/3⟧ giúp di chuyển nhanh hơn; ⟦4⟧Jack Nhanh Nhẹn, Jack Vững Chắc⟦/4⟧ và ⟦5⟧Sổ Tay An Toàn Của Người Lùn⟦/5⟧ tăng khả năng sống sót; còn ⟦6⟧Đại Toàn Quái Vật⟦/6⟧ và ⟦7⟧Thợ Săn Kim Cương⟦/7⟧ giúp tăng phần thưởng thu được.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

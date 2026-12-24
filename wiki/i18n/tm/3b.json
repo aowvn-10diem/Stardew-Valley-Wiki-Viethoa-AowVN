@@ -11,7 +11,7 @@
 },
 "3b02b81173": {
 "src": "This is a farming task.⟦1/⟧ The Gourmand Frog asks the player to grow three crops, one crop at a time: first ⟦2⟧Melon⟦/2⟧, then ⟦3⟧Wheat⟦/3⟧, then ⟦4⟧Garlic⟦/4⟧. For each crop, grow at least one plant on the Island Farm until it is mature, but do not harvest it. Interact with the frog and tell it the crop is ready. That triggers a cutscene in which the frog gives the player 5 Golden Walnuts but does not take the crop. The crops can be grown at any time, including all at once, but each plant, before it is harvested, must be presented to the frog individually in the order of the requests.",
-"vi": "Đây là một nhiệm vụ trồng trọt.⟦1/⟧ Ếch Sành Ăn yêu cầu trồng lần lượt từng loại trong ba loại cây: đầu tiên là ⟦2⟧Dưa Hấu⟦/2⟧, tiếp theo là ⟦3⟧Lúa Mì⟦/3⟧, cuối cùng là ⟦4⟧Tỏi⟦/4⟧. Với mỗi loại, hãy trồng ít nhất một cây trên Nông trại Đảo đến khi trưởng thành nhưng không thu hoạch, sau đó nói chuyện với con ếch và báo rằng cây đã sẵn sàng. Một đoạn cắt cảnh sẽ diễn ra, con ếch thưởng 5 Quả Óc Chó Vàng và không lấy đi cây trồng. Có thể trồng các loại cây này vào bất kỳ lúc nào (kể cả trồng cùng lúc), nhưng trước khi thu hoạch phải trình từng cây cho con ếch theo đúng thứ tự yêu cầu.",
+"vi": "Đây là một nhiệm vụ trồng trọt.⟦1/⟧ Ếch Sành Ăn yêu cầu trồng lần lượt từng loại trong ba loại cây: đầu tiên là ⟦2⟧Dưa⟦/2⟧, tiếp theo là ⟦3⟧Lúa Mỳ⟦/3⟧, cuối cùng là ⟦4⟧Tỏi⟦/4⟧. Với mỗi loại, hãy trồng ít nhất một cây trên Nông trại Đảo đến khi trưởng thành nhưng không thu hoạch, sau đó nói chuyện với con ếch và báo rằng cây đã sẵn sàng. Một đoạn cắt cảnh sẽ diễn ra, con ếch thưởng 5 Quả Óc Chó Vàng và không lấy đi cây trồng. Có thể trồng các loại cây này vào bất kỳ lúc nào (kể cả trồng cùng lúc), nhưng trước khi thu hoạch phải trình từng cây cho con ếch theo đúng thứ tự yêu cầu.",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -61,7 +61,7 @@
 },
 "3b0a61bc5c": {
 "src": "Befriend ⟦1⟧coop animals⟦/1⟧ quicker. Incubation time (for ⟦2⟧Incubator⟦/2⟧, ⟦3⟧Ostrich Incubator⟦/3⟧, and ⟦4⟧Slime Incubator⟦/4⟧) cut in half.",
-"vi": "Tăng tình cảm với ⟦1⟧vật nuôi Chuồng Gà⟦/1⟧ nhanh hơn. Thời gian ấp (cho ⟦2⟧Lồng Ấp⟦/2⟧, ⟦3⟧Lồng Ấp Đà Điểu⟦/3⟧ và ⟦4⟧Lồng Ấp Slime⟦/4⟧) giảm một nửa.",
+"vi": "Tăng tình cảm với ⟦1⟧vật nuôi Chuồng Gà⟦/1⟧ nhanh hơn. Thời gian ấp (cho ⟦2⟧Lò Ấp Trứng⟦/2⟧, ⟦3⟧Lò Ấp Đà Điểu⟦/3⟧ và ⟦4⟧Lò Ấp Slime⟦/4⟧) giảm một nửa.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -151,7 +151,7 @@
 },
 "3b2bd12407": {
 "src": "Note that the ⟦1⟧Coffee Bean⟦/1⟧ and ⟦2⟧Rare Seed⟦/2⟧ may also be sold during any season as Standard Stock.",
-"vi": "Lưu ý rằng ⟦1⟧Hạt Cà Phê⟦/1⟧ và ⟦2⟧Hạt Giống Hiếm⟦/2⟧ cũng có thể bày bán vào bất kỳ mùa nào dưới dạng Hàng tiêu chuẩn.",
+"vi": "Lưu ý rằng ⟦1⟧Hạt Cà-phê⟦/1⟧ và ⟦2⟧Hạt Giống Hiếm⟦/2⟧ cũng có thể bày bán vào bất kỳ mùa nào dưới dạng Hàng tiêu chuẩn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -245,7 +245,7 @@
 },
 "3b3e098004": {
 "src": "The ⟦1⟧Training Rod⟦/1⟧ is a special ⟦2⟧tool⟦/2⟧ used to catch ⟦3⟧fish⟦/3⟧. It can be purchased for ⟦4/⟧ from ⟦5⟧Willy's Fish Shop⟦/5⟧.",
-"vi": "⟦1⟧Cần Câu Tập⟦/1⟧ là một ⟦2⟧công cụ⟦/2⟧ đặc biệt dùng để câu ⟦3⟧cá⟦/3⟧. Có thể mua với giá ⟦4/⟧ tại ⟦5⟧Hàng Cá của Willy⟦/5⟧.",
+"vi": "⟦1⟧Cần Câu Tập Sự⟦/1⟧ là một ⟦2⟧công cụ⟦/2⟧ đặc biệt dùng để câu ⟦3⟧cá⟦/3⟧. Có thể mua với giá ⟦4/⟧ tại ⟦5⟧Hàng Cá của Willy⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -316,7 +316,7 @@
 },
 "3b4b3b84a8": {
 "src": "⟦1⟧Singing Stone⟦/1⟧",
-"vi": "⟦1⟧Hòn Đá Hát⟦/1⟧",
+"vi": "⟦1⟧Đá Hát⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -356,7 +356,7 @@
 },
 "3b4f40b320": {
 "src": "Five White Algae are one of the options in the ⟦1/⟧.",
-"vi": "Năm Tảo Trắng là một trong các lựa chọn cho ⟦1/⟧.",
+"vi": "Năm Tảo Bạch là một trong các lựa chọn cho ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -366,7 +366,7 @@
 },
 "3b4fd6eeec": {
 "src": "Secret Notes can be gifted, but they are all ⟦1⟧universally hated⟦/1⟧.",
-"vi": "Ghi Chú Bí Mật có thể đem tặng, nhưng chúng đều nằm trong nhóm ⟦1⟧bị mọi người ghét⟦/1⟧.",
+"vi": "Mật Thư có thể đem tặng, nhưng chúng đều nằm trong nhóm ⟦1⟧bị mọi người ghét⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -386,7 +386,7 @@
 },
 "3b51eccd7f": {
 "src": "I don't know you well enough to trust you. Sorry.",
-"vi": "Chú chưa hiểu cháu đủ nhiều để mà tin tưởng. Xin lỗi nhé.",
+"vi": "Chú không biết gì về cháu để có thể tin tưởng. Xin lỗi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -396,7 +396,7 @@
 },
 "3b5a3f43d6": {
 "src": "I wonder what kind of things you could forage out here. I think I saw some tasty looking walnuts growing on a bush nearby.",
-"vi": "Không biết ngoài này anh/chị hái lượm được những gì nhỉ. Hình như em vừa thấy mấy quả óc chó trông ngon lành mọc trong bụi gần đây.",
+"vi": "Không biết ngoài này hái lượm được những gì nhỉ. Hình như chị vừa thấy mấy quả óc chó trông ngon lành mọc trong bụi gần đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -436,7 +436,7 @@
 },
 "3b6974272b": {
 "src": "Are you friends with Linus? He lives in a tent up in the mountains.",
-"vi": "Anh/Chị có thân với chú Linus không? Chú sống trong túp lều trên núi đấy.",
+"vi": "Bạn quen chú Linus không? Chú ấy sống trong một túp lều trên núi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -446,7 +446,7 @@
 },
 "3b6abb86f4": {
 "src": "⟦1⟧Tomato Seeds⟦/1⟧ are a type of seed. Mature plants yield ⟦2⟧Tomato⟦/2⟧es.",
-"vi": "⟦1⟧Hạt Giống Cà Chua⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Cà Chua⟦/2⟧.",
+"vi": "⟦1⟧Hạt Cà Chua⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Cà Chua⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -456,7 +456,7 @@
 },
 "3b6ae22369": {
 "src": "Placing quality ⟦1⟧Wool⟦/1⟧ into a Loom gives a chance to produce 2 Cloth.  Silver gives a 10% chance, gold gives a 50% chance, and iridium gives a 100% chance. This makes cloth one of the only artisan goods in the game that is actually affected by the quality level of its input.",
-"vi": "Cho ⟦1⟧Len⟦/1⟧ có phẩm chất cao vào Máy Dệt sẽ có tỷ lệ tạo ra 2 Vải: phẩm chất bạc cho tỷ lệ 10%, vàng cho 50% và iridium cho 100%. Nhờ đó, vải là một trong số ít mặt hàng thủ công trong trò chơi thực sự chịu ảnh hưởng bởi phẩm chất của nguyên liệu đầu vào.",
+"vi": "Cho ⟦1⟧Len⟦/1⟧ có phẩm chất cao vào Khung Cửi sẽ có tỷ lệ tạo ra 2 Vải: phẩm chất bạc cho tỷ lệ 10%, vàng cho 50% và iridium cho 100%. Nhờ đó, vải là một trong số ít mặt hàng thủ công trong trò chơi thực sự chịu ảnh hưởng bởi phẩm chất của nguyên liệu đầu vào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -476,7 +476,7 @@
 },
 "3b72c97e80": {
 "src": "The ⟦1⟧Dining Chair⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Ghế Ăn⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
+"vi": "⟦1⟧Ghế Ăn Tối⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -507,7 +507,7 @@
 },
 "3b7472abb0": {
 "src": "The sound of rain used to bother me, when I lived in that old metal trailer. But it's quite soothing here.",
-"vi": "Hồi còn sống trong chiếc nhà xe kim loại cũ, tiếng mưa làm em khó chịu lắm. Nhưng ở đây nghe lại êm dịu ghê.",
+"vi": "Tiếng mưa từng làm em khó chịu, hồi mà em còn sống trong nhà lưu động. Nhưng tiếng mưa ở đây thật êm dịu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -517,7 +517,7 @@
 },
 "3b7598f069": {
 "src": "⟦1⟧Sign Of The Vessel⟦/1⟧",
-"vi": "⟦1⟧Dấu Hiệu Của Bình Chứa⟦/1⟧",
+"vi": "⟦1⟧Dấu Hiệu Của Sứ Giả⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -537,7 +537,7 @@
 },
 "3b7bd47592": {
 "src": "All fish caught with a ⟦1⟧Fishing Rod⟦/1⟧ or a ⟦2⟧Crab Pot⟦/2⟧, including ⟦3⟧Legendary Fish⟦/3⟧ and ⟦4⟧Legendary Fish II⟦/4⟧",
-"vi": "Mọi loài cá câu được bằng ⟦1⟧Cần Câu⟦/1⟧ hoặc bắt bằng ⟦2⟧Lồng Cua⟦/2⟧, bao gồm cả ⟦3⟧Cá Huyền Thoại⟦/3⟧ và ⟦4⟧Cá Huyền Thoại II⟦/4⟧",
+"vi": "Mọi loài cá câu được bằng ⟦1⟧Cần Câu⟦/1⟧ hoặc bắt bằng ⟦2⟧Bẫy Cua⟦/2⟧, bao gồm cả ⟦3⟧Cá Huyền Thoại⟦/3⟧ và ⟦4⟧Cá Huyền Thoại II⟦/4⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -648,7 +648,7 @@
 },
 "3b900f354f": {
 "src": "The farm will be such a lovely place to write. I'm really looking forward to this.",
-"vi": "Nông trại hẳn là chốn lý tưởng để cầm bút. Em/Anh mong đến ngày ấy từng giờ.",
+"vi": "Nông trại sẽ là một địa điểm thú vị để sáng tác. Em/Anh thực sự mong chờ ngày này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -680,7 +680,7 @@
 },
 "3b9ac37607": {
 "src": "⟦1/⟧ ⟦2⟧Mini-Obelisk⟦/2⟧ recipe",
-"vi": "⟦1/⟧ Công thức ⟦2⟧Tháp Đá Mini⟦/2⟧",
+"vi": "⟦1/⟧ Công thức ⟦2⟧Trụ Mini⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -720,7 +720,7 @@
 },
 "3ba218a5cc": {
 "src": "⟦1⟧Grass Starter⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Cỏ⟦/1⟧",
+"vi": "⟦1⟧Cỏ Giống⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -742,7 +742,7 @@
 },
 "3ba37bcc61": {
 "src": "Krobus leaves the Farmhouse only on rainy days, when he will stand on the front porch. (In ⟦1⟧multiplayer⟦/1⟧, Krobus stays inside the ⟦2⟧Cabin⟦/2⟧ on rainy days instead.) At 13 hearts, he will give the player a ⟦3⟧Stardrop⟦/3⟧, like a spouse, and may change ⟦4⟧Wallpaper⟦/4⟧ or ⟦5⟧Flooring⟦/5⟧ or add ⟦6⟧Furniture⟦/6⟧ like a spouse.",
-"vi": "Krobus chỉ ra khỏi nhà nông trại vào những ngày mưa để đứng ngoài hiên trước. (Trong chế độ ⟦1⟧nhiều người chơi⟦/1⟧, Krobus sẽ ở bên trong ⟦2⟧Nhà Chòi⟦/2⟧ vào ngày mưa.) Ở mức 13 tim, cậu tặng người chơi một ⟦3⟧Stardrop⟦/3⟧ giống như bạn đời, đồng thời cũng có thể thay đổi ⟦4⟧Giấy Dán Tường⟦/4⟧, ⟦5⟧Sàn Nhà⟦/5⟧ hoặc đặt thêm ⟦6⟧Nội thất⟦/6⟧.",
+"vi": "Krobus chỉ ra khỏi nhà nông trại vào những ngày mưa để đứng ngoài hiên trước. (Trong chế độ ⟦1⟧nhiều người chơi⟦/1⟧, Krobus sẽ ở bên trong ⟦2⟧Cabin⟦/2⟧ vào ngày mưa.) Ở mức 13 tim, cậu tặng người chơi một ⟦3⟧Sao Sa⟦/3⟧ giống như bạn đời, đồng thời cũng có thể thay đổi ⟦4⟧Giấy Dán Tường⟦/4⟧, ⟦5⟧Sàn Nhà⟦/5⟧ hoặc đặt thêm ⟦6⟧Nội thất⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -782,7 +782,7 @@
 },
 "3baa6e6347": {
 "src": "Hmm... I might have to buy a few cases of pumpkin ale to celebrate the season...",
-"vi": "Hừm... chắc em/anh phải mua vài thùng bia bí ngô để ăn mừng mùa mới...",
+"vi": "Hmm... có lẽ em/anh nên mua vài thùng bia bí ngô để chào đón mùa này...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -862,7 +862,7 @@
 },
 "3bb8f6d8b4": {
 "src": "Leaves Pierre's to go to work at ⟦1⟧the Stardrop Saloon⟦/1⟧.",
-"vi": "Rời cửa hàng Pierre đi làm việc tại ⟦1⟧Quán Rượu Stardrop⟦/1⟧.",
+"vi": "Rời cửa hàng Pierre đi làm việc tại ⟦1⟧Quán Rượu Sao Sa⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -894,7 +894,7 @@
 },
 "3bbde6cd3a": {
 "src": "Basic Fertilizer must be placed on tilled soil ⟦1⟧before⟦/1⟧ a seed has sprouted.",
-"vi": "Phải rải Phân Bón Cơ Bản lên đất đã cuốc ⟦1⟧trước khi⟦/1⟧ hạt giống nảy mầm.",
+"vi": "Phải rải Phân Bón Thường lên đất đã cuốc ⟦1⟧trước khi⟦/1⟧ hạt giống nảy mầm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -954,7 +954,7 @@
 },
 "3bc5066801": {
 "src": "⟦1⟧Winter⟦/1⟧ ⟦2⟧Beach⟦/2⟧ ⟦3⟧Foraging⟦/3⟧, ⟦4⟧Beach Farm Map⟦/4⟧ ⟦5⟧Foraging⟦/5⟧ during any season, Random gift from ⟦6⟧Demetrius⟦/6⟧ ⟦7/⟧⟦8⟧(Note: NOT the ⟦9⟧Nautilus Fossil⟦/9⟧ artifact)⟦/8⟧",
-"vi": "⟦3⟧Hái Lượm⟦/3⟧ ⟦2⟧Bãi biển⟦/2⟧ ⟦1⟧Mùa Đông⟦/1⟧, ⟦5⟧Hái Lượm⟦/5⟧ tại ⟦4⟧Bản đồ Nông Trại Bãi Biển⟦/4⟧ vào mọi mùa, quà ngẫu nhiên từ ⟦6⟧Demetrius⟦/6⟧ ⟦7/⟧⟦8⟧(Lưu ý: KHÔNG phải cổ vật ⟦9⟧Hóa Thạch Ốc Anh Vũ⟦/9⟧)⟦/8⟧",
+"vi": "⟦3⟧Hái Lượm⟦/3⟧ ⟦2⟧Bãi biển⟦/2⟧ ⟦1⟧Mùa Đông⟦/1⟧, ⟦5⟧Hái Lượm⟦/5⟧ tại ⟦4⟧Bản đồ Nông Trại Bãi Biển⟦/4⟧ vào mọi mùa, quà ngẫu nhiên từ ⟦6⟧Demetrius⟦/6⟧ ⟦7/⟧⟦8⟧(Lưu ý: KHÔNG phải cổ vật ⟦9⟧Hóa Thạch Ốc Biển⟦/9⟧)⟦/8⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -984,7 +984,7 @@
 },
 "3bcb809d66": {
 "src": "Maple trees that are not in ⟦1⟧Pelican Town⟦/1⟧ or the ⟦2⟧Greenhouse⟦/2⟧ may turn into ⟦3⟧Green Rain Trees⟦/3⟧ in ⟦4⟧Fall⟦/4⟧ and will not return to normal until the next ⟦5⟧Spring⟦/5⟧. If a tapper is placed on the tree, this change will not occur. ⟦6/⟧.",
-"vi": "Cây Phong không nằm ở ⟦1⟧Thị Trấn Pelican⟦/1⟧ hoặc trong ⟦2⟧Nhà Kính⟦/2⟧ có thể biến thành ⟦3⟧Cây Mưa Xanh⟦/3⟧ vào ⟦4⟧Mùa Thu⟦/4⟧ và sẽ không trở lại bình thường cho đến ⟦5⟧Mùa Xuân⟦/5⟧ kế tiếp. Nếu đã gắn vòi lấy nhựa lên cây, sự biến đổi này sẽ không xảy ra.⟦6/⟧",
+"vi": "Cây Phong không nằm ở ⟦1⟧Thị Trấn Pelican⟦/1⟧ hoặc trong ⟦2⟧Nhà Kính⟦/2⟧ có thể biến thành ⟦3⟧Cây Mưa Xanh⟦/3⟧ vào ⟦4⟧Mùa Thu⟦/4⟧ và sẽ không trở lại bình thường cho đến ⟦5⟧Mùa Xuân⟦/5⟧ kế tiếp. Nếu đã gắn chén hứng nhựa cây lên cây, sự biến đổi này sẽ không xảy ra.⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -994,7 +994,7 @@
 },
 "3bcbfcbc53": {
 "src": "Dust Sprites are small creatures which often travel in packs. They bounce in place and chirp while inactive. If they spot the player, dust sprites will bound after them, causing damage upon collision.  Occasionally, they will break a rock that is in their way.",
-"vi": "Bồ Hóng là những sinh vật nhỏ thường đi theo bầy. Chúng nhảy tại chỗ và kêu ríu rít khi chưa bị kích động. Nếu phát hiện người chơi, Bồ Hóng sẽ nhảy bổ về phía trước và gây sát thương khi va chạm. Thỉnh thoảng chúng cũng làm vỡ đá chắn đường.",
+"vi": "Tinh Linh Bụi là những sinh vật nhỏ thường đi theo bầy. Chúng nhảy tại chỗ và kêu ríu rít khi chưa bị kích động. Nếu phát hiện người chơi, Tinh Linh Bụi sẽ nhảy bổ về phía trước và gây sát thương khi va chạm. Thỉnh thoảng chúng cũng làm vỡ đá chắn đường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1144,7 +1144,7 @@
 },
 "3be78486f9": {
 "src": "Cooking ingredients: ⟦1⟧Oil⟦/1⟧, and ⟦2⟧Vinegar⟦/2⟧.",
-"vi": "Nguyên liệu nấu ăn: ⟦1⟧Dầu Ăn⟦/1⟧ và ⟦2⟧Giấm⟦/2⟧.",
+"vi": "Nguyên liệu nấu ăn: ⟦1⟧Dầu⟦/1⟧ và ⟦2⟧Giấm⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1185,7 +1185,7 @@
 },
 "3bef23caa8": {
 "src": "The ⟦1⟧Joja Bookcase⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Joja Furniture Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Kệ Sách Joja⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Nội Thất Joja⟦/3⟧.",
+"vi": "⟦1⟧Giá Sách Joja⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Nội Thất Joja⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1195,7 +1195,7 @@
 },
 "3bf03736bb": {
 "src": "Secret Note #18",
-"vi": "Ghi Chú Bí Mật #18",
+"vi": "Mật Thư #18",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -1245,7 +1245,7 @@
 },
 "3bf64278fd": {
 "src": "No matter how much we clean, the house keeps getting dirty again. I guess farms are kind of dirty.",
-"vi": "Dù có lau dọn thế nào thì căn nhà cũng cứ bẩn trở lại. Chắc nông trại thì vốn dĩ bụi bặm vậy rồi.",
+"vi": "Dù có lau dọn thế nào, căn nhà cũng cứ bẩn trở lại. Có lẽ cứ nông trại là phải bẩn chăng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -101,7 +101,7 @@
 },
 "1a0e4c4092": {
 "src": "⟦1⟧Bombs⟦/1⟧ will blow up the Statue of Perfection, but another can be obtained by interacting with Grandpa's Shrine.",
-"vi": "⟦1⟧Bom⟦/1⟧ có thể phá hủy Tượng Hoàn Hảo, nhưng có thể nhận lại một bức tượng khác bằng cách tương tác với Am Thờ Ông Nội.",
+"vi": "⟦1⟧Bom⟦/1⟧ có thể phá hủy Tượng Hoàn Mỹ, nhưng có thể nhận lại một bức tượng khác bằng cách tương tác với Am Thờ Ông Nội.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -111,7 +111,7 @@
 },
 "1a145a9645": {
 "src": "The ⟦1⟧Industrial Pipe⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Ống Công Nghiệp⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
+"vi": "⟦1⟧Ống Nước⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -243,7 +243,7 @@
 },
 "1a2a42c39d": {
 "src": "Wearing a ⟦1⟧Napalm Ring⟦/1⟧ will not automatically kill Mummies after knocking them down, and the explosions triggered by killing nearby ⟦2⟧Serpents⟦/2⟧ and ⟦3⟧Carbon Ghosts⟦/3⟧ are too small to be reliable, so manual bombing is usually required.",
-"vi": "Đeo ⟦1⟧Nhẫn Napalm⟦/1⟧ sẽ không tự động kết liễu Xác Ướp sau khi đánh gục chúng, còn vụ nổ kích hoạt từ việc tiêu diệt ⟦2⟧Rắn Bay⟦/2⟧ hay ⟦3⟧Ma Carbon⟦/3⟧ gần đó lại quá nhỏ để tin cậy, nên thường vẫn cần tự đặt bom thủ công.",
+"vi": "Đeo ⟦1⟧Nhẫn Napalm⟦/1⟧ sẽ không tự động kết liễu Xác Ướp sau khi đánh gục chúng, còn vụ nổ kích hoạt từ việc tiêu diệt ⟦2⟧Rồng⟦/2⟧ hay ⟦3⟧Ma Carbon⟦/3⟧ gần đó lại quá nhỏ để tin cậy, nên thường vẫn cần tự đặt bom thủ công.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -283,7 +283,7 @@
 },
 "1a3083f9c5": {
 "src": "It is also possible to obtain infinite energy for a whole day by using the ⟦1⟧Statue Of Blessings⟦/1⟧ and obtaining ⟦2⟧Blessing of Energy⟦/2⟧. This blessing is given at random, so there is no guarantee you will get it for a specific day.",
-"vi": "Cũng có thể nhận năng lượng vô hạn trong cả ngày bằng cách dùng ⟦1⟧Tượng Ban Phước⟦/1⟧ và nhận được ⟦2⟧Phước Lành Của Năng Lượng⟦/2⟧. Phước lành này được ban ngẫu nhiên nên không đảm bảo sẽ nhận được vào một ngày cụ thể.",
+"vi": "Cũng có thể nhận năng lượng vô hạn trong cả ngày bằng cách dùng ⟦1⟧Tượng Ban Phúc⟦/1⟧ và nhận được ⟦2⟧Phước Lành Của Năng Lượng⟦/2⟧. Phước lành này được ban ngẫu nhiên nên không đảm bảo sẽ nhận được vào một ngày cụ thể.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -375,7 +375,7 @@
 },
 "1a3d8d9687": {
 "src": "The Vampire Ring restores 2 ⟦1⟧health⟦/1⟧ after slaying a monster.⟦2/⟧",
-"vi": "Nhẫn Ma Cà Rồng hồi 2 ⟦1⟧máu⟦/1⟧ sau mỗi lần tiêu diệt một quái vật.⟦2/⟧",
+"vi": "Nhẫn Ma-cà-rồng hồi 2 ⟦1⟧máu⟦/1⟧ sau mỗi lần tiêu diệt một quái vật.⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -395,7 +395,7 @@
 },
 "1a3e7c4cfe": {
 "src": "Non-forage items spawned on the ground in ⟦1⟧the Mines⟦/1⟧ and ⟦2⟧Skull Cavern⟦/2⟧, namely ⟦3⟧Quartz⟦/3⟧, ⟦4⟧Earth Crystal⟦/4⟧s, ⟦5⟧Frozen Tear⟦/5⟧s, ⟦6⟧Fire Quartz⟦/6⟧, and ⟦7⟧Dinosaur Egg⟦/7⟧s -- except that a ⟦8/⟧ causes any duplicates created by the Gatherer profession to give 7 XP.",
-"vi": "Các vật phẩm không thuộc nhóm hái lượm nằm trên mặt đất trong ⟦1⟧Hầm Mỏ⟦/1⟧ và ⟦2⟧Hang Đầu Lâu⟦/2⟧, gồm ⟦3⟧Thạch Anh⟦/3⟧, ⟦4⟧Pha Lê Đất⟦/4⟧, ⟦5⟧Giọt Lệ Băng⟦/5⟧, ⟦6⟧Thạch Anh Lửa⟦/6⟧ và ⟦7⟧Trứng Khủng Long⟦/7⟧ — trừ trường hợp một ⟦8/⟧ khiến các vật phẩm nhân đôi từ nghề Người Hái Lượm vẫn cho 7 XP.",
+"vi": "Các vật phẩm không thuộc nhóm hái lượm nằm trên mặt đất trong ⟦1⟧Hầm Mỏ⟦/1⟧ và ⟦2⟧Hang Đầu Lâu⟦/2⟧, gồm ⟦3⟧Thạch Anh⟦/3⟧, ⟦4⟧Tinh Thể Đất⟦/4⟧, ⟦5⟧Giọt Lệ Băng Giá⟦/5⟧, ⟦6⟧Thạch Anh Lửa⟦/6⟧ và ⟦7⟧Trứng Khủng Long⟦/7⟧ — trừ trường hợp một ⟦8/⟧ khiến các vật phẩm nhân đôi từ nghề Người Hái Lượm vẫn cho 7 XP.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -415,7 +415,7 @@
 },
 "1a43a65e57": {
 "src": "⟦1⟧Artisan Goods:⟦/1⟧ ⟦2⟧Coffee⟦/2⟧, ⟦3⟧Pickles⟦/3⟧, ⟦4⟧Truffle Oil⟦/4⟧, ⟦5⟧Wine⟦/5⟧⟦6/⟧⟦7⟧Cooking:⟦/7⟧ ⟦8⟧Super Meal⟦/8⟧",
-"vi": "⟦1⟧Hàng thủ công:⟦/1⟧ ⟦2⟧Cà Phê⟦/2⟧, ⟦3⟧Dưa Muối⟦/3⟧, ⟦4⟧Dầu Nấm Truffle⟦/4⟧, ⟦5⟧Rượu⟦/5⟧⟦6/⟧⟦7⟧Món ăn:⟦/7⟧ ⟦8⟧Bữa Ăn Siêu Cấp⟦/8⟧",
+"vi": "⟦1⟧Hàng thủ công:⟦/1⟧ ⟦2⟧Cà-phê⟦/2⟧, ⟦3⟧Dưa Muối⟦/3⟧, ⟦4⟧Dầu Nấm⟦/4⟧, ⟦5⟧Rượu⟦/5⟧⟦6/⟧⟦7⟧Món ăn:⟦/7⟧ ⟦8⟧Bữa Ăn Thượng Hạng⟦/8⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -425,7 +425,7 @@
 },
 "1a43ee8f1b": {
 "src": "The ⟦1⟧Magnet Ring⟦/1⟧ is a ⟦2⟧ring⟦/2⟧ that can be obtained as a ⟦3⟧monster⟦/3⟧ drop or by breaking crates and barrels in ⟦4⟧The Mines⟦/4⟧ at Floors 40+ and the ⟦5⟧Skull Cavern⟦/5⟧ at Floors 1-39. It is a possible reward for the chest on floor 20 of the Mines if \"remixed\" mine rewards are selected in the ⟦6⟧Advanced Options⟦/6⟧ menu when starting a new game.",
-"vi": "⟦1⟧Nhẫn Hút⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể rơi ra từ ⟦3⟧quái vật⟦/3⟧ hoặc khi đập thùng gỗ và thùng phuy từ tầng 40 trở xuống của ⟦4⟧Hầm Mỏ⟦/4⟧ và tầng 1–39 của ⟦5⟧Hang Đầu Lâu⟦/5⟧. Đây cũng là một phần thưởng có thể xuất hiện trong rương ở tầng 20 của Hầm Mỏ nếu chọn phần thưởng Hầm Mỏ \"ngẫu nhiên\" trong menu ⟦6⟧Tùy Chọn Nâng Cao⟦/6⟧ khi bắt đầu màn chơi mới.",
+"vi": "⟦1⟧Nhẫn Từ Trường⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể rơi ra từ ⟦3⟧quái vật⟦/3⟧ hoặc khi đập thùng gỗ và thùng phuy từ tầng 40 trở xuống của ⟦4⟧Hầm Mỏ⟦/4⟧ và tầng 1–39 của ⟦5⟧Hang Đầu Lâu⟦/5⟧. Đây cũng là một phần thưởng có thể xuất hiện trong rương ở tầng 20 của Hầm Mỏ nếu chọn phần thưởng Hầm Mỏ \"ngẫu nhiên\" trong menu ⟦6⟧Tùy Chọn Nâng Cao⟦/6⟧ khi bắt đầu màn chơi mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -445,7 +445,7 @@
 },
 "1a44b1ef7b": {
 "src": "The ⟦1⟧Qi Bean⟦/1⟧ is a seed found throughout Stardew Valley and on ⟦2⟧Ginger Island⟦/2⟧ during the quest ⟦3⟧Qi's Crop⟦/3⟧. Mature plants yield ⟦4⟧Qi Fruit⟦/4⟧.",
-"vi": "⟦1⟧Đậu Qi⟦/1⟧ là một loại hạt giống có thể tìm thấy khắp Thung Lũng Stardew và trên ⟦2⟧Đảo Gừng⟦/2⟧ trong thời gian thực hiện nhiệm vụ ⟦3⟧Hoa Màu Của Qi⟦/3⟧. Cây trưởng thành sẽ cho thu hoạch ⟦4⟧Quả Qi⟦/4⟧.",
+"vi": "⟦1⟧Đậu Kỳ⟦/1⟧ là một loại hạt giống có thể tìm thấy khắp Thung Lũng Stardew và trên ⟦2⟧Đảo Gừng⟦/2⟧ trong thời gian thực hiện nhiệm vụ ⟦3⟧Hoa Màu Của Kỳ⟦/3⟧. Cây trưởng thành sẽ cho thu hoạch ⟦4⟧Quả Kỳ⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -465,7 +465,7 @@
 },
 "1a4972b4c5": {
 "src": "The winters have been disturbingly mild lately.",
-"vi": "Dạo này mùa đông ấm đến kỳ lạ.",
+"vi": "Dạo này mùa đông ấm đến mức đáng lo.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -475,7 +475,7 @@
 },
 "1a4b12acfb": {
 "src": "Agriculturist and Speed-Gro Comparison - Unirrigated",
-"vi": "So sánh Nhà Nông Học và Phân Bón Nhanh - Chưa tưới",
+"vi": "So sánh Nhà Nông Học và Phân Bón Thúc - Chưa tưới",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -505,7 +505,7 @@
 },
 "1a53585090": {
 "src": "⟦1⟧Albacore⟦/1⟧ • ⟦2⟧Apricot⟦/2⟧ • ⟦3⟧Blackberry Wine⟦/3⟧ • ⟦4⟧Blue Jazz⟦/4⟧ • ⟦5⟧Blueberry⟦/5⟧ • ⟦6⟧Bok Choy⟦/6⟧ • ⟦7⟧Bream⟦/7⟧ • ⟦8⟧Bug Steak⟦/8⟧ • ⟦9⟧Bullhead⟦/9⟧ • ⟦10⟧Cave Carrot⟦/10⟧ • ⟦11⟧Cherry⟦/11⟧ • ⟦12⟧Chub⟦/12⟧ • ⟦13⟧Common Mushroom⟦/13⟧ • ⟦14⟧Corn⟦/14⟧ • ⟦15⟧Cranberries⟦/15⟧ • ⟦16⟧Dandelion⟦/16⟧ • ⟦17⟧Duck Egg⟦/17⟧ • ⟦18⟧Eel⟦/18⟧ • ⟦19⟧Egg (white/brown)⟦/19⟧ • ⟦20⟧Eggplant⟦/20⟧ • ⟦21⟧Fiddlehead Fern⟦/21⟧ • ⟦22⟧Garlic⟦/22⟧ • ⟦23⟧Ghostfish⟦/23⟧ • ⟦24⟧Ginger⟦/24⟧ • ⟦25⟧Grape⟦/25⟧ • ⟦26⟧Green Bean⟦/26⟧ • ⟦27⟧Halibut⟦/27⟧ • ⟦28⟧Hazelnut⟦/28⟧ • ⟦29⟧Hops⟦/29⟧ • ⟦30⟧Hot Pepper⟦/30⟧ • ⟦31⟧Large Egg (white/brown)⟦/31⟧ • ⟦32⟧Leek⟦/32⟧ • ⟦33⟧Parsnip⟦/33⟧ • ⟦34⟧Perch⟦/34⟧ • ⟦35⟧Pickled Spring Onion⟦/35⟧ • ⟦36⟧Potato⟦/36⟧ • ⟦37⟧Radish⟦/37⟧ • ⟦38⟧Rainbow Trout⟦/38⟧ • ⟦39⟧Red Mullet⟦/39⟧ • ⟦40⟧Red Snapper⟦/40⟧ • ⟦41⟧Salmon⟦/41⟧ • ⟦42⟧Sandfish⟦/42⟧ • ⟦43⟧Sardine⟦/43⟧ • ⟦44⟧Shad⟦/44⟧ • ⟦45⟧Smallmouth Bass⟦/45⟧ • ⟦46⟧Smoked Anchovy⟦/46⟧ • ⟦47⟧Smoked Bream⟦/47⟧ • ⟦48⟧Smoked Carp⟦/48⟧ • ⟦49⟧Smoked Herring⟦/49⟧ • ⟦50⟧Smoked Mussel⟦/50⟧ • ⟦51⟧Smoked Oyster⟦/51⟧ • ⟦52⟧Smoked Periwinkle⟦/52⟧ • ⟦53⟧Smoked Sardine⟦/53⟧ • ⟦54⟧Smoked Sunfish⟦/54⟧ • ⟦55⟧Spice Berry⟦/55⟧ • ⟦56⟧Squid⟦/56⟧ • ⟦57⟧Sugar⟦/57⟧ • ⟦58⟧Summer Spangle⟦/58⟧ • ⟦59⟧Sunflower⟦/59⟧ • ⟦60⟧Tilapia⟦/60⟧ • ⟦61⟧Tomato⟦/61⟧ • ⟦62⟧Tulip⟦/62⟧ • ⟦63⟧Wheat Flour⟦/63⟧ • ⟦64⟧Wild Horseradish⟦/64⟧ • ⟦65⟧Wild Plum⟦/65⟧ • ⟦66⟧Winter Root⟦/66⟧ • ⟦67⟧Woodskip⟦/67⟧",
-"vi": "⟦1⟧Cá Ngừ Trắng⟦/1⟧ • ⟦2⟧Mơ⟦/2⟧ • ⟦3⟧Rượu Quả Mâm Xôi Đen⟦/3⟧ • ⟦4⟧Hoa Jazz Xanh⟦/4⟧ • ⟦5⟧Quả Việt Quất⟦/5⟧ • ⟦6⟧Cải Thìa⟦/6⟧ • ⟦7⟧Cá Bream⟦/7⟧ • ⟦8⟧Thịt Bọ Nướng⟦/8⟧ • ⟦9⟧Cá Trê Bò⟦/9⟧ • ⟦10⟧Cà Rốt Hang Động⟦/10⟧ • ⟦11⟧Anh Đào⟦/11⟧ • ⟦12⟧Cá Vây⟦/12⟧ • ⟦13⟧Nấm Thường⟦/13⟧ • ⟦14⟧Ngô⟦/14⟧ • ⟦15⟧Nam Việt Quất⟦/15⟧ • ⟦16⟧Bồ Công Anh⟦/16⟧ • ⟦17⟧Trứng Vịt⟦/17⟧ • ⟦18⟧Cá Chình⟦/18⟧ • ⟦19⟧Trứng (trắng/nâu)⟦/19⟧ • ⟦20⟧Cà Tím⟦/20⟧ • ⟦21⟧Dương Xỉ Cuộn⟦/21⟧ • ⟦22⟧Tỏi⟦/22⟧ • ⟦23⟧Cá Ma⟦/23⟧ • ⟦24⟧Gừng⟦/24⟧ • ⟦25⟧Nho⟦/25⟧ • ⟦26⟧Đậu Que⟦/26⟧ • ⟦27⟧Cá Bơn Lớn⟦/27⟧ • ⟦28⟧Hạt Phỉ⟦/28⟧ • ⟦29⟧Hoa Bia⟦/29⟧ • ⟦30⟧Ớt Cay⟦/30⟧ • ⟦31⟧Trứng Lớn (trắng/nâu)⟦/31⟧ • ⟦32⟧Hành Ba-rô⟦/32⟧ • ⟦33⟧Củ Parsnip⟦/33⟧ • ⟦34⟧Cá Rô⟦/34⟧ • ⟦35⟧Dưa Hành Lá⟦/35⟧ • ⟦36⟧Khoai Tây⟦/36⟧ • ⟦37⟧Củ Cải⟦/37⟧ • ⟦38⟧Cá Hồi Vân⟦/38⟧ • ⟦39⟧Cá Đối Đỏ⟦/39⟧ • ⟦40⟧Cá Hồng Đỏ⟦/40⟧ • ⟦41⟧Cá Hồi⟦/41⟧ • ⟦42⟧Cá Cát⟦/42⟧ • ⟦43⟧Cá Mòi⟦/43⟧ • ⟦44⟧Cá Cháy⟦/44⟧ • ⟦45⟧Cá Bass Miệng Nhỏ⟦/45⟧ • ⟦46⟧Cá Trích Hun Khói⟦/46⟧ • ⟦47⟧Cá Bream Hun Khói⟦/47⟧ • ⟦48⟧Cá Chép Hun Khói⟦/48⟧ • ⟦49⟧Cá Trích Hun Khói⟦/49⟧ • ⟦50⟧Vẹm Hun Khói⟦/50⟧ • ⟦51⟧Hàu Hun Khói⟦/51⟧ • ⟦52⟧Ốc Periwinkle Hun Khói⟦/52⟧ • ⟦53⟧Cá Trích Hun Khói⟦/53⟧ • ⟦54⟧Cá Hoàng Hôn Hun Khói⟦/54⟧ • ⟦55⟧Quả Gia Vị⟦/55⟧ • ⟦56⟧Mực Ống⟦/56⟧ • ⟦57⟧Đường⟦/57⟧ • ⟦58⟧Hoa Spangle Mùa Hè⟦/58⟧ • ⟦59⟧Hoa Hướng Dương⟦/59⟧ • ⟦60⟧Cá Rô Phi⟦/60⟧ • ⟦61⟧Cà Chua⟦/61⟧ • ⟦62⟧Hoa Tulip⟦/62⟧ • ⟦63⟧Bột Mì⟦/63⟧ • ⟦64⟧Cải Ngựa Dại⟦/64⟧ • ⟦65⟧Mận Dại⟦/65⟧ • ⟦66⟧Củ Mùa Đông⟦/66⟧ • ⟦67⟧Cá Gỗ⟦/67⟧",
+"vi": "⟦1⟧Cá Ngừ Trắng⟦/1⟧ • ⟦2⟧Mơ⟦/2⟧ • ⟦3⟧Rượu Quả Mâm Xôi Đen⟦/3⟧ • ⟦4⟧Hoa Jazz Xanh⟦/4⟧ • ⟦5⟧Việt Quất⟦/5⟧ • ⟦6⟧Cải Thìa⟦/6⟧ • ⟦7⟧Cá Vền⟦/7⟧ • ⟦8⟧Thịt Bọ Nướng⟦/8⟧ • ⟦9⟧Cá Đầu Trâu⟦/9⟧ • ⟦10⟧Cà-rốt Hang⟦/10⟧ • ⟦11⟧Anh Đào⟦/11⟧ • ⟦12⟧Cá Bống⟦/12⟧ • ⟦13⟧Nấm Thường⟦/13⟧ • ⟦14⟧Ngô⟦/14⟧ • ⟦15⟧Nam Việt Quất⟦/15⟧ • ⟦16⟧Bồ Công Anh⟦/16⟧ • ⟦17⟧Trứng Vịt⟦/17⟧ • ⟦18⟧Lươn⟦/18⟧ • ⟦19⟧Trứng (trắng/nâu)⟦/19⟧ • ⟦20⟧Cà Tím⟦/20⟧ • ⟦21⟧Rau Dớn⟦/21⟧ • ⟦22⟧Tỏi⟦/22⟧ • ⟦23⟧Cá Ma⟦/23⟧ • ⟦24⟧Gừng⟦/24⟧ • ⟦25⟧Nho⟦/25⟧ • ⟦26⟧Đậu Xanh⟦/26⟧ • ⟦27⟧Cá Bơn Lưỡi Ngựa⟦/27⟧ • ⟦28⟧Hạt Phỉ⟦/28⟧ • ⟦29⟧Hoa Bia⟦/29⟧ • ⟦30⟧Ớt Hiểm⟦/30⟧ • ⟦31⟧Trứng Lớn (trắng/nâu)⟦/31⟧ • ⟦32⟧Tỏi Tây⟦/32⟧ • ⟦33⟧Cải Vàng⟦/33⟧ • ⟦34⟧Cá Rô⟦/34⟧ • ⟦35⟧Dưa Hành Ta⟦/35⟧ • ⟦36⟧Khoai Tây⟦/36⟧ • ⟦37⟧Củ Cải⟦/37⟧ • ⟦38⟧Cá Hồi Vân⟦/38⟧ • ⟦39⟧Cá Phèn⟦/39⟧ • ⟦40⟧Cá Hồng⟦/40⟧ • ⟦41⟧Cá Hồi⟦/41⟧ • ⟦42⟧Cá Cát⟦/42⟧ • ⟦43⟧Cá Mòi⟦/43⟧ • ⟦44⟧Cá Trích Dày Mình⟦/44⟧ • ⟦45⟧Cá Vược Miệng Nhỏ⟦/45⟧ • ⟦46⟧Cá Trích Hun Khói⟦/46⟧ • ⟦47⟧Cá Bream Hun Khói⟦/47⟧ • ⟦48⟧Cá Chép Hun Khói⟦/48⟧ • ⟦49⟧Cá Trích Hun Khói⟦/49⟧ • ⟦50⟧Vẹm Hun Khói⟦/50⟧ • ⟦51⟧Hàu Hun Khói⟦/51⟧ • ⟦52⟧Ốc Periwinkle Hun Khói⟦/52⟧ • ⟦53⟧Cá Trích Hun Khói⟦/53⟧ • ⟦54⟧Cá Hoàng Hôn Hun Khói⟦/54⟧ • ⟦55⟧Hương Liệu⟦/55⟧ • ⟦56⟧Mực⟦/56⟧ • ⟦57⟧Đường⟦/57⟧ • ⟦58⟧Trang Kim⟦/58⟧ • ⟦59⟧Hướng Dương⟦/59⟧ • ⟦60⟧Cá Rô Phi⟦/60⟧ • ⟦61⟧Cà Chua⟦/61⟧ • ⟦62⟧Tu-lip⟦/62⟧ • ⟦63⟧Bột Mỳ⟦/63⟧ • ⟦64⟧Cải Ngựa Dại⟦/64⟧ • ⟦65⟧Mận Dại⟦/65⟧ • ⟦66⟧Rễ Cây Mùa Đông⟦/66⟧ • ⟦67⟧Cá Nhảy⟦/67⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -545,7 +545,7 @@
 },
 "1a67c4a0bd": {
 "src": "Tilling a square that contains an object (like a ⟦1⟧Keg⟦/1⟧ or a ⟦2⟧Scarecrow⟦/2⟧, with the exception of ⟦3⟧Sprinklers⟦/3⟧) will remove the object.  This can be advantageous for removing large numbers of items like ⟦4⟧Keg⟦/4⟧s or ⟦5⟧Preserves Jar⟦/5⟧s, but can be disadvantageous when attempting to till farmland.  The Hoe will not remove objects from squares that contain crafted ⟦6⟧floors or paths⟦/6⟧, so placing objects (⟦7⟧Scarecrow⟦/7⟧s, etc.) on top of floors/paths will allow for tilling land without displacing them.",
-"vi": "Cuốc vào ô có đặt vật thể (như ⟦1⟧Thùng Ủ⟦/1⟧ hoặc ⟦2⟧Bù Nhìn⟦/2⟧, ngoại trừ ⟦3⟧Béc Tưới⟦/3⟧) sẽ nhấc vật thể đó lên. Điều này khá tiện khi cần thu dọn số lượng lớn vật phẩm như ⟦4⟧Thùng Ủ⟦/4⟧ hoặc ⟦5⟧Hũ Đồ Ngâm⟦/5⟧, nhưng lại bất tiện khi đang muốn xới đất trồng trọt. Cuốc sẽ không nhấc vật thể đặt trên các ô có lát ⟦6⟧sàn hoặc đường đi⟦/6⟧ tự chế, nên việc đặt vật thể (⟦7⟧Bù Nhìn⟦/7⟧, v.v.) lên trên sàn/đường đi sẽ giúp xới đất mà không làm xê dịch chúng.",
+"vi": "Cuốc vào ô có đặt vật thể (như ⟦1⟧Thùng Chứa⟦/1⟧ hoặc ⟦2⟧Bù Nhìn⟦/2⟧, ngoại trừ ⟦3⟧Vòi Tưới Cây⟦/3⟧) sẽ nhấc vật thể đó lên. Điều này khá tiện khi cần thu dọn số lượng lớn vật phẩm như ⟦4⟧Thùng Chứa⟦/4⟧ hoặc ⟦5⟧Vại Bảo Quản⟦/5⟧, nhưng lại bất tiện khi đang muốn xới đất trồng trọt. Cuốc sẽ không nhấc vật thể đặt trên các ô có lát ⟦6⟧sàn hoặc đường đi⟦/6⟧ tự chế, nên việc đặt vật thể (⟦7⟧Bù Nhìn⟦/7⟧, v.v.) lên trên sàn/đường đi sẽ giúp xới đất mà không làm xê dịch chúng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -555,7 +555,7 @@
 },
 "1a68124d13": {
 "src": "He will not buy any other catchable items (⟦1⟧Trash⟦/1⟧, ⟦2⟧Green Algae⟦/2⟧, ⟦3⟧Seaweed⟦/3⟧, ⟦4⟧White Algae⟦/4⟧, ⟦5⟧Cave Jelly⟦/5⟧, ⟦6⟧River Jelly⟦/6⟧, or ⟦7⟧Sea Jelly⟦/7⟧). He will also not buy ⟦8⟧Aged Roe⟦/8⟧, ⟦9⟧Caviar⟦/9⟧, or ⟦10⟧Smoked Fish⟦/10⟧.",
-"vi": "Ông sẽ không mua bất kỳ vật phẩm câu được nào khác (⟦1⟧Rác⟦/1⟧, ⟦2⟧Tảo Xanh⟦/2⟧, ⟦3⟧Rong Biển⟦/3⟧, ⟦4⟧Tảo Trắng⟦/4⟧, ⟦5⟧Sứa Hang Động⟦/5⟧, ⟦6⟧Sứa Sông⟦/6⟧ hoặc ⟦7⟧Sứa Biển⟦/7⟧). Ông cũng không mua ⟦8⟧Trứng Cá Muối⟦/8⟧, ⟦9⟧Trứng Cá Tầm Muối⟦/9⟧ hay ⟦10⟧Cá Hun Khói⟦/10⟧.",
+"vi": "Ông sẽ không mua bất kỳ vật phẩm câu được nào khác (⟦1⟧Rác⟦/1⟧, ⟦2⟧Tảo Lục⟦/2⟧, ⟦3⟧Rong Biển⟦/3⟧, ⟦4⟧Tảo Bạch⟦/4⟧, ⟦5⟧Sứa Hang Động⟦/5⟧, ⟦6⟧Sứa Sông⟦/6⟧ hoặc ⟦7⟧Sứa Biển⟦/7⟧). Ông cũng không mua ⟦8⟧Trứng Cá Muối⟦/8⟧, ⟦9⟧Trứng Cá Tầm Muối⟦/9⟧ hay ⟦10⟧Cá Hun Khói⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -585,7 +585,7 @@
 },
 "1a696da3d8": {
 "src": "The ⟦1⟧Magic Turban⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be purchased from the ⟦3⟧Desert Trader⟦/3⟧ on even-numbered calendar days for 333 ⟦4⟧Omni Geode⟦/4⟧s.  It changes color, cycling through the colors of a ⟦5⟧Prismatic Shard⟦/5⟧.",
-"vi": "⟦1⟧Khăn Xếp Ma Thuật⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua từ ⟦3⟧Thương Nhân Sa Mạc⟦/3⟧ vào các ngày chẵn trên lịch bằng 333 ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧. Chiếc khăn đổi màu liên tục theo dải màu của ⟦5⟧Mảnh Tán Sắc⟦/5⟧.",
+"vi": "⟦1⟧Khăn Xếp Ma Thuật⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể mua từ ⟦3⟧Thương Nhân Sa Mạc⟦/3⟧ vào các ngày chẵn trên lịch bằng 333 ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧. Chiếc khăn đổi màu liên tục theo dải màu của ⟦5⟧Mảnh Tán Sắc⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -686,7 +686,7 @@
 },
 "1a7483dfeb": {
 "src": "Reading ⟦1⟧Secret Note #10⟦/1⟧",
-"vi": "Đọc ⟦1⟧Ghi Chú Bí Mật #10⟦/1⟧",
+"vi": "Đọc ⟦1⟧Mật Thư #10⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -740,7 +740,7 @@
 },
 "1a79cd44bf": {
 "src": "Farmer's Lunch is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create a ⟦2⟧Shirt⟦/2⟧. ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as an orange dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Bữa Trưa Nông Dân được dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Vật phẩm cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧ như thuốc nhuộm cam tại các chậu nhuộm đặt ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Bữa Trưa Của Nông Dân được dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Vật phẩm cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧ như thuốc nhuộm cam tại các chậu nhuộm đặt ở nhà ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -790,7 +790,7 @@
 },
 "1a81304353": {
 "src": "Squid Ink Ravioli is not used in any recipes.",
-"vi": "Mì Ravioli Mực Đen không được dùng trong bất kỳ công thức nào.",
+"vi": "Mỳ Ravioli Mực không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -810,7 +810,7 @@
 },
 "1a8297e83c": {
 "src": "Truffle is used in the ⟦1/⟧.",
-"vi": "Nấm Truffle được dùng trong ⟦1/⟧.",
+"vi": "Nấm Cục được dùng trong ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -840,7 +840,7 @@
 },
 "1a86005072": {
 "src": "⟦1⟧Angler⟦/1⟧⟦2/⟧⟦3⟧Ms. Angler⟦/3⟧",
-"vi": "⟦1⟧Cá Cần Câu⟦/1⟧⟦2/⟧⟦3⟧Cá Nàng Câu⟦/3⟧",
+"vi": "⟦1⟧Cá Lồng Đèn⟦/1⟧⟦2/⟧⟦3⟧Cô Nàng Lồng Đèn⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -850,7 +850,7 @@
 },
 "1a8a1b2aae": {
 "src": "I just remembered I need to change the strings on my guitar.",
-"vi": "Tớ mới sực nhớ phải thay bộ dây mới cho cây ghi-ta.",
+"vi": "Tớ vừa nhớ ra tớ cần phải thay dây cho cây đàn ghi-ta.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -920,7 +920,7 @@
 },
 "1a97dc5acd": {
 "src": "⟦1⟧Blackberry⟦/1⟧",
-"vi": "⟦1⟧Quả Mâm Xôi Đen⟦/1⟧",
+"vi": "⟦1⟧Mâm Xôi⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -972,7 +972,7 @@
 },
 "1aa6262e3d": {
 "src": "The ⟦1⟧Luau⟦/1⟧ is a ⟦2⟧Festival⟦/2⟧ that takes place on the 11th of every ⟦3⟧Summer⟦/3⟧. The player attends the Luau by entering ⟦4⟧The Beach⟦/4⟧ between 9am and 2pm. The beach cannot be entered before 9am. When the Luau ends, the player will be returned to ⟦5⟧The Farm⟦/5⟧ at 10pm.",
-"vi": "⟦1⟧Tiệc Luau⟦/1⟧ là một ⟦2⟧Lễ hội⟦/2⟧ diễn ra vào ngày 11 ⟦3⟧Mùa Hè⟦/3⟧ hằng năm. Người chơi tham dự Tiệc Luau bằng cách đi vào ⟦4⟧Bãi Biển⟦/4⟧ trong khoảng từ 9:00 đến 14:00. Không thể vào bãi biển trước 9:00. Khi Tiệc Luau kết thúc, người chơi sẽ được đưa về ⟦5⟧Nông Trại⟦/5⟧ lúc 22:00.",
+"vi": "⟦1⟧Tiệc Bãi Biển⟦/1⟧ là một ⟦2⟧Lễ hội⟦/2⟧ diễn ra vào ngày 11 ⟦3⟧Mùa Hè⟦/3⟧ hằng năm. Người chơi tham dự Tiệc Bãi Biển bằng cách đi vào ⟦4⟧Bãi Biển⟦/4⟧ trong khoảng từ 9:00 đến 14:00. Không thể vào bãi biển trước 9:00. Khi Tiệc Bãi Biển kết thúc, người chơi sẽ được đưa về ⟦5⟧Nông Trại⟦/5⟧ lúc 22:00.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1003,7 +1003,7 @@
 },
 "1aaadfea62": {
 "src": "Pirate Cove",
-"vi": "Vịnh Hải Tặc",
+"vi": "Vịnh Cướp Biển",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 3,
@@ -1014,7 +1014,7 @@
 },
 "1aac402a4c": {
 "src": "Sandy's top can be tailored with 1 ⟦1⟧Cloth⟦/1⟧ and 1 ⟦2⟧Tom Kha Soup⟦/2⟧, creating the ⟦3⟧Oasis Gown⟦/3⟧.",
-"vi": "Có thể may chiếc áo của Sandy bằng 1 ⟦1⟧Vải⟦/1⟧ và 1 ⟦2⟧Súp Tom Kha⟦/2⟧ để tạo ra ⟦3⟧Áo Choàng Ốc Đảo⟦/3⟧.",
+"vi": "Có thể may chiếc áo của Sandy bằng 1 ⟦1⟧Vải⟦/1⟧ và 1 ⟦2⟧Súp Gà Nước Dừa⟦/2⟧ để tạo ra ⟦3⟧Áo Choàng Ốc Đảo⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1095,7 +1095,7 @@
 },
 "1ac568c728": {
 "src": "⟦1⟧Artisan Goods:⟦/1⟧ ⟦2⟧Goat Cheese⟦/2⟧, ⟦3⟧Wine⟦/3⟧⟦4/⟧⟦5⟧Cooking:⟦/5⟧ ⟦6⟧Poppyseed Muffin⟦/6⟧, ⟦7⟧Salad⟦/7⟧, ⟦8⟧Stir Fry⟦/8⟧, ⟦9⟧Vegetable Medley⟦/9⟧",
-"vi": "⟦1⟧Hàng thủ công:⟦/1⟧ ⟦2⟧Phô Mai Dê⟦/2⟧, ⟦3⟧Rượu⟦/3⟧⟦4/⟧⟦5⟧Món ăn:⟦/5⟧ ⟦6⟧Muffin Hạt Anh Túc⟦/6⟧, ⟦7⟧Sa Lát⟦/7⟧, ⟦8⟧Món Xào⟦/8⟧, ⟦9⟧Rau Thập Cẩm⟦/9⟧",
+"vi": "⟦1⟧Hàng thủ công:⟦/1⟧ ⟦2⟧Pho-mát Sữa Dê⟦/2⟧, ⟦3⟧Rượu⟦/3⟧⟦4/⟧⟦5⟧Món ăn:⟦/5⟧ ⟦6⟧Bánh Xốp Nhân Anh Túc⟦/6⟧, ⟦7⟧Rau Trộn⟦/7⟧, ⟦8⟧Rau Xào Gừng Tỏi⟦/8⟧, ⟦9⟧Rau Hầm⟦/9⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1115,7 +1115,7 @@
 },
 "1ac64baeb0": {
 "src": "Refined Quartz may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points. Refined Quartz will never be requested until you have the ⟦5⟧Furnace⟦/5⟧ blueprints.",
-"vi": "Thạch Anh Tinh Luyện có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧, với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình Bạn⟦/4⟧. Thạch Anh Tinh Luyện sẽ không bao giờ xuất hiện trong yêu cầu trước khi anh/chị có bản thiết kế ⟦5⟧Lò Nung⟦/5⟧.",
+"vi": "Thạch Anh Tinh Luyện có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧, với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình Bạn⟦/4⟧. Thạch Anh Tinh Luyện sẽ không bao giờ xuất hiện trong yêu cầu trước khi anh/chị có bản thiết kế ⟦5⟧Lò Lửa⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1125,7 +1125,7 @@
 },
 "1ac93a9bcf": {
 "src": "They can be purchased only from ⟦1⟧Sandy⟦/1⟧ at the ⟦2⟧Oasis⟦/2⟧ for ⟦3/⟧. Two to five Cactus Seeds can also be obtained from a ⟦4⟧Sandfish⟦/4⟧ or ⟦5⟧Scorpion Carp⟦/5⟧ ⟦6⟧Fish Pond⟦/6⟧ when the population of the pond reaches 10. Fifteen Cactus Seeds may occasionally be found in ⟦7⟧treasure rooms⟦/7⟧ in the Skull Cavern.",
-"vi": "Chỉ có thể mua hạt này từ ⟦1⟧Sandy⟦/1⟧ tại ⟦2⟧Ốc Đảo⟦/2⟧ với giá ⟦3/⟧. Cũng có thể nhận được từ hai đến năm Hạt Giống Xương Rồng từ ⟦6⟧Ao Cá⟦/6⟧ nuôi ⟦4⟧Cá Cát⟦/4⟧ hoặc ⟦5⟧Cá Chép Bọ Cạp⟦/5⟧ khi số lượng cá trong ao đạt 10. Đôi khi có thể tìm thấy 15 Hạt Giống Xương Rồng trong các ⟦7⟧phòng kho báu⟦/7⟧ tại Hang Đầu Lâu.",
+"vi": "Chỉ có thể mua hạt này từ ⟦1⟧Sandy⟦/1⟧ tại ⟦2⟧Ốc Đảo⟦/2⟧ với giá ⟦3/⟧. Cũng có thể nhận được từ hai đến năm Hạt Xương Rồng từ ⟦6⟧Ao Cá⟦/6⟧ nuôi ⟦4⟧Cá Cát⟦/4⟧ hoặc ⟦5⟧Cá Chép Bò Cạp⟦/5⟧ khi số lượng cá trong ao đạt 10. Đôi khi có thể tìm thấy 15 Hạt Xương Rồng trong các ⟦7⟧phòng kho báu⟦/7⟧ tại Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1175,7 +1175,7 @@
 },
 "1acd3a92a7": {
 "src": "⟦1⟧Coleslaw⟦/1⟧",
-"vi": "⟦1⟧Gỏi Bắp Cải⟦/1⟧",
+"vi": "⟦1⟧Bắp Cải Trộn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1297,7 +1297,7 @@
 },
 "1ae2f3cbc6": {
 "src": "Are you excited for tomorrow's festival? It'll be cool to see Sebastian again.",
-"vi": "Anh/Em có háo hức cho lễ hội ngày mai không? Được gặp lại Sebastian cũng vui.",
+"vi": "Anh/Em có háo hức về lễ hội ngày mai không? Được gặp lại Sebastian chắc vui lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1378,7 +1378,7 @@
 },
 "1af1a59b14": {
 "src": "Maintaining a household is difficult work... but somebody has to do it. Yes?",
-"vi": "Chăm lo cho cả một gia đình thật chẳng dễ dàng gì... nhưng vẫn phải có người gánh vác chứ. Cháu tìm cô có việc gì à?",
+"vi": "Nuôi cả một gia đình là công việc khó khăn... nhưng phải có người làm chứ. Gì thế cháu?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1450,7 +1450,7 @@
 },
 "1afaa2530e": {
 "src": "Hey Gus! Gimme another round! *hic*",
-"vi": "Này Gus! Cho cô thêm một chầu nữa! *nấc*",
+"vi": "Này Gus! Cho tôi cốc nữa đi! *nấc*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1460,7 +1460,7 @@
 },
 "1afc11de74": {
 "src": "⟦1⟧Secret Note #20⟦/1⟧",
-"vi": "⟦1⟧Ghi Chú Bí Mật #20⟦/1⟧",
+"vi": "⟦1⟧Mật Thư #20⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -1490,7 +1490,7 @@
 },
 "1aff31522e": {
 "src": "You know what? I should take the children on a field trip some time. Maybe to the forest. A guest speaker would be nice... maybe someone familiar with nature? Sorry, I'm just thinking out loud.",
-"vi": "Anh/Chị biết không? Lúc nào đó em nên đưa bọn trẻ đi dã ngoại. Chắc là vào rừng. Có một vị khách mời đến trò chuyện với tụi nhỏ thì hay... một người am hiểu thiên nhiên chẳng hạn? Xin lỗi nhé, em lại nghĩ vẩn vơ thành tiếng rồi.",
+"vi": "Bạn biết không? Lúc nào đó mình nên đưa bọn trẻ đi dã ngoại. Có lẽ là ở trong rừng. Có một vị khách giúp thuyết trình cũng hay... có lẽ ai đó quen thuộc với thiên nhiên nơi này? Xin lỗi, mình đang nghĩ thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -1,7 +1,7 @@
 {
 "2301853606": {
 "src": "⟦1⟧All ⟦2⟧Fruit⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Fruit Tree Fruit⟦/4⟧ ⟦5/⟧ ⟦6⟧Salmonberry⟦/6⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Trái cây⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Quả cây ăn quả⟦/4⟧ ⟦5/⟧ ⟦6⟧Mâm Xôi⟦/6⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Trái cây⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Quả cây ăn quả⟦/4⟧ ⟦5/⟧ ⟦6⟧Quả Ngấy⟦/6⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 10,
@@ -13,7 +13,7 @@
 },
 "2301cd14f0": {
 "src": "That shady-looking guy in the back? I'm not supposed to talk about it. Anyway... what's the weather like in the valley?",
-"vi": "Cái gã trông mờ ám ở phía sau à? Chị không được nói về chuyện đó. Thế... tình hình thời tiết trong thung lũng thế nào?",
+"vi": "Ông già có vẻ mờ ám ở nhà sau á? Chị không được nói về chuyện đó. Thế... tình hình thời tiết trong thung lũng thế nào?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -227,7 +227,7 @@
 },
 "2326069efb": {
 "src": "Houses and cabins on the ⟦1⟧Four Corners Farm⟦/1⟧ will have House Plants 2, 6, and 10 when the game begins.",
-"vi": "Nhà và nhà chòi trên ⟦1⟧Nông Trại Bốn Góc⟦/1⟧ sẽ có sẵn Cây Cảnh Nội Thất 2, 6 và 10 khi bắt đầu trò chơi.",
+"vi": "Nhà và nhà chòi trên ⟦1⟧Nông Trại Bốn Góc⟦/1⟧ sẽ có sẵn Cây Cảnh 2, 6 và 10 khi bắt đầu trò chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -237,7 +237,7 @@
 },
 "232656db35": {
 "src": "Once the player has reached ⟦1⟧Farming Level 10⟦/1⟧, an ⟦2⟧Auto-Grabber⟦/2⟧ can be purchased from Marnie's Ranch for ⟦3/⟧, which will automatically shear all sheep from the ⟦4⟧barn⟦/4⟧ in which it is placed.",
-"vi": "Khi đạt ⟦1⟧Trồng Trọt cấp 10⟦/1⟧, có thể mua ⟦2⟧Máy Hút Tự Động⟦/2⟧ tại Trang Trại Của Marnie với giá ⟦3/⟧ để tự động xén lông toàn bộ cừu trong ⟦4⟧Chuồng Bò⟦/4⟧ nơi đặt máy.",
+"vi": "Khi đạt ⟦1⟧Trồng Trọt cấp 10⟦/1⟧, có thể mua ⟦2⟧Máy Tự Nhặt⟦/2⟧ tại Trang Trại Của Marnie với giá ⟦3/⟧ để tự động xén lông toàn bộ cừu trong ⟦4⟧Chuồng Gia Súc⟦/4⟧ nơi đặt máy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -357,7 +357,7 @@
 },
 "2335672647": {
 "src": "Finally, the snow has melted and the sun is back! My body feels great.",
-"vi": "Cuối cùng thì tuyết cũng tan và mặt trời đã trở lại! Người em/anh sung sức hẳn lên.",
+"vi": "Cuối cùng thì tuyết cũng tan và mặt trời đã trở lại! Cơ thể em/anh cảm thấy sung sức quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -387,7 +387,7 @@
 },
 "23382666f1": {
 "src": "Hey, [Player]. Could you do me a favor? If you see Haley, tell her I'm busy. Thanks.",
-"vi": "[Tên người chơi] này, nhờ cậu một chuyện được không? Nếu gặp Haley thì nhắn giùm là tớ đang bận nhé. Cảm ơn trước nha.",
+"vi": "Này, [Tên người chơi]. Anh/Chị giúp em một chuyện được không? Nếu gặp Haley, hãy bảo cô ấy em bận nhé. Cảm ơn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -397,7 +397,7 @@
 },
 "233856931a": {
 "src": "Beat ⟦1⟧Journey of the Prairie King⟦/1⟧",
-"vi": "Phá đảo ⟦1⟧Journey of the Prairie King⟦/1⟧",
+"vi": "Phá đảo ⟦1⟧Hành Trình Của Vua Thảo Nguyên⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -430,7 +430,7 @@
 },
 "233b3a0b98": {
 "src": "Top left: Forest Farm. This quadrant has a small grassy area containing a ⟦1⟧Large Stump⟦/1⟧, and weeds here can transform into the unique ones that always drop mixed seeds, the same as on the Forest Farm.",
-"vi": "Góc trên bên trái: Nông Trại Rừng. Khu này có bãi cỏ nhỏ chứa một ⟦1⟧Gốc Cây Lớn⟦/1⟧, và cỏ dại tại đây có thể biến thành loại đặc biệt luôn rơi Hạt Giống Hỗn Hợp giống như trên Nông Trại Rừng.",
+"vi": "Góc trên bên trái: Nông Trại Rừng. Khu này có bãi cỏ nhỏ chứa một ⟦1⟧Gốc Cây Lớn⟦/1⟧, và cỏ dại tại đây có thể biến thành loại đặc biệt luôn rơi Hạt Giống Tổng Hợp giống như trên Nông Trại Rừng.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -450,7 +450,7 @@
 },
 "233edd8b8e": {
 "src": "⟦1⟧Starfruit⟦/1⟧ is a ⟦2⟧fruit⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Starfruit Seeds⟦/4⟧ after 13 days. It has the second-highest sell price of any crop in the game, with only the ⟦5⟧Sweet Gem Berry⟦/5⟧ selling for more. One Starfruit can be purchased each year at the ⟦6⟧Luau⟦/6⟧ for ⟦7/⟧.",
-"vi": "⟦1⟧Khế Sao⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧trái cây⟦/2⟧ mọc từ ⟦4⟧Hạt Giống Khế Sao⟦/4⟧ sau 13 ngày. Đây là loại nông sản có giá bán cao thứ hai trong game, chỉ đứng sau ⟦5⟧Quả Ngọc Ngọt⟦/5⟧. Mỗi năm có thể mua một quả Khế Sao tại ⟦6⟧Tiệc Luau⟦/6⟧ với giá ⟦7/⟧.",
+"vi": "⟦1⟧Khế⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧trái cây⟦/2⟧ mọc từ ⟦4⟧Hạt Khế⟦/4⟧ sau 13 ngày. Đây là loại nông sản có giá bán cao thứ hai trong game, chỉ đứng sau ⟦5⟧Dâu Ngọc Ngọt Ngào⟦/5⟧. Mỗi năm có thể mua một quả Khế tại ⟦6⟧Tiệc Bãi Biển⟦/6⟧ với giá ⟦7/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -491,7 +491,7 @@
 },
 "23418bf928": {
 "src": "⟦1⟧Treasure Totem⟦/1⟧",
-"vi": "⟦1⟧Tượng Thần Kho Báu⟦/1⟧",
+"vi": "⟦1⟧Cọc Kho Báu⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 5,
@@ -546,7 +546,7 @@
 },
 "234b647205": {
 "src": "Glazed Yams may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. One Glazed Yams may be received from opening a ⟦5⟧Mystery Box⟦/5⟧.",
-"vi": "Khoai Mỡ Mật có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong danh sách bán luân phiên tại ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Cũng có thể nhận được một phần Khoai Mỡ Mật khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧.",
+"vi": "Khoai Lang Bọc Đường có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong danh sách bán luân phiên tại ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. Cũng có thể nhận được một phần Khoai Lang Bọc Đường khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -748,7 +748,7 @@
 },
 "237f415995": {
 "src": "⟦1⟧Gems:⟦/1⟧ ⟦2⟧Amethyst⟦/2⟧⟦3/⟧⟦4⟧Cooking:⟦/4⟧ ⟦5⟧Banana Pudding⟦/5⟧, ⟦6⟧Blackberry Cobbler⟦/6⟧, ⟦7⟧Chocolate Cake⟦/7⟧, ⟦8⟧Spicy Eel⟦/8⟧⟦9/⟧⟦10⟧Vegetables:⟦/10⟧ ⟦11⟧Pumpkin⟦/11⟧",
-"vi": "⟦1⟧Đá quý:⟦/1⟧ ⟦2⟧Thạch Anh Tím⟦/2⟧⟦3/⟧⟦4⟧Món ăn:⟦/4⟧ ⟦5⟧Pudding Chuối⟦/5⟧, ⟦6⟧Bánh Cobbler Mâm Xôi Đen⟦/6⟧, ⟦7⟧Bánh Sô-cô-la⟦/7⟧, ⟦8⟧Lươn Cay⟦/8⟧⟦9/⟧⟦10⟧Rau củ:⟦/10⟧ ⟦11⟧Bí Ngô⟦/11⟧",
+"vi": "⟦1⟧Đá quý:⟦/1⟧ ⟦2⟧Thạch Anh Tím⟦/2⟧⟦3/⟧⟦4⟧Món ăn:⟦/4⟧ ⟦5⟧Pudding Chuối⟦/5⟧, ⟦6⟧Bánh Nhân Mâm Xôi⟦/6⟧, ⟦7⟧Bánh Sô-cô-la⟦/7⟧, ⟦8⟧Lươn Xào Ớt⟦/8⟧⟦9/⟧⟦10⟧Rau củ:⟦/10⟧ ⟦11⟧Bí Ngô⟦/11⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -768,7 +768,7 @@
 },
 "23886f0521": {
 "src": "The ⟦1⟧Orange⟦/1⟧ is a ⟦2⟧fruit⟦/2⟧ grown by planting an ⟦3⟧Orange Sapling⟦/3⟧, waiting 28 days for it to grow into an ⟦4⟧Orange Tree⟦/4⟧, and harvesting the tree during the ⟦5⟧Summer⟦/5⟧.",
-"vi": "⟦1⟧Cam⟦/1⟧ là một loại ⟦2⟧trái cây⟦/2⟧ thu hoạch bằng cách trồng ⟦3⟧Cây Cam Con⟦/3⟧, chờ 28 ngày để cây lớn thành ⟦4⟧Cây Cam⟦/4⟧ và thu hoạch vào ⟦5⟧Mùa Hè⟦/5⟧.",
+"vi": "⟦1⟧Cam⟦/1⟧ là một loại ⟦2⟧trái cây⟦/2⟧ thu hoạch bằng cách trồng ⟦3⟧Cây Cam Non⟦/3⟧, chờ 28 ngày để cây lớn thành ⟦4⟧Cây Cam⟦/4⟧ và thu hoạch vào ⟦5⟧Mùa Hè⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -778,7 +778,7 @@
 },
 "238b985a95": {
 "src": "Ah... The island life. I could get used to this!",
-"vi": "A... Cuộc sống trên đảo thế này, chắc tớ nghiện mất thôi!",
+"vi": "A... Cuộc sống trên đảo thế này, chắc em nghiện mất thôi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -829,7 +829,7 @@
 },
 "23944ed5b4": {
 "src": "The trader has a rotating stock of island-themed items, not available by purchase with any currency, but only by barter in exchange for other items. Barter items are obtained by ⟦1⟧Foraging⟦/1⟧, many of which are types found on Ginger Island. Among the exclusive trade items are many types of ⟦2⟧Furniture⟦/2⟧ that have island-based themes. The ⟦3⟧Galaxy Soul⟦/3⟧ item is subject to some ⟦4⟧availability restrictions⟦/4⟧.",
-"vi": "Thương nhân này bán luân phiên các vật phẩm mang chủ đề hải đảo, không mua bằng tiền mà chỉ trao đổi bằng vật phẩm khác. Vật phẩm dùng để đổi có được từ ⟦1⟧Hái Lượm⟦/1⟧, phần lớn là các loại tìm thấy trên Đảo Gừng. Trong số mặt hàng độc quyền có nhiều đồ ⟦2⟧Nội thất⟦/2⟧ theo chủ đề đảo. Riêng vật phẩm ⟦3⟧Hồn Thiên Hà⟦/3⟧ áp dụng một số ⟦4⟧điều kiện mở bán⟦/4⟧.",
+"vi": "Thương nhân này bán luân phiên các vật phẩm mang chủ đề hải đảo, không mua bằng tiền mà chỉ trao đổi bằng vật phẩm khác. Vật phẩm dùng để đổi có được từ ⟦1⟧Hái Lượm⟦/1⟧, phần lớn là các loại tìm thấy trên Đảo Gừng. Trong số mặt hàng độc quyền có nhiều đồ ⟦2⟧Nội thất⟦/2⟧ theo chủ đề đảo. Riêng vật phẩm ⟦3⟧Hồn Ngân Hà⟦/3⟧ áp dụng một số ⟦4⟧điều kiện mở bán⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -849,7 +849,7 @@
 },
 "2396665d62": {
 "src": "All ⟦1⟧Fruit⟦/1⟧ ⟦2⟧(except ⟦3⟧Blackberry⟦/3⟧, ⟦4⟧Crystal Fruit⟦/4⟧, ⟦5⟧Fruit Tree Fruit⟦/5⟧, ⟦6⟧Salmonberry⟦/6⟧ ⟦7/⟧ ⟦8⟧Strawberry⟦/8⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Quả Mâm Xôi Đen⟦/3⟧, ⟦4⟧Trái Pha Lê⟦/4⟧, ⟦5⟧Trái cây từ cây ăn quả⟦/5⟧, ⟦6⟧Mâm Xôi⟦/6⟧ ⟦7/⟧ ⟦8⟧Dâu Tây⟦/8⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Mâm Xôi⟦/3⟧, ⟦4⟧Quả Pha Lê⟦/4⟧, ⟦5⟧Trái cây từ cây ăn quả⟦/5⟧, ⟦6⟧Quả Ngấy⟦/6⟧ ⟦7/⟧ ⟦8⟧Dâu Tây⟦/8⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -889,7 +889,7 @@
 },
 "239b53b47c": {
 "src": "20 Slime are requested by ⟦1⟧Slimejack⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 1 to 3.",
-"vi": "⟦1⟧Cá Slime⟦/1⟧ yêu cầu 20 Chất Nhờn trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 1 lên 3 con.",
+"vi": "⟦1⟧Cá Nhờn⟦/1⟧ yêu cầu 20 Slime trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 1 lên 3 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -959,7 +959,7 @@
 },
 "23a57eec4f": {
 "src": "Clint's ⟦1⟧Blacksmith⟦/1⟧ shop provides multiple services primarily related to ⟦2/⟧ found in ⟦3⟧the Mines⟦/3⟧. It chiefly serves as a location for upgrading ⟦4⟧tools⟦/4⟧, and breaking open ⟦5⟧geodes⟦/5⟧, although he also trades in ⟦6⟧Coal⟦/6⟧ and ores (⟦7⟧copper⟦/7⟧, ⟦8⟧iron⟦/8⟧, ⟦9/⟧ ⟦10⟧gold⟦/10⟧). Finally, the building is also ⟦11⟧Clint⟦/11⟧'s home, and his bedroom is out the back of the shop floor.",
-"vi": "⟦1⟧Tiệm Rèn⟦/1⟧ của Clint cung cấp nhiều dịch vụ chủ yếu liên quan đến ⟦2/⟧ tìm thấy trong ⟦3⟧Hầm Mỏ⟦/3⟧. Nơi đây chủ yếu dùng để nâng cấp ⟦4⟧công cụ⟦/4⟧ và đập mở ⟦5⟧Hốc Tinh⟦/5⟧, ngoài ra Clint cũng mua bán ⟦6⟧Than⟦/6⟧ và các loại quặng (⟦7⟧đồng⟦/7⟧, ⟦8⟧sắt⟦/8⟧ ⟦9/⟧ ⟦10⟧vàng⟦/10⟧). Cuối cùng, tòa nhà này cũng là nhà của ⟦11⟧Clint⟦/11⟧, với phòng ngủ nằm phía sau khu vực cửa hàng.",
+"vi": "⟦1⟧Tiệm Rèn⟦/1⟧ của Clint cung cấp nhiều dịch vụ chủ yếu liên quan đến ⟦2/⟧ tìm thấy trong ⟦3⟧Hầm Mỏ⟦/3⟧. Nơi đây chủ yếu dùng để nâng cấp ⟦4⟧công cụ⟦/4⟧ và đập mở ⟦5⟧Hốc Tinh⟦/5⟧, ngoài ra Clint cũng mua bán ⟦6⟧Than Đá⟦/6⟧ và các loại quặng (⟦7⟧đồng⟦/7⟧, ⟦8⟧sắt⟦/8⟧ ⟦9/⟧ ⟦10⟧vàng⟦/10⟧). Cuối cùng, tòa nhà này cũng là nhà của ⟦11⟧Clint⟦/11⟧, với phòng ngủ nằm phía sau khu vực cửa hàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -999,7 +999,7 @@
 },
 "23ad5e72b7": {
 "src": "Beet may be randomly requested in ⟦1⟧Fall⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points. It will never be requested until unlocking ⟦6⟧The Desert⟦/6⟧.",
-"vi": "Củ Dền có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Thu⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Củ Dền sẽ không bao giờ được yêu cầu cho đến khi mở khóa ⟦6⟧Sa Mạc⟦/6⟧.",
+"vi": "Cải Đỏ có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Thu⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Cải Đỏ sẽ không bao giờ được yêu cầu cho đến khi mở khóa ⟦6⟧Sa Mạc⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1211,7 +1211,7 @@
 },
 "23d6629af2": {
 "src": "Yep. The classics.",
-"vi": "Có. Văn học kinh điển.",
+"vi": "Có. Tiểu thuyết cổ điển.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1327,7 +1327,7 @@
 },
 "23eeba331b": {
 "src": "The ⟦1⟧Moldy Couch⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Trash Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Ghế Sofa Mốc⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Rác⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Đi-văng Mốc⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Hàng Rác⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1348,7 +1348,7 @@
 },
 "23f268f0eb": {
 "src": "⟦1⟧Anchovy⟦/1⟧, ⟦2⟧Bream⟦/2⟧, ⟦3⟧Bullhead⟦/3⟧, ⟦4⟧Carp⟦/4⟧, ⟦5⟧Chub⟦/5⟧, ⟦6⟧Herring⟦/6⟧, ⟦7⟧Perch⟦/7⟧, ⟦8⟧Rainbow Trout⟦/8⟧, ⟦9⟧Red Snapper⟦/9⟧, ⟦10⟧Sardine⟦/10⟧, ⟦11⟧Sea Cucumber⟦/11⟧, ⟦12⟧Shad⟦/12⟧, ⟦13⟧Smallmouth Bass⟦/13⟧, ⟦14⟧Sunfish⟦/14⟧, ⟦15⟧Walleye⟦/15⟧",
-"vi": "⟦1⟧Cá Cơm⟦/1⟧, ⟦2⟧Cá Bream⟦/2⟧, ⟦3⟧Cá Trê Bò⟦/3⟧, ⟦4⟧Cá Chép⟦/4⟧, ⟦5⟧Cá Vây⟦/5⟧, ⟦6⟧Cá Trích⟦/6⟧, ⟦7⟧Cá Rô⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Hồng Đỏ⟦/9⟧, ⟦10⟧Cá Mòi⟦/10⟧, ⟦11⟧Hải Sâm⟦/11⟧, ⟦12⟧Cá Cháy⟦/12⟧, ⟦13⟧Cá Bass Miệng Nhỏ⟦/13⟧, ⟦14⟧Cá Hoàng Hôn⟦/14⟧, ⟦15⟧Cá Walleye⟦/15⟧",
+"vi": "⟦1⟧Cá Cơm⟦/1⟧, ⟦2⟧Cá Vền⟦/2⟧, ⟦3⟧Cá Đầu Trâu⟦/3⟧, ⟦4⟧Cá Chép⟦/4⟧, ⟦5⟧Cá Bống⟦/5⟧, ⟦6⟧Cá Trích⟦/6⟧, ⟦7⟧Cá Rô⟦/7⟧, ⟦8⟧Cá Hồi Vân⟦/8⟧, ⟦9⟧Cá Hồng⟦/9⟧, ⟦10⟧Cá Mòi⟦/10⟧, ⟦11⟧Hải Sâm⟦/11⟧, ⟦12⟧Cá Trích Dày Mình⟦/12⟧, ⟦13⟧Cá Vược Miệng Nhỏ⟦/13⟧, ⟦14⟧Cá Thái Dương⟦/14⟧, ⟦15⟧Cá Mắt To⟦/15⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

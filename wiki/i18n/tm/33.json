@@ -61,7 +61,7 @@
 },
 "33108e5167": {
 "src": "Spice Berries are the only summer forageable that can be directly put into the ⟦1⟧Seed Maker⟦/1⟧.",
-"vi": "Quả Gia Vị là vật phẩm hái lượm mùa hè duy nhất có thể cho trực tiếp vào ⟦1⟧Máy Tạo Hạt Giống⟦/1⟧.",
+"vi": "Hương Liệu là vật phẩm hái lượm mùa hè duy nhất có thể cho trực tiếp vào ⟦1⟧Máy Tạo Hạt Giống⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "3311a3a06a": {
 "src": "Moves quickly; default flying enemy. Frequently drops ⟦1⟧Void Essence⟦/1⟧. Occasionally drops ⟦2⟧Spicy Eel⟦/2⟧ and ⟦3⟧Bomb⟦/3⟧s.",
-"vi": "Di chuyển nhanh; quái bay mặc định. Thường rơi ⟦1⟧Tinh Chất Hư Không⟦/1⟧. Thỉnh thoảng rơi ⟦2⟧Lươn Cay⟦/2⟧ và ⟦3⟧Bom⟦/3⟧.",
+"vi": "Di chuyển nhanh; quái bay mặc định. Thường rơi ⟦1⟧Tinh Chất Hư Không⟦/1⟧. Thỉnh thoảng rơi ⟦2⟧Lươn Xào Ớt⟦/2⟧ và ⟦3⟧Bom⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -101,7 +101,7 @@
 },
 "3317b1c18b": {
 "src": "Secret Note #20",
-"vi": "Ghi Chú Bí Mật #20",
+"vi": "Mật Thư #20",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -111,7 +111,7 @@
 },
 "3317ed6b2c": {
 "src": "I'm not too big on festivals. Lots of commotion, too much social interaction... More stress than fun, if you ask me.",
-"vi": "Tớ chẳng ham mấy dịp lễ hội. Ồn ào, lại phải xã giao đủ kiểu... Với tớ thì mệt đầu hơn là vui.",
+"vi": "Tớ không khoái các lễ hội. Đủ thứ tiếng ồn, quá nhiều xã giao... Căng thẳng hơn là vui, nếu cậu hỏi tớ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -204,7 +204,7 @@
 },
 "3323959f87": {
 "src": "Largemouth Bass can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 3 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is green Largemouth Bass ⟦2⟧Roe⟦/2⟧.",
-"vi": "Cá Bass Miệng Lớn có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con, có thể nâng lên tối đa 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Bass Miệng Lớn màu xanh lục.",
+"vi": "Cá Vược Miệng Rộng có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con, có thể nâng lên tối đa 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Bass Miệng Lớn màu xanh lục.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -264,7 +264,7 @@
 },
 "332b95711f": {
 "src": "⟦1⟧Tortilla⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.",
-"vi": "⟦1⟧Bánh Tortilla⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến tại bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
+"vi": "⟦1⟧Bánh Ngô⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến tại bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -374,7 +374,7 @@
 },
 "333a9e8b5e": {
 "src": "⟦1⟧Note:⟦/1⟧ The chances of hooking Sea Jelly and Seaweed will change if the player is using ⟦2⟧Luck Buffs⟦/2⟧. The Sea Jelly has a 5% chance to be caught instead of Seaweed when fishing. This chance increases by 2.5% for every level of Luck Buff applied. For example, with +4 Luck, there is a 15% chance for Sea Jelly to be caught instead of Seaweed, and the overall chance of hooking increases to 6% (assuming no Training Rod or Curiosity Lure).",
-"vi": "⟦1⟧Lưu ý:⟦/1⟧ Tỷ lệ câu trúng Sứa Biển và Rong Biển sẽ thay đổi nếu người chơi đang có ⟦2⟧Hiệu ứng May Mắn⟦/2⟧. Sứa Biển có tỷ lệ cơ bản 5% xuất hiện thay cho Rong Biển khi câu cá. Tỷ lệ này tăng thêm 2,5% cho mỗi cấp hiệu ứng May Mắn. Ví dụ, với +4 May Mắn, tỷ lệ Sứa Biển xuất hiện thay cho Rong Biển là 15%, và tỷ lệ câu trúng tổng thể tăng lên 6% (giả sử không dùng Cần Câu Tập hay Mồi Nhử Kỳ Lạ).",
+"vi": "⟦1⟧Lưu ý:⟦/1⟧ Tỷ lệ câu trúng Sứa Biển và Rong Biển sẽ thay đổi nếu người chơi đang có ⟦2⟧Hiệu ứng May Mắn⟦/2⟧. Sứa Biển có tỷ lệ cơ bản 5% xuất hiện thay cho Rong Biển khi câu cá. Tỷ lệ này tăng thêm 2,5% cho mỗi cấp hiệu ứng May Mắn. Ví dụ, với +4 May Mắn, tỷ lệ Sứa Biển xuất hiện thay cho Rong Biển là 15%, và tỷ lệ câu trúng tổng thể tăng lên 6% (giả sử không dùng Cần Câu Tập Sự hay Mồi Nhử Kỳ Lạ).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -384,7 +384,7 @@
 },
 "3340b22a76": {
 "src": "⟦1⟧Mining⟦/1⟧ • ⟦2⟧Blacksmith⟦/2⟧ • ⟦3⟧Fishing⟦/3⟧ • ⟦4⟧Frozen Geode⟦/4⟧ • ⟦5⟧Magma Geode⟦/5⟧ • ⟦6⟧Omni Geode⟦/6⟧ • ⟦7⟧Panning⟦/7⟧ • ⟦8⟧Traveling Cart⟦/8⟧ • ⟦9⟧Lava Eel⟦/9⟧ ⟦10⟧Fish Pond⟦/10⟧",
-"vi": "⟦1⟧Khai Khoáng⟦/1⟧ • ⟦2⟧Tiệm Rèn⟦/2⟧ • ⟦3⟧Câu Cá⟦/3⟧ • ⟦4⟧Hốc Tinh Băng⟦/4⟧ • ⟦5⟧Hốc Tinh Dung Nham⟦/5⟧ • ⟦6⟧Hốc Tinh Vạn Năng⟦/6⟧ • ⟦7⟧Sàng quặng⟦/7⟧ • ⟦8⟧Xe Hàng Lưu Động⟦/8⟧ • ⟦10⟧Ao Cá⟦/10⟧ ⟦9⟧Lươn Dung Nham⟦/9⟧",
+"vi": "⟦1⟧Khai Khoáng⟦/1⟧ • ⟦2⟧Tiệm Rèn⟦/2⟧ • ⟦3⟧Câu Cá⟦/3⟧ • ⟦4⟧Hốc Tinh Băng⟦/4⟧ • ⟦5⟧Hốc Tinh Lửa⟦/5⟧ • ⟦6⟧Hốc Tinh Toàn Năng⟦/6⟧ • ⟦7⟧Sàng quặng⟦/7⟧ • ⟦8⟧Xe Hàng Lưu Động⟦/8⟧ • ⟦10⟧Ao Cá⟦/10⟧ ⟦9⟧Lươn Dung Nham⟦/9⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -424,7 +424,7 @@
 },
 "3349825dbe": {
 "src": "⟦1⟧Amethyst⟦/1⟧, ⟦2⟧Aquamarine⟦/2⟧, ⟦3⟧Diamond⟦/3⟧, ⟦4⟧Emerald⟦/4⟧, ⟦5⟧Jade⟦/5⟧, ⟦6⟧Ruby⟦/6⟧, or ⟦7⟧Topaz⟦/7⟧",
-"vi": "⟦1⟧Thạch Anh Tím⟦/1⟧, ⟦2⟧Lam Ngọc⟦/2⟧, ⟦3⟧Kim Cương⟦/3⟧, ⟦4⟧Ngọc Lục Bảo⟦/4⟧, ⟦5⟧Ngọc Bích⟦/5⟧, ⟦6⟧Hồng Ngọc⟦/6⟧ hoặc ⟦7⟧Hoàng Ngọc⟦/7⟧",
+"vi": "⟦1⟧Thạch Anh Tím⟦/1⟧, ⟦2⟧Lam Ngọc⟦/2⟧, ⟦3⟧Kim Cương⟦/3⟧, ⟦4⟧Lục Bảo⟦/4⟧, ⟦5⟧Ngọc Bích⟦/5⟧, ⟦6⟧Hồng Ngọc⟦/6⟧ hoặc ⟦7⟧Hoàng Ngọc⟦/7⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -455,7 +455,7 @@
 },
 "335344ab2b": {
 "src": "⟦1⟧Farming⟦/1⟧ skill is gained by harvesting ⟦2⟧crops⟦/2⟧. Petting, milking, and shearing farm animals or picking up an animal product inside a barn or coop each give 5 experience points. Using a ⟦3⟧hoe⟦/3⟧ or ⟦4⟧watering can⟦/4⟧ does not grant experience by itself. Reading the ⟦5⟧Stardew Valley Almanac⟦/5⟧ or ⟦6⟧Book Of Stars⟦/6⟧ also gives Farming experience. Each level grants +1 ⟦7/⟧ to hoes and watering cans.",
-"vi": "Kỹ năng ⟦1⟧Trồng Trọt⟦/1⟧ tăng khi thu hoạch ⟦2⟧cây trồng⟦/2⟧. Vuốt ve, vắt sữa, xén lông vật nuôi hoặc nhặt sản phẩm vật nuôi bên trong chuồng bò hay chuồng gà đều cho 5 điểm kinh nghiệm mỗi lần. Bản thân việc dùng ⟦3⟧cuốc⟦/3⟧ hoặc ⟦4⟧Bình Tưới⟦/4⟧ không mang lại kinh nghiệm. Đọc ⟦5⟧Niên Giám Stardew Valley⟦/5⟧ hoặc ⟦6⟧Sách Ngôi Sao⟦/6⟧ cũng tăng kinh nghiệm Trồng Trọt. Mỗi cấp tăng +1 ⟦7/⟧ cho cuốc và Bình Tưới.",
+"vi": "Kỹ năng ⟦1⟧Trồng Trọt⟦/1⟧ tăng khi thu hoạch ⟦2⟧cây trồng⟦/2⟧. Vuốt ve, vắt sữa, xén lông vật nuôi hoặc nhặt sản phẩm vật nuôi bên trong chuồng gia súc hay chuồng gà đều cho 5 điểm kinh nghiệm mỗi lần. Bản thân việc dùng ⟦3⟧cuốc⟦/3⟧ hoặc ⟦4⟧Bình Tưới⟦/4⟧ không mang lại kinh nghiệm. Đọc ⟦5⟧Niên Giám Thung Lũng Stardew⟦/5⟧ hoặc ⟦6⟧Sách Ngôi Sao⟦/6⟧ cũng tăng kinh nghiệm Trồng Trọt. Mỗi cấp tăng +1 ⟦7/⟧ cho cuốc và Bình Tưới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -607,7 +607,7 @@
 },
 "33741b2de6": {
 "src": "The ⟦1⟧Banana Sapling⟦/1⟧ is a ⟦2⟧Fruit Tree⟦/2⟧ sapling that takes 28 days to grow into a ⟦3⟧Banana Tree⟦/3⟧, after which it will produce one fruit each day during the ⟦4⟧Summer⟦/4⟧, or year-round on ⟦5⟧Ginger Island⟦/5⟧. Like all Fruit Trees, it will also produce fruit all year round if planted in the ⟦6⟧Greenhouse⟦/6⟧.",
-"vi": "⟦1⟧Cây Chuối Con⟦/1⟧ là một loại cây giống ⟦2⟧Cây Ăn Quả⟦/2⟧ cần 28 ngày để lớn thành ⟦3⟧Cây Chuối⟦/3⟧, sau đó cho một quả mỗi ngày vào ⟦4⟧Mùa Hè⟦/4⟧, hoặc quanh năm trên ⟦5⟧Đảo Gừng⟦/5⟧. Giống như mọi Cây Ăn Quả khác, cây cũng ra quả quanh năm nếu trồng trong ⟦6⟧Nhà Kính⟦/6⟧.",
+"vi": "⟦1⟧Cây Chuối Non⟦/1⟧ là một loại cây giống ⟦2⟧Cây Ăn Quả⟦/2⟧ cần 28 ngày để lớn thành ⟦3⟧Cây Chuối⟦/3⟧, sau đó cho một quả mỗi ngày vào ⟦4⟧Mùa Hè⟦/4⟧, hoặc quanh năm trên ⟦5⟧Đảo Gừng⟦/5⟧. Giống như mọi Cây Ăn Quả khác, cây cũng ra quả quanh năm nếu trồng trong ⟦6⟧Nhà Kính⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -648,7 +648,7 @@
 },
 "337d396139": {
 "src": "We know a lot about nature thanks to science. But there's always a lot more to learn.",
-"vi": "Nhờ khoa học mà chúng ta biết được rất nhiều về tự nhiên. Nhưng luôn còn vô số thứ khác để tìm hiểu.",
+"vi": "Nhờ khoa học chúng ta biết được rất nhiều về tự nhiên. Nhưng luôn còn vô số thứ khác để tìm hiểu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -658,7 +658,7 @@
 },
 "33807a5c09": {
 "src": "⟦1⟧Truffle⟦/1⟧s are not classified as ⟦2/⟧ and therefore cannot be placed into the Preserves Jar.",
-"vi": "⟦1⟧Nấm Truffle⟦/1⟧ không được phân loại là ⟦2/⟧ nên không thể cho vào Hũ Đồ Ngâm.",
+"vi": "⟦1⟧Nấm Cục⟦/1⟧ không được phân loại là ⟦2/⟧ nên không thể cho vào Vại Bảo Quản.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -688,7 +688,7 @@
 },
 "3384abe4e1": {
 "src": "Radioactive Ore is currently the only ore in the game that cannot be used as ammunition in a ⟦1⟧Slingshot⟦/1⟧.",
-"vi": "Quặng Phóng Xạ hiện là loại quặng duy nhất trong game không thể dùng làm đạn cho ⟦1⟧Ná Cao Su⟦/1⟧.",
+"vi": "Quặng Phóng Xạ hiện là loại quặng duy nhất trong game không thể dùng làm đạn cho ⟦1⟧Súng Cao Su⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -738,7 +738,7 @@
 },
 "33934303b9": {
 "src": "The ⟦1⟧Quality Sprinkler⟦/1⟧ is a ⟦2⟧crafted⟦/2⟧ item that waters the 8 adjacent tiles every morning (a 3x3 area). Only tilled tiles will be watered. The Quality Sprinkler is unlocked at ⟦3⟧Farming⟦/3⟧ level 6, and is a reward for completing the ⟦4/⟧ and the ⟦5/⟧. It can also randomly rotate into stock at the ⟦6⟧Traveling Cart⟦/6⟧ for ⟦7/⟧. Four Quality Sprinklers may occasionally be found in ⟦8⟧treasure rooms⟦/8⟧ in the Skull Cavern. One Quality Sprinkler is one of the prizes from the ⟦9⟧Trout Derby⟦/9⟧ festival. One Quality Sprinkler may be received from opening a ⟦10⟧Mystery Box⟦/10⟧ or ⟦11⟧Golden Mystery Box⟦/11⟧. Four Quality Sprinklers can be obtained as the seventh prize from the ⟦12⟧Prize Machine⟦/12⟧ in the ⟦13⟧Mayor's Manor⟦/13⟧ (33% chance).",
-"vi": "⟦1⟧Béc Tưới Chất Lượng Cao⟦/1⟧ là một vật phẩm ⟦2⟧chế tạo⟦/2⟧ giúp tưới 8 ô liền kề mỗi sáng (vùng 3x3). Chỉ những ô đất đã xới mới được tưới. Béc Tưới Chất Lượng Cao được mở khóa ở kỹ năng ⟦3⟧Trồng Trọt⟦/3⟧ cấp 6, và là phần thưởng khi hoàn thành ⟦4/⟧ cùng ⟦5/⟧. Nó cũng có thể xuất hiện ngẫu nhiên tại ⟦6⟧Xe Hàng Lưu Động⟦/6⟧ với giá ⟦7/⟧. Đôi khi có thể tìm thấy 4 Béc Tưới Chất Lượng Cao trong các ⟦8⟧phòng kho báu⟦/8⟧ ở Hang Đầu Lâu. Một Béc Tưới Chất Lượng Cao là một trong các phần thưởng tại ⟦9⟧Lễ Hội Đua Cá Hồi⟦/9⟧. Có thể nhận được một Béc Tưới Chất Lượng Cao khi mở ⟦10⟧Hộp Bí Ẩn⟦/10⟧ hoặc ⟦11⟧Hộp Bí Ẩn Vàng⟦/11⟧. Bốn Béc Tưới Chất Lượng Cao cũng có thể nhận làm giải thưởng thứ bảy từ ⟦12⟧Máy Đổi Thưởng⟦/12⟧ trong ⟦13⟧Dinh Thự Thị Trưởng⟦/13⟧ (tỉ lệ 33%).",
+"vi": "⟦1⟧Vòi Tưới Cây Xịn⟦/1⟧ là một vật phẩm ⟦2⟧chế tạo⟦/2⟧ giúp tưới 8 ô liền kề mỗi sáng (vùng 3x3). Chỉ những ô đất đã xới mới được tưới. Vòi Tưới Cây Xịn được mở khóa ở kỹ năng ⟦3⟧Trồng Trọt⟦/3⟧ cấp 6, và là phần thưởng khi hoàn thành ⟦4/⟧ cùng ⟦5/⟧. Nó cũng có thể xuất hiện ngẫu nhiên tại ⟦6⟧Xe Hàng Lưu Động⟦/6⟧ với giá ⟦7/⟧. Đôi khi có thể tìm thấy 4 Vòi Tưới Cây Xịn trong các ⟦8⟧phòng kho báu⟦/8⟧ ở Hang Đầu Lâu. Một Vòi Tưới Cây Xịn là một trong các phần thưởng tại ⟦9⟧Lễ Hội Đua Cá Hồi⟦/9⟧. Có thể nhận được một Vòi Tưới Cây Xịn khi mở ⟦10⟧Hộp Bí Ẩn⟦/10⟧ hoặc ⟦11⟧Hộp Bí Ẩn Vàng⟦/11⟧. Bốn Vòi Tưới Cây Xịn cũng có thể nhận làm giải thưởng thứ bảy từ ⟦12⟧Máy Đổi Thưởng⟦/12⟧ trong ⟦13⟧Dinh Thự Thị Trưởng⟦/13⟧ (tỉ lệ 33%).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -768,7 +768,7 @@
 },
 "3397fd598b": {
 "src": "⟦1⟧Pike⟦/1⟧...... 6:00am-2:00am, river",
-"vi": "⟦1⟧Cá Chó⟦/1⟧...... 6:00-2:00, sông",
+"vi": "⟦1⟧Cá Măng⟦/1⟧...... 6:00-2:00, sông",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -798,7 +798,7 @@
 },
 "339b6279f7": {
 "src": "The ⟦1⟧Bulletin Board Bundle⟦/1⟧ and the soup tasting at the ⟦2⟧Luau⟦/2⟧, despite affecting friendship points with most villagers, do not affect friendship with children.",
-"vi": "⟦1⟧Gói Bảng Tin⟦/1⟧ và màn nếm súp tại ⟦2⟧Tiệc Luau⟦/2⟧ tuy ảnh hưởng đến điểm tình bạn với phần lớn dân làng nhưng không ảnh hưởng đến tình bạn với con cái.",
+"vi": "⟦1⟧Gói Bảng Tin⟦/1⟧ và màn nếm súp tại ⟦2⟧Tiệc Bãi Biển⟦/2⟧ tuy ảnh hưởng đến điểm tình bạn với phần lớn dân làng nhưng không ảnh hưởng đến tình bạn với con cái.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -808,7 +808,7 @@
 },
 "339ff55cf9": {
 "src": "Daffodil may be randomly requested in ⟦1⟧Spring⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Hoa Thủy Tiên có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧tình bạn⟦/5⟧.",
+"vi": "Thủy Tiên có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -818,7 +818,7 @@
 },
 "33a10d5856": {
 "src": "My room might be a little less depressing if I had a window...",
-"vi": "Phòng tớ chắc sẽ đỡ ảm đạm hơn nếu có cái cửa sổ...",
+"vi": "Phòng tớ có thể sẽ bớt ảm đạm một chút nếu có thêm một cái cửa sổ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -878,7 +878,7 @@
 },
 "33a3f5f28c": {
 "src": "The Legend can be found in the mountain lake.",
-"vi": "Có thể tìm thấy Cá Huyền Thoại tại hồ trên Dãy Núi.",
+"vi": "Có thể tìm thấy Huyền Thoại tại hồ trên Dãy Núi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -960,7 +960,7 @@
 },
 "33af1262ef": {
 "src": "Driftwood is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Gỗ Trôi không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
+"vi": "Gỗ Trôi Giạt không được dùng trong bất kỳ ⟦1⟧gói⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -970,7 +970,7 @@
 },
 "33af2a0832": {
 "src": "Altar of Yoba",
-"vi": "Điện Thờ Yoba",
+"vi": "Điện thờ Yoba",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1040,7 +1040,7 @@
 },
 "33b5d82711": {
 "src": "The Strange Doll (yellow) is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Búp Bê Lạ (vàng) không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Con Búp Bê Kỳ Lạ (vàng) không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1082,7 +1082,7 @@
 },
 "33bd0dbc38": {
 "src": "Willy is challenging you to catch a ⟦1⟧Lingcod⟦/1⟧.",
-"vi": "Chú Willy thách anh/chị câu được một con ⟦1⟧Cá Lingcod⟦/1⟧.",
+"vi": "Chú Willy thách anh/chị câu được một con ⟦1⟧Cá Tuyết Trâu⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1114,7 +1114,7 @@
 },
 "33c600dbb0": {
 "src": "Oh! Thank you! This one has an interesting shape...",
-"vi": "Ô! Cảm ơn anh/chị! Cái này có hình dáng thú vị thật...",
+"vi": "Ô! Cảm ơn em! Cái này có hình dáng thú vị thật...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1174,7 +1174,7 @@
 },
 "33d325fb7c": {
 "src": "The ⟦1⟧Poppyseed Muffin⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.",
-"vi": "⟦1⟧Muffin Hạt Anh Túc⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến tại bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
+"vi": "⟦1⟧Bánh Xốp Nhân Anh Túc⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến tại bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1184,7 +1184,7 @@
 },
 "33d533c5df": {
 "src": "The ⟦1⟧Carving Knife⟦/1⟧ is a ⟦2⟧dagger weapon⟦/2⟧ that can be obtained by ⟦3⟧breaking boxes and barrels⟦/3⟧, or as a ⟦4⟧special monster drop⟦/4⟧, on floors 1-19 in ⟦5⟧The Mines⟦/5⟧.",
-"vi": "⟦1⟧Dao Khắc⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có thể nhận được khi ⟦3⟧đập Thùng Gỗ và Thùng Phuy⟦/3⟧, hoặc dưới dạng ⟦4⟧vật phẩm rơi đặc biệt từ quái vật⟦/4⟧, ở các tầng 1–19 trong ⟦5⟧Hầm Mỏ⟦/5⟧.",
+"vi": "⟦1⟧Dao Chạm Trổ⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có thể nhận được khi ⟦3⟧đập Thùng Gỗ và Thùng Gỗ⟦/3⟧, hoặc dưới dạng ⟦4⟧vật phẩm rơi đặc biệt từ quái vật⟦/4⟧, ở các tầng 1–19 trong ⟦5⟧Hầm Mỏ⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1194,7 +1194,7 @@
 },
 "33d6daec25": {
 "src": "There is a contiguous patch of 202 non-sandy tiles (10x20 plus 2) where sprinklers can be placed. Utilizing this area completely requires clearing the trees and ⟦1⟧large logs⟦/1⟧ (with a ⟦2⟧steel axe⟦/2⟧ or better). There are 28 additional non-sandy tiles scattered around the map (mostly around ponds) which may also benefit from sprinklers.",
-"vi": "Có một khu đất liền mạch gồm 202 ô không phải cát (10x20 cộng thêm 2) có thể đặt béc tưới. Để tận dụng toàn bộ khu vực này cần dọn sạch cây và ⟦1⟧khúc gỗ lớn⟦/1⟧ (bằng ⟦2⟧Rìu Thép⟦/2⟧ trở lên). Ngoài ra còn 28 ô không phải cát nằm rải rác quanh bản đồ (chủ yếu quanh các ao) cũng có thể dùng béc tưới.",
+"vi": "Có một khu đất liền mạch gồm 202 ô không phải cát (10x20 cộng thêm 2) có thể đặt vòi tưới cây. Để tận dụng toàn bộ khu vực này cần dọn sạch cây và ⟦1⟧khúc gỗ lớn⟦/1⟧ (bằng ⟦2⟧Rìu Thép⟦/2⟧ trở lên). Ngoài ra còn 28 ô không phải cát nằm rải rác quanh bản đồ (chủ yếu quanh các ao) cũng có thể dùng vòi tưới cây.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1276,7 +1276,7 @@
 },
 "33e0f4fde1": {
 "src": "The ⟦1⟧Wizard Dresser⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Tủ Ngăn Kéo Phù Thủy⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
+"vi": "⟦1⟧Tủ Phù Thủy⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1316,7 +1316,7 @@
 },
 "33e4c8db4c": {
 "src": "⟦1⟧Crafting⟦/1⟧ • ⟦2⟧Furnace⟦/2⟧",
-"vi": "⟦1⟧Chế tạo⟦/1⟧ • ⟦2⟧Lò Nung⟦/2⟧",
+"vi": "⟦1⟧Chế tạo⟦/1⟧ • ⟦2⟧Lò Lửa⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -1346,7 +1346,7 @@
 },
 "33e5c46e39": {
 "src": "⟦1⟧Mixed Seeds⟦/1⟧ (24)",
-"vi": "⟦1⟧Hạt Giống Hỗn Hợp⟦/1⟧ (24)",
+"vi": "⟦1⟧Hạt Giống Tổng Hợp⟦/1⟧ (24)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1396,7 +1396,7 @@
 },
 "33f2611d56": {
 "src": "Lowering the profit margin makes gold much harder to come by in the early game. Progressing in all ⟦1⟧skills⟦/1⟧ evenly, crafting items, and completing Help Wanted quests become far more important. For example, ⟦2⟧Willy⟦/2⟧ still sells ⟦3⟧Crab Pot⟦/3⟧s for ⟦4/⟧ despite the reduced income, so ⟦5⟧mining⟦/5⟧ iron and ⟦6⟧crafting⟦/6⟧ Crab Pots may be more economical.",
-"vi": "Giảm tỷ suất lợi nhuận khiến việc kiếm tiền ở giai đoạn đầu game khó hơn nhiều. Việc phát triển đồng đều các ⟦1⟧kỹ năng⟦/1⟧, tự chế tạo vật phẩm và hoàn thành nhiệm vụ Tìm Người Giúp Việc trở nên quan trọng hơn hẳn. Ví dụ, ⟦2⟧Willy⟦/2⟧ vẫn bán ⟦3⟧Lồng Cua⟦/3⟧ với giá ⟦4/⟧ bất chấp thu nhập bị giảm, nên việc ⟦5⟧khai khoáng⟦/5⟧ sắt và tự ⟦6⟧chế tạo⟦/6⟧ Lồng Cua có thể tiết kiệm hơn.",
+"vi": "Giảm tỷ suất lợi nhuận khiến việc kiếm tiền ở giai đoạn đầu game khó hơn nhiều. Việc phát triển đồng đều các ⟦1⟧kỹ năng⟦/1⟧, tự chế tạo vật phẩm và hoàn thành nhiệm vụ Tìm Người Giúp Việc trở nên quan trọng hơn hẳn. Ví dụ, ⟦2⟧Willy⟦/2⟧ vẫn bán ⟦3⟧Bẫy Cua⟦/3⟧ với giá ⟦4/⟧ bất chấp thu nhập bị giảm, nên việc ⟦5⟧khai khoáng⟦/5⟧ sắt và tự ⟦6⟧chế tạo⟦/6⟧ Bẫy Cua có thể tiết kiệm hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

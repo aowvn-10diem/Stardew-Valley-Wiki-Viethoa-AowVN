@@ -21,7 +21,7 @@
 },
 "f007073acc": {
 "src": "⟦1⟧Dark Sword⟦/1⟧",
-"vi": "⟦1⟧Kiếm Bóng Đêm⟦/1⟧",
+"vi": "⟦1⟧Kiếm Bóng Tối⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -217,7 +217,7 @@
 },
 "f01eb31eb5": {
 "src": "Hi. Need something? I might be getting some different kinds of animals in the future. Although, I'll need to make sure there's a market for them, so you'll have to prove your skill with animals first. Just keep treating your animals with respect and good things will happen.",
-"vi": "Chào cháu. Cần mua gì à? Mai mốt chắc bác sẽ nhập thêm vài giống gia súc mới. Cơ mà phải xem thị trường có chuộng không đã, nên trước hết cháu cứ chứng tỏ tay nghề chăn nuôi đi nhé. Cứ hết lòng thương yêu đàn vật nuôi, rồi quả ngọt sẽ tới thôi.",
+"vi": "Chào. Cháu cần gì à? Bác có thể sẽ nhập thêm vài loài vật nuôi khác trong tương lai. Dù vậy, bác cần đảm bảo chúng phải bán được, vậy nên đầu tiên cháu phải chứng minh khả năng chăm sóc vật nuôi của mình trước đã. Hãy cứ đối xử với vật nuôi của mình bằng sự tôn trọng rồi những điều tốt sẽ tới.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -239,7 +239,7 @@
 },
 "f029353033": {
 "src": "The ⟦1⟧Apricot Sapling⟦/1⟧ is a ⟦2⟧Fruit Tree⟦/2⟧ sapling that takes 28 days to grow into an ⟦3⟧Apricot Tree⟦/3⟧, after which it will produce one fruit each day during the ⟦4⟧Spring⟦/4⟧. Like all Fruit Trees, it will produce fruit all year round if planted in the ⟦5⟧Greenhouse⟦/5⟧.",
-"vi": "⟦1⟧Cây Mơ Con⟦/1⟧ là một loại cây giống ⟦2⟧Cây Ăn Quả⟦/2⟧ mất 28 ngày để trưởng thành thành ⟦3⟧Cây Mơ⟦/3⟧, sau đó sẽ cho một quả mỗi ngày vào ⟦4⟧Mùa Xuân⟦/4⟧. Giống như mọi Cây Ăn Quả khác, cây sẽ ra quả quanh năm nếu trồng trong ⟦5⟧Nhà Kính⟦/5⟧.",
+"vi": "⟦1⟧Cây Mơ Non⟦/1⟧ là một loại cây giống ⟦2⟧Cây Ăn Quả⟦/2⟧ mất 28 ngày để trưởng thành thành ⟦3⟧Cây Mơ⟦/3⟧, sau đó sẽ cho một quả mỗi ngày vào ⟦4⟧Mùa Xuân⟦/4⟧. Giống như mọi Cây Ăn Quả khác, cây sẽ ra quả quanh năm nếu trồng trong ⟦5⟧Nhà Kính⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -271,7 +271,7 @@
 },
 "f02d11363e": {
 "src": "Mining the ⟦1⟧Mussel Nodes⟦/1⟧ has a 10% chance of yielding a walnut, up to a total of 5.⟦2/⟧",
-"vi": "Đập ⟦1⟧Mỏ Vẹm⟦/1⟧ có 10% tỷ lệ rơi ra 1 quả óc chó, tối đa 5 quả.⟦2/⟧",
+"vi": "Đập ⟦1⟧Đá Trai⟦/1⟧ có 10% tỷ lệ rơi ra 1 quả óc chó, tối đa 5 quả.⟦2/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -505,7 +505,7 @@
 },
 "f0436324bd": {
 "src": "The Prehistoric Scapula can be turned into ⟦1⟧Quality Fertilizer⟦/1⟧, ⟦2⟧Speed-Gro⟦/2⟧, ⟦3⟧Deluxe Speed-Gro⟦/3⟧ or ⟦4⟧Tree Fertilizer⟦/4⟧ in the ⟦5⟧Bone Mill⟦/5⟧.",
-"vi": "Xương Bả Vai Tiền Sử có thể cho vào ⟦5⟧Cối Xay Xương⟦/5⟧ để chuyển hóa thành ⟦1⟧Phân Bón Chất Lượng Cao⟦/1⟧, ⟦2⟧Phân Bón Nhanh⟦/2⟧, ⟦3⟧Phân Bón Nhanh Cao Cấp⟦/3⟧ hoặc ⟦4⟧Phân Bón Cây⟦/4⟧.",
+"vi": "Xương Bả Tiền Sử có thể cho vào ⟦5⟧Cối Xay Xương⟦/5⟧ để chuyển hóa thành ⟦1⟧Phân Bón Chất Lượng Cao⟦/1⟧, ⟦2⟧Phân Bón Thúc⟦/2⟧, ⟦3⟧Phân Bón Thúc Cao Cấp⟦/3⟧ hoặc ⟦4⟧Phân Bón Cây Rừng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -557,7 +557,7 @@
 },
 "f04acf9e82": {
 "src": "However, unlike when catching regular fish or other items, the random value used to determine whether a Sea Jelly is successfully caught is predetermined. This value only changes when catching a ⟦1⟧Cave⟦/1⟧, ⟦2⟧River⟦/2⟧, or Sea Jelly, or any ⟦3⟧Fish⟦/3⟧. It is not changed by catching Seaweed, Trash, or any other catchable items.⟦4/⟧ Because of this, after catching Trash using the Training Rod, it is necessary to catch a regular fish before another Sea Jelly. This can easily be done by switching to any ⟦5⟧Fishing Pole⟦/5⟧ other than the Training Rod, continuing to fish until an actual fish is caught, and then switching back to the Training Rod.",
-"vi": "Tuy nhiên, khác với khi câu cá thường hoặc các vật phẩm khác, giá trị ngẫu nhiên quyết định việc câu được Sứa Biển hay không đã được định sẵn trước. Giá trị này chỉ thay đổi khi câu được Sứa ⟦1⟧Hang Động⟦/1⟧, Sứa ⟦2⟧Sông⟦/2⟧, Sứa Biển hoặc bất kỳ loài ⟦3⟧Cá⟦/3⟧ nào; nó không thay đổi khi câu phải Rong Biển, Rác hay các vật phẩm câu được khác.⟦4/⟧ Do đó, sau khi câu phải Rác bằng Cần Câu Tập, cần phải câu một con cá thường trước khi có thể câu thêm Sứa Biển. Có thể làm điều này dễ dàng bằng cách đổi sang bất kỳ ⟦5⟧Cần câu⟦/5⟧ nào khác Cần Câu Tập, tiếp tục câu đến khi dính một con cá thật, rồi đổi lại sang Cần Câu Tập.",
+"vi": "Tuy nhiên, khác với khi câu cá thường hoặc các vật phẩm khác, giá trị ngẫu nhiên quyết định việc câu được Sứa Biển hay không đã được định sẵn trước. Giá trị này chỉ thay đổi khi câu được Sứa ⟦1⟧Hang Động⟦/1⟧, Sứa ⟦2⟧Sông⟦/2⟧, Sứa Biển hoặc bất kỳ loài ⟦3⟧Cá⟦/3⟧ nào; nó không thay đổi khi câu phải Rong Biển, Rác hay các vật phẩm câu được khác.⟦4/⟧ Do đó, sau khi câu phải Rác bằng Cần Câu Tập Sự, cần phải câu một con cá thường trước khi có thể câu thêm Sứa Biển. Có thể làm điều này dễ dàng bằng cách đổi sang bất kỳ ⟦5⟧Cần câu⟦/5⟧ nào khác Cần Câu Tập Sự, tiếp tục câu đến khi dính một con cá thật, rồi đổi lại sang Cần Câu Tập Sự.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -577,7 +577,7 @@
 },
 "f050b197dd": {
 "src": "1 ⟦1⟧Dwarf Scroll I⟦/1⟧, 1 ⟦2⟧Dwarf Scroll II⟦/2⟧, or 2 ⟦3⟧Refined Quartz⟦/3⟧",
-"vi": "1 ⟦1⟧Cuộn Thư Người Lùn I⟦/1⟧, 1 ⟦2⟧Cuộn Thư Người Lùn II⟦/2⟧ hoặc 2 ⟦3⟧Thạch Anh Tinh Luyện⟦/3⟧",
+"vi": "1 ⟦1⟧Cuộn Giấy Người Lùn I⟦/1⟧, 1 ⟦2⟧Cuộn Giấy Người Lùn II⟦/2⟧ hoặc 2 ⟦3⟧Thạch Anh Tinh Luyện⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -770,7 +770,7 @@
 },
 "f06d305d7e": {
 "src": "A ⟦1⟧Garden Pot⟦/1⟧ is a ⟦2⟧crafted⟦/2⟧ item that allows ⟦3⟧crops⟦/3⟧ to be grown indoors. It can also be used to grow crops on ⟦4⟧The Farm⟦/4⟧ or ⟦5⟧the Ginger Island Farm⟦/5⟧. The crops can be from any season, except outdoors on The Farm, where they must be from the current season. A Garden Pot cannot grow ⟦6⟧Ancient Seeds⟦/6⟧, rejecting them at any time, indoors or outdoors.",
-"vi": "⟦1⟧Chậu Trồng Cây⟦/1⟧ là vật phẩm ⟦2⟧chế tạo⟦/2⟧ cho phép trồng ⟦3⟧cây trồng⟦/3⟧ trong nhà. Cũng có thể dùng để trồng cây trên ⟦4⟧Nông Trại⟦/4⟧ hoặc ⟦5⟧Nông trại Đảo Gừng⟦/5⟧. Cây trồng có thể thuộc bất kỳ mùa nào, ngoại trừ khi đặt ngoài trời trên Nông Trại thì phải đúng mùa hiện tại. Chậu Trồng Cây không thể trồng ⟦6⟧Hạt Giống Cổ Đại⟦/6⟧, dù ở trong nhà hay ngoài trời.",
+"vi": "⟦1⟧Chậu Cây⟦/1⟧ là vật phẩm ⟦2⟧chế tạo⟦/2⟧ cho phép trồng ⟦3⟧cây trồng⟦/3⟧ trong nhà. Cũng có thể dùng để trồng cây trên ⟦4⟧Nông Trại⟦/4⟧ hoặc ⟦5⟧Nông trại Đảo Gừng⟦/5⟧. Cây trồng có thể thuộc bất kỳ mùa nào, ngoại trừ khi đặt ngoài trời trên Nông Trại thì phải đúng mùa hiện tại. Chậu Cây không thể trồng ⟦6⟧Hạt Giống Cổ Đại⟦/6⟧, dù ở trong nhà hay ngoài trời.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -780,7 +780,7 @@
 },
 "f06e0aef88": {
 "src": "The ⟦1⟧Quality Bobber⟦/1⟧ is a ⟦2⟧tackle⟦/2⟧ that increases the ⟦3⟧quality of fish⟦/3⟧ caught by one level (⟦4⟧e.g.,⟦/4⟧ silver → gold). It can be ⟦5⟧crafted⟦/5⟧ from a recipe received from ⟦6⟧Willy⟦/6⟧ in the cutscene that follows the completion of the ⟦7⟧\"Juicy Bugs Wanted!\"⟦/7⟧ Special Order. One Quality Bobber is received after solving the puzzle in ⟦8⟧Journal Scrap #4⟦/8⟧ on ⟦9⟧Ginger Island⟦/9⟧.",
-"vi": "⟦1⟧Phao Câu Chất Lượng⟦/1⟧ là một loại ⟦2⟧đồ câu⟦/2⟧ giúp tăng ⟦3⟧chất lượng cá⟦/3⟧ câu được thêm một bậc (⟦4⟧ví dụ:⟦/4⟧ bạc → vàng). Có thể ⟦5⟧chế tạo⟦/5⟧ từ công thức nhận được từ ⟦6⟧Willy⟦/6⟧ trong đoạn cắt cảnh sau khi hoàn thành Đơn Đặt Hàng Đặc Biệt ⟦7⟧\"Cần Mua Bọ Mọng Nước!\"⟦/7⟧. Cũng có thể nhận một Phao Câu Chất Lượng sau khi giải câu đố trong ⟦8⟧Mảnh Nhật Ký #4⟦/8⟧ trên ⟦9⟧Đảo Gừng⟦/9⟧.",
+"vi": "⟦1⟧Phao Xịn⟦/1⟧ là một loại ⟦2⟧đồ câu⟦/2⟧ giúp tăng ⟦3⟧chất lượng cá⟦/3⟧ câu được thêm một bậc (⟦4⟧ví dụ:⟦/4⟧ bạc → vàng). Có thể ⟦5⟧chế tạo⟦/5⟧ từ công thức nhận được từ ⟦6⟧Willy⟦/6⟧ trong đoạn cắt cảnh sau khi hoàn thành Đơn Đặt Hàng Đặc Biệt ⟦7⟧\"Cần Mua Bọ Mọng Nước!\"⟦/7⟧. Cũng có thể nhận một Phao Xịn sau khi giải câu đố trong ⟦8⟧Mảnh Nhật Ký #4⟦/8⟧ trên ⟦9⟧Đảo Gừng⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -820,7 +820,7 @@
 },
 "f073161f28": {
 "src": "I've been working on the town flower beds for weeks, so don't step on them!",
-"vi": "Bà vun xới cả mấy tuần nay rồi đấy, cháu nhớ đừng giẫm lên nhé!",
+"vi": "Bà đã chăm sóc thảm hoa được nhiều tuần rồi, đừng giẫm lên chúng đấy nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -830,7 +830,7 @@
 },
 "f0739c671f": {
 "src": "The Slime egg can be hatched into a slime in a ⟦1⟧Slime Incubator⟦/1⟧. The incubation takes 4000 minutes in game time, which amounts to 3 entire days (6 am to 2 am) and 6 hours.  The ⟦2⟧Coopmaster Profession⟦/2⟧ cuts this time in half.",
-"vi": "Trứng Slime có thể ấp nở thành slime trong ⟦1⟧Lồng Ấp Slime⟦/1⟧. Thời gian ấp mất 4000 phút trong game, tương đương 3 ngày trọn vẹn (từ 6 giờ sáng đến 2 giờ sáng) cộng thêm 6 giờ. Nghề ⟦2⟧Bậc Thầy Gia Cầm⟦/2⟧ giúp giảm một nửa thời gian này.",
+"vi": "Trứng Slime có thể ấp nở thành slime trong ⟦1⟧Lò Ấp Slime⟦/1⟧. Thời gian ấp mất 4000 phút trong game, tương đương 3 ngày trọn vẹn (từ 6 giờ sáng đến 2 giờ sáng) cộng thêm 6 giờ. Nghề ⟦2⟧Bậc Thầy Gia Cầm⟦/2⟧ giúp giảm một nửa thời gian này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -860,7 +860,7 @@
 },
 "f07b30bfd4": {
 "src": "Are you ready for bed soon? I turned on the electric blanket for us...",
-"vi": "Anh/Chị sắp đi ngủ chưa? Em bật sẵn chăn điện cho hai đứa rồi...",
+"vi": "Anh/Chị sắp lên giường chưa đấy? Em bật chăn điện cho chúng ta rồi...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -870,7 +870,7 @@
 },
 "f07b38239e": {
 "src": "You cannot walk through grape plants grown from a Grape Starter at any stage of growth. You can walk through dead Grape plants.",
-"vi": "Không thể đi xuyên qua giàn Nho trồng từ Hạt Giống Nho ở bất kỳ giai đoạn sinh trưởng nào, nhưng có thể đi xuyên qua cây Nho đã héo.",
+"vi": "Không thể đi xuyên qua giàn Nho trồng từ Giống Nho ở bất kỳ giai đoạn sinh trưởng nào, nhưng có thể đi xuyên qua cây Nho đã héo.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -920,7 +920,7 @@
 },
 "f08a282f0b": {
 "src": "Houses and cabins on the ⟦1⟧Standard Farm⟦/1⟧ will have House Plant 1 when the game begins.",
-"vi": "Nhà và nhà chòi trên ⟦1⟧Nông Trại Tiêu Chuẩn⟦/1⟧ sẽ có sẵn Cây Cảnh Nội Thất 1 khi bắt đầu trò chơi.",
+"vi": "Nhà và nhà chòi trên ⟦1⟧Nông Trại Tiêu Chuẩn⟦/1⟧ sẽ có sẵn Cây Cảnh 1 khi bắt đầu trò chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -950,7 +950,7 @@
 },
 "f08da5b084": {
 "src": "The Trash Bear is located at the bottom of Cindersap Forest, by the ⟦1⟧Spring Onion⟦/1⟧ patch and the entrance to ⟦2⟧The Sewers⟦/2⟧.  Trash Bear will appear on non-rainy, non-festival days beginning year 3.  Interacting with Trash Bear will show a dialogue bubble of a random desired item.  After giving Trash Bear the requested item, clicking on Trash Bear will reveal another request.  Fulfilling four requests will trigger a cutscene in which Trash Bear plays pan-pipes, flies up on an umbrella made of leaves, and then cleans up the trash in the unreachable area near the water, replacing the trash with bushes and trees.  Trash Bear continues flying on the umbrella to ⟦3⟧Pelican Town⟦/3⟧, where the trash in ⟦4⟧Pam's front yard⟦/4⟧ is removed.  ⟦5⟧Dusty's dog pen⟦/5⟧ also gets an upgrade.",
-"vi": "Gấu Rác nằm ở phía dưới Rừng Cindersap, cạnh bãi ⟦1⟧Hành Lá⟦/1⟧ và lối vào ⟦2⟧Cống Ngầm⟦/2⟧. Gấu Rác xuất hiện vào các ngày không mưa, không có lễ hội bắt đầu từ năm thứ 3. Tương tác với Gấu Rác sẽ hiện bong bóng thoại chỉ một vật phẩm ngẫu nhiên nó muốn. Sau khi đưa món đồ yêu cầu, nhấp lại vào Gấu Rác sẽ hiện yêu cầu tiếp theo. Hoàn thành bốn yêu cầu sẽ kích hoạt đoạn cắt cảnh Gấu Rác thổi sáo pan, bay lên bằng chiếc ô kết từ lá cây rồi dọn sạch rác ở khu vực không thể tiếp cận gần mặt nước, thay rác bằng bụi cây và cây cối. Gấu Rác tiếp tục bay bằng ô sang ⟦3⟧Thị Trấn Pelican⟦/3⟧ để dọn sạch rác ở ⟦4⟧sân trước nhà Pam⟦/4⟧. ⟦5⟧Chuồng chó của Dusty⟦/5⟧ cũng được nâng cấp.",
+"vi": "Gấu Rác nằm ở phía dưới Rừng Cindersap, cạnh bãi ⟦1⟧Hành Ta⟦/1⟧ và lối vào ⟦2⟧Cống Ngầm⟦/2⟧. Gấu Rác xuất hiện vào các ngày không mưa, không có lễ hội bắt đầu từ năm thứ 3. Tương tác với Gấu Rác sẽ hiện bong bóng thoại chỉ một vật phẩm ngẫu nhiên nó muốn. Sau khi đưa món đồ yêu cầu, nhấp lại vào Gấu Rác sẽ hiện yêu cầu tiếp theo. Hoàn thành bốn yêu cầu sẽ kích hoạt đoạn cắt cảnh Gấu Rác thổi sáo pan, bay lên bằng chiếc ô kết từ lá cây rồi dọn sạch rác ở khu vực không thể tiếp cận gần mặt nước, thay rác bằng bụi cây và cây cối. Gấu Rác tiếp tục bay bằng ô sang ⟦3⟧Thị Trấn Pelican⟦/3⟧ để dọn sạch rác ở ⟦4⟧sân trước nhà Pam⟦/4⟧. ⟦5⟧Chuồng chó của Dusty⟦/5⟧ cũng được nâng cấp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -960,7 +960,7 @@
 },
 "f08fa41074": {
 "src": "The ⟦1⟧Tea Sapling⟦/1⟧ is a seed that takes 20 days to grow into a ⟦2⟧Tea Bush⟦/2⟧. A Tea Bush produces one ⟦3⟧Tea Leaves⟦/3⟧ item each day of the final week (days 22-28) of ⟦4⟧spring⟦/4⟧, ⟦5⟧summer⟦/5⟧, and ⟦6⟧fall⟦/6⟧ (and ⟦7⟧winter⟦/7⟧ if indoors).",
-"vi": "⟦1⟧Cây Chè Con⟦/1⟧ là một loại hạt giống mất 20 ngày để lớn thành ⟦2⟧Bụi Trà⟦/2⟧. Bụi Trà cho thu hoạch 1 ⟦3⟧Lá Trà⟦/3⟧ mỗi ngày trong tuần cuối cùng (ngày 22–28) của ⟦4⟧Mùa Xuân⟦/4⟧, ⟦5⟧Mùa Hè⟦/5⟧ và ⟦6⟧Mùa Thu⟦/6⟧ (và cả ⟦7⟧Mùa Đông⟦/7⟧ nếu trồng trong nhà).",
+"vi": "⟦1⟧Cây Trà Non⟦/1⟧ là một loại hạt giống mất 20 ngày để lớn thành ⟦2⟧Bụi Trà⟦/2⟧. Bụi Trà cho thu hoạch 1 ⟦3⟧Lá Trà⟦/3⟧ mỗi ngày trong tuần cuối cùng (ngày 22–28) của ⟦4⟧Mùa Xuân⟦/4⟧, ⟦5⟧Mùa Hè⟦/5⟧ và ⟦6⟧Mùa Thu⟦/6⟧ (và cả ⟦7⟧Mùa Đông⟦/7⟧ nếu trồng trong nhà).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -980,7 +980,7 @@
 },
 "f097d897e3": {
 "src": "Prehistoric Scapula is not used in any recipes.",
-"vi": "Xương Bả Vai Tiền Sử không được dùng trong bất kỳ công thức nào.",
+"vi": "Xương Bả Tiền Sử không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1044,7 +1044,7 @@
 },
 "f0a044e181": {
 "src": "The ⟦1⟧Sweet Pea⟦/1⟧ is a ⟦2⟧flower⟦/2⟧ found via ⟦3⟧Foraging⟦/3⟧ in ⟦4⟧Summer⟦/4⟧. It is most commonly found in ⟦5⟧Pelican Town⟦/5⟧, where it is the only summer forage item, but also grows in ⟦6⟧Cindersap Forest⟦/6⟧, the ⟦7⟧Bus Stop⟦/7⟧, the ⟦8⟧Railroad⟦/8⟧, and the ⟦9⟧Forest Farm Map⟦/9⟧. It can also be grown from ⟦10⟧Summer wild seeds⟦/10⟧. It can also randomly be found in ⟦11⟧Garbage Can⟦/11⟧s during Summer.",
-"vi": "⟦1⟧Đậu Ngọt⟦/1⟧ là một loài ⟦2⟧hoa⟦/2⟧ tìm thấy thông qua ⟦3⟧Hái Lượm⟦/3⟧ vào ⟦4⟧Mùa Hè⟦/4⟧. Nó phổ biến nhất ở ⟦5⟧Thị Trấn Pelican⟦/5⟧, và đây là vật phẩm hái lượm mùa hè duy nhất ở đó, nhưng cũng mọc ở ⟦6⟧Rừng Cindersap⟦/6⟧, ⟦7⟧Bến Xe⟦/7⟧, ⟦8⟧Đường Tàu⟦/8⟧ và ⟦9⟧Bản đồ Nông Trại Rừng⟦/9⟧. Nó cũng có thể trồng từ ⟦10⟧Hạt Giống Mùa Hè⟦/10⟧ hoặc tìm thấy ngẫu nhiên trong ⟦11⟧Thùng Rác⟦/11⟧ vào Mùa Hè.",
+"vi": "⟦1⟧Đậu Hoa⟦/1⟧ là một loài ⟦2⟧hoa⟦/2⟧ tìm thấy thông qua ⟦3⟧Hái Lượm⟦/3⟧ vào ⟦4⟧Mùa Hè⟦/4⟧. Nó phổ biến nhất ở ⟦5⟧Thị Trấn Pelican⟦/5⟧, và đây là vật phẩm hái lượm mùa hè duy nhất ở đó, nhưng cũng mọc ở ⟦6⟧Rừng Cindersap⟦/6⟧, ⟦7⟧Bến Xe⟦/7⟧, ⟦8⟧Đường Tàu⟦/8⟧ và ⟦9⟧Bản đồ Nông Trại Rừng⟦/9⟧. Nó cũng có thể trồng từ ⟦10⟧Hạt Giống Mùa Hè⟦/10⟧ hoặc tìm thấy ngẫu nhiên trong ⟦11⟧Thùng Rác⟦/11⟧ vào Mùa Hè.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1154,7 +1154,7 @@
 },
 "f0ba163528": {
 "src": "Walleye can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Fishing Vest⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a yellow dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Cá Walleye có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Ghi Lê Câu Cá⟦/2⟧. ⟦3/⟧ Vật phẩm này cũng dùng trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm màu vàng tại các chậu nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ở ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Cá Mắt To có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Ghi Lê Câu Cá⟦/2⟧. ⟦3/⟧ Vật phẩm này cũng dùng trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm màu vàng tại các chậu nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, ở ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1164,7 +1164,7 @@
 },
 "f0bab8b663": {
 "src": "1 ⟦1⟧Petrified Slime⟦/1⟧",
-"vi": "1 ⟦1⟧Chất Nhờn Hóa Đá⟦/1⟧",
+"vi": "1 ⟦1⟧Slime Bị Hóa Đá⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1235,7 +1235,7 @@
 },
 "f0c6fa5a69": {
 "src": "⟦1⟧Tortilla⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Bánh Tortilla⟦/1⟧",
+"vi": "Công thức ⟦1⟧Bánh Ngô⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1245,7 +1245,7 @@
 },
 "f0c7f6077b": {
 "src": "The ⟦1⟧Birch Lamp End Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that emits light at night. It is available from the ⟦3⟧Furniture Catalogue⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Bàn Phụ Có Đèn Gỗ Bạch Dương⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ phát sáng vào ban đêm. Có sẵn trong ⟦3⟧Danh Mục Đồ Nội Thất⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Bàn Nhỏ Có Đèn Gỗ Bạch Dương⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ phát sáng vào ban đêm. Có sẵn trong ⟦3⟧Danh Mục Đồ Nội Thất⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1305,7 +1305,7 @@
 },
 "f0d19e8441": {
 "src": "Oh, I'm glad you're back. It's so cold in here by myself... Are you almost ready to shut off the lights?",
-"vi": "Ôi, mừng quá anh/chị về rồi. Ở nhà một mình lạnh lắm... Anh/Chị sắp tắt đèn đi ngủ chưa?",
+"vi": "A, thật vui anh/chị đã về. Chỉ có mình em ở nhà nên lạnh lẽo quá... Anh/Chị đã định tắt đèn đi ngủ luôn đấy à?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1345,7 +1345,7 @@
 },
 "f0d6783575": {
 "src": "⟦1⟧Bread⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Bánh Mì⟦/1⟧",
+"vi": "Công thức ⟦1⟧Bánh Mỳ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1395,7 +1395,7 @@
 },
 "f0e013f0b1": {
 "src": "⟦1⟧Joja Cola⟦/1⟧, ⟦2⟧Seaweed⟦/2⟧, or ⟦3⟧Green Algae⟦/3⟧",
-"vi": "⟦1⟧Nước Ngọt Joja⟦/1⟧, ⟦2⟧Rong Biển⟦/2⟧ hoặc ⟦3⟧Tảo Xanh⟦/3⟧",
+"vi": "⟦1⟧Joja Cola⟦/1⟧, ⟦2⟧Rong Biển⟦/2⟧ hoặc ⟦3⟧Tảo Lục⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1514,7 +1514,7 @@
 },
 "f0f66b15db": {
 "src": "⟦1/⟧ ⟦2⟧Pam⟦/2⟧ is neutral toward ⟦3⟧⟦4⟧All Fish⟦/4⟧⟦/3⟧ (except ⟦5⟧Carp⟦/5⟧, ⟦6⟧Octopus⟦/6⟧, ⟦7⟧Snail⟦/7⟧ ⟦8/⟧ ⟦9⟧Squid⟦/9⟧); hates ⟦10⟧Octopus⟦/10⟧, ⟦11⟧Squid⟦/11⟧",
-"vi": "⟦1/⟧ ⟦2⟧Pam⟦/2⟧ bình thường với ⟦3⟧⟦4⟧Tất cả các loại cá⟦/4⟧⟦/3⟧ (ngoại trừ ⟦5⟧Cá Chép⟦/5⟧, ⟦6⟧Bạch Tuộc⟦/6⟧, ⟦7⟧Ốc Sên⟦/7⟧ ⟦8/⟧ ⟦9⟧Mực Ống⟦/9⟧); ghét ⟦10⟧Bạch Tuộc⟦/10⟧, ⟦11⟧Mực Ống⟦/11⟧",
+"vi": "⟦1/⟧ ⟦2⟧Pam⟦/2⟧ bình thường với ⟦3⟧⟦4⟧Tất cả các loại cá⟦/4⟧⟦/3⟧ (ngoại trừ ⟦5⟧Cá Chép⟦/5⟧, ⟦6⟧Bạch Tuộc⟦/6⟧, ⟦7⟧Ốc Sên⟦/7⟧ ⟦8/⟧ ⟦9⟧Mực⟦/9⟧); ghét ⟦10⟧Bạch Tuộc⟦/10⟧, ⟦11⟧Mực⟦/11⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

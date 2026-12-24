@@ -56,7 +56,7 @@
 },
 "7606d366eb": {
 "src": "Some fish, namely the ⟦1⟧Sandfish⟦/1⟧, ⟦2⟧Scorpion Carp⟦/2⟧, and ⟦3⟧Goby⟦/3⟧, cannot be caught at their maximum theoretical size, as they are limited by the size of their ponds which only have a maximum ⟦4/⟧ of 2.",
-"vi": "Một số loài cá — cụ thể là ⟦1⟧Cá Cát⟦/1⟧, ⟦2⟧Cá Chép Bọ Cạp⟦/2⟧ và ⟦3⟧Cá Bống⟦/3⟧ — không thể đạt kích thước tối đa theo lý thuyết, vì bị giới hạn bởi kích thước ao nơi chúng sống chỉ có ⟦4/⟧ tối đa là 2.",
+"vi": "Một số loài cá — cụ thể là ⟦1⟧Cá Cát⟦/1⟧, ⟦2⟧Cá Chép Bò Cạp⟦/2⟧ và ⟦3⟧Cá Bống Trắng⟦/3⟧ — không thể đạt kích thước tối đa theo lý thuyết, vì bị giới hạn bởi kích thước ao nơi chúng sống chỉ có ⟦4/⟧ tối đa là 2.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -107,7 +107,7 @@
 },
 "760b38c35e": {
 "src": "The ⟦1⟧Skull Poster⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Áp Phích Đầu Lâu⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
+"vi": "⟦1⟧Áp-phích Hình Đầu Lâu⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -127,7 +127,7 @@
 },
 "761393a936": {
 "src": "The ⟦1⟧Short Wizard Bookcase⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Kệ Sách Phù Thủy Ngắn⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
+"vi": "⟦1⟧Giá Sách Phù Thủy Ngắn⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -177,7 +177,7 @@
 },
 "7619041940": {
 "src": "⟦1/⟧⟦2⟧Furnace⟦/2⟧",
-"vi": "⟦1/⟧⟦2⟧Lò Nung⟦/2⟧",
+"vi": "⟦1/⟧⟦2⟧Lò Lửa⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -198,7 +198,7 @@
 },
 "761ab0f02a": {
 "src": "⟦1/⟧ Angler",
-"vi": "⟦1/⟧ Cá Cần Câu",
+"vi": "⟦1/⟧ Cá Lồng Đèn",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -229,7 +229,7 @@
 },
 "761ec0bcdd": {
 "src": "A History of The Gotoro Empire",
-"vi": "Lịch Sử Đế Chế Gotoro",
+"vi": "Lịch sử Đế Chế Gotoro",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -329,7 +329,7 @@
 },
 "763621aade": {
 "src": "Planting wheat seeds at the end of Summer offers a cheap way to ensure a tile doesn't lose its tilled status (and watered status, if supplied by a ⟦1⟧sprinkler⟦/1⟧) at the change of the season. Wheat is ideal for this as it lasts two seasons and has a very short growth time.",
-"vi": "Trồng Hạt Giống Lúa Mì vào cuối Mùa Hè là cách tiết kiệm để giữ ô đất không bị mất trạng thái đã cuốc (và trạng thái đã tưới nếu có ⟦1⟧béc tưới⟦/1⟧) khi chuyển mùa. Lúa Mì rất phù hợp cho mục đích này vì nó sống được qua hai mùa và có thời gian sinh trưởng rất ngắn.",
+"vi": "Trồng Hạt Lúa Mỳ vào cuối Mùa Hè là cách tiết kiệm để giữ ô đất không bị mất trạng thái đã cuốc (và trạng thái đã tưới nếu có ⟦1⟧vòi tưới cây⟦/1⟧) khi chuyển mùa. Lúa Mỳ rất phù hợp cho mục đích này vì nó sống được qua hai mùa và có thời gian sinh trưởng rất ngắn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -359,7 +359,7 @@
 },
 "7638c67648": {
 "src": "⟦1⟧Magnet Ring⟦/1⟧",
-"vi": "⟦1⟧Nhẫn Hút⟦/1⟧",
+"vi": "⟦1⟧Nhẫn Từ Trường⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -381,7 +381,7 @@
 },
 "7639e0460f": {
 "src": "Morning after collecting a ⟦1⟧Copper Ore⟦/1⟧, Clint visits and gives the player the ⟦2⟧Furnace⟦/2⟧ blueprints.",
-"vi": "Sáng hôm sau khi thu thập được một ⟦1⟧Quặng Đồng⟦/1⟧, Clint sẽ ghé thăm và tặng bản thiết kế ⟦2⟧Lò Nung⟦/2⟧.",
+"vi": "Sáng hôm sau khi thu thập được một ⟦1⟧Quặng Đồng⟦/1⟧, Clint sẽ ghé thăm và tặng bản thiết kế ⟦2⟧Lò Lửa⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -391,7 +391,7 @@
 },
 "763aa70c1b": {
 "src": "Oh. You just moved in, right? Cool.",
-"vi": "Ồ. Cậu mới chuyển đến, đúng không? Hay đấy.",
+"vi": "Ồ. Cậu mới chuyển đến, đúng không? Tuyệt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -461,7 +461,7 @@
 },
 "7647f12ae9": {
 "src": "The ⟦1⟧Winter End Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧. It can also be purchased from the ⟦7⟧Traveling Merchant⟦/7⟧'s shop at the ⟦8⟧Festival of Ice⟦/8⟧ for ⟦9/⟧. It's also available from the ⟦10⟧Furniture Catalogue⟦/10⟧ for ⟦11/⟧.",
-"vi": "⟦1⟧Bàn Phụ Mùa Đông⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Bàn có thể xuất hiện luân phiên trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧. Cũng có thể mua tại gian hàng của ⟦7⟧Thương Nhân Lưu Động⟦/7⟧ ở ⟦8⟧Lễ Hội Băng⟦/8⟧ với giá ⟦9/⟧, hoặc lấy từ ⟦10⟧Danh Mục Đồ Nội Thất⟦/10⟧ với giá ⟦11/⟧.",
+"vi": "⟦1⟧Bàn Nhỏ Mùa Đông⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Bàn có thể xuất hiện luân phiên trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧. Cũng có thể mua tại gian hàng của ⟦7⟧Thương Nhân Lưu Động⟦/7⟧ ở ⟦8⟧Lễ Hội Băng⟦/8⟧ với giá ⟦9/⟧, hoặc lấy từ ⟦10⟧Danh Mục Đồ Nội Thất⟦/10⟧ với giá ⟦11/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -515,7 +515,7 @@
 },
 "7654e3db75": {
 "src": "The ⟦1⟧Model Ship⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧. It's also available from the ⟦7⟧Furniture Catalogue⟦/7⟧ for ⟦8/⟧. It can also be obtained in ⟦9⟧Penny's 14 heart event⟦/9⟧ if choosing the \"Pirate Theme\".",
-"vi": "⟦1⟧Mô Hình Tàu⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧, đồng thời có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧. Cũng có thể nhận được trong ⟦9⟧sự kiện 14 tim của Penny⟦/9⟧ nếu chọn \"Chủ đề Hải Tặc\".",
+"vi": "⟦1⟧Thuyền Mô Hình⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá từ ⟦6/⟧, đồng thời có sẵn trong ⟦7⟧Danh Mục Đồ Nội Thất⟦/7⟧ với giá ⟦8/⟧. Cũng có thể nhận được trong ⟦9⟧sự kiện 14 tim của Penny⟦/9⟧ nếu chọn \"Chủ đề Hải Tặc\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -545,7 +545,7 @@
 },
 "765781a7cc": {
 "src": "I feel responsible for the health of this whole community... it's kind of stressful. It's a pretty small community, and I'm fortunate to be able to build a good relationship with my patients.",
-"vi": "Anh cảm thấy mình gánh trách nhiệm với sức khỏe của cả thị trấn này... nhiều lúc cũng áp lực lắm. Thị trấn nhỏ thôi, nên anh may mắn gắn bó được thân tình với từng bệnh nhân của mình.",
+"vi": "Anh cảm thấy có trách nhiệm với sức khỏe của toàn cộng đồng này... cũng khá nhiều áp lực. Đây là một cộng đồng nhỏ, và anh thật may mắn khi có thể xây dựng được mối quan hệ tốt với những bệnh nhân của mình.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -555,7 +555,7 @@
 },
 "7657b40f30": {
 "src": "I oughta take up fishin', seein' as how close the river is.",
-"vi": "Cô nên tập đi câu cá mới được, nhà ngay sát bờ sông thế này mà.",
+"vi": "Cô nên tập câu cá, khi mà dòng sông ở gần đến thế này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -565,7 +565,7 @@
 },
 "765b79434a": {
 "src": "⟦1⟧Jukebox Ring⟦/1⟧",
-"vi": "⟦1⟧Nhẫn Jukebox⟦/1⟧",
+"vi": "⟦1⟧Nhẫn Hộp Nhạc⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -586,7 +586,7 @@
 },
 "7661b351ed": {
 "src": "Tap-to-move & Joystick & Buttons",
-"vi": "Chạm Di Chuyển & Cần Điều Khiển & Nút Bấm",
+"vi": "Chạm-để-di-chuyển & Cần-điều-khiển & Nút-bấm",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -616,7 +616,7 @@
 },
 "7667304938": {
 "src": "A fully-grown and unharvested ⟦1⟧flower⟦/1⟧ within 5 tiles of a Bee House (including those grown in ⟦2⟧Garden Pot⟦/2⟧s) will cause it to produce flower honey, which always sells for more than flowerless Wild Honey. Flowers that are normally foraged (⟦3⟧i.e.,⟦/3⟧ ⟦4⟧Crocus⟦/4⟧ and ⟦5⟧Sweet Pea⟦/5⟧) do not affect the honey. Additionally, a ⟦6⟧Dandelion⟦/6⟧ or ⟦7⟧Daffodil⟦/7⟧ will not affect the honey as these items are classified as ⟦8⟧forage⟦/8⟧ rather than flowers.",
-"vi": "Một bông ⟦1⟧hoa⟦/1⟧ đã trưởng thành hoàn toàn và chưa thu hoạch nằm trong phạm vi 5 ô tính từ Nhà Ong (kể cả hoa trồng trong ⟦2⟧Chậu Trồng Cây⟦/2⟧) sẽ khiến Nhà Ong tạo ra Mật Ong hoa, luôn có giá bán cao hơn Mật Ong Dại không có hoa. Những loài hoa vốn thu được qua hái lượm (⟦3⟧tức là⟦/3⟧ ⟦4⟧Nghệ Tây⟦/4⟧ và ⟦5⟧Đậu Ngọt⟦/5⟧) không ảnh hưởng đến Mật Ong. Ngoài ra, ⟦6⟧Bồ Công Anh⟦/6⟧ và ⟦7⟧Hoa Thủy Tiên⟦/7⟧ cũng không ảnh hưởng đến Mật Ong vì chúng được xếp vào nhóm ⟦8⟧vật phẩm hái lượm⟦/8⟧ thay vì hoa.",
+"vi": "Một bông ⟦1⟧hoa⟦/1⟧ đã trưởng thành hoàn toàn và chưa thu hoạch nằm trong phạm vi 5 ô tính từ Nhà Ong (kể cả hoa trồng trong ⟦2⟧Chậu Cây⟦/2⟧) sẽ khiến Nhà Ong tạo ra Mật Ong hoa, luôn có giá bán cao hơn Mật Ong Dại không có hoa. Những loài hoa vốn thu được qua hái lượm (⟦3⟧tức là⟦/3⟧ ⟦4⟧Nghệ Tây⟦/4⟧ và ⟦5⟧Đậu Hoa⟦/5⟧) không ảnh hưởng đến Mật Ong. Ngoài ra, ⟦6⟧Bồ Công Anh⟦/6⟧ và ⟦7⟧Thủy Tiên⟦/7⟧ cũng không ảnh hưởng đến Mật Ong vì chúng được xếp vào nhóm ⟦8⟧vật phẩm hái lượm⟦/8⟧ thay vì hoa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -636,7 +636,7 @@
 },
 "76725cf088": {
 "src": "⟦1⟧Challenge Bait⟦/1⟧",
-"vi": "⟦1⟧Mồi Câu Thử Thách⟦/1⟧",
+"vi": "⟦1⟧Mồi Thử Thách⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -647,7 +647,7 @@
 },
 "7672e5c716": {
 "src": "⟦1⟧Skeleton Mages⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found in ⟦3⟧the Mines⟦/3⟧ or after activating the ⟦4⟧Shrine of Challenge⟦/4⟧ or during the ⟦5⟧Danger In The Deep⟦/5⟧ quest. They can also be found in the ⟦6⟧Quarry Mine⟦/6⟧ at any time. 50 Skeletons (any type) need to be killed for the ⟦7⟧Monster Eradication Goal⟦/7⟧ at the ⟦8⟧Adventurer's Guild⟦/8⟧.",
-"vi": "⟦1⟧Pháp Sư Xương⟦/1⟧ là một loài ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Mỏ⟦/3⟧, hoặc sau khi kích hoạt ⟦4⟧Đền Thử Thách⟦/4⟧, hoặc trong thời gian làm nhiệm vụ ⟦5⟧Hiểm Nguy Dưới Lòng Đất⟦/5⟧. Chúng cũng xuất hiện trong ⟦6⟧Mỏ Bãi Đá⟦/6⟧ vào bất cứ lúc nào. Cần tiêu diệt 50 Xương Khô (bất kỳ loại nào) để hoàn thành ⟦7⟧Mục tiêu Tiêu diệt Quái vật⟦/7⟧ tại ⟦8⟧Hội Thám Hiểm⟦/8⟧.",
+"vi": "⟦1⟧Pháp Sư Xương⟦/1⟧ là một loài ⟦2⟧quái vật⟦/2⟧ xuất hiện trong ⟦3⟧Hầm Mỏ⟦/3⟧, hoặc sau khi kích hoạt ⟦4⟧Đền Thử Thách⟦/4⟧, hoặc trong thời gian làm nhiệm vụ ⟦5⟧Nguy Hiểm Trong Vực Sâu⟦/5⟧. Chúng cũng xuất hiện trong ⟦6⟧Mỏ Bãi Đá⟦/6⟧ vào bất cứ lúc nào. Cần tiêu diệt 50 Xương Khô (bất kỳ loại nào) để hoàn thành ⟦7⟧Mục tiêu Tiêu diệt Quái vật⟦/7⟧ tại ⟦8⟧Hội Thám Hiểm⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -709,7 +709,7 @@
 },
 "767fede63c": {
 "src": "I saw a snow rabbit early this morning! They're rare, aren't they?",
-"vi": "Sáng sớm nay em vừa thấy một con thỏ tuyết! Chúng hiếm lắm, đúng không?",
+"vi": "Sáng sớm nay chị vừa thấy một con thỏ tuyết! Chúng hiếm lắm, đúng không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -741,7 +741,7 @@
 },
 "7682c1ae6a": {
 "src": "Sweet Gem Berry is not used in any recipes.",
-"vi": "Quả Ngọc Ngọt không được dùng trong bất kỳ công thức nào.",
+"vi": "Dâu Ngọc Ngọt Ngào không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -803,7 +803,7 @@
 },
 "768d176d17": {
 "src": "Pale Broth is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Nước Hầm Nhạt không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Nước Cốt Nhạt không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -824,7 +824,7 @@
 },
 "768f0ce84f": {
 "src": "The Morel is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧ ⟦3⟧Morel Shirt⟦/3⟧. It can be used in ⟦4⟧dyeing⟦/4⟧, serving as an orange dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Nấm Morel được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Nấm Morel⟦/3⟧. Nó cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧ như thuốc nhuộm cam tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Nấm Morel được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Nấm Bụng Dê⟦/3⟧. Nó cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧ như thuốc nhuộm cam tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -944,7 +944,7 @@
 },
 "76b581a11f": {
 "src": "Pale Broth is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧White Gi⟦/2⟧.  ⟦3/⟧",
-"vi": "Nước Hầm Nhạt được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Võ Phục Trắng⟦/2⟧. ⟦3/⟧",
+"vi": "Nước Cốt Nhạt được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Võ Phục Trắng⟦/2⟧. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -994,7 +994,7 @@
 },
 "76be4f9a1b": {
 "src": "The following items are available as soon as the Fish Shop is open: ⟦1⟧Trout Soup⟦/1⟧, ⟦2⟧Targeted Bait⟦/2⟧, ⟦3⟧Bamboo Pole⟦/3⟧, ⟦4⟧Training Rod⟦/4⟧, ⟦5⟧Small Fish Tank⟦/5⟧, ⟦6⟧Large Fish Tank⟦/6⟧, ⟦7⟧Hanging Fish⟦/7⟧, and ⟦8⟧Fisher Double Bed⟦/8⟧.",
-"vi": "Các mặt hàng sau có sẵn ngay khi Hàng Cá mở cửa: ⟦1⟧Súp Cá Hồi⟦/1⟧, ⟦2⟧Mồi Chuyên Dụng⟦/2⟧, ⟦3⟧Cần Câu Trúc⟦/3⟧, ⟦4⟧Cần Câu Tập⟦/4⟧, ⟦5⟧Bể Cá Nhỏ⟦/5⟧, ⟦6⟧Bể Cá Lớn⟦/6⟧, ⟦7⟧Cá Treo Tường⟦/7⟧ và ⟦8⟧Giường Đôi Ngư Dân⟦/8⟧.",
+"vi": "Các mặt hàng sau có sẵn ngay khi Hàng Cá mở cửa: ⟦1⟧Súp Cá Hồi⟦/1⟧, ⟦2⟧Mồi Chuyên Dụng⟦/2⟧, ⟦3⟧Cần Trúc⟦/3⟧, ⟦4⟧Cần Câu Tập Sự⟦/4⟧, ⟦5⟧Bể Cá Nhỏ⟦/5⟧, ⟦6⟧Bể Cá Lớn⟦/6⟧, ⟦7⟧Cá Treo Tường⟦/7⟧ và ⟦8⟧Giường Đôi Ngư Dân⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1004,7 +1004,7 @@
 },
 "76c469b51e": {
 "src": "Fifty Salmonberries are an option in the ⟦1/⟧.",
-"vi": "50 quả Mâm Xôi là một lựa chọn trong ⟦1/⟧.",
+"vi": "50 quả Quả Ngấy là một lựa chọn trong ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1014,7 +1014,7 @@
 },
 "76c5727bbb": {
 "src": "|⟦1⟧Joja Cola⟦/1⟧",
-"vi": "|⟦1⟧Nước Ngọt Joja⟦/1⟧",
+"vi": "|⟦1⟧Joja Cola⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1054,7 +1054,7 @@
 },
 "76cafe3ba3": {
 "src": "The ⟦1⟧Pirate Rug⟦/1⟧ is a decorative piece of ⟦2⟧furniture⟦/2⟧. It is obtained by finishing ⟦3⟧Penny⟦/3⟧'s ⟦4⟧14-Heart⟦/4⟧ event (and choosing the Pirate Theme option).",
-"vi": "⟦1⟧Thảm Hải Tặc⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí, nhận được sau khi hoàn thành sự kiện ⟦4⟧14 Tim⟦/4⟧ của ⟦3⟧Penny⟦/3⟧ (và chọn chủ đề Hải Tặc).",
+"vi": "⟦1⟧Thảm Cướp Biển⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ trang trí, nhận được sau khi hoàn thành sự kiện ⟦4⟧14 Tim⟦/4⟧ của ⟦3⟧Penny⟦/3⟧ (và chọn chủ đề Hải Tặc).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1064,7 +1064,7 @@
 },
 "76cca29ada": {
 "src": "The ⟦1⟧Luau Skirt⟦/1⟧ is a pants item that can be purchased from the ⟦2⟧Island Trader⟦/2⟧ for 50 ⟦3⟧Taro Root⟦/3⟧s. It is one of only two pants items that cannot be ⟦4⟧tailored⟦/4⟧. It also cannot be ⟦5⟧dyed⟦/5⟧.",
-"vi": "⟦1⟧Váy Tiệc Luau⟦/1⟧ là một món trang phục phần dưới có thể mua tại ⟦2⟧Thương Nhân Đảo⟦/2⟧ với giá 50 ⟦3⟧Khoai Môn⟦/3⟧. Đây là một trong hai món trang phục phần dưới duy nhất không thể ⟦4⟧may vá⟦/4⟧, và cũng không thể ⟦5⟧nhuộm màu⟦/5⟧.",
+"vi": "⟦1⟧Váy Tiệc Bãi Biển⟦/1⟧ là một món trang phục phần dưới có thể mua tại ⟦2⟧Thương Nhân Đảo⟦/2⟧ với giá 50 ⟦3⟧Khoai Môn⟦/3⟧. Đây là một trong hai món trang phục phần dưới duy nhất không thể ⟦4⟧may vá⟦/4⟧, và cũng không thể ⟦5⟧nhuộm màu⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1084,7 +1084,7 @@
 },
 "76d067c48c": {
 "src": "⟦1⟧Ancient Fruit Wine⟦/1⟧ • ⟦2⟧Angler⟦/2⟧ • ⟦3⟧Apple Wine⟦/3⟧ • ⟦4⟧Artichoke⟦/4⟧ • ⟦5⟧Banana Wine⟦/5⟧ • ⟦6⟧Beer⟦/6⟧ • ⟦7⟧Blobfish⟦/7⟧ • ⟦8⟧Cactus Fruit Wine⟦/8⟧ • ⟦9⟧Catfish⟦/9⟧ • ⟦10⟧Cauliflower⟦/10⟧ • ⟦11⟧Chanterelle⟦/11⟧ • ⟦12⟧Cheese⟦/12⟧ • ⟦13⟧Cherry Wine⟦/13⟧ • ⟦14⟧Coconut Wine⟦/14⟧ • ⟦15⟧Cranberries Wine⟦/15⟧ • ⟦16⟧Crimsonfish⟦/16⟧ • ⟦17⟧Crystal Fruit Wine⟦/17⟧ • ⟦18⟧Fairy Rose⟦/18⟧ • ⟦19⟧Glacierfish⟦/19⟧ • ⟦20⟧Glacierfish Jr.⟦/20⟧ • ⟦21⟧Goat Cheese⟦/21⟧ • ⟦22⟧Goat Milk⟦/22⟧ • ⟦23⟧Golden Egg⟦/23⟧ • ⟦24⟧Grape Wine⟦/24⟧ • ⟦25⟧Ice Pip⟦/25⟧ • ⟦26⟧Large Goat Milk⟦/26⟧ • ⟦27⟧Large Milk⟦/27⟧ • ⟦28⟧Lava Eel⟦/28⟧ • ⟦29⟧Legend⟦/29⟧ • ⟦30⟧Legend II⟦/30⟧ • ⟦31⟧Magma Cap⟦/31⟧ • ⟦32⟧Mango Wine⟦/32⟧ • ⟦33⟧Mayonnaise⟦/33⟧ • ⟦34⟧Mead⟦/34⟧ • ⟦35⟧Melon⟦/35⟧ • ⟦36⟧Melon Wine⟦/36⟧ • ⟦37⟧Ms. Angler⟦/37⟧ • ⟦38⟧Mutant Carp⟦/38⟧ • ⟦39⟧Orange Wine⟦/39⟧ • ⟦40⟧Ostrich Egg⟦/40⟧ • ⟦41⟧Pale Ale⟦/41⟧ • ⟦42⟧Peach Wine⟦/42⟧ • ⟦43⟧Pineapple⟦/43⟧ • ⟦44⟧Pineapple Wine⟦/44⟧ • ⟦45⟧Pomegranate Wine⟦/45⟧ • ⟦46⟧Powdermelon Wine⟦/46⟧ • ⟦47⟧Purple Mushroom⟦/47⟧ • ⟦48⟧Radioactive Carp⟦/48⟧  • ⟦49⟧Red Cabbage⟦/49⟧ • ⟦50⟧Rhubarb Wine⟦/50⟧ • ⟦51⟧Smoked Angler⟦/51⟧ • ⟦52⟧Smoked Blobfish⟦/52⟧ • ⟦53⟧Smoked Blue Discus⟦/53⟧ • ⟦54⟧Smoked Catfish⟦/54⟧ • ⟦55⟧Smoked Crimsonfish⟦/55⟧ • ⟦56⟧Smoked Dorado⟦/56⟧ • ⟦57⟧Smoked Eel⟦/57⟧ • ⟦58⟧Smoked Flounder⟦/58⟧ • ⟦59⟧Smoked Glacierfish⟦/59⟧ • ⟦60⟧Smoked Glacierfish Jr.⟦/60⟧ • ⟦61⟧Smoked Halibut⟦/61⟧ • ⟦62⟧Smoked Ice Pip⟦/62⟧ • ⟦63⟧Smoked Largemouth Bass⟦/63⟧ • ⟦64⟧Smoked Lava Eel⟦/64⟧ • ⟦65⟧Smoked Legend⟦/65⟧ • ⟦66⟧Smoked Legend II⟦/66⟧ • ⟦67⟧Smoked Lingcod⟦/67⟧ • ⟦68⟧Smoked Lionfish⟦/68⟧ • ⟦69⟧Smoked Midnight Carp⟦/69⟧ • ⟦70⟧Smoked Midnight Squid⟦/70⟧ • ⟦71⟧Smoked Ms. Angler⟦/71⟧ • ⟦72⟧Smoked Mutant Carp⟦/72⟧ • ⟦73⟧Smoked Octopus⟦/73⟧ • ⟦74⟧Smoked Pike⟦/74⟧ • ⟦75⟧Smoked Radioactive Carp⟦/75⟧ • ⟦76⟧Smoked Slimejack⟦/76⟧ • ⟦77⟧Smoked Son of Crimsonfish⟦/77⟧ • ⟦78⟧Smoked Spook Fish⟦/78⟧ • ⟦79⟧Smoked Squid⟦/79⟧ • ⟦80⟧Smoked Stingray⟦/80⟧ • ⟦81⟧Smoked Stonefish⟦/81⟧ • ⟦82⟧Smoked Sturgeon⟦/82⟧ • ⟦83⟧Smoked Super Cucumber⟦/83⟧ • ⟦84⟧Smoked Tiger Trout⟦/84⟧ • ⟦85⟧Smoked Tuna⟦/85⟧ • ⟦86⟧Smoked Void Salmon⟦/86⟧ • ⟦87⟧Smoked Walleye⟦/87⟧ • ⟦88⟧Son of Crimsonfish⟦/88⟧ • ⟦89⟧Spice Berry Wine⟦/89⟧ • ⟦90⟧Spook Fish⟦/90⟧ • ⟦91⟧Starfruit⟦/91⟧ • ⟦92⟧Starfruit Wine⟦/92⟧ • ⟦93⟧Stingray⟦/93⟧ • ⟦94⟧Strawberry Wine⟦/94⟧ • ⟦95⟧Sturgeon⟦/95⟧ • ⟦96⟧Super Cucumber⟦/96⟧ • ⟦97⟧Truffle⟦/97⟧ • ⟦98⟧Wild Plum Wine⟦/98⟧ • ⟦99⟧Wine (from Traveling Cart)⟦/99⟧ • ⟦100⟧Yam⟦/100⟧",
-"vi": "⟦1⟧Rượu Trái Cây Cổ Đại⟦/1⟧ • ⟦2⟧Cá Cần Câu⟦/2⟧ • ⟦3⟧Rượu Táo⟦/3⟧ • ⟦4⟧Atisô⟦/4⟧ • ⟦5⟧Rượu Chuối⟦/5⟧ • ⟦6⟧Bia⟦/6⟧ • ⟦7⟧Cá Blob⟦/7⟧ • ⟦8⟧Rượu Quả Xương Rồng⟦/8⟧ • ⟦9⟧Cá Trê⟦/9⟧ • ⟦10⟧Bông Cải Trắng⟦/10⟧ • ⟦11⟧Nấm Chanterelle⟦/11⟧ • ⟦12⟧Phô Mai⟦/12⟧ • ⟦13⟧Rượu Anh Đào⟦/13⟧ • ⟦14⟧Rượu Dừa⟦/14⟧ • ⟦15⟧Rượu Nam Việt Quất⟦/15⟧ • ⟦16⟧Cá Đỏ Thẫm⟦/16⟧ • ⟦17⟧Rượu Trái Pha Lê⟦/17⟧ • ⟦18⟧Hoa Hồng Tiên⟦/18⟧ • ⟦19⟧Cá Băng⟦/19⟧ • ⟦20⟧Cá Băng Con⟦/20⟧ • ⟦21⟧Phô Mai Dê⟦/21⟧ • ⟦22⟧Sữa Dê⟦/22⟧ • ⟦23⟧Trứng Vàng⟦/23⟧ • ⟦24⟧Rượu Nho⟦/24⟧ • ⟦25⟧Cá Băng Nhỏ⟦/25⟧ • ⟦26⟧Sữa Dê Lớn⟦/26⟧ • ⟦27⟧Sữa Lớn⟦/27⟧ • ⟦28⟧Lươn Dung Nham⟦/28⟧ • ⟦29⟧Cá Huyền Thoại⟦/29⟧ • ⟦30⟧Cá Huyền Thoại II⟦/30⟧ • ⟦31⟧Nấm Dung Nham⟦/31⟧ • ⟦32⟧Rượu Xoài⟦/32⟧ • ⟦33⟧Sốt Mayonnaise⟦/33⟧ • ⟦34⟧Rượu Mật⟦/34⟧ • ⟦35⟧Dưa Hấu⟦/35⟧ • ⟦36⟧Rượu Dưa Hấu⟦/36⟧ • ⟦37⟧Cá Nàng Câu⟦/37⟧ • ⟦38⟧Cá Chép Đột Biến⟦/38⟧ • ⟦39⟧Rượu Cam⟦/39⟧ • ⟦40⟧Trứng Đà Điểu⟦/40⟧ • ⟦41⟧Bia Nhạt⟦/41⟧ • ⟦42⟧Rượu Đào⟦/42⟧ • ⟦43⟧Quả Dứa⟦/43⟧ • ⟦44⟧Rượu Quả Dứa⟦/44⟧ • ⟦45⟧Rượu Lựu⟦/45⟧ • ⟦46⟧Rượu Dưa Phấn⟦/46⟧ • ⟦47⟧Nấm Tím⟦/47⟧ • ⟦48⟧Cá Chép Phóng Xạ⟦/48⟧ • ⟦49⟧Bắp Cải Đỏ⟦/49⟧ • ⟦50⟧Rượu Đại Hoàng⟦/50⟧ • ⟦51⟧Cá Cần Câu Hun Khói⟦/51⟧ • ⟦52⟧Cá Blob Hun Khói⟦/52⟧ • ⟦53⟧Cá Đĩa Xanh Hun Khói⟦/53⟧ • ⟦54⟧Cá Trê Hun Khói⟦/54⟧ • ⟦55⟧Cá Đỏ Thẫm Hun Khói⟦/55⟧ • ⟦56⟧Cá Dorado Hun Khói⟦/56⟧ • ⟦57⟧Cá Chình Hun Khói⟦/57⟧ • ⟦58⟧Cá Bơn Hun Khói⟦/58⟧ • ⟦59⟧Cá Băng Hun Khói⟦/59⟧ • ⟦60⟧Cá Băng Con Hun Khói⟦/60⟧ • ⟦61⟧Cá Bơn Hun Khói⟦/61⟧ • ⟦62⟧Cá Băng Hun Khói⟦/62⟧ • ⟦63⟧Cá Bass Miệng Lớn Hun Khói⟦/63⟧ • ⟦64⟧Lươn Dung Nham Hun Khói⟦/64⟧ • ⟦65⟧Cá Huyền Thoại Hun Khói⟦/65⟧ • ⟦66⟧Cá Huyền Thoại II Hun Khói⟦/66⟧ • ⟦67⟧Cá Lingcod Hun Khói⟦/67⟧ • ⟦68⟧Cá Sư Tử Hun Khói⟦/68⟧ • ⟦69⟧Cá Chép Nửa Đêm Hun Khói⟦/69⟧ • ⟦70⟧Mực Nửa Đêm Hun Khói⟦/70⟧ • ⟦71⟧Cá Nàng Câu Hun Khói⟦/71⟧ • ⟦72⟧Cá Chép Đột Biến Hun Khói⟦/72⟧ • ⟦73⟧Bạch Tuộc Hun Khói⟦/73⟧ • ⟦74⟧Cá Chó Hun Khói⟦/74⟧ • ⟦75⟧Cá Chép Phóng Xạ Hun Khói⟦/75⟧ • ⟦76⟧Cá Slime Hun Khói⟦/76⟧ • ⟦77⟧Con Trai Của Cá Đỏ Thẫm Hun Khói⟦/77⟧ • ⟦78⟧Cá Ma Hun Khói⟦/78⟧ • ⟦79⟧Mực Ống Hun Khói⟦/79⟧ • ⟦80⟧Cá Đuối Gai Hun Khói⟦/80⟧ • ⟦81⟧Cá Đá Hun Khói⟦/81⟧ • ⟦82⟧Cá Tầm Hun Khói⟦/82⟧ • ⟦83⟧Dưa Chuột Siêu Cấp Hun Khói⟦/83⟧ • ⟦84⟧Cá Hồi Hổ Hun Khói⟦/84⟧ • ⟦85⟧Cá Ngừ Hun Khói⟦/85⟧ • ⟦86⟧Cá Hồi Hư Không Hun Khói⟦/86⟧ • ⟦87⟧Cá Walleye Hun Khói⟦/87⟧ • ⟦88⟧Con Trai Của Cá Đỏ Thẫm⟦/88⟧ • ⟦89⟧Rượu Quả Gia Vị⟦/89⟧ • ⟦90⟧Cá Ma Quái⟦/90⟧ • ⟦91⟧Khế Sao⟦/91⟧ • ⟦92⟧Rượu Khế Sao⟦/92⟧ • ⟦93⟧Cá Đuối Gai⟦/93⟧ • ⟦94⟧Rượu Dâu Tây⟦/94⟧ • ⟦95⟧Cá Tầm⟦/95⟧ • ⟦96⟧Hải Sâm Siêu Cấp⟦/96⟧ • ⟦97⟧Nấm Truffle⟦/97⟧ • ⟦98⟧Rượu Mận Dại⟦/98⟧ • ⟦99⟧Rượu (từ Xe Hàng Lưu Động)⟦/99⟧ • ⟦100⟧Khoai Mỡ⟦/100⟧",
+"vi": "⟦1⟧Rượu Trái Cây Cổ Đại⟦/1⟧ • ⟦2⟧Cá Lồng Đèn⟦/2⟧ • ⟦3⟧Rượu Táo⟦/3⟧ • ⟦4⟧Ác-ti-sô⟦/4⟧ • ⟦5⟧Rượu Chuối⟦/5⟧ • ⟦6⟧Bia⟦/6⟧ • ⟦7⟧Cá Giọt Nước⟦/7⟧ • ⟦8⟧Rượu Quả Xương Rồng⟦/8⟧ • ⟦9⟧Cá Trê⟦/9⟧ • ⟦10⟧Súp-lơ⟦/10⟧ • ⟦11⟧Nấm Mồng Gà⟦/11⟧ • ⟦12⟧Pho-mát⟦/12⟧ • ⟦13⟧Rượu Anh Đào⟦/13⟧ • ⟦14⟧Rượu Dừa⟦/14⟧ • ⟦15⟧Rượu Nam Việt Quất⟦/15⟧ • ⟦16⟧Cá Phi Hồng⟦/16⟧ • ⟦17⟧Rượu Trái Pha Lê⟦/17⟧ • ⟦18⟧Hoa Hồng Tiên⟦/18⟧ • ⟦19⟧Cá Băng Hà⟦/19⟧ • ⟦20⟧Cá Băng Hà Con⟦/20⟧ • ⟦21⟧Pho-mát Sữa Dê⟦/21⟧ • ⟦22⟧Sữa Dê⟦/22⟧ • ⟦23⟧Trứng Vàng⟦/23⟧ • ⟦24⟧Rượu Nho⟦/24⟧ • ⟦25⟧Cá Băng⟦/25⟧ • ⟦26⟧Sữa Dê Lớn⟦/26⟧ • ⟦27⟧Sữa Lớn⟦/27⟧ • ⟦28⟧Lươn Dung Nham⟦/28⟧ • ⟦29⟧Huyền Thoại⟦/29⟧ • ⟦30⟧Huyền Thoại Đệ Nhị⟦/30⟧ • ⟦31⟧Nấm Dung Nham⟦/31⟧ • ⟦32⟧Rượu Xoài⟦/32⟧ • ⟦33⟧Sốt Mayonnaise⟦/33⟧ • ⟦34⟧Rượu Mật⟦/34⟧ • ⟦35⟧Dưa⟦/35⟧ • ⟦36⟧Rượu Dưa Hấu⟦/36⟧ • ⟦37⟧Cô Nàng Lồng Đèn⟦/37⟧ • ⟦38⟧Cá Chép Biến Dị⟦/38⟧ • ⟦39⟧Rượu Cam⟦/39⟧ • ⟦40⟧Trứng Đà Điểu⟦/40⟧ • ⟦41⟧Bia Nhẹ⟦/41⟧ • ⟦42⟧Rượu Đào⟦/42⟧ • ⟦43⟧Quả Dứa⟦/43⟧ • ⟦44⟧Rượu Quả Dứa⟦/44⟧ • ⟦45⟧Rượu Lựu⟦/45⟧ • ⟦46⟧Rượu Dưa Phấn⟦/46⟧ • ⟦47⟧Nấm Tím⟦/47⟧ • ⟦48⟧Cá Chép Phóng Xạ⟦/48⟧ • ⟦49⟧Cải Bắp Đỏ⟦/49⟧ • ⟦50⟧Rượu Đại Hoàng⟦/50⟧ • ⟦51⟧Cá Cần Câu Hun Khói⟦/51⟧ • ⟦52⟧Cá Blob Hun Khói⟦/52⟧ • ⟦53⟧Cá Đĩa Xanh Hun Khói⟦/53⟧ • ⟦54⟧Cá Trê Hun Khói⟦/54⟧ • ⟦55⟧Cá Đỏ Thẫm Hun Khói⟦/55⟧ • ⟦56⟧Cá Dorado Hun Khói⟦/56⟧ • ⟦57⟧Cá Chình Hun Khói⟦/57⟧ • ⟦58⟧Cá Bơn Hun Khói⟦/58⟧ • ⟦59⟧Cá Băng Hun Khói⟦/59⟧ • ⟦60⟧Cá Băng Con Hun Khói⟦/60⟧ • ⟦61⟧Cá Bơn Hun Khói⟦/61⟧ • ⟦62⟧Cá Băng Hun Khói⟦/62⟧ • ⟦63⟧Cá Bass Miệng Lớn Hun Khói⟦/63⟧ • ⟦64⟧Lươn Dung Nham Hun Khói⟦/64⟧ • ⟦65⟧Cá Huyền Thoại Hun Khói⟦/65⟧ • ⟦66⟧Cá Huyền Thoại II Hun Khói⟦/66⟧ • ⟦67⟧Cá Tuyết Trâu Hun Khói⟦/67⟧ • ⟦68⟧Cá Sư Tử Hun Khói⟦/68⟧ • ⟦69⟧Cá Chép Nửa Đêm Hun Khói⟦/69⟧ • ⟦70⟧Mực Nửa Đêm Hun Khói⟦/70⟧ • ⟦71⟧Cá Nàng Câu Hun Khói⟦/71⟧ • ⟦72⟧Cá Chép Đột Biến Hun Khói⟦/72⟧ • ⟦73⟧Bạch Tuộc Hun Khói⟦/73⟧ • ⟦74⟧Cá Chó Hun Khói⟦/74⟧ • ⟦75⟧Cá Chép Phóng Xạ Hun Khói⟦/75⟧ • ⟦76⟧Cá Nhờn Hun Khói⟦/76⟧ • ⟦77⟧Con Trai Của Cá Đỏ Thẫm Hun Khói⟦/77⟧ • ⟦78⟧Cá Ma Hun Khói⟦/78⟧ • ⟦79⟧Mực Ống Hun Khói⟦/79⟧ • ⟦80⟧Cá Đuối Gai Hun Khói⟦/80⟧ • ⟦81⟧Cá Đá Hun Khói⟦/81⟧ • ⟦82⟧Cá Tầm Hun Khói⟦/82⟧ • ⟦83⟧Dưa Chuột Siêu Cấp Hun Khói⟦/83⟧ • ⟦84⟧Cá Hồi Hổ Hun Khói⟦/84⟧ • ⟦85⟧Cá Ngừ Hun Khói⟦/85⟧ • ⟦86⟧Cá Hồi Hư Không Hun Khói⟦/86⟧ • ⟦87⟧Cá Walleye Hun Khói⟦/87⟧ • ⟦88⟧Quý Tử Cá Phi Hồng⟦/88⟧ • ⟦89⟧Rượu Quả Gia Vị⟦/89⟧ • ⟦90⟧Cá Ma Quái⟦/90⟧ • ⟦91⟧Khế⟦/91⟧ • ⟦92⟧Rượu Khế Sao⟦/92⟧ • ⟦93⟧Cá Đuối Gai⟦/93⟧ • ⟦94⟧Rượu Dâu Tây⟦/94⟧ • ⟦95⟧Cá Tầm⟦/95⟧ • ⟦96⟧Siêu Hải Sâm⟦/96⟧ • ⟦97⟧Nấm Cục⟦/97⟧ • ⟦98⟧Rượu Mận Dại⟦/98⟧ • ⟦99⟧Rượu (từ Xe Hàng Lưu Động)⟦/99⟧ • ⟦100⟧Khoai Lang⟦/100⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1114,7 +1114,7 @@
 },
 "76d51f3671": {
 "src": "If you ever find any interesting looking driftwood, I could use it. It would be special that you gave it to me.",
-"vi": "Nếu anh/chị tình cờ nhặt được khúc gỗ trôi nào hay hay, em dùng được đấy. Anh/Chị cho thì còn ý nghĩa nữa.",
+"vi": "Nếu em tìm được miếng gỗ trôi dạt nào có hình dáng thú vị, chị có thể dùng nó. Sẽ thật đặc biệt nếu em tặng nó cho chị.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1166,7 +1166,7 @@
 },
 "76d94512d6": {
 "src": "⟦1⟧Albacore⟦/1⟧⟦2/⟧⟦3⟧Anchovy⟦/3⟧⟦4/⟧⟦5⟧Eel⟦/5⟧⟦6/⟧⟦7⟧Halibut⟦/7⟧⟦8/⟧⟦9⟧Pufferfish⟦/9⟧⟦10/⟧⟦11⟧Red Mullet⟦/11⟧⟦12/⟧⟦13⟧Red Snapper⟦/13⟧⟦14/⟧⟦15⟧Sardine⟦/15⟧⟦16/⟧⟦17⟧Sea Cucumber⟦/17⟧⟦18/⟧⟦19⟧Tilapia⟦/19⟧⟦20/⟧⟦21⟧Tuna⟦/21⟧",
-"vi": "⟦1⟧Cá Ngừ Trắng⟦/1⟧⟦2/⟧⟦3⟧Cá Cơm⟦/3⟧⟦4/⟧⟦5⟧Cá Chình⟦/5⟧⟦6/⟧⟦7⟧Cá Bơn Lớn⟦/7⟧⟦8/⟧⟦9⟧Cá Nóc⟦/9⟧⟦10/⟧⟦11⟧Cá Đối Đỏ⟦/11⟧⟦12/⟧⟦13⟧Cá Hồng Đỏ⟦/13⟧⟦14/⟧⟦15⟧Cá Mòi⟦/15⟧⟦16/⟧⟦17⟧Hải Sâm⟦/17⟧⟦18/⟧⟦19⟧Cá Rô Phi⟦/19⟧⟦20/⟧⟦21⟧Cá Ngừ⟦/21⟧",
+"vi": "⟦1⟧Cá Ngừ Trắng⟦/1⟧⟦2/⟧⟦3⟧Cá Cơm⟦/3⟧⟦4/⟧⟦5⟧Lươn⟦/5⟧⟦6/⟧⟦7⟧Cá Bơn Lưỡi Ngựa⟦/7⟧⟦8/⟧⟦9⟧Cá Nóc⟦/9⟧⟦10/⟧⟦11⟧Cá Phèn⟦/11⟧⟦12/⟧⟦13⟧Cá Hồng⟦/13⟧⟦14/⟧⟦15⟧Cá Mòi⟦/15⟧⟦16/⟧⟦17⟧Hải Sâm⟦/17⟧⟦18/⟧⟦19⟧Cá Rô Phi⟦/19⟧⟦20/⟧⟦21⟧Cá Ngừ⟦/21⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1186,7 +1186,7 @@
 },
 "76d96d31f6": {
 "src": "When using pressure nozzles on ⟦1⟧Iridium Sprinkler⟦/1⟧s, it is possible to automatically water the entire ⟦2⟧greenhouse⟦/2⟧ while leaving only a single tile unplanted.",
-"vi": "Khi gắn Đầu Phun Áp Lực cho các ⟦1⟧Béc Tưới Iridium⟦/1⟧, có thể tưới tự động toàn bộ ⟦2⟧Nhà Kính⟦/2⟧ mà chỉ mất duy nhất một ô đất trồng.",
+"vi": "Khi gắn Đầu Phun Áp Lực cho các ⟦1⟧Vòi Tưới Cây Iridium⟦/1⟧, có thể tưới tự động toàn bộ ⟦2⟧Nhà Kính⟦/2⟧ mà chỉ mất duy nhất một ô đất trồng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1326,7 +1326,7 @@
 },
 "76ea7f2043": {
 "src": "See? [Player] agrees with me.",
-"vi": "Thấy chưa? [Tên người chơi] cũng đồng ý với chú.",
+"vi": "Thấy chưa? [Tên người chơi] cũng đồng tình với anh.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1346,7 +1346,7 @@
 },
 "76ee026f9b": {
 "src": "You know, there's some great fishing on this island. From what I know, many of the fish enjoy nibbling on ancient bones...",
-"vi": "Cháu có thể tận hưởng thú vui câu cá tuyệt vời trên hòn đảo này. Theo những gì ta biết, rất nhiều loài cá thích gặm nhấm những mảnh xương cổ...",
+"vi": "Cậu/Cô biết không, hòn đảo này câu cá thích lắm. Theo những gì tôi biết, nhiều loài cá ở đây khoái rỉa xương cổ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1436,7 +1436,7 @@
 },
 "76fef7e90b": {
 "src": "Plum Pudding is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Bánh Pudding Mận không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Bánh Mận không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

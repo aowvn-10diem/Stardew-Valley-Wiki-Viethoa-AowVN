@@ -21,7 +21,7 @@
 },
 "300841d144": {
 "src": "I'm so happy to see some greenery after that long white winter.",
-"vi": "Em mừng quá khi thấy màu xanh trở lại sau cái đông trắng dài đằng đẵng.",
+"vi": "Em rất vui khi thấy một số cây xanh đã trở lại sau mùa đông vừa rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -63,7 +63,7 @@
 },
 "300b471c1b": {
 "src": "⟦1⟧Fish Shop⟦/1⟧ • ⟦2⟧Crafting⟦/2⟧ • ⟦3⟧Fishing Treasure Chests⟦/3⟧ • ⟦4⟧Worm Bin⟦/4⟧",
-"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Thùng Giun⟦/4⟧",
+"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Thùng Sâu⟦/4⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -73,7 +73,7 @@
 },
 "300d13b076": {
 "src": "⟦1/⟧ ⟦2⟧Standing Geode⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Hốc Tinh Đứng⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Kệ Đá Hốc Tinh⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -103,7 +103,7 @@
 },
 "300db3e0c9": {
 "src": "All water troughs in ⟦1⟧Slime Hutch⟦/1⟧es are emptied, preventing ⟦2⟧Slime Ball⟦/2⟧s from spawning the next day.",
-"vi": "Tất cả máng nước trong ⟦1⟧Nhà Nuôi Slime⟦/1⟧ đều bị cạn sạch, khiến ⟦2⟧Khối Chất Nhờn⟦/2⟧ không xuất hiện vào ngày hôm sau.",
+"vi": "Tất cả máng nước trong ⟦1⟧Chòi Nuôi Slime⟦/1⟧ đều bị cạn sạch, khiến ⟦2⟧Bóng Nhờn⟦/2⟧ không xuất hiện vào ngày hôm sau.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -153,7 +153,7 @@
 },
 "30163e9bb0": {
 "src": "To obtain Bear's Knowledge, the player must find ⟦1⟧Secret Note #23⟦/1⟧, then go to the ⟦2⟧Secret Woods⟦/2⟧ between 6am and 7pm with ⟦3⟧Maple Syrup⟦/3⟧ in inventory.  A cutscene ensues, in which a bear takes the maple syrup, and thanks the player by giving his special knowledge of berries.",
-"vi": "Để nhận Tri Thức Loài Gấu, người chơi phải tìm ⟦1⟧Ghi Chú Bí Mật #23⟦/1⟧, sau đó đến ⟦2⟧Khu Rừng Bí Mật⟦/2⟧ từ 6 giờ sáng đến 7 giờ tối khi trong túi đồ có ⟦3⟧Xi-rô Phong⟦/3⟧. Một đoạn cắt cảnh sẽ diễn ra, trong đó một con gấu nhận lấy Xi-rô Phong và cảm ơn người chơi bằng cách truyền thụ kiến thức đặc biệt của nó về các loại quả mọng.",
+"vi": "Để nhận Tri Thức Loài Gấu, người chơi phải tìm ⟦1⟧Mật Thư #23⟦/1⟧, sau đó đến ⟦2⟧Khu Rừng Bí Mật⟦/2⟧ từ 6 giờ sáng đến 7 giờ tối khi trong túi đồ có ⟦3⟧Nhựa Phong⟦/3⟧. Một đoạn cắt cảnh sẽ diễn ra, trong đó một con gấu nhận lấy Nhựa Phong và cảm ơn người chơi bằng cách truyền thụ kiến thức đặc biệt của nó về các loại quả mọng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -163,7 +163,7 @@
 },
 "301a117e03": {
 "src": "An ⟦1⟧Iron Bar⟦/1⟧ is created by smelting 5 ⟦2⟧Iron Ore⟦/2⟧ in a ⟦3⟧furnace⟦/3⟧ with 1 ⟦4⟧coal⟦/4⟧ for fuel, or by ⟦5⟧Crafting⟦/5⟧ the \"Transmute (Fe)\" recipe (3 ⟦6⟧Copper Bar⟦/6⟧s into one Iron Bar which is unlocked at mining level 4).",
-"vi": "⟦1⟧Thỏi Sắt⟦/1⟧ được tạo ra bằng cách nung 5 ⟦2⟧Quặng Sắt⟦/2⟧ trong ⟦3⟧Lò Nung⟦/3⟧ với 1 ⟦4⟧Than⟦/4⟧ làm nhiên liệu, hoặc ⟦5⟧Chế tạo⟦/5⟧ theo công thức \"Chuyển hóa (Fe)\" (3 ⟦6⟧Thỏi Đồng⟦/6⟧ thành 1 Thỏi Sắt, mở khóa ở Khai Khoáng cấp 4).",
+"vi": "⟦1⟧Thỏi Sắt⟦/1⟧ được tạo ra bằng cách nung 5 ⟦2⟧Quặng Sắt⟦/2⟧ trong ⟦3⟧Lò Lửa⟦/3⟧ với 1 ⟦4⟧Than Đá⟦/4⟧ làm nhiên liệu, hoặc ⟦5⟧Chế tạo⟦/5⟧ theo công thức \"Chuyển hóa (Fe)\" (3 ⟦6⟧Thỏi Đồng⟦/6⟧ thành 1 Thỏi Sắt, mở khóa ở Khai Khoáng cấp 4).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -203,7 +203,7 @@
 },
 "301d6ce36a": {
 "src": "Garden Pots do not need to be tilled with a ⟦1⟧Hoe⟦/1⟧ before planting.  ⟦2⟧Fertilizer⟦/2⟧ of all types may be used in Garden Pots, with the same restrictions and benefits as in tilled soil.",
-"vi": "Không cần dùng ⟦1⟧Cuốc⟦/1⟧ xới đất trong Chậu Trồng Cây trước khi gieo hạt. Có thể dùng mọi loại ⟦2⟧Phân bón⟦/2⟧ trong Chậu Trồng Cây với cùng giới hạn và lợi ích như trên đất đã cuốc.",
+"vi": "Không cần dùng ⟦1⟧Cuốc⟦/1⟧ xới đất trong Chậu Cây trước khi gieo hạt. Có thể dùng mọi loại ⟦2⟧Phân bón⟦/2⟧ trong Chậu Cây với cùng giới hạn và lợi ích như trên đất đã cuốc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -386,7 +386,7 @@
 },
 "3037c180ce": {
 "src": "1-3 ⟦1⟧Omni Geode⟦/1⟧ (100%)",
-"vi": "1–3 ⟦1⟧Hốc Tinh Vạn Năng⟦/1⟧ (100%)",
+"vi": "1–3 ⟦1⟧Hốc Tinh Toàn Năng⟦/1⟧ (100%)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -579,7 +579,7 @@
 },
 "305aefa1c9": {
 "src": "The ⟦1⟧Oak Bench⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Ghế Dài Gỗ Sồi⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm có thể xuất hiện xoay vòng trong danh mục bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Ghế Băng Gỗ Sồi⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm có thể xuất hiện xoay vòng trong danh mục bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -611,7 +611,7 @@
 },
 "305cefd1b3": {
 "src": "Ten coral are required to purchase the ⟦1⟧Water Obelisk⟦/1⟧ from the ⟦2⟧Wizard's Tower⟦/2⟧.",
-"vi": "Cần 10 San Hô để mua ⟦1⟧Đài Tháp Nước⟦/1⟧ tại ⟦2⟧Tháp Phù Thủy⟦/2⟧.",
+"vi": "Cần 10 San Hô để mua ⟦1⟧Trụ Nước⟦/1⟧ tại ⟦2⟧Tháp Phù Thủy⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -651,7 +651,7 @@
 },
 "3064f9ad85": {
 "src": "The ⟦1⟧Desert End Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can be purchased from the ⟦3⟧Calico Egg Merchant⟦/3⟧ at the ⟦4⟧Desert Festival⟦/4⟧ for ⟦5/⟧ ⟦6⟧Calico Egg⟦/6⟧s.",
-"vi": "⟦1⟧Bàn Phụ Sa Mạc⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Có thể mua từ ⟦3⟧Thương Nhân Trứng Calico⟦/3⟧ tại ⟦4⟧Lễ Hội Sa Mạc⟦/4⟧ với giá ⟦5/⟧ ⟦6⟧Trứng Calico⟦/6⟧.",
+"vi": "⟦1⟧Bàn Nhỏ Sa Mạc⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Có thể mua từ ⟦3⟧Thương Nhân Trứng Calico⟦/3⟧ tại ⟦4⟧Lễ Hội Sa Mạc⟦/4⟧ với giá ⟦5/⟧ ⟦6⟧Trứng Calico⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -681,7 +681,7 @@
 },
 "306bdc8b07": {
 "src": "⟦1/⟧ (if using ⟦2⟧Wheat Flour⟦/2⟧ and ⟦3⟧Sugar⟦/3⟧ from the ⟦4⟧Mill⟦/4⟧)",
-"vi": "⟦1/⟧ (nếu dùng ⟦2⟧Bột Mì⟦/2⟧ và ⟦3⟧Đường⟦/3⟧ từ ⟦4⟧Cối Xay⟦/4⟧)",
+"vi": "⟦1/⟧ (nếu dùng ⟦2⟧Bột Mỳ⟦/2⟧ và ⟦3⟧Đường⟦/3⟧ từ ⟦4⟧Cối Xay⟦/4⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -691,7 +691,7 @@
 },
 "306d14dfb0": {
 "src": "⟦1⟧Luau⟦/1⟧ for ⟦2/⟧ each",
-"vi": "⟦1⟧Tiệc Luau⟦/1⟧ với giá ⟦2/⟧ mỗi món",
+"vi": "⟦1⟧Tiệc Bãi Biển⟦/1⟧ với giá ⟦2/⟧ mỗi món",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,
@@ -701,7 +701,7 @@
 },
 "306d46e1d4": {
 "src": "Since wheat grows quickly and can drop ⟦1⟧hay⟦/1⟧, it may be beneficial to devote some farmland to growing it, even if the main focus of the farm is raising animals.",
-"vi": "Vì lúa mì lớn nhanh và có thể rơi ra ⟦1⟧cỏ khô⟦/1⟧, việc dành một phần đất nông trại để trồng lúa mì rất có lợi, ngay cả khi nông trại chủ yếu tập trung vào chăn nuôi.",
+"vi": "Vì lúa mỳ lớn nhanh và có thể rơi ra ⟦1⟧cỏ khô⟦/1⟧, việc dành một phần đất nông trại để trồng lúa mỳ rất có lợi, ngay cả khi nông trại chủ yếu tập trung vào chăn nuôi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -711,7 +711,7 @@
 },
 "306ece8652": {
 "src": "Either ⟦1⟧Bait And Bobber⟦/1⟧, ⟦2⟧Combat Quarterly⟦/2⟧, ⟦3⟧Mining Monthly⟦/3⟧, ⟦4⟧Stardew Valley Almanac⟦/4⟧, or ⟦5⟧Woodcutter's Weekly⟦/5⟧ (0.54% chance overall, 0.11% chance to obtain each one).⟦6/⟧",
-"vi": "Một trong các cuốn ⟦1⟧Mồi Và Phao⟦/1⟧, ⟦2⟧Quý San Chiến Đấu⟦/2⟧, ⟦3⟧Nguyệt San Khai Mỏ⟦/3⟧, ⟦4⟧Niên Giám Stardew Valley⟦/4⟧ hoặc ⟦5⟧Tuần Báo Của Thợ Đốn Củi⟦/5⟧ (tỷ lệ chung 0,54%, tỷ lệ nhận từng cuốn là 0,11%).⟦6/⟧",
+"vi": "Một trong các cuốn ⟦1⟧Mồi Và Phao⟦/1⟧, ⟦2⟧Quý San Chiến Đấu⟦/2⟧, ⟦3⟧Nguyệt San Khai Mỏ⟦/3⟧, ⟦4⟧Niên Giám Thung Lũng Stardew⟦/4⟧ hoặc ⟦5⟧Tuần Báo Đốn Củi⟦/5⟧ (tỷ lệ chung 0,54%, tỷ lệ nhận từng cuốn là 0,11%).⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -731,7 +731,7 @@
 },
 "3070f4db5c": {
 "src": "Artichoke may be randomly requested in ⟦1⟧Fall⟦/1⟧ (year 2+) at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Atisô có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Thu⟦/1⟧ (từ năm thứ 2 trở đi) trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "Ác-ti-sô có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Thu⟦/1⟧ (từ năm thứ 2 trở đi) trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -761,7 +761,7 @@
 },
 "30766eda4d": {
 "src": "Hey! A little privacy, please?",
-"vi": "Ơ kìa! Cho em chút riêng tư được không ạ?",
+"vi": "Này! Cho mình một chút riêng tư được không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -771,7 +771,7 @@
 },
 "30772e75eb": {
 "src": "Queen Of Sauce Cookbook is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Sách Nấu Ăn Nữ Hoàng Nước Sốt không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Sách Dạy Nấu Ăn Nữ Hoàng Nước Sốt không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -923,7 +923,7 @@
 },
 "3095616fc2": {
 "src": "Yes, I'd love to dance with you, [Player]!",
-"vi": "Có chứ, em rất muốn nhảy cùng anh/chị, [Tên người chơi]!",
+"vi": "Có chứ, chị rất muốn nhảy cùng em, [Tên người chơi]!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -955,7 +955,7 @@
 },
 "309a03fe00": {
 "src": "You look exhausted, dear. Let me give you a massage tonight. I promise it will reduce the inflammation in your muscle tissue!",
-"vi": "Trông anh/em mệt nhoài rồi, anh yêu/em yêu ạ. Tối nay để em/anh xoa bóp cho nhé. Em/Anh đảm bảo sẽ giúp giảm viêm cho các mô cơ của anh/em ngay!",
+"vi": "Trông anh/em có vẻ kiệt sức. Để em/anh mát-xa cho anh/em tối nay nhé. Em/Anh hứa sẽ giúp giảm viêm cho các mô cơ của anh/em!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -976,7 +976,7 @@
 },
 "309e4565b0": {
 "src": "Sitting on a bench in front of the Stardrop Saloon.",
-"vi": "Ngồi trên ghế dài trước Quán Rượu Stardrop.",
+"vi": "Ngồi trên ghế dài trước Quán Rượu Sao Sa.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -986,7 +986,7 @@
 },
 "30a0557048": {
 "src": "⟦1⟧Crab Pot⟦/1⟧",
-"vi": "⟦1⟧Lồng Cua⟦/1⟧",
+"vi": "⟦1⟧Bẫy Cua⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 8,
@@ -998,7 +998,7 @@
 },
 "30a10e2cb0": {
 "src": "One Plum Pudding may be used as one of the options for the ⟦1/⟧.",
-"vi": "Có thể dùng 1 Bánh Pudding Mận làm một trong các lựa chọn cho ⟦1/⟧.",
+"vi": "Có thể dùng 1 Bánh Mận làm một trong các lựa chọn cho ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1039,7 +1039,7 @@
 },
 "30a3e6abcd": {
 "src": "After reaching 3 ⟦1⟧friendship⟦/1⟧ hearts with ⟦2⟧Marnie⟦/2⟧, she will request that you bring her a Cave Carrot in the ⟦3⟧\"Marnie's Request\" quest⟦/3⟧.  The reward is 100 ⟦4⟧friendship⟦/4⟧ points with ⟦5⟧Marnie⟦/5⟧.",
-"vi": "Sau khi đạt 3 tim ⟦1⟧tình bạn⟦/1⟧ với ⟦2⟧Marnie⟦/2⟧, bác sẽ nhờ anh/chị mang đến một củ Cà Rốt Hang Động trong ⟦3⟧nhiệm vụ \"Yêu Cầu Của Marnie\"⟦/3⟧. Phần thưởng là 100 điểm ⟦4⟧tình bạn⟦/4⟧ với ⟦5⟧Marnie⟦/5⟧.",
+"vi": "Sau khi đạt 3 tim ⟦1⟧tình bạn⟦/1⟧ với ⟦2⟧Marnie⟦/2⟧, bác sẽ nhờ anh/chị mang đến một củ Cà-rốt Hang trong ⟦3⟧nhiệm vụ \"Yêu Cầu Của Marnie\"⟦/3⟧. Phần thưởng là 100 điểm ⟦4⟧tình bạn⟦/4⟧ với ⟦5⟧Marnie⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1091,7 +1091,7 @@
 },
 "30a9b5dfa9": {
 "src": "⟦1⟧Cooking:⟦/1⟧ ⟦2⟧Pumpkin Soup⟦/2⟧, ⟦3⟧Sashimi⟦/3⟧⟦4/⟧⟦5⟧Foraged Mineral:⟦/5⟧ ⟦6⟧Frozen Tear⟦/6⟧",
-"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Súp Bí Ngô⟦/2⟧, ⟦3⟧Sashimi⟦/3⟧⟦4/⟧⟦5⟧Khoáng vật hái lượm:⟦/5⟧ ⟦6⟧Giọt Lệ Băng⟦/6⟧",
+"vi": "⟦1⟧Món ăn:⟦/1⟧ ⟦2⟧Súp Bí Ngô⟦/2⟧, ⟦3⟧Gỏi Cá Sống⟦/3⟧⟦4/⟧⟦5⟧Khoáng vật hái lượm:⟦/5⟧ ⟦6⟧Giọt Lệ Băng Giá⟦/6⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1101,7 +1101,7 @@
 },
 "30aa32b4fa": {
 "src": "The power from this book can result in the player receiving types of roe which are otherwise unobtainable, namely ⟦1⟧Squid⟦/1⟧ and ⟦2⟧Midnight Squid⟦/2⟧ roes.",
-"vi": "Sức mạnh từ cuốn sách này có thể giúp người chơi nhận được những loại trứng cá vốn không thể có bằng cách khác, cụ thể là trứng của ⟦1⟧Mực Ống⟦/1⟧ và ⟦2⟧Mực Nửa Đêm⟦/2⟧.",
+"vi": "Sức mạnh từ cuốn sách này có thể giúp người chơi nhận được những loại trứng cá vốn không thể có bằng cách khác, cụ thể là trứng của ⟦1⟧Mực⟦/1⟧ và ⟦2⟧Mực Nửa Đêm⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1111,7 +1111,7 @@
 },
 "30afeb3dde": {
 "src": "⟦1⟧Bookseller⟦/1⟧ • ⟦2⟧Traveling Cart⟦/2⟧ • ⟦3⟧Fishing Treasure Chests⟦/3⟧ • ⟦4⟧Mayor's Manor⟦/4⟧ • ⟦5⟧Mystery Box⟦/5⟧es • ⟦6⟧Golden Mystery Box⟦/6⟧es • ⟦7⟧Monsters⟦/7⟧ • ⟦8⟧Crates and Barrels⟦/8⟧ • ⟦9⟧Trees⟦/9⟧ • ⟦10⟧Artifact Spot⟦/10⟧s",
-"vi": "⟦1⟧Người Bán Sách⟦/1⟧ • ⟦2⟧Xe Hàng Lưu Động⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Dinh Thự Thị Trưởng⟦/4⟧ • ⟦5⟧Hộp Bí Ẩn⟦/5⟧ • ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧ • ⟦7⟧Quái vật⟦/7⟧ • ⟦8⟧Thùng Gỗ và Thùng Phuy⟦/8⟧ • ⟦9⟧Cây cối⟦/9⟧ • ⟦10⟧Điểm Cổ Vật⟦/10⟧",
+"vi": "⟦1⟧Người Bán Sách⟦/1⟧ • ⟦2⟧Xe Hàng Lưu Động⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Dinh Thự Thị Trưởng⟦/4⟧ • ⟦5⟧Hộp Bí Ẩn⟦/5⟧ • ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧ • ⟦7⟧Quái vật⟦/7⟧ • ⟦8⟧Thùng Gỗ và Thùng Gỗ⟦/8⟧ • ⟦9⟧Cây cối⟦/9⟧ • ⟦10⟧Điểm Cổ Vật⟦/10⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 4,
@@ -1123,7 +1123,7 @@
 },
 "30b100b05d": {
 "src": "⟦1⟧Oak Tree⟦/1⟧s grow from ⟦2/⟧. When ⟦3⟧tapped⟦/3⟧, they yield ⟦4/⟧ every 7 days (or 3 days with the ⟦5⟧Heavy Tapper⟦/5⟧).",
-"vi": "⟦1⟧Cây Sồi⟦/1⟧ mọc từ ⟦2/⟧. Khi ⟦3⟧gắn vòi lấy nhựa⟦/3⟧, cây cho ra ⟦4/⟧ mỗi 7 ngày (hoặc 3 ngày với ⟦5⟧Vòi Lấy Nhựa Hạng Nặng⟦/5⟧).",
+"vi": "⟦1⟧Cây Sồi⟦/1⟧ mọc từ ⟦2/⟧. Khi ⟦3⟧gắn chén hứng nhựa cây⟦/3⟧, cây cho ra ⟦4/⟧ mỗi 7 ngày (hoặc 3 ngày với ⟦5⟧Chén Hứng Nhựa Cỡ Đại⟦/5⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1305,7 +1305,7 @@
 },
 "30dda645e9": {
 "src": "I feel like I want to do something today... but I'm not sure what. Do you ever have that problem, [Player]?",
-"vi": "Em/Anh thấy muốn làm gì đó hôm nay... nhưng chưa chắc là gì. Anh/Em có bao giờ bị thế không, [Tên người chơi]?",
+"vi": "Em/Anh có cảm giác muốn làm gì đó vào hôm nay... nhưng lại không chắc đó là việc gì. Anh/Em có bao giờ gặp trường hợp như thế không, [Tên người chơi]?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1325,7 +1325,7 @@
 },
 "30df52d6b8": {
 "src": "Using ⟦1⟧Monster Musk⟦/1⟧ and wearing a ⟦2⟧Burglar's Ring⟦/2⟧ may be helpful as well.",
-"vi": "Sử dụng ⟦1⟧Xạ Hương Quái Vật⟦/1⟧ và đeo ⟦2⟧Nhẫn Kẻ Trộm⟦/2⟧ cũng rất hữu ích.",
+"vi": "Sử dụng ⟦1⟧Nước Hoa Quái Vật⟦/1⟧ và đeo ⟦2⟧Nhẫn Đạo Tặc⟦/2⟧ cũng rất hữu ích.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1375,7 +1375,7 @@
 },
 "30efbea739": {
 "src": "You could have cleaned up in here a little while I was gone... It's not very nice to have to wade through a bunch of junk after a hard day's work.",
-"vi": "Lúc em/anh đi vắng, lẽ ra anh/em nên dọn dẹp chỗ này chút chứ... Chẳng vui vẻ gì khi phải lội qua một đống rác sau ngày dài làm việc vất vả đâu.",
+"vi": "Anh/Em đã có thể dọn dẹp một chút trong lúc em/anh đi vắng chứ... Thật không hay khi phải lội qua một đống rác sau một ngày làm việc vất vả.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1385,7 +1385,7 @@
 },
 "30f087301d": {
 "src": "Shad can be found in the river.",
-"vi": "Có thể tìm thấy Cá Cháy ở sông.",
+"vi": "Có thể tìm thấy Cá Trích Dày Mình ở sông.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1455,7 +1455,7 @@
 },
 "30f95c571a": {
 "src": "⟦1⟧Cheese⟦/1⟧ is an ⟦2⟧Artisan Good⟦/2⟧ made from the ⟦3⟧Cheese Press⟦/3⟧, taking 3.3 hours. Using ⟦4⟧Milk⟦/4⟧ will produce normal quality Cheese, while ⟦5⟧Large Milk⟦/5⟧ will produce gold quality Cheese. It can also be gifted by a ⟦6⟧pet⟦/6⟧ cat with max ⟦7⟧friendship⟦/7⟧. The ⟦8⟧Desert Trader⟦/8⟧ will trade one Cheese for one ⟦9⟧Emerald⟦/9⟧ on Fridays.",
-"vi": "⟦1⟧Phô Mai⟦/1⟧ là một loại ⟦2⟧Hàng Thủ Công⟦/2⟧ được làm từ ⟦3⟧Máy Ép Phô Mai⟦/3⟧, mất 3,3 giờ. Dùng ⟦4⟧Sữa⟦/4⟧ sẽ cho ra Phô Mai chất lượng thường, còn ⟦5⟧Sữa Lớn⟦/5⟧ sẽ cho ra Phô Mai chất lượng vàng. Phô Mai cũng có thể được mèo ⟦6⟧thú cưng⟦/6⟧ tặng khi đạt tối đa ⟦7⟧độ thân thiện⟦/7⟧. ⟦8⟧Thương Nhân Sa Mạc⟦/8⟧ đổi một miếng Phô Mai lấy một viên ⟦9⟧Ngọc Lục Bảo⟦/9⟧ vào các ngày Thứ Sáu.",
+"vi": "⟦1⟧Pho-mát⟦/1⟧ là một loại ⟦2⟧Hàng Thủ Công⟦/2⟧ được làm từ ⟦3⟧Máy Ép Pho-mát⟦/3⟧, mất 3,3 giờ. Dùng ⟦4⟧Sữa⟦/4⟧ sẽ cho ra Pho-mát chất lượng thường, còn ⟦5⟧Sữa Lớn⟦/5⟧ sẽ cho ra Pho-mát chất lượng vàng. Pho-mát cũng có thể được mèo ⟦6⟧thú cưng⟦/6⟧ tặng khi đạt tối đa ⟦7⟧độ thân thiện⟦/7⟧. ⟦8⟧Thương Nhân Sa Mạc⟦/8⟧ đổi một miếng Pho-mát lấy một viên ⟦9⟧Lục Bảo⟦/9⟧ vào các ngày Thứ Sáu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1526,7 +1526,7 @@
 },
 "30ff9a822d": {
 "src": "Unlocks the ability to find ⟦1⟧Secret Notes⟦/1⟧.",
-"vi": "Mở khóa khả năng tìm thấy ⟦1⟧Ghi Chú Bí Mật⟦/1⟧.",
+"vi": "Mở khóa khả năng tìm thấy ⟦1⟧Mật Thư⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

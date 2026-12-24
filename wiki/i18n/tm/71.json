@@ -1,7 +1,7 @@
 {
 "7100743e65": {
 "src": "⟦1⟧Blackberries⟦/1⟧ and ⟦2⟧Salmonberries⟦/2⟧ harvested from bushes",
-"vi": "⟦1⟧Quả Mâm Xôi Đen⟦/1⟧ và ⟦2⟧Mâm Xôi⟦/2⟧ thu hoạch từ bụi cây",
+"vi": "⟦1⟧Mâm Xôi⟦/1⟧ và ⟦2⟧Mâm Xôi⟦/2⟧ thu hoạch từ bụi cây",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -11,7 +11,7 @@
 },
 "71030dfd55": {
 "src": "Deluxe Retaining Soil is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Đất Giữ Ẩm Cao Cấp không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Phân Bón Giữ Nước Cao Cấp không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -91,7 +91,7 @@
 },
 "7114cf9aed": {
 "src": "The ⟦1⟧Vampire Ring⟦/1⟧ is a ⟦2⟧ring⟦/2⟧ that can be obtained as a reward from ⟦3⟧Gil⟦/3⟧ at the ⟦4⟧Adventurer's Guild⟦/4⟧ after completing the ⟦5⟧Monster Eradication Goal⟦/5⟧ of killing 200 ⟦6⟧Bats⟦/6⟧.  After that, it can be purchased from Marlon for ⟦7/⟧.",
-"vi": "⟦1⟧Nhẫn Ma Cà Rồng⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể nhận làm phần thưởng từ ⟦3⟧Gil⟦/3⟧ tại ⟦4⟧Hội Thám Hiểm⟦/4⟧ sau khi hoàn thành ⟦5⟧Mục tiêu Tiêu diệt Quái vật⟦/5⟧ tiêu diệt 200 con ⟦6⟧Dơi⟦/6⟧. Sau đó, có thể mua thêm từ Marlon với giá ⟦7/⟧.",
+"vi": "⟦1⟧Nhẫn Ma-cà-rồng⟦/1⟧ là một chiếc ⟦2⟧nhẫn⟦/2⟧ có thể nhận làm phần thưởng từ ⟦3⟧Gil⟦/3⟧ tại ⟦4⟧Hội Thám Hiểm⟦/4⟧ sau khi hoàn thành ⟦5⟧Mục tiêu Tiêu diệt Quái vật⟦/5⟧ tiêu diệt 200 con ⟦6⟧Dơi⟦/6⟧. Sau đó, có thể mua thêm từ Marlon với giá ⟦7/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -182,7 +182,7 @@
 },
 "711d596cef": {
 "src": "Note that the processing times for a Keg vary, depending on the item used.",
-"vi": "Lưu ý rằng thời gian chế biến của Thùng Ủ thay đổi tùy theo loại nguyên liệu được sử dụng.",
+"vi": "Lưu ý rằng thời gian chế biến của Thùng Chứa thay đổi tùy theo loại nguyên liệu được sử dụng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 3,
@@ -274,7 +274,7 @@
 },
 "7132f78430": {
 "src": "⟦1⟧\"Fish Stew\"⟦/1⟧: Gus will send you a letter on the 26th of ⟦2⟧Winter⟦/2⟧ requesting an ⟦3⟧Albacore⟦/3⟧. The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧\"Cá Hầm\"⟦/1⟧: Gus sẽ gửi thư cho anh/chị vào ngày 26 ⟦2⟧Mùa Đông⟦/2⟧ yêu cầu một con ⟦3⟧Cá Ngừ Trắng⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧tình bạn⟦/5⟧.",
+"vi": "⟦1⟧\"Hải Sản Hầm\"⟦/1⟧: Gus sẽ gửi thư cho anh/chị vào ngày 26 ⟦2⟧Mùa Đông⟦/2⟧ yêu cầu một con ⟦3⟧Cá Ngừ Trắng⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -406,7 +406,7 @@
 },
 "714ea7cc4b": {
 "src": "I think my Dad might be coming back next year.",
-"vi": "Tớ nghĩ sang năm bố tớ sẽ về.",
+"vi": "Tớ nghĩ Bố tớ có thể sẽ về vào năm tới.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -416,7 +416,7 @@
 },
 "7150a6c208": {
 "src": "Agriculturist and Speed-Gro Comparison - Season 2",
-"vi": "So sánh Nhà Nông Học và Phân Bón Nhanh - Mùa 2",
+"vi": "So sánh Nhà Nông Học và Phân Bón Thúc - Mùa 2",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -458,7 +458,7 @@
 },
 "7158ef2c07": {
 "src": "Tiger Slime",
-"vi": "Slime Vằn",
+"vi": "Slime Cọp",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -508,7 +508,7 @@
 },
 "71601e902b": {
 "src": "Some of the townsfolk are wary of strangers. You'll have to win their trust before they open up to you. Just be persistent and you'll get through to them.",
-"vi": "Vài người dân ở đây hơi dè chừng người mới. Phải chiếm được lòng tin của họ thì họ mới chịu mở lòng. Cứ kiên nhẫn rồi cháu sẽ thuyết phục được thôi.",
+"vi": "Một số người dân khá thận trọng với người lạ. Cháu sẽ phải giành được lòng tin của họ trước khi họ cởi mở hơn với cháu. Hãy cứ kiên trì rồi cháu sẽ vượt qua được thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -569,7 +569,7 @@
 },
 "7168e422a4": {
 "src": "Periwinkles can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every day. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. Typical output includes light blue Periwinkle ⟦2⟧Roe⟦/2⟧, ⟦3⟧Green Algae⟦/3⟧, and various ⟦4⟧Trash⟦/4⟧ items, but more valuable items are possible starting at population 5.",
-"vi": "Ốc Periwinkle có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản mỗi ngày. Sức chứa ban đầu của ao là 3 con, có thể nâng lên tối đa 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm thông thường gồm ⟦2⟧Trứng Cá⟦/2⟧ Ốc Periwinkle màu xanh lam nhạt, ⟦3⟧Tảo Xanh⟦/3⟧ và các loại ⟦4⟧Rác⟦/4⟧, nhưng từ mốc 5 con trở lên có thể tạo ra các vật phẩm giá trị hơn.",
+"vi": "Ốc Mỡ có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản mỗi ngày. Sức chứa ban đầu của ao là 3 con, có thể nâng lên tối đa 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm thông thường gồm ⟦2⟧Trứng Cá⟦/2⟧ Ốc Mỡ màu xanh lam nhạt, ⟦3⟧Tảo Lục⟦/3⟧ và các loại ⟦4⟧Rác⟦/4⟧, nhưng từ mốc 5 con trở lên có thể tạo ra các vật phẩm giá trị hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -589,7 +589,7 @@
 },
 "7169a520ad": {
 "src": "⟦1⟧Helvite⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Magma Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.",
-"vi": "⟦1⟧Helvit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Dung Nham⟦/3⟧ và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧.",
+"vi": "⟦1⟧Helvit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Lửa⟦/3⟧ và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -599,7 +599,7 @@
 },
 "7169db9d18": {
 "src": "Stardew Valley Almanac is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Niên Giám Stardew Valley không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Niên Giám Thung Lũng Stardew không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -701,7 +701,7 @@
 },
 "7176c6d0ba": {
 "src": "⟦1⟧Fire Quartz⟦/1⟧ is a ⟦2⟧Mineral⟦/2⟧. It can be foraged in ⟦3⟧the Mines⟦/3⟧ (floors 80+), in the ⟦4⟧Skull Cavern⟦/4⟧, or found inside a ⟦5⟧Magma Geode⟦/5⟧ or ⟦6⟧Omni Geode⟦/6⟧.  It can also be found by ⟦7⟧panning⟦/7⟧ or inside ⟦8⟧Fishing Treasure Chests⟦/8⟧. It may occasionally be found in a ⟦9⟧Garbage Can⟦/9⟧ after the player reaches floor 80 of the mines. It can also be gifted randomly by the ⟦10⟧Wizard⟦/10⟧ in the mail, once the player has met him. One Fire Quartz can sometimes be purchased for ⟦11/⟧ from ⟦12⟧Pierre⟦/12⟧'s booth at the ⟦13⟧Feast of the Winter Star⟦/13⟧.",
-"vi": "⟦1⟧Thạch Anh Lửa⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧. Có thể nhặt được vật phẩm này trong ⟦3⟧Hầm Mỏ⟦/3⟧ (từ tầng 80 trở đi), trong ⟦4⟧Hang Đầu Lâu⟦/4⟧, hoặc tìm thấy bên trong ⟦5⟧Hốc Tinh Dung Nham⟦/5⟧ hay ⟦6⟧Hốc Tinh Vạn Năng⟦/6⟧. Ngoài ra còn có thể tìm thấy khi ⟦7⟧đãi sàng⟦/7⟧ hoặc mở ⟦8⟧Rương Báu Câu Cá⟦/8⟧. Đôi khi có thể tìm thấy trong ⟦9⟧Thùng Rác⟦/9⟧ sau khi người chơi đã xuống đến tầng 80 của Hầm Mỏ. ⟦10⟧Phù Thủy⟦/10⟧ cũng có thể gửi tặng ngẫu nhiên qua thư sau khi người chơi đã gặp ông. Đôi khi có thể mua một viên Thạch Anh Lửa với giá ⟦11/⟧ tại gian hàng của ⟦12⟧Pierre⟦/12⟧ ở ⟦13⟧Lễ Hội Ngôi Sao Mùa Đông⟦/13⟧.",
+"vi": "⟦1⟧Thạch Anh Lửa⟦/1⟧ là một loại ⟦2⟧Khoáng sản⟦/2⟧. Có thể nhặt được vật phẩm này trong ⟦3⟧Hầm Mỏ⟦/3⟧ (từ tầng 80 trở đi), trong ⟦4⟧Hang Đầu Lâu⟦/4⟧, hoặc tìm thấy bên trong ⟦5⟧Hốc Tinh Lửa⟦/5⟧ hay ⟦6⟧Hốc Tinh Toàn Năng⟦/6⟧. Ngoài ra còn có thể tìm thấy khi ⟦7⟧đãi sàng⟦/7⟧ hoặc mở ⟦8⟧Rương Báu Câu Cá⟦/8⟧. Đôi khi có thể tìm thấy trong ⟦9⟧Thùng Rác⟦/9⟧ sau khi người chơi đã xuống đến tầng 80 của Hầm Mỏ. ⟦10⟧Phù Thủy⟦/10⟧ cũng có thể gửi tặng ngẫu nhiên qua thư sau khi người chơi đã gặp ông. Đôi khi có thể mua một viên Thạch Anh Lửa với giá ⟦11/⟧ tại gian hàng của ⟦12⟧Pierre⟦/12⟧ ở ⟦13⟧Lễ Hội Ngôi Sao Mùa Đông⟦/13⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -711,7 +711,7 @@
 },
 "717a9c66f4": {
 "src": "However, time in ⟦1⟧Skull Cavern⟦/1⟧ runs more slowly: one game hour lasts 54 real-time seconds. (Except in multiplayer games and on Prehistoric Floors, which revert to 42-second hours). So one cup of ⟦2⟧Coffee⟦/2⟧, that normally would last for two hours, will only last for one and a half hours in the Skull Cavern.",
-"vi": "Tuy nhiên, thời gian trong ⟦1⟧Hang Đầu Lâu⟦/1⟧ trôi chậm hơn: một giờ trong game kéo dài 54 giây thực tế (ngoại trừ ở chế độ nhiều người chơi và trên các Tầng Tiền Sử, vốn quay lại mức 42 giây mỗi giờ). Vì vậy, một tách ⟦2⟧Cà Phê⟦/2⟧ vốn có tác dụng trong hai giờ thông thường sẽ chỉ kéo dài một giờ rưỡi trong Hang Đầu Lâu.",
+"vi": "Tuy nhiên, thời gian trong ⟦1⟧Hang Đầu Lâu⟦/1⟧ trôi chậm hơn: một giờ trong game kéo dài 54 giây thực tế (ngoại trừ ở chế độ nhiều người chơi và trên các Tầng Tiền Sử, vốn quay lại mức 42 giây mỗi giờ). Vì vậy, một tách ⟦2⟧Cà-phê⟦/2⟧ vốn có tác dụng trong hai giờ thông thường sẽ chỉ kéo dài một giờ rưỡi trong Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -741,7 +741,7 @@
 },
 "71815b80ff": {
 "src": "⟦1⟧All ⟦2⟧Universal Likes⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Fish Taco⟦/4⟧,  ⟦5⟧Fried Eel⟦/5⟧, ⟦6⟧Ice Cream⟦/6⟧, ⟦7⟧Maki Roll⟦/7⟧, ⟦8⟧Rice Pudding⟦/8⟧, ⟦9⟧Salmon Dinner⟦/9⟧, ⟦10⟧Spicy Eel⟦/10⟧, ⟦11/⟧ ⟦12⟧Sashimi⟦/12⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Taco Cá⟦/4⟧, ⟦5⟧Lươn Chiên⟦/5⟧, ⟦6⟧Kem⟦/6⟧, ⟦7⟧Maki Cuộn⟦/7⟧, ⟦8⟧Pudding Gạo⟦/8⟧, ⟦9⟧Bữa Tối Cá Hồi⟦/9⟧, ⟦10⟧Lươn Cay⟦/10⟧, ⟦11/⟧ ⟦12⟧Sashimi⟦/12⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Bánh Mỳ Kẹp Cá⟦/4⟧, ⟦5⟧Lươn Chiên Giòn⟦/5⟧, ⟦6⟧Kem⟦/6⟧, ⟦7⟧Cơm Cuộn Rong Biển⟦/7⟧, ⟦8⟧Chè Gạo⟦/8⟧, ⟦9⟧Bữa Tối Cá Hồi⟦/9⟧, ⟦10⟧Lươn Xào Ớt⟦/10⟧, ⟦11/⟧ ⟦12⟧Gỏi Cá Sống⟦/12⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -781,7 +781,7 @@
 },
 "718a1e75ce": {
 "src": "The Spice Berry may be randomly requested in ⟦1⟧Summer⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Quả Gia Vị có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "Hương Liệu có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -791,7 +791,7 @@
 },
 "718d0ddf43": {
 "src": "Hi [Player]! Do you raise sheep in your barn? You can turn their wool into beautiful bolts of cloth! You'll need a loom, though. You can make them yourself if you know the crafting recipe.",
-"vi": "Chào [Tên người chơi]! Anh/Chị có nuôi cừu trong chuồng không? Anh/Chị có thể dệt lông của chúng thành những súc vải tuyệt đẹp đấy! Nhưng sẽ cần khung cửi. Anh/Chị tự chế cũng được nếu biết công thức.",
+"vi": "Chào [Tên người chơi]! Em nuôi cừu trong nông trại đấy à? Em có thể chế biến lông của chúng thành những súc vải tuyệt đẹp! Nhưng sẽ cần tới khung cửi. Em tự làm nó cũng được nếu biết cách.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -832,7 +832,7 @@
 },
 "719b47efd0": {
 "src": "Look, I just want to be alone. Why don't you go outside and do your own thing for a while?",
-"vi": "Thôi, em/anh chỉ muốn ở một mình thôi. Anh/Em ra ngoài làm việc của mình một lúc được không?",
+"vi": "Em/Anh cần được ở một mình. Tại sao anh/em không ra ngoài và làm gì đó mình thích nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -893,7 +893,7 @@
 },
 "71a4b3f72d": {
 "src": "Leaves ⟦1⟧his bedroom⟦/1⟧ and walks to ⟦2⟧the Stardrop Saloon⟦/2⟧.",
-"vi": "Rời ⟦1⟧phòng ngủ⟦/1⟧ và đi bộ đến ⟦2⟧Quán Rượu Stardrop⟦/2⟧.",
+"vi": "Rời ⟦1⟧phòng ngủ⟦/1⟧ và đi bộ đến ⟦2⟧Quán Rượu Sao Sa⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -933,7 +933,7 @@
 },
 "71ac5d872f": {
 "src": "The ⟦1⟧Tropical TV⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can be purchased from the ⟦3⟧Island Trader⟦/3⟧ for 30 ⟦4⟧Taro Root⟦/4⟧s on any day.",
-"vi": "⟦1⟧TV Nhiệt Đới⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Có thể mua từ ⟦3⟧Thương Nhân Đảo⟦/3⟧ với giá 30 củ ⟦4⟧Khoai Môn⟦/4⟧ vào bất kỳ ngày nào.",
+"vi": "⟦1⟧Tivi Nhiệt Đới⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Có thể mua từ ⟦3⟧Thương Nhân Đảo⟦/3⟧ với giá 30 củ ⟦4⟧Khoai Môn⟦/4⟧ vào bất kỳ ngày nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -943,7 +943,7 @@
 },
 "71ac67a4f5": {
 "src": "⟦1/⟧ ⟦2⟧Farmer's Lunch⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Bữa Trưa Nông Dân⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Bữa Trưa Của Nông Dân⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -993,7 +993,7 @@
 },
 "71b47bb961": {
 "src": "A sprinkler may not be equipped with both a ⟦1⟧Pressure Nozzle⟦/1⟧ and an enricher at the same time.",
-"vi": "Một béc tưới không thể gắn cùng lúc cả ⟦1⟧Đầu Phun Áp Lực⟦/1⟧ và Máy Bón Phân.",
+"vi": "Một vòi tưới cây không thể gắn cùng lúc cả ⟦1⟧Đầu Phun Áp Lực⟦/1⟧ và Máy Bón Phân.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1053,7 +1053,7 @@
 },
 "71bdfbe0ed": {
 "src": "The weather's too horrible to get out of bed.",
-"vi": "Trời gió mưa tệ thế này thì ai mà chui ra khỏi giường nổi.",
+"vi": "Thời tiết này quá kinh khủng để bước ra khỏi giường.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1063,7 +1063,7 @@
 },
 "71bfbfef3a": {
 "src": "Complete Breakfast may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. The ⟦5⟧Statue Of Endless Fortune⟦/5⟧ produces one Complete Breakfast per year on ⟦6⟧Alex⟦/6⟧'s birthday, ⟦7⟧Summer 13⟦/7⟧. Five Complete Breakfasts are the reward for completing the ⟦8/⟧. One Complete Breakfast may be received from opening a ⟦9⟧Mystery Box⟦/9⟧.",
-"vi": "Bữa Sáng Thịnh Soạn có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào ⟦2⟧các ngày Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong danh sách món xoay vòng của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. ⟦5⟧Tượng Phú Quý Vô Tận⟦/5⟧ tạo ra một phần Bữa Sáng Thịnh Soạn mỗi năm vào ngày sinh nhật của ⟦6⟧Alex⟦/6⟧, Ngày 13 ⟦7⟧Mùa Hè⟦/7⟧. Năm phần Bữa Sáng Thịnh Soạn là phần thưởng khi hoàn thành ⟦8/⟧. Một phần Bữa Sáng Thịnh Soạn cũng có thể nhận được khi mở ⟦9⟧Hộp Bí Ẩn⟦/9⟧.",
+"vi": "Bữa Sáng Hoàn Chỉnh có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào ⟦2⟧các ngày Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong danh sách món xoay vòng của ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. ⟦5⟧Tượng Tài Phú Vô Biên⟦/5⟧ tạo ra một phần Bữa Sáng Hoàn Chỉnh mỗi năm vào ngày sinh nhật của ⟦6⟧Alex⟦/6⟧, Ngày 13 ⟦7⟧Mùa Hè⟦/7⟧. Năm phần Bữa Sáng Hoàn Chỉnh là phần thưởng khi hoàn thành ⟦8/⟧. Một phần Bữa Sáng Hoàn Chỉnh cũng có thể nhận được khi mở ⟦9⟧Hộp Bí Ẩn⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1113,7 +1113,7 @@
 },
 "71c5f517d0": {
 "src": "Mature plants yield ⟦1⟧Red Cabbage⟦/1⟧.",
-"vi": "Cây trưởng thành cho thu hoạch ⟦1⟧Bắp Cải Đỏ⟦/1⟧.",
+"vi": "Cây trưởng thành cho thu hoạch ⟦1⟧Cải Bắp Đỏ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1163,7 +1163,7 @@
 },
 "71d51c4ed4": {
 "src": "⟦1⟧Super Cucumber⟦/1⟧",
-"vi": "⟦1⟧Hải Sâm Siêu Cấp⟦/1⟧",
+"vi": "⟦1⟧Siêu Hải Sâm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 6,
@@ -1185,7 +1185,7 @@
 },
 "71dc16ad1b": {
 "src": "On rainy days a Mermaid will appear on the large rock by the shore. If the player places ⟦1⟧Flute Block⟦/1⟧s and tunes them to play the ⟦2⟧Mermaid's song⟦/2⟧, she will reward them with 5 ⟦3⟧Golden Walnut⟦/3⟧s.",
-"vi": "Vào những ngày mưa, một Nàng Tiên Cá sẽ xuất hiện trên tảng đá lớn ven bờ. Nếu đặt các ⟦1⟧Khối Sáo⟦/1⟧ và chỉnh âm để phát ⟦2⟧bài hát của Nàng Tiên Cá⟦/2⟧, cô sẽ thưởng 5 ⟦3⟧Quả Óc Chó Vàng⟦/3⟧.",
+"vi": "Vào những ngày mưa, một Nàng Tiên Cá sẽ xuất hiện trên tảng đá lớn ven bờ. Nếu đặt các ⟦1⟧Gạch Sáo⟦/1⟧ và chỉnh âm để phát ⟦2⟧bài hát của Nàng Tiên Cá⟦/2⟧, cô sẽ thưởng 5 ⟦3⟧Quả Óc Chó Vàng⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -1196,7 +1196,7 @@
 },
 "71e1de8eb2": {
 "src": "The crafting recipe becomes available at ⟦1⟧Foraging⟦/1⟧ Level 9. One to three Rain Totems may also occasionally be found in ⟦2⟧treasure rooms⟦/2⟧ in the Skull Cavern.",
-"vi": "Công thức chế tạo mở khóa ở kỹ năng ⟦1⟧Hái Lượm⟦/1⟧ cấp 9. Thỉnh thoảng cũng có thể tìm thấy từ một đến ba Vật Tổ Cầu Mưa trong các ⟦2⟧phòng kho báu⟦/2⟧ của Hang Đầu Lâu.",
+"vi": "Công thức chế tạo mở khóa ở kỹ năng ⟦1⟧Hái Lượm⟦/1⟧ cấp 9. Thỉnh thoảng cũng có thể tìm thấy từ một đến ba Cọc Mưa trong các ⟦2⟧phòng kho báu⟦/2⟧ của Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1278,7 +1278,7 @@
 },
 "71edc60cf7": {
 "src": "The ⟦1⟧Wood Mallet⟦/1⟧ is a ⟦2⟧club weapon⟦/2⟧ that can be purchased from the ⟦3⟧Adventurer's Guild⟦/3⟧ for ⟦4/⟧ after reaching floor 40 in ⟦5⟧The Mines⟦/5⟧.  It may also be obtained by ⟦6⟧breaking boxes and barrels⟦/6⟧, or as a ⟦7⟧special monster drop⟦/7⟧, on floors 40-59 in ⟦8⟧The Mines⟦/8⟧. It is a possible reward for the chest on floor 60 of the Mines if \"remixed\" mine rewards are selected in the ⟦9⟧Advanced Options⟦/9⟧ menu when starting a new game.",
-"vi": "⟦1⟧Búa Gỗ⟦/1⟧ là một ⟦2⟧vũ khí dạng chùy⟦/2⟧ có thể mua tại ⟦3⟧Hội Thám Hiểm⟦/3⟧ với giá ⟦4/⟧ sau khi đến tầng 40 của ⟦5⟧Hầm Mỏ⟦/5⟧. Cũng có thể nhận được khi ⟦6⟧phá Thùng Gỗ và Thùng Phuy⟦/6⟧ hoặc từ ⟦7⟧quái vật đặc biệt rơi ra⟦/7⟧ tại các tầng 40-59 của ⟦8⟧Hầm Mỏ⟦/8⟧. Đây cũng là một phần thưởng có thể xuất hiện trong rương ở tầng 60 Hầm Mỏ nếu chọn phần thưởng Hầm Mỏ \"trộn lại\" trong menu ⟦9⟧Tùy chọn nâng cao⟦/9⟧ khi bắt đầu lượt chơi mới.",
+"vi": "⟦1⟧Chày Gỗ⟦/1⟧ là một ⟦2⟧vũ khí dạng chùy⟦/2⟧ có thể mua tại ⟦3⟧Hội Thám Hiểm⟦/3⟧ với giá ⟦4/⟧ sau khi đến tầng 40 của ⟦5⟧Hầm Mỏ⟦/5⟧. Cũng có thể nhận được khi ⟦6⟧phá Thùng Gỗ và Thùng Gỗ⟦/6⟧ hoặc từ ⟦7⟧quái vật đặc biệt rơi ra⟦/7⟧ tại các tầng 40-59 của ⟦8⟧Hầm Mỏ⟦/8⟧. Đây cũng là một phần thưởng có thể xuất hiện trong rương ở tầng 60 Hầm Mỏ nếu chọn phần thưởng Hầm Mỏ \"trộn lại\" trong menu ⟦9⟧Tùy chọn nâng cao⟦/9⟧ khi bắt đầu lượt chơi mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1298,7 +1298,7 @@
 },
 "71f8803e2c": {
 "src": "Five gold quality Hot Peppers may be an option for the ⟦1/⟧.",
-"vi": "Năm quả Ớt Cay chất lượng vàng có thể là một lựa chọn cho ⟦1/⟧.",
+"vi": "Năm quả Ớt Hiểm chất lượng vàng có thể là một lựa chọn cho ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1330,7 +1330,7 @@
 },
 "71fa98a572": {
 "src": "I have to make little reminders for myself or else I'll totally forget to do things.",
-"vi": "Tớ cứ phải tự bày mấy mẹo nhắc nhỏ kiểu này, không là quên sạch bách ngay.",
+"vi": "Tớ phải làm những ghi chú nhỏ thế này để nhắc nhở bản thân, không là tớ sẽ quên sạch mình phải làm gì mất.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,

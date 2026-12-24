@@ -101,7 +101,7 @@
 },
 "831b0b8798": {
 "src": "Winter (Nocturne Of Ice)",
-"vi": "Mùa Đông (Dạ Khúc Của Băng)",
+"vi": "Mùa Đông (Dạ khúc Của Băng)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -141,7 +141,7 @@
 },
 "8321ee3fe1": {
 "src": "Constructing the Desert Obelisk is necessary to achieve ⟦1⟧Perfection⟦/1⟧.",
-"vi": "Xây dựng Đài Tháp Sa Mạc là điều kiện bắt buộc để đạt ⟦1⟧Hoàn Hảo⟦/1⟧.",
+"vi": "Xây dựng Trụ Sa Mạc là điều kiện bắt buộc để đạt ⟦1⟧Hoàn Hảo⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -183,7 +183,7 @@
 },
 "832deb1ac9": {
 "src": "The ⟦1⟧Blue Cowboy Hat⟦/1⟧ is a ⟦2⟧hat⟦/2⟧ that can be obtained from ⟦3⟧treasure rooms⟦/3⟧ in the ⟦4⟧Skull Cavern⟦/4⟧ (≈1.92% chance).⟦5/⟧ It can also rarely be found in ⟦6⟧the Mines⟦/6⟧ as a ⟦7⟧special item⟦/7⟧, from special monster drops or crates and barrels, during the ⟦8⟧'Danger In The Deep'⟦/8⟧ quest or after activating the ⟦9⟧Shrine of Challenge⟦/9⟧.⟦10/⟧",
-"vi": "⟦1⟧Mũ Cao Bồi Xanh⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể nhận được từ các ⟦3⟧phòng kho báu⟦/3⟧ trong ⟦4⟧Hang Đầu Lâu⟦/4⟧ (tỉ lệ ≈1,92%).⟦5/⟧ Hiếm khi cũng có thể tìm thấy chiếc mũ này trong ⟦6⟧Hầm Mỏ⟦/6⟧ dưới dạng ⟦7⟧vật phẩm đặc biệt⟦/7⟧, rơi từ quái vật đặc biệt hoặc thùng gỗ và thùng phuy trong nhiệm vụ ⟦8⟧'Hiểm Nguy Dưới Lòng Đất'⟦/8⟧ hoặc sau khi kích hoạt ⟦9⟧Đền Thử Thách⟦/9⟧.⟦10/⟧",
+"vi": "⟦1⟧Mũ Cao Bồi Xanh⟦/1⟧ là một chiếc ⟦2⟧mũ⟦/2⟧ có thể nhận được từ các ⟦3⟧phòng kho báu⟦/3⟧ trong ⟦4⟧Hang Đầu Lâu⟦/4⟧ (tỉ lệ ≈1,92%).⟦5/⟧ Hiếm khi cũng có thể tìm thấy chiếc mũ này trong ⟦6⟧Hầm Mỏ⟦/6⟧ dưới dạng ⟦7⟧vật phẩm đặc biệt⟦/7⟧, rơi từ quái vật đặc biệt hoặc thùng gỗ và thùng phuy trong nhiệm vụ ⟦8⟧'Nguy Hiểm Trong Vực Sâu'⟦/8⟧ hoặc sau khi kích hoạt ⟦9⟧Đền Thử Thách⟦/9⟧.⟦10/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -385,7 +385,7 @@
 },
 "83636a7adf": {
 "src": "2-5 ⟦1⟧Cactus Seeds⟦/1⟧",
-"vi": "2-5 ⟦1⟧Hạt Giống Xương Rồng⟦/1⟧",
+"vi": "2-5 ⟦1⟧Hạt Xương Rồng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -405,7 +405,7 @@
 },
 "8367e4c995": {
 "src": "Arrowhead is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Soft Arrow Shirt⟦/2⟧.  ⟦3/⟧",
-"vi": "Mũi Tên được đặt vào suốt chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Mũi Tên Mềm⟦/2⟧. ⟦3/⟧",
+"vi": "Mũi Mác được đặt vào suốt chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Mũi Tên Mềm⟦/2⟧. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -467,7 +467,7 @@
 },
 "837cbca9b3": {
 "src": "It's summer... that means the house is full of flies. Don't worry, I'll take care of them. It's fun!",
-"vi": "Mùa hè... nghĩa là trong nhà lại đầy ruồi. Đừng lo, để em xử lý bọn nó cho. Vui phết đấy!",
+"vi": "Mùa hè... đồng nghĩa với trong nhà đầy ruồi. Đừng lo, em sẽ xử lý bọn chúng. Vui lắm!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -477,7 +477,7 @@
 },
 "837ce26044": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Parsnip Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Parsnip⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Cải Vàng⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -487,7 +487,7 @@
 },
 "837f164b90": {
 "src": "⟦1⟧⟦2⟧Amaranth⟦/2⟧⟦/1⟧ • ⟦3⟧⟦4⟧Amethyst⟦/4⟧⟦/3⟧ • ⟦5⟧⟦6⟧Amethyst Ring⟦/6⟧⟦/5⟧ • ⟦7⟧⟦8⟧Ancient Drum⟦/8⟧⟦/7⟧ • ⟦9⟧⟦10⟧Animal Catalogue⟦/10⟧⟦/9⟧ • ⟦11⟧⟦12⟧Beet⟦/12⟧⟦/11⟧ • ⟦13⟧⟦14⟧Book Of Stars⟦/14⟧⟦/13⟧ • ⟦15⟧⟦16⟧Bug Meat⟦/16⟧⟦/15⟧ • ⟦17⟧⟦18⟧Crocus⟦/18⟧⟦/17⟧ • ⟦19⟧⟦20⟧Eggplant⟦/20⟧⟦/19⟧ • ⟦21⟧⟦22⟧Fairy Stone⟦/22⟧⟦/21⟧ • ⟦23⟧⟦24⟧Fire Opal⟦/24⟧⟦/23⟧ • ⟦25⟧⟦26⟧Fireworks (Purple)⟦/26⟧⟦/25⟧ • ⟦27⟧⟦28⟧Fluorapatite⟦/28⟧⟦/27⟧ • ⟦29⟧⟦30⟧Grape⟦/30⟧⟦/29⟧ • ⟦31⟧⟦32⟧Immunity Band⟦/32⟧⟦/31⟧ • ⟦33⟧⟦34⟧Iridium Band⟦/34⟧⟦/33⟧ • ⟦35⟧⟦36⟧Iridium Bar⟦/36⟧⟦/35⟧ • ⟦37⟧⟦38⟧Iridium Ore⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Life Elixir⟦/40⟧⟦/39⟧ • ⟦41⟧⟦42⟧Magma Cap⟦/42⟧⟦/41⟧ • ⟦43⟧⟦44⟧Midnight Carp⟦/44⟧⟦/43⟧ • ⟦45⟧⟦46⟧Monster Musk⟦/46⟧⟦/45⟧ • ⟦47⟧⟦48⟧Pomegranate⟦/48⟧⟦/47⟧ • ⟦49⟧⟦50⟧Poppyseed Muffin⟦/50⟧⟦/49⟧ • ⟦51⟧⟦52⟧Purple Mushroom⟦/52⟧⟦/51⟧ • ⟦53⟧⟦54⟧Purple Slime Egg⟦/54⟧⟦/53⟧ • ⟦55⟧⟦56⟧Raisins⟦/56⟧⟦/55⟧ • ⟦57⟧⟦58⟧Red Cabbage⟦/58⟧⟦/57⟧ • ⟦59⟧⟦60⟧Refined Quartz⟦/60⟧⟦/59⟧ • ⟦61⟧⟦62⟧Sea Urchin⟦/62⟧⟦/61⟧ • ⟦63⟧⟦64⟧Stardrop Tea⟦/64⟧⟦/63⟧ • ⟦65⟧⟦66⟧Super Cucumber⟦/66⟧⟦/65⟧ • ⟦67⟧⟦68⟧Sweet Pea⟦/68⟧⟦/67⟧ • ⟦69⟧⟦70⟧Thunder Egg⟦/70⟧⟦/69⟧ • ⟦71⟧⟦72⟧Void Essence⟦/72⟧⟦/71⟧ • ⟦73⟧⟦74⟧Void Salmon⟦/74⟧⟦/73⟧ • ⟦75⟧⟦76⟧Wedding Ring⟦/76⟧⟦/75⟧ • ⟦77⟧⟦78⟧Wild Plum⟦/78⟧⟦/77⟧ • ⟦79⟧⟦80⟧Wine⟦/80⟧ (⟦81⟧Traveling Cart⟦/81⟧)⟦/79⟧",
-"vi": "⟦1⟧⟦2⟧Dền⟦/2⟧⟦/1⟧ • ⟦3⟧⟦4⟧Thạch Anh Tím⟦/4⟧⟦/3⟧ • ⟦5⟧⟦6⟧Nhẫn Thạch Anh Tím⟦/6⟧⟦/5⟧ • ⟦7⟧⟦8⟧Trống Cổ⟦/8⟧⟦/7⟧ • ⟦9⟧⟦10⟧Sổ Danh Mục Vật Nuôi⟦/10⟧⟦/9⟧ • ⟦11⟧⟦12⟧Củ Dền⟦/12⟧⟦/11⟧ • ⟦13⟧⟦14⟧Sách Ngôi Sao⟦/14⟧⟦/13⟧ • ⟦15⟧⟦16⟧Thịt Côn Trùng⟦/16⟧⟦/15⟧ • ⟦17⟧⟦18⟧Nghệ Tây⟦/18⟧⟦/17⟧ • ⟦19⟧⟦20⟧Cà Tím⟦/20⟧⟦/19⟧ • ⟦21⟧⟦22⟧Đá Tiên⟦/22⟧⟦/21⟧ • ⟦23⟧⟦24⟧Đá Opal Lửa⟦/24⟧⟦/23⟧ • ⟦25⟧⟦26⟧Pháo Hoa (Tím)⟦/26⟧⟦/25⟧ • ⟦27⟧⟦28⟧Fluorapatit⟦/28⟧⟦/27⟧ • ⟦29⟧⟦30⟧Nho⟦/30⟧⟦/29⟧ • ⟦31⟧⟦32⟧Vòng Miễn Dịch⟦/32⟧⟦/31⟧ • ⟦33⟧⟦34⟧Vòng Iridium⟦/34⟧⟦/33⟧ • ⟦35⟧⟦36⟧Thỏi Iridium⟦/36⟧⟦/35⟧ • ⟦37⟧⟦38⟧Quặng Iridium⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Thuốc Trường Sinh⟦/40⟧⟦/39⟧ • ⟦41⟧⟦42⟧Nấm Dung Nham⟦/42⟧⟦/41⟧ • ⟦43⟧⟦44⟧Cá Chép Nửa Đêm⟦/44⟧⟦/43⟧ • ⟦45⟧⟦46⟧Xạ Hương Quái Vật⟦/46⟧⟦/45⟧ • ⟦47⟧⟦48⟧Lựu⟦/48⟧⟦/47⟧ • ⟦49⟧⟦50⟧Muffin Hạt Anh Túc⟦/50⟧⟦/49⟧ • ⟦51⟧⟦52⟧Nấm Tím⟦/52⟧⟦/51⟧ • ⟦53⟧⟦54⟧Trứng Slime Tím⟦/54⟧⟦/53⟧ • ⟦55⟧⟦56⟧Nho Khô⟦/56⟧⟦/55⟧ • ⟦57⟧⟦58⟧Bắp Cải Đỏ⟦/58⟧⟦/57⟧ • ⟦59⟧⟦60⟧Thạch Anh Tinh Luyện⟦/60⟧⟦/59⟧ • ⟦61⟧⟦62⟧Nhím Biển⟦/62⟧⟦/61⟧ • ⟦63⟧⟦64⟧Trà Stardrop⟦/64⟧⟦/63⟧ • ⟦65⟧⟦66⟧Hải Sâm Siêu Cấp⟦/66⟧⟦/65⟧ • ⟦67⟧⟦68⟧Đậu Ngọt⟦/68⟧⟦/67⟧ • ⟦69⟧⟦70⟧Trứng Sấm Sét⟦/70⟧⟦/69⟧ • ⟦71⟧⟦72⟧Tinh Chất Hư Không⟦/72⟧⟦/71⟧ • ⟦73⟧⟦74⟧Cá Hồi Hư Không⟦/74⟧⟦/73⟧ • ⟦75⟧⟦76⟧Nhẫn Cưới⟦/76⟧⟦/75⟧ • ⟦77⟧⟦78⟧Mận Dại⟦/78⟧⟦/77⟧ • ⟦79⟧⟦80⟧Rượu⟦/80⟧ (⟦81⟧Xe Hàng Lưu Động⟦/81⟧)⟦/79⟧",
+"vi": "⟦1⟧⟦2⟧Rau Dền⟦/2⟧⟦/1⟧ • ⟦3⟧⟦4⟧Thạch Anh Tím⟦/4⟧⟦/3⟧ • ⟦5⟧⟦6⟧Nhẫn Thạch Anh Tím⟦/6⟧⟦/5⟧ • ⟦7⟧⟦8⟧Trống Cổ⟦/8⟧⟦/7⟧ • ⟦9⟧⟦10⟧Sổ Danh Mục Vật Nuôi⟦/10⟧⟦/9⟧ • ⟦11⟧⟦12⟧Cải Đỏ⟦/12⟧⟦/11⟧ • ⟦13⟧⟦14⟧Sách Ngôi Sao⟦/14⟧⟦/13⟧ • ⟦15⟧⟦16⟧Thịt Côn Trùng⟦/16⟧⟦/15⟧ • ⟦17⟧⟦18⟧Nghệ Tây⟦/18⟧⟦/17⟧ • ⟦19⟧⟦20⟧Cà Tím⟦/20⟧⟦/19⟧ • ⟦21⟧⟦22⟧Đá Tiên⟦/22⟧⟦/21⟧ • ⟦23⟧⟦24⟧Mắt Mèo Lửa⟦/24⟧⟦/23⟧ • ⟦25⟧⟦26⟧Pháo Hoa (Tím)⟦/26⟧⟦/25⟧ • ⟦27⟧⟦28⟧Fluorapatit⟦/28⟧⟦/27⟧ • ⟦29⟧⟦30⟧Nho⟦/30⟧⟦/29⟧ • ⟦31⟧⟦32⟧Vòng Miễn Dịch⟦/32⟧⟦/31⟧ • ⟦33⟧⟦34⟧Vòng Iridium⟦/34⟧⟦/33⟧ • ⟦35⟧⟦36⟧Thỏi Iridium⟦/36⟧⟦/35⟧ • ⟦37⟧⟦38⟧Quặng Iridium⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Thần Dược Sự Sống⟦/40⟧⟦/39⟧ • ⟦41⟧⟦42⟧Nấm Dung Nham⟦/42⟧⟦/41⟧ • ⟦43⟧⟦44⟧Cá Chép Nửa Đêm⟦/44⟧⟦/43⟧ • ⟦45⟧⟦46⟧Nước Hoa Quái Vật⟦/46⟧⟦/45⟧ • ⟦47⟧⟦48⟧Lựu⟦/48⟧⟦/47⟧ • ⟦49⟧⟦50⟧Bánh Xốp Nhân Anh Túc⟦/50⟧⟦/49⟧ • ⟦51⟧⟦52⟧Nấm Tím⟦/52⟧⟦/51⟧ • ⟦53⟧⟦54⟧Trứng Slime Tím⟦/54⟧⟦/53⟧ • ⟦55⟧⟦56⟧Nho Khô⟦/56⟧⟦/55⟧ • ⟦57⟧⟦58⟧Cải Bắp Đỏ⟦/58⟧⟦/57⟧ • ⟦59⟧⟦60⟧Thạch Anh Tinh Luyện⟦/60⟧⟦/59⟧ • ⟦61⟧⟦62⟧Nhím Biển⟦/62⟧⟦/61⟧ • ⟦63⟧⟦64⟧Trà Sao Sa⟦/64⟧⟦/63⟧ • ⟦65⟧⟦66⟧Siêu Hải Sâm⟦/66⟧⟦/65⟧ • ⟦67⟧⟦68⟧Đậu Hoa⟦/68⟧⟦/67⟧ • ⟦69⟧⟦70⟧Trứng Sét⟦/70⟧⟦/69⟧ • ⟦71⟧⟦72⟧Tinh Chất Hư Không⟦/72⟧⟦/71⟧ • ⟦73⟧⟦74⟧Cá Hồi Hư Không⟦/74⟧⟦/73⟧ • ⟦75⟧⟦76⟧Nhẫn Cưới⟦/76⟧⟦/75⟧ • ⟦77⟧⟦78⟧Mận Dại⟦/78⟧⟦/77⟧ • ⟦79⟧⟦80⟧Rượu⟦/80⟧ (⟦81⟧Xe Hàng Lưu Động⟦/81⟧)⟦/79⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -497,7 +497,7 @@
 },
 "83833f39b9": {
 "src": "If the player does not have the Mariner profession, using any type of ⟦1⟧Targeted Bait⟦/1⟧ also decreases the chance of junk by the same amount (from 38% to 30% in most areas). If a Crab Pot Fish Targeted Bait is used, it also increases the chance to catch that specific Crab Pot fish, decreasing the chance of getting other items which includes decreasing the chance of junk further, down to between 10% to 27% in most areas depending on the Targeted Bait used.",
-"vi": "Nếu người chơi không chọn nghề Thợ Lặn, dùng bất kỳ loại ⟦1⟧Mồi Chuyên Dụng⟦/1⟧ nào cũng giảm tỷ lệ dính rác ở mức tương tự (từ 38% xuống 30% ở hầu hết khu vực). Nếu dùng Mồi Chuyên Dụng cho một loài cá Lồng Cua, nó còn tăng tỷ lệ bắt đúng loài cá Lồng Cua đó, đồng thời giảm tỷ lệ ra các vật phẩm khác — bao gồm giảm thêm tỷ lệ dính rác xuống còn từ 10% đến 27% ở hầu hết khu vực tùy loại Mồi Chuyên Dụng sử dụng.",
+"vi": "Nếu người chơi không chọn nghề Thợ Lặn, dùng bất kỳ loại ⟦1⟧Mồi Chuyên Dụng⟦/1⟧ nào cũng giảm tỷ lệ dính rác ở mức tương tự (từ 38% xuống 30% ở hầu hết khu vực). Nếu dùng Mồi Chuyên Dụng cho một loài cá Bẫy Cua, nó còn tăng tỷ lệ bắt đúng loài cá Bẫy Cua đó, đồng thời giảm tỷ lệ ra các vật phẩm khác — bao gồm giảm thêm tỷ lệ dính rác xuống còn từ 10% đến 27% ở hầu hết khu vực tùy loại Mồi Chuyên Dụng sử dụng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -539,7 +539,7 @@
 },
 "83864c864f": {
 "src": "Good morning! We're slowly entering the cold months, so I'm seeing my garden to a gentle end.",
-"vi": "Chào buổi sáng! Sắp sang những tháng lạnh rồi, ta đang thu dọn khu vườn dần cho gọn.",
+"vi": "Chào buổi sáng! Chúng ta đang dần bước sang những tháng lạnh rồi, nên ta đang thu xếp cho khu vườn khép lại một mùa thật êm đẹp.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -579,7 +579,7 @@
 },
 "8398e1f64f": {
 "src": "Oh, right. It's the flower dance tomorrow. Hey, if it makes you happy, I'm happy.",
-"vi": "Ồ phải rồi. Mai là Vũ Hội Hoa. Miễn anh/em vui thì em/anh vui.",
+"vi": "Ồ đúng rồi. Vũ Hội Hoa sẽ diễn ra vào ngày mai. Nếu nó làm anh/em hạnh phúc, em/anh cũng hạnh phúc.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -739,7 +739,7 @@
 },
 "83c173fe6b": {
 "src": "Golden Chickens who eat every day mature after 3 nights have passed. A mature and fed golden chicken produces a ⟦1⟧Golden Egg⟦/1⟧ every day, which can be placed in an ⟦2⟧Incubator⟦/2⟧ to hatch another golden chicken, or sold for ⟦3/⟧.",
-"vi": "Gà Vàng được ăn hằng ngày sẽ trưởng thành sau 3 đêm. Một con Gà Vàng trưởng thành và được cho ăn sẽ đẻ một quả ⟦1⟧Trứng Vàng⟦/1⟧ mỗi ngày; quả trứng này có thể đặt vào ⟦2⟧Lồng Ấp⟦/2⟧ để ấp thêm Gà Vàng khác hoặc bán với giá ⟦3/⟧.",
+"vi": "Gà Vàng được ăn hằng ngày sẽ trưởng thành sau 3 đêm. Một con Gà Vàng trưởng thành và được cho ăn sẽ đẻ một quả ⟦1⟧Trứng Vàng⟦/1⟧ mỗi ngày; quả trứng này có thể đặt vào ⟦2⟧Lò Ấp Trứng⟦/2⟧ để ấp thêm Gà Vàng khác hoặc bán với giá ⟦3/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -779,7 +779,7 @@
 },
 "83c9430ce2": {
 "src": "One Warp Totem: Mountains may be received from opening a ⟦1⟧Mystery Box⟦/1⟧.",
-"vi": "Có thể nhận được một Tượng Dịch Chuyển: Núi khi mở ⟦1⟧Hộp Bí Ẩn⟦/1⟧.",
+"vi": "Có thể nhận được một Cọc Dịch Chuyển: Núi khi mở ⟦1⟧Hộp Bí Ẩn⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -829,7 +829,7 @@
 },
 "83cfd4b92c": {
 "src": "Eggplant Parmesan is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create a ⟦2⟧Shirt⟦/2⟧. ⟦3/⟧ It can be also used as a red dye color at the dye pots in ⟦4⟧Emily⟦/4⟧'s and ⟦5⟧Haley⟦/5⟧'s house, ⟦6⟧2 Willow Lane⟦/6⟧.",
-"vi": "Cà Tím Parmesan được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Nó cũng có thể làm thuốc nhuộm màu đỏ tại các hũ thuốc nhuộm trong nhà của ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧, tại ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
+"vi": "Cà Tím Nướng Pho-mát được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra một chiếc ⟦2⟧Áo⟦/2⟧. ⟦3/⟧ Nó cũng có thể làm thuốc nhuộm màu đỏ tại các hũ thuốc nhuộm trong nhà của ⟦4⟧Emily⟦/4⟧ và ⟦5⟧Haley⟦/5⟧, tại ⟦6⟧Số 2 Đường Cây Liễu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -879,7 +879,7 @@
 },
 "83dae61919": {
 "src": "Iridium Ore can be smelted in a ⟦1⟧Furnace⟦/1⟧ to create an ⟦2⟧Iridium Bar⟦/2⟧. The smelting requires 5 Iridium Ore and 1 ⟦3⟧Coal⟦/3⟧ and takes 8 in-game hours.",
-"vi": "Quặng Iridium có thể nung chảy trong ⟦1⟧Lò Nung⟦/1⟧ để tạo ra ⟦2⟧Thỏi Iridium⟦/2⟧. Quá trình nung cần 5 Quặng Iridium và 1 ⟦3⟧Than⟦/3⟧, mất 8 giờ trong game.",
+"vi": "Quặng Iridium có thể nung chảy trong ⟦1⟧Lò Lửa⟦/1⟧ để tạo ra ⟦2⟧Thỏi Iridium⟦/2⟧. Quá trình nung cần 5 Quặng Iridium và 1 ⟦3⟧Than Đá⟦/3⟧, mất 8 giờ trong game.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -909,7 +909,7 @@
 },
 "83dcf7f717": {
 "src": "This device will allow you to raise ostriches back home. Just place the incubator in a barn, place an ostrich egg inside, and wait... Getting your hands on an ostrich egg is a different story, though... I'll leave that up to you!",
-"vi": "Thiết bị này sẽ giúp cháu nuôi đà điểu ở quê nhà. Chỉ cần đặt máy ấp vào trong chuồng bò, cho một quả Trứng Đà Điểu vào bên trong rồi chờ đợi... Tuy nhiên, kiếm được một quả Trứng Đà Điểu lại là chuyện khác... Phần đó ta giao lại cho cháu tự lo nhé!",
+"vi": "Thiết bị này sẽ giúp cháu nuôi đà điểu ở quê nhà. Chỉ cần đặt máy ấp vào trong chuồng gia súc, cho một quả Trứng Đà Điểu vào bên trong rồi chờ đợi... Tuy nhiên, kiếm được một quả Trứng Đà Điểu lại là chuyện khác... Phần đó ta giao lại cho cháu tự lo nhé!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -949,7 +949,7 @@
 },
 "83e2a50275": {
 "src": "⟦1⟧Emily⟦/1⟧ may occasionally send you a Sea Urchin in the mail as a gift.  She also sells five Sea Urchins at her ⟦2⟧shop⟦/2⟧ at the ⟦3⟧Desert Festival⟦/3⟧ for ⟦4/⟧ ⟦5⟧Calico Egg⟦/5⟧s each. All saltwater ⟦6⟧Crab Pot⟦/6⟧ ⟦7⟧fish⟦/7⟧ may also produce a Sea Urchin in a ⟦8⟧Fish Pond⟦/8⟧, when the population of the pond reaches 5. It can also be gifted by a ⟦9⟧pet⟦/9⟧ turtle with max ⟦10⟧friendship⟦/10⟧.",
-"vi": "⟦1⟧Emily⟦/1⟧ thỉnh thoảng gửi tặng anh/chị một con Nhím Biển qua thư. Cô cũng bán năm con Nhím Biển tại ⟦2⟧gian hàng⟦/2⟧ của mình trong ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧ với giá ⟦4/⟧ ⟦5⟧Trứng Calico⟦/5⟧ mỗi con. Tất cả các loài ⟦7⟧cá⟦/7⟧ nước mặn bắt bằng ⟦6⟧Lồng Cua⟦/6⟧ cũng có thể tạo ra Nhím Biển trong ⟦8⟧Ao Cá⟦/8⟧ khi số lượng cá trong ao đạt 5 con. Ngoài ra, ⟦9⟧thú cưng⟦/9⟧ là rùa đạt tối đa ⟦10⟧độ thân thiện⟦/10⟧ cũng có thể tặng vật phẩm này.",
+"vi": "⟦1⟧Emily⟦/1⟧ thỉnh thoảng gửi tặng anh/chị một con Nhím Biển qua thư. Cô cũng bán năm con Nhím Biển tại ⟦2⟧gian hàng⟦/2⟧ của mình trong ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧ với giá ⟦4/⟧ ⟦5⟧Trứng Calico⟦/5⟧ mỗi con. Tất cả các loài ⟦7⟧cá⟦/7⟧ nước mặn bắt bằng ⟦6⟧Bẫy Cua⟦/6⟧ cũng có thể tạo ra Nhím Biển trong ⟦8⟧Ao Cá⟦/8⟧ khi số lượng cá trong ao đạt 5 con. Ngoài ra, ⟦9⟧thú cưng⟦/9⟧ là rùa đạt tối đa ⟦10⟧độ thân thiện⟦/10⟧ cũng có thể tặng vật phẩm này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -989,7 +989,7 @@
 },
 "83e63a2b7d": {
 "src": "Unlike all other Keg products, Coffee is not considered to be an ⟦1⟧Artisan Good⟦/1⟧.  Therefore, its sale price does not benefit from the ⟦2⟧Artisan⟦/2⟧ profession. Also, Coffee cannot be sold to the ⟦3⟧General Store⟦/3⟧; it must be sold using the ⟦4⟧Shipping Bin⟦/4⟧.",
-"vi": "Khác với mọi sản phẩm Thùng Ủ khác, Cà Phê không được tính là ⟦1⟧Hàng Thủ Công⟦/1⟧, nên giá bán không được hưởng tiền thưởng từ nghề ⟦2⟧Thợ Thủ Công⟦/2⟧. Ngoài ra, Cà Phê không thể bán cho ⟦3⟧Cửa Hàng Bách Hóa⟦/3⟧ mà phải bán qua ⟦4⟧Thùng Vận Chuyển⟦/4⟧.",
+"vi": "Khác với mọi sản phẩm Thùng Chứa khác, Cà-phê không được tính là ⟦1⟧Hàng Thủ Công⟦/1⟧, nên giá bán không được hưởng tiền thưởng từ nghề ⟦2⟧Thợ Thủ Công⟦/2⟧. Ngoài ra, Cà-phê không thể bán cho ⟦3⟧Cửa Hàng Bách Hóa⟦/3⟧ mà phải bán qua ⟦4⟧Thùng Bán Hàng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1109,7 +1109,7 @@
 },
 "83f79c7685": {
 "src": "The ⟦1⟧Periwinkle⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught using a ⟦3⟧Crab Pot⟦/3⟧ in any ⟦4⟧freshwater⟦/4⟧ body of water. It can also be gifted by a ⟦5⟧pet⟦/5⟧ cat with max ⟦6⟧friendship⟦/6⟧. It can also randomly be found at the ⟦7⟧Traveling Cart⟦/7⟧ for ⟦8/⟧. Like all fish caught from the crab pot, it cannot be eaten unless it is used in a ⟦9⟧Cooking⟦/9⟧ recipe.",
-"vi": "⟦1⟧Ốc Periwinkle⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể bắt bằng ⟦3⟧Lồng Cua⟦/3⟧ tại bất kỳ vùng ⟦4⟧nước ngọt⟦/4⟧ nào. Cũng có thể được mèo ⟦5⟧thú cưng⟦/5⟧ tặng khi đạt tối đa ⟦6⟧độ thân thiện⟦/6⟧, hoặc mua ngẫu nhiên tại ⟦7⟧Xe Hàng Lưu Động⟦/7⟧ với giá ⟦8/⟧. Giống mọi loài bắt từ Lồng Cua, không thể ăn trực tiếp trừ khi chế biến trong công thức ⟦9⟧Nấu Ăn⟦/9⟧.",
+"vi": "⟦1⟧Ốc Mỡ⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể bắt bằng ⟦3⟧Bẫy Cua⟦/3⟧ tại bất kỳ vùng ⟦4⟧nước ngọt⟦/4⟧ nào. Cũng có thể được mèo ⟦5⟧thú cưng⟦/5⟧ tặng khi đạt tối đa ⟦6⟧độ thân thiện⟦/6⟧, hoặc mua ngẫu nhiên tại ⟦7⟧Xe Hàng Lưu Động⟦/7⟧ với giá ⟦8/⟧. Giống mọi loài bắt từ Bẫy Cua, không thể ăn trực tiếp trừ khi chế biến trong công thức ⟦9⟧Nấu Ăn⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1129,7 +1129,7 @@
 },
 "83fe7d47ce": {
 "src": "1 ⟦1⟧Dried Starfish⟦/1⟧, 2 ⟦2⟧Emerald⟦/2⟧, 2-3 ⟦3⟧Omni Geode⟦/3⟧, or 2-3 ⟦4⟧Purple Mushroom⟦/4⟧",
-"vi": "1 ⟦1⟧Sao Biển Khô⟦/1⟧, 2 ⟦2⟧Ngọc Lục Bảo⟦/2⟧, 2-3 ⟦3⟧Hốc Tinh Vạn Năng⟦/3⟧ hoặc 2-3 ⟦4⟧Nấm Tím⟦/4⟧",
+"vi": "1 ⟦1⟧Xác Sao Biển Khô⟦/1⟧, 2 ⟦2⟧Lục Bảo⟦/2⟧, 2-3 ⟦3⟧Hốc Tinh Toàn Năng⟦/3⟧ hoặc 2-3 ⟦4⟧Nấm Tím⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,

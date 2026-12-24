@@ -1,7 +1,7 @@
 {
 "7b0072cf4b": {
 "src": "Damage dealt by explosions may also trigger healing as long as the Dark Sword is held. This includes the 999 damage inflicted upon downed ⟦1⟧Mummies⟦/1⟧ by explosions.",
-"vi": "Sát thương gây ra từ vụ nổ cũng có thể kích hoạt hồi máu miễn là đang cầm Kiếm Bóng Đêm, bao gồm cả 999 sát thương do vụ nổ gây lên những ⟦1⟧Xác Ướp⟦/1⟧ đã gục ngã.",
+"vi": "Sát thương gây ra từ vụ nổ cũng có thể kích hoạt hồi máu miễn là đang cầm Kiếm Bóng Tối, bao gồm cả 999 sát thương do vụ nổ gây lên những ⟦1⟧Xác Ướp⟦/1⟧ đã gục ngã.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -33,7 +33,7 @@
 },
 "7b031d2ec3": {
 "src": "Once unlocked, the Raccoon's wife near the ⟦1⟧Giant Stump⟦/1⟧ will trade for Pine Cones.",
-"vi": "Sau khi mở khóa, vợ Gấu Mèo gần ⟦1⟧Gốc Cây Khổng Lồ⟦/1⟧ sẽ nhận trao đổi Hạt Thông.",
+"vi": "Sau khi mở khóa, vợ Gấu Mèo gần ⟦1⟧Gốc Cây Khổng Lồ⟦/1⟧ sẽ nhận trao đổi Quả Thông.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -168,7 +168,7 @@
 },
 "7b214e0d69": {
 "src": "⟦1⟧Blueberry Seeds⟦/1⟧ are a type of seed. Mature plants yield ⟦2⟧Blueberries⟦/2⟧.",
-"vi": "⟦1⟧Hạt Giống Việt Quất⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Quả Việt Quất⟦/2⟧.",
+"vi": "⟦1⟧Hạt Việt Quất⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Việt Quất⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -199,7 +199,7 @@
 },
 "7b25ea32d4": {
 "src": "⟦1⟧All ⟦2⟧Universal Neutrals⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Combat Quarterly⟦/4⟧ & ⟦5⟧Monster Compendium⟦/5⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Quý San Chiến Đấu⟦/4⟧ & ⟦5⟧Sách Quái Vật⟦/5⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Quý San Chiến Đấu⟦/4⟧ & ⟦5⟧Đại Toàn Quái Vật⟦/5⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -229,7 +229,7 @@
 },
 "7b2c254506": {
 "src": "The ⟦1⟧Porthole⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Ô Cửa Sổ Tròn⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Món đồ này có thể xuất hiện luân phiên trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Ô Cửa Nhỏ⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Món đồ này có thể xuất hiện luân phiên trong hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -301,7 +301,7 @@
 },
 "7b31d47533": {
 "src": "Strange Bun is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Bánh Lạ không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Bánh Bao Kỳ Lạ không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -344,7 +344,7 @@
 },
 "7b3b3554ea": {
 "src": "Preserves Jar",
-"vi": "Hũ Đồ Ngâm",
+"vi": "Vại Bảo Quản",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -364,7 +364,7 @@
 },
 "7b3d7c0180": {
 "src": "A Prismatic Shard can be used in ⟦1⟧the Desert⟦/1⟧ to obtain the ⟦2⟧Galaxy Sword⟦/2⟧. The ⟦3⟧Dwarvish Headstone⟦/3⟧ in the graveyard contains a riddle explaining how to obtain it.",
-"vi": "Có thể dùng Mảnh Tán Sắc tại ⟦1⟧Sa mạc⟦/1⟧ để nhận ⟦2⟧Kiếm Thiên Hà⟦/2⟧. ⟦3⟧Bia mộ Người Lùn⟦/3⟧ ở nghĩa trang chứa câu đố giải thích cách thực hiện.",
+"vi": "Có thể dùng Mảnh Tán Sắc tại ⟦1⟧Sa mạc⟦/1⟧ để nhận ⟦2⟧Kiếm Ngân Hà⟦/2⟧. ⟦3⟧Bia mộ Người Lùn⟦/3⟧ ở nghĩa trang chứa câu đố giải thích cách thực hiện.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -394,7 +394,7 @@
 },
 "7b449d335c": {
 "src": "Garden Pots can be placed and produce crops \"indoors\" - that is, in any space not affected by ⟦1⟧weather⟦/1⟧.  Available locations include the ⟦2⟧Farmhouse⟦/2⟧, ⟦3⟧Island Farmhouse⟦/3⟧, all ⟦4⟧farm buildings⟦/4⟧, ⟦5⟧The Cave⟦/5⟧, ⟦6⟧The Tunnel⟦/6⟧, ⟦7⟧The Sewers⟦/7⟧, the ⟦8⟧Mutant Bug Lair⟦/8⟧, the ⟦9⟧Witch's Swamp⟦/9⟧, the entrances to ⟦10⟧The Mines⟦/10⟧ and ⟦11⟧Skull Cavern⟦/11⟧, and ⟦12⟧villagers⟦/12⟧' homes.",
-"vi": "Có thể đặt Chậu Trồng Cây và trồng cây \"trong nhà\" — tức bất kỳ không gian nào không chịu ảnh hưởng của ⟦1⟧thời tiết⟦/1⟧. Các địa điểm khả dụng gồm ⟦2⟧Nhà nông trại⟦/2⟧, ⟦3⟧Nhà Nông Trại Đảo⟦/3⟧, mọi ⟦4⟧công trình nông trại⟦/4⟧, ⟦5⟧Hang động trên nông trại⟦/5⟧, ⟦6⟧Đường Hầm⟦/6⟧, ⟦7⟧Cống Ngầm⟦/7⟧, ⟦8⟧Hang Bọ Đột Biến⟦/8⟧, ⟦9⟧Đầm Lầy Mụ Phù Thủy⟦/9⟧, lối vào ⟦10⟧Hầm Mỏ⟦/10⟧ và ⟦11⟧Hang Đầu Lâu⟦/11⟧, cũng như nhà của ⟦12⟧dân làng⟦/12⟧.",
+"vi": "Có thể đặt Chậu Cây và trồng cây \"trong nhà\" — tức bất kỳ không gian nào không chịu ảnh hưởng của ⟦1⟧thời tiết⟦/1⟧. Các địa điểm khả dụng gồm ⟦2⟧Nhà nông trại⟦/2⟧, ⟦3⟧Nhà Nông Trại Đảo⟦/3⟧, mọi ⟦4⟧công trình nông trại⟦/4⟧, ⟦5⟧Hang động trên nông trại⟦/5⟧, ⟦6⟧Đường Hầm⟦/6⟧, ⟦7⟧Cống Ngầm⟦/7⟧, ⟦8⟧Hang Bọ Đột Biến⟦/8⟧, ⟦9⟧Đầm Lầy Mụ Phù Thủy⟦/9⟧, lối vào ⟦10⟧Hầm Mỏ⟦/10⟧ và ⟦11⟧Hang Đầu Lâu⟦/11⟧, cũng như nhà của ⟦12⟧dân làng⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -434,7 +434,7 @@
 },
 "7b479d9683": {
 "src": "I've been taking much better care of myself now that we're together. The bachelor life wasn't particularly healthy for me.",
-"vi": "Từ khi có nhau, em/anh chăm sóc bản thân tốt hơn hẳn. Đời độc thân chẳng lành mạnh gì cho lắm.",
+"vi": "Giờ đây khi chúng ta ở cùng nhau em/anh đã tự chăm sóc cho mình tốt hơn. Cuộc sống độc thân không thực sự có lợi cho em/anh lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -578,7 +578,7 @@
 },
 "7b5bbb91ad": {
 "src": "⟦1⟧Dwarf Gadget⟦/1⟧ is required to craft the ⟦2⟧Farm Computer⟦/2⟧. It is a loved gift for ⟦3⟧Maru⟦/3⟧.",
-"vi": "⟦1⟧Thiết Bị Người Lùn⟦/1⟧ là nguyên liệu cần thiết để chế tạo ⟦2⟧Máy Tính Nông Trại⟦/2⟧. Đây là món quà yêu thích của ⟦3⟧Maru⟦/3⟧.",
+"vi": "⟦1⟧Máy Của Người Lùn⟦/1⟧ là nguyên liệu cần thiết để chế tạo ⟦2⟧Máy Tính Nông Trại⟦/2⟧. Đây là món quà yêu thích của ⟦3⟧Maru⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -598,7 +598,7 @@
 },
 "7b5e3f8753": {
 "src": "On bushes during Salmonberry Season (⟦1⟧Spring⟦/1⟧ 15 - 18).",
-"vi": "Trên các bụi cây trong mùa Mâm Xôi (Ngày 15–18 ⟦1⟧Mùa Xuân⟦/1⟧).",
+"vi": "Trên các bụi cây trong mùa Quả Ngấy (Ngày 15–18 ⟦1⟧Mùa Xuân⟦/1⟧).",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -618,7 +618,7 @@
 },
 "7b693bb78b": {
 "src": "It can be purchased from ⟦1⟧Pierre's General Store⟦/1⟧ and occasionally from the ⟦2⟧Traveling Cart⟦/2⟧.  It may occasionally be found in ⟦3⟧treasure rooms⟦/3⟧ in the Skull Cavern. One Apricot Sapling may be received from opening a ⟦4⟧Mystery Box⟦/4⟧ or ⟦5⟧Golden Mystery Box⟦/5⟧.",
-"vi": "Có thể mua cây giống tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ và thỉnh thoảng tại ⟦2⟧Xe Hàng Lưu Động⟦/2⟧. Đôi khi cũng có thể tìm thấy trong các ⟦3⟧phòng kho báu⟦/3⟧ ở Hang Đầu Lâu, hoặc nhận được một Cây Mơ Con khi mở ⟦4⟧Hộp Bí Ẩn⟦/4⟧ hay ⟦5⟧Hộp Bí Ẩn Vàng⟦/5⟧.",
+"vi": "Có thể mua cây giống tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ và thỉnh thoảng tại ⟦2⟧Xe Hàng Lưu Động⟦/2⟧. Đôi khi cũng có thể tìm thấy trong các ⟦3⟧phòng kho báu⟦/3⟧ ở Hang Đầu Lâu, hoặc nhận được một Cây Mơ Non khi mở ⟦4⟧Hộp Bí Ẩn⟦/4⟧ hay ⟦5⟧Hộp Bí Ẩn Vàng⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -698,7 +698,7 @@
 },
 "7b7d27bd9e": {
 "src": "⟦1⟧Malachite⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.",
-"vi": "⟦1⟧Đá Malachit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh⟦/3⟧ và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧.",
+"vi": "⟦1⟧Đá Malachit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh⟦/3⟧ và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -718,7 +718,7 @@
 },
 "7b7ececa09": {
 "src": "Mixed Flower Seeds are a type of seed that can be planted in any season, except Winter, to grow into a random flower specific to that season. They can be randomly found when cutting ⟦1⟧weeds⟦/1⟧ with a tool during the Summer, opening ⟦2⟧Mystery Box⟦/2⟧es, or as the 3rd prize from the ⟦3⟧Prize Machine⟦/3⟧.",
-"vi": "Hạt Giống Hoa Hỗn Hợp là loại hạt có thể gieo ở mọi mùa trừ Mùa Đông để mọc thành một loài hoa ngẫu nhiên của mùa đó. Có thể tìm thấy ngẫu nhiên khi cắt ⟦1⟧cỏ dại⟦/1⟧ bằng công cụ vào Mùa Hè, mở ⟦2⟧Hộp Bí Ẩn⟦/2⟧ hoặc nhận làm phần thưởng thứ 3 từ ⟦3⟧Máy Đổi Thưởng⟦/3⟧.",
+"vi": "Hạt Giống Hoa Tổng Hợp là loại hạt có thể gieo ở mọi mùa trừ Mùa Đông để mọc thành một loài hoa ngẫu nhiên của mùa đó. Có thể tìm thấy ngẫu nhiên khi cắt ⟦1⟧cỏ dại⟦/1⟧ bằng công cụ vào Mùa Hè, mở ⟦2⟧Hộp Bí Ẩn⟦/2⟧ hoặc nhận làm phần thưởng thứ 3 từ ⟦3⟧Máy Đổi Thưởng⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -848,7 +848,7 @@
 },
 "7b88f4df7e": {
 "src": "⟦1⟧Stir Fry⟦/1⟧",
-"vi": "⟦1⟧Món Xào⟦/1⟧",
+"vi": "⟦1⟧Rau Xào Gừng Tỏi⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -870,7 +870,7 @@
 },
 "7b8a47d81e": {
 "src": "⟦1⟧Geminite⟦/1⟧ is a ⟦2⟧mineral⟦/2⟧ that can be found in the ⟦3⟧Frozen Geode⟦/3⟧ and the ⟦4⟧Omni Geode⟦/4⟧.",
-"vi": "⟦1⟧Đá Geminit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Băng⟦/3⟧ và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧.",
+"vi": "⟦1⟧Đá Geminit⟦/1⟧ là một loại ⟦2⟧khoáng sản⟦/2⟧ có thể tìm thấy trong ⟦3⟧Hốc Tinh Băng⟦/3⟧ và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -880,7 +880,7 @@
 },
 "7b8d2ec826": {
 "src": "⟦1⟧Cauliflower⟦/1⟧s, ⟦2⟧Melon⟦/2⟧s, ⟦3⟧Pumpkin⟦/3⟧s, ⟦4⟧Powdermelon⟦/4⟧s and ⟦5⟧Qi Fruit⟦/5⟧s planted in a 3x3 pattern can randomly combine into a giant crop. Giant crops drop 15–21 normal-quality items when harvested with any ⟦6⟧axe⟦/6⟧, taking three hits.",
-"vi": "⟦1⟧Bông Cải Trắng⟦/1⟧, ⟦2⟧Dưa Hấu⟦/2⟧, ⟦3⟧Bí Ngô⟦/3⟧, ⟦4⟧Dưa Phấn⟦/4⟧ và ⟦5⟧Quả Qi⟦/5⟧ trồng theo ô vuông 3x3 có thể kết hợp ngẫu nhiên thành cây khổng lồ. Cây khổng lồ cho rơi 15–21 nông sản chất lượng thường khi thu hoạch bằng bất kỳ loại ⟦6⟧Rìu⟦/6⟧ nào với ba nhát chặt.",
+"vi": "⟦1⟧Súp-lơ⟦/1⟧, ⟦2⟧Dưa⟦/2⟧, ⟦3⟧Bí Ngô⟦/3⟧, ⟦4⟧Dưa Phấn⟦/4⟧ và ⟦5⟧Quả Kỳ⟦/5⟧ trồng theo ô vuông 3x3 có thể kết hợp ngẫu nhiên thành cây khổng lồ. Cây khổng lồ cho rơi 15–21 nông sản chất lượng thường khi thu hoạch bằng bất kỳ loại ⟦6⟧Rìu⟦/6⟧ nào với ba nhát chặt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -964,7 +964,7 @@
 },
 "7b9ec56c5d": {
 "src": "How was your day? Mine actually went pretty well.",
-"vi": "Hôm nay anh/em thế nào? Phần em/anh thì cũng trôi chảy phết đấy.",
+"vi": "Ngày hôm nay của anh/em thế nào? Em/Anh đã có một ngày khá tuyệt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1076,7 +1076,7 @@
 },
 "7bbb22034a": {
 "src": "Allow players to teleport back to ⟦1⟧the farm⟦/1⟧, similar to a ⟦2⟧warp totem⟦/2⟧.",
-"vi": "Cho phép người chơi dịch chuyển về ⟦1⟧Nông Trại⟦/1⟧, tương tự ⟦2⟧Tượng Dịch Chuyển⟦/2⟧.",
+"vi": "Cho phép người chơi dịch chuyển về ⟦1⟧Nông Trại⟦/1⟧, tương tự ⟦2⟧Cọc Dịch Chuyển⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1196,7 +1196,7 @@
 },
 "7bd8fdbd47": {
 "src": "⟦1⟧Watermelon Band⟦/1⟧",
-"vi": "⟦1⟧Băng Đô Dưa Hấu⟦/1⟧",
+"vi": "⟦1⟧Bờm Dưa Hấu⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1269,7 +1269,7 @@
 },
 "7bebc2e5f4": {
 "src": "The mines can be made dangerous in one of two ways. One is through the \"⟦1⟧Danger In The Deep⟦/1⟧\" quest, and the other is using the Shrine of Challenge (above). These two effects can stack. If neither of these are active, the difficulty level is 0. If only one is active, then the difficulty level is 1. If both are active, the difficulty level is 2.",
-"vi": "Có hai cách để kích hoạt chế độ nguy hiểm cho Hầm mỏ: thông qua nhiệm vụ \"⟦1⟧Hiểm Nguy Dưới Lòng Đất⟦/1⟧\" hoặc sử dụng Đền Thờ Thử Thách (như trên). Hai hiệu ứng này có thể cộng dồn. Nếu không kích hoạt cách nào, cấp độ khó là 0. Nếu chỉ kích hoạt một cách, cấp độ khó là 1. Nếu kích hoạt cả hai, cấp độ khó là 2.",
+"vi": "Có hai cách để kích hoạt chế độ nguy hiểm cho Hầm mỏ: thông qua nhiệm vụ \"⟦1⟧Nguy Hiểm Trong Vực Sâu⟦/1⟧\" hoặc sử dụng Đền Thờ Thử Thách (như trên). Hai hiệu ứng này có thể cộng dồn. Nếu không kích hoạt cách nào, cấp độ khó là 0. Nếu chỉ kích hoạt một cách, cấp độ khó là 1. Nếu kích hoạt cả hai, cấp độ khó là 2.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1289,7 +1289,7 @@
 },
 "7bec9ded62": {
 "src": "Wine takes the longest to age of any item in ⟦1⟧Cask⟦/1⟧s. It takes 2 seasons of aging to go from basic wine to iridium quality wine.",
-"vi": "Rượu là vật phẩm mất thời gian ủ lâu nhất trong ⟦1⟧Thùng Rượu⟦/1⟧. Cần tới 2 mùa ủ để đưa rượu thường lên phẩm chất iridium.",
+"vi": "Rượu là vật phẩm mất thời gian ủ lâu nhất trong ⟦1⟧Thùng Tô Nô⟦/1⟧. Cần tới 2 mùa ủ để đưa rượu thường lên phẩm chất iridium.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1351,7 +1351,7 @@
 },
 "7bf702f05c": {
 "src": "⟦1⟧Dinosaur Egg⟦/1⟧ may be used to hatch a ⟦2⟧Dinosaur⟦/2⟧ in an ⟦3⟧Incubator⟦/3⟧ or turned into ⟦4⟧Dinosaur Mayonnaise⟦/4⟧. It is a liked gift for ⟦5⟧Alex⟦/5⟧ and ⟦6⟧Demetrius⟦/6⟧.",
-"vi": "⟦1⟧Trứng Khủng Long⟦/1⟧ có thể dùng để ấp nở ⟦2⟧Khủng Long⟦/2⟧ trong ⟦3⟧Lồng Ấp⟦/3⟧ hoặc chế biến thành ⟦4⟧Sốt Mayonnaise Khủng Long⟦/4⟧. Đây là món quà thích của ⟦5⟧Alex⟦/5⟧ và ⟦6⟧Demetrius⟦/6⟧.",
+"vi": "⟦1⟧Trứng Khủng Long⟦/1⟧ có thể dùng để ấp nở ⟦2⟧Khủng Long⟦/2⟧ trong ⟦3⟧Lò Ấp Trứng⟦/3⟧ hoặc chế biến thành ⟦4⟧Sốt Trứng Khủng Long⟦/4⟧. Đây là món quà thích của ⟦5⟧Alex⟦/5⟧ và ⟦6⟧Demetrius⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

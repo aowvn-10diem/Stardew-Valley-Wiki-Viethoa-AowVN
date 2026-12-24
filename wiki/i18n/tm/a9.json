@@ -1,7 +1,7 @@
 {
 "a900127f74": {
 "src": "Note that the game does not consider ⟦1⟧Oil⟦/1⟧ to be an ⟦2⟧Artisan Good⟦/2⟧, so it does not benefit from the ⟦3⟧Artisan Profession⟦/3⟧.",
-"vi": "Lưu ý rằng trò chơi không xếp ⟦1⟧Dầu Ăn⟦/1⟧ vào nhóm ⟦2⟧Hàng thủ công⟦/2⟧, nên vật phẩm này không được hưởng tiền thưởng từ ⟦3⟧nghề Thợ Thủ Công⟦/3⟧.",
+"vi": "Lưu ý rằng trò chơi không xếp ⟦1⟧Dầu⟦/1⟧ vào nhóm ⟦2⟧Hàng thủ công⟦/2⟧, nên vật phẩm này không được hưởng tiền thưởng từ ⟦3⟧nghề Thợ Thủ Công⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 3,
@@ -33,7 +33,7 @@
 },
 "a9042b9b86": {
 "src": "On bushes during Blackberry Season (⟦1⟧Fall⟦/1⟧ 8 - 11)",
-"vi": "Trên các bụi cây trong mùa Quả Mâm Xôi Đen (Ngày 8–11 ⟦1⟧Mùa Thu⟦/1⟧)",
+"vi": "Trên các bụi cây trong mùa Mâm Xôi (Ngày 8–11 ⟦1⟧Mùa Thu⟦/1⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -75,7 +75,7 @@
 },
 "a915a1eeb7": {
 "src": "Specific drops from ⟦1⟧Wilderness Golem⟦/1⟧s and ⟦2⟧Iridium Golem⟦/2⟧s: ⟦3⟧Mixed Seeds⟦/3⟧ (20%) and ⟦4⟧Omni Geode⟦/4⟧ (5%) after reaching ⟦5⟧Combat⟦/5⟧ level 5, ⟦6⟧Iridium Ore⟦/6⟧ (1%) and ⟦7⟧Prismatic Shard⟦/7⟧ (0.1%) after reaching Combat level 10.",
-"vi": "Các vật phẩm rơi đặc thù từ ⟦1⟧Golem Hoang Dã⟦/1⟧ và ⟦2⟧Golem Iridium⟦/2⟧: ⟦3⟧Hạt Giống Hỗn Hợp⟦/3⟧ (20%) và ⟦4⟧Hốc Tinh Vạn Năng⟦/4⟧ (5%) sau khi đạt cấp 5 ⟦5⟧Chiến Đấu⟦/5⟧, cùng ⟦6⟧Quặng Iridium⟦/6⟧ (1%) và ⟦7⟧Mảnh Tán Sắc⟦/7⟧ (0,1%) sau khi đạt cấp 10 Chiến Đấu.",
+"vi": "Các vật phẩm rơi đặc thù từ ⟦1⟧Golem Hoang Dã⟦/1⟧ và ⟦2⟧Golem Iridium⟦/2⟧: ⟦3⟧Hạt Giống Tổng Hợp⟦/3⟧ (20%) và ⟦4⟧Hốc Tinh Toàn Năng⟦/4⟧ (5%) sau khi đạt cấp 5 ⟦5⟧Chiến Đấu⟦/5⟧, cùng ⟦6⟧Quặng Iridium⟦/6⟧ (1%) và ⟦7⟧Mảnh Tán Sắc⟦/7⟧ (0,1%) sau khi đạt cấp 10 Chiến Đấu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -85,7 +85,7 @@
 },
 "a91695db75": {
 "src": "A day like this is a blessing from mother nature.",
-"vi": "Mỗi ngày như thế này là một phước lành từ mẹ thiên nhiên.",
+"vi": "Mỗi ngày như thế này là một phúc lành từ mẹ thiên nhiên.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -95,7 +95,7 @@
 },
 "a917935a74": {
 "src": "A unique ⟦1⟧UFO⟦/1⟧ sound effect plays, and a Strange Capsule appears on a random tile of the farm.⟦2/⟧ The strange capsule can be picked up and placed around the farm. It will emit a small amount of light when placed. It turns into a broken Empty Capsule after about three days (unless it is stored in a chest or inside of the player's inventory), which enables a ⟦3⟧further Easter egg⟦/3⟧. It can also turn into a broken Empty Capsule if applied with ⟦4⟧Fairy Dust⟦/4⟧. Once this event has happened in a save file, it cannot happen again.",
-"vi": "Một hiệu ứng âm thanh ⟦1⟧UFO⟦/1⟧ đặc trưng vang lên và một Viên Nang Lạ Thường xuất hiện trên một ô ngẫu nhiên trong nông trại.⟦2/⟧ Có thể nhặt và đặt Viên Nang Lạ Thường quanh nông trại; nó phát ra một lượng ánh sáng nhỏ khi được đặt xuống. Sau khoảng ba ngày, nó sẽ biến thành một Viên Nang Rỗng bị vỡ (trừ khi được cất trong rương hoặc trong túi đồ của người chơi), qua đó mở khóa một ⟦3⟧bí mật ẩn tiếp theo⟦/3⟧. Nó cũng có thể biến thành Viên Nang Rỗng bị vỡ nếu rắc ⟦4⟧Bụi Tiên⟦/4⟧ lên. Một khi sự kiện này đã xảy ra trong một tệp lưu, nó sẽ không thể xảy ra lần nữa.",
+"vi": "Một hiệu ứng âm thanh ⟦1⟧UFO⟦/1⟧ đặc trưng vang lên và một Ống Nghiệm Kỳ Lạ xuất hiện trên một ô ngẫu nhiên trong nông trại.⟦2/⟧ Có thể nhặt và đặt Ống Nghiệm Kỳ Lạ quanh nông trại; nó phát ra một lượng ánh sáng nhỏ khi được đặt xuống. Sau khoảng ba ngày, nó sẽ biến thành một Ống Nghiệm Rỗng bị vỡ (trừ khi được cất trong rương hoặc trong túi đồ của người chơi), qua đó mở khóa một ⟦3⟧bí mật ẩn tiếp theo⟦/3⟧. Nó cũng có thể biến thành Ống Nghiệm Rỗng bị vỡ nếu rắc ⟦4⟧Bụi Tiên⟦/4⟧ lên. Một khi sự kiện này đã xảy ra trong một tệp lưu, nó sẽ không thể xảy ra lần nữa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -129,7 +129,7 @@
 },
 "a91cb74866": {
 "src": "The Warp Totem: Beach is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Tượng Dịch Chuyển: Biển không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Cọc Dịch Chuyển: Biển không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -189,7 +189,7 @@
 },
 "a92b0056b7": {
 "src": "⟦1⟧Vegetable Medley⟦/1⟧ (also called \"⟦2⟧Vegetable Stew⟦/2⟧\" in the Cooking interface) is a ⟦3⟧cooked dish⟦/3⟧. It is prepared using either the kitchen inside an upgraded ⟦4⟧farmhouse⟦/4⟧ or a ⟦5⟧Cookout Kit⟦/5⟧.",
-"vi": "⟦1⟧Rau Thập Cẩm⟦/1⟧ (còn gọi là \"⟦2⟧Rau Hầm⟦/2⟧\" trong giao diện Nấu ăn) là một ⟦3⟧món ăn nấu chín⟦/3⟧, được chế biến bằng bếp trong ⟦4⟧nhà nông trại⟦/4⟧ đã nâng cấp hoặc bằng ⟦5⟧Bộ Dã Ngoại⟦/5⟧.",
+"vi": "⟦1⟧Rau Hầm⟦/1⟧ (còn gọi là \"⟦2⟧Rau Hầm⟦/2⟧\" trong giao diện Nấu ăn) là một ⟦3⟧món ăn nấu chín⟦/3⟧, được chế biến bằng bếp trong ⟦4⟧nhà nông trại⟦/4⟧ đã nâng cấp hoặc bằng ⟦5⟧Bộ Dã Ngoại⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -240,7 +240,7 @@
 },
 "a93103156c": {
 "src": "Hi there. Do you have everything you need for the farm? If not, we might be able to help you out. We carry a variety of useful items.",
-"vi": "Chào cháu. Cháu đã có mọi thứ cần thiết cho nông trại chưa? Nếu chưa, cửa hàng nhà cô có thể giúp được đấy. Ở đó có nhiều mặt hàng hữu dụng lắm.",
+"vi": "Chào cháu. Cháu đã có mọi thứ cần thiết cho trang trại chưa? Nếu chưa, cửa hàng nhà cô có thể giúp được đấy. Ở đó có nhiều mặt hàng hữu dụng lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -250,7 +250,7 @@
 },
 "a9317a2c53": {
 "src": "I guess everyone in town was scared of that strange rain? I had no idea... I just thought it was incredible!",
-"vi": "Cả thị trấn hoảng sợ trận mưa kỳ lạ đó hả? Em chẳng hay biết gì... Em chỉ thấy cảnh tượng ấy đẹp đến khó tin!",
+"vi": "Cả thị trấn hoảng sợ trận mưa kỳ lạ đó hả? Chị chẳng hay biết gì... Chị chỉ thấy cảnh tượng ấy đẹp đến khó tin!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -300,7 +300,7 @@
 },
 "a936297705": {
 "src": "Forage items spawned on the ground in ⟦1⟧the Mines⟦/1⟧ and ⟦2⟧Skull Cavern⟦/2⟧, namely ⟦3⟧Red Mushroom⟦/3⟧s, ⟦4⟧Purple Mushroom⟦/4⟧s, and ⟦5⟧Fiddlehead Fern⟦/5⟧s.",
-"vi": "Các vật phẩm hái lượm mọc trên mặt đất trong ⟦1⟧Hầm Mỏ⟦/1⟧ và ⟦2⟧Hang Đầu Lâu⟦/2⟧, cụ thể là ⟦3⟧Nấm Đỏ⟦/3⟧, ⟦4⟧Nấm Tím⟦/4⟧ và ⟦5⟧Dương Xỉ Cuộn⟦/5⟧.",
+"vi": "Các vật phẩm hái lượm mọc trên mặt đất trong ⟦1⟧Hầm Mỏ⟦/1⟧ và ⟦2⟧Hang Đầu Lâu⟦/2⟧, cụ thể là ⟦3⟧Nấm Đỏ⟦/3⟧, ⟦4⟧Nấm Tím⟦/4⟧ và ⟦5⟧Rau Dớn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -310,7 +310,7 @@
 },
 "a936c72262": {
 "src": "Hops may be placed in a ⟦1⟧Keg⟦/1⟧ to produce ⟦2⟧Pale Ale⟦/2⟧.  Pale Ale may be aged in ⟦3⟧Cask⟦/3⟧s to increase its quality.",
-"vi": "Hoa Bia có thể cho vào ⟦1⟧Thùng Ủ⟦/1⟧ để làm ⟦2⟧Bia Nhạt⟦/2⟧. Bia Nhạt sau đó có thể ủ trong ⟦3⟧Thùng Rượu⟦/3⟧ để nâng cao chất lượng.",
+"vi": "Hoa Bia có thể cho vào ⟦1⟧Thùng Chứa⟦/1⟧ để làm ⟦2⟧Bia Nhẹ⟦/2⟧. Bia Nhẹ sau đó có thể ủ trong ⟦3⟧Thùng Tô Nô⟦/3⟧ để nâng cao chất lượng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -320,7 +320,7 @@
 },
 "a9383e107e": {
 "src": "I believe this must be the ideal place to raise children, scientifically. What do you think?",
-"vi": "Em/Anh tin đây hẳn là nơi lý tưởng để nuôi dạy trẻ con, xét về mặt khoa học. Anh/Em nghĩ sao?",
+"vi": "Em/Anh nghĩ rằng đây phải là nơi lý tưởng để nuôi dạy con cái một cách khoa học. Anh/Em nghĩ sao?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -360,7 +360,7 @@
 },
 "a93d4a6454": {
 "src": "One of the best things about living on the farm is waking up to a chorus of songbirds.",
-"vi": "Một trong những điều tuyệt nhất khi sống ở nông trại là thức dậy giữa tiếng chim hót ríu rít.",
+"vi": "Một trong những điều tuyệt nhất về cuộc sống ở nông trại là thức dậy và nghe tiếng chim hót buổi sáng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -370,7 +370,7 @@
 },
 "a9422f9a45": {
 "src": "Frozen Tear is used in the ⟦1/⟧.",
-"vi": "Giọt Lệ Băng được dùng trong ⟦1/⟧.",
+"vi": "Giọt Lệ Băng Giá được dùng trong ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -442,7 +442,7 @@
 },
 "a949eb695a": {
 "src": "Pale Ale can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧ ⟦3⟧Black Leather Jacket⟦/3⟧. It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a yellow dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Bia Nhạt có thể dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Khoác Da Đen⟦/3⟧. Món này cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm màu vàng tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Bia Nhẹ có thể dùng ở cuộn chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Khoác Da Đen⟦/3⟧. Món này cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò thuốc nhuộm màu vàng tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧, tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -482,7 +482,7 @@
 },
 "a94de0e4d9": {
 "src": "Chopping ⟦1⟧Large Stump⟦/1⟧s and ⟦2⟧Large Log⟦/2⟧s - each one has a 25% chance of dropping a Qi Bean⟦3/⟧",
-"vi": "Chặt ⟦1⟧Gốc Cây Lớn⟦/1⟧ và ⟦2⟧Khúc Gỗ Lớn⟦/2⟧ – mỗi gốc hoặc khúc gỗ có 25% tỷ lệ rơi ra một Đậu Qi⟦3/⟧",
+"vi": "Chặt ⟦1⟧Gốc Cây Lớn⟦/1⟧ và ⟦2⟧Khúc Gỗ Lớn⟦/2⟧ – mỗi gốc hoặc khúc gỗ có 25% tỷ lệ rơi ra một Đậu Kỳ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -514,7 +514,7 @@
 },
 "a951883aa6": {
 "src": "The evenings are so warm, it's really the best time of year for stargazing. Who knows what might up there?",
-"vi": "Buổi tối ấm thế này, đúng là thời điểm đẹp nhất năm để ngắm sao. Ai biết trên đó có gì chứ?",
+"vi": "Buổi tối thật ấm áp, đó thực sự là thời gian tốt nhất trong năm để ngắm sao. Ai biết cái gì có thể xuất hiện chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -574,7 +574,7 @@
 },
 "a9604ac429": {
 "src": "⟦1⟧All ⟦2⟧Foraged Minerals⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Earth Crystal⟦/4⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Khoáng vật hái lượm⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Pha Lê Đất⟦/4⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Khoáng vật hái lượm⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Tinh Thể Đất⟦/4⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -584,7 +584,7 @@
 },
 "a966126843": {
 "src": "The ⟦1⟧Glacierfish⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in ⟦3⟧Cindersap Forest⟦/3⟧ during ⟦4⟧Winter⟦/4⟧.  It is one of the five ⟦5⟧Legendary Fish⟦/5⟧, so it can only be caught once per ⟦6⟧save file⟦/6⟧, or once per player in ⟦7⟧Multiplayer⟦/7⟧.",
-"vi": "⟦1⟧Cá Băng⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được tại ⟦3⟧Rừng Cindersap⟦/3⟧ vào ⟦4⟧Mùa Đông⟦/4⟧. Đây là một trong năm loài ⟦5⟧Cá Huyền Thoại⟦/5⟧, nên chỉ có thể câu một lần cho mỗi ⟦6⟧tệp lưu⟦/6⟧, hoặc một lần cho mỗi người chơi trong chế độ ⟦7⟧Nhiều người chơi⟦/7⟧.",
+"vi": "⟦1⟧Cá Băng Hà⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được tại ⟦3⟧Rừng Cindersap⟦/3⟧ vào ⟦4⟧Mùa Đông⟦/4⟧. Đây là một trong năm loài ⟦5⟧Cá Huyền Thoại⟦/5⟧, nên chỉ có thể câu một lần cho mỗi ⟦6⟧tệp lưu⟦/6⟧, hoặc một lần cho mỗi người chơi trong chế độ ⟦7⟧Nhiều người chơi⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -605,7 +605,7 @@
 },
 "a96badafb3": {
 "src": "⟦1/⟧ Nachos⟦2/⟧⟦3/⟧ Stardrop Sorbet",
-"vi": "⟦1/⟧ Nachos⟦2/⟧⟦3/⟧ Kem Sorbet Stardrop",
+"vi": "⟦1/⟧ Nachos⟦2/⟧⟦3/⟧ Kem Sorbet Sao Sa",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -655,7 +655,7 @@
 },
 "a977914097": {
 "src": "As nobody has challenged Lewis for his title of mayor in the twenty years he has held the position, he may have a good relationship with everyone living in Pelican Town. He was apparently good friends with the player's ⟦1⟧grandfather⟦/1⟧; if the player speaks to him while he is at ⟦2⟧The Stardrop Saloon⟦/2⟧, Lewis states that he will be having an extra drink in their grandfather's honor.",
-"vi": "Vì suốt hai mươi năm đương nhiệm chưa từng có ai tranh cử chức thị trưởng với Lewis, có thể thấy ông có mối quan hệ tốt với mọi người ở Thị Trấn Pelican. Ông dường như là bạn thân của ⟦1⟧ông nội⟦/1⟧ người chơi; nếu nói chuyện với Lewis khi ông ở ⟦2⟧Quán Rượu Stardrop⟦/2⟧, ông sẽ nói rằng mình uống thêm một ly để tưởng nhớ ông nội của anh/chị.",
+"vi": "Vì suốt hai mươi năm đương nhiệm chưa từng có ai tranh cử chức thị trưởng với Lewis, có thể thấy ông có mối quan hệ tốt với mọi người ở Thị Trấn Pelican. Ông dường như là bạn thân của ⟦1⟧ông nội⟦/1⟧ người chơi; nếu nói chuyện với Lewis khi ông ở ⟦2⟧Quán Rượu Sao Sa⟦/2⟧, ông sẽ nói rằng mình uống thêm một ly để tưởng nhớ ông nội của anh/chị.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -931,7 +931,7 @@
 },
 "a9a889e328": {
 "src": "Sunflowers may be planted in both Summer and Fall. There is no difference in their behavior in either season.",
-"vi": "Hoa Hướng Dương có thể trồng vào cả Mùa Hè và Mùa Thu. Không có sự khác biệt nào về đặc tính phát triển giữa hai mùa.",
+"vi": "Hướng Dương có thể trồng vào cả Mùa Hè và Mùa Thu. Không có sự khác biệt nào về đặc tính phát triển giữa hai mùa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -961,7 +961,7 @@
 },
 "a9aa999c04": {
 "src": "You came here to see me?",
-"vi": "Anh/Em tới tận đây chỉ để gặp em/anh à?",
+"vi": "Anh/Em tới tận đây để gặp em/anh?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -971,7 +971,7 @@
 },
 "a9ac424329": {
 "src": "Here's how it works: Place a gem of your choice inside the crystalarium...",
-"vi": "Cách hoạt động như sau: Đặt một viên đá quý tùy chọn vào trong Máy Tạo Pha Lê...",
+"vi": "Cách hoạt động như sau: Đặt một viên đá quý tùy chọn vào trong Máy Sao Chép Ngọc...",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1133,7 +1133,7 @@
 },
 "a9bd590fe8": {
 "src": "⟦1/⟧ ⟦2⟧Krobus⟦/2⟧ loves ⟦3⟧Monster Musk⟦/3⟧ and ⟦4⟧Void Mayonnaise⟦/4⟧; likes ⟦5⟧Seafoam Pudding⟦/5⟧ and ⟦6⟧Strange Bun⟦/6⟧",
-"vi": "⟦1/⟧ ⟦2⟧Krobus⟦/2⟧ yêu thích ⟦3⟧Xạ Hương Quái Vật⟦/3⟧ và ⟦4⟧Mayonnaise Hư Không⟦/4⟧; thích ⟦5⟧Bánh Pudding Bọt Biển⟦/5⟧ và ⟦6⟧Bánh Lạ⟦/6⟧",
+"vi": "⟦1/⟧ ⟦2⟧Krobus⟦/2⟧ yêu thích ⟦3⟧Nước Hoa Quái Vật⟦/3⟧ và ⟦4⟧Sốt Mayonnaise Hư Không⟦/4⟧; thích ⟦5⟧Bánh Pudding Bọt Biển⟦/5⟧ và ⟦6⟧Bánh Bao Kỳ Lạ⟦/6⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1174,7 +1174,7 @@
 },
 "a9c449c5dd": {
 "src": "⟦1/⟧ ⟦2⟧Lingcod⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Lingcod⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Tuyết Trâu⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1215,7 +1215,7 @@
 },
 "a9c645c58d": {
 "src": "⟦1⟧Yam⟦/1⟧ (5)",
-"vi": "⟦1⟧Khoai Mỡ⟦/1⟧ (5)",
+"vi": "⟦1⟧Khoai Lang⟦/1⟧ (5)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1317,7 +1317,7 @@
 },
 "a9e5cada4e": {
 "src": "⟦1⟧Note:⟦/1⟧ this recipe is ⟦2⟧profitable⟦/2⟧ - it will result in profit when using the lowest quality rhubarb as well as wheat flour and sugar from the ⟦3⟧Mill⟦/3⟧.",
-"vi": "⟦1⟧Lưu ý:⟦/1⟧ công thức này ⟦2⟧có lãi⟦/2⟧ — sẽ sinh lời khi dùng Đại Hoàng chất lượng thấp nhất cùng bột mì và đường xay từ ⟦3⟧Cối Xay⟦/3⟧.",
+"vi": "⟦1⟧Lưu ý:⟦/1⟧ công thức này ⟦2⟧có lãi⟦/2⟧ — sẽ sinh lời khi dùng Đại Hoàng chất lượng thấp nhất cùng bột mỳ và đường xay từ ⟦3⟧Cối Xay⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1347,7 +1347,7 @@
 },
 "a9e69dadcb": {
 "src": "When used with ⟦1⟧Slingshots⟦/1⟧, Iridium Ore deals more damage to monsters than any other ammunition.",
-"vi": "Khi dùng với ⟦1⟧Ná Cao Su⟦/1⟧, Quặng Iridium gây sát thương lên quái vật cao hơn bất kỳ loại đạn nào khác.",
+"vi": "Khi dùng với ⟦1⟧Súng Cao Su⟦/1⟧, Quặng Iridium gây sát thương lên quái vật cao hơn bất kỳ loại đạn nào khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1357,7 +1357,7 @@
 },
 "a9e7111598": {
 "src": "Despite Meowmere being the sword with the highest base damage in its origin game, in Stardew Valley it is superseded by any weapon above level four, such as the ⟦1⟧Templar's Blade⟦/1⟧ and ⟦2⟧Bone Sword⟦/2⟧.",
-"vi": "Dù Meowmere là thanh kiếm có sát thương cơ bản cao nhất trong tựa game gốc, nhưng ở Thung Lũng Stardew nó lại thua kém bất kỳ vũ khí nào trên cấp 4, chẳng hạn như ⟦1⟧Kiếm Hiệp Sĩ Đền⟦/1⟧ và ⟦2⟧Kiếm Xương⟦/2⟧.",
+"vi": "Dù Meowmere là thanh kiếm có sát thương cơ bản cao nhất trong tựa game gốc, nhưng ở Thung Lũng Stardew nó lại thua kém bất kỳ vũ khí nào trên cấp 4, chẳng hạn như ⟦1⟧Kiếm Hiệp Sỹ⟦/1⟧ và ⟦2⟧Kiếm Xương⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1367,7 +1367,7 @@
 },
 "a9e791f964": {
 "src": "I guess I can do the laundry today... You probably have your hands full with running the farm.",
-"vi": "Chắc hôm nay em/anh giặt đồ được... Anh/Em đang bận rộn với nông trại mà.",
+"vi": "Em/Anh đoán là hôm nay em/anh sẽ giặt đồ... Có lẽ anh/em đã quá bận bịu với trang trại rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1377,7 +1377,7 @@
 },
 "a9e9690137": {
 "src": "I wanted to go swimming, but apparently the water's full of scorpion carp!",
-"vi": "Em muốn đi bơi, mà hình như dưới nước toàn Cá Chép Bọ Cạp!",
+"vi": "Em muốn đi bơi, mà hình như dưới nước toàn Cá Chép Bò Cạp!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1418,7 +1418,7 @@
 },
 "a9ee8a597f": {
 "src": "Rice Shoots planted in most farm tiles take 8 days to mature. Rice Shoots planted approximately within 3 tiles of a water source (such as a pond or a river) in any direction are considered to be irrigated. Paddies need not be contiguous with each other or adjacent to water in order to count as irrigated. Irrigated Rice Shoots mature in 6 days and do not need to be watered.",
-"vi": "Mạ Gạo trồng ở hầu hết các ô đất trên nông trại cần 8 ngày để trưởng thành. Mạ Gạo trồng trong phạm vi khoảng 3 ô tính từ nguồn nước (như ao hoặc sông) theo mọi hướng được tính là có tưới tự nhiên. Các ô ruộng lúa không cần nằm liền kề nhau hoặc sát mép nước để được tính là có tưới tự nhiên. Mạ Gạo được tưới tự nhiên trưởng thành sau 6 ngày và không cần tưới nước.",
+"vi": "Mạ Lúa trồng ở hầu hết các ô đất trên nông trại cần 8 ngày để trưởng thành. Mạ Lúa trồng trong phạm vi khoảng 3 ô tính từ nguồn nước (như ao hoặc sông) theo mọi hướng được tính là có tưới tự nhiên. Các ô ruộng lúa không cần nằm liền kề nhau hoặc sát mép nước để được tính là có tưới tự nhiên. Mạ Lúa được tưới tự nhiên trưởng thành sau 6 ngày và không cần tưới nước.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1428,7 +1428,7 @@
 },
 "a9f33a6361": {
 "src": "Why don't you tell me about your day when we're in bed tonight? I'm kind of busy right now...",
-"vi": "Tối nay lên giường kể em/anh nghe về ngày của anh/em nhé? Giờ em/anh hơi bận...",
+"vi": "Sao anh/em không kể về một ngày của anh/em vào tối nay, khi chúng ta đi ngủ? Giờ thì em/anh đang bận rồi...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -1479,7 +1479,7 @@
 },
 "a9ff03ff3d": {
 "src": "After reading ⟦1⟧Secret Note #20⟦/1⟧ and solving the puzzle depicted, the player is awarded with a ⟦2⟧Special Charm⟦/2⟧ that permanently increases daily Luck by 0.025.",
-"vi": "Sau khi đọc ⟦1⟧Ghi Chú Bí Mật #20⟦/1⟧ và giải câu đố được mô tả, người chơi sẽ nhận được ⟦2⟧Bùa Đặc Biệt⟦/2⟧ giúp tăng vĩnh viễn May mắn hằng ngày thêm 0,025.",
+"vi": "Sau khi đọc ⟦1⟧Mật Thư #20⟦/1⟧ và giải câu đố được mô tả, người chơi sẽ nhận được ⟦2⟧Bùa Đặc Biệt⟦/2⟧ giúp tăng vĩnh viễn May mắn hằng ngày thêm 0,025.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1489,7 +1489,7 @@
 },
 "a9ff991b9c": {
 "src": "⟦1⟧Small Magnet Ring⟦/1⟧",
-"vi": "⟦1⟧Nhẫn Hút Đồ Nhỏ⟦/1⟧",
+"vi": "⟦1⟧Nhẫn Từ Trường Nhỏ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,

@@ -1,7 +1,7 @@
 {
 "08062ac0d6": {
 "src": "Wow, my skin is pale... I guess I'd better help you with some farm work this season.",
-"vi": "Chà, da em/anh trắng bệch rồi... Chắc mùa này em/anh phải phụ anh/em việc đồng áng thôi.",
+"vi": "Gần đây da em/anh có vẻ xanh xao, có lẽ em/anh nên giúp anh/em một số việc đồng áng.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -61,7 +61,7 @@
 },
 "08147a8fa8": {
 "src": "⟦1⟧Tom Kha Soup⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.",
-"vi": "⟦1⟧Súp Tom Kha⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
+"vi": "⟦1⟧Súp Gà Nước Dừa⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -111,7 +111,7 @@
 },
 "081ce6fe2d": {
 "src": "Have you met the wild man that lives behind our house? I guess I don't really mind, as long as he doesn't bother us.",
-"vi": "Cháu gặp người đàn ông sống hoang dã sau nhà cô chưa? Cô cũng không để tâm lắm, miễn là ông ấy không làm phiền nhà cô.",
+"vi": "Cháu gặp người đàn ông hoang dã sống sau nhà cô chưa? Cô không thực sự để tâm lắm, chừng nào ông ta không làm phiền chúng ta.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -121,7 +121,7 @@
 },
 "081ef77bd2": {
 "src": "Treasure Totem is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Tượng Thần Kho Báu không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Cọc Kho Báu không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -151,7 +151,7 @@
 },
 "082c99956f": {
 "src": "⟦1⟧Crab Pot Fish⟦/1⟧ (5): ⟦2⟧Clam⟦/2⟧, ⟦3⟧Cockle⟦/3⟧, ⟦4⟧Crayfish⟦/4⟧, ⟦5⟧Mussel⟦/5⟧, ⟦6⟧Oyster⟦/6⟧, ⟦7⟧Periwinkle⟦/7⟧, or ⟦8⟧Snail⟦/8⟧",
-"vi": "⟦1⟧Cá Lồng Cua⟦/1⟧ (5): ⟦2⟧Nghêu⟦/2⟧, ⟦3⟧Ngao Vằn⟦/3⟧, ⟦4⟧Tôm Sông⟦/4⟧, ⟦5⟧Vẹm⟦/5⟧, ⟦6⟧Hàu⟦/6⟧, ⟦7⟧Ốc Periwinkle⟦/7⟧, hoặc ⟦8⟧Ốc Sên⟦/8⟧",
+"vi": "⟦1⟧Cá Bẫy Cua⟦/1⟧ (5): ⟦2⟧Nghêu⟦/2⟧, ⟦3⟧Sò⟦/3⟧, ⟦4⟧Tôm Đất⟦/4⟧, ⟦5⟧Trai⟦/5⟧, ⟦6⟧Hàu⟦/6⟧, ⟦7⟧Ốc Mỡ⟦/7⟧, hoặc ⟦8⟧Ốc Sên⟦/8⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -161,7 +161,7 @@
 },
 "0831aa326f": {
 "src": "All flooring types are available from the ⟦1⟧Catalogue⟦/1⟧.",
-"vi": "Tất cả các mẫu sàn nhà đều có sẵn trong ⟦1⟧Danh Mục⟦/1⟧.",
+"vi": "Tất cả các mẫu sàn nhà đều có sẵn trong ⟦1⟧Danh Mục Hàng Hóa⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -255,7 +255,7 @@
 },
 "08444f28f9": {
 "src": "Placing Mayor ⟦1⟧Lewis⟦/1⟧' Lucky Purple Shorts in the feed of the ⟦2⟧Sewing Machine⟦/2⟧ and a Gold Bar on the spool will create Trimmed Lucky Purple Shorts, which can be worn by the player.",
-"vi": "Đặt Quần Đùi Tím May Mắn của Thị trưởng ⟦1⟧Lewis⟦/1⟧ vào khay nạp của ⟦2⟧Máy May⟦/2⟧ và một Thỏi Vàng vào ống chỉ sẽ tạo ra Quần Đùi Tím May Mắn Được Viền mà người chơi có thể mặc được.",
+"vi": "Đặt Quần Đùi Tím May Mắn của Thị trưởng ⟦1⟧Lewis⟦/1⟧ vào khay nạp của ⟦2⟧Máy May⟦/2⟧ và một Thỏi Vàng vào ống chỉ sẽ tạo ra Quần Đùi Tím May Mắn Viền Vàng mà người chơi có thể mặc được.",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -295,7 +295,7 @@
 },
 "08503847b6": {
 "src": "Secret Note #15",
-"vi": "Ghi Chú Bí Mật #15",
+"vi": "Mật Thư #15",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -315,7 +315,7 @@
 },
 "0857cdf76d": {
 "src": "When it rains I have a good excuse to work on my gadgets all day. It must be kind of boring for you, though.",
-"vi": "Trời mưa là em có cớ ngồi mày mò chế tạo cả ngày. Nhưng với anh/chị chắc hơi chán nhỉ.",
+"vi": "Khi trời mưa em có cớ để vọc đồ chơi cả ngày. Nhưng với anh/chị chắc là chán.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -325,7 +325,7 @@
 },
 "085b9d4f50": {
 "src": "That's all... *sigh*",
-"vi": "Chỉ vậy thôi... *thở dài*",
+"vi": "Chỉ thế thôi ạ... *thở dài*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -365,7 +365,7 @@
 },
 "0863d4e631": {
 "src": "Smallmouth Bass can be caught regardless of season using ⟦1⟧Magic Bait⟦/1⟧.",
-"vi": "Cá Bass Miệng Nhỏ có thể câu được vào bất kỳ mùa nào khi dùng ⟦1⟧Mồi Ma Thuật⟦/1⟧.",
+"vi": "Cá Vược Miệng Nhỏ có thể câu được vào bất kỳ mùa nào khi dùng ⟦1⟧Mồi Ma Thuật⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -385,7 +385,7 @@
 },
 "08664d2221": {
 "src": "Oh, hi [Player]! Do you like kids?",
-"vi": "Ồ, chào [Tên người chơi]! Anh/Chị có thích trẻ con không?",
+"vi": "Ồ, chào anh/chị [Tên người chơi]! Anh/Chị thích trẻ con không?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -435,7 +435,7 @@
 },
 "086be68196": {
 "src": "An absurd sci-fi comedy centered around the life and times of a lumpy guy from another star.",
-"vi": "Một bộ phim hài khoa học viễn tưởng ngớ ngẩn xoay quanh cuộc đời và những câu chuyện của một gã to sù đến từ một vì sao khác.",
+"vi": "Một bộ phim hài viễn tưởng ngớ ngẩn về cuộc đời của một gã u nần đến từ vì sao khác.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -445,7 +445,7 @@
 },
 "086d6c000a": {
 "src": "⟦1⟧Deluxe Speed-Gro⟦/1⟧",
-"vi": "⟦1⟧Phân Bón Nhanh Cao Cấp⟦/1⟧",
+"vi": "⟦1⟧Phân Bón Thúc Cao Cấp⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -457,7 +457,7 @@
 },
 "086e9c762a": {
 "src": "I want to play catch with you!",
-"vi": "Tớ muốn chơi ném bóng với cậu!",
+"vi": "Tôi cũng muốn chơi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 2,
@@ -477,7 +477,7 @@
 },
 "08701524b5": {
 "src": "Blackberry Cobbler is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Bánh Cobbler Mâm Xôi Đen không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Bánh Nhân Mâm Xôi không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -507,7 +507,7 @@
 },
 "0871f4351f": {
 "src": "Sunflowers only produce 5xp instead of 14xp, since the price of sunflower seeds, not the sunflowers themselves, is used for the xp calculation. (code reference Crop::harvest)",
-"vi": "Hoa Hướng Dương chỉ mang lại 5 XP thay vì 14 XP, vì giá của Hạt Giống Hướng Dương chứ không phải giá của bản thân bông hoa được dùng để tính XP. (tham chiếu mã nguồn Crop::harvest)",
+"vi": "Hướng Dương chỉ mang lại 5 XP thay vì 14 XP, vì giá của Hạt Hướng Dương chứ không phải giá của bản thân bông hoa được dùng để tính XP. (tham chiếu mã nguồn Crop::harvest)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -599,7 +599,7 @@
 },
 "0884fee330": {
 "src": "You'll know it's ready when it stops wiggling. Once you remove your gem the crystalarium will start working on yet another clone... You'll never need to restock it unless you want to change the kind of gem it produces!",
-"vi": "Khi máy ngừng rung lắc nghĩa là đã xong. Ngay khi lấy đá quý ra, Máy Tạo Pha Lê sẽ tiếp tục tạo bản sao tiếp theo... Không bao giờ cần nạp lại trừ khi muốn đổi loại đá quý mà nó tạo ra!",
+"vi": "Khi máy ngừng rung lắc nghĩa là đã xong. Ngay khi lấy đá quý ra, Máy Sao Chép Ngọc sẽ tiếp tục tạo bản sao tiếp theo... Không bao giờ cần nạp lại trừ khi muốn đổi loại đá quý mà nó tạo ra!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -641,7 +641,7 @@
 },
 "08895df859": {
 "src": "Is that obsidian? This is exactly what I've been looking for... I'm gonna see if I can shape it into a dagger.",
-"vi": "Đây là đá obsidian à? Đúng thứ tớ đang tìm... Tớ sẽ thử mài nó thành một con dao găm.",
+"vi": "Đây là Đá Vỏ Chai à? Đúng thứ tớ đang tìm... Tớ sẽ thử mài nó thành một con dao găm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -671,7 +671,7 @@
 },
 "0892dfe65b": {
 "src": "House Plant 13 can be won in the Crane Game inside the ⟦1⟧Movie Theater⟦/1⟧. It can appear randomly, during any season. The description of House Plant 13 won at the Crane Game reads \"Adds some character to your home or farm.\". When right-clicking on this plant, its appearance changes between several varieties of House Plant.",
-"vi": "Cây Cảnh Nội Thất 13 có thể giành được từ Máy Gắp Quà bên trong ⟦1⟧Rạp Chiếu Phim⟦/1⟧. Vật phẩm xuất hiện ngẫu nhiên vào bất kỳ mùa nào. Mô tả của Cây Cảnh Nội Thất 13 trúng từ Máy Gắp Quà ghi: \"Tạo thêm nét chấm phá cho ngôi nhà hoặc nông trại của anh/chị.\". Khi nhấp chuột phải vào chậu cây này, hình dáng của nó sẽ chuyển đổi qua lại giữa nhiều mẫu Cây Cảnh Nội Thất khác nhau.",
+"vi": "Cây Cảnh 13 có thể giành được từ Máy Gắp Quà bên trong ⟦1⟧Rạp Chiếu Phim⟦/1⟧. Vật phẩm xuất hiện ngẫu nhiên vào bất kỳ mùa nào. Mô tả của Cây Cảnh 13 trúng từ Máy Gắp Quà ghi: \"Tạo thêm nét chấm phá cho ngôi nhà hoặc nông trại của anh/chị.\". Khi nhấp chuột phải vào chậu cây này, hình dáng của nó sẽ chuyển đổi qua lại giữa nhiều mẫu Cây Cảnh khác nhau.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -681,7 +681,7 @@
 },
 "0894ba8c28": {
 "src": "⟦1/⟧ ⟦2⟧Crystal Chair⟦/2⟧",
-"vi": "⟦1/⟧ ⟦2⟧Ghế Pha Lê⟦/2⟧",
+"vi": "⟦1/⟧ ⟦2⟧Ghế Tinh Thể⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -731,7 +731,7 @@
 },
 "08a7913e76": {
 "src": "Oh... tomorrow's the flower dance, isn't it? I better do some extra push-ups tonight. Those jumpsuits are pretty tight... and everyone's going to be watching closely.",
-"vi": "Ồ... mai là Vũ Hội Hoa rồi nhỉ? Tối nay em/anh phải hít đất bù thêm mới được. Mấy bộ đồ đó bó sát lắm... mà ai cũng nhìn chằm chằm nữa chứ.",
+"vi": "Ơ... mai đã là Vũ Hội Hoa rồi nhỉ? Tối nay em/anh phải hít đất nhiều thêm một chút mới được. Mấy bộ đồ đó khá bó... và mọi người sẽ quan sát kỹ lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -761,7 +761,7 @@
 },
 "08ae515aec": {
 "src": "Oh, hey. How's the married life coming along?",
-"vi": "Ồ, chào cậu. Cuộc sống vợ chồng thế nào rồi?",
+"vi": "Ồ, xin chào. Cuộc sống hôn nhân của hai người thế nào rồi?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -781,7 +781,7 @@
 },
 "08af16e724": {
 "src": "Putrid Ghosts will intermittently slowly fly through walls towards the player and charge them at increased speed, dealing damage on hit. They can cast a spell that inflicts a ⟦1/⟧ ⟦2⟧Nauseated⟦/2⟧ debuff on the player, preventing them from healing with food or drink for 2 minutes. Eating ⟦3⟧Ginger⟦/3⟧ or drinking ⟦4⟧Ginger Ale⟦/4⟧ will cure the Nauseated debuff.",
-"vi": "Ma Thối Rữa sẽ từng đợt bay chậm xuyên tường về phía người chơi rồi tăng tốc lao tới, gây sát thương khi chạm trúng. Chúng có thể tung phép gây hiệu ứng bất lợi ⟦1/⟧ ⟦2⟧Buồn Nôn⟦/2⟧, khiến người chơi không thể hồi máu bằng đồ ăn hoặc thức uống trong 2 phút. Ăn ⟦3⟧Gừng⟦/3⟧ hoặc uống ⟦4⟧Bia Gừng⟦/4⟧ sẽ giải trừ hiệu ứng Buồn Nôn.",
+"vi": "Ma Thối sẽ từng đợt bay chậm xuyên tường về phía người chơi rồi tăng tốc lao tới, gây sát thương khi chạm trúng. Chúng có thể tung phép gây hiệu ứng bất lợi ⟦1/⟧ ⟦2⟧Buồn Nôn⟦/2⟧, khiến người chơi không thể hồi máu bằng đồ ăn hoặc thức uống trong 2 phút. Ăn ⟦3⟧Gừng⟦/3⟧ hoặc uống ⟦4⟧Bia Gừng⟦/4⟧ sẽ giải trừ hiệu ứng Buồn Nôn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -851,7 +851,7 @@
 },
 "08b92baa12": {
 "src": "⟦1⟧Squid⟦/1⟧...... 6:00pm-2:00am, ocean",
-"vi": "⟦1⟧Mực Ống⟦/1⟧...... 18:00-2:00, biển",
+"vi": "⟦1⟧Mực⟦/1⟧...... 18:00-2:00, biển",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -891,7 +891,7 @@
 },
 "08be5094fd": {
 "src": "The ⟦1⟧Warp Totem: Farm⟦/1⟧ is a ⟦2⟧Warp Totem⟦/2⟧ that teleports the player to the farm by selecting it in inventory and ⟦3/⟧. It can be ⟦4⟧crafted⟦/4⟧ when the recipe becomes available at ⟦5⟧Foraging⟦/5⟧ Level 8.",
-"vi": "⟦1⟧Tượng Dịch Chuyển: Nông Trại⟦/1⟧ là một ⟦2⟧Tượng Dịch Chuyển⟦/2⟧ giúp dịch chuyển anh/chị về nông trại bằng cách chọn trong túi đồ và ⟦3/⟧. Vật phẩm này có thể ⟦4⟧chế tạo⟦/4⟧ khi mở khóa công thức ở ⟦5⟧Hái Lượm⟦/5⟧ cấp 8.",
+"vi": "⟦1⟧Cọc Dịch Chuyển: Nông Trại⟦/1⟧ là một ⟦2⟧Cọc Dịch Chuyển⟦/2⟧ giúp dịch chuyển anh/chị về nông trại bằng cách chọn trong túi đồ và ⟦3/⟧. Vật phẩm này có thể ⟦4⟧chế tạo⟦/4⟧ khi mở khóa công thức ở ⟦5⟧Hái Lượm⟦/5⟧ cấp 8.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -911,7 +911,7 @@
 },
 "08c25da648": {
 "src": "Creating 1 ⟦1⟧coal⟦/1⟧ by placing 10 wood into the ⟦2⟧Charcoal Kiln⟦/2⟧.",
-"vi": "Tạo ra 1 ⟦1⟧Than⟦/1⟧ bằng cách cho 10 Gỗ vào ⟦2⟧Lò Than Củi⟦/2⟧.",
+"vi": "Tạo ra 1 ⟦1⟧Than Đá⟦/1⟧ bằng cách cho 10 Gỗ vào ⟦2⟧Lò Than⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -951,7 +951,7 @@
 },
 "08c9503622": {
 "src": "The ⟦1⟧Iridium Needle⟦/1⟧ is a ⟦2⟧dagger weapon⟦/2⟧ that has a 14% chance of dropping from ⟦3⟧special Slimes⟦/3⟧ in ⟦4⟧The Mines⟦/4⟧ during Qi's challenge ⟦5⟧Danger In The Deep⟦/5⟧ and after the ⟦6⟧Shrine of Challenge⟦/6⟧ has been activated.",
-"vi": "⟦1⟧Kim Iridium⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có 14% xác suất rơi ra từ ⟦3⟧Slime đặc biệt⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧ khi thực hiện thử thách ⟦5⟧Hiểm Nguy Dưới Lòng Đất⟦/5⟧ của Qi và sau khi đã kích hoạt ⟦6⟧Đền Thờ Thử Thách⟦/6⟧.",
+"vi": "⟦1⟧Kim Iridium⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có 14% xác suất rơi ra từ ⟦3⟧Slime đặc biệt⟦/3⟧ trong ⟦4⟧Hầm Mỏ⟦/4⟧ khi thực hiện thử thách ⟦5⟧Nguy Hiểm Trong Vực Sâu⟦/5⟧ của Kỳ và sau khi đã kích hoạt ⟦6⟧Đền Thờ Thử Thách⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -981,7 +981,7 @@
 },
 "08d4849acf": {
 "src": "I'm happy that Shane's in such a good place. I've never seen him smile so much!",
-"vi": "Em mừng vì Shane đã tìm lại được niềm vui. Trước giờ em chưa thấy anh ấy cười nhiều đến thế!",
+"vi": "Chị mừng vì Shane đã tìm lại được niềm vui. Trước giờ chị chưa thấy anh ấy cười nhiều đến thế!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1001,7 +1001,7 @@
 },
 "08d7c6882f": {
 "src": "This is my favorite spot for a morning meditation. I visualize the energy from this crystal garden flowing through my body.",
-"vi": "Đây là góc yêu thích để em ngồi thiền mỗi sáng. Em hình dung dòng năng lượng từ khu vườn pha lê này đang lan tỏa khắp cơ thể mình.",
+"vi": "Đây là vị trí ưa thích để thiền mỗi sáng của em. Em hình dung ra dòng năng lượng từ khu vườn pha lê này chạy khắp cơ thể mình.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1062,7 +1062,7 @@
 },
 "08ddc5a67a": {
 "src": "Chance of finding certain modified monster drops, including ⟦1⟧Mahogany Seed⟦/1⟧, ⟦2⟧Galaxy Soul⟦/2⟧, and ⟦3⟧Qi Gem⟦/3⟧.⟦4/⟧",
-"vi": "Tỷ lệ rơi một số vật phẩm quái vật đã được chỉnh sửa, bao gồm ⟦1⟧Hạt Giống Gỗ Gụ⟦/1⟧, ⟦2⟧Hồn Thiên Hà⟦/2⟧ và ⟦3⟧Đá Quý Qi⟦/3⟧.⟦4/⟧",
+"vi": "Tỷ lệ rơi một số vật phẩm quái vật đã được chỉnh sửa, bao gồm ⟦1⟧Hạt Gụ⟦/1⟧, ⟦2⟧Hồn Ngân Hà⟦/2⟧ và ⟦3⟧Ngọc Kỳ⟦/3⟧.⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1082,7 +1082,7 @@
 },
 "08e57855be": {
 "src": "At the start of each season you'll have to remove the previous season's dead crops. It's easiest with a scythe.",
-"vi": "Đầu mỗi mùa cháu sẽ phải dọn hết cây trồng đã chết của mùa trước. Dùng lưỡi hái là dễ nhất.",
+"vi": "Khi bắt đầu mỗi mùa cháu sẽ phải dọn dẹp nông sản đã chết từ mùa trước. Dễ nhất là dùng liềm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1132,7 +1132,7 @@
 },
 "08ed13c1b2": {
 "src": "Wearing the Burglar's Ring in the Mines does not cause special monsters to drop ⟦1⟧special items⟦/1⟧ twice.",
-"vi": "Đeo Nhẫn Kẻ Trộm trong Hầm Mỏ không khiến quái vật đặc biệt rơi ra ⟦1⟧vật phẩm đặc biệt⟦/1⟧ hai lần.",
+"vi": "Đeo Nhẫn Đạo Tặc trong Hầm Mỏ không khiến quái vật đặc biệt rơi ra ⟦1⟧vật phẩm đặc biệt⟦/1⟧ hai lần.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1142,7 +1142,7 @@
 },
 "08f5e1624b": {
 "src": "Obtained from ⟦1⟧Old Master Cannoli⟦/1⟧ in the ⟦2⟧Secret Woods⟦/2⟧ after giving him a ⟦3⟧Sweet Gem Berry⟦/3⟧.",
-"vi": "Nhận từ tượng ⟦1⟧Bậc Thầy Cannoli Già⟦/1⟧ trong ⟦2⟧Khu Rừng Bí Mật⟦/2⟧ sau khi tặng ông một ⟦3⟧Quả Ngọc Ngọt⟦/3⟧.",
+"vi": "Nhận từ tượng ⟦1⟧Bậc Thầy Cannoli Già⟦/1⟧ trong ⟦2⟧Khu Rừng Bí Mật⟦/2⟧ sau khi tặng ông một ⟦3⟧Dâu Ngọc Ngọt Ngào⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1152,7 +1152,7 @@
 },
 "08f650eb4d": {
 "src": "⟦1⟧Sam's Old Guitar⟦/1⟧ is a ⟦2⟧club weapon⟦/2⟧. It is sold by ⟦3⟧Sam⟦/3⟧ at the ⟦4⟧Desert Festival⟦/4⟧ for ⟦5/⟧ Calico Eggs.",
-"vi": "⟦1⟧Cây Guitar Cũ Của Sam⟦/1⟧ là một ⟦2⟧vũ khí chùy⟦/2⟧ do ⟦3⟧Sam⟦/3⟧ bán tại ⟦4⟧Lễ Hội Sa Mạc⟦/4⟧ với giá ⟦5/⟧ Trứng Calico.",
+"vi": "⟦1⟧Cây Đàn Cũ Của Sam⟦/1⟧ là một ⟦2⟧vũ khí chùy⟦/2⟧ do ⟦3⟧Sam⟦/3⟧ bán tại ⟦4⟧Lễ Hội Sa Mạc⟦/4⟧ với giá ⟦5/⟧ Trứng Calico.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1205,7 +1205,7 @@
 },
 "08fb3fd90b": {
 "src": "The Auto-Grabber acts like a chest, holding up to 36 harvested items (or stacks of harvested items).  Items can be viewed or removed by right-clicking on the Auto-Grabber.  Note that an empty Auto-Grabber cannot be opened.",
-"vi": "Máy Hút Tự Động hoạt động như một chiếc rương, chứa tối đa 36 vật phẩm (hoặc chồng vật phẩm) đã thu hoạch. Có thể xem hoặc lấy vật phẩm bằng cách nhấp chuột phải vào Máy Hút Tự Động. Lưu ý rằng không thể mở Máy Hút Tự Động khi bên trong đang trống.",
+"vi": "Máy Tự Nhặt hoạt động như một chiếc rương, chứa tối đa 36 vật phẩm (hoặc chồng vật phẩm) đã thu hoạch. Có thể xem hoặc lấy vật phẩm bằng cách nhấp chuột phải vào Máy Tự Nhặt. Lưu ý rằng không thể mở Máy Tự Nhặt khi bên trong đang trống.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1225,7 +1225,7 @@
 },
 "08fc853f26": {
 "src": "The ⟦1⟧Lawn Flamingo⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that can be purchased for ⟦3/⟧ from ⟦4⟧Pierre⟦/4⟧'s booth at the ⟦5⟧Egg Festival⟦/5⟧.  It may be placed anywhere, indoors or out.",
-"vi": "⟦1⟧Hồng Hạc Trang Trí⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể mua với giá ⟦3/⟧ tại gian hàng của ⟦4⟧Pierre⟦/4⟧ trong ⟦5⟧Lễ Hội Trứng⟦/5⟧. Có thể đặt ở bất cứ đâu, trong nhà hay ngoài trời.",
+"vi": "⟦1⟧Cò Trang Trí⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có thể mua với giá ⟦3/⟧ tại gian hàng của ⟦4⟧Pierre⟦/4⟧ trong ⟦5⟧Lễ Hội Trứng⟦/5⟧. Có thể đặt ở bất cứ đâu, trong nhà hay ngoài trời.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

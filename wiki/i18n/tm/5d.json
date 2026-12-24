@@ -41,7 +41,7 @@
 },
 "5d0b192d23": {
 "src": "Leaves ⟦1⟧Marnie's Ranch⟦/1⟧ and heads to the back room of ⟦2⟧the Stardrop Saloon⟦/2⟧.",
-"vi": "Rời ⟦1⟧Trang Trại Của Marnie⟦/1⟧ và đi đến phòng sau của ⟦2⟧Quán Rượu Stardrop⟦/2⟧.",
+"vi": "Rời ⟦1⟧Trang Trại Của Marnie⟦/1⟧ và đi đến phòng sau của ⟦2⟧Quán Rượu Sao Sa⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -51,7 +51,7 @@
 },
 "5d0b89d5d6": {
 "src": "Note that the ⟦1⟧Training Rod⟦/1⟧ and ⟦2⟧Bamboo Pole⟦/2⟧ cannot use any type of bait. A ⟦3⟧Fiberglass Rod⟦/3⟧, ⟦4⟧Iridium Rod⟦/4⟧ or ⟦5⟧Advanced Iridium Rod⟦/5⟧ is required.",
-"vi": "Lưu ý rằng ⟦1⟧Cần Câu Tập⟦/1⟧ và ⟦2⟧Cần Câu Trúc⟦/2⟧ không thể gắn bất kỳ loại mồi nào. Cần phải dùng ⟦3⟧Cần Câu Sợi Thủy Tinh⟦/3⟧, ⟦4⟧Cần Câu Iridium⟦/4⟧ hoặc ⟦5⟧Cần Câu Iridium Nâng Cao⟦/5⟧.",
+"vi": "Lưu ý rằng ⟦1⟧Cần Câu Tập Sự⟦/1⟧ và ⟦2⟧Cần Trúc⟦/2⟧ không thể gắn bất kỳ loại mồi nào. Cần phải dùng ⟦3⟧Cần Sợi Thủy Tinh⟦/3⟧, ⟦4⟧Cần Iridium⟦/4⟧ hoặc ⟦5⟧Cần Iridium Nâng Cao⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -71,7 +71,7 @@
 },
 "5d106efb30": {
 "src": "Ugh... It's so hot in here.",
-"vi": "Hừ... Trong này nóng quá.",
+"vi": "Ugh... Trong này nóng quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -112,7 +112,7 @@
 },
 "5d15d129a5": {
 "src": "River Jelly is displayed in the ⟦1⟧Fish section⟦/1⟧ of the ⟦2⟧collection⟦/2⟧ tab, and counts towards the four fishing ⟦3⟧Achievements⟦/3⟧. However, it is otherwise not considered to be a fish, and therefore cannot be sold to ⟦4⟧Willy⟦/4⟧ at the ⟦5⟧Fish Shop⟦/5⟧, does not benefit from fish price bonuses, cannot be used in place of \"Any Fish\" in ⟦6⟧recipes⟦/6⟧, and cannot be put in a ⟦7⟧Bait Maker⟦/7⟧, ⟦8⟧Fish Smoker⟦/8⟧, or ⟦9⟧Fish Pond⟦/9⟧.",
-"vi": "Sứa Sông hiển thị trong ⟦1⟧mục Cá⟦/1⟧ của thẻ ⟦2⟧bộ sưu tập⟦/2⟧ và được tính vào bốn ⟦3⟧Thành tựu⟦/3⟧ câu cá. Tuy nhiên, nó không được coi là cá trong các trường hợp khác, do đó không thể bán cho ⟦4⟧Willy⟦/4⟧ tại ⟦5⟧Hàng Cá⟦/5⟧, không hưởng thưởng giá bán cá, không thể thay thế \"Cá bất kỳ\" trong ⟦6⟧công thức nấu ăn⟦/6⟧ và không thể cho vào ⟦7⟧Máy Chế Mồi⟦/7⟧, ⟦8⟧Lò Hun Cá⟦/8⟧ hay ⟦9⟧Ao Cá⟦/9⟧.",
+"vi": "Sứa Sông hiển thị trong ⟦1⟧mục Cá⟦/1⟧ của thẻ ⟦2⟧bộ sưu tập⟦/2⟧ và được tính vào bốn ⟦3⟧Thành tựu⟦/3⟧ câu cá. Tuy nhiên, nó không được coi là cá trong các trường hợp khác, do đó không thể bán cho ⟦4⟧Willy⟦/4⟧ tại ⟦5⟧Hàng Cá⟦/5⟧, không hưởng thưởng giá bán cá, không thể thay thế \"Cá bất kỳ\" trong ⟦6⟧công thức nấu ăn⟦/6⟧ và không thể cho vào ⟦7⟧Máy Làm Mồi⟦/7⟧, ⟦8⟧Lò Hun Cá⟦/8⟧ hay ⟦9⟧Ao Cá⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -142,7 +142,7 @@
 },
 "5d1ed3271b": {
 "src": "My hut may be small, but it's more than enough for what I need. And best of all, I built it myself.",
-"vi": "Túp lều của ta tuy nhỏ, nhưng thừa đủ cho những gì ta cần. Mà tuyệt nhất là chính tay ta dựng nên nó.",
+"vi": "Túp lều của bà tuy nhỏ, nhưng thừa đủ cho những gì bà cần. Mà tuyệt nhất là chính tay bà dựng nên nó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -152,7 +152,7 @@
 },
 "5d1f65a78f": {
 "src": "⟦1⟧Ship using the ⟦2⟧Shipping Bin⟦/2⟧ for credit. Selling to ⟦3⟧Pierre⟦/3⟧ does not count.⟦/1⟧",
-"vi": "⟦1⟧Phải vận chuyển qua ⟦2⟧Thùng Vận Chuyển⟦/2⟧ mới được tính. Bán cho ⟦3⟧Pierre⟦/3⟧ không được tính.⟦/1⟧",
+"vi": "⟦1⟧Phải vận chuyển qua ⟦2⟧Thùng Bán Hàng⟦/2⟧ mới được tính. Bán cho ⟦3⟧Pierre⟦/3⟧ không được tính.⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -184,7 +184,7 @@
 },
 "5d21f63c3c": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Tea Sapling⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Cây Chè Con⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Cây Trà Non⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -380,7 +380,7 @@
 },
 "5d46c62b99": {
 "src": "It should be possible to plant a ⟦1⟧common tree⟦/1⟧ seed (⟦2⟧i.e.,⟦/2⟧ ⟦3⟧Acorn⟦/3⟧, ⟦4⟧Mahogany Seed⟦/4⟧, ⟦5⟧Maple Seed⟦/5⟧, or ⟦6⟧Pine Cone⟦/6⟧) and a Fruit Tree sapling (in either order) two tiles away from each other. A bug prevents the player from planting a common tree seed exactly two tiles away from an existing Fruit Tree sapling and from planting a Fruit Tree sapling two tiles away from a common tree seed. The common tree seed is treated as though it were another Fruit Tree sapling.",
-"vi": "Theo lý thuyết, có thể trồng một hạt ⟦1⟧cây thường⟦/1⟧ (⟦2⟧tức là⟦/2⟧ ⟦3⟧Hạt Sồi⟦/3⟧, ⟦4⟧Hạt Giống Gỗ Gụ⟦/4⟧, ⟦5⟧Hạt Giống Phong⟦/5⟧ hoặc ⟦6⟧Hạt Thông⟦/6⟧) và một cây ăn quả non (theo bất kỳ thứ tự nào) cách nhau hai ô. Một lỗi game ngăn không cho trồng hạt cây thường cách cây ăn quả non hiện có đúng hai ô, cũng như không thể trồng cây ăn quả non cách hạt cây thường hai ô, vì hạt cây thường bị xử lý như thể nó là một cây ăn quả non khác.",
+"vi": "Theo lý thuyết, có thể trồng một hạt ⟦1⟧cây thường⟦/1⟧ (⟦2⟧tức là⟦/2⟧ ⟦3⟧Quả Sồi⟦/3⟧, ⟦4⟧Hạt Gụ⟦/4⟧, ⟦5⟧Hạt Phong⟦/5⟧ hoặc ⟦6⟧Quả Thông⟦/6⟧) và một cây ăn quả non (theo bất kỳ thứ tự nào) cách nhau hai ô. Một lỗi game ngăn không cho trồng hạt cây thường cách cây ăn quả non hiện có đúng hai ô, cũng như không thể trồng cây ăn quả non cách hạt cây thường hai ô, vì hạt cây thường bị xử lý như thể nó là một cây ăn quả non khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -431,7 +431,7 @@
 },
 "5d556deed6": {
 "src": "A great idea can pass through your head when you least expect it... but if your mind is too busy you might miss it. Well, I really must get back to my work.",
-"vi": "Một ý tưởng tuyệt diệu thường chợt thoáng qua vào lúc ta ít ngờ tới nhất... nhưng nếu tâm trí quá bề bộn, ta rất dễ để vụt mất. Thôi, anh phải quay lại với trang viết của mình đây.",
+"vi": "Một ý tưởng tuyệt vời có thể lóe lên trong đầu em vào lúc ít ai ngờ nhất... nhưng nếu tâm trí quá bận rộn em sẽ vuột mất nó. Thôi, anh phải quay lại làm việc đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -451,7 +451,7 @@
 },
 "5d591bfa61": {
 "src": "Hitting the Tea Bush in Caroline's sunroom 200 times with any grade of ⟦1⟧axe⟦/1⟧ will temporarily destroy the bush and produce one ⟦2⟧Tea Sapling⟦/2⟧. Caroline will react with the \"angry\" emote, but ⟦3⟧friendship⟦/3⟧ with her is unaffected. The Tea Bush respawns when the player leaves and reenters the sunroom.",
-"vi": "Dùng bất kỳ loại ⟦1⟧rìu⟦/1⟧ nào chặt Cây Trà trong phòng nắng của Caroline 200 lần sẽ tạm thời phá hủy bụi cây và tạo ra một ⟦2⟧Cây Chè Con⟦/2⟧. Caroline sẽ hiện biểu cảm \"tức giận\", nhưng điểm ⟦3⟧tình bạn⟦/3⟧ với bà không bị ảnh hưởng. Cây Trà sẽ mọc lại khi người chơi rời khỏi rồi quay lại phòng nắng.",
+"vi": "Dùng bất kỳ loại ⟦1⟧rìu⟦/1⟧ nào chặt Cây Trà trong phòng nắng của Caroline 200 lần sẽ tạm thời phá hủy bụi cây và tạo ra một ⟦2⟧Cây Trà Non⟦/2⟧. Caroline sẽ hiện biểu cảm \"tức giận\", nhưng điểm ⟦3⟧tình bạn⟦/3⟧ với bà không bị ảnh hưởng. Cây Trà sẽ mọc lại khi người chơi rời khỏi rồi quay lại phòng nắng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -481,7 +481,7 @@
 },
 "5d5b6350f4": {
 "src": "The player may obtain large quantities of Seaweed by fishing on the Beach during sunny ⟦1⟧Summer⟦/1⟧ days using a ⟦2⟧Training Rod⟦/2⟧, as it's the only available catch outside of ⟦3⟧Trash⟦/3⟧ and ⟦4⟧Sea Jelly⟦/4⟧.",
-"vi": "Có thể kiếm lượng lớn Rong Biển bằng cách câu ở Bãi Biển vào các ngày nắng ⟦1⟧Mùa Hè⟦/1⟧ với ⟦2⟧Cần Câu Tập⟦/2⟧, vì đây là thứ duy nhất câu được ngoài ⟦3⟧Rác⟦/3⟧ và ⟦4⟧Sứa Biển⟦/4⟧.",
+"vi": "Có thể kiếm lượng lớn Rong Biển bằng cách câu ở Bãi Biển vào các ngày nắng ⟦1⟧Mùa Hè⟦/1⟧ với ⟦2⟧Cần Câu Tập Sự⟦/2⟧, vì đây là thứ duy nhất câu được ngoài ⟦3⟧Rác⟦/3⟧ và ⟦4⟧Sứa Biển⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -521,7 +521,7 @@
 },
 "5d631afa15": {
 "src": "Played when ⟦1⟧Dust Sprite⟦/1⟧s make noise, talking to ⟦2⟧Marnie⟦/2⟧ while wearing ⟦3⟧Trimmed Lucky Purple Shorts⟦/3⟧, and using the ⟦4⟧\"Laugh\" emote⟦/4⟧ in ⟦5⟧Multiplayer⟦/5⟧",
-"vi": "Phát khi ⟦1⟧Bồ Hóng⟦/1⟧ phát ra tiếng, khi nói chuyện với ⟦2⟧Marnie⟦/2⟧ lúc đang mặc ⟦3⟧Quần Đùi Tím May Mắn Được Viền⟦/3⟧, và khi dùng ⟦4⟧biểu cảm \"Cười\"⟦/4⟧ trong ⟦5⟧Chế độ Nhiều người chơi⟦/5⟧",
+"vi": "Phát khi ⟦1⟧Tinh Linh Bụi⟦/1⟧ phát ra tiếng, khi nói chuyện với ⟦2⟧Marnie⟦/2⟧ lúc đang mặc ⟦3⟧Quần Đùi Tím May Mắn Viền Vàng⟦/3⟧, và khi dùng ⟦4⟧biểu cảm \"Cười\"⟦/4⟧ trong ⟦5⟧Chế độ Nhiều người chơi⟦/5⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -541,7 +541,7 @@
 },
 "5d63d85670": {
 "src": "⟦1⟧See also: ⟦2⟧Slime Incubator⟦/2⟧ or ⟦3⟧Ostrich Incubator⟦/3⟧⟦/1⟧",
-"vi": "⟦1⟧Xem thêm: ⟦2⟧Lồng Ấp Slime⟦/2⟧ hoặc ⟦3⟧Lồng Ấp Đà Điểu⟦/3⟧⟦/1⟧",
+"vi": "⟦1⟧Xem thêm: ⟦2⟧Lò Ấp Slime⟦/2⟧ hoặc ⟦3⟧Lò Ấp Đà Điểu⟦/3⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -665,7 +665,7 @@
 },
 "5d882d9be9": {
 "src": "In the upper right corner of the room, to the right of the machine for exchanging Qi coins and next to a potted plant, stands a shady individual who offers to sell ⟦1⟧Statues Of Endless Fortune⟦/1⟧ for ⟦2/⟧ each.",
-"vi": "Ở góc trên bên phải phòng, bên phải máy đổi xu Qi và cạnh một chậu cây, có một gã khả nghi rao bán ⟦1⟧Tượng Phú Quý Vô Tận⟦/1⟧ với giá ⟦2/⟧ mỗi bức.",
+"vi": "Ở góc trên bên phải phòng, bên phải máy đổi Xèng và cạnh một chậu cây, có một gã khả nghi rao bán ⟦1⟧Tượng Tài Phú Vô Biên⟦/1⟧ với giá ⟦2/⟧ mỗi bức.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -755,7 +755,7 @@
 },
 "5d96fa534a": {
 "src": "⟦1⟧Triple Shot Espresso⟦/1⟧ is a ⟦2⟧cooked⟦/2⟧ drink. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧. Before it can be cooked, the recipe must be purchased from ⟦5⟧the Stardrop Saloon⟦/5⟧ for ⟦6/⟧.",
-"vi": "⟦1⟧Espresso Ba Cú⟦/1⟧ là một thức uống ⟦2⟧chế biến được⟦/2⟧. Món này được pha chế bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Trước khi pha chế, cần mua công thức tại ⟦5⟧Quán Rượu Stardrop⟦/5⟧ với giá ⟦6/⟧.",
+"vi": "⟦1⟧Espresso Ba Cú⟦/1⟧ là một thức uống ⟦2⟧chế biến được⟦/2⟧. Món này được pha chế bằng bếp trong ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Trước khi pha chế, cần mua công thức tại ⟦5⟧Quán Rượu Sao Sa⟦/5⟧ với giá ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -805,7 +805,7 @@
 },
 "5da3de271d": {
 "src": "They can be placed in a ⟦1⟧Keg⟦/1⟧.  In most cases, the product is ⟦2⟧Juice⟦/2⟧, except: ⟦3⟧Wheat⟦/3⟧ produces ⟦4⟧Beer⟦/4⟧, ⟦5⟧Hops⟦/5⟧ produce ⟦6⟧Pale Ale⟦/6⟧ and ⟦7⟧Tea Leaves⟦/7⟧ produce ⟦8⟧Green Tea⟦/8⟧.",
-"vi": "Có thể cho vào ⟦1⟧Thùng Ủ⟦/1⟧. Trong hầu hết các trường hợp, thành phẩm là ⟦2⟧Nước Ép⟦/2⟧, ngoại trừ: ⟦3⟧Lúa Mì⟦/3⟧ tạo ra ⟦4⟧Bia⟦/4⟧, ⟦5⟧Hoa Bia⟦/5⟧ tạo ra ⟦6⟧Bia Nhạt⟦/6⟧ và ⟦7⟧Lá Trà⟦/7⟧ tạo ra ⟦8⟧Trà Xanh⟦/8⟧.",
+"vi": "Có thể cho vào ⟦1⟧Thùng Chứa⟦/1⟧. Trong hầu hết các trường hợp, thành phẩm là ⟦2⟧Nước Ép⟦/2⟧, ngoại trừ: ⟦3⟧Lúa Mỳ⟦/3⟧ tạo ra ⟦4⟧Bia⟦/4⟧, ⟦5⟧Hoa Bia⟦/5⟧ tạo ra ⟦6⟧Bia Nhẹ⟦/6⟧ và ⟦7⟧Lá Trà⟦/7⟧ tạo ra ⟦8⟧Trà Xanh⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -855,7 +855,7 @@
 },
 "5db0137b08": {
 "src": "⟦1⟧Crab Pot⟦/1⟧ with ⟦2⟧Trapper Profession⟦/2⟧",
-"vi": "⟦1⟧Lồng Cua⟦/1⟧ khi có ⟦2⟧nghề Thợ Săn Cua⟦/2⟧",
+"vi": "⟦1⟧Bẫy Cua⟦/1⟧ khi có ⟦2⟧nghề Thợ Săn Cua⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -865,7 +865,7 @@
 },
 "5db21f9ee3": {
 "src": "|⟦1⟧Spicy Eel⟦/1⟧* (5)",
-"vi": "|⟦1⟧Lươn Cay⟦/1⟧* (5)",
+"vi": "|⟦1⟧Lươn Xào Ớt⟦/1⟧* (5)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -905,7 +905,7 @@
 },
 "5db7f7c543": {
 "src": "Hmmm... these strange little mushrooms have been popping up in my wood chips. I wonder what kind they are?",
-"vi": "Hừm... có mấy cây nấm lạ mọc lên từ đống dăm gỗ này. Không biết là nấm gì nhỉ?",
+"vi": "Hừmm... có mấy cây nấm nhỏ kỳ lạ cứ mọc ra từ đám dăm gỗ này. Không biết chúng là loại gì nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -936,7 +936,7 @@
 },
 "5dbe55b02f": {
 "src": "Halibut can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Sailor Shirt⟦/2⟧.  ⟦3/⟧",
-"vi": "Có thể dùng Cá Bơn Lớn trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Thủy Thủ⟦/2⟧ có thể nhuộm màu. ⟦3/⟧",
+"vi": "Có thể dùng Cá Bơn Lưỡi Ngựa trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Áo Thủy Thủ⟦/2⟧ có thể nhuộm màu. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1060,7 +1060,7 @@
 },
 "5ddbe677e8": {
 "src": "The ⟦1⟧Cherry⟦/1⟧ is a ⟦2⟧fruit⟦/2⟧ grown by planting a ⟦3⟧Cherry Sapling⟦/3⟧, waiting 28 days for it to grow into a ⟦4⟧Cherry Tree⟦/4⟧, and harvesting the tree during the ⟦5⟧Spring⟦/5⟧.",
-"vi": "⟦1⟧Anh Đào⟦/1⟧ là một loại ⟦2⟧trái cây⟦/2⟧ thu được bằng cách trồng ⟦3⟧Cây Anh Đào Con⟦/3⟧, chờ 28 ngày để lớn thành ⟦4⟧Cây Anh Đào⟦/4⟧ và thu hoạch vào ⟦5⟧Mùa Xuân⟦/5⟧.",
+"vi": "⟦1⟧Anh Đào⟦/1⟧ là một loại ⟦2⟧trái cây⟦/2⟧ thu được bằng cách trồng ⟦3⟧Cây Anh Đào Non⟦/3⟧, chờ 28 ngày để lớn thành ⟦4⟧Cây Anh Đào⟦/4⟧ và thu hoạch vào ⟦5⟧Mùa Xuân⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1121,7 +1121,7 @@
 },
 "5de14d7326": {
 "src": "⟦1⟧Fiber Seeds⟦/1⟧ (4)",
-"vi": "⟦1⟧Hạt Giống Sợi⟦/1⟧ (4)",
+"vi": "⟦1⟧Hạt Sợi⟦/1⟧ (4)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1133,7 +1133,7 @@
 },
 "5de2ffb7d2": {
 "src": "Make sure to water your plants every day. Although, if you're using water retaining soil you don't need to worry about watering as often. It's pretty convenient.",
-"vi": "Nhớ tưới cây mỗi ngày nhé. Tuy vậy, nếu có sử dụng đất giữ nước thì cháu không cần lo việc tưới quá thường xuyên nữa. Khá tiện lợi đấy.",
+"vi": "Hãy nhớ tưới cây mỗi ngày. Tuy vậy, nếu có sử dụng phân bón giữ nước thì cháu không cần lo việc tưới quá thường xuyên nữa. Khá tiện lợi đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1226,7 +1226,7 @@
 },
 "5df7770052": {
 "src": "⟦1⟧Mixed Seeds⟦/1⟧",
-"vi": "⟦1⟧Hạt Giống Hỗn Hợp⟦/1⟧",
+"vi": "⟦1⟧Hạt Giống Tổng Hợp⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -1258,7 +1258,7 @@
 },
 "5dfc07038f": {
 "src": "While the Scorpion Carp has a theoretical maximum ⟦1⟧Size⟦/1⟧ of 33\", in actual gameplay it is impossible to catch a Scorpion Carp longer than 30\" due to the Desert pond's tiles only having a maximum ⟦2⟧distance from land⟦/2⟧ of 2. A Fishing level of at least 18 is required to catch a 30\" Scorpion Carp.",
-"vi": "Dù Cá Chép Bọ Cạp có ⟦1⟧Kích cỡ⟦/1⟧ tối đa trên lý thuyết là 33\", trên thực tế không thể câu được con nào dài quá 30\" vì các ô nước của ao Sa Mạc chỉ có ⟦2⟧khoảng cách đến bờ⟦/2⟧ tối đa là 2. Cần đạt ít nhất Câu Cá cấp 18 mới có thể câu được Cá Chép Bọ Cạp dài 30\".",
+"vi": "Dù Cá Chép Bọ Cạp có ⟦1⟧Kích cỡ⟦/1⟧ tối đa trên lý thuyết là 33\", trên thực tế không thể câu được con nào dài quá 30\" vì các ô nước của ao Sa Mạc chỉ có ⟦2⟧khoảng cách đến bờ⟦/2⟧ tối đa là 2. Cần đạt ít nhất Câu Cá cấp 18 mới có thể câu được Cá Chép Bò Cạp dài 30\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

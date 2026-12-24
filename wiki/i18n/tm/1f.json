@@ -1,7 +1,7 @@
 {
 "1f00f32cea": {
 "src": "⟦1/⟧⟦2⟧Sebastian⟦/2⟧: ⟦3⟧Frozen Tear⟦/3⟧, ⟦4⟧Sashimi⟦/4⟧",
-"vi": "⟦1/⟧⟦2⟧Sebastian⟦/2⟧: ⟦3⟧Giọt Lệ Băng⟦/3⟧, ⟦4⟧Sashimi⟦/4⟧",
+"vi": "⟦1/⟧⟦2⟧Sebastian⟦/2⟧: ⟦3⟧Giọt Lệ Băng Giá⟦/3⟧, ⟦4⟧Gỏi Cá Sống⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -41,7 +41,7 @@
 },
 "1f0402819b": {
 "src": "⟦1⟧Sandfish⟦/1⟧⟦2/⟧⟦3⟧Scorpion Carp⟦/3⟧",
-"vi": "⟦1⟧Cá Cát⟦/1⟧⟦2/⟧⟦3⟧Cá Chép Bọ Cạp⟦/3⟧",
+"vi": "⟦1⟧Cá Cát⟦/1⟧⟦2/⟧⟦3⟧Cá Chép Bò Cạp⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -131,7 +131,7 @@
 },
 "1f1047f1e9": {
 "src": "The ⟦1⟧Birch Dresser⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Tủ Ngăn Kéo Gỗ Bạch Dương⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong danh mục hàng hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ trong khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Tủ Gỗ Bạch Dương⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Nó có thể xuất hiện xoay vòng trong danh mục hàng hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ trong khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -171,7 +171,7 @@
 },
 "1f1d1b63bc": {
 "src": "The fish bite time measures the amount of time that passes before a fish bites once the fishing rod is in the water. This base time is a random number between 0.6 and 30 seconds. Each increase in fishing level decreases the maximum amount of time it takes for a fish to bite by 0.25 seconds. Each ⟦1⟧Spinner⟦/1⟧ used decreases the maximum amount of time it takes for a fish to bite by 3.75 seconds and each ⟦2⟧Dressed Spinner⟦/2⟧ used decreases the maximum amount of time it takes for a fish to bite by 7.5 seconds.",
-"vi": "Thời gian cá cắn câu là khoảng thời gian trôi qua trước khi cá cắn câu kể từ lúc cần câu chạm nước. Thời gian gốc này là một số ngẫu nhiên từ 0,6 đến 30 giây. Mỗi cấp Câu Cá tăng thêm sẽ giảm thời gian chờ tối đa đi 0,25 giây. Mỗi ⟦1⟧Mồi Xoay⟦/1⟧ làm giảm thời gian chờ tối đa đi 3,75 giây và mỗi ⟦2⟧Mồi Xoay Trang Trí⟦/2⟧ làm giảm thời gian chờ tối đa đi 7,5 giây.",
+"vi": "Thời gian cá cắn câu là khoảng thời gian trôi qua trước khi cá cắn câu kể từ lúc cần câu chạm nước. Thời gian gốc này là một số ngẫu nhiên từ 0,6 đến 30 giây. Mỗi cấp Câu Cá tăng thêm sẽ giảm thời gian chờ tối đa đi 0,25 giây. Mỗi ⟦1⟧Mồi Giả⟦/1⟧ làm giảm thời gian chờ tối đa đi 3,75 giây và mỗi ⟦2⟧Mồi Giả Có Trang Trí⟦/2⟧ làm giảm thời gian chờ tối đa đi 7,5 giây.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -211,7 +211,7 @@
 },
 "1f244e1822": {
 "src": "⟦1⟧Cranberry Seeds⟦/1⟧ are a type of seed. Mature plants yield ⟦2⟧Cranberries⟦/2⟧.",
-"vi": "⟦1⟧Hạt Giống Nam Việt Quất⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Nam Việt Quất⟦/2⟧.",
+"vi": "⟦1⟧Hạt Nam Việt Quất⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Nam Việt Quất⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -272,7 +272,7 @@
 },
 "1f289e9366": {
 "src": "⟦1⟧Soda Machine⟦/1⟧",
-"vi": "⟦1⟧Máy Nước Ngọt⟦/1⟧",
+"vi": "⟦1⟧Máy Làm Soda⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -423,7 +423,7 @@
 },
 "1f42257e14": {
 "src": "⟦1⟧Dried Starfish⟦/1⟧",
-"vi": "⟦1⟧Sao Biển Khô⟦/1⟧",
+"vi": "⟦1⟧Xác Sao Biển Khô⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -434,7 +434,7 @@
 },
 "1f43356c3a": {
 "src": "Sour Salad",
-"vi": "Sa Lát Chua",
+"vi": "Rau Trộn Chua",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -486,7 +486,7 @@
 },
 "1f47e00775": {
 "src": "⟦1⟧Cactus Seeds⟦/1⟧ are a type of seed. Mature plants yield ⟦2⟧Cactus Fruit⟦/2⟧.",
-"vi": "⟦1⟧Hạt Giống Xương Rồng⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Quả Xương Rồng⟦/2⟧.",
+"vi": "⟦1⟧Hạt Xương Rồng⟦/1⟧ là một loại hạt giống. Cây trưởng thành cho thu hoạch ⟦2⟧Quả Xương Rồng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -496,7 +496,7 @@
 },
 "1f4a4d1442": {
 "src": "The ⟦1⟧Crystal Path⟦/1⟧ is a ⟦2⟧crafted item⟦/2⟧ used to create decorative paths. It can be displaced by lightning or destroyed by ⟦3⟧weeds⟦/3⟧.",
-"vi": "⟦1⟧Lối Đi Pha Lê⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo⟦/2⟧ dùng để lát lối đi trang trí. Nền có thể bị sét đánh bật lên hoặc bị ⟦3⟧cỏ dại⟦/3⟧ phá hủy.",
+"vi": "⟦1⟧Đường Pha Lê⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo⟦/2⟧ dùng để lát lối đi trang trí. Nền có thể bị sét đánh bật lên hoặc bị ⟦3⟧cỏ dại⟦/3⟧ phá hủy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -546,7 +546,7 @@
 },
 "1f54a1b5d4": {
 "src": "⟦1⟧Dwarvish Sentry⟦/1⟧",
-"vi": "⟦1⟧Hộ Vệ Người Lùn⟦/1⟧",
+"vi": "⟦1⟧Lính Gác Người Lùn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -617,7 +617,7 @@
 },
 "1f5fb4a291": {
 "src": "The ⟦1⟧Patchwork Rug⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Thảm Ghép⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm có thể xuất hiện xoay vòng trong danh mục bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Thảm Chắp Vá⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm có thể xuất hiện xoay vòng trong danh mục bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá trong khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -749,7 +749,7 @@
 },
 "1f81866d40": {
 "src": "Is it just me or did it suddenly get really hot? I guess it's just me.",
-"vi": "Hay do em tưởng tượng chứ sao trời bỗng oi bức thế nhỉ? Chắc tại mỗi mình em thấy nóng thôi.",
+"vi": "Chỉ em thấy vậy hay ở đây bất ngờ nóng lên ấy nhỉ? Chắc là chỉ em thấy rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -759,7 +759,7 @@
 },
 "1f81f680b1": {
 "src": "Maybe I drank too much coffee... I don't feel very tired. I'm still trying to adjust to the farm schedule. I used to stay up until 5 am and sleep in until 2pm, sometimes.",
-"vi": "Chắc em/anh lỡ uống hơi nhiều cà phê... tỉnh như sáo luôn. Em/Anh vẫn đang tập quen với nếp sinh hoạt nông trại. Hồi trước có bữa thức đến 5 giờ sáng rồi ngủ tít tận 2 giờ chiều.",
+"vi": "Chắc em/anh lỡ uống hơi nhiều cà-phê... tỉnh như sáo luôn. Em/Anh vẫn đang tập quen với nếp sinh hoạt nông trại. Hồi trước có bữa thức đến 5 giờ sáng rồi ngủ tít tận 2 giờ chiều.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -789,7 +789,7 @@
 },
 "1f87c9018b": {
 "src": "Ah, yes. I have seen many things about your future, young [Player]. If I were to tell you, there could be grave consequences.",
-"vi": "À, phải rồi. Ta đã nhìn thấy nhiều điềm báo về tương lai của cháu, [Tên người chơi] trẻ tuổi. Nếu ta tiết lộ cho cháu, hậu quả e sẽ khôn lường.",
+"vi": "Phải rồi. Ta đã thấy nhiều thứ về tương lai của cháu, [Tên người chơi] trẻ tuổi. Nếu ta nói cho cháu biết, hậu quả có thể sẽ khôn lường.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -819,7 +819,7 @@
 },
 "1f8ac91f82": {
 "src": "The ⟦1⟧Omelet⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧.",
-"vi": "⟦1⟧Trứng Chiên⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến trong bếp của ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
+"vi": "⟦1⟧Trứng Ốp-lết⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến trong bếp của ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -899,7 +899,7 @@
 },
 "1f9a7b0eeb": {
 "src": "Ten Coal may be requested by ⟦1⟧Ice Pip⟦/1⟧ or ⟦2⟧Stonefish⟦/2⟧ in a ⟦3⟧Fish Pond quest⟦/3⟧ to increase the capacity of the pond from 5 to 7.",
-"vi": "10 Than có thể được ⟦1⟧Cá Băng Nhỏ⟦/1⟧ hoặc ⟦2⟧Cá Đá⟦/2⟧ yêu cầu trong ⟦3⟧nhiệm vụ Ao Cá⟦/3⟧ để tăng sức chứa của ao từ 5 lên 7.",
+"vi": "10 Than Đá có thể được ⟦1⟧Cá Băng⟦/1⟧ hoặc ⟦2⟧Cá Đá⟦/2⟧ yêu cầu trong ⟦3⟧nhiệm vụ Ao Cá⟦/3⟧ để tăng sức chứa của ao từ 5 lên 7.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -909,7 +909,7 @@
 },
 "1f9c45147d": {
 "src": "Mmm, I bet the trees around here would make for an interesting medium to work with. Though Willy probably wouldn't be happy with me if I dragged a bunch of logs onto his ship!",
-"vi": "Ừm, em cá là gỗ của những cây quanh đây sẽ là chất liệu điêu khắc thú vị đấy. Nhưng chắc chú Willy chẳng vui đâu nếu em kéo cả đống gỗ lên thuyền của chú ấy!",
+"vi": "Ừm, chị cá là gỗ của những cây quanh đây sẽ là chất liệu điêu khắc thú vị đấy. Nhưng chắc chú Willy chẳng vui đâu nếu chị kéo cả đống gỗ lên thuyền của chú ấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -949,7 +949,7 @@
 },
 "1fa0ca8572": {
 "src": "Any type of bait can be used in a crab pot. Using certain specialized types of bait provide additional benefits compared to ⟦1⟧standard bait⟦/1⟧:⟦2/⟧",
-"vi": "Mọi loại mồi đều có thể dùng cho Lồng Cua. Sử dụng một số loại mồi chuyên dụng nhất định sẽ mang lại lợi ích cộng thêm so với ⟦1⟧mồi thường⟦/1⟧:⟦2/⟧",
+"vi": "Mọi loại mồi đều có thể dùng cho Bẫy Cua. Sử dụng một số loại mồi chuyên dụng nhất định sẽ mang lại lợi ích cộng thêm so với ⟦1⟧mồi thường⟦/1⟧:⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -999,7 +999,7 @@
 },
 "1fb4125dca": {
 "src": "The ⟦1⟧Charcoal Kiln⟦/1⟧ is a piece of ⟦2⟧equipment⟦/2⟧ used to burn ⟦3⟧Wood⟦/3⟧ into ⟦4⟧Coal⟦/4⟧. Coal is used in several ⟦5⟧Crafting⟦/5⟧ recipes, and to smelt different metals into their respective bars.",
-"vi": "⟦1⟧Lò Than Củi⟦/1⟧ là một ⟦2⟧trang bị⟦/2⟧ dùng để đốt ⟦3⟧Gỗ⟦/3⟧ thành ⟦4⟧Than⟦/4⟧. Than được dùng trong nhiều công thức ⟦5⟧Chế tạo⟦/5⟧ và để nung chảy các loại kim loại thành thỏi tương ứng.",
+"vi": "⟦1⟧Lò Than⟦/1⟧ là một ⟦2⟧trang bị⟦/2⟧ dùng để đốt ⟦3⟧Gỗ⟦/3⟧ thành ⟦4⟧Than Đá⟦/4⟧. Than Đá được dùng trong nhiều công thức ⟦5⟧Chế tạo⟦/5⟧ và để nung chảy các loại kim loại thành thỏi tương ứng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1019,7 +1019,7 @@
 },
 "1fb7bb2c29": {
 "src": "Cheese Cauliflower may randomly appear in ⟦1⟧Krobus⟦/1⟧' shop on ⟦2⟧Saturdays⟦/2⟧, in the ⟦3⟧Garbage Can⟦/3⟧ outside the saloon, or in ⟦4⟧the Stardrop Saloon⟦/4⟧'s rotating stock. One Cheese Cauliflower may be received from opening a ⟦5⟧Mystery Box⟦/5⟧.",
-"vi": "Bông Cải Trắng Phô Mai có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong danh mục hàng luân phiên của ⟦4⟧Quán Rượu Stardrop⟦/4⟧. Mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧ cũng có thể nhận được một đĩa Bông Cải Trắng Phô Mai.",
+"vi": "Súp-lơ Nấu Pho-mát có thể xuất hiện ngẫu nhiên tại cửa hàng của ⟦1⟧Krobus⟦/1⟧ vào các ngày ⟦2⟧Thứ Bảy⟦/2⟧, trong ⟦3⟧Thùng Rác⟦/3⟧ bên ngoài quán rượu, hoặc trong danh mục hàng luân phiên của ⟦4⟧Quán Rượu Sao Sa⟦/4⟧. Mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧ cũng có thể nhận được một đĩa Súp-lơ Nấu Pho-mát.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1029,7 +1029,7 @@
 },
 "1fbb7a6f9b": {
 "src": "One of these days I'll have to make you a wild mushroom stir-fry.",
-"vi": "Hôm nào đó em phải cho anh/chị ăn thử món nấm dại xào mới được.",
+"vi": "Hôm nào đó chị phải cho em ăn thử món nấm dại xào mới được.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1039,7 +1039,7 @@
 },
 "1fbb89ce5b": {
 "src": "Life Elixir can be used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the dyeable ⟦2⟧Dark Highlight Shirt⟦/2⟧.  ⟦3/⟧ It can be used in ⟦4⟧dyeing⟦/4⟧, serving as a purple dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Thuốc Trường Sinh có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra chiếc ⟦2⟧Áo Sọc Sáng Tối⟦/2⟧ có thể nhuộm màu. ⟦3/⟧ Vật phẩm này cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm màu tím tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Thần Dược Sự Sống có thể đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra chiếc ⟦2⟧Áo Sọc Sáng Tối⟦/2⟧ có thể nhuộm màu. ⟦3/⟧ Vật phẩm này cũng dùng được trong ⟦4⟧nhuộm màu⟦/4⟧, đóng vai trò là thuốc nhuộm màu tím tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1099,7 +1099,7 @@
 },
 "1fc0fd2a2f": {
 "src": "Squid Ink is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧Midnight Dog Jacket⟦/2⟧.  ⟦3/⟧",
-"vi": "Mực Đen được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra chiếc ⟦2⟧Áo Khoác Chó Nửa Đêm⟦/2⟧. ⟦3/⟧",
+"vi": "Mực Của Mực được đặt vào ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra chiếc ⟦2⟧Áo Khoác Chó Nửa Đêm⟦/2⟧. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1150,7 +1150,7 @@
 },
 "1fceb4478e": {
 "src": "All ⟦1⟧Fruit⟦/1⟧ ⟦2⟧(except ⟦3⟧Cactus Fruit⟦/3⟧, ⟦4⟧Fruit Tree Fruit⟦/4⟧ ⟦5/⟧ ⟦6⟧Salmonberry⟦/6⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Quả Xương Rồng⟦/3⟧, ⟦4⟧Trái cây từ cây ăn quả⟦/4⟧ ⟦5/⟧ ⟦6⟧Mâm Xôi⟦/6⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Quả Xương Rồng⟦/3⟧, ⟦4⟧Trái cây từ cây ăn quả⟦/4⟧ ⟦5/⟧ ⟦6⟧Quả Ngấy⟦/6⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1220,7 +1220,7 @@
 },
 "1fdc009cd3": {
 "src": "Oh, I already fed the kids their organic quinoa puffs with goat milk. You just focus on the farm!",
-"vi": "Ồ, em đã cho bọn trẻ ăn hạt diêm mạch phồng hữu cơ với sữa dê rồi. Anh/Chị cứ yên tâm lo việc nông trại đi!",
+"vi": "Ồ, em đã cho bọn trẻ ăn bánh diêm mạch hữu cơ cùng với sữa dê rồi. Anh/Chị cứ tập trung vào việc ở nông trại đi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1250,7 +1250,7 @@
 },
 "1fe1b353b1": {
 "src": "Dishes, dishes, dishes. Ugh... If my mother wasn't always nursing a headache from her late nights at the saloon, maybe she could help around the house a little.",
-"vi": "Hết chồng bát lại tới chồng đĩa. Haiz... Giá mà mẹ đừng đêm nào cũng ở quán rượu để sáng ra ôm đầu nhức mỏi, thì chắc mẹ đã phụ em được chút việc nhà rồi.",
+"vi": "Đĩa, đĩa, đĩa. Ugh... Nếu mẹ mình không suốt ngày đau đầu từ những đêm bí tỉ ở quán rượu, có lẽ bà ấy đã giúp được chút việc trong nhà rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1270,7 +1270,7 @@
 },
 "1fe7ec25d1": {
 "src": "Secret Note #21",
-"vi": "Ghi Chú Bí Mật #21",
+"vi": "Mật Thư #21",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,

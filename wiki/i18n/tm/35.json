@@ -11,7 +11,7 @@
 },
 "35018ee365": {
 "src": "After earning 50 ⟦1⟧Friendship⟦/1⟧ points with the Dwarf, enter ⟦2⟧the Sewers⟦/2⟧. A ⟦3⟧Stardrop⟦/3⟧ must have been purchased from ⟦4⟧Krobus⟦/4⟧.",
-"vi": "Sau khi đạt 50 điểm ⟦1⟧Tình bạn⟦/1⟧ với Dwarf, hãy bước vào ⟦2⟧Cống Ngầm⟦/2⟧. Bắt buộc phải đã mua một quả ⟦3⟧Stardrop⟦/3⟧ từ ⟦4⟧Krobus⟦/4⟧.",
+"vi": "Sau khi đạt 50 điểm ⟦1⟧Tình bạn⟦/1⟧ với Dwarf, hãy bước vào ⟦2⟧Cống Ngầm⟦/2⟧. Bắt buộc phải đã mua một quả ⟦3⟧Sao Sa⟦/3⟧ từ ⟦4⟧Krobus⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -42,7 +42,7 @@
 },
 "350bf63d1d": {
 "src": "Pirate's Locket",
-"vi": "Mề Đay Hải Tặc",
+"vi": "Mề Đay Cướp Biển",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -62,7 +62,7 @@
 },
 "350f38f5c4": {
 "src": "⟦1/⟧ ⟦2⟧Movie Theater (Journey Of The Prairie King: The Motion Picture)⟦/2⟧ (Ending only)",
-"vi": "⟦1/⟧ ⟦2⟧Rạp Chiếu Phim (Hành Trình Của Vua Đồng Cỏ: Phiên Bản Điện Ảnh)⟦/2⟧ (chỉ đoạn kết)",
+"vi": "⟦1/⟧ ⟦2⟧Rạp Chiếu Phim (Hành Trình Của Vua Thảo Nguyên: Phiên Bản Điện Ảnh)⟦/2⟧ (chỉ đoạn kết)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -92,7 +92,7 @@
 },
 "3510710408": {
 "src": "Fruit Salad is not used in any recipes.",
-"vi": "Gỏi Trái Cây không được dùng trong bất kỳ công thức nào.",
+"vi": "Hoa Quả Trộn không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -162,7 +162,7 @@
 },
 "3516b1de8b": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Cranberry Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Nam Việt Quất⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Nam Việt Quất⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -182,7 +182,7 @@
 },
 "3517ec2893": {
 "src": "The effects of the two tackles ⟦1⟧stack⟦/1⟧ (except for two ⟦2⟧Sonar Bobber⟦/2⟧s or two ⟦3⟧Curiosity Lure⟦/3⟧s). For example, using two ⟦4⟧Cork Bobber⟦/4⟧s will increase the ⟦5⟧fishing bar size⟦/5⟧ by 48 pixels, compared to 24 with using only one.",
-"vi": "Hiệu ứng của hai đồ câu ⟦1⟧cộng dồn với nhau⟦/1⟧ (ngoại trừ hai ⟦2⟧Phao Sonar⟦/2⟧ hoặc hai ⟦3⟧Mồi Nhử Kỳ Lạ⟦/3⟧). Ví dụ, gắn hai ⟦4⟧Phao Câu Bần⟦/4⟧ sẽ tăng ⟦5⟧kích thước thanh câu cá⟦/5⟧ thêm 48 pixel, so với 24 pixel khi chỉ dùng một chiếc.",
+"vi": "Hiệu ứng của hai đồ câu ⟦1⟧cộng dồn với nhau⟦/1⟧ (ngoại trừ hai ⟦2⟧Phao Dò Cá⟦/2⟧ hoặc hai ⟦3⟧Mồi Nhử Kỳ Lạ⟦/3⟧). Ví dụ, gắn hai ⟦4⟧Phao Bần⟦/4⟧ sẽ tăng ⟦5⟧kích thước thanh câu cá⟦/5⟧ thêm 48 pixel, so với 24 pixel khi chỉ dùng một chiếc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -242,7 +242,7 @@
 },
 "351f56daa4": {
 "src": "⟦1⟧All ⟦2⟧Universal Hates⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Joja Cola⟦/4⟧ ⟦5/⟧ ⟦6⟧Seaweed⟦/6⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Ghét chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Nước Ngọt Joja⟦/4⟧ ⟦5/⟧ ⟦6⟧Rong Biển⟦/6⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Ghét chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Joja Cola⟦/4⟧ ⟦5/⟧ ⟦6⟧Rong Biển⟦/6⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -273,7 +273,7 @@
 },
 "3526c1fcef": {
 "src": "Fixed crash when collecting empty crab pots.",
-"vi": "Sửa lỗi văng game khi thu hoạch Lồng Cua trống.",
+"vi": "Sửa lỗi văng game khi thu hoạch Bẫy Cua trống.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -295,7 +295,7 @@
 },
 "35291c5bf4": {
 "src": "The ⟦1⟧Crab⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught using a ⟦3⟧Crab Pot⟦/3⟧ in any ⟦4⟧saltwater⟦/4⟧ body of water. It can also be dropped by a ⟦5⟧Rock Crab⟦/5⟧ (15% chance) or ⟦6⟧Lava Crab⟦/6⟧ (25% chance) when slain. It can also be gifted by a ⟦7⟧pet⟦/7⟧ turtle with max ⟦8⟧friendship⟦/8⟧, or randomly found at the ⟦9⟧Traveling Cart⟦/9⟧ for ⟦10/⟧. Five can be purchased from ⟦11⟧Elliott⟦/11⟧'s ⟦12⟧shop⟦/12⟧ at the ⟦13⟧Desert Festival⟦/13⟧ for ⟦14/⟧ ⟦15⟧Calico Egg⟦/15⟧s each. Like all fish caught from the crab pot, it cannot be eaten unless it is used in a ⟦16⟧Cooking⟦/16⟧ recipe or ⟦17⟧smoked⟦/17⟧.",
-"vi": "⟦1⟧Cua⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể bắt bằng ⟦3⟧Lồng Cua⟦/3⟧ ở bất kỳ vùng ⟦4⟧nước mặn⟦/4⟧ nào. Cũng có thể rơi ra khi tiêu diệt ⟦5⟧Cua Đá⟦/5⟧ (tỷ lệ 15%) hoặc ⟦6⟧Cua Dung Nham⟦/6⟧ (tỷ lệ 25%). Ngoài ra, ⟦7⟧thú cưng⟦/7⟧ là rùa đạt tối đa ⟦8⟧độ thân thiện⟦/8⟧ có thể tặng Cua, hoặc tìm thấy ngẫu nhiên tại ⟦9⟧Xe Hàng Lưu Động⟦/9⟧ với giá ⟦10/⟧. Có thể mua năm con tại ⟦12⟧gian hàng⟦/12⟧ của ⟦11⟧Elliott⟦/11⟧ trong ⟦13⟧Lễ Hội Sa Mạc⟦/13⟧ với giá ⟦14/⟧ ⟦15⟧Trứng Calico⟦/15⟧ mỗi con. Giống như mọi loài cá bắt từ Lồng Cua, không thể ăn trực tiếp trừ khi dùng trong công thức ⟦16⟧Nấu ăn⟦/16⟧ hoặc đem đi ⟦17⟧hun khói⟦/17⟧.",
+"vi": "⟦1⟧Cua⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể bắt bằng ⟦3⟧Bẫy Cua⟦/3⟧ ở bất kỳ vùng ⟦4⟧nước mặn⟦/4⟧ nào. Cũng có thể rơi ra khi tiêu diệt ⟦5⟧Cua Đá⟦/5⟧ (tỷ lệ 15%) hoặc ⟦6⟧Cua Dung Nham⟦/6⟧ (tỷ lệ 25%). Ngoài ra, ⟦7⟧thú cưng⟦/7⟧ là rùa đạt tối đa ⟦8⟧độ thân thiện⟦/8⟧ có thể tặng Cua, hoặc tìm thấy ngẫu nhiên tại ⟦9⟧Xe Hàng Lưu Động⟦/9⟧ với giá ⟦10/⟧. Có thể mua năm con tại ⟦12⟧gian hàng⟦/12⟧ của ⟦11⟧Elliott⟦/11⟧ trong ⟦13⟧Lễ Hội Sa Mạc⟦/13⟧ với giá ⟦14/⟧ ⟦15⟧Trứng Calico⟦/15⟧ mỗi con. Giống như mọi loài cá bắt từ Bẫy Cua, không thể ăn trực tiếp trừ khi dùng trong công thức ⟦16⟧Nấu ăn⟦/16⟧ hoặc đem đi ⟦17⟧hun khói⟦/17⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -305,7 +305,7 @@
 },
 "352a18f0b3": {
 "src": "You came all the way here just to talk to me? How kind.",
-"vi": "Em lặn lội tới tận đây chỉ để trò chuyện với anh sao? Em thật chu đáo quá.",
+"vi": "Em tới tận đây chỉ để nói chuyện với anh? Em tốt quá.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -355,7 +355,7 @@
 },
 "352f527ab2": {
 "src": "Once a ⟦1⟧Slime Hutch⟦/1⟧ is built on ⟦2⟧the Farm⟦/2⟧, there is a 1% chance that a slime (encountered anywhere) will drop a Slime Egg when slain. Green slimes drop green eggs, blue slimes drop blue eggs, red slimes drop red eggs, purple slimes drop purple eggs, and tiger slimes drop tiger slime eggs.",
-"vi": "Sau khi xây ⟦1⟧Nhà Nuôi Slime⟦/1⟧ trên ⟦2⟧Nông Trại⟦/2⟧, mỗi con slime bị tiêu diệt (ở bất kỳ đâu) sẽ có 1% cơ hội rơi ra Trứng Slime. Slime Xanh Lá rơi trứng xanh lá, slime xanh dương rơi trứng xanh dương, slime đỏ rơi trứng đỏ, slime tím rơi trứng tím và Slime Vằn rơi Trứng Slime Hổ.",
+"vi": "Sau khi xây ⟦1⟧Chòi Nuôi Slime⟦/1⟧ trên ⟦2⟧Nông Trại⟦/2⟧, mỗi con slime bị tiêu diệt (ở bất kỳ đâu) sẽ có 1% cơ hội rơi ra Trứng Slime. Slime Xanh Lá rơi trứng xanh lá, slime xanh dương rơi trứng xanh dương, slime đỏ rơi trứng đỏ, slime tím rơi trứng tím và Slime Cọp rơi Trứng Slime Cọp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -365,7 +365,7 @@
 },
 "3530d878c7": {
 "src": "⟦1⟧Advanced Iridium Rod⟦/1⟧",
-"vi": "⟦1⟧Cần Câu Iridium Nâng Cao⟦/1⟧",
+"vi": "⟦1⟧Cần Iridium Nâng Cao⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -377,7 +377,7 @@
 },
 "35325fa76d": {
 "src": "Parsnip Soup is not used in any ⟦1⟧bundles⟦/1⟧.",
-"vi": "Súp Parsnip không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
+"vi": "Súp Cải Vàng không được dùng trong bất kỳ ⟦1⟧gói vật phẩm⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -407,7 +407,7 @@
 },
 "3539cfb8de": {
 "src": "Finding seven Stardrops unlocks one extra ⟦1⟧Achievement⟦/1⟧ on Steam, Playstation, and Xbox:",
-"vi": "Tìm đủ 7 quả Stardrop sẽ mở khóa thêm một ⟦1⟧Thành tựu⟦/1⟧ trên Steam, PlayStation và Xbox:",
+"vi": "Tìm đủ 7 Sao Sa sẽ mở khóa thêm một ⟦1⟧Thành tựu⟦/1⟧ trên Steam, PlayStation và Xbox:",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -477,7 +477,7 @@
 },
 "3543daa8f1": {
 "src": "Because Coffee Bean is fundamentally considered to be a seed (rather than a vegetable or fruit), its sale price does not benefit from the ⟦1⟧Tiller⟦/1⟧ profession. Also, it cannot be placed into a ⟦2⟧Preserves Jar⟦/2⟧. However, 5 Coffee Beans can be placed inside a ⟦3⟧Keg⟦/3⟧ to produce ⟦4⟧Coffee⟦/4⟧.",
-"vi": "Vì Hạt Cà Phê về bản chất được tính là hạt giống (chứ không phải rau củ hay trái cây), giá bán của nó không hưởng lợi từ nghề ⟦1⟧Nhà Canh Tác⟦/1⟧ và cũng không thể cho vào ⟦2⟧Hũ Đồ Ngâm⟦/2⟧. Tuy nhiên, có thể cho 5 Hạt Cà Phê vào ⟦3⟧Thùng Ủ⟦/3⟧ để pha ra ⟦4⟧Cà Phê⟦/4⟧.",
+"vi": "Vì Hạt Cà-phê về bản chất được tính là hạt giống (chứ không phải rau củ hay trái cây), giá bán của nó không hưởng lợi từ nghề ⟦1⟧Nhà Canh Tác⟦/1⟧ và cũng không thể cho vào ⟦2⟧Vại Bảo Quản⟦/2⟧. Tuy nhiên, có thể cho 5 Hạt Cà-phê vào ⟦3⟧Thùng Chứa⟦/3⟧ để pha ra ⟦4⟧Cà-phê⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -507,7 +507,7 @@
 },
 "35493bd1d3": {
 "src": "⟦1/⟧⟦2/⟧⟦3⟧Starfruit Seeds⟦/3⟧",
-"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Giống Khế Sao⟦/3⟧",
+"vi": "⟦1/⟧⟦2/⟧⟦3⟧Hạt Khế⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -517,7 +517,7 @@
 },
 "354e956178": {
 "src": "⟦1⟧Fried Eel⟦/1⟧ Recipe",
-"vi": "Công thức ⟦1⟧Lươn Chiên⟦/1⟧",
+"vi": "Công thức ⟦1⟧Lươn Chiên Giòn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -567,7 +567,7 @@
 },
 "355b66e6fd": {
 "src": "If the furnace is broken while an item is smelting inside it, then the item will be deleted.",
-"vi": "Nếu phá bỏ Lò Nung khi bên trong đang nung vật phẩm, vật phẩm đó sẽ bị mất.",
+"vi": "Nếu phá bỏ Lò Lửa khi bên trong đang nung vật phẩm, vật phẩm đó sẽ bị mất.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -661,7 +661,7 @@
 },
 "3565455278": {
 "src": "I'm going to love being a farmer.",
-"vi": "Em/Anh chắc chắn sẽ mê cuộc sống làm nông lắm đây.",
+"vi": "Em/Anh sẽ thích việc trở thành một nông dân lắm đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -691,7 +691,7 @@
 },
 "35710db124": {
 "src": "The ⟦1⟧Wizard Bookshelf⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Kệ Sách Phù Thủy⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
+"vi": "⟦1⟧Giá Sách Phù Thủy⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -731,7 +731,7 @@
 },
 "357ba69b84": {
 "src": "⟦1⟧Taro Tuber⟦/1⟧",
-"vi": "⟦1⟧Củ Khoai Môn⟦/1⟧",
+"vi": "⟦1⟧Củ Giống Khoai Môn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -783,7 +783,7 @@
 },
 "358446547d": {
 "src": "⟦1⟧Sloth Skeleton M⟦/1⟧",
-"vi": "⟦1⟧Bộ Xương Lười M⟦/1⟧",
+"vi": "⟦1⟧Xương Lười M⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -913,7 +913,7 @@
 },
 "359c0eb7ab": {
 "src": "Taking a break? That's good!",
-"vi": "Nghỉ giải lao à? Tốt đấy!",
+"vi": "Nghỉ giải lao sao? Được chứ anh yêu/chị yêu, điều đó tốt cho chúng ta!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -995,7 +995,7 @@
 },
 "35a6ceb799": {
 "src": "Truffles benefit from professions such as ⟦1⟧Gatherer⟦/1⟧, allowing for double harvest, as well as ⟦2⟧Botanist⟦/2⟧, making all Truffles iridium quality.",
-"vi": "Nấm Truffle được hưởng lợi từ các nghề như ⟦1⟧Người Thu Lượm⟦/1⟧ (cho phép thu hoạch gấp đôi) và ⟦2⟧Nhà Thực Vật Học⟦/2⟧ (biến mọi Nấm Truffle thành phẩm chất Iridium).",
+"vi": "Nấm Cục được hưởng lợi từ các nghề như ⟦1⟧Người Thu Lượm⟦/1⟧ (cho phép thu hoạch gấp đôi) và ⟦2⟧Nhà Thực Vật Học⟦/2⟧ (biến mọi Nấm Cục thành phẩm chất Iridium).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1057,7 +1057,7 @@
 },
 "35b060e1ed": {
 "src": "Hey, don't let me stop you from getting your work done. If you aren't busy I don't mind if you stick around.",
-"vi": "Kìa, đừng để tớ ngăn cậu làm việc của mình. Nếu cậu không bận thì cứ ở lại chơi, tớ không phiền đâu.",
+"vi": "Kìa, đừng để tớ ngăn cậu làm việc của mình. Nếu cậu không bận thì tớ cũng không ngại cậu đi cùng đâu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1162,7 +1162,7 @@
 },
 "35ceaf812b": {
 "src": "⟦1⟧Marlon⟦/1⟧ may request the player to obtain 12 Omni Geodes in the ⟦2⟧\"Treasure Hunt\" quest⟦/2⟧ during the ⟦3⟧Desert Festival⟦/3⟧.",
-"vi": "⟦1⟧Marlon⟦/1⟧ có thể yêu cầu anh/chị thu thập 12 Hốc Tinh Vạn Năng trong ⟦2⟧nhiệm vụ \"Săn Kho Báu\"⟦/2⟧ suốt ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧.",
+"vi": "⟦1⟧Marlon⟦/1⟧ có thể yêu cầu anh/chị thu thập 12 Hốc Tinh Toàn Năng trong ⟦2⟧nhiệm vụ \"Săn Kho Báu\"⟦/2⟧ suốt ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1224,7 +1224,7 @@
 },
 "35d860e720": {
 "src": "⟦1⟧Truffle Oil⟦/1⟧ is an ⟦2⟧Artisan Good⟦/2⟧ made in the ⟦3⟧Oil Maker⟦/3⟧ from a ⟦4⟧Truffle⟦/4⟧, taking 6 hours to produce. It can also be dropped from ⟦5⟧Truffle Crab⟦/5⟧s. One may be purchased from ⟦6⟧Marnie⟦/6⟧'s ⟦7⟧shop⟦/7⟧ at the ⟦8⟧Desert Festival⟦/8⟧ for ⟦9/⟧ ⟦10⟧Calico Egg⟦/10⟧s. Occasionally the ⟦11⟧Traveling Cart⟦/11⟧ will offer it in her rotating stock.",
-"vi": "⟦1⟧Dầu Nấm Truffle⟦/1⟧ là một ⟦2⟧Hàng Thủ Công⟦/2⟧ được ép từ ⟦4⟧Nấm Truffle⟦/4⟧ trong ⟦3⟧Máy Ép Dầu⟦/3⟧, mất 6 giờ để hoàn thành. Dầu cũng có thể rơi ra từ ⟦5⟧Cua Nấm Truffle⟦/5⟧. Có thể mua một chai tại ⟦7⟧cửa hàng⟦/7⟧ của ⟦6⟧Marnie⟦/6⟧ trong ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧ với giá ⟦9/⟧ ⟦10⟧Trứng Calico⟦/10⟧. Thỉnh thoảng ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ cũng bày bán trong danh sách xoay vòng.",
+"vi": "⟦1⟧Dầu Nấm⟦/1⟧ là một ⟦2⟧Hàng Thủ Công⟦/2⟧ được ép từ ⟦4⟧Nấm Cục⟦/4⟧ trong ⟦3⟧Máy Ép Dầu⟦/3⟧, mất 6 giờ để hoàn thành. Dầu cũng có thể rơi ra từ ⟦5⟧Cua Nấm Truffle⟦/5⟧. Có thể mua một chai tại ⟦7⟧cửa hàng⟦/7⟧ của ⟦6⟧Marnie⟦/6⟧ trong ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧ với giá ⟦9/⟧ ⟦10⟧Trứng Calico⟦/10⟧. Thỉnh thoảng ⟦11⟧Xe Hàng Lưu Động⟦/11⟧ cũng bày bán trong danh sách xoay vòng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1234,7 +1234,7 @@
 },
 "35d89c7b8b": {
 "src": "Calico Falls is used as the icon for the ⟦1⟧Specialty Fish Bundle⟦/1⟧ in the ⟦2⟧Fish Tank⟦/2⟧ inside the ⟦3⟧Community Center⟦/3⟧.",
-"vi": "Thác Calico được dùng làm biểu tượng cho ⟦1⟧Gói Cá Đặc Sản⟦/1⟧ trong phòng ⟦2⟧Bể Cá⟦/2⟧ bên trong ⟦3⟧Nhà Văn Hóa⟦/3⟧.",
+"vi": "'Thác Calico' được dùng làm biểu tượng cho ⟦1⟧Gói Cá Đặc Sản⟦/1⟧ trong phòng ⟦2⟧Bể Cá⟦/2⟧ bên trong ⟦3⟧Nhà Văn Hóa⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1305,7 +1305,7 @@
 },
 "35e34b3852": {
 "src": "When you get to be my age you have to see the doctor more often.",
-"vi": "Đến tuổi như bà rồi thì phải đi gặp bác sĩ thường xuyên hơn, cháu ạ.",
+"vi": "Khi ở tuổi của bà cháu sẽ phải tới gặp bác sĩ thường xuyên hơn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1315,7 +1315,7 @@
 },
 "35e364768e": {
 "src": "Each Silo can store up to 240 pieces of Hay. Hay stored in Silos can only be withdrawn using the ⟦1⟧Hoppers⟦/1⟧ found in ⟦2⟧Coop⟦/2⟧s and ⟦3⟧Barn⟦/3⟧s. When right-clicked, a Hopper will dispense Hay equal to the number of animals living in the building ⟦4/⟧ but no more than the number of empty slots in the building's Feeding Bench. Therefore, it becomes impossible to withdraw Hay from a Hopper in deluxe Coops and Barns where the autofeeder always keeps the feeding bench full (see ⟦5/⟧). Right-clicking on a Hopper if Hay is the active item in the player's inventory will transfer the entire stack of Hay into the Silos. Once retrieved from the hopper, hay can be transferred to chests for storage from the inventory, bypassing the need for multiple silos.",
-"vi": "Mỗi Kho Thức Ăn chứa được tối đa 240 bó Cỏ Khô. Cỏ Khô lưu trong Kho Thức Ăn chỉ có thể lấy ra thông qua các ⟦1⟧Phễu⟦/1⟧ đặt trong ⟦2⟧Chuồng Gà⟦/2⟧ và ⟦3⟧Chuồng Bò⟦/3⟧. Khi nhấp chuột phải, Phễu sẽ rút ra số Cỏ Khô bằng số vật nuôi đang sống trong chuồng ⟦4/⟧ nhưng không vượt quá số ô trống trên Máng Ăn của chuồng. Vì vậy, sẽ không thể rút Cỏ Khô từ Phễu trong Chuồng Gà Cao Cấp và Chuồng Bò Cao Cấp vì hệ thống cho ăn tự động luôn giữ máng ăn đầy (xem ⟦5/⟧). Nhấp chuột phải vào Phễu khi đang cầm Cỏ Khô trên tay sẽ chuyển toàn bộ chồng Cỏ Khô đó vào Kho Thức Ăn. Sau khi lấy từ phễu ra túi đồ, có thể cất Cỏ Khô vào rương để trữ mà không cần xây nhiều Kho Thức Ăn.",
+"vi": "Mỗi Kho Thức Ăn chứa được tối đa 240 bó Cỏ Khô. Cỏ Khô lưu trong Kho Chứa Cỏ chỉ có thể lấy ra thông qua các ⟦1⟧Phễu⟦/1⟧ đặt trong ⟦2⟧Chuồng Gà⟦/2⟧ và ⟦3⟧Chuồng Gia Súc⟦/3⟧. Khi nhấp chuột phải, Phễu sẽ rút ra số Cỏ Khô bằng số vật nuôi đang sống trong chuồng ⟦4/⟧ nhưng không vượt quá số ô trống trên Máng Ăn của chuồng. Vì vậy, sẽ không thể rút Cỏ Khô từ Phễu trong Chuồng Gà Cao Cấp và Chuồng Gia Súc Cao Cấp vì hệ thống cho ăn tự động luôn giữ máng ăn đầy (xem ⟦5/⟧). Nhấp chuột phải vào Phễu khi đang cầm Cỏ Khô trên tay sẽ chuyển toàn bộ chồng Cỏ Khô đó vào Kho Chứa Cỏ. Sau khi lấy từ phễu ra túi đồ, có thể cất Cỏ Khô vào rương để trữ mà không cần xây nhiều Kho Chứa Cỏ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1365,7 +1365,7 @@
 },
 "35e84bf10b": {
 "src": "...Sorry, I'm still a little wary of humans. My shop is still open to you, however.",
-"vi": "...Xin lỗi, tôi vẫn còn đôi chút dè chừng loài người. Tuy nhiên, tiệm hàng vẫn luôn mở cửa đón cậu/cô.",
+"vi": "...Xin lỗi, tôi vẫn còn chút cảnh giác với con người. Tuy nhiên, cửa hàng của tôi vẫn mở như bình thường.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1385,7 +1385,7 @@
 },
 "35e91288b8": {
 "src": "The Golden Mask might be a reference to the Stone Mask from ⟦1/⟧, as the two both have a large gemstone near the top.",
-"vi": "Mặt Nạ Vàng có thể là một chi tiết liên hệ đến Mặt Nạ Đá trong ⟦1/⟧, vì cả hai đều có một viên đá quý lớn ở gần đỉnh mặt nạ.",
+"vi": "Mặt Nạ Hoàng Kim có thể là một chi tiết liên hệ đến Mặt Nạ Đá trong ⟦1/⟧, vì cả hai đều có một viên đá quý lớn ở gần đỉnh mặt nạ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1435,7 +1435,7 @@
 },
 "35f14186fe": {
 "src": "Various ⟦1⟧Artifacts⟦/1⟧, dependent upon location. Note, however, that some artifacts can never be found in artifact spots (namely, Dwarf Scrolls, ⟦2⟧Dwarvish Helm⟦/2⟧, ⟦3⟧Dwarf Gadget⟦/3⟧, ⟦4⟧Rare Disc⟦/4⟧, and ⟦5⟧Skeletal Tail⟦/5⟧), 3-26% chance.",
-"vi": "Nhiều loại ⟦1⟧Cổ vật⟦/1⟧ khác nhau, tùy thuộc vào vị trí. Tuy nhiên, lưu ý rằng một số cổ vật không bao giờ xuất hiện trong Điểm Cổ Vật (cụ thể là các Cuộn Thư Người Lùn, ⟦2⟧Mũ Giáp Người Lùn⟦/2⟧, ⟦3⟧Thiết Bị Người Lùn⟦/3⟧, ⟦4⟧Đĩa Hiếm⟦/4⟧ và ⟦5⟧Đuôi Xương⟦/5⟧), tỷ lệ 3–26%.",
+"vi": "Nhiều loại ⟦1⟧Cổ vật⟦/1⟧ khác nhau, tùy thuộc vào vị trí. Tuy nhiên, lưu ý rằng một số cổ vật không bao giờ xuất hiện trong Điểm Cổ Vật (cụ thể là các Cuộn Thư Người Lùn, ⟦2⟧Mũ Sắt Người Lùn⟦/2⟧, ⟦3⟧Máy Của Người Lùn⟦/3⟧, ⟦4⟧Đĩa Quý Hiếm⟦/4⟧ và ⟦5⟧Đuôi Xương⟦/5⟧), tỷ lệ 3–26%.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1475,7 +1475,7 @@
 },
 "35f6122b29": {
 "src": "Starting tomorrow, a traveling merchant fleet will dock at Pelican Town for the yearly night market.⟦1/⟧⟦2/⟧The market starts at 5pm, and will be in port for the next three days.⟦3/⟧⟦4/⟧Please visit the beach after 5pm to join the festivities. There's free coffee!",
-"vi": "Bắt đầu từ ngày mai, một đoàn thương thuyền lưu động sẽ cập bến Thị Trấn Pelican cho Chợ Đêm thường niên.⟦1/⟧⟦2/⟧Chợ bắt đầu lúc 5 giờ chiều, và sẽ cập bến trong ba ngày tới.⟦3/⟧⟦4/⟧Hãy ghé bãi biển sau 5 giờ chiều để tham gia lễ hội nhé. Có cà phê miễn phí đấy!",
+"vi": "Bắt đầu từ ngày mai, một đoàn thương thuyền lưu động sẽ cập bến Thị Trấn Pelican cho Chợ Đêm thường niên.⟦1/⟧⟦2/⟧Chợ bắt đầu lúc 5 giờ chiều, và sẽ cập bến trong ba ngày tới.⟦3/⟧⟦4/⟧Hãy ghé bãi biển sau 5 giờ chiều để tham gia lễ hội nhé. Có cà-phê miễn phí đấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
