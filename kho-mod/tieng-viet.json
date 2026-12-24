@@ -1,0 +1,662 @@
+{
+ "_ghi_chu": "Tên và mô tả do AowVN viết. ten_vi là tên gọi cho dễ hiểu, không thay tên gốc của mod. ghi_chu_vi hiện thành dòng lưu ý. android (tùy chọn) ghi đè nhận định máy tính, chỉ điền khi đã chạy thử thật.",
+ "nexus-2400": {
+  "ten_vi": "Trình chạy mod SMAPI",
+  "mo_ta_vi": "Nền tảng để game nạp mod trên máy tính. Gần như mod nào cũng cần cài nó trước.",
+  "ghi_chu_vi": "Bản này chỉ dành cho PC. Android dùng \"SMAPI for Android\"."
+ },
+ "nexus-44436": {
+  "ten_vi": "SMAPI cho Android",
+  "mo_ta_vi": "Bản SMAPI dành riêng cho điện thoại Android, do nhóm khác chuyển từ bản PC sang. Số phiên bản đi sau bản PC nên vài mod mới chưa chạy được."
+ },
+ "nexus-1915": {
+  "ten_vi": "Bộ nạp gói nội dung",
+  "mo_ta_vi": "Cho phép gói nội dung đổi dữ liệu, hình ảnh, bản đồ mà không đụng vào tệp game. Hơn nửa số mod trong kho cần nó.",
+  "ghi_chu_vi": "Android dùng bản 2.8.1 ghi \"For Android\" ở mục Files, không dùng bản mới nhất."
+ },
+ "nexus-9246": {
+  "ten_vi": "Đổi áo cho đồ vật",
+  "mo_ta_vi": "Cho một món đồ có nhiều bộ hình khác nhau: nội thất, máy móc, công trình, vật nuôi. Dùng xô sơn để đổi ngay trong game."
+ },
+ "nexus-1720": {
+  "ten_vi": "Thêm vật phẩm bằng JSON",
+  "mo_ta_vi": "Mod nền để gói nội dung thêm cây trồng, vật phẩm, công thức, vũ khí mới. Nhiều mod đời cũ cần nó."
+ },
+ "nexus-9969": {
+  "ten_vi": "Tủ đồ thời trang",
+  "mo_ta_vi": "Mod nền thêm kiểu tóc, quần áo, phụ kiện có chuyển động cho nhân vật, chọn bằng chiếc gương trong game."
+ },
+ "nexus-1348": {
+  "ten_vi": "Lõi SpaceCore",
+  "mo_ta_vi": "Mod nền, tự nó không đổi gì trong game nhưng nhiều mod lớn cần có để chạy."
+ },
+ "nexus-4970": {
+  "ten_vi": "Luật chế biến cho máy",
+  "mo_ta_vi": "Mod nền để gói nội dung thêm công thức cho máy móc hoặc sửa công thức có sẵn."
+ },
+ "nexus-3231": {
+  "ten_vi": "Quản lý vật mọc trên nông trại",
+  "mo_ta_vi": "Mod nền cho phép các bản đồ và nông trại tự sinh đồ hái lượm, quặng, gốc cây, quái vật."
+ },
+ "nexus-1536": {
+  "ten_vi": "Thư từ tùy biến",
+  "mo_ta_vi": "Mod nền để mod khác gửi thư kèm quà vào hòm thư của mình."
+ },
+ "nexus-3753": {
+  "ten_vi": "SVE, bản mở rộng lớn",
+  "mo_ta_vi": "Bản mở rộng nổi tiếng nhất: thêm dân làng, địa điểm, sự kiện, cây trồng, cá và làm lại nhiều khu vực trong Thung Lũng.",
+  "ghi_chu_vi": "Nặng, máy yếu và điện thoại nên cân nhắc."
+ },
+ "nexus-5005": {
+  "ten_vi": "Khung cửa hàng",
+  "mo_ta_vi": "Mod nền để bản đồ của mod khác đặt thêm cửa hàng mới."
+ },
+ "nexus-23458": {
+  "ten_vi": "Khung nội thất",
+  "mo_ta_vi": "Mod nền cho nội thất đặc biệt: ghế ngồi nhiều hướng, bàn đặt được nhiều món, đồ có hiệu ứng."
+ },
+ "nexus-5098": {
+  "ten_vi": "Menu cấu hình mod",
+  "mo_ta_vi": "Thêm màn hình chỉnh cấu hình của các mod ngay trong game, khỏi phải mở tệp config.json. Nên cài."
+ },
+ "nexus-8626": {
+  "ten_vi": "Bạn đồng hành tùy biến",
+  "mo_ta_vi": "Mod nền để thêm sinh vật lang thang trên bản đồ hoặc lẽo đẽo đi theo mình."
+ },
+ "nexus-20628": {
+  "ten_vi": "Calcifer",
+  "mo_ta_vi": "Mod nền cho người làm mod, tự nó không đổi gì trong game. Chỉ cài khi mod khác đòi."
+ },
+ "nexus-22256": {
+  "ten_vi": "Mở rộng máy móc",
+  "mo_ta_vi": "Mod nền thêm tính năng cho công thức máy chế biến. Cài khi mod khác đòi."
+ },
+ "nexus-27100": {
+  "ten_vi": "Kích hoạt và điều kiện mở rộng",
+  "mo_ta_vi": "Mod nền thêm điều kiện, sự kiện kích hoạt cho gói Content Patcher. Cài khi mod khác đòi.",
+  "ghi_chu_vi": "Tác giả một số mod Android phải ra bản riêng vì BETAS mới không hợp với Android."
+ },
+ "nexus-20537": {
+  "ten_vi": "Phòng riêng",
+  "mo_ta_vi": "Mod nền thêm những căn phòng riêng có cửa ra vào, đặt được ở nhiều nơi."
+ },
+ "nexus-28284": {
+  "ten_vi": "Cầu nối giữa các mod",
+  "mo_ta_vi": "Mod nền để gói nội dung đọc được cấu hình, bản dịch của mod khác. Cài khi mod khác đòi."
+ },
+ "nexus-28423": {
+  "ten_vi": "Tiện ích bản đồ",
+  "mo_ta_vi": "Mod nền gồm nhiều tính năng bản đồ cho người làm mod. Cài khi mod khác đòi."
+ },
+ "nexus-20357": {
+  "ten_vi": "Mở rộng vật phẩm",
+  "mo_ta_vi": "Mod nền thêm khả năng cho vật phẩm: cụm tài nguyên mới, đồ rơi, động tác ăn, cách dùng."
+ },
+ "nexus-17265": {
+  "ten_vi": "Gói mở khóa",
+  "mo_ta_vi": "Mod nền để thêm các gói cống nạp kiểu Nhà Văn Hóa ở bất cứ đâu, nộp đủ thì mở khu vực hoặc nhận quà."
+ },
+ "nexus-7286": {
+  "ten_vi": "Làng Ridgeside",
+  "mo_ta_vi": "Mở rộng lớn: đi cáp treo từ gần bến xe buýt lên ngôi làng trên sườn núi, có nhiều dân làng mới để kết thân và hẹn hò."
+ },
+ "nexus-25328": {
+  "ten_vi": "Mở rộng vật nuôi",
+  "mo_ta_vi": "Mod nền thêm tính năng cho vật nuôi. Cài khi mod khác đòi."
+ },
+ "nexus-19508": {
+  "ten_vi": "Cornucopia: thêm cây trồng",
+  "mo_ta_vi": "Thêm nhiều loại rau củ, trái cây mới, làm cho bản game 1.6."
+ },
+ "nexus-20290": {
+  "ten_vi": "Cornucopia: thêm hoa",
+  "mo_ta_vi": "Thêm nhiều loài hoa mới để trồng, làm cho bản game 1.6."
+ },
+ "nexus-24842": {
+  "ten_vi": "Cornucopia: máy thủ công",
+  "mo_ta_vi": "Thêm máy chế biến và hàng thủ công mới, đi cùng bộ cây trồng Cornucopia."
+ },
+ "nexus-39057": {
+  "ten_vi": "Cornucopia: công thức nấu ăn",
+  "mo_ta_vi": "Thêm công thức nấu ăn mới, đi cùng bộ Cornucopia."
+ },
+ "nexus-28870": {
+  "ten_vi": "Khung giao diện StardewUI",
+  "mo_ta_vi": "Mod nền để mod khác vẽ giao diện. Cài khi mod khác đòi."
+ },
+ "nexus-520": {
+  "ten_vi": "Chúc mừng sinh nhật",
+  "mo_ta_vi": "Cho mình chọn ngày sinh nhật. Tới ngày đó có thư của ba mẹ, dân làng tặng quà và chúc mừng."
+ },
+ "nexus-12311": {
+  "ten_vi": "Khung công trình",
+  "mo_ta_vi": "Mod nền để thêm công trình nông trại tùy biến, có tính năng riêng."
+ },
+ "nexus-1538": {
+  "ten_vi": "Chăn nuôi nâng cao",
+  "mo_ta_vi": "Thêm thịt, thụ tinh nhân tạo, đồ ăn vặt và hội thi cho vật nuôi. Tắt được từng phần, có chế độ lấy thịt mà không mất con vật."
+ },
+ "nexus-7089": {
+  "ten_vi": "Loại trừ dân làng mới",
+  "mo_ta_vi": "Cho người làm mod chặn dân làng mới khỏi nhiệm vụ, lễ hội. Cài khi mod khác đòi."
+ },
+ "nexus-1063": {
+  "ten_vi": "Tự động hóa",
+  "mo_ta_vi": "Đặt rương cạnh máy móc là máy tự lấy nguyên liệu và tự cất thành phẩm. Dùng được với cả cây ăn quả."
+ },
+ "nexus-2642": {
+  "ten_vi": "Thùng Tô Nô tùy biến",
+  "mo_ta_vi": "Cho phép ủ thêm nhiều thứ trong Thùng Tô Nô, chỉnh tốc độ và nơi đặt thùng."
+ },
+ "nexus-15792": {
+  "ten_vi": "Bụi cây theo mùa",
+  "mo_ta_vi": "Mod nền cho bụi cây ra quả theo lịch riêng, có thể ra loại quả mới."
+ },
+ "nexus-5787": {
+  "ten_vi": "East Scarp",
+  "mo_ta_vi": "Mở rộng lớn: khu dân cư cạnh Thị Trấn Pelican với 23 dân làng, vật nuôi, món ăn, cá mới. Nhiều mod nhân vật khác dựng nhà ở đây."
+ },
+ "nexus-9296": {
+  "ten_vi": "Bộ plugin của Esca",
+  "mo_ta_vi": "Mod nền gom nhiều tính năng nhỏ cho mod khác dùng."
+ },
+ "nexus-14493": {
+  "ten_vi": "Mở rộng thuộc tính bản đồ",
+  "mo_ta_vi": "Mod nền thêm tính năng cho bản đồ tùy biến. Cài khi mod khác đòi."
+ },
+ "nexus-29073": {
+  "ten_vi": "Khung phụ kiện",
+  "mo_ta_vi": "Mod nền để thêm phụ kiện và bạn đồng hành mới."
+ },
+ "nexus-6523": {
+  "ten_vi": "Điện thoại di động",
+  "mo_ta_vi": "Cho mình một chiếc điện thoại trong game: gọi dân làng tán gẫu, xem lại sự kiện cũ, rủ đi chơi, cài thêm ứng dụng."
+ },
+ "nexus-21017": {
+  "ten_vi": "Điện thoại di động (bản nối tiếp)",
+  "mo_ta_vi": "Bản do người khác làm tiếp của mod Mobile Phone: gọi điện, tán gẫu với dân làng, cài ứng dụng.",
+  "ghi_chu_vi": "Chỉ cài một trong hai, bản này hoặc Mobile Phone gốc."
+ },
+ "nexus-46248": {
+  "ten_vi": "Điện thoại thông minh",
+  "mo_ta_vi": "Thêm chiếc điện thoại mở bằng phím H, chơi vui nhờ các ứng dụng cài thêm từ mod khác."
+ },
+ "nexus-11111": {
+  "ten_vi": "Làng Sunberry",
+  "mo_ta_vi": "Mở rộng lớn: ngôi làng mới phía nam Thị Trấn Pelican với 17 dân làng, hơn 80 sự kiện, cây trồng và vũ khí mới."
+ },
+ "nexus-13804": {
+  "ten_vi": "Trình nạp nông trại",
+  "mo_ta_vi": "Màn hình chọn nông trại mới dễ nhìn hơn và cho phép cài thêm bản đồ nông trại tùy biến."
+ },
+ "nexus-1401": {
+  "ten_vi": "Máy kéo",
+  "mo_ta_vi": "Mua gara ở chỗ Robin rồi lái máy kéo cày, tưới, gặt, chặt cây, đập đá cả mảng."
+ },
+ "nexus-22975": {
+  "ten_vi": "Khung bẫy cua và cây lấy nhựa",
+  "mo_ta_vi": "Mod nền để thêm dụng cụ lấy nhựa, Bẫy Cua và cây trồng dưới nước kiểu mới."
+ },
+ "nexus-6830": {
+  "ten_vi": "Yêu bếp",
+  "mo_ta_vi": "Làm lại chuyện nấu nướng: menu nấu ăn mới, kỹ năng nấu ăn, công thức và nguyên liệu mới. Tắt được từng phần."
+ },
+ "nexus-8000": {
+  "ten_vi": "Ga trung tâm",
+  "mo_ta_vi": "Gom các chuyến tàu, xe buýt, thuyền tới địa điểm của mod khác về một nhà ga, có tiệm quà và khách qua lại."
+ },
+ "nexus-11115": {
+  "ten_vi": "Chế tạo dễ hơn",
+  "mo_ta_vi": "Thay menu chế tạo: có mục yêu thích, chia nhóm, lấy nguyên liệu từ rương gần đó, chế tạo nhiều món một lúc."
+ },
+ "nexus-27049": {
+  "ten_vi": "Xưởng thủ công của Wildflour",
+  "mo_ta_vi": "Mở rộng hàng thủ công: thêm máy móc và rất nhiều sản phẩm mới, chỉnh được nhiều thứ."
+ },
+ "nexus-12102": {
+  "ten_vi": "Hội Thám Hiểm mở rộng",
+  "mo_ta_vi": "Thêm nhiệm vụ, hơn 30 sự kiện, nhân vật hẹn hò được và cho phép rủ một con quái vật thân thiện về nông trại."
+ },
+ "nexus-3578": {
+  "ten_vi": "Thêm cá mới",
+  "mo_ta_vi": "Bổ sung nhiều loài cá mới để câu."
+ },
+ "nexus-50344": {
+  "ten_vi": "Thị trấn Pelipper",
+  "mo_ta_vi": "Đưa Pokémon vào Thung Lũng: tìm, thu phục, để chúng phụ việc nông trại và làm nhiệm vụ mới. Chơi được nhiều người.",
+  "ghi_chu_vi": "Tác giả ghi mod đã có sẵn tiếng Việt."
+ },
+ "nexus-16197": {
+  "ten_vi": "Gia đình nhà Gấu",
+  "mo_ta_vi": "Câu chuyện của gia đình Gấu sống ở East Scarp, thêm dân làng và sự kiện mới. Cần có East Scarp."
+ },
+ "nexus-2544": {
+  "ten_vi": "Thêm lời thoại đúng tính cách",
+  "mo_ta_vi": "Thêm khoảng 4.200 câu thoại cho mọi nhân vật có thanh tim, giữ đúng tính cách gốc của họ."
+ },
+ "nexus-42597": {
+  "ten_vi": "Thung Lũng sống động",
+  "mo_ta_vi": "Dân làng phản ứng tự nhiên hơn, yêu cầu thay đổi theo thời gian, giá chợ lên xuống và có báo đưa tin trong thị trấn."
+ },
+ "nexus-16893": {
+  "ten_vi": "Cưa đổ Phù Thủy (bản làm lại)",
+  "mo_ta_vi": "Cho phép hẹn hò và cưới Phù Thủy, thêm nhiều sự kiện, lời thoại. Cần có Stardew Valley Expanded."
+ },
+ "nexus-8265": {
+  "ten_vi": "Nữ Phù Thủy Rasmodia",
+  "mo_ta_vi": "Đổi Phù Thủy trong tháp thành một nữ phù thủy hẹn hò được."
+ },
+ "nexus-30138": {
+  "ten_vi": "Thiên nhiên trong Thung Lũng",
+  "mo_ta_vi": "Thêm 84 loài vật nhỏ để bắt bằng vợt, bán, nuôi trong bể kính hoặc tặng cho nhà côn trùng."
+ },
+ "nexus-9600": {
+  "ten_vi": "Ghé thăm núi Vapius",
+  "mo_ta_vi": "Thêm khu làng nhỏ trên núi cao với dân làng, hoa, cá, khoáng sản, công thức và nhiều bí mật."
+ },
+ "nexus-239": {
+  "ten_vi": "Xem dân làng ở đâu",
+  "mo_ta_vi": "Hiện vị trí dân làng và người chơi khác trên bản đồ, khỏi đi tìm mỏi chân."
+ },
+ "nexus-48930": {
+  "ten_vi": "Nhà trọ trở lại",
+  "mo_ta_vi": "Đăng lại mod nhà trọ cũ: thêm khu mới gần bến xe buýt, ba dân làng, hai cửa hàng và công thức chế tạo."
+ },
+ "nexus-6626": {
+  "ten_vi": "Lunna lạc bước tới Thung Lũng",
+  "mo_ta_vi": "Thêm Lunna, Bianka và Raphael cùng địa điểm mới, có cốt truyện hẹn hò."
+ },
+ "nexus-35779": {
+  "ten_vi": "Nông dân lẩm bẩm",
+  "mo_ta_vi": "Nhân vật của mình nói lẩm bẩm mọi việc đang làm trong bong bóng thoại trên đầu."
+ },
+ "nexus-8587": {
+  "ten_vi": "Khu phố Zuzu",
+  "mo_ta_vi": "Thêm vùng ngoại ô Thành Phố Zuzu để ghé chơi. Tác giả ghi mod còn đang làm dở."
+ },
+ "nexus-9999": {
+  "ten_vi": "Mưa mãi trong Thung Lũng",
+  "mo_ta_vi": "Mở rộng cốt truyện về ba con người tìm chỗ đứng trong đời, dựng ở Làng Sunberry."
+ },
+ "nexus-10671": {
+  "ten_vi": "Phù thủy Alecto",
+  "mo_ta_vi": "Thêm nhân vật mới Alecto, một nữ phù thủy."
+ },
+ "nexus-12831": {
+  "ten_vi": "Bóng nước phản chiếu",
+  "mo_ta_vi": "Mặt nước và các bề mặt soi bóng nhân vật, cảnh vật theo thời gian thực."
+ },
+ "nexus-16205": {
+  "ten_vi": "Hỗ trợ người khiếm thị",
+  "mo_ta_vi": "Đọc màn hình và thêm trợ giúp để người khiếm thị chơi được trên máy tính."
+ },
+ "nexus-2221": {
+  "ten_vi": "Junimo chăm chỉ",
+  "mo_ta_vi": "Junimo ở Lều Junimo biết tự gieo hạt, bón phân, làm việc có trả công và đi xa hơn."
+ },
+ "nexus-29997": {
+  "ten_vi": "Chợ vật nuôi",
+  "mo_ta_vi": "Làm mới màn hình mua vật nuôi, cho thêm nơi bán khác ngoài Marnie và có menu quản lý chuồng trại."
+ },
+ "nexus-12369": {
+  "ten_vi": "Kiếm và Phép Thuật",
+  "mo_ta_vi": "Phiêu lưu giả tưởng dựng trên East Scarp: anh hùng mới, kỹ năng, vũ khí, cây trồng và cốt truyện dài. Cần có East Scarp."
+ },
+ "nexus-13883": {
+  "ten_vi": "Eli và Dylan",
+  "mo_ta_vi": "Thêm hai nhân vật hơi lập dị sống ở East Scarp."
+ },
+ "nexus-21588": {
+  "ten_vi": "Ba lô tùy biến (bản 1.6)",
+  "mo_ta_vi": "Nới ba lô vượt 36 ô, có cuộn trang. Bản cập nhật cho game 1.6 của mod cũ."
+ },
+ "nexus-32872": {
+  "ten_vi": "Dự án Downhill",
+  "mo_ta_vi": "Bản đồ mở rộng làm nơi ở chung cho nhân vật của nhiều mod khác."
+ },
+ "nexus-6398": {
+  "ten_vi": "Juliet và Jessie ở Joja",
+  "mo_ta_vi": "Thêm hai cô nhân viên JojaMart cùng ngôi nhà của họ."
+ },
+ "nexus-18177": {
+  "ten_vi": "Chuột bán mũ Lacey",
+  "mo_ta_vi": "Biến chú chuột bán mũ thành một dân làng thật sự tên Lacey."
+ },
+ "nexus-32385": {
+  "ten_vi": "Rose và nhà giả kim",
+  "mo_ta_vi": "Thêm hai dân làng mới vào khu rừng Sunberry. Cần có Làng Sunberry."
+ },
+ "nexus-36832": {
+  "ten_vi": "Xưởng nước hoa",
+  "mo_ta_vi": "Thêm công trình nông trại nhận hoa các loại và chưng cất thành nước hoa."
+ },
+ "nexus-5295": {
+  "ten_vi": "Mèo Mister Ginger",
+  "mo_ta_vi": "Thêm chú mèo Mister Ginger làm dân làng."
+ },
+ "nexus-6754": {
+  "ten_vi": "Aspen",
+  "mo_ta_vi": "Thêm nhân vật mới Aspen, hẹn hò được."
+ },
+ "nexus-7313": {
+  "ten_vi": "Wilford",
+  "mo_ta_vi": "Thêm dân làng mới tên Wilford."
+ },
+ "nexus-8284": {
+  "ten_vi": "Lõi phản ứng tỏ tình",
+  "mo_ta_vi": "Mod nền để mỗi nhân vật có câu trả lời riêng khi được tặng hoa hay cầu hôn."
+ },
+ "nexus-13437": {
+  "ten_vi": "Rodney, chú của Elliott",
+  "mo_ta_vi": "Thêm một nhà văn dễ mến, cũng là chú của Elliott, sống ở East Scarp."
+ },
+ "nexus-13658": {
+  "ten_vi": "Giao diện tông đất",
+  "mo_ta_vi": "Đổi khung menu sang tông màu đất ấm của DaisyNiko."
+ },
+ "nexus-5255": {
+  "ten_vi": "Cảnh vật tông đất",
+  "mo_ta_vi": "Đổi màu cảnh vật trong game sang tông đất ấm của DaisyNiko."
+ },
+ "nexus-13996": {
+  "ten_vi": "Về lại Mineral Town",
+  "mo_ta_vi": "Thêm thị trấn Mineral ở phía đông, lấy cảm hứng từ Harvest Moon, có dân làng, cá và cửa hàng mới."
+ },
+ "nexus-14635": {
+  "ten_vi": "Mũi Stardew",
+  "mo_ta_vi": "Mở rộng thiên về khám phá: vùng biển bị lãng quên với hơn 38 bản đồ, hang động và kho báu. Mod còn đang làm tiếp."
+ },
+ "nexus-15941": {
+  "ten_vi": "Tàu đánh cá: chân trời mới",
+  "mo_ta_vi": "Mỗi tuần ra khơi một chuyến, vừa kéo lưới vừa vá tàu để tàu khỏi chìm. Chơi nhiều người được."
+ },
+ "nexus-16303": {
+  "ten_vi": "Jane",
+  "mo_ta_vi": "Thêm dân làng mới tên Jane."
+ },
+ "nexus-18176": {
+  "ten_vi": "Nora mê bò sát",
+  "mo_ta_vi": "Thêm Nora, nhà nghiên cứu bò sát và ếch nhái, sống ở East Scarp."
+ },
+ "nexus-1845": {
+  "ten_vi": "Ba lô to hơn",
+  "mo_ta_vi": "Bán thêm ở tiệm Pierre một chiếc ba lô 48 ô, giá mặc định 50.000g."
+ },
+ "nexus-20599": {
+  "ten_vi": "Kết hôn nhiều người (PolyamorySweet)",
+  "mo_ta_vi": "Cho phép hẹn hò và cưới nhiều người cùng lúc."
+ },
+ "nexus-22743": {
+  "ten_vi": "Thuật giả kim",
+  "mo_ta_vi": "Mở rộng lối chơi theo hướng phù thủy: hái thảo mộc lạ và điều chế."
+ },
+ "nexus-23979": {
+  "ten_vi": "Luật pháp Stardew",
+  "mo_ta_vi": "Thêm đồn cảnh sát, dân làng mới và cơ hội tống Pierre cùng những kẻ phạm luật vào tù."
+ },
+ "nexus-24355": {
+  "ten_vi": "Đường đời: làm lại nghề nghiệp",
+  "mo_ta_vi": "Thay toàn bộ cây nghề nghiệp của các kỹ năng bằng lựa chọn mới lạ và ảnh hưởng lớn hơn."
+ },
+ "nexus-20054": {
+  "ten_vi": "Nghề nghiệp nối dài",
+  "mo_ta_vi": "Thêm 40 nghề ở cấp 15 và 10 nghề kết hợp ở cấp 20, vẫn giữ kiểu của game gốc."
+ },
+ "nexus-30181": {
+  "ten_vi": "Quinn",
+  "mo_ta_vi": "Thêm một nhân vật mới hẹn hò được tên Quinn."
+ },
+ "nexus-31511": {
+  "ten_vi": "Kết thân với Kỳ Tiên Sinh",
+  "mo_ta_vi": "Biến Kỳ Tiên Sinh thành người kết bạn và cưới được, có nhiệm vụ, quà ưa thích và sự kiện tim."
+ },
+ "nexus-38383": {
+  "ten_vi": "Kỹ năng phép thuật",
+  "mo_ta_vi": "Kết thân với Phù Thủy để mở phép thuật, học tới 40 phép bằng cách phân tích đồ vật, địa điểm."
+ },
+ "nexus-3900": {
+  "ten_vi": "Đi xuyên tường",
+  "mo_ta_vi": "Bấm một phím là đi xuyên qua mọi thứ. Hữu ích khi bị kẹt."
+ },
+ "nexus-4": {
+  "ten_vi": "Menu gian lận CJB",
+  "mo_ta_vi": "Menu gian lận ngay trong game: thêm tiền, chỉnh giờ, dịch chuyển, tăng tình cảm, tưới cây một phát hết vườn."
+ },
+ "nexus-93": {
+  "ten_vi": "Lấy vật phẩm CJB",
+  "mo_ta_vi": "Menu lấy bất cứ vật phẩm nào trong game, chọn được số lượng và chất lượng."
+ },
+ "nexus-40013": {
+  "ten_vi": "Máy móc Joja",
+  "mo_ta_vi": "Thêm cửa hàng máy móc trong JojaMart cùng 13 máy mới, 20 sự kiện và 20 nhiệm vụ."
+ },
+ "nexus-47426": {
+  "ten_vi": "Shiko trở lại",
+  "mo_ta_vi": "Bản làm lại của nhân vật Shiko."
+ },
+ "nexus-518": {
+  "ten_vi": "Mở rương từ xa",
+  "mo_ta_vi": "Mở mọi rương ở bất cứ đâu, đặt tên và sắp xếp rương theo nhóm."
+ },
+ "nexus-7842": {
+  "ten_vi": "Dịch vụ bưu điện",
+  "mo_ta_vi": "Gửi và nhận đồ qua hòm thư, khỏi phải chạy đi giao tận nơi."
+ },
+ "nexus-8505": {
+  "ten_vi": "Tra cứu sự kiện",
+  "mo_ta_vi": "Xem danh sách sự kiện trong game và biết sự kiện tim nào đang xem được."
+ },
+ "nexus-10950": {
+  "ten_vi": "Mèo Jorts và Jean",
+  "mo_ta_vi": "Thêm hai chú mèo phụ việc Jorts và Jean."
+ },
+ "nexus-11436": {
+  "ten_vi": "Nhật ký cao cấp",
+  "mo_ta_vi": "Nâng cấp sổ nhiệm vụ: thêm ghi chú, việc cần làm và theo dõi nhiệm vụ."
+ },
+ "nexus-43127": {
+  "ten_vi": "Bảng thông tin UI (bản Alternative)",
+  "mo_ta_vi": "Nhánh tách từ UI Info Suite 2: hiện kinh nghiệm, vận may, dân làng cần tặng quà, giá đồ, kèm vá lỗi.",
+  "ghi_chu_vi": "Chỉ cài một bản UI Info Suite."
+ },
+ "nexus-7098": {
+  "ten_vi": "Bảng thông tin UI 2",
+  "mo_ta_vi": "Hiện thêm thông tin trên màn hình: kinh nghiệm, vận may trong ngày, sinh nhật, giá đồ, tầm của Vòi Tưới Cây.",
+  "ghi_chu_vi": "Chỉ cài một bản UI Info Suite."
+ },
+ "nexus-40226": {
+  "ten_vi": "Bảng thông tin UI (bản Redux)",
+  "mo_ta_vi": "Bản làm lại của UI Info Suite 2, dời được các ô thông tin và hỗ trợ điện thoại.",
+  "ghi_chu_vi": "Tác giả ghi có hỗ trợ Android. Chỉ cài một bản UI Info Suite."
+ },
+ "nexus-963": {
+  "ten_vi": "Thang máy Hang Đầu Lâu",
+  "mo_ta_vi": "Thêm thang máy trong Hang Đầu Lâu, khỏi phải xuống lại từ tầng đầu."
+ },
+ "nexus-8897": {
+  "ten_vi": "Thấy cá dưới nước",
+  "mo_ta_vi": "Vẽ những con cá câu được bơi dưới mặt nước để biết chỗ đó có cá gì."
+ },
+ "nexus-21001": {
+  "ten_vi": "Xem quà ưa thích",
+  "mo_ta_vi": "Rê chuột vào dân làng là hiện món quà họ thích."
+ },
+ "nexus-3214": {
+  "ten_vi": "Đeo thêm nhẫn",
+  "mo_ta_vi": "Thêm ô đeo nhẫn trong túi đồ."
+ },
+ "nexus-1993": {
+  "ten_vi": "Công trình theo mùa của Elle",
+  "mo_ta_vi": "Vẽ lại công trình nông trại, đổi hình theo từng mùa."
+ },
+ "nexus-26194": {
+  "ten_vi": "Lưu nhanh",
+  "mo_ta_vi": "Bấm F5 để lưu giữa ngày, F7 để tải lại. Không dùng khi chơi nhiều người.",
+  "ghi_chu_vi": "Tác giả ghi chạy được trên Android với SMAPI 4.3.2.1 trở lên."
+ },
+ "nexus-15223": {
+  "ten_vi": "Đi xuyên cây trồng",
+  "mo_ta_vi": "Đi xuyên qua cây trồng, cây con và vài thứ chắn đường, khỏi phải đi vòng."
+ },
+ "nexus-7409": {
+  "ten_vi": "Danh sách việc cần làm",
+  "mo_ta_vi": "Sổ việc cần làm ngay trong game, có thông báo nhắc việc."
+ },
+ "nexus-859": {
+  "ten_vi": "Vắt sữa dễ hơn",
+  "mo_ta_vi": "Hiện con vật nào vắt sữa, xén lông, vuốt ve được và không để mình thao tác hụt."
+ },
+ "nexus-7500": {
+  "ten_vi": "Gọi ngựa mọi nơi",
+  "mo_ta_vi": "Bấm một phím là ngựa tới, ở đâu cũng được."
+ },
+ "nexus-169": {
+  "ten_vi": "Chỉnh tốc độ thời gian",
+  "mo_ta_vi": "Cho ngày trôi chậm lại, nhanh lên hoặc dừng hẳn."
+ },
+ "nexus-509": {
+  "ten_vi": "Thanh kinh nghiệm",
+  "mo_ta_vi": "Hiện thanh kinh nghiệm các kỹ năng ở góc trên bên trái."
+ },
+ "nexus-22751": {
+  "ten_vi": "Thanh kinh nghiệm (bản 1.6)",
+  "mo_ta_vi": "Hiện thanh kinh nghiệm kỹ năng, làm cho game 1.6."
+ },
+ "nexus-1691": {
+  "ten_vi": "Lớp dữ liệu",
+  "mo_ta_vi": "Phủ lên màn hình tầm hoạt động của bù nhìn, Vòi Tưới Cây, Nhà Ong, Lều Junimo và nhiều thứ khác."
+ },
+ "nexus-42667": {
+  "ten_vi": "Dân làng không phá đồ",
+  "mo_ta_vi": "Dân làng thôi đập nát đồ mình đặt trên đường họ đi."
+ },
+ "nexus-4664": {
+  "ten_vi": "Chỉnh nụ hôn",
+  "mo_ta_vi": "Chỉnh được chuyện hôn nhân vật: ai, khi nào, bao nhiêu lần một ngày."
+ },
+ "nexus-10021": {
+  "ten_vi": "Tự do yêu đương",
+  "mo_ta_vi": "Cho phép cưới nhiều người."
+ },
+ "nexus-22381": {
+  "ten_vi": "Xếp chồng mọi thứ",
+  "mo_ta_vi": "Xếp chồng cả nội thất, đồ câu, giấy dán tường và nới giới hạn 999."
+ },
+ "nexus-3094": {
+  "ten_vi": "Tìm thang trong mỏ",
+  "mo_ta_vi": "Đánh dấu tảng đá nào đập ra sẽ có thang hoặc hố xuống tầng dưới khi đi mỏ."
+ },
+ "nexus-7736": {
+  "ten_vi": "Tự hái lượm",
+  "mo_ta_vi": "Đi ngang qua là tự hái đồ dại, rung cây."
+ },
+ "nexus-47161": {
+  "ten_vi": "Tự hái lượm AutoForager",
+  "mo_ta_vi": "Mỗi sáng tự gom đồ hái lượm, nấm, nhựa cây, Bẫy Cua, thùng rác và nhiều thứ lặt vặt khác."
+ },
+ "nexus-5450": {
+  "ten_vi": "Trang phục theo mùa",
+  "mo_ta_vi": "Dân làng thay đồ theo mùa, nét vẽ dễ thương hơn một chút."
+ },
+ "nexus-17059": {
+  "ten_vi": "Thung Lũng đa dạng",
+  "mo_ta_vi": "Vẽ lại dân làng với nhiều sắc tộc, vóc dáng khác nhau và trang phục đủ bốn mùa."
+ },
+ "nexus-10384": {
+  "ten_vi": "Túi đồ tiện lợi",
+  "mo_ta_vi": "Cất nhanh đồ vào các rương gần đó và đánh dấu món yêu thích để khỏi cất nhầm."
+ },
+ "nexus-2196": {
+  "ten_vi": "Rương tiện lợi",
+  "mo_ta_vi": "Chế tạo bằng đồ trong rương và tự cất đồ vào đúng rương."
+ },
+ "nexus-32558": {
+  "ten_vi": "Rương tiện lợi 2",
+  "mo_ta_vi": "Bản mới của Convenient Chests: chế tạo bằng đồ trong rương, tự cất đồ vào đúng rương."
+ },
+ "nexus-29611": {
+  "ten_vi": "Mượn dụng cụ",
+  "mo_ta_vi": "Thuê dụng cụ thay thế trong lúc Clint nâng cấp đồ của mình."
+ },
+ "nexus-679": {
+  "ten_vi": "Chế độ gỡ lỗi",
+  "mo_ta_vi": "Hiện thông tin kỹ thuật và mở các phím tắt gỡ lỗi của game. Dành cho người làm mod."
+ },
+ "nexus-2571": {
+  "ten_vi": "Rừng sâu",
+  "mo_ta_vi": "Thêm khu rừng nhiều tầng nối từ Khu Rừng Bí Mật, càng vào sâu càng lạ và nguy hiểm."
+ },
+ "nexus-18465": {
+  "ten_vi": "Tu sĩ Stardew",
+  "mo_ta_vi": "Mở rộng phiêu lưu mang màu sắc thần thoại, mình vào vai một tu sĩ của Thung Lũng."
+ },
+ "nexus-5815": {
+  "ten_vi": "Trợ lý câu cá",
+  "mo_ta_vi": "Giúp câu cá nhàn hơn: tự quăng cần, tự giật, chỉnh độ khó. Bật tắt từng phần."
+ },
+ "nexus-541": {
+  "ten_vi": "Tra cứu mọi thứ",
+  "mo_ta_vi": "Chỉ vào bất cứ thứ gì rồi bấm F1 để xem thông tin: quà ưa thích, cây còn mấy ngày chín, công thức."
+ },
+ "nexus-55486": {
+  "ten_vi": "Mục lục tra cứu",
+  "mo_ta_vi": "Thêm tab tra cứu vào menu, gõ tên là tìm được vật phẩm, dân làng, vật nuôi. Cần có Lookup Anything.",
+  "ghi_chu_vi": "Trang mod viết bằng tiếng Việt."
+ },
+ "nexus-35341": {
+  "ten_vi": "Biệt đội Stardew",
+  "mo_ta_vi": "Rủ dân làng đi theo và phụ việc: tưới cây, chặt cây, đi mỏ. Chơi nhiều người được."
+ },
+ "nexus-29049": {
+  "ten_vi": "Bản đồ nhỏ đầy đủ",
+  "mo_ta_vi": "Vẽ thêm công trình của các mod lớn vào bản đồ trong game."
+ },
+ "nexus-17652": {
+  "ten_vi": "Khung giờ kiểu PC cho Android",
+  "mo_ta_vi": "Đổi ô ngày giờ của bản Android thành kiểu trên máy tính. Chỉ dành cho Android."
+ },
+ "nexus-52120": {
+  "ten_vi": "Ba lô to hơn cho Android",
+  "mo_ta_vi": "Mua thêm ba lô ở tiệm Pierre, từ 36 ô lên tối đa 216 ô. Làm riêng cho Android."
+ },
+ "nexus-40146": {
+  "ten_vi": "Mua sắm mọi nơi cho Android",
+  "mo_ta_vi": "Mua ở tiệm Pierre một món đồ cho phép mở nhiều cửa hàng và menu ở bất cứ đâu. Làm riêng cho Android."
+ },
+ "nexus-3750": {
+  "ten_vi": "Nông trại bãi biển nhỏ",
+  "mo_ta_vi": "Thêm nông trại nhỏ gọn nằm trên bãi biển, đất trồng được bình thường."
+ },
+ "nexus-5382": {
+  "ten_vi": "Túi đựng đồ",
+  "mo_ta_vi": "Thêm các loại túi gom đồ cùng nhóm vào một ô, từ cỡ nhỏ tới khổng lồ."
+ },
+ "nexus-41480": {
+  "ten_vi": "Ngân hàng và thuế",
+  "mo_ta_vi": "Thêm ngân hàng, tiết kiệm, vay nợ và thuế cho nông trại. Chỉnh được nhiều thứ."
+ },
+ "nexus-54905": {
+  "ten_vi": "Tự tay vào bếp",
+  "mo_ta_vi": "Biến việc nấu ăn thành trò chơi nhỏ phải tự tay làm từng bước."
+ },
+ "nexus-24026": {
+  "ten_vi": "Thú cưng có ích",
+  "mo_ta_vi": "Làm lại cơ chế thú cưng: dạy thú cưng, cho ăn thưởng, đeo ba lô và gọi bằng sáo."
+ },
+ "nexus-6372": {
+  "ten_vi": "Thủy cung Stardew",
+  "mo_ta_vi": "Thêm thủy cung để hiến tặng cá, sưu tầm đủ các loài."
+ },
+ "nexus-26574": {
+  "ten_vi": "Goldenglow (Arknights)",
+  "mo_ta_vi": "Thêm nhân vật Goldenglow từ game Arknights."
+ },
+ "nexus-56056": {
+  "ten_vi": "Kho vũ khí huyền thoại",
+  "mo_ta_vi": "Thêm 15 vũ khí có kỹ năng chủ động."
+ },
+ "nexus-23883": {
+  "ten_vi": "Lữ khách hoàng hôn (bản 1.6)",
+  "mo_ta_vi": "Bản cập nhật không chính thức cho game 1.6 của nhân vật Twilight Traveller."
+ }
+}

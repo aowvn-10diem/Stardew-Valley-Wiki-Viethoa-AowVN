@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kho mod Stardew Valley tiếng Việt · AowVN</title>
+<meta name="description" content="Tra cứu mod Stardew Valley bằng tiếng Việt: mod nào đã có bản Việt hóa, chạy được trên PC hay Android, cần cài kèm gì.">
+<meta name="theme-color" content="#5a3b32">
+<link rel="icon" type="image/png" href="../assets/game/favicon.png">
+<link rel="preload" href="../assets/fonts/StardewValley-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="kho.css?v={{VER}}">
+</head>
+<body>
+<a class="skip" href="#ds">Bỏ qua, tới danh sách mod</a>
+<header class="bar">
+  <a class="logo" href="../index.html"><img src="../assets/game/chicken.png" width="32" height="32" alt=""><span>Stardew Wiki <em>Việt hóa</em></span></a>
+  <nav aria-label="Chính"><a class="rong" href="../index.html">Wiki</a><a class="rong" href="./" aria-current="page">Kho mod</a><a href="#huong-dan">Cách cài</a></nav>
+</header>
+<main class="khung">
+  <h1>Kho mod Stardew Valley</h1>
+  <p class="dan" id="dan">Tìm mod, xem mod nào đã có tiếng Việt và chạy được trên máy của bạn.</p>
+
+  <div class="tim">
+    <input id="q" type="search" placeholder="Tìm mod: máy kéo, câu cá, SVE..." aria-label="Tìm mod" autocomplete="off">
+  </div>
+
+  <div class="loc">
+    <fieldset class="chon may"><legend>Bạn chơi trên</legend>
+      <label><input type="radio" name="may" value="pc" checked><span>PC</span></label>
+      <label><input type="radio" name="may" value="android"><span>Android</span></label>
+    </fieldset>
+    <fieldset class="chon"><legend>Xem</legend>
+      <label><input type="radio" name="xem" value="viet" checked><span>Đã có tiếng Việt</span></label>
+      <label><input type="radio" name="xem" value="gioi"><span>Có giới thiệu</span></label>
+      <label><input type="radio" name="xem" value="het"><span>Tất cả</span></label>
+    </fieldset>
+    <label class="tich"><input type="checkbox" id="an" checked><span>Ẩn mod hỏng hoặc quá cũ</span></label>
+    <label class="o">Danh mục<select id="dm"><option value="">Mọi danh mục</option></select></label>
+    <label class="o">Sắp xếp<select id="sx"><option value="goi">Gợi ý</option><option value="can">Nhiều mod khác cần</option><option value="moi">Mới cập nhật</option><option value="ten">Tên A–Z</option></select></label>
+  </div>
+
+  <p class="dem" id="dem" role="status">Đang tải danh sách mod…</p>
+  <ul id="ds" class="ds" tabindex="-1"></ul>
+  <button id="them" class="nut" type="button" hidden>Xem thêm</button>
+
+  <section id="huong-dan" class="hd">
+    <h2>SMAPI trên PC và Android khác nhau</h2>
+    <div class="cuon"><table>
+      <thead><tr><th></th><th>PC</th><th>Android</th></tr></thead>
+      <tbody>
+        <tr><th>Ai làm</th><td>Pathoschild, bản chính thức</td><td>Nhóm khác chuyển từ bản PC sang, đăng riêng trên Nexus</td></tr>
+        <tr><th>Phiên bản hiện có</th><td id="b-pc">…</td><td id="b-an">…</td></tr>
+        <tr><th>Gói nội dung</th><td>Chạy khi cài đủ mod nền</td><td>Đa số chạy được, nhưng mod nền phải là bản hợp với SMAPI Android</td></tr>
+        <tr><th>Mod có mã (tệp DLL)</th><td>Chạy nếu đúng phiên bản game</td><td>Tùy mod. Mod vẽ menu hoặc dùng bàn phím, chuột dễ hỏng nhất</td></tr>
+        <tr><th>Mod thay tệp game (XNB)</th><td colspan="2">Không nên cài: ghi đè lên chính các tệp của bản Việt hóa</td></tr>
+      </tbody></table></div>
+
+    <h2>Cài bản dịch tiếng Việt cho mod</h2>
+    <ol>
+      <li>Cài mod gốc trước, vào game một lần cho chắc là mod chạy.</li>
+      <li>Tải bản dịch ở trang của người dịch, giải nén. Bên trong thường có thư mục <code>i18n</code> chứa tệp <code>vi.json</code> hoặc <code>default.json</code>.</li>
+      <li>Chép tệp đó vào thư mục <code>i18n</code> của mod gốc.</li>
+      <li>Nếu bạn chơi bản Việt hóa AowVN: tiếng Việt của mình nằm ở chỗ tiếng Anh của game, nên mod sẽ đọc <code>default.json</code> chứ không đọc <code>vi.json</code>. Sao lưu <code>default.json</code> của mod, rồi đổi tên <code>vi.json</code> thành <code>default.json</code>. Bản dịch thiếu câu so với mod mới thì câu đó sẽ hiện lỗi, lúc ấy trả lại tệp cũ.</li>
+    </ol>
+
+    <h2>Nhãn tương thích lấy từ đâu</h2>
+    <p>Nhãn PC lấy từ danh sách tương thích của SMAPI và ngày cập nhật của mod. Nhãn Android do máy suy ra từ yêu cầu ghi trong mod và lời tác giả, AowVN chưa chạy thử từng mod. Hãy sao lưu tệp lưu game trước khi cài.</p>
+  </section>
+</main>
+<footer class="chan">
+  <p>Dữ liệu: <a href="https://github.com/Pathoschild/StardewModDataset" rel="noopener">StardewModDataset</a> và <a href="https://github.com/Pathoschild/SmapiCompatibilityList" rel="noopener">SMAPI compatibility list</a> của Pathoschild (<a href="GIAY-PHEP-DU-LIEU.txt">giấy phép</a>). Cập nhật tới <time datetime="{{NGAY}}" id="ngay">{{NGAY}}</time>.</p>
+  <p>Trang này không chứa tệp mod nào. Mọi mod và bản dịch thuộc về tác giả, hãy tải ở trang của họ. Tên và mô tả tiếng Việt do cộng đồng AowVN viết. Đây không phải trang chính thức của ConcernedApe.</p>
+</footer>
+<dialog id="ct" aria-labelledby="ct-ten"><div id="ct-than"></div></dialog>
+<script src="kho.js?v={{VER}}" defer></script>
+</body>
+</html>
