@@ -115,7 +115,7 @@ THUAT_NGU = [
  ('Geode','Hốc Tinh','Khái niệm','CHỐT 10/12/2026 (AowVN). Notion cũ: Địa tinh. Cả họ: Hốc Tinh Băng / Hốc Tinh Dung Nham / Hốc Tinh Vạn Năng / Đá Hốc Tinh / Máy Đập Hốc Tinh'),
  ('Heart event','Sự kiện tâm tình','Khái niệm',''),
  ('Mayor','Thị trưởng','Khái niệm',''),
- ('Gold (g)','Đồng (đ)','Khái niệm','15,000g → 15,000đ'),
+ ('Gold (g)','g','Khái niệm','CHỐT 14/12/2026: giữ g như game (15,000g); bỏ quy ước cũ đổi sang đ'),('Date format','Ngày 15 Mùa Xuân, Năm thứ 1','Khái niệm','CHỐT 15/12/2026 toàn hệ thống; khoảng ngày: Ngày 15–17 Mùa Đông; bỏ dạng Mùa Xuân thứ 15'),
  ('Greenhorn','Lính mới','Danh hiệu',''),
  ('Cowpoke','Người chăn bò','Danh hiệu',''),
  ('Homesteader','Chủ nông trại','Danh hiệu',''),
@@ -137,15 +137,15 @@ THUAT_NGU = [
  ('Mill','Cối Xay','Công trình',''),('Stable','Chuồng Ngựa','Công trình',''),('Slime Hutch','Nhà Nuôi Slime','Công trình',''),('Fish Pond','Ao Cá','Công trình',''),
  ('Cabin','Nhà Chòi','Công trình',''),('Pet Bowl','Bát Thú Cưng','Công trình',''),('Shipping Bin','Thùng Vận Chuyển','Công trình',''),('Junimo Hut','Lều Junimo','Công trình',''),
  ('Gold Clock','Đồng Hồ Vàng','Công trình',''),
- ('Earth Obelisk','Đài Tháp Đất','Công trình','Notion ghi 4 tên không đồng dạng (Đài Tháp Đất / Đài Nước / Đài Tháp Sa Mạc / Trụ Đá Đảo) — cần chốt lại cho thống nhất'),
- ('Water Obelisk','Đài Nước','Công trình','Xem ghi chú Earth Obelisk'),('Desert Obelisk','Đài Tháp Sa Mạc','Công trình','Xem ghi chú Earth Obelisk'),('Island Obelisk','Trụ Đá Đảo','Công trình','Xem ghi chú Earth Obelisk'),
+ ('Earth Obelisk','Đài Tháp Đất','Công trình','CHỐT 17/12/2026 theo game (một mẫu Đài Tháp X)'),
+ ('Water Obelisk','Đài Tháp Nước','Công trình','CHỐT 17/12/2026 theo game (một mẫu Đài Tháp X); Notion cũ: Đài Nước'),('Desert Obelisk','Đài Tháp Sa Mạc','Công trình','CHỐT 17/12/2026 theo game (một mẫu Đài Tháp X)'),('Island Obelisk','Đài Tháp Đảo','Công trình','CHỐT 17/12/2026 theo game (một mẫu Đài Tháp X); Notion cũ: Trụ Đá Đảo'),
  ('Obelisk (craftable)','Tháp Đá','Vật phẩm','BigCraftables; Mini-Obelisk = Tháp Đá Mini'),
  ('Golden Walnut','Quả Óc Chó Vàng','Vật phẩm',''),
  ('Prismatic Shard','Mảnh Tán Sắc','Vật phẩm','Đã chốt 04/08/2026; "Mảnh Vỡ Lăng Trụ" là sai'),
  ('Dragon Tooth','Răng Rồng','Vật phẩm',''),
  ('Governor','Thống đốc (danh từ) / "Ngài Thủ Hiến" (khi gọi trực tiếp)','Nhân vật',''),
  ('Luau','tiệc Luau','Lễ hội','Trong câu: tiệc Luau; tên trên lịch: Tiệc Luau (CHỐT 10/12/2026). Mọi dạng Lễ hội Luau đều sai'),
- ('Poppy','Anh Túc','Vật phẩm',''),('Poppy Seeds','Hạt Anh Túc','Vật phẩm',''),('Void Egg','Trứng Hư Không','Vật phẩm',''),
+ ('Poppy','Anh Túc','Vật phẩm',''),('Poppy Seeds','Hạt Giống Anh Túc','Vật phẩm','CHỐT 14/12/2026: mọi hạt giống = Hạt Giống X; Notion cũ: Hạt Anh Túc'),('Void Egg','Trứng Hư Không','Vật phẩm',''),
  ('Quinoa','hạt diêm mạch','Vật phẩm','Thoại Haley/Sam'),('Stardrop Tea','Trà Stardrop','Vật phẩm',''),
  ('Topaz','Hoàng Ngọc','Vật phẩm','Phù phép vũ khí: Phòng Thủ'),('Emerald','Ngọc Lục Bảo','Vật phẩm','Phù phép: Tốc Độ. CHỐT 10/12/2026 theo tên vật phẩm; Notion cũ: Lục Bảo'),('Jade','Ngọc Bích','Vật phẩm','Sát Thương Chí Mạng'),
  ('Aquamarine','Lam Ngọc','Vật phẩm','Phù phép: Tỉ Lệ Chí Mạng. CHỐT 10/12/2026: tên vật phẩm đổi từ Đá Ngọc Biển'),('Amethyst','Thạch Anh Tím','Vật phẩm','Đẩy Lui'),('Ruby','Hồng Ngọc','Vật phẩm','Sát Thương'),
@@ -182,3 +182,11 @@ SAI = [('Trung Tâm Cộng Đồng','Nhà Văn Hóa'),('Mảnh Vỡ Lăng Trụ'
 
 # Khac khai niem du trung chu EN voi muc Notion -> khong so lech (chot 10/12/2026)
 NOTION_SKIP = {'legend': 'Cá Huyền Thoại (cá) khác danh hiệu Huyền thoại', 'fisher': 'Ngư Dân (phù phép cần câu) khác danh hiệu Bậc thầy Câu cá', 'governor': 'Tên NPC hiển thị Ngài Thủ Hiến, đúng cách gọi Notion'}
+
+# Nhieu ban Viet cho cung chu EN nhung HOP LE (khac vat the) - ghi chu vao bang thuat ngu
+BIEN_THE_HOP_LE = {
+ 'large egg': 'Hợp lệ: 2 vật phẩm khác nhau (trứng trắng / trứng nâu) cùng tên EN',
+ 'wilderness golem': 'Hợp lệ: game gốc mượn chuỗi "Wilderness Golem" cho Golem Iridium; AowVN đặt riêng tên Golem Iridium (17/12/2026)',
+ 'skeleton': 'Hợp lệ: Bộ Xương (quái) / Xương Khô (vật trang trí) là hai thứ khác nhau',
+ 'cat': 'Hợp lệ: chỉ khác hoa/thường (tên riêng / từ thường)',
+}

@@ -30,9 +30,10 @@ guide = [
  ['BỘ TEXT CHUẨN VIỆT HÓA STARDEW VALLEY 1.6.15 — dành cho đội dịch', ''],
  ['Ngày xuất', datetime.date.today().isoformat()],
  ['Phiên bản game', 'PC 1.6.15 (Stardew Valley.dll 1.6.15.24356). Key khớp APK Android 1.6.15.3. Bản 1.6.16 sẽ đối chiếu bổ sung sau.'],
- ['Nguồn VI', 'source/ trong repo dự án (RC2 SOURCE REVIEW 23/10/2026), một nguồn chung cho bản PC và APK'],
+ ['Nguồn VI', 'source/ trong repo dự án, nhánh claude/project-thread-rdbzhu (bản dịch V4 + rà text phần 1–4 + thuật ngữ chốt 10/12, 14/12, 17/12), một nguồn chung cho bản PC và APK'],
  ['Nguồn EN', 'Đọc thẳng từ file XNB của game PC 1.6.15 (không dùng file .es-ES cũ). TÀI LIỆU NỘI BỘ, không phát tán công khai.'],
- ['Đọc trước', 'README.md (đầy đủ) → sheet MaDinhDang → XungHo → ThuatNgu → BoiCanh_File'],
+ ['Đọc trước', 'BAN_GIAO.md (bàn giao, 1 trang) → README.md (chỉ dẫn đầy đủ) → sheet MaDinhDang → XungHo → ThuatNgu → 01_TongQuan_File'],
+ ['Quy ước đã chốt', 'Tiền giữ g (15,000g) · Ngày: "Ngày 15 Mùa Xuân, Năm thứ 1" · Tên riêng viết hoa chữ đầu mọi tiếng · Wizard = Phù Thủy · Bar = Thỏi · Hạt Giống X · Mr. Qi = Kỳ Tiên Sinh. Bảng đầy đủ: README mục 8, thư mục tham_chieu/'],
  ['Cách làm', 'Chỉ điền cột vi_moi (và trang_thai_moi, nguoi_dich, ghi_chu_doi_dich). KHÔNG sửa cột id, en, vi_hien_tai. Để trống vi_moi = giữ bản hiện tại.'],
  ['trang_thai', 'LOI_KY_THUAT = phải sửa trước (mã điều khiển/khung lệnh) · CHUA_DICH = còn tiếng Anh · CAN_BIEN_TAP = máy phát hiện vấn đề (xem van_de) · DA_DICH = đã có bản Việt, CHƯA có người duyệt từng câu · GIU_NGUYEN = giống EN (tên riêng/số), kiểm tra xem có cần dịch không'],
  ['trang_thai_moi', 'Đội dịch điền: DA_SUA / DA_DUYET (giữ nguyên bản hiện tại, đã đọc) / CAN_HOI (ghi câu hỏi vào ghi_chu_doi_dich)'],
@@ -105,7 +106,7 @@ MD = [
  ('[#]Tiêu đề (cuối thư)','Tiêu đề thư','Giữ [#], dịch tiêu đề'),
  ('%item object 388 50 %%','Vật phẩm đính kèm thư','Giữ nguyên khối'),
  ('"/" trong key _Entry','Nhiều câu ngẫu nhiên','Giữ đúng số "/"'),
- ('g (gold)','Tiền','đ (đồng): 15,000g → 15,000đ'),
+ ('g (gold)','Tiền','GIỮ g như game: 15,000g (chốt 14/12/2026, bỏ quy ước cũ đổi sang đ)'),
 ]
 sheet(wb, 'MaDinhDang', ['ma','y_nghia','cach_xu_ly'], [dict(zip(['ma','y_nghia','cach_xu_ly'], x)) for x in MD], {'ma':50,'y_nghia':45,'cach_xu_ly':80})
 MK = [
