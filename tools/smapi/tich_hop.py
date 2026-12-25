@@ -95,6 +95,7 @@ NGUON = {  # mã nguồn gốc, ghim đúng commit; phần AowVN sửa nằm ở
     "smapi": ("https://github.com/NRTnarathip/SMAPI-Android-1.6", "19124944b09267edad2f2a636d586e67c2779ada"),
 }
 BAN_GAME = "1.6.15.3"
+TEP_MENU = ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt")  # như va_smapi.py
 MONO = "9.0.14"  # libmonosgen sửa sẵn của launcher chỉ khớp đúng bản này, lệch là app văng lúc mở
 
 
@@ -219,7 +220,7 @@ def android(a):
     if so != 1:
         sys.exit("LỖI: config.json của SMAPI Android đã đổi cấu trúc.")
     zip_moi(v("smapi.zip"), muc)
-    zip_moi(v("mods.zip"), {"AowVN.MenuMod/" + t: doc_byte(v("MenuMod", *q)) for t, q in (("AowVN.MenuMod.dll", ("ra", "AowVN.MenuMod.dll")), ("manifest.json", ("manifest.json",)))})
+    zip_moi(v("mods.zip"), {"AowVN.MenuMod/" + t: doc_byte(v("MenuMod", "ra", t)) for t in TEP_MENU})
     zip_moi(v("game.zip"), {t: doc_byte(dll, t) for t in os.listdir(dll)})
 
     print("4/5 Dựng vỏ app (SMAPI %s)" % ban, flush=True)
@@ -239,8 +240,12 @@ def android(a):
                 o.writestr(zipfile.ZipInfo(i.filename, (1981, 1, 1, 0, 0, 0)), g.read(i), i.compress_type)
     chay(os.path.join(bt, "zipalign"), "-f", "-P", "16", "4", tam, v("can.apk"))
     os.remove(tam)
-    # khóa thử công khai có sẵn trong mã nguồn launcher, luôn cùng một khóa nên bản sau cài đè được bản trước
-    chay(os.path.join(bt, "apksigner"), "sign", "--v4-signing-enabled", "false", "--ks", v("launcher", "Launcher", "debug.keystore"), "--ks-pass", "pass:android", "--out", v("ky.apk"), v("can.apk"), env=dict(env, PATH=os.path.join(java, "bin") + os.pathsep + env["PATH"]))
+    # Mặc định ký bằng khóa thử công khai có sẵn trong mã nguồn launcher: ai cũng ký được như vậy, nên bản này không lấy được mod nền ở máy phát.
+    # Bản phát hành phải dùng khóa riêng của AowVN và giữ mãi khóa đó, đổi khóa là người chơi phải gỡ ra cài lại.
+    if a.khoa_ky and "AOWVN_KS_PASS" not in os.environ:
+        sys.exit("LỖI: đặt mật khẩu của %s vào biến AOWVN_KS_PASS." % a.khoa_ky)
+    khoa = ("--ks", os.path.abspath(a.khoa_ky), "--ks-pass", "env:AOWVN_KS_PASS") if a.khoa_ky else ("--ks", v("launcher", "Launcher", "debug.keystore"), "--ks-pass", "pass:android")
+    chay(os.path.join(bt, "apksigner"), "sign", "--v4-signing-enabled", "false", *khoa, "--out", v("ky.apk"), v("can.apk"), env=dict(env, PATH=os.path.join(java, "bin") + os.pathsep + env["PATH"]))
     os.remove(v("can.apk"))
     kiem_apk(v("ky.apk"), a.apk, bt, dict(env, PATH=os.path.join(java, "bin") + os.pathsep + env["PATH"]))
     # gộp DLL đúng thứ tự vỏ app làm trên máy (game, vỏ app, SMAPI) rồi kiểm các bên gọi nhau có khớp không
@@ -250,11 +255,11 @@ def android(a):
     chay(dotnet, tach, v("ky.apk"), v("gop_vo"), env=env)
     shutil.copytree(v("gop_vo"), gop, dirs_exist_ok=True)
     shutil.rmtree(v("gop_vo"))
-    for t, d in list(muc.items()) + [("AowVN.MenuMod.dll", doc_byte(v("MenuMod", "ra", "AowVN.MenuMod.dll")))]:
+    for t, d in list(muc.items()) + [(t, doc_byte(v("MenuMod", "ra", t))) for t in TEP_MENU]:
         if t.endswith(".dll"):
             with open(os.path.join(gop, os.path.basename(t)), "wb") as f:
                 f.write(d)
-    print("   kiểm: " + chay(dotnet, tach, "--kiem", gop, "SMAPIGameLoader.dll", "StardewModdingAPI.dll", "SMAPI.Toolkit.dll", "AowVN.MenuMod.dll", "StardewValley.dll", "MonoGame.Framework.dll", "0Harmony.dll", env=env).strip())
+    print("   kiểm: " + chay(dotnet, tach, "--kiem", gop, "SMAPIGameLoader.dll", "StardewModdingAPI.dll", "SMAPI.Toolkit.dll", "AowVN.MenuMod.dll", "SharpCompress.dll", "StardewValley.dll", "MonoGame.Framework.dll", "0Harmony.dll", env=env).strip())
     os.makedirs(os.path.dirname(ra), exist_ok=True)
     shutil.move(v("ky.apk"), ra)
     print("-> %s  %.0f MB  sha256 %s" % (ra, os.path.getsize(ra) / 1e6, hashlib.sha256(doc_byte(ra)).hexdigest()))
@@ -262,7 +267,8 @@ def android(a):
 
 def kiem_apk(p, goc, bt, env):
     chay(os.path.join(bt, "zipalign"), "-c", "-P", "16", "4", p)
-    chay(os.path.join(bt, "apksigner"), "verify", p, env=env)
+    ky = re.search(r"SHA-256 digest: ([0-9a-f]{64})", chay(os.path.join(bt, "apksigner"), "verify", "--print-certs", p, env=env))
+    print("   chứng thư ký (CHUNG_THU ở kho-mod/may-phat/wrangler.jsonc): " + ky[1])
     with zipfile.ZipFile(p) as z, zipfile.ZipFile(goc) as g:
         crc = lambda y: {i.filename: i.CRC for i in y.infolist() if i.filename.startswith("assets/Content/") and not i.is_dir()}
         if crc(z) != crc(g):
@@ -284,6 +290,7 @@ def main():
     p.add_argument("--apk", required=True, help="APK việt hóa 1.6.15.3 một tệp")
     p.add_argument("--lam", required=True, help="thư mục làm việc, khoảng 3 GB")
     p.add_argument("--ra", required=True)
+    p.add_argument("--khoa-ky", help="keystore riêng của AowVN để phát hành, mật khẩu ở biến AOWVN_KS_PASS")
     p.add_argument("--nguon", help="thư mục có sẵn hai bản git 'launcher' và 'smapi', khỏi tải lại")
     a = ap.parse_args()
     {"pc": pc, "android": android}[a.viec](a)

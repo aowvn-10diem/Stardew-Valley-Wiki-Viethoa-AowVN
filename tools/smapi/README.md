@@ -69,7 +69,31 @@ Trình cài SMAPI mang theo .NET đã cắt gọn, nên DLL dịch chỉ đượ
 
 `xuat pc` tự dựng và kèm menu này trong bộ cài. Khi dựng cần DLL game (`--game <thư mục>`, mặc định bản PC trong thư mục dự án) nên không chạy trên CI; gói xuất ra không chứa tệp game. Thêm `--khong-menu` nếu không muốn kèm. Đã chạy trên Linux với bản PC. Nút Cấu hình mới thử với mod giả lập API của Generic Mod Config Menu. Chưa thử tay cầm, Windows, Android. Bản Android của menu dựng từ cùng mã (`#if ANDROID`, `CauAndroid.cs`), đi kèm `tich_hop.py android`.
 
+## Tải mod trong game
+
+Nút "Tải mod" trong menu MOD (`MenuTai.cs`, phần xử lý ở `KhoMod/`): tìm mod trong [kho mod](https://sv.aow.vn/mod/), game tự tính các mod phải có trước rồi cài cả chuỗi.
+
+| Trường hợp | Game làm gì |
+|---|---|
+| Tác giả phát hành trên GitHub | Tự tải, so mã SHA-256, cài |
+| Mod nền giấy phép mở AowVN lưu sẵn | Lấy vé ở máy phát (`kho-mod/may-phat`), tự tải, so mã, cài |
+| Chỉ có ở Nexus, ModDrop, CurseForge (các trang này cấm app tải tự động) | Mở đúng trang tệp; người chơi bấm tải, game thấy tệp trong Tải về thì tự cài. Trên Android người chơi đưa tệp vào bằng nút Thêm mod |
+| Mod có bản việt hóa của AowVN | Xếp đầu danh sách, có dòng "AowVN việt hóa"; tự ghép vào `i18n` lúc cài. Mod đã cài thì chỉ ghép thêm bản dịch, có bản dịch mới thì thay |
+
+Nâng cấp mod giữ `config.json`, bản cũ nằm ở `Mods/.aowvn-cu`. Tệp tiếng Anh gốc của mod được giữ trong thư mục `aowvn-viet-hoa` của mod đó. Mở `.rar`, `.7z` bằng [SharpCompress](https://github.com/adamhathcock/sharpcompress) (MIT).
+
+Kiểm thử, không cần tệp game: `cd tools/smapi/KiemTaiMod && dotnet run`.
+
+Để bản phát hành lấy được mod nền lưu sẵn:
+
+- PC: `va_smapi.py xuat pc --khoa-ban <tệp>`, tệp ghi `tên bản:64 số hex`, cùng giá trị với `KHOA_PC` ở máy phát.
+- Android: `tich_hop.py android --khoa-ky <keystore của AowVN>`, rồi chép mã chứng thư mà công cụ in ra vào `CHUNG_THU` của máy phát.
+
+Không để hai khóa này trong repo. Thiếu khóa thì game vẫn tải mod được, chỉ là mod nền phải bấm tay ở Nexus.
+
 ## Giới hạn
+
+- Màn Tải mod đã chạy trong game PC trên Linux. Chưa thử trên Windows thật. Bản Android mới biên dịch và kiểm lời gọi với DLL trong APK, chưa chạy trên máy.
 
 - Cài SMAPI riêng vào bản PC Việt hóa thì SMAPI cảnh báo XNB "đã bị sửa" (khác `Content/ContentHashes.json`), game vẫn chạy. Bản gắn thẳng đã hết cảnh báo này.
 - Bản PC gắn thẳng đã chạy qua Wine. Chưa thử trên Windows thật, Android, iOS, Switch.

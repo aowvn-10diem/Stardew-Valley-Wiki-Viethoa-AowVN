@@ -13,6 +13,17 @@
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
     <NoWarn>$(NoWarn);CS1705;MSB3277</NoWarn>
   </PropertyGroup>
+  <ItemGroup>
+    <!-- mở tệp .rar, .7z (khoảng 1/10 số mod); đi kèm mod -->
+    <PackageReference Include="SharpCompress" Version="0.50.12" GeneratePathProperty="true" />
+    <None Update="manifest.json;SharpCompress-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(PkgSharpCompress)/lib/net6.0/SharpCompress.dll" Condition="'$(MayAndroid)' == ''" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+    <None Include="$(PkgSharpCompress)/lib/net8.0/SharpCompress.dll" Condition="'$(MayAndroid)' != ''" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+  <!-- khóa của bản phát hành PC, "tên bản:64 số hex"; tich_hop.py/va_smapi.py đưa vào, không để trong repo -->
+  <ItemGroup Condition="'$(KhoaBan)' != ''">
+    <EmbeddedResource Include="$(KhoaBan)" LogicalName="khoa-ban" Visible="false" />
+  </ItemGroup>
   <ItemGroup Condition="'$(MayAndroid)' == ''">
     <Reference Include="Stardew Valley;StardewModdingAPI;MonoGame.Framework;xTile;StardewValley.GameData" Private="false" />
     <Reference Include="$(Smapi)/smapi-internal/SMAPI.Toolkit.CoreInterfaces.dll" Private="false" />
