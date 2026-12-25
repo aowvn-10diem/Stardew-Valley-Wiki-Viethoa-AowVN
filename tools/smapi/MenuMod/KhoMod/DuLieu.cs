@@ -90,6 +90,10 @@ namespace AowVN.KhoMod
         public int DuocCan, BanDich;
         public bool AowVN;      // có bản việt hóa của AowVN
         internal string Tim = "";
+        /// <summary>Mod có tiếng Việt luôn đứng đầu, bản AowVN việt hóa trước nhất. Trang kho mod xếp y như vậy.</summary>
+        internal int BacViet => this.AowVN ? 2 : this.BanDich > 0 ? 1 : 0;
+        /// <summary>Mod hỏng, quá cũ hoặc ghi đè tệp game trên máy này. Trang kho mod mặc định ẩn các mod này, trong game thì xuống cuối.</summary>
+        internal bool Xau(bool android) => (android ? this.Android : this.Pc) is "loi" or "bo" or "thay_the" or "xnb" or "cu" or "chua_duoc";
     }
 
     public static class SoBan
@@ -210,15 +214,15 @@ namespace AowVN.KhoMod
             return ra;
         }
 
-        /// <summary>Tìm không phân biệt hoa thường và dấu. Mọi từ đều phải có; mod AowVN việt hóa đứng trước, rồi tên bắt đầu bằng chữ cần tìm, rồi tới mod được nhiều mod khác cần.</summary>
-        public static List<MucTim> Tim(List<MucTim> ds, string chu)
+        /// <summary>Tìm không phân biệt hoa thường và dấu. Mọi từ đều phải có; mod có tiếng Việt đứng trước (mod hỏng xuống cuối), rồi tên bắt đầu bằng chữ cần tìm, rồi tới mod được nhiều mod khác cần.</summary>
+        public static List<MucTim> Tim(List<MucTim> ds, string chu, bool android = false)
         {
             string[] tu = BoDau(chu).Split(' ', StringSplitOptions.RemoveEmptyEntries);
             string dau = string.Join(' ', tu);
             if (dau == "")      // chưa gõ gì: mod AowVN việt hóa, rồi mod có người khác dịch
-                return ds.Where(m => m.AowVN || m.BanDich > 0).OrderByDescending(m => m.AowVN).ThenByDescending(m => m.DuocCan).ThenByDescending(m => m.Ngay, StringComparer.Ordinal).ToList();
+                return ds.Where(m => m.BacViet > 0).OrderBy(m => m.Xau(android)).ThenByDescending(m => m.BacViet).ThenByDescending(m => m.DuocCan).ThenByDescending(m => m.Ngay, StringComparer.Ordinal).ToList();
             return ds.Where(m => tu.All(m.Tim.Contains))
-                .OrderByDescending(m => m.AowVN).ThenByDescending(m => m.Tim.StartsWith(dau)).ThenByDescending(m => m.TenVi != "" || m.BanDich > 0).ThenByDescending(m => m.DuocCan).ThenByDescending(m => m.Ngay, StringComparer.Ordinal)
+                .OrderBy(m => m.Xau(android)).ThenByDescending(m => m.BacViet).ThenByDescending(m => m.Tim.StartsWith(dau)).ThenByDescending(m => m.TenVi != "").ThenByDescending(m => m.DuocCan).ThenByDescending(m => m.Ngay, StringComparer.Ordinal)
                 .Take(300).ToList();
         }
 

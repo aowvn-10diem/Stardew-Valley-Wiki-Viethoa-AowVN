@@ -287,6 +287,11 @@ await Muc("tìm không dấu", async _ =>
     var ds = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","Tractor Mod","P","smapi",0,"2026",5,"","",0,"Máy kéo",""],["nexus-2","Big Tractor","P","goi",0,"2026",90,"","",0,"",""],["nexus-3","Viet","P","dich_game",0,"2026",0,"","",0,"",""]]}""");
     var co = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi","aowvn"],"mod":[["nexus-1","Farm","P","goi",0,"2026",900,"","",9,"","",0],["nexus-2","Big Farm","P","goi",0,"2026",1,"","",0,"","",1]]}""");
     Bang("nexus-2", Kho.Tim(co, "farm")[0].K, "AowVN việt hóa đứng đầu"); Bang("nexus-2", Kho.Tim(co, "")[0].K, "gợi ý");
+    var viet = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi","aowvn"],"mod":[["nexus-1","Farm","P","goi",0,"2026",900,"","",0,"Trại","",0],["nexus-2","Big Farm","P","goi",0,"2020",0,"","",1,"","",0],["nexus-3","Old Farm","P","goi",0,"2019",0,"","",0,"","",1]]}""");
+    Bang("nexus-3 nexus-2 nexus-1", string.Join(" ", Kho.Tim(viet, "farm").Select(m => m.K)), "có tiếng Việt đứng trước dù tên khớp kém hơn");
+    viet[1].Pc = "cu"; viet[2].Android = "chua_duoc";
+    Bang("nexus-3 nexus-1 nexus-2", string.Join(" ", Kho.Tim(viet, "farm").Select(m => m.K)), "mod quá cũ trên PC xuống cuối");
+    Bang("nexus-2 nexus-1 nexus-3", string.Join(" ", Kho.Tim(viet, "farm", true).Select(m => m.K)), "mod không chạy trên Android xuống cuối");
     Bang(2, ds.Count); Bang("nexus-1", Kho.Tim(ds, "tractor")[0].K); Bang("nexus-1", Kho.Tim(ds, "MÁY keo").Single().K);
     await Task.CompletedTask;
 });

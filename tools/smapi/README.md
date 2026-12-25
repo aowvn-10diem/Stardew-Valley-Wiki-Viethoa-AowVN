@@ -78,7 +78,8 @@ Nút "Tải mod" trong menu MOD (`MenuTai.cs`, phần xử lý ở `KhoMod/`): t
 | Tác giả phát hành trên GitHub | Tự tải, so mã SHA-256, cài |
 | Mod nền giấy phép mở AowVN lưu sẵn | Lấy vé ở máy phát (`kho-mod/may-phat`), tự tải, so mã, cài |
 | Chỉ có ở Nexus, ModDrop, CurseForge (các trang này cấm app tải tự động) | Mở đúng trang tệp; người chơi bấm tải, game thấy tệp trong Tải về thì tự cài. Trên Android người chơi đưa tệp vào bằng nút Thêm mod |
-| Mod có bản việt hóa của AowVN | Xếp đầu danh sách, có dòng "AowVN việt hóa"; tự ghép vào `i18n` lúc cài. Mod đã cài thì chỉ ghép thêm bản dịch, có bản dịch mới thì thay |
+| Mod có tiếng Việt | Luôn xếp trước mod chưa có, bản AowVN việt hóa trước nhất, giống trang kho mod. Mod hỏng, quá cũ hoặc không chạy trên máy đang chơi thì xuống cuối |
+| Mod có bản việt hóa của AowVN | Có dòng "AowVN việt hóa"; tự ghép vào `i18n` lúc cài. Mod đã cài thì chỉ ghép thêm bản dịch, có bản dịch mới thì thay |
 
 Nâng cấp mod giữ `config.json`, bản cũ nằm ở `Mods/.aowvn-cu`. Tệp tiếng Anh gốc của mod được giữ trong thư mục `aowvn-viet-hoa` của mod đó. Mở `.rar`, `.7z` bằng [SharpCompress](https://github.com/adamhathcock/sharpcompress) (MIT).
 

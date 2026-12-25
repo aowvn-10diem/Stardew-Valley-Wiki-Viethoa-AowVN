@@ -132,7 +132,11 @@ namespace AowVN.MenuMod
             {
                 this.DaTim = this.OTim.Text;
                 this.Nhac = "";
+#if ANDROID
+                this.KetQua = Kho.Tim(ds, this.DaTim, true);
+#else
                 this.KetQua = Kho.Tim(ds, this.DaTim);
+#endif
                 this.Dau = 0;
             }
             // mở lần lượt từng trang phải tự bấm: nhận xong tệp này mới mở trang kế
