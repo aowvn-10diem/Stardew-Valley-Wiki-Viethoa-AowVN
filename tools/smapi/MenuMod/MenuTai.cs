@@ -52,6 +52,16 @@ namespace AowVN.MenuMod
             this.VuaDan = true;
             this.Text = text.Length > DaiNhat ? text[..DaiNhat] : text;
         }
+
+        public override void Draw(SpriteBatch b, bool drawShadow = true)
+        {
+            // bản gốc quên trừ hai lề, chữ dài lòi ra ngoài khung: chỉ vẽ phần cuối vừa khung
+            string du = this.Text, vua = du;
+            while (vua != "" && Game1.smallFont.MeasureString(vua).X > this.Width - 40) vua = vua[1..];
+            if (vua.Length < du.Length) this.Text = vua;
+            base.Draw(b, drawShadow);
+            if (vua.Length < du.Length && this.Text == vua) this.Text = du;
+        }
 #if ANDROID
         protected override void ShowAndroidKeyboard()
         {
@@ -195,10 +205,10 @@ namespace AowVN.MenuMod
                     this.Nhac = kq.Item2.Count switch
                     {
                         0 => "Kho chưa có mod ở link này.",
-                        1 => "",
+                        1 => kq.Item2[0].Xau(LaAndroid) ? "Bấm Xem nếu vẫn cài." : "",
                         _ => $"Link này có {kq.Item2.Count} mod, chọn một.",
                     };
-                    if (kq.Item3 && kq.Item2.Count == 1 && !this.DangTinh) this.LenKeHoach(kq.Item2[0]);
+                    if (kq.Item3 && kq.Item2.Count == 1 && !kq.Item2[0].Xau(LaAndroid) && !this.DangTinh) this.LenKeHoach(kq.Item2[0]);
                 }
             }
             // mở lần lượt từng trang phải tự bấm: nhận xong tệp này mới mở trang kế
