@@ -32,10 +32,10 @@ DU_LIEU = [
     trang(25, "Not Phone Mod", "A.KhongMay", "Smapi", tep="Does not work on Android"),
     trang(26, "Broken Mod", "A.Hong", "Smapi", ngay="2023-01-01"),
     trang(30, "Adult Mod", "A.Lon", nguoi_lon=True),
-    trang(100, "Big Farm Expansion", "A.BigFarm", site="CurseForge"),
+    dict(trang(100, "Big Farm Expansion", "A.BigFarm", site="CurseForge"), PageUrl="https://www.curseforge.com/stardewvalley/mods/Big-Farm"),
     trang(40, "Tree Of Needs", "A.Cay", "Smapi", Dependencies=[
         {"UniqueId": "A.BigFarm", "MinimumVersion": "1.0.0"}, {"UniqueId": "A.TuyChon", "IsRequired": False}, {"UniqueId": "SMAPI"}]),
-    trang(31, "Vietnamese Food", "A.MonViet", ContentPackFor=NEN),
+    trang(31, "Vietnamese Food", "A.MonViet", ContentPackFor=NEN, UpdateKeys=["Nexus:31", "GitHub:Ai/Mon-Viet"]),
 ]
 DU_LIEU[0]["Version"] = "4.5.2"
 DU_LIEU[2]["Downloads"][0].update(FileName="CP 2.8.0.zip", SizeInBytes=9)
@@ -83,7 +83,7 @@ class KhoMod(unittest.TestCase):
         cls.tai = {}
         for n in os.listdir(api + "/tai"):
             cls.tai.update(xay_kho.doc(api + "/tai/" + n))
-        cls.vh, cls.ml, cls.tt = (xay_kho.doc(api + "/" + n) for n in ("viet-hoa.json", "muc-luc.json", "tom-tat.json"))
+        cls.vh, cls.ml, cls.tt, cls.link = (xay_kho.doc(api + "/" + n) for n in ("viet-hoa.json", "muc-luc.json", "tom-tat.json", "link.json"))
 
     @classmethod
     def tearDownClass(cls):
@@ -104,6 +104,11 @@ class KhoMod(unittest.TestCase):
     def test_gop_trang_curseforge(self):
         self.assertNotIn("curseforge-100", self.ct)
         self.assertEqual(self.ct["nexus-10"]["noi_khac"][0]["noi"], "CurseForge")
+
+    def test_bang_link(self):
+        l = self.link
+        self.assertEqual([l["curseforge/big-farm"], l["curseforge-100"], l["nexus-11"], l["github/ai/mon-viet"]], [["nexus-10"]] * 3 + [["nexus-31"]])
+        self.assertFalse({"nexus-10", "nexus-30", "nexus-13"} & l.keys())     # có sẵn trong mục lục, 18+, bản dịch tiếng khác
 
     def test_nhan_android(self):
         mong = {20: "can_thu", 27: "chua_duoc", 21: "chua_duoc", 22: "can_thu", 23: "cu", 24: "co_tep", 25: "can_thu", 10: "de_chay"}

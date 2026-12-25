@@ -89,7 +89,7 @@ Gốc: `https://sv.aow.vn/mod/api/v1/`. Trường đã có không đổi tên, k
 | `id/<xx>.json` | Mọi mod, theo mã mod viết thường. `xx` là 2 ký tự hex đầu của SHA-1 (mã mod viết thường, UTF-8) |
 | `muc-luc.json` | Danh sách gọn cho trang tra cứu. Mỗi mod là một mảng, tên cột ở `cot` (`aowvn` là 1 khi có bản việt hóa của AowVN), danh mục là chỉ số trong `danh_muc` |
 | `trang/<nhóm>.json` | Chi tiết theo khóa. Nhóm là `nexus-<số chia 500>`, `curseforge-<số chia 200000>`, `moddrop-<số chia 200000>` (chia lấy phần nguyên) |
-
+| `link.json` | Tìm mod theo link trang: `{"<khóa link>": ["<khóa trong muc-luc>"]}`. Khóa là `curseforge/<tên trên link>`, `github/<chủ>/<repo>` (viết thường), hoặc `nexus-<số>`, `moddrop-<số>`, `curseforge-<số>` của trang bản dịch và trang trùng. Link Nexus, ModDrop khác thì lấy số trên link ghép thành khóa của `muc-luc.json` |
 | `tai/<xx>.json` | Cách tải từng mod và mod phụ thuộc, `xx` tính như `id/` |
 | `aowvn/<slug>.json` | Bản việt hóa của AowVN, chỉ mod tác giả đã cho phép |
 | `github.json` | Kết quả đã kiểm của `github_tep.py`, để lần dựng sau khỏi tải lại. Game không cần đọc |

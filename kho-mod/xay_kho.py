@@ -366,6 +366,22 @@ def tim_repo(chu, co, tt):
     return [[r, sorted(x)] for r, x in sorted(ra.items(), key=lambda x: (-can[x[0]], x[0]))]
 
 
+def bang_link(tatca, chu, co, tt):
+    """{khóa link: [khóa trang trong kho]} cho link mà khóa trang không nằm sẵn trong đó: tên trên CurseForge, repo GitHub, trang trùng ở nơi khác, trang bản dịch tiếng Việt.
+    Link Nexus và ModDrop ghi thẳng số trang nên bên đọc tự ra khóa, chỉ tra bảng này khi khóa đó không có trong mục lục."""
+    ra = {}
+    for t in tatca:
+        g = None if t.nguoi_lon or t.an or t.la_dich_khac else t.k if t.k in co else t.goc if t.viet else (trang_nexus(t, chu) or t).k
+        if g not in co:
+            continue
+        ten = re.search(r"curseforge\.com/stardewvalley/[\w-]+/([\w-]+)", t.link or "")
+        for k in ([] if t.k == g else [t.k]) + (["curseforge/" + ten.group(1).lower()] if ten else []):
+            ra[k] = [g]
+    for repo, us in tim_repo(chu, co, tt):
+        ra["github/" + repo] = sorted({chu[u].k for u in us}, key=lambda k: (-max(chu[u].so_can for u in us if chu[u].k == k), k))
+    return ra
+
+
 def dung(a):
     tho = doc_trang(a.du_lieu)
     if len(tho) < a.toi_thieu:
@@ -540,6 +556,7 @@ def dung(a):
     ngay_nguon = doc_ngay_nguon(a.du_lieu, tatca)
     ghi(os.path.join(api, "muc-luc.json"), {"cot": ["k", "ten", "tac_gia", "loai", "danh_muc", "ngay", "duoc_can", "pc", "android", "so_ban_dich", "ten_vi", "mo_ta_vi", "aowvn"],
                                             "danh_muc": danh_muc, "mod": muc})
+    ghi(os.path.join(api, "link.json"), bang_link(tatca, chu, co, tt))
     ghi(os.path.join(api, "tom-tat.json"), {
         "phien_ban": PHIEN_BAN_API, "ngay_nguon": ngay_nguon, "smapi_pc": s_pc, "smapi_android": s_an_day_du, "smapi_android_aowvn": SMAPI_ANDROID_AOWVN,
         "thong_ke": dict(tk),

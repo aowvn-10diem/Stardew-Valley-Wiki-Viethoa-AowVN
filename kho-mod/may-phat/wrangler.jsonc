@@ -8,5 +8,5 @@
   "ratelimits": [{ "name": "NHIP", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } }],
   // CHUNG_THU: SHA-256 chứng thư ký APK phát hành, cách nhau bằng dấu phẩy. Trống thì chưa máy Android nào lấy được vé.
   // Hai bí mật đặt bằng "wrangler secret put": BI_MAT (chuỗi ngẫu nhiên), KHOA_PC ({"<tên bản phát hành>": "<khóa hex>"}).
-  "vars": { "GOI": "com.aowvn.stardewvalley", "CHUNG_THU": "" }
+  "vars": { "GOI": "com.aowvn.stardewvalley", "CHUNG_THU": "e0bb19fe460702eac18d58221ec2d4692b05ed68438effe1e6f9cc182cdf48c7" }
 }
