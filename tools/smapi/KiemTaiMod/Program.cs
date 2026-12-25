@@ -328,6 +328,10 @@ await Muc("tìm không dấu", async _ =>
     Bang("nexus-3 nexus-1 nexus-2", string.Join(" ", Kho.Tim(viet, "farm").Select(m => m.K)), "mod quá cũ trên PC xuống cuối");
     Bang("nexus-2 nexus-1 nexus-3", string.Join(" ", Kho.Tim(viet, "farm", true).Select(m => m.K)), "mod không chạy trên Android xuống cuối");
     Bang(2, ds.Count); Bang("nexus-1", Kho.Tim(ds, "tractor")[0].K); Bang("nexus-1", Kho.Tim(ds, "MÁY keo").Single().K);
+    // ô tìm trong danh sách mod đã cài
+    string caiDat = Kho.BoDau("Máy Cày Kéo Pathoschild Pathoschild.TractorMod");
+    Bang(true, Kho.Khop(Kho.BoDau(""), caiDat), "chưa gõ thì hiện hết"); Bang(true, Kho.Khop(Kho.BoDau("KEO may "), caiDat), "không dấu, không cần đúng thứ tự");
+    Bang(true, Kho.Khop(Kho.BoDau("pathoschild.tractor"), caiDat), "tìm theo mã mod"); Bang(false, Kho.Khop(Kho.BoDau("máy bay"), caiDat), "thiếu một từ là không khớp");
     await Task.CompletedTask;
 });
 

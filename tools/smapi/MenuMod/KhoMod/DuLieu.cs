@@ -221,17 +221,19 @@ namespace AowVN.KhoMod
         /// <summary>Tìm không phân biệt hoa thường và dấu. Mọi từ đều phải có; mod có tiếng Việt đứng trước (mod hỏng xuống cuối), rồi tên bắt đầu bằng chữ cần tìm, rồi tới mod được nhiều mod khác cần.</summary>
         public static List<MucTim> Tim(List<MucTim> ds, string chu, bool android = false)
         {
-            string[] tu = BoDau(chu).Split(' ', StringSplitOptions.RemoveEmptyEntries);
-            string dau = string.Join(' ', tu);
+            string dau = BoDau(chu);
             if (dau == "")      // chưa gõ gì: mod AowVN việt hóa, rồi mod có người khác dịch
                 return Xep(ds.Where(m => m.BacViet > 0), android).ToList();
-            return ds.Where(m => tu.All(m.Tim.Contains))
+            return ds.Where(m => Khop(dau, m.Tim))
                 .OrderBy(m => m.Xau(android)).ThenByDescending(m => m.BacViet).ThenByDescending(m => m.Tim.StartsWith(dau)).ThenByDescending(m => m.TenVi != "").ThenByDescending(m => m.DuocCan).ThenByDescending(m => m.Ngay, StringComparer.Ordinal)
                 .Take(300).ToList();
         }
 
         internal static IEnumerable<MucTim> Xep(IEnumerable<MucTim> ds, bool android) =>
             ds.OrderBy(m => m.Xau(android)).ThenByDescending(m => m.BacViet).ThenByDescending(m => m.DuocCan).ThenByDescending(m => m.Ngay, StringComparer.Ordinal);
+
+        /// <summary>Mọi từ đang tìm đều có trong chữ kia; cả hai đã qua BoDau. Chưa gõ gì là khớp hết.</summary>
+        public static bool Khop(string tim, string chu) => tim.Split(' ').All(chu.Contains);
 
         public static string BoDau(string s)
         {

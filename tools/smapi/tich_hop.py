@@ -3,14 +3,16 @@
 
   python3 -I tools/smapi/tich_hop.py pc --game <thư mục game PC đã việt hóa> --smapi <zip của `va_smapi.py xuat pc`> --ra <thư mục mới>
   python3 -I tools/smapi/tich_hop.py android --apk <APK đã việt hóa> --lam <thư mục làm việc> --ra <tệp .apk mới>
+  python3 -I tools/smapi/tich_hop.py ios --game <thư mục game PC đã việt hóa> --smapi <zip của xuat pc> --ipa <IPA của `va_smapi.py xuat ios`> --ra <tệp .ipa mới>
 
 PC và Android dùng hai SMAPI khác nhau: PC là bản chính thức, Android là nhánh của NRTnarathip dựng từ mã nguồn.
+iOS chạy dữ liệu bản PC trong Garden Launcher (đã có SMAPI cho iOS), người cài tự ký IPA bằng Sideloadly, SideStore, TrollStore.
 Android cần: .NET SDK 9.0.312 + workload android có gói chạy Mono 9.0.14 (đúng số này), Android SDK 35, JDK 17;
 chỉ đường bằng DOTNET_ROOT, ANDROID_HOME, JAVA_HOME. Chạy lại cùng --lam thì dùng tiếp mã nguồn đã tải.
 
 Kết quả có chứa game nên chỉ để thử nội bộ, không đưa lên GitHub, không phát tán.
 """
-import argparse, glob, hashlib, io, json, os, re, shutil, subprocess, sys, zipfile
+import argparse, glob, hashlib, io, json, os, plistlib, re, shutil, subprocess, sys, tempfile, time, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CHU = os.path.join(os.path.dirname(os.path.dirname(HERE)), "mods", "smapi")
@@ -280,6 +282,92 @@ def kiem_apk(p, goc, bt, env):
         print("   kiểm: %d tệp dữ liệu game trùng khít, chữ ký và căn lề đạt" % len(crc(z)))
 
 
+# ---------------------------------------------------------------- iOS
+
+GOI_IOS = "com.aowvn.stardewvalley"  # khác Garden Launcher gốc để cài song song, không đè file lưu của nhau
+TOUCH = ("GardenLauncher.MobileControls", "com.deadakj.sdviostouchcontrols")
+# tệp chỉ dùng trên máy tính; trình khởi chạy cũng bỏ những tệp này khi nhập game (sdvIsUnusedGameRootJunk trong Garden.m)
+BO_DUOI = {".xml", ".exe", ".so", ".dylib", ".0", ".1", ".txt", ".json", ".hashdb", ".info", ".script"}
+BO_DAU = ("api-ms-win-", "mscordaccore", "microsoft.diasymreader")
+BO_TEP = set("""coreclr clrjit clrcompression clretwrc hostfxr hostpolicy ucrtbase msquic mscordbi mscorrc dbgshim galaxy galaxy64 galaxycsharpglue galaxypeer
+sdl2 faudio soft_oal libskiasharp liblwjgl_lz4 stb_png_writer system.io.compression.native system.private.corelib lidgren.network""".split())
+GIU_PDB = {"stardew valley.pdb", "stardewvalley.gamedata.pdb", "xtile.pdb", "bmfont.pdb"}
+
+
+def tep_game_ios(game, co_san):
+    """DLL của game cần cho iOS. Thư viện .NET, MonoGame, Lidgren thì trình khởi chạy đã có bản riêng cho iOS."""
+    ra = []
+    for t in sorted(os.listdir(game)):
+        l = t.lower()
+        goc, duoi = os.path.splitext(l)
+        if not os.path.isfile(os.path.join(game, t)) or duoi in BO_DUOI or goc in BO_TEP or l.startswith(BO_DAU) or l in co_san or (duoi == ".pdb" and l not in GIU_PDB):
+            continue
+        ra.append(t)
+    return ra
+
+
+def ios(a):
+    """Garden Launcher tự chép mọi thứ trong SDViOS.app/BundledGame ra thư mục Documents ở lần mở đầu, nên đặt game và menu MOD vào đó."""
+    if os.path.exists(a.ra):
+        sys.exit("LỖI: %s đã có, hãy chọn tên khác." % a.ra)
+    if os.path.exists(os.path.join(a.game, "StardewModdingAPI.dll")):
+        sys.exit("LỖI: hãy dùng game PC chưa gắn SMAPI, trình khởi chạy iOS có SMAPI riêng.")
+    app = "Payload/SDViOS.app/"
+    luc = time.localtime()[:6]
+    def them(o, ten, d, kieu=zipfile.ZIP_DEFLATED):
+        n = zipfile.ZipInfo(ten, luc)
+        n.external_attr, n.create_system, n.compress_type = 0o100644 << 16, 3, kieu
+        o.writestr(n, d)
+    with tempfile.TemporaryDirectory() as tam:
+        with zipfile.ZipFile(a.smapi) as z:
+            dat = next(i for i in z.namelist() if i.endswith("internal/windows/install.dat"))
+            with zipfile.ZipFile(io.BytesIO(z.read(dat))) as y:
+                y.extractall(os.path.join(tam, "smapi"))
+        ma, ra = os.path.join(tam, "MenuMod"), os.path.join(tam, "menu")
+        shutil.copytree(os.path.join(HERE, "MenuMod"), ma, ignore=shutil.ignore_patterns("bin", "obj"))
+        chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:MayIos=1", "-p:Game=" + os.path.abspath(a.game), "-p:Smapi=" + os.path.join(tam, "smapi"),
+             "-o", ra, *(["-p:KhoaBan=" + os.path.abspath(a.khoa_ban)] if a.khoa_ban else []))
+        content = os.path.join(tam, "Content")
+        shutil.copytree(os.path.join(a.game, "Content"), content)
+        print("Đã tính lại %d mục trong ContentHashes.json" % tinh_lai_hash(content))
+        with zipfile.ZipFile(a.ipa) as z, zipfile.ZipFile(a.ra, "w") as o:
+            ten = z.namelist()
+            if app + "SDViOS.dll" not in ten or any(i.startswith(app + "BundledGame/") for i in ten):
+                sys.exit("LỖI: %s không phải IPA của `va_smapi.py xuat ios`." % a.ipa)
+            khoa = {json.loads(z.read(i).decode("utf-8-sig")).get("UniqueID") for i in ten if i.endswith("/manifest.json")}
+            if not khoa >= set(TOUCH):
+                sys.exit("LỖI: mã mod cảm ứng của trình khởi chạy đã đổi, sửa cả trong MenuMod/Mod.cs: %s" % khoa)
+            for i in z.infolist():
+                if i.filename.startswith(app + "_CodeSignature/"):
+                    continue  # chữ ký cũ không còn khớp; công cụ cài IPA sẽ ký lại
+                d = z.read(i)
+                if i.filename == app + "Info.plist":
+                    p = plistlib.loads(d)
+                    p.update(CFBundleIdentifier=GOI_IOS, CFBundleDisplayName="Stardew Valley", CFBundleName="Stardew Valley")
+                    d = plistlib.dumps(p, fmt=plistlib.FMT_BINARY)
+                elif i.filename.endswith("BundledSMAPI/smapi-internal/config.json"):
+                    d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', rb'\1,\n        "AowVN.MenuMod"\2', d)
+                    if so != 1:
+                        sys.exit("LỖI: config.json của SMAPI iOS đã đổi cấu trúc.")
+                n = zipfile.ZipInfo(i.filename, i.date_time)
+                n.external_attr, n.create_system, n.compress_type = i.external_attr, i.create_system, i.compress_type
+                o.writestr(n, d)
+            co_san = {i[len(app):].lower() for i in ten if i.startswith(app) and "/" not in i[len(app):]}
+            dll = tep_game_ios(a.game, co_san)
+            for t in dll:
+                them(o, app + "BundledGame/StardewValley/" + t, doc_byte(a.game, t))
+            so = 0
+            for goc, _, tep in sorted(os.walk(content)):
+                for t in sorted(tep):
+                    p = os.path.join(goc, t)
+                    them(o, app + "BundledGame/StardewValley/Content/" + os.path.relpath(p, content).replace(os.sep, "/"), doc_byte(p))
+                    so += 1
+            for t in TEP_MENU:
+                them(o, app + "BundledGame/Mods/AowVN.MenuMod/" + t, doc_byte(ra, t))
+    print("Kèm %d tệp dữ liệu và %s" % (so, ", ".join(dll)))
+    print("-> %s  %.0f MB  sha256 %s" % (a.ra, os.path.getsize(a.ra) / 1e6, hashlib.sha256(doc_byte(a.ra)).hexdigest()))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     s = ap.add_subparsers(dest="viec", required=True)
@@ -293,8 +381,14 @@ def main():
     p.add_argument("--ra", required=True)
     p.add_argument("--khoa-ky", help="keystore riêng của AowVN để phát hành, mật khẩu ở biến AOWVN_KS_PASS")
     p.add_argument("--nguon", help="thư mục có sẵn hai bản git 'launcher' và 'smapi', khỏi tải lại")
+    p = s.add_parser("ios")
+    p.add_argument("--game", required=True)
+    p.add_argument("--smapi", required=True, help="gói SMAPI PC, chỉ để tham chiếu khi dựng menu MOD")
+    p.add_argument("--ipa", required=True)
+    p.add_argument("--ra", required=True)
+    p.add_argument("--khoa-ban", help="như va_smapi.py: khóa để menu MOD lấy được mod nền ở máy phát")
     a = ap.parse_args()
-    {"pc": pc, "android": android}[a.viec](a)
+    {"pc": pc, "android": android, "ios": ios}[a.viec](a)
 
 
 if __name__ == "__main__":

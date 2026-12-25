@@ -33,10 +33,39 @@ namespace AowVN.MenuMod
         private const int DaiNhat = 300;
         public bool VuaDan;
 
-        public OTimMod() : base(Game1.content.Load<Texture2D>("LooseSprites\\textBox"), null, Game1.smallFont, Game1.textColor)
+        private readonly string Goi;
+
+        /// <param name="goi">Chữ mờ hiện khi ô còn trống.</param>
+        public OTimMod(string goi) : base(Game1.content.Load<Texture2D>("LooseSprites\\textBox"), null, Game1.smallFont, Game1.textColor)
         {
             this.limitWidth = false;
             this.textLimit = DaiNhat;
+            this.TitleText = this.Goi = goi;
+            this.OnEnterPressed += _ => this.VuaDan = true;     // Enter, hoặc bấm xong ở bàn phím iOS
+        }
+
+        public Rectangle Khung => new(this.X, this.Y, this.Width, 48);
+
+        public void Chon()
+        {
+            this.Selected = true;
+            Game1.keyboardDispatcher.Subscriber = this;
+        }
+
+        /// <summary>Người chơi bấm vào ô. Điện thoại thì mở luôn bàn phím (iOS: vỏ app thấy ô được chọn là tự mở).</summary>
+        public void Cham()
+        {
+            this.Chon();
+#if ANDROID
+            this.Update();
+#endif
+        }
+
+        public void Bo()
+        {
+            this.Selected = false;
+            if (Game1.keyboardDispatcher.Subscriber == this)
+                Game1.keyboardDispatcher.Subscriber = null;
         }
 
         public override void RecieveTextInput(string text)
@@ -60,13 +89,14 @@ namespace AowVN.MenuMod
             while (vua != "" && Game1.smallFont.MeasureString(vua).X > this.Width - 40) vua = vua[1..];
             if (vua.Length < du.Length) this.Text = vua;
             base.Draw(b, drawShadow);
+            if (du == "") b.DrawString(Game1.smallFont, this.Goi, new Vector2(this.X + 22, this.Y + 10), Game1.textColor * 0.45f);
             if (vua.Length < du.Length && this.Text == vua) this.Text = du;
         }
 #if ANDROID
         protected override void ShowAndroidKeyboard()
         {
             // như bản gốc, thêm VuaDan: chữ nhận từ hộp gõ của máy luôn là chữ đã gõ hoặc dán xong
-            KeyboardInput.Show("Tìm mod", "Gõ tên mod hoặc dán link", this.Text).ContinueWith(s =>
+            KeyboardInput.Show("Tìm mod", this.Goi, this.Text).ContinueWith(s =>
             {
                 if (s.Status == TaskStatus.RanToCompletion && s.Result != null) { this.VuaDan = true; this.Text = s.Result; }
             });
@@ -126,21 +156,15 @@ namespace AowVN.MenuMod
             this.upperRightCloseButton = new ClickableTextureComponent(new Rectangle(x - 36, this.yPositionOnScreen - 16, (int)(12 * co), (int)(12 * co)), Game1.mouseCursors, new Rectangle(337, 494, 12, 12), co);
             this.Len = new ClickableTextureComponent(new Rectangle(x, this.yPositionOnScreen + 100, CoMui, (int)(12 * co)), Game1.mouseCursors, new Rectangle(421, 459, 11, 12), co);
             this.Xuong = new ClickableTextureComponent(new Rectangle(x, YXuong(this, CoMui), CoMui, (int)(12 * co)), Game1.mouseCursors, new Rectangle(421, 472, 11, 12), co);
-            this.OTim = new OTimMod { X = this.xPositionOnScreen + 250, Y = this.yPositionOnScreen + 32, Width = this.width - 300 - 132 };
-#if !ANDROID
-            this.ChonOTim();
+            this.OTim = new OTimMod("Gõ tên mod hoặc dán link") { X = this.xPositionOnScreen + 250, Y = this.yPositionOnScreen + 32, Width = this.width - 300 - 132 };
+#if !ANDROID && !IOS
+            this.OTim.Chon();
 #endif
             Task.Run(async () =>
             {
                 try { this.TatCa = await mt.Kho.MucLuc(); this.Nhac = ""; }
                 catch (Exception e) { mt.NhatKy("Không tải được kho mod: " + e); this.Nhac = "Không vào được kho mod. Hãy kiểm tra mạng rồi mở lại màn này."; }
             });
-        }
-
-        private void ChonOTim()
-        {
-            this.OTim.Selected = true;
-            Game1.keyboardDispatcher.Subscriber = this.OTim;
         }
 
         private Rectangle Dong(int i) => new(this.xPositionOnScreen + 32, this.yPositionOnScreen + 104 + i * CaoDong, this.width - 64, CaoDong - 8);
@@ -233,14 +257,7 @@ namespace AowVN.MenuMod
                 this.LayBoNhoTam();
                 return;
             }
-            if (bo == null && new Rectangle(this.OTim.X, this.OTim.Y, this.OTim.Width, 48).Contains(x, y))
-            {
-                this.ChonOTim();
-#if ANDROID
-                this.OTim.Update();     // mở bàn phím của máy
-#endif
-                return;
-            }
+            if (bo == null && this.OTim.Khung.Contains(x, y)) { this.OTim.Cham(); return; }
             if (bo != null && this.ChuNutChinh(bo) != null && this.NutChinh.Contains(x, y))
             {
                 Game1.playSound("bigSelect");
@@ -299,6 +316,8 @@ namespace AowVN.MenuMod
                     }
                     catch (Exception e) { this.Mt.NhatKy("Không đọc được bộ nhớ tạm: " + e.Message); this.NhanDan(null); }
                 });
+#elif IOS
+                this.NhanDan(CauIos.BoNhoTam());
 #else
                 string s = "";
                 DesktopClipboard.GetText(ref s);
@@ -348,6 +367,9 @@ namespace AowVN.MenuMod
 #if ANDROID
             string? taiVe = null;       // Android không cho game đọc thư mục Tải về, nhận qua nút Thêm mod
             const bool doiNgay = true;
+#elif IOS
+            string? taiVe = CauIos.TaiLieu;     // chỉ đọc được thư mục của chính game; cài bằng Mod Garden thì cũng nhận ra
+            const bool doiNgay = true;
 #else
             string? taiVe = ThuMucTaiVe();
             const bool doiNgay = false;
@@ -379,6 +401,8 @@ namespace AowVN.MenuMod
                 var i = new global::Android.Content.Intent(global::Android.Content.Intent.ActionView, global::Android.Net.Uri.Parse(u.AbsoluteUri));
                 i.AddFlags(global::Android.Content.ActivityFlags.NewTask);
                 global::Android.App.Application.Context.StartActivity(i);
+#elif IOS
+                CauIos.MoTrang(u.AbsoluteUri);
 #else
                 Process.Start(new ProcessStartInfo(u.AbsoluteUri) { UseShellExecute = true })?.Dispose();
 #endif
@@ -390,7 +414,7 @@ namespace AowVN.MenuMod
             }
         }
 
-#if !ANDROID
+#if !ANDROID && !IOS
         private static string? ThuMucTaiVe()
         {
             if (RuntimeInformation.IsOSPlatform(OSPlatform.Windows))
@@ -430,9 +454,7 @@ namespace AowVN.MenuMod
         private void Tat()
         {
             this.Dung?.Cancel();
-            this.OTim.Selected = false;
-            if (Game1.keyboardDispatcher.Subscriber == this.OTim)
-                Game1.keyboardDispatcher.Subscriber = null;
+            this.OTim.Bo();
         }
 
         private void Dong()
@@ -465,8 +487,6 @@ namespace AowVN.MenuMod
             Utility.drawTextWithShadow(b, "Tải mod", Game1.dialogueFont, new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + 32), Game1.textColor);
             this.OTim.Draw(b, false);
             VeNut(b, this.NutDan, "Dán link");
-            if (this.OTim.Text == "")
-                b.DrawString(Game1.smallFont, "Gõ tên mod hoặc dán link", new Vector2(this.OTim.X + 22, this.OTim.Y + 10), Game1.textColor * 0.45f);
             for (int i = 0; i < this.SoDong && this.Dau + i < this.KetQua.Count; i++)
             {
                 MucTim m = this.KetQua[this.Dau + i];
@@ -511,6 +531,8 @@ namespace AowVN.MenuMod
                         _ when this.Dung != null && x != this.DaMo => "Chờ tới lượt",
 #if ANDROID
                         _ when this.Dung != null => "Bấm tải ở trang vừa mở, rồi vào Thêm mod chọn tệp đó",
+#elif IOS
+                        _ when this.Dung != null => "Tải xong thì chạm 3 ngón 2 lần, vào Cài đặt chọn tệp đó",
 #else
                         _ when this.Dung != null => "Bấm tải ở trang vừa mở, game tự cài khi tải xong",
 #endif

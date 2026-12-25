@@ -43,6 +43,8 @@ namespace AowVN.MenuMod
 #if ANDROID
         // màn cảm ứng: nút to hơn, lùi khỏi phần khuyết màn hình
         private Rectangle Nut => new(Math.Max(20, Game1.xEdge + 8), 24, 168, 100);
+#elif IOS
+        private Rectangle Nut => new(Game1.uiViewport.Width * 8 / 100, 24, 168, 100);
 #else
         private Rectangle Nut => new(20, 76, 132, 76);
 #endif
@@ -175,12 +177,19 @@ namespace AowVN.MenuMod
                 }
 #if ANDROID
                 CauAndroid.DocTrangThai(m, Path.GetRelativePath(Path.GetDirectoryName(this.Helper.DirectoryPath)!, d.FullName));
+#elif IOS
+                CauIos.DocTrangThai(m);
 #else
                 m.MuonBat = cho.TryGetValue(d.FullName, out bool b) ? b : m.DangBat;
 #endif
                 m.DaTai = m.DangBat ? this.Helper.ModRegistry.Get(m.MaMod) : null;
+#if !IOS
                 m.MoiCai = m.DangBat && !LucMo.Contains(d.FullName);
+#endif
                 m.Khoa = m.MaMod == this.ModManifest.UniqueID;
+#if IOS
+                m.Khoa |= m.MaMod is "GardenLauncher.MobileControls" or "com.deadakj.sdviostouchcontrols";     // tắt thì mất điều khiển cảm ứng, hết cách bấm
+#endif
                 ds.Add(m);
             }
         }
@@ -189,6 +198,8 @@ namespace AowVN.MenuMod
         {
 #if ANDROID
             CauAndroid.Luu(ds);
+#elif IOS
+            CauIos.Luu(ds);
 #else
             string[] dong = ds.Where(m => m.MuonBat != m.DangBat)
                 .Select(m => m.ThuMuc + "\t" + Path.Combine(Path.GetDirectoryName(m.ThuMuc)!, (m.MuonBat ? "" : ".") + Path.GetFileName(m.ThuMuc).TrimStart('.')))
@@ -211,7 +222,15 @@ namespace AowVN.MenuMod
 #else
         private const int Le = 160, CoMui = 44;
 #endif
+#if IOS
+        private const string XemLoi = "Không tải được, lý do ở ErrorLogs/SMAPI-latest.txt";
+#else
+        private const string XemLoi = "Không tải được, xem cửa sổ SMAPI để biết lý do";
+#endif
         private readonly List<MucMod> Ds;
+        private List<MucMod> Loc;       // các mod khớp ô tìm
+        private readonly OTimMod OTim;
+        private string DaTim = "";
         private readonly Action<List<MucMod>> Luu;
         private readonly Action MoTai;
         private int Dau;
@@ -222,7 +241,7 @@ namespace AowVN.MenuMod
         public MenuMod(List<MucMod> ds, Action<List<MucMod>> luu, Action moTai)
             : base(0, 0, 0, 0, showUpperRightCloseButton: false)
         {
-            this.Ds = ds;
+            this.Ds = this.Loc = ds;
             this.Luu = luu;
             this.MoTai = moTai;
             this.width = Math.Min(1000, Game1.uiViewport.Width - Le);
@@ -230,6 +249,10 @@ namespace AowVN.MenuMod
             this.xPositionOnScreen = (Game1.uiViewport.Width - this.width) / 2;
             this.yPositionOnScreen = (Game1.uiViewport.Height - this.height) / 2;
             this.SoDong = Math.Max(1, (this.height - 190) / CaoDong);
+            this.OTim = new OTimMod($"Tìm trong {ds.Count} mod đã cài") { X = this.xPositionOnScreen + 400, Y = this.yPositionOnScreen + 32, Width = this.width - 440 };
+#if !ANDROID && !IOS
+            this.OTim.Chon();
+#endif
             int x = this.xPositionOnScreen + this.width + 8;
             float co = CoMui / 11f;
             this.upperRightCloseButton = new ClickableTextureComponent(new Rectangle(x - 36, this.yPositionOnScreen - 16, (int)(12 * co), (int)(12 * co)), Game1.mouseCursors, new Rectangle(337, 494, 12, 12), co);
@@ -243,7 +266,7 @@ namespace AowVN.MenuMod
 
         private void Cuon(int n)
         {
-            int moi = Math.Clamp(this.Dau + n, 0, Math.Max(0, this.Ds.Count - this.SoDong));
+            int moi = Math.Clamp(this.Dau + n, 0, Math.Max(0, this.Loc.Count - this.SoDong));
             if (moi != this.Dau)
             {
                 this.Dau = moi;
@@ -258,19 +281,21 @@ namespace AowVN.MenuMod
             if (this.upperRightCloseButton.containsPoint(x, y)) { this.Dong(); return; }
             if (this.Len.containsPoint(x, y)) { this.Cuon(-1); return; }
             if (this.Xuong.containsPoint(x, y)) { this.Cuon(1); return; }
-            if (this.NutTai.Contains(x, y)) { Game1.playSound("bigSelect"); this.MoTai(); return; }
+            if (this.NutTai.Contains(x, y)) { Game1.playSound("bigSelect"); this.OTim.Bo(); this.MoTai(); return; }
+            if (this.OTim.Khung.Contains(x, y)) { this.OTim.Cham(); return; }
 #if ANDROID
             if (OManChinh && this.NutThem.Contains(x, y)) { Game1.playSound("bigSelect"); if (!CauAndroid.Goi("MoQuanLy")) this.Nhac = "Không mở được. Hãy giữ biểu tượng game, chọn Quản lý mod."; return; }
             if (OManChinh && this.NutMoLai.Contains(x, y)) { Game1.playSound("bigSelect"); if (!CauAndroid.Goi("MoLaiGame")) this.Nhac = "Không tự mở lại được. Hãy tắt hẳn game rồi mở lại."; return; }
 #endif
-            for (int i = 0; i < this.SoDong && this.Dau + i < this.Ds.Count; i++)
+            for (int i = 0; i < this.SoDong && this.Dau + i < this.Loc.Count; i++)
             {
                 Rectangle r = this.Dong(i);
                 if (!r.Contains(x, y))
                     continue;
-                MucMod m = this.Ds[this.Dau + i];
+                MucMod m = this.Loc[this.Dau + i];
                 if (ChinhDuoc(m) && Chinh(r).Contains(x, y))
                 {
+                    this.OTim.Bo();
                     try { Mod.Gmcm!.OpenModMenu(m.DaTai!.Manifest); }
                     catch { Game1.playSound("cancel"); this.Nhac = m.Ten + " không có phần cấu hình trong game."; }
                     return;
@@ -285,7 +310,8 @@ namespace AowVN.MenuMod
 
         public override void receiveKeyPress(Microsoft.Xna.Framework.Input.Keys key)
         {
-            if (key == Microsoft.Xna.Framework.Input.Keys.Escape || Game1.options.doesInputListContain(Game1.options.menuButton, key))
+            // đang gõ chữ thì phím tắt đóng menu (E) là chữ
+            if (key == Microsoft.Xna.Framework.Input.Keys.Escape || (!this.OTim.Selected && Game1.options.doesInputListContain(Game1.options.menuButton, key)))
                 this.Dong();
         }
 
@@ -299,8 +325,19 @@ namespace AowVN.MenuMod
         private Rectangle NutTai => new(MenuTai.PhaiNut(this) - 190, this.yPositionOnScreen + this.height - 88, 190, 64);
 #endif
 
+        public override void update(GameTime time)
+        {
+            base.update(time);
+            if (this.OTim.Text == this.DaTim) return;
+            this.DaTim = this.OTim.Text;
+            this.Dau = 0;
+            string tim = Kho.BoDau(this.DaTim);
+            this.Loc = this.Ds.Where(m => Kho.Khop(tim, Kho.BoDau($"{m.Ten} {m.TacGia} {m.MaMod}"))).ToList();
+        }
+
         private void Dong()
         {
+            this.OTim.Bo();
             Game1.playSound("bigDeSelect");
             if (Game1.activeClickableMenu is TitleMenu) TitleMenu.subMenu = null;
             else Game1.exitActiveMenu();
@@ -311,12 +348,11 @@ namespace AowVN.MenuMod
             b.Draw(Game1.fadeToBlackRect, new Rectangle(0, 0, Game1.uiViewport.Width, Game1.uiViewport.Height), Color.Black * 0.5f);
             drawTextureBox(b, this.xPositionOnScreen, this.yPositionOnScreen, this.width, this.height, Color.White);
             Utility.drawTextWithShadow(b, "Danh sách mod", Game1.dialogueFont, new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + 32), Game1.textColor);
-            string so = $"SMAPI {Constants.ApiVersion}, bật {this.Ds.Count(m => m.MuonBat)}/{this.Ds.Count}";
-            Utility.drawTextWithShadow(b, so, Game1.smallFont, new Vector2(this.xPositionOnScreen + this.width - 60 - Game1.smallFont.MeasureString(so).X, this.yPositionOnScreen + 44), Game1.textColor);
+            this.OTim.Draw(b, false);
 
-            for (int i = 0; i < this.SoDong && this.Dau + i < this.Ds.Count; i++)
+            for (int i = 0; i < this.SoDong && this.Dau + i < this.Loc.Count; i++)
             {
-                MucMod m = this.Ds[this.Dau + i];
+                MucMod m = this.Loc[this.Dau + i];
                 Rectangle r = this.Dong(i);
                 if (r.Contains(Game1.getMouseX(), Game1.getMouseY()))
                     b.Draw(Game1.staminaRect, r, Color.Wheat * 0.6f);
@@ -326,8 +362,8 @@ namespace AowVN.MenuMod
                 string phu = m.MuonBat != m.DangBat ? (m.MuonBat ? "Sẽ bật khi mở lại game" : "Sẽ tắt khi mở lại game")
                     : !m.DangBat ? "Đang tắt"
                     : m.MoiCai ? "Mới cài, mở lại game để dùng"
-                    : m.DaTai == null ? "Không tải được, xem cửa sổ SMAPI để biết lý do"
-                    : "Đang chạy" + (m.TacGia == "" ? "" : ", tác giả " + m.TacGia);
+                    : m.DaTai == null ? XemLoi
+                    : (m.MaMod == "AowVN.MenuMod" ? $"Đang chạy trên SMAPI {Constants.ApiVersion}" : "Đang chạy") + (m.TacGia == "" ? "" : ", tác giả " + m.TacGia);
                 Color mau = m.MuonBat != m.DangBat ? Color.DarkGreen : m.DangBat && m.DaTai == null && !m.MoiCai ? Color.DarkRed : Game1.textColor * 0.7f;
                 b.DrawString(Game1.smallFont, Cat(phu, r.Width - 260), new Vector2(r.X + 68, r.Y + 40), mau);
                 if (ChinhDuoc(m))
@@ -338,20 +374,20 @@ namespace AowVN.MenuMod
             }
 
             bool doi = this.Ds.Any(m => m.MuonBat != m.DangBat);
-            string nhac = this.Nhac != "" ? this.Nhac : doi ? "Đã ghi nhận. Đóng rồi mở lại game để áp dụng." : "Bấm vào mod để bật hoặc tắt.";
+            string nhac = this.Nhac != "" ? this.Nhac : this.Loc.Count == 0 ? "Không có mod nào khớp." : doi ? "Đã ghi nhận. Đóng rồi mở lại game để áp dụng." : $"Đang bật {this.Ds.Count(m => m.MuonBat)}/{this.Ds.Count}. Bấm vào mod để bật, tắt.";
 #if ANDROID
             if (OManChinh)
             {
                 MenuTai.VeNut(b, this.NutThem, "Thêm mod");
                 MenuTai.VeNut(b, this.NutMoLai, "Mở lại game");
-                nhac = this.Nhac != "" ? this.Nhac : doi ? "Mở lại game để áp dụng." : "Chạm vào mod để bật, tắt.";
+                nhac = this.Nhac != "" ? this.Nhac : this.Loc.Count == 0 ? "Không có mod nào khớp." : doi ? "Mở lại game để áp dụng." : "Chạm vào mod để bật, tắt.";
             }
 #endif
             MenuTai.VeNut(b, this.NutTai, "Tải mod");
             nhac = MenuTai.Cat(nhac, this.NutTai.X - this.xPositionOnScreen - 56);
             b.DrawString(Game1.smallFont, nhac, new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + this.height - 68), doi ? Color.DarkGreen : Game1.textColor);
             if (this.Dau > 0) this.Len.draw(b);
-            if (this.Dau + this.SoDong < this.Ds.Count) this.Xuong.draw(b);
+            if (this.Dau + this.SoDong < this.Loc.Count) this.Xuong.draw(b);
             this.upperRightCloseButton.draw(b);
             this.drawMouse(b);
         }

@@ -23,13 +23,14 @@ python3 -I tools/smapi/va_smapi.py xuat android --vao SMAPI-Android.zip
 
 Cần dotnet SDK 8. Bản SMAPI đang dùng (link + SHA-256) ghim ở `nguon.json`. Khi SMAPI ra bản mới: chạy `kiem --vao <zip mới>`, dịch lại câu bị báo đã đổi, rồi cập nhật `nguon.json`.
 
-## Gắn thẳng vào game (PC, Android)
+## Gắn thẳng vào game (PC, Android, iOS)
 
 `tich_hop.py` làm ra bản mở lên là có SMAPI và menu MOD, không cần trình khởi chạy riêng. Kết quả chứa cả game nên chỉ thử nội bộ, không đưa lên GitHub, không phát tán.
 
 ```
 python3 -I tools/smapi/tich_hop.py pc --game <game PC Việt hóa> --smapi <zip của xuat pc> --ra <thư mục mới>
 python3 -I tools/smapi/tich_hop.py android --apk <APK Việt hóa> --lam <thư mục làm việc> --ra <tệp .apk mới>
+python3 -I tools/smapi/tich_hop.py ios --game <game PC Việt hóa> --smapi <zip của xuat pc> --ipa <IPA của xuat ios> --ra <tệp .ipa mới>
 ```
 
 Hai máy dùng hai SMAPI khác nhau, mod cũng vậy: mod chỉ có dữ liệu (Content Patcher...) thường chạy cả hai, mod có DLL viết cho PC có thể lỗi trên Android.
@@ -43,6 +44,17 @@ Hai máy dùng hai SMAPI khác nhau, mod cũng vậy: mod chỉ có dữ liệu 
 | Thêm mod | Chép vào `Mods` | Menu MOD, nút Thêm mod; hoặc giữ biểu tượng game, chọn Quản lý mod |
 
 Bản Android dùng tên gói `com.aowvn.stardewvalley` nên cài song song với game cũ và có file lưu riêng. Cần .NET SDK 9.0.312 với gói chạy Mono đúng 9.0.14 (thư viện `libmonosgen` sửa sẵn của launcher chỉ khớp bản này), Android SDK 35, JDK 17. Trước khi giao APK, công cụ kiểm chữ ký, dữ liệu game trùng khít, và mọi lời gọi giữa các DLL đều có thật.
+
+### iOS
+
+IPA là [Garden Launcher](https://github.com/hanprm9-dot/Garden-Launcher-iOS) cộng dữ liệu bản PC Việt hóa và menu MOD, đặt trong `SDViOS.app/BundledGame/`. Trình khởi chạy tự chép thư mục đó ra Documents ở lần mở đầu (tệp nào mới hơn thì chép lại ở lần cập nhật), nên người chơi không phải nhập game. Trong `BundledGame/` có hai quy tắc:
+
+- Game phải nằm trong `StardewValley/`, không đặt thẳng ở gốc: trình khởi chạy dời tệp lẻ khỏi gốc Documents, lần sau lại chép trùng.
+- `Mods/` chỉ để menu MOD. Mod khác đặt ở đó thì người chơi tắt đi cũng bị chép lại.
+
+Công cụ bỏ thư viện .NET, MonoGame, Lidgren của bản PC vì trình khởi chạy có bản riêng cho iOS. IPA dùng mã `com.aowvn.stardewvalley`, chưa ký; người cài tự ký bằng Sideloadly, SideStore, TrollStore.
+
+Menu MOD bản iOS dựng từ cùng mã với `-p:MayIos=1` (`#if IOS`, `CauIos.cs`): bật tắt đổi tên thư mục ngay như trình khởi chạy, khóa không cho tắt hai mod cảm ứng, bộ nhớ tạm và mở trang web gọi thẳng UIKit. Kiểm lời gọi giữa các DLL bằng `android/TachDll --kiem <thư mục DLL> <dll...>`.
 
 ## Từng hệ máy (cài SMAPI riêng)
 
@@ -65,7 +77,7 @@ Trình cài SMAPI mang theo .NET đã cắt gọn, nên DLL dịch chỉ đượ
 
 ## Menu mod trong game (PC)
 
-`MenuMod/` là mod SMAPI thêm nút MOD ở màn hình chính và nút "Danh sách mod" đầu trang Tùy chọn: xem mod nào đang chạy hay lỗi, bật, tắt, và mở phần cấu hình nếu có [Generic Mod Config Menu](https://github.com/spacechase0/StardewValleyMods) (MIT). Bật tắt có hiệu lực khi mở lại game: menu ghi lựa chọn vào `smapi-internal/aowvn-bat-tat-mod.txt`, SMAPI Việt hóa đổi tên thư mục mod (thêm hoặc bỏ dấu chấm) ngay đầu lần chạy sau.
+`MenuMod/` là mod SMAPI thêm nút MOD ở màn hình chính và nút "Danh sách mod" đầu trang Tùy chọn: xem mod nào đang chạy hay lỗi, tìm theo tên, tác giả hoặc mã mod (không cần dấu), bật, tắt, và mở phần cấu hình nếu có [Generic Mod Config Menu](https://github.com/spacechase0/StardewValleyMods) (MIT). Bật tắt có hiệu lực khi mở lại game: menu ghi lựa chọn vào `smapi-internal/aowvn-bat-tat-mod.txt`, SMAPI Việt hóa đổi tên thư mục mod (thêm hoặc bỏ dấu chấm) ngay đầu lần chạy sau.
 
 `xuat pc` tự dựng và kèm menu này trong bộ cài. Khi dựng cần DLL game (`--game <thư mục>`, mặc định bản PC trong thư mục dự án) nên không chạy trên CI; gói xuất ra không chứa tệp game. Thêm `--khong-menu` nếu không muốn kèm. Đã chạy trên Linux với bản PC. Nút Cấu hình mới thử với mod giả lập API của Generic Mod Config Menu. Chưa thử tay cầm, Windows, Android. Bản Android của menu dựng từ cùng mã (`#if ANDROID`, `CauAndroid.cs`), đi kèm `tich_hop.py android`.
 
@@ -101,6 +113,7 @@ Không để hai khóa này trong repo. Thiếu khóa thì game vẫn tải mod 
 
 - Cài SMAPI riêng vào bản PC Việt hóa thì SMAPI cảnh báo XNB "đã bị sửa" (khác `Content/ContentHashes.json`), game vẫn chạy. Bản gắn thẳng đã hết cảnh báo này.
 - Bản PC gắn thẳng đã chạy qua Wine. Chưa thử trên Windows thật, Android, iOS, Switch.
+- Bản iOS: phần vá game của trình khởi chạy chạy được trên DLL Việt hóa, lời gọi giữa các DLL đủ (thiếu một hàm Mono.Cecil có sẵn từ bản gốc), menu bản iOS đã thử trong game PC. Cảm ứng, bàn phím, bộ nhớ tạm, mở Safari chưa chạy trên iPhone nào.
 
 ## Giấy phép
 

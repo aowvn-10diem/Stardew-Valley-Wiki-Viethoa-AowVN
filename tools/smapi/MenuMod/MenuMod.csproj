@@ -1,11 +1,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <!-- va_smapi.py và tich_hop.py dựng. Chỉ tham chiếu DLL game khi dựng, không chép vào mod.
        PC: Game = thư mục game, Smapi = thư mục có StardewModdingAPI.dll.
+       iOS: như PC, thêm MayIos=1 (vỏ iOS chạy DLL của bản PC).
        Android: thêm MayAndroid=1, Game = thư mục DLL tách từ APK, Smapi = thư mục dựng SMAPI Android, Harmony = thư mục có 0Harmony.dll. -->
   <PropertyGroup>
     <TargetFramework Condition="'$(MayAndroid)' == ''">net6.0</TargetFramework>
     <TargetFramework Condition="'$(MayAndroid)' != ''">net9.0-android35.0</TargetFramework>
     <DefineConstants Condition="'$(MayAndroid)' != ''">$(DefineConstants);ANDROID</DefineConstants>
+    <DefineConstants Condition="'$(MayIos)' != ''">$(DefineConstants);IOS</DefineConstants>
     <AssemblyName>AowVN.MenuMod</AssemblyName>
     <RootNamespace>AowVN.MenuMod</RootNamespace>
     <LangVersion>latest</LangVersion>
