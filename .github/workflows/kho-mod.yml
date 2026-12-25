@@ -37,9 +37,16 @@ jobs:
           git clone -q --depth 1 https://github.com/Pathoschild/SmapiCompatibilityList.git "$RUNNER_TEMP/tt"
           git clone -q --depth 1 --branch nightly https://github.com/Pathoschild/StardewModDataset.git "$RUNNER_TEMP/dl" \
             || git clone -q --depth 1 https://github.com/Pathoschild/StardewModDataset.git "$RUNNER_TEMP/dl"
+      - name: Tim ban phat hanh tren GitHub
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsS --max-time 60 -o "$RUNNER_TEMP/cu.json" https://sv.aow.vn/mod/api/v1/github.json || echo '{}' > "$RUNNER_TEMP/cu.json"
+          python3 -I kho-mod/xay_kho.py --du-lieu "$RUNNER_TEMP/dl" --tuong-thich "$RUNNER_TEMP/tt" --xuat-repo "$RUNNER_TEMP/repo.json" > /dev/null
+          python3 -I kho-mod/github_tep.py --repo "$RUNNER_TEMP/repo.json" --cu "$RUNNER_TEMP/cu.json" --ra "$RUNNER_TEMP/github.json" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Dung kho
         run: |
-          python3 -I kho-mod/xay_kho.py --du-lieu "$RUNNER_TEMP/dl" --tuong-thich "$RUNNER_TEMP/tt" --ra "$RUNNER_TEMP/mod" --bao-cao "$RUNNER_TEMP/bao-cao.md"
+          python3 -I kho-mod/xay_kho.py --du-lieu "$RUNNER_TEMP/dl" --tuong-thich "$RUNNER_TEMP/tt" --github "$RUNNER_TEMP/github.json" --ra "$RUNNER_TEMP/mod" --bao-cao "$RUNNER_TEMP/bao-cao.md"
           cat "$RUNNER_TEMP/bao-cao.md" >> "$GITHUB_STEP_SUMMARY"
           tar czf "$RUNNER_TEMP/kho-mod.tar.gz" -C "$RUNNER_TEMP" mod bao-cao.md
       - uses: actions/upload-artifact@v4

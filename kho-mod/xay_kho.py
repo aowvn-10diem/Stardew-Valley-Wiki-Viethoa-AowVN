@@ -20,6 +20,7 @@ NEXUS_SMAPI_PC, NEXUS_SMAPI_ANDROID = 2400, 44436
 SMAPI_ANDROID_AOWVN = "4.5.2.5"      # SMAPI gắn sẵn trong APK Việt hóa, tự dựng từ mã nguồn (tools/smapi). Đổi khi APK đổi bản
 NGAY_GAME_16 = "2024-03-19"          # Stardew Valley 1.6 trên PC
 NGAY_GAME_16_ANDROID = "2024-11-04"  # Stardew Valley 1.6 trên Android
+CO_SAN = {"smapi", "smapi.consolecommands", "smapi.savebackup", "aowvn.menumod"}   # đi kèm SMAPI, không phải tải
 TOI_THIEU_TRANG = 20000              # nguồn hỏng/tải thiếu thì dừng, không đẩy kho rỗng lên
 
 DANH_MUC = {  # mã danh mục Nexus của Stardew Valley, đối chiếu bằng tên mod trong từng mã
@@ -34,7 +35,7 @@ NGON_NGU_KHAC = re.compile(
     r"\b(chinese|china|cn|zh|schinese|tchinese|korean|kr|japanese|jp|jpn|russian|rus?|ukrainian|spanish|espa[nñ]ol|spa|esp|"
     r"portugu[eê]se?|portugu[eê]s|pt[-_ ]?br|brazilian|brasil(eiro)?|french|fran[cç]ais|fr|vf|german|deutsch|de|italian|italiano|ita|"
     r"turkish|t[uü]rk[cç]e|tr|polish|polski|pl|thai|th|(bahasa )?indonesian?|bahasa|hungarian|magyar|czech|arabic|dutch|swedish|finnish|"
-    r"romanian|greek|catalan|malay|filipino|tagalog|persian|hebrew|bulgarian|latam|chs|cht|ukr|rus|eng ?(\+|&|/) ?\w+)\b|-\s*ja$|[\u4e00-\u9fff]|[\uac00-\ud7a3]|[\u0400-\u04ff]", re.I)
+    r"romanian|belarusian|greek|catalan|malay|filipino|tagalog|persian|hebrew|bulgarian|latam|chs|cht|ukr|rus|eng ?(\+|&|/) ?\w+)\b|-\s*ja$|[\u4e00-\u9fff]|[\uac00-\ud7a3]|[\u0400-\u04ff]", re.I)
 CUOI_LA_NGON_NGU = re.compile(r"[-–—(\[|:]\s*(?:%s)\W*$" % NGON_NGU_KHAC.pattern, re.I)
 DICH = re.compile(r"transl|traduc|traduz|tradu[cç]|übersetz|[cç]eviri|перевод|翻译|汉化|漢化|번역|한글|t[lł]umacz|spolszcz|terjemah|locali[sz]", re.I)
 BO_TU = re.compile(
@@ -133,7 +134,8 @@ class Trang:
                 self.uids.setdefault(u.lower(), u)
         self._chinh()
         self.mo_ta = gon(d.get("TagLine") or (self.mf.get("Description") if self.mf else "") or "")
-        self.viet = bool(VIET.search(self.ten))
+        self.ten_xet = self.ten.replace("_", " ")   # "TractorMod_Thai": \b không coi _ là ranh giới từ
+        self.viet = bool(VIET.search(self.ten_xet))
         self.chuan = chuan_ten(self.ten)
         self.noi = []       # trang cùng mod ở nơi khác
         self.ban_dich = []  # trang bản dịch tiếng Việt
@@ -225,7 +227,7 @@ def doc_tuong_thich(goc):
             d = json.loads(bo_chu_thich(f.read()))
         for m in next(v for k, v in d.items() if isinstance(v, list)):
             st = m.get("status") or ("unofficial" if m.get("unofficialUpdate") else "broken" if m.get("brokeIn") else "ok")
-            e = {"st": st, "hong_tu": m.get("brokeIn"), "nexus": m.get("nexus"),
+            e = {"st": st, "hong_tu": m.get("brokeIn"), "nexus": m.get("nexus"), "github": m.get("github"),
                  "va": (m.get("unofficialUpdate") or {}).get("url")}
             for u in (m.get("id") or "").split(","):
                 if u.strip() and u.strip().lower() != "none":
@@ -278,6 +280,82 @@ def tinh_android(t, smapi_android, khung_moi_nhat):
     return "can_thu" if t.loai == "smapi" else "de_chay"
 
 
+def phu_thuoc(w):
+    """{mã mod viết thường: (mã mod, bản tối thiểu hoặc "")} mà tệp tải về cần, không tính mod nằm sẵn trong tệp."""
+    trong, ra = set(), {}
+    ms = [m["Manifest"] for m in w.get("Mods") or [] if m.get("Manifest")]
+    for mf in ms:
+        trong.add((mf.get("UniqueId") or "").strip().lower())
+    for mf in ms:
+        for d in ([mf["ContentPackFor"]] if mf.get("ContentPackFor") else []) + [
+                x for x in mf.get("Dependencies") or [] if x.get("IsRequired", True)]:
+            u, b = (d.get("UniqueId") or "").strip(), (d.get("MinimumVersion") or "").strip()
+            if u and u.lower() not in trong and u.lower() not in CO_SAN and (u.lower() not in ra or lon_hon(b, ra[u.lower()][1])):
+                ra[u.lower()] = (u, b)
+    return ra
+
+
+def smapi_can(w, ms):
+    """Bản SMAPI tối thiểu của một tệp: lấy số lớn hơn giữa manifest và lời tác giả ("Needs SMAPI 4.4.0 or later")."""
+    noi = re.findall(r"(?:needs?|requires?)\s+(?:at least\s+)?SMAPI\s+v?(\d+(?:\.\d+)+)", w.get("Description") or "", re.I)
+    return max([mf.get("MinimumApiVersion") or "" for mf in ms] + noi[:1], key=so)
+
+
+def chon_tep(t, uid, smapi, android):
+    """Tệp tải về mới nhất trên trang t có chứa mod uid và chạy được với bản SMAPI này. None nếu không có."""
+    ung = []
+    for w in t.tai:
+        ms = [m["Manifest"] for m in w.get("Mods") or [] if m.get("Manifest")]
+        minh = [mf for mf in ms if (mf.get("UniqueId") or "").strip().lower() == uid]
+        if not minh or lon_hon(smapi_can(w, ms), smapi):
+            continue
+        chu = "%s %s" % (w.get("DisplayName") or "", w.get("FileName") or "")
+        co_android = bool(re.search(r"android|mobile", chu, re.I)) and not re.search(r"android|mobile", t.ten, re.I) \
+            or bool(re.search(r"\bandroid (users? |players? )?only\b|\bonly for android\b", w.get("Description") or "", re.I))
+        if co_android and not android:
+            continue
+        # tệp riêng cho Android trước (khi chọn cho Android), rồi tệp chính, rồi bản mới nhất
+        ung.append(((co_android, w.get("Type") == "Main", so(minh[0].get("Version")), w.get("Uploaded") or ""), w, minh[0]))
+    if not ung:
+        return None
+    _, w, mf = max(ung, key=lambda x: x[0])
+    ms = [m["Manifest"] for m in w["Mods"] if m.get("Manifest")]
+    can_smapi = smapi_can(w, ms)
+    e = {"noi": t.site.lower(), "mod": t.id, "tep": w.get("Id"), "ten": w.get("DisplayName") if "/" in (w.get("FileName") or "/") else w["FileName"], "co": w.get("SizeInBytes"),
+         "ban": mf.get("Version") or w.get("Version"), "smapi": can_smapi, "co_ma": sorted({(m.get("UniqueId") or "").strip() for m in ms} - {""}),
+         "can": [list(x) for _, x in sorted(phu_thuoc(w).items())]}
+    return {k: v for k, v in e.items() if v not in (None, "", [])}
+
+
+def ban_tu_dong(gh, uid, ban_trang, smapi):
+    """Bản trên GitHub Releases (tải tự động được). Bỏ nếu cũ hơn bản trên trang mod hoặc đòi SMAPI mới hơn."""
+    e = (gh or {}).get(uid)
+    if not e or lon_hon(e.get("smapi"), smapi) or lon_hon(ban_trang, e.get("ban")):
+        return None
+    return {k: e[k] for k in ("url", "sha256", "co", "ban", "smapi", "co_ma", "can") if e.get(k)}
+
+
+def tim_repo(chu, co, tt):
+    """[[chủ/repo, [mã mod]]], mod được cần nhiều đứng trước. Chỉ lấy nguồn đáng tin: danh sách SMAPI ghi, hoặc chính trang chủ của mod ghi trong UpdateKeys.
+    Không tin UpdateKeys ở trang khác, vì ai cũng có thể đăng bản sửa mang mã của Content Patcher rồi trỏ về repo của mình."""
+    ra, can = collections.defaultdict(set), collections.Counter()
+    for u, t in chu.items():
+        if t.k not in co or t.cap_nhat < NGAY_GAME_16 or t.viet:
+            continue
+        repo = (tt.get(u) or {}).get("github")
+        for _, m in t.mods if not repo else []:
+            mf = m.get("Manifest") or {}
+            if (mf.get("UniqueId") or "").strip().lower() == u:
+                for k in mf.get("UpdateKeys") or []:
+                    z = re.match(r"\s*github:\s*([^@\s]+)", str(k), re.I)
+                    repo = repo or (z and z.group(1))
+        repo = (repo or "").strip().removesuffix(".git")
+        if re.fullmatch(r"[\w.-]+/[\w.-]+", repo):
+            ra[repo.lower()].add(u)
+            can[repo.lower()] += t.so_can
+    return [[r, sorted(x)] for r, x in sorted(ra.items(), key=lambda x: (-can[x[0]], x[0]))]
+
+
 def dung(a):
     tho = doc_trang(a.du_lieu)
     if len(tho) < a.toi_thieu:
@@ -303,7 +381,7 @@ def dung(a):
             if u:
                 tro = any(re.match(r"(nexus|curseforge|moddrop):\s*%d\b" % t.id, str(x), re.I) and str(x).lower().startswith(t.site.lower())
                           for x in mf.get("UpdateKeys") or [])
-                dich = bool(VIET.search(t.ten) or CUOI_LA_NGON_NGU.search(t.ten) or DICH.search(t.ten) or NGON_NGU_KHAC.search(t.ten))
+                dich = bool(t.viet or CUOI_LA_NGON_NGU.search(t.ten_xet) or DICH.search(t.ten_xet) or NGON_NGU_KHAC.search(t.ten_xet))
                 ung[u].append((dich, not tro, t.nguoi_lon, t.site != "Nexus", t.id, t.k))
     chu = {u: theo_k[min(v)[-1]] for u, v in ung.items()}
 
@@ -316,8 +394,8 @@ def dung(a):
     for t in tatca:
         # bản dịch sang tiếng khác: tên có tên ngôn ngữ, và (có chữ "translation" hoặc không tự có mod riêng)
         t.dich_game = t.an = False
-        t.la_dich_khac = not t.viet and bool(NGON_NGU_KHAC.search(t.ten) and (DICH.search(t.ten) or (t.uid and chu.get(t.uid.lower()) is not t) or t.loai == "khac")
-                                             or CUOI_LA_NGON_NGU.search(t.ten) or DICH.search(t.ten) and t.loai == "khac")
+        t.la_dich_khac = not t.viet and bool(NGON_NGU_KHAC.search(t.ten_xet) and (DICH.search(t.ten_xet) or (t.uid and chu.get(t.uid.lower()) is not t) or t.loai == "khac")
+                                             or CUOI_LA_NGON_NGU.search(t.ten_xet) or DICH.search(t.ten_xet) and t.loai == "khac")
         if tay.get(t.k) == "mod":   # có chữ Vietnamese trong tên nhưng là mod thường (món ăn Việt...)
             t.viet = False
     bao = ghep_ban_dich(tatca, tay)
@@ -361,6 +439,8 @@ def dung(a):
     vi_thua = set(vi_tay) - {"_ghi_chu"}
     muc, chi_tiet, id_ = [], collections.defaultdict(dict), collections.defaultdict(dict)
     viet_hoa, tk = {}, collections.Counter()
+    tai, tep_gh = collections.defaultdict(dict), doc(getattr(a, "github", None) or "", {})
+    gh = tep_gh.get("mod") or {}
     danh_muc = sorted(set(DANH_MUC.values())) + [""]
     for t in sorted(lay, key=lambda t: (-t.so_can, t.k)):
         v = vi_tay.get(t.k) or {}
@@ -396,6 +476,13 @@ def dung(a):
         gon_["k"] = t.k
         for u, u0 in t.uids.items():
             if chu.get(u) is t:
+                tep, tep_an = chon_tep(t, u, s_pc, False), chon_tep(t, u, s_an, True)
+                if tep or tep_an:
+                    y = {"ten": t.ten, "k": t.k, "link": t.link, "tep": tep, "tep_android": tep_an if tep_an != tep else None, "chua_duoc_android": not tep_an or None,
+                         "tu_dong": ban_tu_dong(gh, u, (tep or tep_an).get("ban"), s_pc)}
+                    tai[tep_id(u)][u] = {k: z for k, z in y.items() if z}
+                    tk["tai_duoc"] += 1
+                    tk["tai_tu_dong"] += "tu_dong" in tai[tep_id(u)][u]
                 x = dict(gon_)
                 if u != t.uid.lower():     # mod phụ nằm chung trang: tên trang không phải tên của nó
                     x.pop("mo_ta_vi", None); x.pop("ten_vi", None); x.pop("ghi_chu_vi", None); x["chinh"] = t.uid
@@ -406,6 +493,10 @@ def dung(a):
                     viet_hoa[u] = x
     tk["trang_ban_dich_viet"] = sum(1 for t in tatca if t.viet and not t.nguoi_lon and t.tai)
 
+    if getattr(a, "xuat_repo", None):
+        ghi(a.xuat_repo, tim_repo(chu, co, tt))
+        return tk, bao, vi_thua
+
     # ghi ra
     ra = a.ra
     if os.path.exists(ra):
@@ -415,6 +506,10 @@ def dung(a):
         ghi(os.path.join(api, "trang", n + ".json"), o)
     for n, o in id_.items():
         ghi(os.path.join(api, "id", n + ".json"), o)
+    for n, o in tai.items():
+        ghi(os.path.join(api, "tai", n + ".json"), o)
+    if gh:
+        ghi(os.path.join(api, "github.json"), tep_gh)      # lần chạy sau dùng lại, khỏi tải lại tệp đã kiểm
     ghi(os.path.join(api, "viet-hoa.json"), viet_hoa)
     ngay_nguon = doc_ngay_nguon(a.du_lieu, tatca)
     ghi(os.path.join(api, "muc-luc.json"), {"cot": ["k", "ten", "tac_gia", "loai", "danh_muc", "ngay", "duoc_can", "pc", "android", "so_ban_dich", "ten_vi", "mo_ta_vi"],
@@ -471,12 +566,16 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--du-lieu", required=True)
     p.add_argument("--tuong-thich", required=True)
-    p.add_argument("--ra", required=True)
+    p.add_argument("--ra")
+    p.add_argument("--xuat-repo", help="chỉ ghi danh sách repo GitHub cần hỏi (cho github_tep.py) rồi dừng")
     p.add_argument("--mods", default=os.path.join(os.path.dirname(HERE), "mods"))
     p.add_argument("--kho", default=HERE, help="thư mục chứa tieng-viet.json, ghep-tay.json")
+    p.add_argument("--github", help="tệp của github_tep.py: mod tải tự động được từ GitHub Releases")
     p.add_argument("--bao-cao")
     p.add_argument("--toi-thieu", type=int, default=TOI_THIEU_TRANG)
     a = p.parse_args()
+    if not a.ra and not a.xuat_repo:
+        p.error("cần --ra hoặc --xuat-repo")
     tk, bao, _ = dung(a)
     print(json.dumps(tk, ensure_ascii=False, indent=1, sort_keys=True))
 

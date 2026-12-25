@@ -7,6 +7,7 @@ Cơ sở dữ liệu mod Stardew Valley của AowVN, chạy ở <https://sv.aow.
 | `xay_kho.py` | Ghép dữ liệu nguồn thành `api/v1/` và trang tra cứu |
 | `tieng-viet.json` | Tên, mô tả, ghi chú tiếng Việt do AowVN viết. **Sửa chữ ở đây** |
 | `ghep-tay.json` | Ghép tay bản dịch tiếng Việt với mod gốc khi máy không tự ghép được |
+| `github_tep.py` | Tìm bản phát hành trên GitHub của mod trong kho, tính SHA-256 để game tải tự động |
 | `trang/` | HTML, CSS, JS của trang tra cứu |
 | `day_len.sh` | Thay thư mục `mod/` trong repo site, giữ nguyên phần wiki |
 | `test_kho.py` | Kiểm thử bằng dữ liệu giả |
@@ -46,6 +47,9 @@ Gốc: `https://sv.aow.vn/mod/api/v1/`. Trường đã có không đổi tên, k
 | `muc-luc.json` | Danh sách gọn cho trang tra cứu. Mỗi mod là một mảng, tên cột ở `cot`, danh mục là chỉ số trong `danh_muc` |
 | `trang/<nhóm>.json` | Chi tiết theo khóa. Nhóm là `nexus-<số chia 500>`, `curseforge-<số chia 200000>`, `moddrop-<số chia 200000>` (chia lấy phần nguyên) |
 
+| `tai/<xx>.json` | Cách tải từng mod và mod phụ thuộc, `xx` tính như `id/` |
+| `github.json` | Kết quả đã kiểm của `github_tep.py`, để lần dựng sau khỏi tải lại. Game không cần đọc |
+
 **Cho menu MOD trong game:** lấy `UniqueID` trong `manifest.json` của mod, viết thường, rồi tra trong `viet-hoa.json` (tải một lần, dùng cho cả danh sách). Không thấy thì tra `id/<xx>.json`. Không có mạng hoặc không thấy mod thì dùng tên và mô tả trong manifest.
 
 ```json
@@ -57,6 +61,21 @@ Gốc: `https://sv.aow.vn/mod/api/v1/`. Trường đã có không đổi tên, k
 ```
 
 `chinh` chỉ có ở mod phụ nằm chung trang với mod khác, giá trị là mã của mod chính.
+
+**Cho phần tải mod trong game** (`tai/<xx>.json`):
+
+```json
+"a.mod": {
+  "ten": "...", "k": "nexus-10", "link": "https://...",
+  "tep": {"noi": "nexus", "mod": 10, "tep": 160463, "ten": "A Mod.zip", "co": 389967, "ban": "2.9.1", "smapi": "4.4.0",
+          "co_ma": ["A.Mod"], "can": [["Pathoschild.ContentPatcher", "2.0.0"]]},
+  "tep_android": {"...": "như tep, chỉ có khi Android phải dùng tệp khác"},
+  "chua_duoc_android": true,
+  "tu_dong": {"url": "https://github.com/...", "sha256": "...", "co": 1, "ban": "2.9.1", "smapi": "4.4.0", "co_ma": [], "can": []}
+}
+```
+
+`tep` là tệp mới nhất chạy được với SMAPI hiện tại. `can` là các mod bắt buộc và bản tối thiểu, đã trừ mod nằm sẵn trong tệp (`co_ma`) và mod đi kèm SMAPI. `tu_dong` chỉ có khi tác giả phát hành trên GitHub và bản đó không cũ hơn trang mod; bên đọc phải kiểm `sha256` trước khi giải nén. Không có `tu_dong` thì chỉ được mở trang tải cho người chơi tự bấm: Nexus, CurseForge và ModDrop không cho công cụ tải thay người dùng miễn phí.
 
 | `pc` | Nghĩa |
 |---|---|
