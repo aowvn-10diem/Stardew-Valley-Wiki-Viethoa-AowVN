@@ -6,7 +6,7 @@
 Danh sách ở kho-mod/mod-nen.json: repo, commit của đúng bản phát hành, giấy phép. Không sửa mã của tác giả; chỗ phải chỉnh để dựng được
 trên Linux (tên thư mục sai hoa thường, số bản) ghi rõ trong danh sách. Mỗi gói kèm nguyên văn giấy phép và NGUON.txt.
 Cần dotnet SDK 10 (biến DOTNET trỏ tới tệp chạy, mặc định "dotnet") và DLL game nên không chạy trên Actions.
-Xong thì ghi kho-mod/mod-nen-tep.json (mã băm, cỡ, mod phụ thuộc) để xay_kho.py dùng, và <ra>/<sha256>.zip để đưa lên R2 bằng day_r2.py.
+Xong thì ghi kho-mod/mod-nen-tep.json (mã băm, cỡ, mod phụ thuộc) để xay_kho.py dùng, và <ra>/<sha256>.zip để đưa lên R2 (lệnh ở README, mục Máy phát).
 """
 import argparse, glob, hashlib, io, json, os, subprocess, sys, zipfile
 

@@ -9,6 +9,7 @@ Cơ sở dữ liệu mod Stardew Valley của AowVN, chạy ở <https://sv.aow.
 | `ghep-tay.json` | Ghép tay bản dịch tiếng Việt với mod gốc khi máy không tự ghép được |
 | `github_tep.py` | Tìm bản phát hành trên GitHub của mod trong kho, tính SHA-256 để game tải tự động |
 | `mod-nen.json`, `luu_mod.py`, `mod-nen-tep.json` | Danh sách mod nền lưu sẵn, công cụ dựng, kết quả dựng (mã băm, cỡ, phụ thuộc) |
+| `may-phat/` | Cloudflare Worker phát mod nền, chỉ cấp vé cho game của AowVN |
 | `trang/` | HTML, CSS, JS của trang tra cứu |
 | `day_len.sh` | Thay thư mục `mod/` trong repo site, giữ nguyên phần wiki |
 | `test_kho.py` | Kiểm thử bằng dữ liệu giả |
@@ -52,6 +53,30 @@ DOTNET=<dotnet SDK 10> python3 -I kho-mod/luu_mod.py --game <game PC đã có SM
 ```
 
 Cần DLL game nên không chạy trên Actions. Báo cáo dựng kho hằng ngày ghi mod nền nào đã có bản mới hơn ở mục "Mod nền cần dựng lại": sửa `ban` và `commit` trong `mod-nen.json`, chạy lại với `--chi <mã mod>`. `goc` trong `mod-nen.json` là địa chỉ phát tệp; để trống thì kho không nhắc tới các tệp này.
+
+## Máy phát: chỉ game của AowVN tải được mod nền
+
+`may-phat/` là Cloudflare Worker đứng trước kho R2 riêng tư. Game xin đề ở `/de`, nộp bài ở `/ve` để lấy vé 30 phút, rồi tải `/tep/<sha256>.zip`. Vé gắn với địa chỉ mạng nên không chia cho máy khác được, và mỗi địa chỉ chỉ gọi được 60 lần một phút.
+
+| | Chứng minh bằng gì | Chặn được | Không chặn được |
+|---|---|---|---|
+| Android | [Chứng thư phần cứng](https://developer.android.com/privacy-and-security/security-key-attestation) do máy cấp, Google ký gốc, ghi tên gói và chữ ký của app | App ký bằng khóa khác, kể cả khi chép nguyên mã của AowVN | Máy đã phá khóa phần cứng. Máy mở khóa hệ điều hành và giả lập không lấy được vé, mod nền chuyển sang bấm tay |
+| PC | Khóa riêng của từng bản phát hành, gắn trong DLL lúc đóng gói | Bên không có tệp của AowVN; bản đã lộ khóa (xóa khỏi `KHOA_PC` là hết tác dụng) | Người chịu khó moi khóa từ DLL, hoặc chép nguyên cả bản game của AowVN |
+
+Danh sách và thông tin mod ở `api/v1/` là dữ liệu mở, ai cũng đọc được. Phần giữ lại cho người chơi AowVN là các tệp lưu sẵn này.
+
+Kiểm thử: `node --test kho-mod/may-phat/may-phat.test.mjs`. Đưa lên mạng (cần quyền Workers và R2 trong cùng một tài khoản Cloudflare):
+
+```bash
+cd kho-mod/may-phat
+npx wrangler r2 bucket create aowvn-kho-mod
+for f in <thư mục --ra của luu_mod.py>/*.zip; do npx wrangler r2 object put aowvn-kho-mod/tep/$(basename "$f") --file "$f" --remote; done
+npx wrangler secret put BI_MAT      # chuỗi ngẫu nhiên
+npx wrangler secret put KHOA_PC     # {"pc-2026-12":"<64 số hex>"}
+npx wrangler deploy
+```
+
+Sau đó điền `goc` là `https://<địa chỉ máy phát>/tep/`. `CHUNG_THU` trong `wrangler.jsonc` là mã chứng thư ký APK phát hành, phải là khóa riêng của AowVN: khóa thử `debug.keystore` là khóa công khai, ghi vào đó thì ai cũng qua được.
 
 ## JSON v1
 
