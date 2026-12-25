@@ -1,0 +1,408 @@
+using System.IO.Compression;
+using System.Net;
+using System.Security.Cryptography;
+using System.Text;
+using AowVN.KhoMod;
+using Newtonsoft.Json.Linq;
+
+// Kiểm thử phần tải mod với kho giả trên bộ nhớ. In từng mục, có lỗi thì mã thoát khác 0.
+string goc = Path.Combine(Path.GetTempPath(), "kiem-tai-mod-" + Guid.NewGuid().ToString("N")[..8]);
+int hong = 0;
+
+async Task Muc(string ten, Func<string, Task> lam)
+{
+    string g = Path.Combine(goc, Guid.NewGuid().ToString("N")[..8]);
+    Directory.CreateDirectory(g + "/Mods");
+    Directory.CreateDirectory(g + "/Tai");
+    try { await lam(g); Console.WriteLine("đạt   " + ten); }
+    catch (Exception e) { hong++; Console.WriteLine("HỎNG  " + ten + "\n      " + e); }
+}
+static void Bang<T>(T a, T b, string gi = "") { if (!Equals(a, b)) throw new Exception($"{gi} muốn <{a}>, được <{b}>"); }
+static async Task<T> Nem<T>(Func<Task> f) where T : Exception { try { await f(); } catch (T e) { return e; } throw new Exception("phải báo lỗi " + typeof(T).Name); }
+
+static string Mf(string ma, string ban = "1.0.0", string can = "", string smapi = "4.0.0", string khac = "") =>
+    "{ // ghi chú\n\"Name\": \"" + ma.Split('.')[^1] + "\", \"UniqueID\": \"" + ma + "\", \"Version\": \"" + ban + "\", \"MinimumApiVersion\": \"" + smapi + "\"" + khac +
+    (can == "" ? "" : ", \"Dependencies\": [" + string.Join(",", can.Split(' ').Select(c => "{\"UniqueID\": \"" + c.Split('@')[0] + "\", \"MinimumVersion\": \"" + (c.Contains('@') ? c.Split('@')[1] : "") + "\"},"[..^1])) + "]") + ", }";
+static byte[] Zip(params (string, string)[] tep)
+{
+    var b = new MemoryStream();
+    using (var z = new ZipArchive(b, ZipArchiveMode.Create, true))
+        foreach ((string t, string s) in tep)
+            using (var w = new StreamWriter(z.CreateEntry(t).Open())) w.Write(s);
+    return b.ToArray();
+}
+static KeHoach Plan(KhoGia k, string g, string smapi = "4.5.2") => new(new Kho(g + "/dem", false, k, k.Bai).Tra, () => CaiDat.Quet(g + "/Mods"), smapi);
+static string Ds(KeHoach p) => string.Join(" ", p.Buoc.Select(b => b.Ma + ":" + b.Cach));
+static ThoTai Tho(KhoGia k, KeHoach p, string g, bool doiNgay = true) => new(new Kho(g + "/dem", false, k, k.Bai), p, g + "/Mods", g + "/tam", g + "/Tai", "4.5.2", doiNgay, GoiNenKhac.Mo);
+static void Dat(string g, string thuMuc, string mf, string cauHinh = "")
+{
+    Directory.CreateDirectory($"{g}/Mods/{thuMuc}");
+    File.WriteAllText($"{g}/Mods/{thuMuc}/manifest.json", mf);
+    if (cauHinh != "") File.WriteAllText($"{g}/Mods/{thuMuc}/config.json", cauHinh);
+}
+
+await Muc("so bản", _ =>
+{
+    foreach ((string a, string b, int c) in new[] { ("1.10", "1.9.9", 1), ("1.0", "1.0.0", 0), ("1.0.0-beta.1", "1.0.0", -1), ("", "0.0.1", -1), ("v2.1", "2.1.0+abc", 0), ("4.5.2.5", "4.5.2", 1) })
+    {
+        Bang(c, Math.Sign(SoBan.So(a, b)), a + " " + b);
+        Bang(-c, Math.Sign(SoBan.So(b, a)), b + " " + a);
+    }
+    return Task.CompletedTask;
+});
+
+await Muc("phụ thuộc nhiều tầng, mod nền đứng trước", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.Lon", can: "A.Giua@1.0"); k.Them("A.Giua", can: "A.Nen"); k.Them("A.Nen", tuDong: true);
+    KeHoach p = Plan(k, g);
+    await p.Them(new[] { new CanMod("a.lon", "") });
+    Bang("A.Nen:TuDong A.Giua:BamTay a.lon:BamTay", Ds(p));
+    Bang("https://www.nexusmods.com/stardewvalley/mods/1?tab=files&file_id=1", p.Buoc[2].TrangTai);
+});
+
+await Muc("hai mod cần lẫn nhau không lặp vô tận", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.X", can: "A.Y"); k.Them("A.Y", can: "A.X");
+    KeHoach p = Plan(k, g);
+    await p.Them(new[] { new CanMod("A.X", "") });
+    Bang(2, p.Buoc.Length);
+});
+
+await Muc("bỏ mod đã cài đủ bản, tải lại mod quá cũ, bật lại mod đang tắt", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.Lon", can: "A.Du@1.5 A.Cu@2.0 A.Tat"); k.Them("A.Cu", "2.1"); k.Them("A.Du"); k.Them("A.Tat"); k.Them("A.NenCuaTat");
+    Dat(g, "Du", Mf("A.Du", "1.5.0")); Dat(g, "Cu", Mf("A.Cu", "1.9")); Dat(g, ".Tat", Mf("A.Tat", can: "A.NenCuaTat"));
+    KeHoach p = Plan(k, g);
+    await p.Them(new[] { new CanMod("A.Lon", "") });
+    Bang("A.NenCuaTat:BamTay A.Tat:BatLai A.Cu:BamTay A.Lon:BamTay", Ds(p));
+});
+
+await Muc("mod đã cài: nâng bản cũ, bù mod nền bị thiếu, đủ rồi thì không làm gì", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.X", "2.0", can: "A.Nen"); k.Them("A.Nen", can: "A.Y"); k.Them("A.Y", can: "A.X");
+    Dat(g, "X", Mf("A.X", "1.0", can: "A.Nen"));
+    KeHoach p = Plan(k, g); await p.Chon("A.X");
+    Bang("A.Y:BamTay A.Nen:BamTay A.X:BamTay", Ds(p));
+    Dat(g, "X", Mf("A.X", "2.0", can: "A.Nen"));
+    p = Plan(k, g); await p.Chon("A.X");
+    Bang("A.Y:BamTay A.Nen:BamTay", Ds(p));
+    Dat(g, "Nen", Mf("A.Nen", can: "A.Y")); Dat(g, "Y", Mf("A.Y", can: "A.X"));
+    p = Plan(k, g); await p.Chon("A.X");
+    Bang(0, p.Buoc.Length);
+});
+
+await Muc("mod nằm sẵn trong tệp khác thì khỏi tải riêng, dù gặp trước hay sau", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.Lon", can: "A.Phu A.Goi"); k.Them("A.Phu"); k.Them("A.Goi", coMa: "A.Goi A.Phu");
+    KeHoach p = Plan(k, g);
+    await p.Them(new[] { new CanMod("A.Lon", "") });
+    Bang("A.Goi:BamTay A.Lon:BamTay", Ds(p));
+});
+
+await Muc("mod không có trong kho, mod đòi SMAPI mới hơn", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.Lon", can: "A.La A.Moi A.CaoQua@9.0"); k.Them("A.Moi", smapi: "9.0"); k.Them("A.CaoQua");
+    KeHoach p = Plan(k, g);
+    await p.Them(new[] { new CanMod("A.Lon", "") });
+    Bang("A.CaoQua:KhongChay A.Moi:KhongChay A.La:KhongCo A.Lon:BamTay", Ds(p));
+});
+
+await Muc("Android không lấy tệp PC khi tác giả có tệp riêng", async _ =>
+{
+    var o = JObject.Parse("""{"ten":"X","link":"l","tep":{"ban":"2"},"tep_android":{"ban":"1"},"tu_dong":{"ban":"2"}}""");
+    Bang("2", MucTai.Doc(o, false).Tep!.Ban); Bang("1", MucTai.Doc(o, true).Tep!.Ban); Bang(0, MucTai.Doc(o, true).TuDong.Length);
+    Bang(null, MucTai.Doc(JObject.Parse("""{"tep":{"ban":"2"},"chua_duoc_android":true}"""), true).Tep);
+    await Task.CompletedTask;
+});
+
+await Muc("tự tải, tự nhận tệp trong thư mục Tải về, cài đủ chuỗi", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.Lon", can: "A.Nen@1.0"); k.Them("A.Nen", tuDong: true, zip: Zip(("Nen/manifest.json", Mf("A.Nen")), ("Nen/a.txt", "x")));
+    KeHoach p = Plan(k, g);
+    await p.Them(new[] { new CanMod("A.Lon", "") });
+    // tệp cũ không liên quan và tệp tải dở không được làm hỏng việc
+    File.WriteAllBytes(g + "/Tai/khac.zip", Zip(("Z/manifest.json", Mf("Z.Khac"))));
+    File.WriteAllText(g + "/Tai/do.zip", "PK dở dang");
+    using var het = new CancellationTokenSource(8000);
+    Task t = Tho(k, p, g).Chay(het.Token, 50);
+    await Task.Delay(300);
+    Bang(TrangThai.Xong, p.Buoc.First(b => b.Ma == "A.Nen").TrangThai, "mod nền");
+    Bang(TrangThai.Cho, p.Buoc.First(b => b.Ma == "A.Lon").TrangThai, "mod phải bấm");
+    // tệp thật đòi thêm một mod mà kho không ghi
+    k.Them("A.Them", tuDong: true, zip: Zip(("manifest.json", Mf("A.Them"))));
+    File.WriteAllBytes(g + "/Tai/lon.zip", Zip(("Lon/manifest.json", Mf("A.Lon", can: "A.Nen A.Them")), ("Lon/assets/b.json", "{}")));
+    await t;
+    Bang(true, p.Xong, Ds(p));
+    Bang("A.Lon A.Nen A.Them", string.Join(" ", CaiDat.Quet(g + "/Mods").Keys.OrderBy(x => x)));
+    Bang(true, File.Exists(g + "/Mods/Lon/assets/b.json")); Bang(true, File.Exists(g + "/Tai/lon.zip"), "giữ tệp của người chơi");
+    Bang(0, Directory.GetFiles(g + "/tam").Length, "dọn tệp tạm");
+});
+
+await Muc("mod nền AowVN lưu sẵn: dùng khi đủ bản, kể cả khi trang gốc có bản mới hơn", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.Lon", can: "A.Nen@1.5"); k.Them("A.Nen", "3.0", luu: "2.0"); k.Them("A.Kho", can: "A.Nen@2.5");
+    KeHoach p = Plan(k, g); await p.Them(new[] { new CanMod("A.Lon", "") });
+    Bang("A.Nen:TuDong A.Lon:BamTay", Ds(p)); Bang("2.0", p.Buoc[0].Tep!.Ban);
+    p = Plan(k, g); await p.Them(new[] { new CanMod("A.Kho", "") });
+    Bang("A.Nen:BamTay A.Kho:BamTay", Ds(p));
+    k.Bai = null;       // bản không có khóa thì coi như không có mod nền lưu sẵn
+    p = Plan(k, g); await p.Them(new[] { new CanMod("A.Lon", "") });
+    Bang("A.Nen:BamTay A.Lon:BamTay", Ds(p));
+});
+
+await Muc("máy phát: xin vé một lần cho nhiều tệp, vé cũ thì xin lại, không được vé thì tự bấm", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.Mot", luu: "1.0.0", zip: Zip(("Mot/manifest.json", Mf("A.Mot")))); k.Them("A.Hai", luu: "1.0.0", zip: Zip(("Hai/manifest.json", Mf("A.Hai"))));
+    KeHoach p = Plan(k, g); await p.Them(new[] { new CanMod("A.Mot", ""), new CanMod("A.Hai", "") });
+    await Tho(k, p, g).Chay(new CancellationTokenSource(5000).Token, 50);
+    Bang(true, p.Xong); Bang(1, k.SoVe, "số lần xin vé");
+    Directory.Delete(g + "/Mods/Mot", true); Directory.Delete(g + "/Mods/Hai", true);
+    k.SoVe = 0; k.HetVeSau = 1;
+    p = Plan(k, g); await p.Them(new[] { new CanMod("A.Mot", ""), new CanMod("A.Hai", "") });
+    await Tho(k, p, g).Chay(new CancellationTokenSource(5000).Token, 50);
+    Bang(true, p.Xong); Bang(2, k.SoVe, "xin lại khi vé cũ");
+    Directory.Delete(g + "/Mods/Mot", true);
+    k.Bai = Ve.KyPc("pc-gia", new byte[32]);
+    p = Plan(k, g); await p.Them(new[] { new CanMod("A.Mot", "") });
+    await Tho(k, p, g).Chay(new CancellationTokenSource(400).Token, 50);
+    Bang(CachTai.BamTay, p.Buoc[0].Cach);
+});
+
+await Muc("bản việt hóa AowVN: ghép khi cài mới, ghép cho mod đã có, thay bản dịch cũ", async g =>
+{
+    string Doc(string thuMuc, string khoa) => (string?)JObject.Parse(File.ReadAllText($"{g}/Mods/{thuMuc}/i18n/default.json"))[khoa] ?? "";
+    var k = new KhoGia();
+    k.Them("A.X", tuDong: true, zip: Zip(("X/manifest.json", Mf("A.X")), ("X/i18n/default.json", "{ // ghi chú\n\"Hi\": \"Hello\", \"bye\": \"Bye\", \"moi\": \"New\", }")));
+    k.Viet("A.X", """{"hi":"Chào","bye":"Tạm biệt","da_bo":"Thừa"}""");
+    KeHoach p = Plan(k, g); await p.Chon("A.X");
+    using var het = new CancellationTokenSource(5000);
+    await Tho(k, p, g).Chay(het.Token, 50);
+    Bang("Chào|Tạm biệt|New|", Doc("X", "Hi") + "|" + Doc("X", "bye") + "|" + Doc("X", "moi") + "|" + Doc("X", "da_bo"));
+    p = Plan(k, g); await p.Chon("A.X");
+    Bang(0, p.Buoc.Length, "đã có bản mới nhất");
+    // AowVN sửa bản dịch và bỏ câu "bye": câu đó phải về tiếng Anh gốc, không kẹt ở bản dịch cũ
+    k.Viet("A.X", """{"hi":"Xin chào"}""");
+    p = Plan(k, g); await p.Chon("A.X");
+    Bang("A.X:VietHoa", Ds(p));
+    await Tho(k, p, g).Chay(het.Token, 50);
+    Bang(true, p.Xong); Bang("Xin chào|Bye", Doc("X", "Hi") + "|" + Doc("X", "bye"));
+    // bản dịch bị tráo: không ghép, mod còn nguyên
+    k.Viet("A.X", """{"hi":"Bậy"}""", trao: true);
+    p = Plan(k, g); await p.Chon("A.X");
+    await Tho(k, p, g).Chay(new CancellationTokenSource(400).Token, 50);
+    Bang(TrangThai.Loi, p.Buoc[0].TrangThai); Bang("Xin chào", Doc("X", "Hi"));
+});
+
+await Muc("bản việt hóa lấy không được thì mod vẫn cài", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.X", tuDong: true, zip: Zip(("X/manifest.json", Mf("A.X")), ("X/i18n/default.json", "{\"hi\":\"Hello\"}")));
+    k.Viet("A.X", """{"hi":"Bậy"}""", trao: true);
+    KeHoach p = Plan(k, g); await p.Chon("A.X");
+    await Tho(k, p, g).Chay(new CancellationTokenSource(5000).Token, 50);
+    Bang(true, p.Xong); Bang(true, File.ReadAllText(g + "/Mods/X/i18n/default.json").Contains("Hello"));
+});
+
+await Muc("tệp tải về sai mã kiểm thì không cài, chuyển sang tự bấm", async g =>
+{
+    var k = new KhoGia();
+    k.Them("A.X", tuDong: true, zip: Zip(("X/manifest.json", Mf("A.X"))));
+    k.Tep["https://github.com/a/x/releases/download/1/A.X.zip"] = Zip(("X/manifest.json", Mf("A.X")), ("X/ma-doc.dll", "x"));
+    KeHoach p = Plan(k, g);
+    await p.Them(new[] { new CanMod("A.X", "") });
+    using var het = new CancellationTokenSource(500);
+    await Tho(k, p, g).Chay(het.Token, 50);
+    Bang(CachTai.BamTay, p.Buoc[0].Cach); Bang(true, p.Buoc[0].Loi.Contains("mã kiểm")); Bang(0, CaiDat.Quet(g + "/Mods").Count);
+});
+
+await Muc("chỉ tải từ github.com", async g =>
+{
+    var k = new Kho(g, false, new KhoGia());
+    foreach (string u in new[] { "https://github.com.ke-gian.vn/x.zip", "http://github.com/x.zip" })
+        await Nem<InvalidDataException>(() => k.TaiVe(new TepTai { Url = u, Sha256 = new string('a', 64) }, g, _ => { }, default));
+});
+
+await Muc("cập nhật giữ cấu hình và bản cũ, Windows chờ mở lại game", async g =>
+{
+    Dat(g, "nhom/X cu", Mf("A.X"), "{\"a\":1}");
+    File.WriteAllBytes(g + "/x.zip", Zip(("X/manifest.json", Mf("A.X", "2.0"))));
+    KetQuaCai kq = CaiDat.Cai(g + "/x.zip", g + "/Mods", "4.5.2", false);
+    Bang("1.0.0", CaiDat.Quet(g + "/Mods")["A.X"].Ban, "chưa đổi khi game đang chạy");
+    foreach ((string tu, string den) in kq.Cho)     // việc của SmapiViet/Dich.cs
+        if (Directory.Exists(tu) && !Directory.Exists(den)) Directory.Move(tu, den);
+    DaCai m = CaiDat.Quet(g + "/Mods")["A.X"];
+    Bang("2.0", m.Ban); Bang("X cu", Path.GetFileName(m.ThuMuc)); Bang("{\"a\":1}", File.ReadAllText(m.ThuMuc + "/config.json"));
+    Bang(true, File.Exists(g + "/Mods/.aowvn-cu/A.X-1.0.0/manifest.json"));
+    File.WriteAllBytes(g + "/x.zip", Zip(("X/manifest.json", Mf("A.X", "3.0"))));
+    CaiDat.Cai(g + "/x.zip", g + "/Mods", "4.5.2", true);
+    Bang("3.0", CaiDat.Quet(g + "/Mods")["A.X"].Ban);
+    await Task.CompletedTask;
+});
+
+await Muc("gói nhiều mod, manifest nằm sâu trong mod không bị coi là mod riêng", async g =>
+{
+    File.WriteAllBytes(g + "/g.zip", Zip(("Goi/[CP] A/manifest.json", Mf("G.A")), ("Goi/[CP] A/mau/manifest.json", Mf("G.Mau")), ("Goi/B\\manifest.json".Replace('\\', '/'), Mf("G.B")), ("Goi/doc.txt", "")));
+    CaiDat.Cai(g + "/g.zip", g + "/Mods", "4.5.2", true);
+    Bang("G.A G.B", string.Join(" ", CaiDat.Quet(g + "/Mods").Keys.OrderBy(x => x)));
+    Bang(true, File.Exists(g + "/Mods/Goi/[CP] A/mau/manifest.json"));
+    await Task.CompletedTask;
+});
+
+await Muc("chặn tệp nén trỏ ra ngoài, tệp nhiều lựa chọn, tệp đòi SMAPI mới, tệp không phải mod", async g =>
+{
+    foreach ((string ten, (string, string)[] t) in new (string, (string, string)[])[] {
+        ("thoát thư mục", new[] { ("X/manifest.json", Mf("A.X")), ("X/../../../thoat.txt", "x") }),
+        ("lựa chọn", new[] { ("Do/manifest.json", Mf("A.X")), ("Xanh/manifest.json", Mf("A.X")) }),
+        ("smapi", new[] { ("X/manifest.json", Mf("A.X", smapi: "9.0")) }),
+        ("không phải mod", new[] { ("doc.txt", "") }) })
+    {
+        File.WriteAllBytes(g + "/x.zip", Zip(t));
+        await Nem<LoiCai>(() => Task.FromResult(CaiDat.Cai(g + "/x.zip", g + "/Mods", "4.5.2", true)));
+        Bang(0, CaiDat.Quet(g + "/Mods").Count, ten);
+        Bang(false, File.Exists(g + "/thoat.txt"), ten);
+        Bang(false, Directory.Exists(g + "/Mods/.aowvn-moi") && Directory.GetDirectories(g + "/Mods/.aowvn-moi").Length > 0, ten + " dọn");
+    }
+});
+
+await Muc("mở được tệp .7z", async g =>
+{
+    // 7z tạo sẵn: X/manifest.json của mod A.Bay
+    File.Copy(Path.Combine(AppContext.BaseDirectory, "mau.7z"), g + "/mau.7z");
+    CaiDat.Cai(g + "/mau.7z", g + "/Mods", "4.5.2", true, GoiNenKhac.Mo);
+    Bang("A.Bay", CaiDat.Quet(g + "/Mods").Keys.Single());
+    await Nem<LoiCai>(() => Task.FromResult(CaiDat.Cai(g + "/mau.7z", g + "/Mods", "4.5.2", true)));
+});
+
+await Muc("nhận link dán vào", async _ =>
+{
+    foreach (var (chu, khoa) in new (string, string?)[]
+    {
+        ("https://www.nexusmods.com/stardewvalley/mods/1915", "nexus-1915"),
+        ("https://www.nexusmods.com/stardewvalley/mods/1915?tab=files&file_id=160463", "nexus-1915"),
+        ("https://www.nexusmods.com/games/stardewvalley/mods/1915/", "nexus-1915"),
+        ("nexusmods.com/stardewvalley/mods/1915", "nexus-1915"),
+        ("Cài mod này nhé: https://www.nexusmods.com/stardewvalley/mods/1915.", "nexus-1915"),
+        ("nxm://stardewvalley/mods/1915/files/160463?key=x", "nexus-1915"),
+        ("https://www.curseforge.com/stardewvalley/mods/Loved-Labels-Redux/files/123", "curseforge/loved-labels-redux"),
+        ("https://www.moddrop.com/stardew-valley/mods/833545-ten-mod", "moddrop-833545"),
+        ("https://github.com/Pathoschild/StardewMods/releases/tag/x", "github/pathoschild/stardewmods"),
+        ("https://github.com/A_b/Mod.Ten.git", "github/a_b/mod.ten"),
+        ("https://sv.aow.vn/mod/#nexus-10", "nexus-10"),
+        ("https://www.nexusmods.com/skyrim/mods/1915", ""),
+        ("https://vi-du.com/nexusmods", ""),
+        ("https://sv.aow.vn/abigail.html", ""),
+        ("tractor mod", null), ("1.6/pc", null), ("", null),
+    })
+    {
+        Bang(khoa, LienKet.Doc(chu), chu);
+        Bang(khoa, LienKet.Doc(LienKet.Gon(chu)), chu + " (rút gọn)");
+    }
+    Bang("nexusmods.com/stardewvalley/mods/1915", LienKet.Gon("Cài https://www.nexusmods.com/stardewvalley/mods/1915?tab=files nhé"));
+    var ds = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","A","P","smapi",0,"2026",5,"","",0,"",""],["nexus-2","B","P","goi",0,"2026",0,"","",1,"",""],["nexus-3","C","P","goi",0,"2026",9,"","",0,"",""]]}""");
+    var k = new KhoGia();
+    async Task<string> Ra(string khoa) => string.Join(" ", (await LienKet.Tim(new Kho("/khong-dung", false, k), ds, khoa, false)).Select(m => m.K));
+    Bang("nexus-3", await Ra("nexus-3"), "có sẵn trong mục lục"); Bang("", await Ra("nexus-9"), "kho chưa có bảng link");
+    k.Tep[Kho.Goc + "link.json"] = Encoding.UTF8.GetBytes("""{"nexus-9":["nexus-2"],"github/a/b":["nexus-1","nexus-2","nexus-3","nexus-77"]}""");
+    Bang("nexus-2", await Ra("nexus-9"), "link bản dịch ra mod gốc");
+    Bang("nexus-2 nexus-3 nexus-1", await Ra("github/a/b"), "repo nhiều mod, có tiếng Việt đứng đầu");
+    Bang("", await Ra("nexus-404"), "không có trong kho"); Bang("", await Ra(""));
+});
+
+await Muc("tìm không dấu", async _ =>
+{
+    var ds = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","Tractor Mod","P","smapi",0,"2026",5,"","",0,"Máy kéo",""],["nexus-2","Big Tractor","P","goi",0,"2026",90,"","",0,"",""],["nexus-3","Viet","P","dich_game",0,"2026",0,"","",0,"",""]]}""");
+    var co = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi","aowvn"],"mod":[["nexus-1","Farm","P","goi",0,"2026",900,"","",9,"","",0],["nexus-2","Big Farm","P","goi",0,"2026",1,"","",0,"","",1]]}""");
+    Bang("nexus-2", Kho.Tim(co, "farm")[0].K, "AowVN việt hóa đứng đầu"); Bang("nexus-2", Kho.Tim(co, "")[0].K, "gợi ý");
+    var viet = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi","aowvn"],"mod":[["nexus-1","Farm","P","goi",0,"2026",900,"","",0,"Trại","",0],["nexus-2","Big Farm","P","goi",0,"2020",0,"","",1,"","",0],["nexus-3","Old Farm","P","goi",0,"2019",0,"","",0,"","",1]]}""");
+    Bang("nexus-3 nexus-2 nexus-1", string.Join(" ", Kho.Tim(viet, "farm").Select(m => m.K)), "có tiếng Việt đứng trước dù tên khớp kém hơn");
+    viet[1].Pc = "cu"; viet[2].Android = "chua_duoc";
+    Bang("nexus-3 nexus-1 nexus-2", string.Join(" ", Kho.Tim(viet, "farm").Select(m => m.K)), "mod quá cũ trên PC xuống cuối");
+    Bang("nexus-2 nexus-1 nexus-3", string.Join(" ", Kho.Tim(viet, "farm", true).Select(m => m.K)), "mod không chạy trên Android xuống cuối");
+    Bang(2, ds.Count); Bang("nexus-1", Kho.Tim(ds, "tractor")[0].K); Bang("nexus-1", Kho.Tim(ds, "MÁY keo").Single().K);
+    // ô tìm trong danh sách mod đã cài
+    string caiDat = Kho.BoDau("Máy Cày Kéo Pathoschild Pathoschild.TractorMod");
+    Bang(true, Kho.Khop(Kho.BoDau(""), caiDat), "chưa gõ thì hiện hết"); Bang(true, Kho.Khop(Kho.BoDau("KEO may "), caiDat), "không dấu, không cần đúng thứ tự");
+    Bang(true, Kho.Khop(Kho.BoDau("pathoschild.tractor"), caiDat), "tìm theo mã mod"); Bang(false, Kho.Khop(Kho.BoDau("máy bay"), caiDat), "thiếu một từ là không khớp");
+    await Task.CompletedTask;
+});
+
+Directory.Delete(goc, true);
+Console.WriteLine(hong == 0 ? "Tất cả đạt." : hong + " mục hỏng.");
+return hong;
+
+/// <summary>Kho và GitHub giả: trả lời theo đúng đường dẫn thật.</summary>
+internal sealed class KhoGia : HttpMessageHandler
+{
+    private readonly Dictionary<string, JObject> Tai = new();
+    public readonly Dictionary<string, byte[]> Tep = new();
+    private readonly Dictionary<string, byte[]> Luu = new();
+    private int So, DaPhat;
+    /// <summary>Máy phát giả, làm theo kho-mod/may-phat/may-phat.js.</summary>
+    public LamBai? Bai = Ve.KyPc("pc-thu", Convert.FromHexString(Khoa));
+    private const string Khoa = "00112233445566778899aabbccddeeff00112233445566778899aabbccddeeff";
+    public int SoVe, HetVeSau = int.MaxValue;
+
+    public void Them(string ma, string ban = "1.0.0", string can = "", string smapi = "4.0.0", bool tuDong = false, string coMa = "", byte[]? zip = null, string luu = "")
+    {
+        this.So++;
+        JObject T() => new() { ["ten"] = ma + ".zip", ["ban"] = ban, ["smapi"] = smapi, ["co_ma"] = new JArray((coMa == "" ? ma : coMa).Split(' ')), ["can"] = new JArray(can.Split(' ', StringSplitOptions.RemoveEmptyEntries).Select(c => new JArray(c.Split('@')[0], c.Contains('@') ? c.Split('@')[1] : ""))) };
+        JObject t = T(); t["noi"] = "nexus"; t["mod"] = this.So; t["tep"] = this.So;
+        var o = new JObject { ["ten"] = ma.Split('.')[^1], ["link"] = "https://www.nexusmods.com/stardewvalley/mods/" + this.So, ["tep"] = t };
+        if (tuDong)
+        {
+            string u = $"https://github.com/a/x/releases/download/1/{ma}.zip";
+            this.Tep[u] = zip ?? Array.Empty<byte>();
+            JObject d = T(); d["url"] = u; d["sha256"] = Convert.ToHexString(SHA256.HashData(this.Tep[u])).ToLowerInvariant();
+            o["tu_dong"] = d;
+        }
+        if (luu != "") { JObject d = T(); d["ban"] = luu; d["sha256"] = Convert.ToHexString(SHA256.HashData(zip ?? Array.Empty<byte>())).ToLowerInvariant(); d["url"] = $"https://kho.vi-du/tep/{d["sha256"]}.zip"; this.Luu[(string)d["url"]!] = zip ?? Array.Empty<byte>(); o["luu"] = d; }
+        string n = Convert.ToHexString(SHA1.HashData(Encoding.UTF8.GetBytes(ma.ToLowerInvariant())))[..2].ToLowerInvariant();
+        if (!this.Tai.TryGetValue(n, out JObject? g)) this.Tai[n] = g = new JObject();
+        g[ma.ToLowerInvariant()] = o;
+    }
+
+    /// <summary>Đăng bản việt hóa của AowVN cho mod đã có. trao: nội dung không khớp mã băm đã ghi.</summary>
+    public void Viet(string ma, string cau, bool trao = false)
+    {
+        byte[] b = Encoding.UTF8.GetBytes(cau);
+        this.Tep[Kho.Goc + "aowvn/x.json"] = trao ? Encoding.UTF8.GetBytes(cau + " ") : b;
+        this.Tai.Values.Select(g => g[ma.ToLowerInvariant()]).OfType<JObject>().Single()["aowvn"] =
+            new JObject { ["tep"] = "aowvn/x.json", ["sha256"] = Convert.ToHexString(SHA256.HashData(b)).ToLowerInvariant(), ["vao"] = "default.json", ["so_cau"] = 1 };
+    }
+
+    protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage r, CancellationToken _)
+    {
+        string u = r.RequestUri!.ToString();
+        if (u == "https://kho.vi-du/de")
+            return new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent("{\"de\":\"1.a.b\"}") };
+        if (u == "https://kho.vi-du/ve")
+        {
+            // chữ ký tính sẵn bằng Node: createHmac("sha256", khoa).update("1.a.b").digest("base64url")
+            bool dung = (string?)JObject.Parse(await r.Content!.ReadAsStringAsync(_))["ky"] == "9ghpmiCxVM1rXHlvjn9hanORvDYnCxswd1FfIsi7AHE";
+            this.DaPhat = 0;
+            return new HttpResponseMessage(dung ? HttpStatusCode.OK : HttpStatusCode.Forbidden) { Content = new StringContent(dung ? "{\"ve\":\"ve" + ++this.SoVe + "\",\"song\":1800}" : "{\"loi\":\"x\"}") };
+        }
+        if (this.Luu.TryGetValue(u, out byte[]? l))
+            return r.Headers.Authorization?.ToString() == "Ve ve" + this.SoVe && this.DaPhat++ < this.HetVeSau
+                ? new HttpResponseMessage(HttpStatusCode.OK) { Content = new ByteArrayContent(l) } : new HttpResponseMessage(HttpStatusCode.Unauthorized);
+        return await this.Tra(u);
+    }
+
+    private Task<HttpResponseMessage> Tra(string u)
+    {
+        if (this.Tep.TryGetValue(u, out byte[]? b))
+            return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK) { Content = new ByteArrayContent(b) });
+        if (u.StartsWith(Kho.Goc + "tai/") && this.Tai.TryGetValue(u[^7..^5], out JObject? o))
+            return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(o.ToString()) });
+        return Task.FromResult(new HttpResponseMessage(HttpStatusCode.NotFound));
+    }
+}
