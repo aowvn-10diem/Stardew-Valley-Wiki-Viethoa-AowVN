@@ -94,7 +94,8 @@ Không để hai khóa này trong repo. Thiếu khóa thì game vẫn tải mod 
 
 ## Giới hạn
 
-- Màn Tải mod đã chạy trong game PC trên Linux. Chưa thử trên Windows thật. Bản Android mới biên dịch và kiểm lời gọi với DLL trong APK, chưa chạy trên máy.
+- Màn Tải mod đã chạy trong bản PC gắn thẳng qua Wine (tải mod nền từ máy phát, cài, mở lại, vào ván). Chưa thử trên Windows thật. Bản Android mới dựng APK và kiểm lời gọi giữa các DLL, chưa chạy trên máy.
+- Trên Android, DLL của vỏ app được nạp trước DLL của SMAPI, trong đó Newtonsoft.Json cũ hơn bản PC. Menu chỉ được gọi hàm có ở cả hai bản; `tich_hop.py android` dừng nếu thiếu hàm.
 
 - Cài SMAPI riêng vào bản PC Việt hóa thì SMAPI cảnh báo XNB "đã bị sửa" (khác `Content/ContentHashes.json`), game vẫn chạy. Bản gắn thẳng đã hết cảnh báo này.
 - Bản PC gắn thẳng đã chạy qua Wine. Chưa thử trên Windows thật, Android, iOS, Switch.

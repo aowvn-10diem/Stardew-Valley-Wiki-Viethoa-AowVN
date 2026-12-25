@@ -32,7 +32,7 @@ namespace AowVN.KhoMod
                 return this.Nay;
             var de = JObject.Parse(await this.Mang.GetStringAsync(mayPhat + "de").ConfigureAwait(false));
             JObject bai = await this.Bai((string)de["de"]!).ConfigureAwait(false);
-            using var gui = new StringContent(bai.ToString(Newtonsoft.Json.Formatting.None), Encoding.UTF8, "application/json");
+            using var gui = new StringContent(Newtonsoft.Json.JsonConvert.SerializeObject(bai), Encoding.UTF8, "application/json");
             using HttpResponseMessage r = await this.Mang.PostAsync(mayPhat + "ve", gui).ConfigureAwait(false);
             string s = await r.Content.ReadAsStringAsync().ConfigureAwait(false);
             if (!r.IsSuccessStatusCode)

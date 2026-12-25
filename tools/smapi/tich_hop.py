@@ -80,7 +80,8 @@ DOC_PC = """Stardew Valley 1.6.15 (PC) việt hóa, đã gắn sẵn SMAPI 4.5.2
 Chỉ dùng nội bộ để thử, không phát tán.
 
 Chơi: giải nén cả thư mục rồi chạy "Stardew Valley.exe". Nút MOD ở góc màn hình chính.
-Cài mod: chép thư mục mod vào thư mục Mods, mở lại game.
+Tải mod: bấm nút MOD, chọn "Tải mod", rồi mở lại game. Mod phải có trước thì game tự kéo về.
+Cài mod tay: chép thư mục mod vào thư mục Mods, mở lại game.
 Cửa sổ đen của SMAPI tự thu xuống thanh tác vụ. Đừng đóng nó, đóng là game tắt theo.
 Game không lên: bấm cửa sổ đen ở thanh tác vụ để đọc lỗi.
 Chơi không mod: chạy "Stardew Valley - khong mod.exe".
