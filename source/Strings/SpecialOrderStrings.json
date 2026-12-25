@@ -47,8 +47,8 @@
   "Lewis_RE_Text_3": "Gần đây người ta bắt gặp Nữ Hoàng Nước Sốt đang thưởng thức {Crop:Text} tươi. Giờ cả thế giới ai cũng muốn có!",
   "Lewis_RE_Text_4": "Ngài Thủ Hiến sắp mở tiệc lớn, đầu bếp của ngài đang đặt mua cả núi {Crop:TextPlural}.",
   "Wizard_Name": "Chất Lạ Bí Ẩn",
-  "Wizard_Text": "Ta đang tìm một thứ chất nhầy cực hiếm và đầy quyền năng, gọi là 'Ngoại Chất'. Cứ hạ lũ ma, may ra sẽ thấy nó trong những gì chúng để lại.      -M. Rasmodius",
-  "Wizard_Objective_0_Text": "Mang cho Phù Thủy một khối Ngoại Chất",
+  "Wizard_Text": "Ta đang tìm một thứ cực hiếm và đầy quyền năng, gọi là 'Chất Nhầy Ma'. Cứ hạ lũ ma, may ra sẽ thấy nó trong những gì chúng để lại.      -M. Rasmodius",
+  "Wizard_Objective_0_Text": "Mang cho Phù Thủy một mẻ Chất Nhầy Ma",
   "Wizard_Objective_0_Message": "À, nó chứa đầy năng lượng của những linh hồn bị lãng quên... hoàn hảo.$h#$b#Giờ thì lui ra đi! Ta cần sự im lặng tuyệt đối để nghiên cứu bản chất thực sự của thứ vật chất này.",
   "Clint_Name": "Tuần Tra Hang",
   "Clint_Text": "Lũ {Monster:LocalizedName} trong hang quanh đây đông quá, đào mỏ thành ra nguy hiểm... cho người khác thôi, chứ tôi thì không! Ai chịu hạ 50 con sẽ được thưởng hậu.          -Clint",
@@ -95,8 +95,8 @@
   "QiChallenge3_Text": "Cháu nghĩ mình đạt nổi 50.000 điểm ở chế độ vô tận của Junimo Kart à? Chứng minh cho ta xem.",
   "QiChallenge3_Objective_0_Text": "Đạt 50.000 điểm trong trò Junimo Kart chế độ vô tận.",
   "QiChallenge4_Name": "Bốn Mảnh Đá Quý",
-  "QiChallenge4_Text": "Tìm 4 Mảnh Tán Sắc. Đặt chúng vào thùng sưu tập của ta.",
-  "QiChallenge4_Objective_0_Text": "Đặt 4 Mảnh Tán Sắc vào thùng sưu tập của Kỳ Tiên Sinh.",
+  "QiChallenge4_Text": "Tìm 4 Mảnh Ngũ Sắc. Đặt chúng vào thùng sưu tập của ta.",
+  "QiChallenge4_Objective_0_Text": "Đặt 4 Mảnh Ngũ Sắc vào thùng sưu tập của Kỳ Tiên Sinh.",
   "QiChallenge5_Name": "Thử Thách Nhịn Đói Của Kỳ",
   "QiChallenge5_Text": "Nhiệm vụ của cháu là xuống được tầng 100 của Hang Đầu Lâu. Nhưng khi ở trong đó, cháu không được ăn hay uống bất cứ thứ gì.",
   "QiChallenge5_Objective_0_Text": "Xuống tới tầng 100 của Hang Đầu Lâu.",
@@ -122,7 +122,7 @@
   "QiChallenge11_Name": "Tìm Bản Sao Của Kỳ",
   "QiChallenge11_Text": "Có một bản sao của ta đang trốn đâu đó trong thị trấn. Cháu tóm được hắn không?",
   "QiChallenge11_Objective_0_Text": "Bắt bản sao của Kỳ Tiên Sinh.",
-  "QiChallenge12_Name": "Gian Hàng Tán Sắc Của Kỳ",
+  "QiChallenge12_Name": "Gian Hàng Ngũ Sắc Của Kỳ",
   "QiChallenge12_Text": "Tìm vật phẩm màu đỏ, cam, vàng, lục, lam và tím, mỗi màu 100 món. Đặt chúng vào thùng sưu tập của ta.",
   "QiChallenge12_Objective_0_Text": "Đặt 100 vật màu đỏ vào thùng sưu tập của Kỳ Tiên Sinh.",
   "QiChallenge12_Objective_1_Text": "Đặt 100 vật màu cam vào thùng sưu tập của Kỳ Tiên Sinh.",
@@ -144,5 +144,5 @@
   "Marlon_DF_2_Objective": "Thu thập {Treasure:Count} {Treasure:LocalizedName}.",
   "Marlon_DF_Item_0_LocalizedName": "Hốc Tinh Toàn Năng",
   "Marlon_DF_Item_1_LocalizedName": "Quặng Iridium",
-  "Marlon_DF_Item_2_LocalizedName": "Mảnh Tán Sắc"
+  "Marlon_DF_Item_2_LocalizedName": "Mảnh Ngũ Sắc"
 }
