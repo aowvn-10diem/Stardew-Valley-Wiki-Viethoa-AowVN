@@ -81,7 +81,7 @@
 },
 "a716362e3a": {
 "src": "Bring a ⟦1⟧Prismatic Shard⟦/1⟧ to the ⟦2⟧Three Pillars⟦/2⟧ in ⟦3⟧the Desert⟦/3⟧.",
-"vi": "Mang một ⟦1⟧Mảnh Tán Sắc⟦/1⟧ đến ⟦2⟧Ba Cây Cột⟦/2⟧ ở ⟦3⟧Sa mạc⟦/3⟧.",
+"vi": "Mang một ⟦1⟧Mảnh Ngũ Sắc⟦/1⟧ đến ⟦2⟧Ba Cây Cột⟦/2⟧ ở ⟦3⟧Sa mạc⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -604,7 +604,7 @@
 },
 "a7848b5164": {
 "src": "The ⟦1⟧Dwarf⟦/1⟧ is a ⟦2⟧valley resident⟦/2⟧ who lives in ⟦3⟧the Mines⟦/3⟧. Initially the way is blocked off by an unbreakable rock, just inside the entrance. After upgrading to at least a ⟦4⟧steel pickaxe⟦/4⟧, the stone can be broken. A ⟦5⟧cherry bomb⟦/5⟧ (or stronger bomb) will also break the rock.",
-"vi": "⟦1⟧Dwarf⟦/1⟧ là một ⟦2⟧cư dân thung lũng⟦/2⟧ sống trong ⟦3⟧Hầm Mỏ⟦/3⟧. Ban đầu lối vào bị chặn bởi một tảng đá không thể đập vỡ nằm ngay phía trong cửa hang. Sau khi nâng cấp lên tối thiểu ⟦4⟧Cuốc Chim Thép⟦/4⟧, có thể đập vỡ tảng đá này. Dùng ⟦5⟧Bom Anh Đào⟦/5⟧ (hoặc bom mạnh hơn) cũng phá được tảng đá.",
+"vi": "⟦1⟧Người Lùn⟦/1⟧ là một ⟦2⟧cư dân thung lũng⟦/2⟧ sống trong ⟦3⟧Hầm Mỏ⟦/3⟧. Ban đầu lối vào bị chặn bởi một tảng đá không thể đập vỡ nằm ngay phía trong cửa hang. Sau khi nâng cấp lên tối thiểu ⟦4⟧Cuốc Chim Thép⟦/4⟧, có thể đập vỡ tảng đá này. Dùng ⟦5⟧Bom Anh Đào⟦/5⟧ (hoặc bom mạnh hơn) cũng phá được tảng đá.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -624,7 +624,7 @@
 },
 "a78a4b2105": {
 "src": "When you become a parent, you have to leave your old lifestyle behind. Maybe that's not entirely true... but if you're not careful, it will happen.",
-"vi": "Khi cháu trở thành cha mẹ, cháu sẽ phải bỏ phong cách sống cũ lại phía sau. Có lẽ điều đó cũng không hẳn đúng... nhưng nếu cháu không cẩn thận, sẽ là thế đấy.",
+"vi": "Làm cha làm mẹ rồi thì phải bỏ lại nếp sống cũ phía sau. Nói thế có lẽ cũng không hẳn đúng... nhưng không để ý là thành ra vậy đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -964,7 +964,7 @@
 },
 "a7c6799dfd": {
 "src": "You place the receiver to your ear, and are met with a roiling, abrasive static. But wait... beneath it all, you can make out something else... an otherworldly voice... 'Y-O-U H-A-V-E F-O-R-S-A-K-E-N U-S'",
-"vi": "Bạn đặt điện thoại lên tai và được chào đón bởi tiếng nhiễu sóng xè xè, đục ngầu. Nhưng khoan... Ẩn sâu bên dưới lớp điện tĩnh nhảy múa lộn xộn từ đầu dây bên kia, bạn nghe thấy thứ gì đó... một giọng nói rùng rợn, sởn gai ốc... 'N-G-Ư-Ơ-I Đ-Ã R-U-Ồ-N-G B-Ỏ C-H-Ú-N-G T-A'",
+"vi": "Bạn áp ống nghe lên tai, bên trong là tiếng nhiễu cuồn cuộn, rè rè chói gắt. Khoan đã... lẫn dưới tất cả, hình như còn thứ gì khác... một giọng nói không thuộc về cõi này... 'N-G-Ư-Ơ-I Đ-Ã R-U-Ồ-N-G B-Ỏ C-H-Ú-N-G T-A'",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -1211,7 +1211,7 @@
 },
 "a7f37d42e0": {
 "src": "Oh, do you need something from me? Sorry, I'm kind of busy at the moment.",
-"vi": "Oh, anh/em cần em/anh giúp gì đó sao? Xin lỗi, lúc này em/anh hơi bận.",
+"vi": "Ơ, anh/em cần em/anh giúp gì à? Xin lỗi, lúc này em/anh hơi bận.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1221,7 +1221,7 @@
 },
 "a7f380b750": {
 "src": "What are your plans for the fall? I'm going to try and incorporate more wine into my diet.",
-"vi": "Kế hoạch mùa thu của chúng ta sẽ là gì đây anh/em yêu? Em/Anh sẽ cố gắng kết hợp thêm rượu vang vào chế độ ăn uống của mình.",
+"vi": "Kế hoạch mùa thu của chúng ta sẽ là gì đây, anh/em yêu? Em/Anh sẽ cố gắng kết hợp thêm rượu vang vào chế độ ăn uống của mình.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

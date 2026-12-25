@@ -83,7 +83,7 @@
 },
 "ca05abef46": {
 "src": "It is possible to obtain two ⟦1⟧Prismatic Jelly⟦/1⟧ or ⟦2⟧Ectoplasm⟦/2⟧ using this ring, although this has no effect on the Wizard's Special Order.",
-"vi": "Có thể nhận được hai ⟦1⟧Thạch Ngũ Sắc⟦/1⟧ hoặc ⟦2⟧Ngoại Chất⟦/2⟧ khi dùng chiếc nhẫn này, dù điều đó không ảnh hưởng đến Đơn Đặt Hàng Đặc Biệt của Phù Thủy.",
+"vi": "Có thể nhận được hai ⟦1⟧Thạch Ngũ Sắc⟦/1⟧ hoặc ⟦2⟧Chất Nhầy Ma⟦/2⟧ khi dùng chiếc nhẫn này, dù điều đó không ảnh hưởng đến Đơn Đặt Hàng Đặc Biệt của Phù Thủy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -330,7 +330,7 @@
 },
 "ca40b21c6e": {
 "src": "You catch fish? I just hope you treat the poor things humanely. Every critter deserves our respect, even the slimy ones.",
-"vi": "Em bắt cá à? Chị hi vọng em đối xử với nó một cách nhân đạo. Mọi sinh vật đều xứng đáng được tôn trọng, dù chúng có nhớt như cá đi nữa.",
+"vi": "Em hay câu cá à? Chị chỉ mong em nhẹ tay với mấy đứa tội nghiệp ấy. Con gì cũng đáng được tôn trọng, kể cả mấy con nhớt nhợt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -413,7 +413,7 @@
 },
 "ca5356c9e2": {
 "src": "If you hear any banging from inside my hut, it's probably just me working on one of my sculptures.",
-"vi": "Nếu em nghe thấy tiếng gõ đập phát ra từ trong nhà chị, có thể đó chỉ là chị đang làm việc với một trong những tác phẩm của mình thôi.",
+"vi": "Nếu em nghe thấy tiếng đục đẽo ầm ầm trong nhà chị, thì chắc là chị đang làm tượng thôi, đừng lo.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -473,7 +473,7 @@
 },
 "ca59610059": {
 "src": "I think I'll visit my parents today. I haven't seen them in a while.",
-"vi": "Em nghĩ rằng em sẽ đến thăm bố mẹ em ngày hôm nay. Em đã không gặp họ trong một thời gian dài.",
+"vi": "Chắc hôm nay em về thăm bố mẹ một chuyến. Lâu rồi em chưa gặp hai người.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -634,7 +634,7 @@
 },
 "ca7585af12": {
 "src": "Prismatic Shards cannot be duplicated in a ⟦1⟧Crystalarium⟦/1⟧. According to the Lost Book ⟦2⟧⟦3⟧Technology Report!⟦/3⟧⟦/2⟧, \"the EMF from the shard interacts negatively with the crystalarium.\"",
-"vi": "Không thể nhân bản Mảnh Tán Sắc trong ⟦1⟧Máy Sao Chép Ngọc⟦/1⟧. Theo Sách Thất Lạc ⟦2⟧⟦3⟧Báo Cáo Công Nghệ!⟦/3⟧⟦/2⟧, \"trường điện từ từ mảnh đá tương tác tiêu cực với Máy Sao Chép Ngọc.\"",
+"vi": "Không thể nhân bản Mảnh Ngũ Sắc trong ⟦1⟧Máy Sao Chép Ngọc⟦/1⟧. Theo Sách Thất Lạc ⟦2⟧⟦3⟧Báo Cáo Công Nghệ!⟦/3⟧⟦/2⟧, \"trường điện từ từ mảnh đá tương tác tiêu cực với Máy Sao Chép Ngọc.\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -766,7 +766,7 @@
 },
 "ca84d1897a": {
 "src": "I know you're hurting... but don't blame your wife.",
-"vi": "Cháu biết chú đang đau đớn... nhưng đừng đổ lỗi cho vợ chú.",
+"vi": "Cháu biết chú đang đau lòng... nhưng chú đừng trách cô ấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -983,7 +983,7 @@
 },
 "caab323362": {
 "src": "It's infused with trace minerals from the ocean.",
-"vi": "Được ngấm khoáng chất vi lượng từ đại dương.",
+"vi": "Thấm khoáng chất vi lượng của đại dương.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1075,7 +1075,7 @@
 },
 "caba63a348": {
 "src": "Do you know my Dad, Demetrius? He's a scientist. I have a lot of fun helping him out in the laboratory.",
-"vi": "Anh/Chị biết bố Demetrius của em không? Ông ấy là nhà khoa học. Em có khá nhiều chuyện vui khi phụ bố trong phòng thí nghiệm.",
+"vi": "Anh/Chị biết bố Demetrius của em không? Bố em là nhà khoa học đấy. Phụ bố trong phòng thí nghiệm vui lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1085,7 +1085,7 @@
 },
 "cabaa2f56b": {
 "src": "I had a good day, today. There's always something interesting going on around here, if you look close enough.",
-"vi": "Hôm nay thật tuyệt vời. Luôn có thứ gì đó thú vị diễn ra quanh đây, nếu anh/chị quan sát đủ kỹ.",
+"vi": "Hôm nay vui thật. Quanh đây lúc nào cũng có chuyện hay, chỉ cần chịu khó để ý. Em vừa lần theo dấu dép tổ ong của AowVN, tới bờ rào là mất hút!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1446,7 +1446,7 @@
 },
 "cafcd9ee6d": {
 "src": "Well, it's a good time of year to catch up on all the sleep I've missed.",
-"vi": "Đây là khoảng thời gian tốt để tớ ngủ bù.",
+"vi": "Không thì mùa này ngủ bù là nhất, thiếu bao nhiêu giấc tớ gỡ lại hết.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

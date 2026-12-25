@@ -76,7 +76,7 @@
 },
 "760801bdbb": {
 "src": "The Dwarf appears to have some respect for the wizard, as seen in their heart event.",
-"vi": "Dwarf có vẻ dành sự kính trọng nhất định cho Phù Thủy, như thể hiện trong sự kiện tâm tình của họ.",
+"vi": "Người Lùn có vẻ dành sự kính trọng nhất định cho Phù Thủy, như thể hiện trong sự kiện tâm tình của họ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -127,7 +127,7 @@
 },
 "761393a936": {
 "src": "The ⟦1⟧Short Wizard Bookcase⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ available from the ⟦3⟧Wizard Catalogue⟦/3⟧.",
-"vi": "⟦1⟧Giá Sách Phù Thủy Ngắn⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
+"vi": "⟦1⟧Giá Sách Phù Thủy Thấp⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ có sẵn trong ⟦3⟧Danh Mục Phù Thủy⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -441,7 +441,7 @@
 },
 "764223bfa5": {
 "src": "I heard about you and Sam. Hopefully he won't cause you any trouble!",
-"vi": "Cô nghe về cháu và Sam rồi. Hy vọng thằng bé sẽ không gây rắc rối gì cho cháu nhé!",
+"vi": "Cô nghe chuyện của cháu với Sam rồi nhé. Mong là thằng bé không làm cháu phải đau đầu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -545,7 +545,7 @@
 },
 "765781a7cc": {
 "src": "I feel responsible for the health of this whole community... it's kind of stressful. It's a pretty small community, and I'm fortunate to be able to build a good relationship with my patients.",
-"vi": "Anh cảm thấy có trách nhiệm với sức khỏe của toàn cộng đồng này... cũng khá nhiều áp lực. Đây là một cộng đồng nhỏ, và anh thật may mắn khi có thể xây dựng được mối quan hệ tốt với những bệnh nhân của mình.",
+"vi": "Anh thấy mình phải có trách nhiệm với sức khỏe của cả thị trấn... cũng khá là áp lực. Cũng may chỗ này nhỏ, nên anh quen thân được với bệnh nhân của mình. Trừ AowVN, hồ sơ chỉ ghi được mỗi cái tên.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -555,7 +555,7 @@
 },
 "7657b40f30": {
 "src": "I oughta take up fishin', seein' as how close the river is.",
-"vi": "Cô nên tập câu cá, khi mà dòng sông ở gần đến thế này.",
+"vi": "Khéo cô phải tập câu cá thôi, sông ngay sát nhà thế này cơ mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -586,7 +586,7 @@
 },
 "7661b351ed": {
 "src": "Tap-to-move & Joystick & Buttons",
-"vi": "Chạm-để-di-chuyển & Cần-điều-khiển & Nút-bấm",
+"vi": "Chạm để di chuyển & Cần điều khiển & Nút bấm",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -771,7 +771,7 @@
 },
 "768861a641": {
 "src": "⟦1⟧Leprechaun Shoes⟦/1⟧",
-"vi": "⟦1⟧Giày Yêu Tinh⟦/1⟧",
+"vi": "⟦1⟧Giày Quỷ Lùn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -803,7 +803,7 @@
 },
 "768d176d17": {
 "src": "Pale Broth is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Nước Cốt Nhạt không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Nước Dùng Nhạt không được dùng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -824,7 +824,7 @@
 },
 "768f0ce84f": {
 "src": "The Morel is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2/⟧ ⟦3⟧Morel Shirt⟦/3⟧. It can be used in ⟦4⟧dyeing⟦/4⟧, serving as an orange dye at the dye pots, located in ⟦5⟧Emily⟦/5⟧'s and ⟦6⟧Haley⟦/6⟧'s house, ⟦7⟧2 Willow Lane⟦/7⟧.",
-"vi": "Nấm Morel được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Nấm Bụng Dê⟦/3⟧. Nó cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧ như thuốc nhuộm cam tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
+"vi": "Nấm Morel được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2/⟧ ⟦3⟧Áo Nấm Morel⟦/3⟧. Nó cũng có thể dùng để ⟦4⟧nhuộm màu⟦/4⟧ như thuốc nhuộm cam tại các hũ nhuộm trong nhà của ⟦5⟧Emily⟦/5⟧ và ⟦6⟧Haley⟦/6⟧ tại ⟦7⟧Số 2 Đường Cây Liễu⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -944,7 +944,7 @@
 },
 "76b581a11f": {
 "src": "Pale Broth is used in the spool of the ⟦1⟧Sewing Machine⟦/1⟧ to create the ⟦2⟧White Gi⟦/2⟧.  ⟦3/⟧",
-"vi": "Nước Cốt Nhạt được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Võ Phục Trắng⟦/2⟧. ⟦3/⟧",
+"vi": "Nước Dùng Nhạt được dùng trong ống chỉ của ⟦1⟧Máy May⟦/1⟧ để tạo ra ⟦2⟧Võ Phục Trắng⟦/2⟧. ⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1346,7 +1346,7 @@
 },
 "76ee026f9b": {
 "src": "You know, there's some great fishing on this island. From what I know, many of the fish enjoy nibbling on ancient bones...",
-"vi": "Cậu/Cô biết không, hòn đảo này câu cá thích lắm. Theo những gì tôi biết, nhiều loài cá ở đây khoái rỉa xương cổ...",
+"vi": "Cậu/Cô biết không, hòn đảo này câu cá thích lắm. Theo những gì tôi biết, nhiều loài cá ở đây khoái rỉa những khúc xương cổ đại...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -51,7 +51,7 @@
 },
 "380b4af0f4": {
 "src": "Hey, [Player]. Nice to see you back on the island, just like old times. This is fun! You know, I was scared when you first arrived... I knew my life was about to change.",
-"vi": "À, [Tên người chơi]. Mừng quá khi thấy anh/chị trở lại đảo, cứ như hồi trước ấy nhỉ. Vui lắm đó! Anh/Chị biết không, hồi đầu thấy anh/chị tới đây em sợ lắm... Em biết cuộc sống của mình sẽ đổi khác mãi mãi.",
+"vi": "A, [Tên người chơi]. Thấy anh/chị về lại đảo em mừng quá, cứ như hồi trước ấy. Vui thật! Anh/Chị biết không, hồi đầu thấy anh/chị tới đây em sợ lắm... Em biết là đời em sắp khác đi rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -243,7 +243,7 @@
 },
 "383531030d": {
 "src": "This house was left in our care by my parents. They've been traveling the world for the last two years. We have no idea when they'll be back. I enjoy living here, though. It's a beautiful area and the town is nice.",
-"vi": "Ngôi nhà này được bố mẹ chị giao cho hai chị em trông nom. Họ đi du lịch vòng quanh thế giới suốt hai năm qua rồi. Bọn chị cũng chẳng biết bao giờ họ về nữa. Nhưng chị thích sống ở đây. Phong cảnh nơi này đẹp còn thị trấn thì rất thú vị.",
+"vi": "Ngôi nhà này bố mẹ chị giao cho hai chị em trông nom. Hai năm nay bố mẹ đi du lịch vòng quanh thế giới rồi. Bọn chị cũng chẳng biết bao giờ hai người mới về. Nhưng chị thích sống ở đây. Phong cảnh đẹp mà thị trấn cũng dễ mến.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -696,7 +696,7 @@
 },
 "3872e99871": {
 "src": "Note that ⟦1⟧Garlic Seeds⟦/1⟧, ⟦2⟧Red Cabbage Seeds⟦/2⟧, and ⟦3⟧Artichoke Seeds⟦/3⟧ are not available until Year 2. Note also that the price of the ⟦4⟧Cone Hat⟦/4⟧ changes over the 3 days of the Night Market, with the lowest price occurring on Day 2. The ⟦5⟧Grave Stone⟦/5⟧ sold on Day 1 costs ⟦6/⟧ less at the Night Market than it does at the ⟦7⟧Spirit's Eve⟦/7⟧ Festival. The ⟦8⟧Log Section⟦/8⟧ sold on Day 3 costs ⟦9/⟧ less at the Night Market than it does at the ⟦10⟧Carpenter's Shop⟦/10⟧.",
-"vi": "Lưu ý rằng ⟦1⟧Hạt Tỏi⟦/1⟧, ⟦2⟧Hạt Cải Bắp Đỏ⟦/2⟧ và ⟦3⟧Hạt Ác-ti-sô⟦/3⟧ chỉ xuất hiện từ Năm thứ 2 trở đi. Ngoài ra, giá của ⟦4⟧Nón⟦/4⟧ thay đổi qua 3 ngày Chợ Đêm, với mức giá thấp nhất vào Ngày 2. ⟦5⟧Mộ Đá⟦/5⟧ bán vào Ngày 1 có giá rẻ hơn ⟦6/⟧ tại Chợ Đêm so với tại lễ hội ⟦7⟧Đêm Hội Linh Hồn⟦/7⟧. ⟦8⟧Đống Gỗ⟦/8⟧ bán vào Ngày 3 có giá rẻ hơn ⟦9/⟧ tại Chợ Đêm so với tại ⟦10⟧Cửa Hàng Mộc⟦/10⟧.",
+"vi": "Lưu ý rằng ⟦1⟧Hạt Tỏi⟦/1⟧, ⟦2⟧Hạt Cải Bắp Đỏ⟦/2⟧ và ⟦3⟧Hạt Ác-ti-sô⟦/3⟧ chỉ xuất hiện từ Năm thứ 2 trở đi. Ngoài ra, giá của ⟦4⟧Nón⟦/4⟧ thay đổi qua 3 ngày Chợ Đêm, với mức giá thấp nhất vào Ngày 2. ⟦5⟧Bia Mộ⟦/5⟧ bán vào Ngày 1 có giá rẻ hơn ⟦6/⟧ tại Chợ Đêm so với tại lễ hội ⟦7⟧Đêm Hội Linh Hồn⟦/7⟧. ⟦8⟧Khúc Gỗ⟦/8⟧ bán vào Ngày 3 có giá rẻ hơn ⟦9/⟧ tại Chợ Đêm so với tại ⟦10⟧Cửa Hàng Mộc⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -808,7 +808,7 @@
 },
 "3885b7e24c": {
 "src": "You know what? I admit it... I really like flowers!",
-"vi": "Cậu biết không? Tớ thừa nhận... Tớ thực sự thích hoa!",
+"vi": "Nói cậu nghe này... Thú thật là tớ mê hoa lắm!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1040,7 +1040,7 @@
 },
 "38b5caf965": {
 "src": "It *is* kind of awkward that you're both still living in this tiny town, though.",
-"vi": "Dù sao thì, việc cả hai người vẫn sống chung trong cái thị trấn bé xíu này cũng hơi khó xử thật.",
+"vi": "Nhưng hai người vẫn cùng ở cái thị trấn bé xíu này thì cũng *hơi bị* khó xử đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1162,7 +1162,7 @@
 },
 "38c5fadbc2": {
 "src": "⟦1/⟧ ⟦2⟧Cursed Mannequin (M)⟦/2⟧ (0.43%)",
-"vi": "⟦1/⟧ ⟦2⟧Ma-nơ-canh Nguyền Rủa (Nam)⟦/2⟧ (0,43%)",
+"vi": "⟦1/⟧ ⟦2⟧Ma-nơ-canh Bị Nguyền (Nam)⟦/2⟧ (0,43%)",
 "status": "DA_DICH",
 "kind": "param:infobox monster.drops",
 "n": 1,

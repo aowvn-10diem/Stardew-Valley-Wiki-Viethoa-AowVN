@@ -123,7 +123,7 @@
 },
 "aa1e1544c1": {
 "src": "Hey [Player]. We're just chewing the fat over here. I don't see these guys very often, even though we're neighbors!",
-"vi": "Chào [Tên người chơi]. Bọn cô đang tán gẫu ở đây thôi. Cô không thường xuyên gặp mấy người này, dù chúng ta là hàng xóm!",
+"vi": "Chào [Tên người chơi]. Bọn cô đang buôn chuyện thôi. Hàng xóm láng giềng mà mấy khi gặp được nhau đâu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -165,7 +165,7 @@
 },
 "aa28b020d1": {
 "src": "When you eat certain foods you'll perform better. Eating a 'Farmer's Lunch' will give you the nutrition you need to water and harvest crops better!",
-"vi": "Khi ăn một vài món ăn nhất định em sẽ hoạt động có hiệu quả hơn. Ăn một 'Bữa Trưa Của Nông Dân' sẽ cho em lượng dinh dưỡng cần thiết để tưới nước và thu hoạch nông sản hiệu quả hơn!",
+"vi": "Ăn đúng món thì em làm việc sẽ hiệu quả hơn. Một 'Bữa Trưa Của Nông Dân' sẽ cho em đủ chất để tưới cây và thu hoạch tốt hơn!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -175,7 +175,7 @@
 },
 "aa2b40c7ec": {
 "src": "The Prismatic Butterfly cannot spawn after 3pm (or 5pm in Winter)⟦1/⟧. This means that if it has reached 5pm, the player has not found the butterfly yet, and they are not on the map where the butterfly is, they will be unable to find it. The Prismatic Butterfly disappears at the end of the day if it is not found.",
-"vi": "Bướm Tán Sắc không thể xuất hiện sau 3 giờ chiều (hoặc 5 giờ chiều vào Mùa Đông)⟦1/⟧. Điều này có nghĩa là nếu đã tới 5 giờ chiều, anh/chị vẫn chưa tìm thấy bướm và không đang ở trên bản đồ có con bướm đó, anh/chị sẽ không thể tìm thấy nó nữa. Bướm Tán Sắc sẽ biến mất vào cuối ngày nếu không được tìm thấy.",
+"vi": "Bướm Ngũ Sắc không thể xuất hiện sau 3 giờ chiều (hoặc 5 giờ chiều vào Mùa Đông)⟦1/⟧. Điều này có nghĩa là nếu đã tới 5 giờ chiều, anh/chị vẫn chưa tìm thấy bướm và không đang ở trên bản đồ có con bướm đó, anh/chị sẽ không thể tìm thấy nó nữa. Bướm Ngũ Sắc sẽ biến mất vào cuối ngày nếu không được tìm thấy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -467,7 +467,7 @@
 },
 "aa4e1cf379": {
 "src": "We wouldn't be able to survive without nature. It's good to remember that.",
-"vi": "Chúng ta sẽ không thể tồn tại nếu thiếu thiên nhiên. Hãy ghi nhớ điều đó.",
+"vi": "Không có thiên nhiên thì chúng ta chẳng sống nổi đâu. Lúc nào cũng nên nhớ như vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -528,7 +528,7 @@
 },
 "aa5ad71e8b": {
 "src": "I was reading the newspaper this morning but then I got depressed. It's a rotten world, kid. Keep your head screwed on right and you'll make it through in one piece... That's what my Pappy always used to say. Heh heh heh.",
-"vi": "Sáng nay cô đang ngồi đọc báo thì chợt thấy chán nản quá. Đây là một thế giới sa đọa, nhóc ạ. Hãy cố giữ cái đầu lạnh rồi cháu sẽ toàn mạng vượt qua được thôi... Đó là điều ông già cô vẫn hay nói. Hờ hờ hờ.",
+"vi": "Sáng nay cô đang ngồi đọc báo thì chợt thấy chán nản quá. Đời này mục nát lắm rồi, nhóc ạ. Cứ giữ cái đầu cho tỉnh rồi cháu sẽ toàn mạng vượt qua được thôi... Đó là điều ông già cô vẫn hay nói. Hờ hờ hờ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 2,
@@ -671,7 +671,7 @@
 },
 "aa7911c3e9": {
 "src": "I think there might be a new species of fungus growing behind my mini-fridge. Ah well, 'tis the season, right?",
-"vi": "Em/Anh nghĩ rằng có thể có một loại nấm mới đang mọc đằng sau tủ lạnh mini của em/anh. À, đây là mùa đó mà nhỉ?",
+"vi": "Hình như sau cái tủ lạnh mini của em/anh đang mọc một loài nấm mới. Thôi kệ, đúng mùa mà, nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -804,7 +804,7 @@
 },
 "aa8d5ed88d": {
 "src": "We're so physically different that it's a challenge to live together, isn't it?",
-"vi": "Hai ta khác biệt về thể chất thế này, ở chung một nhà quả là thử thách, phải không?",
+"vi": "Cơ thể hai ta khác nhau quá, ở chung một nhà đúng là thử thách nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -834,7 +834,7 @@
 },
 "aa9a85dca6": {
 "src": "I've never felt such an overwhelming pride in our community. You've done Pelican Town a great service, [Player].",
-"vi": "Ta chưa bao giờ cảm thấy sự tự hào lớn lao như thế trong cộng đồng chúng ta. Cháu đã làm một việc tuyệt vời cho Thị Trấn Pelican, [Tên người chơi].",
+"vi": "Ta chưa bao giờ thấy tự hào về bà con mình đến thế. Cháu đã làm một việc lớn cho Thị Trấn Pelican, [Tên người chơi].",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1067,7 +1067,7 @@
 },
 "aab6fe3e6e": {
 "src": "I feel a sensation in my body... is this... 'platonic love'? ... Oh, wait... I'm just shedding my skin.",
-"vi": "Tôi thấy có cảm giác gì đó trong người... đây là... 'tình cảm thuần bạn bè' sao? ... Ồ, khoan... Tôi chỉ đang lột da thôi.",
+"vi": "Tôi thấy có cảm giác gì đó trong người... đây là... 'tình bạn trong sáng' sao? ... Ồ, khoan... Tôi chỉ đang lột da thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1169,7 +1169,7 @@
 },
 "aac98d7ff0": {
 "src": "This is so mysterious... I love it!",
-"vi": "Thứ này thật bí ẩn... Em thích nó!",
+"vi": "Bí ẩn quá đi mất... Em mê rồi đấy!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1229,7 +1229,7 @@
 },
 "aad03ee865": {
 "src": "You've plucked Pelican Town's finest flower... Now, you must care for it with all your heart.",
-"vi": "Em đã hái được đóa hoa rực rỡ nhất Thị Trấn Pelican rồi đấy... Giờ thì hãy nâng niu đóa hoa ấy bằng cả trái tim em nhé.",
+"vi": "Anh/Em đã hái được đóa hoa rực rỡ nhất Thị Trấn Pelican rồi đấy... Giờ thì hãy nâng niu đóa hoa ấy bằng cả trái tim mình nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1259,7 +1259,7 @@
 },
 "aad709b053": {
 "src": "Pink Cake is not used in any recipes.",
-"vi": "Bánh Hồng không được dùng trong bất kỳ công thức nào.",
+"vi": "Bánh Kem Hồng không được dùng trong bất kỳ công thức nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1269,7 +1269,7 @@
 },
 "aad70c6a25": {
 "src": "A black vest studded with metal spikes.",
-"vi": "Một chiếc áo ghi lê đen đính những chiếc đinh kim loại.",
+"vi": "Chiếc áo ghi lê đen tán đầy đinh kim loại.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1299,7 +1299,7 @@
 },
 "aadccf4457": {
 "src": "Let's see... perhaps the nitrogen fixation level is affected by nematode secretions... Oh! Sorry. I was pondering some data and I didn't notice you there. Do you need anything?",
-"vi": "Xem nào... có lẽ mức ni-tơ cố định bị ảnh hưởng bởi tuyến bài tiết của giun tròn... Ồ! Xin lỗi. Chú đang xem xét ít dữ liệu nên không để ý cháu tới. Cháu cần gì không?",
+"vi": "Xem nào... có lẽ mức cố định ni-tơ chịu ảnh hưởng từ chất tiết của giun tròn... Ồ! Xin lỗi. Chú đang xem xét ít dữ liệu nên không để ý cháu tới. Cháu cần gì không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1359,7 +1359,7 @@
 },
 "aae4221fd5": {
 "src": "I got all this stuff from the surface. I just take it from your people during the night. Hmm? What is this concept you call \"private property\"?",
-"vi": "Tôi lấy tất cả những thứ này từ trên mặt đất. Tôi cứ lấy chúng từ con người vào ban đêm thôi. Hừm? Cái cậu/cô gọi là \"tài sản riêng\" có nghĩa gì thế?",
+"vi": "Tôi lấy tất cả những thứ này từ trên mặt đất. Tôi cứ lấy chúng từ con người vào ban đêm thôi. Có lần đụng mặt AowVN, hai bên cùng giả vờ không thấy nhau. Hừm? Cái cậu/cô gọi là \"tài sản riêng\" có nghĩa gì thế?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1399,7 +1399,7 @@
 },
 "aaec0466d2": {
 "src": "On rainy mornings, Penny may offer you ⟦1⟧Large Milk⟦/1⟧, ⟦2⟧Egg⟦/2⟧, ⟦3⟧Mixed Seeds⟦/3⟧, or a ⟦4⟧Geode⟦/4⟧.  On mornings when Penny stays inside all day, she may offer you ⟦5⟧Omelet⟦/5⟧, ⟦6⟧Hashbrowns⟦/6⟧, or ⟦7⟧Pancakes⟦/7⟧ for breakfast. On rainy nights she may offer you dinner:  ⟦8⟧Salmon Dinner⟦/8⟧, ⟦9⟧Crispy Bass⟦/9⟧, ⟦10⟧Fried Eel⟦/10⟧, ⟦11⟧Carp Surprise⟦/11⟧, or ⟦12⟧Vegetable Medley⟦/12⟧.",
-"vi": "Vào những buổi sáng mưa, Penny có thể tặng anh/chị ⟦1⟧Sữa Lớn⟦/1⟧, ⟦2⟧Trứng⟦/2⟧, ⟦3⟧Hạt Giống Tổng Hợp⟦/3⟧ hoặc một ⟦4⟧Hốc Tinh⟦/4⟧. Vào những buổi sáng Penny ở trong nhà cả ngày, cô có thể làm ⟦5⟧Trứng Ốp-lết⟦/5⟧, ⟦6⟧Khoai Tây Chiên⟦/6⟧ hoặc ⟦7⟧Bánh Kếp⟦/7⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối gồm: ⟦8⟧Bữa Tối Cá Hồi⟦/8⟧, ⟦9⟧Cá Vược Chiên Giòn⟦/9⟧, ⟦10⟧Lươn Chiên Giòn⟦/10⟧, ⟦11⟧Cá Chép Bất Ngờ⟦/11⟧ hoặc ⟦12⟧Rau Hầm⟦/12⟧.",
+"vi": "Vào những buổi sáng mưa, Penny có thể tặng anh/chị ⟦1⟧Sữa Lớn⟦/1⟧, ⟦2⟧Trứng⟦/2⟧, ⟦3⟧Hạt Giống Tổng Hợp⟦/3⟧ hoặc một ⟦4⟧Hốc Tinh⟦/4⟧. Vào những buổi sáng Penny ở trong nhà cả ngày, cô có thể làm ⟦5⟧Trứng Ốp-lết⟦/5⟧, ⟦6⟧Khoai Tây Bào Chiên⟦/6⟧ hoặc ⟦7⟧Bánh Kếp⟦/7⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối gồm: ⟦8⟧Bữa Tối Cá Hồi⟦/8⟧, ⟦9⟧Cá Vược Chiên Giòn⟦/9⟧, ⟦10⟧Lươn Chiên Giòn⟦/10⟧, ⟦11⟧Cá Chép Bất Ngờ⟦/11⟧ hoặc ⟦12⟧Rau Hầm⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1459,7 +1459,7 @@
 },
 "aaf307470c": {
 "src": "This is so much nicer than being cooped up in the clinic all day. I love watching you on the farm... hehe",
-"vi": "Nơi này tốt hơn việc chôn chân trong trạm xá rất nhiều. Em/Anh thích việc được ngắm anh/em quanh trang trại cả ngày... hehe",
+"vi": "Ngoài này thích hơn chôn chân trong trạm xá cả ngày nhiều. Em/Anh thích ngắm anh/em làm việc quanh nông trại lắm... hehe",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

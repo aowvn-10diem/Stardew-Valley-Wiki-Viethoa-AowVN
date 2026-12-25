@@ -42,7 +42,7 @@
 },
 "210d00bcf7": {
 "src": "It's hard to see the dirt stains on this one.",
-"vi": "Khó mà nhìn thấy vết bẩn trên chiếc yếm này.",
+"vi": "Yếm này có lấm đất cũng khó mà thấy.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -417,7 +417,7 @@
 },
 "2163397e26": {
 "src": "1 River Road",
-"vi": "Số 1 Đường Bờ sông",
+"vi": "Số 1 Đường Bờ Sông",
 "status": "DA_DICH",
 "kind": "param:infobox location.address",
 "n": 2,
@@ -458,7 +458,7 @@
 },
 "2168a9022b": {
 "src": "Good morning, dear. Another day of farm chores, huh? I'll be thinking of you.",
-"vi": "Chào buổi sáng, anh yêu/. Lại một ngày làm việc dồng áng nữa nhỉ? Em sẽ nghĩ về anh/chị nhiều.",
+"vi": "Chào buổi sáng, anh yêu/, chị yêu. Lại một ngày làm việc đồng áng nữa nhỉ? Em sẽ nhớ anh/chị lắm đấy.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -510,7 +510,7 @@
 },
 "216e4e8ccb": {
 "src": "Although the center crop can't be from ⟦1⟧Wild Seeds⟦/1⟧, one of the surrounding crops can be; in that case, they will reach the \"fully grown\" stage but not be replaced by a forageable. Harvesting them in this state gives a ⟦2⟧Wild Horseradish⟦/2⟧, ⟦3⟧Spice Berry⟦/3⟧, ⟦4⟧Common Mushroom⟦/4⟧, or ⟦5⟧Winter Root⟦/5⟧ corresponding to the season. If they are left overnight, they will be replaced by random forageables from the season.",
-"vi": "Mặc dù cây trung tâm không thể là cây từ ⟦1⟧Hạt Giống Hoang Dã⟦/1⟧, nhưng các cây xung quanh thì có thể; trong trường hợp đó, chúng sẽ đạt giai đoạn \"trưởng thành hoàn toàn\" nhưng không bị thay thế bằng vật phẩm hái lượm. Thu hoạch chúng ở trạng thái này sẽ cho ra ⟦2⟧Cải Ngựa Dại⟦/2⟧, ⟦3⟧Hương Liệu⟦/3⟧, ⟦4⟧Nấm Thường⟦/4⟧ hoặc ⟦5⟧Rễ Cây Mùa Đông⟦/5⟧ tương ứng với mùa hiện tại. Nếu để qua đêm, chúng sẽ biến thành các vật phẩm hái lượm ngẫu nhiên của mùa đó.",
+"vi": "Mặc dù cây trung tâm không thể là cây từ ⟦1⟧Hạt Giống Hoang Dã⟦/1⟧, nhưng các cây xung quanh thì có thể; trong trường hợp đó, chúng sẽ đạt giai đoạn \"trưởng thành hoàn toàn\" nhưng không bị thay thế bằng vật phẩm hái lượm. Thu hoạch chúng ở trạng thái này sẽ cho ra ⟦2⟧Cải Ngựa Dại⟦/2⟧, ⟦3⟧Quả Gia Vị⟦/3⟧, ⟦4⟧Nấm Thường⟦/4⟧ hoặc ⟦5⟧Rễ Cây Mùa Đông⟦/5⟧ tương ứng với mùa hiện tại. Nếu để qua đêm, chúng sẽ biến thành các vật phẩm hái lượm ngẫu nhiên của mùa đó.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -530,7 +530,7 @@
 },
 "2170345e4b": {
 "src": "The temperature only starts to get comfortable at night. It always seems to stay a little cooler by the lake.",
-"vi": "Nhiệt độ chỉ bắt đầu trở nên thoải mái hơn vào buổi tối. Dường như ở cạnh hồ luôn mát hơn một chút.",
+"vi": "Phải tới tối trời mới bắt đầu dễ chịu. Ở cạnh hồ hình như lúc nào cũng mát hơn một chút.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -736,7 +736,7 @@
 },
 "219b1544be": {
 "src": "Thank you! I'm almost finished with a book right now, but I'll read this one next!",
-"vi": "Cảm ơn bạn! Mình sắp đọc xong cuốn đang dở rồi, đọc xong sẽ đọc ngay cuốn này!",
+"vi": "Cảm ơn bạn! Mình sắp đọc xong cuốn đang dở rồi, tới lượt cuốn này ngay đây!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -806,7 +806,7 @@
 },
 "21a2c1380e": {
 "src": "Make sure you don't get a heat stroke, my love. Drink plenty of water and don't overwork yourself.",
-"vi": "Anh/Chị nhớ đừng để bị say nắng nhé. Uống nhiều nước vào và đừng làm việc quá sức.",
+"vi": "Anh yêu/Chị yêu, nhớ đừng để bị say nắng nhé. Uống nhiều nước vào và đừng làm việc quá sức.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -970,7 +970,7 @@
 },
 "21ca0168b7": {
 "src": "I've sampled many teas in my life, but none are quite so rare and special as this. Thanks!",
-"vi": "Trong đời ta đã thử qua rất nhiều loại trà, nhưng không loại nào hiếm có và đặc biệt như thế này. Cảm ơn cháu!",
+"vi": "Cả đời ta uống đủ thứ trà rồi, mà chưa thấy loại nào quý hiếm, đặc biệt như thứ này. Cảm ơn cháu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1132,7 +1132,7 @@
 },
 "21e4f6698c": {
 "src": "Hey, look at those puffy clouds in the sky, honey! I'm going to watch those for a while, if you don't mind.",
-"vi": "Nhìn những đám mây căng phồng trên bầu trời đi, anh yêu/em yêu! Em/Anh đã nhìn nó được một lúc rồi, thật yên bình.",
+"vi": "Nhìn mấy đám mây bồng bềnh trên trời kìa, anh yêu/em yêu! Em/Anh ngồi ngắm một lúc nhé, anh/em không phiền chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

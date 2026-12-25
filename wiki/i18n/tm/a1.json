@@ -120,7 +120,7 @@
 },
 "a10fd1e5b0": {
 "src": "Blessing Of Waters",
-"vi": "Phước Lành Của Nước",
+"vi": "Phúc Lành Của Nước",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -140,7 +140,7 @@
 },
 "a112ba0628": {
 "src": "Mom and Dad are doing just fine. Their routine is still the same, even with me gone. How was your day?",
-"vi": "Bố mẹ em vẫn ổn. Thói quen của họ vẫn vậy, kể cả khi em đi. Ngày hôm nay của anh/chị thế nào?",
+"vi": "Bố mẹ em vẫn khỏe. Không có em ở nhà mà nếp sinh hoạt của hai người vẫn y như cũ. Hôm nay của anh/chị thế nào?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -160,7 +160,7 @@
 },
 "a115490caf": {
 "src": "I couldn't sleep last night so I went for a night ride on the motorcycle. I need to stay independent, even though we're married. That's just how I am. I still love you, though.",
-"vi": "Tối qua em/anh không ngủ được nên em/anh dùng xe máy đi loanh quanh cả đêm. Em/Anh cần phải tự lập, mặc dù chúng ta đã kết hôn. Đó mới chính là em/anh. Tuy vậy em/anh vẫn rất yêu anh/em.",
+"vi": "Tối qua không ngủ được nên em/anh lấy xe máy đi một vòng. Cưới nhau rồi, nhưng em/anh vẫn cần chút tự do cho riêng mình. Tính em/anh nó thế. Còn yêu anh/em thì vẫn yêu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -254,7 +254,7 @@
 },
 "a11e6e7183": {
 "src": "Did you see the moon tonight? It always looks spectacular on the horizon.",
-"vi": "Anh/Chị có nhìn thấy mặt trăng tối nay không? Nó luôn luôn trông thật đẹp, nơi cuối chân trời.",
+"vi": "Tối nay anh/chị có thấy mặt trăng không? Trăng lơ lửng nơi chân trời lúc nào cũng đẹp mê hồn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -528,7 +528,7 @@
 },
 "a14825ae06": {
 "src": "⟦1/⟧ Prismatic Genie Pants",
-"vi": "⟦1/⟧ Quần Thần Đèn Tán Sắc",
+"vi": "⟦1/⟧ Quần Thần Đèn Ngũ Sắc",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1021,7 +1021,7 @@
 },
 "a1984d497d": {
 "src": "Hmmm... what am I going to make for dinner tonight? Maybe I'll just get take-out from the Saloon.",
-"vi": "Hừm... mình nấu gì cho bữa tối đây? Có khi cứ mua luôn đồ ăn sẵn từ Quán rượu vậy.",
+"vi": "Hừm... tối nay mình nấu gì đây? Hay là ra Quán Rượu mua đồ ăn về cho xong.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1205,7 +1205,7 @@
 },
 "a1c3d4729d": {
 "src": "Strange Capsule",
-"vi": "Ống Nghiệm Kỳ Lạ",
+"vi": "Khoang Kính Kỳ Lạ",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -1215,7 +1215,7 @@
 },
 "a1c5fd9284": {
 "src": "Dinner's been a lot quieter since Abigail moved out... No, not because she used to chew with her mouth open!",
-"vi": "Bữa tối đã yên tĩnh hơn nhiều từ ngày Abigail chuyển đi... Không, không phải vì nó thường nhai thức ăn nhồm nhoàm đâu!",
+"vi": "Bữa tối yên tĩnh hẳn từ ngày Abigail chuyển đi... Không, không phải vì hồi ở nhà nó nhai nhồm nhoàm đâu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1298,7 +1298,7 @@
 },
 "a1cfb0bef2": {
 "src": "I've heard rumors of rare and powerful magic rings, forged long ago by forgotten civilizations. I'm not sure if it's true or just a fairy tale.",
-"vi": "Chị nghe đồn có những chiếc nhẫn phép mạnh mẽ và quý hiếm, được luyện ra từ xa xưa bởi những nền văn minh bị lãng quên. Chị cũng không chắc chuyện đó có thật hay là cổ tích nữa.",
+"vi": "Chị nghe đồn có những chiếc nhẫn phép mạnh mẽ và quý hiếm, do những nền văn minh bị lãng quên luyện ra từ xa xưa. Chị cũng không chắc chuyện đó có thật hay là cổ tích nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1328,7 +1328,7 @@
 },
 "a1d234de94": {
 "src": "...I found you unconscious in the mines. I almost mistook you for a piece of exotic wood! Be a little more careful next time, okay?",
-"vi": "...Cô tìm thấy cháu nằm bất tỉnh trong mỏ. Suýt nữa cô còn nhầm cháu là một khúc gỗ kỳ lạ nữa đấy! Lần sau nhớ cẩn thận hơn một chút, được chứ?",
+"vi": "...Cô tìm thấy cháu nằm bất tỉnh trong mỏ. Suýt nữa cô còn nhầm cháu là một khúc gỗ lạ đấy! Lần sau nhớ cẩn thận hơn một chút nhé?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -111,7 +111,7 @@
 },
 "411a916279": {
 "src": "What am I going to do today? Probably nothing.",
-"vi": "Hôm nay tớ sẽ làm gì nhỉ? Có lẽ là không gì cả.",
+"vi": "Hôm nay tớ sẽ làm gì nhỉ? Chắc là chẳng làm gì.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -251,7 +251,7 @@
 },
 "412fb5ed60": {
 "src": "Do you have any bee houses on your farm? If you place them near flowers you can get different types of honey.",
-"vi": "Cháu có tổ ong nào ở nông trại không? Nếu đặt chúng gần những cây hoa cháu có thể thu được những loại mật ong khác nhau đấy.",
+"vi": "Cháu có Nhà Ong nào ở nông trại không? Đặt gần những khóm hoa thì sẽ thu được nhiều loại mật ong khác nhau đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -797,7 +797,7 @@
 },
 "419860da0f": {
 "src": "Hi, [Player]. Are you enjoying the married life? I hope so!",
-"vi": "Chào [Tên người chơi]. Hai con hài lòng với cuộc sống hôn nhân chứ? Mẹ mong là vậy!",
+"vi": "Chào [Tên người chơi]. Cưới xong hai con sống với nhau vui chứ? Mẹ mong thế lắm!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1050,7 +1050,7 @@
 },
 "41cb14e9d4": {
 "src": "Each item requires ⟦1⟧Cloth⟦/1⟧ in the feed and one other item on the spool.  Prismatic clothing is ⟦2⟧random⟦/2⟧, so Cloth + Prismatic Shard can produce any of the 5 prismatic clothing items (including duplicates).",
-"vi": "Mỗi món đồ cần đặt ⟦1⟧Vải⟦/1⟧ vào khay nạp và một vật phẩm khác lên ống chỉ. Trang phục tán sắc ra ⟦2⟧ngẫu nhiên⟦/2⟧, nên Vải + Mảnh Tán Sắc có thể tạo bất kỳ món nào trong 5 trang phục tán sắc (kể cả trùng lặp).",
+"vi": "Mỗi món đồ cần đặt ⟦1⟧Vải⟦/1⟧ vào khay nạp và một vật phẩm khác lên ống chỉ. Trang phục ngũ sắc ra ⟦2⟧ngẫu nhiên⟦/2⟧, nên Vải + Mảnh Ngũ Sắc có thể tạo bất kỳ món nào trong 5 trang phục ngũ sắc (kể cả trùng lặp).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1080,7 +1080,7 @@
 },
 "41d6eeada7": {
 "src": "I think this boat's my favorite. It's so unique!",
-"vi": "Chị thích cái thuyền đó rồi đấy. Nó đúng là độc nhất vô nhị!",
+"vi": "Chị mê cái thuyền này nhất đấy. Đúng là độc nhất vô nhị!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1191,7 +1191,7 @@
 },
 "41e57fcd52": {
 "src": "I wonder what would happen to my arms and legs if I ate thirty eggs a day?",
-"vi": "Không biết chuyện gì sẽ xảy ra với tay chân của tớ nếu tớ ăn ba mươi quả trứng mỗi ngày nhỉ?",
+"vi": "Không biết nếu mỗi ngày em ăn ba mươi quả trứng thì tay chân em sẽ ra sao nhỉ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1241,7 +1241,7 @@
 },
 "41ead34ae1": {
 "src": "The Dwarf will start out speaking Dwarvish, which is unreadable by the player. To understand Dwarvish, the 4 ⟦1⟧Dwarvish scrolls⟦/1⟧ must be acquired from within the mines. After donating them to the ⟦2⟧museum⟦/2⟧, ⟦3⟧Gunther⟦/3⟧ will reward the player with the ⟦4⟧Dwarvish Translation Guide⟦/4⟧ to use which allows for understanding the Dwarf's speech. Purchases from the Dwarf's shop cannot be made and friendship cannot be affected with the Dwarf until Dwarvish is understood.",
-"vi": "Ban đầu Dwarf nói tiếng Người Lùn nên người chơi không thể đọc hiểu. Để hiểu tiếng Người Lùn, cần tìm đủ 4 ⟦1⟧Cuộn Thư Người Lùn⟦/1⟧ bên trong hầm mỏ. Sau khi quyên góp chúng cho ⟦2⟧Bảo tàng⟦/2⟧, ⟦3⟧Gunther⟦/3⟧ sẽ thưởng ⟦4⟧Hướng Dẫn Dịch Tiếng Người Lùn⟦/4⟧ giúp hiểu được lời nói của Dwarf. Không thể mua đồ tại cửa hàng của Dwarf và cũng không thể tăng tình bạn với Dwarf cho đến khi hiểu được tiếng Người Lùn.",
+"vi": "Ban đầu Người Lùn nói tiếng Người Lùn nên người chơi không thể đọc hiểu. Để hiểu tiếng Người Lùn, cần tìm đủ 4 ⟦1⟧Cuộn Thư Người Lùn⟦/1⟧ bên trong hầm mỏ. Sau khi quyên góp chúng cho ⟦2⟧Bảo tàng⟦/2⟧, ⟦3⟧Gunther⟦/3⟧ sẽ thưởng ⟦4⟧Hướng Dẫn Dịch Tiếng Người Lùn⟦/4⟧ giúp hiểu được lời nói của Người Lùn. Không thể mua đồ tại cửa hàng của Người Lùn và cũng không thể tăng tình bạn với Người Lùn cho đến khi hiểu được tiếng Người Lùn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1344,7 +1344,7 @@
 },
 "41f8d9d8da": {
 "src": "Are you entering the fishing contest this year, [Player]? My mom's pretty serious about winning.",
-"vi": "Anh/Chị có tham gia cuộc thi câu cá năm nay không, [Tên người chơi]? Mẹ em khá nghiêm túc trong việc giành chiến thắng đấy.",
+"vi": "Anh/Chị có tham gia cuộc thi câu cá năm nay không, [Tên người chơi]? Mẹ em quyết thắng bằng được đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -218,7 +218,7 @@
 },
 "0f2a9c91ab": {
 "src": "The ⟦1⟧Dark Cat Tree⟦/1⟧ is a piece of decorative ⟦2⟧furniture⟦/2⟧ that can be purchased from ⟦3⟧Marnie's Ranch⟦/3⟧ for ⟦4/⟧, when ⟦5⟧Marnie⟦/5⟧ is tending the shop, or any time if the player has acquired the ⟦6⟧Animal Catalogue⟦/6⟧. It occupies a 2x1 space.",
-"vi": "⟦1⟧Cây Mèo Tối Màu⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ trang trí có thể mua tại ⟦3⟧Trang Trại Của Marnie⟦/3⟧ với giá ⟦4/⟧ khi ⟦5⟧Marnie⟦/5⟧ đứng quầy, hoặc bất cứ lúc nào nếu đã sở hữu ⟦6⟧Sổ Danh Mục Vật Nuôi⟦/6⟧. Vật phẩm chiếm diện tích 2x1 ô.",
+"vi": "⟦1⟧Trụ Leo Cho Mèo Tối Màu⟦/1⟧ là một món đồ ⟦2⟧nội thất⟦/2⟧ trang trí có thể mua tại ⟦3⟧Trang Trại Của Marnie⟦/3⟧ với giá ⟦4/⟧ khi ⟦5⟧Marnie⟦/5⟧ đứng quầy, hoặc bất cứ lúc nào nếu đã sở hữu ⟦6⟧Sổ Danh Mục Vật Nuôi⟦/6⟧. Vật phẩm chiếm diện tích 2x1 ô.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -405,7 +405,7 @@
 },
 "0f46bb9ac2": {
 "src": "I just got off the phone with Jas and Marnie. They seem to be having a pretty good time without me.",
-"vi": "Em/Anh vừa nói điện thoại với Jas và cô Marnie. Dường như họ đều khá ổn khi không có em/anh.",
+"vi": "Em/Anh vừa gọi điện với Jas và cô Marnie. Không có em/anh mà hai cô cháu xem ra vẫn vui phết.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -709,7 +709,7 @@
 },
 "0f8551ce49": {
 "src": "The ⟦1⟧Stepping Stone Path⟦/1⟧ is a ⟦2⟧crafted item⟦/2⟧ used to create decorative paths. It can be displaced by lightning or destroyed by ⟦3⟧weeds⟦/3⟧.",
-"vi": "⟦1⟧Đường Đá Dậm Bước⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo⟦/2⟧ dùng để tạo đường đi trang trí. Lối đi có thể bị sét đánh bật lên hoặc bị ⟦3⟧cỏ dại⟦/3⟧ phá hủy.",
+"vi": "⟦1⟧Đường Đá Lát Bước⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo⟦/2⟧ dùng để tạo đường đi trang trí. Lối đi có thể bị sét đánh bật lên hoặc bị ⟦3⟧cỏ dại⟦/3⟧ phá hủy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -759,7 +759,7 @@
 },
 "0f8f89abb4": {
 "src": "No, not even 100,000 bars!",
-"vi": "Không, dù có là 100,000 thỏi đi nữa!",
+"vi": "Không, dù có là 100.000 thỏi đi nữa!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -859,7 +859,7 @@
 },
 "0f9f218f5d": {
 "src": "For some reason, the snowy weather gives me cravings for pink cake...",
-"vi": "Không hiểu sao, trời tuyết rơi khiến em thèm bánh hồng đến lạ...",
+"vi": "Không hiểu sao, trời tuyết rơi khiến em thèm bánh kem hồng đến lạ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1071,7 +1071,7 @@
 },
 "0fc04308aa": {
 "src": "Can you feel it? The forest is singing! The trees are dancing with joy!",
-"vi": "Em có cảm nhận được không? Khu rừng đang ngân vang! Cây cối đang nhảy múa trong niềm hân hoan!",
+"vi": "Em có cảm nhận được không? Khu rừng đang hát đấy! Cây cối vui sướng nhảy múa kìa!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1193,7 +1193,7 @@
 },
 "0fd7b23ce2": {
 "src": "Relax and read a magazine",
-"vi": "Thư giãn và đọc tạp chí",
+"vi": "Thư giãn, đọc tạp chí",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
