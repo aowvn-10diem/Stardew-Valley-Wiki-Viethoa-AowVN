@@ -109,7 +109,7 @@ THUAT_NGU = [
  ('Museum','Bảo tàng','Địa danh',''),
  ("Marnie's Ranch",'Trang trại của Marnie','Địa danh','Ngoại lệ: ranch ≠ farm, giữ "Trang trại"'),
  ('Junimo','Junimo','Khái niệm','Giữ nguyên'),
- ('Bundle','Gói (vật phẩm)','Khái niệm','Mọi tên gói có tiền tố "Gói" (Strings/BundleNames). Notion trang 5 còn ghi biến thể "Bó"'),
+ ('Bundle','Gói (vật phẩm)','Khái niệm','Tên gói trong Strings/BundleNames không kèm chữ "Gói", vì game tự ghép "Gói {0}" (sếp duyệt 25/12/2026). Notion trang 5 còn ghi biến thể "Bó"'),
  ('Stardrop','Stardrop','Khái niệm','Giữ nguyên'),
  ('Artifact','Cổ vật','Khái niệm',''),
  ('Geode','Hốc Tinh','Khái niệm','CHỐT 10/12/2026 (AowVN). Notion cũ: Địa tinh. Cả họ: Hốc Tinh Băng / Hốc Tinh Dung Nham / Hốc Tinh Vạn Năng / Đá Hốc Tinh / Máy Đập Hốc Tinh'),

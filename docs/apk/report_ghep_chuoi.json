@@ -1,0 +1,1587 @@
+{
+ "files": {
+  "Dialogue/Abigail": {
+   "apk_keys": 150,
+   "src_keys": 150,
+   "replaced": 149,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Alex": {
+   "apk_keys": 124,
+   "src_keys": 124,
+   "replaced": 124,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Caroline": {
+   "apk_keys": 52,
+   "src_keys": 52,
+   "replaced": 52,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Clint": {
+   "apk_keys": 45,
+   "src_keys": 45,
+   "replaced": 45,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Demetrius": {
+   "apk_keys": 60,
+   "src_keys": 60,
+   "replaced": 60,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Dwarf": {
+   "apk_keys": 23,
+   "src_keys": 23,
+   "replaced": 23,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Elliott": {
+   "apk_keys": 96,
+   "src_keys": 96,
+   "replaced": 96,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Emily": {
+   "apk_keys": 106,
+   "src_keys": 106,
+   "replaced": 105,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Evelyn": {
+   "apk_keys": 49,
+   "src_keys": 49,
+   "replaced": 49,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/George": {
+   "apk_keys": 33,
+   "src_keys": 33,
+   "replaced": 33,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Gil": {
+   "apk_keys": 2,
+   "src_keys": 2,
+   "replaced": 2,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Gus": {
+   "apk_keys": 38,
+   "src_keys": 38,
+   "replaced": 38,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Haley": {
+   "apk_keys": 129,
+   "src_keys": 129,
+   "replaced": 129,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Harvey": {
+   "apk_keys": 70,
+   "src_keys": 70,
+   "replaced": 70,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Jas": {
+   "apk_keys": 41,
+   "src_keys": 41,
+   "replaced": 40,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Jodi": {
+   "apk_keys": 53,
+   "src_keys": 53,
+   "replaced": 53,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Kent": {
+   "apk_keys": 34,
+   "src_keys": 34,
+   "replaced": 34,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Krobus": {
+   "apk_keys": 30,
+   "src_keys": 30,
+   "replaced": 28,
+   "unchanged_same_as_en": 2,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Leah": {
+   "apk_keys": 96,
+   "src_keys": 96,
+   "replaced": 96,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Leo": {
+   "apk_keys": 12,
+   "src_keys": 12,
+   "replaced": 12,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/LeoMainland": {
+   "apk_keys": 20,
+   "src_keys": 20,
+   "replaced": 20,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Lewis": {
+   "apk_keys": 71,
+   "src_keys": 71,
+   "replaced": 71,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Linus": {
+   "apk_keys": 53,
+   "src_keys": 53,
+   "replaced": 53,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Marnie": {
+   "apk_keys": 40,
+   "src_keys": 40,
+   "replaced": 40,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogue": {
+   "apk_keys": 211,
+   "src_keys": 211,
+   "replaced": 211,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueAbigail": {
+   "apk_keys": 72,
+   "src_keys": 72,
+   "replaced": 72,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueAlex": {
+   "apk_keys": 49,
+   "src_keys": 49,
+   "replaced": 49,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueElliott": {
+   "apk_keys": 54,
+   "src_keys": 54,
+   "replaced": 54,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueEmily": {
+   "apk_keys": 58,
+   "src_keys": 58,
+   "replaced": 58,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueHaley": {
+   "apk_keys": 44,
+   "src_keys": 44,
+   "replaced": 44,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueHarvey": {
+   "apk_keys": 52,
+   "src_keys": 52,
+   "replaced": 52,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueKrobus": {
+   "apk_keys": 89,
+   "src_keys": 89,
+   "replaced": 73,
+   "unchanged_same_as_en": 16,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueLeah": {
+   "apk_keys": 73,
+   "src_keys": 73,
+   "replaced": 73,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueMaru": {
+   "apk_keys": 57,
+   "src_keys": 57,
+   "replaced": 57,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialoguePenny": {
+   "apk_keys": 53,
+   "src_keys": 53,
+   "replaced": 53,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueSam": {
+   "apk_keys": 53,
+   "src_keys": 53,
+   "replaced": 53,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueSebastian": {
+   "apk_keys": 67,
+   "src_keys": 67,
+   "replaced": 67,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/MarriageDialogueShane": {
+   "apk_keys": 66,
+   "src_keys": 66,
+   "replaced": 66,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Maru": {
+   "apk_keys": 112,
+   "src_keys": 112,
+   "replaced": 111,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Mister Qi": {
+   "apk_keys": 15,
+   "src_keys": 15,
+   "replaced": 15,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Pam": {
+   "apk_keys": 71,
+   "src_keys": 71,
+   "replaced": 71,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Penny": {
+   "apk_keys": 105,
+   "src_keys": 105,
+   "replaced": 105,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Pierre": {
+   "apk_keys": 58,
+   "src_keys": 58,
+   "replaced": 58,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Robin": {
+   "apk_keys": 58,
+   "src_keys": 58,
+   "replaced": 58,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Sam": {
+   "apk_keys": 117,
+   "src_keys": 117,
+   "replaced": 116,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Sandy": {
+   "apk_keys": 21,
+   "src_keys": 21,
+   "replaced": 21,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Sebastian": {
+   "apk_keys": 125,
+   "src_keys": 125,
+   "replaced": 125,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Shane": {
+   "apk_keys": 71,
+   "src_keys": 71,
+   "replaced": 71,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Vincent": {
+   "apk_keys": 27,
+   "src_keys": 27,
+   "replaced": 27,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Willy": {
+   "apk_keys": 42,
+   "src_keys": 42,
+   "replaced": 42,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/Wizard": {
+   "apk_keys": 24,
+   "src_keys": 24,
+   "replaced": 24,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Dialogue/rainy": {
+   "apk_keys": 30,
+   "src_keys": 30,
+   "replaced": 30,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/1_6_Strings": {
+   "apk_keys": 592,
+   "src_keys": 592,
+   "replaced": 586,
+   "unchanged_same_as_en": 6,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/BigCraftables": {
+   "apk_keys": 313,
+   "src_keys": 313,
+   "replaced": 307,
+   "unchanged_same_as_en": 6,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Buildings": {
+   "apk_keys": 69,
+   "src_keys": 69,
+   "replaced": 69,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/BundleNames": {
+   "apk_keys": 19,
+   "src_keys": 19,
+   "replaced": 19,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Characters": {
+   "apk_keys": 171,
+   "src_keys": 171,
+   "replaced": 165,
+   "unchanged_same_as_en": 6,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/EnchantmentNames": {
+   "apk_keys": 18,
+   "src_keys": 18,
+   "replaced": 18,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Events": {
+   "apk_keys": 27,
+   "src_keys": 27,
+   "replaced": 27,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/FarmAnimals": {
+   "apk_keys": 30,
+   "src_keys": 30,
+   "replaced": 30,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Furniture": {
+   "apk_keys": 591,
+   "src_keys": 591,
+   "replaced": 588,
+   "unchanged_same_as_en": 3,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Lexicon": {
+   "apk_keys": 20,
+   "src_keys": 20,
+   "replaced": 20,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Locations": {
+   "apk_keys": 392,
+   "src_keys": 392,
+   "replaced": 381,
+   "unchanged_same_as_en": 11,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/MovieConcessions": {
+   "apk_keys": 48,
+   "src_keys": 48,
+   "replaced": 47,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/MovieReactions": {
+   "apk_keys": 269,
+   "src_keys": 269,
+   "replaced": 267,
+   "unchanged_same_as_en": 2,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Movies": {
+   "apk_keys": 87,
+   "src_keys": 87,
+   "replaced": 85,
+   "unchanged_same_as_en": 2,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/NPCNames": {
+   "apk_keys": 49,
+   "src_keys": 49,
+   "replaced": 9,
+   "unchanged_same_as_en": 40,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Notes": {
+   "apk_keys": 22,
+   "src_keys": 22,
+   "replaced": 22,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Objects": {
+   "apk_keys": 1532,
+   "src_keys": 1532,
+   "replaced": 1516,
+   "unchanged_same_as_en": 16,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Pants": {
+   "apk_keys": 38,
+   "src_keys": 38,
+   "replaced": 38,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Quests": {
+   "apk_keys": 2,
+   "src_keys": 2,
+   "replaced": 2,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Shirts": {
+   "apk_keys": 398,
+   "src_keys": 398,
+   "replaced": 398,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/SimpleNonVillagerDialogues": {
+   "apk_keys": 22,
+   "src_keys": 22,
+   "replaced": 22,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/SpecialOrderStrings": {
+   "apk_keys": 146,
+   "src_keys": 146,
+   "replaced": 146,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/SpeechBubbles": {
+   "apk_keys": 70,
+   "src_keys": 70,
+   "replaced": 70,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/StringsFromCSFiles": {
+   "apk_keys": 1673,
+   "src_keys": 1673,
+   "replaced": 1580,
+   "unchanged_same_as_en": 93,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/StringsFromMaps": {
+   "apk_keys": 367,
+   "src_keys": 367,
+   "replaced": 367,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Tools": {
+   "apk_keys": 54,
+   "src_keys": 54,
+   "replaced": 54,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/UI": {
+   "apk_keys": 889,
+   "src_keys": 887,
+   "replaced": 869,
+   "unchanged_same_as_en": 18,
+   "apk_only_keys_kept_en": [
+    "mobile_options_auto_attack",
+    "question_auto_attack"
+   ],
+   "src_only_keys_dropped": []
+  },
+  "Strings/Weapons": {
+   "apk_keys": 134,
+   "src_keys": 134,
+   "replaced": 133,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/WorldMap": {
+   "apk_keys": 14,
+   "src_keys": 14,
+   "replaced": 14,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/animationDescriptions": {
+   "apk_keys": 21,
+   "src_keys": 21,
+   "replaced": 21,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/credits": {
+   "apk_keys": 78,
+   "src_keys": 78,
+   "replaced": 35,
+   "unchanged_same_as_en": 43,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Abigail": {
+   "apk_keys": 10,
+   "src_keys": 10,
+   "replaced": 10,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Alex": {
+   "apk_keys": 6,
+   "src_keys": 6,
+   "replaced": 6,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Caroline": {
+   "apk_keys": 9,
+   "src_keys": 9,
+   "replaced": 9,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Clint": {
+   "apk_keys": 4,
+   "src_keys": 4,
+   "replaced": 4,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Demetrius": {
+   "apk_keys": 3,
+   "src_keys": 3,
+   "replaced": 3,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Elliott": {
+   "apk_keys": 4,
+   "src_keys": 4,
+   "replaced": 4,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Emily": {
+   "apk_keys": 16,
+   "src_keys": 16,
+   "replaced": 16,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Evelyn": {
+   "apk_keys": 6,
+   "src_keys": 6,
+   "replaced": 6,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/George": {
+   "apk_keys": 6,
+   "src_keys": 6,
+   "replaced": 6,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Gus": {
+   "apk_keys": 4,
+   "src_keys": 4,
+   "replaced": 4,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Haley": {
+   "apk_keys": 7,
+   "src_keys": 7,
+   "replaced": 7,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Harvey": {
+   "apk_keys": 7,
+   "src_keys": 7,
+   "replaced": 7,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Jas": {
+   "apk_keys": 6,
+   "src_keys": 6,
+   "replaced": 6,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Jodi": {
+   "apk_keys": 8,
+   "src_keys": 8,
+   "replaced": 8,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Leah": {
+   "apk_keys": 4,
+   "src_keys": 4,
+   "replaced": 4,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Leo": {
+   "apk_keys": 5,
+   "src_keys": 5,
+   "replaced": 5,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Lewis": {
+   "apk_keys": 8,
+   "src_keys": 8,
+   "replaced": 8,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Linus": {
+   "apk_keys": 2,
+   "src_keys": 2,
+   "replaced": 2,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Marnie": {
+   "apk_keys": 6,
+   "src_keys": 6,
+   "replaced": 6,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Maru": {
+   "apk_keys": 8,
+   "src_keys": 8,
+   "replaced": 8,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Pam": {
+   "apk_keys": 2,
+   "src_keys": 2,
+   "replaced": 2,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Penny": {
+   "apk_keys": 8,
+   "src_keys": 8,
+   "replaced": 8,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Pierre": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Robin": {
+   "apk_keys": 4,
+   "src_keys": 4,
+   "replaced": 4,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Sam": {
+   "apk_keys": 9,
+   "src_keys": 9,
+   "replaced": 9,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Sandy": {
+   "apk_keys": 6,
+   "src_keys": 6,
+   "replaced": 6,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Sebastian": {
+   "apk_keys": 9,
+   "src_keys": 9,
+   "replaced": 9,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Shane": {
+   "apk_keys": 9,
+   "src_keys": 9,
+   "replaced": 9,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Vincent": {
+   "apk_keys": 4,
+   "src_keys": 4,
+   "replaced": 4,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Strings/schedules/Willy": {
+   "apk_keys": 10,
+   "src_keys": 10,
+   "replaced": 10,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Achievements": {
+   "apk_keys": 39,
+   "src_keys": 39,
+   "replaced": 39,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/AquariumFish": {
+   "apk_keys": 72,
+   "src_keys": 72,
+   "replaced": 0,
+   "unchanged_same_as_en": 72,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Boots": {
+   "apk_keys": 18,
+   "src_keys": 18,
+   "replaced": 18,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Bundles": {
+   "apk_keys": 31,
+   "src_keys": 31,
+   "replaced": 27,
+   "unchanged_same_as_en": 4,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/ChairTiles": {
+   "apk_keys": 60,
+   "src_keys": 60,
+   "replaced": 0,
+   "unchanged_same_as_en": 60,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/CookingRecipes": {
+   "apk_keys": 81,
+   "src_keys": 81,
+   "replaced": 0,
+   "unchanged_same_as_en": 81,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/CraftingRecipes": {
+   "apk_keys": 150,
+   "src_keys": 150,
+   "replaced": 0,
+   "unchanged_same_as_en": 150,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/EngagementDialogue": {
+   "apk_keys": 26,
+   "src_keys": 26,
+   "replaced": 26,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/ExtraDialogue": {
+   "apk_keys": 147,
+   "src_keys": 147,
+   "replaced": 147,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Fish": {
+   "apk_keys": 74,
+   "src_keys": 74,
+   "replaced": 0,
+   "unchanged_same_as_en": 74,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Furniture": {
+   "apk_keys": 645,
+   "src_keys": 645,
+   "replaced": 0,
+   "unchanged_same_as_en": 645,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/HairData": {
+   "apk_keys": 23,
+   "src_keys": 23,
+   "replaced": 0,
+   "unchanged_same_as_en": 23,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Monsters": {
+   "apk_keys": 51,
+   "src_keys": 51,
+   "replaced": 49,
+   "unchanged_same_as_en": 2,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/NPCGiftTastes": {
+   "apk_keys": 39,
+   "src_keys": 39,
+   "replaced": 34,
+   "unchanged_same_as_en": 5,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/PaintData": {
+   "apk_keys": 12,
+   "src_keys": 12,
+   "replaced": 0,
+   "unchanged_same_as_en": 12,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Quests": {
+   "apk_keys": 66,
+   "src_keys": 66,
+   "replaced": 66,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/SecretNotes": {
+   "apk_keys": 38,
+   "src_keys": 38,
+   "replaced": 28,
+   "unchanged_same_as_en": 10,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/animationDescriptions": {
+   "apk_keys": 105,
+   "src_keys": 105,
+   "replaced": 0,
+   "unchanged_same_as_en": 105,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/hats": {
+   "apk_keys": 122,
+   "src_keys": 122,
+   "replaced": 121,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/mail": {
+   "apk_keys": 179,
+   "src_keys": 179,
+   "replaced": 179,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Festivals/FestivalDates": {
+   "apk_keys": 8,
+   "src_keys": 8,
+   "replaced": 8,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Festivals/fall16": {
+   "apk_keys": 94,
+   "src_keys": 94,
+   "replaced": 90,
+   "unchanged_same_as_en": 4,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Festivals/fall27": {
+   "apk_keys": 94,
+   "src_keys": 94,
+   "replaced": 89,
+   "unchanged_same_as_en": 5,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Festivals/spring13": {
+   "apk_keys": 82,
+   "src_keys": 82,
+   "replaced": 79,
+   "unchanged_same_as_en": 3,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Festivals/spring24": {
+   "apk_keys": 85,
+   "src_keys": 85,
+   "replaced": 82,
+   "unchanged_same_as_en": 3,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Festivals/summer11": {
+   "apk_keys": 105,
+   "src_keys": 105,
+   "replaced": 102,
+   "unchanged_same_as_en": 3,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Festivals/summer28": {
+   "apk_keys": 86,
+   "src_keys": 86,
+   "replaced": 83,
+   "unchanged_same_as_en": 3,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Festivals/winter25": {
+   "apk_keys": 93,
+   "src_keys": 93,
+   "replaced": 88,
+   "unchanged_same_as_en": 5,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Festivals/winter8": {
+   "apk_keys": 96,
+   "src_keys": 96,
+   "replaced": 93,
+   "unchanged_same_as_en": 3,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/AbandonedJojaMart": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/AnimalShop": {
+   "apk_keys": 4,
+   "src_keys": 4,
+   "replaced": 4,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/ArchaeologyHouse": {
+   "apk_keys": 4,
+   "src_keys": 4,
+   "replaced": 4,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Backwoods": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/BathHouse_Pool": {
+   "apk_keys": 2,
+   "src_keys": 2,
+   "replaced": 1,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Beach": {
+   "apk_keys": 12,
+   "src_keys": 12,
+   "replaced": 11,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/BoatTunnel": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/BusStop": {
+   "apk_keys": 4,
+   "src_keys": 4,
+   "replaced": 3,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/CommunityCenter": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/DesertFestival": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 0,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/ElliottHouse": {
+   "apk_keys": 5,
+   "src_keys": 5,
+   "replaced": 5,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Farm": {
+   "apk_keys": 27,
+   "src_keys": 27,
+   "replaced": 26,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/FarmHouse": {
+   "apk_keys": 14,
+   "src_keys": 14,
+   "replaced": 14,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/FishShop": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Forest": {
+   "apk_keys": 16,
+   "src_keys": 16,
+   "replaced": 16,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/HaleyHouse": {
+   "apk_keys": 11,
+   "src_keys": 11,
+   "replaced": 11,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/HarveyRoom": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Hospital": {
+   "apk_keys": 5,
+   "src_keys": 5,
+   "replaced": 5,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/IslandFarmHouse": {
+   "apk_keys": 0,
+   "src_keys": 0,
+   "replaced": 0,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/IslandHut": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/IslandNorth": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/IslandSouth": {
+   "apk_keys": 3,
+   "src_keys": 3,
+   "replaced": 2,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/IslandWest": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/JoshHouse": {
+   "apk_keys": 6,
+   "src_keys": 6,
+   "replaced": 6,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/LeahHouse": {
+   "apk_keys": 8,
+   "src_keys": 8,
+   "replaced": 7,
+   "unchanged_same_as_en": 1,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/ManorHouse": {
+   "apk_keys": 2,
+   "src_keys": 2,
+   "replaced": 2,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Mine": {
+   "apk_keys": 3,
+   "src_keys": 3,
+   "replaced": 3,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Mountain": {
+   "apk_keys": 13,
+   "src_keys": 13,
+   "replaced": 13,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/QiNutRoom": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Railroad": {
+   "apk_keys": 3,
+   "src_keys": 3,
+   "replaced": 3,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Saloon": {
+   "apk_keys": 12,
+   "src_keys": 12,
+   "replaced": 12,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/SamHouse": {
+   "apk_keys": 7,
+   "src_keys": 7,
+   "replaced": 7,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/SandyHouse": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/ScienceHouse": {
+   "apk_keys": 7,
+   "src_keys": 7,
+   "replaced": 7,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/SebastianRoom": {
+   "apk_keys": 24,
+   "src_keys": 24,
+   "replaced": 24,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/SeedShop": {
+   "apk_keys": 8,
+   "src_keys": 8,
+   "replaced": 8,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Sewer": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Sunroom": {
+   "apk_keys": 1,
+   "src_keys": 1,
+   "replaced": 1,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Temp": {
+   "apk_keys": 7,
+   "src_keys": 7,
+   "replaced": 7,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Tent": {
+   "apk_keys": 0,
+   "src_keys": 0,
+   "replaced": 0,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Town": {
+   "apk_keys": 28,
+   "src_keys": 28,
+   "replaced": 28,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Trailer": {
+   "apk_keys": 3,
+   "src_keys": 3,
+   "replaced": 3,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Trailer_Big": {
+   "apk_keys": 2,
+   "src_keys": 2,
+   "replaced": 2,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/WizardHouse": {
+   "apk_keys": 2,
+   "src_keys": 2,
+   "replaced": 2,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/Events/Woods": {
+   "apk_keys": 2,
+   "src_keys": 2,
+   "replaced": 2,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/TV/CookingChannel": {
+   "apk_keys": 32,
+   "src_keys": 32,
+   "replaced": 32,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  },
+  "Data/TV/TipChannel": {
+   "apk_keys": 64,
+   "src_keys": 64,
+   "replaced": 64,
+   "unchanged_same_as_en": 0,
+   "apk_only_keys_kept_en": [],
+   "src_only_keys_dropped": []
+  }
+ },
+ "skipped_complex": [
+  "Data/AdditionalFarms",
+  "Data/AdditionalLanguages",
+  "Data/AdditionalWallpaperFlooring",
+  "Data/AudioChanges",
+  "Data/BigCraftables",
+  "Data/Buffs",
+  "Data/Buildings",
+  "Data/Characters",
+  "Data/ConcessionTastes",
+  "Data/Concessions",
+  "Data/Crops",
+  "Data/FarmAnimals",
+  "Data/Fences",
+  "Data/FishPondData",
+  "Data/FloorsAndPaths",
+  "Data/FruitTrees",
+  "Data/GarbageCans",
+  "Data/GiantCrops",
+  "Data/HomeRenovations",
+  "Data/IncomingPhoneCalls",
+  "Data/JukeboxTracks",
+  "Data/LocationContexts",
+  "Data/Locations",
+  "Data/LostItemsShop",
+  "Data/Machines",
+  "Data/MakeoverOutfits",
+  "Data/Mannequins",
+  "Data/Minecarts",
+  "Data/MonsterSlayerQuests",
+  "Data/Movies",
+  "Data/MoviesReactions",
+  "Data/MuseumRewards",
+  "Data/Objects",
+  "Data/Pants",
+  "Data/PassiveFestivals",
+  "Data/Pets",
+  "Data/Powers",
+  "Data/RandomBundles",
+  "Data/Shirts",
+  "Data/Shops",
+  "Data/SpecialOrders",
+  "Data/TailoringRecipes",
+  "Data/Tools",
+  "Data/TriggerActions",
+  "Data/Trinkets",
+  "Data/Weapons",
+  "Data/Weddings",
+  "Data/WildTrees",
+  "Data/WorldMap"
+ ],
+ "missing_in_apk": [],
+ "totals": {
+  "apk_keys": 14722,
+  "src_keys": 14720,
+  "replaced": 13169,
+  "unchanged_same_as_en": 1551,
+  "apk_only": 2,
+  "src_only": 0,
+  "files": 189
+ },
+ "extra_files": [
+  "assets/Content/LooseSprites/font_bold.xnb",
+  "assets/Content/LooseSprites/font_colored.xnb",
+  "assets/Content/Fonts/SmallFont.xnb",
+  "assets/Content/Fonts/tinyFont.xnb",
+  "assets/Content/Fonts/SpriteFont1.xnb"
+ ]
+}
