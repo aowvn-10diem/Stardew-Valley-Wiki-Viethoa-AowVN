@@ -63,7 +63,7 @@ def pc(a):
     with zipfile.ZipFile(a.smapi) as z:
         dat = next(i for i in z.namelist() if i.endswith("internal/windows/install.dat"))
         with zipfile.ZipFile(io.BytesIO(z.read(dat))) as y:
-            if not any(i.endswith("AowVN.MenuMod.dll") for i in y.namelist()):
+            if not all(any(i.endswith("AowVN.%s.dll" % k) for i in y.namelist()) for k in MOD_KEM):
                 sys.exit("LỖI: gói SMAPI không kèm menu MOD.")
             y.extractall(a.ra)
     v = lambda *t: os.path.join(a.ra, *t)
@@ -98,7 +98,11 @@ NGUON = {  # mã nguồn gốc, ghim đúng commit; phần AowVN sửa nằm ở
     "smapi": ("https://github.com/NRTnarathip/SMAPI-Android-1.6", "19124944b09267edad2f2a636d586e67c2779ada"),
 }
 BAN_GAME = "1.6.15.3"
-TEP_MENU = ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt")  # như va_smapi.py
+MOD_KEM = {  # như va_smapi.py
+    "MenuMod": ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt"),
+    "TuongThich": ("AowVN.TuongThich.dll", "manifest.json"),
+}
+KHOI_BAO = rb'\1' + b"".join(b',\n        "AowVN.%s"' % k.encode() for k in MOD_KEM) + rb'\2'  # mod đi kèm thì khỏi báo thiếu khóa cập nhật
 MONO = "9.0.14"  # libmonosgen sửa sẵn của launcher chỉ khớp đúng bản này, lệch là app văng lúc mở
 
 
@@ -215,15 +219,25 @@ def android(a):
     chay(dotnet, "build", os.path.join(src, "SMAPI", "SMAPI.csproj"), *opt[2:], "-c", "Android", "-p:Platform=ARM64", "-p:BuildType=Release", env=env)
     bin_ = os.path.join(src, "SMAPI", "bin", "ARM64", "Android")
     ban, muc = dong_smapi(bin_, src)
-    shutil.rmtree(v("MenuMod"), ignore_errors=True)
-    shutil.copytree(os.path.join(HERE, "MenuMod"), v("MenuMod"), ignore=shutil.ignore_patterns("bin", "obj"))
-    chay(dotnet, "build", v("MenuMod"), *opt, "-p:MayAndroid=1", "-p:Game=" + dll, "-p:Smapi=" + bin_, "-p:Harmony=" + v("launcher", "SharedLibs"), "-o", v("MenuMod", "ra"), env=env)
+    mod_kem = {}
+    for ten, tep in MOD_KEM.items():
+        shutil.rmtree(v(ten), ignore_errors=True)
+        shutil.copytree(os.path.join(HERE, ten), v(ten), ignore=shutil.ignore_patterns("bin", "obj"))
+        chay(dotnet, "build", v(ten), *opt, "-p:MayAndroid=1", "-p:Game=" + dll, "-p:Smapi=" + bin_, "-p:Harmony=" + v("launcher", "SharedLibs"), "-o", v(ten, "ra"), env=env)
+        mod_kem.update({"AowVN.%s/%s" % (ten, t): doc_byte(v(ten, "ra", t)) for t in tep})
+    shutil.copytree(os.path.join(HERE, "VaSmapi"), v("VaSmapi"), dirs_exist_ok=True, ignore=shutil.ignore_patterns("bin", "obj"))
+    chay(dotnet, "build", v("VaSmapi"), "-c", "Release", "-v", "q", "-o", v("VaSmapi", "ra"), env=env)
+    lop = [k for k in muc if k.endswith("/StardewModdingAPI.dll")][0]
+    with open(v("smapi-goc.dll"), "wb") as f:
+        f.write(muc[lop])
+    print("   StardewModdingAPI.dll: " + chay(dotnet, v("VaSmapi", "ra", "VaSmapi.dll"), "--tuong-thich", v("smapi-goc.dll"), v("smapi-va.dll"), env=env).strip())
+    muc[lop] = doc_byte(v("smapi-va.dll"))
     cfg = [k for k in muc if k.endswith("smapi-internal/config.json")][0]
-    muc[cfg], so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', rb'\1,\n        "AowVN.MenuMod"\2', muc[cfg])  # khỏi báo thiếu khóa cập nhật
+    muc[cfg], so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', KHOI_BAO, muc[cfg])  # khỏi báo thiếu khóa cập nhật
     if so != 1:
         sys.exit("LỖI: config.json của SMAPI Android đã đổi cấu trúc.")
     zip_moi(v("smapi.zip"), muc)
-    zip_moi(v("mods.zip"), {"AowVN.MenuMod/" + t: doc_byte(v("MenuMod", "ra", t)) for t in TEP_MENU})
+    zip_moi(v("mods.zip"), mod_kem)
     zip_moi(v("game.zip"), {t: doc_byte(dll, t) for t in os.listdir(dll)})
 
     print("4/5 Dựng vỏ app (SMAPI %s)" % ban, flush=True)
@@ -258,11 +272,11 @@ def android(a):
     chay(dotnet, tach, v("ky.apk"), v("gop_vo"), env=env)
     shutil.copytree(v("gop_vo"), gop, dirs_exist_ok=True)
     shutil.rmtree(v("gop_vo"))
-    for t, d in list(muc.items()) + [(t, doc_byte(v("MenuMod", "ra", t))) for t in TEP_MENU]:
+    for t, d in list(muc.items()) + list(mod_kem.items()):
         if t.endswith(".dll"):
             with open(os.path.join(gop, os.path.basename(t)), "wb") as f:
                 f.write(d)
-    print("   kiểm: " + chay(dotnet, tach, "--kiem", gop, "SMAPIGameLoader.dll", "StardewModdingAPI.dll", "SMAPI.Toolkit.dll", "AowVN.MenuMod.dll", "SharpCompress.dll", "StardewValley.dll", "MonoGame.Framework.dll", "0Harmony.dll", env=env).strip())
+    print("   kiểm: " + chay(dotnet, tach, "--kiem", gop, "SMAPIGameLoader.dll", "StardewModdingAPI.dll", "SMAPI.Toolkit.dll", "AowVN.MenuMod.dll", "AowVN.TuongThich.dll", "SharpCompress.dll", "StardewValley.dll", "MonoGame.Framework.dll", "0Harmony.dll", env=env).strip())
     os.makedirs(os.path.dirname(ra), exist_ok=True)
     shutil.move(v("ky.apk"), ra)
     print("-> %s  %.0f MB  sha256 %s" % (ra, os.path.getsize(ra) / 1e6, hashlib.sha256(doc_byte(ra)).hexdigest()))
@@ -323,10 +337,13 @@ def ios(a):
             dat = next(i for i in z.namelist() if i.endswith("internal/windows/install.dat"))
             with zipfile.ZipFile(io.BytesIO(z.read(dat))) as y:
                 y.extractall(os.path.join(tam, "smapi"))
-        ma, ra = os.path.join(tam, "MenuMod"), os.path.join(tam, "menu")
-        shutil.copytree(os.path.join(HERE, "MenuMod"), ma, ignore=shutil.ignore_patterns("bin", "obj"))
-        chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:MayIos=1", "-p:Game=" + os.path.abspath(a.game), "-p:Smapi=" + os.path.join(tam, "smapi"),
-             "-o", ra, *(["-p:KhoaBan=" + os.path.abspath(a.khoa_ban)] if a.khoa_ban else []))
+        mod_kem = {}
+        for ten, tep in MOD_KEM.items():
+            ma, ra = os.path.join(tam, ten), os.path.join(tam, "ra-" + ten)
+            shutil.copytree(os.path.join(HERE, ten), ma, ignore=shutil.ignore_patterns("bin", "obj"))
+            chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:MayIos=1", "-p:Game=" + os.path.abspath(a.game), "-p:Smapi=" + os.path.join(tam, "smapi"),
+                 "-o", ra, *(["-p:KhoaBan=" + os.path.abspath(a.khoa_ban)] if a.khoa_ban else []))
+            mod_kem.update({"AowVN.%s/%s" % (ten, t): doc_byte(ra, t) for t in tep})
         content = os.path.join(tam, "Content")
         shutil.copytree(os.path.join(a.game, "Content"), content)
         print("Đã tính lại %d mục trong ContentHashes.json" % tinh_lai_hash(content))
@@ -346,7 +363,7 @@ def ios(a):
                     p.update(CFBundleIdentifier=GOI_IOS, CFBundleDisplayName="Stardew Valley", CFBundleName="Stardew Valley")
                     d = plistlib.dumps(p, fmt=plistlib.FMT_BINARY)
                 elif i.filename.endswith("BundledSMAPI/smapi-internal/config.json"):
-                    d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', rb'\1,\n        "AowVN.MenuMod"\2', d)
+                    d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', KHOI_BAO, d)
                     if so != 1:
                         sys.exit("LỖI: config.json của SMAPI iOS đã đổi cấu trúc.")
                 n = zipfile.ZipInfo(i.filename, i.date_time)
@@ -362,8 +379,8 @@ def ios(a):
                     p = os.path.join(goc, t)
                     them(o, app + "BundledGame/StardewValley/Content/" + os.path.relpath(p, content).replace(os.sep, "/"), doc_byte(p))
                     so += 1
-            for t in TEP_MENU:
-                them(o, app + "BundledGame/Mods/AowVN.MenuMod/" + t, doc_byte(ra, t))
+            for t, d in mod_kem.items():
+                them(o, app + "BundledGame/Mods/" + t, d)
     print("Kèm %d tệp dữ liệu và %s" % (so, ", ".join(dll)))
     print("-> %s  %.0f MB  sha256 %s" % (a.ra, os.path.getsize(a.ra) / 1e6, hashlib.sha256(doc_byte(a.ra)).hexdigest()))
 

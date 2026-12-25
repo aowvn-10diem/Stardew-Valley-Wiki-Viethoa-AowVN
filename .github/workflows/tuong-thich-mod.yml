@@ -1,0 +1,31 @@
+# Kiểm phần tính toán của mod Tương thích và mã vá SMAPI. Không cần tệp game.
+name: Kiem tuong thich mod
+on:
+  pull_request:
+    paths: ["tools/smapi/TuongThich/**", "tools/smapi/KiemTuongThich/**", "tools/smapi/VaSmapi/**", ".github/workflows/tuong-thich-mod.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kiem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Kiem phan so sanh
+        run: dotnet run --project tools/smapi/KiemTuongThich
+      - name: Va thu DLL SMAPI chinh thuc
+        run: |
+          python3 - <<'PY'
+          import hashlib, io, json, urllib.request, zipfile
+          m = json.load(open("tools/smapi/nguon.json", encoding="utf-8"))["pc"]
+          b = urllib.request.urlopen(m["url"], timeout=120).read()
+          assert hashlib.sha256(b).hexdigest() == m["sha256"], "SMAPI tải về sai mã"
+          z = zipfile.ZipFile(io.BytesIO(b))
+          y = zipfile.ZipFile(io.BytesIO(z.read(next(i for i in z.namelist() if i.endswith("internal/windows/install.dat")))))
+          open("/tmp/vao.dll", "wb").write(y.read("StardewModdingAPI.dll"))
+          PY
+          dotnet run --project tools/smapi/VaSmapi -- --tuong-thich /tmp/vao.dll /tmp/ra.dll

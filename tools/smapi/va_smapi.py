@@ -84,29 +84,34 @@ def ten_muc(z):
     return {i.replace("\\", "/"): i for i in z.namelist()}
 
 
-TEP_MENU = ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt")
+MOD_KEM = {  # mod AowVN đi kèm SMAPI: thư mục mã nguồn = tên sau "AowVN."
+    "MenuMod": ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt"),
+    "TuongThich": ("AowVN.TuongThich.dll", "manifest.json"),
+}
 
 
 class May:
     def __init__(self, tam):
         self.tam = tam
         self.dll, self.va = dung_cong_cu(tam)
-        self.menu = None  # tệp của menu MOD, chỉ có ở gói PC
+        self.menu = None  # tệp của các mod đi kèm, chỉ có ở gói PC
         self.i18n = open(os.path.join(CHU, "vi.json"), "rb").read()
 
     def dung_menu(self, vao, game, khoa=None):
-        """Dựng menu MOD dựa trên DLL game và DLL SMAPI trong chính bộ cài."""
+        """Dựng các mod đi kèm dựa trên DLL game và DLL SMAPI trong chính bộ cài."""
         if not os.path.exists(os.path.join(game, "Stardew Valley.dll")):
             sys.exit("LỖI: không thấy Stardew Valley.dll ở %s. Chỉ đường bằng --game, hoặc bỏ menu bằng --khong-menu." % game)
-        sm, ma = os.path.join(self.tam, "smapi"), os.path.join(self.tam, "MenuMod")
+        sm = os.path.join(self.tam, "smapi")
         with zipfile.ZipFile(vao) as z:
             dat = next(i for i in z.namelist() if i.endswith("internal/windows/install.dat"))
             with zipfile.ZipFile(io.BytesIO(z.read(dat))) as y:
                 y.extractall(sm)
-        shutil.copytree(os.path.join(HERE, "MenuMod"), ma, ignore=shutil.ignore_patterns("bin", "obj"))
-        ra = os.path.join(self.tam, "menu")
-        chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:Game=" + game, "-p:Smapi=" + sm, "-o", ra, *(["-p:KhoaBan=" + os.path.abspath(khoa)] if khoa else []))
-        self.menu = {t: open(os.path.join(ra, t), "rb").read() for t in TEP_MENU}
+        self.menu = {}
+        for ten, tep in MOD_KEM.items():
+            ma, ra = os.path.join(self.tam, ten), os.path.join(self.tam, "ra-" + ten)
+            shutil.copytree(os.path.join(HERE, ten), ma, ignore=shutil.ignore_patterns("bin", "obj"))
+            chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:Game=" + game, "-p:Smapi=" + sm, "-o", ra, *(["-p:KhoaBan=" + os.path.abspath(khoa)] if khoa else []))
+            self.menu.update({"AowVN.%s/%s" % (ten, t): open(os.path.join(ra, t), "rb").read() for t in tep})
 
     def noi(self, data):
         a, b = os.path.join(self.tam, "vao.dll"), os.path.join(self.tam, "ra.dll")
@@ -140,8 +145,8 @@ class May:
                     dem["i18n"] += 1
                     goc_internal.add(ten[:-len("i18n/default.json")])
                 elif self.menu and ten.endswith("smapi-internal/config.json"):
-                    # menu MOD đi kèm SMAPI, không cần báo thiếu khóa cập nhật
-                    d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', rb'\1,\n        "AowVN.MenuMod"\2', d)
+                    # mod đi kèm SMAPI, không cần báo thiếu khóa cập nhật
+                    d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', rb'\1' + b"".join(b',\n        "AowVN.%s"' % k.encode() for k in MOD_KEM) + rb'\2', d)
                     if so != 1:
                         sys.exit("LỖI: config.json của SMAPI đã đổi cấu trúc.")
                 elif them and goc in them:
@@ -152,7 +157,7 @@ class May:
                 if console:
                     muc.append((g + DLL_DICH, open(self.dll, "rb").read()))
                 for t, p in (self.menu or {}).items():
-                    muc.append((g[:-len("smapi-internal/")] + "Mods/AowVN.MenuMod/" + t, p))
+                    muc.append((g[:-len("smapi-internal/")] + "Mods/" + t, p))
                 for ten, p in muc:
                     n = zipfile.ZipInfo(ten, (2026, 1, 1, 0, 0, 0))
                     n.external_attr, n.create_system, n.compress_type = 0o100644 << 16, 3, zipfile.ZIP_DEFLATED

@@ -1,4 +1,5 @@
 // VaSmapi <vào.dll> <ra.dll> <AowVN.SmapiViet.dll>   : nối bản dịch vào DLL SMAPI, in số chỗ đã nối
+// VaSmapi --tuong-thich <vào.dll> <ra.dll>             : chỉ nối phần đọc i18n/vi.json (SMAPI Android dựng từ mã nguồn, không qua bước nối console)
 // VaSmapi --chu <tệp.dll>...                          : in mọi chuỗi chữ trong DLL (JSON), để đối chiếu bản dịch với bản SMAPI mới
 // VaSmapi --thu <AowVN.SmapiViet.dll>                 : đọc JSON mảng câu tiếng Anh ở stdin, in JSON mảng câu đã dịch
 using System.Reflection;
@@ -49,6 +50,16 @@ if (args is ["--du", var dll, var thuMuc])
     foreach (string x in thieu)
         Console.WriteLine(x);
     return thieu.Count == 0 ? 0 : 5;
+}
+
+if (args is ["--tuong-thich", var vaoTt, var raTt])
+{
+    using var tt = ModuleDefMD.Load(File.ReadAllBytes(vaoTt));
+    if (!DocViJson(tt))
+        return 6;
+    tt.Write(raTt, new dnlib.DotNet.Writer.ModuleWriterOptions(tt));
+    Console.WriteLine("đã nối phần đọc i18n/vi.json");
+    return 0;
 }
 
 if (args.Length != 3)
@@ -105,7 +116,7 @@ if (mod.Find("StardewModdingAPI.Framework.Monitor", false) is { } mon && mon.Fie
         }
 }
 
-// Bộ cài chỉ chép mod kèm theo có trong danh sách của nó, nên thêm menu MOD vào danh sách.
+// Bộ cài chỉ chép mod kèm theo có trong danh sách của nó, nên thêm các mod AowVN vào danh sách.
 if (mod.GetTypes().FirstOrDefault(t => t.Name == "InteractiveInstaller") is { } boCai)
 {
     var lenh = boCai.Methods.Where(m => m.HasBody && m.IsConstructor).Select(m => m.Body.Instructions).Single(l => l.Any(i => i.Operand is "SMAPI.ConsoleCommands"));
@@ -117,17 +128,24 @@ if (mod.GetTypes().FirstOrDefault(t => t.Name == "InteractiveInstaller") is { } 
     }
     if (mang < 1 || !lenh[mang - 1].IsLdcI4() || lenh.Count(i => i.OpCode == OpCodes.Newarr) != 1)
         throw new InvalidOperationException("Danh sách mod đi kèm trong bộ cài đã đổi cấu trúc.");
+    string[] kem = { "AowVN.MenuMod", "AowVN.TuongThich" };
     int n = lenh[mang - 1].GetLdcI4Value();
-    lenh[mang - 1] = Instruction.CreateLdcI4(n + 1);
-    lenh.Insert(cuoi + 1, OpCodes.Dup.ToInstruction());
-    lenh.Insert(cuoi + 2, Instruction.CreateLdcI4(n));
-    lenh.Insert(cuoi + 3, OpCodes.Ldstr.ToInstruction("AowVN.MenuMod"));
-    lenh.Insert(cuoi + 4, OpCodes.Stelem_Ref.ToInstruction());
+    lenh[mang - 1] = Instruction.CreateLdcI4(n + kem.Length);
+    for (int k = 0; k < kem.Length; k++)
+    {
+        lenh.Insert(++cuoi, OpCodes.Dup.ToInstruction());
+        lenh.Insert(++cuoi, Instruction.CreateLdcI4(n + k));
+        lenh.Insert(++cuoi, OpCodes.Ldstr.ToInstruction(kem[k]));
+        lenh.Insert(++cuoi, OpCodes.Stelem_Ref.ToInstruction());
+    }
 }
 
 // Menu MOD trong game ghi lại lựa chọn, SMAPI áp dụng ngay đầu lần chạy sau.
 if (mod.Find("StardewModdingAPI.Program", false)?.Methods.FirstOrDefault(m => m.Name == "Start" && m.HasBody) is { } batDau)
     batDau.Body.Instructions.Insert(0, OpCodes.Call.ToInstruction(Ham("BatTatMod")));
+
+if (mod.Find("StardewModdingAPI.Framework.Translator", false) is not null && !DocViJson(mod))
+    return 6;
 
 if (so == 0)
 {
@@ -138,3 +156,34 @@ var ghi = new dnlib.DotNet.Writer.ModuleWriterOptions(mod);
 mod.Write(args[1], ghi);
 Console.WriteLine($"{Path.GetFileName(args[0])}: đã nối {so} chỗ");
 return 0;
+
+// Bản Việt hóa nằm ở ô tiếng Anh (mã ngôn ngữ rỗng), còn ô tiếng Nga là tiếng Anh gốc. Không sửa thì mod có sẵn vi.json vẫn hiện tiếng Anh,
+// và người chọn ENGLISH thấy mod nói tiếng Nga. Sửa đúng hai chỗ trong Translator của SMAPI:
+//   ô tiếng Anh: tìm vi-VN.json, vi.json rồi mới tới default.json;   ô tiếng Nga: tìm en.json rồi default.json.
+static bool DocViJson(ModuleDefMD m)
+{
+    var lop = m.Find("StardewModdingAPI.Framework.Translator", false);
+    var chon = lop?.NestedTypes.Where(t => t.Name.String.StartsWith("<GetRelevantLocales>")).SelectMany(t => t.Methods).FirstOrDefault(x => x.Name == "MoveNext");
+    var en = chon?.Body.Instructions.Where(i => i.OpCode == OpCodes.Ldstr && (string)i.Operand == "en").ToList();
+    var tho = lop?.Methods.FirstOrDefault(x => x.Name == "GetRaw" && x.HasBody);
+    var maNN = tho?.Parameters.FirstOrDefault(x => x.Name == "locale");
+    if (en is not { Count: 1 } || maNN is null)
+    {
+        Console.Error.WriteLine("Translator của SMAPI đã đổi cấu trúc, không nối được phần đọc i18n/vi.json.");
+        return false;
+    }
+    en[0].Operand = "vi-VN";
+    var chuoi = m.CorLibTypes.String;
+    var sanh = new TypeRefUser(m, "System", "StringComparison", m.CorLibTypes.AssemblyRef);
+    var bang = new MemberRefUser(m, "Equals", MethodSig.CreateStatic(m.CorLibTypes.Boolean, chuoi, chuoi, new ValueTypeSig(sanh)), chuoi.TypeDefOrRef);
+    var l = tho!.Body.Instructions;
+    var dau = l[0];
+    var them = new[]
+    {
+        OpCodes.Ldarg.ToInstruction(maNN), OpCodes.Ldstr.ToInstruction("ru-RU"), Instruction.CreateLdcI4((int)StringComparison.OrdinalIgnoreCase),
+        OpCodes.Call.ToInstruction(bang), OpCodes.Brfalse.ToInstruction(dau), OpCodes.Ldstr.ToInstruction("en"), OpCodes.Starg.ToInstruction(maNN)
+    };
+    for (int i = 0; i < them.Length; i++)
+        l.Insert(i, them[i]);
+    return true;
+}

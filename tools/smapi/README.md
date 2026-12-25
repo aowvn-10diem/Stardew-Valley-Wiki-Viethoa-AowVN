@@ -106,6 +106,23 @@ Kiểm thử, không cần tệp game: `cd tools/smapi/KiemTaiMod && dotnet run`
 
 Không để hai khóa này trong repo. Thiếu khóa thì game vẫn tải mod được, chỉ là mod nền phải bấm tay ở Nexus.
 
+## Tương thích mod
+
+Mod `TuongThich/` đi kèm mọi bản PC, Android, iOS, tự chạy khi người chơi có cài mod khác. SMAPI đã tự sửa lời gọi hàm cũ trong DLL của mod, nên phần này chỉ lo những chỗ bản Việt hóa va với mod.
+
+| Va chạm | Cách xử lý |
+|---|---|
+| Mod thay cả tệp chữ, kéo theo câu tiếng Anh gốc | So với bản tiếng Anh gốc (`*.ru-RU`): câu mod để nguyên thì trả tiếng Việt, câu mod viết mới thì giữ. Tệp `Data/` gộp nhiều ô bằng dấu `/` thì so từng ô, không đụng ô tên nội bộ |
+| Mod thay cả tấm ảnh có chữ (`Cursors`, `springobjects`...) | So từng vùng chữ: vùng còn y bản Anh thì trả vùng tiếng Việt, vùng mod đã vẽ lại thì giữ |
+| Mod có sẵn `i18n/vi.json` | Vá SMAPI để đọc `vi-VN.json`, `vi.json`, rồi mới tới `default.json`. Người chọn ENGLISH thì mod nói tiếng Anh, không còn ra tiếng Nga |
+| Mod XNB kiểu cũ (thư mục không có `manifest.json`) | Bỏ thẳng vào `Mods`: chỉ chồng những chỗ khác bản Anh gốc lên bản Việt hóa, không ghi đè tệp game. Nhận ảnh và tệp chữ, bỏ qua bản đồ và loại khác |
+
+Không làm được: mod DLL hỏng do game đổi mã mà tác giả chưa cập nhật, mod PC gọi thư viện Windows khi chạy trên Android, mod thiếu mod phụ thuộc. Lời thoại sự kiện, lễ hội, thư: chỉ trả tiếng Việt khi mod để nguyên cả câu.
+
+Bản vá `vi.json` có ở PC và Android. iOS dùng SMAPI của trình khởi chạy nên chỉ có mod, chưa có bản vá này.
+
+Kiểm thử phần tính toán, không cần tệp game: `cd tools/smapi/KiemTuongThich && dotnet run`.
+
 ## Giới hạn
 
 - Màn Tải mod đã chạy trong bản PC gắn thẳng qua Wine (tải mod nền từ máy phát, cài, mở lại, vào ván). Chưa thử trên Windows thật. Bản Android mới dựng APK và kiểm lời gọi giữa các DLL, chưa chạy trên máy.

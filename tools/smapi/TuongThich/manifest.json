@@ -1,0 +1,9 @@
+{
+  "Name": "Tương thích mod",
+  "Author": "AowVN",
+  "Version": "0.1.0",
+  "Description": "Giữ chữ và ảnh tiếng Việt khi mod khác sửa cùng chỗ; chạy được mod kiểu cũ thay tệp XNB.",
+  "UniqueID": "AowVN.TuongThich",
+  "EntryDll": "AowVN.TuongThich.dll",
+  "MinimumApiVersion": "4.5.0"
+}

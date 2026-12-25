@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Kiểm thử phần tính toán của mod Tương thích, không cần tệp game: dotnet run -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="../TuongThich/SoSanh.cs" /></ItemGroup>
+</Project>
