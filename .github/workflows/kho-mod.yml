@@ -8,7 +8,7 @@ on:
     - cron: "30 20 * * *"   # 03:30 gio Viet Nam
   push:
     branches: [claude/project-thread-xi5cml]
-    paths: ["kho-mod/**", "mods/*/mod.json", ".github/workflows/kho-mod.yml"]
+    paths: ["kho-mod/**", "mods/*/*.json", ".github/workflows/kho-mod.yml"]
   pull_request:
     paths: ["kho-mod/**", "wiki/tools/site/deploy.sh", ".github/workflows/kho-mod.yml"]
 

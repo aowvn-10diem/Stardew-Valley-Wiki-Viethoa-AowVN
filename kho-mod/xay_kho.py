@@ -335,6 +335,16 @@ def ban_tu_dong(gh, uid, ban_trang, smapi):
     return {k: e[k] for k in ("url", "sha256", "co", "ban", "smapi", "co_ma", "can") if e.get(k)}
 
 
+def mod_nen(kho):
+    """{mã mod: {"pc"|"android": mục}} các mod nền AowVN lưu sẵn (luu_mod.py). Rỗng khi chưa có chỗ phát (mod-nen.json > goc)."""
+    goc, ra = (doc(os.path.join(kho, "mod-nen.json")) or {}).get("goc"), collections.defaultdict(dict)
+    for x in doc(os.path.join(kho, "mod-nen-tep.json")) or [] if goc else []:
+        e = {k: x[k] for k in ("sha256", "co", "ban", "smapi", "co_ma", "can", "giay_phep", "nguon") if x.get(k)}
+        for m in x["may"]:
+            ra[x["ma"].lower()][m] = dict(e, url="%s%s.zip" % (goc, x["sha256"]))
+    return ra
+
+
 def tim_repo(chu, co, tt):
     """[[chủ/repo, [mã mod]]], mod được cần nhiều đứng trước. Chỉ lấy nguồn đáng tin: danh sách SMAPI ghi, hoặc chính trang chủ của mod ghi trong UpdateKeys.
     Không tin UpdateKeys ở trang khác, vì ai cũng có thể đăng bản sửa mang mã của Content Patcher rồi trỏ về repo của mình."""
@@ -430,17 +440,24 @@ def dung(a):
         lay.append(t)
     co = {t.k for t in lay}
 
-    aow = {}
+    aow, aow_tep = {}, {}
     for s in sorted(os.listdir(a.mods)) if a.mods and os.path.isdir(a.mods) else []:
         m = doc(os.path.join(a.mods, s, "mod.json")) if not s.startswith("_") else None
         if m and (m.get("quyen") or {}).get("trang_thai") == "duoc_phep":
-            aow[(m.get("unique_id") or "").lower()] = {"slug": s, "phien_ban_goc": m.get("phien_ban_goc") or None}
+            x = {"slug": s, "phien_ban_goc": m.get("phien_ban_goc") or None}
+            vi = {k: v for k, v in (doc(os.path.join(a.mods, s, "vi.json")) or {}).items() if isinstance(v, str) and v.strip()}
+            if vi:      # game tải tệp này rồi ghép vào i18n của mod, nên không cần bản đóng gói riêng
+                b = json.dumps(vi, ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode("utf-8")
+                aow_tep[s] = b
+                x.update(tep="aowvn/%s.json" % s, sha256=hashlib.sha256(b).hexdigest(), so_cau=len(vi), vao=(m.get("dong_goi") or {}).get("ten_tep") or "default.json")
+            aow[(m.get("unique_id") or "").lower()] = x
 
     vi_thua = set(vi_tay) - {"_ghi_chu"}
     muc, chi_tiet, id_ = [], collections.defaultdict(dict), collections.defaultdict(dict)
     viet_hoa, tk = {}, collections.Counter()
     tai, tep_gh = collections.defaultdict(dict), doc(getattr(a, "github", None) or "", {})
     gh = tep_gh.get("mod") or {}
+    nen, nen_cu = mod_nen(a.kho), []
     danh_muc = sorted(set(DANH_MUC.values())) + [""]
     for t in sorted(lay, key=lambda t: (-t.so_can, t.k)):
         v = vi_tay.get(t.k) or {}
@@ -464,13 +481,14 @@ def dung(a):
         ct = {k: x for k, x in ct.items() if x not in (None, [], "")}
         chi_tiet[tep_chi_tiet(t.k)][t.k] = ct
         muc.append([t.k, t.ten, t.tac_gia, loai, danh_muc.index(dm), t.cap_nhat, t.so_can, pc, an, len(bd) + (1 if aw else 0), v.get("ten_vi") or "",
-                    v.get("mo_ta_vi") or ""])
+                    v.get("mo_ta_vi") or "", 1 if aw else 0])
         tk["tong"] += 1
         tk["loai_" + loai] += 1
         tk["pc_" + pc] += 1
         tk["android_" + an] += 1
         tk["android_can_smapi_moi"] += an_moi
         tk["co_ban_dich"] += bool(bd or aw)
+        tk["aowvn_viet_hoa"] += bool(aw)
         tk["co_mo_ta_vi"] += bool(v.get("mo_ta_vi"))
         gon_ = {k: ct[k] for k in ("ten", "ten_vi", "mo_ta_vi", "ghi_chu_vi", "ban", "link", "pc", "android", "android_can_smapi_moi", "ban_dich", "aowvn") if k in ct}
         gon_["k"] = t.k
@@ -479,10 +497,14 @@ def dung(a):
                 tep, tep_an = chon_tep(t, u, s_pc, False), chon_tep(t, u, s_an, True)
                 if tep or tep_an:
                     y = {"ten": t.ten, "k": t.k, "link": t.link, "tep": tep, "tep_android": tep_an if tep_an != tep else None, "chua_duoc_android": not tep_an or None,
-                         "tu_dong": ban_tu_dong(gh, u, (tep or tep_an).get("ban"), s_pc)}
+                         "tu_dong": ban_tu_dong(gh, u, (tep or tep_an).get("ban"), s_pc),
+                         "luu": (nen.get(u) or {}).get("pc"), "luu_android": (nen.get(u) or {}).get("android"),
+                         "aowvn": aow[u] if (aow.get(u) or {}).get("tep") else None}
                     tai[tep_id(u)][u] = {k: z for k, z in y.items() if z}
                     tk["tai_duoc"] += 1
-                    tk["tai_tu_dong"] += "tu_dong" in tai[tep_id(u)][u]
+                    tk["tai_tu_dong"] += "tu_dong" in tai[tep_id(u)][u] or "luu" in tai[tep_id(u)][u]
+                    if y["luu"] and lon_hon((tep or {}).get("ban"), y["luu"]["ban"]):
+                        nen_cu.append("- Mod nền lưu sẵn đã cũ: %s có bản %s, đang lưu %s" % (u0, tep["ban"], y["luu"]["ban"]))
                 x = dict(gon_)
                 if u != t.uid.lower():     # mod phụ nằm chung trang: tên trang không phải tên của nó
                     x.pop("mo_ta_vi", None); x.pop("ten_vi", None); x.pop("ghi_chu_vi", None); x["chinh"] = t.uid
@@ -508,11 +530,15 @@ def dung(a):
         ghi(os.path.join(api, "id", n + ".json"), o)
     for n, o in tai.items():
         ghi(os.path.join(api, "tai", n + ".json"), o)
+    for s, b in aow_tep.items():
+        os.makedirs(os.path.join(api, "aowvn"), exist_ok=True)
+        with open(os.path.join(api, "aowvn", s + ".json"), "wb") as f:
+            f.write(b)
     if gh:
         ghi(os.path.join(api, "github.json"), tep_gh)      # lần chạy sau dùng lại, khỏi tải lại tệp đã kiểm
     ghi(os.path.join(api, "viet-hoa.json"), viet_hoa)
     ngay_nguon = doc_ngay_nguon(a.du_lieu, tatca)
-    ghi(os.path.join(api, "muc-luc.json"), {"cot": ["k", "ten", "tac_gia", "loai", "danh_muc", "ngay", "duoc_can", "pc", "android", "so_ban_dich", "ten_vi", "mo_ta_vi"],
+    ghi(os.path.join(api, "muc-luc.json"), {"cot": ["k", "ten", "tac_gia", "loai", "danh_muc", "ngay", "duoc_can", "pc", "android", "so_ban_dich", "ten_vi", "mo_ta_vi", "aowvn"],
                                             "danh_muc": danh_muc, "mod": muc})
     ghi(os.path.join(api, "tom-tat.json"), {
         "phien_ban": PHIEN_BAN_API, "ngay_nguon": ngay_nguon, "smapi_pc": s_pc, "smapi_android": s_an_day_du, "smapi_android_aowvn": SMAPI_ANDROID_AOWVN,
@@ -543,6 +569,8 @@ def dung(a):
             f.write("| Mục | Số |\n|---|---|\n" + "".join("| %s | %d |\n" % x for x in sorted(tk.items())))
             f.write("\n## Bản dịch tiếng Việt chưa ghép được mod gốc: %d\n\nThêm vào `kho-mod/ghep-tay.json`.\n\n" % len(chua))
             f.write("| Khóa | Tên | Điểm | Gợi ý |\n|---|---|---|---|\n" + "".join("| %s | %s | %.2f | %s |\n" % (t.k, t.ten.replace("|", "/"), d, c.replace("|", "/")) for t, d, c in chua))
+            if nen_cu:
+                f.write("\n## Mod nền cần dựng lại\n\n" + "\n".join(nen_cu) + "\n")
             if vi_thua:
                 f.write("\n## Mục tiếng Việt không còn mod tương ứng\n\n" + "\n".join("- " + k for k in sorted(vi_thua)) + "\n")
     return tk, bao, vi_thua

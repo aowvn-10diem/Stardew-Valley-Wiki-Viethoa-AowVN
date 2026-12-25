@@ -1,6 +1,6 @@
 # Kho mod
 
-Cơ sở dữ liệu mod Stardew Valley của AowVN, chạy ở <https://sv.aow.vn/mod/>. Trang và JSON đều là tệp tĩnh trên GitHub Pages, không tốn phí, không gọi AI. Kho **không chứa tệp mod nào**, chỉ có thông tin và liên kết tới trang của tác giả.
+Cơ sở dữ liệu mod Stardew Valley của AowVN, chạy ở <https://sv.aow.vn/mod/>. Trang và JSON đều là tệp tĩnh trên GitHub Pages, không tốn phí, không gọi AI. Trang chỉ có thông tin và liên kết tới trang của tác giả. Ngoại lệ duy nhất là các mod nền có giấy phép mở, AowVN dựng từ mã nguồn gốc và lưu riêng để game tự tải (xem "Mod nền lưu sẵn").
 
 | Tệp | Việc |
 |---|---|
@@ -8,6 +8,7 @@ Cơ sở dữ liệu mod Stardew Valley của AowVN, chạy ở <https://sv.aow.
 | `tieng-viet.json` | Tên, mô tả, ghi chú tiếng Việt do AowVN viết. **Sửa chữ ở đây** |
 | `ghep-tay.json` | Ghép tay bản dịch tiếng Việt với mod gốc khi máy không tự ghép được |
 | `github_tep.py` | Tìm bản phát hành trên GitHub của mod trong kho, tính SHA-256 để game tải tự động |
+| `mod-nen.json`, `luu_mod.py`, `mod-nen-tep.json` | Danh sách mod nền lưu sẵn, công cụ dựng, kết quả dựng (mã băm, cỡ, phụ thuộc) |
 | `trang/` | HTML, CSS, JS của trang tra cứu |
 | `day_len.sh` | Thay thư mục `mod/` trong repo site, giữ nguyên phần wiki |
 | `test_kho.py` | Kiểm thử bằng dữ liệu giả |
@@ -33,7 +34,24 @@ Trong `ghep-tay.json`, giá trị của mỗi trang bản dịch là khóa mod g
 | `mod` | Không phải bản dịch, tên có chữ "Vietnam" vì nội dung |
 | `bo` | Không đưa vào kho |
 
-Mod AowVN dịch trong `mods/<slug>/` tự hiện "Có bản dịch của AowVN" khi `mod.json` ghi `quyen.trang_thai` là `duoc_phep`.
+## Bản việt hóa của AowVN
+
+Mod AowVN dịch trong `mods/<slug>/` luôn được xếp trước mọi bản dịch khác, ở trang tra cứu và trong game. Chỗ này đã làm sẵn, thêm mod mới không phải sửa mã:
+
+1. Điền `mods/<slug>/mod.json` và `vi.json` theo `mods/README.md`.
+2. Khi tác giả đã cho phép, đổi `quyen.trang_thai` thành `duoc_phep` rồi gộp vào nhánh chính.
+
+Lần dựng sau, mod đó đứng đầu danh sách gợi ý và đầu kết quả tìm, có nhãn "AowVN việt hóa", và `vi.json` được đăng ở `api/v1/aowvn/<slug>.json` để game tự ghép vào lúc cài mod. Chưa `duoc_phep` thì không đăng gì.
+
+## Mod nền lưu sẵn
+
+Nexus không cho game tải tự động, mà gần như mod nào cũng cần Content Patcher, SpaceCore... Các mod nền có giấy phép cho phát lại (MIT, GPL, LGPL, Apache) được dựng từ đúng commit phát hành của tác giả, kèm nguyên văn giấy phép và `NGUON.txt`. Không sửa tính năng. Mod không có giấy phép mở thì không lưu.
+
+```bash
+DOTNET=<dotnet SDK 10> python3 -I kho-mod/luu_mod.py --game <game PC đã có SMAPI> --lam /tmp/lam --ra /tmp/nen
+```
+
+Cần DLL game nên không chạy trên Actions. Báo cáo dựng kho hằng ngày ghi mod nền nào đã có bản mới hơn ở mục "Mod nền cần dựng lại": sửa `ban` và `commit` trong `mod-nen.json`, chạy lại với `--chi <mã mod>`. `goc` trong `mod-nen.json` là địa chỉ phát tệp; để trống thì kho không nhắc tới các tệp này.
 
 ## JSON v1
 
@@ -44,10 +62,11 @@ Gốc: `https://sv.aow.vn/mod/api/v1/`. Trường đã có không đổi tên, k
 | `tom-tat.json` | `phien_ban`, `ngay_nguon`, `smapi_pc`, `smapi_android` (bản trên Nexus), `smapi_android_aowvn` (bản gắn trong APK Việt hóa), số liệu, nguồn |
 | `viet-hoa.json` | Các mod đã có bản dịch hoặc có giới thiệu tiếng Việt, theo mã mod viết thường |
 | `id/<xx>.json` | Mọi mod, theo mã mod viết thường. `xx` là 2 ký tự hex đầu của SHA-1 (mã mod viết thường, UTF-8) |
-| `muc-luc.json` | Danh sách gọn cho trang tra cứu. Mỗi mod là một mảng, tên cột ở `cot`, danh mục là chỉ số trong `danh_muc` |
+| `muc-luc.json` | Danh sách gọn cho trang tra cứu. Mỗi mod là một mảng, tên cột ở `cot` (`aowvn` là 1 khi có bản việt hóa của AowVN), danh mục là chỉ số trong `danh_muc` |
 | `trang/<nhóm>.json` | Chi tiết theo khóa. Nhóm là `nexus-<số chia 500>`, `curseforge-<số chia 200000>`, `moddrop-<số chia 200000>` (chia lấy phần nguyên) |
 
 | `tai/<xx>.json` | Cách tải từng mod và mod phụ thuộc, `xx` tính như `id/` |
+| `aowvn/<slug>.json` | Bản việt hóa của AowVN, chỉ mod tác giả đã cho phép |
 | `github.json` | Kết quả đã kiểm của `github_tep.py`, để lần dựng sau khỏi tải lại. Game không cần đọc |
 
 **Cho menu MOD trong game:** lấy `UniqueID` trong `manifest.json` của mod, viết thường, rồi tra trong `viet-hoa.json` (tải một lần, dùng cho cả danh sách). Không thấy thì tra `id/<xx>.json`. Không có mạng hoặc không thấy mod thì dùng tên và mô tả trong manifest.
@@ -71,11 +90,14 @@ Gốc: `https://sv.aow.vn/mod/api/v1/`. Trường đã có không đổi tên, k
           "co_ma": ["A.Mod"], "can": [["Pathoschild.ContentPatcher", "2.0.0"]]},
   "tep_android": {"...": "như tep, chỉ có khi Android phải dùng tệp khác"},
   "chua_duoc_android": true,
+  "luu": {"url": "...", "sha256": "...", "...": "mod nền AowVN lưu sẵn cho PC, cùng dạng với tu_dong, thêm giay_phep và nguon"},
+  "luu_android": {"...": "như luu, cho Android"},
+  "aowvn": {"slug": "...", "phien_ban_goc": "1.0", "tep": "aowvn/x.json", "sha256": "...", "so_cau": 120, "vao": "default.json"},
   "tu_dong": {"url": "https://github.com/...", "sha256": "...", "co": 1, "ban": "2.9.1", "smapi": "4.4.0", "co_ma": [], "can": []}
 }
 ```
 
-`tep` là tệp mới nhất chạy được với SMAPI hiện tại. `can` là các mod bắt buộc và bản tối thiểu, đã trừ mod nằm sẵn trong tệp (`co_ma`) và mod đi kèm SMAPI. `tu_dong` chỉ có khi tác giả phát hành trên GitHub và bản đó không cũ hơn trang mod; bên đọc phải kiểm `sha256` trước khi giải nén. Không có `tu_dong` thì chỉ được mở trang tải cho người chơi tự bấm: Nexus, CurseForge và ModDrop không cho công cụ tải thay người dùng miễn phí.
+`tep` là tệp mới nhất chạy được với SMAPI hiện tại. `can` là các mod bắt buộc và bản tối thiểu, đã trừ mod nằm sẵn trong tệp (`co_ma`) và mod đi kèm SMAPI. `tu_dong` chỉ có khi tác giả phát hành trên GitHub và bản đó không cũ hơn trang mod; bên đọc phải kiểm `sha256` trước khi giải nén. `aowvn` là bản việt hóa của AowVN: ghép từng câu vào `i18n/<vao>` của mod, câu nào chưa dịch thì giữ nguyên. Không có `tu_dong` hay `luu` thì chỉ được mở trang tải cho người chơi tự bấm: Nexus, CurseForge và ModDrop không cho công cụ tải thay người dùng miễn phí.
 
 | `pc` | Nghĩa |
 |---|---|

@@ -4,7 +4,7 @@
   var API = 'api/v1/', MOI_LAN = 60;
   var $ = function (i) { return document.getElementById(i) };
   // cột trong muc-luc.json
-  var K = 0, TEN = 1, TG = 2, LOAI = 3, DM = 4, NGAY = 5, CAN = 6, PC = 7, AN = 8, DICH = 9, TENVI = 10, MOTA = 11, TIMK = 12;
+  var K = 0, TEN = 1, TG = 2, LOAI = 3, DM = 4, NGAY = 5, CAN = 6, PC = 7, AN = 8, DICH = 9, TENVI = 10, MOTA = 11, AOW = 12, TIMK = 13;
   var NHAN = {
     pc: {
       chay: ['tot', 'Chạy được', 'Danh sách SMAPI ghi mod hợp với bản game mới.'],
@@ -53,7 +53,8 @@
     a.append(E('span', 'phu', [r[TG], dm[r[DM]], TEN_LOAI[r[LOAI]], ngay(r[NGAY])].filter(Boolean).join(' · ')));
     var n = E('span', 'nh');
     if (r[LOAI] !== 'ban_dich' && r[LOAI] !== 'dich_game') n.append(nhan(may, r[may === 'pc' ? PC : AN]));
-    if (r[DICH] || r[LOAI] === 'ban_dich' || r[LOAI] === 'dich_game') n.append(E('span', 'n vi', 'Có tiếng Việt'));
+    if (r[AOW]) n.append(E('span', 'n vi aow', 'AowVN việt hóa'));
+    else if (r[DICH] || r[LOAI] === 'ban_dich' || r[LOAI] === 'dich_game') n.append(E('span', 'n vi', 'Có tiếng Việt'));
     a.append(n); li.append(a);
     return li;
   }
@@ -77,8 +78,8 @@
     });
     if (sx === 'moi') loc.sort(function (a, b) { return a[NGAY] < b[NGAY] ? 1 : a[NGAY] > b[NGAY] ? -1 : 0 });
     else if (sx === 'ten') loc.sort(function (a, b) { return a[TEN].localeCompare(b[TEN], 'vi') });
-    else { // gợi ý: tên khớp từ khóa, rồi mod có giới thiệu mà không phải mod nền, rồi số mod khác cần tới
-      var diem = function (r) { var t = tu.length ? bo(r[TEN] + ' | ' + r[TENVI]) : ''; return (tu.length && tu.every(function (w) { return t.indexOf(w) >= 0 }) ? 4 : 0) + (sx === 'goi' ? (r[MOTA] && dm[r[DM]] !== 'Công cụ làm mod' ? 2 : 0) + (r[MOTA] ? 1 : 0) : 0) };
+    else { // gợi ý: mod AowVN việt hóa đứng đầu, rồi tên khớp từ khóa, rồi mod có giới thiệu mà không phải mod nền, rồi số mod khác cần tới
+      var diem = function (r) { var t = tu.length ? bo(r[TEN] + ' | ' + r[TENVI]) : ''; return (r[AOW] ? 8 : 0) + (tu.length && tu.every(function (w) { return t.indexOf(w) >= 0 }) ? 4 : 0) + (sx === 'goi' ? (r[MOTA] && dm[r[DM]] !== 'Công cụ làm mod' ? 2 : 0) + (r[MOTA] ? 1 : 0) : 0) };
       loc = loc.map(function (r, i) { return [diem(r), i, r] }).sort(function (a, b) { return b[0] - a[0] || a[1] - b[1] }).map(function (x) { return x[2] });
     }
     hien = 0; $('ds').textContent = '';
@@ -128,7 +129,7 @@
     t.append(dl);
     if (m.ban_dich || m.aowvn || m.nhac_viet) {
       var u = muc(t, 'Bản dịch tiếng Việt');
-      if (m.aowvn) u.append(E('li', '', 'Có bản dịch của AowVN' + (m.aowvn.phien_ban_goc ? ' (theo bản ' + m.aowvn.phien_ban_goc + ')' : '')));
+      if (m.aowvn) u.append(E('li', 'aow', 'Bản việt hóa của AowVN' + (m.aowvn.phien_ban_goc ? ' (theo bản ' + m.aowvn.phien_ban_goc + ')' : '')));
       (m.ban_dich || []).forEach(function (b) { var li = E('li'); li.append(A(b.ten, b.link), ' của ' + b.tac_gia + (b.ngay > '0002' ? ', ' + ngay(b.ngay) : '')); u.append(li) });
       if (m.nhac_viet) u.append(E('li', '', 'Trang mod gốc có nhắc tới tiếng Việt, xem thêm ở đó.'));
     }

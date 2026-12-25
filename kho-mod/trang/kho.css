@@ -50,6 +50,7 @@ h1{font-size:48px}
 .n{font-size:14px;font-weight:800;padding:2px 9px;border:2px solid;white-space:nowrap;background:#fffdf0}
 .n.tot{color:var(--grass-d)}.n.vua{color:#7a5200}.n.xau{color:var(--do)}.n.kho{color:var(--muted)}
 .n.vi{background:var(--gold);color:var(--ink);border-color:var(--wood)}
+.n.aow{background:var(--grass-d);color:#fff;border-color:var(--grass-d)}li.aow{font-weight:800}
 .trong{padding:26px 10px;font-weight:600}
 .nut{font:inherit;font-weight:800;border:0;background:var(--grass);color:#fff;box-shadow:0 0 0 3px var(--grass-d);padding:10px 20px;margin:20px 3px 3px;cursor:pointer;text-decoration:none;display:inline-block}
 .nut:hover{background:var(--grass-d);color:#fff}

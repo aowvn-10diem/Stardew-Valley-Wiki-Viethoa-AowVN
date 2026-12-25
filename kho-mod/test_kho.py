@@ -65,6 +65,10 @@ class KhoMod(unittest.TestCase):
         xay_kho.ghi(os.path.join(g, "kho/ghep-tay.json"), {"nexus-31": "mod"})
         for s, q in (("co-phep", "duoc_phep"), ("chua-phep", "chua_hoi")):
             xay_kho.ghi(os.path.join(g, "mods", s, "mod.json"), {"unique_id": "A.Ma" if q == "duoc_phep" else "A.Cu", "quyen": {"trang_thai": q}})
+        xay_kho.ghi(os.path.join(g, "mods/co-phep/vi.json"), {"chao": "Chào", "trong": " "})
+        xay_kho.ghi(os.path.join(g, "mods/chua-phep/vi.json"), {"chao": "Chào"})
+        xay_kho.ghi(os.path.join(g, "kho/mod-nen.json"), {"goc": "https://vi.du/tep/"})
+        xay_kho.ghi(os.path.join(g, "kho/mod-nen-tep.json"), [{"ma": "Pathoschild.ContentPatcher", "may": ["pc"], "sha256": "cd", "co": 1, "ban": "2.7.0", "giay_phep": "MIT"}])
         cls.ra = os.path.join(g, "ra")
         xay_kho.ghi(os.path.join(g, "gh.json"), {"khong_co": [], "mod": {
             "a.bigfarm": {"repo": "a/b", "url": "https://github.com/a/b/releases/download/1/x.zip", "sha256": "ab", "co": 1, "ban": "1.0.0", "smapi": "", "can": []},
@@ -155,6 +159,31 @@ class KhoMod(unittest.TestCase):
     def test_tai_tu_dong_khong_lui_ban(self):
         self.assertEqual(self.tai["a.bigfarm"]["tu_dong"]["sha256"], "ab")
         self.assertNotIn("tu_dong", self.tai["a.ma"])
+
+    def test_ban_viet_hoa_aowvn_dung_dau_va_co_tep(self):
+        cot = self.ml["cot"].index("aowvn")
+        self.assertEqual([m[0] for m in self.ml["mod"] if m[cot]], ["nexus-22"])
+        e = self.tai["a.ma"]["aowvn"]
+        with open(os.path.join(self.ra, "api/v1", e["tep"]), "rb") as f:
+            b = f.read()
+        self.assertEqual((json.loads(b), hashlib.sha256(b).hexdigest(), e["vao"], e["so_cau"]), ({"chao": "Chào"}, e["sha256"], "default.json", 1))
+        self.assertNotIn("aowvn", self.tai["a.cu"])       # chưa được tác giả cho phép thì không phát
+        self.assertFalse(os.path.exists(os.path.join(self.ra, "api/v1/aowvn/chua-phep.json")))
+
+    def test_mod_nen_luu_san(self):
+        e = self.tai["pathoschild.contentpatcher"]
+        self.assertEqual(e["luu"]["url"], "https://vi.du/tep/cd.zip")
+        self.assertNotIn("luu_android", e)
+        self.assertEqual(xay_kho.mod_nen(HERE) == {}, not xay_kho.doc(os.path.join(HERE, "mod-nen.json"))["goc"])
+
+    def test_mod_nen_that_khop_danh_sach(self):
+        ds = {(m["ma"], m["ban"]): m for m in xay_kho.doc(os.path.join(HERE, "mod-nen.json"))["mod"]}
+        tep = xay_kho.doc(os.path.join(HERE, "mod-nen-tep.json"))
+        self.assertEqual(sorted(ds), sorted((t["ma"], t["ban"]) for t in tep))
+        for t in tep:
+            m = ds[t["ma"], t["ban"]]
+            self.assertIn(m["giay_phep"], {"MIT", "GPL-3.0", "LGPL-3.0", "Apache-2.0"})
+            self.assertTrue(t["nguon"].endswith(m["commit"]))
 
     def test_repo_chi_tin_trang_chu(self):
         chu = xay_kho.Trang(trang(1, "X", "A.X", UpdateKeys=["Nexus:1", "GitHub:chu/x@phu"]))
