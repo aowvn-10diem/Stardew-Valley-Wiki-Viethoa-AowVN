@@ -106,6 +106,34 @@ Kiểm thử, không cần tệp game: `cd tools/smapi/KiemTaiMod && dotnet run`
 
 Không để hai khóa này trong repo. Thiếu khóa thì game vẫn tải mod được, chỉ là mod nền phải bấm tay ở Nexus.
 
+## Tương thích mod
+
+Mod `TuongThich/` đi kèm mọi bản PC, Android, iOS, tự chạy khi người chơi có cài mod khác. SMAPI đã tự sửa lời gọi hàm cũ trong DLL của mod, nên phần này chỉ lo những chỗ bản Việt hóa va với mod.
+
+| Va chạm | Cách xử lý |
+|---|---|
+| Mod thay cả tệp chữ, kéo theo câu tiếng Anh gốc | So với bản tiếng Anh gốc (`*.ru-RU`): câu mod để nguyên thì trả tiếng Việt, câu mod viết mới thì giữ. Tệp `Data/` gộp nhiều ô bằng dấu `/` thì so từng ô, không đụng ô tên nội bộ |
+| Mod thay cả tấm ảnh có chữ (`Cursors`, `springobjects`...) | So từng vùng chữ: vùng còn y bản Anh thì trả vùng tiếng Việt, vùng mod đã vẽ lại thì giữ |
+| Mod có sẵn `i18n/vi.json` | Vá SMAPI để đọc `vi-VN.json`, `vi.json`, rồi mới tới `default.json`. Người chọn ENGLISH thì mod nói tiếng Anh, không còn ra tiếng Nga |
+| Mod XNB kiểu cũ (thư mục không có `manifest.json`) | Bỏ thẳng vào `Mods`: chỉ chồng những chỗ khác bản Anh gốc lên bản Việt hóa, không ghi đè tệp game. Nhận ảnh và tệp chữ, bỏ qua bản đồ và loại khác |
+
+Không làm được: mod DLL hỏng do game đổi mã mà tác giả chưa cập nhật, mod PC gọi thư viện Windows khi chạy trên Android, mod thiếu mod phụ thuộc. Lời thoại sự kiện, lễ hội, thư: chỉ trả tiếng Việt khi mod để nguyên cả câu.
+
+Bản vá `vi.json` có ở cả PC, Android, iOS (`VaSmapi --tuong-thich`). Trên iOS, `tich_hop.py ios` vá DLL trong `BundledSMAPI/`; trình khởi chạy kiểm DLL đó lúc mở (không được có `set_InputEncoding`, `set_OutputEncoding`, phải có `ConsoleColorSchemes`) rồi tự vá tiếp.
+
+### Chạy thử mod cũ
+
+SMAPI chặn mod gọi hàm không còn trong game. Menu MOD có nút "Chạy thử" ở các mod đó, mặc định tắt.
+
+1. Bấm nút: game nén toàn bộ `Saves` vào `aowvn-sao-luu-van/` cạnh `Saves` và đọc lại để kiểm. Sao lưu lỗi thì không bật. Giữ 10 bản mới nhất.
+2. Lần mở sau, SMAPI đã vá cho nạp mod có tệp `aowvn-chay-thu`, và đổi tên tệp thành `aowvn-chay-thu-dang-mo` ngay trước khi nạp. Qua màn hình chính 2 giây thì menu đổi lại. Lúc vào ván cũng làm vậy.
+3. Game văng giữa chừng thì tệp vẫn là `-dang-mo`, nên lần sau các mod chạy thử tự bị chặn và game mở lại được.
+4. Hàng "Ván đã sao lưu" ở cuối danh sách, chỉ có ở màn hình chính, đưa ván về lúc sao lưu. Ván đang có được sao lưu trước khi thay.
+
+Mod mà danh sách của SMAPI ghi rõ là hỏng, hoặc thiếu mod phải có trước, thì không có nút này.
+
+Kiểm thử phần tính toán, không cần tệp game: `cd tools/smapi/KiemTuongThich && dotnet run`.
+
 ## Giới hạn
 
 - Màn Tải mod đã chạy trong bản PC gắn thẳng qua Wine (tải mod nền từ máy phát, cài, mở lại, vào ván). Chưa thử trên Windows thật. Bản Android mới dựng APK và kiểm lời gọi giữa các DLL, chưa chạy trên máy.

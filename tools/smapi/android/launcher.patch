@@ -74,7 +74,7 @@ index 0000000..55b1b0f
 +            s.CopyTo(f);
 +        try { SMAPIInstaller.InstallSMAPIFromZipFile(tam); }
 +        finally { File.Delete(tam); }
-+        Bung("mods.zip", ModTool.ModsDir); // chỉ có mod AowVN.MenuMod, không đụng mod khác của người chơi
++        Bung("mods.zip", ModTool.ModsDir); // chỉ có các mod AowVN đi kèm, không đụng mod khác của người chơi
 +    }
 +
 +    static void Bung(string ten, string thuMuc)

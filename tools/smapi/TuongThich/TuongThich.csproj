@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Dựng giống MenuMod: PC cần Game, Smapi. Android thêm MayAndroid=1 và Harmony. Không chép DLL game vào mod. -->
+  <PropertyGroup>
+    <TargetFramework Condition="'$(MayAndroid)' == ''">net6.0</TargetFramework>
+    <TargetFramework Condition="'$(MayAndroid)' != ''">net9.0-android35.0</TargetFramework>
+    <AssemblyName>AowVN.TuongThich</AssemblyName>
+    <RootNamespace>AowVN.TuongThich</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>$(NoWarn);CS1705;MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup><None Update="manifest.json" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+  <ItemGroup Condition="'$(MayAndroid)' == ''">
+    <Reference Include="Stardew Valley;StardewModdingAPI;MonoGame.Framework" Private="false" />
+    <Reference Include="$(Smapi)/smapi-internal/SMAPI.Toolkit.CoreInterfaces.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(MayAndroid)' != ''">
+    <Reference Include="$(Game)/StardewValley.dll;$(Game)/MonoGame.Framework.dll" Private="false" />
+    <Reference Include="$(Smapi)/StardewModdingAPI.dll;$(Smapi)/SMAPI.Toolkit.CoreInterfaces.dll" Private="false" />
+  </ItemGroup>
+  <PropertyGroup><AssemblySearchPaths>$(AssemblySearchPaths);$(Game);$(Smapi)</AssemblySearchPaths></PropertyGroup>
+</Project>

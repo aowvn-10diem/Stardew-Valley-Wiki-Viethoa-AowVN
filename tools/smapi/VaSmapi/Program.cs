@@ -1,4 +1,5 @@
 // VaSmapi <vào.dll> <ra.dll> <AowVN.SmapiViet.dll>   : nối bản dịch vào DLL SMAPI, in số chỗ đã nối
+// VaSmapi --tuong-thich <vào.dll> <ra.dll>             : chỉ nối phần đọc i18n/vi.json và chạy thử mod cũ (SMAPI Android dựng từ mã nguồn, không qua bước nối console)
 // VaSmapi --chu <tệp.dll>...                          : in mọi chuỗi chữ trong DLL (JSON), để đối chiếu bản dịch với bản SMAPI mới
 // VaSmapi --thu <AowVN.SmapiViet.dll>                 : đọc JSON mảng câu tiếng Anh ở stdin, in JSON mảng câu đã dịch
 using System.Reflection;
@@ -49,6 +50,16 @@ if (args is ["--du", var dll, var thuMuc])
     foreach (string x in thieu)
         Console.WriteLine(x);
     return thieu.Count == 0 ? 0 : 5;
+}
+
+if (args is ["--tuong-thich", var vaoTt, var raTt])
+{
+    using var tt = ModuleDefMD.Load(File.ReadAllBytes(vaoTt));
+    if (!DocViJson(tt) || !ChayThu(tt) || !BoChoPhim(tt))
+        return 6;
+    tt.Write(raTt, new dnlib.DotNet.Writer.ModuleWriterOptions(tt));
+    Console.WriteLine("đã nối phần đọc i18n/vi.json và chạy thử mod cũ");
+    return 0;
 }
 
 if (args.Length != 3)
@@ -105,7 +116,7 @@ if (mod.Find("StardewModdingAPI.Framework.Monitor", false) is { } mon && mon.Fie
         }
 }
 
-// Bộ cài chỉ chép mod kèm theo có trong danh sách của nó, nên thêm menu MOD vào danh sách.
+// Bộ cài chỉ chép mod kèm theo có trong danh sách của nó, nên thêm các mod AowVN vào danh sách.
 if (mod.GetTypes().FirstOrDefault(t => t.Name == "InteractiveInstaller") is { } boCai)
 {
     var lenh = boCai.Methods.Where(m => m.HasBody && m.IsConstructor).Select(m => m.Body.Instructions).Single(l => l.Any(i => i.Operand is "SMAPI.ConsoleCommands"));
@@ -117,17 +128,24 @@ if (mod.GetTypes().FirstOrDefault(t => t.Name == "InteractiveInstaller") is { } 
     }
     if (mang < 1 || !lenh[mang - 1].IsLdcI4() || lenh.Count(i => i.OpCode == OpCodes.Newarr) != 1)
         throw new InvalidOperationException("Danh sách mod đi kèm trong bộ cài đã đổi cấu trúc.");
+    string[] kem = { "AowVN.MenuMod", "AowVN.TuongThich" };
     int n = lenh[mang - 1].GetLdcI4Value();
-    lenh[mang - 1] = Instruction.CreateLdcI4(n + 1);
-    lenh.Insert(cuoi + 1, OpCodes.Dup.ToInstruction());
-    lenh.Insert(cuoi + 2, Instruction.CreateLdcI4(n));
-    lenh.Insert(cuoi + 3, OpCodes.Ldstr.ToInstruction("AowVN.MenuMod"));
-    lenh.Insert(cuoi + 4, OpCodes.Stelem_Ref.ToInstruction());
+    lenh[mang - 1] = Instruction.CreateLdcI4(n + kem.Length);
+    for (int k = 0; k < kem.Length; k++)
+    {
+        lenh.Insert(++cuoi, OpCodes.Dup.ToInstruction());
+        lenh.Insert(++cuoi, Instruction.CreateLdcI4(n + k));
+        lenh.Insert(++cuoi, OpCodes.Ldstr.ToInstruction(kem[k]));
+        lenh.Insert(++cuoi, OpCodes.Stelem_Ref.ToInstruction());
+    }
 }
 
 // Menu MOD trong game ghi lại lựa chọn, SMAPI áp dụng ngay đầu lần chạy sau.
 if (mod.Find("StardewModdingAPI.Program", false)?.Methods.FirstOrDefault(m => m.Name == "Start" && m.HasBody) is { } batDau)
     batDau.Body.Instructions.Insert(0, OpCodes.Call.ToInstruction(Ham("BatTatMod")));
+
+if (mod.Find("StardewModdingAPI.Framework.Translator", false) is not null && !(DocViJson(mod) && ChayThu(mod)))
+    return 6;
 
 if (so == 0)
 {
@@ -138,3 +156,143 @@ var ghi = new dnlib.DotNet.Writer.ModuleWriterOptions(mod);
 mod.Write(args[1], ghi);
 Console.WriteLine($"{Path.GetFileName(args[0])}: đã nối {so} chỗ");
 return 0;
+
+// Bản Việt hóa nằm ở ô tiếng Anh (mã ngôn ngữ rỗng), còn ô tiếng Nga là tiếng Anh gốc. Không sửa thì mod có sẵn vi.json vẫn hiện tiếng Anh,
+// và người chọn ENGLISH thấy mod nói tiếng Nga. Sửa đúng hai chỗ trong Translator của SMAPI:
+//   ô tiếng Anh: tìm vi-VN.json, vi.json rồi mới tới default.json;   ô tiếng Nga: tìm en.json rồi default.json.
+static bool DocViJson(ModuleDefMD m)
+{
+    var lop = m.Find("StardewModdingAPI.Framework.Translator", false);
+    var chon = lop?.NestedTypes.Where(t => t.Name.String.StartsWith("<GetRelevantLocales>")).SelectMany(t => t.Methods).FirstOrDefault(x => x.Name == "MoveNext");
+    var en = chon?.Body.Instructions.Where(i => i.OpCode == OpCodes.Ldstr && (string)i.Operand == "en").ToList();
+    var tho = lop?.Methods.FirstOrDefault(x => x.Name == "GetRaw" && x.HasBody);
+    var maNN = tho?.Parameters.FirstOrDefault(x => x.Name == "locale");
+    if (en is not { Count: 1 } || maNN is null)
+    {
+        Console.Error.WriteLine("Translator của SMAPI đã đổi cấu trúc, không nối được phần đọc i18n/vi.json.");
+        return false;
+    }
+    en[0].Operand = "vi-VN";
+    var chuoi = m.CorLibTypes.String;
+    var sanh = new TypeRefUser(m, "System", "StringComparison", m.CorLibTypes.AssemblyRef);
+    var bang = new MemberRefUser(m, "Equals", MethodSig.CreateStatic(m.CorLibTypes.Boolean, chuoi, chuoi, new ValueTypeSig(sanh)), chuoi.TypeDefOrRef);
+    var l = tho!.Body.Instructions;
+    var dau = l[0];
+    var them = new[]
+    {
+        OpCodes.Ldarg.ToInstruction(maNN), OpCodes.Ldstr.ToInstruction("ru-RU"), Instruction.CreateLdcI4((int)StringComparison.OrdinalIgnoreCase),
+        OpCodes.Call.ToInstruction(bang), OpCodes.Brfalse.ToInstruction(dau), OpCodes.Ldstr.ToInstruction("en"), OpCodes.Starg.ToInstruction(maNN)
+    };
+    for (int i = 0; i < them.Length; i++)
+        l.Insert(i, them[i]);
+    return true;
+}
+
+// SMAPI chặn mod có lời gọi hàm không còn trong game. Người chơi cho phép từng mod bằng nút "Chạy thử" (MenuMod/KhoMod/ChayThu.cs).
+// Thêm vào SCore hàm dưới đây rồi cho kết quả của nó làm tham số assumeCompatible của AssemblyLoader.Load:
+//   static bool AowVnChayThu(bool san, IModMetadata mod) {
+//     try {
+//       AppDomain.CurrentDomain.SetData("AowVN.DaNap:" + mod.DirectoryPath, "1");
+//       string f = Path.Combine(mod.DirectoryPath, "aowvn-chay-thu");
+//       if (File.Exists(f)) { File.Move(f, f + "-dang-mo", true); AppDomain.CurrentDomain.SetData("AowVN.DaNap:" + mod.DirectoryPath, "2"); san = true; }
+//     } catch { }
+//     return san; }
+static bool ChayThu(ModuleDefMD m)
+{
+    var lop = m.Find("StardewModdingAPI.Framework.SCore", false);
+    var nap = lop?.Methods.FirstOrDefault(x => x.Name == "TryLoadMod" && x.HasBody);
+    var goi = nap?.Body.Instructions.Where(i => i.Operand is IMethod { Name: var t } r && t == "Load" && r.DeclaringType.Name == "AssemblyLoader").ToList();
+    var mod = nap?.Parameters.FirstOrDefault(p => p.Name == "mod");
+    var lay = m.Find("StardewModdingAPI.Framework.IModMetadata", false)?.FindProperty("DirectoryPath")?.GetMethod;
+    if (goi is not { Count: 1 } || mod is null || lay is null)
+    {
+        Console.Error.WriteLine("SCore.TryLoadMod của SMAPI đã đổi cấu trúc, không nối được phần chạy thử mod cũ.");
+        return false;
+    }
+    var c = m.CorLibTypes;
+    // lấy đúng assembly mà SMAPI đang dùng cho từng lớp (System.Runtime, System.Runtime.Extensions, System.IO.FileSystem tùy bản dựng)
+    ITypeDefOrRef Lop(string ns, string ten) => m.GetTypeRefs().FirstOrDefault(r => r.Namespace == ns && r.Name == ten) ?? new TypeRefUser(m, ns, ten, c.AssemblyRef);
+    ITypeDefOrRef mien = Lop("System", "AppDomain"), duong = Lop("System.IO", "Path"), tep = Lop("System.IO", "File");
+    MemberRefUser Tinh(ITypeDefOrRef l, string ten, TypeSig ra, params TypeSig[] vao) => new(m, ten, MethodSig.CreateStatic(ra, vao), l);
+    var hienTai = Tinh(mien, "get_CurrentDomain", mien.ToTypeSig());
+    var dat = new MemberRefUser(m, "SetData", MethodSig.CreateInstance(c.Void, c.String, c.Object), mien);
+    var noi = Tinh(c.String.TypeDefOrRef, "Concat", c.String, c.String, c.String);
+    var ghep = Tinh(duong, "Combine", c.String, c.String, c.String);
+    var co = Tinh(tep, "Exists", c.Boolean, c.String);
+    var doi = Tinh(tep, "Move", c.Void, c.String, c.String, c.Boolean);
+
+    var ham = new MethodDefUser("AowVnChayThu", MethodSig.CreateStatic(c.Boolean, c.Boolean, mod.Type), dnlib.DotNet.MethodImplAttributes.IL | dnlib.DotNet.MethodImplAttributes.Managed, dnlib.DotNet.MethodAttributes.Private | dnlib.DotNet.MethodAttributes.Static | dnlib.DotNet.MethodAttributes.HideBySig);
+    lop!.Methods.Add(ham);
+    var than = ham.Body = new CilBody { InitLocals = true };
+    var f = than.Variables.Add(new Local(c.String));
+    var l = than.Instructions;
+    Parameter san = ham.Parameters[0], x = ham.Parameters[1];
+    void Dat(string so)
+    {
+        l.Add(OpCodes.Call.ToInstruction(hienTai));
+        l.Add(OpCodes.Ldstr.ToInstruction("AowVN.DaNap:"));
+        l.Add(OpCodes.Ldarg.ToInstruction(x));
+        l.Add(OpCodes.Callvirt.ToInstruction(lay));
+        l.Add(OpCodes.Call.ToInstruction(noi));
+        l.Add(OpCodes.Ldstr.ToInstruction(so));
+        l.Add(OpCodes.Callvirt.ToInstruction(dat));
+    }
+    var het = OpCodes.Ldarg.ToInstruction(san);
+    var ra = OpCodes.Leave.ToInstruction(het);
+    Dat("1");
+    l.Add(OpCodes.Ldarg.ToInstruction(x));
+    l.Add(OpCodes.Callvirt.ToInstruction(lay));
+    l.Add(OpCodes.Ldstr.ToInstruction("aowvn-chay-thu"));
+    l.Add(OpCodes.Call.ToInstruction(ghep));
+    l.Add(OpCodes.Stloc.ToInstruction(f));
+    l.Add(OpCodes.Ldloc.ToInstruction(f));
+    l.Add(OpCodes.Call.ToInstruction(co));
+    l.Add(OpCodes.Brfalse.ToInstruction(ra));
+    l.Add(OpCodes.Ldloc.ToInstruction(f));
+    l.Add(OpCodes.Ldloc.ToInstruction(f));
+    l.Add(OpCodes.Ldstr.ToInstruction("-dang-mo"));
+    l.Add(OpCodes.Call.ToInstruction(noi));
+    l.Add(OpCodes.Ldc_I4_1.ToInstruction());
+    l.Add(OpCodes.Call.ToInstruction(doi));
+    Dat("2");
+    l.Add(OpCodes.Ldc_I4_1.ToInstruction());
+    l.Add(OpCodes.Starg.ToInstruction(san));
+    l.Add(ra);
+    var bat = OpCodes.Pop.ToInstruction();
+    l.Add(bat);
+    l.Add(OpCodes.Leave.ToInstruction(het));
+    l.Add(het);
+    l.Add(OpCodes.Ret.ToInstruction());
+    than.ExceptionHandlers.Add(new ExceptionHandler(ExceptionHandlerType.Catch) { TryStart = l[0], TryEnd = bat, HandlerStart = bat, HandlerEnd = het, CatchType = c.Object.TypeDefOrRef });
+
+    var g = nap!.Body.Instructions;
+    int cho = g.IndexOf(goi[0]);
+    // mod không có trong metadata.json thì mã gốc nhảy thẳng tới lệnh gọi Load, nên biến chính lệnh đó thành lệnh đầu của phần thêm
+    var load = new Instruction(goi[0].OpCode, goi[0].Operand);
+    var dau = OpCodes.Ldarg.ToInstruction(mod);
+    (goi[0].OpCode, goi[0].Operand) = (dau.OpCode, dau.Operand);
+    g.Insert(cho + 1, OpCodes.Call.ToInstruction(ham));
+    g.Insert(cho + 2, load);
+    return true;
+}
+
+// Lần trước game văng thì SMAPI đứng chờ bấm phím ở console. Điện thoại không có console: Console.ReadKey báo lỗi và game không mở được nữa.
+static bool BoChoPhim(ModuleDefMD m)
+{
+    int so = 0;
+    foreach (var h in m.Find("StardewModdingAPI.Framework.Logging.LogManager", false)?.Methods.Where(h => h.HasBody) ?? [])
+    {
+        var l = h.Body.Instructions;
+        if (!l.Any(i => i.Operand is IMethod { Name: var t } && t == "get_FatalCrashMarker"))
+            continue;
+        for (int i = 0; i + 1 < l.Count; i++)
+            if (l[i].Operand is IMethod { Name: var t } && t == "ReadKey" && l[i + 1].OpCode == OpCodes.Pop)
+            {
+                (l[i].OpCode, l[i].Operand, l[i + 1].OpCode) = (OpCodes.Nop, null, OpCodes.Nop);
+                so++;
+            }
+    }
+    if (so == 0)
+        Console.Error.WriteLine("Không thấy chỗ SMAPI chờ bấm phím sau khi game văng.");
+    return so > 0;
+}
