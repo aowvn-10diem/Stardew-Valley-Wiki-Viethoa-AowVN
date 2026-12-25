@@ -189,6 +189,7 @@ namespace AowVN.MenuMod
                 m.Khoa = m.MaMod == this.ModManifest.UniqueID;
 #if IOS
                 m.Khoa |= m.MaMod is "GardenLauncher.MobileControls" or "com.deadakj.sdviostouchcontrols";     // tắt thì mất điều khiển cảm ứng, hết cách bấm
+                m.Khoa |= m.MaMod == "AowVN.TuongThich";     // nằm trong BundledGame/Mods, tắt rồi launcher cũng chép lại ở lần mở sau
 #endif
                 ds.Add(m);
             }
