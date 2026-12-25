@@ -35,7 +35,7 @@ AowVN là những người đi khắp thị trấn, lặng lẽ nghe từng lờ
 
 1. Chỉ đặt trong câu tán gẫu vô thưởng vô phạt. Tránh: chuyện buồn, chuyện tình cảm, bệnh tật, chiến tranh, lời chỉ dẫn, manh mối nhiệm vụ, sở thích quà tặng, lịch và giờ giấc, số liệu.
 2. Giữ đủ ý câu tiếng Anh rồi mới thêm. Không thêm, bớt mã lệnh.
-3. Mỗi người dân một mảnh, tối đa hai câu một người. Rải thưa, đừng để hai người cạnh nhau kể cùng một mảnh.
+3. Mỗi người dân một mảnh, tối đa hai câu một người khi còn là hàng xóm; câu vợ chồng có sẵn từ bản cũ không tính. Rải thưa, đừng để hai người cạnh nhau kể cùng một mảnh.
 4. Gọi là "AowVN" hoặc "người đó". Không gọi anh, chị, ông, bà, vì không ai biết.
 5. Không quảng cáo: không địa chỉ trang, không mời đăng ký, không nói tải ở đâu.
 6. Kent không có câu nào, vì lời của chú gắn với chiến tranh.
@@ -91,7 +91,7 @@ AowVN là những người đi khắp thị trấn, lặng lẽ nghe từng lờ
 | Thư báo Chợ Đêm | có sẵn, chỉnh lại | `Data/mail.json` : `winter_14` |
 | Vợ, chồng (câu chung) | có sẵn, chỉnh lại | `Dialogue/MarriageDialogue.json` : `TwoKids_3` |
 | Maru (vợ) | có sẵn, chỉnh lại | `Dialogue/MarriageDialogueMaru.json` : `TwoKids_3` |
-| Penny (vợ) | có sẵn, chỉnh lại | `Dialogue/MarriageDialoguePenny.json` : `TwoKids_3` |
+| Penny (vợ) | Sách để trên bậu cửa sổ | `Dialogue/MarriageDialoguePenny.json` : `TwoKids_3` |
 | Penny (vợ) | có sẵn, chỉnh lại | `Dialogue/MarriageDialoguePenny.json` : `Rainy_Day_4` |
 | Sam (chồng) | có sẵn, chỉnh lại | `Dialogue/MarriageDialogueSam.json` : `Rainy_Day_2` |
 | Shane (chồng) | có sẵn, chỉnh lại | `Dialogue/MarriageDialogueShane.json` : `Rainy_Day_2` |
