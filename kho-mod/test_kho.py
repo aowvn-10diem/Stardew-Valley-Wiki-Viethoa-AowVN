@@ -1,8 +1,9 @@
 """Kiểm thử kho mod bằng dữ liệu giả: python3 -m unittest discover -s kho-mod -p "test_*.py" """
-import argparse, json, os, subprocess, sys, tempfile, unittest
+import argparse, hashlib, io, json, os, subprocess, sys, tempfile, unittest, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import github_tep
 import xay_kho
 
 
@@ -21,6 +22,7 @@ DU_LIEU = [
     trang(11, "Big Farm Expansion - Vietnamese Translation", None),
     trang(12, "Viet hoa linh tinh", None, mo_ta="https://www.nexusmods.com/stardewvalley/mods/10"),
     trang(13, "Big Farm Expansion - French", "A.BigFarm"),
+    trang(14, "BigFarm_Thai_Ai_Do", "A.BigFarm"),
     trang(20, "Needs New Smapi", "A.Moi", "Smapi", MinimumApiVersion="4.5.0"),
     trang(27, "Needs Future Smapi", "A.TuongLai", "Smapi", MinimumApiVersion="99.0.0"),
     trang(21, "Needs New Patcher", "A.MoiCP", ContentPackFor={"UniqueId": "Pathoschild.ContentPatcher", "MinimumVersion": "9.0.0"}),
@@ -31,9 +33,15 @@ DU_LIEU = [
     trang(26, "Broken Mod", "A.Hong", "Smapi", ngay="2023-01-01"),
     trang(30, "Adult Mod", "A.Lon", nguoi_lon=True),
     trang(100, "Big Farm Expansion", "A.BigFarm", site="CurseForge"),
+    trang(40, "Tree Of Needs", "A.Cay", "Smapi", Dependencies=[
+        {"UniqueId": "A.BigFarm", "MinimumVersion": "1.0.0"}, {"UniqueId": "A.TuyChon", "IsRequired": False}, {"UniqueId": "SMAPI"}]),
     trang(31, "Vietnamese Food", "A.MonViet", ContentPackFor=NEN),
 ]
 DU_LIEU[0]["Version"] = "4.5.2"
+DU_LIEU[2]["Downloads"][0].update(FileName="CP 2.8.0.zip", SizeInBytes=9)
+for i, b, s, ghi_chu in ((501, "3.0.0", "4.1.0", "Needs SMAPI 99.0 or later."), (502, "2.7.0", "4.1.0", "Old version for players on Android only.")):
+    DU_LIEU[2]["Downloads"].append({"Id": i, "Type": "Main", "DisplayName": "CP " + b, "Description": ghi_chu, "Uploaded": "2026-02-01T00:00:00", "Version": b,
+        "Mods": [{"Type": "Smapi", "Id": "Pathoschild.ContentPatcher", "Manifest": {"UniqueId": "Pathoschild.ContentPatcher", "Version": b, "MinimumApiVersion": s}}]})
 DU_LIEU[1]["Downloads"][0]["Version"] = "4.3.2.5"
 
 
@@ -58,13 +66,19 @@ class KhoMod(unittest.TestCase):
         for s, q in (("co-phep", "duoc_phep"), ("chua-phep", "chua_hoi")):
             xay_kho.ghi(os.path.join(g, "mods", s, "mod.json"), {"unique_id": "A.Ma" if q == "duoc_phep" else "A.Cu", "quyen": {"trang_thai": q}})
         cls.ra = os.path.join(g, "ra")
-        xay_kho.dung(argparse.Namespace(du_lieu=g + "/dl", tuong_thich=g + "/tt", ra=cls.ra, mods=g + "/mods", kho=g + "/kho", bao_cao=g + "/bc.md", toi_thieu=1))
+        xay_kho.ghi(os.path.join(g, "gh.json"), {"khong_co": [], "mod": {
+            "a.bigfarm": {"repo": "a/b", "url": "https://github.com/a/b/releases/download/1/x.zip", "sha256": "ab", "co": 1, "ban": "1.0.0", "smapi": "", "can": []},
+            "a.ma": {"repo": "a/m", "url": "https://github.com/a/m/releases/download/1/x.zip", "sha256": "ab", "co": 1, "ban": "0.9.0", "smapi": "", "can": []}}})
+        xay_kho.dung(argparse.Namespace(du_lieu=g + "/dl", tuong_thich=g + "/tt", ra=cls.ra, mods=g + "/mods", kho=g + "/kho", bao_cao=g + "/bc.md", toi_thieu=1, github=g + "/gh.json"))
         api = os.path.join(cls.ra, "api/v1")
         cls.ct, cls.id = {}, {}
         for n in os.listdir(api + "/trang"):
             cls.ct.update(xay_kho.doc(api + "/trang/" + n))
         for n in os.listdir(api + "/id"):
             cls.id.update(xay_kho.doc(api + "/id/" + n))
+        cls.tai = {}
+        for n in os.listdir(api + "/tai"):
+            cls.tai.update(xay_kho.doc(api + "/tai/" + n))
         cls.vh, cls.ml, cls.tt = (xay_kho.doc(api + "/" + n) for n in ("viet-hoa.json", "muc-luc.json", "tom-tat.json"))
 
     @classmethod
@@ -124,6 +138,38 @@ class KhoMod(unittest.TestCase):
         with self.assertRaises(SystemExit):
             xay_kho.dung(argparse.Namespace(du_lieu=g + "/dl", tuong_thich=g + "/tt", ra=g + "/x", mods=None, kho=g + "/kho", bao_cao=None, toi_thieu=999))
         self.assertFalse(os.path.exists(g + "/x"))
+
+
+    def test_tieng_khac_viet_lien_bang_gach_duoi(self):
+        self.assertNotIn("nexus-14", self.ct)
+
+    def test_tai_chon_ban_chay_duoc(self):
+        e = self.tai["pathoschild.contentpatcher"]
+        self.assertEqual((e["tep"]["ban"], e["tep"]["ten"]), ("2.8.0", "CP 2.8.0.zip"))      # 3.0.0 đòi SMAPI 99
+        self.assertEqual(e["tep_android"]["tep"], 502)                                        # tệp chỉ dành cho Android không đưa cho PC
+
+    def test_tai_phu_thuoc(self):
+        self.assertEqual(self.tai["a.cay"]["tep"]["can"], [["A.BigFarm", "1.0.0"]])
+        self.assertEqual(self.tai["a.bigfarm"]["tep"]["can"], [["Pathoschild.ContentPatcher", "2.0.0"]])
+
+    def test_tai_tu_dong_khong_lui_ban(self):
+        self.assertEqual(self.tai["a.bigfarm"]["tu_dong"]["sha256"], "ab")
+        self.assertNotIn("tu_dong", self.tai["a.ma"])
+
+    def test_repo_chi_tin_trang_chu(self):
+        chu = xay_kho.Trang(trang(1, "X", "A.X", UpdateKeys=["Nexus:1", "GitHub:chu/x@phu"]))
+        gia = xay_kho.Trang(trang(2, "X fake", "A.X", UpdateKeys=["GitHub:ke-gian/x"]))
+        self.assertEqual(xay_kho.tim_repo({"a.x": chu}, {chu.k, gia.k}, {}), [["chu/x", ["a.x"]]])
+        self.assertEqual(xay_kho.tim_repo({"a.x": chu}, {chu.k}, {"a.x": {"github": "that/x"}}), [["that/x", ["a.x"]]])
+
+    def test_doc_zip_github(self):
+        b = io.BytesIO()
+        with zipfile.ZipFile(b, "w") as z:
+            z.writestr("X/manifest.json", '\ufeff{ // ghi chú\n"uniqueID": "A.X", "version": "1.2", "Dependencies": [{"UniqueID": "A.Y", "MinimumVersion": "2.0"}, {"UniqueID": "A.Z", "IsRequired": false},], }')
+        e = github_tep.muc({"browser_download_url": "u"}, b.getvalue(), {"a.x", "a.khac"}, "chu/x")
+        self.assertEqual(list(e), ["a.x"])
+        self.assertEqual((e["a.x"]["can"], e["a.x"]["sha256"]), ([["A.Y", "2.0"]], hashlib.sha256(b.getvalue()).hexdigest()))
+        self.assertEqual(github_tep.muc({"browser_download_url": "u"}, b"khong phai zip", {"a.x"}, "chu/x"), {})
 
 
 class DuLieuThat(unittest.TestCase):
