@@ -24,6 +24,10 @@ namespace AowVN.MenuMod
         public IModInfo? DaTai;
         public string DuongDan = "";    // tính từ thư mục Mods, chỉ dùng trên Android
         public bool MoiCai;             // cài sau khi mở game, SMAPI chưa tải
+        public bool ModCu;              // SMAPI đã nạp tới DLL nhưng chặn, thường vì viết cho bản game cũ
+        public bool Thu;                // người chơi đã cho chạy thử ở lần mở sau
+        public bool DangThu;            // lần mở này đang chạy thử
+        public bool TungVang;           // lần chạy thử trước làm game văng
         public bool Khoa;               // chính menu này: tắt thì hết cách bật lại trong game
     }
 
@@ -67,6 +71,7 @@ namespace AowVN.MenuMod
                 if (Directory.Exists(tam) && !File.Exists(TepCho)) Directory.Delete(tam, true);
             }
             catch (Exception e) { this.Monitor.Log("Không dọn được thư mục tạm: " + e.Message, LogLevel.Trace); }
+            this.TheoDoiChayThu(helper);
             helper.Events.GameLoop.GameLaunched += (_, _) => Gmcm = helper.ModRegistry.GetApi<IGmcm>("spacechase0.GenericModConfigMenu");
             helper.Events.Display.RenderedActiveMenu += (_, e) =>
             {
@@ -112,6 +117,70 @@ namespace AowVN.MenuMod
             return false;
         }
 #endif
+
+        /// <summary>Các đoạn hay làm game văng: mở game tới màn hình chính, và vào ván tới lúc ngày đầu chạy ổn. Xem ChayThu.</summary>
+        private void TheoDoiChayThu(IModHelper helper)
+        {
+            string[] thu = LucMo.Where(d => ChayThu.LanNay(d) != null || File.Exists(Path.Combine(d, ChayThu.Phep))).ToArray();
+            if (thu.Length == 0)
+                return;
+            int cho = -1;
+            void Danh(bool qua)
+            {
+                try { ChayThu.QuaDoanKho(LucMo, qua); }
+                catch (Exception e) { this.Monitor.Log("Không ghi được dấu chạy thử: " + e.Message, LogLevel.Trace); }
+            }
+            bool chinh = false;
+            helper.Events.GameLoop.UpdateTicked += (_, _) =>
+            {
+                if (!chinh && this.OManHinhChinh()) { chinh = true; cho = 120; }
+                if (cho > 0 && --cho == 0) Danh(true);
+            };
+            helper.Events.Specialized.LoadStageChanged += (_, e) =>
+            {
+                if (e.NewStage is StardewModdingAPI.Enums.LoadStage.CreatedBasicInfo or StardewModdingAPI.Enums.LoadStage.SaveParsed) { cho = -1; Danh(false); }
+                else if (e.NewStage == StardewModdingAPI.Enums.LoadStage.Ready) cho = 300;
+            };
+        }
+
+        private static string KhoSaoLuu => Path.Combine(Constants.DataPath, SaoLuu.ThuMuc);
+
+        /// <summary>Bật hay tắt chạy thử. Luôn sao lưu ván trước khi bật, sao lưu hỏng thì không bật. Trả về câu báo cho người chơi.</summary>
+        internal static string DoiChayThu(MucMod m)
+        {
+            try
+            {
+                if (m.Thu)
+                {
+                    ChayThu.Dat(m.ThuMuc, false);
+                    m.Thu = false;
+                    return "Đã thôi chạy thử " + m.Ten + ".";
+                }
+                string? zip = SaoLuu.Tao(Constants.SavesPath, KhoSaoLuu, DateTime.Now);
+                Toi.Monitor.Log(zip == null ? "Chạy thử mod cũ: chưa có ván nào để sao lưu." : "Đã sao lưu ván vào " + zip, LogLevel.Info);
+                ChayThu.Dat(m.ThuMuc, true);
+                m.Thu = true;
+                m.TungVang = false;
+                return zip == null ? "Chưa có ván nào để sao lưu. Mở lại game để chạy thử." : "Đã sao lưu ván. Mở lại game để chạy thử.";
+            }
+            catch (Exception e)
+            {
+                Toi.Monitor.Log("Không bật được chạy thử: " + e, LogLevel.Warn);
+                return "Không sao lưu được ván nên chưa bật mod này.";
+            }
+        }
+
+        internal static string? BanSaoLuu() { try { return SaoLuu.MoiNhat(KhoSaoLuu); } catch { return null; } }
+
+        internal static string KhoiPhucVan(string zip)
+        {
+            try { return $"Đã khôi phục {SaoLuu.KhoiPhuc(zip, Constants.SavesPath, KhoSaoLuu, DateTime.Now)} ván. Bản vừa thay cũng được sao lưu."; }
+            catch (Exception e)
+            {
+                Toi.Monitor.Log("Không khôi phục được ván: " + e, LogLevel.Warn);
+                return "Không khôi phục được, xem nhật ký SMAPI.";
+            }
+        }
 
         private bool OManHinhChinh() => Game1.activeClickableMenu is TitleMenu t && TitleMenu.subMenu == null && !t.isTransitioningButtons && t.buttonsToShow > 0 && t.titleInPosition;
 
@@ -186,6 +255,11 @@ namespace AowVN.MenuMod
 #if !IOS
                 m.MoiCai = m.DangBat && !LucMo.Contains(d.FullName);
 #endif
+                string? nap = ChayThu.LanNay(d.FullName);
+                m.ModCu = m.DangBat && m.DaTai == null && nap != null;
+                m.DangThu = nap == "2";
+                m.TungVang = ChayThu.TungVang(d.FullName);
+                m.Thu = ChayThu.CoPhep(d.FullName);
                 m.Khoa = m.MaMod == this.ModManifest.UniqueID;
 #if IOS
                 m.Khoa |= m.MaMod is "GardenLauncher.MobileControls" or "com.deadakj.sdviostouchcontrols";     // tắt thì mất điều khiển cảm ứng, hết cách bấm
@@ -263,11 +337,17 @@ namespace AowVN.MenuMod
 
         private Rectangle Dong(int i) => new(this.xPositionOnScreen + 32, this.yPositionOnScreen + 104 + i * CaoDong, this.width - 64, CaoDong - 8);
         private static Rectangle Chinh(Rectangle r) => new(r.Right - 170, r.Y + 8, 156, r.Height - 16);
-        private static bool ChinhDuoc(MucMod m) => Mod.Gmcm != null && m.DaTai != null;
+        private static bool ThuDuoc(MucMod m) => (m.ModCu || m.Thu || m.DangThu) && m.MuonBat;
+        private static bool ChinhDuoc(MucMod m) => Mod.Gmcm != null && m.DaTai != null && !ThuDuoc(m);
+
+        /// <summary>Hàng khôi phục ván ở cuối danh sách, chỉ có ở màn hình chính để không đè lên ván đang chơi.</summary>
+        private readonly string? BanSao = Game1.activeClickableMenu is TitleMenu ? Mod.BanSaoLuu() : null;
+        private bool HoiKhoiPhuc;
+        private int SoHang => this.Loc.Count + (this.BanSao != null && this.DaTim == "" ? 1 : 0);
 
         private void Cuon(int n)
         {
-            int moi = Math.Clamp(this.Dau + n, 0, Math.Max(0, this.Loc.Count - this.SoDong));
+            int moi = Math.Clamp(this.Dau + n, 0, Math.Max(0, this.SoHang - this.SoDong));
             if (moi != this.Dau)
             {
                 this.Dau = moi;
@@ -288,17 +368,34 @@ namespace AowVN.MenuMod
             if (OManChinh && this.NutThem.Contains(x, y)) { Game1.playSound("bigSelect"); if (!CauAndroid.Goi("MoQuanLy")) this.Nhac = "Không mở được. Hãy giữ biểu tượng game, chọn Quản lý mod."; return; }
             if (OManChinh && this.NutMoLai.Contains(x, y)) { Game1.playSound("bigSelect"); if (!CauAndroid.Goi("MoLaiGame")) this.Nhac = "Không tự mở lại được. Hãy tắt hẳn game rồi mở lại."; return; }
 #endif
-            for (int i = 0; i < this.SoDong && this.Dau + i < this.Loc.Count; i++)
+            for (int i = 0; i < this.SoDong && this.Dau + i < this.SoHang; i++)
             {
                 Rectangle r = this.Dong(i);
                 if (!r.Contains(x, y))
                     continue;
+                if (this.Dau + i == this.Loc.Count)
+                {
+                    if (Chinh(r).Contains(x, y))
+                    {
+                        this.Nhac = this.HoiKhoiPhuc ? Mod.KhoiPhucVan(this.BanSao!) : "Ván sẽ về như lúc sao lưu. Bấm lần nữa để làm.";
+                        this.HoiKhoiPhuc = !this.HoiKhoiPhuc;
+                        Game1.playSound("bigSelect");
+                    }
+                    return;
+                }
+                this.HoiKhoiPhuc = false;
                 MucMod m = this.Loc[this.Dau + i];
                 if (ChinhDuoc(m) && Chinh(r).Contains(x, y))
                 {
                     this.OTim.Bo();
                     try { Mod.Gmcm!.OpenModMenu(m.DaTai!.Manifest); }
                     catch { Game1.playSound("cancel"); this.Nhac = m.Ten + " không có phần cấu hình trong game."; }
+                    return;
+                }
+                if (ThuDuoc(m) && Chinh(r).Contains(x, y))
+                {
+                    this.Nhac = Mod.DoiChayThu(m);
+                    Game1.playSound(m.Thu ? "bigSelect" : "bigDeSelect");
                     return;
                 }
                 if (m.Khoa) { Game1.playSound("cancel"); return; }
@@ -351,10 +448,19 @@ namespace AowVN.MenuMod
             Utility.drawTextWithShadow(b, "Danh sách mod", Game1.dialogueFont, new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + 32), Game1.textColor);
             this.OTim.Draw(b, false);
 
-            for (int i = 0; i < this.SoDong && this.Dau + i < this.Loc.Count; i++)
+            for (int i = 0; i < this.SoDong && this.Dau + i < this.SoHang; i++)
             {
-                MucMod m = this.Loc[this.Dau + i];
                 Rectangle r = this.Dong(i);
+                if (this.Dau + i == this.Loc.Count)
+                {
+                    string luc = Path.GetFileNameWithoutExtension(this.BanSao!);
+                    luc = DateTime.TryParseExact(luc[..Math.Min(19, luc.Length)], "yyyy-MM-dd_HH-mm-ss", System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, out DateTime t) ? t.ToString("HH:mm 'ngày' dd/MM/yyyy", System.Globalization.CultureInfo.InvariantCulture) : luc;
+                    b.DrawString(Game1.smallFont, "Ván đã sao lưu", new Vector2(r.X + 68, r.Y + 8), Game1.textColor);
+                    b.DrawString(Game1.smallFont, Cat("Lúc " + luc, r.Width - 260), new Vector2(r.X + 68, r.Y + 40), Game1.textColor * 0.7f);
+                    MenuTai.VeNut(b, Chinh(r), "Khôi phục");
+                    continue;
+                }
+                MucMod m = this.Loc[this.Dau + i];
                 if (r.Contains(Game1.getMouseX(), Game1.getMouseY()))
                     b.Draw(Game1.staminaRect, r, Color.Wheat * 0.6f);
                 b.Draw(Game1.mouseCursors, new Vector2(r.X + 12, r.Y + 20), new Rectangle(m.MuonBat ? 236 : 227, 425, 9, 9), Color.White * (m.Khoa ? 0.5f : 1f), 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
@@ -363,18 +469,25 @@ namespace AowVN.MenuMod
                 string phu = m.MuonBat != m.DangBat ? (m.MuonBat ? "Sẽ bật khi mở lại game" : "Sẽ tắt khi mở lại game")
                     : !m.DangBat ? "Đang tắt"
                     : m.MoiCai ? "Mới cài, mở lại game để dùng"
+                    : m.DangThu && !m.Thu ? "Sẽ thôi chạy thử khi mở lại game"
+                    : m.DangThu ? (m.DaTai == null ? "Đã chạy thử nhưng vẫn không tải được" : "Đang chạy thử, mod cũ nên có thể lỗi")
+                    : m.Thu ? "Sẽ chạy thử khi mở lại game"
+                    : m.TungVang ? "Tự tắt: lần chạy thử trước làm game văng"
+                    : m.ModCu ? "Không chạy được, thường vì viết cho bản game cũ"
                     : m.DaTai == null ? XemLoi
                     : (m.MaMod == "AowVN.MenuMod" ? $"Đang chạy trên SMAPI {Constants.ApiVersion}" : "Đang chạy") + (m.TacGia == "" ? "" : ", tác giả " + m.TacGia);
-                Color mau = m.MuonBat != m.DangBat ? Color.DarkGreen : m.DangBat && m.DaTai == null && !m.MoiCai ? Color.DarkRed : Game1.textColor * 0.7f;
+                Color mau = m.MuonBat != m.DangBat || (m.Thu && !m.DangThu && m.ModCu) ? Color.DarkGreen : m.DangBat && m.DaTai == null && !m.MoiCai ? Color.DarkRed : Game1.textColor * 0.7f;
                 b.DrawString(Game1.smallFont, Cat(phu, r.Width - 260), new Vector2(r.X + 68, r.Y + 40), mau);
                 if (ChinhDuoc(m))
                 {
                     Rectangle c = Chinh(r);
                     MenuTai.VeNut(b, c, "Cấu hình");
                 }
+                else if (ThuDuoc(m))
+                    MenuTai.VeNut(b, Chinh(r), m.Thu ? "Thôi thử" : "Chạy thử");
             }
 
-            bool doi = this.Ds.Any(m => m.MuonBat != m.DangBat);
+            bool doi = this.Ds.Any(m => m.MuonBat != m.DangBat || m.Thu != m.DangThu);
             string nhac = this.Nhac != "" ? this.Nhac : this.Loc.Count == 0 ? "Không có mod nào khớp." : doi ? "Đã ghi nhận. Đóng rồi mở lại game để áp dụng." : $"Đang bật {this.Ds.Count(m => m.MuonBat)}/{this.Ds.Count}. Bấm vào mod để bật, tắt.";
 #if ANDROID
             if (OManChinh)
@@ -388,7 +501,7 @@ namespace AowVN.MenuMod
             nhac = MenuTai.Cat(nhac, this.NutTai.X - this.xPositionOnScreen - 56);
             b.DrawString(Game1.smallFont, nhac, new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + this.height - 68), doi ? Color.DarkGreen : Game1.textColor);
             if (this.Dau > 0) this.Len.draw(b);
-            if (this.Dau + this.SoDong < this.Loc.Count) this.Xuong.draw(b);
+            if (this.Dau + this.SoDong < this.SoHang) this.Xuong.draw(b);
             this.upperRightCloseButton.draw(b);
             this.drawMouse(b);
         }

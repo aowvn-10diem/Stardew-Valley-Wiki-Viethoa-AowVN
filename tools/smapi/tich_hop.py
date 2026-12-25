@@ -84,6 +84,7 @@ Chỉ dùng nội bộ để thử, không phát tán.
 Chơi: giải nén cả thư mục rồi chạy "Stardew Valley.exe". Nút MOD ở góc màn hình chính.
 Tải mod: bấm nút MOD, chọn "Tải mod", rồi mở lại game. Mod phải có trước thì game tự kéo về.
 Cài mod tay: chép thư mục mod vào thư mục Mods, mở lại game.
+Mod viết cho bản game cũ: trong nút MOD, bấm "Chạy thử" ở mod đó. Game sao lưu ván trước rồi mới bật; mod làm văng game thì lần sau tự tắt.
 Cửa sổ đen của SMAPI tự thu xuống thanh tác vụ. Đừng đóng nó, đóng là game tắt theo.
 Game không lên: bấm cửa sổ đen ở thanh tác vụ để đọc lỗi.
 Chơi không mod: chạy "Stardew Valley - khong mod.exe".
@@ -344,6 +345,9 @@ def ios(a):
             chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:MayIos=1", "-p:Game=" + os.path.abspath(a.game), "-p:Smapi=" + os.path.join(tam, "smapi"),
                  "-o", ra, *(["-p:KhoaBan=" + os.path.abspath(a.khoa_ban)] if a.khoa_ban else []))
             mod_kem.update({"AowVN.%s/%s" % (ten, t): doc_byte(ra, t) for t in tep})
+        va = os.path.join(tam, "VaSmapi")
+        shutil.copytree(os.path.join(HERE, "VaSmapi"), va, ignore=shutil.ignore_patterns("bin", "obj"))
+        chay("dotnet", "build", va, "-c", "Release", "-v", "q", "-o", os.path.join(va, "ra"))
         content = os.path.join(tam, "Content")
         shutil.copytree(os.path.join(a.game, "Content"), content)
         print("Đã tính lại %d mục trong ContentHashes.json" % tinh_lai_hash(content))
@@ -362,6 +366,15 @@ def ios(a):
                     p = plistlib.loads(d)
                     p.update(CFBundleIdentifier=GOI_IOS, CFBundleDisplayName="Stardew Valley", CFBundleName="Stardew Valley")
                     d = plistlib.dumps(p, fmt=plistlib.FMT_BINARY)
+                elif i.filename.endswith("BundledSMAPI/StardewModdingAPI.dll"):
+                    a1, a2 = os.path.join(tam, "smapi-goc.dll"), os.path.join(tam, "smapi-va.dll")
+                    with open(a1, "wb") as f:
+                        f.write(d)
+                    print("StardewModdingAPI.dll: " + chay("dotnet", os.path.join(va, "ra", "VaSmapi.dll"), "--tuong-thich", a1, a2).strip())
+                    d = doc_byte(a2)
+                    # trình khởi chạy kiểm hai điều này lúc mở, sai là nó thay bằng SMAPI khác
+                    if b"set_InputEncoding" in d or b"set_OutputEncoding" in d or b"ConsoleColorSchemes" not in d:
+                        sys.exit("LỖI: DLL SMAPI đã vá không qua được phần kiểm của trình khởi chạy iOS.")
                 elif i.filename.endswith("BundledSMAPI/smapi-internal/config.json"):
                     d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', KHOI_BAO, d)
                     if so != 1:

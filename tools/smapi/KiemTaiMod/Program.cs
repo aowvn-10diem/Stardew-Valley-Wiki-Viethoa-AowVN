@@ -335,6 +335,43 @@ await Muc("tìm không dấu", async _ =>
     await Task.CompletedTask;
 });
 
+await Muc("sao lưu ván: đủ tệp, khôi phục đúng, giữ ván mới, bản vừa thay cũng được lưu", async g =>
+{
+    string sv = g + "/Saves", kho = g + "/kho"; var luc = new DateTime(2026, 12, 25, 19, 0, 0);
+    Bang(SaoLuu.Tao(sv, kho, luc), null, "chưa có ván");
+    Directory.CreateDirectory(sv + "/A_1"); File.WriteAllText(sv + "/A_1/A_1", "cũ"); File.WriteAllText(sv + "/A_1/SaveGameInfo", "x");
+    string zip = SaoLuu.Tao(sv, kho, luc)!;
+    File.WriteAllText(sv + "/A_1/A_1", "hỏng"); Directory.CreateDirectory(sv + "/B_2"); File.WriteAllText(sv + "/B_2/B_2", "mới");
+    Bang(SaoLuu.KhoiPhuc(zip, sv, kho, luc.AddHours(1)), 1);
+    Bang(File.ReadAllText(sv + "/A_1/A_1"), "cũ"); Bang(File.ReadAllText(sv + "/B_2/B_2"), "mới");
+    using var z = ZipFile.OpenRead(SaoLuu.MoiNhat(kho)!);
+    using var r = new StreamReader(z.GetEntry("A_1/A_1")!.Open()); Bang(r.ReadToEnd(), "hỏng", "bản vừa thay");
+    for (int i = 0; i < 15; i++) SaoLuu.Tao(sv, kho, luc.AddDays(1));
+    Bang(Directory.GetFileSystemEntries(kho).Length, 10, "giữ 10 bản, không sót tệp tạm");
+});
+
+await Muc("sao lưu ván: tệp đang bị khóa thì báo lỗi, không để lại bản dở", async g =>
+{
+    Directory.CreateDirectory(g + "/Saves/A"); File.WriteAllText(g + "/Saves/A/A", "x");
+    using (new FileStream(g + "/Saves/A/A", FileMode.Open, FileAccess.ReadWrite, FileShare.None))
+        await Nem<IOException>(async () => { await Task.Yield(); SaoLuu.Tao(g + "/Saves", g + "/kho", DateTime.Now); });
+    Bang(Directory.GetFileSystemEntries(g + "/kho").Length, 0);
+});
+
+await Muc("chạy thử mod cũ: văng giữa chừng thì lần sau tự chặn", async g =>
+{
+    string a = g + "/Mods/A", b = g + "/Mods/B"; Directory.CreateDirectory(a); Directory.CreateDirectory(b);
+    void Mo(string d, bool thu) => AppDomain.CurrentDomain.SetData(ChayThu.DaNap + d, thu ? "2" : "1"); // SMAPI đã vá làm việc này
+    ChayThu.Dat(a, true); Bang(ChayThu.CoPhep(a), true);
+    File.Move(a + "/" + ChayThu.Phep, a + "/" + ChayThu.DangMo); Mo(a, true); Mo(b, false);
+    ChayThu.QuaDoanKho(new[] { a, b }, true); Bang(ChayThu.CoPhep(a), true, "qua màn hình chính"); Bang(ChayThu.CoPhep(b), false);
+    ChayThu.QuaDoanKho(new[] { a, b }, false); Bang(ChayThu.CoPhep(a), false, "đang vào ván");
+    Mo(a, false); Bang(ChayThu.TungVang(a), true, "lần mở sau khi văng");
+    ChayThu.QuaDoanKho(new[] { a }, true); Bang(ChayThu.CoPhep(a), false, "không tự bật lại");
+    ChayThu.Dat(a, true); Bang(ChayThu.TungVang(a), false); ChayThu.Dat(a, false); Bang(Directory.GetFiles(a).Length, 0);
+    await Task.CompletedTask;
+});
+
 Directory.Delete(goc, true);
 Console.WriteLine(hong == 0 ? "Tất cả đạt." : hong + " mục hỏng.");
 return hong;

@@ -119,7 +119,18 @@ Mod `TuongThich/` đi kèm mọi bản PC, Android, iOS, tự chạy khi ngườ
 
 Không làm được: mod DLL hỏng do game đổi mã mà tác giả chưa cập nhật, mod PC gọi thư viện Windows khi chạy trên Android, mod thiếu mod phụ thuộc. Lời thoại sự kiện, lễ hội, thư: chỉ trả tiếng Việt khi mod để nguyên cả câu.
 
-Bản vá `vi.json` có ở PC và Android. iOS dùng SMAPI của trình khởi chạy nên chỉ có mod, chưa có bản vá này.
+Bản vá `vi.json` có ở cả PC, Android, iOS (`VaSmapi --tuong-thich`). Trên iOS, `tich_hop.py ios` vá DLL trong `BundledSMAPI/`; trình khởi chạy kiểm DLL đó lúc mở (không được có `set_InputEncoding`, `set_OutputEncoding`, phải có `ConsoleColorSchemes`) rồi tự vá tiếp.
+
+### Chạy thử mod cũ
+
+SMAPI chặn mod gọi hàm không còn trong game. Menu MOD có nút "Chạy thử" ở các mod đó, mặc định tắt.
+
+1. Bấm nút: game nén toàn bộ `Saves` vào `aowvn-sao-luu-van/` cạnh `Saves` và đọc lại để kiểm. Sao lưu lỗi thì không bật. Giữ 10 bản mới nhất.
+2. Lần mở sau, SMAPI đã vá cho nạp mod có tệp `aowvn-chay-thu`, và đổi tên tệp thành `aowvn-chay-thu-dang-mo` ngay trước khi nạp. Qua màn hình chính 2 giây thì menu đổi lại. Lúc vào ván cũng làm vậy.
+3. Game văng giữa chừng thì tệp vẫn là `-dang-mo`, nên lần sau các mod chạy thử tự bị chặn và game mở lại được.
+4. Hàng "Ván đã sao lưu" ở cuối danh sách, chỉ có ở màn hình chính, đưa ván về lúc sao lưu. Ván đang có được sao lưu trước khi thay.
+
+Mod mà danh sách của SMAPI ghi rõ là hỏng, hoặc thiếu mod phải có trước, thì không có nút này.
 
 Kiểm thử phần tính toán, không cần tệp game: `cd tools/smapi/KiemTuongThich && dotnet run`.
 
