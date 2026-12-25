@@ -27,6 +27,44 @@ namespace AowVN.MenuMod
         public Action<string> NhatKy = null!;
     }
 
+    /// <summary>Ô tìm. Dán chữ thì thay cả ô thay vì nối vào chữ đang có, và nhớ là chữ vừa dán để mở luôn mod ở link.</summary>
+    internal sealed class OTimMod : TextBox
+    {
+        private const int DaiNhat = 300;
+        public bool VuaDan;
+
+        public OTimMod() : base(Game1.content.Load<Texture2D>("LooseSprites\\textBox"), null, Game1.smallFont, Game1.textColor)
+        {
+            this.limitWidth = false;
+            this.textLimit = DaiNhat;
+        }
+
+        public override void RecieveTextInput(string text)
+        {
+            if (this.Selected) this.Dan(text);
+        }
+
+        public void Dan(string text)
+        {
+            // phông của game thiếu nhiều ký tự, gặp ký tự lạ là văng lúc vẽ
+            text = string.Concat(LienKet.Gon(text).Trim().Where(c => !char.IsControl(c) && Game1.smallFont.Characters.Contains(c)));
+            if (text == "") return;
+            this.VuaDan = true;
+            this.Text = text.Length > DaiNhat ? text[..DaiNhat] : text;
+        }
+#if ANDROID
+        protected override void ShowAndroidKeyboard()
+        {
+            // như bản gốc, thêm VuaDan: chữ nhận từ hộp gõ của máy luôn là chữ đã gõ hoặc dán xong
+            KeyboardInput.Show("Tìm mod", "Gõ tên mod hoặc dán link", this.Text).ContinueWith(s =>
+            {
+                if (s.Status == TaskStatus.RanToCompletion && s.Result != null) { this.VuaDan = true; this.Text = s.Result; }
+            });
+            this.Selected = false;
+        }
+#endif
+    }
+
     /// <summary>Tìm mod trong kho AowVN, xem mod đó kéo theo những gì, rồi tải và cài cả bộ.</summary>
     internal sealed class MenuTai : IClickableMenu
     {
@@ -38,7 +76,7 @@ namespace AowVN.MenuMod
 #endif
         private readonly MoiTruongTai Mt;
         private readonly Action QuayLai;
-        private readonly TextBox OTim;
+        private readonly OTimMod OTim;
         private readonly ClickableTextureComponent Len, Xuong;
         private readonly int SoDong;
         private int Dau;
@@ -48,6 +86,13 @@ namespace AowVN.MenuMod
         private volatile List<MucTim>? TatCa;
         private List<MucTim> KetQua = new();
         private string DaTim = "\0";
+        private volatile Tuple<string, List<MucTim>, bool>? TuLink;     // chữ đã tra, mod tìm được, có mở luôn không
+        private volatile string? ChoDan;                                 // chữ lấy từ bộ nhớ tạm, chờ đưa vào ô tìm
+#if ANDROID
+        private const bool LaAndroid = true;
+#else
+        private const bool LaAndroid = false;
+#endif
 
         // màn cài
         private volatile KeHoach? Bo;
@@ -71,10 +116,7 @@ namespace AowVN.MenuMod
             this.upperRightCloseButton = new ClickableTextureComponent(new Rectangle(x - 36, this.yPositionOnScreen - 16, (int)(12 * co), (int)(12 * co)), Game1.mouseCursors, new Rectangle(337, 494, 12, 12), co);
             this.Len = new ClickableTextureComponent(new Rectangle(x, this.yPositionOnScreen + 100, CoMui, (int)(12 * co)), Game1.mouseCursors, new Rectangle(421, 459, 11, 12), co);
             this.Xuong = new ClickableTextureComponent(new Rectangle(x, YXuong(this, CoMui), CoMui, (int)(12 * co)), Game1.mouseCursors, new Rectangle(421, 472, 11, 12), co);
-            this.OTim = new TextBox(Game1.content.Load<Texture2D>("LooseSprites\\textBox"), null, Game1.smallFont, Game1.textColor)
-            {
-                X = this.xPositionOnScreen + 250, Y = this.yPositionOnScreen + 32, Width = this.width - 300, limitWidth = false, textLimit = 60,
-            };
+            this.OTim = new OTimMod { X = this.xPositionOnScreen + 250, Y = this.yPositionOnScreen + 32, Width = this.width - 300 - 132 };
 #if !ANDROID
             this.ChonOTim();
 #endif
@@ -94,6 +136,7 @@ namespace AowVN.MenuMod
         private Rectangle Dong(int i) => new(this.xPositionOnScreen + 32, this.yPositionOnScreen + 104 + i * CaoDong, this.width - 64, CaoDong - 8);
         private static Rectangle NutDong(Rectangle r) => new(r.Right - 170, r.Y + 8, 156, r.Height - 16);
         private Rectangle NutChinh => new(PhaiNut(this) - 230, this.yPositionOnScreen + this.height - 88, 230, 64);
+        private Rectangle NutDan => new(this.OTim.X + this.OTim.Width + 12, this.OTim.Y - 6, 132, 60);
         private Rectangle NutLui => new(this.NutChinh.X - 12 - 200, this.NutChinh.Y, 200, 64);
         /// <summary>Mép phải của hàng nút dưới. Ở màn hình chính phải chừa chỗ cho nút QUAY LẠI mà game luôn vẽ đè lên góc phải.</summary>
         internal static int PhaiNut(IClickableMenu m)
@@ -128,16 +171,35 @@ namespace AowVN.MenuMod
         public override void update(GameTime time)
         {
             base.update(time);
-            if (this.Bo == null && this.TatCa is { } ds && this.OTim.Text != this.DaTim)
+            if (this.ChoDan is { } dan)
             {
+                this.ChoDan = null;
+                if (this.Bo == null) this.OTim.Dan(dan);
+            }
+            if (this.Bo == null && this.TatCa is { } ds && (this.OTim.Text != this.DaTim || this.OTim.VuaDan))
+            {
+                bool vuaDan = this.OTim.VuaDan;
+                this.OTim.VuaDan = false;
                 this.DaTim = this.OTim.Text;
                 this.Nhac = "";
-#if ANDROID
-                this.KetQua = Kho.Tim(ds, this.DaTim, true);
-#else
-                this.KetQua = Kho.Tim(ds, this.DaTim);
-#endif
                 this.Dau = 0;
+                if (LienKet.Doc(this.DaTim) is { } khoa) this.TimTheoLink(ds, khoa, vuaDan);
+                else this.KetQua = Kho.Tim(ds, this.DaTim, LaAndroid);
+            }
+            if (this.TuLink is { } kq)
+            {
+                this.TuLink = null;
+                if (this.Bo == null && kq.Item1 == this.DaTim)
+                {
+                    this.KetQua = kq.Item2;
+                    this.Nhac = kq.Item2.Count switch
+                    {
+                        0 => "Kho chưa có mod ở link này.",
+                        1 => "",
+                        _ => $"Link này có {kq.Item2.Count} mod, chọn một.",
+                    };
+                    if (kq.Item3 && kq.Item2.Count == 1 && !this.DangTinh) this.LenKeHoach(kq.Item2[0]);
+                }
             }
             // mở lần lượt từng trang phải tự bấm: nhận xong tệp này mới mở trang kế
             if (this.Dung != null && this.Bo is { } bo && !bo.Buoc.Any(b => b.TrangThai == TrangThai.DangLam || (b.Cach == CachTai.TuDong && b.TrangThai == TrangThai.Cho)))
@@ -155,6 +217,12 @@ namespace AowVN.MenuMod
             if (this.Xuong.containsPoint(x, y)) { this.Cuon(1); return; }
             if (this.NutLui.Contains(x, y)) { this.Lui(); return; }
             KeHoach? bo = this.Bo;
+            if (bo == null && this.NutDan.Contains(x, y))
+            {
+                Game1.playSound("smallSelect");
+                this.LayBoNhoTam();
+                return;
+            }
             if (bo == null && new Rectangle(this.OTim.X, this.OTim.Y, this.OTim.Width, 48).Contains(x, y))
             {
                 this.ChonOTim();
@@ -181,6 +249,59 @@ namespace AowVN.MenuMod
                     this.MoTrang(b);
                 return;
             }
+        }
+
+        /// <param name="mo">Link vừa dán xong thì mở luôn mod. Đang gõ tay từng số thì không, vì số dở dang có thể trúng mod khác.</param>
+        private void TimTheoLink(List<MucTim> ds, string khoa, bool mo)
+        {
+            this.KetQua = new();
+            if (khoa == "")
+            {
+                this.Nhac = "Không phải link mod game này.";
+                return;
+            }
+            string chu = this.DaTim;
+            this.Nhac = "Đang tìm mod ở link này...";
+            Task.Run(async () =>
+            {
+                try { this.TuLink = Tuple.Create(chu, await LienKet.Tim(this.Mt.Kho, ds, khoa, LaAndroid), mo); }
+                catch (Exception e)
+                {
+                    this.Mt.NhatKy("Không tra được link: " + e);
+                    if (this.DaTim == chu) this.Nhac = "Không vào được kho mod. Hãy kiểm tra mạng rồi dán lại.";
+                }
+            });
+        }
+
+        /// <summary>Lấy chữ trong bộ nhớ tạm của máy. Kết quả vào ô tìm ở lần cập nhật kế tiếp.</summary>
+        private void LayBoNhoTam()
+        {
+            try
+            {
+#if ANDROID
+                global::Android.App.Activity? a = Microsoft.Xna.Framework.Game.Activity;
+                a?.RunOnUiThread(() =>
+                {
+                    try
+                    {
+                        var b = a.GetSystemService(global::Android.Content.Context.ClipboardService) as global::Android.Content.ClipboardManager;
+                        this.NhanDan(b?.PrimaryClip is { ItemCount: > 0 } c ? c.GetItemAt(0)?.CoerceToText(a) : null);
+                    }
+                    catch (Exception e) { this.Mt.NhatKy("Không đọc được bộ nhớ tạm: " + e.Message); this.NhanDan(null); }
+                });
+#else
+                string s = "";
+                DesktopClipboard.GetText(ref s);
+                this.NhanDan(s);
+#endif
+            }
+            catch (Exception e) { this.Mt.NhatKy("Không đọc được bộ nhớ tạm: " + e.Message); this.NhanDan(null); }
+        }
+
+        private void NhanDan(string? s)
+        {
+            if (string.IsNullOrWhiteSpace(s)) this.Nhac = "Chưa sao chép link nào.";
+            else this.ChoDan = s;
         }
 
         private void LenKeHoach(MucTim m)
@@ -333,8 +454,9 @@ namespace AowVN.MenuMod
         {
             Utility.drawTextWithShadow(b, "Tải mod", Game1.dialogueFont, new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + 32), Game1.textColor);
             this.OTim.Draw(b, false);
+            VeNut(b, this.NutDan, "Dán link");
             if (this.OTim.Text == "")
-                b.DrawString(Game1.smallFont, "Gõ tên mod để tìm", new Vector2(this.OTim.X + 22, this.OTim.Y + 10), Game1.textColor * 0.45f);
+                b.DrawString(Game1.smallFont, "Gõ tên mod hoặc dán link", new Vector2(this.OTim.X + 22, this.OTim.Y + 10), Game1.textColor * 0.45f);
             for (int i = 0; i < this.SoDong && this.Dau + i < this.KetQua.Count; i++)
             {
                 MucTim m = this.KetQua[this.Dau + i];

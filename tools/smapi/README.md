@@ -81,6 +81,8 @@ Nút "Tải mod" trong menu MOD (`MenuTai.cs`, phần xử lý ở `KhoMod/`): t
 | Mod có tiếng Việt | Luôn xếp trước mod chưa có, bản AowVN việt hóa trước nhất, giống trang kho mod. Mod hỏng, quá cũ hoặc không chạy trên máy đang chơi thì xuống cuối |
 | Mod có bản việt hóa của AowVN | Có dòng "AowVN việt hóa"; tự ghép vào `i18n` lúc cài. Mod đã cài thì chỉ ghép thêm bản dịch, có bản dịch mới thì thay |
 
+Ô tìm nhận cả link: bấm "Dán link" (lấy từ bộ nhớ tạm) hoặc Ctrl+V. Hiểu link Nexus (kể cả `nxm://`), CurseForge, ModDrop, GitHub và `sv.aow.vn/mod/#...`. Link trúng một mod thì mở luôn danh sách cài, repo GitHub có nhiều mod thì cho chọn. Chỉ mod có trong kho mới tải được. Game tra link trong mục lục trước, không có thì tra `api/v1/link.json` của kho mod (`KhoMod/LienKet.cs`).
+
 Nâng cấp mod giữ `config.json`, bản cũ nằm ở `Mods/.aowvn-cu`. Tệp tiếng Anh gốc của mod được giữ trong thư mục `aowvn-viet-hoa` của mod đó. Mở `.rar`, `.7z` bằng [SharpCompress](https://github.com/adamhathcock/sharpcompress) (MIT).
 
 Kiểm thử, không cần tệp game: `cd tools/smapi/KiemTaiMod && dotnet run`.

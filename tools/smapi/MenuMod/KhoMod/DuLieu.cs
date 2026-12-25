@@ -176,6 +176,10 @@ namespace AowVN.KhoMod
             return (string?)(await this.LayJson($"trang/{nhom}.json").ConfigureAwait(false))?[k]?["id"];
         }
 
+        /// <summary>Khóa các trang trong kho ứng với link mà mục lục không có sẵn khóa: tên trên CurseForge, repo GitHub, trang bản dịch, trang trùng.</summary>
+        internal async Task<string[]> TraLink(string khoa) =>
+            (await this.LayJson("link.json").ConfigureAwait(false))?[khoa]?.Select(x => (string)x!).ToArray() ?? Array.Empty<string>();
+
         /// <summary>Danh sách mod để tìm. Lưu trên máy; quá một ngày thì hỏi lại, mất mạng thì dùng bản đã lưu.</summary>
         public async Task<List<MucTim>> MucLuc()
         {
@@ -220,11 +224,14 @@ namespace AowVN.KhoMod
             string[] tu = BoDau(chu).Split(' ', StringSplitOptions.RemoveEmptyEntries);
             string dau = string.Join(' ', tu);
             if (dau == "")      // chưa gõ gì: mod AowVN việt hóa, rồi mod có người khác dịch
-                return ds.Where(m => m.BacViet > 0).OrderBy(m => m.Xau(android)).ThenByDescending(m => m.BacViet).ThenByDescending(m => m.DuocCan).ThenByDescending(m => m.Ngay, StringComparer.Ordinal).ToList();
+                return Xep(ds.Where(m => m.BacViet > 0), android).ToList();
             return ds.Where(m => tu.All(m.Tim.Contains))
                 .OrderBy(m => m.Xau(android)).ThenByDescending(m => m.BacViet).ThenByDescending(m => m.Tim.StartsWith(dau)).ThenByDescending(m => m.TenVi != "").ThenByDescending(m => m.DuocCan).ThenByDescending(m => m.Ngay, StringComparer.Ordinal)
                 .Take(300).ToList();
         }
+
+        internal static IEnumerable<MucTim> Xep(IEnumerable<MucTim> ds, bool android) =>
+            ds.OrderBy(m => m.Xau(android)).ThenByDescending(m => m.BacViet).ThenByDescending(m => m.DuocCan).ThenByDescending(m => m.Ngay, StringComparer.Ordinal);
 
         public static string BoDau(string s)
         {

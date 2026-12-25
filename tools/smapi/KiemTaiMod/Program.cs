@@ -282,6 +282,41 @@ await Muc("mở được tệp .7z", async g =>
     await Nem<LoiCai>(() => Task.FromResult(CaiDat.Cai(g + "/mau.7z", g + "/Mods", "4.5.2", true)));
 });
 
+await Muc("nhận link dán vào", async _ =>
+{
+    foreach (var (chu, khoa) in new (string, string?)[]
+    {
+        ("https://www.nexusmods.com/stardewvalley/mods/1915", "nexus-1915"),
+        ("https://www.nexusmods.com/stardewvalley/mods/1915?tab=files&file_id=160463", "nexus-1915"),
+        ("https://www.nexusmods.com/games/stardewvalley/mods/1915/", "nexus-1915"),
+        ("nexusmods.com/stardewvalley/mods/1915", "nexus-1915"),
+        ("Cài mod này nhé: https://www.nexusmods.com/stardewvalley/mods/1915.", "nexus-1915"),
+        ("nxm://stardewvalley/mods/1915/files/160463?key=x", "nexus-1915"),
+        ("https://www.curseforge.com/stardewvalley/mods/Loved-Labels-Redux/files/123", "curseforge/loved-labels-redux"),
+        ("https://www.moddrop.com/stardew-valley/mods/833545-ten-mod", "moddrop-833545"),
+        ("https://github.com/Pathoschild/StardewMods/releases/tag/x", "github/pathoschild/stardewmods"),
+        ("https://github.com/A_b/Mod.Ten.git", "github/a_b/mod.ten"),
+        ("https://sv.aow.vn/mod/#nexus-10", "nexus-10"),
+        ("https://www.nexusmods.com/skyrim/mods/1915", ""),
+        ("https://vi-du.com/nexusmods", ""),
+        ("https://sv.aow.vn/abigail.html", ""),
+        ("tractor mod", null), ("1.6/pc", null), ("", null),
+    })
+    {
+        Bang(khoa, LienKet.Doc(chu), chu);
+        Bang(khoa, LienKet.Doc(LienKet.Gon(chu)), chu + " (rút gọn)");
+    }
+    Bang("nexusmods.com/stardewvalley/mods/1915", LienKet.Gon("Cài https://www.nexusmods.com/stardewvalley/mods/1915?tab=files nhé"));
+    var ds = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","A","P","smapi",0,"2026",5,"","",0,"",""],["nexus-2","B","P","goi",0,"2026",0,"","",1,"",""],["nexus-3","C","P","goi",0,"2026",9,"","",0,"",""]]}""");
+    var k = new KhoGia();
+    async Task<string> Ra(string khoa) => string.Join(" ", (await LienKet.Tim(new Kho("/khong-dung", false, k), ds, khoa, false)).Select(m => m.K));
+    Bang("nexus-3", await Ra("nexus-3"), "có sẵn trong mục lục"); Bang("", await Ra("nexus-9"), "kho chưa có bảng link");
+    k.Tep[Kho.Goc + "link.json"] = Encoding.UTF8.GetBytes("""{"nexus-9":["nexus-2"],"github/a/b":["nexus-1","nexus-2","nexus-3","nexus-77"]}""");
+    Bang("nexus-2", await Ra("nexus-9"), "link bản dịch ra mod gốc");
+    Bang("nexus-2 nexus-3 nexus-1", await Ra("github/a/b"), "repo nhiều mod, có tiếng Việt đứng đầu");
+    Bang("", await Ra("nexus-404"), "không có trong kho"); Bang("", await Ra(""));
+});
+
 await Muc("tìm không dấu", async _ =>
 {
     var ds = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","Tractor Mod","P","smapi",0,"2026",5,"","",0,"Máy kéo",""],["nexus-2","Big Tractor","P","goi",0,"2026",90,"","",0,"",""],["nexus-3","Viet","P","dich_game",0,"2026",0,"","",0,"",""]]}""");
