@@ -123,7 +123,7 @@
 },
 "f1168c480a": {
 "src": "The Blessing of the Butterfly spawns a Prismatic Butterfly somewhere in the valley (specifically in one of ⟦1⟧Cindersap Forest⟦/1⟧, ⟦2⟧Pelican Town⟦/2⟧, ⟦3⟧the Beach⟦/3⟧, ⟦4⟧the Mountain⟦/4⟧, the ⟦5⟧Secret Woods⟦/5⟧, ⟦6⟧Bus Stop⟦/6⟧, or ⟦7⟧Backwoods⟦/7⟧). The butterfly randomly moves in a wide area around where it spawns, so it's possible that a Prismatic Butterfly in an unreachable location will move somewhere that the player can reach. Once the player finds it, the butterfly provides an amount of gold equal to 0.5% of the player's total earnings so far. However, the amount of gold earned cannot be less than ⟦8/⟧ and cannot be greater than ⟦9/⟧. There's a chance (equal to approximately ⟦10/⟧) that it will also drop a ⟦11/⟧.⟦12/⟧",
-"vi": "Phước Lành Của Bướm tạo ra một con Bướm Tán Sắc ở đâu đó trong thung lũng (cụ thể tại một trong các khu vực: ⟦1⟧Rừng Cindersap⟦/1⟧, ⟦2⟧Thị Trấn Pelican⟦/2⟧, ⟦3⟧Bãi Biển⟦/3⟧, ⟦4⟧Dãy Núi⟦/4⟧, ⟦5⟧Khu Rừng Bí Mật⟦/5⟧, ⟦6⟧Bến Xe⟦/6⟧ hoặc ⟦7⟧Rừng Sâu⟦/7⟧). Con bướm bay ngẫu nhiên trong một vùng rộng quanh nơi nó xuất hiện, nên ngay cả khi Bướm Tán Sắc xuất hiện ở chỗ không tới được thì nó vẫn có thể bay sang khu vực anh/chị tiếp cận được. Khi tìm thấy nó, con bướm sẽ thưởng lượng vàng bằng 0.5% tổng thu nhập từ trước đến nay của anh/chị. Tuy nhiên, số vàng nhận được không thể ít hơn ⟦8/⟧ và không vượt quá ⟦9/⟧. Ngoài ra còn có một tỷ lệ (xấp xỉ ⟦10/⟧) nó sẽ rơi thêm một ⟦11/⟧.⟦12/⟧",
+"vi": "Phước Lành Của Bướm tạo ra một con Bướm Ngũ Sắc ở đâu đó trong thung lũng (cụ thể tại một trong các khu vực: ⟦1⟧Rừng Cindersap⟦/1⟧, ⟦2⟧Thị Trấn Pelican⟦/2⟧, ⟦3⟧Bãi Biển⟦/3⟧, ⟦4⟧Dãy Núi⟦/4⟧, ⟦5⟧Khu Rừng Bí Mật⟦/5⟧, ⟦6⟧Bến Xe⟦/6⟧ hoặc ⟦7⟧Rừng Sâu⟦/7⟧). Con bướm bay ngẫu nhiên trong một vùng rộng quanh nơi nó xuất hiện, nên ngay cả khi Bướm Ngũ Sắc xuất hiện ở chỗ không tới được thì nó vẫn có thể bay sang khu vực anh/chị tiếp cận được. Khi tìm thấy nó, con bướm sẽ thưởng lượng vàng bằng 0.5% tổng thu nhập từ trước đến nay của anh/chị. Tuy nhiên, số vàng nhận được không thể ít hơn ⟦8/⟧ và không vượt quá ⟦9/⟧. Ngoài ra còn có một tỷ lệ (xấp xỉ ⟦10/⟧) nó sẽ rơi thêm một ⟦11/⟧.⟦12/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -213,7 +213,7 @@
 },
 "f125922427": {
 "src": "If you smell something good, it's the coconut oil I rubbed all over my skin. I'm going 'all in' with the desert feeling!",
-"vi": "Nếu anh/chị ngửi thấy mùi gì đó thơm thơm, đó là dầu dừa em thoa khắp người đó. Em đang tận hưởng hết mình không khí sa mạc!",
+"vi": "Anh/Chị mà ngửi thấy mùi gì thơm thơm thì là dầu dừa em thoa khắp người đấy. Đã ra sa mạc là em chơi tới bến luôn!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -524,7 +524,7 @@
 },
 "f1599128eb": {
 "src": "Hi [Player]. Glad to see you here.",
-"vi": "Chào [Tên người chơi]. Thật vui vì gặp anh/chị ở đây.",
+"vi": "Chào [Tên người chơi]. Gặp em ở đây chị vui quá.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -976,7 +976,7 @@
 },
 "f1a361e0e3": {
 "src": "You don't have any rewards available right now. Keep catching more squid!",
-"vi": "Lúc này chưa có phần thưởng nào sẵn sàng. Cứ câu thêm mực nhé!",
+"vi": "Giờ chưa có thêm phần thưởng nào để nhận. Cứ câu tiếp đi nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -1188,7 +1188,7 @@
 },
 "f1c735c1bd": {
 "src": "⟦1⟧All ⟦2⟧Universal Neutrals⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Bread⟦/4⟧, ⟦5⟧Coral⟦/5⟧, ⟦6⟧Duck Feather⟦/6⟧, ⟦7/⟧ ⟦8⟧Nautilus Shell⟦/8⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Bánh Mỳ⟦/4⟧, ⟦5⟧San Hô⟦/5⟧, ⟦6⟧Lông Vịt⟦/6⟧, ⟦7/⟧ ⟦8⟧Vỏ Ốc⟦/8⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Bánh Mỳ⟦/4⟧, ⟦5⟧San Hô⟦/5⟧, ⟦6⟧Lông Vịt⟦/6⟧, ⟦7/⟧ ⟦8⟧Vỏ Ốc Anh Vũ⟦/8⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1208,7 +1208,7 @@
 },
 "f1c89bfb5b": {
 "src": "Be glad you're a farmer, [Player]. It's nicer to work outdoors than by a hot furnace all day. I'm only a blacksmith because my father pushed me into it.",
-"vi": "Hãy mừng vì cậu/em là một nông dân, [Tên người chơi]. Làm việc ngoài trời tốt hơn đứng cả ngày cạnh một cái lò rực lửa nhiều. Tôi/Anh chỉ làm thợ rèn vì bị cha ép buộc thôi.",
+"vi": "Cậu/Em làm nông dân là sướng đấy, [Tên người chơi]. Được làm ngoài trời vẫn dễ chịu hơn đứng cả ngày cạnh cái lò rực lửa nhiều. Tôi/Anh làm thợ rèn chẳng qua vì bị bố ép thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1393,7 +1393,7 @@
 },
 "f1e0f0e9d5": {
 "src": "⟦1⟧All ⟦2⟧Universal Likes⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Algae Soup⟦/4⟧, ⟦5⟧Beer⟦/5⟧, ⟦6⟧Mead⟦/6⟧, ⟦7⟧Pale Ale⟦/7⟧, ⟦8⟧Pale Broth⟦/8⟧, ⟦9⟧Piña Colada⟦/9⟧, ⟦10/⟧ ⟦11⟧Wine⟦/11⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Súp Tảo Biển⟦/4⟧, ⟦5⟧Bia⟦/5⟧, ⟦6⟧Rượu Mật⟦/6⟧, ⟦7⟧Bia Nhẹ⟦/7⟧, ⟦8⟧Nước Cốt Nhạt⟦/8⟧, ⟦9⟧Piña Colada⟦/9⟧, ⟦10/⟧ ⟦11⟧Rượu⟦/11⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Súp Tảo Biển⟦/4⟧, ⟦5⟧Bia⟦/5⟧, ⟦6⟧Rượu Mật⟦/6⟧, ⟦7⟧Bia Nhẹ⟦/7⟧, ⟦8⟧Nước Dùng Nhạt⟦/8⟧, ⟦9⟧Piña Colada⟦/9⟧, ⟦10/⟧ ⟦11⟧Rượu⟦/11⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1574,7 +1574,7 @@
 },
 "f1fc26f1f1": {
 "src": "I guess we must really live in the middle of nowhere.",
-"vi": "Có lẽ chúng ta đang sống ở nơi xa xôi hẻo lánh thật rồi.",
+"vi": "Chắc chỗ mình đúng là khỉ ho cò gáy thật rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

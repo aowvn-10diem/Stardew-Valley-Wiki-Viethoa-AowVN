@@ -144,7 +144,7 @@
 },
 "931f65e3c9": {
 "src": "⟦1⟧All ⟦2⟧Universal Neutrals⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Coral⟦/4⟧ ⟦5/⟧ ⟦6⟧Nautilus Shell⟦/6⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧San Hô⟦/4⟧ ⟦5/⟧ ⟦6⟧Vỏ Ốc⟦/6⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Bình thường chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧San Hô⟦/4⟧ ⟦5/⟧ ⟦6⟧Vỏ Ốc Anh Vũ⟦/6⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -154,7 +154,7 @@
 },
 "9321772749": {
 "src": "I'll wait here until you're ready to go home...",
-"vi": "Anh sẽ đợi ở đây tới khi em sẵn sàng để về nhà...",
+"vi": "Em/Anh sẽ đợi ở đây tới khi anh/em muốn về nhà...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -236,7 +236,7 @@
 },
 "93346affa5": {
 "src": "I came to the valley to find the ivory tower from which my talents could reign supreme. But what I really found was a dungeon of loneliness. You saved me from that.",
-"vi": "Em/Anh tới thung lũng này để tìm kiếm tòa tháp ngà để tài năng của em/anh ngự trị. Nhưng thứ em/anh thực sự tìm được là một hầm ngục cô đơn. Anh/Em đã cứu em/anh ra khỏi nơi đó.",
+"vi": "Em/Anh tới thung lũng này tìm một tòa tháp ngà cho tài năng của mình ngự trị. Rốt cuộc chỉ thấy một hầm ngục cô đơn. Anh/Em đã cứu em/anh ra khỏi nơi đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -286,7 +286,7 @@
 },
 "933865d07f": {
 "src": "I got up early to water some crops and they were already done! You've really got this place under control.",
-"vi": "Em/Anh đã dậy sớm để tưới một số cây trồng nhưng chúng đã được tưới từ trước rồi! Nông trại này hoàn toàn trong tầm kiểm soát của anh/em.",
+"vi": "Sáng nay em/anh dậy sớm định tưới cây mà ra đến nơi đã thấy tưới xong cả rồi! Anh/Em quán xuyến nông trại giỏi thật đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -408,7 +408,7 @@
 },
 "93488bc6ad": {
 "src": "*sniff*... *sniff*... Ah, I sense you've been spending some time in the old Community Center. It's good to know someone's taking care of the place.",
-"vi": "*khịt*... *khịt*... Ah, ta cảm nhận được cháu đã dành thời gian cho cái Nhà Văn Hóa cũ. Thật tốt khi biết còn có người đang chăm sóc cho nơi đó.",
+"vi": "*khịt*... *khịt*... À, ta đánh hơi thấy dạo này cháu hay lui tới Nhà Văn Hóa cũ. Biết vẫn có người chăm lo cho chỗ đó, ta mừng lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -448,7 +448,7 @@
 },
 "93505bd3e9": {
 "src": "This is a dream-come-true! You can't begin to imagine how much stress JojaMart was causing me. For a small town like this, one store is enough! There's too much social pressure for me to overcharge, anyway.",
-"vi": "Đây đúng là giấc mơ có thật! Cháu không thể tưởng tượng được những căng thẳng JojaMart đã gây ra cho chú đâu. Với một thị trấn nhỏ thế này, một cửa hàng là đủ! Dù sao cũng có quá nhiều áp lực từ xã hội khiến chú không được nâng khống giá rồi.",
+"vi": "Đúng là mơ mà thành thật! Cháu không biết JojaMart đã làm chú mất ăn mất ngủ đến mức nào đâu. Thị trấn nhỏ thế này, một cửa hàng là đủ! Mà chú có muốn bán đắt cũng chẳng dám, bà con người ta nói cho.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -498,7 +498,7 @@
 },
 "9358fdcf7d": {
 "src": "I hope he didn't crawl into my mouth while I was asleep...",
-"vi": "Mong là nó đừng bò vào miệng khi tớ đang ngủ...",
+"vi": "Mong là lúc tớ ngủ nó không bò vào miệng tớ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -539,7 +539,7 @@
 },
 "935e0fc18c": {
 "src": "Ah, summer... I can smell the spice berries already.",
-"vi": "A, mùa hè... Em có thể ngửi thấy mùi quả Hương Liệu.",
+"vi": "A, mùa hè... Em có thể ngửi thấy mùi Quả Gia Vị.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -601,7 +601,7 @@
 },
 "93686fffd5": {
 "src": "I like seeing all the tropical plants this time of year. The valley gets so lush.",
-"vi": "Em/Anh thích nhìn tất cả các loại cây nhiệt đới vào thời gian này trong năm. Thung lũng trở nên thật tươi tốt.",
+"vi": "Mùa này em/anh thích ngắm mấy loại cây nhiệt đới. Cả thung lũng xanh mướt.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -673,7 +673,7 @@
 },
 "9375411bae": {
 "src": "Oh, hey [Player]. Miss me already?",
-"vi": "Ô kìa [Tên người chơi]. Đã nhớ anh rồi à?",
+"vi": "Ô kìa [Tên người chơi]. Đã nhớ em/anh rồi à?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -898,7 +898,7 @@
 },
 "9392b8c364": {
 "src": "Artichoke Dip! This is a delightful way to get more ⟦1⟧artichoke⟦/1⟧s into your body. Personally, I don't even dip anything in there. I just guzzle the sauce down like it's a milkshake. Delicious.",
-"vi": "Ác-ti-sô Nhúng Sữa! Đây là một cách cực kỳ thú vị để bổ sung thêm ⟦1⟧Ác-ti-sô⟦/1⟧ vào thực đơn. Cá nhân tôi còn chẳng buồn chấm gì cả, cứ thế múc sốt ăn thẳng như uống sữa lắc vậy. Ngon tuyệt cú mèo.",
+"vi": "Sốt Ác-ti-sô! Đây là một cách cực kỳ thú vị để bổ sung thêm ⟦1⟧Ác-ti-sô⟦/1⟧ vào thực đơn. Cá nhân tôi còn chẳng buồn chấm gì cả, cứ thế múc sốt ăn thẳng như uống sữa lắc vậy. Ngon tuyệt cú mèo.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1324,7 +1324,7 @@
 },
 "93d78a1f03": {
 "src": "I don't understand you... *sigh*...",
-"vi": "Anh chẳng hiểu nổi cậu/em... *thở dài*...",
+"vi": "Anh chẳng hiểu nổi em... *thở dài*...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1334,7 +1334,7 @@
 },
 "93da05782a": {
 "src": "Oh, hi [Player]. Taking a break from your work? Me too. Oh! Nothing physical... just some online classes I'm taking.",
-"vi": "Chào anh/chị [Tên người chơi]. Anh/Chị đang nghỉ giải lao à? Em cũng thế. Ồ! Không có gì mệt mỏi đâu... mấy lớp trực tuyến em đang theo học ấy mà.",
+"vi": "Chào anh/chị [Tên người chơi]. Anh/Chị đang nghỉ giải lao à? Em cũng thế. À! Không phải việc chân tay đâu... mấy lớp trực tuyến em đang theo học ấy mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1394,7 +1394,7 @@
 },
 "93e1188a03": {
 "src": "I've been up since dawn coloring eggs... it's always my favorite part of the season.",
-"vi": "Em dậy từ lúc bình minh để tô màu trứng... đó luôn là việc em thích nhất mùa này.",
+"vi": "Chị dậy từ tờ mờ sáng để tô trứng... cả mùa này chị thích nhất việc đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

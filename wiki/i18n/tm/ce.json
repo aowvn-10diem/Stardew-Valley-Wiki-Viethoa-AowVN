@@ -32,7 +32,7 @@
 },
 "ce02a5b1b0": {
 "src": "Ungh... I think I ate a dozen too many hard boiled eggs...",
-"vi": "Ợ... Em/Anh nghĩ mình ăn hơi nhiều trứng luộc quá rồi...",
+"vi": "Ợ... Hình như em/anh ăn quá tay cả chục quả trứng luộc rồi...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -82,7 +82,7 @@
 },
 "ce08afb5b4": {
 "src": "It must be so cold for the poor fish. I wonder if any fish hibernate? Maybe I should ask Demetrius.",
-"vi": "Thời tiết này quá lạnh cho những con cá tội nghiệp. Có loài cá nào ngủ đông không nhỉ? Có lẽ chị nên hỏi chú Demetrius.",
+"vi": "Trời này chắc mấy con cá tội nghiệp lạnh lắm. Có loài cá nào ngủ đông không nhỉ? Có lẽ chị nên hỏi chú Demetrius.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -164,7 +164,7 @@
 },
 "ce191d3333": {
 "src": "I'm happy to buy whatever you produce on the farm. Yes, I do resell it for a profit... but that's the benefit of being an established shop owner. Don't get any ideas...",
-"vi": "Chú sẵn lòng mua bất cứ sản phẩm gì từ nông trại của cháu. Phải, chú bán lại chúng để kiếm lời... nhưng đó là lợi ích của việc là chủ một cửa hàng có uy tín mà. Đừng có nghĩ đến chuyện đó...",
+"vi": "Chú sẵn lòng mua bất cứ thứ gì nông trại cháu làm ra. Phải, chú bán lại để kiếm lời... nhưng đấy là cái lợi của chủ tiệm lâu năm mà. Cháu đừng có mà học theo đấy...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -813,7 +813,7 @@
 },
 "ce85544c51": {
 "src": "I have to go into the clinic today. Have a nice day, okay?",
-"vi": "Hôm nay em/anh phải ra trạm xá. Chúc anh/em một ngày vui vẻ nhé?",
+"vi": "Hôm nay em/anh phải ra trạm xá. Anh/Em ở nhà vui vẻ nhé?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -885,7 +885,7 @@
 },
 "ce91a6ff83": {
 "src": "⟦1⟧Summer⟦/1⟧: ⟦2⟧Common Mushroom⟦/2⟧, ⟦3⟧Grape⟦/3⟧, ⟦4⟧Spice Berry⟦/4⟧, and ⟦5⟧Sweet Pea⟦/5⟧ (25% chance each)",
-"vi": "⟦1⟧Mùa Hè⟦/1⟧: ⟦2⟧Nấm Thường⟦/2⟧, ⟦3⟧Nho⟦/3⟧, ⟦4⟧Hương Liệu⟦/4⟧ và ⟦5⟧Đậu Hoa⟦/5⟧ (25% tỷ lệ mỗi loại)",
+"vi": "⟦1⟧Mùa Hè⟦/1⟧: ⟦2⟧Nấm Thường⟦/2⟧, ⟦3⟧Nho⟦/3⟧, ⟦4⟧Quả Gia Vị⟦/4⟧ và ⟦5⟧Đậu Hoa⟦/5⟧ (25% tỷ lệ mỗi loại)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -967,7 +967,7 @@
 },
 "cea0a99b1f": {
 "src": "It's nice of you to take the time to visit George and I. Without young people around, we'd age much faster.",
-"vi": "Cháu thật tốt khi bỏ thời gian tới thăm ông George và bà. Nếu không có những người trẻ ở bên, chúng ta già đi nhanh hơn nhiều.",
+"vi": "Cháu bỏ thời gian tới thăm ông George với bà thế này, quý hóa quá. Không có đám trẻ các cháu thì ông bà mau già lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1318,7 +1318,7 @@
 },
 "cee05908da": {
 "src": "⟦1⟧Stove Fireplace⟦/1⟧",
-"vi": "⟦1⟧Lò Sưởi Bằng Gỗ⟦/1⟧",
+"vi": "⟦1⟧Lò Sưởi Kiểu Bếp Lò⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1381,7 +1381,7 @@
 },
 "cef5521677": {
 "src": "*phew*... I need to eat more melon to combat this heat!",
-"vi": "*phew*... Em cần ăn nhiều dưa để chống cái nóng này!",
+"vi": "*phù*... Em cần ăn nhiều dưa để chống cái nóng này!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1411,7 +1411,7 @@
 },
 "cef9753132": {
 "src": "Children can be dismissed late game by interacting with the ⟦1⟧Dark Shrine of Selfishness⟦/1⟧ inside the ⟦2⟧Witch's Hut⟦/2⟧. By offering the shrine a ⟦3⟧Prismatic Shard⟦/3⟧ it will allow players to turn children into doves, making them leave the farm forever.  Once dismissed, children are gone for good and cannot be returned.  Note, however, that this will open up the possibility of your spouse asking if you want to have children again, unless the crib has been removed. If a child is wearing a hat when they are dismissed, the hat will show up in the ⟦4⟧Lost and Found⟦/4⟧ the next morning. See ⟦5⟧Secrets⟦/5⟧ for the easter eggs that this unlocks.",
-"vi": "Ở giai đoạn cuối game, có thể đuổi con cái đi bằng cách tương tác với ⟦1⟧Đền Thờ Ích Kỷ Bóng Tối⟦/1⟧ bên trong ⟦2⟧Lều Mụ Phù Thủy⟦/2⟧. Khi dâng lên đền thờ một ⟦3⟧Mảnh Tán Sắc⟦/3⟧, người chơi có thể biến con cái thành chim bồ câu để chúng rời khỏi nông trại vĩnh viễn. Một khi đã biến đi, con cái sẽ mất hẳn và không thể lấy lại. Tuy nhiên, việc này mở lại khả năng bạn đời hỏi anh/chị có muốn có con lần nữa, trừ khi nôi đã bị gỡ bỏ. Nếu đứa trẻ đang đội mũ khi bị biến đi, chiếc mũ sẽ xuất hiện trong hòm ⟦4⟧Đồ Thất Lạc⟦/4⟧ vào sáng hôm sau. Xem mục ⟦5⟧Bí mật⟦/5⟧ để biết các chi tiết ẩn mở khóa từ hành động này.",
+"vi": "Ở giai đoạn cuối game, có thể đuổi con cái đi bằng cách tương tác với ⟦1⟧Đền Thờ Ích Kỷ Bóng Tối⟦/1⟧ bên trong ⟦2⟧Lều Mụ Phù Thủy⟦/2⟧. Khi dâng lên đền thờ một ⟦3⟧Mảnh Ngũ Sắc⟦/3⟧, người chơi có thể biến con cái thành chim bồ câu để chúng rời khỏi nông trại vĩnh viễn. Một khi đã biến đi, con cái sẽ mất hẳn và không thể lấy lại. Tuy nhiên, việc này mở lại khả năng bạn đời hỏi anh/chị có muốn có con lần nữa, trừ khi nôi đã bị gỡ bỏ. Nếu đứa trẻ đang đội mũ khi bị biến đi, chiếc mũ sẽ xuất hiện trong hòm ⟦4⟧Đồ Thất Lạc⟦/4⟧ vào sáng hôm sau. Xem mục ⟦5⟧Bí mật⟦/5⟧ để biết các chi tiết ẩn mở khóa từ hành động này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -51,7 +51,7 @@
 },
 "61060b79fa": {
 "src": "Hi, [Player]. Need any seeds or fruit tree saplings?",
-"vi": "Chào [Tên người chơi]. Cháu cần hạt giống hay cây con?",
+"vi": "Chào [Tên người chơi]. Cháu cần hạt giống hay cây ăn quả non?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "610f5fb3d6": {
 "src": "You musn't tell anyone... but I have reason to believe that one of the locals is actually my daughter... I could be mistaken... It's rare, but it does happen.",
-"vi": "Cháu không được nói với ai đâu... nhưng ta có lí do để tin rằng một trong những người dân ở đây là con gái ta... Có thể ta nhầm... Hiếm khi lắm, nhưng cũng có.",
+"vi": "Cháu không được nói với ai đâu... nhưng ta có lí do để tin rằng một trong những người dân ở đây là con gái ta... Có thể ta nhầm... Hiếm lắm, nhưng cũng có.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -393,7 +393,7 @@
 },
 "6138bffe6f": {
 "src": "I found this in my scrap pile. Think you could find a use for it?",
-"vi": "Em tìm thấy thứ này trong đống phế liệu của em. Em nghĩ rằng anh/chị có thể sử dụng nó?",
+"vi": "Em tìm thấy cái này trong đống phế liệu của em. Anh/Chị xem có dùng được vào việc gì không?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -675,7 +675,7 @@
 },
 "615d6b920e": {
 "src": "Hey, [Player]. As you can see, I'm fulfilling my family obligations...",
-"vi": "Chào [Tên người chơi]. Em thấy đấy, anh đang thực hiện nghĩa vụ với gia đình...",
+"vi": "Chào anh/em, [Tên người chơi]. Anh/Em thấy đấy, em/anh đang làm tròn nghĩa vụ với gia đình...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -685,7 +685,7 @@
 },
 "615dbbfd37": {
 "src": "I've seen edible mushrooms in the forest. Foraging can be a fun way to earn some cash. Or you can use what you find as gifts or food.",
-"vi": "Cô mới thấy ít nấm ăn được trong rừng. Hái lượm là một cách để kiếm thêm chút tiền. Cháu cũng có thể dùng những thứ tìm được làm quà hoặc thức ăn.",
+"vi": "Cô mới thấy ít nấm ăn được trong rừng. Đi hái lượm vừa vui vừa kiếm thêm được chút tiền. Tìm được gì cháu đem tặng hay nấu ăn đều được.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -735,7 +735,7 @@
 },
 "6166aeb067": {
 "src": "I always knew something important would happen between us... I just never thought it would be this! The parrot is excited too.",
-"vi": "Em luôn biết sẽ có điều gì đó quan trọng giữa chúng ta... em chỉ không nghĩ tới điều này thôi! Đến con vẹt cũng phấn khích nữa.",
+"vi": "Em luôn biết giữa hai ta rồi sẽ có chuyện gì đó trọng đại... chỉ không ngờ lại là chuyện này! Đến con vẹt cũng háo hức nữa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -895,7 +895,7 @@
 },
 "6184eef7a5": {
 "src": "I'm ordering a banana shake with two scoops of protein powder.",
-"vi": "Em gọi một ly sinh tố chuối thêm hai muỗng bột protein.",
+"vi": "Em gọi một ly sinh tố chuối thêm hai thìa bột protein.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -915,7 +915,7 @@
 },
 "61876f1c4e": {
 "src": "Ah, the special rain is back! This year, I'm going to make the most of it! This calls for a cup of green tea!",
-"vi": "À, cơn mưa đặc biệt đã trở lại! Năm nay, cô sẽ tận dụng tối đa nó! Cái này thì phải có một tách trà xanh rồi!",
+"vi": "A, cơn mưa đặc biệt quay lại rồi! Năm nay cô phải tận hưởng cho bõ! Mưa xanh thì phải có một tách trà xanh chứ! Cô pha dư một tách phần AowVN, kiểu gì lát nữa cũng cạn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1353,7 +1353,7 @@
 },
 "61e36861d4": {
 "src": "⟦1⟧Prismatic Shard⟦/1⟧s and ⟦2⟧Diamond⟦/2⟧s can now rarely drop from any ⟦3⟧monster⟦/3⟧;",
-"vi": "⟦1⟧Mảnh Tán Sắc⟦/1⟧ và ⟦2⟧Kim Cương⟦/2⟧ bắt đầu có tỉ lệ hiếm rơi ra từ bất kỳ ⟦3⟧quái vật⟦/3⟧ nào;",
+"vi": "⟦1⟧Mảnh Ngũ Sắc⟦/1⟧ và ⟦2⟧Kim Cương⟦/2⟧ bắt đầu có tỉ lệ hiếm rơi ra từ bất kỳ ⟦3⟧quái vật⟦/3⟧ nào;",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1453,7 +1453,7 @@
 },
 "61f6fa6ae2": {
 "src": "⟦1⟧Dwarf⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Harvey⟦/3⟧, ⟦4⟧Krobus⟦/4⟧, ⟦5⟧Wizard⟦/5⟧",
-"vi": "⟦1⟧Dwarf⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Harvey⟦/3⟧, ⟦4⟧Krobus⟦/4⟧, ⟦5⟧Phù Thủy⟦/5⟧",
+"vi": "⟦1⟧Người Lùn⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Harvey⟦/3⟧, ⟦4⟧Krobus⟦/4⟧, ⟦5⟧Phù Thủy⟦/5⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1473,7 +1473,7 @@
 },
 "61fc5d419e": {
 "src": "I suppose there are other horizons to set my eyes upon...",
-"vi": "Có lẽ vẫn còn những chân trời khác đang chờ anh hướng mắt tới...",
+"vi": "Có lẽ anh nên hướng mắt về những chân trời khác thôi...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1493,7 +1493,7 @@
 },
 "61fdde2736": {
 "src": "The ⟦1⟧Weathered Floor⟦/1⟧ is a ⟦2⟧crafted item⟦/2⟧ used to create decorative paths. It can be displaced by lightning or destroyed by ⟦3⟧weeds⟦/3⟧.",
-"vi": "⟦1⟧Sàn Gỗ Trơn⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo⟦/2⟧ dùng để lát lối đi trang trí. Sàn có thể bị sét đánh bật lên hoặc bị ⟦3⟧cỏ dại⟦/3⟧ phá hủy.",
+"vi": "⟦1⟧Sàn Gỗ Cũ⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo⟦/2⟧ dùng để lát lối đi trang trí. Sàn có thể bị sét đánh bật lên hoặc bị ⟦3⟧cỏ dại⟦/3⟧ phá hủy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

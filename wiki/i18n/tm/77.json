@@ -103,7 +103,7 @@
 },
 "77237309a3": {
 "src": "Hi, [Player]. Are you finding any time to relax from your farming duties this winter?",
-"vi": "Chào [Tên người chơi]. Mùa đông này cháu có tìm được chút thời gian nào để nghỉ ngơi sau việc đồng áng không?",
+"vi": "Chào [Tên người chơi]. Mùa đông này đỡ việc đồng áng, cháu có nghỉ ngơi được chút nào không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -123,7 +123,7 @@
 },
 "7725273f37": {
 "src": "Unlocks the ability to speak to the ⟦1⟧Dwarf⟦/1⟧ in ⟦2⟧the Mines⟦/2⟧ and the dwarf in the ⟦3⟧Volcano Dungeon⟦/3⟧.",
-"vi": "Mở khóa khả năng nói chuyện với ⟦1⟧Dwarf⟦/1⟧ trong ⟦2⟧Hầm Mỏ⟦/2⟧ và người lùn trong ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧.",
+"vi": "Mở khóa khả năng nói chuyện với ⟦1⟧Người Lùn⟦/1⟧ trong ⟦2⟧Hầm Mỏ⟦/2⟧ và người lùn trong ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -153,7 +153,7 @@
 },
 "772e90da09": {
 "src": "For liked or loved gifts, the equation is ⟦1/⟧, where ⟦2⟧Event Multiplier⟦/2⟧ is 1 (any day), 5 (the player's ⟦3⟧Winter Star⟦/3⟧ recipient), or 8 (their birthday), ⟦4⟧Preference⟦/4⟧ is 80 (loved gifts) or 45 (liked gifts), and ⟦5⟧Quality Multiplier⟦/5⟧ is 1, 1.1, 1.25, or 1.5.  (For neutral, disliked, or hated gifts, the equation is simply ⟦6/⟧.)  The highest friendship points possible from a single gift would be to gift someone an iridium-quality loved gift on their birthday, which would yield 960 points, just short of 4 hearts. If the player has read ⟦7⟧Friendship 101⟦/7⟧, the highest friendship points would be (960 * 1.1) 1056 points, just over 4 hearts.",
-"vi": "Đối với quà thích hoặc yêu thích, công thức là ⟦1/⟧, trong đó ⟦2⟧Hệ số sự kiện⟦/2⟧ là 1 (ngày thường), 5 (người nhận quà bí mật của người chơi tại ⟦3⟧Sao Mùa Đông⟦/3⟧), hoặc 8 (sinh nhật của họ); ⟦4⟧Mức độ ưa thích⟦/4⟧ là 80 (quà yêu thích) hoặc 45 (quà thích); và ⟦5⟧Hệ số chất lượng⟦/5⟧ là 1, 1.1, 1.25 hoặc 1.5. (Đối với quà bình thường, không thích hoặc ghét, công thức chỉ đơn giản là ⟦6/⟧.) Số điểm tình bạn cao nhất có thể nhận từ một món quà duy nhất là tặng quà yêu thích chất lượng iridium vào ngày sinh nhật, mang lại 960 điểm, suýt soát 4 tim. Nếu người chơi đã đọc ⟦7⟧Tình Bạn 101⟦/7⟧, mức điểm cao nhất sẽ là (960 * 1.1) 1056 điểm, nhỉnh hơn 4 tim một chút.",
+"vi": "Đối với quà thích hoặc yêu thích, công thức là ⟦1/⟧, trong đó ⟦2⟧Hệ số sự kiện⟦/2⟧ là 1 (ngày thường), 5 (người nhận quà bí mật của người chơi tại ⟦3⟧Ngôi Sao Mùa Đông⟦/3⟧), hoặc 8 (sinh nhật của họ); ⟦4⟧Mức độ ưa thích⟦/4⟧ là 80 (quà yêu thích) hoặc 45 (quà thích); và ⟦5⟧Hệ số chất lượng⟦/5⟧ là 1, 1.1, 1.25 hoặc 1.5. (Đối với quà bình thường, không thích hoặc ghét, công thức chỉ đơn giản là ⟦6/⟧.) Số điểm tình bạn cao nhất có thể nhận từ một món quà duy nhất là tặng quà yêu thích chất lượng iridium vào ngày sinh nhật, mang lại 960 điểm, suýt soát 4 tim. Nếu người chơi đã đọc ⟦7⟧Tình Bạn 101⟦/7⟧, mức điểm cao nhất sẽ là (960 * 1.1) 1056 điểm, nhỉnh hơn 4 tim một chút.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -183,7 +183,7 @@
 },
 "773210dcfc": {
 "src": "Bought from the Dwarf in the ⟦1⟧Volcano Dungeon⟦/1⟧ for 10 ⟦2/⟧.",
-"vi": "Mua từ Dwarf trong ⟦1⟧Hầm Ngục Núi Lửa⟦/1⟧ với giá 10 ⟦2/⟧.",
+"vi": "Mua từ Người Lùn trong ⟦1⟧Hầm Ngục Núi Lửa⟦/1⟧ với giá 10 ⟦2/⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -469,7 +469,7 @@
 },
 "7761d2658f": {
 "src": "It's pretty cool that we have a cave on our property. It's something I always dreamed about.",
-"vi": "Thật tuyệt là chúng ta lại có một cái hang trong đất nhà mình. Đó là thứ em luôn mơ ước đấy.",
+"vi": "Đất nhà mình có hẳn một cái hang, thích thật. Em mơ mãi mới được thế này đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -681,7 +681,7 @@
 },
 "7777d5aa13": {
 "src": "...I'm trying my best to ignore the spider infestation behind me.",
-"vi": "...Tôi đang cố hết sức để lờ đi lũ nhện lúc nhúc sau lưng đây.",
+"vi": "...Tôi/Anh đang cố hết sức để lờ đi lũ nhện lúc nhúc sau lưng đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1299,7 +1299,7 @@
 },
 "77e24e6018": {
 "src": "My horoscope for the day isn't too good... but I'm going to make the best of it, as always. Let's get to work!",
-"vi": "Tử vi hôm nay của em không tốt lắm... nhưng em sẽ cố hết sức, như thường lệ. Bắt tay vào việc thôi!",
+"vi": "Tử vi hôm nay của em không đẹp lắm... nhưng em vẫn cứ vui như mọi khi thôi. Bắt tay vào việc nào!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1340,7 +1340,7 @@
 },
 "77e7682acf": {
 "src": "It's a pleasure to meet you. I'm Harvey, the local doctor. I perform regular check-ups and medical procedures for all the residents of Pelican Town. It's rewarding work. I hope you'll find your own work equally rewarding, in time.",
-"vi": "Rất vui được gặp em. Anh là Harvey, bác sĩ của thị trấn này. Anh khám định kỳ và thực hiện các thủ thuật y tế cho mọi người dân sống ở Thị Trấn Pelican. Đó là một nghề đáng quý. Anh hi vọng một ngày em sẽ thấy công việc của mình cũng tương tự như vậy.",
+"vi": "Rất vui được gặp em. Anh là Harvey, bác sĩ của thị trấn này. Anh lo khám định kỳ và chữa bệnh cho mọi người ở Thị Trấn Pelican. Đó là một nghề đáng quý. Mong rằng rồi một ngày em cũng thấy công việc của mình đáng quý như thế.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1372,7 +1372,7 @@
 },
 "77ea0b7896": {
 "src": "Every day is the same old routine... Do you ever have that problem, farmer?",
-"vi": "Mỗi ngày lại là những công việc cũ kỹ... Cháu có bao giờ gặp vấn đề đó không, chàng/cô nông dân?",
+"vi": "Ngày nào cũng quanh đi quẩn lại ngần ấy việc... Cháu có bao giờ thấy thế không, chàng/cô nông dân?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1464,7 +1464,7 @@
 },
 "77f1ce094b": {
 "src": "Can you feel it? There's a stillness in the rain...",
-"vi": "Anh/Chị cảm thấy không? Có sự tĩnh lặng trong tiếng mưa...",
+"vi": "Anh/Chị cảm thấy không? Trong tiếng mưa có cái gì tĩnh lặng lắm...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

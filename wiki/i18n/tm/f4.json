@@ -133,7 +133,7 @@
 },
 "f41b1a388a": {
 "src": "The Totem Mask outfit also includes the ⟦1/⟧ ⟦2⟧Fake Muscles Shirt⟦/2⟧ (dyed RGB value ⟦3⟧249,174,137⟦/3⟧) and ⟦4/⟧ ⟦5⟧Shorts⟦/5⟧ (dyed RGB value ⟦6⟧18,140,23⟦/6⟧).⟦7/⟧",
-"vi": "Bộ trang phục Mặt Nạ Vật Tổ còn đi kèm ⟦1/⟧ ⟦2⟧Áo Cơ Bắp Giả⟦/2⟧ (nhuộm màu RGB ⟦3⟧249.174.137⟦/3⟧) và ⟦4/⟧ ⟦5⟧Quần Short⟦/5⟧ (nhuộm màu RGB ⟦6⟧18,140,23⟦/6⟧).⟦7/⟧",
+"vi": "Bộ trang phục Mặt Nạ Vật Tổ còn đi kèm ⟦1/⟧ ⟦2⟧Áo Cơ Bắp Giả⟦/2⟧ (nhuộm màu RGB ⟦3⟧249.174.137⟦/3⟧) và ⟦4/⟧ ⟦5⟧Quần Đùi⟦/5⟧ (nhuộm màu RGB ⟦6⟧18,140,23⟦/6⟧).⟦7/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -164,7 +164,7 @@
 },
 "f41cf5eed5": {
 "src": "Good morning, [Player]! I made you a nutritious breakfast. Eggs are a good source of essential nutrients, so eat up.",
-"vi": "Buổi sáng tốt lành anh/em yêu, [Tên người chơi]! Em/Anh đã làm cho anh/em một bữa sáng bổ dưỡng đó. Trứng có rất nhiều dinh dưỡng, ăn nó nhiều vào nhé.",
+"vi": "Chào buổi sáng, [Tên người chơi]! Em/Anh làm bữa sáng đủ chất cho anh/em rồi đây. Trứng nhiều dinh dưỡng lắm, ăn nhiều vào nhé.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -185,7 +185,7 @@
 },
 "f41f6477f0": {
 "src": "Could you picture someone like me living on a farm? It seems ridiculous.",
-"vi": "Cậu có tưởng tượng được người như tớ sống ở một nông trại không? Có vẻ thật lố bịch.",
+"vi": "Cậu có tưởng tượng được người như tớ sống ở một nông trại không? Nghe buồn cười thật.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -237,7 +237,7 @@
 },
 "f426bfd14d": {
 "src": "What's a guy like me supposed to do? *Groan*",
-"vi": "Một gã như tôi/anh thì biết làm gì bây giờ? *Rên rỉ*",
+"vi": "Một gã như tôi/anh thì biết làm gì bây giờ? *Thở dài thườn thượt*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -519,7 +519,7 @@
 },
 "f45fc1fcd6": {
 "src": "*sigh*... [Player], I've come to accept that it's time for my 'little girl' to become a woman. You have my blessing.",
-"vi": "*thở dài*... [Tên người chơi], chú đã chấp nhận việc 'cô gái bé nhỏ' của chú đến lúc trở thành một người phụ nữ rồi. Chú chúc phúc cho cháu.",
+"vi": "*thở dài*... [Tên người chơi] à, bố đành chấp nhận rằng 'con gái bé bỏng' của bố đã thành người lớn mất rồi. Bố chúc phúc cho hai đứa.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -650,7 +650,7 @@
 },
 "f47284ea07": {
 "src": "Hello there. What brings you to this terrible place?",
-"vi": "Chào em. Điều gì mang em đến chốn kinh khủng này vậy?",
+"vi": "Chào em. Ngọn gió nào đưa em tới chốn kinh khủng này vậy?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -681,7 +681,7 @@
 },
 "f477d66bb5": {
 "src": "One of my iridium-infused maces would make quick work of these things.",
-"vi": "Chỉ cần một cây chùy tẩm iridi của tôi/anh là xử gọn mấy thứ này ngay.",
+"vi": "Chỉ cần một cây chùy pha iridium của tôi/anh là xử gọn mấy thứ này ngay.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -995,7 +995,7 @@
 },
 "f4a8ede1cd": {
 "src": "Floor 10 of the dungeon contains the ⟦1⟧Forge⟦/1⟧. Players can pay ⟦2⟧Cinder Shard⟦/2⟧s to use various gems on their weapons and equipment, giving enhancements and enchantments. This floor has an exit to the volcano's entry in the southwest corner. Players can fish in the magma area to get ⟦3⟧Lava Eel⟦/3⟧, ⟦4⟧Trash⟦/4⟧, and the painting ⟦5⟧'Physics 101'⟦/5⟧. There is a chest containing 1 ⟦6⟧Prismatic Shard⟦/6⟧ upon the player's first visit, which does not respawn when taken.",
-"vi": "Tầng 10 của hầm ngục là nơi đặt ⟦1⟧Lò Rèn⟦/1⟧. Người chơi có thể trả ⟦2⟧Mảnh Than Xỉ⟦/2⟧ để khảm các loại đá quý lên vũ khí và trang bị nhằm tăng chỉ số và phù phép. Tầng này có lối thoát về cửa núi lửa ở góc tây nam. Có thể câu cá tại vùng dung nham để lấy ⟦3⟧Lươn Dung Nham⟦/3⟧, ⟦4⟧Rác⟦/4⟧ và bức tranh ⟦5⟧'Vật Lý Cơ Bản 101'⟦/5⟧. Trong lần ghé đầu tiên còn có một chiếc rương chứa 1 ⟦6⟧Mảnh Tán Sắc⟦/6⟧ (không hồi sinh sau khi đã lấy).",
+"vi": "Tầng 10 của hầm ngục là nơi đặt ⟦1⟧Lò Rèn⟦/1⟧. Người chơi có thể trả ⟦2⟧Mảnh Than Xỉ⟦/2⟧ để khảm các loại đá quý lên vũ khí và trang bị nhằm tăng chỉ số và phù phép. Tầng này có lối thoát về cửa núi lửa ở góc tây nam. Có thể câu cá tại vùng dung nham để lấy ⟦3⟧Lươn Dung Nham⟦/3⟧, ⟦4⟧Rác⟦/4⟧ và bức tranh ⟦5⟧'Vật Lý Cơ Bản 101'⟦/5⟧. Trong lần ghé đầu tiên còn có một chiếc rương chứa 1 ⟦6⟧Mảnh Ngũ Sắc⟦/6⟧ (không hồi sinh sau khi đã lấy).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1115,7 +1115,7 @@
 },
 "f4c7a14458": {
 "src": "⟦1⟧All ⟦2⟧Universal Likes⟦/2⟧⟦/1⟧ ⟦3⟧(except ⟦4⟧Corn⟦/4⟧, ⟦5⟧Garlic⟦/5⟧, ⟦6⟧⟦7⟧Foraged Minerals⟦/7⟧⟦/6⟧, ⟦8⟧⟦9⟧Gems⟦/9⟧⟦/8⟧ other than ⟦10⟧Diamond⟦/10⟧ ⟦11/⟧ ⟦12⟧Prismatic Shard⟦/12⟧, ⟦13⟧Parsnip Soup⟦/13⟧, ⟦14/⟧ ⟦15⟧Tortilla⟦/15⟧)⟦/3⟧",
-"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Ngô⟦/4⟧, ⟦5⟧Tỏi⟦/5⟧, ⟦6⟧⟦7⟧Khoáng vật hái lượm⟦/7⟧⟦/6⟧, ⟦8⟧⟦9⟧Đá quý⟦/9⟧⟦/8⟧ ngoại trừ ⟦10⟧Kim Cương⟦/10⟧ ⟦11/⟧ ⟦12⟧Mảnh Tán Sắc⟦/12⟧, ⟦13⟧Súp Cải Vàng⟦/13⟧ ⟦14/⟧ ⟦15⟧Bánh Ngô⟦/15⟧)⟦/3⟧",
+"vi": "⟦1⟧Tất cả ⟦2⟧Quà Thích chung⟦/2⟧⟦/1⟧ ⟦3⟧(trừ ⟦4⟧Ngô⟦/4⟧, ⟦5⟧Tỏi⟦/5⟧, ⟦6⟧⟦7⟧Khoáng vật hái lượm⟦/7⟧⟦/6⟧, ⟦8⟧⟦9⟧Đá quý⟦/9⟧⟦/8⟧ ngoại trừ ⟦10⟧Kim Cương⟦/10⟧ ⟦11/⟧ ⟦12⟧Mảnh Ngũ Sắc⟦/12⟧, ⟦13⟧Súp Cải Vàng⟦/13⟧ ⟦14/⟧ ⟦15⟧Bánh Ngô⟦/15⟧)⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1185,7 +1185,7 @@
 },
 "f4db775160": {
 "src": "I can't see the color green very well. I guess it's part of living underground for so long.",
-"vi": "Tôi không nhìn rõ màu xanh lắm. Chắc là do tôi đã sống dưới lòng đất quá lâu rồi.",
+"vi": "Tôi không nhìn rõ màu xanh lá cho lắm. Chắc tại sống dưới lòng đất lâu quá rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

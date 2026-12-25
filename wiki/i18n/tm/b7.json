@@ -114,7 +114,7 @@
 },
 "b71b2bd9f0": {
 "src": "Blessing Of Fangs",
-"vi": "Phước Lành Của Răng Nanh",
+"vi": "Phúc Lành Của Răng Nanh",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -134,7 +134,7 @@
 },
 "b71d54d90e": {
 "src": "⟦1⟧Fish Shop⟦/1⟧ • ⟦2⟧Crafting⟦/2⟧ • ⟦3⟧Fishing Treasure Chests⟦/3⟧ • ⟦4⟧Deluxe Worm Bin⟦/4⟧ • ⟦5⟧Bookseller⟦/5⟧ • ⟦6⟧Trout Derby⟦/6⟧ • ⟦7⟧SquidFest⟦/7⟧",
-"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Thùng Sâu Cao Cấp⟦/4⟧ • ⟦5⟧Người Bán Sách⟦/5⟧ • ⟦6⟧Lễ Hội Đua Cá Hồi⟦/6⟧ • ⟦7⟧Lễ Hội Mực⟦/7⟧",
+"vi": "⟦1⟧Hàng Cá⟦/1⟧ • ⟦2⟧Chế tạo⟦/2⟧ • ⟦3⟧Rương Báu Câu Cá⟦/3⟧ • ⟦4⟧Thùng Giun Cao Cấp⟦/4⟧ • ⟦5⟧Người Bán Sách⟦/5⟧ • ⟦6⟧Lễ Hội Đua Cá Hồi⟦/6⟧ • ⟦7⟧Lễ Hội Mực⟦/7⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -226,7 +226,7 @@
 },
 "b739cbb80b": {
 "src": "I guess people get sick less during summer.",
-"vi": "Em đoán mọi người bị ốm ít hơn vào mùa hè.",
+"vi": "Chắc mùa hè người ta ít ốm hơn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -543,7 +543,7 @@
 },
 "b766516cd3": {
 "src": "I saw a heron wading gracefully through the morning mist. Such are the treasures of a quiet life.",
-"vi": "Chú vừa thấy một con diệc duyên dáng băng qua làn sương sớm. Đó là báu vật của một cuộc đời lặng lẽ.",
+"vi": "Chú vừa thấy một con diệc duyên dáng lội qua làn sương sớm. Đó là báu vật của một cuộc đời lặng lẽ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -553,7 +553,7 @@
 },
 "b767964ac7": {
 "src": "Some people are shy. Keep showing interest in them and they'll get comfortable around you. Everyone likes to have friends, even that grumpy blacksmith.",
-"vi": "Có một số người nhút nhát. Cứ tiếp tục bày tỏ sự quan tâm rồi họ sẽ cảm thấy thoải mái bên cạnh em. Ai cũng muốn có nhiều bạn, kể cả tay thợ rèn cộc cằn đó.",
+"vi": "Có những người vốn nhút nhát. Cứ quan tâm tới họ, dần dần họ sẽ thấy thoải mái bên em. Ai cũng muốn có bạn, kể cả tay thợ rèn cộc cằn đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -573,7 +573,7 @@
 },
 "b76cc7286d": {
 "src": "Oohh... my head. Happy new year...",
-"vi": "Oohh... Đầu em/anh. Chúc mừng năm mới...",
+"vi": "Ôi... cái đầu của em/anh. Chúc mừng năm mới...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -885,7 +885,7 @@
 },
 "b7a238d559": {
 "src": "I got up early to do a little stargazing. I hope you don't mind if I spend some time on my projects today, honey.",
-"vi": "Chào anh/chị yêu, em dậy sớm để ngắm sao một lát. Em hy vọng anh/chị không phiền nếu em dành thời gian cho các dự án của mình ngày hôm nay.",
+"vi": "Em dậy sớm để ngắm sao một lát. Hôm nay em dành chút thời gian cho mấy dự án của mình, anh yêu/chị yêu không phiền chứ?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1081,7 +1081,7 @@
 },
 "b7bf8b0a33": {
 "src": "Completing all Bulletin Board bundles improves the player's ⟦1⟧friendship⟦/1⟧ rating with every ⟦2⟧non-datable villager⟦/2⟧ by two hearts (500 points).  Note that this applies only to non-datable villagers whom the player has met in person. Villagers who do not show on the \"Social\" tab of the player menu and villagers whose names appear as \"???' will not receive 500 points. If the player completes all the bundles before ⟦3⟧Kent⟦/3⟧ arrives on 1 Spring, Year 2, he will not benefit from the friendship increase, and will start at 0 hearts. The ⟦4⟧Dwarf⟦/4⟧'s friendship will be unaffected if the player does not have the ⟦5⟧Dwarvish Translation Guide⟦/5⟧.",
-"vi": "Hoàn thành toàn bộ gói của Bảng Tin sẽ tăng điểm ⟦1⟧tình bạn⟦/1⟧ với mọi ⟦2⟧dân làng không thể kết hôn⟦/2⟧ thêm hai tim (500 điểm). Lưu ý điều này chỉ áp dụng với những dân làng không thể kết hôn mà người chơi đã gặp mặt trực tiếp. Những dân làng chưa xuất hiện trong thẻ \"Xã Giao\" của menu người chơi hoặc có tên hiển thị là \"???\" sẽ không nhận được 500 điểm. Nếu hoàn thành toàn bộ gói trước khi ⟦3⟧Kent⟦/3⟧ xuất hiện vào ngày 1 Mùa Xuân, Năm thứ 2, ông ấy sẽ không được hưởng mức tăng tình bạn này và bắt đầu ở 0 tim. Tình bạn với ⟦4⟧Dwarf⟦/4⟧ cũng sẽ không đổi nếu người chơi chưa có ⟦5⟧Hướng Dẫn Dịch Tiếng Người Lùn⟦/5⟧.",
+"vi": "Hoàn thành toàn bộ gói của Bảng Tin sẽ tăng điểm ⟦1⟧tình bạn⟦/1⟧ với mọi ⟦2⟧dân làng không thể kết hôn⟦/2⟧ thêm hai tim (500 điểm). Lưu ý điều này chỉ áp dụng với những dân làng không thể kết hôn mà người chơi đã gặp mặt trực tiếp. Những dân làng chưa xuất hiện trong thẻ \"Xã Giao\" của menu người chơi hoặc có tên hiển thị là \"???\" sẽ không nhận được 500 điểm. Nếu hoàn thành toàn bộ gói trước khi ⟦3⟧Kent⟦/3⟧ xuất hiện vào ngày 1 Mùa Xuân, Năm thứ 2, ông ấy sẽ không được hưởng mức tăng tình bạn này và bắt đầu ở 0 tim. Tình bạn với ⟦4⟧Người Lùn⟦/4⟧ cũng sẽ không đổi nếu người chơi chưa có ⟦5⟧Hướng Dẫn Dịch Tiếng Người Lùn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1143,7 +1143,7 @@
 },
 "b7cbac2cdd": {
 "src": "George spends the whole day in front of that darned television set. I wish he'd go outside more. Some fresh air would do him good.",
-"vi": "George ngồi cả ngày trước cái ti-vi đó. Bà mong ông ấy ra ngoài nhiều hơn. Một chút không khí trong lành sẽ tốt cho ông ấy.",
+"vi": "George cả ngày dán mắt vào cái tivi khỉ gió đó. Giá mà ông ấy chịu ra ngoài nhiều hơn. Hít thở khí trời một chút cho khỏe người.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1153,7 +1153,7 @@
 },
 "b7cd69cfb7": {
 "src": "Well, that was quite the excitement for our little town! I'm just relieved that everyone is okay. If this ever happens again, I think we'll all be a little more relaxed. It's not the end of the world!",
-"vi": "Chà, thị trấn nhỏ của chúng ta vừa trải qua một phen hú vía! Ta nhẹ nhõm vì ai nấy đều bình an vô sự. Nếu chuyện này có lặp lại, chắc mọi người cũng bình tĩnh hơn nhiều. Đâu phải tận thế đâu!",
+"vi": "Chà, thị trấn nhỏ của chúng ta vừa trải qua một phen hú vía! May mà ai nấy đều bình an vô sự, ta nhẹ cả người. Lần sau có gặp lại, chắc mọi người cũng bình tĩnh hơn nhiều. Đã tận thế đâu mà!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1263,7 +1263,7 @@
 },
 "b7dcc88450": {
 "src": "A slow, continuous rotation is key to achieving the perfect roast.",
-"vi": "Quay chậm, đều tay và liên tục là bí quyết để đạt được món quay hoàn hảo.",
+"vi": "Quay chậm, đều tay và liên tục, bí quyết của món quay hoàn hảo là ở đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

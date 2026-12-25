@@ -121,7 +121,7 @@
 },
 "2810c10567": {
 "src": "Wow, this is great! I'm really starting to enjoy life on the farm, [Player]. This is the life I've always dreamed of.",
-"vi": "Wow, điều này thật tuyệt! Em thực sự bắt đầu thích cuộc sống ở nông trại, [Tên người chơi]. Đây là cuộc sống em đã từng mơ đến.",
+"vi": "Ôi, thích thật đấy! Em bắt đầu mê cuộc sống ở nông trại rồi, [Tên người chơi]. Đây là cuộc sống em hằng mơ ước.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -293,7 +293,7 @@
 },
 "2831d36ebb": {
 "src": "The ⟦1⟧Luau⟦/1⟧ can increase or decrease friendship points with all villagers except ⟦2⟧Sandy⟦/2⟧, the ⟦3⟧Wizard⟦/3⟧, ⟦4⟧Krobus⟦/4⟧, and the ⟦5⟧Dwarf⟦/5⟧. This depends on the ingredient that was added to the soup.",
-"vi": "⟦1⟧Tiệc Bãi Biển⟦/1⟧ có thể làm tăng hoặc giảm điểm tình bạn với tất cả dân làng ngoại trừ ⟦2⟧Sandy⟦/2⟧, ⟦3⟧Phù Thủy⟦/3⟧, ⟦4⟧Krobus⟦/4⟧ và ⟦5⟧Dwarf⟦/5⟧, tùy thuộc vào nguyên liệu được bỏ vào nồi súp.",
+"vi": "⟦1⟧Tiệc Bãi Biển⟦/1⟧ có thể làm tăng hoặc giảm điểm tình bạn với tất cả dân làng ngoại trừ ⟦2⟧Sandy⟦/2⟧, ⟦3⟧Phù Thủy⟦/3⟧, ⟦4⟧Krobus⟦/4⟧ và ⟦5⟧Người Lùn⟦/5⟧, tùy thuộc vào nguyên liệu được bỏ vào nồi súp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -433,7 +433,7 @@
 },
 "2846b99de7": {
 "src": "⟦1⟧\"Saying 'Hello'\"⟦/1⟧: A rare quest that appears on the \"Help Wanted\" board after completing the ⟦2⟧\"Introductions\"⟦/2⟧ quest. Emily will ask you to say 'Hi' to everyone in town. (This excludes the ⟦3⟧Dwarf⟦/3⟧, ⟦4⟧Kent⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Leo⟦/6⟧, ⟦7⟧Sandy⟦/7⟧, and the ⟦8⟧Wizard⟦/8⟧.) The reward is 100 ⟦9⟧friendship⟦/9⟧ points with everyone.",
-"vi": "⟦1⟧\"Nói 'Xin chào'\"⟦/1⟧: Một nhiệm vụ hiếm xuất hiện trên bảng \"Cần Giúp Đỡ\" sau khi hoàn thành nhiệm vụ ⟦2⟧\"Khúc Dạo Đầu\"⟦/2⟧. Emily sẽ nhờ anh/chị chào hỏi tất cả mọi người trong thị trấn (trừ ⟦3⟧Dwarf⟦/3⟧, ⟦4⟧Kent⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Leo⟦/6⟧, ⟦7⟧Sandy⟦/7⟧ và ⟦8⟧Phù Thủy⟦/8⟧). Phần thưởng là 100 điểm ⟦9⟧tình bạn⟦/9⟧ với mọi người.",
+"vi": "⟦1⟧\"Nói 'Xin chào'\"⟦/1⟧: Một nhiệm vụ hiếm xuất hiện trên bảng \"Cần Giúp Đỡ\" sau khi hoàn thành nhiệm vụ ⟦2⟧\"Khúc Dạo Đầu\"⟦/2⟧. Emily sẽ nhờ anh/chị chào hỏi tất cả mọi người trong thị trấn (trừ ⟦3⟧Người Lùn⟦/3⟧, ⟦4⟧Kent⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Leo⟦/6⟧, ⟦7⟧Sandy⟦/7⟧ và ⟦8⟧Phù Thủy⟦/8⟧). Phần thưởng là 100 điểm ⟦9⟧tình bạn⟦/9⟧ với mọi người.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -546,7 +546,7 @@
 },
 "285468e436": {
 "src": "I felt like I had no direction in life before I met you. Now I have exactly what I want.",
-"vi": "Khi chưa quen anh/chị em cảm thấy cuộc sống dường như vô định. Giờ em đã có chính xác thứ mình muốn rồi.",
+"vi": "Ngày chưa quen anh/chị, em cứ sống mà chẳng biết mình muốn gì. Giờ thì thứ em muốn, em có cả rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -556,7 +556,7 @@
 },
 "2857cb9ac1": {
 "src": "I actually like the cold weather. It just gives me an excuse to get cozy!",
-"vi": "Thực ra em rất thích trời lạnh. Nó cho em cái cớ để sưởi ấm!",
+"vi": "Thật ra em rất thích trời lạnh. Có cớ để quấn chăn nằm ườn mà!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -586,7 +586,7 @@
 },
 "285a52b1c6": {
 "src": "If you're depressed, everything seems stupid. But if you're feeling positive, then even the most mundane things will make you happy. How do you stay positive long term? I have no idea. ...Maybe I'll figure it out some day.",
-"vi": "Lúc tụt dốc thì nhìn đâu cũng thấy chán ngắt. Còn khi tinh thần phấn chấn, mấy chuyện vặt vãnh nhất cũng làm mình vui. Làm sao giữ được tâm trạng lạc quan dài lâu? Tớ chịu. ...Biết đâu có ngày tớ sẽ ngộ ra.",
+"vi": "Lúc buồn chán thì nhìn đâu cũng thấy vớ vẩn. Còn khi tinh thần phấn chấn, mấy chuyện vặt vãnh nhất cũng làm mình vui. Làm sao giữ được tâm trạng lạc quan dài lâu? Tớ chịu. ...Biết đâu có ngày tớ sẽ ngộ ra.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -616,7 +616,7 @@
 },
 "285c9d66e2": {
 "src": "The ⟦1⟧Statue Of True Perfection⟦/1⟧ is a piece of ⟦2⟧Furniture⟦/2⟧ obtained by interacting with the ⟦3⟧Perfection Tracker⟦/3⟧ inside ⟦4⟧Qi's Walnut Room⟦/4⟧ on ⟦5⟧Ginger Island⟦/5⟧ after reaching 100% ⟦6⟧Perfection⟦/6⟧. It produces one ⟦7⟧Prismatic Shard⟦/7⟧ every day.",
-"vi": "⟦1⟧Tượng Chân Hoàn Mỹ⟦/1⟧ là một món ⟦2⟧Nội thất⟦/2⟧ nhận được bằng cách tương tác với ⟦3⟧Bảng Theo Dõi Hoàn Hảo⟦/3⟧ bên trong ⟦4⟧Phòng Óc Chó Của Kỳ⟦/4⟧ trên ⟦5⟧Đảo Gừng⟦/5⟧ sau khi đạt 100% ⟦6⟧Hoàn Hảo⟦/6⟧. Bức tượng tạo ra một ⟦7⟧Mảnh Tán Sắc⟦/7⟧ mỗi ngày.",
+"vi": "⟦1⟧Tượng Chân Hoàn Mỹ⟦/1⟧ là một món ⟦2⟧Nội thất⟦/2⟧ nhận được bằng cách tương tác với ⟦3⟧Bảng Theo Dõi Hoàn Hảo⟦/3⟧ bên trong ⟦4⟧Phòng Óc Chó Của Kỳ⟦/4⟧ trên ⟦5⟧Đảo Gừng⟦/5⟧ sau khi đạt 100% ⟦6⟧Hoàn Hảo⟦/6⟧. Bức tượng tạo ra một ⟦7⟧Mảnh Ngũ Sắc⟦/7⟧ mỗi ngày.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -777,7 +777,7 @@
 },
 "286b25ad69": {
 "src": "Maru likes gems. She uses them in her inventions. So how are you and Maru getting along?",
-"vi": "Maru thích ngọc. Nó dùng chúng trong những phát minh của mình. Quan hệ của cháu với Maru thế nào rồi?",
+"vi": "Maru mê đá quý lắm. Con bé hay gắn vào mấy món phát minh của nó. Thế cháu với Maru dạo này thế nào rồi?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -829,7 +829,7 @@
 },
 "28747e98dc": {
 "src": "⟦1/⟧ Apple Slices⟦2/⟧⟦3/⟧ Cappuccino Mousse Cake⟦4/⟧⟦5/⟧ Chocolate Popcorn⟦6/⟧⟦7/⟧ Cotton Candy⟦8/⟧⟦9/⟧ Ice Cream Sandwich⟦10/⟧⟦11/⟧ Jawbreaker⟦12/⟧⟦13/⟧ Personal Pizza⟦14/⟧⟦15/⟧ Rock Candy⟦16/⟧⟦17/⟧ Salmon Burger⟦18/⟧⟦19/⟧ Star Cookie",
-"vi": "⟦1/⟧ Táo Thái Lát⟦2/⟧⟦3/⟧ Bánh Mousse Cappuccino⟦4/⟧⟦5/⟧ Bắp Rang Sô-cô-la⟦6/⟧⟦7/⟧ Kẹo Bông Gòn⟦8/⟧⟦9/⟧ Bánh Kẹp Kem⟦10/⟧⟦11/⟧ Kẹo Cứng Lớn⟦12/⟧⟦13/⟧ Pizza Cá Nhân⟦14/⟧⟦15/⟧ Kẹo Đá⟦16/⟧⟦17/⟧ Burger Cá Hồi⟦18/⟧⟦19/⟧ Bánh Quy Ngôi Sao",
+"vi": "⟦1/⟧ Táo Thái Lát⟦2/⟧⟦3/⟧ Bánh Mousse Cappuccino⟦4/⟧⟦5/⟧ Bắp Rang Sô-cô-la⟦6/⟧⟦7/⟧ Kẹo Bông Gòn⟦8/⟧⟦9/⟧ Bánh Kẹp Kem⟦10/⟧⟦11/⟧ Kẹo Mẻ Răng⟦12/⟧⟦13/⟧ Pizza Cá Nhân⟦14/⟧⟦15/⟧ Kẹo Đá⟦16/⟧⟦17/⟧ Burger Cá Hồi⟦18/⟧⟦19/⟧ Bánh Quy Ngôi Sao",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -859,7 +859,7 @@
 },
 "2876292d83": {
 "src": "⟦1⟧Iron Edge⟦/1⟧",
-"vi": "⟦1⟧Lưỡi Thép⟦/1⟧",
+"vi": "⟦1⟧Lưỡi Sắt⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1288,7 +1288,7 @@
 },
 "28c1e8830a": {
 "src": "Complete Breakfast! Last week I taught you how to make ⟦1⟧hashbrowns⟦/1⟧. This week I'll show you how to combine them with other ingredients to create a hearty complete breakfast. This meal will really fill you up and give you the energy you need to get in a hard day's work.",
-"vi": "Bữa Sáng Hoàn Chỉnh! Tuần trước tôi đã hướng dẫn cách làm ⟦1⟧khoai tây chiên giòn⟦/1⟧. Tuần này tôi sẽ chỉ cách kết hợp chúng với các nguyên liệu khác để tạo nên một Bữa Sáng Hoàn Chỉnh no nê. Bữa ăn này sẽ nạp đầy năng lượng cho một ngày làm việc vất vả.",
+"vi": "Bữa Sáng Hoàn Chỉnh! Tuần trước tôi đã hướng dẫn cách làm ⟦1⟧khoai tây bào chiên⟦/1⟧. Tuần này tôi sẽ chỉ cách kết hợp chúng với các nguyên liệu khác để tạo nên một Bữa Sáng Hoàn Chỉnh no nê. Bữa ăn này sẽ nạp đầy năng lượng cho một ngày làm việc vất vả.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1428,7 +1428,7 @@
 },
 "28e0828406": {
 "src": "All ⟦1⟧Fruit⟦/1⟧ ⟦2⟧(except ⟦3⟧Spice Berry⟦/3⟧)⟦/2⟧",
-"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Hương Liệu⟦/3⟧)⟦/2⟧",
+"vi": "Tất cả ⟦1⟧Trái cây⟦/1⟧ ⟦2⟧(trừ ⟦3⟧Quả Gia Vị⟦/3⟧)⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1562,7 +1562,7 @@
 },
 "28f28dde20": {
 "src": "I seek an extremely rare and powerful goop, known as 'ectoplasm'. It can be found in the remains of slain ghosts. -M. Rasmodius",
-"vi": "Ta đang tìm một loại chất nhầy cực hiếm và mạnh mẽ gọi là 'Ngoại Chất'. Có thể tìm thấy nó từ xác những con ma bị tiêu diệt. -M. Rasmodius",
+"vi": "Ta đang tìm một loại chất nhầy cực hiếm và mạnh mẽ gọi là 'Chất Nhầy Ma'. Có thể tìm thấy nó từ xác những con ma bị tiêu diệt. -M. Rasmodius",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

@@ -161,7 +161,7 @@
 },
 "f3147d9cf5": {
 "src": "Item Spotlight: ⟦1⟧Worm Bin⟦/1⟧. Need an endless supply of ⟦2⟧bait⟦/2⟧? Build yourself a worm bin. Once you've got one going, you'll get a few pieces of bait every single day.",
-"vi": "Tiêu điểm Vật phẩm: ⟦1⟧Thùng Sâu⟦/1⟧. Cần nguồn cung cấp ⟦2⟧mồi⟦/2⟧ bất tận sao? Hãy tự đóng một cái Thùng Sâu. Khi đã đi vào hoạt động, nó sẽ cho anh/chị vài con mồi mỗi ngày.",
+"vi": "Tiêu điểm Vật phẩm: ⟦1⟧Thùng Giun⟦/1⟧. Cần nguồn cung cấp ⟦2⟧mồi⟦/2⟧ bất tận sao? Hãy tự đóng một cái Thùng Giun. Khi đã đi vào hoạt động, nó sẽ cho anh/chị vài con mồi mỗi ngày.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -183,7 +183,7 @@
 },
 "f31608c79e": {
 "src": "I've never been to the forest, you know. It might be interesting to explore it some day.",
-"vi": "Em chưa từng vào khu rừng, anh/chị biết đấy. Được khám phá nó vào một ngày nào đó chắc sẽ thú vị.",
+"vi": "Em chưa từng vào khu rừng đâu, anh/chị biết không. Hôm nào vào khám phá thử chắc cũng hay.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -233,7 +233,7 @@
 },
 "f323e0c95c": {
 "src": "Well that was a dud. And here I thought it was finally my chance to be a hero. Oh well... Back to the grindstone.",
-"vi": "Chà, thất vọng thật. Cứ tưởng đây cuối cùng cũng là cơ hội để tôi/anh trở thành anh hùng. Thôi vậy... Lại phải làm việc quần quật rồi.",
+"vi": "Chà, xịt mất rồi. Cứ tưởng cuối cùng cũng đến lượt tôi/anh làm anh hùng. Thôi vậy... Lại về cày bên cái lò rèn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -653,7 +653,7 @@
 },
 "f3680881fe": {
 "src": "Seeing the doctor makes me nervous... What if I only have a few years left? I'm not at peace with the world yet!",
-"vi": "Đi gặp bác sĩ luôn khiến chú căng thẳng... Sẽ ra sao nếu chú chỉ còn một vài năm? Chú vẫn chưa thấy thanh thản với cuộc đời này mà!",
+"vi": "Đi gặp bác sĩ là chú run lắm... Nhỡ chú chỉ còn sống được vài năm nữa thì sao? Chú vẫn còn chưa giảng hòa với thế giới này mà!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -663,7 +663,7 @@
 },
 "f3691dae10": {
 "src": "Imagine having a patient's life completely in your hands, and failing to keep them alive... that's something that will haunt you forever.",
-"vi": "Cứ tưởng tượng em nắm toàn bộ sinh mạng của một bệnh nhân trong tay mình, rồi không giữ được mạng sống cho họ... điều đó sẽ ám ảnh em mãi mãi.",
+"vi": "Em thử tưởng tượng mạng sống của một người nằm trọn trong tay mình, vậy mà mình không giữ nổi... chuyện đó sẽ ám ảnh mình cả đời.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -875,7 +875,7 @@
 },
 "f3977f4056": {
 "src": "My day was fine, nothing much to tell you about. Why don't you tell me about yours?",
-"vi": "Em/Anh có một ngày khá bình thường, không có gì để nói cả. Sao anh/em không kể về ngày của anh/em nhỉ?",
+"vi": "Hôm nay của em/anh cũng bình thường, chẳng có gì để kể. Còn anh/em thì sao?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1298,7 +1298,7 @@
 },
 "f3e4a400b9": {
 "src": "Hey... don't worry, you don't need to get me anything. I'm just happy to wake up next to you every morning... what else could a guy ask for?",
-"vi": "Em đừng lo, em không cần tặng gì cho anh đâu. Anh chỉ hạnh phúc khi thức dậy cạnh em mỗi sáng... một người đàn ông còn có thể mong gì hơn nữa?",
+"vi": "Này... đừng lo, anh/em không cần tặng gì cho em/anh đâu. Sáng nào thức dậy cũng có anh/em bên cạnh là em/anh vui rồi... đàn ông con trai còn mong gì hơn nữa?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1408,7 +1408,7 @@
 },
 "f3ed755c3b": {
 "src": "⟦1⟧Deluxe Bait⟦/1⟧ is used to reduce the delay before a nibble on a fishing rod by 67%.⟦2/⟧ It also increases the ⟦3⟧fishing bar size⟦/3⟧ by 12 pixels.⟦4/⟧ Deluxe Bait can be purchased at the ⟦5⟧Fish Shop⟦/5⟧ after reaching ⟦6⟧Fishing level 4⟦/6⟧ for ⟦7/⟧ each, ⟦8⟧crafted⟦/8⟧, randomly found in ⟦9⟧Fishing Treasure Chests⟦/9⟧ after reaching Fishing level 6, or grown in a ⟦10⟧Deluxe Worm Bin⟦/10⟧.",
-"vi": "⟦1⟧Mồi Cao Cấp⟦/1⟧ giúp giảm 67% thời gian chờ cá cắn câu trên cần câu.⟦2/⟧ Loại mồi này cũng tăng ⟦3⟧kích thước thanh câu cá⟦/3⟧ thêm 12 pixel.⟦4/⟧ Có thể mua Mồi Cao Cấp tại ⟦5⟧Hàng Cá⟦/5⟧ sau khi đạt ⟦6⟧Câu Cá cấp 4⟦/6⟧ với giá ⟦7/⟧ mỗi cái, tự ⟦8⟧chế tạo⟦/8⟧, tìm thấy ngẫu nhiên trong ⟦9⟧Rương Báu Câu Cá⟦/9⟧ sau khi đạt Câu Cá cấp 6, hoặc thu hoạch từ ⟦10⟧Thùng Sâu Cao Cấp⟦/10⟧.",
+"vi": "⟦1⟧Mồi Cao Cấp⟦/1⟧ giúp giảm 67% thời gian chờ cá cắn câu trên cần câu.⟦2/⟧ Loại mồi này cũng tăng ⟦3⟧kích thước thanh câu cá⟦/3⟧ thêm 12 pixel.⟦4/⟧ Có thể mua Mồi Cao Cấp tại ⟦5⟧Hàng Cá⟦/5⟧ sau khi đạt ⟦6⟧Câu Cá cấp 4⟦/6⟧ với giá ⟦7/⟧ mỗi cái, tự ⟦8⟧chế tạo⟦/8⟧, tìm thấy ngẫu nhiên trong ⟦9⟧Rương Báu Câu Cá⟦/9⟧ sau khi đạt Câu Cá cấp 6, hoặc thu hoạch từ ⟦10⟧Thùng Giun Cao Cấp⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -11,7 +11,7 @@
 },
 "35018ee365": {
 "src": "After earning 50 ⟦1⟧Friendship⟦/1⟧ points with the Dwarf, enter ⟦2⟧the Sewers⟦/2⟧. A ⟦3⟧Stardrop⟦/3⟧ must have been purchased from ⟦4⟧Krobus⟦/4⟧.",
-"vi": "Sau khi đạt 50 điểm ⟦1⟧Tình bạn⟦/1⟧ với Dwarf, hãy bước vào ⟦2⟧Cống Ngầm⟦/2⟧. Bắt buộc phải đã mua một quả ⟦3⟧Sao Sa⟦/3⟧ từ ⟦4⟧Krobus⟦/4⟧.",
+"vi": "Sau khi đạt 50 điểm ⟦1⟧Tình bạn⟦/1⟧ với Người Lùn, hãy bước vào ⟦2⟧Cống Ngầm⟦/2⟧. Bắt buộc phải đã mua một quả ⟦3⟧Sao Sa⟦/3⟧ từ ⟦4⟧Krobus⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -42,7 +42,7 @@
 },
 "350bf63d1d": {
 "src": "Pirate's Locket",
-"vi": "Mề Đay Cướp Biển",
+"vi": "Mặt Dây Chuyền Cướp Biển",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -52,7 +52,7 @@
 },
 "350e011337": {
 "src": "I'm thankful to have met you...",
-"vi": "Em biết ơn việc đã gặp anh/chị...",
+"vi": "Em thật biết ơn vì đã gặp được anh/chị...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -152,7 +152,7 @@
 },
 "35169d9218": {
 "src": "Extreme temperatures can put your body under a lot of stress, so make sure to bundle up!",
-"vi": "Nhiệt độ cực đoan có thể khiến cơ thể em chịu nhiều sức ép, vậy nên hãy nhớ mặc quần áo ấm vào!",
+"vi": "Rét đậm thế này cơ thể dễ suy nhược lắm, nên em nhớ mặc cho ấm vào!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -557,7 +557,7 @@
 },
 "355976f7b7": {
 "src": "Gems are used in ⟦1⟧Crafting⟦/1⟧ recipes and are generally \"loved\" or \"liked\" as gifts. All gems, except ⟦2⟧Diamond⟦/2⟧ and ⟦3⟧Prismatic Shard⟦/3⟧, can be found in ⟦4⟧crates and barrels⟦/4⟧ in ⟦5⟧The Mines⟦/5⟧.",
-"vi": "Đá quý được dùng trong các công thức ⟦1⟧Chế tạo⟦/1⟧ và nhìn chung được \"yêu thích\" hoặc \"thích\" khi tặng quà. Tất cả các loại đá quý, trừ ⟦2⟧Kim Cương⟦/2⟧ và ⟦3⟧Mảnh Tán Sắc⟦/3⟧, đều có thể tìm thấy trong ⟦4⟧thùng gỗ và thùng phuy⟦/4⟧ ở ⟦5⟧Hầm Mỏ⟦/5⟧.",
+"vi": "Đá quý được dùng trong các công thức ⟦1⟧Chế tạo⟦/1⟧ và nhìn chung được \"yêu thích\" hoặc \"thích\" khi tặng quà. Tất cả các loại đá quý, trừ ⟦2⟧Kim Cương⟦/2⟧ và ⟦3⟧Mảnh Ngũ Sắc⟦/3⟧, đều có thể tìm thấy trong ⟦4⟧thùng gỗ và thùng phuy⟦/4⟧ ở ⟦5⟧Hầm Mỏ⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -661,7 +661,7 @@
 },
 "3565455278": {
 "src": "I'm going to love being a farmer.",
-"vi": "Em/Anh sẽ thích việc trở thành một nông dân lắm đây.",
+"vi": "Làm nông dân chắc em/anh mê lắm đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -803,7 +803,7 @@
 },
 "3586a32823": {
 "src": "Another divorce? C'mon, [Player]... you should be a little more careful who you decide to marry in the future...",
-"vi": "Lại một vụ ly hôn nữa à? Thôi nào, [Tên người chơi]... lần sau cháu nên cẩn thận hơn khi chọn người để cưới đấy...",
+"vi": "Lại li hôn nữa à? Thôi nào, [Tên người chơi]... lần sau cưới ai thì chọn cho kỹ vào cháu nhé...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -913,7 +913,7 @@
 },
 "359c0eb7ab": {
 "src": "Taking a break? That's good!",
-"vi": "Nghỉ giải lao sao? Được chứ anh yêu/chị yêu, điều đó tốt cho chúng ta!",
+"vi": "Nghỉ giải lao đấy à, anh yêu/chị yêu? Thế là phải rồi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1057,7 +1057,7 @@
 },
 "35b060e1ed": {
 "src": "Hey, don't let me stop you from getting your work done. If you aren't busy I don't mind if you stick around.",
-"vi": "Kìa, đừng để tớ ngăn cậu làm việc của mình. Nếu cậu không bận thì tớ cũng không ngại cậu đi cùng đâu.",
+"vi": "Kìa, cậu cứ làm việc của cậu đi, đừng bận tâm tới tớ. Còn nếu rảnh thì cậu cứ ở lại chơi, tớ không ngại đâu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1295,7 +1295,7 @@
 },
 "35e2e9a4af": {
 "src": "Ah, 'milk'... *slurp*... How interesting. Remind me, again... where exactly does this juice come from?",
-"vi": "À, 'sữa'... *Ực ực*... Thú vị ghê. Nhắc lại tôi nghe xem nào... chính xác thì loại nước này đến từ đâu?",
+"vi": "À, 'sữa'... *ực ực*... Thú vị ghê. Nhắc lại tôi nghe xem nào... chính xác thì thứ nước này từ đâu mà ra?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1305,7 +1305,7 @@
 },
 "35e34b3852": {
 "src": "When you get to be my age you have to see the doctor more often.",
-"vi": "Khi ở tuổi của bà cháu sẽ phải tới gặp bác sĩ thường xuyên hơn.",
+"vi": "Đến tuổi như bà thì phải đi khám bác sĩ thường xuyên hơn, cháu ạ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1425,7 +1425,7 @@
 },
 "35f0a3b84b": {
 "src": "I heard you and Sebastian are going out... he better still be coming to band practice every week!",
-"vi": "Tớ nghe nói cậu và Sebastian đang hẹn hò à... mong là cậu ấy vẫn đến tập ban nhạc mỗi tuần nhé!",
+"vi": "Nghe nói cậu với Sebastian đang hẹn hò à... liệu mà để cậu ấy đi tập với ban nhạc đều hằng tuần đấy nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

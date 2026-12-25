@@ -63,7 +63,7 @@
 },
 "8f1100fff1": {
 "src": "It's awful cold. A visit to the saloon should warm me up, don't you think? Heh heh. Why don't you swing by the saloon later for a taste o' the Oh-Be-Joyful?",
-"vi": "Lạnh quá là lạnh. Một chuyến đi tới quán rượu sẽ làm ấm người, cháu không nghĩ thế à? Hờ hờ. Sao lát nữa cháu không ghé qua quán rượu để nếm một ly Hãy-Tận-Hưởng nhỉ?",
+"vi": "Lạnh quá là lạnh. Ra quán rượu một chuyến là ấm người ngay, nhỉ? Hờ hờ. Lát nữa cháu ghé quán làm thử một ly Quên-Sầu không?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -452,7 +452,7 @@
 },
 "8f4c58d636": {
 "src": "Erm... Doctor Harvey? This is completely confidential, right?",
-"vi": "Erm... Bác sĩ Harvey? Việc này được tuyệt đối giữ bí mật, đúng chứ?",
+"vi": "Ờm... Bác sĩ Harvey? Việc này là tuyệt mật, đúng chứ?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -542,7 +542,7 @@
 },
 "8f59afac29": {
 "src": "The ⟦1⟧Coffee Table⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧. It can rotate into daily stock at the ⟦3⟧Carpenter's Shop⟦/3⟧ for ⟦4/⟧ or the ⟦5⟧Traveling Cart⟦/5⟧ for between ⟦6/⟧.",
-"vi": "⟦1⟧Bàn Uống Cà Phê⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm này có thể xoay vòng vào hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá khoảng ⟦6/⟧.",
+"vi": "⟦1⟧Bàn Uống Cà-phê⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧. Vật phẩm này có thể xoay vòng vào hàng bán hằng ngày tại ⟦3⟧Cửa Hàng Mộc⟦/3⟧ với giá ⟦4/⟧ hoặc tại ⟦5⟧Xe Hàng Lưu Động⟦/5⟧ với giá khoảng ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -672,7 +672,7 @@
 },
 "8f6e726c1d": {
 "src": "It can be a little nerve-racking to ask someone to dance with you.",
-"vi": "Mời ai đó nhảy cùng mình cũng hơi hồi hộp phết đấy anh/chị ạ.",
+"vi": "Mời ai đó nhảy cùng mình cũng hồi hộp phết anh/chị ạ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -783,7 +783,7 @@
 },
 "8f7e6be7f3": {
 "src": "Yeah... *hic* ... Sure, honey. Whatever you say... *hic*",
-"vi": "Được rồi... *hic* ... Được rồi anh/em yêu. Anh/Em nói gì cũng được... *hic*",
+"vi": "Được rồi... *nấc* ... Được rồi, anh/em yêu. Anh/Em nói gì cũng được... *nấc*",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1095,7 +1095,7 @@
 },
 "8fb586cd62": {
 "src": "Resource cars can also carry Compartments, Grass, Hay, or Packages. These do not drop regular items, but can still drop Leprechaun Shoes each time they would have dropped an item if they were carrying a different resource.",
-"vi": "Các toa tài nguyên cũng có thể chở Ngăn chứa, Cỏ, Cỏ khô hoặc Kiện hàng. Những toa này không rơi vật phẩm thông thường, nhưng vẫn có thể rơi Giày Yêu Tinh vào mỗi lượt lẽ ra sẽ rơi vật phẩm nếu chúng chở tài nguyên khác.",
+"vi": "Các toa tài nguyên cũng có thể chở Ngăn chứa, Cỏ, Cỏ khô hoặc Kiện hàng. Những toa này không rơi vật phẩm thông thường, nhưng vẫn có thể rơi Giày Quỷ Lùn vào mỗi lượt lẽ ra sẽ rơi vật phẩm nếu chúng chở tài nguyên khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1155,7 +1155,7 @@
 },
 "8fc59000dc": {
 "src": "I used to find rain depressing when I lived in the city. But here in Stardew Valley it's beautiful.",
-"vi": "Hồi còn ở thành phố em thường thấy buồn chán khi trời mưa. Nhưng ở Thung lũng này nó thật đẹp.",
+"vi": "Hồi còn ở thành phố, cứ trời mưa là em thấy buồn. Nhưng ở Thung Lũng Stardew này, mưa lại đẹp đến lạ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1408,7 +1408,7 @@
 },
 "8fe27d0678": {
 "src": "⟦1⟧Acorn⟦/1⟧ • ⟦2⟧⟦3⟧Apricot⟦/3⟧⟦/2⟧ • ⟦4⟧Autumn's Bounty⟦/4⟧ • ⟦5⟧Basic Fertilizer⟦/5⟧ • ⟦6⟧Basic Retaining Soil⟦/6⟧ • ⟦7⟧Bread⟦/7⟧ • ⟦8⟧Broccoli Seeds⟦/8⟧ • ⟦9⟧Bullhead⟦/9⟧ • ⟦10⟧Carp Surprise⟦/10⟧ • ⟦11⟧⟦12⟧Carrot⟦/12⟧⟦/11⟧ • ⟦13⟧Carrot Seeds⟦/13⟧ • ⟦14⟧Cave Carrot⟦/14⟧ • ⟦15⟧⟦16⟧Chanterelle⟦/16⟧⟦/15⟧ • ⟦17⟧Chewing Stick⟦/17⟧ • ⟦18⟧Chipped Amphora⟦/18⟧ • ⟦19⟧Chocolate Cake⟦/19⟧ • ⟦20⟧⟦21⟧Cinder Shard⟦/21⟧⟦/20⟧ • ⟦22⟧Clay⟦/22⟧ • ⟦23⟧Coconut⟦/23⟧ • ⟦24⟧Coffee⟦/24⟧ • ⟦25⟧Coffee Bean⟦/25⟧ • ⟦26⟧Common Mushroom⟦/26⟧ • ⟦27⟧Cookie⟦/27⟧ • ⟦28⟧⟦29⟧Copper Bar⟦/29⟧⟦/28⟧ • ⟦30⟧⟦31⟧Copper Ore⟦/31⟧⟦/30⟧ • ⟦32⟧Crab Cakes⟦/32⟧ • ⟦33⟧Crab Pot⟦/33⟧ • ⟦34⟧Crabshell Ring⟦/34⟧ • ⟦35⟧Crispy Bass⟦/35⟧ • ⟦36⟧Deluxe Speed-Gro⟦/36⟧ • ⟦37⟧⟦38⟧Dorado⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Dragon Tooth⟦/40⟧⟦/39⟧ • ⟦41⟧Driftwood⟦/41⟧ • ⟦42⟧Dwarvish Helm⟦/42⟧ • ⟦43⟧⟦44⟧Earth Crystal⟦/44⟧⟦/43⟧ • ⟦45⟧⟦46⟧Eel⟦/46⟧⟦/45⟧ • ⟦47⟧Farmer's Lunch⟦/47⟧ • ⟦48⟧Field Snack⟦/48⟧ • ⟦49⟧Flounder⟦/49⟧ • ⟦50⟧Fried Mushroom⟦/50⟧ • ⟦51⟧Geode⟦/51⟧ • ⟦52⟧Glazed Yams⟦/52⟧ • ⟦53⟧Goby⟦/53⟧ • ⟦54⟧Hardwood⟦/54⟧ • ⟦55⟧Hashbrowns⟦/55⟧ • ⟦56⟧Hazelnut⟦/56⟧ • ⟦57⟧⟦58⟧Hematite⟦/58⟧⟦/57⟧ • ⟦59⟧Horse: The Book⟦/59⟧ • ⟦60⟧Jack Be Nimble, Jack Be Thick⟦/60⟧ • ⟦61⟧⟦62⟧Jack-O-Lantern⟦/62⟧⟦/61⟧ • ⟦63⟧⟦64⟧Jewels Of The Sea⟦/64⟧⟦/63⟧ • ⟦65⟧⟦66⟧Lemon Stone⟦/66⟧⟦/65⟧ • ⟦67⟧Lingcod⟦/67⟧ • ⟦68⟧⟦69⟧Lionfish⟦/69⟧⟦/68⟧ • ⟦70⟧Mahogany Seed⟦/70⟧ • ⟦71⟧Maple Bar⟦/71⟧ • ⟦72⟧Maple Seed⟦/72⟧ • ⟦73⟧Maple Syrup⟦/73⟧ • ⟦74⟧Mining Monthly⟦/74⟧ • ⟦75⟧Morel⟦/75⟧ • ⟦76⟧Mudstone⟦/76⟧ • ⟦77⟧⟦78⟧Napalm Ring⟦/78⟧⟦/77⟧ • ⟦79⟧⟦80⟧Nautilus Shell⟦/80⟧⟦/79⟧ • ⟦81⟧⟦82⟧Octopus⟦/82⟧⟦/81⟧ • ⟦83⟧⟦84⟧Orange⟦/84⟧⟦/83⟧ • ⟦85⟧⟦86⟧Orpiment⟦/86⟧⟦/85⟧ • ⟦87⟧Pancakes⟦/87⟧ • ⟦88⟧Pepper Poppers⟦/88⟧ • ⟦89⟧Pine Cone⟦/89⟧ • ⟦90⟧Pine Tar⟦/90⟧ • ⟦91⟧Plum Pudding⟦/91⟧ • ⟦92⟧⟦93⟧Poppy⟦/93⟧⟦/92⟧ • ⟦94⟧Potato⟦/94⟧ • ⟦95⟧Powdermelon Seeds⟦/95⟧ • ⟦96⟧⟦97⟧Pumpkin⟦/97⟧⟦/96⟧ • ⟦98⟧⟦99⟧Pumpkin Pie⟦/99⟧⟦/98⟧ • ⟦100⟧⟦101⟧Pumpkin Soup⟦/101⟧⟦/100⟧ • ⟦102⟧Quality Fertilizer⟦/102⟧ • ⟦103⟧Quality Retaining Soil⟦/103⟧ • ⟦104⟧Rain Totem⟦/104⟧ • ⟦105⟧⟦106⟧Rainbow Trout⟦/106⟧⟦/105⟧ • ⟦107⟧Roasted Hazelnuts⟦/107⟧ • ⟦108⟧Roots Platter⟦/108⟧ • ⟦109⟧⟦110⟧Rotten Plant⟦/110⟧⟦/109⟧ • ⟦111⟧Rusty Cog⟦/111⟧ • ⟦112⟧Rusty Spur⟦/112⟧ • ⟦113⟧Scorpion Carp⟦/113⟧ • ⟦114⟧Smallmouth Bass⟦/114⟧ • ⟦115⟧Speed-Gro⟦/115⟧ • ⟦116⟧⟦117⟧Spice Berry⟦/117⟧⟦/116⟧ • ⟦118⟧Stingray⟦/118⟧ • ⟦119⟧Stir Fry⟦/119⟧ • ⟦120⟧Stonefish⟦/120⟧ • ⟦121⟧Stuffing⟦/121⟧ • ⟦122⟧Summer Squash Seeds⟦/122⟧ • ⟦123⟧⟦124⟧Sunfish⟦/124⟧⟦/123⟧ • ⟦125⟧Survival Burger⟦/125⟧ • ⟦126⟧Taro Root⟦/126⟧ • ⟦127⟧Tent Kit⟦/127⟧ • ⟦128⟧⟦129⟧Tiger Slime Egg⟦/129⟧⟦/128⟧ • ⟦130⟧Tiger Trout⟦/130⟧ • ⟦131⟧⟦132⟧Tigerseye⟦/132⟧⟦/131⟧ • ⟦133⟧⟦134⟧Topaz Ring⟦/134⟧⟦/133⟧ • ⟦135⟧Tortilla⟦/135⟧ • ⟦136⟧Treasure Appraisal Guide⟦/136⟧ • ⟦137⟧Treasure Totem⟦/137⟧ • ⟦138⟧Tree Fertilizer⟦/138⟧ • ⟦139⟧Triple Shot Espresso⟦/139⟧ • ⟦140⟧⟦141⟧Tropical Curry⟦/141⟧⟦/140⟧ • ⟦142⟧Trout Soup⟦/142⟧ • ⟦143⟧Truffle⟦/143⟧ • ⟦144⟧Unmilled Rice⟦/144⟧ • ⟦145⟧Warp Totem: Beach⟦/145⟧ • ⟦146⟧Warp Totem: Desert⟦/146⟧ • ⟦147⟧Warp Totem: Farm⟦/147⟧ • ⟦148⟧Warp Totem: Island⟦/148⟧ • ⟦149⟧Warp Totem: Mountains⟦/149⟧ • ⟦150⟧Wild Horseradish⟦/150⟧ • ⟦151⟧⟦152⟧Winter Root⟦/152⟧⟦/151⟧ • ⟦153⟧Wood⟦/153⟧ • ⟦154⟧⟦155⟧Woodskip⟦/155⟧⟦/154⟧ • ⟦156⟧Woody's Secret⟦/156⟧ • ⟦157⟧Yam⟦/157⟧",
-"vi": "⟦1⟧Quả Sồi⟦/1⟧ • ⟦2⟧⟦3⟧Mơ⟦/3⟧⟦/2⟧ • ⟦4⟧Quà Tặng Mùa Thu⟦/4⟧ • ⟦5⟧Phân Bón Thường⟦/5⟧ • ⟦6⟧Phân Bón Giữ Nước Thường⟦/6⟧ • ⟦7⟧Bánh Mỳ⟦/7⟧ • ⟦8⟧Hạt Bông Cải Xanh⟦/8⟧ • ⟦9⟧Cá Đầu Trâu⟦/9⟧ • ⟦10⟧Cá Chép Bất Ngờ⟦/10⟧ • ⟦11⟧⟦12⟧Cà-rốt⟦/12⟧⟦/11⟧ • ⟦13⟧Hạt Cà-rốt⟦/13⟧ • ⟦14⟧Cà-rốt Hang⟦/14⟧ • ⟦15⟧⟦16⟧Nấm Mồng Gà⟦/16⟧⟦/15⟧ • ⟦17⟧Que Nhá⟦/17⟧ • ⟦18⟧Vò Sứt⟦/18⟧ • ⟦19⟧Bánh Sô-cô-la⟦/19⟧ • ⟦20⟧⟦21⟧Mảnh Than Xỉ⟦/21⟧⟦/20⟧ • ⟦22⟧Đất Sét⟦/22⟧ • ⟦23⟧Dừa⟦/23⟧ • ⟦24⟧Cà-phê⟦/24⟧ • ⟦25⟧Hạt Cà-phê⟦/25⟧ • ⟦26⟧Nấm Thường⟦/26⟧ • ⟦27⟧Bánh Quy⟦/27⟧ • ⟦28⟧⟦29⟧Thỏi Đồng⟦/29⟧⟦/28⟧ • ⟦30⟧⟦31⟧Quặng Đồng⟦/31⟧⟦/30⟧ • ⟦32⟧Bánh Cua⟦/32⟧ • ⟦33⟧Bẫy Cua⟦/33⟧ • ⟦34⟧Nhẫn Vỏ Cua⟦/34⟧ • ⟦35⟧Cá Vược Chiên Giòn⟦/35⟧ • ⟦36⟧Phân Bón Thúc Cao Cấp⟦/36⟧ • ⟦37⟧⟦38⟧Cá Dorado⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Răng Rồng⟦/40⟧⟦/39⟧ • ⟦41⟧Gỗ Trôi Giạt⟦/41⟧ • ⟦42⟧Mũ Sắt Người Lùn⟦/42⟧ • ⟦43⟧⟦44⟧Tinh Thể Đất⟦/44⟧⟦/43⟧ • ⟦45⟧⟦46⟧Lươn⟦/46⟧⟦/45⟧ • ⟦47⟧Bữa Trưa Của Nông Dân⟦/47⟧ • ⟦48⟧Đồ Ăn Vặt⟦/48⟧ • ⟦49⟧Cá Bơn⟦/49⟧ • ⟦50⟧Nấm Chiên⟦/50⟧ • ⟦51⟧Hốc Tinh⟦/51⟧ • ⟦52⟧Khoai Lang Bọc Đường⟦/52⟧ • ⟦53⟧Cá Bống Trắng⟦/53⟧ • ⟦54⟧Gỗ Cứng⟦/54⟧ • ⟦55⟧Khoai Tây Chiên⟦/55⟧ • ⟦56⟧Hạt Phỉ⟦/56⟧ • ⟦57⟧⟦58⟧Hematit⟦/58⟧⟦/57⟧ • ⟦59⟧Ngựa: Cuốn Sách⟦/59⟧ • ⟦60⟧Jack Nhanh Nhẹn, Jack Vững Chắc⟦/60⟧ • ⟦61⟧⟦62⟧Đèn Lồng Bí Ngô⟦/62⟧⟦/61⟧ • ⟦63⟧⟦64⟧Ngọc Biển Khơi⟦/64⟧⟦/63⟧ • ⟦65⟧⟦66⟧Đá Chanh⟦/66⟧⟦/65⟧ • ⟦67⟧Cá Tuyết Trâu⟦/67⟧ • ⟦68⟧⟦69⟧Cá Sư Tử⟦/69⟧⟦/68⟧ • ⟦70⟧Hạt Gụ⟦/70⟧ • ⟦71⟧Bánh Mật Cây Phong⟦/71⟧ • ⟦72⟧Hạt Phong⟦/72⟧ • ⟦73⟧Nhựa Phong⟦/73⟧ • ⟦74⟧Nguyệt San Khai Mỏ⟦/74⟧ • ⟦75⟧Nấm Morel⟦/75⟧ • ⟦76⟧Đá Bùn⟦/76⟧ • ⟦77⟧⟦78⟧Nhẫn Napalm⟦/78⟧⟦/77⟧ • ⟦79⟧⟦80⟧Vỏ Ốc⟦/80⟧⟦/79⟧ • ⟦81⟧⟦82⟧Bạch Tuộc⟦/82⟧⟦/81⟧ • ⟦83⟧⟦84⟧Cam⟦/84⟧⟦/83⟧ • ⟦85⟧⟦86⟧Orpiment⟦/86⟧⟦/85⟧ • ⟦87⟧Bánh Kếp⟦/87⟧ • ⟦88⟧Ớt Bung⟦/88⟧ • ⟦89⟧Quả Thông⟦/89⟧ • ⟦90⟧Nhựa Thông⟦/90⟧ • ⟦91⟧Bánh Mận⟦/91⟧ • ⟦92⟧⟦93⟧Anh Túc⟦/93⟧⟦/92⟧ • ⟦94⟧Khoai Tây⟦/94⟧ • ⟦95⟧Hạt Dưa Phấn⟦/95⟧ • ⟦96⟧⟦97⟧Bí Ngô⟦/97⟧⟦/96⟧ • ⟦98⟧⟦99⟧Bánh Bí Ngô⟦/99⟧⟦/98⟧ • ⟦100⟧⟦101⟧Súp Bí Ngô⟦/101⟧⟦/100⟧ • ⟦102⟧Phân Bón Chất Lượng Cao⟦/102⟧ • ⟦103⟧Phân Bón Giữ Nước Chất Lượng Cao⟦/103⟧ • ⟦104⟧Cọc Mưa⟦/104⟧ • ⟦105⟧⟦106⟧Cá Hồi Vân⟦/106⟧⟦/105⟧ • ⟦107⟧Hạt Phỉ Nướng⟦/107⟧ • ⟦108⟧Rau Củ Xào⟦/108⟧ • ⟦109⟧⟦110⟧Cây Thối⟦/110⟧⟦/109⟧ • ⟦111⟧Bánh Răng Rỉ Sét⟦/111⟧ • ⟦112⟧Đinh Thúc Ngựa Rỉ Sét⟦/112⟧ • ⟦113⟧Cá Chép Bò Cạp⟦/113⟧ • ⟦114⟧Cá Vược Miệng Nhỏ⟦/114⟧ • ⟦115⟧Phân Bón Thúc⟦/115⟧ • ⟦116⟧⟦117⟧Hương Liệu⟦/117⟧⟦/116⟧ • ⟦118⟧Cá Đuối Gai⟦/118⟧ • ⟦119⟧Rau Xào Gừng Tỏi⟦/119⟧ • ⟦120⟧Cá Đá⟦/120⟧ • ⟦121⟧Món Nhồi⟦/121⟧ • ⟦122⟧Hạt Bí Mùa Hè⟦/122⟧ • ⟦123⟧⟦124⟧Cá Thái Dương⟦/124⟧⟦/123⟧ • ⟦125⟧Bánh Kẹp Sinh Tồn⟦/125⟧ • ⟦126⟧Khoai Môn⟦/126⟧ • ⟦127⟧Bộ Lều⟦/127⟧ • ⟦128⟧⟦129⟧Trứng Slime Cọp⟦/129⟧⟦/128⟧ • ⟦130⟧Cá Hồi Hổ⟦/130⟧ • ⟦131⟧⟦132⟧Mắt Cọp⟦/132⟧⟦/131⟧ • ⟦133⟧⟦134⟧Nhẫn Hoàng Ngọc⟦/134⟧⟦/133⟧ • ⟦135⟧Bánh Ngô⟦/135⟧ • ⟦136⟧Cẩm Nang Định Giá Cổ Vật⟦/136⟧ • ⟦137⟧Cọc Kho Báu⟦/137⟧ • ⟦138⟧Phân Bón Cây Rừng⟦/138⟧ • ⟦139⟧Espresso Ba Cú⟦/139⟧ • ⟦140⟧⟦141⟧Cà Ri Nhiệt Đới⟦/141⟧⟦/140⟧ • ⟦142⟧Súp Cá Hồi⟦/142⟧ • ⟦143⟧Nấm Cục⟦/143⟧ • ⟦144⟧Thóc⟦/144⟧ • ⟦145⟧Cọc Dịch Chuyển: Biển⟦/145⟧ • ⟦146⟧Cọc Dịch Chuyển: Sa Mạc⟦/146⟧ • ⟦147⟧Cọc Dịch Chuyển: Nông Trại⟦/147⟧ • ⟦148⟧Cọc Dịch Chuyển: Đảo⟦/148⟧ • ⟦149⟧Cọc Dịch Chuyển: Núi⟦/149⟧ • ⟦150⟧Cải Ngựa Dại⟦/150⟧ • ⟦151⟧⟦152⟧Rễ Cây Mùa Đông⟦/152⟧⟦/151⟧ • ⟦153⟧Gỗ⟦/153⟧ • ⟦154⟧⟦155⟧Cá Nhảy⟦/155⟧⟦/154⟧ • ⟦156⟧Bí Mật Của Woody⟦/156⟧ • ⟦157⟧Khoai Lang⟦/157⟧",
+"vi": "⟦1⟧Quả Sồi⟦/1⟧ • ⟦2⟧⟦3⟧Mơ⟦/3⟧⟦/2⟧ • ⟦4⟧Quà Tặng Mùa Thu⟦/4⟧ • ⟦5⟧Phân Bón Thường⟦/5⟧ • ⟦6⟧Phân Bón Giữ Nước Thường⟦/6⟧ • ⟦7⟧Bánh Mỳ⟦/7⟧ • ⟦8⟧Hạt Bông Cải Xanh⟦/8⟧ • ⟦9⟧Cá Đầu Trâu⟦/9⟧ • ⟦10⟧Cá Chép Bất Ngờ⟦/10⟧ • ⟦11⟧⟦12⟧Cà-rốt⟦/12⟧⟦/11⟧ • ⟦13⟧Hạt Cà-rốt⟦/13⟧ • ⟦14⟧Cà-rốt Hang⟦/14⟧ • ⟦15⟧⟦16⟧Nấm Mồng Gà⟦/16⟧⟦/15⟧ • ⟦17⟧Que Nhá⟦/17⟧ • ⟦18⟧Vò Sứt⟦/18⟧ • ⟦19⟧Bánh Sô-cô-la⟦/19⟧ • ⟦20⟧⟦21⟧Mảnh Than Xỉ⟦/21⟧⟦/20⟧ • ⟦22⟧Đất Sét⟦/22⟧ • ⟦23⟧Dừa⟦/23⟧ • ⟦24⟧Cà-phê⟦/24⟧ • ⟦25⟧Hạt Cà-phê⟦/25⟧ • ⟦26⟧Nấm Thường⟦/26⟧ • ⟦27⟧Bánh Quy⟦/27⟧ • ⟦28⟧⟦29⟧Thỏi Đồng⟦/29⟧⟦/28⟧ • ⟦30⟧⟦31⟧Quặng Đồng⟦/31⟧⟦/30⟧ • ⟦32⟧Bánh Cua⟦/32⟧ • ⟦33⟧Bẫy Cua⟦/33⟧ • ⟦34⟧Nhẫn Vỏ Cua⟦/34⟧ • ⟦35⟧Cá Vược Chiên Giòn⟦/35⟧ • ⟦36⟧Phân Bón Thúc Cao Cấp⟦/36⟧ • ⟦37⟧⟦38⟧Cá Dorado⟦/38⟧⟦/37⟧ • ⟦39⟧⟦40⟧Răng Rồng⟦/40⟧⟦/39⟧ • ⟦41⟧Gỗ Trôi Giạt⟦/41⟧ • ⟦42⟧Mũ Sắt Người Lùn⟦/42⟧ • ⟦43⟧⟦44⟧Tinh Thể Đất⟦/44⟧⟦/43⟧ • ⟦45⟧⟦46⟧Lươn⟦/46⟧⟦/45⟧ • ⟦47⟧Bữa Trưa Của Nông Dân⟦/47⟧ • ⟦48⟧Đồ Ăn Vặt⟦/48⟧ • ⟦49⟧Cá Bơn⟦/49⟧ • ⟦50⟧Nấm Chiên⟦/50⟧ • ⟦51⟧Hốc Tinh⟦/51⟧ • ⟦52⟧Khoai Lang Bọc Đường⟦/52⟧ • ⟦53⟧Cá Bống Trắng⟦/53⟧ • ⟦54⟧Gỗ Cứng⟦/54⟧ • ⟦55⟧Khoai Tây Bào Chiên⟦/55⟧ • ⟦56⟧Hạt Phỉ⟦/56⟧ • ⟦57⟧⟦58⟧Hematit⟦/58⟧⟦/57⟧ • ⟦59⟧Ngựa: Cuốn Sách⟦/59⟧ • ⟦60⟧Jack Nhanh Nhẹn, Jack Vững Chắc⟦/60⟧ • ⟦61⟧⟦62⟧Đèn Lồng Bí Ngô⟦/62⟧⟦/61⟧ • ⟦63⟧⟦64⟧Ngọc Biển Khơi⟦/64⟧⟦/63⟧ • ⟦65⟧⟦66⟧Đá Chanh⟦/66⟧⟦/65⟧ • ⟦67⟧Cá Tuyết Trâu⟦/67⟧ • ⟦68⟧⟦69⟧Cá Sư Tử⟦/69⟧⟦/68⟧ • ⟦70⟧Hạt Gụ⟦/70⟧ • ⟦71⟧Bánh Mật Cây Phong⟦/71⟧ • ⟦72⟧Hạt Phong⟦/72⟧ • ⟦73⟧Nhựa Phong⟦/73⟧ • ⟦74⟧Nguyệt San Khai Mỏ⟦/74⟧ • ⟦75⟧Nấm Morel⟦/75⟧ • ⟦76⟧Đá Bùn⟦/76⟧ • ⟦77⟧⟦78⟧Nhẫn Napalm⟦/78⟧⟦/77⟧ • ⟦79⟧⟦80⟧Vỏ Ốc Anh Vũ⟦/80⟧⟦/79⟧ • ⟦81⟧⟦82⟧Bạch Tuộc⟦/82⟧⟦/81⟧ • ⟦83⟧⟦84⟧Cam⟦/84⟧⟦/83⟧ • ⟦85⟧⟦86⟧Orpiment⟦/86⟧⟦/85⟧ • ⟦87⟧Bánh Kếp⟦/87⟧ • ⟦88⟧Ớt Bung⟦/88⟧ • ⟦89⟧Quả Thông⟦/89⟧ • ⟦90⟧Nhựa Thông⟦/90⟧ • ⟦91⟧Bánh Mận⟦/91⟧ • ⟦92⟧⟦93⟧Anh Túc⟦/93⟧⟦/92⟧ • ⟦94⟧Khoai Tây⟦/94⟧ • ⟦95⟧Hạt Dưa Phấn⟦/95⟧ • ⟦96⟧⟦97⟧Bí Ngô⟦/97⟧⟦/96⟧ • ⟦98⟧⟦99⟧Bánh Bí Ngô⟦/99⟧⟦/98⟧ • ⟦100⟧⟦101⟧Súp Bí Ngô⟦/101⟧⟦/100⟧ • ⟦102⟧Phân Bón Chất Lượng Cao⟦/102⟧ • ⟦103⟧Phân Bón Giữ Nước Chất Lượng Cao⟦/103⟧ • ⟦104⟧Cọc Mưa⟦/104⟧ • ⟦105⟧⟦106⟧Cá Hồi Vân⟦/106⟧⟦/105⟧ • ⟦107⟧Hạt Phỉ Nướng⟦/107⟧ • ⟦108⟧Rau Củ Xào⟦/108⟧ • ⟦109⟧⟦110⟧Cây Thối⟦/110⟧⟦/109⟧ • ⟦111⟧Bánh Răng Rỉ Sét⟦/111⟧ • ⟦112⟧Đinh Thúc Ngựa Rỉ Sét⟦/112⟧ • ⟦113⟧Cá Chép Bò Cạp⟦/113⟧ • ⟦114⟧Cá Vược Miệng Nhỏ⟦/114⟧ • ⟦115⟧Phân Bón Thúc⟦/115⟧ • ⟦116⟧⟦117⟧Quả Gia Vị⟦/117⟧⟦/116⟧ • ⟦118⟧Cá Đuối Gai⟦/118⟧ • ⟦119⟧Rau Xào Gừng Tỏi⟦/119⟧ • ⟦120⟧Cá Đá⟦/120⟧ • ⟦121⟧Món Nhồi⟦/121⟧ • ⟦122⟧Hạt Bí Mùa Hè⟦/122⟧ • ⟦123⟧⟦124⟧Cá Thái Dương⟦/124⟧⟦/123⟧ • ⟦125⟧Bánh Kẹp Sinh Tồn⟦/125⟧ • ⟦126⟧Khoai Môn⟦/126⟧ • ⟦127⟧Bộ Lều⟦/127⟧ • ⟦128⟧⟦129⟧Trứng Slime Cọp⟦/129⟧⟦/128⟧ • ⟦130⟧Cá Hồi Hổ⟦/130⟧ • ⟦131⟧⟦132⟧Mắt Cọp⟦/132⟧⟦/131⟧ • ⟦133⟧⟦134⟧Nhẫn Hoàng Ngọc⟦/134⟧⟦/133⟧ • ⟦135⟧Bánh Ngô⟦/135⟧ • ⟦136⟧Cẩm Nang Định Giá Cổ Vật⟦/136⟧ • ⟦137⟧Cọc Kho Báu⟦/137⟧ • ⟦138⟧Phân Bón Cây Rừng⟦/138⟧ • ⟦139⟧Espresso Ba Cú⟦/139⟧ • ⟦140⟧⟦141⟧Cà Ri Nhiệt Đới⟦/141⟧⟦/140⟧ • ⟦142⟧Súp Cá Hồi⟦/142⟧ • ⟦143⟧Nấm Cục⟦/143⟧ • ⟦144⟧Thóc⟦/144⟧ • ⟦145⟧Cọc Dịch Chuyển: Biển⟦/145⟧ • ⟦146⟧Cọc Dịch Chuyển: Sa Mạc⟦/146⟧ • ⟦147⟧Cọc Dịch Chuyển: Nông Trại⟦/147⟧ • ⟦148⟧Cọc Dịch Chuyển: Đảo⟦/148⟧ • ⟦149⟧Cọc Dịch Chuyển: Núi⟦/149⟧ • ⟦150⟧Cải Ngựa Dại⟦/150⟧ • ⟦151⟧⟦152⟧Rễ Cây Mùa Đông⟦/152⟧⟦/151⟧ • ⟦153⟧Gỗ⟦/153⟧ • ⟦154⟧⟦155⟧Cá Nhảy⟦/155⟧⟦/154⟧ • ⟦156⟧Bí Mật Của Woody⟦/156⟧ • ⟦157⟧Khoai Lang⟦/157⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

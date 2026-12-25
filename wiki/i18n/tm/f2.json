@@ -1,7 +1,7 @@
 {
 "f200a8bf76": {
 "src": "I only ever dreamed of living in such a beautiful place, and now it's come true. I was so miserable back home.",
-"vi": "Em chỉ mơ ước được sống ở một nơi tuyệt đẹp như vậy, và bây giờ điều đó trở thành sự thật. Hồi còn ở nhà cũ, em khổ sở lắm.",
+"vi": "Trước đây em chỉ dám mơ được sống ở một nơi đẹp thế này, vậy mà giờ thành sự thật rồi. Hồi còn ở nhà cũ, em khổ sở lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -51,7 +51,7 @@
 },
 "f20bce6d04": {
 "src": "The Dwarf lives just to the east of the entrance to ⟦1⟧the mines⟦/1⟧ and does not move from there.",
-"vi": "Dwarf sống ngay phía đông lối vào ⟦1⟧Hầm mỏ⟦/1⟧ và không di chuyển khỏi đó.",
+"vi": "Người Lùn sống ngay phía đông lối vào ⟦1⟧Hầm mỏ⟦/1⟧ và không di chuyển khỏi đó.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -442,7 +442,7 @@
 },
 "f256c43064": {
 "src": "⟦1⟧Dwarf⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Krobus⟦/3⟧, ⟦4⟧Pam⟦/4⟧, ⟦5⟧Sam⟦/5⟧, ⟦6⟧Sebastian⟦/6⟧, ⟦7⟧Shane⟦/7⟧, ⟦8⟧Willy⟦/8⟧, ⟦9⟧Wizard⟦/9⟧",
-"vi": "⟦1⟧Dwarf⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Krobus⟦/3⟧, ⟦4⟧Pam⟦/4⟧, ⟦5⟧Sam⟦/5⟧, ⟦6⟧Sebastian⟦/6⟧, ⟦7⟧Shane⟦/7⟧, ⟦8⟧Willy⟦/8⟧, ⟦9⟧Phù Thủy⟦/9⟧",
+"vi": "⟦1⟧Người Lùn⟦/1⟧, ⟦2⟧George⟦/2⟧, ⟦3⟧Krobus⟦/3⟧, ⟦4⟧Pam⟦/4⟧, ⟦5⟧Sam⟦/5⟧, ⟦6⟧Sebastian⟦/6⟧, ⟦7⟧Shane⟦/7⟧, ⟦8⟧Willy⟦/8⟧, ⟦9⟧Phù Thủy⟦/9⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -463,7 +463,7 @@
 },
 "f25a8af77d": {
 "src": "It's dangerous in the mines. Why don't you buy a few things from my shop to ensure your safety?",
-"vi": "Trong hầm mỏ rất nguy hiểm. Sao cậu/cô không mua thứ gì từ cửa hàng của tôi để đảm bảo an toàn cho bản thân nhỉ?",
+"vi": "Trong hầm mỏ nguy hiểm lắm. Cậu/Cô nên mua vài món ở cửa hàng của tôi để phòng thân.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -516,7 +516,7 @@
 },
 "f2614923e0": {
 "src": "⟦1⟧Golden Spur⟦/1⟧",
-"vi": "⟦1⟧Cựa Thúc Vàng⟦/1⟧",
+"vi": "⟦1⟧Đinh Thúc Ngựa Vàng⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -780,7 +780,7 @@
 },
 "f291c5c04f": {
 "src": "Summer's here. It's not really my favorite season. The air is so muggy I feel like I'm floating in soup.",
-"vi": "Hè tới rồi. Không thực sự là mùa em thích. Trời oi nồm khiến em cảm thấy như đang bơi trong nồi súp vậy.",
+"vi": "Hè tới rồi. Em không khoái mùa này lắm. Trời oi bức cứ như đang bơi trong nồi súp vậy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -892,7 +892,7 @@
 },
 "f2b06b9c51": {
 "src": "...!!! I accept!! ... I'll set everything up. We'll have the ceremony in 3 days, okay?",
-"vi": "...!!! Em/Anh đồng ý!! ... Em/Anh sẽ chuẩn bị mọi thứ. Chúng ta sẽ có lễ cưới trong 3 ngày nữa nhé?",
+"vi": "...!!! Em/Anh đồng ý!! ... Mọi thứ cứ để em/anh lo. Ba ngày nữa mình làm đám cưới nhé?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 3,
@@ -904,7 +904,7 @@
 },
 "f2b2722700": {
 "src": "I enjoy seeing you so relaxed, my dear.",
-"vi": "Anh thích thấy em thoải mái như vậy đấy, em yêu.",
+"vi": "Thấy anh/em thư thái thế này, em/anh vui lắm, anh/em yêu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 2,
@@ -1016,7 +1016,7 @@
 },
 "f2c47955cc": {
 "src": "It's normal popcorn... but with a chocolate coating.",
-"vi": "Bắp rang bình thường... nhưng được phủ sô-cô-la.",
+"vi": "Bắp rang như thường thôi... nhưng được khoác thêm lớp áo sô-cô-la.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1098,7 +1098,7 @@
 },
 "f2d61ba47c": {
 "src": "I should start reading some books instead of magazines. It's good to learn things, isn't it? I only ever look at the pictures.",
-"vi": "Em nên bắt đầu đọc sách thay vì tạp chí. Học được thứ này thứ kia cũng tốt, đúng không? Em chỉ toàn xem tranh.",
+"vi": "Em nên bắt đầu đọc sách thay vì tạp chí. Học được thứ này thứ kia cũng tốt, đúng không? Chứ tạp chí thì em toàn xem mỗi ảnh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1178,7 +1178,7 @@
 },
 "f2ebaafa36": {
 "src": "I'm impressed with how well-trained these little racers are!",
-"vi": "Em ấn tượng với mấy tay đua nhỏ bé này ghê, được huấn luyện tốt thật!",
+"vi": "Mấy tay đua tí hon này được huấn luyện bài bản thật, em phục ghê!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1268,7 +1268,7 @@
 },
 "f2f89300a9": {
 "src": "I'm sorry, [Player]. I don't think I can still be your friend.",
-"vi": "Tớ xin lỗi, [Tên người chơi]. Tớ không nghĩ tớ có thể tiếp tục làm bạn với cậu được.",
+"vi": "Em/Anh xin lỗi, [Tên người chơi]. Chắc em/anh không làm bạn với anh/em được nữa đâu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

@@ -145,7 +145,7 @@
 },
 "c91f649022": {
 "src": "⟦1/⟧ Winter Star Bundle",
-"vi": "⟦1/⟧ Sao Mùa Đông",
+"vi": "⟦1/⟧ Ngôi Sao Mùa Đông",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -551,7 +551,7 @@
 },
 "c9710554b6": {
 "src": "The Fortune Teller incorrectly refers to the ⟦1⟧Dwarf⟦/1⟧ as \"she\" even though the Dwarf's gender in the game data is \"undefined\" (⟦2⟧Content\\Data\\NPCDispositions.xnb⟦/2⟧). That's due to the way the gender check in the code is written, with all non-males defaulting to \"she\" and no checks for \"undefined\" genders. In features added in later game versions (⟦3⟧e.g.,⟦/3⟧ the ⟦4⟧Movie Theater⟦/4⟧), the Dwarf is properly referred to as \"they\".",
-"vi": "Bà Bói gọi nhầm ⟦1⟧Dwarf⟦/1⟧ bằng đại từ \"she\" (cô ấy) dù giới tính của Dwarf trong dữ liệu game là \"undefined\" (⟦2⟧Content\\Data\\NPCDispositions.xnb⟦/2⟧). Điều này xuất phát từ cách viết mã kiểm tra giới tính, trong đó mọi nhân vật không phải nam đều mặc định dùng \"she\" và không kiểm tra trạng thái \"undefined\". Ở các tính năng bổ sung trong các phiên bản sau (⟦3⟧ví dụ:⟦/3⟧ ⟦4⟧Rạp Chiếu Phim⟦/4⟧), Dwarf được gọi đúng bằng đại từ trung tính \"they\".",
+"vi": "Bà Bói gọi nhầm ⟦1⟧Người Lùn⟦/1⟧ bằng đại từ \"she\" (cô ấy) dù giới tính của Người Lùn trong dữ liệu game là \"undefined\" (⟦2⟧Content\\Data\\NPCDispositions.xnb⟦/2⟧). Điều này xuất phát từ cách viết mã kiểm tra giới tính, trong đó mọi nhân vật không phải nam đều mặc định dùng \"she\" và không kiểm tra trạng thái \"undefined\". Ở các tính năng bổ sung trong các phiên bản sau (⟦3⟧ví dụ:⟦/3⟧ ⟦4⟧Rạp Chiếu Phim⟦/4⟧), Người Lùn được gọi đúng bằng đại từ trung tính \"they\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -764,7 +764,7 @@
 },
 "c9a323de6e": {
 "src": "Hi, [Player]. I've actually been having a pretty good day so far.",
-"vi": "Chào cậu/em [Tên người chơi]. Thực ra đến giờ thì ngày hôm nay của anh khá ổn.",
+"vi": "Chào [Tên người chơi]. Hôm nay tới giờ anh thấy cũng khá ổn đấy. Sáng ra đã thấy AowVN quàng cho con Charlie cái khăn bé tí.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -986,7 +986,7 @@
 },
 "c9d18f805f": {
 "src": "I never told you this... but when you first moved here I had a dream about you. I knew right then that our life-paths would intertwine.",
-"vi": "Em chưa từng kể cho anh/chị chuyện này... nhưng khi anh/chị mới chuyển đến em đã mơ thấy anh/chị đấy. Lúc đó em đã biết ngay đường đời của chúng ta sẽ gặp nhau.",
+"vi": "Chuyện này em chưa kể bao giờ... hồi anh/chị mới chuyển đến, em đã nằm mơ thấy anh/chị đấy. Em biết ngay là đường đời hai đứa mình rồi sẽ đan vào nhau.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1220,7 +1220,7 @@
 },
 "c9ef515140": {
 "src": "The air is so thick with honey and nectar all summer. I almost feel dizzy.",
-"vi": "Suốt mùa hè không khí luôn đặc mùi mật ong với phấn hoa. Em sắp hoa hết cả mắt rồi.",
+"vi": "Suốt mùa hè không khí lúc nào cũng đặc mùi mật ong với mật hoa. Em sắp hoa hết cả mắt rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1313,7 +1313,7 @@
 },
 "c9fdb7cae1": {
 "src": "⟦1/⟧ ⟦2⟧Harvey⟦/2⟧ likes ⟦3⟧Duck Feather⟦/3⟧, dislikes ⟦4⟧Bread⟦/4⟧, hates ⟦5⟧Coral⟦/5⟧ and ⟦6⟧Nautilus Shell⟦/6⟧.",
-"vi": "⟦1/⟧ ⟦2⟧Harvey⟦/2⟧ thích ⟦3⟧Lông Vịt⟦/3⟧, không thích ⟦4⟧Bánh Mỳ⟦/4⟧, ghét ⟦5⟧San Hô⟦/5⟧ và ⟦6⟧Vỏ Ốc⟦/6⟧.",
+"vi": "⟦1/⟧ ⟦2⟧Harvey⟦/2⟧ thích ⟦3⟧Lông Vịt⟦/3⟧, không thích ⟦4⟧Bánh Mỳ⟦/4⟧, ghét ⟦5⟧San Hô⟦/5⟧ và ⟦6⟧Vỏ Ốc Anh Vũ⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

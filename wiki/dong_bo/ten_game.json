@@ -53,7 +53,7 @@
  },
  "Data/Boots:806": {
   "en": "Leprechaun Shoes",
-  "vi": "Giày Yêu Tinh"
+  "vi": "Giày Quỷ Lùn"
  },
  "Data/Boots:853": {
   "en": "Cinderclown Shoes",
@@ -437,11 +437,11 @@
  },
  "Data/hats:45": {
   "en": "Logo Cap",
-  "vi": "Mũ Biểu Tượng"
+  "vi": "Mũ Có Logo"
  },
  "Data/hats:46": {
   "en": "Wearable Dwarf Helm",
-  "vi": "Mũ Người Lùn Đội Được"
+  "vi": "Mũ Sắt Người Lùn Cỡ To"
  },
  "Data/hats:47": {
   "en": "Fashion Hat",
@@ -661,11 +661,11 @@
  },
  "Strings/1_6_Strings:CursedMannequinDemale_Name": {
   "en": "Cursed Mannequin (F)",
-  "vi": "Ma-nơ-canh Nguyền Rủa (Nữ)"
+  "vi": "Ma-nơ-canh Bị Nguyền (Nữ)"
  },
  "Strings/1_6_Strings:CursedMannequinMale_Name": {
   "en": "Cursed Mannequin (M)",
-  "vi": "Ma-nơ-canh Nguyền Rủa (Nam)"
+  "vi": "Ma-nơ-canh Bị Nguyền (Nam)"
  },
  "Strings/1_6_Strings:DeluxeCheesePress_Name": {
   "en": "Deluxe Cheese Press",
@@ -693,7 +693,7 @@
  },
  "Strings/1_6_Strings:IridiumSpur_Name": {
   "en": "Golden Spur",
-  "vi": "Cựa Thúc Vàng"
+  "vi": "Đinh Thúc Ngựa Vàng"
  },
  "Strings/1_6_Strings:MagicHairDye_Name": {
   "en": "Magic Hair Gel",
@@ -881,7 +881,7 @@
  },
  "Strings/BigCraftables:DeluxeWormBin_Name": {
   "en": "Deluxe Worm Bin",
-  "vi": "Thùng Sâu Cao Cấp"
+  "vi": "Thùng Giun Cao Cấp"
  },
  "Strings/BigCraftables:Door_Name": {
   "en": "Door",
@@ -893,7 +893,7 @@
  },
  "Strings/BigCraftables:EmptyCapsule_Name": {
   "en": "Empty Capsule",
-  "vi": "Ống Nghiệm Rỗng"
+  "vi": "Khoang Kính Rỗng"
  },
  "Strings/BigCraftables:FancyTable_Name": {
   "en": "Fancy Table",
@@ -933,11 +933,11 @@
  },
  "Strings/BigCraftables:GrandfatherClock_Name": {
   "en": "Grandfather Clock",
-  "vi": "Đồng Hồ Của Ông"
+  "vi": "Đồng Hồ Quả Lắc"
  },
  "Strings/BigCraftables:GraveStone_Name": {
   "en": "Grave Stone",
-  "vi": "Mộ Đá"
+  "vi": "Bia Mộ"
  },
  "Strings/BigCraftables:GreenCanes_Name": {
   "en": "Green Canes",
@@ -993,7 +993,7 @@
  },
  "Strings/BigCraftables:LawnFlamingo_Name": {
   "en": "Lawn Flamingo",
-  "vi": "Cò Trang Trí"
+  "vi": "Hồng Hạc Trang Trí"
  },
  "Strings/BigCraftables:LightningRod_Name": {
   "en": "Lightning Rod",
@@ -1005,7 +1005,7 @@
  },
  "Strings/BigCraftables:LogSection_Name": {
   "en": "Log Section",
-  "vi": "Đống Gỗ"
+  "vi": "Khúc Gỗ"
  },
  "Strings/BigCraftables:Loom_Name": {
   "en": "Loom",
@@ -1053,7 +1053,7 @@
  },
  "Strings/BigCraftables:Obelisk_Name": {
   "en": "Obelisk",
-  "vi": "Tháp Đá"
+  "vi": "Trụ Đá"
  },
  "Strings/BigCraftables:ObsidianVase_Name": {
   "en": "Obsidian Vase",
@@ -1273,7 +1273,7 @@
  },
  "Strings/BigCraftables:StrangeCapsule_Name": {
   "en": "Strange Capsule",
-  "vi": "Ống Nghiệm Kỳ Lạ"
+  "vi": "Khoang Kính Kỳ Lạ"
  },
  "Strings/BigCraftables:StumpBrazier_Name": {
   "en": "Stump Brazier",
@@ -1349,7 +1349,7 @@
  },
  "Strings/BigCraftables:WormBin_Name": {
   "en": "Worm Bin",
-  "vi": "Thùng Sâu"
+  "vi": "Thùng Giun"
  },
  "Strings/Buildings:Barn_Name": {
   "en": "Barn",
@@ -1449,59 +1449,59 @@
  },
  "Strings/BundleNames:Aquatic Jelly": {
   "en": "Aquatic Jelly",
-  "vi": "Gói Thạch Dưới Nước"
+  "vi": "Sứa Các Loại"
  },
  "Strings/BundleNames:Bookworm's": {
   "en": "Bookworm's",
-  "vi": "Gói Mọt Sách"
+  "vi": "Mọt Sách"
  },
  "Strings/BundleNames:Brewer's": {
   "en": "Brewer's",
-  "vi": "Gói Pha Chế"
+  "vi": "Pha Chế"
  },
  "Strings/BundleNames:Children's": {
   "en": "Children's",
-  "vi": "Gói Trẻ Em"
+  "vi": "Trẻ Em"
  },
  "Strings/BundleNames:Engineer's": {
   "en": "Engineer's",
-  "vi": "Gói Kỹ Sư"
+  "vi": "Kỹ Sư"
  },
  "Strings/BundleNames:Fish Farmer's": {
   "en": "Fish Farmer's",
-  "vi": "Gói Ngư Dân"
+  "vi": "Ngư Dân"
  },
  "Strings/BundleNames:Forager's": {
   "en": "Forager's",
-  "vi": "Gói Hái Lượm"
+  "vi": "Hái Lượm"
  },
  "Strings/BundleNames:Forest": {
   "en": "Forest",
-  "vi": "Gói Rừng"
+  "vi": "Rừng"
  },
  "Strings/BundleNames:Garden": {
   "en": "Garden",
-  "vi": "Gói Cây Vườn"
+  "vi": "Cây Vườn"
  },
  "Strings/BundleNames:Helper's": {
   "en": "Helper's",
-  "vi": "Gói Trợ Thủ"
+  "vi": "Trợ Thủ"
  },
  "Strings/BundleNames:Home Cook's": {
   "en": "Home Cook's",
-  "vi": "Gói Bếp Tại Gia"
+  "vi": "Bếp Tại Gia"
  },
  "Strings/BundleNames:Master Fisher's": {
   "en": "Master Fisher's",
-  "vi": "Gói Bậc Thầy Câu Cá"
+  "vi": "Bậc Thầy Câu Cá"
  },
  "Strings/BundleNames:Quality Fish": {
   "en": "Quality Fish",
-  "vi": "Gói Cá Chất Lượng"
+  "vi": "Cá Chất Lượng Cao"
  },
  "Strings/BundleNames:Rare Crops": {
   "en": "Rare Crops",
-  "vi": "Gói Nông Sản Quý Hiếm"
+  "vi": "Nông Sản Quý Hiếm"
  },
  "Strings/BundleNames:Spirit's Eve": {
   "en": "Spirit's Eve",
@@ -1509,19 +1509,19 @@
  },
  "Strings/BundleNames:Sticky": {
   "en": "Sticky",
-  "vi": "Gói Keo Dính"
+  "vi": "Keo Dính"
  },
  "Strings/BundleNames:Treasure Hunter's": {
   "en": "Treasure Hunter's",
-  "vi": "Gói Thợ Săn Kho Báu"
+  "vi": "Thợ Săn Kho Báu"
  },
  "Strings/BundleNames:Wild Medicine": {
   "en": "Wild Medicine",
-  "vi": "Gói Thầy Thuốc"
+  "vi": "Thảo Dược Rừng"
  },
  "Strings/BundleNames:Winter Star": {
   "en": "Winter Star",
-  "vi": "Sao Mùa Đông"
+  "vi": "Ngôi Sao Mùa Đông"
  },
  "Strings/EnchantmentNames:Archaeologist": {
   "en": "Archaeologist",
@@ -1889,7 +1889,7 @@
  },
  "Strings/Furniture:CatTree": {
   "en": "Cat Tree",
-  "vi": "Cây Mèo"
+  "vi": "Trụ Leo Cho Mèo"
  },
  "Strings/Furniture:Catalogue": {
   "en": "Catalogue",
@@ -1913,7 +1913,7 @@
  },
  "Strings/Furniture:Checkers": {
   "en": "'Checkers'",
-  "vi": "'Cờ Ca-rô'"
+  "vi": "'Ô Bàn Cờ'"
  },
  "Strings/Furniture:ChickenDecal": {
   "en": "Chicken Decal",
@@ -1961,7 +1961,7 @@
  },
  "Strings/Furniture:CoffeeTable": {
   "en": "Coffee Table",
-  "vi": "Bàn Uống Cà Phê"
+  "vi": "Bàn Uống Cà-phê"
  },
  "Strings/Furniture:ColorfulSet": {
   "en": "Colorful Set",
@@ -2017,7 +2017,7 @@
  },
  "Strings/Furniture:DarkCatTree": {
   "en": "Dark Cat Tree",
-  "vi": "Cây Mèo Tối Màu"
+  "vi": "Trụ Leo Cho Mèo Tối Màu"
  },
  "Strings/Furniture:DarkCouch": {
   "en": "Dark Couch",
@@ -2181,7 +2181,7 @@
  },
  "Strings/Furniture:DiningChair": {
   "en": "Dining Chair",
-  "vi": "Ghế Ăn Tối"
+  "vi": "Ghế Bàn Ăn"
  },
  "Strings/Furniture:DivinerTable": {
   "en": "Diviner Table",
@@ -2301,7 +2301,7 @@
  },
  "Strings/Furniture:FoodPetBowl": {
   "en": "Food Pet Bowl",
-  "vi": "Bát Thú Cưng"
+  "vi": "Bát Đồ Ăn Thú Cưng"
  },
  "Strings/Furniture:FrozenDreams": {
   "en": "'Frozen Dreams'",
@@ -2469,7 +2469,7 @@
  },
  "Strings/Furniture:IndustrialPipe": {
   "en": "Industrial Pipe",
-  "vi": "Ống Nước"
+  "vi": "Ống Công Nghiệp"
  },
  "Strings/Furniture:IridiumFireplace": {
   "en": "Iridium Fireplace",
@@ -2985,7 +2985,7 @@
  },
  "Strings/Furniture:MonsterDanglers": {
   "en": "Monster Danglers",
-  "vi": "Chuông Quái Vật"
+  "vi": "Dây Treo Quái Vật"
  },
  "Strings/Furniture:MonsterFireplace": {
   "en": "Monster Fireplace",
@@ -3197,7 +3197,7 @@
  },
  "Strings/Furniture:Porthole": {
   "en": "Porthole",
-  "vi": "Ô Cửa Nhỏ"
+  "vi": "Cửa Sổ Mạn Tàu"
  },
  "Strings/Furniture:PortraitOfAMermaid": {
   "en": "'Portrait Of A Mermaid'",
@@ -3233,7 +3233,7 @@
  },
  "Strings/Furniture:PuzzleTable": {
   "en": "Puzzle Table",
-  "vi": "Bàn Câu Đố"
+  "vi": "Bàn Ghép Hình"
  },
  "Strings/Furniture:PyramidDecal": {
   "en": "Pyramid Decal",
@@ -3421,7 +3421,7 @@
  },
  "Strings/Furniture:ShortWizardBookcase": {
   "en": "Short Wizard Bookcase",
-  "vi": "Giá Sách Phù Thủy Ngắn"
+  "vi": "Giá Sách Phù Thủy Thấp"
  },
  "Strings/Furniture:SingingStone": {
   "en": "Singing Stone",
@@ -3593,7 +3593,7 @@
  },
  "Strings/Furniture:StoveFireplace": {
   "en": "Stove Fireplace",
-  "vi": "Lò Sưởi Bằng Gỗ"
+  "vi": "Lò Sưởi Kiểu Bếp Lò"
  },
  "Strings/Furniture:StrawberryDecal": {
   "en": "Strawberry Decal",
@@ -3921,7 +3921,7 @@
  },
  "Strings/Furniture:WoodsyCouch": {
   "en": "Woodsy Couch",
-  "vi": "Đi-văng Gỗ"
+  "vi": "Đi-văng Mộc Mạc"
  },
  "Strings/Furniture:WorldMap": {
   "en": "World Map",
@@ -3929,7 +3929,7 @@
  },
  "Strings/Furniture:Wrapper": {
   "en": "Wrapper",
-  "vi": "Vỏ Bọc"
+  "vi": "Giấy Gói"
  },
  "Strings/Furniture:Wumbus": {
   "en": "'Wumbus'",
@@ -4001,11 +4001,11 @@
  },
  "Strings/MovieConcessions:JasmineTea_Name": {
   "en": "Jasmine Tea",
-  "vi": "Trà Hoa Lài"
+  "vi": "Trà Hoa Nhài"
  },
  "Strings/MovieConcessions:Jawbreaker_Name": {
   "en": "Jawbreaker",
-  "vi": "Kẹo Cứng Lớn"
+  "vi": "Kẹo Mẻ Răng"
  },
  "Strings/MovieConcessions:JojaCola_Name": {
   "en": "Joja Cola",
@@ -4025,7 +4025,7 @@
  },
  "Strings/MovieConcessions:PanzanellaSalad_Name": {
   "en": "Panzanella Salad",
-  "vi": "Salad Panzanella"
+  "vi": "Rau Trộn Panzanella"
  },
  "Strings/MovieConcessions:PersonalPizza_Name": {
   "en": "Personal Pizza",
@@ -4045,7 +4045,7 @@
  },
  "Strings/MovieConcessions:SaltedPeanuts_Name": {
   "en": "Salted Peanuts",
-  "vi": "Đậu Phộng Rang Muối"
+  "vi": "Lạc Rang Muối"
  },
  "Strings/MovieConcessions:SourSlimes_Name": {
   "en": "Sour Slimes",
@@ -4097,7 +4097,7 @@
  },
  "Strings/NPCNames:Dwarf": {
   "en": "Dwarf",
-  "vi": "Dwarf"
+  "vi": "Người Lùn"
  },
  "Strings/NPCNames:Elliott": {
   "en": "Elliott",
@@ -4389,7 +4389,7 @@
  },
  "Strings/Objects:ArtichokeDip_Name": {
   "en": "Artichoke Dip",
-  "vi": "Ác-ti-sô Nhúng Sữa"
+  "vi": "Sốt Ác-ti-sô"
  },
  "Strings/Objects:ArtichokeSeeds_Name": {
   "en": "Artichoke Seeds",
@@ -4505,7 +4505,7 @@
  },
  "Strings/Objects:BlueGrassStarter_Name": {
   "en": "Blue Grass Starter",
-  "vi": "Cỏ Xanh Giống"
+  "vi": "Cỏ Lam Giống"
  },
  "Strings/Objects:BlueJazz_Name": {
   "en": "Blue Jazz",
@@ -4661,7 +4661,7 @@
  },
  "Strings/Objects:Bruschetta_Name": {
   "en": "Bruschetta",
-  "vi": "Bánh Mỳ Bơ Tỏi"
+  "vi": "Bánh Mỳ Nướng Cà Chua"
  },
  "Strings/Objects:BugMeat_Name": {
   "en": "Bug Meat",
@@ -4933,7 +4933,7 @@
  },
  "Strings/Objects:CranberrySauce_Name": {
   "en": "Cranberry Sauce",
-  "vi": "Xốt Nam Việt Quất"
+  "vi": "Sốt Nam Việt Quất"
  },
  "Strings/Objects:CranberrySeeds_Name": {
   "en": "Cranberry Seeds",
@@ -5105,7 +5105,7 @@
  },
  "Strings/Objects:Ectoplasm_Name": {
   "en": "Ectoplasm",
-  "vi": "Ngoại Chất"
+  "vi": "Chất Nhầy Ma"
  },
  "Strings/Objects:Eel_Name": {
   "en": "Eel",
@@ -5209,7 +5209,7 @@
  },
  "Strings/Objects:FireOpal_Name": {
   "en": "Fire Opal",
-  "vi": "Mắt Mèo Lửa"
+  "vi": "Đá Opal Lửa"
  },
  "Strings/Objects:FireQuartz_Name": {
   "en": "Fire Quartz",
@@ -5473,7 +5473,7 @@
  },
  "Strings/Objects:GreenBean_Name": {
   "en": "Green Bean",
-  "vi": "Đậu Xanh"
+  "vi": "Đậu Que"
  },
  "Strings/Objects:GreenRainWeeds_Name": {
   "en": "Green Rain Weeds",
@@ -5505,7 +5505,7 @@
  },
  "Strings/Objects:Hashbrowns_Name": {
   "en": "Hashbrowns",
-  "vi": "Khoai Tây Chiên"
+  "vi": "Khoai Tây Bào Chiên"
  },
  "Strings/Objects:Hay_Name": {
   "en": "Hay",
@@ -6001,11 +6001,11 @@
  },
  "Strings/Objects:NautilusFossil_Name": {
   "en": "Nautilus Fossil",
-  "vi": "Hóa Thạch Ốc Biển"
+  "vi": "Hóa Thạch Ốc Anh Vũ"
  },
  "Strings/Objects:NautilusShell_Name": {
   "en": "Nautilus Shell",
-  "vi": "Vỏ Ốc"
+  "vi": "Vỏ Ốc Anh Vũ"
  },
  "Strings/Objects:Nekoite_Name": {
   "en": "Nekoite",
@@ -6053,7 +6053,7 @@
  },
  "Strings/Objects:Opal_Name": {
   "en": "Opal",
-  "vi": "Mắt Mèo"
+  "vi": "Đá Opal"
  },
  "Strings/Objects:OrangeSapling_Name": {
   "en": "Orange Sapling",
@@ -6089,7 +6089,7 @@
  },
  "Strings/Objects:PaleBroth_Name": {
   "en": "Pale Broth",
-  "vi": "Nước Cốt Nhạt"
+  "vi": "Nước Dùng Nhạt"
  },
  "Strings/Objects:PalmFossil_Name": {
   "en": "Palm Fossil",
@@ -6189,11 +6189,11 @@
  },
  "Strings/Objects:PinkCake_Name": {
   "en": "Pink Cake",
-  "vi": "Bánh Hồng"
+  "vi": "Bánh Kem Hồng"
  },
  "Strings/Objects:PiratesLocket_Name": {
   "en": "Pirate's Locket",
-  "vi": "Mề Đay Cướp Biển"
+  "vi": "Mặt Dây Chuyền Cướp Biển"
  },
  "Strings/Objects:Pizza_Name": {
   "en": "Pizza",
@@ -6281,7 +6281,7 @@
  },
  "Strings/Objects:PrismaticShard_Name": {
   "en": "Prismatic Shard",
-  "vi": "Mảnh Tán Sắc"
+  "vi": "Mảnh Ngũ Sắc"
  },
  "Strings/Objects:PrizeTicket_Name": {
   "en": "Prize Ticket",
@@ -6745,7 +6745,7 @@
  },
  "Strings/Objects:SpiceBerry_Name": {
   "en": "Spice Berry",
-  "vi": "Hương Liệu"
+  "vi": "Quả Gia Vị"
  },
  "Strings/Objects:SpicyEel_Name": {
   "en": "Spicy Eel",
@@ -6813,7 +6813,7 @@
  },
  "Strings/Objects:SteppingStonePath_Name": {
   "en": "Stepping Stone Path",
-  "vi": "Đường Đá Dậm Bước"
+  "vi": "Đường Đá Lát Bước"
  },
  "Strings/Objects:Stingray_Name": {
   "en": "Stingray",
@@ -7177,7 +7177,7 @@
  },
  "Strings/Objects:WeatheredFloor_Name": {
   "en": "Weathered Floor",
-  "vi": "Sàn Gỗ Trơn"
+  "vi": "Sàn Gỗ Cũ"
  },
  "Strings/Objects:WeddingRing_Name": {
   "en": "Wedding Ring",
@@ -7337,11 +7337,11 @@
  },
  "Strings/Pants:PrismaticGeniePants_Name": {
   "en": "Prismatic Genie Pants",
-  "vi": "Quần Thần Đèn Tán Sắc"
+  "vi": "Quần Thần Đèn Ngũ Sắc"
  },
  "Strings/Pants:PrismaticPants_Name": {
   "en": "Prismatic Pants",
-  "vi": "Quần Tán Sắc"
+  "vi": "Quần Ngũ Sắc"
  },
  "Strings/Pants:RelaxedFitPants_Name": {
   "en": "Relaxed Fit Pants",
@@ -7353,7 +7353,7 @@
  },
  "Strings/Pants:Shorts_Name": {
   "en": "Shorts",
-  "vi": "Quần Short"
+  "vi": "Quần Đùi"
  },
  "Strings/Pants:SimpleDress_Name": {
   "en": "Simple Dress",
@@ -7381,7 +7381,7 @@
  },
  "Strings/Shirts:ArcaneShirt_Name": {
   "en": "Arcane Shirt",
-  "vi": "Áo Bí Ẩn"
+  "vi": "Áo Thần Bí"
  },
  "Strings/Shirts:BackpackShirt_Name": {
   "en": "Backpack Shirt",
@@ -7785,7 +7785,7 @@
  },
  "Strings/Shirts:MorelShirt_Name": {
   "en": "Morel Shirt",
-  "vi": "Áo Nấm Bụng Dê"
+  "vi": "Áo Nấm Morel"
  },
  "Strings/Shirts:MysteryShirt_Name": {
   "en": "Mystery Shirt",
@@ -7861,15 +7861,15 @@
  },
  "Strings/Shirts:PrismaticShirt_DarkSleeves_Name": {
   "en": "Prismatic Shirt",
-  "vi": "Áo Tán Sắc"
+  "vi": "Áo Ngũ Sắc"
  },
  "Strings/Shirts:PrismaticShirt_LightSleeves_Name": {
   "en": "Prismatic Shirt",
-  "vi": "Áo Tán Sắc"
+  "vi": "Áo Ngũ Sắc"
  },
  "Strings/Shirts:PrismaticShirt_Name": {
   "en": "Prismatic Shirt",
-  "vi": "Áo Tán Sắc"
+  "vi": "Áo Ngũ Sắc"
  },
  "Strings/Shirts:PurpleBlouse_Name": {
   "en": "Purple Blouse",
@@ -7909,7 +7909,7 @@
  },
  "Strings/Shirts:RelicShirt_Name": {
   "en": "Relic Shirt",
-  "vi": "Áo Sơ Mi Di Vật"
+  "vi": "Áo Cổ Vật Hoàng Kim"
  },
  "Strings/Shirts:RetroRainbowShirt_Name": {
   "en": "Retro Rainbow Shirt",
@@ -8201,7 +8201,7 @@
  },
  "Strings/SpecialOrderStrings:QiChallenge12_Name": {
   "en": "Qi's Prismatic Grange",
-  "vi": "Gian Hàng Tán Sắc Của Kỳ"
+  "vi": "Gian Hàng Ngũ Sắc Của Kỳ"
  },
  "Strings/SpecialOrderStrings:QiChallenge2_Name": {
   "en": "Qi's Crop",
@@ -8453,7 +8453,7 @@
  },
  "Strings/Weapons:Cutlass_Name": {
   "en": "Cutlass",
-  "vi": "Đoản Kiếm"
+  "vi": "Kiếm Cong"
  },
  "Strings/Weapons:DarkSword_Name": {
   "en": "Dark Sword",
@@ -8557,11 +8557,11 @@
  },
  "Strings/Weapons:IronDirk_Name": {
   "en": "Iron Dirk",
-  "vi": "Dao Găm Thép"
+  "vi": "Dao Găm Sắt"
  },
  "Strings/Weapons:IronEdge_Name": {
   "en": "Iron Edge",
-  "vi": "Lưỡi Thép"
+  "vi": "Lưỡi Sắt"
  },
  "Strings/Weapons:Kudgel_Name": {
   "en": "Kudgel",
@@ -8577,7 +8577,7 @@
  },
  "Strings/Weapons:LeahsWhittler_Name": {
   "en": "Leah's Whittler",
-  "vi": "Dao Bầu Của Leah"
+  "vi": "Dao Gọt Gỗ Của Leah"
  },
  "Strings/Weapons:MarusWrench_Name": {
   "en": "Maru's Wrench",
@@ -8657,7 +8657,7 @@
  },
  "Strings/Weapons:TemplarsBlade_Name": {
   "en": "Templar's Blade",
-  "vi": "Kiếm Hiệp Sỹ"
+  "vi": "Kiếm Hiệp Sĩ"
  },
  "Strings/Weapons:TheSlammer_Name": {
   "en": "The Slammer",
