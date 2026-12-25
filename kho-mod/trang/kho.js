@@ -64,12 +64,12 @@
     $('ds').append(f); hien = Math.min(hien + MOI_LAN, loc.length);
     $('them').hidden = hien >= loc.length;
   }
+  function bacViet(r) { return r[AOW] ? 2 : r[DICH] || r[LOAI] === 'ban_dich' || r[LOAI] === 'dich_game' ? 1 : 0 }
   function ve() {
     var tu = bo($('q').value).split(/\s+/).filter(Boolean), xem = chon('xem'), may = chon('may'), d = $('dm').value, an = $('an').checked, sx = $('sx').value;
     var cot = may === 'pc' ? PC : AN, bi = 0;
     loc = ds.filter(function (r) {
-      var viet = r[DICH] || r[LOAI] === 'ban_dich' || r[LOAI] === 'dich_game';
-      if (xem === 'viet' && !viet) return false;
+      if (xem === 'viet' && !bacViet(r)) return false;
       if (xem === 'gioi' && !r[MOTA]) return false;
       if (d && dm[r[DM]] !== d) return false;
       for (var i = 0; i < tu.length; i++) if (r[TIMK].indexOf(tu[i]) < 0) return false;
@@ -78,10 +78,12 @@
     });
     if (sx === 'moi') loc.sort(function (a, b) { return a[NGAY] < b[NGAY] ? 1 : a[NGAY] > b[NGAY] ? -1 : 0 });
     else if (sx === 'ten') loc.sort(function (a, b) { return a[TEN].localeCompare(b[TEN], 'vi') });
-    else { // gợi ý: mod AowVN việt hóa đứng đầu, rồi tên khớp từ khóa, rồi mod có giới thiệu mà không phải mod nền, rồi số mod khác cần tới
-      var diem = function (r) { var t = tu.length ? bo(r[TEN] + ' | ' + r[TENVI]) : ''; return (r[AOW] ? 8 : 0) + (tu.length && tu.every(function (w) { return t.indexOf(w) >= 0 }) ? 4 : 0) + (sx === 'goi' ? (r[MOTA] && dm[r[DM]] !== 'Công cụ làm mod' ? 2 : 0) + (r[MOTA] ? 1 : 0) : 0) };
+    else { // gợi ý: tên khớp từ khóa, rồi mod có giới thiệu mà không phải mod nền, rồi số mod khác cần tới
+      var diem = function (r) { var t = tu.length ? bo(r[TEN] + ' | ' + r[TENVI]) : ''; return (tu.length && tu.every(function (w) { return t.indexOf(w) >= 0 }) ? 4 : 0) + (sx === 'goi' ? (r[MOTA] && dm[r[DM]] !== 'Công cụ làm mod' ? 2 : 0) + (r[MOTA] ? 1 : 0) : 0) };
       loc = loc.map(function (r, i) { return [diem(r), i, r] }).sort(function (a, b) { return b[0] - a[0] || a[1] - b[1] }).map(function (x) { return x[2] });
     }
+    // cách sắp xếp nào thì mod có tiếng Việt vẫn đứng đầu, bản AowVN việt hóa trước nhất
+    loc = [2, 1, 0].flatMap(function (b) { return loc.filter(function (r) { return bacViet(r) === b }) });
     hien = 0; $('ds').textContent = '';
     $('dem').textContent = so(loc.length) + ' mod' + (bi ? ', đang ẩn ' + so(bi) + ' mod hỏng hoặc quá cũ' : '');
     if (!loc.length) {

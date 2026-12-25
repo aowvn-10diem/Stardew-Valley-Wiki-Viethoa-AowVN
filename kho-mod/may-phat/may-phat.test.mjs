@@ -10,7 +10,11 @@ const chuoi = t => [...readFileSync(new URL(t, MAU), "utf8").matchAll(/BEGIN CER
 const DUNG = JSON.parse(readFileSync(new URL("dung.json", MAU)));
 const khoa = "ab".repeat(32);
 const env = { BI_MAT: "bi-mat", KHOA_PC: JSON.stringify({ "pc-1": khoa }), GOI: "g", CHUNG_THU: "", KHO: { get: async k => k === `tep/${"a".repeat(64)}.zip` ? { body: "zip", size: 3 } : null } };
-const goi = (d, o = {}, ip = "1.2.3.4") => lam(new Request("https://x" + d, { ...o, headers: { "cf-connecting-ip": ip, ...o.headers } }), env, async () => new Response("{}"));
+const goi = (d, o = {}, ip = "1.2.3.4", asn) => {
+  const r = new Request("https://x" + d, { ...o, headers: { "cf-connecting-ip": ip, ...o.headers } });
+  if (asn) Object.defineProperty(r, "cf", { value: { asn } });
+  return lam(r, env, async () => new Response("{}"));
+};
 const nop = (b, ip) => goi("/ve", { method: "POST", body: JSON.stringify(b) }, ip);
 const kyPc = (de, k = khoa) => createHmac("sha256", Buffer.from(k, "hex")).update(de).digest("base64url");
 const nem = (f, ma, chu) => assert.rejects(f, e => e instanceof Loi && e.ma === ma && (!chu || e.message.includes(chu)));
@@ -36,9 +40,17 @@ test("PC: sai khóa, sai bản, đề giả hoặc đề của máy khác", asyn
   for (const body of ["", "{", "null", "x".repeat(50000)]) await nem(() => goi("/ve", { method: "POST", body }), 400);
 });
 
+test("đổi IP trong cùng nhà mạng vẫn dùng được vé, sang nhà mạng khác thì không", async () => {
+  const { de } = await (await goi("/de", {}, "1.1.1.1", 7552)).json(), o = { method: "POST", body: JSON.stringify({ may: "pc", ban: "pc-1", de, ky: kyPc(de) }) };
+  const { ve } = await (await goi("/ve", o, "2.2.2.2", 7552)).json(), headers = { authorization: "Ve " + ve }, tep = `/tep/${"a".repeat(64)}.zip`;
+  assert.equal((await goi(tep, { headers }, "3.3.3.3", 7552)).status, 200);
+  await nem(() => goi(tep, { headers }, "3.3.3.3", 45899), 401);
+  await nem(() => goi("/ve", o, "1.1.1.1", 45899), 403, "Đề");
+});
+
 test("vé hết hạn, địa chỉ IPv6 cùng dải", () => {
   assert.equal(mo("b", "ve", dong("b", "ve", -1, "1.1.1.1"), "1.1.1.1"), false);
-  assert.equal(mo("b", "ve", dong("b", "ve", 9, "2402:800:61b1::1"), "2402:800:61b1:0:ffff:1:2:3"), true);
+  assert.equal(mo("b", "ve", dong("b", "ve", 9, mang("2402:800:61b1::1")), mang("2402:800:61b1:0:ffff:1:2:3")), true);
   assert.equal(mang("2402:0800:61b1:1:2:3:4:5"), "2402:800:61b1:1");
   for (const s of [undefined, "", "..", "a.b.c"]) assert.equal(mo("b", "ve", s, "1.1.1.1"), false);
 });
