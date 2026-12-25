@@ -1,6 +1,6 @@
 // Máy phát mod nền: chỉ game của AowVN lấy được vé, có vé mới tải được tệp trong R2.
 //   GET  /de            đề bài ngẫu nhiên, sống 5 phút
-//   POST /ve            nộp bài, nhận vé sống 30 phút, gắn với địa chỉ mạng
+//   POST /ve            nộp bài, nhận vé sống 30 phút, gắn với nhà mạng
 //   GET  /tep/<sha>.zip tải tệp, kèm "Authorization: Ve <vé>"
 // PC ký đề bằng khóa của bản phát hành. Android nộp chứng thư phần cứng do Google cấp gốc, trong đó có tên gói và chữ ký của app.
 import { createHash, createHmac, randomBytes, timingSafeEqual, X509Certificate } from "node:crypto";
@@ -24,13 +24,14 @@ export function mang(ip) {
   return [...x, ...(ip.includes("::") ? Array(Math.max(0, 8 - x.length - y.length)).fill("0") : []), ...y].slice(0, 4).map(s => parseInt(s, 16).toString(16)).join(":");
 }
 
-export function dong(biMat, loai, song, ip) {
+// Vé gắn với nhà mạng (ASN) chứ không gắn với IP: 4G và mạng dùng chung IP hay đổi địa chỉ giữa chừng, gắn IP là người chơi thật bị chặn oan.
+export function dong(biMat, loai, song, cho) {
   const s = `${gio() + song}.${randomBytes(9).toString("base64url")}`;
-  return `${s}.${ky(biMat, `${loai}|${mang(ip)}|${s}`)}`;
+  return `${s}.${ky(biMat, `${loai}|${cho}|${s}`)}`;
 }
-export function mo(biMat, loai, chu, ip) {
+export function mo(biMat, loai, chu, cho) {
   const [han, so, k] = String(chu ?? "").split(".");
-  return bang(k, ky(biMat, `${loai}|${mang(ip)}|${han}.${so}`)) && Number(han) > gio();
+  return bang(k, ky(biMat, `${loai}|${cho}|${han}.${so}`)) && Number(han) > gio();
 }
 
 /** Đọc một mục DER tại p. */
@@ -91,26 +92,26 @@ async function thuHoi(so, tai) {
 }
 
 export async function lam(req, env, tai = fetch) {
-  const u = new URL(req.url), ip = req.headers.get("cf-connecting-ip") ?? "";
-  if (env.NHIP && !(await env.NHIP.limit({ key: mang(ip) })).success) throw new Loi(429, "Tải quá nhanh, đợi một phút.");
-  if (req.method === "GET" && u.pathname === "/de") return Response.json({ de: dong(env.BI_MAT, "de", DE, ip) }, { headers: { "cache-control": "no-store" } });
+  const u = new URL(req.url), ip = mang(req.headers.get("cf-connecting-ip") ?? ""), cho = req.cf?.asn ? "as" + req.cf.asn : ip;
+  if (env.NHIP && !(await env.NHIP.limit({ key: ip })).success) throw new Loi(429, "Tải quá nhanh, đợi một phút.");
+  if (req.method === "GET" && u.pathname === "/de") return Response.json({ de: dong(env.BI_MAT, "de", DE, cho) }, { headers: { "cache-control": "no-store" } });
   if (req.method === "POST" && u.pathname === "/ve") {
     const s = await req.text();
     let b;
     try { b = s.length <= 40000 && JSON.parse(s); } catch { }
     if (!b) throw new Loi(400, "Bài nộp hỏng.");
-    if (!mo(env.BI_MAT, "de", b.de, ip)) throw new Loi(403, "Đề đã hết hạn.");
+    if (!mo(env.BI_MAT, "de", b.de, cho)) throw new Loi(403, "Đề đã hết hạn.");
     if (b.may === "pc") {
       const kho = JSON.parse(env.KHOA_PC || "{}"), khoa = Object.hasOwn(kho, b.ban) && kho[b.ban];
       if (!khoa || !bang(b.ky, ky(Buffer.from(khoa, "hex"), b.de))) throw new Loi(403, "Không phải bản của AowVN, hoặc bản này đã cũ.");
     } else if (b.may === "android") {
       if (await thuHoi(kiemAndroid(b.chuoi, b.de, { goi: env.GOI, chungThu: (env.CHUNG_THU ?? "").split(",").filter(Boolean) }), tai)) throw new Loi(403, "Chứng thư đã bị Google thu hồi.");
     } else throw new Loi(400, "Bài nộp hỏng.");
-    return Response.json({ ve: dong(env.BI_MAT, "ve", VE, ip), song: VE }, { headers: { "cache-control": "no-store" } });
+    return Response.json({ ve: dong(env.BI_MAT, "ve", VE, cho), song: VE }, { headers: { "cache-control": "no-store" } });
   }
   const m = req.method === "GET" && u.pathname.match(/^\/tep\/([0-9a-f]{64})\.zip$/);
   if (m) {
-    if (!mo(env.BI_MAT, "ve", (req.headers.get("authorization") ?? "").replace(/^Ve /, ""), ip)) throw new Loi(401, "Cần vé.");
+    if (!mo(env.BI_MAT, "ve", (req.headers.get("authorization") ?? "").replace(/^Ve /, ""), cho)) throw new Loi(401, "Cần vé.");
     const t = await env.KHO.get(`tep/${m[1]}.zip`);
     if (!t) throw new Loi(404, "Không có tệp này.");
     return new Response(t.body, { headers: { "content-type": "application/zip", "content-length": String(t.size), "cache-control": "private, no-store" } });

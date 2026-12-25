@@ -56,7 +56,7 @@ Cần DLL game nên không chạy trên Actions. Báo cáo dựng kho hằng ng�
 
 ## Máy phát: chỉ game của AowVN tải được mod nền
 
-`may-phat/` là Cloudflare Worker đứng trước kho R2 riêng tư. Game xin đề ở `/de`, nộp bài ở `/ve` để lấy vé 30 phút, rồi tải `/tep/<sha256>.zip`. Vé gắn với địa chỉ mạng nên không chia cho máy khác được, và mỗi địa chỉ chỉ gọi được 60 lần một phút.
+`may-phat/` là Cloudflare Worker đứng trước kho R2 riêng tư. Game xin đề ở `/de`, nộp bài ở `/ve` để lấy vé 30 phút, rồi tải `/tep/<sha256>.zip`. Vé gắn với nhà mạng (không gắn IP, vì 4G hay đổi IP giữa chừng), và mỗi IP chỉ gọi được 60 lần một phút. Đang chạy ở `aowvn-kho-mod.aowvn-system.workers.dev`.
 
 | | Chứng minh bằng gì | Chặn được | Không chặn được |
 |---|---|---|---|
