@@ -17,7 +17,7 @@ Mẫu tiếng cười của bản cũ: "Kính Gãy Gọng", "Bom Tấn" (Mega Bo
 
 Chêm hài vừa phải: chỗ vốn vui, vật phẩm ngớ ngẩn, thông báo thắng thua. Cảnh buồn, cảnh tình cảm, bệnh tật, chiến tranh, chỉ dẫn cách chơi thì viết nghiêm túc và rõ nghĩa. Không bịa thêm thông tin. Không thêm tiếng lóng tục hay chuyện 18+.
 
-Đùa về AowVN: GIỮ câu vui vô hại (thẻ thành viên AowVN, ra AowVN mua điều hòa, chương trình tài trợ bởi AowVN, "AowVN! ĂN GIẢI ĐỘC ĐẮC RỒI!!", đọc manga trên AowVN). BỎ, dịch lại theo tiếng Anh: câu than bị lấy bản dịch, quảng bá đã lỗi thời (XÓM, nhóm Facebook, A.I), câu nhắc trang 18+. Không tự thêm câu đùa AowVN mới.
+AowVN là một nhân vật bí ẩn, thoắt ẩn thoắt hiện trong thị trấn (sếp Minh chốt 25/12/2026). Được thêm câu mới có AowVN vào thoại vô thưởng vô phạt, theo hồ sơ và luật ở `HO_SO_AOWVN.md`. BỎ, dịch lại theo tiếng Anh: câu than bị lấy bản dịch, quảng bá đã lỗi thời (XÓM, nhóm Facebook, A.I), câu nhắc trang 18+.
 
 ## 3. Xưng hô (người nói ↔ người chơi)
 
@@ -59,6 +59,15 @@ Người chơi có thể là nam hoặc nữ và cưới được ai cũng đư�
 
 Dân làng với nhau: Sam ↔ Sebastian tớ/cậu; vợ chồng anh/em (George, Evelyn: ông/bà); con với bố mẹ con/bố, mẹ; Haley gọi Emily là chị; Alex gọi George, Evelyn là ông, bà; Shane gọi Marnie là cô, Jas gọi Marnie là cô, gọi Shane là chú.
 
+Bổ sung 25/12/2026, theo siêu báo cáo text game:
+
+- Vợ chồng, người yêu gọi nhau "anh yêu", "em yêu" (theo khối giới tính). "Cưng" chỉ để cho Sandy.
+- Con gấu trong rừng: "ta" với `${cậu^cô}$`. Harvey với George: "tôi", "ông". Emily với Sandy: "em", "chị". Gus gọi "anh Willy". Robin gọi "chị Marnie".
+- Câu dùng chung cho nhiều người dân (một câu, nhiều người nói) thì viết không xưng hô, vì phải đúng cho cả bà Evelyn lẫn bé Jas. Lời yêu đương dùng chung thì giữ khối "anh/em".
+- Bố mẹ vợ, bố mẹ chồng xưng bố, mẹ ngay từ câu chúc sau đám cưới.
+- Đang thử: Leah đổi sang "em" với `${anh^chị}$` khi đang hẹn hò, bằng `$query PLAYER_NPC_RELATIONSHIP current Leah dating engaged#câu khi hẹn hò|câu thường`. Chạy tốt trong game thì mới làm tiếp Emily, Penny, Sam, Sebastian.
+- Tên hình và tên nhân vật trong lệnh kịch bản (`addTemporaryActor "White Chicken"`, `animate "Brown Chicken"`) không được dịch. `tools/kiem_ma_lenh.py` kiểm việc này.
+
 ## 4. Thuật ngữ hay gặp
 
 Bảng tên đầy đủ: `ten_chuan.csv` cùng thư mục.
@@ -87,6 +96,8 @@ Bảng tên đầy đủ: `ten_chuan.csv` cùng thư mục.
 | Mines / Skull Cavern / Secret Woods / Adventurer's Guild | Hầm Mỏ / Hang Đầu Lâu / Khu Rừng Bí Mật / Hội Thám Hiểm |
 | Clinic / Spa / Museum | Trạm Xá / Suối Nước Nóng / Bảo Tàng |
 | Dust Sprite / Serpent / Duggy | Tinh Linh Bụi / Rồng / Sâu Đất |
+| Prismatic (cả nhóm) | Ngũ Sắc (Mảnh Ngũ Sắc, Thạch Ngũ Sắc) |
+| Tên gói Nhà Văn Hóa | Không kèm chữ "Gói", game tự ghép "Gói {0}" |
 
 ## 5. Mã lệnh phải giữ nguyên
 
