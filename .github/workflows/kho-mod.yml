@@ -31,7 +31,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Kiem thu
-        run: python3 -m unittest discover -s kho-mod -p "test_*.py" -v
+        run: |
+          python3 -m unittest discover -s kho-mod -p "test_*.py" -v
+          node --test kho-mod/may-phat/may-phat.test.mjs
       - name: Tai du lieu nguon
         run: |
           git clone -q --depth 1 https://github.com/Pathoschild/SmapiCompatibilityList.git "$RUNNER_TEMP/tt"

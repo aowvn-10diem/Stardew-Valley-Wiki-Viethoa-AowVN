@@ -1,0 +1,44 @@
+{
+ "tegu-sdk36-SB_EC_2026_ROOT.pem": {
+  "de": "OTA1NzhlMWQtZjViZi00Y2NmLWEyN2YtYTRmNGQ4OWVlMjFm",
+  "goi": "com.google.android.attestation",
+  "chungThu": [
+   "103938ee4537e59e8ee792f654504fb8346fc6b346d0bbc4415fc339fcfc8ec1"
+  ]
+ },
+ "tegu-sdk36-TEE_EC_2026_ROOT.pem": {
+  "de": "NjQxN2Y5MmMtZGFlZi00Y2MxLTg4MjgtNWJiMzkzMzhmZmQ1",
+  "goi": "com.google.android.attestation",
+  "chungThu": [
+   "103938ee4537e59e8ee792f654504fb8346fc6b346d0bbc4415fc339fcfc8ec1"
+  ]
+ },
+ "sony-xperia10-iii-sdk33-TEE_EC.pem": {
+  "de": "Pq/k1d0AkN5aQrQytCSBr1zimWNlayWExZpJLeFtAMk=",
+  "goi": "com.android.vending",
+  "chungThu": [
+   "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83"
+  ]
+ },
+ "frankel-sdk37-TEE_EC_2026.pem": {
+  "de": "MTQ2YWFmMTYtNzgxNC00ZTQ0LWFjZGItZTVkNjUyYTdiNjAy",
+  "goi": "com.google.android.attestation",
+  "chungThu": [
+   "103938ee4537e59e8ee792f654504fb8346fc6b346d0bbc4415fc339fcfc8ec1"
+  ]
+ },
+ "caiman-sdk36-SB_EC_RKP.pem": {
+  "de": "N2NjYWMxZWEtNDg0NS00ODJlLTg1OGQtZjZmYTlhYThjMjk1",
+  "goi": "com.google.android.attestation",
+  "chungThu": [
+   "103938ee4537e59e8ee792f654504fb8346fc6b346d0bbc4415fc339fcfc8ec1"
+  ]
+ },
+ "caiman-sdk36-TEE_EC_RKP.pem": {
+  "de": "ZDY4OGQ3NjMtNjExOC00Y2E2LTk0YjItZTZjZDllZDdlNGU0",
+  "goi": "com.google.android.attestation",
+  "chungThu": [
+   "103938ee4537e59e8ee792f654504fb8346fc6b346d0bbc4415fc339fcfc8ec1"
+  ]
+ }
+}
