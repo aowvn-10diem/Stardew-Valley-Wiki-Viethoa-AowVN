@@ -1,0 +1,310 @@
+[
+ {
+  "ma": "Cherry.CustomCraftingStations",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "4f7df69abe65dd6d3009bd0c2f89c7aa92d26622bbda617598fc0feff9136a5d",
+  "co": 41971,
+  "ban": "1.4.2",
+  "smapi": "4.1.10",
+  "co_ma": [
+   "Cherry.CustomCraftingStations"
+  ],
+  "can": [],
+  "giay_phep": "GPL-3.0",
+  "nguon": "https://github.com/ChroniclerCherry/stardew-valley-mods/tree/640f51328f803f89df65aba38d3b442b181f4917"
+ },
+ {
+  "ma": "Cherry.ExpandedPreconditionsUtility",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "dcf33167e78aeb0eb33a2506273a9863ce6d5dd84d9240e71a7c37bc35137552",
+  "co": 34160,
+  "ban": "1.1.2",
+  "smapi": "4.1.10",
+  "co_ma": [
+   "Cherry.ExpandedPreconditionsUtility"
+  ],
+  "can": [],
+  "giay_phep": "GPL-3.0",
+  "nguon": "https://github.com/ChroniclerCherry/stardew-valley-mods/tree/640f51328f803f89df65aba38d3b442b181f4917"
+ },
+ {
+  "ma": "Cherry.MultiYieldCrops",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "87d7b84ccafb9973c556099d83f88aa0707989a5e6be8aa06642e7db5b3a6dbc",
+  "co": 36107,
+  "ban": "1.0.6",
+  "smapi": "4.1.10",
+  "co_ma": [
+   "Cherry.MultiYieldCrops"
+  ],
+  "can": [],
+  "giay_phep": "GPL-3.0",
+  "nguon": "https://github.com/ChroniclerCherry/stardew-valley-mods/tree/640f51328f803f89df65aba38d3b442b181f4917"
+ },
+ {
+  "ma": "Cherry.ShopTileFramework",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "90bd90c1c30962c088e2d2aad26f46c7fe008c490bd40121032baa9adbd4f573",
+  "co": 56305,
+  "ban": "1.0.13",
+  "smapi": "4.1.10",
+  "co_ma": [
+   "Cherry.ShopTileFramework"
+  ],
+  "can": [
+   [
+    "Cherry.ExpandedPreconditionsUtility",
+    "1.0.0"
+   ]
+  ],
+  "giay_phep": "GPL-3.0",
+  "nguon": "https://github.com/ChroniclerCherry/stardew-valley-mods/tree/640f51328f803f89df65aba38d3b442b181f4917"
+ },
+ {
+  "ma": "DIGUS.ANIMALHUSBANDRYMOD",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "12a7254b6961bda29959a00a320caaf95ebaa7e8126553909327e0069157ca3c",
+  "co": 190125,
+  "ban": "2.8.1",
+  "smapi": "4.0.0",
+  "co_ma": [
+   "DIGUS.ANIMALHUSBANDRYMOD"
+  ],
+  "can": [
+   [
+    "DIGUS.MailFrameworkMod",
+    "1.16.0"
+   ]
+  ],
+  "giay_phep": "GPL-3.0",
+  "nguon": "https://github.com/Digus/StardewValleyMods/tree/0ebec7966d8d1f12b43c7800a44426c9ebf3388d"
+ },
+ {
+  "ma": "DIGUS.CustomCaskMod",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "e39530c5e60677434e2a808dc569afe3d2be8fef51e89f6ace377ea0e76945c2",
+  "co": 44957,
+  "ban": "1.6.3",
+  "smapi": "4.0.0",
+  "co_ma": [
+   "DIGUS.CustomCaskMod",
+   "YourName.YouPackNameForCustomCaskMod"
+  ],
+  "can": [
+   [
+    "YourName.YourOthersPacksAndMods",
+    ""
+   ]
+  ],
+  "giay_phep": "GPL-3.0",
+  "nguon": "https://github.com/Digus/StardewValleyMods/tree/f49082b667be681db26881ce22085f8895303230"
+ },
+ {
+  "ma": "DIGUS.MailFrameworkMod",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "158089ba30526a4cc48fdfa0fa42c2e6c963beccfc85d768a3bf8a91807a7084",
+  "co": 60686,
+  "ban": "1.20.0",
+  "smapi": "4.0.0",
+  "co_ma": [
+   "DIGUS.MailFrameworkMod"
+  ],
+  "can": [],
+  "giay_phep": "GPL-3.0",
+  "nguon": "https://github.com/Digus/StardewValleyMods/tree/4e1d0a3b7a138ad57ca2697171d817a4da544163"
+ },
+ {
+  "ma": "Digus.ProducerFrameworkMod",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "4b0fee36a4f6ffd3041fdb474594187d32ed81eb6f7f96f6a3cbd5e5c99ffd5f",
+  "co": 77729,
+  "ban": "1.9.8",
+  "smapi": "3.13.0",
+  "co_ma": [
+   "Digus.ProducerFrameworkMod"
+  ],
+  "can": [],
+  "giay_phep": "GPL-3.0",
+  "nguon": "https://github.com/Digus/StardewValleyMods/tree/22fbd40d2406dae83f872a470ea801a8bd98bffc"
+ },
+ {
+  "ma": "Pathoschild.ContentPatcher",
+  "may": [
+   "android"
+  ],
+  "sha256": "b5719d927d63f9fc61e8dfdc534dbab0dd70d86bf7427fa6e4a372d0427d7a1d",
+  "co": 341604,
+  "ban": "2.8.1",
+  "smapi": "4.1.10",
+  "co_ma": [
+   "Pathoschild.ContentPatcher"
+  ],
+  "can": [],
+  "giay_phep": "MIT",
+  "nguon": "https://github.com/Pathoschild/StardewMods/tree/dfedc218c6d022dcfa1a40668542d85734fd271d"
+ },
+ {
+  "ma": "Pathoschild.ContentPatcher",
+  "may": [
+   "pc"
+  ],
+  "sha256": "d91006db860997631881b0251a95ce1f6007eefd165bcba7f6cb91bc829fe828",
+  "co": 344802,
+  "ban": "2.9.1",
+  "smapi": "4.4.0",
+  "co_ma": [
+   "Pathoschild.ContentPatcher"
+  ],
+  "can": [],
+  "giay_phep": "MIT",
+  "nguon": "https://github.com/Pathoschild/StardewMods/tree/b2d750f944dff2c0a540a02dd2af653b09e378c4"
+ },
+ {
+  "ma": "PeacefulEnd.CustomCompanions",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "05d47f535e81687e2f097840036ce933df21daf2942546d747486ac2c4fbf223",
+  "co": 73772,
+  "ban": "5.1.0",
+  "smapi": "",
+  "co_ma": [
+   "PeacefulEnd.CustomCompanions"
+  ],
+  "can": [],
+  "giay_phep": "MIT",
+  "nguon": "https://github.com/Floogen/CustomCompanions/tree/92abf34ff5d397febb6edf7008e5675036d2a37a"
+ },
+ {
+  "ma": "selph.CustomTapperFramework",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "45d19c849290efa2802a05e246a3341feb15f240f0c8c7222474873347eecb73",
+  "co": 78717,
+  "ban": "1.12.4",
+  "smapi": "4.0.9",
+  "co_ma": [
+   "selph.CustomTapperFramework"
+  ],
+  "can": [],
+  "giay_phep": "Apache-2.0",
+  "nguon": "https://github.com/zombifier/My_Stardew_Mods/tree/bab4be76df16dfb54f1ae85f88031e9197deb621"
+ },
+ {
+  "ma": "selph.ExtraAnimalConfig",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "ec62fdeeec9ba1429a29eef8cc5a5af1a5888ff65c082e6699fa267d9ea5a00a",
+  "co": 70212,
+  "ban": "1.9.15",
+  "smapi": "4.0.9",
+  "co_ma": [
+   "selph.ExtraAnimalConfig"
+  ],
+  "can": [],
+  "giay_phep": "Apache-2.0",
+  "nguon": "https://github.com/zombifier/My_Stardew_Mods/tree/faf9fbfb2099208112aba97f3a3e59c1be634013"
+ },
+ {
+  "ma": "selph.ExtraMachineConfig",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "123fd60d7329e9e02aed770fb8fd4afe67b918c3f69822b4ddec9ffc1a0040f7",
+  "co": 70895,
+  "ban": "1.18.4",
+  "smapi": "4.0.9",
+  "co_ma": [
+   "selph.ExtraMachineConfig"
+  ],
+  "can": [],
+  "giay_phep": "Apache-2.0",
+  "nguon": "https://github.com/zombifier/My_Stardew_Mods/tree/4745f259248438ee27942728e06400a1afb99a90"
+ },
+ {
+  "ma": "spacechase0.GenericModConfigMenu",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "4829eedaf57783e3968dc425600ab35fba6552bf89e6fbf9a7436856bece039b",
+  "co": 111130,
+  "ban": "1.16.0",
+  "smapi": "4.5",
+  "co_ma": [
+   "spacechase0.GenericModConfigMenu"
+  ],
+  "can": [],
+  "giay_phep": "MIT",
+  "nguon": "https://github.com/spacechase0/StardewValleyMods/tree/c90f93f65eee9f9704852b7dfa503f4b6d415950"
+ },
+ {
+  "ma": "spacechase0.JsonAssets",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "8ceb60bbd9d849af2f4767af7c57fa51643714d94dd9d56e11309d64c7de159b",
+  "co": 172255,
+  "ban": "1.11.11",
+  "smapi": "4.5",
+  "co_ma": [
+   "spacechase0.JsonAssets"
+  ],
+  "can": [
+   [
+    "spacechase0.SpaceCore",
+    "1.28.1"
+   ]
+  ],
+  "giay_phep": "MIT",
+  "nguon": "https://github.com/spacechase0/StardewValleyMods/tree/c90f93f65eee9f9704852b7dfa503f4b6d415950"
+ },
+ {
+  "ma": "spacechase0.SpaceCore",
+  "may": [
+   "pc",
+   "android"
+  ],
+  "sha256": "c439ccafac590038407582e1859b0032712c2e9c90c11e2e165ebdbbc50f9106",
+  "co": 368573,
+  "ban": "1.28.4",
+  "smapi": "4.5",
+  "co_ma": [
+   "spacechase0.SpaceCore"
+  ],
+  "can": [],
+  "giay_phep": "MIT",
+  "nguon": "https://github.com/spacechase0/StardewValleyMods/tree/70b57690cbaa53891858b3402d795e00da3b12ac"
+ }
+]

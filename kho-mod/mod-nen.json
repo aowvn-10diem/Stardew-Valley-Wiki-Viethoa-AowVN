@@ -1,0 +1,187 @@
+{
+ "_ghi_chu": "Mod nền dựng từ mã nguồn gốc để game tự tải. Chỉ thêm mod có giấy phép cho phát lại (MIT, GPL, LGPL, Apache). commit là đúng commit phát hành của bản đó. Đổi xong chạy luu_mod.py rồi day_r2.py.",
+ "goc": "",
+ "mod": [
+  {
+   "ma": "Pathoschild.ContentPatcher",
+   "ten": "Content Patcher",
+   "ban": "2.9.1",
+   "repo": "Pathoschild/StardewMods",
+   "commit": "b2d750f944dff2c0a540a02dd2af653b09e378c4",
+   "du_an": "ContentPatcher/ContentPatcher.csproj",
+   "giay_phep": "MIT",
+   "smapi": "4.4.0",
+   "may": [
+    "pc"
+   ]
+  },
+  {
+   "ma": "Pathoschild.ContentPatcher",
+   "ten": "Content Patcher",
+   "ban": "2.8.1",
+   "repo": "Pathoschild/StardewMods",
+   "commit": "dfedc218c6d022dcfa1a40668542d85734fd271d",
+   "du_an": "ContentPatcher/ContentPatcher.csproj",
+   "giay_phep": "MIT",
+   "may": [
+    "android"
+   ]
+  },
+  {
+   "ma": "spacechase0.SpaceCore",
+   "ten": "SpaceCore",
+   "ban": "1.28.4",
+   "repo": "spacechase0/StardewValleyMods",
+   "commit": "70b57690cbaa53891858b3402d795e00da3b12ac",
+   "du_an": "framework/SpaceCore/SpaceCore.csproj",
+   "giay_phep": "MIT",
+   "lien_ket": {
+    "shared/SpaceShared/apis": "APIs",
+    "shared/SpaceShared/ui": "UI"
+   }
+  },
+  {
+   "ma": "spacechase0.JsonAssets",
+   "ten": "Json Assets",
+   "ban": "1.11.11",
+   "repo": "spacechase0/StardewValleyMods",
+   "commit": "c90f93f65eee9f9704852b7dfa503f4b6d415950",
+   "du_an": "framework/JsonAssets/JsonAssets.csproj",
+   "giay_phep": "MIT",
+   "lien_ket": {
+    "shared/SpaceShared/apis": "APIs",
+    "shared/SpaceShared/ui": "UI"
+   }
+  },
+  {
+   "ma": "spacechase0.GenericModConfigMenu",
+   "ten": "Generic Mod Config Menu",
+   "ban": "1.16.0",
+   "repo": "spacechase0/StardewValleyMods",
+   "commit": "c90f93f65eee9f9704852b7dfa503f4b6d415950",
+   "du_an": "framework/GenericModConfigMenu/GenericModConfigMenu.csproj",
+   "giay_phep": "MIT",
+   "lien_ket": {
+    "shared/SpaceShared/apis": "APIs",
+    "shared/SpaceShared/ui": "UI"
+   }
+  },
+  {
+   "ma": "Digus.ProducerFrameworkMod",
+   "ten": "Producer Framework Mod",
+   "ban": "1.9.8",
+   "repo": "Digus/StardewValleyMods",
+   "commit": "22fbd40d2406dae83f872a470ea801a8bd98bffc",
+   "du_an": "ProducerFrameworkMod/ProducerFrameworkMod.csproj",
+   "giay_phep": "GPL-3.0"
+  },
+  {
+   "ma": "DIGUS.MailFrameworkMod",
+   "ten": "Mail Framework Mod",
+   "ban": "1.20.0",
+   "repo": "Digus/StardewValleyMods",
+   "commit": "4e1d0a3b7a138ad57ca2697171d817a4da544163",
+   "du_an": "MailFrameworkMod/MailFrameworkMod.csproj",
+   "giay_phep": "GPL-3.0"
+  },
+  {
+   "ma": "DIGUS.ANIMALHUSBANDRYMOD",
+   "ten": "Animal Husbandry Mod",
+   "ban": "2.8.1",
+   "repo": "Digus/StardewValleyMods",
+   "commit": "0ebec7966d8d1f12b43c7800a44426c9ebf3388d",
+   "du_an": "ButcherMod/AnimalHusbandryMod.csproj",
+   "giay_phep": "GPL-3.0"
+  },
+  {
+   "ma": "DIGUS.CustomCaskMod",
+   "ten": "Custom Cask Mod",
+   "ban": "1.6.3",
+   "repo": "Digus/StardewValleyMods",
+   "commit": "f49082b667be681db26881ce22085f8895303230",
+   "du_an": "CustomCaskMod/CustomCaskMod.csproj",
+   "giay_phep": "GPL-3.0"
+  },
+  {
+   "ma": "Cherry.ShopTileFramework",
+   "ten": "Shop Tile Framework",
+   "ban": "1.0.13",
+   "repo": "ChroniclerCherry/stardew-valley-mods",
+   "commit": "640f51328f803f89df65aba38d3b442b181f4917",
+   "du_an": "ShopTileFramework/ShopTileFramework.csproj",
+   "giay_phep": "GPL-3.0"
+  },
+  {
+   "ma": "Cherry.CustomCraftingStations",
+   "ten": "Custom Crafting Stations",
+   "ban": "1.4.2",
+   "repo": "ChroniclerCherry/stardew-valley-mods",
+   "commit": "640f51328f803f89df65aba38d3b442b181f4917",
+   "du_an": "CustomCraftingStations/CustomCraftingStations.csproj",
+   "giay_phep": "GPL-3.0"
+  },
+  {
+   "ma": "Cherry.MultiYieldCrops",
+   "ten": "Multi Yield Crops",
+   "ban": "1.0.6",
+   "repo": "ChroniclerCherry/stardew-valley-mods",
+   "commit": "640f51328f803f89df65aba38d3b442b181f4917",
+   "du_an": "MultiYieldCrops/MultiYieldCrops.csproj",
+   "giay_phep": "GPL-3.0"
+  },
+  {
+   "ma": "Cherry.ExpandedPreconditionsUtility",
+   "ten": "Expanded Preconditions Utility",
+   "ban": "1.1.2",
+   "repo": "ChroniclerCherry/stardew-valley-mods",
+   "commit": "640f51328f803f89df65aba38d3b442b181f4917",
+   "du_an": "ExpandedPreconditionsUtility/ExpandedPreconditionsUtility.csproj",
+   "giay_phep": "GPL-3.0"
+  },
+  {
+   "ma": "PeacefulEnd.CustomCompanions",
+   "ten": "Custom Companions",
+   "ban": "5.1.0",
+   "repo": "Floogen/CustomCompanions",
+   "commit": "92abf34ff5d397febb6edf7008e5675036d2a37a",
+   "du_an": "CustomCompanions/CustomCompanions.csproj",
+   "giay_phep": "MIT",
+   "thay": {
+    "CustomCompanions/manifest.json": [
+     "REPLACE_ME_WITH_VERSION",
+     "5.1.0"
+    ]
+   },
+   "tuy_chon": [
+    "-p:PostBuildEvent="
+   ]
+  },
+  {
+   "ma": "selph.ExtraMachineConfig",
+   "ten": "Extra Machine Config",
+   "ban": "1.18.4",
+   "repo": "zombifier/My_Stardew_Mods",
+   "commit": "4745f259248438ee27942728e06400a1afb99a90",
+   "du_an": "ExtraMachineConfig/ExtraMachineConfig.csproj",
+   "giay_phep": "Apache-2.0"
+  },
+  {
+   "ma": "selph.ExtraAnimalConfig",
+   "ten": "Extra Animal Config",
+   "ban": "1.9.15",
+   "repo": "zombifier/My_Stardew_Mods",
+   "commit": "faf9fbfb2099208112aba97f3a3e59c1be634013",
+   "du_an": "ExtraAnimalConfig/ExtraAnimalConfig.csproj",
+   "giay_phep": "Apache-2.0"
+  },
+  {
+   "ma": "selph.CustomTapperFramework",
+   "ten": "Custom Tapper Framework",
+   "ban": "1.12.4",
+   "repo": "zombifier/My_Stardew_Mods",
+   "commit": "bab4be76df16dfb54f1ae85f88031e9197deb621",
+   "du_an": "CustomTapperFramework/CustomTapperFramework.csproj",
+   "giay_phep": "Apache-2.0"
+  }
+ ]
+}
