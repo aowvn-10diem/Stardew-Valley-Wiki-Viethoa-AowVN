@@ -178,7 +178,7 @@
     ds.forEach(function (r) { r[TIMK] = bo([r[TEN], r[TENVI], r[TG], r[MOTA]].join(' ')) });
     dm.filter(Boolean).sort(function (a, b) { return a.localeCompare(b, 'vi') }).forEach(function (d) { var e = E('option', '', d); e.value = d; $('dm').append(e) });
     var q = new URLSearchParams(location.search).get('q');
-    if (q) { $('q').value = q; document.querySelector('input[name=xem][value=het]').checked = true }
+    if (q) $('q').value = q;
     ve();
   }).catch(function () { $('dem').textContent = 'Không tải được danh sách mod. Kiểm tra mạng rồi tải lại trang.' });
   theoHash();
