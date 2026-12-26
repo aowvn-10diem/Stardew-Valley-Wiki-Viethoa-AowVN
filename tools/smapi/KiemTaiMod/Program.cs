@@ -317,6 +317,13 @@ await Muc("nhận link dán vào", async _ =>
     Bang("", await Ra("nexus-404"), "không có trong kho"); Bang("", await Ra(""));
 });
 
+await Muc("danh mục mod để chọn hình", async _ =>
+{
+    var ds = Kho.DocMucLuc("""{"danh_muc":["Trang phục","Bản đồ"],"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","A","P","goi",1,"2026",0,"","",0,"",""],["nexus-2","A","P","goi",0,"2026",0,"","",0,"",""],["nexus-3","A","P","goi",9,"2026",0,"","",0,"",""],["nexus-4","A","P","goi",null,"2026",0,"","",0,"",""]]}""");
+    Bang("Bản đồ|Trang phục||", string.Join("|", ds.OrderBy(m => m.K).Select(m => m.DanhMuc)));
+    Bang("", Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","A","P","goi",0,"2026",0,"","",0,"",""]]}""")[0].DanhMuc, "kho cũ không có danh mục");
+});
+
 await Muc("tìm không dấu", async _ =>
 {
     var ds = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","Tractor Mod","P","smapi",0,"2026",5,"","",0,"Máy kéo",""],["nexus-2","Big Tractor","P","goi",0,"2026",90,"","",0,"",""],["nexus-3","Viet","P","dich_game",0,"2026",0,"","",0,"",""]]}""");

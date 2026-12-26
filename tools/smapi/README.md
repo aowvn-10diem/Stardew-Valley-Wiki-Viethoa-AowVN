@@ -81,6 +81,20 @@ Trình cài SMAPI mang theo .NET đã cắt gọn, nên DLL dịch chỉ đượ
 
 `xuat pc` tự dựng và kèm menu này trong bộ cài. Khi dựng cần DLL game (`--game <thư mục>`, mặc định bản PC trong thư mục dự án) nên không chạy trên CI; gói xuất ra không chứa tệp game. Thêm `--khong-menu` nếu không muốn kèm. Đã chạy trên Linux với bản PC. Nút Cấu hình mới thử với mod giả lập API của Generic Mod Config Menu. Chưa thử tay cầm, Windows, Android. Bản Android của menu dựng từ cùng mã (`#if ANDROID`, `CauAndroid.cs`), đi kèm `tich_hop.py android`.
 
+### Giao diện giống game
+
+Mọi màn SMAPI dựng theo menu của Stardew Valley. Không ảnh nào của game nằm trong repo.
+
+| Phần | Mã | Cách vẽ |
+|---|---|---|
+| Menu MOD, Tải mod, hộp hỏi, nút MOD (PC, Android, iOS) | `MenuMod/GiaoDien.cs` (thành phần và khung chung `TrangMod`), `MenuDaCai.cs`, `MenuTai.cs` | Lấy ảnh có sẵn của game lúc chạy: khung, thẻ, hàng cửa hàng, thanh cuộn, ô tích, cuộn giấy, biển gỗ màn hình chính. Mod nào đổi ảnh menu của game thì menu MOD đổi theo |
+| Trình quản lý mod Android | `Launcher/UI/KhungGo.cs`, `LauncherTheme.ApplyStardew` trong `android/launcher.patch` | Vẽ bằng mã, màu lấy từ khung menu của game. Là giao diện mặc định "Stardew Valley"; Tối và Giáng sinh vẫn chọn được trong Cài đặt. Phông chữ là phông của trang wiki (`wiki/site/assets/fonts/NGUON_FONT.md`, chỉ dùng phi lợi nhuận) |
+| Trình khởi chạy iOS | không đổi được | Garden Launcher là IPA dựng sẵn, chỉ menu trong game đổi theo |
+
+Khi sửa cần nhớ: bảng chữ to của game (`SpriteText`) không có chữ Việt có dấu, nên tên màn vẽ bằng `dialogueFont` trên nền cuộn giấy. Chú thích khi rê chuột không có trên Android và iOS. Cửa sổ nhỏ nhất đã thử là 1024 x 576 (thấy 3 hàng).
+
+Trình quản lý mod Android đã chạy trên máy ảo Android 9 (bản dựng x64, không kèm game). Ở phông pixel, đừng in đậm giả: nét dày lên làm mất dấu mũ. Sửa vỏ app xong thì tạo lại `launcher.patch` bằng `git add -N` các tệp mới rồi `git diff --binary HEAD` trong bản gốc ghim commit, trước khi thay chữ Việt.
+
 ## Tải mod trong game
 
 Nút "Tải mod" trong menu MOD (`MenuTai.cs`, phần xử lý ở `KhoMod/`): tìm mod trong [kho mod](https://sv.aow.vn/mod/), game tự tính các mod phải có trước rồi cài cả chuỗi.

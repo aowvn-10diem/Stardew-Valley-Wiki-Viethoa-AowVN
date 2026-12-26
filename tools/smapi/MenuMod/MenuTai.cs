@@ -106,21 +106,11 @@ namespace AowVN.MenuMod
     }
 
     /// <summary>Tìm mod trong kho AowVN, xem mod đó kéo theo những gì, rồi tải và cài cả bộ.</summary>
-    internal sealed class MenuTai : IClickableMenu
+    internal sealed class MenuTai : TrangMod
     {
-        private const int CaoDong = 84;
-#if ANDROID
-        private const int Le = 260, CoMui = 88;
-#else
-        private const int Le = 160, CoMui = 44;
-#endif
         private readonly MoiTruongTai Mt;
         private readonly Action QuayLai;
         private readonly OTimMod OTim;
-        private readonly ClickableTextureComponent Len, Xuong;
-        private readonly int SoDong;
-        private int Dau;
-        private string Nhac = "Đang tải danh sách mod...";
 
         // màn tìm
         private volatile List<MucTim>? TatCa;
@@ -135,28 +125,18 @@ namespace AowVN.MenuMod
 #endif
 
         // màn cài
-        private volatile KeHoach? Bo;
+        private volatile KeHoach? KhBo;
         private volatile bool DangTinh;
         private string TenBo = "", KBo = "";
         private CancellationTokenSource? Dung;
         private BuocTai? DaMo;      // bước vừa mở trang, để mỗi trang chỉ tự mở một lần
 
         public MenuTai(MoiTruongTai mt, Action quayLai)
-            : base(0, 0, 0, 0, showUpperRightCloseButton: false)
         {
             this.Mt = mt;
             this.QuayLai = quayLai;
-            this.width = Math.Min(1000, Game1.uiViewport.Width - Le);
-            this.height = Math.Min(700, Game1.uiViewport.Height - 64);
-            this.xPositionOnScreen = (Game1.uiViewport.Width - this.width) / 2;
-            this.yPositionOnScreen = (Game1.uiViewport.Height - this.height) / 2;
-            this.SoDong = Math.Max(1, (this.height - 200) / CaoDong);
-            int x = this.xPositionOnScreen + this.width + 8;
-            float co = CoMui / 11f;
-            this.upperRightCloseButton = new ClickableTextureComponent(new Rectangle(x - 36, this.yPositionOnScreen - 16, (int)(12 * co), (int)(12 * co)), Game1.mouseCursors, new Rectangle(337, 494, 12, 12), co);
-            this.Len = new ClickableTextureComponent(new Rectangle(x, this.yPositionOnScreen + 100, CoMui, (int)(12 * co)), Game1.mouseCursors, new Rectangle(421, 459, 11, 12), co);
-            this.Xuong = new ClickableTextureComponent(new Rectangle(x, YXuong(this, CoMui), CoMui, (int)(12 * co)), Game1.mouseCursors, new Rectangle(421, 472, 11, 12), co);
-            this.OTim = new OTimMod("Gõ tên mod hoặc dán link") { X = this.xPositionOnScreen + 250, Y = this.yPositionOnScreen + 32, Width = this.width - 300 - 132 };
+            this.OTim = new OTimMod("Gõ tên mod hoặc dán link") { X = this.xPositionOnScreen + 28, Y = this.yPositionOnScreen + 26, Width = this.width - 56 - 160 };
+            this.Nhac = "Đang tải danh sách mod...";
 #if !ANDROID && !IOS
             this.OTim.Chon();
 #endif
@@ -167,40 +147,15 @@ namespace AowVN.MenuMod
             });
         }
 
-        private Rectangle Dong(int i) => new(this.xPositionOnScreen + 32, this.yPositionOnScreen + 104 + i * CaoDong, this.width - 64, CaoDong - 8);
-        private static Rectangle NutDong(Rectangle r) => new(r.Right - 170, r.Y + 8, 156, r.Height - 16);
-        private Rectangle NutChinh => new(PhaiNut(this) - 230, this.yPositionOnScreen + this.height - 88, 230, 64);
-        private Rectangle NutDan => new(this.OTim.X + this.OTim.Width + 12, this.OTim.Y - 6, 132, 60);
-        private Rectangle NutLui => new(this.NutChinh.X - 12 - 200, this.NutChinh.Y, 200, 64);
-        /// <summary>Mép phải của hàng nút dưới. Ở màn hình chính phải chừa chỗ cho nút QUAY LẠI mà game luôn vẽ đè lên góc phải.</summary>
-        internal static int PhaiNut(IClickableMenu m)
-        {
-            int p = m.xPositionOnScreen + m.width - 32;
-            return Game1.activeClickableMenu is TitleMenu ? Math.Min(p, Game1.uiViewport.Width - 260) : p;
-        }
-        /// <summary>Nút cuộn xuống cũng phải tránh nút QUAY LẠI đó.</summary>
-        internal static int YXuong(IClickableMenu m, int coMui)
-        {
-            int y = m.yPositionOnScreen + m.height - 14 * coMui / 11 - 54;
-            return Game1.activeClickableMenu is TitleMenu ? Math.Min(y, Game1.uiViewport.Height - 130 - coMui) : y;
-        }
-        private int SoMuc => this.Bo?.Buoc.Length ?? this.KetQua.Count;
+        private Rectangle NutChinh => new(this.PhaiDuoi - 220, this.YDuoi, 220, 60);
+        private Rectangle NutLui => new(this.NutChinh.X - 12 - 190, this.YDuoi, 190, 60);      // đứng yên một chỗ: dời sang chỗ nút Tải và cài thì bấm đúp là hủy luôn
+        private Rectangle NutDan => new(this.OTim.X + this.OTim.Width + 12, this.OTim.Y - 6, 148, 60);
 
-        private void Cuon(int n)
-        {
-            int moi = Math.Clamp(this.Dau + n, 0, Math.Max(0, this.SoMuc - this.SoDong));
-            if (moi == this.Dau) return;
-            this.Dau = moi;
-            Game1.playSound("shiny4");
-        }
-
-        public override void receiveScrollWheelAction(int direction) => this.Cuon(direction > 0 ? -1 : 1);
-
-        public override void receiveKeyPress(Keys key)
-        {
-            // đang gõ chữ thì phím tắt đóng menu (E) là chữ, chỉ Esc mới lùi
-            if (key == Keys.Escape) this.Lui();
-        }
+        protected override string TieuDe => this.KhBo == null ? "Tải mod" : "Cài mod";
+        protected override int The => 1;
+        protected override int SoMuc => this.KhBo?.Buoc.Length ?? this.KetQua.Count;
+        protected override string Trong => this.KhBo != null ? "" : this.Nhac != "" ? this.Nhac : this.TatCa == null ? "" : "Không có mod nào khớp.";
+        protected override void MoThe(int i) { this.Bo(); this.QuayLai(); }
 
         public override void update(GameTime time)
         {
@@ -208,9 +163,9 @@ namespace AowVN.MenuMod
             if (this.ChoDan is { } dan)
             {
                 this.ChoDan = null;
-                if (this.Bo == null) this.OTim.Dan(dan);
+                if (this.KhBo == null) this.OTim.Dan(dan);
             }
-            if (this.Bo == null && this.TatCa is { } ds && (this.OTim.Text != this.DaTim || this.OTim.VuaDan))
+            if (this.KhBo == null && this.TatCa is { } ds && (this.OTim.Text != this.DaTim || this.OTim.VuaDan))
             {
                 bool vuaDan = this.OTim.VuaDan;
                 this.OTim.VuaDan = false;
@@ -223,7 +178,7 @@ namespace AowVN.MenuMod
             if (this.TuLink is { } kq)
             {
                 this.TuLink = null;
-                if (this.Bo == null && kq.Item1 == this.DaTim)
+                if (this.KhBo == null && kq.Item1 == this.DaTim)
                 {
                     this.KetQua = kq.Item2;
                     this.Nhac = kq.Item2.Count switch
@@ -236,7 +191,7 @@ namespace AowVN.MenuMod
                 }
             }
             // mở lần lượt từng trang phải tự bấm: nhận xong tệp này mới mở trang kế
-            if (this.Dung != null && this.Bo is { } bo && !bo.Buoc.Any(b => b.TrangThai == TrangThai.DangLam || (b.Cach == CachTai.TuDong && b.TrangThai == TrangThai.Cho)))
+            if (this.Dung != null && this.KhBo is { } bo && !bo.Buoc.Any(b => b.TrangThai == TrangThai.DangLam || (b.Cach == CachTai.TuDong && b.TrangThai == TrangThai.Cho)))
             {
                 BuocTai? ke = bo.Buoc.FirstOrDefault(b => b.Cach == CachTai.BamTay && b.TrangThai == TrangThai.Cho);
                 if (ke != null && ke != this.DaMo)
@@ -244,38 +199,27 @@ namespace AowVN.MenuMod
             }
         }
 
-        public override void receiveLeftClick(int x, int y, bool playSound = true)
+        protected override void Bam(int x, int y)
         {
-            if (this.upperRightCloseButton.containsPoint(x, y)) { this.Dong(); return; }
-            if (this.Len.containsPoint(x, y)) { this.Cuon(-1); return; }
-            if (this.Xuong.containsPoint(x, y)) { this.Cuon(1); return; }
-            if (this.NutLui.Contains(x, y)) { this.Lui(); return; }
-            KeHoach? bo = this.Bo;
-            if (bo == null && this.NutDan.Contains(x, y))
+            KeHoach? bo = this.KhBo;
+            if (bo == null)
             {
-                Game1.playSound("smallSelect");
-                this.LayBoNhoTam();
-                return;
+                if (this.NutDan.Contains(x, y)) { Game1.playSound("smallSelect"); this.LayBoNhoTam(); return; }
+                if (this.OTim.Khung.Contains(x, y)) { this.OTim.Cham(); return; }
             }
-            if (bo == null && this.OTim.Khung.Contains(x, y)) { this.OTim.Cham(); return; }
-            if (bo != null && this.ChuNutChinh(bo) != null && this.NutChinh.Contains(x, y))
+            else
             {
-                Game1.playSound("bigSelect");
-                this.BatDau(bo);
-                return;
+                if (this.NutLui.Contains(x, y)) { this.Lui(); return; }
+                if (this.ChuNutChinh(bo) != null && this.NutChinh.Contains(x, y)) { Game1.playSound("bigSelect"); this.BatDau(bo); return; }
             }
-            for (int i = 0; i < this.SoDong && this.Dau + i < this.SoMuc; i++)
+            int i = this.MucTai(x, y);
+            if (i < 0) return;
+            if (bo == null)
             {
-                if (!this.Dong(i).Contains(x, y))
-                    continue;
-                if (bo == null)
-                {
-                    if (!this.DangTinh) this.LenKeHoach(this.KetQua[this.Dau + i]);
-                }
-                else if (this.Dung != null && bo.Buoc[this.Dau + i] is { Cach: CachTai.BamTay, TrangThai: TrangThai.Cho } b && NutDong(this.Dong(i)).Contains(x, y))
-                    this.MoTrang(b);
-                return;
+                if (!this.DangTinh) this.LenKeHoach(this.KetQua[i]);
             }
+            else if (this.Dung != null && bo.Buoc[i] is { Cach: CachTai.BamTay, TrangThai: TrangThai.Cho } b && NutDong(this.Dong(i - this.Dau)).Contains(x, y))
+                this.MoTrang(b);
         }
 
         /// <param name="mo">Link vừa dán xong thì mở luôn mod. Đang gõ tay từng số thì không, vì số dở dang có thể trúng mod khác.</param>
@@ -349,7 +293,7 @@ namespace AowVN.MenuMod
                     await bo.Chon(ma);
                     if (bo.Buoc.Length == 0) { this.Nhac = "Mod này đã cài đủ, bản mới nhất."; return; }
                     (this.TenBo, this.KBo, this.Dau, this.DaMo, this.Nhac) = (m.TenVi != "" ? m.TenVi : m.Ten, m.K, 0, null, "");
-                    this.Bo = bo;
+                    this.KhBo = bo;
                 }
                 catch (Exception e)
                 {
@@ -435,155 +379,151 @@ namespace AowVN.MenuMod
         private static extern int SHGetKnownFolderPath([MarshalAs(UnmanagedType.LPStruct)] Guid id, uint co, IntPtr ai, out IntPtr duong);
 #endif
 
-        private void Lui()
+        protected override void Lui()
         {
             Game1.playSound("bigDeSelect");
-            if (this.Bo == null)
+            if (this.KhBo == null)
             {
-                this.Tat();
+                this.Bo();
                 this.QuayLai();
                 return;
             }
             this.Dung?.Cancel();
             this.Dung = null;
-            this.Bo = null;
+            this.KhBo = null;
             this.Dau = 0;
             this.Nhac = "";
         }
 
-        private void Tat()
+        protected override void Bo()
         {
             this.Dung?.Cancel();
             this.OTim.Bo();
         }
 
-        private void Dong()
-        {
-            this.Tat();
-            Game1.playSound("bigDeSelect");
-            if (Game1.activeClickableMenu is TitleMenu) TitleMenu.subMenu = null;
-            else Game1.exitActiveMenu();
-        }
-
         private string? ChuNutChinh(KeHoach bo) => this.Dung == null && bo.Buoc.Any(b => b.TrangThai == TrangThai.Cho) ? "Tải và cài" : null;
 
-        public override void draw(SpriteBatch b)
+        protected override void VeTren(SpriteBatch b)
         {
-            b.Draw(Game1.fadeToBlackRect, new Rectangle(0, 0, Game1.uiViewport.Width, Game1.uiViewport.Height), Color.Black * 0.5f);
-            drawTextureBox(b, this.xPositionOnScreen, this.yPositionOnScreen, this.width, this.height, Color.White);
-            string nhac;
-            if (this.Bo is { } bo) nhac = this.VeKeHoach(b, bo);
-            else nhac = this.VeTim(b);
-            VeNut(b, this.NutLui, this.Bo == null ? "Mod đã cài" : "Tìm mod khác");
-            b.DrawString(Game1.smallFont, Cat(this.Nhac != "" ? this.Nhac : nhac, this.NutLui.X - this.xPositionOnScreen - 56), new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + this.height - 68), Game1.textColor);
-            if (this.Dau > 0) this.Len.draw(b);
-            if (this.Dau + this.SoDong < this.SoMuc) this.Xuong.draw(b);
-            this.upperRightCloseButton.draw(b);
-            this.drawMouse(b);
-        }
-
-        private string VeTim(SpriteBatch b)
-        {
-            Utility.drawTextWithShadow(b, "Tải mod", Game1.dialogueFont, new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + 32), Game1.textColor);
+            if (this.KhBo is { } bo)
+            {
+                Utility.drawTextWithShadow(b, GiaoDien.Cat(Game1.dialogueFont, this.TenBo, this.width - 64), Game1.dialogueFont, new Vector2(this.xPositionOnScreen + 32, this.yPositionOnScreen + 26), Game1.textColor);
+                return;
+            }
             this.OTim.Draw(b, false);
-            VeNut(b, this.NutDan, "Dán link");
-            for (int i = 0; i < this.SoDong && this.Dau + i < this.KetQua.Count; i++)
-            {
-                MucTim m = this.KetQua[this.Dau + i];
-                Rectangle r = this.VeDong(b, i);
-                string ten = m.TenVi != "" && !m.TenVi.Equals(m.Ten, StringComparison.OrdinalIgnoreCase) ? $"{m.TenVi} ({m.Ten})" : m.Ten;
-                b.DrawString(Game1.smallFont, Cat(ten, r.Width - 200), new Vector2(r.X + 12, r.Y + 8), Game1.textColor);
-#if ANDROID
-                string may = m.Android switch { "chua_duoc" => "Chưa chạy trên Android. ", "xnb" => "Thay tệp game, ghi đè bản Việt hóa. ", "can_thu" => "Chưa ai thử trên Android. ", _ => "" };
-#else
-                string may = m.Pc switch { "loi" => "Đang lỗi trên bản game mới. ", "xnb" => "Thay tệp game, ghi đè bản Việt hóa. ", "cu" => "Mod cũ, có thể không chạy. ", "bo" or "thay_the" => "Tác giả đã ngừng, nên tìm mod khác. ", _ => "" };
-#endif
-                string phu = may + (m.AowVN ? "AowVN việt hóa. " : "") + (m.MoTaVi != "" ? m.MoTaVi : (m.TacGia != "" ? "Tác giả " + m.TacGia : "") + (m.BanDich > 0 && !m.AowVN ? ", có bản dịch tiếng Việt" : ""));
-                b.DrawString(Game1.smallFont, Cat(phu, r.Width - 200), new Vector2(r.X + 12, r.Y + 40), may != "" ? Color.DarkRed : m.AowVN ? Color.DarkGreen : Game1.textColor * 0.7f);
-                VeNut(b, NutDong(r), "Xem");
-            }
-            return this.TatCa == null ? "" : this.KetQua.Count == 0 ? "Không có mod nào khớp." : this.DaTim.Trim() == "" ? "Mod có tiếng Việt" : this.KetQua.Count >= 300 ? "Hơn 300 mod khớp, gõ thêm để lọc." : $"{this.KetQua.Count} mod khớp";
+            GiaoDien.Nut(b, this.NutDan, "Dán link");
         }
 
-        private string VeKeHoach(SpriteBatch b, KeHoach bo)
+        protected override void VeMuc(SpriteBatch b, int i, Rectangle r)
         {
-            BuocTai[] ds = bo.Buoc;
-            Utility.drawTextWithShadow(b, CatTo("Cài " + this.TenBo, this.width - 80), Game1.dialogueFont, new Vector2(this.xPositionOnScreen + 40, this.yPositionOnScreen + 32), Game1.textColor);
-            for (int i = 0; i < this.SoDong && this.Dau + i < ds.Length; i++)
+            GiaoDien.O(b, r.X + 12, r.Y + 8);
+            if (this.KhBo is { } bo)
             {
-                BuocTai x = ds[this.Dau + i];
-                Rectangle r = this.VeDong(b, i);
-                TrangThai t = x.TrangThai;
-                // ô vuông: trống là chưa xong, dấu tích là xong, giống danh sách mod
-                b.Draw(Game1.mouseCursors, new Vector2(r.X + 12, r.Y + 20), new Rectangle(t == TrangThai.Xong ? 236 : 227, 425, 9, 9), Color.White, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
-                bool nut = this.Dung != null && x.Cach == CachTai.BamTay && t == TrangThai.Cho;
-                int rong = r.Width - (nut ? 260 : 90);
-                b.DrawString(Game1.smallFont, Cat($"{x.Ten} {x.Tep?.Ban ?? x.CoSan?.Ban}", rong), new Vector2(r.X + 68, r.Y + 8), Game1.textColor);
-                string phu = x.Loi != "" ? x.Loi : t switch
-                {
-                    TrangThai.Xong => "Đã xong",
-                    TrangThai.DangLam => x.Cach == CachTai.TuDong ? $"Đang tải {x.TienDo:P0}" : "Đang cài",
-                    _ => x.Cach switch
-                    {
-                        CachTai.TuDong => "Game tự tải",
-                        CachTai.BatLai => "Đã có, sẽ bật lại",
-                        CachTai.VietHoa => "Đã có, thêm bản việt hóa của AowVN",
-                        _ when this.Dung != null && x != this.DaMo => "Chờ tới lượt",
-#if ANDROID
-                        _ when this.Dung != null => "Bấm tải ở trang vừa mở, rồi vào Thêm mod chọn tệp đó",
-#elif IOS
-                        _ when this.Dung != null => "Tải xong thì chạm 3 ngón 2 lần, vào Cài đặt chọn tệp đó",
-#else
-                        _ when this.Dung != null => "Bấm tải ở trang vừa mở, game tự cài khi tải xong",
-#endif
-                        _ => "Tải ở " + TenTrang(x.Tep?.Noi) + ", cần bạn bấm 1 lần",
-                    },
-                };
-                if (x.Muc?.VietHoa != null && x.Cach != CachTai.VietHoa && x.Loi == "" && t is TrangThai.Cho or TrangThai.Xong)
-                    phu += ", kèm bản việt hóa AowVN";
-                if (x.CanBoi != "" && x.Loi == "" && t == TrangThai.Cho && this.Dung == null)
-                    phu += ", vì " + x.CanBoi + " cần";
-                b.DrawString(Game1.smallFont, Cat(phu, rong), new Vector2(r.X + 68, r.Y + 40), x.Loi != "" ? Color.DarkRed : t == TrangThai.Xong ? Color.DarkGreen : Game1.textColor * 0.7f);
-                if (nut) VeNut(b, NutDong(r), "Mở trang");
+                if (i < bo.Buoc.Length) this.VeBuoc(b, bo.Buoc[i], r);
             }
-            if (this.ChuNutChinh(bo) is { } chu)
-                VeNut(b, this.NutChinh, chu);
+            else if (i < this.KetQua.Count) this.VeMod(b, this.KetQua[i], r);
+        }
+
+        /// <summary>Hình món đồ cho từng danh mục của kho mod, số ở Maps/springobjects.</summary>
+        private static int Hinh(string danhMuc) => danhMuc switch
+        {
+            "Bản đồ" => 688, "Địa điểm" => 690, "Chân dung" => 103, "Chế tạo" => 334, "Câu cá" => 145, "Cây trồng" => 24, "Công cụ làm mod" => 787,
+            "Công trình" => 388, "Gian lận" => 166, "Giao diện" => 326, "Hình ảnh" => 394, "Lối chơi" => 74, "Lời thoại" => 79, "Mở rộng lớn" => 434,
+            "Người chơi" => 773, "Nhân vật" => 458, "Nhân vật mới" => 460, "Nội thất nhà" => 93, "Quần áo" => 428, "Sự kiện" => 893, "Thú cưng, ngựa" => 178,
+            "Vật nuôi" => 174, "Vật phẩm" => 72, "Âm thanh" => 464, "Đồ đạc" => 709, _ => 749,
+        };
+
+        private static string TenDu(MucTim m) => m.TenVi != "" && !m.TenVi.Equals(m.Ten, StringComparison.OrdinalIgnoreCase) ? $"{m.TenVi} ({m.Ten})" : m.Ten;
+
+        private static string CanhBao(MucTim m) =>
+#if ANDROID
+            m.Android switch { "chua_duoc" => "Chưa chạy trên Android. ", "xnb" => "Thay tệp game, ghi đè bản Việt hóa. ", "can_thu" => "Chưa ai thử trên Android. ", _ => "" };
+#else
+            m.Pc switch { "loi" => "Đang lỗi trên bản game mới. ", "xnb" => "Thay tệp game, ghi đè bản Việt hóa. ", "cu" => "Mod cũ, có thể không chạy. ", "bo" or "thay_the" => "Tác giả đã ngừng, nên tìm mod khác. ", _ => "" };
+#endif
+
+        private static string MoTa(MucTim m) => CanhBao(m) + (m.AowVN ? "AowVN việt hóa. " : "") + (m.MoTaVi != "" ? m.MoTaVi : (m.TacGia != "" ? "Tác giả " + m.TacGia : "") + (m.BanDich > 0 && !m.AowVN ? ", có bản dịch tiếng Việt" : ""));
+
+        /// <summary>Mô tả dài bị cắt ở hàng thì rê chuột vào xem đủ.</summary>
+        protected override (string Ten, string Chu)? ChuThich(int i)
+        {
+            if (this.KhBo != null || i >= this.KetQua.Count) return null;
+            MucTim m = this.KetQua[i];
+            int rong = this.RongChu(this.Dong(0));
+            return GiaoDien.Cat(TenDu(m), rong).EndsWith("...") || GiaoDien.Cat(MoTa(m), rong).EndsWith("...") ? (TenDu(m), MoTa(m)) : null;
+        }
+
+        private int RongChu(Rectangle r) => NutDong(r, 112).X - r.X - 120;
+
+        private void VeMod(SpriteBatch b, MucTim m, Rectangle r)
+        {
+            int x = r.X + 104, rong = this.RongChu(r);
+            bool xau = CanhBao(m) != "";
+            GiaoDien.Do(b, Hinh(m.DanhMuc), r.X + 16, r.Y + 12, m.Xau(LaAndroid) ? 0.5f : 1f);
+            if (m.BacViet > 0) GiaoDien.Sao(b, r.X + 14, r.Y + 54, m.AowVN);
+            if (xau) GiaoDien.ChamThan(b, r.X + 72, r.Y + 6);
+            GiaoDien.Chu(b, GiaoDien.Cat(TenDu(m), rong), x, r.Y + 14);
+            GiaoDien.Chu(b, GiaoDien.Cat(MoTa(m), rong), x, r.Y + 46, xau ? Color.DarkRed : m.AowVN ? Color.DarkGreen : GiaoDien.ChuPhu);
+            GiaoDien.Nut(b, NutDong(r, 112), "Xem");
+        }
+
+        private void VeBuoc(SpriteBatch b, BuocTai x, Rectangle r)
+        {
+            TrangThai t = x.TrangThai;
+            bool nut = this.Dung != null && x.Cach == CachTai.BamTay && t == TrangThai.Cho, dangTai = t == TrangThai.DangLam && x.Cach == CachTai.TuDong && x.Loi == "";
+            int trai = r.X + 104, rong = (nut ? NutDong(r).X : dangTai ? r.Right - 316 : r.Right - 52) - trai - 16;
+            GiaoDien.Do(b, x.Cach == CachTai.VietHoa ? 79 : 787, r.X + 16, r.Y + 12, t == TrangThai.Cho ? 0.5f : 1f);
+            if (x.Loi != "") GiaoDien.ChamThan(b, r.X + 72, r.Y + 6);
+            GiaoDien.Chu(b, GiaoDien.Cat($"{x.Ten} {x.Tep?.Ban ?? x.CoSan?.Ban}", rong), trai, r.Y + 14);
+            string phu = x.Loi != "" ? x.Loi : t switch
+            {
+                TrangThai.Xong => "Đã xong",
+                TrangThai.DangLam => dangTai ? $"Đang tải {x.TienDo:P0}" : "Đang cài",
+                _ => x.Cach switch
+                {
+                    CachTai.TuDong => "Game tự tải",
+                    CachTai.BatLai => "Đã có, sẽ bật lại",
+                    CachTai.VietHoa => "Đã có, thêm bản việt hóa của AowVN",
+                    _ when this.Dung != null && x != this.DaMo => "Chờ tới lượt",
+#if ANDROID
+                    _ when this.Dung != null => "Bấm tải ở trang vừa mở, rồi vào Thêm mod chọn tệp đó",
+#elif IOS
+                    _ when this.Dung != null => "Tải xong thì chạm 3 ngón 2 lần, vào Cài đặt chọn tệp đó",
+#else
+                    _ when this.Dung != null => "Bấm tải ở trang vừa mở, game tự cài khi tải xong",
+#endif
+                    _ => "Tải ở " + TenTrang(x.Tep?.Noi) + ", cần bạn bấm 1 lần",
+                },
+            };
+            if (x.Muc?.VietHoa != null && x.Cach != CachTai.VietHoa && x.Loi == "" && t is TrangThai.Cho or TrangThai.Xong)
+                phu += ", kèm bản việt hóa AowVN";
+            if (x.CanBoi != "" && x.Loi == "" && t == TrangThai.Cho && this.Dung == null)
+                phu += ", vì " + x.CanBoi + " cần";
+            GiaoDien.Chu(b, GiaoDien.Cat(phu, rong), trai, r.Y + 46, x.Loi != "" ? Color.DarkRed : t == TrangThai.Xong ? Color.DarkGreen : GiaoDien.ChuPhu);
+            if (nut) GiaoDien.Nut(b, NutDong(r), "Mở trang");
+            else if (dangTai) GiaoDien.TienDo(b, new Rectangle(r.Right - 316, r.Y + 20, 300, 48), x.TienDo);
+            else GiaoDien.Tich(b, r.Right - 52, r.Y + 26, t == TrangThai.Xong);
+        }
+
+        protected override (string, Color, int) VeDuoi(SpriteBatch b)
+        {
+            if (this.KhBo is not { } bo)
+            {
+                string s = this.TatCa == null || this.KetQua.Count == 0 ? "" : this.DaTim.Trim() == "" ? $"{this.KetQua.Count} mod có tiếng Việt. Gõ tên để tìm mod khác." : this.KetQua.Count >= 300 ? "Hơn 300 mod khớp, gõ thêm để lọc." : $"{this.KetQua.Count} mod khớp";
+                return (this.Nhac != "" && this.KetQua.Count > 0 ? this.Nhac : s, Game1.textColor, this.PhaiDuoi);
+            }
+            BuocTai[] ds = bo.Buoc;
+            GiaoDien.Nut(b, this.NutLui, "Tìm mod khác");
+            if (this.ChuNutChinh(bo) is { } chu) GiaoDien.Nut(b, this.NutChinh, chu);
             int tay = ds.Count(x => x.Cach == CachTai.BamTay), loi = ds.Count(x => x.TrangThai == TrangThai.Loi);
-            return bo.Xong ? "Xong. Hãy mở lại game."
+            string nhac = this.Nhac != "" ? this.Nhac
+                : bo.Xong ? "Xong. Hãy mở lại game."
                 : loi > 0 && ds.All(x => x.TrangThai is TrangThai.Loi or TrangThai.Xong) ? $"Còn {loi} mod chưa cài được."
                 : this.Dung != null ? $"Xong {ds.Count(x => x.TrangThai == TrangThai.Xong)}/{ds.Length}"
                 : $"{ds.Length} mod" + (tay > 0 ? $", bạn bấm {tay} lần" : ", game tự làm hết") + (loi > 0 ? $", {loi} mod thiếu" : "");
+            return (nhac, bo.Xong ? Color.DarkGreen : Game1.textColor, this.NutLui.X);
         }
 
         private static string TenTrang(string? noi) => noi switch { "nexus" => "Nexus", "curseforge" => "CurseForge", "moddrop" => "ModDrop", _ => "trang mod" };
-
-        private Rectangle VeDong(SpriteBatch b, int i)
-        {
-            Rectangle r = this.Dong(i);
-            if (r.Contains(Game1.getMouseX(), Game1.getMouseY()))
-                b.Draw(Game1.staminaRect, r, Color.Wheat * 0.6f);
-            return r;
-        }
-
-        internal static void VeNut(SpriteBatch b, Rectangle c, string chu)
-        {
-            drawTextureBox(b, Game1.mouseCursors, new Rectangle(432, 439, 9, 9), c.X, c.Y, c.Width, c.Height, Color.White, 4f, false);
-            Vector2 co = Game1.smallFont.MeasureString(chu);
-            b.DrawString(Game1.smallFont, chu, new Vector2(c.Center.X - co.X / 2, c.Center.Y - co.Y / 2 + 2), Game1.textColor);
-        }
-
-        internal static string Cat(string s, int rong) => Cat(Game1.smallFont, s, rong);
-        private static string CatTo(string s, int rong) => Cat(Game1.dialogueFont, s, rong);
-
-        private static string Cat(SpriteFont f, string s, int rong)
-        {
-            // tên mod trên mạng có thể chứa ký tự mà phông của game không có, đo hay vẽ đều văng
-            s = string.Concat(s.Replace('\n', ' ').Where(c => f.Characters.Contains(c)));
-            if (f.MeasureString(s).X <= rong)
-                return s;
-            while (s.Length > 1 && f.MeasureString(s + "...").X > rong)
-                s = s[..^1];
-            return s + "...";
-        }
     }
 }
