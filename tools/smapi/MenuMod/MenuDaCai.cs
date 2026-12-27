@@ -37,10 +37,18 @@ namespace AowVN.MenuMod
             this.Ds = this.Loc = ds;
             this.Luu = luu;
             this.MoTai = moTai;
-            this.OTim = new OTimMod($"Tìm trong {ds.Count} mod đã cài") { X = this.xPositionOnScreen + 28, Y = this.yPositionOnScreen + 26, Width = this.width - 56 - 200 };
+            this.OTim = new OTimMod($"Tìm trong {ds.Count} mod đã cài");
+            this.XepCho();
 #if !ANDROID && !IOS
             this.OTim.Chon();
 #endif
+        }
+
+        protected override void XepCho()
+        {
+            base.XepCho();
+            if (this.OTim == null) return;      // lớp cha gọi lần đầu khi ô tìm chưa có
+            (this.OTim.X, this.OTim.Y, this.OTim.Width) = (this.xPositionOnScreen + 28, this.yPositionOnScreen + 26, this.width - 56 - 200);
         }
 
         protected override string TieuDe => "Danh sách mod";
@@ -113,11 +121,13 @@ namespace AowVN.MenuMod
 #if ANDROID
         /// <summary>Hai nút thoát game chỉ hiện ở màn hình chính, để không làm mất phần chơi chưa lưu trong ngày.</summary>
         private static bool OManChinh => Game1.activeClickableMenu is TitleMenu;
-        private Rectangle NutMoLai => new(this.PhaiDuoi - 210, this.YDuoi, 210, 60);
-        private Rectangle NutThem => new(this.NutMoLai.X - 12 - 190, this.YDuoi, 190, 60);
-        private Rectangle NutTai => new((OManChinh ? this.NutThem.X - 12 : this.PhaiDuoi) - 170, this.YDuoi, 170, 60);
+        private Rectangle NutMoLai => new(this.PhaiDuoi - 190, this.YDuoi, 190, 60);
+        private Rectangle NutThem => new(this.NutMoLai.X - 12 - 150, this.YDuoi, 150, 60);
+        private Rectangle NutTai => new((OManChinh ? this.NutThem.X - 12 : this.PhaiDuoi) - 140, this.YDuoi, 140, 60);
+        protected override int RongNut => OManChinh ? 140 + 12 + 150 + 12 + 190 : 140;
 #else
         private Rectangle NutTai => new(this.PhaiDuoi - 190, this.YDuoi, 190, 60);
+        protected override int RongNut => 190;
 #endif
 
         public override void update(GameTime time)

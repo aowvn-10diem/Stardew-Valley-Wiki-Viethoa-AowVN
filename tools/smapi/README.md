@@ -91,9 +91,17 @@ Mọi màn SMAPI dựng theo menu của Stardew Valley. Không ảnh nào của 
 | Trình quản lý mod Android | `Launcher/UI/KhungGo.cs`, `LauncherTheme.ApplyStardew` trong `android/launcher.patch` | Vẽ bằng mã, màu lấy từ khung menu của game. Là giao diện mặc định "Stardew Valley"; Tối và Giáng sinh vẫn chọn được trong Cài đặt. Phông chữ là phông của trang wiki (`wiki/site/assets/fonts/NGUON_FONT.md`, chỉ dùng phi lợi nhuận) |
 | Trình khởi chạy iOS | không đổi được | Garden Launcher là IPA dựng sẵn, chỉ menu trong game đổi theo |
 
-Khi sửa cần nhớ: bảng chữ to của game (`SpriteText`) không có chữ Việt có dấu, nên tên màn vẽ bằng `dialogueFont` trên nền cuộn giấy. Chú thích khi rê chuột không có trên Android và iOS. Cửa sổ nhỏ nhất đã thử là 1024 x 576 (thấy 3 hàng).
+Khi sửa cần nhớ: bảng chữ to của game (`SpriteText`) không có chữ Việt có dấu, nên tên màn vẽ bằng `dialogueFont` trên nền cuộn giấy. Chú thích khi rê chuột không có trên Android và iOS.
 
-Trình quản lý mod Android đã chạy trên máy ảo Android 9 (bản dựng x64, không kèm game). Ở phông pixel, đừng in đậm giả: nét dày lên làm mất dấu mũ. Sửa vỏ app xong thì tạo lại `launcher.patch` bằng `git add -N` các tệp mới rồi `git diff --binary HEAD` trong bản gốc ghim commit, trước khi thay chữ Việt.
+**Xoay máy và máy tính bảng.** Mỗi phần tự xếp lại theo cỡ màn hình, không giữ số đo cố định:
+
+| Phần | Cách làm |
+|---|---|
+| Menu MOD | `TrangMod.XepCho` tính lại mọi chỗ mỗi khi màn hình đổi cỡ, giữ nguyên chữ đang tìm, mod đang tải và hộp đang hỏi. Màn hẹp thì bảng dời sang trái chừa thanh cuộn, câu báo dài thì xuống dòng. Lớp con có ô riêng thì ghi đè `XepCho`, đừng đặt chỗ trong hàm dựng. Đã thử trên PC từ 720 x 1280 (dọc) tới 1706 x 768 |
+| Trình quản lý mod Android | `Launcher/UI/CoMan.cs` quyết định theo dp: điện thoại dọc có thanh chuyển trang ở dưới và một cột; nằm ngang hoặc rộng từ 600dp thì thanh thành cột bên trái, mod và file lưu xếp 2 tới 3 cột. `LauncherActivity` tự nhận đổi cỡ nên xoay máy không dựng lại trang: tệp JSON đang sửa, hộp thoại và việc cài mod đang chạy còn nguyên. View cần xếp lại thì cài `IDoiCo` |
+| Ván chơi trên Android | Vẫn chỉ nằm ngang (xoay trái hoặc phải đều được), vì game gốc tự đổi màn dọc thành ngang trong `Game1.SetWindowSize`. Đừng mở khóa hướng của `SMAPIActivity` |
+
+Trình quản lý mod Android đã chạy trên máy ảo Android 9 (bản dựng x64, không kèm game), đủ điện thoại và máy tính bảng, dọc và ngang. Đổi cỡ máy ảo bằng `adb shell wm size`, `wm density` và `settings put system user_rotation`. Ở phông pixel, đừng in đậm giả: nét dày lên làm mất dấu mũ. Sửa vỏ app xong thì tạo lại `launcher.patch` bằng `git add -N` các tệp mới rồi `git diff --binary HEAD` trong bản gốc ghim commit, trước khi thay chữ Việt.
 
 ## Tải mod trong game
 

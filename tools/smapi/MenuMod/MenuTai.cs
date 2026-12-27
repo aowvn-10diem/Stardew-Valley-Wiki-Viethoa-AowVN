@@ -135,7 +135,8 @@ namespace AowVN.MenuMod
         {
             this.Mt = mt;
             this.QuayLai = quayLai;
-            this.OTim = new OTimMod("Gõ tên mod hoặc dán link") { X = this.xPositionOnScreen + 28, Y = this.yPositionOnScreen + 26, Width = this.width - 56 - 160 };
+            this.OTim = new OTimMod("Gõ tên mod hoặc dán link");
+            this.XepCho();
             this.Nhac = "Đang tải danh sách mod...";
 #if !ANDROID && !IOS
             this.OTim.Chon();
@@ -147,9 +148,18 @@ namespace AowVN.MenuMod
             });
         }
 
+        protected override void XepCho()
+        {
+            base.XepCho();
+            if (this.OTim == null) return;      // lớp cha gọi lần đầu khi ô tìm chưa có
+            (this.OTim.X, this.OTim.Y, this.OTim.Width) = (this.xPositionOnScreen + 28, this.yPositionOnScreen + 26, this.width - 56 - 160);
+        }
+
         private Rectangle NutChinh => new(this.PhaiDuoi - 220, this.YDuoi, 220, 60);
         private Rectangle NutLui => new(this.NutChinh.X - 12 - 190, this.YDuoi, 190, 60);      // đứng yên một chỗ: dời sang chỗ nút Tải và cài thì bấm đúp là hủy luôn
         private Rectangle NutDan => new(this.OTim.X + this.OTim.Width + 12, this.OTim.Y - 6, 148, 60);
+
+        protected override int RongNut => 220 + 12 + 190;
 
         protected override string TieuDe => this.KhBo == null ? "Tải mod" : "Cài mod";
         protected override int The => 1;
@@ -471,7 +481,7 @@ namespace AowVN.MenuMod
         {
             TrangThai t = x.TrangThai;
             bool nut = this.Dung != null && x.Cach == CachTai.BamTay && t == TrangThai.Cho, dangTai = t == TrangThai.DangLam && x.Cach == CachTai.TuDong && x.Loi == "";
-            int trai = r.X + 104, rong = (nut ? NutDong(r).X : dangTai ? r.Right - 316 : r.Right - 52) - trai - 16;
+            int tienDo = Math.Min(300, r.Width / 3), trai = r.X + 104, rong = (nut ? NutDong(r).X : dangTai ? r.Right - 16 - tienDo : r.Right - 52) - trai - 16;
             GiaoDien.Do(b, x.Cach == CachTai.VietHoa ? 79 : 787, r.X + 16, r.Y + 12, t == TrangThai.Cho ? 0.5f : 1f);
             if (x.Loi != "") GiaoDien.ChamThan(b, r.X + 72, r.Y + 6);
             GiaoDien.Chu(b, GiaoDien.Cat($"{x.Ten} {x.Tep?.Ban ?? x.CoSan?.Ban}", rong), trai, r.Y + 14);
@@ -501,7 +511,7 @@ namespace AowVN.MenuMod
                 phu += ", vì " + x.CanBoi + " cần";
             GiaoDien.Chu(b, GiaoDien.Cat(phu, rong), trai, r.Y + 46, x.Loi != "" ? Color.DarkRed : t == TrangThai.Xong ? Color.DarkGreen : GiaoDien.ChuPhu);
             if (nut) GiaoDien.Nut(b, NutDong(r), "Mở trang");
-            else if (dangTai) GiaoDien.TienDo(b, new Rectangle(r.Right - 316, r.Y + 20, 300, 48), x.TienDo);
+            else if (dangTai) GiaoDien.TienDo(b, new Rectangle(r.Right - 16 - tienDo, r.Y + 20, tienDo, 48), x.TienDo);
             else GiaoDien.Tich(b, r.Right - 52, r.Y + 26, t == TrangThai.Xong);
         }
 

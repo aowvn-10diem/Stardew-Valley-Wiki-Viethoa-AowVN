@@ -128,16 +128,24 @@ namespace AowVN.MenuMod
     /// <summary>Hộp hỏi khung gỗ với nút OK và nút cấm, như lúc game hỏi có chắc không.</summary>
     internal sealed class HopHoi
     {
-        private readonly string Chu;
+        private readonly string ChuGoc;
         private readonly Action LamDi;
-        private readonly Rectangle Khung, Co, Khong;
+        private string Chu = "";
+        private Rectangle Khung, Co, Khong;
         public bool Xong { get; private set; }
 
         public HopHoi(string chu, Action lamDi)
         {
+            this.ChuGoc = GiaoDien.Loc(Game1.dialogueFont, chu);
             this.LamDi = lamDi;
+            this.XepCho();
+        }
+
+        /// <summary>Tính chỗ theo cỡ màn hình hiện tại, gọi lại mỗi khi màn hình đổi cỡ.</summary>
+        public void XepCho()
+        {
             int rong = Math.Min(860, Game1.uiViewport.Width - 48);
-            this.Chu = Game1.parseText(GiaoDien.Loc(Game1.dialogueFont, chu), Game1.dialogueFont, rong - 112);
+            this.Chu = Game1.parseText(this.ChuGoc, Game1.dialogueFont, rong - 112);
             int cao = IClickableMenu.spaceToClearTopBorder + 24 + (int)Game1.dialogueFont.MeasureString(this.Chu).Y + 24 + 64 + 52;
             // drawDialogueBox chừa trống khoảng 64 điểm phía trên khung
             this.Khung = new Rectangle((Game1.uiViewport.Width - rong) / 2, (Game1.uiViewport.Height - cao) / 2 - 32, rong, cao);
@@ -187,37 +195,74 @@ namespace AowVN.MenuMod
     {
         protected const int CaoDong = 88;
 #if ANDROID
-        private const int Le = 260, CoMui = 88;     // chừa chỗ cho nút cuộn to, dễ chạm
+        private const int CoMui = 88;       // nút cuộn to, dễ chạm
+        private static int Khuyet => Game1.xEdge;       // phần màn hình bị khuyết hoặc bo góc, game tự đo
+#elif IOS
+        private const int CoMui = 44;
+        private static int Khuyet => Game1.uiViewport.Width > Game1.uiViewport.Height * 2 ? Game1.uiViewport.Width * 6 / 100 : 0;     // chỉ iPhone tai thỏ mới dài hơn 2:1
 #else
-        private const int Le = 176, CoMui = 44;
+        private const int CoMui = 44;
+        private const int Khuyet = 0;
 #endif
         protected int Dau;
         protected string Nhac = "";
-        protected readonly int SoDong;
+        protected int SoDong { get; private set; }
         protected HopHoi? Hoi;
         private bool DangKeo;
         private int DongChuot = -1;
-        private readonly ClickableTextureComponent Len, Xuong;
-        private readonly Rectangle Ranh;        // đường chạy của thanh cuộn
+        private ClickableTextureComponent Len = null!, Xuong = null!;
+        private Rectangle Ranh;         // đường chạy của thanh cuộn
+        private bool HaiHang;           // màn hẹp: câu báo nằm riêng một hàng trên các nút
+        private Point Man;              // cỡ màn hình lúc xếp chỗ
 
-        protected TrangMod() : base(0, 0, 0, 0, showUpperRightCloseButton: false)
+        protected TrangMod() : base(0, 0, 0, 0, showUpperRightCloseButton: false) => this.XepCho();
+
+        /// <summary>
+        /// Tính chỗ cho mọi thứ theo cỡ màn hình hiện tại: điện thoại ngang, máy tính bảng, cửa sổ dọc. Gọi lại mỗi khi màn hình xoay hay đổi cỡ,
+        /// chữ đang tìm, mod đang tải và hộp đang hỏi vẫn giữ nguyên.
+        /// </summary>
+        protected virtual void XepCho()
         {
-            int cao = Math.Min(Game1.uiViewport.Height - 32, 900);
-            this.width = Math.Min(1080, Game1.uiViewport.Width - Le);
+            int man = Game1.uiViewport.Width, dung = Game1.uiViewport.Height;
+            bool doc = dung > man, oManChinh = Game1.activeClickableMenu is TitleMenu;
+            this.Man = new Point(man, dung);
+            if (doc && oManChinh) dung -= 112;      // màn dọc còn thừa chiều cao: nhường hẳn hàng dưới cho nút QUAY LẠI
+            int trai = 16 + Khuyet, phai = CoMui + 28 + Khuyet;     // bên phải còn thanh cuộn
+            int cao = Math.Min(dung - 32, doc ? 1400 : 900);
+            this.width = Math.Min(1080, man - trai - phai);
             this.height = cao - 80;     // 80: cuộn giấy phía trên bảng
-            this.xPositionOnScreen = (Game1.uiViewport.Width - this.width) / 2;
-            this.yPositionOnScreen = (Game1.uiViewport.Height - cao) / 2 + 80;
-            this.SoDong = Math.Max(1, (this.height - 84 - 80) / CaoDong);
+            this.xPositionOnScreen = Math.Min((man - this.width) / 2, man - phai - this.width);
+            this.yPositionOnScreen = (dung - cao) / 2 + 80;
+            this.HaiHang = this.PhaiDuoi - this.RongNut - this.xPositionOnScreen - 48 < 250;
+            this.SoDong = Math.Max(1, (this.height - 84 - 80 - (this.HaiHang ? 40 : 0)) / CaoDong);
+            this.DangKeo = false;
+            this.Hoi?.XepCho();
 
             int x = this.xPositionOnScreen + this.width + 8, cm = 12 * CoMui / 11;
             float co = CoMui / 11f;
             int duoi = this.yPositionOnScreen + this.height - cm - 8;
-            if (Game1.activeClickableMenu is TitleMenu)     // tránh nút QUAY LẠI mà game luôn vẽ đè lên góc phải
+            if (oManChinh)      // tránh nút QUAY LẠI mà game luôn vẽ đè lên góc phải
                 duoi = Math.Min(duoi, Game1.uiViewport.Height - 116 - cm);
             this.upperRightCloseButton = new ClickableTextureComponent(new Rectangle(x - 28, this.yPositionOnScreen - cm + 12, (int)(12 * co), (int)(12 * co)), Game1.mouseCursors, new Rectangle(337, 494, 12, 12), co);
             this.Len = new ClickableTextureComponent(new Rectangle(x, this.yPositionOnScreen + 84, CoMui, cm), Game1.mouseCursors, new Rectangle(421, 459, 11, 12), co);
             this.Xuong = new ClickableTextureComponent(new Rectangle(x, duoi, CoMui, cm), Game1.mouseCursors, new Rectangle(421, 472, 11, 12), co);
             this.Ranh = new Rectangle(x + (CoMui - 24) / 2, this.Len.bounds.Bottom + 4, 24, duoi - this.Len.bounds.Bottom - 8);
+        }
+
+        /// <summary>Game báo đổi cỡ. Không gọi bản gốc, vì bản gốc chỉ dời khung mà không tính lại.</summary>
+        public override void gameWindowSizeChanged(Rectangle oldBounds, Rectangle newBounds) => this.XepLai();
+
+        private void XepLai()
+        {
+            this.XepCho();
+            this.Dau = Math.Clamp(this.Dau, 0, this.CuoiCung);
+        }
+
+        public override void update(GameTime time)
+        {
+            base.update(time);
+            // đổi cỡ giao diện trong Cài đặt thì game không báo cho menu con
+            if (this.Man != new Point(Game1.uiViewport.Width, Game1.uiViewport.Height)) this.XepLai();
         }
 
         protected abstract string TieuDe { get; }
@@ -229,6 +274,8 @@ namespace AowVN.MenuMod
         protected abstract void VeMuc(SpriteBatch b, int i, Rectangle r);
         /// <summary>Vẽ các nút dưới, trả về câu báo và mép phải còn trống cho câu đó.</summary>
         protected abstract (string Chu, Color Mau, int Phai) VeDuoi(SpriteBatch b);
+        /// <summary>Bề ngang của các nút dưới, để biết còn chỗ cho câu báo cùng hàng không.</summary>
+        protected abstract int RongNut { get; }
         protected abstract void Bam(int x, int y);
         protected abstract void Lui();
         protected abstract void Bo();
@@ -350,7 +397,9 @@ namespace AowVN.MenuMod
                 if (i == 1) b.Draw(Game1.mouseCursors, new Vector2(t.X + 16, t.Y + 18), new Rectangle(421, 472, 11, 12), Color.White, 0f, Vector2.Zero, 3f, SpriteEffects.None, 1f);
             }
             GiaoDien.Bang(b, new Rectangle(this.xPositionOnScreen, this.yPositionOnScreen, this.width, this.height));
-            GiaoDien.CuonGiay(b, this.TieuDe, this.xPositionOnScreen + this.width / 2, this.yPositionOnScreen - 68);
+            // bảng hẹp thì cuộn giấy né sang phải các thẻ
+            int nuaTen = (int)Game1.dialogueFont.MeasureString(this.TieuDe).X / 2 + 48;
+            GiaoDien.CuonGiay(b, this.TieuDe, Math.Max(this.xPositionOnScreen + this.width / 2, this.NutThe(TenThe.Length - 1).Right + 8 + nuaTen), this.yPositionOnScreen - 68);
             this.VeTren(b);
 
             for (int i = 0; i < this.SoDong && this.Dau + i < this.SoMuc; i++)
@@ -368,7 +417,15 @@ namespace AowVN.MenuMod
 
             (string chu, Color mau, int phai) = this.VeDuoi(b);
             int trai = this.xPositionOnScreen + 32;
-            GiaoDien.Chu(b, GiaoDien.Cat(chu, phai - trai - 16), trai, this.YDuoi + 16, mau);
+            if (this.HaiHang) GiaoDien.Chu(b, GiaoDien.Cat(chu, this.width - 64), trai, this.YDuoi - 38, mau);
+            else
+            {
+                // câu dài thì xuống dòng, hai dòng vừa bằng chiều cao nút
+                string[] dong = Game1.parseText(GiaoDien.Loc(Game1.smallFont, chu), Game1.smallFont, phai - trai - 16).Split('\n', 2);
+                bool hai = dong.Length > 1;
+                GiaoDien.Chu(b, dong[0].Trim(), trai, this.YDuoi + (hai ? 2 : 16), mau);
+                if (hai) GiaoDien.Chu(b, GiaoDien.Cat(dong[1], phai - trai - 16), trai, this.YDuoi + 32, mau);
+            }
 
             if (this.CuoiCung > 0)
             {
