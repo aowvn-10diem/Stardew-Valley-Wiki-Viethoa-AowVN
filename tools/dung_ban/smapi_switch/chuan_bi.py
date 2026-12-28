@@ -10,6 +10,7 @@ Kết quả không có tệp nào của game: game lấy từ bản PC trên má
 import hashlib, importlib.util, json, os, subprocess, sys, tempfile, urllib.request, zipfile
 
 DAY = os.path.dirname(os.path.abspath(__file__)); GOC = os.path.dirname(os.path.dirname(os.path.dirname(DAY)))
+KHO_VIET = 'https://sv.aow.vn/mod/api/v1/viet-hoa.json'
 G = 'payload/SD/switch/smapi-nx/game'
 
 
@@ -75,13 +76,30 @@ def them_mang(menu, goc_tin):
         ghi(f'{menu}/{tep}', d.replace(cu, moi).encode())
 
 
+def them_va(menu):
+    """Phần chỉ Switch cần (va/): sửa văng khi zoom, đi trong màn cấu hình mod bằng tay cầm, mô tả tiếng Việt cho mod đã cài."""
+    for tep in os.listdir(DAY + '/va'):
+        if tep.endswith('.cs'): ghi(f'{menu}/{tep}', doc(f'{DAY}/va/{tep}'))
+    # chữ sửa ở kho-mod/tieng-viet.json, trang kho mod đã ghép sẵn theo mã mod
+    kho = json.loads(urllib.request.urlopen(KHO_VIET, timeout=60).read())
+    mo_ta = {ma: m['mo_ta_vi'] for ma, m in kho.items() if m.get('mo_ta_vi')}
+    if len(mo_ta) < 50: sys.exit(f'LỖI: {KHO_VIET} chỉ có {len(mo_ta)} mô tả')
+    ghi(menu + '/mo-ta-viet.json', json.dumps(json.loads(doc(DAY + '/va/mo-ta-them.json')) | mo_ta, ensure_ascii=False, sort_keys=True).encode())
+    for tep, cu, moi in (('Mod.cs', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);\n            VaZoom.Noi(this.ModManifest.UniqueID);\n            DieuKhienGmcm.Noi(helper, this.Monitor);'),
+                         ('Mod.cs', 'm.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);', 'm.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);\n                m.MoTa = MoTaViet.Cua(m.MaMod, m.MoTa);'),
+                         ('MenuMod.csproj', '</Project>', '  <ItemGroup><EmbeddedResource Include="mo-ta-viet.json" LogicalName="mo-ta-viet" /></ItemGroup>\n</Project>')):
+        d = doc(f'{menu}/{tep}').decode()
+        if d.count(cu) != 1: sys.exit(f'LỖI: {tep} của menu MOD đã đổi, không còn đúng một chỗ: {cu}')
+        ghi(f'{menu}/{tep}', d.replace(cu, moi).encode())
+
+
 def main():
     ra = sys.argv[1] if len(sys.argv) > 1 else None; goc_tin = sys.argv[2] if len(sys.argv) > 2 else DAY + '/mang/chung-chi-goc.pem'
     c = json.loads(doc(os.path.join(os.path.dirname(DAY), 'cau_hinh.json'))); s = c['smapi_switch']
     with tempfile.TemporaryDirectory() as t:
         bo, ma = t + '/bo', t + '/ma'; os.makedirs(ma)
         chay('bash', '-c', 'git -C "$1" archive "$2" tools/smapi mods/smapi | tar x -C "$3"', '_', GOC, s['nhanh_smapi'], ma)
-        them_mang(ma + '/tools/smapi/MenuMod', goc_tin)
+        them_mang(ma + '/tools/smapi/MenuMod', goc_tin); them_va(ma + '/tools/smapi/MenuMod')
         sp = importlib.util.spec_from_file_location('va_smapi', ma + '/tools/smapi/va_smapi.py'); va = importlib.util.module_from_spec(sp); sp.loader.exec_module(va)
         if hashlib.sha256(doc(s['bo_goc'])).hexdigest() != s['bo_goc_sha256']: sys.exit('LỖI: ' + s['bo_goc'] + ' sai SHA-256')
         bung(s['bo_goc'], bo)

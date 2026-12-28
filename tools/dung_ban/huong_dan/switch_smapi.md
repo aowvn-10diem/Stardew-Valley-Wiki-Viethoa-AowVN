@@ -26,6 +26,7 @@ File lưu nằm ở `switch/smapi-nx/home/.config/StardewValley/Saves`, cùng ki
 ## Thêm mod sau này
 - Nhanh: chép thư mục mod vào `switch/smapi-nx/game/Mods` trên thẻ. Mod chạy được nhưng chậm hơn.
 - Mượt hơn: dựng lại với thư mục Mods mới, file lưu vẫn giữ.
+- Chỉnh cấu hình mod: bật Generic Mod Config Menu, mở lại game, vào MOD, chọn mod rồi bấm **Cấu hình**. Phím hướng để di chuyển và chỉnh, A để chọn, B để quay lại, **Lưu và thoát** ở dưới cùng để lưu.
 - Bật, tắt mod trong menu MOD có tác dụng ở lần mở game sau. Màn **Tải mod** tải và cài được ngay trên Switch khi có Wi-Fi. Mod ghi "Tải ở Nexus" thì tải tệp bằng máy khác, chép nguyên tệp vào `switch/smapi-nx/tai-ve`, mở game, tìm lại mod đó rồi bấm Tải và cài. Báo "Không vào được kho mod" thì kiểm tra Wi-Fi và ngày giờ của Switch.
 
 ## Khi lỗi
