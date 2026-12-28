@@ -38,5 +38,7 @@ Không cần AI, chạy khoảng 10 giây. Đường dẫn đầu vào nằm tro
 - Bộ cài chỉ cài khi game là 1.6.15. Thêm phiên bản khác thì phải có dữ liệu khớp bản đó rồi mới sửa điều kiện trong `main.c`.
 - `smapi_switch/chuan_bi.py` làm bộ dựng SMAPI (Cách 3) từ SMAPI-NX Builder (MIT) + menu MOD: đổi giao diện sang tiếng Việt theo `thay.json`, thêm bước chép gói Việt hóa và mod kèm. Chỉ chạy lại khi SMAPI-NX, menu MOD hoặc chữ SMAPI đổi; kết quả ở `nguon-chung/smapi-switch/bo-dung.zip`. `xuat switch` tự bỏ chữ và ảnh mới nhất vào.
 - Lên bản SMAPI-NX mới: tải zip Windows ở trang phát hành về `nguon-chung/smapi-switch/`, sửa `bo_goc` và `bo_goc_sha256` trong `cau_hinh.json`. Đang dùng 1.1: bản 1.0 văng khi cắm dock và mở menu khoảng 20 lần.
+- Màn Tải mod trên Switch: SMAPI-NX không có OpenSSL nên HTTPS và SHA của .NET đều hỏng. `smapi_switch/mang/` thay bằng mbedTLS: `aowvn_mang.c` nối vào `smapi_nx.nro`, `CongSwitch.cs` được `chuan_bi.py` chép vào menu MOD lúc dựng (mã menu MOD chung không đổi). Sửa `aowvn_mang.c` thì chạy `mang/dung.sh /mnt/project-files/nguon-chung/smapi-switch/aowvn_mang.o` (cần devkitPro) rồi chạy lại `chuan_bi.py`. Kiểm: `KiemMang/`, chạy trên Actions (`mang-switch.yml`).
+- Kết nối kiểm chứng chỉ theo danh sách của Mozilla (`mang/chung-chi-goc.pem`), nên Switch phải đúng ngày giờ. Mỗi năm chép lại danh sách từ gói certifi một lần.
 - Không gửi `smapi_nx.nro` hay thư mục `game` đã dựng: trong đó có mã và dữ liệu của game.
 - Tệp .nro đã gắn dữ liệu chứa ảnh game đã sửa: không đưa lên GitHub.

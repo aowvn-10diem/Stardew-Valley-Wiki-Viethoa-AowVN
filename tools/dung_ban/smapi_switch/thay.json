@@ -247,6 +247,16 @@
   [
    "echo \"== linking\"\n",
    "for n in System.Private.CoreLib Stardew_Valley StardewModdingAPI MonoGame.Framework; do [ -f \"$W/obj/$n.o\" ] || { echo \"Missing native code: $n\"; exit 1; }; done\necho \"== linking\"\n"
+  ],
+  [
+   "\"$W/aot_register.o\" \\\n",
+   "\"$W/aot_register.o\" \"$KIT/aowvn_mang.o\" \\\n"
+  ]
+ ],
+ "turbo-kit/gen_aot_register.sh": [
+  [
+   "  echo '{'\n",
+   "  echo '{'\n  # AowVN: HTTPS and hashes for the MOD menu (aowvn_mang.o)\n  echo '    extern void aowvn_mang_dang_ky(void); aowvn_mang_dang_ky();'\n"
   ]
  ]
 }

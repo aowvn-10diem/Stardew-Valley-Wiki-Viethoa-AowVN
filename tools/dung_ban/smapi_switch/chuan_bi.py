@@ -2,6 +2,7 @@
 """Làm bộ dựng SMAPI cho Switch (bo-dung.zip) từ SMAPI-NX Builder: chữ Việt, menu MOD, bộ tương thích mod, chỗ đặt gói Việt hóa.
 
   python3 -I tools/dung_ban/smapi_switch/chuan_bi.py            # đường dẫn lấy ở cau_hinh.json, mục "smapi_switch"
+  python3 -I tools/dung_ban/smapi_switch/chuan_bi.py <tệp ra> <chứng chỉ gốc .pem>     # chỉ để thử qua proxy có chứng chỉ riêng, đừng giao bản này
 
 Chỉ chạy lại khi SMAPI-NX, menu MOD hoặc chữ SMAPI đổi. Chữ và ảnh của game do `dung_ban.py xuat switch` tự bỏ vào mỗi lần xuất.
 Kết quả không có tệp nào của game: game lấy từ bản PC trên máy người dùng lúc họ bấm Dựng.
@@ -59,11 +60,24 @@ def glibc(tam, ra):
     ghi(ra + '/LICENSES/glibc-LGPL-2.1.txt', doc(tam + '/libc6/usr/share/doc/libc6/copyright') + f'\nNguồn / Source: {GLIBC[0]}\n'.encode())
 
 
+def them_mang(menu, goc_tin):
+    """Bộ chạy .NET của SMAPI-NX không có OpenSSL: đưa HTTPS và mã băm của mbedTLS vào menu MOD (mang/CongSwitch.cs)."""
+    ghi(menu + '/KhoMod/CongSwitch.cs', doc(DAY + '/mang/CongSwitch.cs')); ghi(menu + '/chung-chi-goc.pem', doc(goc_tin))
+    for tep, cu, moi in (('Mod.cs', 'android, bai: bai);', 'android, new CongSwitch(), bai);'),
+                         ('MenuMod.csproj', '</Project>', '  <PropertyGroup><AllowUnsafeBlocks>true</AllowUnsafeBlocks></PropertyGroup>\n'
+                          '  <ItemGroup><EmbeddedResource Include="chung-chi-goc.pem" LogicalName="chung-chi-goc" /></ItemGroup>\n</Project>')):
+        d = doc(f'{menu}/{tep}').decode()
+        if d.count(cu) != 1: sys.exit(f'LỖI: {tep} của menu MOD đã đổi, không còn đúng một chỗ: {cu}')
+        ghi(f'{menu}/{tep}', d.replace(cu, moi).encode())
+
+
 def main():
+    ra = sys.argv[1] if len(sys.argv) > 1 else None; goc_tin = sys.argv[2] if len(sys.argv) > 2 else DAY + '/mang/chung-chi-goc.pem'
     c = json.loads(doc(os.path.join(os.path.dirname(DAY), 'cau_hinh.json'))); s = c['smapi_switch']
     with tempfile.TemporaryDirectory() as t:
         bo, ma = t + '/bo', t + '/ma'; os.makedirs(ma)
         chay('bash', '-c', 'git -C "$1" archive "$2" tools/smapi mods/smapi | tar x -C "$3"', '_', GOC, s['nhanh_smapi'], ma)
+        them_mang(ma + '/tools/smapi/MenuMod', goc_tin)
         sp = importlib.util.spec_from_file_location('va_smapi', ma + '/tools/smapi/va_smapi.py'); va = importlib.util.module_from_spec(sp); sp.loader.exec_module(va)
         if hashlib.sha256(doc(s['bo_goc'])).hexdigest() != s['bo_goc_sha256']: sys.exit('LỖI: ' + s['bo_goc'] + ' sai SHA-256')
         bung(s['bo_goc'], bo)
@@ -77,17 +91,18 @@ def main():
         for f in ('default', 'vi'): ghi(f'{bo}/{G}/smapi-internal/i18n/{f}.json', m.i18n)
         thay(bo, json.loads(doc(DAY + '/thay.json')))
         glibc(t, bo)
+        ghi(bo + '/turbo-kit/aowvn_mang.o', doc(s['mang_o'])); ghi(bo + '/LICENSES/mbedtls-Apache-2.0.txt', doc(DAY + '/mang/mbedtls-LICENSE.txt'))
         os.rename(bo + '/SMAPI-NX Builder.cmd', bo + '/DUNG-SMAPI-SWITCH.cmd')
         ghi(bo + '/LICENSES/SMAPI-NX-MIT.txt', doc(DAY + '/SMAPI-NX-LICENSE.txt'))
         ghi(bo + '/viet-hoa/Content/.giu', b'')
         co = [f for g, _, d in os.walk(bo) for f in d if f.lower() in ('stardew valley.dll', 'stardewvalley.gamedata.dll', 'monogame.framework.dll') or f.endswith('.xnb')]
         if co: sys.exit('LỖI: bộ dựng có tệp game: ' + ', '.join(co[:5]))
-        os.makedirs(os.path.dirname(s['bo_dung']), exist_ok=True)
-        with zipfile.ZipFile(s['bo_dung'] + '.tam', 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+        ra = ra or s['bo_dung']; os.makedirs(os.path.dirname(ra), exist_ok=True)
+        with zipfile.ZipFile(ra + '.tam', 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
             for g, _, d in sorted(os.walk(bo)):
                 for f in sorted(d): z.write(os.path.join(g, f), os.path.relpath(os.path.join(g, f), bo))
-        os.replace(s['bo_dung'] + '.tam', s['bo_dung'])
-        print('xong', s['bo_dung'], os.path.getsize(s['bo_dung']) >> 20, 'MB')
+        os.replace(ra + '.tam', ra)
+        print('xong', ra, os.path.getsize(ra) >> 20, 'MB')
 
 
 if __name__ == '__main__': main()
