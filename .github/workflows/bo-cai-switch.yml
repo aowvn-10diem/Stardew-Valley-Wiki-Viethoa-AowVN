@@ -1,0 +1,44 @@
+name: Bo cai Switch
+
+# Dung aowvn-viethoa.nro CHUA co du lieu (khong chua tep game). Du lieu gan sau bang tools/dung_ban/bo_cai_switch/nro.py.
+on:
+  push:
+    paths: ["tools/dung_ban/bo_cai_switch/**", ".github/workflows/bo-cai-switch.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dung:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    container: devkitpro/devkita64:latest
+    defaults:
+      run:
+        shell: bash
+        working-directory: tools/dung_ban/bo_cai_switch
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dung .nro
+        run: |
+          export PATH=$DEVKITPRO/tools/bin:$DEVKITPRO/devkitA64/bin:$PATH
+          make
+      - name: Doi chieu RomFS cua nro.py voi elf2nro
+        run: |
+          export PATH=$DEVKITPRO/tools/bin:$PATH
+          mkdir -p /tmp/r/the/a/b /tmp/r/x; echo 1 > /tmp/r/ds.txt; : > /tmp/r/the/rong; head -c 5000 build/main.o > /tmp/r/the/a/b/m.xnb
+          for i in $(seq 1 60); do echo "$i" > "/tmp/r/x/tep $i.xnb"; mkdir -p "/tmp/r/x/d$i"; echo "$i" > "/tmp/r/x/d$i/y"; done
+          elf2nro build/aowvn-viethoa.elf /tmp/m.nro --icon=icon.jpg --nacp=build/ten.nacp --romfsdir=/tmp/r
+          python3 -I nro.py romfs /tmp/r /tmp/r.bin
+          python3 -I - <<'P'
+          import struct
+          b = open('/tmp/m.nro', 'rb').read(); a = b[struct.unpack('<I', b[0x18:0x1C])[0]:]
+          o, n = struct.unpack('<2Q', a[0x28:0x38]); r = open('/tmp/r.bin', 'rb').read()
+          print('elf2nro', n, 'nro.py', len(r)); assert a[o:o + n] == r, [i for i in range(min(n, len(r))) if a[o + i] != r[i]][:5]
+          P
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aowvn-viethoa-nro
+          path: tools/dung_ban/bo_cai_switch/build/aowvn-viethoa.nro
+          if-no-files-found: error
