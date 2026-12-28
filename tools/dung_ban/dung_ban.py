@@ -142,13 +142,25 @@ def nen(thu_muc, ra):
                 p = os.path.join(dp, f); zo.write(p, os.path.relpath(p, thu_muc))
 
 
-def goi_switch(ch, the, luc, ra):
-    """Gói đưa người thử: zip bung thẳng thẻ nhớ, bộ cài một tệp .nro, hướng dẫn. Zip mang sẵn sổ cài đặt để .nro gỡ được."""
+def goi_smapi_switch(ch, viet, ra):
+    """Bộ dựng SMAPI cho Switch kèm gói Việt hóa PC. Game lấy từ máy người dùng lúc dựng, gói không có tệp game."""
+    s = ch['smapi_switch']['bo_dung']
+    if not os.path.exists(s): sys.exit('Chưa có ' + s + ', hãy chạy smapi_switch/chuan_bi.py trước.')
+    os.makedirs(os.path.dirname(ra), exist_ok=True); shutil.copy(s, ra)
+    with zipfile.ZipFile(ra, 'a', zipfile.ZIP_DEFLATED) as z:
+        for g, _, fs in sorted(os.walk(os.path.join(viet, 'Content'))):
+            for f in sorted(fs): z.write(os.path.join(g, f), 'viet-hoa/' + os.path.relpath(os.path.join(g, f), viet).replace(os.sep, '/'))
+        z.write(os.path.join(DAY, 'huong_dan', 'switch_smapi.md'), 'HUONG_DAN.md')
+
+
+def goi_switch(ch, the, viet, luc, ra):
+    """Gói đưa người thử: zip bung thẳng thẻ nhớ, bộ cài một tệp .nro, bộ dựng SMAPI, hướng dẫn. Zip mang sẵn sổ cài đặt để .nro gỡ được."""
     A.ghi(f'{the}/switch/aowvn-viethoa/da-cai.txt', nro.so_cai(the, luc).encode())
     with tempfile.TemporaryDirectory() as t:
         os.makedirs(f'{t}/Cach-2-chep-tay'); os.makedirs(f'{t}/Cach-1-bo-cai')
         nen(the, f'{t}/Cach-2-chep-tay/bung-vao-the-nho.zip')
         nro.gan(ch['nro_nen'], the, luc, f'{t}/Cach-1-bo-cai/aowvn-viethoa.nro')
+        goi_smapi_switch(ch, viet, f'{t}/Cach-3-co-SMAPI/bo-dung-smapi-switch.zip')
         for f in ('switch.md', 'phieu_bao_loi_switch.md'):
             chu = doc(os.path.join(DAY, 'huong_dan', f)).replace(b'{BAN}', luc.encode())
             A.ghi(f"{t}/{'HUONG_DAN' if f == 'switch.md' else 'PHIEU_BAO_LOI'}.md", chu)
@@ -167,7 +179,7 @@ def main():
     ban = [b for b in BAN if o.lenh == 'kiem' or 'tat-ca' in o.ban or b in o.ban]
     cu = json.loads(doc(ch['trang_thai'])) if os.path.exists(ch['trang_thai']) else {}
     with tempfile.TemporaryDirectory() as tam:
-        bc = dung(ch, tam, ban); tep = bc.pop('tep')
+        bc = dung(ch, tam, ban + ['pc'] * ('switch' in ban and 'pc' not in ban)); tep = bc.pop('tep')
         print({k: v if isinstance(v, int) else len(v) for k, v in bc.items()})
         for b in ban:
             c = cu.get(b, {}).get('tep', {})
@@ -178,7 +190,7 @@ def main():
         for b in ban:
             d = os.path.join(o.ra or ch['thu_muc_xuat'], luc, b); os.makedirs(d, exist_ok=True)
             f = os.path.join(d, f'VietHoa-Stardew-1.6.15-{b}-{luc}.zip')
-            if b == 'switch': goi_switch(ch, os.path.join(tam, b), luc, f)
+            if b == 'switch': goi_switch(ch, os.path.join(tam, b), os.path.join(tam, 'pc'), luc, f)
             else: nen(os.path.join(tam, b), f); shutil.copy(os.path.join(DAY, 'huong_dan', b + '.md'), os.path.join(d, 'HUONG_DAN.md'))
             print('xuất', f, hashlib.sha256(doc(f)).hexdigest())
             if b == 'android' and o.apk_tron_bo: dong_apk(ch, os.path.join(tam, b), f[:-4] + '.apk')

@@ -48,6 +48,11 @@ with tempfile.TemporaryDirectory() as t:
     ghi(the + G + 'Strings/UI.xnb', b'hong'); os.remove(the + G + 'Fonts/x.xnb'); assert chay('xem', r1, the) == 'ban1|ban1|3|1|2'
     chay('cai', r1, the); assert cay(the) == c
     chay('go', r1, the); assert cay(the) == truoc
+    # nhật ký SMAPI: thiếu thì không tạo tệp; có thì giữ đầu và đuôi tệp dài
+    assert not os.path.exists(log + '.smapi'); X = 'switch/smapi-nx/'; L = X + 'home/.config/StardewValley/ErrorLogs/SMAPI-latest.txt'
+    for k, v in ((X + 'smapi_nx.nro', b'NRO0'), (L, b'DAU' + b'x' * 500000 + b'CUOI'), (X + 'game/smapi-nx-error.txt', b'')): ghi(the + k, v)
+    chay('xem', r1, the, log); s = open(log + '.smapi', 'rb').read()
+    assert b'DAU' in s and b'CUOI' in s and s.count(b'x') < 300100 and 'cắt bớt'.encode() in s and 'dữ liệu game THIẾU' in open(log, encoding='utf8').read(), len(s)
     # sổ hỏng hoặc trỏ ra ngoài: không đụng tệp nào
     so = the + 'switch/aowvn-viethoa/da-cai.txt'
     for x in (b'v\n1 atmosphere/contents/../../a\n', b'v\n1 Nintendo/save\n', b'v\nrac\n'):

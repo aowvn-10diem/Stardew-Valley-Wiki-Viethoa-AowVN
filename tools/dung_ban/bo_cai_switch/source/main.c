@@ -7,6 +7,8 @@
 #include "nhat_ky.h"
 #include <sys/stat.h>
 #define LOG "switch/aowvn-viethoa/nhat-ky.txt"
+#define LOG_SMAPI "switch/aowvn-viethoa/nhat-ky-smapi.txt"
+#define SMAPI "sdmc:/switch/smapi-nx/smapi_nx.nro"
 #define GAME 0x0100E65002BB8000ULL
 #define DO 0xFF1E1EB4u
 #define XANH 0xFF1E781Eu
@@ -53,10 +55,12 @@ int main(void) {
     padConfigureInput(1, HidNpadStyleSet_NpadStandard); padInitializeDefault(&pad);
     if (R_FAILED(romfsInit()) || !nap_chu("romfs:/chu.bin")) { loi_som("Tep .nro bi thieu du lieu, hay tai lai."); return 0; }
     framebufferCreate(&fb, nwindowGetDefault(), RONG, CAO, PIXEL_FORMAT_RGBA_8888, 2); framebufferMakeLinear(&fb);
-    char game[16], loi[600] = "", d1[160], d2[160], d3[160], d4[160]; ban_game(game, sizeof game);
+    char game[16], loi[600] = "", d1[160], d2[160], d3[160], d4[160], nut[200]; ban_game(game, sizeof game);
     // Dữ liệu chỉ khớp game 1.6.15. Bản khác: không chép đè. Không đọc được phiên bản: chỉ cài khi người dùng giữ L.
     bool dung = !strncmp(game, "1.6.15", 6), khong_ro = !*game;
     mkdir("sdmc:/switch", 0777); mkdir("sdmc:/switch/aowvn-viethoa", 0777); mo_log("sdmc:/" LOG); ghi_may(game);
+    bool smapi = gom_log_smapi("sdmc:/", "sdmc:/" LOG_SMAPI);
+    if (!smapi) ghi_log("Chưa có bản SMAPI chạy được trên thẻ");
     Man m = {.tieu_de = "Việt hóa Stardew Valley - AowVN", .phan_tram = -1};
     Cai c = {"romfs:/", "sdmc:/", tien_do, &m}; TinhTrang t; const char *bao = NULL; u32 mau = 0;
     for (;;) {
@@ -73,9 +77,16 @@ int main(void) {
         if (khong_ro) m.dong[6] = "Không đọc được phiên bản game. Chỉ cài nếu chắc chắn game là 1.6.15.";
         else if (!dung) m.dong[6] = "Chưa hỗ trợ phiên bản này nên không cài. Hãy cập nhật game lên 1.6.15.";
         m.dong[7] = "Nhật ký: " LOG;
-        m.nut = !ok ? "+  Thoát" : dung ? "A  Cài hoặc cập nhật     X  Gỡ     +  Thoát" : khong_ro ? "Giữ L rồi nhấn A  Vẫn cài     X  Gỡ     +  Thoát" : "X  Gỡ     +  Thoát";
+        m.dong[8] = smapi ? "Bản có SMAPI: đã có trên thẻ, nhấn Y để mở. Nhật ký: nhat-ky-smapi.txt" : "Bản có SMAPI: chưa có, xem Cách 3 trong hướng dẫn.";
+        snprintf(nut, sizeof nut, "%s%s", smapi ? "Y  Mở bản SMAPI     " : "", !ok ? "+  Thoát" : dung ? "A  Cài hoặc cập nhật     X  Gỡ     +  Thoát" : khong_ro ? "Giữ L rồi nhấn A  Vẫn cài     X  Gỡ     +  Thoát" : "X  Gỡ     +  Thoát"); m.nut = nut;
         u64 k = cho_nut(&m); bao = NULL;
         if (k & HidNpadButton_Plus) break;
+        if (smapi && (k & HidNpadButton_Y)) {   // SMAPI cần trọn bộ nhớ, mở từ Album thì không đủ
+            AppletType a = appletGetAppletType();
+            if (a != AppletType_Application && a != AppletType_SystemApplication) { bao = "Thoát ra, giữ R và mở một game bất kỳ để vào Homebrew Menu, rồi thử lại."; mau = DO; continue; }
+            if (envHasNextLoad() && R_SUCCEEDED(envSetNextLoad(SMAPI, "\"" SMAPI "\""))) { ghi_log("Mở bản SMAPI"); break; }
+            bao = "Không mở được từ đây. Hãy chọn smapi_nx trong Homebrew Menu."; mau = DO; continue;
+        }
         if (!ok) continue;
         bool cai = k & HidNpadButton_A, go = k & HidNpadButton_X;
         if (cai && !dung && !(khong_ro && (padGetButtons(&pad) & HidNpadButton_L))) continue;

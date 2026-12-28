@@ -50,7 +50,7 @@ void ve_man(uint32_t *b, int buoc, const Man *m) {
     hop(b, buoc, 32, 32, RONG - 64, CAO - 64, M(255, 214, 143));
     hop(b, buoc, 32, 32, RONG - 64, 88, M(133, 54, 5));
     chu(b, buoc, 64, 52, 36, M(255, 236, 196), m->tieu_de);
-    for (int i = 0; i < 8; i++) if (m->dong[i]) chu(b, buoc, 64, 156 + i * 46, 26, i ? M(66, 32, 10) : m->mau ? m->mau : M(66, 32, 10), m->dong[i]);
+    for (int i = 0; i < 9; i++) if (m->dong[i]) chu(b, buoc, 64, 156 + i * 46, 26, i ? M(66, 32, 10) : m->mau ? m->mau : M(66, 32, 10), m->dong[i]);
     if (m->phan_tram >= 0) {
         hop(b, buoc, 64, 540, RONG - 128, 36, M(133, 54, 5));
         hop(b, buoc, 68, 544, (RONG - 136) * m->phan_tram / 100, 28, M(76, 160, 48));

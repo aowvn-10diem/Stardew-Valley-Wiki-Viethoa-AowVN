@@ -36,4 +36,6 @@ Không cần AI, chạy khoảng 10 giây. Đường dẫn đầu vào nằm tro
 - `nro.py` gắn dữ liệu và phông vào nền. Luồng Actions so RomFS của nó với `elf2nro`, phải trùng từng byte.
 - Thử cài, cập nhật, mod, gỡ, đứt giữa chừng trên thẻ giả: `python3 -I tools/dung_ban/bo_cai_switch/kiem/kiem.py`.
 - Bộ cài chỉ cài khi game là 1.6.15. Thêm phiên bản khác thì phải có dữ liệu khớp bản đó rồi mới sửa điều kiện trong `main.c`.
+- `smapi_switch/chuan_bi.py` làm bộ dựng SMAPI (Cách 3) từ SMAPI-NX Builder (MIT) + menu MOD: đổi giao diện sang tiếng Việt theo `thay.json`, thêm bước chép gói Việt hóa và mod kèm. Chỉ chạy lại khi SMAPI-NX, menu MOD hoặc chữ SMAPI đổi; kết quả ở `nguon-chung/smapi-switch/bo-dung.zip`. `xuat switch` tự bỏ chữ và ảnh mới nhất vào.
+- Không gửi `smapi_nx.nro` hay thư mục `game` đã dựng: trong đó có mã và dữ liệu của game.
 - Tệp .nro đã gắn dữ liệu chứa ảnh game đã sửa: không đưa lên GitHub.
