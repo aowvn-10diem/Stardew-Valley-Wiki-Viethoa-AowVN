@@ -25,11 +25,13 @@ namespace AowVN.MenuMod
         public bool MuonBat;            // sau khi người chơi bấm
         public IModInfo? DaTai;
         public string DuongDan = "";    // tính từ thư mục Mods, chỉ dùng trên Android
+        public bool CoDll;              // mod có mã riêng, không phải gói nội dung
         public bool MoiCai;             // cài sau khi mở game, SMAPI chưa tải
         public bool ModCu;              // SMAPI đã nạp tới DLL nhưng chặn, thường vì viết cho bản game cũ
         public bool Thu;                // người chơi đã cho chạy thử ở lần mở sau
         public bool DangThu;            // lần mở này đang chạy thử
         public bool TungVang;           // lần chạy thử trước làm game văng
+        public string Android = "";     // nhãn của NhanAndroid, chỉ dùng trên Android
         public bool Khoa;               // chính menu này: tắt thì hết cách bật lại trong game
     }
 
@@ -271,6 +273,7 @@ namespace AowVN.MenuMod
                     if (Lay("Name") != "") m.Ten = Lay("Name");
                     m.TacGia = Lay("Author"); m.BanSo = Lay("Version"); m.MaMod = Lay("UniqueID");
                     m.MoTa = Lay("Description");
+                    m.CoDll = Lay("EntryDll") != "";
                 }
                 catch (Exception e)
                 {
@@ -294,6 +297,9 @@ namespace AowVN.MenuMod
                 m.TungVang = ChayThu.TungVang(d.FullName);
                 m.Thu = ChayThu.CoPhep(d.FullName);
                 m.Khoa = m.MaMod == this.ModManifest.UniqueID;
+#if ANDROID
+                m.Android = NhanAndroid.Cua(m.MaMod, m.BanSo, m.CoDll, m.DaTai != null);
+#endif
 #if IOS
                 m.Khoa |= m.MaMod is "GardenLauncher.MobileControls" or "com.deadakj.sdviostouchcontrols";     // tắt thì mất điều khiển cảm ứng, hết cách bấm
                 m.Khoa |= m.MaMod == "AowVN.TuongThich";     // nằm trong BundledGame/Mods, tắt rồi launcher cũng chép lại ở lần mở sau

@@ -194,7 +194,9 @@ namespace AowVN.KhoMod
                     File.Move(tep + ".tam", tep, true);
                 }
                 catch when (File.Exists(tep)) { }
-            return DocMucLuc(File.ReadAllText(tep));
+            List<MucTim> ds = DocMucLuc(File.ReadAllText(tep));
+            if (this.Android) NhanAndroid.GhiDe(ds);
+            return ds;
         }
 
         public static List<MucTim> DocMucLuc(string s)

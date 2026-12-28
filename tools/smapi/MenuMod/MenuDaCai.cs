@@ -269,6 +269,12 @@ namespace AowVN.MenuMod
             y += Math.Max(72, GiaoDien.ChuDai(b, Game1.dialogueFont, m.Ten, ten, Game1.textColor)) + 4;
             y += GiaoDien.ChuDai(b, Game1.smallFont, "Bản " + m.BanSo + (m.TacGia == "" ? "" : " của " + m.TacGia), new Rectangle(x, y, rong, Game1.smallFont.LineSpacing), GiaoDien.ChuPhu);
             y += GiaoDien.ChuDai(b, Game1.smallFont, TrangThai(m), new Rectangle(x, y, rong, 2 * Game1.smallFont.LineSpacing), MauTrangThai(m, m.DangBat ? Color.DarkGreen : GiaoDien.ChuPhu)) + 8;
+#if ANDROID
+            // đang chạy tốt thì dòng trên đã đủ, mod AowVN đi kèm thì khỏi nói
+            if (!m.MaMod.StartsWith("AowVN.", StringComparison.Ordinal) && (!m.ModCu || m.Android == NhanAndroid.Khong) && (m.DaTai == null || m.Android != NhanAndroid.Chay))
+                y += GiaoDien.ChuDai(b, Game1.smallFont, NhanAndroid.Chu(m.Android), new Rectangle(x, y, rong, 2 * Game1.smallFont.LineSpacing),
+                    m.Android switch { NhanAndroid.Chay => Color.DarkGreen, NhanAndroid.Khong or NhanAndroid.Cu => Color.DarkRed, _ => GiaoDien.ChuPhu }) + 8;
+#endif
             if (m.MoTa != "" && day - y >= Game1.smallFont.LineSpacing)
                 GiaoDien.ChuDai(b, Game1.smallFont, m.MoTa, new Rectangle(x, y, rong, day - y), Game1.textColor);
 

@@ -447,7 +447,7 @@ namespace AowVN.MenuMod
 
         private static string CanhBao(MucTim m) =>
 #if ANDROID
-            m.Android switch { "chua_duoc" => "Chưa chạy trên Android. ", "xnb" => "Thay tệp game, ghi đè bản Việt hóa. ", "can_thu" => "Chưa ai thử trên Android. ", _ => "" };
+            NhanAndroid.ChuTim(m);
 #else
             m.Pc switch { "loi" => "Đang lỗi trên bản game mới. ", "xnb" => "Thay tệp game, ghi đè bản Việt hóa. ", "cu" => "Mod cũ, có thể không chạy. ", "bo" or "thay_the" => "Tác giả đã ngừng, nên tìm mod khác. ", _ => "" };
 #endif
@@ -468,7 +468,7 @@ namespace AowVN.MenuMod
         private void VeMod(SpriteBatch b, MucTim m, Rectangle r)
         {
             int x = r.X + 104, rong = this.RongChu(r);
-            bool xau = CanhBao(m) != "";
+            bool tot = LaAndroid && NhanAndroid.Tot(m), xau = !tot && CanhBao(m) != "";
             GiaoDien.Do(b, Hinh(m.DanhMuc), r.X + 16, r.Y + 12, m.Xau(LaAndroid) ? 0.5f : 1f);
             if (m.BacViet > 0) GiaoDien.Sao(b, r.X + 14, r.Y + 54, m.AowVN);
             if (xau) GiaoDien.ChamThan(b, r.X + 72, r.Y + 6);

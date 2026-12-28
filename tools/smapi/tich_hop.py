@@ -96,7 +96,7 @@ File lưu dùng chung với bản game khác trên máy (%AppData%\\StardewValle
 
 NGUON = {  # mã nguồn gốc, ghim đúng commit; phần AowVN sửa nằm ở android/<tên>.patch, giấy phép như bản gốc
     "launcher": ("https://github.com/NRTnarathip/SMAPILoader", "09ba36e90948c79bd43a2030c28a9016a13438e4"),
-    "smapi": ("https://github.com/NRTnarathip/SMAPI-Android-1.6", "19124944b09267edad2f2a636d586e67c2779ada"),
+    "smapi": ("https://github.com/NRTnarathip/SMAPI-Android", "e1efc3e968a491de12e831f8b98a992597361d74"),
 }
 BAN_GAME = "1.6.15.3"
 MOD_KEM = {  # như va_smapi.py
@@ -124,6 +124,12 @@ def lay_nguon(lam, tu):
         chay("git", "-C", d, "checkout", "-q", "-f", commit)
         chay("git", "-C", d, "clean", "-q", "-fd")
         chay("git", "-C", d, "apply", "--binary", os.path.join(HERE, "android", ten + ".patch"))
+
+
+def ghep_mod_pc(smapi):
+    """Thêm phần AowVN làm cho mod PC chạy trên Android: hàm game Android không có (smapi-mod-pc/) và chỗ nối vào SMAPI."""
+    shutil.copytree(os.path.join(HERE, "android", "smapi-mod-pc"), os.path.join(smapi, "src", "SMAPI", "Android", "ModPc"))
+    chay("git", "-C", smapi, "apply", "--binary", os.path.join(HERE, "android", "smapi-mod-pc.patch"))
 
 
 def thay_chu(goc, bang):
@@ -180,7 +186,7 @@ def dong_smapi(bin_, src):
         sys.exit("LỖI: mods/smapi/vi.json lệch khóa với SMAPI Android.")
     muc[g + "smapi-internal/i18n/default.json"] = vi
     muc[g + ".smapi/settings.json"] = json.dumps({
-        "Adb": False, "SkipIntro": False, "NoMods": False, "JoystickTextureStyle": "",
+        "Adb": False, "SkipIntro": False, "NoMods": False, "JoystickTextureStyle": "vanilla", "JoypadOpacity": 40,
         "RewriteCache": {"Enabled": True, "MaxSizeBytes": 512 << 20}, "DisabledMods": []}, indent=2).encode()
     return ban, muc
 
@@ -204,6 +210,7 @@ def android(a):
 
     print("1/5 Lấy mã nguồn, áp phần sửa và chữ Việt", flush=True)
     lay_nguon(lam, a.nguon)
+    ghep_mod_pc(v("smapi"))
     with open(os.path.join(CHU, "android.vi.json"), encoding="utf-8") as f:
         chu = json.load(f)
     print("   thay %d câu" % (thay_chu(v("launcher", "Launcher"), chu["launcher"]) + thay_chu(v("smapi", "src", "SMAPI"), chu["smapi"])))
