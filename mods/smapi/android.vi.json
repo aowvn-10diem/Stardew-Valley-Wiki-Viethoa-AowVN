@@ -27,10 +27,6 @@
    "Failed": "Không thành công",
    "Tap anywhere to close": "Chạm bất kỳ đâu để đóng"
   },
-  "UI/Pages/HomePage.cs": {
-   "Home": "Trang chủ",
-   "Play Game": "Vào game"
-  },
   "UI/Pages/LogPage.cs": {
    "Log": "Nhật ký",
    "Reload log": "Đọc lại nhật ký",
@@ -67,9 +63,8 @@
    "Do you want delete \\\"{0}\\\"?": "Xóa \\\"{0}\\\"?",
    "Delete": "Xóa",
    "Cancel": "Thôi",
-   "Open Folder": "Mở thư mục",
-   "Edit JSON Files": "Sửa tệp JSON",
-   "Edit manifest.json": "Sửa manifest.json",
+   "Open Folder": "Thư mục",
+   "Edit JSON Files": "Cấu hình",
    "Failed to open mod folder": "Không mở được thư mục mod"
   },
   "UI/ModInstaller.cs": {

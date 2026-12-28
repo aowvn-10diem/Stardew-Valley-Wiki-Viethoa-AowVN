@@ -89,7 +89,7 @@ namespace AowVN.MenuMod
             while (vua != "" && Game1.smallFont.MeasureString(vua).X > this.Width - 40) vua = vua[1..];
             if (vua.Length < du.Length) this.Text = vua;
             base.Draw(b, drawShadow);
-            if (du == "") b.DrawString(Game1.smallFont, this.Goi, new Vector2(this.X + 22, this.Y + 10), Game1.textColor * 0.45f);
+            if (du == "") b.DrawString(Game1.smallFont, GiaoDien.Cat(this.Goi, this.Width - 28), new Vector2(this.X + 22, this.Y + 10), Game1.textColor * 0.45f);
             if (vua.Length < du.Length && this.Text == vua) this.Text = du;
         }
 #if ANDROID

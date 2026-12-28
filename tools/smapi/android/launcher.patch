@@ -668,7 +668,7 @@ index 91a5dd0..4c10d32 100644
                      .SetMessage(text)
                      .SetPositiveButton("Close", (s, e) => { })
 diff --git a/Launcher/UI/AnchoredMenu.cs b/Launcher/UI/AnchoredMenu.cs
-index 24ba7ee..e5f3c5d 100644
+index 24ba7ee..fc0ed21 100644
 --- a/Launcher/UI/AnchoredMenu.cs
 +++ b/Launcher/UI/AnchoredMenu.cs
 @@ -26,7 +26,9 @@ internal sealed class AnchoredMenu
@@ -682,7 +682,32 @@ index 24ba7ee..e5f3c5d 100644
              ViewGroup.LayoutParams.WrapContent, true);
          _popup.SetBackgroundDrawable(LauncherTheme.CreateSurfaceDrawable(
              context, LauncherTheme.CardBackgroundHex,
-@@ -114,9 +116,9 @@ internal sealed class AnchoredMenu
+@@ -60,11 +62,13 @@ internal sealed class AnchoredMenu
+         var color = LauncherTheme.Parse(tintHex ?? LauncherTheme.TextPrimaryHex);
+ 
+         var icon = new ImageView(_context);
+-        icon.SetImageResource(iconResId);
++        if (iconResId != 0)
++            icon.SetImageResource(iconResId);
+         icon.SetColorFilter(color);
+         icon.LayoutParameters = new LinearLayout.LayoutParams(
+             UI.Dp(_context, 20), UI.Dp(_context, 20));
+-        row.AddView(icon);
++        if (iconResId != 0)
++            row.AddView(icon);
+ 
+         var text = new TextView(_context) { Text = label };
+         text.SetTextSize(ComplexUnitType.Sp, 14);
+@@ -72,7 +76,7 @@ internal sealed class AnchoredMenu
+         text.SetTypeface(LauncherTheme.BodyTypeface, TypefaceStyle.Normal);
+         text.LayoutParameters = new LinearLayout.LayoutParams(
+             0, ViewGroup.LayoutParams.WrapContent, 1f)
+-        { LeftMargin = UI.Dp(_context, 14) };
++        { LeftMargin = UI.Dp(_context, iconResId != 0 ? 14 : 0) };
+         row.AddView(text);
+ 
+         row.Click += (s, e) =>
+@@ -114,9 +118,9 @@ internal sealed class AnchoredMenu
          _content.Measure(
              View.MeasureSpec.MakeMeasureSpec(popupWidth, MeasureSpecMode.AtMost),
              View.MeasureSpec.MakeMeasureSpec(0, MeasureSpecMode.Unspecified));
@@ -694,6 +719,277 @@ index 24ba7ee..e5f3c5d 100644
          var location = new int[2];
          anchor.GetLocationInWindow(location);
          int spaceBelow = anchor.RootView.Height - (location[1] + anchor.Height) - gap;
+diff --git a/Launcher/UI/AnhGame.cs b/Launcher/UI/AnhGame.cs
+new file mode 100644
+index 0000000..d673560
+--- /dev/null
++++ b/Launcher/UI/AnhGame.cs
+@@ -0,0 +1,265 @@
++using Android.App;
++using Android.Content;
++using Android.Graphics;
++using Android.Graphics.Drawables;
++using System;
++using System.Collections.Generic;
++using System.IO;
++using System.Text;
++
++namespace Launcher.UI;
++
++/// <summary>
++/// Bản AowVN: đọc thẳng ảnh giao diện của game nằm sẵn trong APK (assets/Content/*.xnb), nên trình quản lý dùng đúng khung,
++/// nút, thẻ và biểu tượng người chơi thấy trong game. Mã nguồn không kèm ảnh nào: APK không có game thì <see cref="Co"/> là false
++/// và <see cref="KhungGo"/> tự vẽ khung bằng mã.
++/// </summary>
++internal static class AnhGame
++{
++    public const string Cursors = "LooseSprites/Cursors", Menu = "Maps/MenuTiles", MonDo = "Maps/springobjects",
++        TieuDe = "Minigames/TitleButtons", May = "Minigames/Clouds", Thu = "LooseSprites/letterBG", DiDong = "LooseSprites/MobileAtlas_manually_made";
++
++    static readonly Dictionary<string, Bitmap> _tam = new();
++
++    /// <summary>Đang dùng giao diện Stardew và đọc được ảnh của game.</summary>
++    public static bool Co => LauncherTheme.LaStardew && Tam(Cursors) is not null && Tam(Menu) is not null;
++
++    /// <summary>Số điểm ảnh màn hình cho một điểm ảnh của game. Luôn là số nguyên để nét vẽ đều nhau.</summary>
++    public static int P(Context c, float dp = 2f) => Math.Max(1, (int)Math.Round(dp * c.Resources!.DisplayMetrics!.Density));
++
++    /// <summary>Một tấm ảnh của game, null nếu APK không có. MenuTiles được thu về đúng tỉ lệ 1:1 như các tấm còn lại.</summary>
++    public static Bitmap Tam(string ten)
++    {
++        lock (_tam)
++        {
++            if (_tam.TryGetValue(ten, out var co))
++                return co;
++            Bitmap b = null;
++            try
++            {
++                using var vao = MoTep(ten + ".xnb");
++                if (vao is not null)
++                {
++                    using var nho = new MemoryStream();
++                    vao.CopyTo(nho);
++                    b = DocXnb(nho.ToArray());
++                    if (ten == Menu)
++                        b = Bitmap.CreateScaledBitmap(b, b.Width / 4, b.Height / 4, false);
++                }
++            }
++            catch (Exception ex)
++            {
++                Console.WriteLine($"AowVN: không đọc được ảnh {ten}: {ex.Message}");
++            }
++            return _tam[ten] = b;
++        }
++    }
++
++    /// <summary>Vào game thì bỏ ảnh để trả bộ nhớ, vì game chạy chung tiến trình với trình quản lý.</summary>
++    public static void Nha()
++    {
++        lock (_tam)
++            _tam.Clear();
++    }
++
++    static Stream MoTep(string ten)
++    {
++        try
++        {
++            return Application.Context.Assets!.Open("Content/" + ten);
++        }
++        catch (Java.IO.IOException)
++        {
++            return null;
++        }
++    }
++
++    /// <summary>XNB của bản Android: ảnh màu nguyên (không nén DXT), cả tệp nén LZ4 hoặc không nén.</summary>
++    static Bitmap DocXnb(byte[] b)
++    {
++        if (b.Length < 14 || b[0] != 'X' || b[1] != 'N' || b[2] != 'B')
++            throw new InvalidDataException("không phải XNB");
++        byte[] d = b;
++        int p = 10;
++        if ((b[5] & 0x40) != 0)
++        {
++            d = GiaiLz4(b, 14, BitConverter.ToInt32(b, 10));
++            p = 0;
++        }
++        else if ((b[5] & 0x80) != 0)
++            throw new InvalidDataException("kiểu nén LZX không hỗ trợ");
++
++        int SoGon()
++        {
++            int so = 0, doi = 0, c;
++            do
++            {
++                c = d[p++];
++                so |= (c & 0x7F) << doi;
++                doi += 7;
++            } while (c >= 0x80);
++            return so;
++        }
++
++        string kieu = null;
++        for (int n = SoGon(); n > 0; n--)
++        {
++            int dai = SoGon();
++            kieu ??= Encoding.UTF8.GetString(d, p, dai);
++            p += dai + 4;
++        }
++        SoGon(); // số tài nguyên dùng chung
++        SoGon(); // chỉ số bộ đọc
++        if (kieu is null || !kieu.Contains("Texture2D"))
++            throw new InvalidDataException("không phải ảnh");
++
++        int dang = BitConverter.ToInt32(d, p), rong = BitConverter.ToInt32(d, p + 4), cao = BitConverter.ToInt32(d, p + 8);
++        p += 20;
++        // bản di động ghi cỡ thật của ảnh ở nửa trên, cỡ vùng nhớ (lũy thừa của 2) ở nửa dưới
++        int rongNho = rong & 0xFFFF, caoNho = cao & 0xFFFF;
++        rong = rong >> 16 is > 0 and var r ? r : rongNho;
++        cao = cao >> 16 is > 0 and var c2 ? c2 : caoNho;
++        if (dang != 0 || rong > rongNho || cao > caoNho)
++            throw new InvalidDataException("định dạng màu " + dang);
++
++        var diem = new byte[rong * cao * 4];
++        for (int y = 0; y < cao; y++)
++            Buffer.BlockCopy(d, p + y * rongNho * 4, diem, y * rong * 4, rong * 4);
++        var anh = Bitmap.CreateBitmap(rong, cao, Bitmap.Config.Argb8888!)!;
++        anh.CopyPixelsFromBuffer(Java.Nio.ByteBuffer.Wrap(diem)!); // XNB và Android đều giữ màu đã nhân sẵn độ trong
++        return anh;
++    }
++
++    static byte[] GiaiLz4(byte[] vao, int i, int dai)
++    {
++        var ra = new byte[dai];
++        int o = 0;
++        while (i < vao.Length)
++        {
++            int the = vao[i++], n = the >> 4;
++            if (n == 15)
++                n += Them(vao, ref i);
++            Buffer.BlockCopy(vao, i, ra, o, n);
++            i += n;
++            o += n;
++            if (i >= vao.Length)
++                break;
++            int lui = vao[i] | vao[i + 1] << 8;
++            i += 2;
++            n = the & 15;
++            if (n == 15)
++                n += Them(vao, ref i);
++            n += 4;
++            if (lui == 0 || lui > o)
++                throw new InvalidDataException("LZ4 hỏng");
++            for (int tu = o - lui; n > 0; n--)
++                ra[o++] = ra[tu++];
++        }
++        if (o != dai)
++            throw new InvalidDataException("LZ4 thiếu dữ liệu");
++        return ra;
++    }
++
++    static int Them(byte[] vao, ref int i)
++    {
++        int tong = 0, c;
++        do
++            tong += c = vao[i++];
++        while (c == 255);
++        return tong;
++    }
++
++    // ===== Các mảnh dùng nhiều =====
++
++    /// <summary>Hình vẽ nguyên một mảnh, căn giữa và phóng theo số nguyên lần.</summary>
++    public static Drawable Hinh(Context c, string tam, int x, int y, int rong, int cao, float dp = 2f) =>
++        Tam(tam) is { } b ? new HinhGame(b, new Rect(x, y, x + rong, y + cao), P(c, dp)) : null;
++
++    /// <summary>Món đồ trong túi, theo số thứ tự trong tấm springobjects.</summary>
++    public static Drawable Mon(Context c, int so, float dp) =>
++        Tam(MonDo) is { } b ? Hinh(c, MonDo, so % (b.Width / 16) * 16, so / (b.Width / 16) * 16, 16, 16, dp) : null;
++}
++
++/// <summary>Một mảnh ảnh game ở cỡ cố định, vẽ giữa vùng được giao.</summary>
++internal sealed class HinhGame : Drawable
++{
++    static readonly Paint Net = new() { FilterBitmap = false, AntiAlias = false };
++
++    readonly Bitmap _tam;
++    readonly Rect _nguon;
++    readonly int _p;
++    readonly Paint _son = new(Net);
++
++    public HinhGame(Bitmap tam, Rect nguon, int p)
++    {
++        _tam = tam;
++        _nguon = nguon;
++        _p = p;
++    }
++
++    public override int IntrinsicWidth => _nguon.Width() * _p;
++    public override int IntrinsicHeight => _nguon.Height() * _p;
++    public override int Opacity => (int)Format.Translucent;
++    public override void SetAlpha(int alpha) => _son.Alpha = alpha;
++    public override void SetColorFilter(ColorFilter colorFilter) => _son.SetColorFilter(colorFilter);
++
++    public override void Draw(Canvas canvas)
++    {
++        var o = Bounds;
++        int w = IntrinsicWidth, h = IntrinsicHeight, x = o.Left + (o.Width() - w) / 2, y = o.Top + (o.Height() - h) / 2;
++        canvas.DrawBitmap(_tam, _nguon, new Rect(x, y, x + w, y + h), _son);
++    }
++}
++
++/// <summary>Khung 9 mảnh cắt từ ảnh của game: bốn góc giữ nguyên, cạnh và ruột kéo dài.</summary>
++internal sealed class KhungGame : Drawable
++{
++    readonly Bitmap _tam;
++    readonly Rect _nguon;
++    readonly int _goc, _gocDoc, _p;
++    readonly Paint _son = new() { FilterBitmap = false, AntiAlias = false };
++    readonly Rect _a = new(), _b = new();
++
++    /// <param name="goc">Cỡ góc, tính bằng điểm ảnh của game.</param>
++    /// <param name="p">Số điểm màn hình cho một điểm ảnh của game.</param>
++    /// <param name="mau">Màu phủ, như cách game nhuộm màu khung.</param>
++    /// <param name="baManh">Chỉ chia ba mảnh theo chiều ngang, dùng cho cuộn giấy.</param>
++    public KhungGame(Bitmap tam, int x, int y, int rong, int cao, int goc, int p, string mau = null, bool baManh = false)
++    {
++        _tam = tam;
++        _nguon = new Rect(x, y, x + rong, y + cao);
++        _goc = goc;
++        _gocDoc = baManh ? 0 : goc;
++        _p = p;
++        if (mau is not null)
++            _son.SetColorFilter(new PorterDuffColorFilter(Color.ParseColor(mau), PorterDuff.Mode.Multiply!));
++    }
++
++    public override int Opacity => (int)Format.Translucent;
++    public override void SetAlpha(int alpha) => _son.Alpha = alpha;
++    public override void SetColorFilter(ColorFilter colorFilter) => _son.SetColorFilter(colorFilter);
++
++    public override void Draw(Canvas canvas)
++    {
++        var o = Bounds;
++        int g = Math.Min(_goc * _p, o.Width() / 2), gDoc = Math.Min(_gocDoc * _p, o.Height() / 2);
++        for (int i = 0; i < 9; i++)
++        {
++            Doan(i % 3, _nguon.Left, _nguon.Right, _goc, out int s0, out int s1);
++            Doan(i / 3, _nguon.Top, _nguon.Bottom, _gocDoc, out int t0, out int t1);
++            Doan(i % 3, o.Left, o.Right, g, out int x0, out int x1);
++            Doan(i / 3, o.Top, o.Bottom, gDoc, out int y0, out int y1);
++            if (x1 <= x0 || y1 <= y0)
++                continue;
++            _a.Set(s0, t0, s1, t1);
++            _b.Set(x0, y0, x1, y1);
++            canvas.DrawBitmap(_tam, _a, _b, _son);
++        }
++    }
++
++    static void Doan(int phan, int dau, int cuoi, int goc, out int tu, out int toi)
++    {
++        tu = phan == 0 ? dau : phan == 1 ? dau + goc : cuoi - goc;
++        toi = phan == 0 ? dau + goc : phan == 1 ? cuoi - goc : cuoi;
++    }
++}
 diff --git a/Launcher/UI/AowvnInfoCard.cs b/Launcher/UI/AowvnInfoCard.cs
 new file mode 100644
 index 0000000..c79e202
@@ -716,6 +1012,265 @@ index 0000000..c79e202
 +        AddRow("SMAPI", SMAPIInstaller.IsInstalled ? SMAPIInstaller.GetCurrentVersionDisplay() : "Cài ở lần chơi đầu");
 +        AddRow("Bản đóng gói", AppInfo.VersionString + " (" + AppInfo.BuildString + ")");
 +        AddTextLine("Bấm biểu tượng game là vào thẳng game. Giữ biểu tượng rồi chọn Quản lý mod để quay lại đây.");
++    }
++}
+diff --git a/Launcher/UI/BangChiTiet.cs b/Launcher/UI/BangChiTiet.cs
+new file mode 100644
+index 0000000..f48be9a
+--- /dev/null
++++ b/Launcher/UI/BangChiTiet.cs
+@@ -0,0 +1,140 @@
++using Android.Content;
++using Android.Graphics;
++using Android.Text;
++using Android.Util;
++using Android.Views;
++using Android.Widget;
++using AndroidX.AppCompat.Widget;
++using System;
++using Orientation = Android.Widget.Orientation;
++
++namespace Launcher.UI;
++
++/// <summary>
++/// Bản AowVN: bảng giấy tả mod đang chọn, như khung thông tin món đồ của game: hình, tên, tác giả, mô tả,
++/// ô tích bật tắt và các nút. Phần chữ cuộn được, ô tích và nút luôn ở dưới cùng nên không bao giờ bị khuất.
++/// </summary>
++internal sealed class BangChiTiet : LinearLayout
++{
++    readonly LinearLayout _coMod;
++    readonly TextView _trong, _ten, _phu, _moTa;
++    readonly ImageView _hinh;
++    readonly SwitchCompat _bat;
++    readonly View _hangBat;
++    readonly ScrollView _cuon;
++    ModInfo _mod;
++    bool _dangDat;
++
++    public BangChiTiet(Context context, Action<ModInfo> doiBat, params (string Ten, bool Nguy, Action<ModInfo> Lam)[] viec) : base(context)
++    {
++        Orientation = Orientation.Vertical;
++        int le = UI.Dp(context, 14);
++        SetPadding(le, UI.Dp(context, 12), le, UI.Dp(context, 12));
++        Background = LauncherTheme.LaStardew
++            ? KhungGo.Hang(context, KhungGo.Giay)
++            : LauncherTheme.CreateSurfaceDrawable(context, LauncherTheme.CardBackgroundHex, LauncherTheme.CardRadiusDp, LauncherTheme.DividerHex);
++
++        _trong = Chu(context, 14, LauncherTheme.TextSecondaryHex);
++        _trong.Text = "Chạm vào một ô để xem mod.";
++        _trong.Gravity = GravityFlags.Center;
++        AddView(_trong, new LayoutParams(ViewGroup.LayoutParams.MatchParent, 0, 1f));
++
++        _coMod = new LinearLayout(context) { Orientation = Orientation.Vertical, Visibility = ViewStates.Gone };
++        AddView(_coMod, new LayoutParams(ViewGroup.LayoutParams.MatchParent, 0, 1f));
++
++        var dau = new LinearLayout(context) { Orientation = Orientation.Horizontal };
++        dau.SetGravity(GravityFlags.CenterVertical);
++        _coMod.AddView(dau);
++        _hinh = new ImageView(context) { ImportantForAccessibility = ImportantForAccessibility.No };
++        _hinh.SetScaleType(AnhGame.Co ? ImageView.ScaleType.Center : ImageView.ScaleType.CenterInside);
++        if (LauncherTheme.LaStardew)
++            _hinh.Background = KhungGo.ODo(context, false);
++        dau.AddView(_hinh, new LayoutParams(UI.Dp(context, 48), UI.Dp(context, 48)) { RightMargin = UI.Dp(context, 10) });
++        var tenVaPhu = new LinearLayout(context) { Orientation = Orientation.Vertical };
++        dau.AddView(tenVaPhu, new LayoutParams(0, ViewGroup.LayoutParams.WrapContent, 1f));
++        _ten = Chu(context, 16, LauncherTheme.TextPrimaryHex);
++        _ten.SetMaxLines(2);
++        _ten.Ellipsize = TextUtils.TruncateAt.End;
++        tenVaPhu.AddView(_ten);
++        _phu = Chu(context, 12, LauncherTheme.TextSecondaryHex);
++        _phu.SetMaxLines(2);
++        _phu.Ellipsize = TextUtils.TruncateAt.End;
++        tenVaPhu.AddView(_phu);
++
++        _cuon = new ScrollView(context);
++        _moTa = Chu(context, 13, LauncherTheme.TextPrimaryHex);
++        _moTa.SetPadding(0, UI.Dp(context, 6), 0, UI.Dp(context, 6));
++        _cuon.AddView(_moTa);
++        _coMod.AddView(_cuon, new LayoutParams(ViewGroup.LayoutParams.MatchParent, 0, 1f));
++
++        var hang = new LinearLayout(context) { Orientation = Orientation.Horizontal, Clickable = true, Focusable = true };
++        hang.SetGravity(GravityFlags.CenterVertical);
++        hang.SetMinimumHeight(UI.Dp(context, 40));
++        _hangBat = hang;
++        _bat = new SwitchCompat(context) { Clickable = false, Focusable = false };
++        if (LauncherTheme.LaStardew)
++            KhungGo.DatOTich(_bat);
++        hang.AddView(_bat);
++        var nhan = Chu(context, 15, LauncherTheme.TextPrimaryHex);
++        nhan.Text = "Bật mod này";
++        nhan.SetPadding(UI.Dp(context, LauncherTheme.LaStardew ? 0 : 10), 0, 0, 0);
++        hang.AddView(nhan);
++        hang.Click += (s, e) =>
++        {
++            if (_mod is not null && !_dangDat)
++                doiBat(_mod);
++        };
++        _coMod.AddView(hang);
++
++        var nut = new ActionFlowRow(context);
++        foreach (var (ten, nguy, lam) in viec)
++        {
++            var n = Chu(context, 13, nguy ? LauncherTheme.StatusErrorTextHex : LauncherTheme.TextOnPrimaryHex);
++            n.Text = ten;
++            n.Gravity = GravityFlags.Center;
++            n.Clickable = n.Focusable = true;
++            n.SetPadding(UI.Dp(context, 12), UI.Dp(context, 8), UI.Dp(context, 12), UI.Dp(context, 8));
++            n.Background = UI.CreateRippleDrawable(context, nguy ? LauncherTheme.StatusErrorBackgroundHex : LauncherTheme.PrimaryHex, LauncherTheme.ChipRadiusDp);
++            n.Click += (s, e) =>
++            {
++                if (_mod is not null)
++                    lam(_mod);
++            };
++            nut.AddView(n, new MarginLayoutParams(ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent)
++            { RightMargin = UI.Dp(context, 6), TopMargin = UI.Dp(context, 6) });
++        }
++        _coMod.AddView(nut, new LayoutParams(ViewGroup.LayoutParams.MatchParent, ViewGroup.LayoutParams.WrapContent));
++    }
++
++    /// <summary>Cho xem một mod. choBat là false khi Cài đặt đang tắt toàn bộ mod.</summary>
++    public void Xem(ModInfo mod, bool choBat)
++    {
++        bool khac = _mod != mod;
++        _mod = mod;
++        _trong.Visibility = mod is null ? ViewStates.Visible : ViewStates.Gone;
++        _coMod.Visibility = mod is null ? ViewStates.Gone : ViewStates.Visible;
++        if (mod is null)
++            return;
++
++        ModViewHolder.HinhMod(_hinh, mod, true, 2f);
++        _ten.Text = mod.NameUIText;
++        _phu.Text = string.Join(" · ", Array.FindAll(new[] { mod.TacGia, mod.VersionUIText, mod.HasSize ? mod.SizeUIText : "", mod.DateUIText }, s => s.Length > 0));
++        _moTa.Text = mod.MoTa.Length > 0 ? mod.MoTa : "Tác giả không ghi mô tả.";
++        if (khac)
++            _cuon.ScrollTo(0, 0);
++        _dangDat = true;
++        _bat.Checked = mod.Enabled;
++        _dangDat = false;
++        _hangBat.Enabled = choBat;
++        _hangBat.Alpha = choBat ? 1f : .45f;
++    }
++
++    static TextView Chu(Context context, int co, string mau)
++    {
++        var t = new TextView(context);
++        t.SetTextSize(ComplexUnitType.Sp, co);
++        t.SetTextColor(LauncherTheme.Parse(mau));
++        t.SetTypeface(LauncherTheme.TitleTypeface, TypefaceStyle.Normal);
++        return t;
++    }
++}
+diff --git a/Launcher/UI/BienGo.cs b/Launcher/UI/BienGo.cs
+new file mode 100644
+index 0000000..5da708b
+--- /dev/null
++++ b/Launcher/UI/BienGo.cs
+@@ -0,0 +1,107 @@
++using Android.Content;
++using Android.Graphics;
++using Android.Graphics.Drawables;
++using Android.Views;
++using System;
++
++namespace Launcher.UI;
++
++/// <summary>
++/// Bản AowVN: tấm biển gỗ như nút CHƠI MỚI, TIẾP TỤC ở màn hình chính. Biển lấy từ ảnh của game, chữ in sẵn được xóa đi
++/// rồi viết chữ của trình quản lý vào, kèm một món đồ. Chạm vào thì biển sáng lên như trong game.
++/// </summary>
++internal sealed class BienGo : View
++{
++    public const int Rong = 74, Cao = 58;
++
++    readonly string _chu;
++    readonly int _mon;
++    readonly Paint _net = new() { FilterBitmap = false, AntiAlias = false };
++    readonly Paint _but = new() { AntiAlias = false, TextAlign = Paint.Align.Center };
++    Bitmap _thuong, _sang;
++
++    /// <param name="mon">Số thứ tự món đồ trong tấm springobjects.</param>
++    public BienGo(Context context, string chu, int mon, Action bam) : base(context)
++    {
++        _chu = chu;
++        _mon = mon;
++        ContentDescription = chu;
++        Clickable = Focusable = true;
++        _but.SetTypeface(LauncherTheme.TitleTypeface);
++        if (AnhGame.Co && AnhGame.Tam(AnhGame.TieuDe) is { } tam)
++        {
++            _thuong = XoaChu(tam, 187);
++            _sang = XoaChu(tam, 245);
++        }
++        Click += (s, e) => bam();
++    }
++
++    /// <summary>Số điểm màn hình cho một điểm ảnh của game; trang chủ đặt theo cỡ màn hình.</summary>
++    public int P { get; set; } = 4;
++
++    /// <summary>Kéo cột trống sát mép trái của mặt biển đè lên chữ in sẵn.</summary>
++    static Bitmap XoaChu(Bitmap tam, int y)
++    {
++        var bien = Bitmap.CreateBitmap(Rong, Cao, Bitmap.Config.Argb8888!)!;
++        var ve = new Canvas(bien);
++        ve.DrawBitmap(tam, new Rect(0, y, Rong, y + Cao), new Rect(0, 0, Rong, Cao), null);
++        ve.DrawBitmap(tam, new Rect(9, y + 7, 10, y + 51), new Rect(10, 7, 63, 51), null);
++        return bien;
++    }
++
++    public override bool OnTouchEvent(MotionEvent e)
++    {
++        bool kq = base.OnTouchEvent(e);
++        Invalidate();
++        return kq;
++    }
++
++    protected override void OnMeasure(int widthMeasureSpec, int heightMeasureSpec) => SetMeasuredDimension(Rong * P, Cao * P);
++
++    protected override void OnDraw(Canvas canvas)
++    {
++        if (_thuong is not null)
++            canvas.DrawBitmap(Pressed || IsFocused ? _sang : _thuong, null, new Rect(0, 0, Rong * P, Cao * P), _net);
++        else
++        {
++            var nen = LauncherTheme.CreateSurfaceDrawable(Context, Pressed ? LauncherTheme.SelectedCardBackgroundHex : LauncherTheme.CardBackgroundHex, LauncherTheme.CardRadiusDp);
++            nen.SetBounds(P, P, (Rong - 1) * P, (Cao - 1) * P);
++            nen.Draw(canvas);
++        }
++
++        // cỡ chữ to nhất mà vẫn lọt mặt biển
++        string[] dong = _chu.Split('\n');
++        float co = 19f * P;
++        _but.TextSize = co;
++        float dai = 0;
++        foreach (string d in dong)
++            dai = Math.Max(dai, _but.MeasureText(d));
++        co = Math.Min(co, co * 52 * P / Math.Max(1, dai));
++        if (dong.Length > 1)
++            co = Math.Min(co, 13f * P);
++        _but.TextSize = co;
++
++        Drawable mon = AnhGame.Co ? AnhGame.Mon(Context, _mon, P / Context.Resources!.DisplayMetrics!.Density) : null;
++        float khoi = dong.Length * co * .82f, caoMon = mon is null ? 0 : 17 * P;
++        float y = (Cao * P - khoi - caoMon) / 2 + co * .7f;
++        string dam = LauncherTheme.LaStardew ? "#96473A" : LauncherTheme.TextSecondaryHex, nhat = LauncherTheme.LaStardew ? "#CE5252" : LauncherTheme.TextPrimaryHex;
++        foreach (string d in dong)
++        {
++            if (LauncherTheme.LaStardew)
++            {
++                _but.Color = LauncherTheme.Parse(dam);
++                canvas.DrawText(d, Rong * P / 2f + P * .3f, y + P, _but);
++            }
++            // nét phông chỉ dày một điểm, tô thêm một lượt lệch ngang cho đậm như chữ trên biển của game
++            _but.Color = LauncherTheme.Parse(nhat);
++            canvas.DrawText(d, Rong * P / 2f - P * .3f, y, _but);
++            canvas.DrawText(d, Rong * P / 2f + P * .3f, y, _but);
++            y += co * .82f;
++        }
++        if (mon is null)
++            return;
++        int t = (int)(y - co * .82f + 2 * P), l = (Rong - 16) * P / 2;
++        mon.SetBounds(l, t, l + 16 * P, t + 16 * P);
++        mon.Draw(canvas);
 +    }
 +}
 diff --git a/Launcher/UI/BusyDialog.cs b/Launcher/UI/BusyDialog.cs
@@ -786,12 +1341,91 @@ index ac82e78..d16803e 100644
      }
  
      /// <summary>สถานะล้มเหลว: ค้างไว้จนกว่าผู้ใช้จะแตะจอ</summary>
+diff --git a/Launcher/UI/CanhNen.cs b/Launcher/UI/CanhNen.cs
+new file mode 100644
+index 0000000..76e8e9e
+--- /dev/null
++++ b/Launcher/UI/CanhNen.cs
+@@ -0,0 +1,73 @@
++using Android.Content;
++using Android.Graphics;
++using Android.OS;
++using Android.Views;
++
++namespace Launcher.UI;
++
++/// <summary>Bản AowVN: cảnh nền của màn hình chính trong game (trời, mây, đồi, bụi cây hai góc), nằm sau mọi trang.</summary>
++internal sealed class CanhNen : View
++{
++    readonly Paint _son = new() { FilterBitmap = false, AntiAlias = false };
++    readonly Paint _bong = new() { Color = Color.Argb(28, 16, 38, 74) };
++    bool _troi;
++
++    public CanhNen(Context context) : base(context) { }
++
++    /// <summary>Cho mây trôi. Chỉ bật ở Trang chủ cho đỡ tốn pin.</summary>
++    public bool Troi
++    {
++        set
++        {
++            _troi = value;
++            Invalidate();
++        }
++    }
++
++    protected override void OnDraw(Canvas canvas)
++    {
++        if (!LauncherTheme.LaStardew)
++        {
++            canvas.DrawColor(LauncherTheme.Parse(LauncherTheme.HeaderBackgroundHex));
++            return;
++        }
++
++        int w = Width, h = Height;
++        if (AnhGame.Co && AnhGame.Tam(AnhGame.DiDong) is { } diDong)
++            canvas.DrawBitmap(diDong, new Rect(236, 70, 240, 264), new Rect(0, 0, w, h), _son); // dải màu trời của game
++        else
++            canvas.DrawColor(Color.ParseColor("#5AA9E6"));
++        if (!AnhGame.Co || AnhGame.Tam(AnhGame.May) is not { } may)
++            return;
++
++        // cỡ theo cạnh ngắn, để màn dọc và màn ngang nhìn cùng một khung cảnh
++        int p = System.Math.Max(1, (int)System.Math.Round(System.Math.Min(w, h) / 230.0));
++        var cursors = AnhGame.Tam(AnhGame.Cursors);
++        Ve(canvas, may, 0, 0, 512, 337, -120 * p, h - 330 * p, p);
++        Ve(canvas, may, 0, 0, 512, 337, 330 * p, h - 290 * p, p);
++        for (int x = -30 * p; x < w; x += 639 * p)
++            Ve(canvas, cursors, 0, 886, 639, 148, x, h - 158 * p, p);
++
++        // mây nhỏ trôi rất chậm: 6 điểm ảnh của game mỗi giây
++        int vong = System.Math.Max(w, 400 * p) + 160 * p, lech = (int)(SystemClock.UptimeMillis() * 6 / 1000 * p % vong);
++        Ve(canvas, may, 0, 471, 149, 66, (lech + 40 * p) % vong - 150 * p, h / 10, p);
++        Ve(canvas, may, 152, 447, 123, 55, (lech + 250 * p) % vong - 150 * p, h / 3, p);
++        Ve(canvas, may, 410, 467, 63, 37, (lech + 330 * p) % vong - 150 * p, h / 5, p);
++
++        for (int x = 0; x < w; x += 639 * p)
++            Ve(canvas, cursors, 0, 737, 639, 148, x, h - 128 * p, p);
++        Ve(canvas, may, 0, 554, 165, 142, -40 * p, h - 112 * p, p);
++        Ve(canvas, may, 390, 543, 122, 153, w - 84 * p, h - 112 * p, p);
++
++        // tối nhẹ sau thanh trạng thái, để đồng hồ và pin màu trắng không chìm vào mây
++        int bong = UI.Dp(Context, 32);
++        for (int i = 0; i < 4; i++)
++            canvas.DrawRect(0, 0, w, bong * (4 - i) / 4, _bong);
++
++        if (_troi && IsShown)
++            PostInvalidateDelayed(120);
++    }
++
++    void Ve(Canvas canvas, Bitmap tam, int x, int y, int rong, int cao, int toiX, int toiY, int p) =>
++        canvas.DrawBitmap(tam, new Rect(x, y, x + rong, y + cao), new Rect(toiX, toiY, toiX + rong * p, toiY + cao * p), _son);
++}
 diff --git a/Launcher/UI/CoMan.cs b/Launcher/UI/CoMan.cs
 new file mode 100644
-index 0000000..c967680
+index 0000000..be68af3
 --- /dev/null
 +++ b/Launcher/UI/CoMan.cs
-@@ -0,0 +1,135 @@
+@@ -0,0 +1,146 @@
 +using Android.App;
 +using Android.Content;
 +using Android.Content.Res;
@@ -814,6 +1448,12 @@ index 0000000..c967680
 +internal static class CoMan
 +{
 +    public const int RongThanhDp = 88;
++
++    /// <summary>Bề dày khung gỗ của cửa sổ menu.</summary>
++    public const int KhungDp = 16;
++
++    /// <summary>Cạnh của một thẻ menu.</summary>
++    public const int TheDp = 48;
 +    const int CotNhoNhatDp = 300;
 +
 +    static int _rong = 360, _cao = 640;
@@ -834,8 +1474,13 @@ index 0000000..c967680
 +
 +    public static int CaoDp => _cao;
 +
++    /// <summary>Khoảng cảnh nền chừa ra quanh cửa sổ menu.</summary>
++    public static int LeCuaSoDp => Math.Min(_rong, _cao) >= 600 ? 28 : 5;
++
 +    /// <summary>Bề ngang còn lại cho trang.</summary>
-+    public static int RongTrangDp => ThanhBen ? _rong - RongThanhDp : _rong;
++    public static int RongTrangDp => LauncherTheme.LaStardew
++        ? _rong - 2 * (LeCuaSoDp + KhungDp) - (ThanhBen ? TheDp - 6 : 0)
++        : ThanhBen ? _rong - RongThanhDp : _rong;
 +
 +    public static int SoCot => Math.Clamp(RongTrangDp / CotNhoNhatDp, 1, 3);
 +
@@ -1206,10 +1851,10 @@ index b2a04fa..c249bde 100644
              .SetPositiveButton("Add", (s, e) =>
 diff --git a/Launcher/UI/KhungGo.cs b/Launcher/UI/KhungGo.cs
 new file mode 100644
-index 0000000..349acaa
+index 0000000..2350862
 --- /dev/null
 +++ b/Launcher/UI/KhungGo.cs
-@@ -0,0 +1,110 @@
+@@ -0,0 +1,153 @@
 +using Android.Content;
 +using Android.Graphics;
 +using Android.Graphics.Drawables;
@@ -1218,36 +1863,77 @@ index 0000000..349acaa
 +namespace Launcher.UI;
 +
 +/// <summary>
-+/// Bản AowVN: khung gỗ, nền giấy và nút cam như menu trong game, vẽ hoàn toàn bằng mã (không kèm ảnh game).
-+/// Mỗi khung là các hình chữ nhật lồng nhau; lớp ngoài cùng khuyết bốn góc như khung pixel của game.
-+/// Màu lấy từ khung menu của game lúc chạy.
++/// Bản AowVN: khung gỗ, nền giấy và nút cam của menu trong game. Có <see cref="AnhGame"/> thì dùng đúng ảnh của game;
++/// không có thì vẽ bằng mã: các hình chữ nhật lồng nhau, lớp ngoài cùng khuyết bốn góc, màu lấy từ khung menu của game.
 +/// </summary>
 +internal static class KhungGo
 +{
 +    public const string Vien = "#44121C", Nau = "#853605", Go = "#B14E05", Cam = "#DC7B05", Sang = "#FFE5BA", Giay = "#FFD284";
 +
-+    /// <summary>Khung dày của bảng menu.</summary>
-+    public static Drawable Bang(Context c, string nen) => Khung(c, 1.6f, Vien, Nau, Cam, Nau, Sang, nen);
++    static KhungGame Anh(Context c, string tam, int x, int y, int co, int goc, string mau = null) =>
++        new(AnhGame.Tam(tam), x, y, co, co, goc, AnhGame.P(c), mau);
 +
-+    /// <summary>Hàng trong danh sách, như hàng bán ở cửa hàng.</summary>
-+    public static Drawable Hang(Context c, string nen) => Khung(c, 1.6f, Vien, Nau, Sang, nen);
-+
-+    /// <summary>Nút bấm.</summary>
-+    public static Drawable Nut(Context c, string nen, string sang) => Khung(c, 1.6f, Vien, Nau, sang, nen);
-+
-+    /// <summary>Ô nhập, nhãn nhỏ.</summary>
-+    public static Drawable O(Context c, string nen, string vien = Nau) => Khung(c, 1.4f, vien, nen);
-+
-+    /// <summary>Tấm gỗ ở đầu trang: gờ sáng phía trên, viền tối phía dưới.</summary>
-+    public static Drawable TamGo(Context c)
++    /// <summary>Cửa sổ menu lớn, bốn góc có mấu gỗ như túi đồ.</summary>
++    public static Drawable CuaSo(Context c)
 +    {
-+        int p = UI.Dp(c, 2);
-+        var lop = new LayerDrawable(new Drawable[] { Mau(Vien), Mau(Nau), Mau(Cam), Mau(Go) });
-+        lop.SetLayerInset(1, 0, 0, 0, p);
-+        lop.SetLayerInset(2, 0, 0, 0, p * 2);
-+        lop.SetLayerInset(3, 0, p, 0, p * 3);
++        if (!AnhGame.Co)
++            return Khung(c, 2.5f, Vien, Nau, Cam, Nau, Sang, Giay);
++
++        // game xếp khung này từ tám ô 16 điểm quanh lề tấm MenuTiles; ghép lại, bỏ 4 điểm trống ở mép ngoài
++        var tam = AnhGame.Tam(AnhGame.Menu);
++        var khung = Bitmap.CreateBitmap(40, 40, Bitmap.Config.Argb8888!)!;
++        var ve = new Canvas(khung);
++        int[] tu = [0, 32, 48];
++        for (int i = 0; i < 9; i++)
++        {
++            if (i == 4)
++                continue;
++            int x = i % 3 * 16 - 4, y = i / 3 * 16 - 4, sx = tu[i % 3], sy = tu[i / 3];
++            ve.DrawBitmap(tam, new Rect(sx, sy, sx + 16, sy + 16), new Rect(x, y, x + 16, y + 16), null);
++        }
++        int p = AnhGame.P(c);
++        var lop = new LayerDrawable(new Drawable[] { new KhungGame(tam, 16, 32, 16, 16, 0, p), new KhungGame(khung, 0, 0, 40, 40, 12, p) });
++        lop.SetLayerInset(0, 2 * p, 2 * p, 2 * p, 2 * p);
 +        return lop;
 +    }
++
++    /// <summary>Ô đồ trong túi. Ô đang chọn có viền đỏ như thanh công cụ của game.</summary>
++    public static Drawable ODo(Context c, bool chon)
++    {
++        if (!AnhGame.Co)
++            return Khung(c, 1.6f, chon ? "#C21A1A" : "#D08A45", "#F5BE72");
++        var o = Anh(c, AnhGame.Menu, 32, 32, 16, 2);
++        return chon ? new LayerDrawable(new Drawable[] { o, Anh(c, AnhGame.Menu, 0, 224, 16, 2) }) : o;
++    }
++
++    /// <summary>Tờ giấy của lá thư.</summary>
++    public static Drawable ToGiay(Context c) => AnhGame.Co && AnhGame.Tam(AnhGame.Thu) is { } thu
++        ? new KhungGame(thu, 0, 0, 320, 180, 20, AnhGame.P(c))
++        : Khung(c, 1.6f, Nau, Sang);
++
++    /// <summary>Cuộn giấy ghi tên trang. Cao đúng 18 điểm ảnh của game thì mới sắc nét.</summary>
++    public static Drawable CuonGiay(Context c) => AnhGame.Co
++        ? new KhungGame(AnhGame.Tam(AnhGame.Cursors), 325, 318, 25, 18, 12, AnhGame.P(c), baManh: true)
++        : Khung(c, 1.6f, Nau, Sang);
++
++    /// <summary>Trang nằm trong cửa sổ gỗ thì để trong suốt cho lộ nền giấy của cửa sổ.</summary>
++    public static void NenTrang(Android.Views.View v)
++    {
++        if (!LauncherTheme.LaStardew)
++            v.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
++    }
++
++    /// <summary>Khung dày của bảng menu.</summary>
++    public static Drawable Bang(Context c, string nen) => AnhGame.Co ? Anh(c, AnhGame.Menu, 0, 64, 15, 5) : Khung(c, 1.6f, Vien, Nau, Cam, Nau, Sang, nen);
++
++    /// <summary>Hàng trong danh sách, như hàng bán ở cửa hàng.</summary>
++    public static Drawable Hang(Context c, string nen) => AnhGame.Co ? Anh(c, AnhGame.Cursors, 384, 396, 15, 5, nen == Giay ? null : "#FFD489") : Khung(c, 1.6f, Vien, Nau, Sang, nen);
++
++    /// <summary>Nút bấm.</summary>
++    public static Drawable Nut(Context c, string nen, string sang) => AnhGame.Co ? Anh(c, AnhGame.Cursors, 432, 439, 9, 3) : Khung(c, 1.6f, Vien, Nau, sang, nen);
++
++    /// <summary>Ô nhập, nhãn nhỏ.</summary>
++    public static Drawable O(Context c, string nen, string vien = Nau) => AnhGame.Co ? Anh(c, AnhGame.Cursors, 403, 373, 9, 3, nen) : Khung(c, 1.4f, vien, nen);
 +
 +    /// <summary>Thẻ CardView không cho đổi màu nền qua Background, nên giao diện này thay hẳn nền của thẻ.</summary>
 +    public static void DatNenThe(CardView the, string nenHex, bool hang = false)
@@ -1277,6 +1963,8 @@ index 0000000..349acaa
 +
 +    static Drawable OTich(Context c, bool bat)
 +    {
++        if (AnhGame.Co)
++            return AnhGame.Hinh(c, AnhGame.Cursors, bat ? 236 : 227, 425, 9, 9, 3);
 +        const int o = 9; // ô tích 9 x 9 điểm như trong game, dấu X nằm trong viền
 +        int p = UI.Dp(c, 3);
 +        var ve = new System.Collections.Generic.List<(string Mau, int X, int Y, int W, int H)>
@@ -1321,7 +2009,7 @@ index 0000000..349acaa
 +    static ColorDrawable Mau(string hex) => new(Color.ParseColor(hex));
 +}
 diff --git a/Launcher/UI/LauncherActivity.cs b/Launcher/UI/LauncherActivity.cs
-index c6ff2a7..f944a5a 100644
+index c6ff2a7..b91d7ca 100644
 --- a/Launcher/UI/LauncherActivity.cs
 +++ b/Launcher/UI/LauncherActivity.cs
 @@ -1,4 +1,4 @@
@@ -1418,7 +2106,19 @@ index c6ff2a7..f944a5a 100644
      protected override void OnDestroy()
      {
          InstallDebug.Log("app: onDestroy");
-@@ -160,16 +203,15 @@ public class LauncherActivity : AppCompatActivity
+@@ -132,8 +175,9 @@ public class LauncherActivity : AppCompatActivity
+     private void SetDarkMode()
+     {
+         AppCompatDelegate.DefaultNightMode = AppCompatDelegate.ModeNightYes;
+-        Window?.SetStatusBarColor(LauncherTheme.Parse(LauncherTheme.HeaderBackgroundHex));
+-        Window?.SetNavigationBarColor(LauncherTheme.Parse(LauncherTheme.NavBarBackgroundHex));
++        // bản AowVN: cảnh nền của game tràn ra sau hai thanh hệ thống
++        Window?.SetStatusBarColor(LauncherTheme.LaStardew ? Color.Transparent : LauncherTheme.Parse(LauncherTheme.HeaderBackgroundHex));
++        Window?.SetNavigationBarColor(LauncherTheme.LaStardew ? Color.Transparent : LauncherTheme.Parse(LauncherTheme.NavBarBackgroundHex));
+ 
+         // ไอคอน status/nav bar ต้องตรงกับความสว่างของพื้นหลัง
+         if (Window?.DecorView is null)
+@@ -160,16 +204,15 @@ public class LauncherActivity : AppCompatActivity
      protected override void OnNewIntent(Intent? intent)
      {
          base.OnNewIntent(intent);
@@ -1439,7 +2139,18 @@ index c6ff2a7..f944a5a 100644
  
      private static bool AssetGameVerify()
      {
-@@ -213,25 +255,25 @@ public class LauncherActivity : AppCompatActivity
+@@ -206,55 +249,84 @@ public class LauncherActivity : AppCompatActivity
+     public string CurrentPageName { get; private set; } = "home";
+ 
+     private FrameLayout _container = null!;
+-    private View _homePage;
++    private HomePage _homePage;
++    private CanhNen _canh = null!;
++    private ImageView _nutX = null!;
++    private readonly List<(int Id, TheMenu The)> _the = new(); // thẻ của giao diện Stardew, thay cho _navItems
+     private ModManagerPage _modPage;
+     private SaveManagerPage _savePage;
+     private LogPage _logPage;
      private SettingsPage _settingsPage;
      private ModJsonEditorPage _jsonEditorPage;
      private LinearLayout _nav = null!;
@@ -1459,21 +2170,39 @@ index c6ff2a7..f944a5a 100644
 -        _container.LayoutParameters = new LinearLayout.LayoutParams(
 -            ViewGroup.LayoutParams.MatchParent, 0, 1f);
 +        _container = new FrameLayout(this) { Id = View.GenerateViewId() };
-+        _container.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
++        if (!LauncherTheme.LaStardew)
++            _container.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
  
          // สร้างหน้าตอนเปิดแท็บครั้งแรก (ดู EnsurePage) — startup จึงสร้างแค่หน้าที่แสดงอยู่
  
          // Bottom navigation ทำเองแบบ compact (M3 BottomNavigationView ล็อก minHeight 80dp
          // และเหลือแถบว่างใต้ label ที่ปรับไม่ได้)
 -        _nav = new LinearLayout(this) { Orientation = Orientation.Horizontal };
-+        _nav = new LinearLayout(this);
-         _nav.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.NavBarBackgroundHex));
+-        _nav.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.NavBarBackgroundHex));
 -        _nav.SetPadding(0, UI.Dp(this, 4), 0, UI.Dp(this, 4));
-         AddNavItem(HomeId, Resource.Drawable.ic_nav_home, "Home");
-         AddNavItem(ModManagerId, Resource.Drawable.ic_nav_mods, "Mods");
-         AddNavItem(LogPageId, Resource.Drawable.ic_nav_log, "Log");
-@@ -239,15 +281,14 @@ public class LauncherActivity : AppCompatActivity
-         AddNavItem(SettingsPageId, Resource.Drawable.ic_nav_settings, "Settings");
+-        AddNavItem(HomeId, Resource.Drawable.ic_nav_home, "Home");
+-        AddNavItem(ModManagerId, Resource.Drawable.ic_nav_mods, "Mods");
+-        AddNavItem(LogPageId, Resource.Drawable.ic_nav_log, "Log");
+-        AddNavItem(SaveManagerId, Resource.Drawable.ic_nav_save, "Saves");
+-        AddNavItem(SettingsPageId, Resource.Drawable.ic_nav_settings, "Settings");
++        _nav = new LinearLayout(this);
++        if (LauncherTheme.LaStardew)
++        {
++            // như trong game: thẻ trên cửa sổ, nút X đưa về màn hình chính
++            ThemThe(ModManagerId, "Mods", Resource.Drawable.ic_nav_mods, AnhGame.Mon(this, 166, 2f));
++            ThemThe(SaveManagerId, "Saves", Resource.Drawable.ic_nav_save, AnhGame.Mon(this, 434, 2f));
++            ThemThe(LogPageId, "Log", Resource.Drawable.ic_nav_log, AnhGame.Mon(this, 102, 2f));
++            ThemThe(SettingsPageId, "Settings", Resource.Drawable.ic_nav_settings, AnhGame.Mon(this, 112, 2f));
++        }
++        else
++        {
++            _nav.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.NavBarBackgroundHex));
++            AddNavItem(HomeId, Resource.Drawable.ic_nav_home, "Home");
++            AddNavItem(ModManagerId, Resource.Drawable.ic_nav_mods, "Mods");
++            AddNavItem(LogPageId, Resource.Drawable.ic_nav_log, "Log");
++            AddNavItem(SaveManagerId, Resource.Drawable.ic_nav_save, "Saves");
++            AddNavItem(SettingsPageId, Resource.Drawable.ic_nav_settings, "Settings");
++        }
  
          // เส้นคั่นบาง ๆ ระหว่าง content กับ bottom nav
 -        var navDivider = new View(this);
@@ -1494,15 +2223,29 @@ index c6ff2a7..f944a5a 100644
          root.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.HeaderBackgroundHex));
          root.LayoutParameters = new ViewGroup.LayoutParams(
              ViewGroup.LayoutParams.MatchParent,
-@@ -255,6 +296,7 @@ public class LauncherActivity : AppCompatActivity
+             ViewGroup.LayoutParams.MatchParent);
  
++        _canh = new CanhNen(this);
++        root.AddView(_canh, new RelativeLayout.LayoutParams(ViewGroup.LayoutParams.MatchParent, ViewGroup.LayoutParams.MatchParent));
          root.AddView(_container);
          root.AddView(_navContainer);
++        _nutX = new ImageView(this) { ContentDescription = "Trang chủ", Clickable = true, Focusable = true, Visibility = ViewStates.Gone };
++        _nutX.SetScaleType(ImageView.ScaleType.Center);
++        if (AnhGame.Co)
++            _nutX.SetImageDrawable(AnhGame.Hinh(this, AnhGame.Cursors, 337, 494, 12, 12, 3));
++        else
++        {
++            _nutX.SetImageResource(Resource.Drawable.ic_close);
++            _nutX.Background = KhungGo.Hang(this, KhungGo.Giay);
++            _nutX.SetColorFilter(LauncherTheme.Parse(LauncherTheme.StatusErrorTextHex));
++        }
++        _nutX.Click += (s, e) => SelectNavItem(HomeId);
++        root.AddView(_nutX);
 +        XepThanh();
          SetContentView(root);
  
          // Android 15 บังคับ edge-to-edge: แอปวาดทับ status/nav bar จึงต้องกิน inset เอง
-@@ -262,8 +304,7 @@ public class LauncherActivity : AppCompatActivity
+@@ -262,8 +334,7 @@ public class LauncherActivity : AppCompatActivity
          if (Window is not null)
          {
              WindowCompat.SetDecorFitsSystemWindows(Window, false);
@@ -1512,7 +2255,7 @@ index c6ff2a7..f944a5a 100644
          }
  
          // run first page
-@@ -328,7 +369,6 @@ public class LauncherActivity : AppCompatActivity
+@@ -328,7 +399,6 @@ public class LauncherActivity : AppCompatActivity
              {
                  Visibility = ViewStates.Gone
              };
@@ -1520,7 +2263,7 @@ index c6ff2a7..f944a5a 100644
              _container.AddView(_jsonEditorPage);
          }
          return _jsonEditorPage;
-@@ -354,30 +394,60 @@ public class LauncherActivity : AppCompatActivity
+@@ -354,30 +424,128 @@ public class LauncherActivity : AppCompatActivity
              _logPage.SetModNames(_modPage.GetModNames());
      }
  
@@ -1529,6 +2272,19 @@ index c6ff2a7..f944a5a 100644
 +    {
 +        const int Het = ViewGroup.LayoutParams.MatchParent, Vua = ViewGroup.LayoutParams.WrapContent;
 +        bool ben = CoMan.ThanhBen;
++        if (LauncherTheme.LaStardew)
++        {
++            _nav.Orientation = ben ? Orientation.Vertical : Orientation.Horizontal;
++            _nav.LayoutParameters = new FrameLayout.LayoutParams(Vua, Vua);
++            _navDivider.Visibility = ViewStates.Gone;
++            _navContainer.SetClipChildren(false);
++            _nav.SetClipChildren(false);
++            foreach (var (_, the) in _the)
++                the.Ben = ben;
++            ChuaLe();
++            return;
++        }
++
 +        int net = UI.Dp(this, 1);
 +
 +        // rộng theo nội dung, vì khi nằm ngang cột này còn gánh thêm phần khuyết của màn hình
@@ -1560,11 +2316,66 @@ index c6ff2a7..f944a5a 100644
 +    /// <summary>Chừa thanh hệ thống và phần khuyết của màn hình ở cả bốn phía.</summary>
 +    void ChuaLe()
 +    {
++        if (LauncherTheme.LaStardew)
++        {
++            XepCuaSo();
++            return;
++        }
 +        bool ben = CoMan.ThanhBen, coThanh = _navContainer.Visibility == ViewStates.Visible;
 +        int p = UI.Dp(this, 4);
 +        _root.SetPadding(0, _le.Top, 0, 0);
 +        _nav.SetPadding(_le.Left, p, ben ? 0 : _le.Right, p + _le.Bottom);
 +        _container.SetPadding(ben && coThanh ? 0 : _le.Left, 0, _le.Right, !ben && coThanh ? 0 : _le.Bottom);
++    }
++
++    /// <summary>
++    /// Bản AowVN: Trang chủ phủ hết màn hình; trang khác nằm trong cửa sổ gỗ giữa cảnh nền, thẻ nhô ra ở mép trên (màn dọc)
++    /// hoặc mép trái (màn ngang, máy tính bảng), nút X ở góc trên bên phải.
++    /// </summary>
++    void XepCuaSo()
++    {
++        const int Het = ViewGroup.LayoutParams.MatchParent, Vua = ViewGroup.LayoutParams.WrapContent;
++        bool ben = CoMan.ThanhBen, nha = _selectedNavId == HomeId, coThe = !nha && _navContainer.Visibility == ViewStates.Visible;
++        int canh = _the[0].The.Canh, de = canh / 8; // cửa sổ đè lên đáy thẻ hai điểm ảnh của game
++        int le = UI.Dp(this, CoMan.LeCuaSoDp), khung = AnhGame.P(this) * 8;
++
++        var o = new RelativeLayout.LayoutParams(Het, Het);
++        if (nha)
++        {
++            _container.Background = null;
++            _container.SetPadding(_le.Left, _le.Top, _le.Right, _le.Bottom);
++        }
++        else
++        {
++            o.SetMargins(
++                _le.Left + le + (coThe && ben ? canh - de : 0), _le.Top + le + (coThe && !ben ? canh - de : 0),
++                _le.Right + le, _le.Bottom + le);
++            _container.Background ??= KhungGo.CuaSo(this);
++            _container.SetPadding(khung, khung, khung, khung);
++        }
++        _container.LayoutParameters = o;
++
++        _navContainer.Alpha = nha ? 0 : 1;
++        var the = new RelativeLayout.LayoutParams(Vua, Vua);
++        the.SetMargins(_le.Left + le + (ben ? 0 : khung), _le.Top + le + (ben ? khung : 0), 0, 0);
++        _navContainer.LayoutParameters = the;
++        _nav.Visibility = nha ? ViewStates.Gone : ViewStates.Visible;
++
++        int nut = UI.Dp(this, 44), nho = UI.Dp(this, CoMan.LeCuaSoDp > 10 ? 14 : 4);
++        var x = new RelativeLayout.LayoutParams(nut, nut);
++        x.AddRule(LayoutRules.AlignParentRight);
++        x.SetMargins(0, Math.Max(_le.Top, o.TopMargin - UI.Dp(this, 16)), Math.Max(0, o.RightMargin - nho), 0);
++        _nutX.LayoutParameters = x;
++        _nutX.Visibility = coThe ? ViewStates.Visible : ViewStates.Gone;
++        _canh.Troi = nha;
++    }
++
++    void ThemThe(int id, string ten, int iconRes, Android.Graphics.Drawables.Drawable hinh)
++    {
++        var the = new TheMenu(this, ten, hinh, iconRes);
++        the.Click += (s, e) => SelectNavItem(id);
++        _nav.AddView(the);
++        _the.Add((id, the));
 +    }
 +
      /// <summary>กัน bottom nav จมใต้ system nav bar และดัน content พ้น status bar</summary>
@@ -1597,7 +2408,7 @@ index c6ff2a7..f944a5a 100644
              return insets;
          }
      }
-@@ -392,8 +462,6 @@ public class LauncherActivity : AppCompatActivity
+@@ -392,8 +560,6 @@ public class LauncherActivity : AppCompatActivity
          };
          item.SetGravity(GravityFlags.Center);
          item.SetPadding(0, UI.Dp(this, 4), 0, UI.Dp(this, 4));
@@ -1606,7 +2417,16 @@ index c6ff2a7..f944a5a 100644
          item.Background = UI.CreateRippleDrawable(this, null, LauncherTheme.ChipRadiusDp);
  
          var icon = new ImageView(this);
-@@ -436,6 +504,7 @@ public class LauncherActivity : AppCompatActivity
+@@ -427,6 +593,8 @@ public class LauncherActivity : AppCompatActivity
+             icon.SetColorFilter(color);
+             label.SetTextColor(color);
+         }
++        foreach (var (itemId, the) in _the)
++            the.Chon = itemId == id;
+ 
+         ShowPage(id);
+     }
+@@ -436,6 +604,7 @@ public class LauncherActivity : AppCompatActivity
          if (_jsonEditorPage is not null)
              _jsonEditorPage.Visibility = ViewStates.Gone;
          _navContainer.Visibility = ViewStates.Visible;
@@ -1614,7 +2434,7 @@ index c6ff2a7..f944a5a 100644
  
          EnsurePage(itemId);
          SetPageVisibility(_homePage, itemId == HomeId);
-@@ -523,6 +592,7 @@ public class LauncherActivity : AppCompatActivity
+@@ -523,6 +692,7 @@ public class LauncherActivity : AppCompatActivity
              _modPage.Visibility = ViewStates.Gone;
          jsonEditor.Visibility = ViewStates.Visible;
          _navContainer.Visibility = ViewStates.Gone;
@@ -1622,7 +2442,21 @@ index c6ff2a7..f944a5a 100644
          CurrentPageName = "mod-config";
      }
  
-@@ -586,7 +656,12 @@ public class LauncherActivity : AppCompatActivity
+@@ -538,6 +708,13 @@ public class LauncherActivity : AppCompatActivity
+             return;
+         }
+ 
++        // bản AowVN: đang ở menu thì nút Quay lại đưa về màn hình chính, như trong game
++        if (_selectedNavId != HomeId)
++        {
++            SelectNavItem(HomeId);
++            return;
++        }
++
+         base.OnBackPressed();
+     }
+ 
+@@ -586,7 +763,12 @@ public class LauncherActivity : AppCompatActivity
                  return;
              }
  
@@ -1636,8 +2470,17 @@ index c6ff2a7..f944a5a 100644
              if (SMAPIInstaller.IsInstalled is false)
              {
                  TaskTool.Fail("SMAPI is not installed. Install SMAPI from the SMAPI card first.");
+@@ -620,6 +802,7 @@ public class LauncherActivity : AppCompatActivity
+         intent.AddFlags(ActivityFlags.NewTask);
+         launcherActivity.StartActivity(intent);
+         launcherActivity.Finish();
++        AnhGame.Nha();
+     }
+ 
+ }
+\ No newline at end of file
 diff --git a/Launcher/UI/LauncherTheme.cs b/Launcher/UI/LauncherTheme.cs
-index fe44e20..d4845b0 100644
+index fe44e20..e89eeb3 100644
 --- a/Launcher/UI/LauncherTheme.cs
 +++ b/Launcher/UI/LauncherTheme.cs
 @@ -10,14 +10,17 @@ namespace Launcher.UI;
@@ -1695,8 +2538,8 @@ index fe44e20..d4845b0 100644
 +        CurrentName = StardewName;
 +        BackgroundHex = "#FFE5BA";
 +        HeaderBackgroundHex = "#B14E05";
-+        HeaderTextHex = "#FFF0D0";
-+        HeaderPillHex = "#853605";
++        HeaderTextHex = "#44121C";
++        HeaderPillHex = "#F99406";
 +        CardBackgroundHex = "#FFD284";
 +        CardTitleHex = "#44121C";
 +        SurfaceVariantHex = "#FFDFA6";
@@ -1758,6 +2601,91 @@ index fe44e20..d4845b0 100644
          return drawable;
      }
  }
+diff --git a/Launcher/UI/ModAdapter.cs b/Launcher/UI/ModAdapter.cs
+index 8779472..606f3b9 100644
+--- a/Launcher/UI/ModAdapter.cs
++++ b/Launcher/UI/ModAdapter.cs
+@@ -1,4 +1,4 @@
+-﻿using Android.Content;
++using Android.Content;
+ using Android.Views;
+ using AndroidX.RecyclerView.Widget;
+ using System;
+@@ -10,11 +10,10 @@ internal class ModAdapter : RecyclerView.Adapter
+ {
+     private readonly Context _context;
+     private readonly List<ModInfo> _mods;
+-    private readonly Action<ModInfo, View> _onClicked;
++    private readonly Action<ModInfo> _onClicked;
+     private readonly Action<ModInfo> _onToggled;
+ 
+-    public ModAdapter(Context context, List<ModInfo> mods, Action<ModInfo, View> onClicked,
+-                      Action<ModInfo> onToggled)
++    public ModAdapter(Context context, List<ModInfo> mods, Action<ModInfo> onClicked, Action<ModInfo> onToggled)
+     {
+         _context = context;
+         _mods = mods;
+@@ -22,7 +21,15 @@ internal class ModAdapter : RecyclerView.Adapter
+         _onToggled = onToggled;
+     }
+ 
+-    public override int ItemCount => _mods.Count;
++    /// <summary>Số ô của cả túi, ô thừa để trống như túi đồ trong game.</summary>
++    public int SoO { get; set; }
++
++    /// <summary>Chiều cao một ô, chia đều cho kín túi.</summary>
++    public int CaoO { get; set; } = ViewGroup.LayoutParams.WrapContent;
++
++    public ModInfo Chon { get; set; }
++
++    public override int ItemCount => Math.Max(SoO, _mods.Count);
+ 
+     /// <summary>NoMods เปิดอยู่ = สวิตช์เปิด/ปิด mod ในรายการถูกปิดใช้งาน</summary>
+     public bool TogglesEnabled { get; set; } = true;
+@@ -30,6 +37,14 @@ internal class ModAdapter : RecyclerView.Adapter
+     public override RecyclerView.ViewHolder OnCreateViewHolder(ViewGroup parent, int viewType) =>
+         ModViewHolder.Create(_context, _onClicked, _onToggled);
+ 
+-    public override void OnBindViewHolder(RecyclerView.ViewHolder holder, int position) =>
+-        ((ModViewHolder)holder).Bind(_mods[position], TogglesEnabled);
++    public override void OnBindViewHolder(RecyclerView.ViewHolder holder, int position)
++    {
++        if (holder.ItemView.LayoutParameters is { } co && co.Height != CaoO)
++        {
++            co.Height = CaoO;
++            holder.ItemView.LayoutParameters = co;
++        }
++        var mod = position < _mods.Count ? _mods[position] : null;
++        ((ModViewHolder)holder).Bind(mod, mod is not null && mod == Chon, TogglesEnabled);
++    }
+ }
+diff --git a/Launcher/UI/ModInfo.cs b/Launcher/UI/ModInfo.cs
+index 86056a5..ca2d712 100644
+--- a/Launcher/UI/ModInfo.cs
++++ b/Launcher/UI/ModInfo.cs
+@@ -12,6 +12,11 @@ public class ModInfo
+     public string VersionUIText = "Unknown";
+     public string UniqueID { get; }
+ 
++    // bản AowVN: cho bảng chi tiết và hình món đồ của mod
++    public string TacGia { get; } = "";
++    public string MoTa { get; } = "";
++    public int Mon { get; } = MonCuaMod.MacDinh;
++
+     readonly bool _disabledModsSupported;
+     bool _disabledInSettings;
+ 
+@@ -216,6 +221,10 @@ public class ModInfo
+             this.modName = manifest["Name"]?.ToString();
+             this.modVersion = manifest["Version"]?.ToString();
+ 
++            this.TacGia = manifest["Author"]?.ToString() ?? "";
++            this.MoTa = manifest["Description"]?.ToString() ?? "";
++            this.Mon = MonCuaMod.Chon(modName, UniqueID, MoTa);
++
+             this.NameUIText = modName;
+             this.VersionUIText = string.Format("Version: {0}", modVersion);
+         }
 diff --git a/Launcher/UI/ModInstallResultDialog.cs b/Launcher/UI/ModInstallResultDialog.cs
 index f04165a..cf5b094 100644
 --- a/Launcher/UI/ModInstallResultDialog.cs
@@ -1816,48 +2744,288 @@ index f04165a..cf5b094 100644
      }
  }
 diff --git a/Launcher/UI/ModViewHolder.cs b/Launcher/UI/ModViewHolder.cs
-index d2b800b..45aa4f3 100644
+index d2b800b..0ef2474 100644
 --- a/Launcher/UI/ModViewHolder.cs
 +++ b/Launcher/UI/ModViewHolder.cs
-@@ -58,7 +58,7 @@ internal class ModViewHolder : RecyclerView.ViewHolder
-             CardElevation = 0,
-             UseCompatPadding = true
-         };
--        card.SetCardBackgroundColor(LauncherTheme.Parse(LauncherTheme.CardBackgroundHex));
-+        KhungGo.DatNenThe(card, LauncherTheme.CardBackgroundHex, hang: true);
-         int sideMargin = UI.Dp(context, 8);
-         card.LayoutParameters = new RecyclerView.LayoutParams(
-             ViewGroup.LayoutParams.MatchParent,
-@@ -100,9 +100,14 @@ internal class ModViewHolder : RecyclerView.ViewHolder
-         column.AddView(detail);
+@@ -1,141 +1,114 @@
+ using Android.Content;
+-using Android.Content.Res;
+ using Android.Graphics;
+ using Android.Text;
+ using Android.Util;
+ using Android.Views;
+ using Android.Widget;
+-using AndroidX.AppCompat.Widget;
+-using AndroidX.CardView.Widget;
+ using AndroidX.RecyclerView.Widget;
+ using System;
+ using Orientation = Android.Widget.Orientation;
  
-         var toggle = new SwitchCompat(context);
+ namespace Launcher.UI;
+ 
++/// <summary>
++/// Bản AowVN: một ô trong túi mod, gồm món đồ của mod và tên ở dưới. Mod đang tắt chỉ còn bóng đen,
++/// như món chưa tìm thấy ở trang Sưu tập của game. Chạm để xem, giữ để bật hoặc tắt nhanh.
++/// </summary>
+ internal class ModViewHolder : RecyclerView.ViewHolder
+ {
+-    const float DisabledAlpha = 0.45f;
++    public const int ODp = 60;
+ 
+-    private readonly View _content;
++    private readonly ImageView _o;
+     private readonly TextView _name;
+-    private readonly TextView _detail;
+-    private readonly SwitchCompat _toggle;
+-    private readonly Action<ModInfo, View> _onClicked;
+-    private readonly Action<ModInfo> _onToggled;
++    private readonly Context _context;
+     private ModInfo? _mod;
++    private bool _chon;
+ 
+-    private ModViewHolder(View root, View content, TextView name, TextView detail,
+-                          SwitchCompat toggle, Action<ModInfo, View> onClicked,
+-                          Action<ModInfo> onToggled) : base(root)
++    private ModViewHolder(LinearLayout root, ImageView o, TextView name,
++                          Action<ModInfo> onClicked, Action<ModInfo> onToggled) : base(root)
+     {
+-        _content = content;
++        _context = root.Context!;
++        _o = o;
+         _name = name;
+-        _detail = detail;
+-        _toggle = toggle;
+-        _onClicked = onClicked;
+-        _onToggled = onToggled;
+-
+         root.Click += (s, e) =>
+         {
+-            if (_mod != null) _onClicked(_mod, root);
++            if (_mod != null) onClicked(_mod);
+         };
+-
+-        // Bind ตั้ง Checked ให้ตรงกับ state จริงอยู่แล้ว ค่าที่ต่างจึงเป็นการกดของผู้ใช้เท่านั้น
+-        toggle.CheckedChange += (s, e) =>
++        root.LongClick += (s, e) =>
+         {
+-            if (_mod != null && e.IsChecked != _mod.Enabled)
+-                _onToggled(_mod);
++            if (_mod != null) onToggled(_mod);
+         };
+     }
+ 
+-    public static ModViewHolder Create(Context context, Action<ModInfo, View> onClicked,
+-                                       Action<ModInfo> onToggled)
++    public static ModViewHolder Create(Context context, Action<ModInfo> onClicked, Action<ModInfo> onToggled)
+     {
+-        var card = new CardView(context)
+-        {
+-            Radius = UI.Dp(context, 14),
+-            CardElevation = 0,
+-            UseCompatPadding = true
+-        };
+-        card.SetCardBackgroundColor(LauncherTheme.Parse(LauncherTheme.CardBackgroundHex));
+-        int sideMargin = UI.Dp(context, 8);
+-        card.LayoutParameters = new RecyclerView.LayoutParams(
+-            ViewGroup.LayoutParams.MatchParent,
+-            ViewGroup.LayoutParams.WrapContent)
+-        {
+-            LeftMargin = sideMargin,
+-            RightMargin = sideMargin
+-        };
+-
+-        // สองบรรทัดต่อการ์ด (ชื่อ / version · size · date) + switch เปิด/ปิด mod ที่ขวาสุด
+-        var row = new LinearLayout(context) { Orientation = Orientation.Horizontal };
+-        row.SetGravity(GravityFlags.CenterVertical);
+-        row.SetPadding(UI.Dp(context, 16), UI.Dp(context, 6),
+-                       UI.Dp(context, 12), UI.Dp(context, 6));
+-        card.AddView(row);
+-
+-        var column = new LinearLayout(context) { Orientation = Orientation.Vertical };
+-        row.AddView(column, new LinearLayout.LayoutParams(
+-            0, ViewGroup.LayoutParams.WrapContent, 1f));
+-
+-        var name = new TextView(context);
+-        name.SetTextSize(ComplexUnitType.Sp, 15);
+-        name.SetTextColor(LauncherTheme.Parse(LauncherTheme.TextPrimaryHex));
++        var cot = new LinearLayout(context) { Orientation = Orientation.Vertical };
++        cot.SetGravity(GravityFlags.CenterHorizontal);
++        cot.SetPadding(UI.Dp(context, 2), UI.Dp(context, 3), UI.Dp(context, 2), UI.Dp(context, 3));
++        cot.LayoutParameters = new RecyclerView.LayoutParams(
++            ViewGroup.LayoutParams.MatchParent, ViewGroup.LayoutParams.WrapContent);
++
++        var o = new ImageView(context) { ImportantForAccessibility = ImportantForAccessibility.No };
++        o.SetScaleType(AnhGame.Co ? ImageView.ScaleType.Center : ImageView.ScaleType.CenterInside);
++        cot.AddView(o, new LinearLayout.LayoutParams(UI.Dp(context, ODp), UI.Dp(context, ODp)));
++
++        var name = new TextView(context) { Gravity = GravityFlags.CenterHorizontal };
++        name.SetTextSize(ComplexUnitType.Sp, 11);
+         name.SetTypeface(LauncherTheme.TitleTypeface, TypefaceStyle.Normal);
+-        name.SetSingleLine(true);
++        name.SetIncludeFontPadding(false);
++        name.SetLines(2); // ô nào cũng cao bằng nhau thì hàng mới thẳng
+         name.Ellipsize = TextUtils.TruncateAt.End;
++        name.SetPadding(0, UI.Dp(context, 3), 0, 0);
++        cot.AddView(name, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MatchParent, ViewGroup.LayoutParams.WrapContent));
+ 
+-        var detail = new TextView(context);
+-        detail.SetTextSize(ComplexUnitType.Sp, 12);
+-        detail.SetTextColor(LauncherTheme.Parse(LauncherTheme.TextSecondaryHex));
+-        detail.SetSingleLine(true);
+-        detail.Ellipsize = TextUtils.TruncateAt.End;
+-        detail.LayoutParameters = new LinearLayout.LayoutParams(
+-            ViewGroup.LayoutParams.MatchParent,
+-            ViewGroup.LayoutParams.WrapContent)
+-        { TopMargin = UI.Dp(context, 3) };
+-
+-        column.AddView(name);
+-        column.AddView(detail);
+-
+-        var toggle = new SwitchCompat(context);
 -        toggle.ThumbTintList = TintStates(LauncherTheme.AccentHex, LauncherTheme.TextSecondaryHex);
 -        toggle.TrackTintList = TintStates(LauncherTheme.StatusOkBackgroundHex,
 -                                          LauncherTheme.SurfaceVariantHex);
-+        if (LauncherTheme.LaStardew)
-+            KhungGo.DatOTich(toggle);
-+        else
-+        {
-+            toggle.ThumbTintList = TintStates(LauncherTheme.AccentHex, LauncherTheme.TextSecondaryHex);
-+            toggle.TrackTintList = TintStates(LauncherTheme.StatusOkBackgroundHex,
-+                                              LauncherTheme.SurfaceVariantHex);
-+        }
-         toggle.LayoutParameters = new LinearLayout.LayoutParams(
-             ViewGroup.LayoutParams.WrapContent,
-             ViewGroup.LayoutParams.WrapContent)
-@@ -125,8 +130,7 @@ internal class ModViewHolder : RecyclerView.ViewHolder
+-        toggle.LayoutParameters = new LinearLayout.LayoutParams(
+-            ViewGroup.LayoutParams.WrapContent,
+-            ViewGroup.LayoutParams.WrapContent)
+-        { LeftMargin = UI.Dp(context, 8) };
+-        row.AddView(toggle);
+-
+-        return new ModViewHolder(card, column, name, detail, toggle, onClicked, onToggled);
++        return new ModViewHolder(cot, o, name, onClicked, onToggled);
+     }
+ 
+-    static ColorStateList TintStates(string checkedHex, string normalHex) =>
+-        new(
+-            new[] { new[] { Android.Resource.Attribute.StateChecked }, new int[0] },
+-            new[]
+-            {
+-                LauncherTheme.Parse(checkedHex).ToArgb(),
+-                LauncherTheme.Parse(normalHex).ToArgb(),
+-            });
+-
+-    public void Bind(ModInfo mod, bool togglesEnabled = true)
++    /// <summary>mod null là ô trống ở cuối túi.</summary>
++    public void Bind(ModInfo? mod, bool chon, bool choBat)
      {
          _mod = mod;
-         // รีเซ็ตสีการ์ดทุกครั้งที่ bind กันสี highlight ค้างจาก view ที่ถูก recycle
+-        // รีเซ็ตสีการ์ดทุกครั้งที่ bind กันสี highlight ค้างจาก view ที่ถูก recycle
 -        ((CardView)ItemView).SetCardBackgroundColor(
 -            LauncherTheme.Parse(LauncherTheme.CardBackgroundHex));
-+        KhungGo.DatNenThe((CardView)ItemView, LauncherTheme.CardBackgroundHex, hang: true);
-         _name.Text = mod.NameUIText;
-         _detail.Text = $"{mod.VersionUIText} · {mod.SizeUIText} · {mod.DateUIText}";
-         _toggle.ContentDescription = $"Toggle {mod.NameUIText}";
+-        _name.Text = mod.NameUIText;
+-        _detail.Text = $"{mod.VersionUIText} · {mod.SizeUIText} · {mod.DateUIText}";
+-        _toggle.ContentDescription = $"Toggle {mod.NameUIText}";
++        _chon = chon;
++        ItemView.Clickable = ItemView.LongClickable = ItemView.Focusable = mod is not null;
++        _name.Text = mod?.NameUIText ?? "";
++        ItemView.ContentDescription = mod is null ? null : $"{mod.NameUIText}, {(mod.Enabled ? "đang bật" : "đang tắt")}";
++        VeO(chon);
++        if (mod is null)
++        {
++            _o.SetImageDrawable(null);
++            return;
++        }
++
++        bool bat = mod.Enabled && choBat;
++        _name.SetTextColor(LauncherTheme.Parse(bat ? LauncherTheme.TextPrimaryHex : LauncherTheme.TextSecondaryHex));
++        _name.Alpha = bat ? 1f : .75f;
++        HinhMod(_o, mod, bat, 2.6f);
++    }
+ 
+-        // ต้อง dim ที่ content ข้างใน ไม่ใช่ ItemView เพราะ DefaultItemAnimator
+-        // จะ cross-fade แล้วเซ็ต itemView.Alpha กลับเป็น 1 ตอน NotifyItemChanged
+-        _content.Alpha = mod.Enabled ? 1f : DisabledAlpha;
+-        _toggle.Checked = mod.Enabled;
+-        _toggle.Enabled = togglesEnabled;
+-        _toggle.Alpha = togglesEnabled ? 1f : DisabledAlpha;
++    /// <summary>Nháy viền đỏ khi được dẫn tới từ trang Nhật ký.</summary>
++    public void Nhay(bool on) => VeO(on || _chon);
++
++    void VeO(bool chon) => _o.Background = LauncherTheme.LaStardew
++        ? KhungGo.ODo(_context, chon)
++        : LauncherTheme.CreateSurfaceDrawable(_context, chon ? LauncherTheme.SelectedCardBackgroundHex : LauncherTheme.CardBackgroundHex,
++            LauncherTheme.ChipRadiusDp, LauncherTheme.DividerHex);
++
++    /// <summary>Hình món đồ của mod. Không có ảnh game thì dùng biểu tượng mảnh ghép.</summary>
++    public static void HinhMod(ImageView o, ModInfo mod, bool bat, float dp)
++    {
++        if (AnhGame.Co && AnhGame.Mon(o.Context!, mod.Mon, dp) is { } mon)
++        {
++            if (!bat)
++            {
++                mon.SetColorFilter(new PorterDuffColorFilter(Color.ParseColor("#44121C"), PorterDuff.Mode.SrcIn!));
++                mon.SetAlpha(90);
++            }
++            o.SetImageDrawable(mon);
++            return;
++        }
++        int le = UI.Dp(o.Context!, 14);
++        o.SetPadding(le, le, le, le);
++        o.SetImageResource(Resource.Drawable.ic_nav_mods);
++        o.SetColorFilter(LauncherTheme.Parse(bat ? LauncherTheme.AccentHex : LauncherTheme.NavInactiveHex));
+     }
+ }
+diff --git a/Launcher/UI/MonCuaMod.cs b/Launcher/UI/MonCuaMod.cs
+new file mode 100644
+index 0000000..dc30f20
+--- /dev/null
++++ b/Launcher/UI/MonCuaMod.cs
+@@ -0,0 +1,53 @@
++#nullable enable
++using System;
++using System.Linq;
++
++namespace Launcher.UI;
++
++/// <summary>
++/// Bản AowVN: mỗi mod trong túi là một món đồ của game. Chọn theo từ khóa trong tên và mô tả, không khớp thì lấy theo mã mod
++/// nên mod nào luôn ra đúng một món. Menu MOD trong game (tools/smapi/MenuMod/MonCuaMod.cs) dùng cùng bảng này: sửa thì sửa cả hai.
++/// </summary>
++internal static class MonCuaMod
++{
++    public const int MacDinh = 166; // rương kho báu
++
++    static readonly (int Mon, string[] Tu)[] TheoTu =
++    [
++        (102, ["content patcher", "json assets", "spacecore", "generic mod config", "framework", "toolkit", "library", " api"]),
++        (128, ["fish", "bait", "bobber", "crab pot"]),
++        (176, ["chicken", "animal", "barn", "coop", "livestock", "ranch"]),
++        (688, ["map", "warp", "teleport", "travel", "ladder", "desert"]),
++        (428, ["outfit", "cloth", "fashion", "hat", "hair", "wardrobe", "glow", "ring"]),
++        (93, ["light", "lamp", "torch", "night"]),
++        (166, ["chest", "storage", "inventory", "backpack", "stack", "backup", "save"]),
++        (458, ["romance", "marriage", "spouse", "dating", "kiss", "npc", "dialogue", "villager", "portrait"]),
++        (194, ["cook", "recipe", "food", "kitchen", "restaurant"]),
++        (74, ["cheat", "debug", "console", "command", "speed", "time"]),
++        (787, ["machine", "automat", "craft", "sprinkler", "tractor"]),
++        (388, ["build", "house", "farmhouse", "furniture", "decor", "interior", "fence"]),
++        (72, ["mine", "cavern", "monster", "combat", "weapon", "sword"]),
++        (24, ["crop", "seed", "farm", "garden", "plant", "harvest"]),
++        (595, ["tree", "flower", "season", "forest", "nature", "grass"]),
++        (373, ["texture", "retexture", "recolor", "visual", "interface", " ui", "hud", "menu"]),
++        (79, ["expanded", "story", "quest", "event"]),
++    ];
++
++    static readonly int[] ConLai = [60, 62, 64, 66, 68, 70, 80, 82, 84, 86, 254, 256, 258, 260, 268, 270, 276, 282, 300, 376, 392, 394, 397, 398, 400, 402, 410, 416, 418, 420, 421, 434, 454, 591, 593, 597, 613, 634, 635, 636, 637, 638];
++
++    public static int Chon(string ten, string? ma, string moTa)
++    {
++        // tên nói đúng việc của mod hơn mô tả, nên dò tên trước
++        foreach (string s in new[] { " " + ten, " " + moTa })
++        {
++            string thuong = s.ToLowerInvariant();
++            foreach (var (mon, tu) in TheoTu)
++                if (tu.Any(thuong.Contains))
++                    return mon;
++        }
++        uint bam = 2166136261;
++        foreach (char k in (ma ?? ten ?? "").ToLowerInvariant())
++            bam = (bam ^ k) * 16777619;
++        return ConLai[bam % (uint)ConLai.Length];
++    }
++}
 diff --git a/Launcher/UI/PageHeader.cs b/Launcher/UI/PageHeader.cs
-index ed9ccac..953a014 100644
+index ed9ccac..fd3ed01 100644
 --- a/Launcher/UI/PageHeader.cs
 +++ b/Launcher/UI/PageHeader.cs
 @@ -12,7 +12,7 @@ namespace Launcher.UI;
@@ -1876,25 +3044,58 @@ index ed9ccac..953a014 100644
 -        SetMinimumHeight(UI.Dp(context, RowHeightDp)
 -            + UI.Dp(context, 18) + UI.Dp(context, 14));
 -        SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.HeaderBackgroundHex));
-+        if (LauncherTheme.LaStardew)
-+            Background = KhungGo.TamGo(context);
-+        else
-+            SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.HeaderBackgroundHex));
-         Elevation = UI.Dp(context, 3);
+-        Elevation = UI.Dp(context, 3);
 -        SetPadding(
 -            UI.Dp(context, 16), UI.Dp(context, 18),
 -            UI.Dp(context, 16), UI.Dp(context, 14));
++        if (!LauncherTheme.LaStardew)
++        {
++            SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.HeaderBackgroundHex));
++            Elevation = UI.Dp(context, 3);
++        }
 +        DoiCo();
  
          if (onBack is not null)
              AddView(CreateBackButton(context, onBack));
-@@ -57,6 +56,14 @@ internal sealed class PageHeader : LinearLayout
+@@ -49,14 +48,43 @@ internal sealed class PageHeader : LinearLayout
+         Actions = new LinearLayout(context) { Orientation = Orientation.Horizontal };
+         Actions.SetGravity(GravityFlags.CenterVertical);
+ 
+-        AddView(Title, new LayoutParams(0, ViewGroup.LayoutParams.WrapContent, 1f)
++        if (LauncherTheme.LaStardew)
+         {
+-            RightMargin = UI.Dp(context, 12)
+-        });
++            // tên trang nằm trên cuộn giấy, cuộn dài vừa chữ
++            int p = AnhGame.P(context);
++            Title.SetTextSize(ComplexUnitType.Sp, 17);
++            Title.SetMinimumHeight(18 * p);
++            Title.SetMaxHeight(18 * p);
++            Title.SetIncludeFontPadding(false);
++            Title.SetPadding(14 * p, 0, 14 * p, p);
++            Title.Background = KhungGo.CuonGiay(context);
++            var khung = new FrameLayout(context);
++            khung.AddView(Title, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WrapContent, 18 * p) { Gravity = GravityFlags.CenterVertical });
++            AddView(khung, new LayoutParams(0, ViewGroup.LayoutParams.WrapContent, 1f) { RightMargin = UI.Dp(context, 8) });
++        }
++        else
++            AddView(Title, new LayoutParams(0, ViewGroup.LayoutParams.WrapContent, 1f)
++            {
++                RightMargin = UI.Dp(context, 12)
++            });
+         AddView(Actions, new LayoutParams(
              ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent));
      }
  
 +    /// <summary>Điện thoại nằm ngang thì đầu trang mỏng lại để chừa chỗ cho nội dung.</summary>
 +    public void DoiCo()
 +    {
++        if (LauncherTheme.LaStardew)
++        {
++            int le = UI.Dp(Context, 4);
++            SetPadding(le, le, UI.Dp(Context, 14), le); // bên phải chừa chỗ cho nút X ở góc cửa sổ
++            return;
++        }
 +        int tren = UI.Dp(Context, CoMan.Thap ? 5 : 18), duoi = UI.Dp(Context, CoMan.Thap ? 7 : 14);
 +        SetMinimumHeight(UI.Dp(Context, RowHeightDp) + tren + duoi);
 +        SetPadding(UI.Dp(Context, 16), tren, UI.Dp(Context, 16), duoi);
@@ -1904,10 +3105,10 @@ index ed9ccac..953a014 100644
      {
          var button = new ImageButton(context);
 diff --git a/Launcher/UI/PagerBar.cs b/Launcher/UI/PagerBar.cs
-index 466224d..f67422b 100644
+index 466224d..228d1ae 100644
 --- a/Launcher/UI/PagerBar.cs
 +++ b/Launcher/UI/PagerBar.cs
-@@ -12,12 +12,13 @@ namespace Launcher.UI;
+@@ -12,12 +12,16 @@ namespace Launcher.UI;
  /// แถบ pager มาตรฐานของหน้า list (ใช้ร่วมกันระหว่าง LogPage และ ModManagerPage):
  /// first/prev/next/last + ข้อความหน้าที่กำลังดู + ปุ่มเลื่อนบน/ล่างของหน้านั้น
  /// </summary>
@@ -1919,10 +3120,50 @@ index 466224d..f67422b 100644
      readonly ImageButton _next;
      readonly ImageButton _last;
 +    bool _motTrang;
++
++    /// <summary>Bản AowVN: trang nào chỉ có một trang thì ẩn thanh này đi (túi mod).</summary>
++    public bool AnKhiMotTrang { get; set; }
  
      public TextView PageText { get; }
  
-@@ -91,8 +92,13 @@ internal sealed class PagerBar : LinearLayout
+@@ -26,7 +30,8 @@ internal sealed class PagerBar : LinearLayout
+     {
+         Orientation = Orientation.Horizontal;
+         SetGravity(GravityFlags.CenterVertical);
+-        SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.NavBarBackgroundHex));
++        if (!LauncherTheme.LaStardew)
++            SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.NavBarBackgroundHex));
+         SetPadding(
+             UI.Dp(context, 8), UI.Dp(context, 6),
+             UI.Dp(context, 8), UI.Dp(context, 6));
+@@ -81,6 +86,26 @@ internal sealed class PagerBar : LinearLayout
+                 list.ScrollToPosition(count - 1);
+         };
+         AddView(bottom, Gap(context));
++
++        if (!AnhGame.Co)
++            return;
++        // bản AowVN: bốn mũi tên của game. Lên là về đầu, xuống là tới cuối, trái phải là chuyển trang
++        _first.Visibility = _last.Visibility = separator.Visibility = ViewStates.Gone;
++        MuiTen(_prev, 352, 495, 12, 11);
++        MuiTen(_next, 365, 495, 12, 11);
++        MuiTen(top, 421, 459, 11, 12);
++        MuiTen(bottom, 421, 472, 11, 12);
++        top.Click += (s, e) => { if (_first.Enabled) onFirst(); };
++        bottom.Click += (s, e) => { if (_last.Enabled) onLast(); };
++    }
++
++    static void MuiTen(ImageButton nut, int x, int y, int rong, int cao)
++    {
++        nut.ClearColorFilter();
++        nut.Background = null;
++        nut.SetPadding(0, 0, 0, 0);
++        nut.SetScaleType(ImageView.ScaleType.Center);
++        nut.SetImageDrawable(AnhGame.Hinh(nut.Context!, AnhGame.Cursors, x, y, rong, cao, 2.6f));
+     }
+ 
+     /// <summary>อัปเดตข้อความหน้า + เปิด/ปิดปุ่มเลื่อนหน้า</summary>
+@@ -91,12 +116,18 @@ internal sealed class PagerBar : LinearLayout
          SetButtonEnabled(_prev, hasPrev);
          SetButtonEnabled(_next, hasNext);
          SetButtonEnabled(_last, hasNext);
@@ -1931,21 +3172,38 @@ index 466224d..f67422b 100644
      }
  
 +    /// <summary>Điện thoại nằm ngang mà chỉ có một trang thì ẩn, nhường chỗ cho danh sách.</summary>
-+    public void DoiCo() => Visibility = CoMan.Thap && _motTrang ? ViewStates.Gone : ViewStates.Visible;
++    public void DoiCo() => Visibility = _motTrang && (CoMan.Thap || AnKhiMotTrang) ? ViewStates.Gone : ViewStates.Visible;
 +
      public static View CreateDivider(Context context)
      {
          var divider = new View(context);
+-        divider.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.DividerHex));
++        if (!LauncherTheme.LaStardew)
++            divider.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.DividerHex));
+         divider.LayoutParameters = new LayoutParams(
+             ViewGroup.LayoutParams.MatchParent, UI.Dp(context, 1));
+         return divider;
 diff --git a/Launcher/UI/Pages/HomePage.cs b/Launcher/UI/Pages/HomePage.cs
-index ff1cb35..3b053db 100644
+index ff1cb35..5578c56 100644
 --- a/Launcher/UI/Pages/HomePage.cs
 +++ b/Launcher/UI/Pages/HomePage.cs
-@@ -7,16 +7,10 @@ using System;
+@@ -1,5 +1,6 @@
+ using Android.Content;
+ using Android.Graphics;
++using Android.Graphics.Drawables;
+ using Android.Util;
+ using Android.Views;
+ using Android.Widget;
+@@ -7,125 +8,151 @@ using System;
  
  namespace Launcher.UI.Pages;
  
 -public class HomePage : LinearLayout
-+public class HomePage : LinearLayout, IDoiCo
++/// <summary>
++/// Bản AowVN: Trang chủ xếp như màn hình chính của game, bảng tên game ở trên, các biển gỗ ở dưới.
++/// Màn dọc: biển Vào game to, bốn biển còn lại xếp hai hàng. Màn ngang: năm biển thành một hàng.
++/// </summary>
++public class HomePage : ViewGroup
  {
 -    enum PlayGameState
 -    {
@@ -1954,48 +3212,123 @@ index ff1cb35..3b053db 100644
 -        GameInstalledButNotSupport,
 -    }
 -
-     readonly PrimaryActionButton _playGameButton;
-+    readonly LinearLayout _body;
+-    readonly PrimaryActionButton _playGameButton;
++    readonly BienGo[] _bien;
++    readonly ImageView _hoi;
++    readonly TextView _ban;
++    readonly TextView _tenGame;
++    readonly Paint _net = new() { FilterBitmap = false, AntiAlias = false };
++    readonly Rect _oBang = new();
  
      public HomePage(Context context) : base(context)
      {
-@@ -32,7 +26,8 @@ public class HomePage : LinearLayout
-             ViewGroup.LayoutParams.MatchParent,
-             ViewGroup.LayoutParams.WrapContent));
- 
+-        Orientation = Orientation.Vertical;
+-        SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
+-        LayoutParameters = new ViewGroup.LayoutParams(
+-            ViewGroup.LayoutParams.MatchParent,
+-            ViewGroup.LayoutParams.MatchParent);
+-
+-        string headerTitle = "Home";
+-        if (ApkTool.IsDebugMode) headerTitle += " (Debug Mode)";
+-        AddView(new PageHeader(context, headerTitle), new LayoutParams(
+-            ViewGroup.LayoutParams.MatchParent,
+-            ViewGroup.LayoutParams.WrapContent));
+-
 -        var body = CreateBody(context);
-+        var body = _body = new LinearLayout(context) { Orientation = Orientation.Vertical };
-+        DoiCo();
-         var scroll = new ScrollView(context) { FillViewport = false };
-         scroll.AddView(body, new ScrollView.LayoutParams(
-             ViewGroup.LayoutParams.MatchParent,
-@@ -47,45 +42,17 @@ public class HomePage : LinearLayout
-             BottomMargin = UI.Dp(context, 12)
+-        var scroll = new ScrollView(context) { FillViewport = false };
+-        scroll.AddView(body, new ScrollView.LayoutParams(
+-            ViewGroup.LayoutParams.MatchParent,
+-            ViewGroup.LayoutParams.WrapContent));
+-        AddView(scroll, new LayoutParams(
+-            ViewGroup.LayoutParams.MatchParent, 0, 1f));
+-
+-        var cardLayoutParams = new LayoutParams(
+-            ViewGroup.LayoutParams.MatchParent,
+-            ViewGroup.LayoutParams.WrapContent)
++        SetWillNotDraw(false);
++        LayoutParameters = new LayoutParams(LayoutParams.MatchParent, LayoutParams.MatchParent);
++
++        var nha = LauncherActivity.Instance;
++        _bien =
++        [
++            new BienGo(context, "VÀO GAME", 24, nha.OnClickStartGame),
++            new BienGo(context, "MOD", 166, () => nha.NavigateTo(LauncherActivity.ModManagerId)),
++            new BienGo(context, "FILE LƯU", 434, () => nha.NavigateTo(LauncherActivity.SaveManagerId)),
++            new BienGo(context, "NHẬT KÝ", 102, () => nha.NavigateTo(LauncherActivity.LogPageId)),
++            new BienGo(context, "CÀI ĐẶT", 112, () => nha.NavigateTo(LauncherActivity.SettingsPageId)),
++        ];
++        foreach (var b in _bien)
++            AddView(b);
++
++        // dòng số bản ở góc dưới bên trái và nút hỏi ở góc phải, đúng chỗ của game
++        _ban = new TextView(context)
+         {
+-            BottomMargin = UI.Dp(context, 12)
++            Text = $"v{GameApkTool.CurrentGameVersion} · SMAPI {(SMAPIInstaller.IsInstalled ? SMAPIInstaller.GetCurrentVersionDisplay() : "cài ở lần chơi đầu")}"
++                + (ApkTool.IsDebugMode ? " (Debug Mode)" : "")
          };
- 
+-
 -        body.AddView(new GameInfoCard(context), cardLayoutParams);
 -        body.AddView(new SMAPIInfoCard(context), cardLayoutParams);
-+        body.AddView(new AowvnInfoCard(context), cardLayoutParams);
- 
+-
 -        _playGameButton = CreatePrimaryButton(context, GetPlayGameButtonText());
-+        _playGameButton = CreatePrimaryButton(context, "Play Game");
-         _playGameButton.Click += OnPlayButtonClick;
-         body.AddView(_playGameButton);
+-        _playGameButton.Click += OnPlayButtonClick;
+-        body.AddView(_playGameButton);
++        _ban.SetTextSize(ComplexUnitType.Sp, 12);
++        _ban.SetTypeface(LauncherTheme.BodyTypeface, TypefaceStyle.Normal);
++        _ban.SetTextColor(LauncherTheme.LaStardew ? Color.White : LauncherTheme.Parse(LauncherTheme.TextPrimaryHex));
++        if (LauncherTheme.LaStardew)
++            _ban.SetShadowLayer(1, UI.Dp(context, 1), UI.Dp(context, 1), Color.ParseColor("#CC1B2A1B"));
++        AddView(_ban);
++
++        _hoi = new ImageView(context) { ContentDescription = "Giới thiệu", Clickable = true, Focusable = true };
++        _hoi.SetScaleType(ImageView.ScaleType.Center);
++        if (AnhGame.Co && AnhGame.Hinh(context, AnhGame.TieuDe, 8, 458, 22, 22) is { } hinh)
++            _hoi.SetImageDrawable(hinh);
++        else
++        {
++            _hoi.SetImageResource(Android.Resource.Drawable.IcMenuHelp);
++            _hoi.SetColorFilter(LauncherTheme.Parse(LauncherTheme.TextPrimaryHex));
++        }
++        _hoi.Click += (s, e) => GioiThieu();
++        AddView(_hoi);
++
++        // không có ảnh của game thì ghi tên game bằng chữ
++        _tenGame = new TextView(context) { Text = "Stardew Valley\nViệt hóa", Gravity = GravityFlags.Center };
++        _tenGame.SetTextSize(ComplexUnitType.Sp, 34);
++        _tenGame.SetTypeface(LauncherTheme.TitleTypeface, TypefaceStyle.Normal);
++        _tenGame.SetTextColor(LauncherTheme.LaStardew ? Color.White : LauncherTheme.Parse(LauncherTheme.TextPrimaryHex));
++        _tenGame.Visibility = AnhGame.Co ? ViewStates.Gone : ViewStates.Visible;
++        AddView(_tenGame);
      }
  
 -    PlayGameState GetPlayGameState()
--    {
++    void GioiThieu()
+     {
 -        if (GameApkTool.IsInstalled is false)
 -            return PlayGameState.GameNotInstalled;
 -        if (GameApkTool.IsGameVersionSupport is false)
 -            return PlayGameState.GameInstalledButNotSupport;
 -        return PlayGameState.GameInstalled;
--    }
--
++        var the = new AowvnInfoCard(Context!);
++        if (LauncherTheme.LaStardew)
++            the.Background = null; // hộp thoại đã có khung
++        UI.CreateDialog(Context!)
++            .SetView(the)
++            .SetPositiveButton("Đóng", (s, e) => { })
++            .Show();
+     }
+ 
 -    string GetPlayGameButtonText()
--    {
++    protected override void OnMeasure(int widthMeasureSpec, int heightMeasureSpec)
+     {
 -        switch (GetPlayGameState())
--        {
++        int w = MeasureSpec.GetSize(widthMeasureSpec), h = MeasureSpec.GetSize(heightMeasureSpec);
++        SetMeasuredDimension(w, h);
++
++        bool doc = h > w;
++        for (int i = 0; i < _bien.Length; i++)
+         {
 -            case PlayGameState.GameNotInstalled:
 -                return "Download Game From Store";
 -            case PlayGameState.GameInstalledButNotSupport:
@@ -2004,41 +3337,86 @@ index ff1cb35..3b053db 100644
 -                return "Play Game";
 -            default:
 -                throw new ArgumentOutOfRangeException();
--        }
--    }
--
++            double p = !doc ? Math.Min(w * .96 / (5 * BienGo.Rong + 16), h * .34 / BienGo.Cao)
++                : i == 0 ? Math.Min(w * .56 / BienGo.Rong, h * .2 / BienGo.Cao)
++                : Math.Min(w * .45 / BienGo.Rong, h * .15 / BienGo.Cao);
++            _bien[i].P = Math.Max(1, (int)p);
++            _bien[i].Measure(0, 0);
+         }
++        int nut = UI.Dp(Context!, 48), het = MeasureSpec.MakeMeasureSpec(w, MeasureSpecMode.AtMost);
++        _hoi.Measure(MeasureSpec.MakeMeasureSpec(nut, MeasureSpecMode.Exactly), MeasureSpec.MakeMeasureSpec(nut, MeasureSpecMode.Exactly));
++        _ban.Measure(MeasureSpec.MakeMeasureSpec(Math.Max(0, w - 2 * nut), MeasureSpecMode.AtMost), 0);
++        _tenGame.Measure(het, 0);
+     }
+ 
 -    static LinearLayout CreateBody(Context context)
-+    public void DoiCo()
++    protected override void OnLayout(bool changed, int l, int t, int r, int b)
      {
 -        var body = new LinearLayout(context) { Orientation = Orientation.Vertical };
 -        body.SetPadding(
 -            UI.Dp(context, 16), UI.Dp(context, 16),
 -            UI.Dp(context, 16), UI.Dp(context, 20));
 -        return body;
-+        int le = CoMan.Le(Context!, 560);
-+        _body.SetPadding(le, UI.Dp(Context!, 16), le, UI.Dp(Context!, 20));
-     }
+-    }
++        int w = r - l, h = b - t, le = UI.Dp(Context!, 10);
++        bool doc = h > w;
  
-     static PrimaryActionButton CreatePrimaryButton(Context context, string text)
-@@ -101,31 +68,5 @@ public class HomePage : LinearLayout
-         return button;
-     }
+-    static PrimaryActionButton CreatePrimaryButton(Context context, string text)
+-    {
+-        var button = new PrimaryActionButton(context, text, Resource.Drawable.ic_play);
+-        button.LayoutParameters = new LayoutParams(
+-            ViewGroup.LayoutParams.MatchParent,
+-            ViewGroup.LayoutParams.WrapContent)
++        int rongBang, caoBang;
++        if (AnhGame.Co)
+         {
+-            TopMargin = UI.Dp(context, 8),
+-            BottomMargin = UI.Dp(context, 8)
+-        };
+-        return button;
+-    }
++            int p = Math.Max(1, (int)Math.Min(w * (doc ? .96 : .56) / 400, h * (doc ? .28 : .5) / 187));
++            rongBang = 400 * p;
++            caoBang = 187 * p;
++        }
++        else
++        {
++            rongBang = _tenGame.MeasuredWidth;
++            caoBang = _tenGame.MeasuredHeight;
++        }
  
 -    void OnPlayButtonClick(object sender, EventArgs e)
 -    {
 -        switch (GetPlayGameState())
--        {
++        int ho = doc ? le * 2 : le, khe = _bien[1].P * 3, tong = caoBang + ho + _bien[0].MeasuredHeight;
++        if (doc)
++            tong += 2 * (khe + _bien[1].MeasuredHeight);
++        int y = Math.Max(le / 2, (h - tong) * 2 / 5);
++        _oBang.Set((w - rongBang) / 2, y, (w + rongBang) / 2, y + caoBang);
++        _tenGame.Layout(_oBang.Left, _oBang.Top, _oBang.Right, _oBang.Bottom);
++        y += caoBang + ho;
++
++        if (doc)
+         {
 -            case PlayGameState.GameNotInstalled:
 -            case PlayGameState.GameInstalledButNotSupport:
 -                OpenPlayStore(Context, GameApkTool.GamePlayStorePackageName);
 -                return;
--        }
--
++            y = Hang(0, 1, w, y, khe) + khe;
++            y = Hang(1, 2, w, y, khe) + khe;
++            Hang(3, 2, w, y, khe);
+         }
++        else
++            Hang(0, 5, w, y, Math.Min(khe, _bien[0].P * 3));
+ 
 -        LauncherActivity.Instance.OnClickStartGame();
--    }
--
++        _ban.Layout(le, h - le - _ban.MeasuredHeight, le + _ban.MeasuredWidth, h - le);
++        _hoi.Layout(w - le / 2 - _hoi.MeasuredWidth, h - le / 2 - _hoi.MeasuredHeight, w - le / 2, h - le / 2);
+     }
+ 
 -    public static void OpenPlayStore(Context context, string packageName)
--    {
++    int Hang(int tu, int so, int w, int y, int khe)
+     {
 -        var uri = Android.Net.Uri.Parse($"https://play.google.com/store/apps/details?id={packageName}");
 -        var intent = new Intent(Intent.ActionView, uri);
 -        intent.AddFlags(ActivityFlags.NewTask);
@@ -2050,14 +3428,54 @@ index ff1cb35..3b053db 100644
 -        {
 -            ErrorDialogTool.Show(e);
 -        }
--    }
-+    void OnPlayButtonClick(object sender, EventArgs e) => LauncherActivity.Instance.OnClickStartGame();
++        int rong = _bien[tu].MeasuredWidth, cao = _bien[tu].MeasuredHeight, x = (w - so * rong - (so - 1) * khe) / 2;
++        for (int i = tu; i < tu + so; i++, x += rong + khe)
++            _bien[i].Layout(x, y, x + rong, y + cao);
++        return y + cao;
++    }
++
++    protected override void OnDraw(Canvas canvas)
++    {
++        if (AnhGame.Co && AnhGame.Tam(AnhGame.TieuDe) is { } tam)
++            canvas.DrawBitmap(tam, new Rect(0, 0, 400, 187), _oBang, _net);
+     }
  }
 diff --git a/Launcher/UI/Pages/LogPage.cs b/Launcher/UI/Pages/LogPage.cs
-index 5e91905..5c7840a 100644
+index 5e91905..0ac0e13 100644
 --- a/Launcher/UI/Pages/LogPage.cs
 +++ b/Launcher/UI/Pages/LogPage.cs
-@@ -210,16 +210,10 @@ internal sealed class LogPage : LinearLayout
+@@ -60,7 +60,7 @@ internal sealed class LogPage : LinearLayout
+     public LogPage(Context context) : base(context)
+     {
+         Orientation = Orientation.Vertical;
+-        SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
++        KhungGo.NenTrang(this);
+         LayoutParameters = new ViewGroup.LayoutParams(
+             ViewGroup.LayoutParams.MatchParent,
+             ViewGroup.LayoutParams.MatchParent);
+@@ -122,13 +122,20 @@ internal sealed class LogPage : LinearLayout
+         var body = new FrameLayout(context);
+         AddView(body, new LayoutParams(
+             ViewGroup.LayoutParams.MatchParent, 0, 1f));
++        if (LauncherTheme.LaStardew)
++        {
++            // nhật ký chép trên giấy như lá thư trong game
++            int le = AnhGame.P(context) * 5;
++            body.Background = KhungGo.ToGiay(context);
++            body.SetPadding(le, le, le, le);
++        }
+ 
+         _adapter = new LogEntryAdapter
+         {
+             OnModClick = modName => (Context as LauncherActivity)?.OpenMod(modName),
+         };
+         _list = new RecyclerView(context);
+-        _list.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
++        KhungGo.NenTrang(_list);
+         _list.SetPadding(0, UI.Dp(context, 4), 0, UI.Dp(context, 12));
+         _list.SetClipToPadding(false);
+         _list.SetLayoutManager(new LinearLayoutManager(context));
+@@ -210,16 +217,10 @@ internal sealed class LogPage : LinearLayout
          chip.SetTextColor(LauncherTheme.Parse(
              selected ? LauncherTheme.AccentHex : LauncherTheme.TextSecondaryHex));
  
@@ -2079,9 +3497,18 @@ index 5e91905..5c7840a 100644
  
      // ===== Paging =====
 diff --git a/Launcher/UI/Pages/ModJsonEditorPage.cs b/Launcher/UI/Pages/ModJsonEditorPage.cs
-index 87d5508..18985d8 100644
+index 87d5508..90142ec 100644
 --- a/Launcher/UI/Pages/ModJsonEditorPage.cs
 +++ b/Launcher/UI/Pages/ModJsonEditorPage.cs
+@@ -41,7 +41,7 @@ internal sealed class ModJsonEditorPage : LinearLayout
+     {
+         _context = context;
+         Orientation = Orientation.Vertical;
+-        SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
++        KhungGo.NenTrang(this);
+         LayoutParameters = new ViewGroup.LayoutParams(
+             ViewGroup.LayoutParams.MatchParent,
+             ViewGroup.LayoutParams.MatchParent);
 @@ -434,7 +434,7 @@ internal sealed class ModJsonEditorPage : LinearLayout
  
      void ShowError(string title, string message)
@@ -2101,7 +3528,7 @@ index 87d5508..18985d8 100644
              .SetMessage("This file has unsaved changes.")
              .SetPositiveButton("Discard", (s, e) => onDiscard())
 diff --git a/Launcher/UI/Pages/ModManagerPage.cs b/Launcher/UI/Pages/ModManagerPage.cs
-index d7007e7..43d15b8 100644
+index d7007e7..b1e6b33 100644
 --- a/Launcher/UI/Pages/ModManagerPage.cs
 +++ b/Launcher/UI/Pages/ModManagerPage.cs
 @@ -1,4 +1,4 @@
@@ -2110,25 +3537,56 @@ index d7007e7..43d15b8 100644
  using Android.Content;
  using Android.Graphics;
  using Android.Graphics.Drawables;
-@@ -17,7 +17,7 @@ using Xamarin.Essentials;
+@@ -17,16 +17,12 @@ using Xamarin.Essentials;
  namespace Launcher.UI.Pages;
  
  
 -internal sealed class ModManagerPage : LinearLayout
 +internal sealed class ModManagerPage : LinearLayout, IDoiCo
  {
-     const int PageSize = 30;
+-    const int PageSize = 30;
++    const int PageSize = 60;
      const string SortModePrefKey = "mod_manager_sort_mode";
-@@ -45,6 +45,8 @@ internal sealed class ModManagerPage : LinearLayout
+     const string SortDescendingPrefKey = "mod_manager_sort_descending";
+ 
+-    const int MenuSortDate = 11;
+-    const int MenuSortName = 12;
+-    const int MenuSortSize = 13;
+-
+     const int FilterAll = 0;
+     const int FilterEnabled = 1;
+     const int FilterDisabled = 2;
+@@ -45,6 +41,13 @@ internal sealed class ModManagerPage : LinearLayout
      private readonly TextView _installButton;
      private readonly LinearLayout _noModsBanner;
      private readonly RecyclerView _list;
 +    private readonly GridLayoutManager _luoi;
 +    private readonly LinearLayout _thanhLoc, _hangLoc, _oTim;
++    private readonly PageHeader _dau;
++    private readonly LinearLayout _tuiVaBang;
++    private readonly FrameLayout _tui;
++    private readonly BangChiTiet _chiTiet;
++    private ModInfo _chon;
      private readonly RecyclerScrollBar _scrollBar;
      private readonly PagerBar _pager;
      private readonly EditText _searchInput;
-@@ -98,7 +100,13 @@ internal sealed class ModManagerPage : LinearLayout
+@@ -70,13 +73,13 @@ internal sealed class ModManagerPage : LinearLayout
+         _sortMode = LoadSortMode();
+         _sortDescending = Preferences.Get(SortDescendingPrefKey, true);
+         Orientation = Orientation.Vertical;
+-        SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
++        KhungGo.NenTrang(this);
+         LayoutParameters = new ViewGroup.LayoutParams(
+             ViewGroup.LayoutParams.MatchParent,
+             ViewGroup.LayoutParams.MatchParent);
+ 
+         // ===== Header (ใช้ PageHeader ร่วมกับ HomePage เพื่อให้ title ตรงกัน) =====
+-        var pageHeader = new PageHeader(context, "Mods");
++        var pageHeader = _dau = new PageHeader(context, "Mods");
+         _installButton = CreateInstallButton(context);
+         _sortButton = CreateSortButton(context);
+         pageHeader.Actions.AddView(_installButton);
+@@ -98,7 +101,13 @@ internal sealed class ModManagerPage : LinearLayout
              _filterChips[filter] = chip;
              chipsRow.AddView(chip);
          }
@@ -2143,7 +3601,7 @@ index d7007e7..43d15b8 100644
  
          // ---- ช่องค้นหา อยู่ติดใต้ header ----
          var searchBar = new LinearLayout(context) { Orientation = Orientation.Horizontal };
-@@ -108,7 +116,8 @@ internal sealed class ModManagerPage : LinearLayout
+@@ -108,7 +117,8 @@ internal sealed class ModManagerPage : LinearLayout
              UI.Dp(context, 12), 0, UI.Dp(context, 4), 0);
          searchBar.Background = LauncherTheme.CreateSurfaceDrawable(
              context, LauncherTheme.SurfaceVariantHex, LauncherTheme.ChipRadiusDp);
@@ -2153,41 +3611,136 @@ index d7007e7..43d15b8 100644
              ViewGroup.LayoutParams.MatchParent, ViewGroup.LayoutParams.WrapContent)
          {
              LeftMargin = UI.Dp(context, 16),
-@@ -175,7 +184,8 @@ internal sealed class ModManagerPage : LinearLayout
+@@ -165,17 +175,26 @@ internal sealed class ModManagerPage : LinearLayout
+         });
+ 
+         // ---- Body: list + empty state ซ้อนกันใน FrameLayout ----
+-        var body = new FrameLayout(context);
+-        AddView(body, new LayoutParams(
+-            ViewGroup.LayoutParams.MatchParent, 0, 1f));
+-
+-        _adapter = new ModAdapter(context, _pageMods, OnClickedModItem, ToggleMod);
++        // bản AowVN: túi mod một bên, bảng chi tiết của mod đang chọn một bên (màn dọc thì trên và dưới)
++        _tuiVaBang = new LinearLayout(context) { BaselineAligned = false };
++        AddView(_tuiVaBang, new LayoutParams(ViewGroup.LayoutParams.MatchParent, 0, 1f));
++        var body = _tui = new FrameLayout(context);
++        _tuiVaBang.AddView(body);
++        _chiTiet = new BangChiTiet(context, ToggleMod,
++            ("Edit JSON Files", false, mod => (_context as LauncherActivity)?.ShowModJsonEditor(mod)),
++            ("manifest.json", false, mod => (_context as LauncherActivity)?.ShowJsonFileEditor(mod.ManifestPath)),
++            ("Open Folder", false, OpenModFolder),
++            ("Delete", true, OnClickDeleteMod));
++        _tuiVaBang.AddView(_chiTiet);
++
++        _adapter = new ModAdapter(context, _pageMods, ChonMod, ToggleMod);
+         _list = new RecyclerView(context);
+-        _list.SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
++        KhungGo.NenTrang(_list);
          // ไม่เว้น padding ขวา: ให้การ์ดห่างขอบจอเท่าขอบซ้าย (8dp จาก margin ของการ์ด)
-         _list.SetPadding(0, UI.Dp(context, 12), 0, UI.Dp(context, 16));
+-        _list.SetPadding(0, UI.Dp(context, 12), 0, UI.Dp(context, 16));
++        _list.SetPadding(UI.Dp(context, 2), UI.Dp(context, 2), UI.Dp(context, 14), UI.Dp(context, 2)); // bên phải chừa cần cuộn
          _list.SetClipToPadding(true);
 -        _list.SetLayoutManager(new LinearLayoutManager(context));
-+        _luoi = new GridLayoutManager(context, CoMan.SoCot);
++        _luoi = new GridLayoutManager(context, 4);
 +        _list.SetLayoutManager(_luoi);
          _list.SetAdapter(_adapter);
  
          // ปิด change animation เพื่อให้ NotifyItemChanged (toggle on/off) อัปเดตสีทันที
-@@ -223,6 +233,23 @@ internal sealed class ModManagerPage : LinearLayout
+@@ -219,10 +238,74 @@ internal sealed class ModManagerPage : LinearLayout
+             onFirst: () => GoToPage(0),
+             onPrev: () => GoToPage(_page - 1),
+             onNext: () => GoToPage(_page + 1),
+-            onLast: GoToLastMod);
++            onLast: GoToLastMod) { AnKhiMotTrang = true };
          AddView(_pager, new LayoutParams(
              ViewGroup.LayoutParams.MatchParent,
              ViewGroup.LayoutParams.WrapContent));
++        // túi cao bao nhiêu thì kẻ đủ bấy nhiêu hàng ô
++        _list.LayoutChange += (s, e) =>
++        {
++            if (e.Right - e.Left != e.OldRight - e.OldLeft || e.Bottom - e.Top != e.OldBottom - e.OldTop)
++                _list.Post(KeO);
++        };
 +        DoiCo();
++    }
++
++    /// <summary>Tính số cột theo bề ngang của túi và thêm ô trống cho kín túi.</summary>
++    void KeO()
++    {
++        int rong = _list.Width - _list.PaddingLeft - _list.PaddingRight, cao = _list.Height - _list.PaddingTop - _list.PaddingBottom;
++        if (rong <= 0 || cao <= 0)
++            return;
++        int cot = Math.Max(3, rong / UI.Dp(_context, 84));
++        // ô thấp nhất gồm hình và hai dòng tên (chữ to nhỏ theo cài đặt của máy); còn dư thì chia đều cho các hàng
++        float chu = TypedValue.ApplyDimension(ComplexUnitType.Sp, 11 * 2 * 1.05f, _context.Resources!.DisplayMetrics!);
++        int khit = Math.Max(1, cao / (UI.Dp(_context, ModViewHolder.ODp + 10) + (int)chu)), caoO = cao / khit;
++        int hang = Math.Max((_pageMods.Count + cot - 1) / cot, khit);
++        if (_luoi.SpanCount == cot && _adapter.SoO == hang * cot && _adapter.CaoO == caoO)
++            return;
++        _adapter.CaoO = caoO;
++        _luoi.SpanCount = cot;
++        _adapter.SoO = hang * cot;
++        _adapter.NotifyDataSetChanged();
++        _scrollBar.Post(_scrollBar.ResetThumb);
 +    }
 +
 +    public void DoiCo()
 +    {
-+        bool chung = CoMan.RongTrangDp >= 600;
++        const int Het = ViewGroup.LayoutParams.MatchParent, Vua = ViewGroup.LayoutParams.WrapContent;
++        int khe = UI.Dp(_context, 6);
++        bool canh = CoMan.ThanhBen;
++        _tuiVaBang.Orientation = canh ? Orientation.Horizontal : Orientation.Vertical;
++        _tuiVaBang.SetPadding(khe, 0, khe, khe);
++        _tui.LayoutParameters = canh ? new LayoutParams(0, Het, 1.25f) : new LayoutParams(Het, 0, 1.6f);
++        _chiTiet.LayoutParameters = canh ? new LayoutParams(0, Het, 1f) { LeftMargin = khe } : new LayoutParams(Het, 0, 1f) { TopMargin = khe };
++
++        // điện thoại nằm ngang: gộp nút, hàng lọc và ô tìm vào một hàng, nhường chỗ cho túi
++        bool gop = LauncherTheme.LaStardew && CoMan.Thap && canh;
++        if (gop != (_installButton.Parent == _thanhLoc))
++        {
++            var cu = (ViewGroup)_installButton.Parent!;
++            var moi = gop ? _thanhLoc : _dau.Actions;
++            cu.RemoveView(_installButton);
++            cu.RemoveView(_sortButton);
++            moi.AddView(_installButton, new LayoutParams(Vua, Vua) { RightMargin = khe });
++            moi.AddView(_sortButton, new LayoutParams(Vua, Vua) { RightMargin = gop ? UI.Dp(_context, 20) : 0 });
++        }
++        _dau.Visibility = gop ? ViewStates.Gone : ViewStates.Visible;
++
++        bool chung = gop || CoMan.RongTrangDp >= 600;
 +        _thanhLoc.Orientation = chung ? Orientation.Horizontal : Orientation.Vertical;
 +        var o = (LayoutParams)_oTim.LayoutParameters!;
 +        o.Width = chung ? 0 : ViewGroup.LayoutParams.MatchParent;
 +        o.Weight = chung ? 1 : 0;
 +        o.LeftMargin = chung ? 0 : UI.Dp(_context, 16);
-+        o.TopMargin = UI.Dp(_context, chung ? 6 : 10); // chung hàng thì trên dưới phải bằng nhau mới canh giữa được
-+        o.BottomMargin = UI.Dp(_context, chung ? 6 : 2);
-+        _hangLoc.SetPadding(_hangLoc.PaddingLeft, chung ? 0 : UI.Dp(_context, 10), _hangLoc.PaddingRight, 0);
++        o.TopMargin = UI.Dp(_context, 6); // chung hàng thì trên dưới phải bằng nhau mới canh giữa được
++        o.BottomMargin = UI.Dp(_context, 6);
++        _hangLoc.SetPadding(_hangLoc.PaddingLeft, chung ? 0 : UI.Dp(_context, 6), _hangLoc.PaddingRight, 0);
 +        _oTim.LayoutParameters = o;
-+        _luoi.SpanCount = CoMan.SoCot;
++        _list.Post(KeO);
 +        _scrollBar.Post(_scrollBar.ResetThumb);
      }
  
      public void Refresh() => RefreshMods();
-@@ -376,12 +403,8 @@ internal sealed class ModManagerPage : LinearLayout
+@@ -276,6 +359,8 @@ internal sealed class ModManagerPage : LinearLayout
+             RefreshView(scrollToTop: false);
+         }
+ 
++        ChonMod(_visibleMods[index]);
++
+         // รอ layout รอบนี้จบก่อน ไม่งั้น scroll ไปตำแหน่งที่ item ยังไม่ถูกสร้าง
+         int position = index % PageSize;
+         int token = ++_blinkToken;
+@@ -309,7 +394,7 @@ internal sealed class ModManagerPage : LinearLayout
+         // หา holder ใหม่ทุก step: list อาจ rebind/สลับลำดับระหว่างกระพริบ
+         bool on = step % 2 == 0;
+         if (_list.FindViewHolderForAdapterPosition(position) is ModViewHolder holder)
+-            SetModHighlight(holder.ItemView, on);
++            holder.Nhay(on);
+ 
+         if (step >= 5)
+             return;
+@@ -376,12 +461,8 @@ internal sealed class ModManagerPage : LinearLayout
          banner.SetPadding(UI.Dp(context, 12), UI.Dp(context, 10),
                            UI.Dp(context, 12), UI.Dp(context, 10));
  
@@ -2202,7 +3755,66 @@ index d7007e7..43d15b8 100644
  
          var title = new TextView(context) { Text = "All mods are disabled" };
          title.SetTextSize(ComplexUnitType.Sp, 14);
-@@ -443,7 +466,9 @@ internal sealed class ModManagerPage : LinearLayout
+@@ -403,47 +484,37 @@ internal sealed class ModManagerPage : LinearLayout
+ 
+     void SortButton_Click(object sender, EventArgs e)
+     {
+-        var popup = new Android.Widget.PopupMenu(_context, _sortButton);
+-        popup.Menu!.Add(0, MenuSortDate, 0, SortMenuTitle(SortMode.Date));
+-        popup.Menu.Add(0, MenuSortName, 1, SortMenuTitle(SortMode.Name));
+-        popup.Menu.Add(0, MenuSortSize, 2, SortMenuTitle(SortMode.Size));
+-        popup.Menu.SetGroupCheckable(0, true, true);
+-        popup.Menu.FindItem(CurrentSortMenuItemId)?.SetChecked(true);
++        // bản AowVN: dùng chung hộp thả gỗ với các chỗ khác, hộp của hệ thống không theo giao diện game
++        var menu = new AnchoredMenu(_context);
++        foreach (var mode in new[] { SortMode.Date, SortMode.Name, SortMode.Size })
++            menu.AddItem(0, SortMenuTitle(mode), mode == _sortMode ? LauncherTheme.AccentHex : null, () => ChonKieuXep(mode));
++        menu.Show(_sortButton);
++    }
+ 
+-        popup.MenuItemClick += (s, args) =>
++    void ChonKieuXep(SortMode selected)
++    {
++        if (selected == _sortMode)
+         {
+-            SortMode selected;
+-            switch (args.Item!.ItemId)
+-            {
+-                case MenuSortDate: selected = SortMode.Date; break;
+-                case MenuSortName: selected = SortMode.Name; break;
+-                case MenuSortSize: selected = SortMode.Size; break;
+-                default: return;
+-            }
+-
+-            if (selected == _sortMode)
+-            {
+-                // กดโหมดเดิมซ้ำ = สลับทิศทาง
+-                _sortDescending = !_sortDescending;
+-            }
+-            else
+-            {
+-                _sortMode = selected;
+-                _sortDescending = DefaultDescending(selected);
+-            }
+-
+-            SaveSortState();
+-            ApplySort();
+-        };
++            // กดโหมดเดิมซ้ำ = สลับทิศทาง
++            _sortDescending = !_sortDescending;
++        }
++        else
++        {
++            _sortMode = selected;
++            _sortDescending = DefaultDescending(selected);
++        }
+ 
+-        popup.Show();
++        SaveSortState();
++        ApplySort();
+     }
+ 
+     // ค่าเริ่มต้นของแต่ละโหมด: Date/Size ใหม่สุด-ใหญ่สุดก่อน, Name ก่อนตามตัวอักษร
      static bool DefaultDescending(SortMode mode) => mode != SortMode.Name;
  
      string SortMenuTitle(SortMode mode) =>
@@ -2213,7 +3825,21 @@ index d7007e7..43d15b8 100644
  
      static SortMode LoadSortMode()
      {
-@@ -533,7 +558,7 @@ internal sealed class ModManagerPage : LinearLayout
+@@ -457,13 +528,6 @@ internal sealed class ModManagerPage : LinearLayout
+         Preferences.Set(SortDescendingPrefKey, _sortDescending);
+     }
+ 
+-    int CurrentSortMenuItemId => _sortMode switch
+-    {
+-        SortMode.Name => MenuSortName,
+-        SortMode.Size => MenuSortSize,
+-        _ => MenuSortDate,
+-    };
+-
+     void OnSearchTextChanged(object sender, TextChangedEventArgs e)
+     {
+         _searchClear.Visibility = string.IsNullOrEmpty(e.Text?.ToString())
+@@ -533,7 +597,7 @@ internal sealed class ModManagerPage : LinearLayout
          };
  
          _visibleMods.Sort((a, b) => _sortDescending ? ascending(b, a) : ascending(a, b));
@@ -2222,19 +3848,86 @@ index d7007e7..43d15b8 100644
      }
  
      // ===== Paging =====
-@@ -737,9 +762,9 @@ internal sealed class ModManagerPage : LinearLayout
-         if (view is not AndroidX.CardView.Widget.CardView card)
-             return;
+@@ -579,12 +643,18 @@ internal sealed class ModManagerPage : LinearLayout
+         _pageMods.Clear();
+         for (int i = 0; i < count; i++)
+             _pageMods.Add(_visibleMods[start + i]);
++        // giữ mod đang chọn, không còn thì chọn ô đầu để bảng chi tiết luôn có nội dung
++        if (_chon is null || !_pageMods.Contains(_chon))
++            _chon = _pageMods.Find(m => m.ModFolderPath == _chon?.ModFolderPath) ?? (count > 0 ? _pageMods[0] : null);
++        _adapter.Chon = _chon;
++        _chiTiet.Xem(_chon, !_noModsEnabled);
+         _adapter.NotifyDataSetChanged();
++        _list.Post(KeO);
+         _scrollBar.ResetThumb();
  
+         bool hasVisible = count > 0;
+         _list.Visibility = hasVisible ? ViewStates.Visible : ViewStates.Gone;
+-        _scrollBar.Visibility = _list.Visibility;
++        _scrollBar.Visibility = _chiTiet.Visibility = _list.Visibility;
+         // invalidate หลัง layout รอบนี้ ไม่งั้น thumb ที่วาดไว้ตอน list ยังมีของเก่าจะค้าง
+         _scrollBar.Post(_scrollBar.ResetThumb);
+         _emptyView.Visibility = hasVisible ? ViewStates.Gone : ViewStates.Visible;
+@@ -708,38 +778,16 @@ internal sealed class ModManagerPage : LinearLayout
+         });
+     }
+ 
+-    private void OnClickedModItem(ModInfo mod, View anchor) => ShowModActions(mod, anchor);
+-
+-    /// <summary>
+-    /// Popup แบบ anchored: โผล่ใต้กล่อง mod ที่กด ชิดขอบซ้าย
+-    /// ถ้าด้านล่างไม่พอจะพลิกขึ้นด้านบนของ item แทน (ไม่ให้ล้นขอบจอ)
+-    /// </summary>
+-    private void ShowModActions(ModInfo mod, View anchor)
++    /// <summary>Chọn một ô trong túi: viền đỏ dời sang ô đó, bảng chi tiết đổi theo.</summary>
++    private void ChonMod(ModInfo mod)
+     {
+-        SetModHighlight(anchor, true);
+-
+-        new AnchoredMenu(_context)
+-            .AddItem(Resource.Drawable.ic_folder, "Open Folder", null, () => OpenModFolder(mod))
+-            .AddItem(Resource.Drawable.ic_code, "Edit manifest.json", null,
+-                () => (_context as LauncherActivity)?.ShowJsonFileEditor(mod.ManifestPath))
+-            .AddItem(Resource.Drawable.ic_config, "Edit JSON Files", null,
+-                () => (_context as LauncherActivity)?.ShowModJsonEditor(mod))
+-            .AddDivider()
+-            .AddItem(Resource.Drawable.ic_delete, "Delete",
+-                LauncherTheme.StatusErrorTextHex, () => OnClickDeleteMod(mod))
+-            .OnDismiss(() => SetModHighlight(anchor, false))
+-            .Show(anchor);
+-    }
+-
+-    /// <summary>ไฮไลต์การ์ด mod ที่กำลังเปิด popup อยู่ (พื้นเขียวเข้ม)</summary>
+-    private void SetModHighlight(View view, bool on)
+-    {
+-        if (view is not AndroidX.CardView.Widget.CardView card)
+-            return;
+-
 -        card.SetCardBackgroundColor(LauncherTheme.Parse(on
-+        KhungGo.DatNenThe(card, on
-             ? LauncherTheme.SelectedCardBackgroundHex
+-            ? LauncherTheme.SelectedCardBackgroundHex
 -            : LauncherTheme.CardBackgroundHex));
-+            : LauncherTheme.CardBackgroundHex, hang: true);
++        int cu = _chon is null ? -1 : _pageMods.IndexOf(_chon), moi = _pageMods.IndexOf(mod);
++        _chon = _adapter.Chon = mod;
++        _chiTiet.Xem(mod, !_noModsEnabled);
++        if (cu >= 0 && cu != moi)
++            _adapter.NotifyItemChanged(cu);
++        if (moi >= 0)
++            _adapter.NotifyItemChanged(moi);
      }
  
      private void ToggleMod(ModInfo mod)
-@@ -805,16 +830,10 @@ internal sealed class ModManagerPage : LinearLayout
+@@ -757,9 +805,7 @@ internal sealed class ModManagerPage : LinearLayout
+             return;
+         }
+ 
+-        int position = _pageMods.IndexOf(mod);
+-        if (position >= 0)
+-            _adapter.NotifyItemChanged(position);
++        ChonMod(mod);
+     }
+ 
+     TextView CreateFilterChip(Context context, int filter)
+@@ -805,16 +851,10 @@ internal sealed class ModManagerPage : LinearLayout
          chip.SetTextColor(LauncherTheme.Parse(
              selected ? LauncherTheme.AccentHex : LauncherTheme.TextSecondaryHex));
  
@@ -2255,7 +3948,7 @@ index d7007e7..43d15b8 100644
      }
  
      void UpdateFilterChips()
-@@ -846,7 +865,7 @@ internal sealed class ModManagerPage : LinearLayout
+@@ -846,7 +886,7 @@ internal sealed class ModManagerPage : LinearLayout
  
      private void OnClickDeleteMod(ModInfo mod)
      {
@@ -2265,7 +3958,7 @@ index d7007e7..43d15b8 100644
              .SetMessage(string.Format("Do you want delete \"{0}\"?", mod.NameUIText))
              .SetPositiveButton("Delete", (s, e) =>
 diff --git a/Launcher/UI/Pages/SaveManagerPage.cs b/Launcher/UI/Pages/SaveManagerPage.cs
-index 21e9a7c..c6830f6 100644
+index 21e9a7c..7462077 100644
 --- a/Launcher/UI/Pages/SaveManagerPage.cs
 +++ b/Launcher/UI/Pages/SaveManagerPage.cs
 @@ -16,10 +16,13 @@ internal sealed class SaveManagerPage : LinearLayout
@@ -2284,6 +3977,15 @@ index 21e9a7c..c6830f6 100644
      readonly LinearLayout _empty;
      int _refreshToken;
  
+@@ -27,7 +30,7 @@ internal sealed class SaveManagerPage : LinearLayout
+     {
+         _context = context;
+         Orientation = Orientation.Vertical;
+-        SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
++        KhungGo.NenTrang(this);
+         LayoutParameters = new ViewGroup.LayoutParams(
+             ViewGroup.LayoutParams.MatchParent,
+             ViewGroup.LayoutParams.MatchParent);
 @@ -43,7 +46,7 @@ internal sealed class SaveManagerPage : LinearLayout
              ViewGroup.LayoutParams.MatchParent, 0, 1f));
  
@@ -2310,7 +4012,17 @@ index 21e9a7c..c6830f6 100644
  
          bool isEmpty = saves.Count == 0;
          _list.Visibility = isEmpty ? ViewStates.Gone : ViewStates.Visible;
-@@ -209,7 +205,7 @@ internal sealed class SaveManagerPage : LinearLayout
+@@ -134,7 +130,8 @@ internal sealed class SaveManagerPage : LinearLayout
+         card.SetPadding(
+             UI.Dp(context, 16), UI.Dp(context, 14),
+             UI.Dp(context, 12), UI.Dp(context, 14));
+-        card.Background = LauncherTheme.CreateSurfaceDrawable(
++        // bản AowVN: khung hàng như màn chọn ván của game
++        card.Background = LauncherTheme.LaStardew ? KhungGo.Hang(context, KhungGo.Giay) : LauncherTheme.CreateSurfaceDrawable(
+             context, LauncherTheme.CardBackgroundHex,
+             LauncherTheme.CardRadiusDp, LauncherTheme.DividerHex);
+ 
+@@ -209,7 +206,7 @@ internal sealed class SaveManagerPage : LinearLayout
                  Text = save.Money.ToString("N0", CultureInfo.InvariantCulture) + "g"
              };
              money.SetTextSize(ComplexUnitType.Sp, 12);
@@ -2320,7 +4032,7 @@ index 21e9a7c..c6830f6 100644
              money.SetPadding(UI.Dp(context, 4), 0, 0, 0);
              moneyRow.AddView(money);
 diff --git a/Launcher/UI/Pages/SettingsPage.cs b/Launcher/UI/Pages/SettingsPage.cs
-index c94f2f4..cbe539a 100644
+index c94f2f4..8d1c5fe 100644
 --- a/Launcher/UI/Pages/SettingsPage.cs
 +++ b/Launcher/UI/Pages/SettingsPage.cs
 @@ -24,8 +24,11 @@ namespace Launcher.UI.Pages;
@@ -2336,6 +4048,15 @@ index c94f2f4..cbe539a 100644
      readonly SwitchCompat _smapiNoMods;
      readonly SwitchCompat _smapiAdb;
      readonly SwitchCompat _smapiSkipIntro;
+@@ -37,7 +40,7 @@ internal sealed class SettingsPage : LinearLayout
+     public SettingsPage(Context context) : base(context)
+     {
+         Orientation = Orientation.Vertical;
+-        SetBackgroundColor(LauncherTheme.Parse(LauncherTheme.BackgroundHex));
++        KhungGo.NenTrang(this);
+         LayoutParameters = new ViewGroup.LayoutParams(
+             ViewGroup.LayoutParams.MatchParent,
+             ViewGroup.LayoutParams.MatchParent);
 @@ -46,9 +49,8 @@ internal sealed class SettingsPage : LinearLayout
              ViewGroup.LayoutParams.MatchParent,
              ViewGroup.LayoutParams.WrapContent));
@@ -2361,7 +4082,16 @@ index c94f2f4..cbe539a 100644
              new LayoutParams(ViewGroup.LayoutParams.MatchParent, ViewGroup.LayoutParams.WrapContent)
              { TopMargin = UI.Dp(context, 8) });
  
-@@ -280,6 +282,12 @@ internal sealed class SettingsPage : LinearLayout
+@@ -162,7 +164,7 @@ internal sealed class SettingsPage : LinearLayout
+ 
+         box = new LinearLayout(context) { Orientation = Orientation.Horizontal };
+         box.SetGravity(GravityFlags.CenterVertical);
+-        box.SetPadding(UI.Dp(context, 10), 0, UI.Dp(context, 8), 0);
++        box.SetPadding(UI.Dp(context, 16), 0, UI.Dp(context, 10), 0);
+         box.Clickable = true;
+         box.Focusable = true;
+         box.Background = UI.CreateRippleDrawable(context,
+@@ -280,18 +282,24 @@ internal sealed class SettingsPage : LinearLayout
          Toast.MakeText(Context, "Failed to save SMAPI settings", ToastLength.Short)?.Show();
      }
  
@@ -2374,13 +4104,29 @@ index c94f2f4..cbe539a 100644
      /// <summary>แถวเดียว: ชื่อ setting ทางซ้าย + toggle ทางขวา</summary>
      static LinearLayout CreateToggleField(Context context, string title, out SwitchCompat toggle)
      {
-@@ -303,9 +311,14 @@ internal sealed class SettingsPage : LinearLayout
+         var box = new LinearLayout(context) { Orientation = Orientation.Horizontal };
+         box.SetGravity(GravityFlags.CenterVertical);
+-        box.SetPadding(UI.Dp(context, 10), 0, UI.Dp(context, 6), 0);
++        box.SetPadding(UI.Dp(context, LauncherTheme.LaStardew ? 4 : 10), 0, UI.Dp(context, 6), 0);
+         box.Clickable = true;
+         box.Focusable = true;
+         box.Background = UI.CreateRippleDrawable(context,
+-            LauncherTheme.CardBackgroundHex,
++            LauncherTheme.LaStardew ? null : LauncherTheme.CardBackgroundHex,
+             LauncherTheme.ChipRadiusDp,
+-            LauncherTheme.DividerHex);
++            LauncherTheme.LaStardew ? null : LauncherTheme.DividerHex);
+         box.LayoutParameters = new LayoutParams(
+             ViewGroup.LayoutParams.MatchParent, UI.Dp(context, 52));
+ 
+@@ -303,10 +311,16 @@ internal sealed class SettingsPage : LinearLayout
              0, ViewGroup.LayoutParams.WrapContent, 1f));
  
          var toggleView = new SwitchCompat(context);
 -        toggleView.ThumbTintList = TintStates(LauncherTheme.AccentHex, LauncherTheme.TextSecondaryHex);
 -        toggleView.TrackTintList = TintStates(LauncherTheme.StatusOkBackgroundHex,
 -                                              LauncherTheme.SurfaceVariantHex);
+-        box.AddView(toggleView, new LinearLayout.LayoutParams(
 +        if (LauncherTheme.LaStardew)
 +            KhungGo.DatOTich(toggleView);
 +        else
@@ -2389,10 +4135,27 @@ index c94f2f4..cbe539a 100644
 +            toggleView.TrackTintList = TintStates(LauncherTheme.StatusOkBackgroundHex,
 +                                                  LauncherTheme.SurfaceVariantHex);
 +        }
-         box.AddView(toggleView, new LinearLayout.LayoutParams(
++        // bản AowVN: ô tích đứng trước chữ, không khung, như trang Tùy chọn của game
++        box.AddView(toggleView, LauncherTheme.LaStardew ? 0 : 1, new LinearLayout.LayoutParams(
              ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent));
  
-@@ -399,12 +412,13 @@ internal sealed class SettingsPage : LinearLayout
+         box.Click += (s, e) =>
+@@ -363,7 +377,13 @@ internal sealed class SettingsPage : LinearLayout
+         box.AddView(valueView, new LinearLayout.LayoutParams(
+             0, ViewGroup.LayoutParams.WrapContent, 1f));
+ 
+-        var chevron = new TextView(context) { Text = "▾" };
++        if (AnhGame.Co)
++        {
++            var nut = new ImageView(context) { ImportantForAccessibility = ImportantForAccessibility.No };
++            nut.SetImageDrawable(AnhGame.Hinh(context, AnhGame.Cursors, 437, 450, 10, 11, 2.6f));
++            box.AddView(nut);
++        }
++        var chevron = new TextView(context) { Text = "▾", Visibility = AnhGame.Co ? ViewStates.Gone : ViewStates.Visible };
+         chevron.SetTextSize(ComplexUnitType.Sp, 15);
+         chevron.SetTextColor(LauncherTheme.Parse(LauncherTheme.TextSecondaryHex));
+         chevron.SetPadding(UI.Dp(context, 8), 0, 0, 0);
+@@ -399,12 +419,13 @@ internal sealed class SettingsPage : LinearLayout
                  popup = new ListPopupWindow(context)
                  {
                      AnchorView = box,
@@ -2407,7 +4170,7 @@ index c94f2f4..cbe539a 100644
              popup.SetAdapter(new DropdownAdapter(context, options.ToArray()));
              popup.SetOnItemClickListener(new ItemClickListener(position =>
              {
-@@ -423,12 +437,8 @@ internal sealed class SettingsPage : LinearLayout
+@@ -423,12 +444,8 @@ internal sealed class SettingsPage : LinearLayout
      //popup ใช้สีตามธีมปัจจุบัน (ListPopupWindow default สีดำจาก base theme)
      static Drawable CreatePopupBackground(Context context)
      {
@@ -2435,18 +4198,34 @@ index 0bfaa0b..6134292 100644
          return card;
      }
  
-diff --git a/Launcher/UI/PrimaryActionButton.cs b/Launcher/UI/PrimaryActionButton.cs
-index 717b944..869e0ee 100644
---- a/Launcher/UI/PrimaryActionButton.cs
-+++ b/Launcher/UI/PrimaryActionButton.cs
-@@ -28,6 +28,7 @@ internal sealed class PrimaryActionButton : FrameLayout
+diff --git a/Launcher/UI/RecyclerScrollBar.cs b/Launcher/UI/RecyclerScrollBar.cs
+index 3d18f55..1c780b6 100644
+--- a/Launcher/UI/RecyclerScrollBar.cs
++++ b/Launcher/UI/RecyclerScrollBar.cs
+@@ -20,6 +20,7 @@ internal sealed class RecyclerScrollBar : View
+     readonly RecyclerView _list;
+     readonly Paint _paint = new() { AntiAlias = true };
  
-         var icon = new ImageView(context);
-         icon.SetImageResource(iconResId);
-+        icon.SetColorFilter(LauncherTheme.Parse(LauncherTheme.TextOnPrimaryHex));
-         icon.ImportantForAccessibility = ImportantForAccessibility.No;
-         var iconParams = new LayoutParams(
-             UI.Dp(context, IconSizeDp), UI.Dp(context, IconSizeDp))
++    KhungGame _can;
+     bool _dragging;
+     bool _thumbSizeValid;
+     float _thumbTop;
+@@ -97,6 +98,15 @@ internal sealed class RecyclerScrollBar : View
+         // ชิดขวาของ view เพื่อให้ bar อยู่ติดขอบจอ (เว้น 1dp ไม่ให้ชนมุมโค้ง)
+         float left = Width - thumbWidth - UI.Dp(Context, LauncherTheme.ScrollThumbInsetDp);
+ 
++        if (AnhGame.Co)
++        {
++            // cần cuộn của game
++            _can ??= new KhungGame(AnhGame.Tam(AnhGame.Cursors), 435, 463, 6, 10, 3, AnhGame.P(Context));
++            _can.SetBounds((int)left, (int)_thumbTop, (int)(left + thumbWidth), (int)(_thumbTop + _thumbHeight));
++            _can.Draw(canvas);
++            return;
++        }
++
+         _paint.Color = LauncherTheme.Parse(_dragging
+             ? LauncherTheme.AccentHex
+             : LauncherTheme.ScrollThumbHex);
 diff --git a/Launcher/UI/SMAPIInfoCard.cs b/Launcher/UI/SMAPIInfoCard.cs
 deleted file mode 100644
 index d3bf090..0000000
@@ -2721,11 +4500,90 @@ index 60e83ef..df5f150 100644
      {
          using (var zip = ZipFile.OpenRead(smapiZipFilePath))
          {
+diff --git a/Launcher/UI/TheMenu.cs b/Launcher/UI/TheMenu.cs
+new file mode 100644
+index 0000000..996bf41
+--- /dev/null
++++ b/Launcher/UI/TheMenu.cs
+@@ -0,0 +1,73 @@
++using Android.Content;
++using Android.Graphics;
++using Android.Graphics.Drawables;
++using Android.Views;
++
++namespace Launcher.UI;
++
++/// <summary>Bản AowVN: thẻ chuyển trang nhô ra khỏi cửa sổ, như thẻ túi đồ, bạn bè, bản đồ trong game.</summary>
++internal sealed class TheMenu : View
++{
++    readonly Drawable _hinh;
++    readonly Paint _net = new() { FilterBitmap = false, AntiAlias = false };
++    readonly int _p;
++    bool _ben, _chon;
++
++    public TheMenu(Context context, string ten, Drawable hinh, int iconRes) : base(context)
++    {
++        _p = AnhGame.P(context, CoMan.TheDp / 16f);
++        ContentDescription = ten;
++        TooltipText = ten;
++        Clickable = Focusable = true;
++        _hinh = hinh ?? context.GetDrawable(iconRes)!.Mutate();
++        if (hinh is null)
++            _hinh.SetTint(LauncherTheme.Parse(LauncherTheme.TextPrimaryHex));
++    }
++
++    public int Canh => 16 * _p;
++
++    /// <summary>Thẻ nằm cạnh trái cửa sổ (màn ngang, máy tính bảng) hay ở mép trên (màn dọc).</summary>
++    public bool Ben
++    {
++        set
++        {
++            _ben = value;
++            Chon = _chon;
++        }
++    }
++
++    /// <summary>Thẻ đang mở thụt vào cửa sổ một chút, giống game.</summary>
++    public bool Chon
++    {
++        set
++        {
++            _chon = value;
++            TranslationX = value && _ben ? 2 * _p : 0;
++            TranslationY = value && !_ben ? 2 * _p : 0;
++            Invalidate();
++        }
++    }
++
++    protected override void OnMeasure(int widthMeasureSpec, int heightMeasureSpec) => SetMeasuredDimension(Canh, Canh);
++
++    protected override void OnDraw(Canvas canvas)
++    {
++        if (AnhGame.Co)
++        {
++            canvas.Save();
++            if (_ben) // thẻ của game mở ở đáy, xoay lại cho mở về phía cửa sổ
++                canvas.Rotate(-90, Canh / 2f, Canh / 2f);
++            canvas.DrawBitmap(AnhGame.Tam(AnhGame.Cursors), new Rect(16, 368, 32, 384), new Rect(0, 0, Canh, Canh), _net);
++            canvas.Restore();
++        }
++        else
++        {
++            var nen = KhungGo.Hang(Context, KhungGo.Giay);
++            nen.SetBounds(0, 0, Canh, Canh);
++            nen.Draw(canvas);
++        }
++        int le = 3 * _p, lech = _p;
++        _hinh.SetBounds(le + (_ben ? lech : 0), le + (_ben ? 0 : lech), Canh - le + (_ben ? lech : 0), Canh - le + (_ben ? 0 : lech));
++        _hinh.Draw(canvas);
++    }
++}
 diff --git a/Launcher/UI/Ui.cs b/Launcher/UI/Ui.cs
-index edccd96..868f187 100644
+index edccd96..8d4f051 100644
 --- a/Launcher/UI/Ui.cs
 +++ b/Launcher/UI/Ui.cs
-@@ -18,12 +18,36 @@ public static class UI
+@@ -18,12 +18,34 @@ public static class UI
      public static Drawable CreateRippleDrawable(
          Context context, string fillColorHex, float cornerRadiusDp, string strokeColorHex = null)
      {
@@ -2755,8 +4613,6 @@ index edccd96..868f187 100644
 +            return KhungGo.Hang(context, fill);
 +        if (fill == LauncherTheme.PrimaryHex)
 +            return KhungGo.Nut(context, fill, "#FFBE1E");
-+        if (fill == LauncherTheme.HeaderPillHex)
-+            return KhungGo.O(context, fill, KhungGo.Vien);
 +        return KhungGo.O(context, fill, stroke is null || stroke == LauncherTheme.DividerHex ? KhungGo.Nau : stroke);
 +    }
 +

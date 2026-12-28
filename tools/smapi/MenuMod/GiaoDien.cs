@@ -21,6 +21,41 @@ namespace AowVN.MenuMod
         public static void Bang(SpriteBatch b, Rectangle r) =>
             IClickableMenu.drawTextureBox(b, Game1.mouseCursors, new Rectangle(384, 373, 18, 18), r.X, r.Y, r.Width, r.Height, Color.White, 4f);
 
+        /// <summary>Cửa sổ gỗ có mấu ở bốn góc, như túi đồ. Game vẽ khung này bằng drawDialogueBox nhưng chừa trống phía trên, nên ghép lại từ cùng tấm ảnh.</summary>
+        public static void CuaSo(SpriteBatch b, Rectangle r)
+        {
+            Texture2D t = Game1.menuTexture;
+            b.Draw(t, new Rectangle(r.X + 8, r.Y + 8, r.Width - 16, r.Height - 16), new Rectangle(64, 128, 64, 64), Color.White);
+            int[] nguon = { 0, 128, 192 };
+            for (int i = 0; i < 9; i++)
+            {
+                if (i == 4) continue;
+                int c = i % 3, h = i / 3;       // mép ngoài của mỗi ô có 16 điểm trống
+                b.Draw(t, new Rectangle(c == 0 ? r.X - 16 : c == 1 ? r.X + 48 : r.Right - 48, h == 0 ? r.Y - 16 : h == 1 ? r.Y + 48 : r.Bottom - 48, c == 1 ? r.Width - 96 : 64, h == 1 ? r.Height - 96 : 64),
+                    new Rectangle(nguon[c], nguon[h], 64, 64), Color.White);
+            }
+        }
+
+        /// <summary>Ô trong túi đồ, ô đang chọn có viền đỏ như thanh công cụ.</summary>
+        public static void ODo(SpriteBatch b, int x, int y, bool chon)
+        {
+            b.Draw(Game1.menuTexture, new Vector2(x, y), new Rectangle(128, 128, 64, 64), Color.White);
+            if (chon) b.Draw(Game1.menuTexture, new Vector2(x, y), new Rectangle(0, 896, 64, 64), Color.White);
+        }
+
+        /// <summary>Chữ xuống dòng theo bề ngang, quá số dòng thì cắt ở dòng cuối. Trả về chiều cao đã vẽ.</summary>
+        public static int ChuDai(SpriteBatch b, SpriteFont f, string s, Rectangle r, Color mau, bool giua = false)
+        {
+            int cao = f.LineSpacing, dong = Math.Max(1, r.Height / cao);
+            string[] cau = Game1.parseText(Loc(f, s), f, r.Width).Split('\n', dong);
+            for (int i = 0; i < cau.Length; i++)
+            {
+                string d = Cat(f, cau[i].Trim(), r.Width + 8);
+                Utility.drawTextWithShadow(b, d, f, new Vector2(giua ? r.X + (r.Width - (int)f.MeasureString(d).X) / 2 : r.X, r.Y + i * cao), mau);
+            }
+            return cau.Length * cao;
+        }
+
         /// <summary>Một hàng, như hàng món đồ trong cửa hàng: rê chuột vào thì sáng lên.</summary>
         public static void Hang(SpriteBatch b, Rectangle r, bool tren) =>
             IClickableMenu.drawTextureBox(b, Game1.mouseCursors, new Rectangle(384, 396, 15, 15), r.X, r.Y, r.Width, r.Height, tren ? Color.Wheat : Color.White, 4f, false);
@@ -30,12 +65,12 @@ namespace AowVN.MenuMod
             b.Draw(Game1.mouseCursors, new Vector2(x, y), new Rectangle(296, 363, 18, 18), Color.White, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
 
         /// <summary>Hình món đồ trong game, theo số ở Maps/springobjects.</summary>
-        public static void Do(SpriteBatch b, int so, int x, int y, float mo = 1f, float to = 4f) =>
-            b.Draw(Game1.objectSpriteSheet, new Vector2(x, y), Game1.getSourceRectForStandardTileSheet(Game1.objectSpriteSheet, so, 16, 16), Color.White * mo, 0f, Vector2.Zero, to, SpriteEffects.None, 1f);
+        public static void Do(SpriteBatch b, int so, int x, int y, float mo = 1f, float to = 4f, bool bong = false) =>
+            b.Draw(Game1.objectSpriteSheet, new Vector2(x, y), Game1.getSourceRectForStandardTileSheet(Game1.objectSpriteSheet, so, 16, 16), (bong ? Color.Black : Color.White) * mo, 0f, Vector2.Zero, to, SpriteEffects.None, 1f);
 
         /// <summary>Gà trắng, logo của AowVN.</summary>
-        public static void Ga(SpriteBatch b, int x, int y, float mo = 1f) =>
-            b.Draw(Game1.content.Load<Texture2D>("Animals\\White Chicken"), new Vector2(x, y), new Rectangle(0, 0, 16, 16), Color.White * mo, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
+        public static void Ga(SpriteBatch b, int x, int y, float mo = 1f, bool bong = false) =>
+            b.Draw(Game1.content.Load<Texture2D>("Animals\\White Chicken"), new Vector2(x, y), new Rectangle(0, 0, 16, 16), (bong ? Color.Black : Color.White) * mo, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
 
         public static void Sao(SpriteBatch b, int x, int y, bool tim) =>
             b.Draw(Game1.mouseCursors, new Vector2(x, y), tim ? new Rectangle(346, 392, 8, 8) : new Rectangle(346, 400, 8, 8), Color.White, 0f, Vector2.Zero, 3f, SpriteEffects.None, 1f);
@@ -207,6 +242,13 @@ namespace AowVN.MenuMod
         protected int Dau;
         protected string Nhac = "";
         protected int SoDong { get; private set; }
+        /// <summary>Danh sách một cột, hay túi đồ nhiều cột.</summary>
+        protected virtual int SoCot => 1;
+        protected virtual int CaoO => CaoDong;
+        protected virtual int RongNhat => 1080;
+        /// <summary>Vùng của danh sách, nằm giữa ô tìm và các nút dưới.</summary>
+        protected virtual Rectangle VungDs => this.Giua(16);
+        protected Rectangle Giua(int le) => new(this.xPositionOnScreen + le, this.yPositionOnScreen + 84, this.width - 2 * le, this.height - 84 - 80 - (this.HaiHang ? 40 : 0));
         protected HopHoi? Hoi;
         private bool DangKeo;
         private int DongChuot = -1;
@@ -229,12 +271,12 @@ namespace AowVN.MenuMod
             if (doc && oManChinh) dung -= 112;      // màn dọc còn thừa chiều cao: nhường hẳn hàng dưới cho nút QUAY LẠI
             int trai = 16 + Khuyet, phai = CoMui + 28 + Khuyet;     // bên phải còn thanh cuộn
             int cao = Math.Min(dung - 32, doc ? 1400 : 900);
-            this.width = Math.Min(1080, man - trai - phai);
+            this.width = Math.Min(this.RongNhat, man - trai - phai);
             this.height = cao - 80;     // 80: cuộn giấy phía trên bảng
             this.xPositionOnScreen = Math.Min((man - this.width) / 2, man - phai - this.width);
             this.yPositionOnScreen = (dung - cao) / 2 + 80;
             this.HaiHang = this.PhaiDuoi - this.RongNut - this.xPositionOnScreen - 48 < 250;
-            this.SoDong = Math.Max(1, (this.height - 84 - 80 - (this.HaiHang ? 40 : 0)) / CaoDong);
+            this.SoDong = Math.Max(1, this.VungDs.Height / this.CaoO);
             this.DangKeo = false;
             this.Hoi?.XepCho();
 
@@ -255,7 +297,7 @@ namespace AowVN.MenuMod
         private void XepLai()
         {
             this.XepCho();
-            this.Dau = Math.Clamp(this.Dau, 0, this.CuoiCung);
+            this.Dau = Math.Clamp(this.Dau, 0, this.CuoiCung) / this.SoCot * this.SoCot;
         }
 
         public override void update(GameTime time)
@@ -272,6 +314,8 @@ namespace AowVN.MenuMod
         protected abstract void MoThe(int i);
         protected abstract void VeTren(SpriteBatch b);
         protected abstract void VeMuc(SpriteBatch b, int i, Rectangle r);
+        protected virtual void VeBang(SpriteBatch b, Rectangle r) => GiaoDien.Bang(b, r);
+        protected virtual void VeNenMuc(SpriteBatch b, Rectangle r, bool tren) => GiaoDien.Hang(b, r, tren);
         /// <summary>Vẽ các nút dưới, trả về câu báo và mép phải còn trống cho câu đó.</summary>
         protected abstract (string Chu, Color Mau, int Phai) VeDuoi(SpriteBatch b);
         /// <summary>Bề ngang của các nút dưới, để biết còn chỗ cho câu báo cùng hàng không.</summary>
@@ -284,7 +328,7 @@ namespace AowVN.MenuMod
         /// <summary>Ô chú thích khi rê chuột vào hàng, null thì thôi.</summary>
         protected virtual (string Ten, string Chu)? ChuThich(int i) => null;
 
-        protected Rectangle Dong(int i) => new(this.xPositionOnScreen + 16, this.yPositionOnScreen + 84 + i * CaoDong, this.width - 32, CaoDong);
+        protected virtual Rectangle Dong(int i) => new(this.VungDs.X, this.VungDs.Y + i * CaoDong, this.VungDs.Width, CaoDong);
         protected static Rectangle NutDong(Rectangle r, int rong = 148) => new(r.Right - 16 - rong, r.Y + 14, rong, r.Height - 28);
         protected int YDuoi => this.yPositionOnScreen + this.height - 76;
         /// <summary>Mép phải của hàng nút dưới. Ở màn hình chính phải chừa chỗ cho nút QUAY LẠI.</summary>
@@ -299,7 +343,7 @@ namespace AowVN.MenuMod
         /// <summary>Hàng trong danh sách tại điểm này, -1 nếu không có.</summary>
         protected int MucTai(int x, int y)
         {
-            for (int i = 0; i < this.SoDong && this.Dau + i < this.SoMuc; i++)
+            for (int i = 0; i < this.SoDong * this.SoCot && this.Dau + i < this.SoMuc; i++)
                 if (this.Dong(i).Contains(x, y)) return this.Dau + i;
             return -1;
         }
@@ -307,12 +351,12 @@ namespace AowVN.MenuMod
         private Rectangle NutThe(int i) => new(this.xPositionOnScreen + 24 + i * 68, this.yPositionOnScreen - 60 + (this.The == i ? 8 : 0), 64, 64);
         private static readonly string[] TenThe = { "Mod đã cài", "Tải mod" };
 
-        private int CuoiCung => Math.Max(0, this.SoMuc - this.SoDong);
+        private int CuoiCung => Math.Max(0, (this.SoMuc + this.SoCot - 1) / this.SoCot - this.SoDong) * this.SoCot;
         private Rectangle NutKeo => new(this.Ranh.X, this.Ranh.Y + (this.CuoiCung == 0 ? 0 : (this.Ranh.Height - 40) * Math.Min(this.Dau, this.CuoiCung) / this.CuoiCung), 24, 40);
 
         private void DenDong(int n)
         {
-            n = Math.Clamp(n, 0, this.CuoiCung);
+            n = Math.Clamp(n, 0, this.CuoiCung) / this.SoCot * this.SoCot;
             if (n == this.Dau) return;
             this.Dau = n;
             Game1.playSound("shiny4");
@@ -320,13 +364,13 @@ namespace AowVN.MenuMod
 
         public override void receiveScrollWheelAction(int direction)
         {
-            if (this.Hoi == null) this.DenDong(this.Dau + (direction > 0 ? -1 : 1));
+            if (this.Hoi == null) this.DenDong(this.Dau + (direction > 0 ? -this.SoCot : this.SoCot));
         }
 
         public override void leftClickHeld(int x, int y)
         {
             if (this.DangKeo)
-                this.DenDong((int)Math.Round((y - this.Ranh.Y - 20) / (double)Math.Max(1, this.Ranh.Height - 40) * this.CuoiCung));
+                this.DenDong((int)Math.Round((y - this.Ranh.Y - 20) / (double)Math.Max(1, this.Ranh.Height - 40) * this.CuoiCung + this.SoCot / 2.0));
         }
 
         public override void releaseLeftClick(int x, int y) => this.DangKeo = false;
@@ -340,8 +384,8 @@ namespace AowVN.MenuMod
                 return;
             }
             if (this.upperRightCloseButton.containsPoint(x, y)) { this.DongMenu(); return; }
-            if (this.Len.containsPoint(x, y)) { this.DenDong(this.Dau - 1); return; }
-            if (this.Xuong.containsPoint(x, y)) { this.DenDong(this.Dau + 1); return; }
+            if (this.Len.containsPoint(x, y)) { this.DenDong(this.Dau - this.SoCot); return; }
+            if (this.Xuong.containsPoint(x, y)) { this.DenDong(this.Dau + this.SoCot); return; }
             if (this.CuoiCung > 0 && new Rectangle(this.Ranh.X - 10, this.Ranh.Y, 44, this.Ranh.Height).Contains(x, y)) { this.DangKeo = true; this.leftClickHeld(x, y); return; }
             for (int i = 0; i < TenThe.Length; i++)
                 if (this.NutThe(i).Contains(x, y))
@@ -396,16 +440,16 @@ namespace AowVN.MenuMod
                 b.Draw(Game1.mouseCursors, new Vector2(t.X, t.Y), new Rectangle(i == 0 ? 0 : 16, 368, 16, 16), Color.White, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
                 if (i == 1) b.Draw(Game1.mouseCursors, new Vector2(t.X + 16, t.Y + 18), new Rectangle(421, 472, 11, 12), Color.White, 0f, Vector2.Zero, 3f, SpriteEffects.None, 1f);
             }
-            GiaoDien.Bang(b, new Rectangle(this.xPositionOnScreen, this.yPositionOnScreen, this.width, this.height));
+            this.VeBang(b, new Rectangle(this.xPositionOnScreen, this.yPositionOnScreen, this.width, this.height));
             // bảng hẹp thì cuộn giấy né sang phải các thẻ
             int nuaTen = (int)Game1.dialogueFont.MeasureString(this.TieuDe).X / 2 + 48;
             GiaoDien.CuonGiay(b, this.TieuDe, Math.Max(this.xPositionOnScreen + this.width / 2, this.NutThe(TenThe.Length - 1).Right + 8 + nuaTen), this.yPositionOnScreen - 68);
             this.VeTren(b);
 
-            for (int i = 0; i < this.SoDong && this.Dau + i < this.SoMuc; i++)
+            for (int i = 0; i < this.SoDong * this.SoCot && this.Dau + i < this.SoMuc; i++)
             {
                 Rectangle r = this.Dong(i);
-                GiaoDien.Hang(b, r, this.Hoi == null && r.Contains(cx, cy));
+                this.VeNenMuc(b, r, this.Hoi == null && r.Contains(cx, cy));
                 this.VeMuc(b, this.Dau + i, r);
             }
             if (this.SoMuc == 0 && this.Trong != "")

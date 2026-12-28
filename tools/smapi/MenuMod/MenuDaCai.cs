@@ -14,7 +14,10 @@ using StardewValley.Menus;
 
 namespace AowVN.MenuMod
 {
-    /// <summary>Danh sách mod đã cài: bật, tắt, cấu hình, chạy thử mod cũ, khôi phục ván.</summary>
+    /// <summary>
+    /// Túi mod: mỗi mod đã cài là một món đồ trong ô, chọn ô nào thì bảng giấy bên cạnh (màn dọc: bên dưới) tả mod đó,
+    /// kèm ô tích bật tắt và nút cấu hình, chạy thử mod cũ, khôi phục ván. Mod đang tắt chỉ còn bóng đen, như món chưa tìm thấy ở trang Sưu tập.
+    /// </summary>
     internal sealed class MenuMod : TrangMod
     {
 #if IOS
@@ -26,6 +29,7 @@ namespace AowVN.MenuMod
         private List<MucMod> Loc;       // các mod khớp ô tìm
         private readonly OTimMod OTim;
         private string DaTim = "";
+        private int Chon;               // vị trí trong Loc của ô đang chọn
         private readonly Action<List<MucMod>> Luu;
         private readonly Action MoTai;
         /// <summary>Hàng khôi phục ván ở cuối danh sách, chỉ có ở màn hình chính để không đè lên ván đang chơi.</summary>
@@ -51,7 +55,44 @@ namespace AowVN.MenuMod
             (this.OTim.X, this.OTim.Y, this.OTim.Width) = (this.xPositionOnScreen + 28, this.yPositionOnScreen + 26, this.width - 56 - 200);
         }
 
-        protected override string TieuDe => "Danh sách mod";
+        // ===== Túi và bảng chi tiết =====
+
+        private bool Doc => Game1.uiViewport.Height > Game1.uiViewport.Width;
+        protected override int RongNhat => 1240;
+        protected override int CaoO => 134;     // ô 64 điểm và hai dòng tên
+        protected override int SoCot => Math.Max(3, this.VungDs.Width / 146);
+        protected override Rectangle VungDs
+        {
+            get
+            {
+                Rectangle g = this.Giua(20);
+                return this.Doc ? new(g.X, g.Y, g.Width, g.Height - CaoChiTiet - 8) : new(g.X, g.Y, g.Width * 60 / 100, g.Height);
+            }
+        }
+        private const int CaoChiTiet = 372;     // màn dọc
+        private Rectangle ChiTiet
+        {
+            get
+            {
+                Rectangle g = this.Giua(20), t = this.VungDs;
+                return this.Doc ? new(g.X, t.Bottom + 8, g.Width, CaoChiTiet) : new(t.Right + 8, g.Y, g.Right - t.Right - 8, g.Height);
+            }
+        }
+        /// <summary>Các ô chia đều cho kín túi.</summary>
+        protected override Rectangle Dong(int i)
+        {
+            Rectangle v = this.VungDs;
+            int rong = v.Width / this.SoCot, cao = v.Height / this.SoDong;
+            return new(v.X + i % this.SoCot * rong, v.Y + i / this.SoCot * cao, rong, cao);
+        }
+        private static Point Hinh(Rectangle o) => new(o.Center.X - 32, o.Y + 2);
+
+        private MucMod? DangChon => this.Chon < this.Loc.Count ? this.Loc[this.Chon] : null;
+        private bool ChonVan => this.CoHangVan && this.Chon == this.Loc.Count;
+        private Rectangle HangTich => new(this.ChiTiet.X + 16, this.ChiTiet.Bottom - 24 - 60, this.ChiTiet.Width - 32 - 170 - 16, 60);
+        private Rectangle NutChinh => new(this.ChiTiet.Right - 24 - 164, this.ChiTiet.Bottom - 24 - 60, 164, 60);
+
+        protected override string TieuDe => "Túi mod";
         protected override int The => 0;
         protected override int SoMuc => this.Loc.Count + (this.CoHangVan ? 1 : 0);
         protected override string Trong => "Không có mod nào khớp.";
@@ -60,8 +101,6 @@ namespace AowVN.MenuMod
 
         private static bool ThuDuoc(MucMod m) => (m.ModCu || m.Thu || m.DangThu) && m.MuonBat;
         private static bool ChinhDuoc(MucMod m) => Mod.Gmcm != null && m.DaTai != null && !ThuDuoc(m);
-        private static Rectangle Tich(Rectangle r) => new(r.Right - 16 - 36, r.Y + (r.Height - 36) / 2, 36, 36);
-        private static Rectangle NutMuc(Rectangle r) => NutDong(new Rectangle(r.X, r.Y, r.Width - 52, r.Height));
 
         protected override void MoThe(int i) { this.OTim.Bo(); this.MoTai(); }
         protected override void Lui() => this.DongMenu();
@@ -78,27 +117,41 @@ namespace AowVN.MenuMod
             if (OManChinh && this.NutMoLai.Contains(x, y)) { Game1.playSound("bigSelect"); if (!CauAndroid.Goi("MoLaiGame")) this.Nhac = "Không tự mở lại được. Hãy tắt hẳn game rồi mở lại."; return; }
 #endif
             int i = this.MucTai(x, y);
-            if (i < 0) return;
-            Rectangle r = this.Dong(i - this.Dau);
-            if (i == this.Loc.Count)
+            if (i >= 0)
             {
-                if (NutMuc(r).Contains(x, y))
-                {
-                    Game1.playSound("bigSelect");
-                    this.OTim.Bo();     // không thì ô tìm nuốt mất phím Y, N
-                    this.Hoi = new HopHoi($"Đưa ván về như lúc {this.LucSao}? Ván đang có sẽ được sao lưu trước khi thay.", () => this.Nhac = Mod.KhoiPhucVan(this.BanSao!));
-                }
+                if (i != this.Chon) { this.Chon = i; this.Nhac = ""; Game1.playSound("smallSelect"); }
                 return;
             }
-            MucMod m = this.Loc[i];
-            if (ChinhDuoc(m) && NutMuc(r).Contains(x, y))
+            if (this.ChonVan)
+            {
+                if (!this.NutChinh.Contains(x, y)) return;
+                Game1.playSound("bigSelect");
+                this.OTim.Bo();     // không thì ô tìm nuốt mất phím Y, N
+                this.Hoi = new HopHoi($"Đưa ván về như lúc {this.LucSao}? Ván đang có sẽ được sao lưu trước khi thay.", () => this.Nhac = Mod.KhoiPhucVan(this.BanSao!));
+                return;
+            }
+            if (this.DangChon is not { } m) return;
+            if (this.HangTich.Contains(x, y)) this.BatTat(m);
+            else if (this.NutChinh.Contains(x, y)) this.BamNut(m);
+        }
+
+        /// <summary>Chuột phải vào ô là bật hoặc tắt luôn, đỡ phải chọn rồi mới tích.</summary>
+        public override void receiveRightClick(int x, int y, bool playSound = true)
+        {
+            if (this.Hoi != null || this.MucTai(x, y) is not (>= 0 and var i) || i >= this.Loc.Count) return;
+            this.Chon = i;
+            this.BatTat(this.Loc[i]);
+        }
+
+        private void BamNut(MucMod m)
+        {
+            if (ChinhDuoc(m))
             {
                 this.OTim.Bo();
                 try { Mod.Gmcm!.OpenModMenu(m.DaTai!.Manifest); }
                 catch { Game1.playSound("cancel"); this.Nhac = m.Ten + " không có phần cấu hình trong game."; }
-                return;
             }
-            if (ThuDuoc(m) && NutMuc(r).Contains(x, y))
+            else if (ThuDuoc(m))
             {
                 if (m.Thu)
                 {
@@ -109,8 +162,11 @@ namespace AowVN.MenuMod
                 Game1.playSound("bigSelect");
                 this.OTim.Bo();
                 this.Hoi = new HopHoi((m.TungVang ? "Lần thử trước mod này làm văng game." : "Mod này viết cho bản game cũ nên có thể lỗi.") + " Game sẽ sao lưu mọi ván rồi chạy thử ở lần mở sau. Vẫn thử chứ?", () => { this.Nhac = Mod.DoiChayThu(m); this.BanSao = TimBanSao(); });
-                return;
             }
+        }
+
+        private void BatTat(MucMod m)
+        {
             if (m.Khoa) { Game1.playSound("cancel"); this.Nhac = "Mod này phải luôn bật."; return; }
             this.Nhac = "";
             m.MuonBat = !m.MuonBat;
@@ -135,7 +191,7 @@ namespace AowVN.MenuMod
             base.update(time);
             if (this.OTim.Text == this.DaTim) return;
             this.DaTim = this.OTim.Text;
-            this.Dau = 0;
+            this.Dau = this.Chon = 0;
             string tim = Kho.BoDau(this.DaTim);
             this.Loc = this.Ds.Where(m => Kho.Khop(tim, Kho.BoDau($"{m.Ten} {m.TacGia} {m.MaMod}"))).ToList();
         }
@@ -149,38 +205,87 @@ namespace AowVN.MenuMod
             }
         }
 
+        protected override void VeBang(SpriteBatch b, Rectangle r) => GiaoDien.CuaSo(b, r);
+        protected override void VeNenMuc(SpriteBatch b, Rectangle r, bool tren) { }
+
         protected override void VeTren(SpriteBatch b)
         {
             this.OTim.Draw(b, false);
             string dem = $"Bật {this.Ds.Count(m => m.MuonBat)}/{this.Ds.Count}";
             GiaoDien.Chu(b, dem, this.xPositionOnScreen + this.width - 40 - (int)Game1.smallFont.MeasureString(dem).X, this.yPositionOnScreen + 38);
+            if (this.SoMuc == 0) return;        // để trống cho câu báo không có mod nào
+            for (int i = 0; i < this.SoDong * this.SoCot; i++)
+            {
+                Point o = Hinh(this.Dong(i));
+                GiaoDien.ODo(b, o.X, o.Y, this.Dau + i == this.Chon);
+            }
+            this.VeChiTiet(b);
+        }
+
+        private static bool Hong(MucMod m) => m.DangBat && m.DaTai == null && !m.MoiCai;
+        private static bool SapDoi(MucMod m) => m.MuonBat != m.DangBat || (m.Thu && !m.DangThu && m.ModCu);
+        private static Color MauTrangThai(MucMod m, Color thuong) => SapDoi(m) ? Color.DarkGreen : Hong(m) ? Color.DarkRed : thuong;
+
+        private static void VeHinh(SpriteBatch b, MucMod m, int x, int y, bool bat)
+        {
+            float mo = bat ? 1f : 0.3f;
+            if (m.MaMod.StartsWith("AowVN.", StringComparison.Ordinal)) GiaoDien.Ga(b, x, y, mo, !bat);
+            else GiaoDien.Do(b, m.Mon, x, y, mo, bong: !bat);
         }
 
         protected override void VeMuc(SpriteBatch b, int i, Rectangle r)
         {
-            int x = r.X + 104, rong = NutMuc(r).X - x - 16;
-            GiaoDien.O(b, r.X + 12, r.Y + 8);
+            Point o = Hinh(r);
+            var ten = new Rectangle(r.X + 6, o.Y + 68, r.Width - 12, 2 * Game1.smallFont.LineSpacing);
             if (i == this.Loc.Count)
             {
-                GiaoDien.Do(b, 166, r.X + 16, r.Y + 12);
-                GiaoDien.Chu(b, "Ván đã sao lưu", x, r.Y + 14);
-                GiaoDien.Chu(b, GiaoDien.Cat("Lúc " + this.LucSao, rong), x, r.Y + 46, GiaoDien.ChuPhu);
-                GiaoDien.Nut(b, NutMuc(r), "Khôi phục");
+                GiaoDien.Do(b, 166, o.X, o.Y);
+                GiaoDien.ChuDai(b, Game1.smallFont, "Ván đã sao lưu", ten, Game1.textColor, true);
                 return;
             }
             MucMod m = this.Loc[i];
-            bool nut = ChinhDuoc(m) || ThuDuoc(m), hong = m.DangBat && m.DaTai == null && !m.MoiCai, doi = m.MuonBat != m.DangBat || (m.Thu && !m.DangThu && m.ModCu);
-            if (!nut) rong = Tich(r).X - x - 16;
-            float mo = m.MuonBat ? 1f : 0.4f;
-            if (m.MaMod.StartsWith("AowVN.", StringComparison.Ordinal)) GiaoDien.Ga(b, r.X + 16, r.Y + 12, mo);
-            else GiaoDien.Do(b, m.LaGoi ? 102 : 787, r.X + 16, r.Y + 12, mo);
-            if (hong && !doi) GiaoDien.ChamThan(b, r.X + 72, r.Y + 6);
-            GiaoDien.Chu(b, GiaoDien.Cat($"{m.Ten} {m.BanSo}", rong), x, r.Y + 14, Game1.textColor * (m.MuonBat ? 1f : 0.6f));
-            GiaoDien.Chu(b, GiaoDien.Cat(TrangThai(m), rong), x, r.Y + 46, doi ? Color.DarkGreen : hong ? Color.DarkRed : GiaoDien.ChuPhu);
-            if (nut) GiaoDien.Nut(b, NutMuc(r), ChinhDuoc(m) ? "Cấu hình" : m.Thu ? "Thôi thử" : "Chạy thử");
-            Rectangle t = Tich(r);
-            GiaoDien.Tich(b, t.X, t.Y, m.MuonBat, m.Khoa ? 0.4f : 1f);
+            VeHinh(b, m, o.X, o.Y, m.MuonBat);
+            if (Hong(m) && !SapDoi(m)) GiaoDien.ChamThan(b, o.X + 52, o.Y - 2);
+            GiaoDien.ChuDai(b, Game1.smallFont, m.Ten, ten, MauTrangThai(m, Game1.textColor * (m.MuonBat ? 1f : 0.6f)), true);
         }
+
+        private void VeChiTiet(SpriteBatch b)
+        {
+            Rectangle r = this.ChiTiet;
+            GiaoDien.Hang(b, r, false);
+            int x = r.X + 24, y = r.Y + 24, rong = r.Width - 48, day = this.NutChinh.Y - 8;
+            GiaoDien.ODo(b, x, y, false);
+            var ten = new Rectangle(x + 80, y, rong - 80, 2 * Game1.dialogueFont.LineSpacing);
+            if (this.ChonVan)
+            {
+                GiaoDien.Do(b, 166, x, y);
+                y += Math.Max(72, GiaoDien.ChuDai(b, Game1.dialogueFont, "Ván đã sao lưu", ten, Game1.textColor)) + 4;
+                GiaoDien.ChuDai(b, Game1.smallFont, $"Lúc {this.LucSao}, trước khi chạy thử mod cũ. Mod thử làm hỏng ván thì khôi phục từ đây.", new Rectangle(x, y, rong, day - y), Game1.textColor);
+                GiaoDien.Nut(b, this.NutChinh, "Khôi phục");
+                return;
+            }
+            if (this.DangChon is not { } m) return;
+            VeHinh(b, m, x, y, true);
+            y += Math.Max(72, GiaoDien.ChuDai(b, Game1.dialogueFont, m.Ten, ten, Game1.textColor)) + 4;
+            y += GiaoDien.ChuDai(b, Game1.smallFont, "Bản " + m.BanSo + (m.TacGia == "" ? "" : " của " + m.TacGia), new Rectangle(x, y, rong, Game1.smallFont.LineSpacing), GiaoDien.ChuPhu);
+            y += GiaoDien.ChuDai(b, Game1.smallFont, TrangThai(m), new Rectangle(x, y, rong, 2 * Game1.smallFont.LineSpacing), MauTrangThai(m, m.DangBat ? Color.DarkGreen : GiaoDien.ChuPhu)) + 8;
+            if (m.MoTa != "" && day - y >= Game1.smallFont.LineSpacing)
+                GiaoDien.ChuDai(b, Game1.smallFont, m.MoTa, new Rectangle(x, y, rong, day - y), Game1.textColor);
+
+            Rectangle t = this.HangTich;
+            GiaoDien.Tich(b, t.X + 8, t.Y + 12, m.MuonBat, m.Khoa ? 0.4f : 1f);
+            GiaoDien.Chu(b, m.Khoa ? "Luôn bật" : "Bật mod này", t.X + 56, t.Y + 14);
+            if (ChinhDuoc(m) || ThuDuoc(m)) GiaoDien.Nut(b, this.NutChinh, ChinhDuoc(m) ? "Cấu hình" : m.Thu ? "Thôi thử" : "Chạy thử");
+        }
+
+        /// <summary>Tên dài bị cắt trong ô thì rê chuột vào xem đủ, kèm tình trạng. Ô đang chọn thì bảng bên cạnh đã có đủ.</summary>
+        protected override (string Ten, string Chu)? ChuThich(int i) => i < this.Loc.Count && i != this.Chon ? (this.Loc[i].Ten, TrangThai(this.Loc[i])) : null;
+
+#if IOS
+        private const string ChiDan = "Chạm vào một ô để xem mod.";
+#else
+        private const string ChiDan = "Chọn một mod để xem. Bấm chuột phải để bật, tắt nhanh.";
+#endif
 
         private static string TrangThai(MucMod m) =>
             m.MuonBat != m.DangBat ? (m.MuonBat ? "Sẽ bật khi mở lại game" : "Sẽ tắt khi mở lại game")
@@ -192,18 +297,18 @@ namespace AowVN.MenuMod
             : m.TungVang ? "Tự tắt: lần chạy thử trước làm game văng"
             : m.ModCu ? "Không chạy được, thường vì viết cho bản game cũ"
             : m.DaTai == null ? XemLoi
-            : (m.MaMod == "AowVN.MenuMod" ? $"Đang chạy trên SMAPI {Constants.ApiVersion}" : "Đang chạy") + (m.TacGia == "" ? "" : ", tác giả " + m.TacGia);
+            : (m.MaMod == "AowVN.MenuMod" ? $"Đang chạy trên SMAPI {Constants.ApiVersion}" : "Đang chạy");
 
         protected override (string, Color, int) VeDuoi(SpriteBatch b)
         {
             bool doi = this.Doi;
-            string nhac = this.Nhac != "" ? this.Nhac : doi ? "Đã ghi nhận. Đóng rồi mở lại game để áp dụng." : "Bấm vào mod để bật, tắt.";
+            string nhac = this.Nhac != "" ? this.Nhac : doi ? "Đã ghi nhận. Đóng rồi mở lại game để áp dụng." : ChiDan;
 #if ANDROID
             if (OManChinh)
             {
                 GiaoDien.Nut(b, this.NutThem, "Thêm mod");
                 GiaoDien.Nut(b, this.NutMoLai, "Mở lại game");
-                nhac = this.Nhac != "" ? this.Nhac : doi ? "Mở lại game để áp dụng." : "Chạm vào mod để bật, tắt.";
+                nhac = this.Nhac != "" ? this.Nhac : doi ? "Mở lại game để áp dụng." : "Chạm vào một ô để xem mod.";
             }
 #endif
             GiaoDien.Nut(b, this.NutTai, "Tải mod");

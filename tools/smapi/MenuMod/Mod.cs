@@ -18,6 +18,8 @@ namespace AowVN.MenuMod
     internal sealed class MucMod
     {
         public string Ten = "", TacGia = "", BanSo = "", MaMod = "";
+        public string MoTa = "";
+        public int Mon = MonCuaMod.MacDinh;     // món đồ đại diện trong túi
         public string ThuMuc = "";      // đường dẫn thật hiện tại
         public bool DangBat;            // theo tên thư mục hiện tại
         public bool MuonBat;            // sau khi người chơi bấm
@@ -28,7 +30,6 @@ namespace AowVN.MenuMod
         public bool Thu;                // người chơi đã cho chạy thử ở lần mở sau
         public bool DangThu;            // lần mở này đang chạy thử
         public bool TungVang;           // lần chạy thử trước làm game văng
-        public bool LaGoi;              // gói nội dung, chạy nhờ mod khác như Content Patcher
         public bool Khoa;               // chính menu này: tắt thì hết cách bật lại trong game
     }
 
@@ -246,12 +247,13 @@ namespace AowVN.MenuMod
                     string Lay(string ten) => k.GetValue(ten, StringComparison.OrdinalIgnoreCase)?.ToString() ?? "";
                     if (Lay("Name") != "") m.Ten = Lay("Name");
                     m.TacGia = Lay("Author"); m.BanSo = Lay("Version"); m.MaMod = Lay("UniqueID");
-                    m.LaGoi = Lay("ContentPackFor") != "";
+                    m.MoTa = Lay("Description");
                 }
                 catch (Exception e)
                 {
                     this.Monitor.Log($"Không đọc được {tep}: {e.Message}", LogLevel.Trace);
                 }
+                m.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);
 #if ANDROID
                 CauAndroid.DocTrangThai(m, Path.GetRelativePath(Path.GetDirectoryName(this.Helper.DirectoryPath)!, d.FullName));
 #elif IOS
