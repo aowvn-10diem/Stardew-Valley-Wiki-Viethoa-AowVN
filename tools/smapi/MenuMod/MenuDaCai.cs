@@ -89,8 +89,9 @@ namespace AowVN.MenuMod
 
         private MucMod? DangChon => this.Chon < this.Loc.Count ? this.Loc[this.Chon] : null;
         private bool ChonVan => this.CoHangVan && this.Chon == this.Loc.Count;
-        private Rectangle HangTich => new(this.ChiTiet.X + 16, this.ChiTiet.Bottom - 24 - 60, this.ChiTiet.Width - 32 - 170 - 16, 60);
-        private Rectangle NutChinh => new(this.ChiTiet.Right - 24 - 164, this.ChiTiet.Bottom - 24 - 60, 164, 60);
+        private Rectangle HangTich => new(this.ChiTiet.X + 16, this.NutChinh.Y, this.NutChinh.X - this.ChiTiet.X - 24, 60);
+        private Rectangle NutChinh => new(this.ChiTiet.Right - 24 - this.RongChinh, this.ChiTiet.Bottom - 24 - 60, this.RongChinh, 60);
+        private int RongChinh => this.ChiTiet.Width < 440 ? 164 : 190;
 
         protected override string TieuDe => "Túi mod";
         protected override int The => 0;
@@ -195,10 +196,10 @@ namespace AowVN.MenuMod
 #if ANDROID
         /// <summary>Hai nút thoát game chỉ hiện ở màn hình chính, để không làm mất phần chơi chưa lưu trong ngày.</summary>
         private static bool OManChinh => Game1.activeClickableMenu is TitleMenu;
-        private Rectangle NutMoLai => new(this.PhaiDuoi - 190, this.YDuoi, 190, 60);
-        private Rectangle NutThem => new(this.NutMoLai.X - 12 - 150, this.YDuoi, 150, 60);
-        private Rectangle NutTai => new((OManChinh ? this.NutThem.X - 12 : this.PhaiDuoi) - 140, this.YDuoi, 140, 60);
-        protected override int RongNut => OManChinh ? 140 + 12 + 150 + 12 + 190 : 140;
+        private Rectangle NutMoLai => new(this.PhaiDuoi - 190 - this.ChoIcon, this.YDuoi, 190 + this.ChoIcon, 60);
+        private Rectangle NutThem => new(this.NutMoLai.X - 12 - 160 - this.ChoIcon, this.YDuoi, 160 + this.ChoIcon, 60);
+        private Rectangle NutTai => new((OManChinh ? this.NutThem.X - 12 : this.PhaiDuoi) - 140 - this.ChoIcon, this.YDuoi, 140 + this.ChoIcon, 60);
+        protected override int RongNut => OManChinh ? 140 + 12 + 160 + 12 + 190 + 3 * this.ChoIcon : 140 + this.ChoIcon;
 #else
         private Rectangle NutTai => new(this.PhaiDuoi - 190, this.YDuoi, 190, 60);
         protected override int RongNut => 190;
@@ -279,7 +280,7 @@ namespace AowVN.MenuMod
                 GiaoDien.Do(b, 166, x, y);
                 y += Math.Max(72, GiaoDien.ChuDai(b, Game1.dialogueFont, "Ván đã sao lưu", ten, Game1.textColor)) + 4;
                 GiaoDien.ChuDai(b, Game1.smallFont, $"Lúc {this.LucSao}, trước khi chạy thử mod cũ. Mod thử làm hỏng ván thì khôi phục từ đây.", new Rectangle(x, y, rong, day - y), Game1.textColor);
-                GiaoDien.Nut(b, this.NutChinh, "Khôi phục");
+                GiaoDien.Nut(b, this.NutChinh, "Khôi phục", IconNut.QuayLai);
                 return;
             }
             if (this.DangChon is not { } m) return;
@@ -298,8 +299,8 @@ namespace AowVN.MenuMod
 
             Rectangle t = this.HangTich;
             GiaoDien.Tich(b, t.X + 8, t.Y + 12, m.MuonBat, m.Khoa ? 0.4f : 1f);
-            GiaoDien.Chu(b, m.Khoa ? "Luôn bật" : "Bật mod này", t.X + 56, t.Y + 14);
-            if (ChinhDuoc(m) || ThuDuoc(m)) GiaoDien.Nut(b, this.NutChinh, ChinhDuoc(m) ? "Cấu hình" : m.Thu ? "Thôi thử" : "Chạy thử");
+            GiaoDien.Chu(b, m.Khoa ? "Luôn bật" : t.Width < 130 ? "" : t.Width < 210 ? "Bật" : "Bật mod này", t.X + 56, t.Y + 14);
+            if (ChinhDuoc(m) || ThuDuoc(m)) GiaoDien.Nut(b, this.NutChinh, ChinhDuoc(m) ? "Cấu hình" : m.Thu ? "Thôi thử" : "Chạy thử", ChinhDuoc(m) ? IconNut.ChinhSua : m.Thu ? IconNut.Thoi : IconNut.Chay);
         }
 
         /// <summary>Tên dài bị cắt trong ô thì rê chuột vào xem đủ, kèm tình trạng. Ô đang chọn thì bảng bên cạnh đã có đủ.</summary>
@@ -330,12 +331,12 @@ namespace AowVN.MenuMod
 #if ANDROID
             if (OManChinh)
             {
-                GiaoDien.Nut(b, this.NutThem, "Thêm mod");
-                GiaoDien.Nut(b, this.NutMoLai, "Mở lại game");
-                nhac = this.Nhac != "" ? this.Nhac : doi ? "Mở lại game để áp dụng." : "Chạm vào một ô để xem mod.";
+                GiaoDien.Nut(b, this.NutThem, "Thêm mod", IconNut.Them);
+                GiaoDien.Nut(b, this.NutMoLai, "Mở lại game", IconNut.QuayLai);
+                nhac = this.Nhac != "" ? this.Nhac : doi ? "Mở lại game để áp dụng." : "Chạm một ô để xem.";
             }
 #endif
-            GiaoDien.Nut(b, this.NutTai, "Tải mod");
+            GiaoDien.Nut(b, this.NutTai, "Tải mod", IconNut.Tai);
             return (nhac, doi ? Color.DarkGreen : Game1.textColor, this.NutTai.X);
         }
     }

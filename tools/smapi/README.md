@@ -93,6 +93,8 @@ Mọi màn SMAPI dựng theo menu của Stardew Valley, bằng ảnh thật củ
 
 **Dòng ghi công ở màn hình chính.** `GiaoDien.GhiCong`: Android ghi "SMAPI bởi NRTnarathip" và "Tối ưu độc quyền AowVN", PC và iOS chỉ ghi "SMAPI tối ưu độc quyền AowVN". Bốn dòng gốc của SMAPI Android bỏ bằng `android/smapi.patch`, số bản vẫn có trong nhật ký. Trang ghi công của game trên Android có thêm mục SMAPI Android (`Mod.ThemGhiCong`).
 
+**Icon trên nút.** Mọi nút dùng icon có sẵn của game, khai tọa độ ở một chỗ: `IconNut` trong `MenuMod/GiaoDien.cs` cho menu trong game, `IconGame.cs` trong `android/launcher.patch` cho trình quản lý Android. Thêm nút mới thì chọn icon ở đó, đừng thêm tệp ảnh. Giao diện Tối, Giáng sinh hoặc APK không kèm ảnh game thì trình quản lý giữ icon cũ. Nút nhật ký và nút đóng của SMAPI Android đổi bằng `android/smapi.patch`.
+
 **Món đồ của mỗi mod.** Mỗi mod là một món đồ của game, chọn theo từ khóa trong tên, mã và mô tả. Mod tắt chỉ còn bóng đen, như món chưa tìm thấy ở trang Sưu tập. Bảng từ khóa có hai bản giống nhau: `MenuMod/MonCuaMod.cs` và `Launcher/UI/MonCuaMod.cs`, sửa thì sửa cả hai để một mod có cùng hình ở hai nơi. Bật tắt nhanh: giữ ô (trình quản lý Android), bấm chuột phải (PC).
 
 Khi sửa cần nhớ: bảng chữ to của game (`SpriteText`) không có chữ Việt có dấu, nên tên màn vẽ bằng `dialogueFont` trên nền cuộn giấy. Chú thích khi rê chuột không có trên Android và iOS.

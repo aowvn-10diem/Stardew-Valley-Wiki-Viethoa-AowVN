@@ -104,12 +104,26 @@ namespace AowVN.MenuMod
         public static void Tich(SpriteBatch b, int x, int y, bool co, float mo = 1f) =>
             b.Draw(Game1.mouseCursors, new Vector2(x, y), new Rectangle(co ? 236 : 227, 425, 9, 9), Color.White * mo, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
 
-        public static void Nut(SpriteBatch b, Rectangle c, string chu)
+        /// <summary>Nút gỗ, icon của game đứng trước chữ. Nút hẹp quá thì icon nhỏ lại, vẫn không vừa thì chỉ còn chữ.</summary>
+        public static void Nut(SpriteBatch b, Rectangle c, string chu, IconNut? icon = null)
         {
             bool tren = c.Contains(Game1.getMouseX(), Game1.getMouseY());
             IClickableMenu.drawTextureBox(b, Game1.mouseCursors, new Rectangle(432, 439, 9, 9), c.X, c.Y, c.Width, c.Height, tren ? Color.Wheat : Color.White, 4f, false);
             Vector2 co = Game1.smallFont.MeasureString(chu);
-            Chu(b, chu, c.Center.X - (int)co.X / 2, c.Center.Y - (int)co.Y / 2 + 2);
+            int x = c.Center.X - (int)co.X / 2;
+            if (icon is { } hinh)
+            {
+                int to = Math.Min(3, (c.Height - 16) / hinh.O.Height);
+                while (to > 1 && hinh.O.Width * to + 8 + (int)co.X > c.Width - 12) to--;
+                if (to > 1)
+                {
+                    int rong = hinh.O.Width * to + 8;
+                    x -= rong / 2;
+                    b.Draw(hinh.Tam2 ? Game1.mouseCursors2 : Game1.mouseCursors, new Vector2(x, c.Center.Y - hinh.O.Height * to / 2), hinh.O, Color.White, 0f, Vector2.Zero, to, SpriteEffects.None, 1f);
+                    x += rong;
+                }
+            }
+            Chu(b, chu, x, c.Center.Y - (int)co.Y / 2 + 2);
         }
 
         public static void Chu(SpriteBatch b, string s, int x, int y, Color? mau = null) =>
@@ -180,6 +194,23 @@ namespace AowVN.MenuMod
         }
 
         public static string Loc(SpriteFont f, string s) => string.Concat(s.Replace('\n', ' ').Where(c => f.Characters.Contains(c)));
+    }
+
+    /// <summary>Icon có sẵn trong ảnh của game, dùng cho nút.</summary>
+    /// <param name="O">Chỗ của icon trong LooseSprites/Cursors.</param>
+    /// <param name="Tam2">Nằm ở Cursors2 thay vì Cursors.</param>
+    internal readonly record struct IconNut(Rectangle O, bool Tam2 = false)
+    {
+        public static readonly IconNut
+            Them = new(new(1, 412, 14, 12)),
+            Tai = new(new(421, 472, 11, 12)),
+            Toi = new(new(365, 495, 12, 11)),
+            Tim = new(new(80, 0, 13, 13)),
+            Dan = new(new(274, 284, 16, 16)),
+            Chay = new(new(175, 379, 16, 15)),
+            Thoi = new(new(269, 471, 14, 14)),
+            ChinhSua = new(new(48, 208, 16, 16), true),
+            QuayLai = new(new(67, 243, 9, 10), true);
     }
 
     /// <summary>Hộp hỏi khung gỗ với nút OK và nút cấm, như lúc game hỏi có chắc không.</summary>
@@ -354,7 +385,10 @@ namespace AowVN.MenuMod
         protected virtual (string Ten, string Chu)? ChuThich(int i) => null;
 
         protected virtual Rectangle Dong(int i) => new(this.VungDs.X, this.VungDs.Y + i * CaoDong, this.VungDs.Width, CaoDong);
-        protected static Rectangle NutDong(Rectangle r, int rong = 148) => new(r.Right - 16 - rong, r.Y + 14, rong, r.Height - 28);
+        /// <summary>Phần nới thêm của mỗi nút để có chỗ cho icon. Cửa sổ hẹp thì không nới, icon tự nhỏ lại.</summary>
+        protected int ChoIcon => Math.Clamp((this.width - 700) / 4, 0, 36);
+
+        protected static Rectangle NutDong(Rectangle r, int rong) => new(r.Right - 16 - rong, r.Y + 14, rong, r.Height - 28);
         protected int YDuoi => this.yPositionOnScreen + this.height - 76;
         /// <summary>Mép phải của hàng nút dưới. Ở màn hình chính phải chừa chỗ cho nút QUAY LẠI.</summary>
         protected int PhaiDuoi

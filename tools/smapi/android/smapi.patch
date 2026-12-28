@@ -1,3 +1,45 @@
+diff --git a/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs b/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs
+index 7bf2a23..60d7554 100644
+--- a/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs
++++ b/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs
+@@ -373,6 +373,13 @@ internal static class LoadingOverlayRenderer
+     {
+         MouseState mouse = Game1.input.GetMouseState();
+         bool hovered = bounds.Contains(mouse.X, mouse.Y);
++        if (Game1.mouseCursors is { IsDisposed: false } cursors)
++        {
++            // AowVN: the game's own close button
++            spriteBatch.Draw(cursors, bounds, new Rectangle(337, 494, 12, 12), (hovered ? Color.Wheat : Color.White) * alpha);
++            return;
++        }
++
+         Color fill = hovered
+             ? Color.Lerp(CardFill, Error, 0.42f)
+             : Color.Lerp(CardFill, TextSecondary, 0.16f);
+diff --git a/src/SMAPI/Android/UI/TitleMenuLogButton.cs b/src/SMAPI/Android/UI/TitleMenuLogButton.cs
+index 0b46882..13f207d 100644
+--- a/src/SMAPI/Android/UI/TitleMenuLogButton.cs
++++ b/src/SMAPI/Android/UI/TitleMenuLogButton.cs
+@@ -40,7 +40,18 @@ internal static class TitleMenuLogButton
+ 
+         Rectangle bounds = GetButtonBounds(menu);
+         bool hovered = bounds.Contains(Game1.getMouseX(), Game1.getMouseY());
+-        LoadingOverlayRenderer.DrawTitleLogButton(spriteBatch, bounds, hovered);
++        if (menu.titleButtonsTexture is not { IsDisposed: false } sheet || Game1.objectSpriteSheet is not { IsDisposed: false } objects)
++        {
++            LoadingOverlayRenderer.DrawTitleLogButton(spriteBatch, bounds, hovered);
++            return;
++        }
++
++        // AowVN: the game's own wooden sign with its book item on top, like the other title buttons
++        int offset = hovered ? 27 : 0;
++        float scale = bounds.Width / 27f;
++        spriteBatch.Draw(sheet, bounds, new Rectangle(52 + offset, 458, 27, 25), Color.White);
++        spriteBatch.Draw(sheet, new Rectangle(bounds.X + (int)(6 * scale), bounds.Y + (int)(6 * scale), (int)(14 * scale), (int)(14 * scale)), new Rectangle(60 + offset, 464, 1, 1), Color.White);
++        spriteBatch.Draw(objects, new Vector2(bounds.X + 5.5f * scale, bounds.Y + 5 * scale), Game1.getSourceRectForStandardTileSheet(objects, 102, 16, 16), Color.White, 0f, Vector2.Zero, scale, SpriteEffects.None, 0f);
+     }
+ 
+     /// <summary>Open the log viewer when the button is clicked, or swallow clicks while it's open.</summary>
 diff --git a/src/SMAPI/Android/UI/VersionOverlay.cs b/src/SMAPI/Android/UI/VersionOverlay.cs
 index acd2c9a..cfdad3d 100644
 --- a/src/SMAPI/Android/UI/VersionOverlay.cs
