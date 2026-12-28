@@ -37,3 +37,15 @@ Không cần AI, chạy khoảng 10 giây. Đường dẫn đầu vào nằm tro
 - Thử cài, cập nhật, mod, gỡ, đứt giữa chừng trên thẻ giả: `python3 -I tools/dung_ban/bo_cai_switch/kiem/kiem.py`.
 - Bộ cài chỉ cài khi game là 1.6.15. Thêm phiên bản khác thì phải có dữ liệu khớp bản đó rồi mới sửa điều kiện trong `main.c`.
 - Tệp .nro đã gắn dữ liệu chứa ảnh game đã sửa: không đưa lên GitHub.
+
+## Bộ cài PC (Steam, GOG, Epic)
+Một tệp .exe tự tìm game, sao lưu, cài, gỡ, ghi nhật ký; kèm SMAPI Việt hóa và menu MOD. Mã ở `bo_cai_pc/` (C#, .NET Framework 4.8 có sẵn trong Windows 10, 11).
+```sh
+python3 -I tools/dung_ban/dung_ban.py xuat pc
+python3 -I tools/smapi/va_smapi.py xuat pc --khoa-ban <khóa PC> --ra <thư mục>     # ở nhánh có tools/smapi
+python3 -I tools/dung_ban/bo_cai_pc/dung.py --pc <zip pc> --smapi <zip SMAPI> --game <game PC gốc 1.6.15> --ra <thư mục>
+python3 -I tools/dung_ban/bo_cai_pc/kiem.py --help     # thử cài, cập nhật, gỡ, đứt giữa chừng bằng Wine
+```
+- Không đóng tệp gốc nào của game: tệp cho nút ENGLISH và tệp chạy gọi SMAPI được làm trên máy người chơi, từ game của họ.
+- Chỉ cài khi `Stardew Valley.dll` là bản 1.6.15 (`BanHoTro` trong `TimGame.cs`). Game ra bản mới thì phải dựng dữ liệu khớp bản đó trước.
+- .exe có ảnh game đã sửa: không đưa lên GitHub.
