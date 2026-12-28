@@ -29,3 +29,11 @@ Không cần AI, chạy khoảng 10 giây. Đường dẫn đầu vào nằm tro
 
 - iOS: 3.540/3.550 tệp nội dung gốc trùng từng byte với Android; 10 ảnh MobileAtlas khác, công cụ lấy khung từ IPA.
 - Switch: theo khung 1.6.15 của PC. Chưa đối chiếu với dữ liệu 1.6.15 thật của Switch, chưa chạy trên máy.
+
+## Gói Switch
+`xuat switch` ra một zip gồm bộ cài `aowvn-viethoa.nro`, zip chép tay, hướng dẫn và phiếu báo lỗi. Mã bộ cài ở `bo_cai_switch/`:
+- Sửa mã C thì đẩy lên, luồng `Bo cai Switch` dựng tệp nền chưa có dữ liệu. Tải artifact về `nguon-chung/bo-cai-switch/nen.nro` (`nro_nen` trong `cau_hinh.json`). Chữ, ảnh game đổi thì không cần dựng lại nền.
+- `nro.py` gắn dữ liệu và phông vào nền. Luồng Actions so RomFS của nó với `elf2nro`, phải trùng từng byte.
+- Thử cài, cập nhật, mod, gỡ, đứt giữa chừng trên thẻ giả: `python3 -I tools/dung_ban/bo_cai_switch/kiem/kiem.py`.
+- Bộ cài chỉ cài khi game là 1.6.15. Thêm phiên bản khác thì phải có dữ liệu khớp bản đó rồi mới sửa điều kiện trong `main.c`.
+- Tệp .nro đã gắn dữ liệu chứa ảnh game đã sửa: không đưa lên GitHub.

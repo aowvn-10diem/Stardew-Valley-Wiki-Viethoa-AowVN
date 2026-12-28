@@ -13,7 +13,8 @@ typedef struct {
 typedef struct {
     char ban[64];        // bản đang có trên thẻ, "" nếu chưa cài
     char ban_moi[64];    // bản mang theo trong bộ cài
-    int so_tep;
+    int so_tep, so_mod;  // so_mod: tệp lấy từ thư mục mod trên thẻ
+    int hong;            // tệp đã cài mà nay thiếu hoặc sai cỡ
     uint64_t dung_luong;
 } TinhTrang;
 

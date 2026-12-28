@@ -10,6 +10,14 @@ permissions:
   contents: read
 
 jobs:
+  kiem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q fonts-dejavu-core && python3 -m pip install -q pillow
+      - run: python3 -I tools/dung_ban/bo_cai_switch/kiem/kiem.py
+
   dung:
     runs-on: ubuntu-latest
     timeout-minutes: 15

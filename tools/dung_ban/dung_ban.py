@@ -12,9 +12,10 @@ import argparse, datetime, hashlib, json, os, shutil, struct, subprocess, sys, t
 from concurrent.futures import ProcessPoolExecutor
 DAY = os.path.dirname(os.path.abspath(__file__))
 GOC = os.path.dirname(DAY)
-sys.path[:0] = [GOC, os.path.join(GOC, 'ghep_anh')]
+sys.path[:0] = [GOC, os.path.join(GOC, 'ghep_anh'), os.path.join(DAY, 'bo_cai_switch')]
 import build_apk_vi as B
 import ghep_anh as A
+import nro
 
 APK, IPA, PC = 'assets/Content/', 'Payload/StardewValley.app/Content/', 'Content/'
 SW = 'atmosphere/contents/0100E65002BB8000/romfs/Content/'
@@ -141,6 +142,19 @@ def nen(thu_muc, ra):
                 p = os.path.join(dp, f); zo.write(p, os.path.relpath(p, thu_muc))
 
 
+def goi_switch(ch, the, luc, ra):
+    """Gói đưa người thử: zip bung thẳng thẻ nhớ, bộ cài một tệp .nro, hướng dẫn. Zip mang sẵn sổ cài đặt để .nro gỡ được."""
+    A.ghi(f'{the}/switch/aowvn-viethoa/da-cai.txt', nro.so_cai(the, luc).encode())
+    with tempfile.TemporaryDirectory() as t:
+        os.makedirs(f'{t}/Cach-2-chep-tay'); os.makedirs(f'{t}/Cach-1-bo-cai')
+        nen(the, f'{t}/Cach-2-chep-tay/bung-vao-the-nho.zip')
+        nro.gan(ch['nro_nen'], the, luc, f'{t}/Cach-1-bo-cai/aowvn-viethoa.nro')
+        for f in ('switch.md', 'phieu_bao_loi_switch.md'):
+            chu = doc(os.path.join(DAY, 'huong_dan', f)).replace(b'{BAN}', luc.encode())
+            A.ghi(f"{t}/{'HUONG_DAN' if f == 'switch.md' else 'PHIEU_BAO_LOI'}.md", chu)
+        nen(t, ra); shutil.copytree(t, os.path.dirname(ra), dirs_exist_ok=True)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('lenh', choices=['kiem', 'xuat']); p.add_argument('ban', nargs='*', choices=[*BAN, 'tat-ca', []])
@@ -164,8 +178,8 @@ def main():
         for b in ban:
             d = os.path.join(o.ra or ch['thu_muc_xuat'], luc, b); os.makedirs(d, exist_ok=True)
             f = os.path.join(d, f'VietHoa-Stardew-1.6.15-{b}-{luc}.zip')
-            nen(os.path.join(tam, b), f)
-            shutil.copy(os.path.join(DAY, 'huong_dan', b + '.md'), os.path.join(d, 'HUONG_DAN.md'))
+            if b == 'switch': goi_switch(ch, os.path.join(tam, b), luc, f)
+            else: nen(os.path.join(tam, b), f); shutil.copy(os.path.join(DAY, 'huong_dan', b + '.md'), os.path.join(d, 'HUONG_DAN.md'))
             print('xuất', f, hashlib.sha256(doc(f)).hexdigest())
             if b == 'android' and o.apk_tron_bo: dong_apk(ch, os.path.join(tam, b), f[:-4] + '.apk')
             cu[b] = {'luc': luc, 'tep': tep[b]}
