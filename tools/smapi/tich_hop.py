@@ -56,11 +56,60 @@ def tinh_lai_hash(content):
     return doi
 
 
+def dau_xnb(b, n=600):
+    """n byte đầu của XNB sau khi giải nén LZ4. Trả None nếu nén kiểu LZX (tệp gốc của game, không cần xét)."""
+    if b[5] & 0x80:
+        return None
+    if not b[5] & 0x40:
+        return b[10:10 + n]
+    ra, i = bytearray(), 14
+    def dai(v, i):
+        while v >= 15 and (v - 15) % 255 == 0:
+            v, i = v + b[i], i + 1
+            if b[i - 1] != 255:
+                break
+        return v, i
+    while len(ra) < n and i < len(b):
+        t = b[i]
+        so, i = dai(t >> 4, i + 1)
+        ra += b[i:i + so]
+        i += so
+        if i >= len(b):
+            break
+        lui = b[i] | b[i + 1] << 8
+        so, i = dai(t & 15, i + 2)
+        for _ in range(so + 4):
+            ra.append(ra[-lui])
+    return bytes(ra[:n])
+
+
+def kiem_co_anh(content):
+    """Bản Android ghi mỗi cạnh ảnh thành hai số 16 bit gộp lại. MonoGame của iOS và vài bản Switch không hiểu, vẽ ra ô đen."""
+    hong = []
+    for goc, _, tep in os.walk(content):
+        for t in tep:
+            if not t.lower().endswith(".xnb"):
+                continue
+            d = dau_xnb(doc_byte(goc, t))
+            if not d or d[0] != 1:
+                continue
+            dai = d[1] & 127 | d[2] << 7 if d[1] & 128 else d[1]  # tệp ảnh: 1 bộ đọc, độ dài tên (1 hoặc 2 byte), tên
+            i = (3 if d[1] & 128 else 2) + dai
+            if b"Texture2DReader" not in d[:i]:
+                continue
+            i += 6  # số bản (4 byte), số tài nguyên chung (1), loại (1), rồi tới định dạng, rộng, cao
+            if len(d) >= i + 12 and any(int.from_bytes(d[k:k + 4], "little") >> 16 for k in (i + 4, i + 8)):
+                hong.append(os.path.relpath(os.path.join(goc, t), content))
+    if hong:
+        sys.exit("LỖI: ảnh ghi cỡ kiểu Android, trên iPhone sẽ thành ô đen: %s. Ghi lại rộng, cao thành số thường trong nguon-chung." % ", ".join(sorted(hong)))
+
+
 def pc(a):
     if os.path.exists(a.ra):
         sys.exit("LỖI: %s đã có, hãy chọn thư mục mới." % a.ra)
     if os.path.exists(os.path.join(a.game, "StardewModdingAPI.dll")):
         sys.exit("LỖI: thư mục game đã có SMAPI, hãy dùng bản chưa cài.")
+    kiem_co_anh(os.path.join(a.game, "Content"))
     shutil.copytree(a.game, a.ra)
     with zipfile.ZipFile(a.smapi) as z:
         dat = next(i for i in z.namelist() if i.endswith("internal/windows/install.dat"))
@@ -336,6 +385,7 @@ def ios(a):
         sys.exit("LỖI: %s đã có, hãy chọn tên khác." % a.ra)
     if os.path.exists(os.path.join(a.game, "StardewModdingAPI.dll")):
         sys.exit("LỖI: hãy dùng game PC chưa gắn SMAPI, trình khởi chạy iOS có SMAPI riêng.")
+    kiem_co_anh(os.path.join(a.game, "Content"))
     app = "Payload/SDViOS.app/"
     luc = time.localtime()[:6]
     def them(o, ten, d, kieu=zipfile.ZIP_DEFLATED):

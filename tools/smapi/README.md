@@ -52,6 +52,8 @@ IPA là [Garden Launcher](https://github.com/hanprm9-dot/Garden-Launcher-iOS) c�
 - Game phải nằm trong `StardewValley/`, không đặt thẳng ở gốc: trình khởi chạy dời tệp lẻ khỏi gốc Documents, lần sau lại chép trùng.
 - `Mods/` chỉ để menu MOD. Mod khác đặt ở đó thì người chơi tắt đi cũng bị chép lại.
 
+Ảnh XNB trong bản PC phải ghi rộng, cao thành số thường (2048), không ghi kiểu Android gộp hai số 16 bit (0x08000800): MonoGame của iOS không hiểu nên chữ thành ô đen. `tich_hop.py pc` và `ios` tự kiểm, gặp là dừng.
+
 Công cụ bỏ thư viện .NET, MonoGame, Lidgren của bản PC vì trình khởi chạy có bản riêng cho iOS. IPA dùng mã `com.aowvn.stardewvalley`, chưa ký; người cài tự ký bằng Sideloadly, SideStore, TrollStore.
 
 `va_launcher_ios.py` tắt việc tự kiểm tra và báo cập nhật của trình khởi chạy, vì bản cập nhật gốc không có game và chữ Việt. `tich_hop.py ios` tự gọi; nút Kiểm tra cập nhật còn đó nhưng chỉ hiện câu "Bản AowVN không dùng cập nhật này". Phần vá ghim theo Garden Launcher 3.0.15, đổi bản khác thì công cụ dừng để dò lại địa chỉ. Xem một IPA đã tắt chưa: `python3 -I tools/smapi/va_launcher_ios.py --kiem <tệp .ipa>`.
