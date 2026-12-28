@@ -34,6 +34,11 @@ namespace AowVN.KhoMod
             return r >= 0 ? true : throw new IOException($"Không đọc được danh sách chứng chỉ gốc (-0x{-r:x}).");
         });
 
+        /// <summary>switch/smapi-nx/tai-ve trên thẻ nhớ: chỗ người chơi chép tệp mod tải bằng máy khác.</summary>
+        internal static string ThuMucTaiVe(string game) => Directory.CreateDirectory(Path.Combine(Path.GetDirectoryName(game.TrimEnd('/'))!, "tai-ve")).FullName;
+
+        internal static string CachTaiTay(string may) => $"Tải ở {(may.Contains("curseforge") ? "CurseForge" : may.Contains("nexus") ? "Nexus" : may)}, chép tệp vào switch/smapi-nx/tai-ve";
+
         internal static IntPtr Mo(string may, int cong)
         {
             _ = Goc.Value;

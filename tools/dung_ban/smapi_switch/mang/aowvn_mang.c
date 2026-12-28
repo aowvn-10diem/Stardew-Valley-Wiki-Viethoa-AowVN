@@ -13,6 +13,13 @@
 
 static mbedtls_x509_crt goc_tin;
 
+#ifdef __SWITCH__
+/* Của bộ khởi chạy SMAPI-NX: mở dịch vụ mạng ở lần đầu, gọi lại nhiều lần không sao. Nó chỉ tự gọi khi .NET mở socket, còn ở đây mbedTLS mở thẳng. */
+extern void socket_esnure_init_thread_safe(void);
+#else
+static void socket_esnure_init_thread_safe(void) { }
+#endif
+
 typedef struct { mbedtls_net_context mang; mbedtls_ssl_context ssl; mbedtls_ssl_config cau_hinh; mbedtls_ctr_drbg_context ngau; mbedtls_entropy_context nguon; } Noi;
 
 /* Danh sách chứng chỉ gốc, dạng PEM, len tính cả byte 0 ở cuối. Gọi một lần trước khi mở kết nối. Trả số chứng chỉ không đọc được, âm là hỏng cả tệp. */
@@ -41,6 +48,7 @@ Noi *aowvn_mo(const char *may, const char *cong, int cho_ms, int *loi, unsigned 
     mbedtls_ssl_conf_rng(&n->cau_hinh, mbedtls_ctr_drbg_random, &n->ngau);
     mbedtls_ssl_conf_read_timeout(&n->cau_hinh, (uint32_t)cho_ms);
     if ((r = mbedtls_ssl_setup(&n->ssl, &n->cau_hinh)) || (r = mbedtls_ssl_set_hostname(&n->ssl, may))) goto hong;
+    socket_esnure_init_thread_safe();
     if ((r = mbedtls_net_connect(&n->mang, may, cong, MBEDTLS_NET_PROTO_TCP))) goto hong;
     mbedtls_ssl_set_bio(&n->ssl, &n->mang, mbedtls_net_send, NULL, mbedtls_net_recv_timeout);
     while ((r = mbedtls_ssl_handshake(&n->ssl)))

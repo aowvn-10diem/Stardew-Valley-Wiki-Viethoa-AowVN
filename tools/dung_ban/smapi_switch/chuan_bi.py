@@ -64,6 +64,10 @@ def them_mang(menu, goc_tin):
     """Bộ chạy .NET của SMAPI-NX không có OpenSSL: đưa HTTPS và mã băm của mbedTLS vào menu MOD (mang/CongSwitch.cs)."""
     ghi(menu + '/KhoMod/CongSwitch.cs', doc(DAY + '/mang/CongSwitch.cs')); ghi(menu + '/chung-chi-goc.pem', doc(goc_tin))
     for tep, cu, moi in (('Mod.cs', 'android, bai: bai);', 'android, new CongSwitch(), bai);'),
+                         # Switch không có trình duyệt: mod phải bấm tải ở Nexus thì tải bằng máy khác rồi chép vào thư mục tai-ve cạnh game
+                         ('MenuTai.cs', 'string? taiVe = ThuMucTaiVe();', 'string? taiVe = MangSwitch.ThuMucTaiVe(StardewModdingAPI.Constants.GamePath);'),
+                         ('MenuTai.cs', 'Process.Start(new ProcessStartInfo(u.AbsoluteUri) { UseShellExecute = true })?.Dispose();', 'b.Loi = MangSwitch.CachTaiTay(u.Host);'),
+                         ('KhoMod/ThoTai.cs', 'bool moi = f.LastWriteTimeUtc >= this.TuLuc || f.CreationTimeUtc >= this.TuLuc;', 'const bool moi = true;   // Switch: thư mục riêng, tệp luôn được chép vào từ trước'),
                          ('MenuMod.csproj', '</Project>', '  <PropertyGroup><AllowUnsafeBlocks>true</AllowUnsafeBlocks></PropertyGroup>\n'
                           '  <ItemGroup><EmbeddedResource Include="chung-chi-goc.pem" LogicalName="chung-chi-goc" /></ItemGroup>\n</Project>')):
         d = doc(f'{menu}/{tep}').decode()
