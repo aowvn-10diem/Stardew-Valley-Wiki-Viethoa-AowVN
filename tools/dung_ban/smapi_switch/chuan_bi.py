@@ -30,7 +30,7 @@ def chay(*a, **k):
 def bung(z, ra):
     with zipfile.ZipFile(z) as f:
         for i in f.infolist():
-            t = i.filename.replace('\\', '/').removeprefix('SMAPI-NX-Builder/')
+            t = i.filename.replace('\\', '/').partition('/')[2]  # bỏ thư mục ngoài cùng, tên đổi theo từng bản
             if t.startswith('/') or '..' in t.split('/'): sys.exit('LỖI: đường dẫn lạ trong zip: ' + t)
             if not t.endswith('/'): ghi(os.path.join(ra, t), f.read(i))
 
@@ -65,6 +65,7 @@ def main():
         bo, ma = t + '/bo', t + '/ma'; os.makedirs(ma)
         chay('bash', '-c', 'git -C "$1" archive "$2" tools/smapi mods/smapi | tar x -C "$3"', '_', GOC, s['nhanh_smapi'], ma)
         sp = importlib.util.spec_from_file_location('va_smapi', ma + '/tools/smapi/va_smapi.py'); va = importlib.util.module_from_spec(sp); sp.loader.exec_module(va)
+        if hashlib.sha256(doc(s['bo_goc'])).hexdigest() != s['bo_goc_sha256']: sys.exit('LỖI: ' + s['bo_goc'] + ' sai SHA-256')
         bung(s['bo_goc'], bo)
         os.makedirs(t + '/cc'); m = va.May(t + '/cc')
         m.dung_menu(s['smapi_pc'], c['pc_game'], s['khoa_ban'])

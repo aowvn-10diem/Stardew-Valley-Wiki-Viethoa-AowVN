@@ -26,7 +26,7 @@ File lưu nằm ở `switch/smapi-nx/home/.config/StardewValley/Saves`, cùng ki
 ## Thêm mod sau này
 - Nhanh: chép thư mục mod vào `switch/smapi-nx/game/Mods` trên thẻ. Mod chạy được nhưng chậm hơn.
 - Mượt hơn: dựng lại với thư mục Mods mới, file lưu vẫn giữ.
-- Bật, tắt mod trong menu MOD có tác dụng ở lần mở game sau. Tải mod ngay trong game trên Switch thì chưa ai thử.
+- Bật, tắt mod trong menu MOD có tác dụng ở lần mở game sau. Màn **Tải mod** trong game chưa dùng được trên Switch (SMAPI-NX chưa hỗ trợ kết nối HTTPS), hãy chép mod vào thẻ như trên.
 
 ## Khi lỗi
 | Lỗi | Làm gì |
@@ -41,4 +41,4 @@ Xóa thư mục `switch/smapi-nx` trên thẻ. File lưu của bản này nằm 
 ## Lưu ý
 - Không gửi cho người khác `smapi_nx.nro` và thư mục `switch/smapi-nx/game`: trong đó có mã và dữ liệu của game.
 - Dựa trên [SMAPI-NX](https://github.com/BlackDes1/SAMPI-NX) (MIT) và SMAPI (LGPL-3.0), giấy phép trong thư mục `LICENSES`. SMAPI trong gói là bản đã sửa: đọc tiếng Việt của mod và bật, tắt mod từ menu.
-- Tác giả SMAPI-NX cho biết đã chạy trên máy thật. Bản ghép Việt hóa này **chưa chạy trên Switch nào**.
+- Tác giả SMAPI-NX cho biết đã chạy trên máy thật. Bản ghép Việt hóa này đã chạy trên giả lập, **chưa chạy trên Switch nào**.
