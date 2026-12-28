@@ -6,7 +6,7 @@
 Chỉ chạy lại khi SMAPI-NX, menu MOD hoặc chữ SMAPI đổi. Chữ và ảnh của game do `dung_ban.py xuat switch` tự bỏ vào mỗi lần xuất.
 Kết quả không có tệp nào của game: game lấy từ bản PC trên máy người dùng lúc họ bấm Dựng.
 """
-import importlib.util, json, os, re, shutil, subprocess, sys, tempfile, zipfile
+import hashlib, importlib.util, json, os, subprocess, sys, tempfile, urllib.request, zipfile
 
 DAY = os.path.dirname(os.path.abspath(__file__)); GOC = os.path.dirname(os.path.dirname(os.path.dirname(DAY)))
 G = 'payload/SD/switch/smapi-nx/game'
@@ -44,7 +44,19 @@ def thay(goc, bang):
             if not n: sys.exit(f'LỖI: {tep} không còn câu: {en}')
             d = d.replace(en, vi)
         # BOM + CRLF: Windows PowerShell 5 đọc tệp không BOM theo bảng mã của máy, chữ Việt sẽ hỏng
-        ghi(p, b'\xef\xbb\xbf' + d.replace('\n', '\r\n').encode())
+        ghi(p, d.encode() if tep.endswith('.sh') else b'\xef\xbb\xbf' + d.replace('\n', '\r\n').encode())
+
+
+# Trình biên dịch của SMAPI-NX đòi glibc 2.43, chỉ Ubuntu 26.04 trở lên mới có. Kèm sẵn để máy có Ubuntu cũ vẫn dựng được.
+GLIBC = ('http://archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc6_2.43-2ubuntu2_amd64.deb', 'c13775dc0c984403f3fcad229d14507a9f387763bd07ace1e5f93897ee6b8434')
+
+
+def glibc(tam, ra):
+    with urllib.request.urlopen(GLIBC[0], timeout=60) as r: d = r.read()
+    if hashlib.sha256(d).hexdigest() != GLIBC[1]: sys.exit('LỖI: gói glibc sai SHA-256')
+    ghi(tam + '/libc6.deb', d); chay('dpkg-deb', '-x', tam + '/libc6.deb', tam + '/libc6'); g = tam + '/libc6/usr/lib/x86_64-linux-gnu/'
+    for f in ('ld-linux-x86-64.so.2', 'libc.so.6', 'libm.so.6'): ghi(f'{ra}/turbo-kit/glibc/{f}', doc(g + f))
+    ghi(ra + '/LICENSES/glibc-LGPL-2.1.txt', doc(tam + '/libc6/usr/share/doc/libc6/copyright') + f'\nNguồn / Source: {GLIBC[0]}\n'.encode())
 
 
 def main():
@@ -63,6 +75,7 @@ def main():
         ghi(dll, doc(t + '/2.dll')); ghi(f'{bo}/{G}/smapi-internal/{va.DLL_DICH}', doc(m.dll))
         for f in ('default', 'vi'): ghi(f'{bo}/{G}/smapi-internal/i18n/{f}.json', m.i18n)
         thay(bo, json.loads(doc(DAY + '/thay.json')))
+        glibc(t, bo)
         os.rename(bo + '/SMAPI-NX Builder.cmd', bo + '/DUNG-SMAPI-SWITCH.cmd')
         ghi(bo + '/LICENSES/SMAPI-NX-MIT.txt', doc(DAY + '/SMAPI-NX-LICENSE.txt'))
         ghi(bo + '/viet-hoa/Content/.giu', b'')
