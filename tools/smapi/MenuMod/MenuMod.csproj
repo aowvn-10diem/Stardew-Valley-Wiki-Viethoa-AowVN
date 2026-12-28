@@ -26,6 +26,10 @@
   <ItemGroup Condition="'$(KhoaBan)' != ''">
     <EmbeddedResource Include="$(KhoaBan)" LogicalName="khoa-ban" Visible="false" />
   </ItemGroup>
+  <!-- nhãn chạy được trên Android hay chưa, do ../kiem_android.py ghi -->
+  <ItemGroup Condition="'$(MayAndroid)' != ''">
+    <EmbeddedResource Include="android-mod.json" LogicalName="android-mod" />
+  </ItemGroup>
   <ItemGroup Condition="'$(MayAndroid)' == ''">
     <Reference Include="Stardew Valley;StardewModdingAPI;MonoGame.Framework;xTile;StardewValley.GameData" Private="false" />
     <Reference Include="$(Smapi)/smapi-internal/SMAPI.Toolkit.CoreInterfaces.dll" Private="false" />

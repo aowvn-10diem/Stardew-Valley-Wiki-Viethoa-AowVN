@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- "Mod" viết theo game PC để thử phần android/smapi-mod-pc. Game = thư mục game PC. -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NoWarn>$(NoWarn);CS0618;MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Game)/Stardew Valley.dll;$(Game)/StardewValley.GameData.dll;$(Game)/MonoGame.Framework.dll" Private="false" />
+  </ItemGroup>
+</Project>

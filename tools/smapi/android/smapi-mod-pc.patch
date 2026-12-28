@@ -1,0 +1,294 @@
+diff --git a/src/SMAPI/Android/Audio/AudioProxyMethods.cs b/src/SMAPI/Android/Audio/AudioProxyMethods.cs
+index ca9d190d..d32d94f9 100644
+--- a/src/SMAPI/Android/Audio/AudioProxyMethods.cs
++++ b/src/SMAPI/Android/Audio/AudioProxyMethods.cs
+@@ -122,7 +122,7 @@ public static class AudioProxyMethods
+         }
+     }
+ 
+-    internal static float GetVolume(this ICue cue)
++    public static float GetVolume(this ICue cue)
+     {
+         switch (cue)
+         {
+@@ -137,7 +137,7 @@ public static class AudioProxyMethods
+         }
+     }
+ 
+-    internal static void SetVolume(this ICue cue, float value)
++    public static void SetVolume(this ICue cue, float value)
+     {
+         switch (cue)
+         {
+@@ -152,7 +152,7 @@ public static class AudioProxyMethods
+         }
+     }
+ 
+-    internal static float GetPitch(this ICue cue)
++    public static float GetPitch(this ICue cue)
+     {
+         switch (cue)
+         {
+@@ -170,7 +170,7 @@ public static class AudioProxyMethods
+         }
+     }
+ 
+-    internal static void SetPitch(this ICue cue, float value)
++    public static void SetPitch(this ICue cue, float value)
+     {
+         switch (cue)
+         {
+@@ -185,7 +185,7 @@ public static class AudioProxyMethods
+         }
+     }
+ 
+-    internal static bool IsPitchControlledByRpc(this ICue cue)
++    public static bool IsPitchControlledByRpc(this ICue cue)
+     {
+         return false;
+     }
+diff --git a/src/SMAPI/Android/Facades/ClickableMenuFacade.cs b/src/SMAPI/Android/Facades/ClickableMenuFacade.cs
+index 115b59c9..f79abe7a 100644
+--- a/src/SMAPI/Android/Facades/ClickableMenuFacade.cs
++++ b/src/SMAPI/Android/Facades/ClickableMenuFacade.cs
+@@ -7,7 +7,7 @@ using StardewValley.Menus;
+ namespace StardewModdingAPI.Android.Facades;
+ 
+ /// <summary>Compatibility facade for <see cref="IClickableMenu"/>; only used by SMAPI's assembly rewriting.</summary>
+-internal class ClickableMenuFacade : IClickableMenu, IRewriteFacade
++public class ClickableMenuFacade : IClickableMenu, IRewriteFacade
+ {
+     /// <summary>Draw an item tooltip, including the additional-crafting-materials parameter the game build lacks.</summary>
+     public static void drawToolTip(SpriteBatch b, string hoverText,
+diff --git a/src/SMAPI/Android/Facades/MenuWithInventoryFacade.cs b/src/SMAPI/Android/Facades/MenuWithInventoryFacade.cs
+index e52e0cb4..c664cf10 100644
+--- a/src/SMAPI/Android/Facades/MenuWithInventoryFacade.cs
++++ b/src/SMAPI/Android/Facades/MenuWithInventoryFacade.cs
+@@ -1,5 +1,6 @@
+ using System;
+ using System.Collections.Generic;
++using StardewModdingAPI.Android.ModPc;
+ using StardewModdingAPI.Framework.ModLoading.Rewriters;
+ using StardewValley;
+ using StardewValley.Menus;
+@@ -9,27 +10,32 @@ namespace StardewModdingAPI.Android.Facades;
+ /// <summary>Compatibility facade for <see cref="MenuWithInventory"/>; only used by SMAPI's assembly rewriting.</summary>
+ public class MenuWithInventoryFacade : MenuWithInventory, IRewriteFacade
+ {
+-    private Item heldItemValue;
++    // The object is usually a real game menu or a mod's own subclass, not an instance of this facade. A field here would
++    // read and write memory which belongs to something else, so the extra values are kept outside the object.
++    private static readonly ExtraState<ItemExitBehavior> ExitBehavior = new();
++    private static readonly ExtraState<bool> AllowExit = new();
+ 
+     /// <summary>What to do with the held item if the menu closes before it can be put down.</summary>
+-    public ItemExitBehavior HeldItemExitBehavior;
++    public ItemExitBehavior HeldItemExitBehavior
++    {
++        get => ExitBehavior.Get(this, ItemExitBehavior.ReturnToPlayer);
++        set => ExitBehavior.Set(this, value);
++    }
+ 
+     /// <summary>Whether the menu may close while the player holds an item.</summary>
+     public bool AllowExitWithHeldItem
+     {
+-        get => this.allowExitWithHeldItem;
+-        set => this.allowExitWithHeldItem = value;
++        get => AllowExit.Get(this, false);
++        set => AllowExit.Set(this, value);
+     }
+ 
+-    private bool allowExitWithHeldItem;
+-
+-    public Item heldItem
++    public new Item heldItem
+     {
+-        get => this.heldItemValue;
++        get => base.heldItem;
+         set
+         {
+             value?.onDetachedFromParent();
+-            this.heldItemValue = value;
++            base.heldItem = value;
+         }
+     }
+ 
+@@ -63,7 +69,7 @@ public class MenuWithInventoryFacade : MenuWithInventory, IRewriteFacade
+ 
+     public override bool readyToClose()
+     {
+-        return !this.allowExitWithHeldItem || this.heldItem == null;
++        return this.AllowExitWithHeldItem || this.heldItem == null;
+     }
+ 
+     /// <summary>Return or discard the held item before the menu closes.</summary>
+diff --git a/src/SMAPI/Android/Rewriters/DeepCloneRewriter.cs b/src/SMAPI/Android/Rewriters/DeepCloneRewriter.cs
+index 70ddf268..ed4b13c8 100644
+--- a/src/SMAPI/Android/Rewriters/DeepCloneRewriter.cs
++++ b/src/SMAPI/Android/Rewriters/DeepCloneRewriter.cs
+@@ -11,14 +11,15 @@ namespace StardewModdingAPI.Android.Rewriters;
+ internal static class DeepCloneRewriter
+ {
+     private static readonly MethodInfo DeepCloneMethod = AccessTools.Method(typeof(DeepClonerExtensions), nameof(DeepClonerExtensions.DeepClone));
++    private static readonly MethodInfo ShallowCloneMethod = AccessTools.Method(typeof(ModPc.ShallowCloner), nameof(ModPc.ShallowCloner.ShallowClone));
+ 
+     /// <summary>Rewrite a generic <c>DeepClone</c> call to <see cref="DeepClonerExtensions.DeepClone{T}"/>.</summary>
+     internal static bool RewriteDeepClone(TypeRewriteCallback callback, MethodReference method, ModuleDefinition module, ILProcessor il, Instruction instruction)
+     {
+-        if (method is not GenericInstanceMethod generic || !method.Name.Contains("DeepClone"))
++        if (method is not GenericInstanceMethod generic || method.Name is not ("DeepClone" or "ShallowClone"))
+             return false;
+ 
+-        var importedMethod = module.ImportReference(DeepCloneMethod);
++        var importedMethod = module.ImportReference(method.Name == "DeepClone" ? DeepCloneMethod : ShallowCloneMethod);
+         var newMethod = new GenericInstanceMethod(importedMethod);
+         newMethod.GenericArguments.Add(module.ImportReference(generic.GenericArguments[0]));
+ 
+diff --git a/src/SMAPI/Android/Rewriters/KeyboardInputRewriter.cs b/src/SMAPI/Android/Rewriters/KeyboardInputRewriter.cs
+index ed6fef70..2e864b7d 100644
+--- a/src/SMAPI/Android/Rewriters/KeyboardInputRewriter.cs
++++ b/src/SMAPI/Android/Rewriters/KeyboardInputRewriter.cs
+@@ -19,7 +19,7 @@ internal static class KeyboardInputRewriter
+ }
+ 
+ /// <summary>Stand-in for the missing <c>StardewValley.KeyEventHandler</c> constructor.</summary>
+-internal static class KeyEventHandlerStub
++public static class KeyEventHandlerStub
+ {
+     /// <summary>No-op replacement for the missing constructor.</summary>
+     public static void ConstructorStub(object sender, int ptr)
+diff --git a/src/SMAPI/Android/Rewriters/LetterViewerMenuPatcher.cs b/src/SMAPI/Android/Rewriters/LetterViewerMenuPatcher.cs
+index bc4a83dd..b73e2221 100644
+--- a/src/SMAPI/Android/Rewriters/LetterViewerMenuPatcher.cs
++++ b/src/SMAPI/Android/Rewriters/LetterViewerMenuPatcher.cs
+@@ -7,7 +7,7 @@ namespace StardewModdingAPI.Android.Rewriters;
+ 
+ /// <summary>Replays <see cref="LetterViewerMenu.OnPageChange"/> when the page changes, since Android's build guards it differently.</summary>
+ [HarmonyPatch]
+-internal static class LetterViewerMenuPatcher
++public static class LetterViewerMenuPatcher
+ {
+     /// <summary>The full name of the game's <c>OnPageChange</c> method.</summary>
+     public const string OnPageChangeFullMethodName = "System.Void StardewValley.Menus.LetterViewerMenu::OnPageChange()";
+@@ -18,7 +18,7 @@ internal static class LetterViewerMenuPatcher
+ 
+     private static int lastPage;
+ 
+-    private static void SkipPageChange(this LetterViewerMenu menu)
++    public static void SkipPageChange(this LetterViewerMenu menu)
+     {
+         // Intentionally empty: the real page-change work runs from the postfixes below.
+     }
+diff --git a/src/SMAPI/Android/Rewriters/MethodToStaticRewriter.cs b/src/SMAPI/Android/Rewriters/MethodToStaticRewriter.cs
+index 053a8111..8a561a75 100644
+--- a/src/SMAPI/Android/Rewriters/MethodToStaticRewriter.cs
++++ b/src/SMAPI/Android/Rewriters/MethodToStaticRewriter.cs
+@@ -170,6 +170,8 @@ internal class MethodToStaticRewriter : BaseInstructionHandler
+ 
+             if (this.MethodMappings.TryGetValue(methodFullName, out var mapping))
+             {
++                if (instruction.OpCode == OpCodes.Callvirt && mapping.ReplacementMethod.IsStatic)
++                    instruction.OpCode = OpCodes.Call; // a static method can't be called virtually
+                 instruction.Operand = module.ImportReference(mapping.ReplacementMethod);
+                 this.Phrases.Add($"Replace Method: {methodFullName}");
+                 return this.MarkRewritten();
+@@ -177,6 +179,8 @@ internal class MethodToStaticRewriter : BaseInstructionHandler
+ 
+             if (this.methodsByFullName.TryGetValue(methodFullName, out var replacement))
+             {
++                if (instruction.OpCode == OpCodes.Callvirt && replacement.IsStatic)
++                    instruction.OpCode = OpCodes.Call; // a static method can't be called virtually
+                 instruction.Operand = module.ImportReference(replacement);
+                 this.Phrases.Add($"Replace Method: {methodFullName}");
+                 return this.MarkRewritten();
+diff --git a/src/SMAPI/Framework/ModLoading/Rewriters/StardewValley_1_6/ShopMenuFacade.cs b/src/SMAPI/Framework/ModLoading/Rewriters/StardewValley_1_6/ShopMenuFacade.cs
+index 533b119e..764b0929 100644
+--- a/src/SMAPI/Framework/ModLoading/Rewriters/StardewValley_1_6/ShopMenuFacade.cs
++++ b/src/SMAPI/Framework/ModLoading/Rewriters/StardewValley_1_6/ShopMenuFacade.cs
+@@ -5,6 +5,7 @@ using Microsoft.Xna.Framework;
+ using Microsoft.Xna.Framework.Graphics;
+ using StardewModdingAPI.Framework.ModLoading.Framework;
+ using StardewModdingAPI.Android.Facades;
++using StardewModdingAPI.Android.ModPc;
+ using StardewValley;
+ using StardewValley.GameData.Shops;
+ using StardewValley.Menus;
+@@ -50,11 +51,29 @@ public class ShopMenuFacade : ShopMenu, IRewriteFacade
+     }
+ 
+ 
+-    List<ShopTabClickableTextureComponentFacade> _tabButtons = new();
++    /// <remarks>The purchase callback changed in 1.6.9.</remarks>
++    public static ShopMenu Constructor(string shopId, ShopData shopData, ShopOwnerData ownerData, NPC owner = null, Func<ISalable, Farmer, int, bool> onPurchase = null, Func<ISalable, bool> onSell = null, bool playOpenSound = true)
++    {
++        return new ShopMenu(shopId, shopData, ownerData, owner, ShopMenuTabs.ToOnPurchase(onPurchase), onSell, playOpenSound);
++    }
++
++    /// <remarks>The purchase callback changed in 1.6.9.</remarks>
++    public static ShopMenu Constructor(string shopId, Dictionary<ISalable, ItemStockInformation> itemPriceAndStock, int currency = 0, string who = null, Func<ISalable, Farmer, int, bool> on_purchase = null, Func<ISalable, bool> on_sell = null, bool playOpenSound = true)
++    {
++        return new ShopMenu(shopId, itemPriceAndStock, currency, who, ShopMenuTabs.ToOnPurchase(on_purchase), on_sell, playOpenSound);
++    }
++
++    /// <remarks>The purchase callback changed in 1.6.9.</remarks>
++    public static ShopMenu Constructor(string shopId, List<ISalable> itemsForSale, int currency = 0, string who = null, Func<ISalable, Farmer, int, bool> on_purchase = null, Func<ISalable, bool> on_sell = null, bool playOpenSound = true)
++    {
++        return new ShopMenu(shopId, itemsForSale, currency, who, ShopMenuTabs.ToOnPurchase(on_purchase), on_sell);
++    }
++
++    /// <remarks>The object is a real <see cref="ShopMenu"/>, so the tabs can't be kept in a field of this facade: it'd read and write memory which belongs to something else.</remarks>
+     public List<ShopTabClickableTextureComponentFacade> tabButtons
+     {
+-        get => this._tabButtons;
+-        set => this._tabButtons = value;
++        get => ShopMenuTabs.Get(this);
++        set => ShopMenuTabs.Set(this, value);
+     }
+ 
+     /// <summary>Add the filter tabs for a catalogue (e.g. flooring and wallpaper).</summary>
+@@ -147,6 +166,13 @@ public class ShopMenuFacade : ShopMenu, IRewriteFacade
+         this.repositionTabs();
+     }
+ 
++    /// <summary>Add the filter tabs for a dresser (e.g. hats, shirts, pants, etc).</summary>
++    public void UseDresserTabs()
++    {
++        this.tabButtons = ShopMenuTabs.CreateDresserTabs();
++        this.repositionTabs();
++    }
++
+     /// <summary>Remove the filter tabs, if any.</summary>
+     public void UseNoTabs()
+     {
+diff --git a/src/SMAPI/Metadata/InstructionMetadata.cs b/src/SMAPI/Metadata/InstructionMetadata.cs
+index 0417ee81..93504e4a 100644
+--- a/src/SMAPI/Metadata/InstructionMetadata.cs
++++ b/src/SMAPI/Metadata/InstructionMetadata.cs
+@@ -17,6 +17,7 @@ using StardewModdingAPI.Framework.ModLoading.Rewriters.StardewValley_1_6;
+ using StardewModdingAPI.Android.Rewriters;
+ using StardewModdingAPI.Android.Audio;
+ using StardewModdingAPI.Android.Facades;
++using StardewModdingAPI.Android.ModPc;
+ using StardewValley;
+ using StardewValley.Audio;
+ using StardewValley.BellsAndWhistles;
+@@ -297,6 +298,9 @@ internal class InstructionMetadata
+                 .MapType(typeof(KeyEventArgs).FullName, typeof(KeyEventArgs))
+                 .MapType("StardewValley.Game1/BundleType", typeof(StardewValley.BundleType))
+                 .MapType("StardewValley.Game1/MineChestType", typeof(MineChestType))
++                .MapType("NVorbis.VorbisReader", typeof(NVorbis.VorbisReader)) // part of MonoGame on desktop, separate library here
++                .MapType("StardewValley.Menus.CarpenterMenu/CarpentryAction", typeof(CarpentryAction))
++                .MapType("StardewValley.Menus.ItemGrabMenu/TransferredItemSprite", typeof(TransferredItemSprite))
+ 
+ #endif
+                 // BuildableGameLocation merged into GameLocation
+@@ -334,6 +338,9 @@ internal class InstructionMetadata
+             // 32-bit to 64-bit in Stardew Valley 1.5.5
+             yield return new ArchitectureAssemblyRewriter();
+ 
++            // members which only exist in the desktop game
++            yield return new ModPcRewriter();
++
+             //rewriter virtual method to static method
+             yield return new MethodToStaticRewriter()
+                 .MapMethod(typeof(OptionsElement), (method) => method.Name == "draw",

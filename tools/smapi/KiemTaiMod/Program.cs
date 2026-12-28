@@ -317,6 +317,20 @@ await Muc("nhận link dán vào", async _ =>
     Bang("", await Ra("nexus-404"), "không có trong kho"); Bang("", await Ra(""));
 });
 
+await Muc("nhãn Android", async _ =>
+{
+    NhanAndroid.Nap("""{"mod":{"a.chay":["chay","1.2.0","nexus-1"],"a.hong":["khong","1.0.0","nexus-2"],"a.phan":["mot_phan","2.0.0"]}}""");
+    Bang("chay", NhanAndroid.Cua("A.Chay", "1.2.0", true, false)); Bang("chay", NhanAndroid.Cua("a.chay", "1.3.0", true, false));
+    Bang("", NhanAndroid.Cua("a.chay", "1.1.0", true, false), "bản cũ hơn bản đã kiểm");
+    Bang("khong", NhanAndroid.Cua("a.hong", "1.0.0", true, false)); Bang("", NhanAndroid.Cua("a.hong", "1.0.1", true, false), "bản mới có thể đã sửa");
+    Bang("mot_phan", NhanAndroid.Cua("a.phan", "2.0.0", true, true), "đang chạy vẫn báo phần có thể lỗi");
+    Bang("chay", NhanAndroid.Cua("la", "1.0", false, false), "gói nội dung"); Bang("", NhanAndroid.Cua("la", "1.0", true, false)); Bang("chay", NhanAndroid.Cua("la", "1.0", true, true), "SMAPI đã nạp");
+    var ds = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","A","P","smapi",0,"2026",5,"","can_thu",0,"",""],["nexus-2","B","P","smapi",0,"2026",0,"","can_thu",0,"",""],["nexus-3","C","P","smapi",0,"2026",9,"","can_thu",0,"",""]]}""");
+    NhanAndroid.GhiDe(ds);
+    Bang("chay|chua_duoc|can_thu", string.Join("|", ds.Select(m => m.Android))); Bang(true, ds[1].Xau(true), "mod không chạy thì xuống cuối");
+    Bang("Chưa chắc trên Android. ", NhanAndroid.ChuTim(ds[2])); Bang(true, NhanAndroid.Tot(ds[0]));
+});
+
 await Muc("tìm không dấu", async _ =>
 {
     var ds = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","Tractor Mod","P","smapi",0,"2026",5,"","",0,"Máy kéo",""],["nexus-2","Big Tractor","P","goi",0,"2026",90,"","",0,"",""],["nexus-3","Viet","P","dich_game",0,"2026",0,"","",0,"",""]]}""");
