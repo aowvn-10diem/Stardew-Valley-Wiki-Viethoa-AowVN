@@ -29,9 +29,10 @@ namespace AowVN.MenuMod
         }
 
         /// <summary>Mở chỗ bật quyền, mỗi lần chạy game chỉ một lần. Trả về false nếu đã có quyền, đã hỏi rồi, hoặc máy không mở được.</summary>
-        public static bool Xin(Action<string> nhatKy)
+        /// <param name="luon">Người chơi tự bấm nút xin quyền thì lần nào cũng mở.</param>
+        public static bool Xin(Action<string> nhatKy, bool luon = false)
         {
-            if (Co || DaXin) return false;
+            if (Co || (DaXin && !luon)) return false;
             DaXin = true;
             Context c = Application.Context;
             if (!OperatingSystem.IsAndroidVersionAtLeast(30))

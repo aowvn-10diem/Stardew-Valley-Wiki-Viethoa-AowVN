@@ -250,13 +250,21 @@ namespace AowVN.MenuMod
 
         internal static void MoTayCam() => Dat(new TayCam.MenuTayCam(i => { if (i == 1) Toi.MoMenuTai(); else Dat(Toi.TaoMenu()); }));
 
-        private void MoMenuTai()
+        private MoiTruongTai Moi() => new()
         {
-            Dat(new MenuTai(new MoiTruongTai
+            Kho = this.Kho, Trinh = this.Trinh, Mods = this.ThuMucMods, Smapi = Constants.ApiVersion.ToString(), Quet = this.QuetDaCai, NhatKy = this.GhiNhatKy,
+            Cai = (nguon, viet) =>
             {
-                Kho = this.Kho, Trinh = this.Trinh, Smapi = Constants.ApiVersion.ToString(), Quet = this.QuetDaCai, NhatKy = this.GhiNhatKy,
-            }, () => Dat(this.TaoMenu())));
-        }
+                KetQuaCai kq = CaiDat.Cai(nguon, this.ThuMucMods, Constants.ApiVersion.ToString(), DoiNgay, GoiNenKhac.Mo, viet);
+                if (kq.Cho.Length > 0) GhiCho(kq.Cho);
+                return kq;
+            },
+        };
+
+        private MenuTai TaoMenuTai() => new(this.Moi(), () => Dat(this.TaoMenu()));
+        private void MoMenuTai() => Dat(this.TaoMenuTai());
+        internal static void MoTui() => Dat(Toi.TaoMenu());
+        internal static void MoQuet() => Dat(new MenuQuet(Toi.Moi(), Toi.MoMenuTai, (ma, bo) => Dat(Toi.TaoMenuTai().MoBo(ma, bo))));
 
         private void GhiNhatKy(string s) => this.Monitor.Log(s, LogLevel.Trace);
 
@@ -266,14 +274,16 @@ namespace AowVN.MenuMod
             return CaiDat.Quet(this.ThuMucMods, m => ds.Any(x => x.ThuMuc == m.ThuMuc && !x.MuonBat));
         }
 
+#if ANDROID || IOS
+        private const bool DoiNgay = true;
+#else
+        private const bool DoiNgay = false;     // Windows khóa DLL đang chạy, thay bản cũ phải chờ mở lại game
+#endif
+        private static void GhiCho((string Tu, string Den)[] cho) => File.AppendAllLines(TepCho, cho.Select(x => x.Tu + "\t" + x.Den));
+
         private ThoTai TaoTho(KeHoach k, DateTime tuLuc)
         {
-#if ANDROID || IOS
-            const bool doiNgay = true;
-#else
-            const bool doiNgay = false;     // Windows khóa DLL đang chạy, thay bản cũ phải chờ mở lại game
-#endif
-            return new ThoTai(this.Kho, k, this.ThuMucMods, Path.Combine(this.Helper.DirectoryPath, "kho", "tam"), ThuMucTai.Tim, Constants.ApiVersion.ToString(), doiNgay, GoiNenKhac.Mo, tuLuc)
+            return new ThoTai(this.Kho, k, this.ThuMucMods, Path.Combine(this.Helper.DirectoryPath, "kho", "tam"), ThuMucTai.Tim, Constants.ApiVersion.ToString(), DoiNgay, GoiNenKhac.Mo, tuLuc)
             {
                 Quet = this.QuetDaCai, NhatKy = this.GhiNhatKy,
                 BatLai = m =>
@@ -282,7 +292,7 @@ namespace AowVN.MenuMod
                     foreach (MucMod x in ds.Where(x => x.ThuMuc == m.ThuMuc)) x.MuonBat = true;
                     this.LuuThayDoi(ds);
                 },
-                GhiCho = cho => File.AppendAllLines(TepCho, cho.Select(x => x.Tu + "\t" + x.Den)),
+                GhiCho = GhiCho,
             };
         }
 

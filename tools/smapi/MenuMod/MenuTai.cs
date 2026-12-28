@@ -18,9 +18,11 @@ namespace AowVN.MenuMod
     {
         public Kho Kho = null!;
         public TrinhNhan Trinh = null!;
-        public string Smapi = "";
+        public string Smapi = "", Mods = "";
         public Func<Dictionary<string, DaCai>> Quet = null!;
         public Action<string> NhatKy = null!;
+        /// <summary>Cài một tệp nén hoặc chép một thư mục mod vào game.</summary>
+        public Func<string, IReadOnlyDictionary<string, (VietHoa, Newtonsoft.Json.Linq.JObject)>, KetQuaCai> Cai = null!;
     }
 
     /// <summary>Ô tìm. Dán chữ thì thay cả ô thay vì nối vào chữ đang có, và nhớ là chữ vừa dán để mở luôn mod ở link.</summary>
@@ -146,6 +148,15 @@ namespace AowVN.MenuMod
             });
         }
 
+        /// <summary>Mở thẳng một bộ đã tính sẵn, dùng khi mod vừa nhập còn thiếu mod nền.</summary>
+        public MenuTai MoBo(string ma, KeHoach bo)
+        {
+            (this.TenBo, this.MaBo) = ("Mod nền còn thiếu", ma);
+            this.OTim.Selected = false;
+            this.KhBo = bo;
+            return this;
+        }
+
         protected override void XepCho()
         {
             base.XepCho();
@@ -155,6 +166,7 @@ namespace AowVN.MenuMod
 
         private Rectangle NutChinh => new(this.PhaiDuoi - 220, this.YDuoi, 220, 60);
         private Rectangle NutLui => new(this.NutChinh.X - 12 - 190 - this.ChoIcon, this.YDuoi, 190 + this.ChoIcon, 60);      // đứng yên một chỗ: dời sang chỗ nút Tải và cài thì bấm đúp là hủy luôn
+        private Rectangle NutQuet => new(this.PhaiDuoi - 250 - this.ChoIcon, this.YDuoi, 250 + this.ChoIcon, 60);
         private Rectangle NutDan => new(this.OTim.X + this.OTim.Width + 12, this.OTim.Y - 6, 148 + this.ChoIcon, 60);
 
         private Rectangle NutTrang(Rectangle r) => NutDong(r, 148 + this.ChoIcon);
@@ -175,7 +187,7 @@ namespace AowVN.MenuMod
         protected override IEnumerable<Rectangle> Diem()
         {
             foreach (Rectangle r in base.Diem()) yield return r;
-            if (this.KhBo is not { } bo) { yield return this.OTim.Khung; yield return this.NutDan; yield break; }
+            if (this.KhBo is not { } bo) { yield return this.OTim.Khung; yield return this.NutDan; yield return this.NutQuet; yield break; }
             yield return this.NutLui;
             if (this.ChuNutChinh(bo) != null) yield return this.NutChinh;
         }
@@ -229,6 +241,7 @@ namespace AowVN.MenuMod
             if (bo == null)
             {
                 if (this.NutDan.Contains(x, y)) { Game1.playSound("smallSelect"); this.LayBoNhoTam(); return; }
+                if (this.NutQuet.Contains(x, y)) { Game1.playSound("bigSelect"); this.Bo(); Mod.MoQuet(); return; }
                 if (this.OTim.Khung.Contains(x, y)) { this.OTim.Cham(); return; }
             }
             else
@@ -507,7 +520,8 @@ namespace AowVN.MenuMod
             {
                 string s = this.TatCa == null || this.KetQua.Count == 0 ? "" : this.DaTim.Trim() == "" ? $"{this.KetQua.Count} mod có tiếng Việt. Gõ tên để tìm mod khác." : this.KetQua.Count >= 300 ? "Hơn 300 mod khớp, gõ thêm để lọc." : $"{this.KetQua.Count} mod khớp";
                 if (this.DaTim.Trim() == "" && this.Mt.Trinh.DangCho is { Length: > 0 } cho) s = cho.Length == 1 ? $"Đang chờ bạn tải tệp của {cho[0]}." : $"Đang chờ bạn tải tệp của {cho.Length} bộ mod.";
-                return (this.Nhac != "" && this.KetQua.Count > 0 ? this.Nhac : s, Game1.textColor, this.PhaiDuoi);
+                GiaoDien.Nut(b, this.NutQuet, "Quét mod trên máy", IconNut.Tim);
+                return (this.Nhac != "" && this.KetQua.Count > 0 ? this.Nhac : s, Game1.textColor, this.NutQuet.X);
             }
             BuocTai[] ds = bo.Buoc;
             GiaoDien.Nut(b, this.NutLui, "Tìm mod khác", IconNut.Tim);

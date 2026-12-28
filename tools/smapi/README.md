@@ -160,6 +160,17 @@ Nút "Tải mod" trong menu MOD (`MenuTai.cs`, phần xử lý ở `KhoMod/`): t
 | APK Android của AowVN | Như trên, sau khi người chơi bật quyền truy cập tệp; game mở sẵn trang bật quyền ở lần đầu (`QuyenAndroid.cs`). Không bật thì vẫn dùng nút Thêm mod |
 | iPhone, iPad | Thư mục của game trong app Tệp. iOS không cho đọc thư mục Tải về chung |
 
+### Quét mod trên máy
+
+Nút "Quét mod trên máy" ở màn Tải mod (`MenuQuet.cs`, `KhoMod/QuetMay.cs`) tìm mod nằm ngoài thư mục Mods của game rồi cho chọn để chép vào. Chỉ đọc, bản ở chỗ cũ giữ nguyên, cấu hình cũ đi theo mod. Mod game đã có đủ bản thì ẩn, mỗi mod chỉ hiện bản mới nhất. Nhập xong còn thiếu mod nền thì có nút tải luôn. Chỗ có tên gợi tới Stardew, Steam, GOG, mod, Download được xem trước; quét tối đa 2 phút.
+
+| Máy | Quét được tới đâu |
+|---|---|
+| Windows, macOS, Linux | Mọi ổ đĩa, trừ thư mục hệ thống |
+| Android (APK AowVN, hoặc bản PC trên điện thoại) | Bộ nhớ chung và thẻ nhớ, cần quyền truy cập tệp. Từ Android 11, máy không cho đọc `Android/data` của app khác, nên mod nằm trong đó phải chép ra ngoài trước |
+| iPhone, iPad | Chỉ thư mục của game trong app Tệp |
+| Switch | Thẻ nhớ, trừ thư mục hệ thống. Nhận ra bản Switch nhờ lớp `MangSwitch` |
+
 Nâng cấp mod giữ `config.json`, bản cũ nằm ở `Mods/.aowvn-cu`. Tệp tiếng Anh gốc của mod được giữ trong thư mục `aowvn-viet-hoa` của mod đó. Mở `.rar`, `.7z` bằng [SharpCompress](https://github.com/adamhathcock/sharpcompress) (MIT).
 
 Kiểm thử, không cần tệp game: `cd tools/smapi/KiemTaiMod && dotnet run`.

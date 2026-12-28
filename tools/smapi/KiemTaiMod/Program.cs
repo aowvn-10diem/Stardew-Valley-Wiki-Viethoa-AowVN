@@ -202,6 +202,42 @@ await Muc("chờ tệp ở nền: hai bộ cùng lúc, tắt game giữa chừng
     File.WriteAllText(g + "/kho/dang-cho.json", "hỏng"); await Moi(g2).NapLai(); Bang(false, File.Exists(g + "/kho/dang-cho.json"));
 });
 
+await Muc("quét mod trên máy: tìm đúng, bỏ thứ đã có, giữ bản mới nhất, nhập xong giữ cấu hình", async g =>
+{
+    void Tm(string duong, string mf, string cauHinh = "") { Directory.CreateDirectory($"{g}/may/{duong}"); File.WriteAllText($"{g}/may/{duong}/manifest.json", mf); if (cauHinh != "") File.WriteAllText($"{g}/may/{duong}/config.json", cauHinh); }
+    Tm("Games/Stardew Valley/Mods/Nhom/Cu", Mf("A.Cu", "1.0", "A.Nen A.Thieu"), "{\"a\":\"của tôi\"}"); Tm("Games/Stardew Valley/Mods/Nhom/Cu/mau", Mf("A.Mau"));
+    Tm("Games/Stardew Valley/Mods/ConsoleCommands", Mf("SMAPI.ConsoleCommands")); Tm("Games/Stardew Valley/Mods/.tat", Mf("A.DangTat")); Tm("Games/Stardew Valley/Mods/Nen", Mf("A.Nen"));
+    Tm("Games/Stardew Valley/Mods/Nang", Mf("A.Nang", "2.0"), "{\"a\":\"nơi khác\"}"); Tm("Games/Stardew Valley/Mods/Moi", Mf("A.CaoQua", smapi: "9.0"));
+    Tm("Windows/x", Mf("A.HeThong")); Tm("la/khac", "{\"name\":\"tiện ích trình duyệt\",\"version\":\"1\"}"); Tm("a/b/c/d/e/f/g", Mf("A.QuaSau"));
+    Directory.CreateDirectory(g + "/may/Download");
+    void Z(string ten, byte[] d) => File.WriteAllBytes($"{g}/may/Download/{ten}", d);
+    Z("cu.zip", Zip(("Cu/manifest.json", Mf("A.Cu", "1.0")))); Z("cu-xua.zip", Zip(("Cu/manifest.json", Mf("A.Cu", "0.9")))); Z("hong.zip", new byte[] { 1, 2, 3 });
+    Z("goi.zip", Zip(("G/A/manifest.json", Mf("G.A")), ("G/B/manifest.json", Mf("G.B")))); Z("goi-chep.zip", File.ReadAllBytes(g + "/may/Download/goi.zip")); Z("anh.zip", Zip(("a.txt", "")));
+    Dat(g, "Nang", Mf("A.Nang", "1.5"), "{\"a\":\"đang dùng\"}"); Dat(g, "Co", Mf("A.Co", "3.0")); Tm("Games/Stardew Valley/Mods/Co", Mf("A.Co", "2.0"));
+    try { Directory.CreateSymbolicLink(g + "/may/Games/vong", g + "/may"); } catch (IOException) { }
+    var daNhap = new HashSet<string>();
+    QuetMay Q() { var q = new QuetMay(new[] { g + "/may", g + "/Mods" }, g + "/Mods", "4.5.2", () => CaiDat.Quet(g + "/Mods"), GoiNenKhac.Mo, daNhap); q.Chay(TimeSpan.FromSeconds(20), default); return q; }
+    QuetMay q = Q();
+    string Ra(QuetMay q) => string.Join(" ", q.Ds.Select(t => t.Mod[0].Ma + (t.Chon ? "+" : "-") + (t.LaTep ? "tệp" : "")).OrderBy(x => x, StringComparer.Ordinal));
+    Bang("A.CaoQua- A.Cu+ A.Nang+ A.Nen+ G.A+tệp", Ra(q)); Bang(1, q.SoDaCo); Bang("1.5", q.Ds.First(t => t.Mod[0].Ma == "A.Nang").DaCo); Bang(true, q.Xong && !q.HetGio);
+    // thiếu mod nền: bộ chọn đã có A.Nen, còn A.Thieu
+    var vao = new List<DaCai>();
+    foreach (TimThay t in q.Ds.Where(t => t.Chon)) { vao.AddRange(CaiDat.Cai(t.Nguon, g + "/Mods", "4.5.2", true, GoiNenKhac.Mo).Mod); daNhap.Add(t.Nguon); }
+    Bang("A.Thieu", string.Join(" ", QuetMay.Thieu(vao, CaiDat.Quet(g + "/Mods"))));
+    Bang("{\"a\":\"của tôi\"}", File.ReadAllText(g + "/Mods/Cu/config.json"), "cấu hình cũ đi theo mod"); Bang(true, File.Exists(g + "/Mods/Cu/mau/manifest.json"));
+    Bang("{\"a\":\"đang dùng\"}", File.ReadAllText(g + "/Mods/Nang/config.json"), "nâng bản thì giữ cấu hình đang dùng"); Bang("2.0", CaiDat.Quet(g + "/Mods")["A.Nang"].Ban);
+    Bang(true, File.Exists(g + "/may/Games/Stardew Valley/Mods/Nhom/Cu/config.json"), "bản gốc còn nguyên");
+    Bang("A.CaoQua-", Ra(Q()), "nhập rồi thì thôi hiện");
+    var het = new QuetMay(new[] { g + "/may" }, g + "/Mods", "4.5.2", () => new()); het.Chay(TimeSpan.Zero, default); Bang(true, het.HetGio && het.Xong);
+    await Task.CompletedTask;
+});
+
+await Muc("nơi quét trên Switch: cạnh game rồi tới gốc thẻ nhớ", _ =>
+{
+    Bang("/tmp /", string.Join(" ", QuetMay.NoiTim(Array.Empty<string>(), "/tmp/game/", true)));
+    return Task.CompletedTask;
+});
+
 await Muc("mod nền AowVN lưu sẵn: dùng khi đủ bản, kể cả khi trang gốc có bản mới hơn", async g =>
 {
     var k = new KhoGia();

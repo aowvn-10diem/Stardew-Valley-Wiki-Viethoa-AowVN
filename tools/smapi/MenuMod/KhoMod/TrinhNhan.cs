@@ -130,7 +130,7 @@ namespace AowVN.KhoMod
                     try
                     {
                         KeHoach k = this.TaoKeHoach();
-                        await k.Chon(x.Ma).ConfigureAwait(false);
+                        foreach (string ma in x.Ma.Split('|')) await k.Chon(ma).ConfigureAwait(false);     // một bộ có thể gồm nhiều mod gốc
                         con.Remove(x);
                         lock (this.Ds) this.ChuaTinh.Remove(x);
                         if (k.Buoc.Any(b => b.TrangThai == TrangThai.Cho)) this.Them(x.Ma, x.Ten, k, x.Luc);

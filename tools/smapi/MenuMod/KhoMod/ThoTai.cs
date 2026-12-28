@@ -127,22 +127,22 @@ namespace AowVN.KhoMod
         }
 
         /// <summary>Bản việt hóa của AowVN cho các mod trong tệp. Lấy không được thì vẫn cài mod bình thường.</summary>
-        private async Task<Dictionary<string, (VietHoa, Newtonsoft.Json.Linq.JObject)>> LayVietHoa(string tep)
+        public static async Task<Dictionary<string, (VietHoa, Newtonsoft.Json.Linq.JObject)>> LayVietHoa(Kho kho, DaCai[] mod, Action<string> nhatKy)
         {
             var ra = new Dictionary<string, (VietHoa, Newtonsoft.Json.Linq.JObject)>(StringComparer.OrdinalIgnoreCase);
-            foreach (DaCai m in CaiDat.XemTep(tep, this.Khac))
+            foreach (DaCai m in mod)
                 try
                 {
-                    if ((await this.Kho.Tra(m.Ma).ConfigureAwait(false))?.VietHoa is { } v)
-                        ra[m.Ma] = (v, await this.Kho.TaiVietHoa(v).ConfigureAwait(false));
+                    if ((await kho.Tra(m.Ma).ConfigureAwait(false))?.VietHoa is { } v)
+                        ra[m.Ma] = (v, await kho.TaiVietHoa(v).ConfigureAwait(false));
                 }
-                catch (Exception e) { this.NhatKy($"Không lấy được bản việt hóa của {m.Ten}: {e.Message}"); }
+                catch (Exception e) { nhatKy($"Không lấy được bản việt hóa của {m.Ten}: {e.Message}"); }
             return ra;
         }
 
         private async Task CaiTep(string tep, BuocTai b)
         {
-            KetQuaCai kq = CaiDat.Cai(tep, this.Mods, this.Smapi, this.DoiNgay, this.Khac, await this.LayVietHoa(tep).ConfigureAwait(false));
+            KetQuaCai kq = CaiDat.Cai(tep, this.Mods, this.Smapi, this.DoiNgay, this.Khac, await LayVietHoa(this.Kho, CaiDat.XemTep(tep, this.Khac), this.NhatKy).ConfigureAwait(false));
             if (kq.Cho.Length > 0)
                 this.GhiCho(kq.Cho);
             this.NhatKy($"Đã cài {string.Join(", ", kq.Mod.Select(m => m.Ten + " " + m.Ban))}{(kq.Cho.Length > 0 ? ", thay bản cũ khi mở lại game" : "")}");
