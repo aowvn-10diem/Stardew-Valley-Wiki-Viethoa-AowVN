@@ -91,6 +91,8 @@ Mọi màn SMAPI dựng theo menu của Stardew Valley, bằng ảnh thật củ
 | Trình quản lý mod Android | `Launcher/UI/` trong `android/launcher.patch`: `AnhGame.cs` (đọc ảnh), `KhungGo.cs` (khung), `CanhNen.cs`, `BienGo.cs`, `TheMenu.cs`, `ModViewHolder.cs`, `BangChiTiet.cs` | `AnhGame` đọc thẳng `assets/Content/*.xnb` của game trong cùng APK (XNB nén LZ4). Không đọc được thì vẽ bằng mã, vẫn dùng được đủ. Trang chủ dựng như màn hình chính của game, các trang khác là cửa sổ gỗ có thẻ nhô ra, nút X và nút Quay lại của máy đưa về Trang chủ. Là giao diện mặc định "Stardew Valley"; Tối và Giáng sinh vẫn chọn được trong Cài đặt. Phông chữ là phông của trang wiki (`wiki/site/assets/fonts/NGUON_FONT.md`, chỉ dùng phi lợi nhuận) |
 | Trình khởi chạy iOS | không đổi được | Garden Launcher là IPA dựng sẵn, chỉ menu trong game đổi theo |
 
+**Dòng ghi công ở màn hình chính.** `GiaoDien.GhiCong`: Android ghi "SMAPI bởi NRTnarathip" và "Tối ưu độc quyền AowVN", PC và iOS chỉ ghi "SMAPI tối ưu độc quyền AowVN". Bốn dòng gốc của SMAPI Android bỏ bằng `android/smapi.patch`, số bản vẫn có trong nhật ký. Trang ghi công của game trên Android có thêm mục SMAPI Android (`Mod.ThemGhiCong`).
+
 **Món đồ của mỗi mod.** Mỗi mod là một món đồ của game, chọn theo từ khóa trong tên, mã và mô tả. Mod tắt chỉ còn bóng đen, như món chưa tìm thấy ở trang Sưu tập. Bảng từ khóa có hai bản giống nhau: `MenuMod/MonCuaMod.cs` và `Launcher/UI/MonCuaMod.cs`, sửa thì sửa cả hai để một mod có cùng hình ở hai nơi. Bật tắt nhanh: giữ ô (trình quản lý Android), bấm chuột phải (PC).
 
 Khi sửa cần nhớ: bảng chữ to của game (`SpriteText`) không có chữ Việt có dấu, nên tên màn vẽ bằng `dialogueFont` trên nền cuộn giấy. Chú thích khi rê chuột không có trên Android và iOS.
@@ -169,4 +171,4 @@ Kiểm thử phần tính toán, không cần tệp game: `cd tools/smapi/KiemTu
 
 ## Giấy phép
 
-Vỏ app Android theo GPL-3.0: mã gốc ghim commit trong `tich_hop.py`, phần sửa là `android/launcher.patch` và `mods/smapi/android.vi.json`. SMAPI theo LGPL-3.0: được sửa và phát lại, phải ghi rõ là bản đã sửa, giữ giấy phép và cung cấp mã nguồn phần sửa (chính là thư mục này). Garden Launcher và SMAPI-NX theo MIT.
+Vỏ app Android theo GPL-3.0: mã gốc ghim commit trong `tich_hop.py`, phần sửa là `android/launcher.patch` và `mods/smapi/android.vi.json`. SMAPI (phần sửa cho Android là `android/smapi.patch`) theo LGPL-3.0: được sửa và phát lại, phải ghi rõ là bản đã sửa, giữ giấy phép và cung cấp mã nguồn phần sửa (chính là thư mục này). Garden Launcher và SMAPI-NX theo MIT.

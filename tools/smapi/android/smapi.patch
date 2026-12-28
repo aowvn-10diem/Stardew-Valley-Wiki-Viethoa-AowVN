@@ -1,0 +1,67 @@
+diff --git a/src/SMAPI/Android/UI/VersionOverlay.cs b/src/SMAPI/Android/UI/VersionOverlay.cs
+index acd2c9a..cfdad3d 100644
+--- a/src/SMAPI/Android/UI/VersionOverlay.cs
++++ b/src/SMAPI/Android/UI/VersionOverlay.cs
+@@ -14,17 +14,12 @@ namespace StardewModdingAPI.Android.UI;
+ /// <summary>Draws SMAPI build information on the title screen.</summary>
+ internal static class VersionOverlay
+ {
+-    private static readonly Color ShadowColor = Color.Black;
+-
+     /// <summary>A gap between title renders longer than this means the game thread stalled (e.g. mod content parsing).</summary>
+     private const long TitleRenderStallMs = 250;
+ 
+     /// <summary>How long the title intro must render smoothly before the loading overlay is hidden.</summary>
+     private const long TitleIntroSmoothMs = 750;
+ 
+-    private static SpriteFont? font;
+-    private static List<string>? lines;
+-    private static float lineHeight;
+     private static bool skipIntro;
+     private static TitleMenu? lastLoggedReadyTitleMenu;
+     private static TitleMenu? trackedTitleMenu;
+@@ -120,43 +115,7 @@ internal static class VersionOverlay
+         if (titleMenu.logoFadeTimer > 0)
+             return;
+ 
+-        font ??= Game1.smallFont;
+-        if (font == null)
+-            return;
+-
+-        if (lines == null)
+-        {
+-            lines = new List<string>();
+-            lineHeight = font.MeasureString("AAA").Y;
+-
+-            lines.Add($"SMAPI: v{Constants.ApiVersionForAndroid}-{AndroidBuildInfo.CommitLabel}");
+-            lines.Add($"Game: v{Constants.GameVersion}");
+-            lines.Add("Discord: SMAPI Thailand & Global");
+-            lines.Add("Github: NRTnarathip");
+-        }
+-
+-        // the menu step draws in UI mode, where the drawing area is the UI viewport (differs from
+-        // the world viewport on tablets when zoomLevel != uiScale) — Android: bind to uiViewport
+-        var uiViewport = Game1.uiViewport;
+-        int height = uiViewport.Width > 0 && uiViewport.Height > 0
+-            ? uiViewport.Height
+-            : Game1.viewport.Height;
+-        for (int index = 0; index < lines.Count; index++)
+-        {
+-            string text = lines[lines.Count - index - 1];
+-            var position = new Vector2(
+-                50,
+-                height - (20 + lineHeight + (lineHeight * index))
+-            );
+-
+-            // draw a four-way shadow, then the text
+-            spriteBatch.DrawString(font, text, position + new Vector2(-2, 2), ShadowColor);
+-            spriteBatch.DrawString(font, text, position + new Vector2(2, 2), ShadowColor);
+-            spriteBatch.DrawString(font, text, position + new Vector2(-2, -2), ShadowColor);
+-            spriteBatch.DrawString(font, text, position + new Vector2(2, -2), ShadowColor);
+-            spriteBatch.DrawString(font, text, position, Color.White);
+-        }
+-
++        // AowVN: the four build info lines covered the New Game button; AowVN.MenuMod draws a shorter credit line, and the log still records the version
+         TitleMenuLogButton.Draw(spriteBatch, titleMenu);
+     }
+ }

@@ -89,10 +89,16 @@ namespace AowVN.MenuMod
                     return;
                 Rectangle n = Nut;
                 bool tren = n.Contains(Game1.getMouseX(true), Game1.getMouseY(true));
+                GiaoDien.GhiCong(e.SpriteBatch);
                 GiaoDien.Bien(e.SpriteBatch, ((TitleMenu)Game1.activeClickableMenu!).titleButtonsTexture, n, tren);
                 Game1.activeClickableMenu!.drawMouse(e.SpriteBatch);
             };
 #if ANDROID
+            helper.Events.Content.AssetRequested += (_, e) =>
+            {
+                if (e.NameWithoutLocale.IsEquivalentTo("Strings/credits"))
+                    e.Edit(a => a.ReplaceWith(ThemGhiCong(a.GetData<List<string>>())));
+            };
             CauAndroid.GhiNhoLucMo();
             // chạm màn hình không sinh SButton ổn định, nên bắt ngay ở hàm nhận chạm của màn hình chính (SMAPI Android cũng làm vậy với nút nhật ký)
             var harmony = new HarmonyLib.Harmony(this.ModManifest.UniqueID);
@@ -113,6 +119,23 @@ namespace AowVN.MenuMod
                 if (e.NewMenu is GameMenu g && g.pages.OfType<OptionsPage>().FirstOrDefault() is { } trang)
                     helper.Reflection.GetField<List<OptionsElement>>(trang, "options").GetValue().Insert(0, new OptionsButton("Danh sách mod", () => Game1.activeClickableMenu = this.TaoMenu()));
             };
+        }
+
+        /// <summary>Thêm dự án SMAPI Android vào trang ghi công của game, ngay trên phần liên kết. Bản PC và iOS dùng SMAPI chính thức nên không có mục này.</summary>
+        internal static List<string> ThemGhiCong(List<string> goc)
+        {
+            int lienKet = goc.FindIndex(s => s.StartsWith("[link]", StringComparison.Ordinal));
+            int i = lienKet < 0 ? -1 : goc.FindLastIndex(lienKet, s => s == "");
+            var moi = new List<string>(goc);
+            moi.InsertRange(i < 0 ? moi.Count : i + 1, new[]
+            {
+                "[3]Chơi mod trên Android:",
+                "NRTnarathip (SMAPI Android)",
+                "[link] https://github.com/NRTnarathip/SMAPI-Android Trang dự án SMAPI Android",
+                "Jesse Plamondon-Willard \"Pathoschild\" (SMAPI gốc)",
+                "",
+            });
+            return moi;
         }
 
 #if ANDROID

@@ -21,6 +21,28 @@ namespace AowVN.MenuMod
         public static void Bang(SpriteBatch b, Rectangle r) =>
             IClickableMenu.drawTextureBox(b, Game1.mouseCursors, new Rectangle(384, 373, 18, 18), r.X, r.Y, r.Width, r.Height, Color.White, 4f);
 
+#if ANDROID
+        private static readonly string[] DongGhiCong = { "SMAPI bởi NRTnarathip", "Tối ưu độc quyền AowVN" };
+        private const int LeGhiCong = 24;
+#else
+        private static readonly string[] DongGhiCong = { "SMAPI tối ưu độc quyền AowVN" };
+        private const int LeGhiCong = 72;       // chừa nút tắt nhạc, bản Android không có nút này
+#endif
+
+        /// <summary>Dòng ghi công ở màn hình chính, nằm góc trên bên trái: góc dưới thì chữ đè lên nút Chơi mới ở màn hẹp.</summary>
+        public static void GhiCong(SpriteBatch b)
+        {
+            SpriteFont f = Game1.smallFont;
+            for (int i = 0; i < DongGhiCong.Length; i++)
+            {
+                string s = Loc(f, DongGhiCong[i]);
+                var cho = new Vector2(TrangMod.Khuyet + LeGhiCong, 16 + i * f.LineSpacing);
+                foreach (Point p in new Point[] { new(-2, 0), new(2, 0), new(0, -2), new(0, 2) })
+                    b.DrawString(f, s, cho + p.ToVector2(), new Color(68, 18, 28));
+                b.DrawString(f, s, cho, i == DongGhiCong.Length - 1 ? new Color(255, 214, 90) : Color.White);
+            }
+        }
+
         /// <summary>Cửa sổ gỗ có mấu ở bốn góc, như túi đồ. Game vẽ khung này bằng drawDialogueBox nhưng chừa trống phía trên, nên ghép lại từ cùng tấm ảnh.</summary>
         public static void CuaSo(SpriteBatch b, Rectangle r)
         {
@@ -231,13 +253,13 @@ namespace AowVN.MenuMod
         protected const int CaoDong = 88;
 #if ANDROID
         private const int CoMui = 88;       // nút cuộn to, dễ chạm
-        private static int Khuyet => Game1.xEdge;       // phần màn hình bị khuyết hoặc bo góc, game tự đo
+        internal static int Khuyet => Game1.xEdge;       // phần màn hình bị khuyết hoặc bo góc, game tự đo
 #elif IOS
         private const int CoMui = 44;
-        private static int Khuyet => Game1.uiViewport.Width > Game1.uiViewport.Height * 2 ? Game1.uiViewport.Width * 6 / 100 : 0;     // chỉ iPhone tai thỏ mới dài hơn 2:1
+        internal static int Khuyet => Game1.uiViewport.Width > Game1.uiViewport.Height * 2 ? Game1.uiViewport.Width * 6 / 100 : 0;     // chỉ iPhone tai thỏ mới dài hơn 2:1
 #else
         private const int CoMui = 44;
-        private const int Khuyet = 0;
+        internal const int Khuyet = 0;
 #endif
         protected int Dau;
         protected string Nhac = "";
