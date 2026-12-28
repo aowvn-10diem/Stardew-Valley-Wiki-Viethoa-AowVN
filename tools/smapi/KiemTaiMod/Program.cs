@@ -33,7 +33,7 @@ static byte[] Zip(params (string, string)[] tep)
 }
 static KeHoach Plan(KhoGia k, string g, string smapi = "4.5.2") => new(new Kho(g + "/dem", false, k, k.Bai).Tra, () => CaiDat.Quet(g + "/Mods"), smapi);
 static string Ds(KeHoach p) => string.Join(" ", p.Buoc.Select(b => b.Ma + ":" + b.Cach));
-static ThoTai Tho(KhoGia k, KeHoach p, string g, bool doiNgay = true) => new(new Kho(g + "/dem", false, k, k.Bai), p, g + "/Mods", g + "/tam", g + "/Tai", "4.5.2", doiNgay, GoiNenKhac.Mo);
+static ThoTai Tho(KhoGia k, KeHoach p, string g, bool doiNgay = true) => new(new Kho(g + "/dem", false, k, k.Bai), p, g + "/Mods", g + "/tam", () => new[] { g + "/Tai" }, "4.5.2", doiNgay, GoiNenKhac.Mo);
 static void Dat(string g, string thuMuc, string mf, string cauHinh = "")
 {
     Directory.CreateDirectory($"{g}/Mods/{thuMuc}");
@@ -143,6 +143,63 @@ await Muc("tự tải, tự nhận tệp trong thư mục Tải về, cài đủ
     Bang("A.Lon A.Nen A.Them", string.Join(" ", CaiDat.Quet(g + "/Mods").Keys.OrderBy(x => x)));
     Bang(true, File.Exists(g + "/Mods/Lon/assets/b.json")); Bang(true, File.Exists(g + "/Tai/lon.zip"), "giữ tệp của người chơi");
     Bang(0, Directory.GetFiles(g + "/tam").Length, "dọn tệp tạm");
+});
+
+await Muc("nơi tải về: điện thoại xem cả Download và thư mục con, máy tính chỉ xem thư mục của máy", g =>
+{
+    foreach (string d in new[] { "bo/Download/Cốc Cốc", "bo/Download/.an", "nha/con" }) Directory.CreateDirectory(g + "/" + d);
+    Bang($"{g}/bo/Download {g}/bo/Download/Cốc Cốc {g}/nha", string.Join(" ", NoiTaiVe.Tim(g + "/nha", g + "/bo")));
+    Bang(g + "/nha", string.Join(" ", NoiTaiVe.Tim(g + "/nha", null)));
+    Bang(0, NoiTaiVe.Tim(g + "/khong-co", g + "/khong-co").Length); Bang(0, NoiTaiVe.Tim(null, null).Length);
+    return Task.CompletedTask;
+});
+
+await Muc("tệp Nexus tải từ trước thì nhận theo số mod trong tên, tệp cũ khác thì không", async g =>
+{
+    Bang(true, ThoTai.LaTepNexus("Cornucopia More Crops-19508-1-7-0-1712345678 (1).zip", "https://www.nexusmods.com/stardewvalley/mods/19508?tab=files&file_id=1"));
+    Bang(false, ThoTai.LaTepNexus("Khac-119508-1-0-1.zip", "https://www.nexusmods.com/stardewvalley/mods/19508")); Bang(false, ThoTai.LaTepNexus("a-1-1.zip", "https://www.curseforge.com/x"));
+    var k = new KhoGia(); k.Them("A.X"); k.Them("A.Y");
+    KeHoach p = Plan(k, g); await p.Chon("A.X"); await p.Chon("A.Y");
+    string so = System.Text.RegularExpressions.Regex.Match(p.Buoc.First(b => b.Ma == "A.X").TrangTai, @"mods/(\d+)").Groups[1].Value;
+    File.WriteAllBytes($"{g}/Tai/Mod X-{so}-1-0-0-99.zip", Zip(("X/manifest.json", Mf("A.X"))));
+    File.WriteAllBytes(g + "/Tai/ten khac.zip", Zip(("Y/manifest.json", Mf("A.Y"))));
+    foreach (string f in Directory.GetFiles(g + "/Tai")) { File.SetCreationTimeUtc(f, DateTime.UtcNow.AddDays(-3)); File.SetLastWriteTimeUtc(f, DateTime.UtcNow.AddDays(-3)); }
+    await Tho(k, p, g).MotLuot(default);
+    Bang("A.X", string.Join(" ", CaiDat.Quet(g + "/Mods").Keys));
+});
+
+await Muc("chờ tệp ở nền: hai bộ cùng lúc, tắt game giữa chừng, tải xong lúc game tắt, mở lại thì tự cài", async g =>
+{
+    async Task Cho(Func<bool> dk, string gi) { for (int i = 0; i < 100 && !dk(); i++) await Task.Delay(50); Bang(true, dk(), gi); }
+    var k = new KhoGia(); k.Them("A.X", can: "A.Chung"); k.Them("A.Y", can: "A.Chung"); k.Them("A.Chung");
+    var bao = new List<string>(); int cai = 0;
+    TrinhNhan Moi(string g, bool matMang = false) => new(g + "/kho/dang-cho.json", () => matMang ? new KeHoach(_ => throw new IOException("mất mạng"), () => new(), "4.5.2") : Plan(k, g),
+        (p, luc) => new ThoTai(new Kho(g + "/dem", false, k, k.Bai), p, g + "/Mods", g + "/tam", () => new[] { g + "/Tai" }, "4.5.2", true, GoiNenKhac.Mo, luc), _ => { }, 30)
+        { DaCaiXong = m => { cai++; lock (bao) bao.AddRange(m.Select(x => x.Ma)); } };
+    TrinhNhan t = Moi(g);
+    KeHoach x = Plan(k, g), y = Plan(k, g); await x.Chon("A.X"); await y.Chon("A.Y");
+    t.Them("A.X", "Bộ X", x); t.Them("A.Y", "Bộ Y", y); t.Them("a.x", "Bộ X", Plan(k, g));
+    Bang("Bộ X|Bộ Y", string.Join("|", t.DangCho)); Bang(true, ReferenceEquals(x, t.Dang("a.x")));
+    File.WriteAllBytes(g + "/Tai/chung.zip", Zip(("Chung/manifest.json", Mf("A.Chung"))));
+    await Cho(() => x.Buoc[0].TrangThai == TrangThai.Xong && y.Buoc[0].TrangThai == TrangThai.Xong, "cả hai bộ nhận mod chung");
+    Bang(1, cai, "mod chung chỉ cài một lần");
+    File.WriteAllBytes(g + "/Tai/x.zip", Zip(("X/manifest.json", Mf("A.X", can: "A.Chung"))));
+    await Cho(() => t.Dang("A.X") == null, "bộ X xong thì thôi theo dõi"); Bang(true, x.Xong);
+    string nho = File.ReadAllText(g + "/kho/dang-cho.json"); Bang(false, nho.Contains("A.X")); Bang(true, nho.Contains("A.Y"));
+    // game tắt hẳn: kho riêng cho lần mở sau, tệp rơi xuống trong lúc tắt
+    string g2 = g + "/lan2"; Directory.CreateDirectory(g2 + "/kho"); File.WriteAllText(g2 + "/kho/dang-cho.json", nho);
+    foreach (string d in new[] { "/Mods", "/Tai" }) Directory.CreateDirectory(g2 + d);
+    Dat(g2, "Chung", Mf("A.Chung"));
+    File.WriteAllBytes(g2 + "/Tai/y.zip", Zip(("Y/manifest.json", Mf("A.Y", can: "A.Chung"))));
+    g = g2; bao.Clear();
+    await Moi(g2, matMang: true).NapLai(1); Bang(true, File.ReadAllText(g + "/kho/dang-cho.json").Contains("A.Y"), "mất mạng thì vẫn nhớ");
+    TrinhNhan sau = Moi(g2); await sau.NapLai();
+    await Cho(() => !File.Exists(g2 + "/kho/dang-cho.json"), "nhận xong thì xóa danh sách chờ");
+    Bang("A.Y", string.Join(" ", bao)); Bang(true, File.Exists(g2 + "/Mods/Y/manifest.json"));
+    // quá 7 ngày thì thôi chờ; tệp hỏng không làm văng
+    File.WriteAllText(g + "/kho/dang-cho.json", "[{\"ma\":\"A.X\",\"ten\":\"X\",\"luc\":" + DateTime.UtcNow.AddDays(-8).Ticks + "}]");
+    sau = Moi(g2); await sau.NapLai(); Bang(null, sau.Dang("A.X")); Bang(false, File.Exists(g + "/kho/dang-cho.json"));
+    File.WriteAllText(g + "/kho/dang-cho.json", "hỏng"); await Moi(g2).NapLai(); Bang(false, File.Exists(g + "/kho/dang-cho.json"));
 });
 
 await Muc("mod nền AowVN lưu sẵn: dùng khi đủ bản, kể cả khi trang gốc có bản mới hơn", async g =>

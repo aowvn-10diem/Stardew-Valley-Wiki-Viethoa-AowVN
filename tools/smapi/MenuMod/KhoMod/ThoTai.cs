@@ -3,11 +3,15 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
 
 namespace AowVN.KhoMod
 {
+    /// <summary>Kết quả một lượt: hết việc, còn việc làm ngay được, hay phải chờ người chơi.</summary>
+    public enum KetLuot { Het, LamTiep, Cho }
+
     /// <summary>
     /// Làm từng việc trong kế hoạch ở luồng nền: tự tải được thì tải, không thì chờ tệp người chơi bấm tải rơi vào thư mục Tải về, rồi cài.
     /// Giao diện chỉ đọc trạng thái của từng bước.
@@ -18,12 +22,12 @@ namespace AowVN.KhoMod
         private readonly Kho Kho;
         private readonly KeHoach KeHoach;
         private readonly string Mods, Smapi, Tam;
-        private readonly string? TaiVe;
+        private readonly Func<string[]> TaiVe;
         private readonly bool DoiNgay;
         private readonly MoTepNen? Khac;
         private readonly Dictionary<string, (DateTime, long, DaCai[])> DaXem = new();
         private readonly HashSet<string> DaHong = new();
-        private readonly DateTime TuLuc = DateTime.UtcNow.AddMinutes(-2);
+        private readonly DateTime TuLuc;
 
         /// <summary>Bật lại một mod đang tắt.</summary>
         public Action<DaCai> BatLai = _ => { };
@@ -32,40 +36,53 @@ namespace AowVN.KhoMod
         /// <summary>Danh sách mod đang có trong Mods, giống cái mà kế hoạch dùng.</summary>
         public Func<Dictionary<string, DaCai>> Quet;
         public Action<string> NhatKy = _ => { };
+        /// <summary>Vừa cài xong một tệp.</summary>
+        public Action<DaCai[]> DaCaiXong = _ => { };
 
-        /// <param name="taiVe">Thư mục Tải về của máy, null nếu game không được đọc (Android).</param>
-        public ThoTai(Kho kho, KeHoach keHoach, string mods, string tam, string? taiVe, string smapi, bool doiNgay, MoTepNen? khac = null)
+        /// <param name="taiVe">Các thư mục Tải về của máy, hỏi lại ở mỗi lượt. Rỗng nếu game không được đọc.</param>
+        /// <param name="tuLuc">Lúc người chơi bắt đầu tải bộ này. Tệp mới hơn mốc này đều được xem.</param>
+        public ThoTai(Kho kho, KeHoach keHoach, string mods, string tam, Func<string[]> taiVe, string smapi, bool doiNgay, MoTepNen? khac = null, DateTime? tuLuc = null)
         {
             (this.Kho, this.KeHoach, this.Mods, this.Tam, this.TaiVe, this.Smapi, this.DoiNgay, this.Khac) = (kho, keHoach, mods, tam, taiVe, smapi, doiNgay, khac);
             this.Quet = () => CaiDat.Quet(mods);
+            this.TuLuc = (tuLuc ?? DateTime.UtcNow).AddMinutes(-2);
         }
 
         /// <summary>Chạy tới khi mọi bước xong, không còn bước nào làm tiếp được, hoặc bị dừng.</summary>
         public async Task Chay(CancellationToken dung, int nghi = 1000)
         {
             while (!dung.IsCancellationRequested)
-            {
-                foreach (BuocTai b in this.KeHoach.Buoc)
+                switch (await this.MotLuot(dung).ConfigureAwait(false))
                 {
-                    if (b.TrangThai != TrangThai.Cho || dung.IsCancellationRequested)
-                        continue;
-                    if (b.Cach == CachTai.BatLai)
-                    {
-                        this.BatLai(b.CoSan!);
-                        b.TrangThai = TrangThai.Xong;
-                    }
-                    else if (b.Cach == CachTai.VietHoa)
-                        await this.GhepVao(b).ConfigureAwait(false);
-                    else if (b.Cach == CachTai.TuDong)
-                        await this.TuTai(b, dung).ConfigureAwait(false);
+                    case KetLuot.Het: return;
+                    case KetLuot.Cho:
+                        try { await Task.Delay(nghi, dung).ConfigureAwait(false); } catch (OperationCanceledException) { }
+                        break;
                 }
-                await this.NhanTep().ConfigureAwait(false);
-                if (this.KeHoach.Buoc.All(b => b.TrangThai is TrangThai.Xong or TrangThai.Loi))
-                    return;
-                if (this.KeHoach.Buoc.Any(b => b.TrangThai == TrangThai.Cho && b.Cach != CachTai.BamTay))
-                    continue;    // vừa thêm bước mới
-                try { await Task.Delay(nghi, dung).ConfigureAwait(false); } catch (OperationCanceledException) { }
+        }
+
+        /// <summary>Làm hết những gì làm được ngay, rồi xem thư mục Tải về một lần.</summary>
+        public async Task<KetLuot> MotLuot(CancellationToken dung)
+        {
+            foreach (BuocTai b in this.KeHoach.Buoc)
+            {
+                if (b.TrangThai != TrangThai.Cho || dung.IsCancellationRequested)
+                    continue;
+                if (b.Cach == CachTai.BatLai)
+                {
+                    this.BatLai(b.CoSan!);
+                    b.TrangThai = TrangThai.Xong;
+                }
+                else if (b.Cach == CachTai.VietHoa)
+                    await this.GhepVao(b).ConfigureAwait(false);
+                else if (b.Cach == CachTai.TuDong)
+                    await this.TuTai(b, dung).ConfigureAwait(false);
             }
+            await this.NhanTep().ConfigureAwait(false);
+            BuocTai[] ds = this.KeHoach.Buoc;
+            return ds.All(b => b.TrangThai is TrangThai.Xong or TrangThai.Loi) ? KetLuot.Het
+                : ds.Any(b => b.TrangThai == TrangThai.Cho && b.Cach != CachTai.BamTay) ? KetLuot.LamTiep     // vừa thêm bước mới
+                : KetLuot.Cho;
         }
 
         private async Task TuTai(BuocTai b, CancellationToken dung)
@@ -129,13 +146,22 @@ namespace AowVN.KhoMod
             if (kq.Cho.Length > 0)
                 this.GhiCho(kq.Cho);
             this.NhatKy($"Đã cài {string.Join(", ", kq.Mod.Select(m => m.Ten + " " + m.Ban))}{(kq.Cho.Length > 0 ? ", thay bản cũ khi mở lại game" : "")}");
-            foreach (BuocTai x in this.KeHoach.Buoc)
-                if (kq.Mod.Any(m => x.Nhan(m.Ma) && SoBan.So(m.Ban, x.ToiThieu) >= 0))
-                    (x.TrangThai, x.Loi) = (TrangThai.Xong, "");
+            this.KeHoach.DanhDau(kq.Mod);
+            this.DaCaiXong(kq.Mod);
             // tin manifest thật hơn dữ liệu kho: tệp mới có thể đòi thêm mod
             string[] trong = kq.Mod.Select(m => m.Ma).ToArray();
             await this.KeHoach.Them(kq.Mod.SelectMany(m => m.Can).Where(c => !trong.Contains(c.Ma, StringComparer.OrdinalIgnoreCase)), b.Ten).ConfigureAwait(false);
         }
+
+        private static FileInfo[] TepTrong(string thuMuc)
+        {
+            try { return Directory.Exists(thuMuc) ? new DirectoryInfo(thuMuc).GetFiles() : Array.Empty<FileInfo>(); }
+            catch (Exception e) when (e is IOException or UnauthorizedAccessException) { return Array.Empty<FileInfo>(); }
+        }
+
+        /// <summary>Nexus đặt tên tệp là "tên-SỐ MOD-bản-giờ đăng.zip".</summary>
+        public static bool LaTepNexus(string ten, string trang) =>
+            Regex.Match(trang, @"nexusmods\.com/.*?mods/(\d+)") is { Success: true } m && Regex.IsMatch(ten, $@"-{m.Groups[1].Value}-\d");
 
         /// <summary>Tìm trong thư mục Tải về tệp chứa đúng mod đang chờ. Không xóa, không di chuyển tệp của người chơi.</summary>
         private async Task NhanTep()
@@ -151,13 +177,11 @@ namespace AowVN.KhoMod
                     b.TrangThai = TrangThai.Xong;
                     await this.KeHoach.Them(m.Can, b.Ten).ConfigureAwait(false);
                 }
-            if (this.TaiVe == null || !Directory.Exists(this.TaiVe))
-                return;
-            foreach (FileInfo f in new DirectoryInfo(this.TaiVe).EnumerateFiles().Where(f => DuoiTep.Contains(f.Extension.ToLowerInvariant())).OrderByDescending(f => f.LastWriteTimeUtc))
+            foreach (FileInfo f in this.TaiVe().SelectMany(TepTrong).Where(f => DuoiTep.Contains(f.Extension.ToLowerInvariant()) && !f.Name.StartsWith('.')).OrderByDescending(f => f.LastWriteTimeUtc).ToArray())
             {
                 bool moi = f.LastWriteTimeUtc >= this.TuLuc || f.CreationTimeUtc >= this.TuLuc;
-                // tệp tải từ trước chỉ dùng lại khi đúng tên và đúng cỡ của tệp cần
-                if (!moi && !cho.Any(b => b.Tep!.Co == f.Length && b.Tep.Ten.Equals(f.Name, StringComparison.OrdinalIgnoreCase)))
+                // tệp tải từ trước chỉ dùng lại khi đúng tên và cỡ của tệp cần, hoặc tên mang số mod Nexus đang chờ
+                if (!moi && !cho.Any(b => b.Tep!.Co == f.Length && b.Tep.Ten.Equals(f.Name, StringComparison.OrdinalIgnoreCase) || LaTepNexus(f.Name, b.TrangTai)))
                     continue;
                 if (!this.DaXem.TryGetValue(f.FullName, out var x) || x.Item1 != f.LastWriteTimeUtc || x.Item2 != f.Length)
                 {

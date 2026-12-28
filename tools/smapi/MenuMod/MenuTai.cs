@@ -1,11 +1,8 @@
 #nullable enable
 using System;
 using System.Collections.Generic;
-using System.Diagnostics;
 using System.IO;
 using System.Linq;
-using System.Runtime.InteropServices;
-using System.Threading;
 using System.Threading.Tasks;
 using AowVN.KhoMod;
 using Microsoft.Xna.Framework;
@@ -20,10 +17,9 @@ namespace AowVN.MenuMod
     internal sealed class MoiTruongTai
     {
         public Kho Kho = null!;
-        public string Mods = "", Tam = "", Smapi = "";
+        public TrinhNhan Trinh = null!;
+        public string Smapi = "";
         public Func<Dictionary<string, DaCai>> Quet = null!;
-        public Action<DaCai> BatLai = null!;
-        public Action<(string Tu, string Den)[]> GhiCho = null!;
         public Action<string> NhatKy = null!;
     }
 
@@ -129,8 +125,8 @@ namespace AowVN.MenuMod
         // màn cài
         private volatile KeHoach? KhBo;
         private volatile bool DangTinh;
-        private string TenBo = "", KBo = "";
-        private CancellationTokenSource? Dung;
+        private string TenBo = "", KBo = "", MaBo = "";
+        private volatile bool DaChay;        // đã bấm Tải và cài
         private BuocTai? DaMo;      // bước vừa mở trang, để mỗi trang chỉ tự mở một lần
 
         public MenuTai(MoiTruongTai mt, Action quayLai)
@@ -219,7 +215,7 @@ namespace AowVN.MenuMod
                 }
             }
             // mở lần lượt từng trang phải tự bấm: nhận xong tệp này mới mở trang kế
-            if (this.Dung != null && this.KhBo is { } bo && !bo.Buoc.Any(b => b.TrangThai == TrangThai.DangLam || (b.Cach == CachTai.TuDong && b.TrangThai == TrangThai.Cho)))
+            if (this.DaChay && this.KhBo is { } bo && !bo.Buoc.Any(b => b.TrangThai == TrangThai.DangLam || (b.Cach == CachTai.TuDong && b.TrangThai == TrangThai.Cho)))
             {
                 BuocTai? ke = bo.Buoc.FirstOrDefault(b => b.Cach == CachTai.BamTay && b.TrangThai == TrangThai.Cho);
                 if (ke != null && ke != this.DaMo)
@@ -246,7 +242,7 @@ namespace AowVN.MenuMod
             {
                 if (!this.DangTinh) this.LenKeHoach(this.KetQua[i]);
             }
-            else if (this.Dung != null && bo.Buoc[i] is { Cach: CachTai.BamTay, TrangThai: TrangThai.Cho } b && this.NutTrang(this.Dong(i - this.Dau)).Contains(x, y))
+            else if (this.DaChay && bo.Buoc[i] is { Cach: CachTai.BamTay, TrangThai: TrangThai.Cho } b && this.NutTrang(this.Dong(i - this.Dau)).Contains(x, y))
                 this.MoTrang(b);
         }
 
@@ -317,10 +313,13 @@ namespace AowVN.MenuMod
                 {
                     string? ma = await this.Mt.Kho.MaCuaTrang(m.K);
                     if (string.IsNullOrEmpty(ma)) { this.Nhac = "Trang này không có mod SMAPI để cài."; return; }
-                    var bo = new KeHoach(this.Mt.Kho.Tra, this.Mt.Quet, this.Mt.Smapi);
-                    await bo.Chon(ma);
+                    KeHoach? dang = this.Mt.Trinh.Dang(ma);      // bộ này đang chạy nền thì xem tiếp
+                    KeHoach bo = dang ?? new KeHoach(this.Mt.Kho.Tra, this.Mt.Quet, this.Mt.Smapi);
+                    if (dang == null) await bo.Chon(ma);
                     if (bo.Buoc.Length == 0) { this.Nhac = "Mod này đã cài đủ, bản mới nhất."; return; }
-                    (this.TenBo, this.KBo, this.Dau, this.DaMo, this.Nhac) = (m.TenVi != "" ? m.TenVi : m.Ten, m.K, 0, null, "");
+                    (this.TenBo, this.KBo, this.MaBo, this.Dau, this.Nhac) = (m.TenVi != "" ? m.TenVi : m.Ten, m.K, ma, 0, "");
+                    this.DaMo = dang?.Buoc.FirstOrDefault(b => b.Cach == CachTai.BamTay && b.TrangThai == TrangThai.Cho);     // xem lại thì không tự mở trang lần nữa
+                    this.DaChay = dang != null;
                     this.KhBo = bo;
                 }
                 catch (Exception e)
@@ -334,27 +333,8 @@ namespace AowVN.MenuMod
 
         private void BatDau(KeHoach bo)
         {
-            var dung = new CancellationTokenSource();
-            this.Dung = dung;
-#if ANDROID
-            string? taiVe = null;       // Android không cho game đọc thư mục Tải về, nhận qua nút Thêm mod
-            const bool doiNgay = true;
-#elif IOS
-            string? taiVe = CauIos.TaiLieu;     // chỉ đọc được thư mục của chính game; cài bằng Mod Garden thì cũng nhận ra
-            const bool doiNgay = true;
-#else
-            string? taiVe = ThuMucTaiVe();
-            const bool doiNgay = false;
-#endif
-            var tho = new ThoTai(this.Mt.Kho, bo, this.Mt.Mods, this.Mt.Tam, taiVe, this.Mt.Smapi, doiNgay, GoiNenKhac.Mo)
-            {
-                Quet = this.Mt.Quet, BatLai = this.Mt.BatLai, GhiCho = this.Mt.GhiCho, NhatKy = this.Mt.NhatKy,
-            };
-            Task.Run(async () =>
-            {
-                try { await tho.Chay(dung.Token); }
-                catch (Exception e) { this.Mt.NhatKy("Tải mod dừng vì lỗi: " + e); this.Nhac = "Có lỗi khi cài, xem nhật ký SMAPI."; }
-            });
+            this.DaChay = true;
+            this.Mt.Trinh.Them(this.MaBo, this.TenBo, bo);
         }
 
         /// <summary>Chỉ mở trang của các trang mod quen thuộc, không mở địa chỉ lạ từ dữ liệu.</summary>
@@ -367,16 +347,26 @@ namespace AowVN.MenuMod
                 return;
             }
             Game1.playSound("bigSelect");
+            b.GhiChu = "";
             try
             {
 #if ANDROID
+                if (QuyenAndroid.Xin(this.Mt.NhatKy))
+                {
+                    b.GhiChu = "Cho phép truy cập tệp để game tự nhận mod, rồi bấm Mở trang";
+                    return;
+                }
                 var i = new global::Android.Content.Intent(global::Android.Content.Intent.ActionView, global::Android.Net.Uri.Parse(u.AbsoluteUri));
                 i.AddFlags(global::Android.Content.ActivityFlags.NewTask);
                 global::Android.App.Application.Context.StartActivity(i);
 #elif IOS
                 CauIos.MoTrang(u.AbsoluteUri);
 #else
-                Process.Start(new ProcessStartInfo(u.AbsoluteUri) { UseShellExecute = true })?.Dispose();
+                if (!MoTrinhDuyet.Mo(u.AbsoluteUri, this.Mt.NhatKy))
+                {
+                    if (!MoTrinhDuyet.ChepLink(u.AbsoluteUri)) throw new InvalidOperationException("không còn cách nào khác");
+                    b.GhiChu = "Đã chép link. Dán vào trình duyệt để tải, game tự cài.";
+                }
 #endif
             }
             catch (Exception e)
@@ -385,27 +375,6 @@ namespace AowVN.MenuMod
                 b.Loi = "Không mở được trình duyệt. Địa chỉ: " + u.AbsoluteUri;
             }
         }
-
-#if !ANDROID && !IOS
-        private static string? ThuMucTaiVe()
-        {
-            if (RuntimeInformation.IsOSPlatform(OSPlatform.Windows))
-                try
-                {
-                    // người chơi có thể đã dời thư mục Tải về sang ổ khác
-                    SHGetKnownFolderPath(new Guid("374DE290-123F-4565-9164-39C4925E467B"), 0, IntPtr.Zero, out IntPtr p);
-                    string? s = Marshal.PtrToStringUni(p);
-                    Marshal.FreeCoTaskMem(p);
-                    if (Directory.Exists(s)) return s;
-                }
-                catch { }
-            string d = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Downloads");
-            return Directory.Exists(d) ? d : null;
-        }
-
-        [DllImport("shell32.dll")]
-        private static extern int SHGetKnownFolderPath([MarshalAs(UnmanagedType.LPStruct)] Guid id, uint co, IntPtr ai, out IntPtr duong);
-#endif
 
         protected override void Lui()
         {
@@ -416,20 +385,18 @@ namespace AowVN.MenuMod
                 this.QuayLai();
                 return;
             }
-            this.Dung?.Cancel();
-            this.Dung = null;
-            this.KhBo = null;
+            this.KhBo = null;      // việc tải và chờ tệp vẫn chạy nền
+            this.DaChay = false;
             this.Dau = 0;
             this.Nhac = "";
         }
 
         protected override void Bo()
         {
-            this.Dung?.Cancel();
             this.OTim.Bo();
         }
 
-        private string? ChuNutChinh(KeHoach bo) => this.Dung == null && bo.Buoc.Any(b => b.TrangThai == TrangThai.Cho) ? "Tải và cài" : null;
+        private string? ChuNutChinh(KeHoach bo) => !this.DaChay && bo.Buoc.Any(b => b.TrangThai == TrangThai.Cho) ? "Tải và cài" : null;
 
         protected override void VeTren(SpriteBatch b)
         {
@@ -498,7 +465,7 @@ namespace AowVN.MenuMod
         private void VeBuoc(SpriteBatch b, BuocTai x, Rectangle r)
         {
             TrangThai t = x.TrangThai;
-            bool nut = this.Dung != null && x.Cach == CachTai.BamTay && t == TrangThai.Cho, dangTai = t == TrangThai.DangLam && x.Cach == CachTai.TuDong && x.Loi == "";
+            bool nut = this.DaChay && x.Cach == CachTai.BamTay && t == TrangThai.Cho, dangTai = t == TrangThai.DangLam && x.Cach == CachTai.TuDong && x.Loi == "";
             int tienDo = Math.Min(300, r.Width / 3), trai = r.X + 104, rong = (nut ? this.NutTrang(r).X : dangTai ? r.Right - 16 - tienDo : r.Right - 52) - trai - 16;
             GiaoDien.Do(b, x.Cach == CachTai.VietHoa ? 79 : 787, r.X + 16, r.Y + 12, t == TrangThai.Cho ? 0.5f : 1f);
             if (x.Loi != "") GiaoDien.ChamThan(b, r.X + 72, r.Y + 6);
@@ -512,20 +479,21 @@ namespace AowVN.MenuMod
                     CachTai.TuDong => "Game tự tải",
                     CachTai.BatLai => "Đã có, sẽ bật lại",
                     CachTai.VietHoa => "Đã có, thêm bản việt hóa của AowVN",
-                    _ when this.Dung != null && x != this.DaMo => "Chờ tới lượt",
+                    _ when this.DaChay && x.GhiChu != "" => x.GhiChu,
+                    _ when this.DaChay && x != this.DaMo => "Chờ tới lượt",
 #if ANDROID
-                    _ when this.Dung != null => "Bấm tải ở trang vừa mở, rồi vào Thêm mod chọn tệp đó",
+                    _ when this.DaChay => QuyenAndroid.Co ? "Bấm tải ở trang vừa mở, game tự cài khi tải xong" : "Bấm tải ở trang vừa mở, rồi vào Thêm mod chọn tệp đó",
 #elif IOS
-                    _ when this.Dung != null => "Tải xong thì chạm 3 ngón 2 lần, vào Cài đặt chọn tệp đó",
+                    _ when this.DaChay => "Tải xong, chuyển tệp vào thư mục của game trong app Tệp",
 #else
-                    _ when this.Dung != null => "Bấm tải ở trang vừa mở, game tự cài khi tải xong",
+                    _ when this.DaChay => "Bấm tải ở trang vừa mở, game tự cài khi tải xong",
 #endif
                     _ => "Tải ở " + TenTrang(x.Tep?.Noi) + ", cần bạn bấm 1 lần",
                 },
             };
             if (x.Muc?.VietHoa != null && x.Cach != CachTai.VietHoa && x.Loi == "" && t is TrangThai.Cho or TrangThai.Xong)
                 phu += ", kèm bản việt hóa AowVN";
-            if (x.CanBoi != "" && x.Loi == "" && t == TrangThai.Cho && this.Dung == null)
+            if (x.CanBoi != "" && x.Loi == "" && t == TrangThai.Cho && !this.DaChay)
                 phu += ", vì " + x.CanBoi + " cần";
             GiaoDien.Chu(b, GiaoDien.Cat(phu, rong), trai, r.Y + 46, x.Loi != "" ? Color.DarkRed : t == TrangThai.Xong ? Color.DarkGreen : GiaoDien.ChuPhu);
             if (nut) GiaoDien.Nut(b, this.NutTrang(r), "Mở trang", IconNut.Toi);
@@ -538,6 +506,7 @@ namespace AowVN.MenuMod
             if (this.KhBo is not { } bo)
             {
                 string s = this.TatCa == null || this.KetQua.Count == 0 ? "" : this.DaTim.Trim() == "" ? $"{this.KetQua.Count} mod có tiếng Việt. Gõ tên để tìm mod khác." : this.KetQua.Count >= 300 ? "Hơn 300 mod khớp, gõ thêm để lọc." : $"{this.KetQua.Count} mod khớp";
+                if (this.DaTim.Trim() == "" && this.Mt.Trinh.DangCho is { Length: > 0 } cho) s = cho.Length == 1 ? $"Đang chờ bạn tải tệp của {cho[0]}." : $"Đang chờ bạn tải tệp của {cho.Length} bộ mod.";
                 return (this.Nhac != "" && this.KetQua.Count > 0 ? this.Nhac : s, Game1.textColor, this.PhaiDuoi);
             }
             BuocTai[] ds = bo.Buoc;
@@ -547,7 +516,7 @@ namespace AowVN.MenuMod
             string nhac = this.Nhac != "" ? this.Nhac
                 : bo.Xong ? "Xong. Hãy mở lại game."
                 : loi > 0 && ds.All(x => x.TrangThai is TrangThai.Loi or TrangThai.Xong) ? $"Còn {loi} mod chưa cài được."
-                : this.Dung != null ? $"Xong {ds.Count(x => x.TrangThai == TrangThai.Xong)}/{ds.Length}"
+                : this.DaChay ? $"Xong {ds.Count(x => x.TrangThai == TrangThai.Xong)}/{ds.Length}"
                 : $"{ds.Length} mod" + (tay > 0 ? $", bạn bấm {tay} lần" : ", game tự làm hết") + (loi > 0 ? $", {loi} mod thiếu" : "");
             return (nhac, bo.Xong ? Color.DarkGreen : Game1.textColor, this.NutLui.X);
         }

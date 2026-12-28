@@ -143,11 +143,22 @@ Nút "Tải mod" trong menu MOD (`MenuTai.cs`, phần xử lý ở `KhoMod/`): t
 |---|---|
 | Tác giả phát hành trên GitHub | Tự tải, so mã SHA-256, cài |
 | Mod nền giấy phép mở AowVN lưu sẵn | Lấy vé ở máy phát (`kho-mod/may-phat`), tự tải, so mã, cài |
-| Chỉ có ở Nexus, ModDrop, CurseForge (các trang này cấm app tải tự động) | Mở đúng trang tệp; người chơi bấm tải, game thấy tệp trong Tải về thì tự cài. Trên Android người chơi đưa tệp vào bằng nút Thêm mod |
+| Chỉ có ở Nexus, ModDrop, CurseForge (các trang này cấm app tải tự động) | Mở đúng trang tệp; người chơi bấm tải, game thấy tệp trong Tải về thì tự giải nén và cài (xem "Tự nhận tệp tải ở ngoài") |
 | Mod có tiếng Việt | Luôn xếp trước mod chưa có, bản AowVN việt hóa trước nhất, giống trang kho mod. Mod hỏng, quá cũ hoặc không chạy trên máy đang chơi thì xuống cuối |
 | Mod có bản việt hóa của AowVN | Có dòng "AowVN việt hóa"; tự ghép vào `i18n` lúc cài. Mod đã cài thì chỉ ghép thêm bản dịch, có bản dịch mới thì thay |
 
 Ô tìm nhận cả link: bấm "Dán link" (lấy từ bộ nhớ tạm) hoặc Ctrl+V. Hiểu link Nexus (kể cả `nxm://`), CurseForge, ModDrop, GitHub và `sv.aow.vn/mod/#...`. Link trúng một mod thì mở luôn danh sách cài (mod hỏng hoặc quá cũ thì dừng lại cho thấy cảnh báo trước), repo GitHub có nhiều mod thì cho chọn. Chỉ mod có trong kho mới tải được. Game tra link trong mục lục trước, không có thì tra `api/v1/link.json` của kho mod (`KhoMod/LienKet.cs`).
+
+### Tự nhận tệp tải ở ngoài
+
+`KhoMod/TrinhNhan.cs` giữ các bộ mod còn chờ tệp và xem thư mục Tải về mỗi giây, kể cả khi đã đóng menu. Danh sách chờ nằm ở `kho/dang-cho.json` của mod, nên tắt game mở lại vẫn nhận, trong 7 ngày. Chỉ tệp có `manifest.json` của đúng mod đang chờ mới được cài; tệp của người chơi không bị xóa hay di chuyển.
+
+| Máy | Game xem ở đâu |
+|---|---|
+| Windows, macOS, Linux | Thư mục Tải về của tài khoản |
+| Bản PC chạy trên điện thoại Android (trình khởi chạy khác) | `/storage/emulated/0/Download` và thư mục con một cấp. Trang mod mở qua Android hoặc SDL, không được thì chép link (`MoTrinhDuyet.cs`) |
+| APK Android của AowVN | Như trên, sau khi người chơi bật quyền truy cập tệp; game mở sẵn trang bật quyền ở lần đầu (`QuyenAndroid.cs`). Không bật thì vẫn dùng nút Thêm mod |
+| iPhone, iPad | Thư mục của game trong app Tệp. iOS không cho đọc thư mục Tải về chung |
 
 Nâng cấp mod giữ `config.json`, bản cũ nằm ở `Mods/.aowvn-cu`. Tệp tiếng Anh gốc của mod được giữ trong thư mục `aowvn-viet-hoa` của mod đó. Mở `.rar`, `.7z` bằng [SharpCompress](https://github.com/adamhathcock/sharpcompress) (MIT).
 
