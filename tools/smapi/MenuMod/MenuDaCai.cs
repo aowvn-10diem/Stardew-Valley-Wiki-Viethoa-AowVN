@@ -44,7 +44,7 @@ namespace AowVN.MenuMod
             this.OTim = new OTimMod($"Tìm trong {ds.Count} mod đã cài");
             this.XepCho();
 #if !ANDROID && !IOS
-            this.OTim.Chon();
+            if (!Game1.options.gamepadControls) this.OTim.Chon();
 #endif
         }
 
@@ -102,7 +102,25 @@ namespace AowVN.MenuMod
         private static bool ThuDuoc(MucMod m) => (m.ModCu || m.Thu || m.DangThu) && m.MuonBat;
         private static bool ChinhDuoc(MucMod m) => Mod.Gmcm != null && m.DaTai != null && !ThuDuoc(m);
 
-        protected override void MoThe(int i) { this.OTim.Bo(); this.MoTai(); }
+        protected override void MoThe(int i)
+        {
+            this.OTim.Bo();
+            if (i == 2) Mod.MoTayCam();
+            else this.MoTai();
+        }
+
+        protected override IEnumerable<Rectangle> Diem()
+        {
+            foreach (Rectangle r in base.Diem()) yield return r;
+            yield return this.OTim.Khung;
+            yield return this.NutTai;
+            if (this.ChonVan || (this.DangChon is { } m && (ChinhDuoc(m) || ThuDuoc(m)))) yield return this.NutChinh;
+            if (this.DangChon != null) yield return this.HangTich;
+#if ANDROID
+            if (OManChinh) { yield return this.NutThem; yield return this.NutMoLai; }
+#endif
+        }
+        protected override Rectangle DiemMuc(int i) { Point o = Hinh(this.Dong(i)); return new(o.X, o.Y, 64, 64); }
         protected override void Lui() => this.DongMenu();
         protected override void Bo() => this.OTim.Bo();
         /// <summary>Đang gõ chữ thì phím tắt đóng menu (E) là chữ.</summary>

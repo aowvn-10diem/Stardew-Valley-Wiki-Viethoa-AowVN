@@ -190,6 +190,8 @@ namespace AowVN.MenuMod
         private string Chu = "";
         private Rectangle Khung, Co, Khong;
         public bool Xong { get; private set; }
+        /// <summary>Hai nút cho tay cầm, nút Không trước để lỡ bấm liền cũng không sao.</summary>
+        public Rectangle[] Diem => new[] { this.Khong, this.Co };
 
         public HopHoi(string chu, Action lamDi)
         {
@@ -248,7 +250,7 @@ namespace AowVN.MenuMod
     /// <summary>
     /// Khung chung của các màn trong menu MOD: cuộn giấy tên màn, thẻ chuyển màn như sổ tay trong ván, danh sách kiểu cửa hàng, thanh cuộn kéo được, hộp hỏi.
     /// </summary>
-    internal abstract class TrangMod : IClickableMenu
+    internal abstract partial class TrangMod : IClickableMenu
     {
         protected const int CaoDong = 88;
 #if ANDROID
@@ -325,13 +327,14 @@ namespace AowVN.MenuMod
         public override void update(GameTime time)
         {
             base.update(time);
+            this.DatChoDau();
             // đổi cỡ giao diện trong Cài đặt thì game không báo cho menu con
             if (this.Man != new Point(Game1.uiViewport.Width, Game1.uiViewport.Height)) this.XepLai();
         }
 
         protected abstract string TieuDe { get; }
         protected abstract int SoMuc { get; }
-        /// <summary>Thẻ đang mở: 0 là mod đã cài, 1 là tải mod.</summary>
+        /// <summary>Thẻ đang mở: 0 là mod đã cài, 1 là tải mod, 2 là phím tay cầm.</summary>
         protected abstract int The { get; }
         protected abstract void MoThe(int i);
         protected abstract void VeTren(SpriteBatch b);
@@ -371,7 +374,7 @@ namespace AowVN.MenuMod
         }
 
         private Rectangle NutThe(int i) => new(this.xPositionOnScreen + 24 + i * 68, this.yPositionOnScreen - 60 + (this.The == i ? 8 : 0), 64, 64);
-        private static readonly string[] TenThe = { "Mod đã cài", "Tải mod" };
+        private static readonly string[] TenThe = { "Mod đã cài", "Tải mod", "Phím tay cầm" };
 
         private int CuoiCung => Math.Max(0, (this.SoMuc + this.SoCot - 1) / this.SoCot - this.SoDong) * this.SoCot;
         private Rectangle NutKeo => new(this.Ranh.X, this.Ranh.Y + (this.CuoiCung == 0 ? 0 : (this.Ranh.Height - 40) * Math.Min(this.Dau, this.CuoiCung) / this.CuoiCung), 24, 40);
@@ -422,10 +425,12 @@ namespace AowVN.MenuMod
         {
             if (this.Hoi is { } h)
             {
-                h.Phim(key);
+                if (this.DayHuong(key)) return;
+                h.Phim(Game1.options.gamepadControls && Game1.options.doesInputListContain(Game1.options.menuButton, key) ? Keys.Escape : key);     // nút B của tay cầm
                 if (h.Xong && this.Hoi == h) this.Hoi = null;
                 return;
             }
+            if (this.DayHuong(key)) return;
             if (key == Keys.Escape || this.PhimDong(key)) this.Lui();
         }
 
@@ -459,7 +464,7 @@ namespace AowVN.MenuMod
             for (int i = 0; i < TenThe.Length; i++)
             {
                 Rectangle t = this.NutThe(i);
-                b.Draw(Game1.mouseCursors, new Vector2(t.X, t.Y), new Rectangle(i == 0 ? 0 : 16, 368, 16, 16), Color.White, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
+                b.Draw(Game1.mouseCursors, new Vector2(t.X, t.Y), new Rectangle(i == 0 ? 0 : i == 1 ? 16 : 96, 368, 16, 16), Color.White, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
                 if (i == 1) b.Draw(Game1.mouseCursors, new Vector2(t.X + 16, t.Y + 18), new Rectangle(421, 472, 11, 12), Color.White, 0f, Vector2.Zero, 3f, SpriteEffects.None, 1f);
             }
             this.VeBang(b, new Rectangle(this.xPositionOnScreen, this.yPositionOnScreen, this.width, this.height));
