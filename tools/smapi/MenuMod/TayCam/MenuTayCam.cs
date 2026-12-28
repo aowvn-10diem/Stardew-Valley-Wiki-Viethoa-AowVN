@@ -13,7 +13,7 @@ namespace AowVN.MenuMod.TayCam
     /// <summary>Màn tự chọn nút tay cầm: mỗi dòng là một việc trong game, chọn dòng rồi bấm nút muốn dùng.</summary>
     internal sealed class MenuTayCam : TrangMod
     {
-        private static readonly string[] TenNhom = { "Khi chơi", "Phím thêm", "Trong menu", "Tay cầm" };
+        private static readonly string[] TenNhom = { "Khi chơi", "Phím thêm", "Menu", "Tay cầm" };
         private static readonly Viec[][] ViecNhom =
         {
             BoDoiPhim.CacViec.Where(v => v.Lop == Lop.Choi && v.Ao != Nut.Khong).ToArray(),
@@ -92,11 +92,11 @@ namespace AowVN.MenuMod.TayCam
 
         private static readonly Keys[] BangPhim = Enumerable.Range('A', 26).Concat(Enumerable.Range('0', 10)).Select(c => (Keys)c)
             .Concat(Enumerable.Range(0, 12).Select(i => Keys.F1 + i))
-            .Concat(new[] { Keys.Space, Keys.Tab, Keys.LeftShift, Keys.LeftControl, Keys.LeftAlt, Keys.RightShift, Keys.Insert, Keys.Delete, Keys.Home, Keys.End, Keys.PageUp, Keys.PageDown }).ToArray();
+            .Concat(new[] { Keys.Space, Keys.Tab, Keys.LeftShift, Keys.LeftControl, Keys.LeftAlt, Keys.OemTilde, Keys.Insert, Keys.Delete, Keys.Home, Keys.End, Keys.PageUp, Keys.PageDown }).ToArray();
 
         internal static string TenPhim(Keys k) => k switch
         {
-            Keys.None => "...", >= Keys.D0 and <= Keys.D9 => ((char)k).ToString(), Keys.LeftShift => "Shift", Keys.RightShift => "Shift P", Keys.LeftControl => "Ctrl", Keys.LeftAlt => "Alt",
+            Keys.None => "...", >= Keys.D0 and <= Keys.D9 => ((char)k).ToString(), Keys.LeftShift => "Shift", Keys.OemTilde => "~", Keys.LeftControl => "Ctrl", Keys.LeftAlt => "Alt",
             Keys.Insert => "Ins", Keys.Delete => "Del", Keys.PageUp => "PgUp", Keys.PageDown => "PgDn", _ => k.ToString(),
         };
 
@@ -352,8 +352,8 @@ namespace AowVN.MenuMod.TayCam
             GiaoDien.Nut(b, this.NutVeGoc, "Về mặc định");
             string s = this.Nhac != "" ? this.Nhac
                 : !TayCam.CoTayCam ? "Chưa thấy tay cầm."
-                : this.Nhom == NhomTayCam ? "Lỡ gán nhầm: giữ Back và Start 3 giây để về mặc định."
-                : "Chọn một dòng rồi bấm nút. Bấm chuột phải hoặc nút X để bỏ nút.";
+                : this.Nhom == NhomTayCam ? $"Giữ {HinhNutTayCam.Ten(Nut.Back)} và {HinhNutTayCam.Ten(Nut.Start)} 3 giây: về mặc định."
+                : Game1.options.gamepadControls && TayCam.Bang["m.phai"] is { Trong: false } bo ? $"Chọn dòng để đổi nút, bấm {HinhNutTayCam.Ten(bo.Bam)} để bỏ." : "Chọn dòng để đổi nút, chuột phải để bỏ.";
             return (s, Game1.textColor, this.NutNintendo.X);
         }
 
@@ -380,7 +380,7 @@ namespace AowVN.MenuMod.TayCam
                 GiaoDien.Chu(b, "+ ...", h.Center.X + 2, y + 6);
             }
             int con = (int)Math.Max(0, (this.HetCho - Environment.TickCount64 + 999) / 1000);
-            string goi = v.Lop == Lop.Choi ? "Giữ LB, RB, LT, RT rồi bấm thêm một nút để ghép hai nút. " : "";
+            string goi = v.Lop == Lop.Choi ? $"Giữ {string.Join(", ", new[] { Nut.LB, Nut.RB, Nut.LT, Nut.RT }.Select(HinhNutTayCam.Ten))} rồi bấm thêm một nút để ghép hai nút. " : "";
             GiaoDien.ChuDai(b, Game1.smallFont, goi + $"Tự hủy sau {con} giây.", new Rectangle(h.X + 32, h.Bottom - 32 - 2 * Game1.smallFont.LineSpacing, h.Width - 64, 2 * Game1.smallFont.LineSpacing), GiaoDien.ChuPhu, true);
         }
 
@@ -402,6 +402,14 @@ namespace AowVN.MenuMod.TayCam
     {
         private const int Co = 42;      // hình gốc 28 điểm, phóng 1.5 lần
         private static readonly Color Vien = new(20, 20, 20), Than = new(87, 87, 87), Sang = new(200, 200, 200);
+
+        /// <summary>Tên nút để nhắc trong câu, theo đúng loại tay cầm đang vẽ.</summary>
+        public static string Ten(Nut n) => (n, TayCam.HinhDangDung()) switch
+        {
+            (Nut.A, HinhNut.PlayStation) => "X", (Nut.B, HinhNut.PlayStation) => "Tròn", (Nut.X, HinhNut.PlayStation) => "Vuông", (Nut.Y, HinhNut.PlayStation) => "Tam giác",
+            (Nut.Back, HinhNut.PlayStation) => "Share", (Nut.Start, HinhNut.PlayStation) => "Options", (Nut.Back, HinhNut.Switch) => "nút trừ", (Nut.Start, HinhNut.Switch) => "nút cộng",
+            (Nut.Len, _) => "Lên", (Nut.Xuong, _) => "Xuống", (Nut.Trai, _) => "Trái", (Nut.Phai, _) => "Phải", _ => Chu(n),
+        };
 
         private static string Chu(Nut n) => (n, TayCam.HinhDangDung()) switch
         {

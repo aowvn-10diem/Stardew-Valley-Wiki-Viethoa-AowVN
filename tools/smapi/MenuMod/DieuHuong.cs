@@ -82,7 +82,11 @@ namespace AowVN.MenuMod
                 if (r == nay) continue;
                 int di = h.X != 0 ? (r.Center.X - nay.Center.X) * h.X : (r.Center.Y - nay.Center.Y) * h.Y;
                 if (di <= 8) continue;
+                // chồng lên nhau theo hướng đang đẩy thì là nút của hàng khác, trừ ô nhỏ nằm trong chính hàng đó
+                int khe = h.X > 0 ? r.Left - nay.Right : h.X < 0 ? nay.Left - r.Right : h.Y > 0 ? r.Top - nay.Bottom : nay.Top - r.Bottom;
+                if (khe < -12 && !nay.Contains(r) && !r.Contains(nay)) continue;
                 int lech = h.X != 0 ? Math.Max(0, Math.Max(r.Top - nay.Bottom, nay.Top - r.Bottom)) : Math.Max(0, Math.Max(r.Left - nay.Right, nay.Left - r.Right));
+                if (lech > di * 2) continue;        // lệch quá xa, ví dụ từ hàng nút cuối bay lên dấu X
                 int giua = h.X != 0 ? Math.Abs(r.Center.Y - nay.Center.Y) : Math.Abs(r.Center.X - nay.Center.X);
                 int diem = di + lech * 4 + giua / 2;
                 if (diem < nho) (tot, nho) = (r, diem);

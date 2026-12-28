@@ -40,7 +40,7 @@ namespace AowVN.MenuMod.TayCam
         /// <summary>False khi máy không cho sửa vào chỗ đọc tay cầm: màn hình báo rõ thay vì cho chỉnh mà không có tác dụng.</summary>
         public static bool ChayDuoc { get; private set; }
 
-        private sealed class MotNguoi { public readonly BoDoiPhim Bo = new(); public int Lan = -1; public bool CoPhim; }
+        private sealed class MotNguoi { public readonly BoDoiPhim Bo = new(); public int Lan = -1; public long PhimToi; }
         private static readonly ConditionalWeakTable<InputState, MotNguoi> CacNguoi = new();
         private static int Lan;     // tăng mỗi lần đổi cài đặt, để bộ của từng người chơi nạp lại
 
@@ -66,7 +66,7 @@ namespace AowVN.MenuMod.TayCam
             {
                 var h = new Harmony(ma + ".TayCam");
                 h.Patch(AccessTools.Method(typeof(InputState), nameof(InputState.UpdateStates)), postfix: new HarmonyMethod(typeof(TayCam), nameof(SauKhiDoc)));
-                h.Patch(AccessTools.Method(typeof(Game1), nameof(Game1.CheckGamepadMode)), prefix: new HarmonyMethod(typeof(TayCam), nameof(TruocKhiXetKieu)), postfix: new HarmonyMethod(typeof(TayCam), nameof(SauKhiXetKieu)));
+                h.Patch(AccessTools.Method(typeof(Game1), nameof(Game1.CheckGamepadMode)), postfix: new HarmonyMethod(typeof(TayCam), nameof(SauKhiXetKieu)));
                 ChayDuoc = true;
             }
             catch (Exception e) { nhatKy.Log("Máy này không đổi phím tay cầm được: " + e, LogLevel.Warn); }
@@ -116,7 +116,7 @@ namespace AowVN.MenuMod.TayCam
             bool nguoiDau = Game1.game1?.IsMainInstance != false;
             if (nguoiDau) (CoTayCam, That) = (tay.IsConnected, tay.IsConnected ? DocNut(tay) : Nut.Khong);
             MotNguoi nguoi = CacNguoi.GetOrCreateValue(may);
-            nguoi.CoPhim = false;
+            if (banPhim.GetPressedKeys().Length > 0) nguoi.PhimToi = 0;     // người chơi gõ bàn phím thật
             if (!tay.IsConnected) return;       // Android báo nút Quay lại của máy bằng một tay cầm chưa nối, để nguyên
             if (Nghe) { tay = new GamePadState(Vector2.Zero, Vector2.Zero, 0f, 0f, (Buttons)0); return; }
 
@@ -146,7 +146,8 @@ namespace AowVN.MenuMod.TayCam
 
             Keys[] them = phim.Select(PhimThat).Where(k => k != Keys.None).ToArray();
             if (them.Length == 0) return;
-            nguoi.CoPhim = banPhim.GetPressedKeys().Length == 0;
+            // game giữ trạng thái bàn phím thêm một khung hình sau khi thả nút, nên phải nhớ quá lúc thả một chút
+            if (banPhim.GetPressedKeys().Length == 0) nguoi.PhimToi = luc + 150;
             banPhim = new KeyboardState(banPhim.GetPressedKeys().Union(them).ToArray(), banPhim.CapsLock, banPhim.NumLock);
         }
 
@@ -155,11 +156,11 @@ namespace AowVN.MenuMod.TayCam
             ten.StartsWith("mod", StringComparison.Ordinal) ? CaiDat.PhimMod[ten[3] - '1']
             : AccessTools.Field(typeof(Options), ten)?.GetValue(Game1.options) is InputButton[] o ? Game1.options.getFirstKeyboardKeyFromInputButtonList(o) : Keys.None;
 
-        // Game thấy có phím bàn phím là chuyển sang kiểu chuột và bàn phím. Phím do tay cầm phát ra thì không tính.
-        private static void TruocKhiXetKieu(out bool __state) => __state = Game1.options.gamepadControls;
-        private static void SauKhiXetKieu(bool __state)
+        // Game thấy có phím bàn phím là chuyển sang kiểu chuột và bàn phím. Phím do tay cầm phát ra thì phải tính là đang dùng tay cầm.
+        private static void SauKhiXetKieu()
         {
-            if (__state && !Game1.options.gamepadControls && Game1.input.GetGamePadState().IsConnected && CacNguoi.TryGetValue(Game1.input, out MotNguoi? n) && n.CoPhim)
+            if (!Game1.options.gamepadControls && Game1.options.gamepadMode == Options.GamepadModes.Auto && Game1.input.GetGamePadState().IsConnected
+                && CacNguoi.TryGetValue(Game1.input, out MotNguoi? n) && n.PhimToi > Environment.TickCount64)
                 Game1.options.gamepadControls = true;
         }
 

@@ -69,7 +69,7 @@ namespace AowVN.MenuMod.TayCam
                 new("monsau", "Món bên phải", Lop.Choi, Nut.RT),
                 new("hangtruoc", "Hàng đồ trước", Lop.Choi, Nut.LB),
                 new("hangsau", "Hàng đồ sau", Lop.Choi, Nut.RB),
-                new("chat", "Trò chuyện, giữ: biểu cảm", Lop.Choi, Nut.RS, GiuLau: true),
+                new("chat", "Trò chuyện, biểu cảm", Lop.Choi, Nut.RS, GiuLau: true),
                 new("len", "Đi lên", Lop.Choi, Nut.Len, GiuLau: true),
                 new("xuong", "Đi xuống", Lop.Choi, Nut.Xuong, GiuLau: true),
                 new("trai", "Đi sang trái", Lop.Choi, Nut.Trai, GiuLau: true),
