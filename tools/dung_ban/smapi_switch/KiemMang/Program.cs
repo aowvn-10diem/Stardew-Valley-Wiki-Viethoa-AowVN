@@ -28,6 +28,7 @@ Kiem("mã không có trong kho trả về rỗng", await kho.Tra("khong.co.mod.n
 using var http = new HttpClient(new CongSwitch());
 using (HttpResponseMessage r = await http.GetAsync("https://github.com/Pathoschild/SMAPI/releases/download/4.5.2/SMAPI-4.5.2-installer.zip", HttpCompletionOption.ResponseHeadersRead))
     Kiem($"GitHub chuyển hướng sang máy tệp: {(int)r.StatusCode} {r.RequestMessage!.RequestUri!.Host}", r.IsSuccessStatusCode && r.RequestMessage.RequestUri.Host != "github.com");
+Kiem("máy phát mod nền trả đề", (await http.GetStringAsync("https://aowvn-kho-mod.aowvn-system.workers.dev/de")).Contains("\"de\""));
 async Task Chan(string ten, string url)
 {
     try { (await http.GetAsync(url)).Dispose(); Kiem(ten, false); }
