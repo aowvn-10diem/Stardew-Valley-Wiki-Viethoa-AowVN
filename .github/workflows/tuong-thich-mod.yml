@@ -1,8 +1,8 @@
-# Kiểm phần tính toán của mod Tương thích và mã vá SMAPI. Không cần tệp game.
+# Kiểm phần tính toán của mod Tương thích, phần đổi phím tay cầm và mã vá SMAPI. Không cần tệp game.
 name: Kiem tuong thich mod
 on:
   pull_request:
-    paths: ["tools/smapi/TuongThich/**", "tools/smapi/KiemTuongThich/**", "tools/smapi/VaSmapi/**", ".github/workflows/tuong-thich-mod.yml"]
+    paths: ["tools/smapi/TuongThich/**", "tools/smapi/KiemTuongThich/**", "tools/smapi/VaSmapi/**", "tools/smapi/MenuMod/TayCam/BoDoiPhim.cs", "tools/smapi/KiemTayCam/**", ".github/workflows/tuong-thich-mod.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,6 +17,8 @@ jobs:
           dotnet-version: "8.0.x"
       - name: Kiem phan so sanh
         run: dotnet run --project tools/smapi/KiemTuongThich
+      - name: Kiem phan doi phim tay cam
+        run: dotnet run --project tools/smapi/KiemTayCam
       - name: Va thu DLL SMAPI chinh thuc
         run: |
           python3 - <<'PY'

@@ -68,9 +68,9 @@ namespace AowVN.MenuMod.TayCam
             int rong = (this.width - 48) / TenNhom.Length;
             return new(this.xPositionOnScreen + 24 + i * rong, this.yPositionOnScreen + 20, rong - 8, 56);
         }
-        private Rectangle NutVeGoc => new(this.PhaiDuoi - 190, this.YDuoi, 190, 60);
-        private Rectangle NutNintendo => new(this.NutVeGoc.X - 12 - 210, this.YDuoi, 210, 60);
-        protected override int RongNut => 190 + 12 + 210;
+        private Rectangle NutVeGoc => new(this.PhaiDuoi - 190 - this.ChoIcon, this.YDuoi, 190 + this.ChoIcon, 60);
+        private Rectangle NutNintendo => new(this.NutVeGoc.X - 12 - 210 - this.ChoIcon, this.YDuoi, 210 + this.ChoIcon, 60);
+        protected override int RongNut => 190 + 12 + 210 + 2 * this.ChoIcon;
 
         /// <summary>Ô phím bàn phím ở các dòng "Phím của mod".</summary>
         private static Rectangle OPhim(Rectangle r) => new(r.Right - 16 - 116 - 100, r.Y + 10, 96, r.Height - 20);
@@ -348,8 +348,15 @@ namespace AowVN.MenuMod.TayCam
 
         protected override (string, Color, int) VeDuoi(SpriteBatch b)
         {
-            GiaoDien.Nut(b, this.NutNintendo, "Kiểu Nintendo");
-            GiaoDien.Nut(b, this.NutVeGoc, "Về mặc định");
+            Rectangle n = this.NutNintendo;
+            GiaoDien.Nut(b, n, this.ChoIcon >= 30 ? "" : "Kiểu Nintendo");
+            if (this.ChoIcon >= 30)      // đủ chỗ thì vẽ nút A của tay cầm Switch, ảnh ở ControllerMaps nên không dùng IconNut được
+            {
+                int x = n.Center.X - (36 + (int)Game1.smallFont.MeasureString("Kiểu Nintendo").X) / 2;
+                b.Draw(Game1.controllerMaps, new Vector2(x, n.Center.Y - 14), new Rectangle(513 + 2 * 28, 260 + 2 * 288, 28, 28), Color.White);
+                GiaoDien.Chu(b, "Kiểu Nintendo", x + 36, n.Center.Y - Game1.smallFont.LineSpacing / 2 + 2);
+            }
+            GiaoDien.Nut(b, this.NutVeGoc, "Về mặc định", IconNut.QuayLai);
             string s = this.Nhac != "" ? this.Nhac
                 : !TayCam.CoTayCam ? "Chưa thấy tay cầm."
                 : this.Nhom == NhomTayCam ? $"Giữ {HinhNutTayCam.Ten(Nut.Back)} và {HinhNutTayCam.Ten(Nut.Start)} 3 giây: về mặc định."
