@@ -261,7 +261,7 @@ index 533b119e..764b0929 100644
      public void UseNoTabs()
      {
 diff --git a/src/SMAPI/Metadata/InstructionMetadata.cs b/src/SMAPI/Metadata/InstructionMetadata.cs
-index 0417ee81..93504e4a 100644
+index 0417ee81..78ad5814 100644
 --- a/src/SMAPI/Metadata/InstructionMetadata.cs
 +++ b/src/SMAPI/Metadata/InstructionMetadata.cs
 @@ -17,6 +17,7 @@ using StardewModdingAPI.Framework.ModLoading.Rewriters.StardewValley_1_6;
@@ -282,12 +282,13 @@ index 0417ee81..93504e4a 100644
  
  #endif
                  // BuildableGameLocation merged into GameLocation
-@@ -334,6 +338,9 @@ internal class InstructionMetadata
+@@ -334,6 +338,10 @@ internal class InstructionMetadata
              // 32-bit to 64-bit in Stardew Valley 1.5.5
              yield return new ArchitectureAssemblyRewriter();
  
 +            // members which only exist in the desktop game
 +            yield return new ModPcRewriter();
++            yield return new HarmonyPatchRewriter();
 +
              //rewriter virtual method to static method
              yield return new MethodToStaticRewriter()

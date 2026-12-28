@@ -1,5 +1,6 @@
 // "Mod" viết theo game PC; sau khi SMAPI Android viết lại thì chạy trên DLL Android.
 using System.Reflection;
+using HarmonyLib;
 using System.Runtime.CompilerServices;
 using Microsoft.Xna.Framework;
 using StardewValley;
@@ -95,6 +96,41 @@ public static class Thu
     {
         var m = Trong<CraftingPage>();
         La(m.heldItem == null, "crafting heldItem");
+    }
+
+    // cùng cách SpaceCore vá: bản Android có thêm một tham số tùy chọn
+    [HarmonyPatch(typeof(Farmer), "couldInventoryAcceptThisItem", new Type[] { typeof(Item) })]
+    static class VaThemThamSo
+    {
+        static void Prefix(Item item) { }
+    }
+
+    [HarmonyPatch(typeof(InventoryPage), "checkHeldItem")]
+    static class VaHamKhongCo
+    {
+        static void Prefix() { }
+    }
+
+    [HarmonyPatch(typeof(ItemGrabMenu))]
+    static class VaTungHam
+    {
+        [HarmonyPatch("CanHaveColorPicker"), HarmonyPostfix]
+        static void KhongCo() { }
+
+        [HarmonyPatch("draw", new Type[] { typeof(Microsoft.Xna.Framework.Graphics.SpriteBatch) }), HarmonyPostfix]
+        static void Co() { }
+    }
+
+    static void VaHarmony()
+    {
+        var a = typeof(VaThemThamSo).GetCustomAttribute<HarmonyPatch>();
+        La(a != null && AccessTools.DeclaredMethod(a.info.declaringType, a.info.methodName, a.info.argumentTypes) != null, "nhãn vá thêm tham số");
+        La(typeof(VaHamKhongCo).GetCustomAttribute<HarmonyPatch>() == null, "bỏ nhãn vá hàm không có");
+        var m = typeof(VaTungHam).GetMethods(BindingFlags.NonPublic | BindingFlags.Static);
+        La(m.First(x => x.Name == "KhongCo").GetCustomAttribute<HarmonyPatch>() == null, "bỏ từng hàm");
+        La(m.First(x => x.Name == "Co").GetCustomAttribute<HarmonyPatch>() != null, "giữ hàm có thật");
+        La(AccessTools.Method(typeof(Farmer), "couldInventoryAcceptThisItem", new[] { typeof(Item) }) != null, "tìm hàm thêm tham số");
+        La(new Harmony("thu").Patch(null, new HarmonyMethod(typeof(VaHamKhongCo), "Prefix")) == null, "vá hàm không có thì bỏ qua");
     }
 
     public static string Chay()

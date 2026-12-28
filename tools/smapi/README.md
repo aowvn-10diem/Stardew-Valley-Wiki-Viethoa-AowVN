@@ -129,6 +129,7 @@ Bản Android của game thiếu nhiều hàm menu so với bản PC, nên SMAPI
 |---|---|
 | `android/smapi-mod-pc/PcMembers.cs`, `ShopMenuTabs.cs` | Viết lại các hàm chỉ có trên PC bằng hàm có thật của bản Android: menu thợ mộc, chuồng thú, hòm đồ, cửa hàng có thẻ lọc, trang chế tạo, âm thanh, file lưu |
 | `android/smapi-mod-pc/ModPcRewriter.cs` | Lúc nạp mod, đổi lời gọi hàm PC sang các hàm trên. Khớp đủ chữ ký nên không đụng tới mod không cần |
+| `android/smapi-mod-pc/HarmonyPc.cs` | Mod sửa vào hàm mà Android không có thì chỉ bỏ đúng chỗ sửa đó, ghi vào nhật ký, phần còn lại của mod vẫn chạy. Hàm Android có thêm tham số tùy chọn thì tự khớp lại (SpaceCore cần cái này). Trước đây một chỗ như vậy làm hỏng cả mod lúc khởi động |
 | `android/smapi-mod-pc.patch` | Chỗ nối vào SMAPI, và sửa lỗi của bản gốc: hai lớp thay thế giữ biến riêng trong đối tượng của game nên ghi nhầm vùng nhớ, vài lớp để nội bộ nên mod gọi vào có thể bị lỗi quyền |
 
 Muốn thêm hàm: viết hàm tĩnh trong lớp có `[PcMembersOf(typeof(X))]`. Không giữ trạng thái bằng biến của lớp thay thế, dùng `ExtraState<T>`.

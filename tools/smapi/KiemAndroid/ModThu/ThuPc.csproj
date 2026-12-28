@@ -6,6 +6,6 @@
     <NoWarn>$(NoWarn);CS0618;MSB3277</NoWarn>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="$(Game)/Stardew Valley.dll;$(Game)/StardewValley.GameData.dll;$(Game)/MonoGame.Framework.dll" Private="false" />
+    <Reference Include="$(Game)/Stardew Valley.dll;$(Game)/StardewValley.GameData.dll;$(Game)/MonoGame.Framework.dll;$(Game)/smapi-internal/0Harmony.dll" Private="false" />
   </ItemGroup>
 </Project>

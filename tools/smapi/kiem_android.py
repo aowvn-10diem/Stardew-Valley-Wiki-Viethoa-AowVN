@@ -141,7 +141,7 @@ def main():
         shutil.copy(os.path.join(a.lam, "mod-thu-ra", "ThuPc.dll"), mod)
         kq, out = quet(a, android, os.path.dirname(mod), os.path.join(a.lam, "thu.json"), pc, THU_PC="1")
         print(out)
-        if "TAT CA DAT" not in out or any(hong(v) or lech(v) for v in kq.values()):
+        if "TAT CA DAT" not in out or any(hong(v) or v["thieu"] for v in kq.values()):
             sys.exit("LỖI: phần thay thế cho mod PC chưa đúng.\n%s" % json.dumps(kq, ensure_ascii=False, indent=1))
         return
 
