@@ -380,6 +380,16 @@ def tep_game_ios(game, co_san):
     return ra
 
 
+def bang_tep(content):
+    """Cỡ và MD5 của từng tệp dữ liệu, để menu MOD tìm tệp hỏng mà không phải đọc cả game (MenuMod/SoatTep.cs)."""
+    ra = []
+    for goc, _, tep in os.walk(content):
+        for t in tep:
+            d = doc_byte(goc, t)
+            ra.append("%d\t%s\t%s\n" % (len(d), hashlib.md5(d).hexdigest().upper(), os.path.relpath(os.path.join(goc, t), content).replace(os.sep, "/")))
+    return "".join(sorted(ra, key=lambda i: i.split("\t")[2])).encode()
+
+
 def ma_save(tam, va, game):
     """Mã đọc, ghi file lưu làm sẵn (README, mục "Tốc độ tải"). Trả về DLL của game đã nối vào mã đó, và DLL chứa mã."""
     ma, game = os.path.join(tam, "ma-save"), os.path.abspath(game)
@@ -425,6 +435,7 @@ def ios(a):
         content = os.path.join(tam, "Content")
         shutil.copytree(os.path.join(a.game, "Content"), content)
         print("Đã tính lại %d mục trong ContentHashes.json" % tinh_lai_hash(content))
+        mod_kem["AowVN.MenuMod/tep-game.txt"] = bang_tep(content)
         with zipfile.ZipFile(a.ipa) as z, zipfile.ZipFile(a.ra, "w") as o:
             ten = z.namelist()
             if app + "SDViOS.dll" not in ten or any(i.startswith(app + "BundledGame/") for i in ten):
@@ -464,7 +475,7 @@ def ios(a):
                     print("Đã tắt cập nhật của trình khởi chạy")
                 elif i.filename.endswith("BundledSMAPI/smapi-internal/config.json"):
                     d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', KHOI_BAO, d)
-                    # bỏ bước đọc và tính MD5 cả 560 MB dữ liệu ở mỗi lần mở: dữ liệu đi kèm IPA, không do người chơi tự chép
+                    # bỏ bước đọc và tính MD5 cả 560 MB dữ liệu ở mỗi lần mở; menu MOD soát thay, chỉ đọc tệp có thay đổi (SoatTep.cs)
                     d, so2 = re.subn(rb'("CheckContentIntegrity":\s*)true', rb'\1false', d)
                     if (so, so2) != (1, 1):
                         sys.exit("LỖI: config.json của SMAPI iOS đã đổi cấu trúc.")

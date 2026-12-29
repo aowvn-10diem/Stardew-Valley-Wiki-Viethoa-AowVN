@@ -66,6 +66,58 @@ namespace AowVN.MenuMod
         }
 #endif
 
+        /// <summary>Chỉ bản có kèm bảng tep-game.txt (tich_hop.py ios) mới soát; các bản khác SMAPI tự soát.</summary>
+        private void SoatTepGame()
+        {
+            string bang = Path.Combine(this.Helper.DirectoryPath, "tep-game.txt");
+            if (!File.Exists(bang))
+                return;
+            try
+            {
+                string? goc = null;
+#if IOS
+                try { goc = CauIos.ContentGoc(); }
+                catch (Exception e) { this.Monitor.Log("Không thấy bản gốc của dữ liệu game: " + e.Message, LogLevel.Warn); }
+#endif
+                var dongHo = System.Diagnostics.Stopwatch.StartNew();
+                var s = new SoatTep(Constants.ContentPath, bang, Path.Combine(this.Helper.DirectoryPath, "kho", "tep-da-soat.txt"), goc);
+                s.XemDanhSach();
+                this.Monitor.Log($"Soát tệp game: {dongHo.ElapsedMilliseconds} ms, còn {s.ConLai} tệp chờ đọc nội dung.", LogLevel.Trace);
+                this.BaoTepHong(s, 0, 0, 0);
+                if (s.ConLai == 0)
+                    return;
+                new System.Threading.Thread(() =>
+                {
+                    try
+                    {
+                        System.Threading.Thread.Sleep(30_000);  // nhường lúc game đang tải
+                        var (sua, hong, doi) = (s.DaSua.Count, s.Hong.Count, s.BiDoi.Count);
+                        s.DocNoiDung(24L << 20);
+                        this.BaoTepHong(s, sua, hong, doi);
+                    }
+                    catch (Exception e) { this.Monitor.Log("Không soát được nội dung tệp game: " + e, LogLevel.Warn); }
+                }) { IsBackground = true, Priority = System.Threading.ThreadPriority.Lowest }.Start();
+            }
+            catch (Exception e) { this.Monitor.Log("Không soát được tệp game: " + e, LogLevel.Warn); }
+        }
+
+        private void BaoTepHong(SoatTep s, int sua, int hong, int doi)
+        {
+            static string Ke(IEnumerable<string> ds) => string.Join(", ", ds.Take(20)) + (ds.Count() > 20 ? "..." : "");
+            if (s.BiDoi.Count > doi)
+                this.Monitor.Log("Tệp game khác bản gốc (có người thay), giữ nguyên: " + Ke(s.BiDoi.Skip(doi)), LogLevel.Info);
+            if (s.DaSua.Count > sua)
+            {
+                this.Monitor.Log("Đã chép lại tệp game bị hỏng hoặc thiếu: " + Ke(s.DaSua.Skip(sua)), LogLevel.Warn);
+                BaoCai.Dat($"Đã tự sửa {s.DaSua.Count - sua} tệp game bị hỏng.");
+            }
+            if (s.Hong.Count > hong)
+            {
+                this.Monitor.Log("Tệp game bị hỏng hoặc thiếu, không tự sửa được: " + Ke(s.Hong.Skip(hong)), LogLevel.Error);
+                BaoCai.Dat($"{s.Hong.Count - hong} tệp game bị hỏng. Hãy dọn bớt bộ nhớ máy rồi mở lại game.");
+            }
+        }
+
         public override void Entry(IModHelper helper)
         {
             Toi = this;
@@ -85,6 +137,7 @@ namespace AowVN.MenuMod
                 if (Directory.Exists(tam) && !File.Exists(TepCho)) Directory.Delete(tam, true);
             }
             catch (Exception e) { this.Monitor.Log("Không dọn được thư mục tạm: " + e.Message, LogLevel.Trace); }
+            this.SoatTepGame();
             this.TheoDoiChayThu(helper);
 #if IOS
             try { if (CamUngCua.DoiMacDinh()) this.Monitor.Log("Đã bật chạm để đi kèm cần điều khiển và nút bấm.", LogLevel.Info); }
