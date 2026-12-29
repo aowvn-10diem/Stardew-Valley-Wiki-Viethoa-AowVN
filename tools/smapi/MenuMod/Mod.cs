@@ -69,6 +69,7 @@ namespace AowVN.MenuMod
         public override void Entry(IModHelper helper)
         {
             Toi = this;
+            GoiNenKhac.ThuMucMod = helper.DirectoryPath;
 #if ANDROID
             const bool android = true;
             LamBai? bai = ChungThucAndroid.Lam;

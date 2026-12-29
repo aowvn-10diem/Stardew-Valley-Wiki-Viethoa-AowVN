@@ -71,6 +71,18 @@ Trình khởi chạy có sẵn cần ảo, chạm để đi và chụm hai ngón
 
 Kiểm: `dotnet run --project tools/smapi/KiemCamUng`, thêm đường dẫn `SDVMobileControls.dll` đã vá và các thư mục DLL của game để kiểm cả mức thu phóng. Đã chạy trong game PC trên Linux với hai mod cảm ứng của trình khởi chạy (bỏ lời gọi riêng của iOS), ngón tay giả lập, 1280 x 720. Chưa thử trên iPhone, iPad thật.
 
+### Tốc độ tải
+
+iPhone không cho game biên dịch mã lúc chạy, nên hầu hết mã .NET chạy qua trình thông dịch, chậm hơn PC nhiều lần. Ba việc chiếm phần lớn thời gian chờ, và cách bỏ:
+
+- **Mã đọc, ghi file lưu.** Lúc mở, game tạo năm `XmlSerializer`, mỗi cái .NET phải dò hàng nghìn trường rồi sinh mã. `SinhMaSave` sinh sẵn mã đó bằng đúng bộ sinh mã của .NET, `MaSave` dựng thành `AowVN.MaSave.dll`, `VaSmapi --ma-save <vào> <ra>` nối `Stardew Valley.dll` vào. `tich_hop.py ios` tự làm cả ba; game đổi cấu trúc thì công cụ dừng. Kiểu nào không có mã làm sẵn (mod thêm) thì .NET tự sinh như cũ. File lưu không đổi.
+- **SharpCompress.** SMAPI soát mọi DLL mà mod tham chiếu và nằm cạnh mod. Thư viện mở .rar, .7z này lớn nên giờ nằm ở `AowVN.MenuMod/thu-vien/` và chỉ nạp khi mở tệp nén (`KhoMod/GoiNenKhac.cs`). Áp dụng cho mọi hệ máy, đừng tham chiếu thẳng nó trong `MenuMod.csproj`.
+- **Soát toàn vẹn dữ liệu.** SMAPI tính MD5 cả thư mục `Content` ở mỗi lần mở. Bản iOS đặt `CheckContentIntegrity` thành `false`.
+
+Đo trên Linux x64 bằng Mono 8 chế độ thông dịch (`MONO_ENV_OPTIONS=--interpreter`), DLL lấy từ IPA trước và sau, trung vị ba lần: tới màn hình chính 20,7 giây còn 4,6 giây; từ lúc chọn file lưu tới khi vào ván 8,4 giây còn 7,1 giây. Chế độ JIT (gần Switch hơn): phần nạp mod 1,2 giây còn 0,37 giây. Đây là số để so trước và sau, không phải số của iPhone hay Switch; chưa thử trên máy thật.
+
+Kiểm mã file lưu: `dotnet run --project tools/smapi/KiemMaSave -p:Game=<thư mục game> -- <thư mục game>`, thư mục đó có sẵn `AowVN.MaSave.dll`. Bài kiểm mở game, nhét mọi vật phẩm, quái, cây, nhiệm vụ vào nông trại rồi so từng byte với mã .NET tự sinh.
+
 ## Từng hệ máy (cài SMAPI riêng)
 
 | Hệ máy | SMAPI dùng | Dữ liệu game cần | Phần được Việt hóa |

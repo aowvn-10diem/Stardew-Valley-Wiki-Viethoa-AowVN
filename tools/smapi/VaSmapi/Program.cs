@@ -1,6 +1,7 @@
 // VaSmapi <vào.dll> <ra.dll> <AowVN.SmapiViet.dll>   : nối bản dịch vào DLL SMAPI, in số chỗ đã nối
 // VaSmapi --tuong-thich <vào.dll> <ra.dll>             : chỉ nối phần đọc i18n/vi.json và chạy thử mod cũ (SMAPI Android dựng từ mã nguồn, không qua bước nối console)
 // VaSmapi --cam-ung <vào.dll> <ra.dll>                 : Việt hóa nút và thông báo của mod cảm ứng iOS (SDVMobileControls.dll) theo cam-ung-vi.json, nới mức thu phóng như bản Android
+// VaSmapi --ma-save <vào.dll> <ra.dll>                 : cho "Stardew Valley.dll" dùng mã đọc, ghi file lưu làm sẵn (AowVN.MaSave.dll) thay vì tự sinh ở mỗi lần mở
 // VaSmapi --chu <tệp.dll>...                          : in mọi chuỗi chữ trong DLL (JSON), để đối chiếu bản dịch với bản SMAPI mới
 // VaSmapi --thu <AowVN.SmapiViet.dll>                 : đọc JSON mảng câu tiếng Anh ở stdin, in JSON mảng câu đã dịch
 using System.Reflection;
@@ -70,6 +71,16 @@ if (args is ["--cam-ung", var vaoCu, var raCu])
         return 7;
     cu.Write(raCu, new dnlib.DotNet.Writer.ModuleWriterOptions(cu));
     Console.WriteLine("đã nới mức thu phóng bằng hai ngón, Việt hóa nút và thông báo");
+    return 0;
+}
+
+if (args is ["--ma-save", var vaoG, var raG])
+{
+    using var g = ModuleDefMD.Load(File.ReadAllBytes(vaoG));
+    if (!NoiMaSave(g))
+        return 8;
+    g.Write(raG, new dnlib.DotNet.Writer.ModuleWriterOptions(g) { MetadataOptions = { Flags = dnlib.DotNet.Writer.MetadataFlags.PreserveAll } });
+    Console.WriteLine("đã dùng mã đọc, ghi file lưu làm sẵn");
     return 0;
 }
 
@@ -285,6 +296,32 @@ static bool ChayThu(ModuleDefMD m)
     g.Insert(cho + 1, OpCodes.Call.ToInstruction(ham));
     g.Insert(cho + 2, load);
     return true;
+}
+
+// new XmlSerializer(kiểu, kiểu kèm) ở hàm dựng tĩnh của SaveGame (5 chỗ) và new XmlSerializer(kiểu) ở SaveSerializer.GetSerializer
+// thành AowVN.MaSave.Kho.Tao(...). Chỗ khác trong game giữ nguyên.
+static bool NoiMaSave(ModuleDefMD m)
+{
+    var kho = new TypeRefUser(m, "AowVN.MaSave", "Kho", new AssemblyRefUser("AowVN.MaSave", new Version(1, 0, 0, 0), new PublicKeyToken()));
+    int Noi(string lop, string ham, int soThamSo)
+    {
+        int so = 0;
+        foreach (var h in m.Find(lop, false)?.Methods.Where(h => h.Name == ham && h.HasBody) ?? [])
+            foreach (var i in h.Body.Instructions)
+                if (i.OpCode == OpCodes.Newobj && i.Operand is IMethod { Name: var t } x && t == ".ctor" && x.DeclaringType.FullName == "System.Xml.Serialization.XmlSerializer"
+                    && x.MethodSig.Params.Count == soThamSo)
+                {
+                    i.OpCode = OpCodes.Call;
+                    i.Operand = new MemberRefUser(m, "Tao", MethodSig.CreateStatic(x.DeclaringType.ToTypeSig(), x.MethodSig.Params.ToArray()), kho);
+                    so++;
+                }
+        return so;
+    }
+    int a = Noi("StardewValley.SaveGame", ".cctor", 2), b = Noi("StardewValley.SaveSerialization.SaveSerializer", "GetSerializer", 1);
+    if (a == 5 && b == 1)
+        return true;
+    Console.Error.WriteLine($"Phần file lưu của game đã đổi cấu trúc (hoặc đã nối rồi): thấy {a}/5 và {b}/1 chỗ. Xem lại danh sách trong SinhMaSave.");
+    return false;
 }
 
 // Lần trước game văng thì SMAPI đứng chờ bấm phím ở console. Điện thoại không có console: Console.ReadKey báo lỗi và game không mở được nữa.

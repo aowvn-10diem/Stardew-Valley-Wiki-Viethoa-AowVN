@@ -151,7 +151,7 @@ NGUON = {  # mã nguồn gốc, ghim đúng commit; phần AowVN sửa nằm ở
 }
 BAN_GAME = "1.6.15.3"
 MOD_KEM = {  # như va_smapi.py
-    "MenuMod": ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt", "wiki.zip"),
+    "MenuMod": ("AowVN.MenuMod.dll", "manifest.json", "thu-vien/SharpCompress.dll", "SharpCompress-LICENSE.txt", "wiki.zip"),
     "TuongThich": ("AowVN.TuongThich.dll", "manifest.json"),
 }
 KHOI_BAO = rb'\1' + b"".join(b',\n        "AowVN.%s"' % k.encode() for k in MOD_KEM) + rb'\2'  # mod đi kèm thì khỏi báo thiếu khóa cập nhật
@@ -380,6 +380,19 @@ def tep_game_ios(game, co_san):
     return ra
 
 
+def ma_save(tam, va, game):
+    """Mã đọc, ghi file lưu làm sẵn (README, mục "Tốc độ tải"). Trả về DLL của game đã nối vào mã đó, và DLL chứa mã."""
+    ma, game = os.path.join(tam, "ma-save"), os.path.abspath(game)
+    for t in ("SinhMaSave", "MaSave"):
+        shutil.copytree(os.path.join(HERE, t), os.path.join(tam, t), ignore=shutil.ignore_patterns("bin", "obj"))
+    chay("dotnet", "build", os.path.join(tam, "SinhMaSave"), "-c", "Release", "-v", "q", "-o", os.path.join(tam, "sinh"))
+    print("Làm sẵn " + chay("dotnet", os.path.join(tam, "sinh", "SinhMaSave.dll"), game, ma).strip())
+    chay("dotnet", "build", os.path.join(tam, "MaSave"), "-c", "Release", "-v", "q", "-p:Ma=" + ma, "-p:Game=" + game, "-o", os.path.join(tam, "ra-ma-save"))
+    moi = os.path.join(tam, "game-va.dll")
+    print("Stardew Valley.dll: " + chay("dotnet", va, "--ma-save", os.path.join(game, "Stardew Valley.dll"), moi).strip())
+    return {"Stardew Valley.dll": doc_byte(moi), "AowVN.MaSave.dll": doc_byte(tam, "ra-ma-save", "AowVN.MaSave.dll")}
+
+
 def ios(a):
     """Garden Launcher tự chép mọi thứ trong SDViOS.app/BundledGame ra thư mục Documents ở lần mở đầu, nên đặt game và menu MOD vào đó."""
     if os.path.exists(a.ra):
@@ -408,6 +421,7 @@ def ios(a):
         va = os.path.join(tam, "VaSmapi")
         shutil.copytree(os.path.join(HERE, "VaSmapi"), va, ignore=shutil.ignore_patterns("bin", "obj"))
         chay("dotnet", "build", va, "-c", "Release", "-v", "q", "-o", os.path.join(va, "ra"))
+        game_va = ma_save(tam, os.path.join(va, "ra", "VaSmapi.dll"), a.game)
         content = os.path.join(tam, "Content")
         shutil.copytree(os.path.join(a.game, "Content"), content)
         print("Đã tính lại %d mục trong ContentHashes.json" % tinh_lai_hash(content))
@@ -450,15 +464,17 @@ def ios(a):
                     print("Đã tắt cập nhật của trình khởi chạy")
                 elif i.filename.endswith("BundledSMAPI/smapi-internal/config.json"):
                     d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', KHOI_BAO, d)
-                    if so != 1:
+                    # bỏ bước đọc và tính MD5 cả 560 MB dữ liệu ở mỗi lần mở: dữ liệu đi kèm IPA, không do người chơi tự chép
+                    d, so2 = re.subn(rb'("CheckContentIntegrity":\s*)true', rb'\1false', d)
+                    if (so, so2) != (1, 1):
                         sys.exit("LỖI: config.json của SMAPI iOS đã đổi cấu trúc.")
                 n = zipfile.ZipInfo(i.filename, i.date_time)
                 n.external_attr, n.create_system, n.compress_type = i.external_attr, i.create_system, i.compress_type
                 o.writestr(n, d)
             co_san = {i[len(app):].lower() for i in ten if i.startswith(app) and "/" not in i[len(app):]}
             dll = tep_game_ios(a.game, co_san)
-            for t in dll:
-                them(o, app + "BundledGame/StardewValley/" + t, doc_byte(a.game, t))
+            for t in sorted(set(dll) | set(game_va)):
+                them(o, app + "BundledGame/StardewValley/" + t, game_va.get(t) or doc_byte(a.game, t))
             so = 0
             for goc, _, tep in sorted(os.walk(content)):
                 for t in sorted(tep):

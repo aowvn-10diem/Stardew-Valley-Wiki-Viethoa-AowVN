@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Kiểm mã đọc, ghi file lưu làm sẵn cho iOS (MaSave) cho ra đúng từng byte như mã .NET tự sinh. Mở game thật nên cần màn hình (Linux: xvfb-run).
+       dotnet run - <thư mục game PC có AowVN.MaSave.dll>, kèm -p:Game=<cùng thư mục>. Chạy trong thư mục người dùng (HOME) tạm vì có tạo nông trại mới. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <NoWarn>$(NoWarn);MSB3277;CS1701;CS1702</NoWarn>
+  </PropertyGroup>
+  <ItemGroup><Reference Include="$(Game)/Stardew Valley.dll;$(Game)/MonoGame.Framework.dll;$(Game)/StardewValley.GameData.dll;$(Game)/xTile.dll;$(Game)/AowVN.MaSave.dll" Private="false" /></ItemGroup>
+</Project>
