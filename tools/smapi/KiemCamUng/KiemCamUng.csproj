@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Kiểm phần cài đặt cảm ứng iOS. Không cần tệp game: dotnet run
+       Kiểm thêm mức thu phóng trong DLL đã nới: dotnet run - <SDVMobileControls.dll> <thư mục DLL>... (thư mục có MonoGame.Framework.dll, Stardew Valley.dll) -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="../MenuMod/CamUng/CaiCamUng.cs" /></ItemGroup>
+</Project>

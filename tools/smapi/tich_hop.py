@@ -358,6 +358,7 @@ def kiem_apk(p, goc, bt, env):
 # ---------------------------------------------------------------- iOS
 
 GOI_IOS = "com.aowvn.stardewvalley"  # khác Garden Launcher gốc để cài song song, không đè file lưu của nhau
+CAM_UNG = "/BundledMods/SDVMobileControls/SDVMobileControls.dll"  # trình khởi chạy so mã băm rồi tự chép bản này ra Mods mỗi lần mở
 TOUCH = ("GardenLauncher.MobileControls", "com.deadakj.sdviostouchcontrols")
 # tệp chỉ dùng trên máy tính; trình khởi chạy cũng bỏ những tệp này khi nhập game (sdvIsUnusedGameRootJunk trong Garden.m)
 BO_DUOI = {".xml", ".exe", ".so", ".dylib", ".0", ".1", ".txt", ".json", ".hashdb", ".info", ".script"}
@@ -416,6 +417,8 @@ def ios(a):
                 sys.exit("LỖI: %s không phải IPA của `va_smapi.py xuat ios`." % a.ipa)
             if va_launcher_ios.TEP not in ten:
                 sys.exit("LỖI: không thấy %s, chưa tắt được cập nhật của trình khởi chạy." % va_launcher_ios.TEP)
+            if sum(i.endswith(CAM_UNG) for i in ten) != 1:
+                sys.exit("LỖI: không thấy mod cảm ứng của trình khởi chạy (%s)." % CAM_UNG)
             khoa = {json.loads(z.read(i).decode("utf-8-sig")).get("UniqueID") for i in ten if i.endswith("/manifest.json")}
             if not khoa >= set(TOUCH):
                 sys.exit("LỖI: mã mod cảm ứng của trình khởi chạy đã đổi, sửa cả trong MenuMod/Mod.cs: %s" % khoa)
@@ -436,6 +439,12 @@ def ios(a):
                     # trình khởi chạy kiểm hai điều này lúc mở, sai là nó thay bằng SMAPI khác
                     if b"set_InputEncoding" in d or b"set_OutputEncoding" in d or b"ConsoleColorSchemes" not in d:
                         sys.exit("LỖI: DLL SMAPI đã vá không qua được phần kiểm của trình khởi chạy iOS.")
+                elif i.filename.endswith(CAM_UNG):
+                    a1, a2 = os.path.join(tam, "cam-ung-goc.dll"), os.path.join(tam, "cam-ung-va.dll")
+                    with open(a1, "wb") as f:
+                        f.write(d)
+                    print("SDVMobileControls.dll: " + chay("dotnet", os.path.join(va, "ra", "VaSmapi.dll"), "--cam-ung", a1, a2).strip())
+                    d = doc_byte(a2)
                 elif i.filename == va_launcher_ios.TEP:
                     d = va_launcher_ios.tat_cap_nhat(d)
                     print("Đã tắt cập nhật của trình khởi chạy")

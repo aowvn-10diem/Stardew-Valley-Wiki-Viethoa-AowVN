@@ -91,6 +91,9 @@ namespace AowVN.MenuMod
             this.Bo();
             if (i == 2) Mod.MoTayCam();
             else if (i == 3) Mod.MoWiki();
+#if IOS
+            else if (i == 4) Mod.MoCamUng();
+#endif
             else Mod.MoTui();
         }
 

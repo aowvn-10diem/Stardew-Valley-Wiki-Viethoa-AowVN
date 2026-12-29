@@ -1,5 +1,6 @@
 // VaSmapi <vào.dll> <ra.dll> <AowVN.SmapiViet.dll>   : nối bản dịch vào DLL SMAPI, in số chỗ đã nối
 // VaSmapi --tuong-thich <vào.dll> <ra.dll>             : chỉ nối phần đọc i18n/vi.json và chạy thử mod cũ (SMAPI Android dựng từ mã nguồn, không qua bước nối console)
+// VaSmapi --cam-ung <vào.dll> <ra.dll>                 : nới mức thu phóng bằng hai ngón của mod cảm ứng iOS (SDVMobileControls.dll) cho như bản Android
 // VaSmapi --chu <tệp.dll>...                          : in mọi chuỗi chữ trong DLL (JSON), để đối chiếu bản dịch với bản SMAPI mới
 // VaSmapi --thu <AowVN.SmapiViet.dll>                 : đọc JSON mảng câu tiếng Anh ở stdin, in JSON mảng câu đã dịch
 using System.Reflection;
@@ -59,6 +60,16 @@ if (args is ["--tuong-thich", var vaoTt, var raTt])
         return 6;
     tt.Write(raTt, new dnlib.DotNet.Writer.ModuleWriterOptions(tt));
     Console.WriteLine("đã nối phần đọc i18n/vi.json và chạy thử mod cũ");
+    return 0;
+}
+
+if (args is ["--cam-ung", var vaoCu, var raCu])
+{
+    using var cu = ModuleDefMD.Load(File.ReadAllBytes(vaoCu));
+    if (!NoiThuPhong(cu))
+        return 7;
+    cu.Write(raCu, new dnlib.DotNet.Writer.ModuleWriterOptions(cu));
+    Console.WriteLine("đã nới mức thu phóng bằng hai ngón");
     return 0;
 }
 
@@ -295,4 +306,39 @@ static bool BoChoPhim(ModuleDefMD m)
     if (so == 0)
         Console.Error.WriteLine("Không thấy chỗ SMAPI chờ bấm phím sau khi game văng.");
     return so > 0;
+}
+
+// Mod cảm ứng iOS chỉ cho thu phóng từ 0,75 tới 2 lần. Bản Android (StardewValley.Mobile.PinchZoom): nhỏ nhất là cạnh dài màn hình / 4096, lớn nhất 4 lần.
+// Ở đây chặn thêm mức 0,5: máy màn hình nhỏ mà nhìn xa hơn nữa thì vẽ quá nhiều ô. Trong HandlePinchZoom:
+//   Math.Clamp(x, 0.75f, 2f)  thành  Math.Clamp(x, Math.Max(0.5f, Math.Max(_rawW, _rawH) / 4096f), 4f)
+//   và điều kiện lưu mức cuối cùng khi nhấc tay (>= 0.7f) thành >= 0.3f, không thì mức nhỏ hơn 0,7 không được lưu.
+static bool NoiThuPhong(ModuleDefMD m)
+{
+    var lop = m.Find("SDVMobileControls.MobileControlsEngine", false);
+    var ham = lop?.Methods.Where(x => x.Name == "HandlePinchZoom" && x.HasBody).ToList();
+    FieldDef? rong = lop?.FindField("_rawW"), cao = lop?.FindField("_rawH");
+    var l = ham is { Count: 1 } ? ham[0].Body.Instructions : null;
+    List<Instruction> So(float v) => l!.Where(i => i.OpCode == OpCodes.Ldc_R4 && (float)i.Operand == v).ToList();
+    if (l is null || rong is null || cao is null || So(0.75f) is not [var nho] || So(2f) is not [var lon] || So(0.7f) is not [var luu]
+        || l.IndexOf(lon) != l.IndexOf(nho) + 1 || l[l.IndexOf(lon) + 1].Operand is not IMethod { Name: var kep } || kep != "Clamp")
+    {
+        Console.Error.WriteLine("Mod cảm ứng iOS đã đổi cấu trúc (hoặc đã nới rồi), không nới được mức thu phóng.");
+        return false;
+    }
+    lon.Operand = 4f;
+    luu.Operand = 0.3f;
+    var toan = ((IMethod)l[l.IndexOf(lon) + 1].Operand).DeclaringType;
+    var c = m.CorLibTypes;
+    var lonHonI = new MemberRefUser(m, "Max", MethodSig.CreateStatic(c.Int32, c.Int32, c.Int32), toan);
+    var lonHonF = new MemberRefUser(m, "Max", MethodSig.CreateStatic(c.Single, c.Single, c.Single), toan);
+    nho.Operand = 0.5f;
+    int cho = l.IndexOf(nho);
+    foreach (var i in new[]
+    {
+        OpCodes.Ldarg_0.ToInstruction(), OpCodes.Ldfld.ToInstruction(rong), OpCodes.Ldarg_0.ToInstruction(), OpCodes.Ldfld.ToInstruction(cao),
+        OpCodes.Call.ToInstruction(lonHonI), OpCodes.Conv_R4.ToInstruction(), OpCodes.Ldc_R4.ToInstruction(4096f), OpCodes.Div.ToInstruction(),
+        OpCodes.Call.ToInstruction(lonHonF)
+    })
+        l.Insert(++cho, i);
+    return true;
 }

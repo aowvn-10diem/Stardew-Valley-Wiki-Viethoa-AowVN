@@ -85,6 +85,10 @@ namespace AowVN.MenuMod
             }
             catch (Exception e) { this.Monitor.Log("Không dọn được thư mục tạm: " + e.Message, LogLevel.Trace); }
             this.TheoDoiChayThu(helper);
+#if IOS
+            try { if (CamUngCua.DoiMacDinh()) this.Monitor.Log("Đã bật chạm để đi kèm cần điều khiển và nút bấm.", LogLevel.Info); }
+            catch (Exception e) { this.Monitor.Log("Không đổi được kiểu điều khiển cảm ứng: " + e.Message, LogLevel.Warn); }
+#endif
             this.Trinh = new TrinhNhan(Path.Combine(helper.DirectoryPath, "kho", "dang-cho.json"),
                 () => new KeHoach(this.Kho.Tra, this.QuetDaCai, Constants.ApiVersion.ToString()), this.TaoTho, this.GhiNhatKy) { DaCaiXong = BaoCai.Dat };
             helper.Events.GameLoop.GameLaunched += (_, _) => System.Threading.Tasks.Task.Run(() => this.Trinh.NapLai());
@@ -131,6 +135,9 @@ namespace AowVN.MenuMod
                     helper.Reflection.GetField<List<OptionsElement>>(trang, "options").GetValue().InsertRange(0, new OptionsElement[]
                     {
                         new OptionsButton("Danh sách mod", () => Game1.activeClickableMenu = this.TaoMenu()),
+#if IOS
+                        new OptionsButton("Điều khiển cảm ứng", MoCamUng),
+#endif
                         new OptionsButton("Phím tay cầm", MoTayCam),
                         new OptionsButton("Tra cứu wiki", MoWiki),
                     });
@@ -251,12 +258,19 @@ namespace AowVN.MenuMod
         private static void Dat(IClickableMenu m) { if (Game1.activeClickableMenu is TitleMenu) TitleMenu.subMenu = m; else Game1.activeClickableMenu = m; }
 
         internal static void MoTayCam() => Dat(new TayCam.MenuTayCam(DoiThe));
+#if IOS
+        private static CamUng.CaiCamUng CamUngCua => new(CauIos.TaiLieu);
+        internal static void MoCamUng() => Dat(new CamUng.MenuCamUng(CamUngCua, DoiThe));
+#endif
         internal static void MoWiki() => Dat(new Wiki.MenuWiki(DoiThe));
         private static void DoiThe(int i)
         {
             if (i == 1) Toi.MoMenuTai();
             else if (i == 2) MoTayCam();
             else if (i == 3) MoWiki();
+#if IOS
+            else if (i == 4) MoCamUng();
+#endif
             else Dat(Toi.TaoMenu());
         }
 
