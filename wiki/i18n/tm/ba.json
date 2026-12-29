@@ -72,7 +72,7 @@
 },
 "ba1123c55b": {
 "src": "<Player>-⟦1/⟧I'm really craving a fresh apricot. I haven't been able to find one at the store, so I'm asking you. I'll pay you well for it!⟦2/⟧ -Emily",
-"vi": "[Tên người chơi]-⟦1/⟧Em đang rất thèm một quả mơ tươi. Em không tìm được ở cửa hàng nào cả, nên em nhờ đến đây. Em sẽ trả công hậu hĩnh!⟦2/⟧ -Emily",
+"vi": "[Tên người chơi]-⟦1/⟧Chị đang rất thèm một quả mơ tươi. Chị không thể tìm được quả nào ở cửa hàng cả, nên chị mới hỏi em. Chị sẽ trả giá cao!⟦2/⟧ -Emily",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -142,7 +142,7 @@
 },
 "ba2098eb45": {
 "src": "It means the default mushroom is the Common Mushroom. A Purple Mushroom can only be obtained after harvesting on the 10th or 20th. And a Red Mushroom can be obtained once after harvesting a Purple one, or each day in Fall if a Purple one has been harvested before or if the tapper has been placed during the ongoing season. This implies the player can remove and then replace the tapper anytime in Fall to get Red Mushrooms each day until the end of the season, except for the 11th and 21st.",
-"vi": "Điều này có nghĩa là loại nấm mặc định là Nấm Thường. Chỉ có thể nhận Nấm Tím sau khi thu hoạch vào ngày 10 hoặc 20. Còn Nấm Đỏ có thể nhận một lần sau khi thu hoạch Nấm Tím, hoặc mỗi ngày trong Mùa Thu nếu trước đó đã từng thu hoạch Nấm Tím hoặc nếu gắn Thợ Cạo Mủ trong chính mùa đang diễn ra. Nhờ vậy, anh/chị có thể tháo rồi gắn lại Thợ Cạo Mủ vào bất kỳ lúc nào trong Mùa Thu để thu Nấm Đỏ mỗi ngày cho đến hết mùa, trừ ngày 11 và 21.",
+"vi": "Điều này có nghĩa là loại nấm mặc định là Nấm Thường. Chỉ có thể nhận Nấm Tím sau khi thu hoạch vào ngày 10 hoặc 20. Còn Nấm Đỏ có thể nhận một lần sau khi thu hoạch Nấm Tím, hoặc mỗi ngày trong Mùa Thu nếu trước đó đã từng thu hoạch Nấm Tím hoặc nếu gắn Chén Hứng Nhựa Cây trong chính mùa đang diễn ra. Nhờ vậy, anh/chị có thể tháo rồi gắn lại Chén Hứng Nhựa Cây vào bất kỳ lúc nào trong Mùa Thu để thu Nấm Đỏ mỗi ngày cho đến hết mùa, trừ ngày 11 và 21.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -444,7 +444,7 @@
 },
 "ba59c0419e": {
 "src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ or ⟦3⟧Willy⟦/3⟧ may randomly request 1-4 Tuna to be caught during ⟦4⟧Summer⟦/4⟧ or ⟦5⟧Winter⟦/5⟧ at the ⟦6⟧\"Help Wanted\" board⟦/6⟧ outside ⟦7⟧Pierre's General Store⟦/7⟧ for a reward of ⟦8/⟧ per fish.  (You get to keep the fish).",
-"vi": "⟦1⟧Câu cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể yêu cầu ngẫu nhiên câu 1-4 Cá Ngừ vào ⟦4⟧Mùa Hè⟦/4⟧ hoặc ⟦5⟧Mùa Đông⟦/5⟧ trên ⟦6⟧bảng \"Cần Giúp Đỡ\"⟦/6⟧ bên ngoài ⟦7⟧Cửa Hàng Bách Hóa Pierre⟦/7⟧ với phần thưởng là ⟦8/⟧ mỗi con. (Anh/chị được giữ lại số cá đã câu).",
+"vi": "⟦1⟧Câu cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể yêu cầu ngẫu nhiên câu 1-4 Cá Ngừ vào ⟦4⟧Mùa Hè⟦/4⟧ hoặc ⟦5⟧Mùa Đông⟦/5⟧ trên ⟦6⟧bảng \"Cần Giúp Đỡ\"⟦/6⟧ bên ngoài ⟦7⟧Tiệm Tạp Hóa Pierre⟦/7⟧ với phần thưởng là ⟦8/⟧ mỗi con. (Anh/chị được giữ lại số cá đã câu).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1125,7 +1125,7 @@
 },
 "bad669c9cf": {
 "src": "My sources tell me you've been poking around inside the old community center.⟦1/⟧Why don't you pay me a visit?⟦2/⟧My chambers are west of the forest lake, in the stone tower. I may have information concerning your... 'rat problem'.⟦3/⟧ -M. Rasmodius, Wizard",
-"vi": "Nguồn tin của ta cho biết cháu đã lục lọi bên trong Nhà Văn Hóa cũ.⟦1/⟧Sao cháu không ghé thăm ta một chuyến?⟦2/⟧Nơi ở của ta nằm ở phía tây hồ trong rừng, trong tòa tháp đá. Ta có thể có thông tin liên quan đến... 'vấn đề chuột bọ' của cháu đấy.⟦3/⟧ -M. Rasmodius, Phù Thủy",
+"vi": "Một số nguồn tin cho ta biết cháu đang mò mẫm bên trong cái Nhà Văn Hóa cũ đó.⟦1/⟧Sao cháu không đến gặp ta một chuyến nhỉ?⟦2/⟧Phòng của ta ở phía tây cái hồ trong rừng, bên trong tòa tháp bằng đá. Ta có thể có thông tin liên quan đến... 'vấn đề về chuột' cháu đang gặp phải đấy.⟦3/⟧ -M. Rasmodius, Phù Thủy",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1176,7 +1176,7 @@
 },
 "badc35ffdb": {
 "src": "In the kitchen of ⟦1⟧Pierre's General Store⟦/1⟧.",
-"vi": "Trong nhà bếp của ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧.",
+"vi": "Trong nhà bếp của ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 7,

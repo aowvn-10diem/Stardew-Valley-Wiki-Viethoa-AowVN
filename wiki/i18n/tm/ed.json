@@ -142,7 +142,7 @@
 },
 "ed156f3c1e": {
 "src": "<td>⟦1⟧Vegetable Stew⟦/1⟧",
-"vi": "<td>⟦1⟧Rau Hầm⟦/1⟧",
+"vi": "<td>⟦1⟧Rau Củ Hầm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -711,7 +711,7 @@
 },
 "ed76d9c7d2": {
 "src": "The Copper Bar may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points.  A Copper Bar will never be requested until you have the ⟦5⟧Furnace⟦/5⟧ blueprints.",
-"vi": "Thỏi Đồng có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng ⟦3/⟧ và 150 điểm ⟦4⟧Tình bạn⟦/4⟧. Thỏi Đồng sẽ không bao giờ bị yêu cầu trước khi anh/chị có bản thiết kế ⟦5⟧Lò Lửa⟦/5⟧.",
+"vi": "Thỏi Đồng có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧ với phần thưởng ⟦3/⟧ và 150 điểm ⟦4⟧Tình bạn⟦/4⟧. Thỏi Đồng sẽ không bao giờ bị yêu cầu trước khi anh/chị có bản thiết kế ⟦5⟧Lò Lửa⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1174,7 +1174,7 @@
 },
 "edda13bfb4": {
 "src": "\"To our friendship!\"",
-"vi": "\"Vì tình bạn của chúng ta!\"",
+"vi": "\"Vì tình bạn!\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -1325,7 +1325,7 @@
 },
 "edfbe49463": {
 "src": "\"It's best to be honest with kids.\"",
-"vi": "\"Tốt nhất là nên thành thật với trẻ con.\"",
+"vi": "\"Tốt nhất nên nói thật với trẻ con.\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,

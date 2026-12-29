@@ -63,7 +63,7 @@
 },
 "ad08fe85ee": {
 "src": "Caroline may randomly request an item at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧. The reward is 3x the item's base value and 150 ⟦3⟧Friendship⟦/3⟧ points.",
-"vi": "Caroline có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧tình bạn⟦/3⟧.",
+"vi": "Caroline có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧tình bạn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -116,7 +116,7 @@
 },
 "ad0ee9d529": {
 "src": "\"Just act natural... be yourself.\"",
-"vi": "\"Cứ cư xử tự nhiên thôi... hãy là chính mình.\"",
+"vi": "\"Cứ tự nhiên thôi... hãy là chính mình\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -366,7 +366,7 @@
 },
 "ad43fbda6f": {
 "src": "Nothing to complain about!",
-"vi": "Chẳng có gì để phàn nàn cả!",
+"vi": "Chẳng có gì phàn nàn cả!",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -670,7 +670,7 @@
 },
 "ad74418d47": {
 "src": "The ⟦1⟧Solid Gold Lewis⟦/1⟧ statue can be placed anywhere in ⟦2⟧Pelican Town⟦/2⟧.  If not destroyed by a villager walking through it, the next day it will be replaced with a Rotten Plant.  This Rotten Plant can be removed with a ⟦3⟧tool⟦/3⟧, or by repeatedly left-clicking or holding left-click.",
-"vi": "Có thể đặt bức tượng ⟦1⟧Tượng Lewis Bằng Vàng Ròng⟦/1⟧ ở bất kỳ đâu tại ⟦2⟧Thị Trấn Pelican⟦/2⟧. Nếu không bị dân làng đi ngang phá hủy, sang ngày hôm sau nó sẽ bị thay bằng một Cây Thối. Có thể dọn Cây Thối này bằng ⟦3⟧công cụ⟦/3⟧, hoặc nhấp chuột trái liên tục hay giữ chuột trái.",
+"vi": "Có thể đặt bức ⟦1⟧Tượng Lewis Bằng Vàng Ròng⟦/1⟧ ở bất kỳ đâu tại ⟦2⟧Thị Trấn Pelican⟦/2⟧. Nếu không bị dân làng đi ngang phá hủy, sang ngày hôm sau nó sẽ bị thay bằng một Cây Thối. Có thể dọn Cây Thối này bằng ⟦3⟧công cụ⟦/3⟧, hoặc nhấp chuột trái liên tục hay giữ chuột trái.",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -812,7 +812,7 @@
 },
 "ad8d205faf": {
 "src": "\"I don't think he's going to make it\"",
-"vi": "Tôi không nghĩ nó sống nổi đâu",
+"vi": "Chắc nó không qua khỏi đâu",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -822,7 +822,7 @@
 },
 "ad8ee42dd2": {
 "src": "The shipping box is a rectangular wooden box located to the right of the farmhouse. Items with value can be placed inside the box (excluding tools) and will be sold overnight with the total earnings from selling the items displayed once the player goes to bed for the night. The latest item placed in the box can be recovered, but items placed before the latest item may not be recovered. For example, if the player places 10 corn in, it may be recovered before shipping out for the night, however, if the player places an eggplant on top of the corn, only the eggplant may be recovered, but the corn reaches its inevitable fate of being sold.",
-"vi": "Thùng Vận Chuyển là chiếc thùng gỗ hình chữ nhật nằm bên phải nhà nông trại. Các vật phẩm có giá trị (trừ công cụ) có thể bỏ vào thùng và sẽ được bán qua đêm, với tổng thu nhập hiển thị khi người chơi đi ngủ. Vật phẩm bỏ vào sau cùng có thể lấy lại, nhưng những vật phẩm bỏ vào trước đó sẽ không lấy lại được. Ví dụ, nếu bỏ 10 bắp ngô vào thì vẫn có thể lấy lại trước khi kết thúc ngày; tuy nhiên nếu bỏ thêm một quả cà tím lên trên thì chỉ lấy lại được quả cà tím, còn ngô chắc chắn sẽ bị bán.",
+"vi": "Thùng Bán Hàng là chiếc thùng gỗ hình chữ nhật nằm bên phải nhà nông trại. Các vật phẩm có giá trị (trừ công cụ) có thể bỏ vào thùng và sẽ được bán qua đêm, với tổng thu nhập hiển thị khi người chơi đi ngủ. Vật phẩm bỏ vào sau cùng có thể lấy lại, nhưng những vật phẩm bỏ vào trước đó sẽ không lấy lại được. Ví dụ, nếu bỏ 10 bắp ngô vào thì vẫn có thể lấy lại trước khi kết thúc ngày; tuy nhiên nếu bỏ thêm một quả cà tím lên trên thì chỉ lấy lại được quả cà tím, còn ngô chắc chắn sẽ bị bán.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1154,7 +1154,7 @@
 },
 "adbdd933ce": {
 "src": "\"That's crazy. You're a genius!\"",
-"vi": "\"Vớ vẩn. Cậu là thiên tài đấy chứ!\"",
+"vi": "\"Nói vớ vẩn. Em là thiên tài đấy chứ!\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1164,7 +1164,7 @@
 },
 "adbf3a72e8": {
 "src": "⟦1/⟧ ⟦2⟧Crimsonfish⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Phi Hồng⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Phi Hồng⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1174,7 +1174,7 @@
 },
 "adc00ae290": {
 "src": "The ⟦1⟧Earth Obelisk⟦/1⟧ is a type of ⟦2⟧farm building⟦/2⟧ purchasable from the ⟦3⟧Wizard⟦/3⟧ at the ⟦4⟧Wizard's Tower⟦/4⟧ after finishing the ⟦5⟧Goblin Problem quest⟦/5⟧. Its companion buildings, the ⟦6⟧Water Obelisk⟦/6⟧, ⟦7⟧Desert Obelisk⟦/7⟧, and ⟦8⟧Island Obelisk⟦/8⟧, can also be purchased from the Wizard. Interacting with the obelisk transports the player to the warp totem location in ⟦9⟧the mountains⟦/9⟧, similar to the craftable ⟦10⟧Warp Totem: Mountains⟦/10⟧. It cannot be interacted with while riding a horse.",
-"vi": "⟦1⟧Trụ Đất⟦/1⟧ là một loại ⟦2⟧công trình nông trại⟦/2⟧ có thể mua từ ⟦3⟧Phù Thủy⟦/3⟧ tại ⟦4⟧Tháp Phù Thủy⟦/4⟧ sau khi hoàn thành ⟦5⟧nhiệm vụ Vấn Đề Yêu Tinh⟦/5⟧. Các công trình cùng bộ gồm ⟦6⟧Trụ Nước⟦/6⟧, ⟦7⟧Trụ Sa Mạc⟦/7⟧ và ⟦8⟧Trụ Đảo⟦/8⟧ cũng mua được từ Phù Thủy. Tương tác với trụ sẽ dịch chuyển người chơi đến điểm tượng dịch chuyển ở ⟦9⟧Dãy Núi⟦/9⟧, tương tự ⟦10⟧Cọc Dịch Chuyển: Núi⟦/10⟧. Không thể tương tác với trụ khi đang cưỡi ngựa.",
+"vi": "⟦1⟧Trụ Đất⟦/1⟧ là một loại ⟦2⟧công trình nông trại⟦/2⟧ có thể mua từ ⟦3⟧Phù Thủy⟦/3⟧ tại ⟦4⟧Tháp Phù Thủy⟦/4⟧ sau khi hoàn thành ⟦5⟧nhiệm vụ Vấn Đề Yêu Tinh⟦/5⟧. Các công trình cùng bộ gồm ⟦6⟧Trụ Nước⟦/6⟧, ⟦7⟧Trụ Sa Mạc⟦/7⟧ và ⟦8⟧Trụ Đảo⟦/8⟧ cũng mua được từ Phù Thủy. Tương tác với trụ sẽ dịch chuyển người chơi đến điểm cọc dịch chuyển ở ⟦9⟧Dãy Núi⟦/9⟧, tương tự ⟦10⟧Cọc Dịch Chuyển: Núi⟦/10⟧. Không thể tương tác với trụ khi đang cưỡi ngựa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1353,7 +1353,7 @@
 },
 "ade02e724b": {
 "src": "Cherry Bombs can be ⟦1⟧crafted⟦/1⟧ or purchased from the ⟦2⟧Dwarf⟦/2⟧ (both in the ⟦3⟧Volcano Dungeon⟦/3⟧ and ⟦4⟧The Mines⟦/4⟧) for ⟦5/⟧.  They can also be dropped by ⟦6⟧Rock Crab⟦/6⟧s or ⟦7⟧Duggies⟦/7⟧ when slain. Fifteen Cherry Bombs may occasionally be found in ⟦8⟧treasure rooms⟦/8⟧ in the Skull Cavern. ⟦9⟧Crates and barrels⟦/9⟧ in the ⟦10⟧\"dangerous\" Mines⟦/10⟧ or ⟦11⟧Skull Cavern⟦/11⟧ can drop one. 3-5 Cherry Bombs may occasionally be found in ⟦12⟧Supply Crate⟦/12⟧s on the ⟦13⟧Beach Farm⟦/13⟧ if the player has not upgraded the ⟦14⟧Farmhouse⟦/14⟧ yet. A Cherry Bomb may occasionally be purchased from the ⟦15⟧Traveling Cart⟦/15⟧ for ⟦16/⟧. Twenty Cherry Bombs can be given as the 10th prize from the ⟦17⟧prize machine⟦/17⟧ in the Mayor's Manor (33% chance). ⟦18⟧Kent⟦/18⟧ may randomly send one in the mail as a gift.",
-"vi": "Bom Anh Đào có thể ⟦1⟧chế tạo⟦/1⟧ hoặc mua từ ⟦2⟧Người Lùn⟦/2⟧ (cả ở ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧ lẫn ⟦4⟧Hầm Mỏ⟦/4⟧) với giá ⟦5/⟧. Bom cũng rơi ra khi tiêu diệt ⟦6⟧Cua Đá⟦/6⟧ hoặc ⟦7⟧Sâu Đất⟦/7⟧. Mười lăm quả Bom Anh Đào thỉnh thoảng xuất hiện trong các ⟦8⟧phòng kho báu⟦/8⟧ ở Hang Đầu Lâu. ⟦9⟧Thùng Gỗ và Thùng Gỗ⟦/9⟧ trong ⟦10⟧Hầm Mỏ \"nguy hiểm\"⟦/10⟧ hoặc ⟦11⟧Hang Đầu Lâu⟦/11⟧ có thể rơi ra một quả. Từ 3–5 Bom Anh Đào đôi khi xuất hiện trong ⟦12⟧Thùng Tiếp Tế⟦/12⟧ trên ⟦13⟧Nông Trại Bãi Biển⟦/13⟧ nếu người chơi chưa nâng cấp ⟦14⟧Nhà Nông Trại⟦/14⟧. Cũng có thể thỉnh thoảng mua Bom Anh Đào tại ⟦15⟧Xe Hàng Lưu Động⟦/15⟧ với giá ⟦16/⟧. Hai mươi quả Bom Anh Đào có thể là phần thưởng thứ 10 từ ⟦17⟧Máy Đổi Thưởng⟦/17⟧ trong Dinh Thự Thị Trưởng (tỉ lệ 33%). ⟦18⟧Kent⟦/18⟧ đôi khi cũng gửi tặng một quả qua thư.",
+"vi": "Bom Anh Đào có thể ⟦1⟧chế tạo⟦/1⟧ hoặc mua từ ⟦2⟧Người Lùn⟦/2⟧ (cả ở ⟦3⟧Hầm Ngục Núi Lửa⟦/3⟧ lẫn ⟦4⟧Hầm Mỏ⟦/4⟧) với giá ⟦5/⟧. Bom cũng rơi ra khi tiêu diệt ⟦6⟧Cua Đá⟦/6⟧ hoặc ⟦7⟧Sâu Đất⟦/7⟧. Mười lăm quả Bom Anh Đào thỉnh thoảng xuất hiện trong các ⟦8⟧phòng kho báu⟦/8⟧ ở Hang Đầu Lâu. ⟦9⟧Hộp Gỗ và Thùng Gỗ⟦/9⟧ trong ⟦10⟧Hầm Mỏ \"nguy hiểm\"⟦/10⟧ hoặc ⟦11⟧Hang Đầu Lâu⟦/11⟧ có thể rơi ra một quả. Từ 3–5 Bom Anh Đào đôi khi xuất hiện trong ⟦12⟧Thùng Tiếp Tế⟦/12⟧ trên ⟦13⟧Nông Trại Bãi Biển⟦/13⟧ nếu người chơi chưa nâng cấp ⟦14⟧Nhà Nông Trại⟦/14⟧. Cũng có thể thỉnh thoảng mua Bom Anh Đào tại ⟦15⟧Xe Hàng Lưu Động⟦/15⟧ với giá ⟦16/⟧. Hai mươi quả Bom Anh Đào có thể là phần thưởng thứ 10 từ ⟦17⟧Máy Đổi Thưởng⟦/17⟧ trong Dinh Thự Thị Trưởng (tỉ lệ 33%). ⟦18⟧Kent⟦/18⟧ đôi khi cũng gửi tặng một quả qua thư.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1453,7 +1453,7 @@
 },
 "adec6e705c": {
 "src": "Emerald may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points.  Emerald will never be requested until you have reached floors 80+ of ⟦5⟧The Mines⟦/5⟧.",
-"vi": "Lục Bảo có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình Bạn⟦/4⟧. Lục Bảo sẽ không bao giờ được yêu cầu cho đến khi anh/chị đạt tầng 80 trở lên của ⟦5⟧Hầm Mỏ⟦/5⟧.",
+"vi": "Lục Bảo có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình Bạn⟦/4⟧. Lục Bảo sẽ không bao giờ được yêu cầu cho đến khi anh/chị đạt tầng 80 trở lên của ⟦5⟧Hầm Mỏ⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1483,7 +1483,7 @@
 },
 "adefb9b6a0": {
 "src": "Omni Geode Node",
-"vi": "Mỏ Hốc Tinh Vạn Năng",
+"vi": "Mỏ Hốc Tinh Toàn Năng",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,

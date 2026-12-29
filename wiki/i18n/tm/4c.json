@@ -74,7 +74,7 @@
 },
 "4c0f653200": {
 "src": "Hi <player>,⟦1/⟧⟦2/⟧Last night, I found you slumbering in the dark.⟦3/⟧It wasn't a very safe place, so the bird friends air-lifted you to your bed.⟦4/⟧Please be careful from now on.⟦5/⟧⟦6/⟧-Leo⟦7/⟧⟦8/⟧P.S. Willy helped me write this.",
-"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Đêm qua em thấy anh/chị nằm ngủ ở một nơi rất tối.⟦3/⟧Nó không phải là một nơi an toàn nên những người bạn chim đã đưa anh/chị về.⟦4/⟧Lần tới hãy cẩn thận hơn nhé.⟦5/⟧⟦6/⟧-Leo⟦7/⟧⟦8/⟧P.S. Chú Willy đã giúp em viết bức thư này.",
+"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Tối qua em thấy anh/chị ngủ quên trong bóng tối.⟦3/⟧Chỗ đó không an toàn đâu, nên các bạn chim đã nhấc anh/chị bay về tận giường.⟦4/⟧Từ giờ anh/chị nhớ cẩn thận nhé.⟦5/⟧⟦6/⟧-Leo⟦7/⟧⟦8/⟧Tái bút: Chú Willy giúp em viết thư này đấy.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -84,7 +84,7 @@
 },
 "4c0f6c408a": {
 "src": "<Player>!⟦1/⟧I made you a little treat this morning in the saloon. Dig in! ⟦2/⟧ -Your friend, Gus",
-"vi": "[Tên người chơi]!⟦1/⟧Sáng nay chú làm cho cháu chút món ngon ở quán rượu đấy. Ăn đi! ⟦2/⟧ -Bạn của cháu, Gus",
+"vi": "[Tên người chơi]!⟦1/⟧Sáng nay ở quán chú có làm món ngon cho cháu đây. Ăn đi nhé!⟦2/⟧ -Bạn của cháu, chú Gus",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -157,7 +157,7 @@
 },
 "4c1994e6be": {
 "src": "Thanks to the ectoplasm you delivered to me, I've made a major breakthrough in the field of arcane engineering.⟦1/⟧⟦2/⟧Enclosed, you'll find blueprints for a most useful machine...⟦3/⟧⟦4/⟧ -M. Rasmodius, Wizard",
-"vi": "Nhờ có mẻ chất nhầy ma cháu đem về, lĩnh vực kỹ thuật bí ẩn đã có bước đột phá mới.⟦1/⟧⟦2/⟧Quà kèm theo, bản thiết kế của cỗ máy hữu ích nhất...⟦3/⟧⟦4/⟧ -M. Rasmodius, Wizard",
+"vi": "Nhờ mẻ chất nhầy ma cháu đem về, ta đã có một bước đột phá lớn trong ngành cơ khí ma pháp.⟦1/⟧⟦2/⟧Kèm theo đây là bản thiết kế của một cỗ máy rất hữu dụng...⟦3/⟧⟦4/⟧ -M. Rasmodius, Phù Thủy",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -207,7 +207,7 @@
 },
 "4c24903e92": {
 "src": "If you have adult barn ⟦1⟧animals⟦/1⟧, and space left in your ⟦2⟧barn⟦/2⟧... there's always a chance one of your animals could give birth. It's something to keep in mind.",
-"vi": "Nếu có ⟦1⟧vật nuôi⟦/1⟧ trưởng thành trong chuồng gia súc và vẫn còn chỗ trống trong ⟦2⟧Chuồng Gia Súc⟦/2⟧... luôn có khả năng một con vật sẽ sinh con. Hãy lưu ý điều này nhé.",
+"vi": "Nếu bạn có ⟦1⟧gia súc⟦/1⟧ trưởng thành, cũng như chỗ trống trong ⟦2⟧chuồng⟦/2⟧... luôn có khả năng một trong những vật nuôi của bạn sẽ sinh con. Nên nhớ lấy điều đó.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -278,7 +278,7 @@
 },
 "4c3169e126": {
 "src": "Alternatively, items can be sold to various merchants throughout Stardew Valley, and gold can be collected immediately. Each merchant will purchase only specific items that correspond to the type of items they sell: ⟦1⟧Pierre's General Store⟦/1⟧ buys edibles, the ⟦2⟧Fish Shop⟦/2⟧ buys ⟦3⟧Fish⟦/3⟧, the ⟦4⟧Blacksmith⟦/4⟧ buys metal ores and gems, etc.",
-"vi": "Ngoài ra, có thể bán vật phẩm cho các chủ cửa hàng khắp Thung Lũng Stardew để nhận tiền ngay lập tức. Mỗi cửa hàng chỉ mua những loại vật phẩm tương ứng với mặt hàng họ bán: ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ mua thực phẩm, ⟦2⟧Hàng Cá⟦/2⟧ mua ⟦3⟧Cá⟦/3⟧, ⟦4⟧Tiệm Rèn⟦/4⟧ mua quặng kim loại và đá quý, v.v.",
+"vi": "Ngoài ra, có thể bán vật phẩm cho các chủ cửa hàng khắp Thung Lũng Stardew để nhận tiền ngay lập tức. Mỗi cửa hàng chỉ mua những loại vật phẩm tương ứng với mặt hàng họ bán: ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ mua thực phẩm, ⟦2⟧Hàng Cá⟦/2⟧ mua ⟦3⟧Cá⟦/3⟧, ⟦4⟧Tiệm Rèn⟦/4⟧ mua quặng kim loại và đá quý, v.v.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -308,7 +308,7 @@
 },
 "4c3b0c0b5a": {
 "src": "The Heavy Tapper can be removed from a tree by hitting it once with an axe or pickaxe. This leaves the Tapper intact and able to be reused. If the Heavy Tapper is on a tree when it is struck by ⟦1⟧lightning⟦/1⟧, both the Tapper and its contents are destroyed.",
-"vi": "Có thể tháo Chén Hứng Nhựa Cỡ Đại khỏi cây bằng cách đập một lần bằng rìu hoặc cuốc chim. Cách này giữ nguyên chén hứng nhựa cây để tái sử dụng. Nếu Chén Hứng Nhựa Cây Hạng Nặng đang gắn trên cây bị ⟦1⟧sét⟦/1⟧ đánh trúng, cả vòi lẫn sản phẩm bên trong đều sẽ bị phá hủy.",
+"vi": "Có thể tháo Chén Hứng Nhựa Cỡ Đại khỏi cây bằng cách đập một lần bằng rìu hoặc cuốc chim. Cách này giữ nguyên chén hứng nhựa cây để tái sử dụng. Nếu Chén Hứng Nhựa Cỡ Đại đang gắn trên cây bị ⟦1⟧sét⟦/1⟧ đánh trúng, cả chén hứng nhựa lẫn sản phẩm bên trong đều sẽ bị phá hủy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -475,7 +475,7 @@
 },
 "4c58004eaf": {
 "src": "⟦1⟧Item Delivery:⟦/1⟧ One red snapper may be randomly requested in ⟦2⟧Summer⟦/2⟧, ⟦3⟧Fall⟦/3⟧, or ⟦4⟧Winter⟦/4⟧ at the ⟦5⟧\"Help Wanted\" board⟦/5⟧ outside ⟦6⟧Pierre's General Store⟦/6⟧ for a reward of ⟦7/⟧ and 150 ⟦8⟧Friendship⟦/8⟧ points.",
-"vi": "⟦1⟧Giao hàng:⟦/1⟧ 1 Cá Hồng có thể được yêu cầu ngẫu nhiên vào ⟦2⟧Mùa Hè⟦/2⟧, ⟦3⟧Mùa Thu⟦/3⟧ hoặc ⟦4⟧Mùa Đông⟦/4⟧ trên ⟦5⟧bảng \"Cần Giúp Đỡ\"⟦/5⟧ bên ngoài ⟦6⟧Cửa Hàng Bách Hóa Pierre⟦/6⟧ với phần thưởng là ⟦7/⟧ và 150 điểm ⟦8⟧Tình Bạn⟦/8⟧.",
+"vi": "⟦1⟧Giao hàng:⟦/1⟧ 1 Cá Hồng có thể được yêu cầu ngẫu nhiên vào ⟦2⟧Mùa Hè⟦/2⟧, ⟦3⟧Mùa Thu⟦/3⟧ hoặc ⟦4⟧Mùa Đông⟦/4⟧ trên ⟦5⟧bảng \"Cần Giúp Đỡ\"⟦/5⟧ bên ngoài ⟦6⟧Tiệm Tạp Hóa Pierre⟦/6⟧ với phần thưởng là ⟦7/⟧ và 150 điểm ⟦8⟧Tình Bạn⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -525,7 +525,7 @@
 },
 "4c5e282f80": {
 "src": "Pam may randomly request an item at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧. The reward is 3x the item's base value and 150 ⟦3⟧Friendship⟦/3⟧ points.",
-"vi": "Pam có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
+"vi": "Pam có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -687,7 +687,7 @@
 },
 "4c7e1fbfb9": {
 "src": "⟦1⟧Vinegar⟦/1⟧ is a cooking ingredient that can be used in a variety of recipes. It can be purchased for ⟦2/⟧ at ⟦3⟧Pierre's General Store⟦/3⟧. It can also be purchased from ⟦4⟧George⟦/4⟧'s ⟦5⟧shop⟦/5⟧ at the ⟦6⟧Desert Festival⟦/6⟧ for ⟦7/⟧ ⟦8⟧Calico Egg⟦/8⟧s. Two Vinegar can also be made by putting ⟦9⟧Rice⟦/9⟧ into a ⟦10⟧Keg⟦/10⟧.",
-"vi": "⟦1⟧Giấm⟦/1⟧ là một nguyên liệu nấu ăn được dùng trong nhiều công thức. Có thể mua với giá ⟦2/⟧ tại ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧. Cũng có thể mua tại ⟦5⟧gian hàng⟦/5⟧ của ⟦4⟧George⟦/4⟧ ở ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧ với giá ⟦7/⟧ ⟦8⟧Trứng Calico⟦/8⟧. Ngoài ra, có thể làm hai chai Giấm bằng cách cho ⟦9⟧Gạo⟦/9⟧ vào ⟦10⟧Thùng Chứa⟦/10⟧.",
+"vi": "⟦1⟧Giấm⟦/1⟧ là một nguyên liệu nấu ăn được dùng trong nhiều công thức. Có thể mua với giá ⟦2/⟧ tại ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧. Cũng có thể mua tại ⟦5⟧gian hàng⟦/5⟧ của ⟦4⟧George⟦/4⟧ ở ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧ với giá ⟦7/⟧ ⟦8⟧Trứng Calico⟦/8⟧. Ngoài ra, có thể làm hai chai Giấm bằng cách cho ⟦9⟧Gạo⟦/9⟧ vào ⟦10⟧Thùng Chứa⟦/10⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -729,7 +729,7 @@
 },
 "4c876d3d30": {
 "src": "⟦1⟧Garlic⟦/1⟧ is a ⟦2⟧vegetable⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Garlic Seeds⟦/4⟧ after 4 days.  The seeds are available at ⟦5⟧Pierre's General Store⟦/5⟧ starting in Year 2. One Garlic can sometimes be purchased for ⟦6/⟧ from ⟦7⟧Pierre⟦/7⟧'s booth at the ⟦8⟧Feast of the Winter Star⟦/8⟧.",
-"vi": "⟦1⟧Tỏi⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧ mọc từ ⟦4⟧Hạt Tỏi⟦/4⟧ sau 4 ngày. Hạt giống được bán tại ⟦5⟧Cửa Hàng Bách Hóa Pierre⟦/5⟧ bắt đầu từ Năm thứ 2. Đôi khi có thể mua một củ Tỏi với giá ⟦6/⟧ tại gian hàng của ⟦7⟧Pierre⟦/7⟧ trong ⟦8⟧Lễ Hội Ngôi Sao Mùa Đông⟦/8⟧.",
+"vi": "⟦1⟧Tỏi⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧ mọc từ ⟦4⟧Hạt Tỏi⟦/4⟧ sau 4 ngày. Hạt giống được bán tại ⟦5⟧Tiệm Tạp Hóa Pierre⟦/5⟧ bắt đầu từ Năm thứ 2. Đôi khi có thể mua một củ Tỏi với giá ⟦6/⟧ tại gian hàng của ⟦7⟧Pierre⟦/7⟧ trong ⟦8⟧Lễ Hội Ngôi Sao Mùa Đông⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -933,7 +933,7 @@
 },
 "4cac3c1e15": {
 "src": "Got a kitchen? ⟦1⟧Cooking⟦/1⟧ is a great way to enhance your abilities. Not only do they provide a convenient source of ⟦2⟧energy⟦/2⟧, but many dishes temporarily ⟦3⟧increase⟦/3⟧ your ⟦4⟧skills⟦/4⟧, ⟦5⟧speed⟦/5⟧, and more! Smells good, don't it?",
-"vi": "Đã có nhà bếp chưa? ⟦1⟧Nấu ăn⟦/1⟧ là cách tuyệt vời để tăng cường khả năng của anh/chị. Không chỉ cung cấp nguồn ⟦2⟧năng lượng⟦/2⟧ tiện lợi, nhiều món ăn còn tạm thời ⟦3⟧tăng⟦/3⟧ ⟦4⟧kỹ năng⟦/4⟧, ⟦5⟧tốc độ⟦/5⟧ và nhiều chỉ số khác! Thơm quá phải không nào?",
+"vi": "Bạn đã có bếp? Muốn khỏe hơn, giỏi hơn thì cứ vào bếp ⟦1⟧nấu nướng⟦/1⟧. Món ăn không chỉ giúp bạn hồi ⟦2⟧năng lượng⟦/2⟧ ở bất cứ đâu, nhiều món còn tạm thời ⟦3⟧nâng cao⟦/3⟧ ⟦4⟧kỹ năng⟦/4⟧, ⟦5⟧tốc độ⟦/5⟧ và nhiều thứ khác nữa! Thơm đấy chứ nhỉ?",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1013,7 +1013,7 @@
 },
 "4cbc3da133": {
 "src": "Oh no... If this weather keeps up I'll get so pale!",
-"vi": "Ôi không... trời cứ thế này da em sẽ nhợt nhạt mất.",
+"vi": "Ôi không... Nếu thời tiết cứ thế này em sẽ nhợt nhạt mất.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1095,7 +1095,7 @@
 },
 "4cc8d4115a": {
 "src": "Dear <player>,⟦1/⟧I now have rabbits in the animal shop! They will provide you with fluffy wool ...and more! ⟦2/⟧ -Marnie",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧Giờ cửa hàng thú nuôi của bác đã có thỏ rồi! Chúng sẽ cho cháu len mềm mịn... và nhiều thứ khác nữa! ⟦2/⟧ -Marnie",
+"vi": "Gửi [Tên người chơi],⟦1/⟧Bác mới nhập thỏ về cửa hàng! Chúng sẽ cung cấp cho cháu lông mịn...và hơn thế nữa!⟦2/⟧ -Bác Marnie",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1277,7 +1277,7 @@
 },
 "4ceb686c13": {
 "src": "One Oak Resin may be requested by ⟦1⟧Woodskip⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 5 to 7.",
-"vi": "Một Nhựa Gỗ Sồi có thể được ⟦1⟧Cá Nhảy⟦/1⟧ yêu cầu trong một ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 5 lên 7.",
+"vi": "Một Nhựa Sồi có thể được ⟦1⟧Cá Nhảy⟦/1⟧ yêu cầu trong một ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 5 lên 7.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

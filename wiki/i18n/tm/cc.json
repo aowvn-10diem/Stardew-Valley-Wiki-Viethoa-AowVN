@@ -644,7 +644,7 @@
 },
 "cc7559f852": {
 "src": "Dear <player>,⟦1/⟧You've come a long way since you first arrived. As a result, I've decided to start selling pigs at my shop. These pigs are trained at finding gourmet truffles! ⟦2/⟧ -Marnie",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧Cháu đã tiến bộ rất nhiều kể từ ngày mới đến đây. Vì vậy, bác quyết định bắt đầu bán lợn ở cửa hàng. Mấy con lợn này được huấn luyện để tìm nấm truffle thượng hạng đấy! ⟦2/⟧ -Marnie",
+"vi": "Gửi [Tên người chơi],⟦1/⟧Cháu đã tiến rất xa kể từ ngày mới tới đây. Bởi thế, bác quyết định sẽ bắt đầu bán lợn ở cửa hàng. Những con lợn này được huấn luyện để đánh hơi ra nấm cục!⟦2/⟧ -Bác Marnie",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1389,7 +1389,7 @@
 },
 "cce1afa2c3": {
 "src": "For example, a regular quality sardine (difficulty 30) would net the player (0 + 1) * 3 + (30 / 3) = 13 XP. Trash also follows this formula with a quality and difficulty of zero leaving only the base 3 XP.",
-"vi": "Ví dụ, một con Cá Trích chất lượng thường (độ khó 30) sẽ cho (0 + 1) * 3 + (30 / 3) = 13 XP. Rác cũng tuân theo công thức này với chất lượng và độ khó bằng 0, chỉ còn lại 3 XP cơ bản.",
+"vi": "Ví dụ, một con Cá Mòi chất lượng thường (độ khó 30) sẽ cho (0 + 1) * 3 + (30 / 3) = 13 XP. Rác cũng tuân theo công thức này với chất lượng và độ khó bằng 0, chỉ còn lại 3 XP cơ bản.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1440,7 +1440,7 @@
 },
 "ccedc9b845": {
 "src": "⟦1⟧Item Delivery:⟦/1⟧ One eel may be randomly requested in ⟦2⟧Spring⟦/2⟧ or ⟦3⟧Fall⟦/3⟧ at the ⟦4⟧\"Help Wanted\" board⟦/4⟧ outside ⟦5⟧Pierre's General Store⟦/5⟧ for a reward of ⟦6/⟧ and 150 ⟦7⟧Friendship⟦/7⟧ points.",
-"vi": "⟦1⟧Giao Vật Phẩm:⟦/1⟧ Một con Lươn có thể được yêu cầu ngẫu nhiên vào ⟦2⟧Mùa Xuân⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧ trên ⟦4⟧bảng \"Cần Giúp Đỡ\"⟦/4⟧ bên ngoài ⟦5⟧Cửa Hàng Bách Hóa Pierre⟦/5⟧ với phần thưởng là ⟦6/⟧ và 150 điểm ⟦7⟧Tình Bạn⟦/7⟧.",
+"vi": "⟦1⟧Giao Vật Phẩm:⟦/1⟧ Một con Lươn có thể được yêu cầu ngẫu nhiên vào ⟦2⟧Mùa Xuân⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧ trên ⟦4⟧bảng \"Cần Giúp Đỡ\"⟦/4⟧ bên ngoài ⟦5⟧Tiệm Tạp Hóa Pierre⟦/5⟧ với phần thưởng là ⟦6/⟧ và 150 điểm ⟦7⟧Tình Bạn⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

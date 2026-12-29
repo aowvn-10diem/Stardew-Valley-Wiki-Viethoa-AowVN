@@ -91,7 +91,7 @@
 },
 "3b1bc54140": {
 "src": "Overnight, after the player goes to bed on the day a skill level increases, a popup announces the increase, and additionally awards knowledge of any applicable crafting or cooking recipes. At level 5 and level 10, players also select which one of two available Professions to specialize in. Each profession has its own set of benefits, such as sell price bonuses for related items. It should be noted that awards of recipe knowledge or profession benefits do not take place until seen in the popup overnight, and are not available until the first thing the following morning. In particular, items sold or shipped the day of the skill level increase do not receive the new price bonuses. Like recipes, profession benefits are only available beginning the following day.",
-"vi": "Qua đêm, sau khi người chơi đi ngủ vào ngày có kỹ năng lên cấp, một bảng thông báo sẽ hiện ra báo tăng cấp, đồng thời mở khóa kiến thức về các công thức chế tạo hoặc nấu ăn tương ứng. Ở cấp 5 và cấp 10, người chơi còn được chọn một trong hai Nghề để chuyên sâu. Mỗi nghề mang lại bộ lợi ích riêng, chẳng hạn thưởng giá bán cho các vật phẩm liên quan. Lưu ý rằng kiến thức công thức hay lợi ích nghề chưa có hiệu lực cho đến khi bảng thông báo qua đêm xuất hiện và chỉ khả dụng từ đầu sáng hôm sau. Đặc biệt, các vật phẩm bán hoặc gửi thùng vận chuyển trong chính ngày lên cấp kỹ năng sẽ không được hưởng mức thưởng giá mới. Giống như công thức, lợi ích nghề chỉ bắt đầu áp dụng từ ngày kế tiếp.",
+"vi": "Qua đêm, sau khi người chơi đi ngủ vào ngày có kỹ năng lên cấp, một bảng thông báo sẽ hiện ra báo tăng cấp, đồng thời mở khóa kiến thức về các công thức chế tạo hoặc nấu ăn tương ứng. Ở cấp 5 và cấp 10, người chơi còn được chọn một trong hai Nghề để chuyên sâu. Mỗi nghề mang lại bộ lợi ích riêng, chẳng hạn thưởng giá bán cho các vật phẩm liên quan. Lưu ý rằng kiến thức công thức hay lợi ích nghề chưa có hiệu lực cho đến khi bảng thông báo qua đêm xuất hiện và chỉ khả dụng từ đầu sáng hôm sau. Đặc biệt, các vật phẩm bán hoặc gửi thùng bán hàng trong chính ngày lên cấp kỹ năng sẽ không được hưởng mức thưởng giá mới. Giống như công thức, lợi ích nghề chỉ bắt đầu áp dụng từ ngày kế tiếp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "3b298db59d": {
 "src": "<Player>,⟦1/⟧Let's go camping! ⟦2/⟧⟦3/⟧ Meet me in the secret woods after 10pm.⟦4/⟧⟦5/⟧ Love, Emily",
-"vi": "[Tên người chơi],⟦1/⟧Mình đi cắm trại nào! ⟦2/⟧⟦3/⟧ Gặp em ở khu rừng bí mật sau 10 giờ tối nhé.⟦4/⟧⟦5/⟧ Yêu, Emily",
+"vi": "[Tên người chơi],⟦1/⟧Cùng đi cắm trại nhé!⟦2/⟧⟦3/⟧ Đến gặp em trong Khu Rừng Bí Mật sau 10 giờ đêm.⟦4/⟧⟦5/⟧ Yêu anh/chị, Emily",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -842,7 +842,7 @@
 },
 "3bb7aca5b0": {
 "src": "The ⟦1⟧Lead Rod⟦/1⟧ is a ⟦2⟧club weapon⟦/2⟧ that can be obtained by ⟦3⟧breaking boxes and barrels⟦/3⟧, or as a ⟦4⟧special monster drop⟦/4⟧, on levels 40-120 in ⟦5⟧The Mines⟦/5⟧ and on levels 1-39 in the ⟦6⟧Skull Cavern⟦/6⟧.",
-"vi": "⟦1⟧Gậy Chì⟦/1⟧ là một ⟦2⟧vũ khí chùy⟦/2⟧ có thể tìm thấy bằng cách ⟦3⟧đập thùng gỗ và thùng phuy⟦/3⟧, hoặc rơi ra dưới dạng ⟦4⟧vật phẩm đặc biệt từ quái vật⟦/4⟧, từ tầng 40–120 trong ⟦5⟧Hầm Mỏ⟦/5⟧ và từ tầng 1–39 trong ⟦6⟧Hang Đầu Lâu⟦/6⟧.",
+"vi": "⟦1⟧Gậy Chì⟦/1⟧ là một ⟦2⟧vũ khí chùy⟦/2⟧ có thể tìm thấy bằng cách ⟦3⟧đập hộp gỗ và thùng gỗ⟦/3⟧, hoặc rơi ra dưới dạng ⟦4⟧vật phẩm đặc biệt từ quái vật⟦/4⟧, từ tầng 40–120 trong ⟦5⟧Hầm Mỏ⟦/5⟧ và từ tầng 1–39 trong ⟦6⟧Hang Đầu Lâu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1124,7 +1124,7 @@
 },
 "3be5a67b2b": {
 "src": "I'm sure ⟦1⟧Mom⟦/1⟧'s at the saloon right now... But I don't feel so bad about it anymore. It's out of my hands.",
-"vi": "Giờ này chắc ⟦1⟧mẹ⟦/1⟧ lại đang ở quán rượu rồi... Nhưng em không còn nặng lòng như trước nữa. Chuyện đó nằm ngoài tầm tay em.",
+"vi": "Giờ này chắc chắn ⟦1⟧mẹ⟦/1⟧ đang ở quán rượu... Nhưng em không còn nặng lòng về chuyện đó nữa. Nó nằm ngoài tầm tay em rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

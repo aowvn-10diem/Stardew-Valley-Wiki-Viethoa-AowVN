@@ -325,7 +325,7 @@
 },
 "67474b9b48": {
 "src": "Dear <player>,⟦1/⟧Here's a recipe from my saloon. I only share this with my good friends! ⟦2/⟧ -Gus",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧Đây là công thức từ quán rượu của chú. Chú chỉ chia sẻ nó với bạn tốt thôi đấy! ⟦2/⟧ -Gus",
+"vi": "Gửi [Tên người chơi],⟦1/⟧Đây là một công thức từ quán rượu của chú. Chú chỉ chia sẻ nó với những người bạn tốt thôi đấy!⟦2/⟧ -Gus",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1274,7 +1274,7 @@
 },
 "67dc07139d": {
 "src": "Ooh, this is exciting! I’ll deconstruct it and see if I can reverse-engineer the technology.",
-"vi": "Ôi, cái này hay quá! Em sẽ tháo ra xem có nghiên cứu ngược được công nghệ bên trong không.",
+"vi": "Ôi, cái này hay quá! Em sẽ tháo tung ra xem có lần được bí mật công nghệ bên trong không.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1446,7 +1446,7 @@
 },
 "67f5ca7571": {
 "src": "The ⟦1⟧Golden Spur⟦/1⟧ is a ⟦2⟧trinket⟦/2⟧ item obtainable after claiming ⟦3⟧Combat Mastery⟦/3⟧. It can be obtained by slaying ⟦4⟧monsters⟦/4⟧ or breaking ⟦5⟧crates and barrels⟦/5⟧ in ⟦6⟧the Mines⟦/6⟧, ⟦7⟧Skull Cavern⟦/7⟧, or ⟦8⟧Quarry Mine⟦/8⟧. Drop chances from both methods are affected by ⟦9⟧daily luck⟦/9⟧ and ⟦10⟧luck buffs⟦/10⟧, among other factors. The ⟦11⟧Burglar's Ring⟦/11⟧ and ⟦12⟧Monster Compendium⟦/12⟧ do not impact the chance to obtain it from monsters.⟦13/⟧ There is also a ≈0.6% chance to obtain a Golden Spur from a ⟦14⟧treasure chest⟦/14⟧ in the ⟦15⟧Skull Cavern⟦/15⟧.⟦16/⟧",
-"vi": "⟦1⟧Đinh Thúc Ngựa Vàng⟦/1⟧ là một ⟦2⟧phụ kiện⟦/2⟧ có thể tìm thấy sau khi mở khóa ⟦3⟧Tinh Thông Chiến Đấu⟦/3⟧. Vật phẩm này rơi ra khi tiêu diệt ⟦4⟧quái vật⟦/4⟧ hoặc đập ⟦5⟧thùng gỗ và thùng phuy⟦/5⟧ trong ⟦6⟧Hầm Mỏ⟦/6⟧, ⟦7⟧Hang Đầu Lâu⟦/7⟧ hoặc ⟦8⟧Mỏ Bãi Đá⟦/8⟧. Tỷ lệ rơi từ cả hai cách đều chịu ảnh hưởng của ⟦9⟧may mắn hằng ngày⟦/9⟧ và ⟦10⟧hiệu ứng tăng may mắn⟦/10⟧ cùng các yếu tố khác. ⟦11⟧Nhẫn Đạo Tặc⟦/11⟧ và ⟦12⟧Đại Toàn Quái Vật⟦/12⟧ không ảnh hưởng đến tỷ lệ rơi từ quái vật.⟦13/⟧ Ngoài ra còn có tỷ lệ ≈0,6% nhận được Đinh Thúc Ngựa Vàng từ ⟦14⟧rương báu⟦/14⟧ trong ⟦15⟧Hang Đầu Lâu⟦/15⟧.⟦16/⟧",
+"vi": "⟦1⟧Đinh Thúc Ngựa Vàng⟦/1⟧ là một ⟦2⟧phụ kiện⟦/2⟧ có thể tìm thấy sau khi mở khóa ⟦3⟧Tinh Thông Chiến Đấu⟦/3⟧. Vật phẩm này rơi ra khi tiêu diệt ⟦4⟧quái vật⟦/4⟧ hoặc đập ⟦5⟧hộp gỗ và thùng gỗ⟦/5⟧ trong ⟦6⟧Hầm Mỏ⟦/6⟧, ⟦7⟧Hang Đầu Lâu⟦/7⟧ hoặc ⟦8⟧Mỏ Bãi Đá⟦/8⟧. Tỷ lệ rơi từ cả hai cách đều chịu ảnh hưởng của ⟦9⟧may mắn hằng ngày⟦/9⟧ và ⟦10⟧hiệu ứng tăng may mắn⟦/10⟧ cùng các yếu tố khác. ⟦11⟧Nhẫn Đạo Tặc⟦/11⟧ và ⟦12⟧Đại Toàn Quái Vật⟦/12⟧ không ảnh hưởng đến tỷ lệ rơi từ quái vật.⟦13/⟧ Ngoài ra còn có tỷ lệ ≈0,6% nhận được Đinh Thúc Ngựa Vàng từ ⟦14⟧rương báu⟦/14⟧ trong ⟦15⟧Hang Đầu Lâu⟦/15⟧.⟦16/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

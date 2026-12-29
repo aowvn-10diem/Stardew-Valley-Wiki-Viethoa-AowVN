@@ -42,7 +42,7 @@
 },
 "8e0a709d59": {
 "src": "The Hazelnut may be randomly requested in ⟦1⟧Fall⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Hạt Phỉ có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Thu⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧.",
+"vi": "Hạt Phỉ có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Thu⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -579,7 +579,7 @@
 },
 "8e5f730ae4": {
 "src": "Because Smoked fish is an Artisan Good, it can be sold at ⟦1⟧Pierre's General Store⟦/1⟧ but cannot be sold to Willy at the ⟦2⟧Fish Shop⟦/2⟧.",
-"vi": "Vì Cá Hun Khói là Hàng Thủ Công nên có thể bán tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ nhưng không thể bán cho Willy tại ⟦2⟧Hàng Cá⟦/2⟧.",
+"vi": "Vì Cá Hun Khói là Hàng Thủ Công nên có thể bán tại ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ nhưng không thể bán cho Willy tại ⟦2⟧Hàng Cá⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -790,7 +790,7 @@
 },
 "8e8a31794d": {
 "src": "⟦1/⟧ ⟦2⟧Shrimp⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Tôm⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Tôm⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -944,7 +944,7 @@
 },
 "8e9d2adaf0": {
 "src": "\"To my good health!\"",
-"vi": "\"Vì sức khỏe của tôi!\"",
+"vi": "\"Vì sức khỏe của em!\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -1016,7 +1016,7 @@
 },
 "8eaad180cd": {
 "src": "Hey, I’m Sam. Good to meet you.",
-"vi": "Chào, tớ là Sam. Gặp được cậu vui lắm.",
+"vi": "Chào, tớ là Sam. Rất vui được gặp cậu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1076,7 +1076,7 @@
 },
 "8eb592ffd0": {
 "src": "⟦1/⟧ ⟦2⟧Ice Pip⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Băng⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Băng⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1167,7 +1167,7 @@
 },
 "8ec59ec133": {
 "src": "Community Center Bundles",
-"vi": "Gói vật phẩm Nhà Văn Hóa",
+"vi": "Gói Nhà Văn Hóa",
 "status": "DA_DICH",
 "kind": "param:for.1",
 "n": 1,

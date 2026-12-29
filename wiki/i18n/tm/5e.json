@@ -121,7 +121,7 @@
 },
 "5e208f4e1a": {
 "src": "Dear <player>,⟦1/⟧Tomorrow we're all gathering in front of Marnie's house for the Festival of Ice.⟦2/⟧⟦3/⟧It's a celebration of winter... there'll be snowmen, ice sculptures, and an ice fishing competition!⟦4/⟧Arrive between 9 AM and 2 PM if you'd like to participate.⟦5/⟧-Mayor Lewis",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧Ngày mai tất cả chúng ta sẽ tụ họp trước nhà Marnie cho Lễ Hội Băng.⟦2/⟧⟦3/⟧Đây là lễ hội mừng mùa đông... sẽ có người tuyết, tượng băng, và cuộc thi câu cá trên băng!⟦4/⟧Đến trong khoảng từ 9 giờ sáng đến 2 giờ chiều nếu cháu muốn tham gia.⟦5/⟧-Thị trưởng Lewis",
+"vi": "Gửi [Tên người chơi],⟦1/⟧Ngày mai tất cả chúng ta sẽ tụ họp trước cửa nhà bà Marnie để dự Lễ Hội Băng.⟦2/⟧⟦3/⟧Đó là ngày hội mừng mùa đông... sẽ có người tuyết, điêu khắc băng, và cả một cuộc thi câu cá trên băng nữa!⟦4/⟧Nếu muốn tham gia, cháu tới trong khoảng từ 9 giờ sáng đến 2 giờ chiều nhé.⟦5/⟧-Thị trưởng Lewis",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -801,7 +801,7 @@
 },
 "5e8d89ca5f": {
 "src": "Sorry about what happened at my place yesterday... My mom can get into bad moods sometimes.⟦1/⟧Please just forget it happened.⟦2/⟧ -Penny",
-"vi": "Xin lỗi về chuyện xảy ra ở nhà mình hôm qua nhé... Đôi khi mẹ mình hay nổi cáu vậy đó.⟦1/⟧Mong bạn quên chuyện đó đi giúp mình.⟦2/⟧ -Penny",
+"vi": "Xin lỗi bạn vì chuyện ở chỗ mình hôm qua nhé... Thỉnh thoảng mẹ mình lại cáu kỉnh như thế đấy.⟦1/⟧Bạn cứ coi như chưa có chuyện gì nhé.⟦2/⟧ -Penny",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -902,7 +902,7 @@
 },
 "5ea9947422": {
 "src": "'⟦1⟧Queen of the Gem Sea'⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall.  It can rotate into stock at the ⟦3⟧Traveling Cart⟦/3⟧ for between ⟦4/⟧.",
-"vi": "'⟦1⟧Nữ Hoàng Biển Ngọc'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Vật phẩm này có thể xuất hiện xoay vòng tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧ với giá trong khoảng ⟦4/⟧.",
+"vi": "'⟦1⟧Nữ Chúa Biển Ngọc'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Vật phẩm này có thể xuất hiện xoay vòng tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧ với giá trong khoảng ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1012,7 +1012,7 @@
 },
 "5ebae456fc": {
 "src": "Dear <player>,⟦1/⟧here is an old recipe that my grandma passed down to me. Enjoy! ⟦2/⟧ -Robin",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧đây là công thức cũ mà bà của cô truyền lại cho cô. Chúc ngon miệng! ⟦2/⟧ -Robin",
+"vi": "Gửi [Tên người chơi],⟦1/⟧đây là một công thức cổ bà ngoại truyền lại cho cô. Chúc cháu ngon miệng!⟦2/⟧ -Robin",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1364,7 +1364,7 @@
 },
 "5ef0d77b3a": {
 "src": "\"Absolutely. I want a big family.\"",
-"vi": "\"Chắc chắn rồi. Tôi muốn có một gia đình đông con.\"",
+"vi": "\"Chắc chắn rồi. Mình muốn có một gia đình đông con.\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,

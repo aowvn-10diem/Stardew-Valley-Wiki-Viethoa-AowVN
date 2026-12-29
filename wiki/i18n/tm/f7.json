@@ -423,7 +423,7 @@
 },
 "f7496c40a9": {
 "src": "Hi <player>.⟦1/⟧One of these days you should come to my room after dark... Maybe around 8pm. ⟦2/⟧I want to show you something. ⟦3/⟧ -Abby",
-"vi": "Chào [Tên người chơi].⟦1/⟧Bữa nào cậu nên ghé phòng tớ sau khi trời tối... Tầm 8 giờ tối gì đó. ⟦2/⟧Tớ muốn cho cậu xem cái này. ⟦3/⟧ -Abby",
+"vi": "Chào [Tên người chơi].⟦1/⟧Hôm nào anh/chị ghé phòng em lúc trời tối đi... Tầm 8 giờ tối ấy.⟦2/⟧Em có cái này muốn cho anh/chị xem.⟦3/⟧ -Abby",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -525,7 +525,7 @@
 },
 "f75b754640": {
 "src": "The ⟦1⟧Salmonberry⟦/1⟧ is a ⟦2⟧foraged⟦/2⟧ ⟦3⟧fruit⟦/3⟧ found on bushes in Stardew Valley during Salmonberry Season (⟦4⟧Spring⟦/4⟧ 15-18).  Bushes can be shaken to knock berries loose by using the ⟦5⟧⟦6⟧Check⟦/6⟧ action⟦/5⟧ or by using a ⟦7⟧Scythe⟦/7⟧. It won't be found in the wild outside those days.  It can be found at any time (randomly) in ⟦8⟧the Farm Cave⟦/8⟧ if the fruit bat option is chosen.",
-"vi": "⟦1⟧Quả Ngấy⟦/1⟧ là một loại ⟦3⟧trái cây⟦/3⟧ ⟦2⟧hái lượm⟦/2⟧ mọc trên các bụi cây khắp Thung Lũng Stardew trong Mùa Mâm Xôi (Ngày 15–18 ⟦4⟧Mùa Xuân⟦/4⟧). Có thể rung bụi cây để làm rơi quả bằng ⟦5⟧thao tác ⟦6⟧Kiểm tra⟦/6⟧⟦/5⟧ hoặc dùng ⟦7⟧Liềm⟦/7⟧. Không thể tìm thấy Quả Ngấy ngoài tự nhiên ngoài những ngày này, nhưng có thể xuất hiện ngẫu nhiên bất cứ lúc nào trong ⟦8⟧Hang Nông Trại⟦/8⟧ nếu chọn dơi ăn quả.",
+"vi": "⟦1⟧Quả Ngấy⟦/1⟧ là một loại ⟦3⟧trái cây⟦/3⟧ ⟦2⟧hái lượm⟦/2⟧ mọc trên các bụi cây khắp Thung Lũng Stardew trong Mùa Quả Ngấy (Ngày 15–18 ⟦4⟧Mùa Xuân⟦/4⟧). Có thể rung bụi cây để làm rơi quả bằng ⟦5⟧thao tác ⟦6⟧Kiểm tra⟦/6⟧⟦/5⟧ hoặc dùng ⟦7⟧Liềm⟦/7⟧. Không thể tìm thấy Quả Ngấy ngoài tự nhiên ngoài những ngày này, nhưng có thể xuất hiện ngẫu nhiên bất cứ lúc nào trong ⟦8⟧Hang Nông Trại⟦/8⟧ nếu chọn dơi ăn quả.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -545,7 +545,7 @@
 },
 "f7607aee49": {
 "src": "⟦1⟧Caroline⟦/1⟧ requests a pumpkin by mail on the 19th of ⟦2⟧Fall⟦/2⟧ in the ⟦3⟧\"Carving Pumpkins\" Quest⟦/3⟧.  The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧Caroline⟦/1⟧ gửi thư yêu cầu một quả Bí Ngô vào ngày 19 ⟦2⟧Mùa Thu⟦/2⟧ trong ⟦3⟧Nhiệm vụ \"Điêu Khắc Với Bí Ngô\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình Bạn⟦/5⟧.",
+"vi": "⟦1⟧Caroline⟦/1⟧ gửi thư yêu cầu một quả Bí Ngô vào ngày 19 ⟦2⟧Mùa Thu⟦/2⟧ trong ⟦3⟧Nhiệm vụ \"Khắc Bí Ngô\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình Bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -721,7 +721,7 @@
 },
 "f783504498": {
 "src": "Dear <player>,⟦1/⟧⟦2/⟧Thanks for stopping by my sunroom yesterday. I usually drink tea alone, but it was fun to share with you!⟦3/⟧⟦4/⟧I've enclosed instructions on how to prepare and grow your own tea. No pressure, but if you do end up growing some, make sure to bring me a cup!⟦5/⟧⟦6/⟧-Caroline",
-"vi": "Gửi [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn cháu đã ghé qua phòng tắm nắng của cô vào hôm qua. Cô thường uống trà một mình, nhưng được uống cùng cháu cũng rất vui!⟦3/⟧⟦4/⟧Cô đã kẹp kèm tờ hướng dẫn cách trồng cây trà. Nếu sau này cháu có trồng và ra thành quả thì nhớ mang cho cô vài tách nhé! Cô không ép đâu!⟦5/⟧⟦6/⟧-Caroline",
+"vi": "Gửi [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn cháu hôm qua đã ghé qua phòng nắng của cô. Bình thường cô toàn uống trà một mình, có cháu uống cùng vui hẳn!⟦3/⟧⟦4/⟧Cô gửi kèm cách trồng và pha trà đấy. Cô không ép đâu, nhưng nếu cháu có trồng thật thì nhớ mang cho cô một tách nhé!⟦5/⟧⟦6/⟧-Caroline",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -731,7 +731,7 @@
 },
 "f785c21ded": {
 "src": "Leaves her house, heading to ⟦1⟧Pierre's General Store⟦/1⟧.",
-"vi": "Rời khỏi nhà, đi tới ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧.",
+"vi": "Rời khỏi nhà, đi tới ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -761,7 +761,7 @@
 },
 "f78e46e8c5": {
 "src": "Do you have any new year's resolutions? I'm trying to lose a few pounds around the middle",
-"vi": "Anh/Chị có mục tiêu năm mới gì không? Em đang ráng giảm vài ký vòng eo đây.",
+"vi": "Anh/Chị có quyết tâm gì trong năm mới không? Em đang cố giảm vòng hai đi một chút.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -963,7 +963,7 @@
 },
 "f7aa026018": {
 "src": "Craftable seasonal wild seeds will grow the fruits/vegetables/flowers normally found as forage during the season. Craftable ⟦1⟧Ancient Seeds⟦/1⟧ will grow ⟦2⟧Ancient Fruit⟦/2⟧. Craftable ⟦3⟧Grass Starter⟦/3⟧ acts the same as that purchased from ⟦4⟧Pierre's General Store⟦/4⟧; once planted, it will grow and spread grass on ⟦5⟧the Farm⟦/5⟧.",
-"vi": "Các loại hạt giống hoang dã theo mùa tự chế tạo sẽ trồng ra các loại quả/rau/hoa thường gặp khi hái lượm trong mùa đó. ⟦1⟧Hạt Giống Cổ Đại⟦/1⟧ chế tạo được sẽ mọc ra ⟦2⟧Trái Cây Cổ Đại⟦/2⟧. ⟦3⟧Cỏ Giống⟦/3⟧ tự chế tạo hoạt động giống hệt loại mua tại ⟦4⟧Cửa Hàng Bách Hóa Pierre⟦/4⟧; sau khi trồng, cỏ sẽ mọc và lan rộng trên ⟦5⟧Nông Trại⟦/5⟧.",
+"vi": "Các loại hạt giống hoang dã theo mùa tự chế tạo sẽ trồng ra các loại quả/rau/hoa thường gặp khi hái lượm trong mùa đó. ⟦1⟧Hạt Giống Cổ Đại⟦/1⟧ chế tạo được sẽ mọc ra ⟦2⟧Trái Cây Cổ Đại⟦/2⟧. ⟦3⟧Cỏ Giống⟦/3⟧ tự chế tạo hoạt động giống hệt loại mua tại ⟦4⟧Tiệm Tạp Hóa Pierre⟦/4⟧; sau khi trồng, cỏ sẽ mọc và lan rộng trên ⟦5⟧Nông Trại⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1015,7 +1015,7 @@
 },
 "f7b99cbc14": {
 "src": "Phew… I’ll tell you one thing I don’t miss about my old life… working at JojaMart.",
-"vi": "Phù... có đúng một thứ ở cuộc sống cũ mà em/anh chẳng tiếc nuối tẹo nào... đó là đi làm ở Siêu Thị Joja.",
+"vi": "Phù... Em/Anh nói cho anh/em nghe một thứ ở cuộc sống cũ mà em/anh chẳng nhớ nhung gì... đó là làm việc ở JojaMart.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1135,7 +1135,7 @@
 },
 "f7cbb7a97a": {
 "src": "⟦1/⟧ ⟦2⟧Perch⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Rô⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Rô⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1318,7 +1318,7 @@
 },
 "f7ee08eb71": {
 "src": "Parsnip may be randomly requested in ⟦1⟧Spring⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Cải Vàng có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "Cải Vàng có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

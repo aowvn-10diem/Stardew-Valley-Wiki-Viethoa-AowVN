@@ -213,7 +213,7 @@
 },
 "a1197d0341": {
 "src": "Hello, er... my [son/daughter]?",
-"vi": "Chào, ờ... [con trai/con gái] của bố?",
+"vi": "Chào, ờ... con rể/con dâu?",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -284,7 +284,7 @@
 },
 "a12362713f": {
 "src": "Haley may randomly request an item at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧.  The reward is 3x the item's base value and 150 ⟦3⟧Friendship⟦/3⟧ points.",
-"vi": "Haley có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧tình bạn⟦/3⟧.",
+"vi": "Haley có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧tình bạn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -418,7 +418,7 @@
 },
 "a132245f25": {
 "src": "My dear <player>,⟦1/⟧⟦2/⟧This will be my last letter before I return home. I've had a fine trip... though nothing too exciting. It's been nice to meet people who enjoy my work, but I'm eager to return home.⟦3/⟧⟦4/⟧I look forward to the comfort of our little house, the satisfying farm work, a home-cooked meal, and most of all, cozying into the flannel sheets with you.⟦5/⟧⟦6/⟧See you soon!⟦7/⟧-Love, Elliott",
-"vi": "[Tên người chơi] yêu dấu,⟦1/⟧⟦2/⟧Đây sẽ là bức thư cuối cùng trước khi anh về nhà. Anh đã có một chuyến đi thuận buồm xuôi gió... Nhưng không có quá nhiều điều khiến anh cảm thấy phấn khích. Được gặp những người hâm mộ cũng rất thích, nhưng con tim anh muốn hướng về quê hương hơn.⟦3/⟧⟦4/⟧Anh đang nóng lòng được quay trở lại lối sống thanh đạm, làm công việc đồng áng, ăn bữa cơm gia đình, và trên hết là được ở bên em trong chiếc ga ấm cúng.⟦5/⟧⟦6/⟧Gặp lại em sau!⟦7/⟧-Yêu Em, Elliott",
+"vi": "[Tên người chơi] yêu dấu,⟦1/⟧⟦2/⟧Đây là lá thư cuối cùng trước khi em/anh về nhà. Chuyến đi khá êm đẹp... dù chẳng có gì ly kỳ. Được gặp những người yêu thích sách của mình cũng vui thật đấy, nhưng lòng em/anh chỉ muốn mau mau trở về.⟦3/⟧⟦4/⟧Em/Anh thèm cảm giác ấm cúng trong ngôi nhà nhỏ của chúng mình, thèm niềm vui của việc đồng áng, thèm bữa cơm nhà nóng hổi, và hơn hết là được cuộn mình trong chăn nỉ ấm bên anh/em.⟦5/⟧⟦6/⟧Hẹn sớm gặp lại!⟦7/⟧-Yêu anh/em, Elliott",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -468,7 +468,7 @@
 },
 "a1392511fe": {
 "src": "Leaves beach to go to ⟦1⟧Pierre's General Store⟦/1⟧.",
-"vi": "Rời bãi biển tới ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧.",
+"vi": "Rời bãi biển tới ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -518,7 +518,7 @@
 },
 "a14403b857": {
 "src": "'⟦1⟧Burnt Offering'⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It can be obtained by donating 11 ⟦3⟧Artifacts⟦/3⟧ that include the ⟦4⟧Rare Disc⟦/4⟧ and ⟦5⟧Dwarf Gadget⟦/5⟧ to the ⟦6⟧Museum⟦/6⟧.",
-"vi": "'⟦1⟧Lễ Vật Thiêu Đốt'⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ treo tường. Nhận được bức tranh này bằng cách quyên góp 11 ⟦3⟧Cổ vật⟦/3⟧ (bao gồm ⟦4⟧Đĩa Quý Hiếm⟦/4⟧ và ⟦5⟧Máy Của Người Lùn⟦/5⟧) cho ⟦6⟧Bảo Tàng⟦/6⟧.",
+"vi": "'⟦1⟧Vàng Mã'⟦/1⟧ là một món ⟦2⟧đồ nội thất⟦/2⟧ treo tường. Nhận được bức tranh này bằng cách quyên góp 11 ⟦3⟧Cổ vật⟦/3⟧ (bao gồm ⟦4⟧Đĩa Quý Hiếm⟦/4⟧ và ⟦5⟧Máy Của Người Lùn⟦/5⟧) cho ⟦6⟧Bảo Tàng⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -828,7 +828,7 @@
 },
 "a17a922807": {
 "src": "Ah, our favorite customer... I have exciting news for you! Joja headquarters has approved the construction of a new Joja \"entertainment opportunity\" to replace the nearby Joja Warehouse. We just need an investor willing to support our vision! So, naturally, I turn to you... our most devoted and generous Joja member.",
-"vi": "Ồ, khách hàng thân thiết của chúng tôi... Chúng tôi có một tin nóng hỏi đây! Hội đồng Joja đã phê duyệt việc xây dựng một 'cơ hội giải trí mới' của Joja để thay thế Kho Hàng Joja gần đó. Chúng tôi cần một nhà đầu tư sẵn sàng hỗ trợ cho chiến lược dài hạn! Và tôi nhận thấy rằng quý khách đây là thành viên Joja rộng lượng và cống hiến nhất.",
+"vi": "Ồ, vị khách quý của chúng tôi... Tôi có một tin nóng hổi đây! Trụ sở chính Joja vừa phê duyệt xây một 'cơ hội giải trí' mới của Joja thay cho Kho hàng Joja gần đây. Chỉ cần một nhà đầu tư sẵn lòng đồng hành cùng tầm nhìn này thôi! Và dĩ nhiên, tôi nghĩ ngay đến quý khách... Hội viên Joja tận tâm và hào phóng nhất.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -1091,7 +1091,7 @@
 },
 "a1a5480d4b": {
 "src": "⟦1/⟧ ⟦2⟧Sunfish⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Thái Dương⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Thái Dương⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

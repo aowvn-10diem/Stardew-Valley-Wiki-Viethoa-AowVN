@@ -61,7 +61,7 @@
 },
 "1f0809581b": {
 "src": "⟦1⟧Item Delivery:⟦/1⟧ One Sea Cucumber may be randomly requested in ⟦2⟧Fall⟦/2⟧ or ⟦3⟧Winter⟦/3⟧ at the ⟦4⟧\"Help Wanted\" board⟦/4⟧ outside ⟦5⟧Pierre's General Store⟦/5⟧ for a reward of ⟦6/⟧ and 150 ⟦7⟧Friendship⟦/7⟧ points.",
-"vi": "⟦1⟧Giao Hàng:⟦/1⟧ Một con Hải Sâm có thể được yêu cầu ngẫu nhiên vào ⟦2⟧Mùa Thu⟦/2⟧ hoặc ⟦3⟧Mùa Đông⟦/3⟧ trên ⟦4⟧bảng \"Cần Giúp Đỡ\"⟦/4⟧ bên ngoài ⟦5⟧Cửa Hàng Bách Hóa Pierre⟦/5⟧ với phần thưởng ⟦6/⟧ và 150 điểm ⟦7⟧Tình Bạn⟦/7⟧.",
+"vi": "⟦1⟧Giao Hàng:⟦/1⟧ Một con Hải Sâm có thể được yêu cầu ngẫu nhiên vào ⟦2⟧Mùa Thu⟦/2⟧ hoặc ⟦3⟧Mùa Đông⟦/3⟧ trên ⟦4⟧bảng \"Cần Giúp Đỡ\"⟦/4⟧ bên ngoài ⟦5⟧Tiệm Tạp Hóa Pierre⟦/5⟧ với phần thưởng ⟦6/⟧ và 150 điểm ⟦7⟧Tình Bạn⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -141,7 +141,7 @@
 },
 "1f16c4e29a": {
 "src": "From the ⟦1⟧Bus Stop⟦/1⟧ (by the tunnel) to the ⟦2⟧Backwoods⟦/2⟧, a flight of steps passable on horseback.",
-"vi": "Từ ⟦1⟧Bến Xe⟦/1⟧ (gần Đường Hầm) tới ⟦2⟧Rừng Sâu⟦/2⟧, một bậc thang có thể cưỡi ngựa đi qua.",
+"vi": "Từ ⟦1⟧Bến Xe⟦/1⟧ (gần Đường Hầm) tới ⟦2⟧Rừng Sâu⟦/2⟧, một dãy bậc thang có thể cưỡi ngựa đi qua.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -496,7 +496,7 @@
 },
 "1f4a4d1442": {
 "src": "The ⟦1⟧Crystal Path⟦/1⟧ is a ⟦2⟧crafted item⟦/2⟧ used to create decorative paths. It can be displaced by lightning or destroyed by ⟦3⟧weeds⟦/3⟧.",
-"vi": "⟦1⟧Đường Pha Lê⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo⟦/2⟧ dùng để lát lối đi trang trí. Nền có thể bị sét đánh bật lên hoặc bị ⟦3⟧cỏ dại⟦/3⟧ phá hủy.",
+"vi": "⟦1⟧Đường Pha Lê⟦/1⟧ là một ⟦2⟧vật phẩm chế tạo⟦/2⟧ dùng để lát lối đi trang trí. Nó có thể bị sét đánh bật lên hoặc bị ⟦3⟧cỏ dại⟦/3⟧ phá hủy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -567,7 +567,7 @@
 },
 "1f570d5f4c": {
 "src": "I’m afraid to say I’m quite puzzled on this one.",
-"vi": "Anh e rằng mình khá bối rối về vấn đề này...",
+"vi": "Nói ra thì ngại, chứ chỗ này anh chịu, nghĩ mãi không ra...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -659,7 +659,7 @@
 },
 "1f64a76cf9": {
 "src": "Leaves ⟦1⟧the kitchen⟦/1⟧ to stand in ⟦2⟧Pierre's General Store⟦/2⟧.",
-"vi": "Rời ⟦1⟧nhà bếp⟦/1⟧ ra đứng ở ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧.",
+"vi": "Rời ⟦1⟧nhà bếp⟦/1⟧ ra đứng ở ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 13,
@@ -1009,7 +1009,7 @@
 },
 "1fb4985da8": {
 "src": "Purchased from ⟦1⟧Pierre's General Store⟦/1⟧ after buying 24 Size Backpack.",
-"vi": "Mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ sau khi đã mua Ba lô 24 ô.",
+"vi": "Mua tại ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ sau khi đã mua Ba lô 24 ô.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1300,7 +1300,7 @@
 },
 "1fed9ebc89": {
 "src": "⟦1⟧Super Cucumber Town⟦/1⟧",
-"vi": "⟦1⟧Thị Trấn Hải Sâm Siêu Cấp⟦/1⟧",
+"vi": "⟦1⟧Thị Trấn Siêu Hải Sâm⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,

@@ -304,7 +304,7 @@
 },
 "f6420e0a2c": {
 "src": "Leah may randomly request an item at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧.  The reward is 3x the item's base value and 150 ⟦3⟧Friendship⟦/3⟧ points.",
-"vi": "Leah có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
+"vi": "Leah có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -574,7 +574,7 @@
 },
 "f674887f6a": {
 "src": "The player may also complete ⟦1⟧quests⟦/1⟧ to earn gold. Quests are posted on the \"Help Wanted\" board outside of Pierre's General Store, on the \"Special Orders\" board south of the ⟦2⟧Mayor's Manor⟦/2⟧, or delivered directly to the player's mailbox on the farm. Upon completion of a quest, the player may earn gold by opening the Journal, selecting the completed quest, and clicking on the reward icon.",
-"vi": "Người chơi cũng có thể hoàn thành ⟦1⟧nhiệm vụ⟦/1⟧ để kiếm tiền. Nhiệm vụ được đăng trên bảng \"Cần Giúp Đỡ\" bên ngoài Cửa Hàng Bách Hóa Pierre, trên bảng \"Đơn Đặt Hàng Đặc Biệt\" ở phía nam ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, hoặc gửi trực tiếp đến hòm thư trên nông trại. Sau khi hoàn thành nhiệm vụ, mở Nhật ký, chọn nhiệm vụ đã xong và nhấp vào biểu tượng phần thưởng để nhận tiền.",
+"vi": "Người chơi cũng có thể hoàn thành ⟦1⟧nhiệm vụ⟦/1⟧ để kiếm tiền. Nhiệm vụ được đăng trên bảng \"Cần Giúp Đỡ\" bên ngoài Tiệm Tạp Hóa Pierre, trên bảng \"Đơn Đặt Hàng Đặc Biệt\" ở phía nam ⟦2⟧Dinh Thự Thị Trưởng⟦/2⟧, hoặc gửi trực tiếp đến hòm thư trên nông trại. Sau khi hoàn thành nhiệm vụ, mở Nhật ký, chọn nhiệm vụ đã xong và nhấp vào biểu tượng phần thưởng để nhận tiền.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -764,7 +764,7 @@
 },
 "f69921924d": {
 "src": "⟦1⟧Skeleton Statue⟦/1⟧",
-"vi": "⟦1⟧Tượng Bộ Xương⟦/1⟧",
+"vi": "⟦1⟧Tượng Xương Khô⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -814,7 +814,7 @@
 },
 "f6a24cd3a1": {
 "src": "This place is my home now...I'm happy here.",
-"vi": "Nơi này giờ đã là mái ấm của em/anh rồi... có mình ở đây, mọi góc nhỏ đều trở nên ấm áp.",
+"vi": "Giờ nơi này là nhà của em/anh rồi... Em/Anh hạnh phúc lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1186,7 +1186,7 @@
 },
 "f6e02059c0": {
 "src": "Can be smelted in a furnace; Rarely obtained as a monster drop.",
-"vi": "Có thể nung trong lò nung; hiếm khi rơi từ quái vật.",
+"vi": "Có thể nung trong lò lửa; hiếm khi rơi từ quái vật.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

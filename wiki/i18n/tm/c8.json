@@ -355,7 +355,7 @@
 },
 "c834cd5a4b": {
 "src": "If a cursed mannequin is placed in the chapel in ⟦1⟧Pierre's General Store⟦/1⟧, it will become a normal ⟦2⟧Mannequin⟦/2⟧ the next day.⟦3/⟧",
-"vi": "Nếu đặt ma-nơ-canh bị nguyền rủa trong nhà nguyện tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, nó sẽ trở thành một ⟦2⟧Ma-nơ-canh⟦/2⟧ bình thường vào ngày hôm sau.⟦3/⟧",
+"vi": "Nếu đặt ma-nơ-canh bị nguyền rủa trong nhà nguyện tại ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧, nó sẽ trở thành một ⟦2⟧Ma-nơ-canh⟦/2⟧ bình thường vào ngày hôm sau.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -445,7 +445,7 @@
 },
 "c845911427": {
 "src": "\"That was amazing!\"",
-"vi": "\"Tuyệt lắm!\"",
+"vi": "\"Tuyệt cú mèo!\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -738,7 +738,7 @@
 },
 "c86b3ee532": {
 "src": "Marriage candidates may make requests at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ during the \"cold shoulder\" week.  Upon fulfulling the quest, the marriage candidate will express gratitude and offer payment as usual, before returning to angry/hurt dialogue.",
-"vi": "Các đối tượng kết hôn vẫn có thể đăng yêu cầu trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ trong tuần lạnh nhạt. Khi hoàn thành nhiệm vụ, họ vẫn cảm ơn và trả thưởng như bình thường trước khi quay lại lời thoại giận dỗi/tổn thương.",
+"vi": "Các đối tượng kết hôn vẫn có thể đăng yêu cầu trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧ trong tuần lạnh nhạt. Khi hoàn thành nhiệm vụ, họ vẫn cảm ơn và trả thưởng như bình thường trước khi quay lại lời thoại giận dỗi/tổn thương.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -982,7 +982,7 @@
 },
 "c8934aeeec": {
 "src": "I was just admiring my wedding amulet. The shell is flawless. It must have cost you a fortune!",
-"vi": "Em/Anh vừa ngắm mặt dây chuyền nàng tiên cá... vỏ sò lấp lánh như ánh trăng tan trong nước, chẳng một vết xước. Chắc phải tốn cả một gia tài mới có được thứ đẹp đến thế!",
+"vi": "Em/Anh vừa ngắm sợi dây chuyền cưới của em/anh... Vỏ sò không một tì vết. Chắc nó đã ngốn của anh/em cả một gia tài!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1074,7 +1074,7 @@
 },
 "c8a082dae0": {
 "src": "⟦1⟧Tricorn Hat⟦/1⟧",
-"vi": "⟦1⟧Mũ Ba Sừng⟦/1⟧",
+"vi": "⟦1⟧Mũ Ba Góc⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1558,7 +1558,7 @@
 },
 "c8f51e2488": {
 "src": "The ⟦1⟧Magma Geode⟦/1⟧ is a ⟦2⟧Mineral⟦/2⟧ deposit that contains ⟦3⟧minerals⟦/3⟧, ⟦4⟧artifacts⟦/4⟧, ores, or basic ⟦5/⟧. It can be found on levels 81 to 119 of ⟦6⟧the Mines⟦/6⟧ or in ⟦7⟧Fishing Treasure Chests⟦/7⟧. It can also be received as a gift at the ⟦8⟧Feast of the Winter Star⟦/8⟧. It may be additionally be found by breaking boxes and barrels in the ⟦9⟧Skull Cavern⟦/9⟧. Five Magma Geodes may be produced by ⟦10⟧Lava Eel⟦/10⟧ in a ⟦11⟧Fish Pond⟦/11⟧ containing at least 9 fish, and 10 Magma Geodes may be produced in a pond containing 10 fish. Magma Geodes can also be obtained by pickaxing ⟦12⟧Magma Geode Nodes⟦/12⟧. These are found in the small quarry on the ⟦13⟧Hill-top Farm⟦/13⟧ and ⟦14⟧Four Corners Farm⟦/14⟧. Magma Geodes may also drop from a ⟦15⟧train⟦/15⟧.",
-"vi": "⟦1⟧Hốc Tinh Lửa⟦/1⟧ là một khối ⟦2⟧Khoáng sản⟦/2⟧ chứa các loại ⟦3⟧khoáng sản⟦/3⟧, ⟦4⟧cổ vật⟦/4⟧, quặng hoặc ⟦5/⟧ cơ bản. Có thể tìm thấy chúng ở các tầng 81 đến 119 của ⟦6⟧Hầm Mỏ⟦/6⟧ hoặc trong ⟦7⟧Rương Báu Câu Cá⟦/7⟧, cũng như nhận làm quà tại ⟦8⟧Lễ Hội Ngôi Sao Mùa Đông⟦/8⟧ hay đập thùng gỗ và thùng phuy trong ⟦9⟧Hang Đầu Lâu⟦/9⟧. ⟦10⟧Lươn Dung Nham⟦/10⟧ trong ⟦11⟧Ao Cá⟦/11⟧ có thể tạo ra 5 Hốc Tinh Lửa khi ao có ít nhất 9 con, và 10 Hốc Tinh Lửa khi ao đạt 10 con. Ngoài ra, có thể khai thác Hốc Tinh Lửa bằng cuốc chim từ các ⟦12⟧Mỏ Hốc Tinh Dung Nham⟦/12⟧ ở khu bãi đá nhỏ trên ⟦13⟧Nông Trại Đỉnh Đồi⟦/13⟧ và ⟦14⟧Nông Trại Bốn Góc⟦/14⟧, hoặc nhặt rơi từ ⟦15⟧tàu hỏa⟦/15⟧.",
+"vi": "⟦1⟧Hốc Tinh Lửa⟦/1⟧ là một khối ⟦2⟧Khoáng sản⟦/2⟧ chứa các loại ⟦3⟧khoáng sản⟦/3⟧, ⟦4⟧cổ vật⟦/4⟧, quặng hoặc ⟦5/⟧ cơ bản. Có thể tìm thấy chúng ở các tầng 81 đến 119 của ⟦6⟧Hầm Mỏ⟦/6⟧ hoặc trong ⟦7⟧Rương Báu Câu Cá⟦/7⟧, cũng như nhận làm quà tại ⟦8⟧Lễ Hội Ngôi Sao Mùa Đông⟦/8⟧ hay đập hộp gỗ và thùng gỗ trong ⟦9⟧Hang Đầu Lâu⟦/9⟧. ⟦10⟧Lươn Dung Nham⟦/10⟧ trong ⟦11⟧Ao Cá⟦/11⟧ có thể tạo ra 5 Hốc Tinh Lửa khi ao có ít nhất 9 con, và 10 Hốc Tinh Lửa khi ao đạt 10 con. Ngoài ra, có thể khai thác Hốc Tinh Lửa bằng cuốc chim từ các ⟦12⟧Mỏ Hốc Tinh Lửa⟦/12⟧ ở khu bãi đá nhỏ trên ⟦13⟧Nông Trại Đỉnh Đồi⟦/13⟧ và ⟦14⟧Nông Trại Bốn Góc⟦/14⟧, hoặc nhặt rơi từ ⟦15⟧tàu hỏa⟦/15⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

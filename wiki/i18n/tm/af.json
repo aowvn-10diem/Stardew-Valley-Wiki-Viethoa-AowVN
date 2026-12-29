@@ -193,7 +193,7 @@
 },
 "af27c75365": {
 "src": "Dear <player>,⟦1/⟧I now have goats available for purchase at the animal shop. You've done well so far! ⟦2/⟧ -Marnie",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧Giờ cửa hàng thú nuôi của bác đã có dê để bán rồi. Cháu làm tốt lắm từ trước đến giờ! ⟦2/⟧ -Marnie",
+"vi": "Gửi [Tên người chơi],⟦1/⟧Cửa hàng bác giờ có bán dê rồi nhé. Từ hồi về đây cháu làm ăn khá lắm đấy!⟦2/⟧ -Bác Marnie",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -517,7 +517,7 @@
 },
 "af7b298200": {
 "src": "⟦1⟧Truffle Crabs⟦/1⟧ are an ⟦2⟧enemy⟦/2⟧ found on ⟦3⟧the Farm⟦/3⟧. They have a 0.2% chance to be dug up by a ⟦4⟧Pig⟦/4⟧ instead of a ⟦5⟧Truffle⟦/5⟧.⟦6/⟧ They can appear regardless of whether monster spawns on the Farm are enabled or not.",
-"vi": "⟦1⟧Cua Nấm Truffle⟦/1⟧ là một loại ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trên ⟦3⟧Nông Trại⟦/3⟧. Có 0,2% cơ hội một con ⟦4⟧Lợn⟦/4⟧ sẽ đào lên Cua Nấm Truffle thay vì ⟦5⟧Nấm Cục⟦/5⟧.⟦6/⟧ Chúng có thể xuất hiện bất kể tùy chọn sinh quái vật trên Nông Trại có được bật hay không.",
+"vi": "⟦1⟧Cua Nấm Cục⟦/1⟧ là một loại ⟦2⟧kẻ địch⟦/2⟧ xuất hiện trên ⟦3⟧Nông Trại⟦/3⟧. Có 0,2% cơ hội một con ⟦4⟧Lợn⟦/4⟧ sẽ đào lên Cua Nấm Cục thay vì ⟦5⟧Nấm Cục⟦/5⟧.⟦6/⟧ Chúng có thể xuất hiện bất kể tùy chọn sinh quái vật trên Nông Trại có được bật hay không.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -911,7 +911,7 @@
 },
 "afb703207f": {
 "src": "⟦1/⟧ ⟦2⟧Scorpion Carp⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Chép Bò Cạp⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Chép Bò Cạp⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1202,7 +1202,7 @@
 },
 "afe7ce76a2": {
 "src": "⟦1⟧Speed-Gro⟦/1⟧ is a ⟦2⟧Fertilizer⟦/2⟧ that speeds crop growth by 10% (or a total of 20% with the ⟦3⟧Agriculturist Profession⟦/3⟧)⟦4/⟧. It can be ⟦5⟧crafted⟦/5⟧, obtained from a ⟦6⟧Bone Mill⟦/6⟧, or purchased from ⟦7⟧Pierre's⟦/7⟧ for ⟦8/⟧ starting on Spring 15th of year 1.⟦9/⟧  Twenty Speed-Gro is the reward for completing the ⟦10/⟧.",
-"vi": "⟦1⟧Phân Bón Thúc⟦/1⟧ là một loại ⟦2⟧Phân bón⟦/2⟧ giúp tăng tốc độ sinh trưởng của cây trồng thêm 10% (hoặc tổng cộng 20% với ⟦3⟧Nghề Nhà Nông Học⟦/3⟧)⟦4/⟧. Có thể ⟦5⟧chế tạo⟦/5⟧, nhận từ ⟦6⟧Cối Xay Xương⟦/6⟧ hoặc mua tại ⟦7⟧Cửa Hàng Bách Hóa Pierre⟦/7⟧ với giá ⟦8/⟧ bắt đầu từ ngày 15 Mùa Xuân của năm thứ 1.⟦9/⟧ Hoàn thành ⟦10/⟧ cũng thưởng 20 Phân Bón Thúc.",
+"vi": "⟦1⟧Phân Bón Thúc⟦/1⟧ là một loại ⟦2⟧Phân bón⟦/2⟧ giúp tăng tốc độ sinh trưởng của cây trồng thêm 10% (hoặc tổng cộng 20% với ⟦3⟧Nghề Nhà Nông Học⟦/3⟧)⟦4/⟧. Có thể ⟦5⟧chế tạo⟦/5⟧, nhận từ ⟦6⟧Cối Xay Xương⟦/6⟧ hoặc mua tại ⟦7⟧Tiệm Tạp Hóa Pierre⟦/7⟧ với giá ⟦8/⟧ bắt đầu từ ngày 15 Mùa Xuân của năm thứ 1.⟦9/⟧ Hoàn thành ⟦10/⟧ cũng thưởng 20 Phân Bón Thúc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1272,7 +1272,7 @@
 },
 "aff115c9c5": {
 "src": "⟦1⟧Pig⟦/1⟧s, ⟦2⟧Truffle Crab⟦/2⟧",
-"vi": "⟦1⟧Lợn⟦/1⟧, ⟦2⟧Cua Nấm Truffle⟦/2⟧",
+"vi": "⟦1⟧Lợn⟦/1⟧, ⟦2⟧Cua Nấm Cục⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

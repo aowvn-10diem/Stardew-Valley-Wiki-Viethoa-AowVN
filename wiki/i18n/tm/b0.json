@@ -288,7 +288,7 @@
 },
 "b047475a07": {
 "src": "Lobster Bisque! You could serve this one to the ⟦1⟧governor⟦/1⟧ himself. It's rich, creamy and delicious, with just the right amount of oceanic flavor. The hardest part is finding some ⟦2⟧lobster⟦/2⟧, but I'm sure you can do it. Heck, if you're feeling crafty you could catch one yourself with a ⟦3⟧crab pot⟦/3⟧!",
-"vi": "Súp Tôm Hùm! Anh/chị thậm chí có thể dọn món này cho chính ngài ⟦1⟧ngài thủ hiến⟦/1⟧ thưởng thức. Súp béo ngậy, sánh mịn và thơm ngon, hòa quyện hương vị biển cả vừa vặn. Khó nhất là kiếm được ⟦2⟧Tôm Hùm⟦/2⟧, nhưng tôi tin anh/chị sẽ làm được. Chà, nếu khéo tay thì anh/chị có thể tự bắt bằng ⟦3⟧bẫy cua⟦/3⟧ đấy!",
+"vi": "Súp Tôm Hùm! Anh/chị thậm chí có thể dọn món này cho chính ⟦1⟧ngài thủ hiến⟦/1⟧ thưởng thức. Súp béo ngậy, sánh mịn và thơm ngon, hòa quyện hương vị biển cả vừa vặn. Khó nhất là kiếm được ⟦2⟧Tôm Hùm⟦/2⟧, nhưng tôi tin anh/chị sẽ làm được. Chà, nếu khéo tay thì anh/chị có thể tự bắt bằng ⟦3⟧bẫy cua⟦/3⟧ đấy!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -737,7 +737,7 @@
 },
 "b0969e1dcf": {
 "src": "Carp can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every day. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing two quests. The only possible output is yellow Carp ⟦2⟧Roe⟦/2⟧.",
-"vi": "Cá Chép có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản mỗi ngày. Sức chứa ban đầu của ao là 3 con, có thể mở rộng tối đa 10 con bằng cách hoàn thành hai nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Cá Chép màu vàng.",
+"vi": "Cá Chép có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản mỗi ngày. Sức chứa ban đầu của ao là 3 con, có thể mở rộng tối đa 10 con bằng cách hoàn thành hai nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng⟦/2⟧ Cá Chép màu vàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -877,7 +877,7 @@
 },
 "b0ab214c21": {
 "src": "The sunroom is then unlocked and can be visited any time the house is open. Inside is a ⟦1⟧Tea Bush⟦/1⟧ that can be harvested to obtain ⟦2⟧Tea Leaves⟦/2⟧ once each day, during the last week of any season.",
-"vi": "Phòng tắm nắng sau đó sẽ được mở khóa và anh/chị có thể ghé thăm bất cứ khi nào cửa hàng mở cửa. Bên trong có một ⟦1⟧Bụi Chè⟦/1⟧ có thể thu hoạch để lấy ⟦2⟧Lá Trà⟦/2⟧ mỗi ngày một lần vào tuần cuối cùng của bất kỳ mùa nào.",
+"vi": "Phòng tắm nắng sau đó sẽ được mở khóa và anh/chị có thể ghé thăm bất cứ khi nào nhà mở cửa. Bên trong có một ⟦1⟧Bụi Chè⟦/1⟧ có thể thu hoạch để lấy ⟦2⟧Lá Trà⟦/2⟧ mỗi ngày một lần vào tuần cuối cùng của bất kỳ mùa nào.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -939,7 +939,7 @@
 },
 "b0bf0901d5": {
 "src": "Caroline is married to ⟦1⟧Pierre⟦/1⟧ and they live with their daughter ⟦2⟧Abigail⟦/2⟧ in ⟦3⟧Pierre's General Store⟦/3⟧.",
-"vi": "Caroline kết hôn với ⟦1⟧Pierre⟦/1⟧ và sống cùng con gái ⟦2⟧Abigail⟦/2⟧ tại ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧.",
+"vi": "Caroline kết hôn với ⟦1⟧Pierre⟦/1⟧ và sống cùng con gái ⟦2⟧Abigail⟦/2⟧ tại ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -949,7 +949,7 @@
 },
 "b0bf65a5af": {
 "src": "The only thing I miss about living at home is Mom’s fish casserole.",
-"vi": "Thứ duy nhất em/anh nhớ hồi còn ở nhà là món cá hầm của mẹ.",
+"vi": "Xa nhà rồi, em/anh chỉ nhớ mỗi món cá hầm của mẹ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

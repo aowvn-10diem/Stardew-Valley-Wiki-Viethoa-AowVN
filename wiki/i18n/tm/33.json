@@ -204,7 +204,7 @@
 },
 "3323959f87": {
 "src": "Largemouth Bass can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 3 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is green Largemouth Bass ⟦2⟧Roe⟦/2⟧.",
-"vi": "Cá Vược Miệng Rộng có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con, có thể nâng lên tối đa 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Bass Miệng Lớn màu xanh lục.",
+"vi": "Cá Vược Miệng Rộng có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con, có thể nâng lên tối đa 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Vược Miệng Rộng màu xanh lục.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -284,7 +284,7 @@
 },
 "332cc3ee9c": {
 "src": "The old, gnarled forest.",
-"vi": "Khu rừng già rậm rạp.",
+"vi": "Khu rừng già cây cối vặn vẹo",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -294,7 +294,7 @@
 },
 "3330a20464": {
 "src": "Heh. Well, um...I'll see you around then?",
-"vi": "Hì. À thì, ừm... Vậy hẹn gặp lại em sau nhé?",
+"vi": "Hờ. À, ừm... Anh gặp em sau nhé?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -597,7 +597,7 @@
 },
 "3373dcea14": {
 "src": "Greetings, young adept.⟦1/⟧I have enclosed in this package an item of arcane significance. Use it wisely. ⟦2/⟧ -M. Rasmodius, Wizard",
-"vi": "Chào, đồ đệ trẻ tuổi.⟦1/⟧Ta đã gửi kèm trong gói này một vật phẩm mang ý nghĩa huyền bí. Nhớ dùng nó một cách khôn ngoan nhé. ⟦2/⟧ -M. Rasmodius, Phù Thủy",
+"vi": "Xin chào, phù thủy nhỏ.⟦1/⟧Ta gửi kèm bức thư này một vật phẩm có sức mạnh ma pháp lớn. Hãy dùng nó cho khôn ngoan.⟦2/⟧ -M. Rasmodius, Phù Thủy",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -808,7 +808,7 @@
 },
 "339ff55cf9": {
 "src": "Daffodil may be randomly requested in ⟦1⟧Spring⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Thủy Tiên có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧tình bạn⟦/5⟧.",
+"vi": "Thủy Tiên có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1184,7 +1184,7 @@
 },
 "33d533c5df": {
 "src": "The ⟦1⟧Carving Knife⟦/1⟧ is a ⟦2⟧dagger weapon⟦/2⟧ that can be obtained by ⟦3⟧breaking boxes and barrels⟦/3⟧, or as a ⟦4⟧special monster drop⟦/4⟧, on floors 1-19 in ⟦5⟧The Mines⟦/5⟧.",
-"vi": "⟦1⟧Dao Chạm Trổ⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có thể nhận được khi ⟦3⟧đập Thùng Gỗ và Thùng Gỗ⟦/3⟧, hoặc dưới dạng ⟦4⟧vật phẩm rơi đặc biệt từ quái vật⟦/4⟧, ở các tầng 1–19 trong ⟦5⟧Hầm Mỏ⟦/5⟧.",
+"vi": "⟦1⟧Dao Chạm Trổ⟦/1⟧ là một ⟦2⟧vũ khí dạng dao găm⟦/2⟧ có thể nhận được khi ⟦3⟧đập Hộp Gỗ và Thùng Gỗ⟦/3⟧, hoặc dưới dạng ⟦4⟧vật phẩm rơi đặc biệt từ quái vật⟦/4⟧, ở các tầng 1–19 trong ⟦5⟧Hầm Mỏ⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -41,7 +41,7 @@
 },
 "850498882a": {
 "src": "A heater has an effect on animal ⟦1⟧⟦2⟧Mood⟦/2⟧⟦/1⟧ (which is different than ⟦3⟧Friendship⟦/3⟧) during the Winter when an animal is inside a barn or coop past 6PM, and the animal has 150 mood or above. Only a single heater is required to have an effect, additional heaters provide no additional benefit.",
-"vi": "Lò Sưởi tác động lên ⟦1⟧⟦2⟧Tâm trạng⟦/2⟧⟦/1⟧ của vật nuôi (khác với độ ⟦3⟧thân thiện⟦/3⟧) vào Mùa Đông khi vật nuôi ở bên trong Chuồng Gia Súc hoặc Chuồng Gà sau 6 giờ tối và có tâm trạng từ 150 trở lên. Chỉ cần một Lò Sưởi là đủ kích hoạt hiệu ứng; đặt thêm máy không mang lại thêm lợi ích.",
+"vi": "Lò Sưởi tác động lên ⟦1⟧⟦2⟧Tâm trạng⟦/2⟧⟦/1⟧ của vật nuôi (khác với độ ⟦3⟧thân thiện⟦/3⟧) vào Mùa Đông khi vật nuôi ở bên trong Chuồng Gia Súc hoặc Chuồng Gà sau 6 giờ tối và có tâm trạng từ 150 trở lên. Chỉ cần một Lò Sưởi là đủ kích hoạt hiệu ứng; đặt thêm lò không mang lại thêm lợi ích.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -315,7 +315,7 @@
 },
 "852f7f09df": {
 "src": "\"I'd rather not think about it.\"",
-"vi": "Tôi không muốn nghĩ về chuyện đó.",
+"vi": "Mình chẳng muốn nghĩ tới chuyện đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -475,7 +475,7 @@
 },
 "8558d84907": {
 "src": "Chance to find ⟦1⟧geodes⟦/1⟧ doubled.",
-"vi": "Nhân đôi tỉ lệ tìm thấy ⟦1⟧hốc tinh⟦/1⟧.",
+"vi": "Gấp đôi cơ hội tìm thấy ⟦1⟧Hốc Tinh⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -605,7 +605,7 @@
 },
 "85642b293e": {
 "src": "I 'borrowed' a necklace from ⟦1⟧Mom⟦/1⟧, but lost it somewhere near the ⟦2⟧bath house⟦/2⟧... She’s going to freak out if she notices it’s missing!",
-"vi": "Mình 'mượn' một chiếc vòng cổ của ⟦1⟧Mẹ⟦/1⟧ nhưng làm rơi mất đâu đó gần ⟦2⟧nhà tắm công cộng⟦/2⟧... Mẹ sẽ phát hoảng nếu phát hiện ra nó biến mất!",
+"vi": "Mình 'mượn tạm' chiếc vòng cổ của ⟦1⟧mẹ⟦/1⟧ rồi đánh rơi đâu đó gần ⟦2⟧suối nước nóng⟦/2⟧ mất rồi... Mẹ mà phát hiện ra thì thể nào cũng nổi trận lôi đình!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -688,7 +688,7 @@
 },
 "85717dfec3": {
 "src": "They can be purchased at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 15, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. They can also be made from the ⟦5⟧Seed Maker⟦/5⟧.  Five to twenty Bean Starter may occasionally be found in ⟦6⟧treasure rooms⟦/6⟧ in the Skull Cavern. Eight to twenty Bean starter may be received from opening a ⟦7⟧Mystery Box⟦/7⟧ or ⟦8⟧Golden Mystery Box⟦/8⟧.",
-"vi": "Có thể mua hạt tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 15 Mùa Đông và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể tạo hạt bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧. Đôi khi có thể tìm thấy 5 đến 20 Mầm Đậu trong các ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu, hoặc nhận được 8 đến 20 Mầm Đậu khi mở ⟦7⟧Hộp Bí Ẩn⟦/7⟧ hay ⟦8⟧Hộp Bí Ẩn Vàng⟦/8⟧.",
+"vi": "Có thể mua hạt tại ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 15 Mùa Đông và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể tạo hạt bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧. Đôi khi có thể tìm thấy 5 đến 20 Mầm Đậu trong các ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu, hoặc nhận được 8 đến 20 Mầm Đậu khi mở ⟦7⟧Hộp Bí Ẩn⟦/7⟧ hay ⟦8⟧Hộp Bí Ẩn Vàng⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -960,7 +960,7 @@
 },
 "859c3f8241": {
 "src": "Hey there!⟦1/⟧I had some extra wood lying around... I thought maybe you could use it. Take care!⟦2/⟧ -Robin",
-"vi": "Chào cháu!⟦1/⟧Cô có dư ít gỗ... cô nghĩ có khi cháu dùng được. Giữ gìn sức khỏe nhé!⟦2/⟧ -Robin",
+"vi": "Chào cháu!⟦1/⟧Cô có dư một ít gỗ... Cô nghĩ có thể cháu sẽ cần tới chúng. Bảo trọng nhé!⟦2/⟧ -Robin",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1062,7 +1062,7 @@
 },
 "85b33b204a": {
 "src": "⟦1/⟧ ⟦2⟧Sturgeon⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Tầm⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Tầm⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1092,7 +1092,7 @@
 },
 "85bb253407": {
 "src": "⟦1⟧Gem-bearing rocks⟦/1⟧ now grant twice the gems.",
-"vi": "⟦1⟧Đá chứa đá quý⟦/1⟧ giờ cho số lượng đá quý gấp đôi.",
+"vi": "⟦1⟧Đá có ngọc⟦/1⟧ giờ sẽ cho gấp đôi số ngọc.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1133,7 +1133,7 @@
 },
 "85c0144f71": {
 "src": "If the player has purchased all upgrades on ⟦1⟧Ginger Island⟦/1⟧ for 116 Golden Walnuts, and has traded the rest for ⟦2⟧Qi Gem⟦/2⟧s, they can use the chat window command ⟦3⟧/recountnuts⟦/3⟧ to receive Golden Walnuts in the amount above 116 that they had earned before trading nuts for gems. This can be done infinitely, by trading all nuts for gems and then using the chat command.",
-"vi": "Nếu người chơi đã mua toàn bộ nâng cấp trên ⟦1⟧Đảo Gừng⟦/1⟧ hết 116 Quả Óc Chó Vàng và đổi số còn lại lấy ⟦2⟧Ngọc Kỳ⟦/2⟧, họ có thể nhập lệnh ⟦3⟧/recountnuts⟦/3⟧ trong khung chat để nhận lại phần Quả Óc Chó Vàng vượt mức 116 từng kiếm được trước khi đổi. Cách này có thể lặp lại vô hạn bằng cách đổi hết óc chó lấy đá quý rồi chạy lại lệnh.",
+"vi": "Nếu người chơi đã mua toàn bộ nâng cấp trên ⟦1⟧Đảo Gừng⟦/1⟧ hết 116 Quả Óc Chó Vàng và đổi số còn lại lấy ⟦2⟧Ngọc Kỳ⟦/2⟧, họ có thể nhập lệnh ⟦3⟧/recountnuts⟦/3⟧ trong khung chat để nhận lại phần Quả Óc Chó Vàng vượt mức 116 từng kiếm được trước khi đổi. Cách này có thể lặp lại vô hạn bằng cách đổi hết óc chó lấy Ngọc Kỳ rồi chạy lại lệnh.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1305,7 +1305,7 @@
 },
 "85deff38d2": {
 "src": "You know, I think I had a feeling we’d be together from the very beginning. There’s just something special between us.",
-"vi": "Anh/Em biết không, em/anh đã có linh cảm hai đứa mình sẽ về bên nhau ngay từ lúc đầu rồi. Giữa tụi mình có gì đó đặc biệt lắm.",
+"vi": "Anh/Em biết không, ngay từ hồi mới gặp, em/anh đã linh cảm kiểu gì mình cũng về với nhau. Giữa hai đứa có cái gì đó đặc biệt lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1436,7 +1436,7 @@
 },
 "85f275c77d": {
 "src": "Can be found in breakable crates and barrels in ⟦1⟧the Mines⟦/1⟧.",
-"vi": "Có thể tìm thấy trong các Thùng Gỗ và Thùng Gỗ có thể đập vỡ tại ⟦1⟧Hầm Mỏ⟦/1⟧.",
+"vi": "Có thể tìm thấy trong các Hộp Gỗ và Thùng Gỗ có thể đập vỡ tại ⟦1⟧Hầm Mỏ⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,

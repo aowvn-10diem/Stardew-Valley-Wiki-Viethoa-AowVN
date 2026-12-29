@@ -1,7 +1,7 @@
 {
 "0301cee8ee": {
 "src": "⟦1⟧\"Pam is Thirsty\"⟦/1⟧: Pam will send you a letter on the 14th of ⟦2⟧Summer⟦/2⟧ requesting a ⟦3⟧Pale Ale⟦/3⟧. The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart.",
-"vi": "⟦1⟧\"Pam Đang Khát\"⟦/1⟧: Pam sẽ gửi thư vào ngày 14 ⟦2⟧Mùa Hè⟦/2⟧ nhờ mang cho bà một ly ⟦3⟧Bia Nhẹ⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "⟦1⟧\"Pam Đang Khát\"⟦/1⟧: Pam sẽ gửi thư vào ngày 14 ⟦2⟧Mùa Hè⟦/2⟧ nhờ mang cho cô một ly ⟦3⟧Bia Nhẹ⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -101,7 +101,7 @@
 },
 "0314805fa1": {
 "src": "Notice:⟦1/⟧⟦2/⟧The price of raw materials at Robin's shop and Clint's shop has increased.",
-"vi": "Thông báo:⟦1/⟧⟦2/⟧Giá nguyên vật liệu tại cửa hàng của Robin và cửa hàng của Clint đã tăng.",
+"vi": "Chú ý:⟦1/⟧⟦2/⟧Giá vật liệu thô ở cửa hàng của Robin và Clint đã tăng lên.",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -121,7 +121,7 @@
 },
 "0317d34a1e": {
 "src": "Hi <player>,⟦1/⟧⟦2/⟧Thanks for your help with the fish.⟦3/⟧Nature is usually good at keeping things balanced, but sometimes artificial factors can cause an imbalance.⟦4/⟧⟦5/⟧I've enclosed a blueprint from a science magazine that you might find interesting.⟦6/⟧⟦7/⟧-Demetrius",
-"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn cháu đã giúp chú giải quyết vấn đề về cá.⟦3/⟧Thiên nhiên có cơ chế tự cân bằng mọi thứ, nhưng đôi khi những nhân tố con người sẽ khiến cán cân nghiêng về một bên.⟦4/⟧⟦5/⟧Chú đã đính kèm theo bản thiết kế từ một tạp chí khoa học, cháu có lẽ sẽ cảm thấy hứng thú với nó.⟦6/⟧⟦7/⟧-Demetrius",
+"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn cháu đã giúp chú vụ mấy con cá.⟦3/⟧Tự nhiên vốn giỏi giữ mọi thứ cân bằng, nhưng đôi khi con người nhúng tay vào lại gây mất cân bằng.⟦4/⟧⟦5/⟧Chú gửi kèm một bản thiết kế lấy từ tạp chí khoa học, chắc cháu sẽ thấy thú vị đấy.⟦6/⟧⟦7/⟧-Demetrius",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -151,7 +151,7 @@
 },
 "032331519f": {
 "src": "⟦1⟧Strange Bun Toybox⟦/1⟧",
-"vi": "⟦1⟧Hộp Đồ Chơi Bánh Lạ⟦/1⟧",
+"vi": "⟦1⟧Hộp Đồ Chơi Bánh Bao Kỳ Lạ⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -728,7 +728,7 @@
 },
 "03b0fa276a": {
 "src": "⟦1⟧Crab pots⟦/1⟧ no longer produce ⟦2⟧junk items⟦/2⟧.",
-"vi": "⟦1⟧Bẫy Cua⟦/1⟧ không còn bắt phải ⟦2⟧rác⟦/2⟧.",
+"vi": "⟦1⟧Bẫy cua⟦/1⟧ không sinh ra ⟦2⟧rác⟦/2⟧ nữa.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -841,7 +841,7 @@
 },
 "03c96a3c1f": {
 "src": "\"Enjoying the weather.\"",
-"vi": "\"Tận hưởng thời tiết.\"",
+"vi": "\"Anh/Chị ra ngắm mưa thôi\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -931,7 +931,7 @@
 },
 "03d6d47e16": {
 "src": "\"Yes, but it's dangerous. You should stay safe.\"",
-"vi": "\"Có, nhưng nguy hiểm lắm. Cậu nên giữ an toàn.\"",
+"vi": "\"Rồi, nhưng nguy hiểm lắm. Em đừng dính vào thì hơn.\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,

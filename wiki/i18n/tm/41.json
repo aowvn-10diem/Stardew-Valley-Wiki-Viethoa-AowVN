@@ -161,7 +161,7 @@
 },
 "41280b5633": {
 "src": "Found some good quality stone. ⟦1/⟧Maybe you can build with it or something.⟦2/⟧ -George",
-"vi": "Nhặt được ít đá chất lượng tốt. ⟦1/⟧Có khi cháu dùng để xây gì đó được đấy.⟦2/⟧ -George",
+"vi": "Tìm được ít đá chất lượng tốt.⟦1/⟧Có lẽ cháu xây được gì đó với chúng.⟦2/⟧ -George",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -241,7 +241,7 @@
 },
 "412de9d666": {
 "src": "The time until harvest depends on the season in which the tapper is placed: ⟦1/⟧ in Spring or Summer, ⟦2/⟧ in Fall; except after harvesting a Purple Mushroom, after which the time will always be 1 night. In Winter, the tapper does not produce, but a mushroom will be ready for harvest on Spring 1 of the next year.⟦3/⟧",
-"vi": "Thời gian chờ đến lúc thu hoạch phụ thuộc vào mùa gắn Thợ Cạo Mủ: ⟦1/⟧ vào Mùa Xuân hoặc Mùa Hè, ⟦2/⟧ vào Mùa Thu; ngoại trừ sau khi thu hoạch Nấm Tím, khi đó thời gian chờ luôn là 1 đêm. Vào Mùa Đông, Thợ Cạo Mủ không tạo nấm, nhưng sẽ có một cây nấm sẵn sàng thu hoạch vào ngày 1 Mùa Xuân năm sau.⟦3/⟧",
+"vi": "Thời gian chờ đến lúc thu hoạch phụ thuộc vào mùa gắn Chén Hứng Nhựa Cây: ⟦1/⟧ vào Mùa Xuân hoặc Mùa Hè, ⟦2/⟧ vào Mùa Thu; ngoại trừ sau khi thu hoạch Nấm Tím, khi đó thời gian chờ luôn là 1 đêm. Vào Mùa Đông, Chén Hứng Nhựa Cây không tạo nấm, nhưng sẽ có một cây nấm sẵn sàng thu hoạch vào ngày 1 Mùa Xuân năm sau.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -392,7 +392,7 @@
 },
 "4143d1741f": {
 "src": "Dear <player>,⟦1/⟧I read an article about you in the local paper! I'm so impressed with your progress on the farm! Keep this up and dear old Dad might be retiring in a fern islands luxury bungalow after all ;).⟦2/⟧Love, Dad",
-"vi": "[Tên người chơi] yêu quý,⟦1/⟧Bố đọc được bài báo về con trên tờ báo địa phương đấy! Bố ấn tượng lắm với những tiến bộ của con trên nông trại! Cứ giữ đà này thì biết đâu bố già đây sẽ được nghỉ hưu ở một biệt thự sang trọng trên đảo dương xỉ nào đó ;).⟦2/⟧Yêu con, Bố",
+"vi": "[Tên người chơi] yêu quý,⟦1/⟧Bố đọc một bài về con trên báo tỉnh! Con làm nông trại giỏi quá, bố phục con đấy! Cứ tiếp tục thế này thì có khi người cha già của con sẽ được nghỉ hưu trong nhà gỗ cao cấp trên Quần Đảo Dương Xỉ chưa biết chừng ;).⟦2/⟧Yêu con, Bố",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -717,7 +717,7 @@
 },
 "418e45811d": {
 "src": "It can be purchased from ⟦1⟧Pierre's General Store⟦/1⟧ and occasionally from the ⟦2⟧Traveling Cart⟦/2⟧.  It may occasionally be found in ⟦3⟧treasure rooms⟦/3⟧ in the Skull Cavern, or as the second prize from the Prize Machine in the ⟦4⟧Mayor's Manor⟦/4⟧ (50% chance). One Peach Sapling may be received from opening a ⟦5⟧Mystery Box⟦/5⟧ or ⟦6⟧Golden Mystery Box⟦/6⟧.",
-"vi": "Có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ và thỉnh thoảng tại ⟦2⟧Xe Hàng Lưu Động⟦/2⟧. Đôi khi cũng tìm thấy trong các ⟦3⟧phòng kho báu⟦/3⟧ ở Hang Đầu Lâu, hoặc nhận làm giải thưởng thứ hai từ Máy Đổi Thưởng trong ⟦4⟧Dinh Thự Thị Trưởng⟦/4⟧ (tỷ lệ 50%). Cũng có thể nhận một Cây Đào Non khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧ hoặc ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧.",
+"vi": "Có thể mua tại ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ và thỉnh thoảng tại ⟦2⟧Xe Hàng Lưu Động⟦/2⟧. Đôi khi cũng tìm thấy trong các ⟦3⟧phòng kho báu⟦/3⟧ ở Hang Đầu Lâu, hoặc nhận làm giải thưởng thứ hai từ Máy Đổi Thưởng trong ⟦4⟧Dinh Thự Thị Trưởng⟦/4⟧ (tỷ lệ 50%). Cũng có thể nhận một Cây Đào Non khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧ hoặc ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -857,7 +857,7 @@
 },
 "41a6e6fd40": {
 "src": "Ah... it's the good stuff. Thanks, kid.",
-"vi": "À... hàng ngon đây rồi. Cảm ơn nhé, nhóc.",
+"vi": "A... hàng ngon đây rồi. Cảm ơn nhóc.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -877,7 +877,7 @@
 },
 "41ab4bab90": {
 "src": "The misspelling of \"hieroglyphs\" in the Relic's description appears in-game.",
-"vi": "Lỗi chính tả của từ \"hieroglyphs\" trong phần mô tả của Cổ Vật Vàng xuất hiện ngay trong bản gốc trò chơi.",
+"vi": "Lỗi chính tả của từ \"hieroglyphs\" trong phần mô tả của Cổ Vật Hoàng Kim xuất hiện ngay trong bản gốc trò chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

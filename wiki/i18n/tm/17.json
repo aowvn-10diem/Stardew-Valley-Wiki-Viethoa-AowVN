@@ -64,7 +64,7 @@
 },
 "17087f01c0": {
 "src": "Wakes up and exits ⟦1⟧Manor⟦/1⟧.",
-"vi": "Thức dậy và rời ⟦1⟧Trang Viên⟦/1⟧.",
+"vi": "Thức dậy và rời ⟦1⟧Dinh Thự Thị Trưởng⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 8,
@@ -209,7 +209,7 @@
 },
 "1718103172": {
 "src": "Applying Deluxe Speed-Gro days after planting a seed still decreases the time it takes to fully grow, but it reduces a fixed amount of days per stage for each crop regardless of the day it's applied, and the reduction in stages that the crop has already passed will not retroactively apply. Combined with the fact that the reduction disproportionately affects earlier stages more, this means that its reduction to the rest of the growth time is much lower than the advertised percentage of 25%.⟦1/⟧",
-"vi": "Bón Phân Bón Nhanh Cao Cấp sau ngày gieo hạt vài ngày vẫn giúp rút ngắn thời gian trưởng thành, nhưng nó giảm một số ngày cố định cho mỗi giai đoạn của từng loại cây bất kể thời điểm bón, và phần giảm ở những giai đoạn cây đã trải qua sẽ không được tính bù. Kết hợp với việc hiệu ứng giảm ngày tác động nhiều hơn lên các giai đoạn đầu, thời gian sinh trưởng còn lại thực tế sẽ giảm ít hơn nhiều so với mức 25% công bố.⟦1/⟧",
+"vi": "Bón Phân Bón Thúc Cao Cấp sau ngày gieo hạt vài ngày vẫn giúp rút ngắn thời gian trưởng thành, nhưng nó giảm một số ngày cố định cho mỗi giai đoạn của từng loại cây bất kể thời điểm bón, và phần giảm ở những giai đoạn cây đã trải qua sẽ không được tính bù. Kết hợp với việc hiệu ứng giảm ngày tác động nhiều hơn lên các giai đoạn đầu, thời gian sinh trưởng còn lại thực tế sẽ giảm ít hơn nhiều so với mức 25% công bố.⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -330,7 +330,7 @@
 },
 "1734e1bb19": {
 "src": "The ⟦1⟧Yeti Tooth⟦/1⟧ is a ⟦2⟧sword weapon⟦/2⟧  that can be obtained by ⟦3⟧breaking boxes and barrels⟦/3⟧ on floors 80-99 in ⟦4⟧The Mines⟦/4⟧.",
-"vi": "⟦1⟧Răng Người Tuyết⟦/1⟧ là một ⟦2⟧vũ khí dạng kiếm⟦/2⟧ có thể nhận được khi ⟦3⟧đập Thùng Gỗ và Thùng Gỗ⟦/3⟧ ở tầng 80-99 trong ⟦4⟧Hầm Mỏ⟦/4⟧.",
+"vi": "⟦1⟧Răng Người Tuyết⟦/1⟧ là một ⟦2⟧vũ khí dạng kiếm⟦/2⟧ có thể nhận được khi ⟦3⟧đập Hộp Gỗ và Thùng Gỗ⟦/3⟧ ở tầng 80-99 trong ⟦4⟧Hầm Mỏ⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -400,7 +400,7 @@
 },
 "1737ce20b5": {
 "src": "I’m glad you’re home... It’s a good night to stay inside.",
-"vi": "Em/Anh vui vì anh/em ở đây... Tối nay rất thích hợp để ở trong nhà.",
+"vi": "Em/Anh mừng vì anh/em về rồi... Tối thế này ở trong nhà là thích nhất.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -440,7 +440,7 @@
 },
 "173cb38663": {
 "src": "I've never been religious, But hey... I'm old",
-"vi": "Ta chưa từng theo đạo, nhưng mà... ta cũng già rồi.",
+"vi": "Ta chưa từng có đạo nhưng này... ta già rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -542,7 +542,7 @@
 },
 "1745c6fa6e": {
 "src": "Oak trees that are not in ⟦1⟧Pelican Town⟦/1⟧ or the ⟦2⟧Greenhouse⟦/2⟧ may turn into ⟦3⟧Green Rain Trees⟦/3⟧ in ⟦4⟧Fall⟦/4⟧ and will not return to normal until the next ⟦5⟧Spring⟦/5⟧. If a tapper is placed on the tree, this change will not occur. ⟦6/⟧.",
-"vi": "Các cây sồi không nằm trong ⟦1⟧Thị Trấn Pelican⟦/1⟧ hay ⟦2⟧Nhà Kính⟦/2⟧ có thể biến thành ⟦3⟧Cây Mưa Xanh⟦/3⟧ vào ⟦4⟧Mùa Thu⟦/4⟧ và sẽ không trở lại bình thường cho đến ⟦5⟧Mùa Xuân⟦/5⟧ kế tiếp. Nếu đã gắn Thợ Cạo Mủ lên cây thì sự biến đổi này sẽ không xảy ra. ⟦6/⟧.",
+"vi": "Các cây sồi không nằm trong ⟦1⟧Thị Trấn Pelican⟦/1⟧ hay ⟦2⟧Nhà Kính⟦/2⟧ có thể biến thành ⟦3⟧Cây Mưa Xanh⟦/3⟧ vào ⟦4⟧Mùa Thu⟦/4⟧ và sẽ không trở lại bình thường cho đến ⟦5⟧Mùa Xuân⟦/5⟧ kế tiếp. Nếu đã gắn Chén Hứng Nhựa Cây lên cây thì sự biến đổi này sẽ không xảy ra. ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -716,7 +716,7 @@
 },
 "1761ee3c2a": {
 "src": "Would you ever try camel's milk? I've heard it's salty",
-"vi": "Cháu có bao giờ thử sữa lạc đà chưa? Cô nghe nói nó mặn lắm.",
+"vi": "Cháu có dám uống thử sữa lạc đà không? Nghe nói nó mặn đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -832,7 +832,7 @@
 },
 "17797d30dd": {
 "src": "\"Well, now that you're married, I assume Shane won't be coming to the Saloon as much!\"",
-"vi": "\"Chà, giờ anh/chị cưới rồi, chắc Shane sẽ ít ghé Quán rượu hơn!\"",
+"vi": "\"Chà, giờ em cưới rồi, chắc Shane sẽ ít ghé Quán Rượu hơn!\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -894,7 +894,7 @@
 },
 "1785398138": {
 "src": "Octopus can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 4 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The primary output is orange Octopus ⟦2⟧Roe⟦/2⟧, but ⟦3⟧Omni Geode⟦/3⟧s are also possible starting at population 9.",
-"vi": "Bạch Tuộc có thể nuôi trong ⟦1⟧Ao Cá⟦/1⟧ và sinh sản mỗi 4 ngày. Sức chứa ban đầu của ao là 3 con, có thể tăng lên 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ Bạch Tuộc màu cam, ngoài ra còn có thể cho ra ⟦3⟧Hốc Tinh Toàn Năng⟦/3⟧ từ mức số lượng 9 con trở lên.",
+"vi": "Bạch Tuộc có thể nuôi trong ⟦1⟧Ao Cá⟦/1⟧ và sinh sản mỗi 4 ngày. Sức chứa ban đầu của ao là 3 con, có thể tăng lên 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng⟦/2⟧ Bạch Tuộc màu cam, ngoài ra còn có thể cho ra ⟦3⟧Hốc Tinh Toàn Năng⟦/3⟧ từ mức số lượng 9 con trở lên.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1100,7 +1100,7 @@
 },
 "17b0694e16": {
 "src": "Dove Children",
-"vi": "Hóa bồ câu cho con cái",
+"vi": "Hóa con cái thành bồ câu",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -1241,7 +1241,7 @@
 },
 "17c804e259": {
 "src": "Applying Speed-Gro days after planting a seed still decreases the time it takes to fully grow, but it reduces a fixed amount of days per stage for each crop regardless of the day it's applied, and the reduction in stages that the crop has already passed will not retroactively apply. Combined with the fact that the reduction disproportionately affects earlier stages more, this means that its reduction to the rest of the growth time is much lower than the advertised percentage of 10%.⟦1/⟧.",
-"vi": "Bón Phân Bón Nhanh sau khi gieo hạt vài ngày vẫn giúp giảm thời gian trưởng thành, nhưng nó chỉ trừ một số ngày cố định cho mỗi giai đoạn của từng loại cây bất kể bón vào ngày nào, và mức giảm ở các giai đoạn cây đã đi qua sẽ không được tính hồi tố. Kết hợp với việc mức giảm tập trung nhiều hơn vào các giai đoạn đầu, thời gian rút ngắn thực tế trên phần sinh trưởng còn lại sẽ thấp hơn đáng kể so với tỷ lệ 10% được ghi chú.⟦1/⟧.",
+"vi": "Bón Phân Bón Thúc sau khi gieo hạt vài ngày vẫn giúp giảm thời gian trưởng thành, nhưng nó chỉ trừ một số ngày cố định cho mỗi giai đoạn của từng loại cây bất kể bón vào ngày nào, và mức giảm ở các giai đoạn cây đã đi qua sẽ không được tính hồi tố. Kết hợp với việc mức giảm tập trung nhiều hơn vào các giai đoạn đầu, thời gian rút ngắn thực tế trên phần sinh trưởng còn lại sẽ thấp hơn đáng kể so với tỷ lệ 10% được ghi chú.⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

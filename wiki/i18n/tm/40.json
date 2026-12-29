@@ -215,7 +215,7 @@
 },
 "4023fce34a": {
 "src": "⟦1⟧Deluxe Speed-Gro⟦/1⟧ yields the same number of harvests as regular ⟦2⟧Speed-Gro⟦/2⟧, usually at a higher cost. (One exception is purchasing Deluxe Speed-Gro from the ⟦3⟧Oasis⟦/3⟧ for ⟦4/⟧ vs. purchasing Speed-Gro from ⟦5⟧Pierre's General Store⟦/5⟧ for ⟦6/⟧.)",
-"vi": "⟦1⟧Phân Bón Thúc Cao Cấp⟦/1⟧ mang lại cùng số đợt thu hoạch như ⟦2⟧Phân Bón Thúc⟦/2⟧ thường nhưng thường tốn chi phí cao hơn. (Một ngoại lệ là mua Phân Bón Thúc Cao Cấp tại ⟦3⟧Ốc Đảo⟦/3⟧ với giá ⟦4/⟧ so với mua Phân Bón Thúc tại ⟦5⟧Cửa Hàng Bách Hóa Pierre⟦/5⟧ với giá ⟦6/⟧.)",
+"vi": "⟦1⟧Phân Bón Thúc Cao Cấp⟦/1⟧ mang lại cùng số đợt thu hoạch như ⟦2⟧Phân Bón Thúc⟦/2⟧ thường nhưng thường tốn chi phí cao hơn. (Một ngoại lệ là mua Phân Bón Thúc Cao Cấp tại ⟦3⟧Ốc Đảo⟦/3⟧ với giá ⟦4/⟧ so với mua Phân Bón Thúc tại ⟦5⟧Tiệm Tạp Hóa Pierre⟦/5⟧ với giá ⟦6/⟧.)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -436,7 +436,7 @@
 },
 "40524f0fc4": {
 "src": "Enter the ⟦1⟧general store⟦/1⟧ between 11am and 3pm.",
-"vi": "Vào ⟦1⟧cửa hàng bách hóa⟦/1⟧ từ 11 giờ sáng đến 3 giờ chiều.",
+"vi": "Vào ⟦1⟧tiệm tạp hóa⟦/1⟧ từ 11 giờ sáng đến 3 giờ chiều.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -667,7 +667,7 @@
 },
 "408c29f52e": {
 "src": "⟦1/⟧ ⟦2⟧Tube Top⟦/2⟧ (dyed RGB ⟦3⟧151,255,114⟦/3⟧)",
-"vi": "⟦1/⟧ ⟦2⟧Áo Ống⟦/2⟧ (nhuộm RGB ⟦3⟧151.255.114⟦/3⟧)",
+"vi": "⟦1/⟧ ⟦2⟧Áo Ống⟦/2⟧ (nhuộm RGB ⟦3⟧151,255,114⟦/3⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -779,7 +779,7 @@
 },
 "40a0d57ba5": {
 "src": "Winter Root may be randomly requested in ⟦1⟧Winter⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Rễ Cây Mùa Đông có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Đông⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧, với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧.",
+"vi": "Rễ Cây Mùa Đông có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Đông⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧, với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

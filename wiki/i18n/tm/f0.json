@@ -608,7 +608,7 @@
 },
 "f0524959b4": {
 "src": "Purchased from ⟦1⟧Pierre's General Store⟦/1⟧ at the start of the game.",
-"vi": "Mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ ngay từ đầu game.",
+"vi": "Mua tại ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ ngay từ đầu game.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -730,7 +730,7 @@
 },
 "f0680ee2ff": {
 "src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ or ⟦3⟧Willy⟦/3⟧ may randomly request 1-4 perch during ⟦4⟧Winter⟦/4⟧ at the ⟦5⟧\"Help Wanted\" board⟦/5⟧ outside ⟦6⟧Pierre's General Store⟦/6⟧ for a reward of ⟦7/⟧ per fish.  (You get to keep the fish).",
-"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể yêu cầu ngẫu nhiên câu 1–4 con Cá Rô trong ⟦4⟧Mùa Đông⟦/4⟧ trên ⟦5⟧bảng \"Cần Giúp Đỡ\"⟦/5⟧ bên ngoài ⟦6⟧Cửa Hàng Bách Hóa Pierre⟦/6⟧ với phần thưởng ⟦7/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
+"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể yêu cầu ngẫu nhiên câu 1–4 con Cá Rô trong ⟦4⟧Mùa Đông⟦/4⟧ trên ⟦5⟧bảng \"Cần Giúp Đỡ\"⟦/5⟧ bên ngoài ⟦6⟧Tiệm Tạp Hóa Pierre⟦/6⟧ với phần thưởng ⟦7/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1205,7 +1205,7 @@
 },
 "f0c0912f65": {
 "src": "Albacore can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is blue Albacore ⟦2⟧Roe⟦/2⟧.",
-"vi": "Cá Ngừ Trắng có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản sau mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, có thể mở rộng tối đa 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Cá Ngừ Trắng màu xanh dương.",
+"vi": "Cá Ngừ Trắng có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản sau mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, có thể mở rộng tối đa 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng⟦/2⟧ Cá Ngừ Trắng màu xanh dương.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1385,7 +1385,7 @@
 },
 "f0dd9b0a02": {
 "src": "A ⟦1⟧mature tree⟦/1⟧ (stage 5) can be shaken for a seed (see ⟦2/⟧), ⟦3⟧tapped⟦/3⟧ for syrup, or felled by chopping it repeatedly with an ⟦4⟧Axe⟦/4⟧. When chopped down, trees always fall left or right away from the player (if applicable) and produce wood or seeds in the direction of the fall. When chopped from above or below, the player should try to stand off-center on the tile to clearly ensure the direction. If the tree is adjacent to a wall, hug the wall to ensure it falls into playing space. If the tree falls into or near water, the items it drops may disappear into the water.  High ⟦5⟧Magnetism⟦/5⟧ is very helpful for quickly collecting the widely-scattered products. The products (not including those from the stump) are:⟦6/⟧",
-"vi": "Một ⟦1⟧cây trưởng thành⟦/1⟧ (giai đoạn 5) có thể rung để rơi hạt giống (xem ⟦2/⟧), ⟦3⟧gắn vòi lấy nhựa⟦/3⟧ để thu xi-rô, hoặc đốn hạ bằng cách chặt liên tiếp bằng ⟦4⟧Rìu⟦/4⟧. Khi bị chặt đổ, cây luôn ngã sang trái hoặc phải theo hướng rời xa người chơi (nếu có thể) và rơi gỗ hoặc hạt giống theo hướng ngã. Khi chặt từ phía trên hoặc phía dưới, người chơi nên đứng hơi lệch tâm ô để định hướng ngã rõ ràng. Nếu cây nằm sát tường, hãy đứng áp sát tường để đảm bảo cây ngã vào khu vực có thể đi lại. Nếu cây ngã xuống hoặc gần mặt nước, vật phẩm rơi ra có thể chìm mất. Chỉ số ⟦5⟧Từ Tính⟦/5⟧ cao rất hữu ích để thu gom nhanh các sản phẩm văng rải rác. Sản phẩm thu được (chưa tính từ gốc cây) gồm:⟦6/⟧",
+"vi": "Một ⟦1⟧cây trưởng thành⟦/1⟧ (giai đoạn 5) có thể rung để rơi hạt giống (xem ⟦2/⟧), ⟦3⟧gắn vòi lấy nhựa⟦/3⟧ để thu nhựa, hoặc đốn hạ bằng cách chặt liên tiếp bằng ⟦4⟧Rìu⟦/4⟧. Khi bị chặt đổ, cây luôn ngã sang trái hoặc phải theo hướng rời xa người chơi (nếu có thể) và rơi gỗ hoặc hạt giống theo hướng ngã. Khi chặt từ phía trên hoặc phía dưới, người chơi nên đứng hơi lệch tâm ô để định hướng ngã rõ ràng. Nếu cây nằm sát tường, hãy đứng áp sát tường để đảm bảo cây ngã vào khu vực có thể đi lại. Nếu cây ngã xuống hoặc gần mặt nước, vật phẩm rơi ra có thể chìm mất. Chỉ số ⟦5⟧Từ Tính⟦/5⟧ cao rất hữu ích để thu gom nhanh các sản phẩm văng rải rác. Sản phẩm thu được (chưa tính từ gốc cây) gồm:⟦6/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1471,7 +1471,7 @@
 },
 "f0ed7d803d": {
 "src": "⟦1/⟧ Fodder Bundle",
-"vi": "⟦1/⟧ Gói Cỏ Khô",
+"vi": "⟦1/⟧ Gói Thức Ăn Gia Súc",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,

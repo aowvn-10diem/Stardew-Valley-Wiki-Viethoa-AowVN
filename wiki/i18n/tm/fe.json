@@ -188,7 +188,7 @@
 },
 "fe1cd85466": {
 "src": "Dear <player>,⟦1/⟧I ordered too much fertilizer for the garden!! I bet you can put it to some good use. Take care!⟦2/⟧ -Jodi",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧Cô lỡ đặt dư phân bón cho khu vườn!! Chắc cháu sẽ dùng nó hữu ích lắm đây. Giữ gìn sức khỏe nhé!⟦2/⟧ -Jodi",
+"vi": "Gửi [Tên người chơi],⟦1/⟧Cô lỡ đặt mua thừa phân bón cho vườn nhà!! Cô cá là cháu có chỗ dùng đến. Bảo trọng nhé!⟦2/⟧ -Jodi",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -248,7 +248,7 @@
 },
 "fe243ec803": {
 "src": "⟦1/⟧ ⟦2⟧Ice Pip⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Băng⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Băng⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -298,7 +298,7 @@
 },
 "fe2e9f02d0": {
 "src": "⟦1/⟧ ⟦2⟧Smallmouth Bass⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Vược Miệng Nhỏ⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Vược Miệng Nhỏ⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -825,7 +825,7 @@
 },
 "fe85d6f297": {
 "src": "Carving Pumpkins",
-"vi": "Điêu Khắc Với Bí Ngô",
+"vi": "Khắc Bí Ngô",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -998,7 +998,7 @@
 },
 "fe9e9e5835": {
 "src": "Optionally, fences or other obstacles can be used to constrain the movement of pigs coming out of the barn. This can be useful in that it concentrates the area where they can produce truffles.",
-"vi": "Ngoài ra, có thể dùng hàng rào hoặc vật cản khác để giới hạn phạm vi di chuyển của lợn khi ra khỏi chuồng. Cách này giúp gom gọn khu vực chúng có thể đào nấm truffle.",
+"vi": "Ngoài ra, có thể dùng hàng rào hoặc vật cản khác để giới hạn phạm vi di chuyển của lợn khi ra khỏi chuồng. Cách này giúp gom gọn khu vực chúng có thể đào nấm cục.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1232,7 +1232,7 @@
 },
 "febe8714d1": {
 "src": "The interior of the ⟦1⟧farmhouse⟦/1⟧ is decorated to match the theme of the chosen map. This includes ⟦2⟧furniture⟦/2⟧, ⟦3⟧wallpaper⟦/3⟧ and ⟦4⟧flooring⟦/4⟧. The exterior of the house is the same regardless of map choice.",
-"vi": "Nội thất của ⟦1⟧nhà nông trại⟦/1⟧ được trang trí theo chủ đề của bản đồ đã chọn, bao gồm ⟦2⟧nội thất⟦/2⟧, ⟦3⟧giấy dán tường⟦/3⟧ và ⟦4⟧sàn nhà⟦/4⟧. Ngoại thất của ngôi nhà giống hệt nhau bất kể chọn bản đồ nào.",
+"vi": "Bên trong ⟦1⟧nhà nông trại⟦/1⟧ được trang trí theo chủ đề của bản đồ đã chọn, bao gồm ⟦2⟧nội thất⟦/2⟧, ⟦3⟧giấy dán tường⟦/3⟧ và ⟦4⟧sàn nhà⟦/4⟧. Ngoại thất của ngôi nhà giống hệt nhau bất kể chọn bản đồ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

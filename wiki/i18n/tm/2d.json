@@ -1,7 +1,7 @@
 {
 "2d0030b688": {
 "src": "⟦1⟧Artisan Goods⟦/1⟧ • ⟦2⟧Desert Festival⟦/2⟧ • ⟦3⟧Truffle Crab⟦/3⟧s • ⟦4⟧Traveling Cart⟦/4⟧",
-"vi": "⟦1⟧Hàng thủ công⟦/1⟧ • ⟦2⟧Lễ Hội Sa Mạc⟦/2⟧ • ⟦3⟧Cua Nấm Truffle⟦/3⟧ • ⟦4⟧Xe Hàng Lưu Động⟦/4⟧",
+"vi": "⟦1⟧Hàng thủ công⟦/1⟧ • ⟦2⟧Lễ Hội Sa Mạc⟦/2⟧ • ⟦3⟧Cua Nấm Cục⟦/3⟧ • ⟦4⟧Xe Hàng Lưu Động⟦/4⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -181,7 +181,7 @@
 },
 "2d1fa98c6b": {
 "src": "'⟦1⟧Jade Hills'⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall. It can be obtained only by donating 25 items to the ⟦3⟧Museum⟦/3⟧.",
-"vi": "'⟦1⟧Đồi Ngọc Bích'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường, chỉ có thể nhận được bằng cách quyên góp 25 vật phẩm cho ⟦3⟧Bảo Tàng⟦/3⟧.",
+"vi": "'⟦1⟧Đồi Ngọc'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường, chỉ có thể nhận được bằng cách quyên góp 25 vật phẩm cho ⟦3⟧Bảo Tàng⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -231,7 +231,7 @@
 },
 "2d276ba367": {
 "src": "⟦1⟧Pig⟦/1⟧s • ⟦2⟧Truffle Crab⟦/2⟧s",
-"vi": "⟦1⟧Lợn⟦/1⟧ • ⟦2⟧Cua Nấm Truffle⟦/2⟧",
+"vi": "⟦1⟧Lợn⟦/1⟧ • ⟦2⟧Cua Nấm Cục⟦/2⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -282,7 +282,7 @@
 },
 "2d2f31bed8": {
 "src": "⟦1/⟧ ⟦2⟧Shad⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Trích Dày Mình⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Trích Dày Mình⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -475,7 +475,7 @@
 },
 "2d50bb32a9": {
 "src": "The ⟦1⟧Solid Gold Lewis⟦/1⟧ statue can be obtained by solving the puzzle depicted in ⟦2⟧Secret Note #19⟦/2⟧.",
-"vi": "Bức tượng ⟦1⟧Tượng Lewis Bằng Vàng Ròng⟦/1⟧ có thể nhận được bằng cách giải câu đố mô tả trong ⟦2⟧Mật Thư #19⟦/2⟧.",
+"vi": "Bức ⟦1⟧Tượng Lewis Bằng Vàng Ròng⟦/1⟧ có thể nhận được bằng cách giải câu đố mô tả trong ⟦2⟧Mật Thư #19⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -485,7 +485,7 @@
 },
 "2d52decbc4": {
 "src": "The player's inventory initially has 12 slots, but can be upgraded to a total of 36 slots. The upgraded backpacks are available immediately at the start of the game and can be purchased at ⟦1⟧Pierre's General Store⟦/1⟧.",
-"vi": "Túi đồ của người chơi ban đầu có 12 ô, nhưng có thể nâng cấp lên tối đa 36 ô. Các bản nâng cấp ba lô có sẵn ngay từ đầu trò chơi và có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧.",
+"vi": "Túi đồ của người chơi ban đầu có 12 ô, nhưng có thể nâng cấp lên tối đa 36 ô. Các bản nâng cấp ba lô có sẵn ngay từ đầu trò chơi và có thể mua tại ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -709,7 +709,7 @@
 },
 "2d82a1d50e": {
 "src": "⟦1⟧1⟦/1⟧ ⟦2⟧Pierre's General Store⟦/2⟧, not accounting for reclaimed seeds",
-"vi": "⟦1⟧1⟦/1⟧ ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧, chưa tính số hạt thu hồi được",
+"vi": "⟦1⟧1⟦/1⟧ ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧, chưa tính số hạt thu hồi được",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -771,7 +771,7 @@
 },
 "2d8f7a2930": {
 "src": "⟦1/⟧ ⟦2⟧Slimejack⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Nhờn⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Nhờn⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -935,7 +935,7 @@
 },
 "2dae994b5e": {
 "src": "<Player>,⟦1/⟧I'm going to give you this advice because I like you and I want you to stay in Pelican Town. If there comes a day that you want to ask for someone's hand in marriage, you'll need to give them a 'Mermaid's Pendant'. Don't worry, everyone in Pelican Town understands the significance of the amulet. It's an ancient tradition in this region. Good luck! ⟦2/⟧ -Lewis",
-"vi": "[Tên người chơi],⟦1/⟧Chú sẽ cho cháu lời khuyên này vì chú quý cháu và muốn cháu ở lại Thị Trấn Pelican. Nếu có ngày cháu muốn cầu hôn ai đó, cháu sẽ cần tặng họ một 'Vòng Cổ Nàng Tiên Cá'. Đừng lo, ai ở Thị Trấn Pelican cũng hiểu ý nghĩa của chiếc bùa này. Đó là truyền thống lâu đời của vùng này. Chúc may mắn! ⟦2/⟧ -Lewis",
+"vi": "[Tên người chơi],⟦1/⟧Ta sẽ cho cháu lời khuyên này vì ta thích cháu và muốn cháu ở lại Thị Trấn Pelican. Nếu có một ngày cháu muốn cầu hôn ai đó, cháu sẽ cần đưa cho họ một sợi 'Dây Chuyền Tiên Cá'. Đừng lo, mọi người ở Thị Trấn Pelican đều hiểu ý nghĩa của sợi dây chuyền. Đó là một truyền thống cổ xưa ở vùng này. Chúc may mắn!⟦2/⟧ -Lewis",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,

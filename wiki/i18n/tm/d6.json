@@ -184,7 +184,7 @@
 },
 "d6185bdbaf": {
 "src": "I see you've been exploring the old mine. You've got the adventurer's spirit, that much I can tell.⟦1/⟧If you can slay 10 slimes, you'll have earned your place in my adventurer's guild. ⟦2/⟧Be careful.-Marlon",
-"vi": "Ta thấy cháu đã khám phá hầm mỏ cũ. Cháu có tinh thần phiêu lưu đấy, điều đó thì ta nhận ra được.⟦1/⟧Nếu cháu có thể tiêu diệt 10 con slime, cháu sẽ giành được một chỗ trong Hội Thám Hiểm của ta. ⟦2/⟧Cẩn thận đấy nhé. -Marlon",
+"vi": "Ta thấy là cháu đang khám phá khu mỏ cũ. Cháu có máu phiêu lưu đấy, nhìn là ta biết ngay.⟦1/⟧Nếu cháu giết được 10 con Slime, cháu sẽ được phép gia nhập vào Hội Thám Hiểm của ta.⟦2/⟧Cẩn thận đấy. -Marlon",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -752,7 +752,7 @@
 },
 "d67046dc16": {
 "src": "⟦1/⟧ ⟦2⟧Glacierfish⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Băng Hà⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Băng Hà⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -844,7 +844,7 @@
 },
 "d6850157f9": {
 "src": "To talk to ⟦1⟧Pierre⟦/1⟧ in his booth in odd-numbered years, walk behind ⟦2⟧Pierre's General Store⟦/2⟧. In even-numbered years, simply walk to the right of the booth.",
-"vi": "Để nói chuyện với ⟦1⟧Pierre⟦/1⟧ tại gian hàng của ông vào các năm lẻ, hãy đi vòng ra phía sau ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧. Vào các năm chẵn, chỉ cần đi sang bên phải gian hàng.",
+"vi": "Để nói chuyện với ⟦1⟧Pierre⟦/1⟧ tại gian hàng của ông vào các năm lẻ, hãy đi vòng ra phía sau ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧. Vào các năm chẵn, chỉ cần đi sang bên phải gian hàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -874,7 +874,7 @@
 },
 "d68874dcbe": {
 "src": "The wedding was wonderful, wasn't it, dear?",
-"vi": "Đám cưới hôm đó đẹp như mơ... phải không mình?",
+"vi": "Đám cưới tuyệt vời thật... đúng không, anh yêu/em yêu?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1078,7 +1078,7 @@
 },
 "d6b02bb83b": {
 "src": "If you really want to make someone happy, give them their favorite ⟦1⟧gift⟦/1⟧ on their ⟦2⟧birthday⟦/2⟧! Trust me.",
-"vi": "Nếu thực sự muốn làm ai đó vui, hãy tặng họ món ⟦1⟧quà⟦/1⟧ yêu thích vào ngày ⟦2⟧sinh nhật⟦/2⟧! Tin tôi đi.",
+"vi": "Nếu bạn thực sự muốn ai đó hạnh phúc, hãy tặng người đó món ⟦1⟧quà⟦/1⟧ họ thích vào đúng ngày ⟦2⟧sinh nhật⟦/2⟧! Tin tôi đi.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1271,7 +1271,7 @@
 },
 "d6dbbbec6f": {
 "src": "⟦1/⟧ ⟦2⟧Perch⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Rô⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Rô⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1322,7 +1322,7 @@
 },
 "d6dfcc29f4": {
 "src": "Leaves Pierre's General Store and walks back to her house.",
-"vi": "Rời Cửa Hàng Bách Hóa Pierre và đi bộ về nhà.",
+"vi": "Rời Tiệm Tạp Hóa Pierre và đi bộ về nhà.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,

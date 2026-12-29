@@ -139,7 +139,7 @@
 },
 "a91e3ab39e": {
 "src": "One Dwarf Scroll I may be requested by ⟦1⟧Ghostfish⟦/1⟧ in a ⟦2⟧Fish Pond quest⟦/2⟧ to increase the capacity of the pond from 7 to 10.",
-"vi": "Một Cuộn Thư Người Lùn I có thể được ⟦1⟧Cá Ma⟦/1⟧ yêu cầu trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 7 lên 10.",
+"vi": "Một Cuộn Giấy Người Lùn I có thể được ⟦1⟧Cá Ma⟦/1⟧ yêu cầu trong ⟦2⟧nhiệm vụ Ao Cá⟦/2⟧ để tăng sức chứa của ao từ 7 lên 10.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -260,7 +260,7 @@
 },
 "a9319479a1": {
 "src": "\"Experimental noise rock.\"",
-"vi": "Nhạc rock nhiễu thử nghiệm.",
+"vi": "Nhạc rock ầm ĩ.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -270,7 +270,7 @@
 },
 "a93351d1d7": {
 "src": "\"Noisy... It makes me appreciate how peaceful it is back home.\"",
-"vi": "Ồn quá... Nó làm tôi thấy quý sự yên bình ở nhà hơn.",
+"vi": "Ầm ĩ quá... Tự nhiên thấy quý cái yên bình ở nhà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -685,7 +685,7 @@
 },
 "a980d1884b": {
 "src": "The frequency and freeze duration of the ⟦1⟧Ice Rod⟦/1⟧'s projectiles can be changed by the Anvil. The two stats are rolled independently of each other. The time between shots ranges from 3 to 5 seconds, and the freeze duration ranges from 2 to 4 seconds. These times are determined to the millisecond, and all possible values are equally likely.⟦2/⟧ There is a ≈0.05% chance to get any individual value (⟦3⟧e.g.⟦/3⟧, a frequency of 3.456 seconds or a freeze duration of 2.345 seconds).",
-"vi": "Tần suất bắn và thời gian đóng băng của tia đạn từ ⟦1⟧Gậy Băng⟦/1⟧ có thể thay đổi bằng Đe. Hai chỉ số này được quay độc lập với nhau. Thời gian giữa các phát bắn dao động từ 3 đến 5 giây, còn thời gian đóng băng dao động từ 2 đến 4 giây. Các mốc thời gian này được xác định chính xác đến từng mili giây và mọi giá trị đều có xác suất ngang nhau.⟦2/⟧ Xác suất rơi vào bất kỳ giá trị đơn lẻ nào là ≈0,05% (⟦3⟧ví dụ:⟦/3⟧ tần suất 3.456 giây hoặc thời gian đóng băng 2.345 giây).",
+"vi": "Tần suất bắn và thời gian đóng băng của tia đạn từ ⟦1⟧Gậy Băng⟦/1⟧ có thể thay đổi bằng Đe. Hai chỉ số này được quay độc lập với nhau. Thời gian giữa các phát bắn dao động từ 3 đến 5 giây, còn thời gian đóng băng dao động từ 2 đến 4 giây. Các mốc thời gian này được xác định chính xác đến từng mili giây và mọi giá trị đều có xác suất ngang nhau.⟦2/⟧ Xác suất rơi vào bất kỳ giá trị đơn lẻ nào là ≈0,05% (⟦3⟧ví dụ:⟦/3⟧ tần suất 3,456 giây hoặc thời gian đóng băng 2,345 giây).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1041,7 +1041,7 @@
 },
 "a9b1a99383": {
 "src": "⟦1⟧Item Delivery:⟦/1⟧ One Flounder may be randomly requested in ⟦2⟧Spring⟦/2⟧ or ⟦3⟧Summer⟦/3⟧ at the ⟦4⟧\"Help Wanted\" board⟦/4⟧ outside ⟦5⟧Pierre's General Store⟦/5⟧ for a reward of ⟦6/⟧ and 150 ⟦7⟧Friendship⟦/7⟧ points.",
-"vi": "⟦1⟧Giao Vật Phẩm:⟦/1⟧ Một con Cá Bơn có thể được yêu cầu ngẫu nhiên vào ⟦2⟧Mùa Xuân⟦/2⟧ hoặc ⟦3⟧Mùa Hè⟦/3⟧ trên ⟦4⟧bảng \"Cần Giúp Đỡ\"⟦/4⟧ bên ngoài ⟦5⟧Cửa Hàng Bách Hóa Pierre⟦/5⟧ với phần thưởng là ⟦6/⟧ và 150 điểm ⟦7⟧tình bạn⟦/7⟧.",
+"vi": "⟦1⟧Giao Vật Phẩm:⟦/1⟧ Một con Cá Bơn có thể được yêu cầu ngẫu nhiên vào ⟦2⟧Mùa Xuân⟦/2⟧ hoặc ⟦3⟧Mùa Hè⟦/3⟧ trên ⟦4⟧bảng \"Cần Giúp Đỡ\"⟦/4⟧ bên ngoài ⟦5⟧Tiệm Tạp Hóa Pierre⟦/5⟧ với phần thưởng là ⟦6/⟧ và 150 điểm ⟦7⟧tình bạn⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1174,7 +1174,7 @@
 },
 "a9c449c5dd": {
 "src": "⟦1/⟧ ⟦2⟧Lingcod⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Tuyết Trâu⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Tuyết Trâu⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1237,7 +1237,7 @@
 },
 "a9d179040f": {
 "src": "Mmph... I believe I've eaten a few too many slices of Pumpkin Pie.",
-"vi": "Mmph... Anh tin mình đã ăn hơi nhiều bánh bí ngô rồi.",
+"vi": "Mmph... E là em/anh đã ăn hơi quá tay mấy lát bánh bí ngô rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1257,7 +1257,7 @@
 },
 "a9d82826c1": {
 "src": "⟦1/⟧ ⟦2⟧Tilapia⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Rô Phi⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Rô Phi⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

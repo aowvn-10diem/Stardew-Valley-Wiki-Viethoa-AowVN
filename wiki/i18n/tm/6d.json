@@ -102,7 +102,7 @@
 },
 "6d11adc594": {
 "src": "Angler can be placed in a ⟦1⟧Fish Pond⟦/1⟧. The pond capacity is 1 fish and this cannot be increased. The only possible output is Angler ⟦2⟧Roe⟦/2⟧.",
-"vi": "Có thể thả Cá Lồng Đèn vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Cá Lồng Đèn.",
+"vi": "Có thể thả Cá Lồng Đèn vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất thu được là ⟦2⟧Trứng⟦/2⟧ Cá Lồng Đèn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -132,7 +132,7 @@
 },
 "6d148b54ca": {
 "src": "\"Healer. I prefer to help others.\"",
-"vi": "\"Thầy thuốc. Tôi thích giúp đỡ người khác.\"",
+"vi": "\"Hỗ trợ. Tớ thích giúp đỡ người khác.\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -415,7 +415,7 @@
 },
 "6d3e8f13db": {
 "src": "\"You're right, sir. Sam should respect private property.\"",
-"vi": "Ông nói đúng. Sam nên tôn trọng đất tư nhân.",
+"vi": "Ông nói đúng. Sam nên tôn trọng tài sản riêng của người khác.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -435,7 +435,7 @@
 },
 "6d403e37b2": {
 "src": "The ⟦1⟧Pyramid Decal⟦/1⟧ is a ⟦2⟧furniture⟦/2⟧ item that hangs on a wall. It can be obtained by ⟦3⟧fishing⟦/3⟧ in the ⟦4⟧Calico Desert⟦/4⟧ southern pond (10% chance).⟦5/⟧ Multiple decals can be obtained.",
-"vi": "⟦1⟧Đề Can Kim Tự Tháp⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Vật phẩm có thể nhận được khi ⟦3⟧câu cá⟦/3⟧ tại ao phía nam ⟦4⟧Sa Mạc Calico⟦/4⟧ (tỉ lệ 10%).⟦5/⟧ Có thể nhận nhiều hình dán.",
+"vi": "⟦1⟧Đề Can Kim Tự Tháp⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Vật phẩm có thể nhận được khi ⟦3⟧câu cá⟦/3⟧ tại ao phía nam ⟦4⟧Sa Mạc Calico⟦/4⟧ (tỉ lệ 10%).⟦5/⟧ Có thể nhận nhiều đề can.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -445,7 +445,7 @@
 },
 "6d441826d7": {
 "src": "⟦1/⟧ ⟦2⟧Goby⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Bống Trắng⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Bống Trắng⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -546,7 +546,7 @@
 },
 "6d5294e5b2": {
 "src": "<Player>,⟦1/⟧meet me at the saloon tonight after dark. ⟦2/⟧ -Alex",
-"vi": "[Tên người chơi],⟦1/⟧tối nay gặp anh ở quán rượu sau khi trời tối nhé. ⟦2/⟧ -Alex",
+"vi": "[Tên người chơi],⟦1/⟧hôm nay sau khi trời tối đến gặp em ở quán rượu nhé.⟦2/⟧ -Alex",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1014,7 +1014,7 @@
 },
 "6d972fbcf2": {
 "src": "⟦1⟧Item Delivery:⟦/1⟧ One Smallmouth Bass may be randomly requested in ⟦2⟧Spring⟦/2⟧ or ⟦3⟧Fall⟦/3⟧ at the ⟦4⟧\"Help Wanted\" board⟦/4⟧ outside ⟦5⟧Pierre's General Store⟦/5⟧ for a reward of ⟦6/⟧ and 150 ⟦7⟧Friendship⟦/7⟧ points.",
-"vi": "⟦1⟧Giao Vật Phẩm:⟦/1⟧ Một con Cá Vược Miệng Nhỏ có thể được yêu cầu ngẫu nhiên vào ⟦2⟧Mùa Xuân⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧ trên ⟦4⟧bảng \"Cần Giúp Đỡ\"⟦/4⟧ bên ngoài ⟦5⟧Cửa Hàng Bách Hóa Pierre⟦/5⟧, với phần thưởng là ⟦6/⟧ và 150 điểm ⟦7⟧Tình Bạn⟦/7⟧.",
+"vi": "⟦1⟧Giao Vật Phẩm:⟦/1⟧ Một con Cá Vược Miệng Nhỏ có thể được yêu cầu ngẫu nhiên vào ⟦2⟧Mùa Xuân⟦/2⟧ hoặc ⟦3⟧Mùa Thu⟦/3⟧ trên ⟦4⟧bảng \"Cần Giúp Đỡ\"⟦/4⟧ bên ngoài ⟦5⟧Tiệm Tạp Hóa Pierre⟦/5⟧, với phần thưởng là ⟦6/⟧ và 150 điểm ⟦7⟧Tình Bạn⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1227,7 +1227,7 @@
 },
 "6daf7ab9f3": {
 "src": "⟦1/⟧ ⟦2⟧Crayfish⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Tôm Đất⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Tôm Đất⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

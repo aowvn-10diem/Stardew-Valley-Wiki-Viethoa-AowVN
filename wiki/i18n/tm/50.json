@@ -151,7 +151,7 @@
 },
 "501b19c06a": {
 "src": "Breaking ⟦1⟧crates and barrels⟦/1⟧ in the Mines (Floors 80+), Skull Cavern, and Volcano Dungeon.",
-"vi": "Đập ⟦1⟧Thùng Gỗ và Thùng Gỗ⟦/1⟧ trong Hầm Mỏ (từ tầng 80 trở lên), Hang Đầu Lâu và Hầm Ngục Núi Lửa.",
+"vi": "Đập ⟦1⟧Hộp Gỗ và Thùng Gỗ⟦/1⟧ trong Hầm Mỏ (từ tầng 80 trở lên), Hang Đầu Lâu và Hầm Ngục Núi Lửa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -304,7 +304,7 @@
 },
 "50428d1653": {
 "src": "⟦1⟧Magic Hair Gel⟦/1⟧ is a ⟦2⟧trinket⟦/2⟧ item obtainable after claiming ⟦3⟧Combat Mastery⟦/3⟧. It can be purchased from ⟦4⟧Alex⟦/4⟧'s ⟦5⟧shop⟦/5⟧ at the ⟦6⟧Desert Festival⟦/6⟧ for ⟦7/⟧ ⟦8⟧Calico Egg⟦/8⟧s. It is the only trinket that cannot be dropped from ⟦9⟧enemies⟦/9⟧, ⟦10⟧crates and barrels⟦/10⟧, or ⟦11⟧Skull Cavern treasure chests⟦/11⟧.⟦12/⟧",
-"vi": "⟦1⟧Gel Tóc Ma Thuật⟦/1⟧ là một vật phẩm ⟦2⟧phụ kiện⟦/2⟧ có thể sở hữu sau khi nhận ⟦3⟧Tinh Thông Chiến Đấu⟦/3⟧. Có thể mua tại ⟦5⟧gian hàng⟦/5⟧ của ⟦4⟧Alex⟦/4⟧ ở ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧ với giá ⟦7/⟧ ⟦8⟧Trứng Calico⟦/8⟧. Đây là phụ kiện duy nhất không thể rơi ra từ ⟦9⟧quái vật⟦/9⟧, ⟦10⟧thùng gỗ và thùng phuy⟦/10⟧, hay ⟦11⟧rương báu Hang Đầu Lâu⟦/11⟧.⟦12/⟧",
+"vi": "⟦1⟧Gel Tóc Ma Thuật⟦/1⟧ là một vật phẩm ⟦2⟧phụ kiện⟦/2⟧ có thể sở hữu sau khi nhận ⟦3⟧Tinh Thông Chiến Đấu⟦/3⟧. Có thể mua tại ⟦5⟧gian hàng⟦/5⟧ của ⟦4⟧Alex⟦/4⟧ ở ⟦6⟧Lễ Hội Sa Mạc⟦/6⟧ với giá ⟦7/⟧ ⟦8⟧Trứng Calico⟦/8⟧. Đây là phụ kiện duy nhất không thể rơi ra từ ⟦9⟧quái vật⟦/9⟧, ⟦10⟧hộp gỗ và thùng gỗ⟦/10⟧, hay ⟦11⟧rương báu Hang Đầu Lâu⟦/11⟧.⟦12/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -394,7 +394,7 @@
 },
 "5055e57d98": {
 "src": "ADVERTISEMENT:⟦1/⟧\"I keep finding cool stuff, but my backpack is full!\"⟦2/⟧⟦3/⟧Does this sound like you? Well, Pierre's got you covered!⟦4/⟧⟦5/⟧Stop by Pierre's General Store TODAY and check out our affordable size 24 backpack!⟦6/⟧ See you soon!",
-"vi": "QUẢNG CÁO:⟦1/⟧\"Tôi cứ tìm được đồ hay ho, nhưng ba lô lúc nào cũng đầy!\"⟦2/⟧⟦3/⟧Nghe giống bạn không? Đừng lo, Pierre lo hết cho bạn!⟦4/⟧⟦5/⟧Ghé Cửa Hàng Tạp Hóa Pierre NGAY HÔM NAY và xem chiếc ba lô cỡ 24 ô với giá phải chăng của chúng tôi!⟦6/⟧ Hẹn sớm gặp lại!",
+"vi": "QUẢNG CÁO:⟦1/⟧\"Tôi toàn nhặt được đồ hay ho, mà ba-lô thì đầy mất rồi!\"⟦2/⟧⟦3/⟧Nghe có giống bạn không? Đừng lo, đã có Pierre đây rồi!⟦4/⟧⟦5/⟧Hãy ghé qua Tiệm Tạp Hóa Pierre NGAY HÔM NAY để xem loại ba-lô 24 ô giá phải chăng của chúng tôi!⟦6/⟧ Hẹn sớm gặp lại các bạn!",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1300,7 +1300,7 @@
 },
 "50e3adedc9": {
 "src": "Front of ⟦1⟧Pierre's General Store⟦/1⟧",
-"vi": "Trước ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧",
+"vi": "Trước ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,

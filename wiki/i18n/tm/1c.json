@@ -104,7 +104,7 @@
 },
 "1c111aa7ca": {
 "src": "The primary method of earning gold is to collect items by ⟦1⟧farming⟦/1⟧, ⟦2⟧fishing⟦/2⟧, ⟦3⟧foraging⟦/3⟧, ⟦4⟧mining⟦/4⟧, or engaging in ⟦5⟧combat⟦/5⟧, then selling the items by placing them in the ⟦6⟧shipping box⟦/6⟧ on the farm. Gold is earned after the player goes to sleep for the night, and the amounts for each item are displayed on a summary screen.",
-"vi": "Cách kiếm tiền chính là thu thập vật phẩm thông qua ⟦1⟧trồng trọt⟦/1⟧, ⟦2⟧câu cá⟦/2⟧, ⟦3⟧hái lượm⟦/3⟧, ⟦4⟧khai khoáng⟦/4⟧ hoặc ⟦5⟧chiến đấu⟦/5⟧, sau đó bán chúng bằng cách đặt vào ⟦6⟧thùng vận chuyển⟦/6⟧ trên nông trại. Tiền sẽ được cộng sau khi người chơi đi ngủ qua đêm, và số tiền từ từng vật phẩm được hiển thị trên màn hình tổng kết.",
+"vi": "Cách kiếm tiền chính là thu thập vật phẩm thông qua ⟦1⟧trồng trọt⟦/1⟧, ⟦2⟧câu cá⟦/2⟧, ⟦3⟧hái lượm⟦/3⟧, ⟦4⟧khai khoáng⟦/4⟧ hoặc ⟦5⟧chiến đấu⟦/5⟧, sau đó bán chúng bằng cách đặt vào ⟦6⟧thùng bán hàng⟦/6⟧ trên nông trại. Tiền sẽ được cộng sau khi người chơi đi ngủ qua đêm, và số tiền từ từng vật phẩm được hiển thị trên màn hình tổng kết.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -134,7 +134,7 @@
 },
 "1c17d7f1a0": {
 "src": "<Player>,⟦1/⟧how are you doing? I've enclosed some instructions on how to make one of my favorite fish recipes. ⟦2/⟧ -Linus",
-"vi": "[Tên người chơi],⟦1/⟧cháu khỏe không? Chú gửi kèm hướng dẫn làm một trong những món cá chú yêu thích. ⟦2/⟧ -Linus",
+"vi": "[Tên người chơi],⟦1/⟧dạo này cháu thế nào? Chú gửi kèm cách nấu một trong những món cá chú thích nhất đấy.⟦2/⟧ -Linus",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -144,7 +144,7 @@
 },
 "1c18198d38": {
 "src": "⟦1/⟧ ⟦2⟧Crab⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cua⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cua⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -265,7 +265,7 @@
 },
 "1c2c183223": {
 "src": "\"Act crazy, to keep people guessing.\"",
-"vi": "\"Cứ hành động điên rồ vào để người ta không đoán được.\"",
+"vi": "\"Cứ tỏ ra điên điên một chút, để người ta phải đoán già đoán non\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -505,7 +505,7 @@
 },
 "1c62c2347a": {
 "src": "⟦1⟧Pierre's General Store⟦/1⟧",
-"vi": "⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧",
+"vi": "⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox villager.address",
 "n": 7,
@@ -1046,7 +1046,7 @@
 },
 "1cd2226552": {
 "src": "⟦1/⟧ ⟦2⟧Midnight Carp⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Chép Nửa Đêm⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Chép Nửa Đêm⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,

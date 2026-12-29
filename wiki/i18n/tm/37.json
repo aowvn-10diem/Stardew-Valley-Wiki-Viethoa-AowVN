@@ -488,7 +488,7 @@
 },
 "375ff864a1": {
 "src": "⟦1/⟧ ⟦2⟧Flounder⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Bơn⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Bơn⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -874,7 +874,7 @@
 },
 "3795b8432e": {
 "src": "Dear <player>,⟦1/⟧How is the country life going for you? It's been lonely here without you, but I'm proud of what you're doing.⟦2/⟧Love, Dad⟦3/⟧P.S. Found an envelope with some money Grandpa left for you.",
-"vi": "[Tên người chơi] yêu quý,⟦1/⟧Cuộc sống miền quê của con thế nào rồi? Ở đây thiếu con buồn lắm, nhưng bố tự hào về những gì con đang làm.⟦2/⟧Yêu con, Bố⟦3/⟧Tái bút: Bố tìm thấy một phong bì có ít tiền ông nội để lại cho con.",
+"vi": "[Tên người chơi] yêu quý,⟦1/⟧Cuộc sống nông thôn thế nào rồi con? Không có con ở đây trống vắng quá, nhưng bố tự hào về những gì con đang làm.⟦2/⟧Yêu con, Bố⟦3/⟧TB. Bố tìm thấy một cái phong bì trong đó có ít tiền của ông nội để lại cho con.",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -954,7 +954,7 @@
 },
 "37afc28037": {
 "src": "\"I'm out of breath from working on the farm.\"",
-"vi": "\"Em hụt hơi vì làm việc ở nông trại.\"",
+"vi": "\"Em đang mệt vì làm việc ở nông trại.\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
