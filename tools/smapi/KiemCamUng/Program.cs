@@ -3,6 +3,7 @@ using System;
 using System.Collections;
 using System.IO;
 using System.Linq;
+using System.Linq.Expressions;
 using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Runtime.Loader;
@@ -54,6 +55,23 @@ foreach (int k in new[] { 0, 2, 3, 4 })
     Kiem("xin kéo thả nút", File.Exists(Path.Combine(g, "sdv_mobile_edit.flag")));
 }
 
+// hình pixel của nút
+{
+    string Tep(string ten) { using var d = new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream(ten)!); return d.ReadToEnd(); }
+    var hinh = DocHinh.Doc(Tep("nut-cam-ung")).ToDictionary(h => h.Ten, h => h.Diem);
+    Kiem("hình đủ 16x16", hinh.Count >= 28 && hinh.Values.All(d => d.Length == 16 && d.All(h => h.Length == 16)));
+    var chu = System.Text.Json.JsonDocument.Parse(Tep("cam-ung-vi")).RootElement.GetProperty("ve");
+    // đổi chữ trong cam-ung-vi.json mà quên đổi tên hình thì nút mất hình
+    foreach (string ma in new[] { "USE", "ACT", "BAG", "MAP", "QST", "SAVE", "KEY", "HIDE", "EDIT", "CTL", "CHAT", "ROW", "ROT", "SPEC", "SKIP", "DROP", "XFER", "GOP", "XEP", "ESC", "PAUSE", "GRAB", "CAST" })
+        Kiem($"nút {ma} có hình", hinh.ContainsKey(chu.GetProperty(ma).GetString()!));
+    foreach (string xau in new[] { "@ A\n....", "= k 000000\n@ A\nk", "@ A\n" + string.Concat(Enumerable.Repeat("zzzzzzzzzzzzzzzz\n", 16)) })
+    {
+        bool bao = false;
+        try { DocHinh.Doc(xau).ToList(); } catch (FormatException) { bao = true; }
+        Kiem("hình viết sai thì báo", bao);
+    }
+}
+
 if (args.Length >= 2)
     KiemDll(args[0], args[1..]);
 
@@ -94,6 +112,8 @@ void KiemDll(string dll, string[] thuMuc)
         }
     c.Dat(("buttonscale", "1.30")); DocCfg();
     Kiem("cỡ nút", Math.Abs((float)tCfg.GetProperty("ButtonScale")!.GetValue(cfg)! - 1.3f) < 0.001f);
+
+    KiemVeNut(m, Het);
 
     // chụm hai ngón
     Type tGame = tMay.GetMethod("UpdateGameplay")!.GetParameters()[1].ParameterType;     // GameTime, để lấy MonoGame
@@ -142,4 +162,34 @@ void KiemDll(string dll, string[] thuMuc)
     Muc("iPhone SE 1334 x 750 chụm hết cỡ", Chum(1334, 750, 1, 700, 45), 0.5f);
     Muc("iPad 2732 x 2048 chụm hết cỡ", Chum(2732, 2048, 1, 1900, 60), 0.667f);
     Muc("tách từ 400 tới 600", Chum(2556, 1179, 1, 400, 600), 600 / 426f);      // 26 điểm đầu dùng để nhận ra là chụm
+}
+
+// Chỗ nối cho menu MOD vẽ nút: nhận đúng thứ hàm vẽ được gọi, trả về true thì mod cảm ứng không vẽ nữa
+void KiemVeNut(Assembly m, BindingFlags Het)
+{
+    Type ui = m.GetType("SDVMobileControls.PixelUi", true)!;
+    object?[]? nhan = null;
+    void Dat(string ten)
+    {
+        FieldInfo f = ui.GetField(ten, BindingFlags.Public | BindingFlags.Static)!;
+        var ts = f.FieldType.GetMethod("Invoke")!.GetParameters().Select(p => Expression.Parameter(p.ParameterType)).ToArray();
+        Func<object?[], bool> ghi = x => { nhan = x; return true; };
+        f.SetValue(null, Expression.Lambda(f.FieldType, Expression.Invoke(Expression.Constant(ghi), Expression.NewArrayInit(typeof(object), ts.Select(t => Expression.Convert(t, typeof(object))))), ts).Compile());
+    }
+    Dat("AowVNNut"); Dat("AowVNCan");
+    MethodInfo H(string ten) => ui.GetMethod(ten, Het)!;
+    ParameterInfo[] ps = H("DrawPixelPill").GetParameters();
+    object sb = RuntimeHelpers.GetUninitializedObject(ps[0].ParameterType), o = Activator.CreateInstance(ps[3].ParameterType, 1, 2, 70, 60)!;
+    GC.SuppressFinalize(sb);
+    object Vai(int v) => Enum.ToObject(ps[5].ParameterType, v);
+    object?[] Goi(string ten, params object?[] doi) { nhan = null; H(ten).Invoke(null, doi); return nhan ?? Array.Empty<object?>(); }
+    ui.GetProperty("HudOpacity", Het)!.SetValue(null, 0.5f);
+    ui.GetProperty("GlobalOpacity", Het)!.SetValue(null, 0.8f);
+    ui.GetProperty("PcKeyOpacity", Het)!.SetValue(null, 0.25f);
+    Kiem("nối nút thường", Goi("DrawPixelPill", sb, null, null, o, "Lưu", Vai(4), true, 720, -1, 0.6f).Skip(1).SequenceEqual(new object[] { o, "Lưu", 4, true, 0.3f, false }));
+    Kiem("nối nút tròn", Goi("DrawPixelMedallion", sb, null, null, o, "Dùng", Vai(2), false, 720).Skip(1).SequenceEqual(new object[] { o, "Dùng", 2, false, 0.8f, true }));
+    Kiem("nối nút cảm xúc", Goi("DrawPixelSmileyButton", sb, null, o, false, 720, 1f).Skip(1).SequenceEqual(new object[] { o, "Cảm xúc", 0, false, 0.5f, false }));
+    Kiem("nối phím tự thêm", Goi("DrawCustomKeyButton", sb, null, null, o, "P", 2, true, 720, -1, 1f).Skip(1).SequenceEqual(new object[] { o, "P", 102, true, 0.25f, false }));
+    object v = Activator.CreateInstance(H("DrawPixelJoystick").GetParameters()[1].ParameterType, 5f, 6f)!;
+    Kiem("nối cần", Goi("DrawPixelJoystick", sb, v, 80f, v, true, 720, 0.5f).Skip(1).SequenceEqual(new object[] { v, 80f, v, true, 0.4f }));
 }

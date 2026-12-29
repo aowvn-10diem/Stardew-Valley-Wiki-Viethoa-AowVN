@@ -67,10 +67,10 @@ if (args is ["--tuong-thich", var vaoTt, var raTt])
 if (args is ["--cam-ung", var vaoCu, var raCu])
 {
     using var cu = ModuleDefMD.Load(File.ReadAllBytes(vaoCu));
-    if (!NoiThuPhong(cu) || !VietHoaCamUng(cu))
+    if (!NoiThuPhong(cu) || !VietHoaCamUng(cu) || !NoiVeNut(cu))
         return 7;
     cu.Write(raCu, new dnlib.DotNet.Writer.ModuleWriterOptions(cu));
-    Console.WriteLine("đã nới mức thu phóng bằng hai ngón, Việt hóa nút và thông báo");
+    Console.WriteLine("đã nới mức thu phóng bằng hai ngón, Việt hóa nút và thông báo, mở chỗ vẽ nút pixel");
     return 0;
 }
 
@@ -530,5 +530,103 @@ static bool VietHoaCamUng(ModuleDefMD m)
     foreach (var i in new[] { OpCodes.Ldarg.ToInstruction(p2[1]), OpCodes.Ldarg.ToInstruction(p2[3]), OpCodes.Ldarg.ToInstruction(p2[4]), OpCodes.Ldarg.ToInstruction(p2[5]), OpCodes.Ldarg.ToInstruction(p2[6]),
                  OpCodes.Call.ToInstruction(ham), OpCodes.Brfalse.ToInstruction(goc0), OpCodes.Ret.ToInstruction() }.Reverse())
         g.Insert(0, i);
+    return true;
+}
+
+// Cho menu MOD vẽ nút và cần (MenuMod/CamUng/VeNut.cs). Đầu ba hàm vẽ của PixelUi thêm:
+//   if (AowVNNut != null && AowVNNut(sb, r, label, role, pressed, độ rõ, tròn)) return;
+// Không có menu MOD thì hai trường này là null và mọi thứ vẽ như cũ. Thanh nút trên cũng cao lên: mức gốc 5,6% màn hình là khoảng 22 pt trên iPhone,
+// bằng nửa cỡ nút tối thiểu 44 pt Apple khuyên, và không đủ chỗ cho cả hình lẫn chữ.
+static bool NoiVeNut(ModuleDefMD m)
+{
+    bool Hong(string s) { Console.Error.WriteLine("Mod cảm ứng iOS đã đổi cấu trúc, không nối được phần vẽ nút: " + s); return false; }
+    var ui = m.Find("SDVMobileControls.PixelUi", false);
+    MethodDef? H(string ten, int so) => ui?.Methods.SingleOrDefault(x => x.Name == ten && x.HasBody && x.MethodSig.Params.Count == so);
+    if (H("DrawPixelPill", 10) is not { } vuong || H("DrawPixelMedallion", 8) is not { } tron || H("DrawPixelSmileyButton", 6) is not { } cuoi || H("DrawPixelJoystick", 7) is not { } can || H("DrawCustomKeyButton", 10) is not { } phim || ui!.FindMethod("get_PcKeyOpacity") is not { } roPhim
+        || ui.FindMethod("get_HudOpacity") is not { } roNut || ui.FindMethod("get_GlobalOpacity") is not { } roTron)
+        return Hong("PixelUi");
+    var c = m.CorLibTypes;
+    TypeSig sb = vuong.MethodSig.Params[0], khung = vuong.MethodSig.Params[3], v2 = can.MethodSig.Params[1];
+    (FieldDef Truong, MemberRef Goi) Mo(string ten, params TypeSig[] kieu)
+    {
+        var func = new ClassSig(new TypeRefUser(m, "System", "Func`" + (kieu.Length + 1), c.AssemblyRef));
+        var day = new GenericInstSig(func, kieu.Append(c.Boolean).ToList());
+        var f = new FieldDefUser(ten, new FieldSig(day), dnlib.DotNet.FieldAttributes.Public | dnlib.DotNet.FieldAttributes.Static);
+        ui.Fields.Add(f);
+        return (f, new MemberRefUser(m, "Invoke", MethodSig.CreateInstance(new GenericVar(kieu.Length), Enumerable.Range(0, kieu.Length).Select(i => (TypeSig)new GenericVar(i)).ToArray()), new TypeSpecUser(day)));
+    }
+    var nut = Mo("AowVNNut", sb, khung, c.String, c.Int32, c.Boolean, c.Single, c.Boolean);
+    var canMoi = Mo("AowVNCan", sb, v2, c.Single, v2, c.Boolean, c.Single);
+    void Chen(MethodDef h, (FieldDef Truong, MemberRef Goi) cho, params object[] doi)
+    {
+        var l = h.Body.Instructions;
+        Instruction dau = l[0];
+        int k = 0;
+        void T(Instruction i) => l.Insert(k++, i);
+        T(OpCodes.Ldsfld.ToInstruction(cho.Truong)); T(OpCodes.Brfalse.ToInstruction(dau));
+        T(OpCodes.Ldarg_0.ToInstruction()); T(OpCodes.Brfalse.ToInstruction(dau));
+        T(OpCodes.Ldsfld.ToInstruction(cho.Truong));
+        foreach (object o in doi)
+            T(o switch
+            {
+                string ten => OpCodes.Ldarg.ToInstruction(h.Parameters.Single(p => p.Name == ten)),
+                bool dung => OpCodes.Ldc_I4.ToInstruction(dung ? 1 : 0),
+                int so => OpCodes.Ldc_I4.ToInstruction(so),
+                char chu => OpCodes.Ldstr.ToInstruction("Cảm xúc"),
+                MethodDef lay => OpCodes.Call.ToInstruction(lay),
+                OpCode ma => ma.ToInstruction(),
+                _ => throw new InvalidOperationException()
+            });
+        T(OpCodes.Callvirt.ToInstruction(cho.Goi)); T(OpCodes.Brfalse.ToInstruction(dau)); T(OpCodes.Ret.ToInstruction());
+        h.Body.SimplifyBranches();
+        h.Body.OptimizeBranches();
+    }
+    Chen(vuong, nut, "sb", "r", "label", "role", "pressed", "alphaScale", roNut, OpCodes.Mul, false);
+    Chen(cuoi, nut, "sb", "r", '☺', 0, "pressed", "alphaScale", roNut, OpCodes.Mul, false);
+    Chen(tron, nut, "sb", "r", "label", "role", "pressed", roTron, true);
+    // phím người chơi tự thêm: vai là 100 + dáng nút (2 là tròn)
+    Chen(phim, nut, "sb", "r", "label", "shape", 100, OpCodes.Add, "pressed", "alphaScale", roPhim, OpCodes.Mul, false);
+    Chen(can, canMoi, "sb", "center", "radius", "knob", "active", "opacityScale", roTron, OpCodes.Mul);
+
+    // Cỡ thanh nút trên: cao 9,2% màn hình (trần 15%), nút gần vuông thay cho dẹt
+    var cao = m.Find("SDVMobileControls.MobileControlsEngine", false)?.FindMethod("ComputeLayout")?.Body.Instructions;
+    if (cao is null) return Hong("ComputeLayout");
+    var so2 = cao.Where(i => i.OpCode == OpCodes.Ldc_R4).ToList();
+    // đoạn tính thanh nút: từ "0,056 x cạnh màn hình, ít nhất 22" tới hệ số 1,18 của nút Xoay
+    int tu = Enumerable.Range(0, so2.Count - 2).FirstOrDefault(i => (float)so2[i].Operand == 0.056f && (float)so2[i + 1].Operand == 22f && (float)so2[i + 2].Operand == 0.115f, -1);
+    int toi = tu < 0 ? -1 : so2.FindIndex(tu, i => (float)i.Operand == 1.18f);
+    if (toi < 0) return Hong("cỡ thanh nút");
+    Instruction goc = so2[tu], tran = so2[tu + 2], caoPhu = so2[toi], lePhu = so2[toi + 1];
+    if ((float)lePhu.Operand != 0.025f) return Hong("chỗ của nút Xoay, Đặc biệt");
+    so2 = so2.GetRange(tu, toi - tu);
+    foreach (var (cu, moi, lan) in new[] { (1.85f, 1.25f, 6), (2.15f, 1.25f, 6), (1.1f, 0.85f, 2) })
+    {
+        var ds = so2.Where(i => (float)i.Operand == cu).ToList();
+        if (ds.Count != lan) return Hong($"cỡ thanh nút, {cu} có {ds.Count} chỗ");
+        ds.ForEach(i => i.Operand = moi);
+    }
+    goc.Operand = 0.092f;
+    tran.Operand = 0.15f;
+    // Xoay, Đặt, Đặc biệt vốn nằm đè lên sổ nhiệm vụ: dời sang trái một nút
+    caoPhu.Operand = 1f;
+    lePhu.Operand = 0.12f;
+
+    // Nút trong túi đồ và rương: xếp dọc ở lề trái, vì nút cao lên mà vẫn nằm ngang thì che mất các thẻ của menu.
+    // Đổi mọi "x += rộng + kẽ" thành "y += cao + kẽ"; hàm này dùng chung cho cả vẽ lẫn nhận chạm.
+    var hamXep = m.Find("SDVMobileControls.MobileControlsEngine", false).FindMethod("GetMobileInvCtxRects");
+    if (hamXep?.Body is not { } xep || xep.Variables.Count < 6 || xep.Variables.Take(6).Any(v => v.Type.ElementType != ElementType.I4)) return Hong("GetMobileInvCtxRects");
+    xep.SimplifyMacros(hamXep.Parameters);
+    var lx = xep.Instructions;
+    Local ngang = xep.Variables[0], doc = xep.Variables[1], caoNut = xep.Variables[3];
+    int doi2 = 0;
+    for (int i = 5; i < lx.Count; i++)
+        if (lx[i].OpCode == OpCodes.Stloc && lx[i].Operand == ngang && lx[i - 1].OpCode == OpCodes.Add && lx[i - 2].OpCode == OpCodes.Add && lx[i - 5].OpCode == OpCodes.Ldloc && lx[i - 5].Operand == ngang)
+        {
+            lx[i].Operand = lx[i - 5].Operand = doc;
+            lx[i - 4].Operand = caoNut;
+            doi2++;
+        }
+    if (doi2 != 7) return Hong($"GetMobileInvCtxRects có {doi2} chỗ xếp nút");
+    xep.OptimizeMacros();
     return true;
 }

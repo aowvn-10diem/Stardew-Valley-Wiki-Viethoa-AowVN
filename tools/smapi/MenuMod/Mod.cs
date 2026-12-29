@@ -95,6 +95,12 @@ namespace AowVN.MenuMod
             helper.Events.GameLoop.GameLaunched += (_, _) => System.Threading.Tasks.Task.Run(() => this.Trinh.NapLai());
 #if IOS
             helper.Events.GameLoop.UpdateTicked += (_, _) => CamUng.BaoCamUng.Nhip();
+            helper.Events.GameLoop.UpdateTicked += (_, _) => CamUng.VeNut.BoBangChuot();
+            helper.Events.GameLoop.GameLaunched += (_, _) =>
+            {
+                try { CamUng.VeNut.Noi(this.Monitor); }
+                catch (Exception e) { this.Monitor.Log("Không đổi được hình nút cảm ứng: " + e.Message, LogLevel.Warn); }
+            };
 #endif
             helper.Events.GameLoop.UpdateTicked += (_, _) => BaoCai.Nhip();
             helper.Events.Display.Rendered += (_, e) => BaoCai.Ve(e.SpriteBatch);
