@@ -66,8 +66,8 @@ def them_mang(menu, goc_tin):
     ghi(menu + '/KhoMod/CongSwitch.cs', doc(DAY + '/mang/CongSwitch.cs')); ghi(menu + '/chung-chi-goc.pem', doc(goc_tin))
     for tep, cu, moi in (('Mod.cs', 'android, bai: bai);', 'android, new CongSwitch(), bai);'),
                          # Switch không có trình duyệt: mod phải bấm tải ở Nexus thì tải bằng máy khác rồi chép vào thư mục tai-ve cạnh game
-                         ('MenuTai.cs', 'string? taiVe = ThuMucTaiVe();', 'string? taiVe = MangSwitch.ThuMucTaiVe(StardewModdingAPI.Constants.GamePath);'),
-                         ('MenuTai.cs', 'Process.Start(new ProcessStartInfo(u.AbsoluteUri) { UseShellExecute = true })?.Dispose();', 'b.Loi = MangSwitch.CachTaiTay(u.Host);'),
+                         ('BaoCai.cs', 'NoiTaiVe.Tim(CuaMay.Value, NoiTaiVe.LaDienThoai ? NoiTaiVe.BoNhoAndroid : null)', 'NoiTaiVe.Tim(MangSwitch.ThuMucTaiVe(StardewModdingAPI.Constants.GamePath), null)'),
+                         ('MenuTai.cs', 'if (!MoTrinhDuyet.Mo(u.AbsoluteUri, this.Mt.NhatKy))', 'b.Loi = MangSwitch.CachTaiTay(u.Host);\n                if (false)'),
                          ('KhoMod/ThoTai.cs', 'bool moi = f.LastWriteTimeUtc >= this.TuLuc || f.CreationTimeUtc >= this.TuLuc;', 'const bool moi = true;   // Switch: thư mục riêng, tệp luôn được chép vào từ trước'),
                          ('MenuMod.csproj', '</Project>', '  <PropertyGroup><AllowUnsafeBlocks>true</AllowUnsafeBlocks></PropertyGroup>\n'
                           '  <ItemGroup><EmbeddedResource Include="chung-chi-goc.pem" LogicalName="chung-chi-goc" /></ItemGroup>\n</Project>')):
@@ -87,6 +87,9 @@ def them_va(menu):
     ghi(menu + '/mo-ta-viet.json', json.dumps(json.loads(doc(DAY + '/va/mo-ta-them.json')) | mo_ta, ensure_ascii=False, sort_keys=True).encode())
     for tep, cu, moi in (('Mod.cs', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);\n            VaZoom.Noi(this.ModManifest.UniqueID);\n            DieuKhienGmcm.Noi(helper, this.Monitor);'),
                          ('Mod.cs', 'm.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);', 'm.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);\n                m.MoTa = MoTaViet.Cua(m.MaMod, m.MoTa);'),
+                         # vừa nạp ván thì game chưa kịp nhận ra tay cầm, câu chỉ dẫn lại nói tới phím F3
+                         ('Wiki/WikiTrongGame.cs', 'Game1.options.gamepadControls ? NutMo is', 'Game1.options != null ? NutMo is'),
+                         ('Wiki/WikiTrongGame.cs', '"Tra cứu wiki (F3)"', '"Tra cứu wiki"'),
                          ('MenuMod.csproj', '</Project>', '  <ItemGroup><EmbeddedResource Include="mo-ta-viet.json" LogicalName="mo-ta-viet" /></ItemGroup>\n</Project>')):
         d = doc(f'{menu}/{tep}').decode()
         if d.count(cu) != 1: sys.exit(f'LỖI: {tep} của menu MOD đã đổi, không còn đúng một chỗ: {cu}')
