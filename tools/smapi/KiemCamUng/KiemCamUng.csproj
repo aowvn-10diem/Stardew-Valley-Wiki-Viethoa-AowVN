@@ -6,5 +6,5 @@
     <TargetFramework>net8.0</TargetFramework>
     <LangVersion>latest</LangVersion>
   </PropertyGroup>
-  <ItemGroup><Compile Include="../MenuMod/CamUng/CaiCamUng.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="../MenuMod/CamUng/CaiCamUng.cs" /><Compile Include="../MenuMod/CamUng/BaoCamUng.cs" /></ItemGroup>
 </Project>

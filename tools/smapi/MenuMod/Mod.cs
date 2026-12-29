@@ -92,6 +92,9 @@ namespace AowVN.MenuMod
             this.Trinh = new TrinhNhan(Path.Combine(helper.DirectoryPath, "kho", "dang-cho.json"),
                 () => new KeHoach(this.Kho.Tra, this.QuetDaCai, Constants.ApiVersion.ToString()), this.TaoTho, this.GhiNhatKy) { DaCaiXong = BaoCai.Dat };
             helper.Events.GameLoop.GameLaunched += (_, _) => System.Threading.Tasks.Task.Run(() => this.Trinh.NapLai());
+#if IOS
+            helper.Events.GameLoop.UpdateTicked += (_, _) => CamUng.BaoCamUng.Nhip();
+#endif
             helper.Events.GameLoop.UpdateTicked += (_, _) => BaoCai.Nhip();
             helper.Events.Display.Rendered += (_, e) => BaoCai.Ve(e.SpriteBatch);
             TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);

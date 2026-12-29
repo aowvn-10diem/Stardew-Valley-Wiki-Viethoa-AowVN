@@ -62,11 +62,12 @@ Menu MOD bản iOS dựng từ cùng mã với `-p:MayIos=1` (`#if IOS`, `CauIos
 
 ### Điều khiển cảm ứng iOS
 
-Trình khởi chạy có sẵn cần ảo, chạm để đi và chụm hai ngón để thu phóng trong mod `SDVMobileControls`, nhưng để mặc định chế độ cần ẩn: không vẽ gì, chạm đất không đi. Bản AowVN làm ba việc:
+Trình khởi chạy có sẵn cần ảo, chạm để đi và chụm hai ngón để thu phóng trong mod `SDVMobileControls`, nhưng để mặc định chế độ cần ẩn: không vẽ gì, chạm đất không đi. Bản AowVN làm bốn việc:
 
 - **Bật sẵn chế độ chạm kèm cần và nút.** `MenuMod/CamUng/CaiCamUng.cs` ghi vào `Documents/.garden/sdv_mobile_ctrl.cfg` một lần duy nhất (dấu `.garden/aowvn-cam-ung`), chỉ khi đang ở chế độ mặc định, nên không đè lựa chọn của người chơi.
 - **Màn "Điều khiển cảm ứng" trong menu MOD** (`MenuMod/CamUng/MenuCamUng.cs`, thẻ hình bàn tay, chỉ có trên iOS): năm kiểu điều khiển, chụm để thu phóng, tự chọn dụng cụ, tự động đánh, đổi bên cho tay trái, cỡ cần và nút, kéo thả nút. Mod cảm ứng tự đọc lại tệp sau khoảng một giây.
 - **Thu phóng như Android.** `VaSmapi --cam-ung <vào> <ra>` sửa `SDVMobileControls.dll`: tối đa 4.0 (bản gốc 2.0), tối thiểu là cạnh dài chia 4096 (bản gốc 0.75). Riêng iOS chặn thêm ở 0.5 để máy màn hình nhỏ không phải vẽ quá rộng. `tich_hop.py ios` tự gọi, mod đổi cấu trúc thì công cụ dừng.
+- **Nút và thông báo tiếng Việt.** Cũng `VaSmapi --cam-ung`: thay chữ theo `VaSmapi/cam-ung-vi.json` (muốn đổi chữ thì sửa tệp này; chữ nào không còn trong DLL thì công cụ dừng), chữ có dấu vẽ bằng `Game1.smallFont` vì phông của mod chỉ có chữ không dấu, luôn dùng tiếng Việt, dòng tả bản lưu nhanh ghi ngày theo kiểu của game. Thông báo của `SDViOSTouchControls` thì `MenuMod/CamUng/BaoCamUng.cs` đổi lúc hiện, vì trình khởi chạy chép lại DLL đó mỗi lần mở. Cũng vì vậy kiểu "Tay cầm ảo đủ nút" và màn cài đặt riêng của nó vẫn là tiếng Anh.
 
 Kiểm: `dotnet run --project tools/smapi/KiemCamUng`, thêm đường dẫn `SDVMobileControls.dll` đã vá và các thư mục DLL của game để kiểm cả mức thu phóng. Đã chạy trong game PC trên Linux với hai mod cảm ứng của trình khởi chạy (bỏ lời gọi riêng của iOS), ngón tay giả lập, 1280 x 720. Chưa thử trên iPhone, iPad thật.
 

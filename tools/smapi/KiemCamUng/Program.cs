@@ -49,6 +49,8 @@ foreach (int k in new[] { 0, 2, 3, 4 })
     Kiem("gộp dòng trùng", Doc(g) == "rac\n=1\nmode=2\nautotool2=0\n" && c.Kieu == CaiCamUng.CanHien);
     Kiem("không sót tệp tạm", Directory.GetFiles(g).Length == 1);
     c.XinXepNut();
+    Kiem("dịch thông báo, giữ phần đuôi", BaoCamUng.Dich("Quick Save Complete! (Ngày 1)") == "Đã lưu nhanh! (Ngày 1)" && BaoCamUng.Dich("Cannot save during a festival.") == "Không thể lưu trong lễ hội.");
+    Kiem("thông báo khác để nguyên", BaoCamUng.Dich("Mục Mới trong Nhật ký") == "Mục Mới trong Nhật ký");
     Kiem("xin kéo thả nút", File.Exists(Path.Combine(g, "sdv_mobile_edit.flag")));
 }
 
