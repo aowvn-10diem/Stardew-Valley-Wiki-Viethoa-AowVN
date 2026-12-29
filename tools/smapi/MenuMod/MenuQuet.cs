@@ -90,6 +90,7 @@ namespace AowVN.MenuMod
         {
             this.Bo();
             if (i == 2) Mod.MoTayCam();
+            else if (i == 3) Mod.MoWiki();
             else Mod.MoTui();
         }
 

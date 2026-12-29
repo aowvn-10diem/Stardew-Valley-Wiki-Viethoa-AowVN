@@ -206,6 +206,7 @@ namespace AowVN.MenuMod
             Tai = new(new(421, 472, 11, 12)),
             Toi = new(new(365, 495, 12, 11)),
             Tim = new(new(80, 0, 13, 13)),
+            Sao = new(new(346, 400, 8, 8)),
             Dan = new(new(274, 284, 16, 16)),
             Chay = new(new(175, 379, 16, 15)),
             Thoi = new(new(269, 471, 14, 14)),
@@ -309,7 +310,7 @@ namespace AowVN.MenuMod
         private int DongChuot = -1;
         private ClickableTextureComponent Len = null!, Xuong = null!;
         private Rectangle Ranh;         // đường chạy của thanh cuộn
-        private bool HaiHang;           // màn hẹp: câu báo nằm riêng một hàng trên các nút
+        protected bool HaiHang;         // màn hẹp: câu báo nằm riêng một hàng trên các nút
         private Point Man;              // cỡ màn hình lúc xếp chỗ
 
         protected TrangMod() : base(0, 0, 0, 0, showUpperRightCloseButton: false) => this.XepCho();
@@ -365,9 +366,11 @@ namespace AowVN.MenuMod
 
         protected abstract string TieuDe { get; }
         protected abstract int SoMuc { get; }
-        /// <summary>Thẻ đang mở: 0 là mod đã cài, 1 là tải mod, 2 là phím tay cầm.</summary>
+        /// <summary>Thẻ đang mở: 0 là mod đã cài, 1 là tải mod, 2 là phím tay cầm, 3 là tra cứu wiki.</summary>
         protected abstract int The { get; }
         protected abstract void MoThe(int i);
+        /// <summary>Có các thẻ chuyển màn không. Mở chồng lên menu khác của game thì không, để khỏi làm mất menu đó.</summary>
+        protected virtual bool CoThe => true;
         protected abstract void VeTren(SpriteBatch b);
         protected abstract void VeMuc(SpriteBatch b, int i, Rectangle r);
         protected virtual void VeBang(SpriteBatch b, Rectangle r) => GiaoDien.Bang(b, r);
@@ -399,6 +402,8 @@ namespace AowVN.MenuMod
                 return Game1.activeClickableMenu is TitleMenu && this.yPositionOnScreen + this.height > Game1.uiViewport.Height - 112 ? Math.Min(p, Game1.uiViewport.Width - 260) : p;
             }
         }
+        /// <summary>Mỗi hàng là một thứ để bấm. Trang chữ thì không, rê chuột qua khỏi kêu.</summary>
+        protected virtual bool HangBamDuoc => true;
         /// <summary>Hàng trong danh sách tại điểm này, -1 nếu không có.</summary>
         protected int MucTai(int x, int y)
         {
@@ -407,23 +412,26 @@ namespace AowVN.MenuMod
             return -1;
         }
 
-        private Rectangle NutThe(int i) => new(this.xPositionOnScreen + 24 + i * 68, this.yPositionOnScreen - 60 + (this.The == i ? 8 : 0), 64, 64);
-        private static readonly string[] TenThe = { "Mod đã cài", "Tải mod", "Phím tay cầm" };
+        private Rectangle NutThe(int i) => this.CoThe ? new(this.xPositionOnScreen + 24 + i * 68, this.yPositionOnScreen - 60 + (this.The == i ? 8 : 0), 64, 64) : Rectangle.Empty;
+        private static readonly string[] TenThe = { "Mod đã cài", "Tải mod", "Phím tay cầm", "Tra cứu wiki" };
 
-        private int CuoiCung => Math.Max(0, (this.SoMuc + this.SoCot - 1) / this.SoCot - this.SoDong) * this.SoCot;
+        protected int CuoiCung => Math.Max(0, (this.SoMuc + this.SoCot - 1) / this.SoCot - this.SoDong) * this.SoCot;
         private Rectangle NutKeo => new(this.Ranh.X, this.Ranh.Y + (this.CuoiCung == 0 ? 0 : (this.Ranh.Height - 40) * Math.Min(this.Dau, this.CuoiCung) / this.CuoiCung), 24, 40);
 
-        private void DenDong(int n)
+        /// <summary>Số mục trôi qua mỗi lần lăn chuột hay bấm mũi tên.</summary>
+        protected virtual int BuocCuon => this.SoCot;
+
+        protected void DenDong(int n, bool tieng = true)
         {
             n = Math.Clamp(n, 0, this.CuoiCung) / this.SoCot * this.SoCot;
             if (n == this.Dau) return;
             this.Dau = n;
-            Game1.playSound("shiny4");
+            if (tieng) Game1.playSound("shiny4");
         }
 
         public override void receiveScrollWheelAction(int direction)
         {
-            if (this.Hoi == null) this.DenDong(this.Dau + (direction > 0 ? -this.SoCot : this.SoCot));
+            if (this.Hoi == null) this.DenDong(this.Dau + (direction > 0 ? -this.BuocCuon : this.BuocCuon));
         }
 
         public override void leftClickHeld(int x, int y)
@@ -443,8 +451,8 @@ namespace AowVN.MenuMod
                 return;
             }
             if (this.upperRightCloseButton.containsPoint(x, y)) { this.DongMenu(); return; }
-            if (this.Len.containsPoint(x, y)) { this.DenDong(this.Dau - this.SoCot); return; }
-            if (this.Xuong.containsPoint(x, y)) { this.DenDong(this.Dau + this.SoCot); return; }
+            if (this.Len.containsPoint(x, y)) { this.DenDong(this.Dau - this.BuocCuon); return; }
+            if (this.Xuong.containsPoint(x, y)) { this.DenDong(this.Dau + this.BuocCuon); return; }
             if (this.CuoiCung > 0 && new Rectangle(this.Ranh.X - 10, this.Ranh.Y, 44, this.Ranh.Height).Contains(x, y)) { this.DangKeo = true; this.leftClickHeld(x, y); return; }
             for (int i = 0; i < TenThe.Length; i++)
                 if (this.NutThe(i).Contains(x, y))
@@ -477,7 +485,8 @@ namespace AowVN.MenuMod
         {
             this.Bo();
             Game1.playSound("bigDeSelect");
-            if (Game1.activeClickableMenu is TitleMenu) TitleMenu.subMenu = null;
+            if (this.GetParentMenu() is { } cha) cha.SetChildMenu(null);
+            else if (Game1.activeClickableMenu is TitleMenu) TitleMenu.subMenu = null;
             else Game1.exitActiveMenu();
         }
 
@@ -487,7 +496,7 @@ namespace AowVN.MenuMod
             this.Len.tryHover(x, y);
             this.Xuong.tryHover(x, y);
             int d = this.Hoi == null ? this.MucTai(x, y) : -1;
-            if (d != this.DongChuot && d >= 0) Game1.playSound("Cowboy_Footstep");
+            if (d != this.DongChuot && d >= 0 && this.HangBamDuoc) Game1.playSound("Cowboy_Footstep");
             this.DongChuot = d;
         }
 
@@ -495,16 +504,17 @@ namespace AowVN.MenuMod
         {
             int cx = Game1.getMouseX(), cy = Game1.getMouseY();
             b.Draw(Game1.fadeToBlackRect, new Rectangle(0, 0, Game1.uiViewport.Width, Game1.uiViewport.Height), Color.Black * 0.5f);
-            for (int i = 0; i < TenThe.Length; i++)
+            for (int i = 0; i < TenThe.Length && this.CoThe; i++)
             {
                 Rectangle t = this.NutThe(i);
-                b.Draw(Game1.mouseCursors, new Vector2(t.X, t.Y), new Rectangle(i == 0 ? 0 : i == 1 ? 16 : 96, 368, 16, 16), Color.White, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
+                b.Draw(Game1.mouseCursors, new Vector2(t.X, t.Y), new Rectangle(i == 0 ? 0 : i is 1 or 3 ? 16 : 96, 368, 16, 16), Color.White, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
                 if (i == 1) b.Draw(Game1.mouseCursors, new Vector2(t.X + 16, t.Y + 18), new Rectangle(421, 472, 11, 12), Color.White, 0f, Vector2.Zero, 3f, SpriteEffects.None, 1f);
+                if (i == 3) GiaoDien.Do(b, Wiki.MenuWiki.SachWiki, t.X + 8, t.Y + 14, to: 3f);
             }
             this.VeBang(b, new Rectangle(this.xPositionOnScreen, this.yPositionOnScreen, this.width, this.height));
             // bảng hẹp thì cuộn giấy né sang phải các thẻ
             int nuaTen = (int)Game1.dialogueFont.MeasureString(this.TieuDe).X / 2 + 48;
-            GiaoDien.CuonGiay(b, this.TieuDe, Math.Max(this.xPositionOnScreen + this.width / 2, this.NutThe(TenThe.Length - 1).Right + 8 + nuaTen), this.yPositionOnScreen - 68);
+            GiaoDien.CuonGiay(b, this.TieuDe, Math.Max(this.xPositionOnScreen + this.width / 2, this.CoThe ? this.NutThe(TenThe.Length - 1).Right + 8 + nuaTen : 0), this.yPositionOnScreen - 68);
             this.VeTren(b);
 
             for (int i = 0; i < this.SoDong * this.SoCot && this.Dau + i < this.SoMuc; i++)

@@ -20,7 +20,7 @@ namespace AowVN.MenuMod
         protected virtual IEnumerable<Rectangle> Diem()
         {
             for (int i = 0; i < this.SoDong * this.SoCot && this.Dau + i < this.SoMuc; i++) yield return this.DiemMuc(i);
-            for (int i = 0; i < TenThe.Length; i++) yield return this.NutThe(i);
+            for (int i = 0; i < TenThe.Length && this.CoThe; i++) yield return this.NutThe(i);
             yield return this.upperRightCloseButton.bounds;
         }
 
@@ -41,6 +41,9 @@ namespace AowVN.MenuMod
             if (this.DiemHienTai is { Length: > 0 } d) this.ToiDiem(d[0]);
         }
 
+        /// <summary>Màn con có cách đi riêng cho hướng này, ví dụ trang chữ thì cuộn. Trả về true nếu đã xử lý xong.</summary>
+        protected virtual bool DayRieng(Point huong, Point cho) => false;
+
         /// <summary>Trả về true nếu phím này là một lần đẩy hướng của tay cầm và đã xử lý xong.</summary>
         private bool DayHuong(Keys key)
         {
@@ -51,6 +54,7 @@ namespace AowVN.MenuMod
             if (huong is not { } h) return false;
 
             var cho = new Point(Game1.getMouseX(), Game1.getMouseY());
+            if (!this.CoHop && this.DayRieng(h, cho)) return true;
             if (h.Y != 0 && !this.CoHop && this.MucTai(cho.X, cho.Y) is >= 0 and var muc)
             {
                 int ke = muc + h.Y * this.SoCot;
@@ -96,7 +100,7 @@ namespace AowVN.MenuMod
 
         public override void receiveGamePadButton(Buttons button)
         {
-            if (this.CoHop) return;
+            if (this.CoHop || !this.CoThe) return;
             int the = this.The + (button == Buttons.RightTrigger ? 1 : button == Buttons.LeftTrigger ? -1 : 0);
             if (the == this.The || the < 0 || the >= TenThe.Length) return;
             Game1.playSound("smallSelect");

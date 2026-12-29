@@ -151,7 +151,7 @@ NGUON = {  # mã nguồn gốc, ghim đúng commit; phần AowVN sửa nằm ở
 }
 BAN_GAME = "1.6.15.3"
 MOD_KEM = {  # như va_smapi.py
-    "MenuMod": ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt"),
+    "MenuMod": ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt", "wiki.zip"),
     "TuongThich": ("AowVN.TuongThich.dll", "manifest.json"),
 }
 KHOI_BAO = rb'\1' + b"".join(b',\n        "AowVN.%s"' % k.encode() for k in MOD_KEM) + rb'\2'  # mod đi kèm thì khỏi báo thiếu khóa cập nhật

@@ -85,7 +85,7 @@ def ten_muc(z):
 
 
 MOD_KEM = {  # mod AowVN đi kèm SMAPI: thư mục mã nguồn = tên sau "AowVN."
-    "MenuMod": ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt"),
+    "MenuMod": ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt", "wiki.zip"),
     "TuongThich": ("AowVN.TuongThich.dll", "manifest.json"),
 }
 
