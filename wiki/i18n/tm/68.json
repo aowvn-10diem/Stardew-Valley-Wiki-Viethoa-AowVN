@@ -177,7 +177,7 @@
 },
 "68138d8f73": {
 "src": "The description of the Preserves Jar states that it makes Jam, but it actually produces Jelly.",
-"vi": "Phần mô tả của Vại Bảo Quản ghi rằng nó tạo ra Mứt, nhưng thực tế thành phẩm tạo ra là Mứt.",
+"vi": "Phần mô tả của Vại Bảo Quản ghi rằng nó tạo ra Mứt, nhưng thực tế thành phẩm là mứt đông (Jelly).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -197,7 +197,7 @@
 },
 "6818de13d9": {
 "src": "<Player>,⟦1/⟧I've heard you've been giving some people a hand around town! Everyone seems really thankful. I'm awarding you this month's \"Best Neighbor\" award (with a small cash prize). Keep it up! ⟦2/⟧ -Mayor",
-"vi": "[Tên người chơi],⟦1/⟧Ta nghe nói cháu đã giúp đỡ vài người quanh thị trấn! Mọi người đều rất biết ơn. Ta trao cho cháu giải \"Hàng Xóm Tốt Nhất\" tháng này (kèm chút tiền thưởng). Cứ phát huy nhé! ⟦2/⟧ -Thị trưởng",
+"vi": "[Tên người chơi],⟦1/⟧Ta nghe nói cháu đã ra tay giúp đỡ một số người ở trong thị trấn! Dường như mọi người rất biết ơn cháu. Ta trao cho cháu danh hiệu \"Hàng Xóm Thân Thiện\" trong tháng này (cùng một khoản tiền thưởng nhỏ). Tiếp tục cố gắng nhé!⟦2/⟧ -Thị trưởng",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -729,7 +729,7 @@
 },
 "68640111c3": {
 "src": "All trees have a chance to drop ⟦1⟧hardwood⟦/1⟧.",
-"vi": "Mọi loại cây đều có tỉ lệ rơi ⟦1⟧gỗ cứng⟦/1⟧.",
+"vi": "Mọi loại cây đều có khả năng rớt ⟦1⟧gỗ cứng⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -859,7 +859,7 @@
 },
 "687bd0b589": {
 "src": "⟦1/⟧ ⟦2⟧Octopus⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Bạch Tuộc⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Bạch Tuộc⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1202,7 +1202,7 @@
 },
 "68c6306321": {
 "src": "\"It's just as hard to be a farmer, you know\"",
-"vi": "\"Làm nông cũng vất vả chẳng kém đâu, anh biết đấy\"",
+"vi": "\"Làm nông dân cũng khó khăn lắm, anh biết mà.\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -1262,7 +1262,7 @@
 },
 "68d0e4989c": {
 "src": "Meet me at the docks on a sunny morning. I've got something in mind. ⟦1/⟧ -Elliott",
-"vi": "Gặp anh ở bến tàu vào một buổi sáng nắng đẹp nhé. Anh có một ý tưởng trong đầu. ⟦1/⟧ -Elliott",
+"vi": "Gặp anh ở bến cảng vào một buổi sáng nắng đẹp. Anh có ý tưởng này.⟦1/⟧ -Elliott",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,

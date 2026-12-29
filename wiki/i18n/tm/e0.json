@@ -101,7 +101,7 @@
 },
 "e01584bb10": {
 "src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Willy⟦/2⟧ may randomly request 1-4 albacore in ⟦3⟧Fall⟦/3⟧ or ⟦4⟧Winter⟦/4⟧ at the ⟦5⟧\"Help Wanted\" board⟦/5⟧ outside ⟦6⟧Pierre's General Store⟦/6⟧ for a reward of ⟦7/⟧ per fish.  (You get to keep the fish).",
-"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Willy⟦/2⟧ có thể yêu cầu ngẫu nhiên 1–4 con Cá Ngừ Trắng vào ⟦3⟧Mùa Thu⟦/3⟧ hoặc ⟦4⟧Mùa Đông⟦/4⟧ trên ⟦5⟧bảng \"Cần Giúp Đỡ\"⟦/5⟧ bên ngoài ⟦6⟧Cửa Hàng Bách Hóa Pierre⟦/6⟧ với phần thưởng ⟦7/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
+"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Willy⟦/2⟧ có thể yêu cầu ngẫu nhiên 1–4 con Cá Ngừ Trắng vào ⟦3⟧Mùa Thu⟦/3⟧ hoặc ⟦4⟧Mùa Đông⟦/4⟧ trên ⟦5⟧bảng \"Cần Giúp Đỡ\"⟦/5⟧ bên ngoài ⟦6⟧Tiệm Tạp Hóa Pierre⟦/6⟧ với phần thưởng ⟦7/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -401,7 +401,7 @@
 },
 "e049c0f63e": {
 "src": "⟦1/⟧ ⟦2⟧Tuna⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Ngừ⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Ngừ⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -493,7 +493,7 @@
 },
 "e058c5689d": {
 "src": "I think I might start reading books. I don't want to become stagnant now that I'm a married guy.",
-"vi": "Chắc em/anh phải tập đọc sách thôi. Có gia đình rồi, em/anh không muốn để đầu óc ỉ ra đâu!",
+"vi": "Chắc em/anh phải bắt đầu đọc sách thôi. Có gia đình rồi, em/anh không muốn đầu óc mình ì ra đâu!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1092,7 +1092,7 @@
 },
 "e0b21103e1": {
 "src": "\"It would be a sin.\"",
-"vi": "Đó sẽ là một tội lỗi.",
+"vi": "Làm thế là có tội đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1102,7 +1102,7 @@
 },
 "e0b437eb0f": {
 "src": "⟦1⟧Pierre's General Store⟦/1⟧ is closed on Wednesdays, and the building cannot be entered. Once the ⟦2⟧Community Center⟦/2⟧ is restored or ⟦3⟧the Player⟦/3⟧ has obtained the ⟦4⟧Key To The Town⟦/4⟧, the store stays open all week.",
-"vi": "⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ đóng cửa vào các ngày Thứ Tư và không thể vào trong. Sau khi ⟦2⟧Nhà Văn Hóa⟦/2⟧ được khôi phục hoặc ⟦3⟧anh/chị⟦/3⟧ có được ⟦4⟧Chìa Khóa Vạn Năng⟦/4⟧, cửa hàng sẽ mở cửa cả tuần.",
+"vi": "⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ đóng cửa vào các ngày Thứ Tư và không thể vào trong. Sau khi ⟦2⟧Nhà Văn Hóa⟦/2⟧ được khôi phục hoặc ⟦3⟧anh/chị⟦/3⟧ có được ⟦4⟧Chìa Khóa Vạn Năng⟦/4⟧, cửa hàng sẽ mở cửa cả tuần.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1292,7 +1292,7 @@
 },
 "e0dcc3b2b4": {
 "src": "Farming, mining and chopping wood.",
-"vi": "Làm nông, đào mỏ với đốn củi.",
+"vi": "Trồng trọt, khai khoáng và chặt cây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1458,7 +1458,7 @@
 },
 "e0fb820c52": {
 "src": "I've heard some terrible things about the Gotoro Empire.",
-"vi": "Tớ từng nghe vài chuyện kinh khủng về Đế chế Gotoro.",
+"vi": "...Tớ nghe được vài chuyện rất kinh khủng về Đế Chế Gotoro...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,

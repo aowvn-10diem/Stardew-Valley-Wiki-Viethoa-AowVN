@@ -53,7 +53,7 @@
 },
 "8b0d929ecd": {
 "src": "⟦1⟧Alex⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who lives in the house southeast of ⟦3⟧Pierre's General Store⟦/3⟧. He's one of the twelve characters available to ⟦4⟧marry⟦/4⟧.",
-"vi": "⟦1⟧Alex⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống trong ngôi nhà ở phía đông nam ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧. Anh là một trong mười hai nhân vật có thể ⟦4⟧kết hôn⟦/4⟧.",
+"vi": "⟦1⟧Alex⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống trong ngôi nhà ở phía đông nam ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧. Anh là một trong mười hai nhân vật có thể ⟦4⟧kết hôn⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -452,7 +452,7 @@
 },
 "8b4978c19b": {
 "src": "<Player>,⟦1/⟧Found your lost item.⟦2/⟧⟦3/⟧Be more careful next time!⟦4/⟧ -Marlon",
-"vi": "[Tên người chơi],⟦1/⟧Tôi tìm thấy đồ thất lạc của cậu/cô.⟦2/⟧⟦3/⟧Lần sau hãy cẩn thận hơn đấy!⟦4/⟧ -Marlon",
+"vi": "[Tên người chơi],⟦1/⟧Ta đã tìm thấy món đồ cháu đánh rơi.⟦2/⟧⟦3/⟧Lần sau cẩn thận hơn đấy!⟦4/⟧ -Marlon",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -883,7 +883,7 @@
 },
 "8b7fa36063": {
 "src": "\"Let's be reasonable.\"",
-"vi": "\"Hãy cư xử hợp lý đi.\"",
+"vi": "\"Có gì từ từ nói chuyện phải trái.\"",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -893,7 +893,7 @@
 },
 "8b839d0fbf": {
 "src": "⟦1/⟧ ⟦2⟧Crayfish⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Tôm Đất⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Tôm Đất⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -924,7 +924,7 @@
 },
 "8b90ae25e1": {
 "src": "At ⟦1⟧the Saloon⟦/1⟧, standing by red sofa in arcade.",
-"vi": "Tại ⟦1⟧Quán rượu⟦/1⟧, đứng cạnh ghế sofa đỏ ở khu máy thùng.",
+"vi": "Tại ⟦1⟧Quán rượu⟦/1⟧, đứng cạnh ghế sofa đỏ ở khu máy trò chơi.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -1074,7 +1074,7 @@
 },
 "8ba9ad8adb": {
 "src": "Monsters, crates, and barrels in the Quarry Mine may randomly drop the same special items that can be found in the ⟦1⟧Skull Cavern⟦/1⟧.",
-"vi": "Quái vật, thùng gỗ và thùng phuy trong Mỏ Bãi Đá có thể rơi ngẫu nhiên cùng nhóm vật phẩm đặc biệt như trong ⟦1⟧Hang Đầu Lâu⟦/1⟧.",
+"vi": "Quái vật, hộp gỗ và thùng gỗ trong Mỏ Bãi Đá có thể rơi ngẫu nhiên cùng nhóm vật phẩm đặc biệt như trong ⟦1⟧Hang Đầu Lâu⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1094,7 +1094,7 @@
 },
 "8bac3f464e": {
 "src": "Glacierfish can be placed in a ⟦1⟧Fish Pond⟦/1⟧. The pond capacity is 1 fish and this cannot be increased. The only possible output is Glacierfish ⟦2⟧Roe⟦/2⟧.",
-"vi": "Có thể thả Cá Băng Hà vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Cá Băng.",
+"vi": "Có thể thả Cá Băng Hà vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất thu được là ⟦2⟧Trứng⟦/2⟧ Cá Băng Hà.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1158,7 +1158,7 @@
 },
 "8bb5b31d60": {
 "src": "The Tomato may be randomly requested in ⟦1⟧Summer⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points. It will never be requested before the 8th day of the season.",
-"vi": "Cà Chua có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧tình bạn⟦/5⟧. Vật phẩm này sẽ không bao giờ được yêu cầu trước ngày thứ 8 của mùa.",
+"vi": "Cà Chua có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧tình bạn⟦/5⟧. Vật phẩm này sẽ không bao giờ được yêu cầu trước ngày thứ 8 của mùa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1168,7 +1168,7 @@
 },
 "8bb800eedb": {
 "src": "Walleye can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 3 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is yellow Walleye ⟦2⟧Roe⟦/2⟧.",
-"vi": "Cá Mắt To có thể nuôi trong ⟦1⟧Ao Cá⟦/1⟧ và sinh sản cứ mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành 3 nhiệm vụ. Sản phẩm duy nhất là ⟦2⟧Trứng Cá⟦/2⟧ Walleye màu vàng.",
+"vi": "Cá Mắt To có thể nuôi trong ⟦1⟧Ao Cá⟦/1⟧ và sinh sản cứ mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành 3 nhiệm vụ. Sản phẩm duy nhất là ⟦2⟧Trứng⟦/2⟧ Cá Mắt To màu vàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

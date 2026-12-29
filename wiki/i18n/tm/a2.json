@@ -133,7 +133,7 @@
 },
 "a21949ac48": {
 "src": "The other day I bought an [item] at ⟦1⟧Pierre's⟦/1⟧. It was perfect on a bed of greens and a dash of my 'special' vinaigrette.",
-"vi": "Hôm trước chị có mua [vật phẩm] ở ⟦1⟧tiệm Pierre⟦/1⟧. Sau đó chị cho thêm một chút lát rau và dầu giấm 'bí mật' của mình, một sự kết hợp rất chi là hoàn hảo.",
+"vi": "Hôm trước chị có mua [vật phẩm] ở ⟦1⟧tiệm Pierre⟦/1⟧. Sau đó chị cho thêm một lớp rau xanh và dầu giấm 'bí mật' của mình, một sự kết hợp rất chi là hoàn hảo.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -238,7 +238,7 @@
 },
 "a2266033c3": {
 "src": "⟦1/⟧ \"Wow, it was that serious, huh? I can hardly remember...\"",
-"vi": "⟦1/⟧ \"Chà, chuyện nghiêm trọng đến thế cơ à? Tôi gần như chẳng nhớ gì nữa...\"",
+"vi": "⟦1/⟧ Uao, nghiêm trọng thế cơ à? Anh chẳng nhớ gì cả...",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -823,7 +823,7 @@
 },
 "a289deba03": {
 "src": "\"I haven't really thought about it.\"",
-"vi": "Tôi chưa thực sự nghĩ tới chuyện đó.",
+"vi": "Mình chưa nghĩ kỹ về chuyện đó.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1259,7 +1259,7 @@
 },
 "a2c563e1a9": {
 "src": "⟦1⟧Fish⟦/1⟧ Focus: ⟦2⟧Walleye⟦/2⟧. You can find this fish on rainy evenings during the ⟦3⟧fall⟦/3⟧ and ⟦4⟧winter⟦/4⟧. It can be found in any freshwater location.",
-"vi": "Tiêu điểm ⟦1⟧Cá⟦/1⟧: ⟦2⟧Cá Mắt To⟦/2⟧. Có thể câu loài cá này vào các buổi tối trời mưa trong ⟦3⟧Mùa Thu⟦/3⟧ và ⟦4⟧Mùa Đông⟦/4⟧, tại bất kỳ vùng nước ngọt nào.",
+"vi": "Cận cảnh ⟦1⟧Cá⟦/1⟧: ⟦2⟧Cá Mắt To⟦/2⟧. Bạn có thể tìm thấy loài cá này vào những đêm mưa trong suốt hai ⟦3⟧mùa thu⟦/3⟧ ⟦4⟧đông⟦/4⟧. Nó có thể xuất hiện ở bất cứ vùng nước ngọt nào.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1466,7 +1466,7 @@
 },
 "a2ff52af7a": {
 "src": "⟦1⟧Bear's Knowledge⟦/1⟧ permanently increases the sell price of ⟦2⟧blackberries⟦/2⟧ and ⟦3⟧salmonberries⟦/3⟧ by 3x.  The sell price of ⟦4⟧Artisan Goods⟦/4⟧ made from blackberries or salmonberries is not affected.",
-"vi": "⟦1⟧Tri Thức Loài Gấu⟦/1⟧ tăng vĩnh viễn giá bán của ⟦2⟧Mâm Xôi⟦/2⟧ và ⟦3⟧Mâm Xôi⟦/3⟧ lên gấp 3 lần. Giá bán của ⟦4⟧Hàng thủ công⟦/4⟧ chế biến từ hai loại quả này không bị ảnh hưởng.",
+"vi": "⟦1⟧Tri Thức Loài Gấu⟦/1⟧ tăng vĩnh viễn giá bán của ⟦2⟧Mâm Xôi⟦/2⟧ và ⟦3⟧Quả Ngấy⟦/3⟧ lên gấp 3 lần. Giá bán của ⟦4⟧Hàng thủ công⟦/4⟧ chế biến từ hai loại quả này không bị ảnh hưởng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

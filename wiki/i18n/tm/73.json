@@ -71,7 +71,7 @@
 },
 "730ac06fc4": {
 "src": "Um, Hello... ⟦1/⟧Thanks for helping me clear out more monsters.⟦2/⟧⟦3/⟧Maybe next time, I'll take care of them myself... if I have time!⟦4/⟧⟦5/⟧Take this item. I found it in the back room...⟦6/⟧⟦7/⟧ -Clint, the blacksmith",
-"vi": "Ừm, xin chào... ⟦1/⟧Cảm ơn cậu/em đã giúp tôi/anh xử lý đống quái vật đó.⟦2/⟧⟦3/⟧Có lẽ lần tới tôi/anh sẽ tự lo liệu... Nếu tôi/anh có thời gian!⟦4/⟧⟦5/⟧Hãy nhận lấy thứ này. Tôi/Anh tìm thấy nó ở nhà kho...⟦6/⟧⟦7/⟧ -Thợ Rèn Clint",
+"vi": "Ừm, chào cậu/em...⟦1/⟧Cảm ơn cậu/em đã giúp tôi/anh dọn thêm một đám quái vật nữa.⟦2/⟧⟦3/⟧Có khi lần tới tôi/anh sẽ tự xử chúng luôn... nếu có thời gian!⟦4/⟧⟦5/⟧Cầm lấy món này đi. Tôi/Anh tìm thấy nó trong kho sau...⟦6/⟧⟦7/⟧ -Clint, thợ rèn",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -141,7 +141,7 @@
 },
 "7319a67507": {
 "src": "If you managed to get your hands on a '⟦1⟧rare seed⟦/1⟧', now's the time to plant it. Although it's said to take all season to grow, reliable sources have told me it actually takes just 24 days. The end result is rumored to be the ⟦2⟧sweetest fruit⟦/2⟧ in the entire world.",
-"vi": "Nếu xoay xở kiếm được một '⟦1⟧Hạt Giống Hiếm⟦/1⟧', giờ chính là lúc đem gieo. Dù nghe đồn mất cả mùa để lớn, nguồn tin đáng tin cậy cho tôi biết thực ra chỉ mất 24 ngày thôi. Thành quả được đồn đại là ⟦2⟧loại quả ngọt nhất⟦/2⟧ thế giới.",
+"vi": "Nếu bạn đã xoay sở có được một '⟦1⟧hạt giống hiếm⟦/1⟧', giờ là lúc trồng nó rồi đấy. Mặc dù họ nói chúng cần cả một mùa để sinh trưởng, một số nguồn đáng tin cậy cho tôi biết thực ra chỉ mất 24 ngày thôi. Đồ rằng thành quả là ⟦2⟧thứ quả ngon ngọt nhất⟦/2⟧ trên toàn thế giới này.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -444,7 +444,7 @@
 },
 "733fc1f7fe": {
 "src": "*Squish* *squish* … Ewww! Can I have it? Can I have it? Yaaay!",
-"vi": "*Nhầy nhụa*... Eo ôi! Cho cháu nhé? Cho cháu thật nha? Hoan hô!",
+"vi": "*Lép nhép* *lép nhép*... Eo ôi! Cho cháu nhé? Cho cháu nhé? Hoan hô!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -486,7 +486,7 @@
 },
 "7346df4c86": {
 "src": "Dear <player>,⟦1/⟧ Your angling skills surpass even my ol' Pappy's... I'm impressed. ⟦2/⟧ This stardrop's been passed down from Willy Sr. to Willy Jr. for... oh, heck. Prob'ly a thousand years.⟦3/⟧Seein' as I don't have any kids... I want you to have it.⟦4/⟧⟦5/⟧ -Willy ⟦6/⟧",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧ Tài câu cá của cháu còn giỏi hơn cả ông già của lão hồi xưa... lão phục thật đấy. ⟦2/⟧ Cái Sao Sa này được truyền từ đời Willy cha sang Willy con qua... ôi trời, chắc cỡ cả ngàn năm rồi.⟦3/⟧Vì lão chẳng có đứa con nào... nên lão muốn cháu giữ lấy nó.⟦4/⟧⟦5/⟧ -Willy ⟦6/⟧",
+"vi": "Gửi [Tên người chơi],⟦1/⟧ Tài câu cá của cháu vượt cả ông già chú rồi... Chú phục thật đấy.⟦2/⟧ Quả Sao Sa này đã được truyền từ đời Willy này đến đời Willy khác trong... ôi, trời ạ. Có khi cả ngàn năm rồi.⟦3/⟧Vì chú không có con... chú muốn để nó lại cho cháu.⟦4/⟧⟦5/⟧ -Willy⟦6/⟧",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -577,7 +577,7 @@
 },
 "735caea56d": {
 "src": "Dear <player>,⟦1/⟧You've been such a help around town since you moved here... everyone keeps telling me all the wonderful things you've done for them! Please accept this thank-you prize. ⟦2/⟧ -Mayor",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧Cháu đã giúp đỡ mọi người trong thị trấn rất nhiều kể từ khi chuyển đến đây... ai cũng kể cho chú nghe những điều tuyệt vời cháu đã làm cho họ! Xin hãy nhận món quà cảm ơn này. ⟦2/⟧ -Ngài Thị trưởng",
+"vi": "Gửi [Tên người chơi],⟦1/⟧Từ ngày chuyển đến đây cháu giúp bà con nhiều lắm... đi đâu ta cũng nghe mọi người kể những chuyện tốt cháu làm cho họ! Cháu hãy nhận phần thưởng này thay lời cảm ơn nhé.⟦2/⟧ -Thị trưởng",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -657,7 +657,7 @@
 },
 "7367165e91": {
 "src": "I'm impressed. Your arms must be stronger than they look! *pinch*...not bad!",
-"vi": "Nể đấy. Tay cậu chắc khỏe hơn vẻ ngoài nhiều! *bóp thử*... không tệ chút nào!",
+"vi": "Nể đấy. Tay anh/chị chắc khỏe hơn vẻ ngoài nhiều! *bóp thử*... không tệ chút nào!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -961,7 +961,7 @@
 },
 "73a4bd1468": {
 "src": "\"Cheerful pop music.\"",
-"vi": "\"Nhạc pop vui tươi.\"",
+"vi": "\"Nhạc pop trẻ trung.\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -1217,7 +1217,7 @@
 },
 "73cb103ecc": {
 "src": "My dear <player>,⟦1/⟧⟦2/⟧I won't bore you with any more details about my readings. They are mostly the same.⟦3/⟧⟦4/⟧I'm sure your time has been much more exciting! I can't wait to return and see what progress has been made.⟦5/⟧⟦6/⟧On these long travels between towns, I amuse myself by closing my eyes and envisioning the farm... I see kegs pulsing with sweet wine, a furnace ablaze with precious ore, and our little kitchen with the smell of cinnamon and nutmeg. There's a lot to enjoy!⟦7/⟧⟦8/⟧Just don't stay out too late in the mines, my love. It's dangerous in there! If you must go... bring plenty of food.⟦9/⟧⟦10/⟧-Love, Elliott",
-"vi": "[Tên người chơi] yêu dấu của anh,⟦1/⟧⟦2/⟧Anh sẽ không nói về những buổi diễn thuyết của anh nữa. Bởi chúng hầu hết đều giống hệt nhau.⟦3/⟧⟦4/⟧Anh chắc rằng quãng thời gian qua của em thú vị hơn anh rất nhiều! Anh rất nóng lòng trở về để gặp em.⟦5/⟧⟦6/⟧Trong những chuyến đi dài giữa các thị trấn, anh tự giải trí bằng cách nhắm mắt lại và tưởng tượng ra nông trại... Anh thấy những thùng rượu ngọt sôi sùng sục, một lò xử lý quặng hiếm, và căn bếp nhỏ của chúng ta thi thoảng phảng phất mùi của quế. Có rất nhiều niềm vui!⟦7/⟧⟦8/⟧Nhưng hãy nhớ đừng ở trong những khu mỏ qua lâu nhé. Bên trong nguy hiểm lắm! Nếu em nhất định phải đi... Thì hãy nhớ mang nhiều thức ăn vào.⟦9/⟧⟦10/⟧-Yêu Em, Elliott",
+"vi": "[Tên người chơi] yêu dấu,⟦1/⟧⟦2/⟧Em/Anh sẽ không kể lể chuyện đọc sách cho anh/em chán nữa đâu. Buổi nào cũng na ná nhau cả thôi.⟦3/⟧⟦4/⟧Chắc hẳn những ngày qua của anh/em thú vị hơn nhiều! Em/Anh nóng lòng về xem nông trại đã đổi khác ra sao.⟦5/⟧⟦6/⟧Trên những chặng đường dài giữa các thị trấn, em/anh hay nhắm mắt lại mà hình dung về nông trại... thấy những thùng chứa ùng ục rượu ngọt lên men, lò lửa đỏ rực nung quặng quý, và căn bếp nhỏ của mình thoang thoảng mùi quế, mùi nhục đậu khấu. Biết bao thứ để mà tận hưởng!⟦7/⟧⟦8/⟧Chỉ có điều đừng ở lại hầm mỏ quá muộn nhé, tình yêu của em/anh. Trong đó nguy hiểm lắm! Nếu buộc phải đi... nhớ mang theo thật nhiều đồ ăn đấy.⟦9/⟧⟦10/⟧-Yêu anh/em, Elliott",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1307,7 +1307,7 @@
 },
 "73d8bd7db4": {
 "src": "Call ⟦1⟧Pierre⟦/1⟧ to check the hours and stock at ⟦2⟧Pierre's General Store⟦/2⟧.",
-"vi": "Gọi cho ⟦1⟧Pierre⟦/1⟧ để kiểm tra giờ mở cửa và hàng hóa tại ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧.",
+"vi": "Gọi cho ⟦1⟧Pierre⟦/1⟧ để kiểm tra giờ mở cửa và hàng hóa tại ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1409,7 +1409,7 @@
 },
 "73e823dd13": {
 "src": "After reading ⟦1⟧Secret Note #23⟦/1⟧ the ⟦2⟧\"Strange Note\"⟦/2⟧ quest will activate. Entering the Secret Woods with ⟦3⟧Maple Syrup⟦/3⟧ in ⟦4⟧inventory⟦/4⟧ between 6am and 7pm with this quest active while its sunny will result in a cutscene where the player encounters a grizzly bear who takes the maple syrup and thanks the player by sharing his special knowledge of berries. As a result, ⟦5⟧Bear's Knowledge⟦/5⟧ is obtained, which permanently increases the sell price of ⟦6⟧blackberries⟦/6⟧ and ⟦7⟧salmonberries⟦/7⟧ by 3x.",
-"vi": "Sau khi đọc ⟦1⟧Mật Thư #23⟦/1⟧, nhiệm vụ ⟦2⟧\"Mẩu Giấy Kỳ Lạ\"⟦/2⟧ sẽ được kích hoạt. Khi mang theo ⟦3⟧Nhựa Phong⟦/3⟧ trong ⟦4⟧túi đồ⟦/4⟧ và bước vào Khu Rừng Bí Mật từ 6:00 sáng đến 7:00 tối vào ngày nắng lúc nhiệm vụ đang hoạt động, một đoạn cắt cảnh sẽ diễn ra: một chú gấu xám xuất hiện, nhận Nhựa Phong và cảm ơn bằng cách chia sẻ bí quyết đặc biệt về quả mọng. Nhờ đó, anh/chị nhận được ⟦5⟧Tri Thức Loài Gấu⟦/5⟧, giúp tăng vĩnh viễn giá bán của ⟦6⟧Mâm Xôi⟦/6⟧ và ⟦7⟧Mâm Xôi⟦/7⟧ lên gấp 3 lần.",
+"vi": "Sau khi đọc ⟦1⟧Mật Thư #23⟦/1⟧, nhiệm vụ ⟦2⟧\"Mẩu Giấy Kỳ Lạ\"⟦/2⟧ sẽ được kích hoạt. Khi mang theo ⟦3⟧Nhựa Phong⟦/3⟧ trong ⟦4⟧túi đồ⟦/4⟧ và bước vào Khu Rừng Bí Mật từ 6:00 sáng đến 7:00 tối vào ngày nắng lúc nhiệm vụ đang hoạt động, một đoạn cắt cảnh sẽ diễn ra: một chú gấu xám xuất hiện, nhận Nhựa Phong và cảm ơn bằng cách chia sẻ bí quyết đặc biệt về quả mọng. Nhờ đó, anh/chị nhận được ⟦5⟧Tri Thức Loài Gấu⟦/5⟧, giúp tăng vĩnh viễn giá bán của ⟦6⟧Mâm Xôi⟦/6⟧ và ⟦7⟧Quả Ngấy⟦/7⟧ lên gấp 3 lần.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1572,7 +1572,7 @@
 },
 "73fcb44b10": {
 "src": "⟦1/⟧ ⟦2⟧Smallmouth Bass⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Vược Miệng Nhỏ⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Vược Miệng Nhỏ⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1582,7 +1582,7 @@
 },
 "73fccbf0ab": {
 "src": "'⟦1⟧A Night On Eco-Hill'⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall.  It can be obtained only by donating 20 items to the ⟦3⟧Museum⟦/3⟧.",
-"vi": "'⟦1⟧Một Đêm Trên Đồi Sinh Thái'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Chỉ có thể nhận được bằng cách quyên góp 20 vật phẩm cho ⟦3⟧Bảo Tàng⟦/3⟧.",
+"vi": "'⟦1⟧Một Đêm Trên Đồi Vắng'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Chỉ có thể nhận được bằng cách quyên góp 20 vật phẩm cho ⟦3⟧Bảo Tàng⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

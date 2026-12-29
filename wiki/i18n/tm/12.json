@@ -73,7 +73,7 @@
 },
 "120eb864c9": {
 "src": "\"You have something to tell me.\"",
-"vi": "Em có điều gì muốn nói với anh/chị.",
+"vi": "Em có chuyện muốn nói.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -228,7 +228,7 @@
 },
 "1221b9f402": {
 "src": "\"Sam dropped the snack as he was handing it to me.\"",
-"vi": "Sam làm rơi đồ ăn nhẹ khi đang đưa cho tôi.",
+"vi": "Sam làm rơi quả trứng khi đưa nó cho cháu.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -695,7 +695,7 @@
 },
 "127a4d08c9": {
 "src": "It's considered a 'luxury item', so I'm charging 25,000g.",
-"vi": "Nó được xem là 'hàng xa xỉ', nên cô bán giá 25.000đ.",
+"vi": "Nó được xem là 'hàng xa xỉ', nên cô bán giá 25.000g.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -735,7 +735,7 @@
 },
 "127b91c05b": {
 "src": "Resources required to craft ⟦1⟧crab pots⟦/1⟧ reduced.",
-"vi": "Giảm nguyên liệu cần để chế tạo ⟦1⟧bẫy cua⟦/1⟧.",
+"vi": "Giảm lượng nguyên liệu cần để chế tạo ⟦1⟧bẫy cua⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1182,7 +1182,7 @@
 },
 "12dbb1066f": {
 "src": "The following ⟦1⟧Crops⟦/1⟧ can be grown in Spring. Note that the \"Seed Price\" shown is the ⟦2⟧General Store⟦/2⟧ price unless otherwise indicated. \"Maximum Harvests per Season\" assumes no ⟦3⟧fertilizer⟦/3⟧ is used and the ⟦4⟧Agriculturist⟦/4⟧ profession is not chosen. \"Gold/Day\" assumes no fertilizer is used and the ⟦5⟧Tiller profession⟦/5⟧ is not chosen. See the ⟦6⟧Crops page⟦/6⟧ for the full calculation.",
-"vi": "Các loại ⟦1⟧cây trồng⟦/1⟧ sau đây có thể trồng vào Mùa Xuân. Lưu ý rằng \"Giá Hạt Giống\" hiển thị là giá tại ⟦2⟧Cửa Hàng Bách Hóa⟦/2⟧ trừ khi có ghi chú khác. \"Số Lần Thu Hoạch Tối Đa Mỗi Mùa\" giả định không dùng ⟦3⟧phân bón⟦/3⟧ và không chọn nghề ⟦4⟧Nhà Nông Học⟦/4⟧. \"Đồng/Ngày\" giả định không dùng phân bón và không chọn nghề ⟦5⟧Nhà Canh Tác⟦/5⟧. Xem ⟦6⟧trang Cây Trồng⟦/6⟧ để biết cách tính chi tiết.",
+"vi": "Các loại ⟦1⟧cây trồng⟦/1⟧ sau đây có thể trồng vào Mùa Xuân. Lưu ý rằng \"Giá Hạt Giống\" hiển thị là giá tại ⟦2⟧Tiệm tạp hóa⟦/2⟧ trừ khi có ghi chú khác. \"Số Lần Thu Hoạch Tối Đa Mỗi Mùa\" giả định không dùng ⟦3⟧phân bón⟦/3⟧ và không chọn nghề ⟦4⟧Nhà Nông Học⟦/4⟧. \"Đồng/Ngày\" giả định không dùng phân bón và không chọn nghề ⟦5⟧Nhà Canh Tác⟦/5⟧. Xem ⟦6⟧trang Cây Trồng⟦/6⟧ để biết cách tính chi tiết.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1212,7 +1212,7 @@
 },
 "12e0327f21": {
 "src": "⟦1/⟧ ⟦2⟧Tuna⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Ngừ⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Ngừ⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1405,7 +1405,7 @@
 },
 "12fb296b76": {
 "src": "Legend II can be placed in a ⟦1⟧Fish Pond⟦/1⟧. The pond capacity is 1 fish and this cannot be increased. The only possible output is Legend II ⟦2⟧Roe⟦/2⟧.",
-"vi": "Huyền Thoại Đệ Nhị có thể thả vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa tối đa của ao là 1 con và không thể mở rộng. Sản phẩm duy nhất có thể tạo ra là ⟦2⟧Trứng Cá⟦/2⟧ Huyền Thoại Đệ Nhị.",
+"vi": "Huyền Thoại Đệ Nhị có thể thả vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa tối đa của ao là 1 con và không thể mở rộng. Sản phẩm duy nhất có thể tạo ra là ⟦2⟧Trứng⟦/2⟧ Huyền Thoại Đệ Nhị.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

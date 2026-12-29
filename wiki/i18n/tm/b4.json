@@ -437,7 +437,7 @@
 },
 "b45100fb25": {
 "src": "Fish Focus: ⟦1⟧Catfish⟦/1⟧. This relatively rare fish comes out of hiding when it rains. You'll find them living in rivers beside towns, where they enjoy feeding on whatever scraps end up in the water. They don't like hot weather, so don't bother fishing for them in the summer!",
-"vi": "Tiêu điểm Cá: ⟦1⟧Cá Trê⟦/1⟧. Loài cá tương đối hiếm này chỉ chui ra khỏi chỗ ẩn nấp khi trời mưa. Chúng sống ở các con sông cạnh thị trấn, thích ăn mọi thứ thức ăn thừa trôi xuống nước. Chúng không ưa thời tiết nóng, nên đừng mất công câu vào Mùa Hè nhé!",
+"vi": "Cận cảnh Cá: ⟦1⟧Cá Trê⟦/1⟧. Loài cá tương đối hiếm gặp này ra khỏi chỗ trú ẩn khi trời mưa. Bạn sẽ tìm thấy chúng sống ở dòng sông chảy gần thị trấn, nơi chúng đánh chén bất cứ thứ gì có trong nước. Chúng không thích trời nóng, vậy nên đừng phí công đi tìm chúng vào mùa hè!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -618,7 +618,7 @@
 },
 "b486d31acd": {
 "src": "\"I'm not exactly sure.\"",
-"vi": "Anh/Chị không chắc lắm.",
+"vi": "Anh/Chị cũng không chắc lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1020,7 +1020,7 @@
 },
 "b4c187fde7": {
 "src": "Hey. ⟦1/⟧I found this in a drawer somewhere. Thought you could use it. ⟦2/⟧ -Pam",
-"vi": "Nhóc à, ⟦1/⟧Cô tìm thấy cái này trong ngăn kéo nào đó. Nghĩ là cháu dùng được. ⟦2/⟧ -Pam",
+"vi": "Này.⟦1/⟧Cô tìm được thứ này trong ngăn tủ. Có khi cháu dùng được.⟦2/⟧ -Pam",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1316,7 +1316,7 @@
 },
 "b4ed6fd9dd": {
 "src": "Ms. Angler can be placed in a ⟦1⟧Fish Pond⟦/1⟧. The pond capacity is 1 fish and this cannot be increased. The only possible output is Ms. Angler ⟦2⟧Roe⟦/2⟧.",
-"vi": "Có thể thả Cô Nàng Lồng Đèn vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng Cá⟦/2⟧ Nàng Câu.",
+"vi": "Có thể thả Cô Nàng Lồng Đèn vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng⟦/2⟧ Cô Nàng Lồng Đèn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

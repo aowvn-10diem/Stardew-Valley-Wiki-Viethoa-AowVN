@@ -243,7 +243,7 @@
 },
 "b536bf5d96": {
 "src": "Even though Salmonberries are a foraged fruit, they benefit from the +10% ⟦1⟧Tiller⟦/1⟧ profession price bonus, but the bonus is too small to have an effect unless the player also has the Botanist profession (iridium quality) or ⟦2⟧Bear's Knowledge⟦/2⟧. The only exception is Salmonberries found in the Farm Cave, which do not receive the Tiller bonus unless they are combined in a stack with bush Salmonberries (see ⟦3⟧the fruit page⟦/3⟧ for details.)",
-"vi": "Dù Mâm Xôi là trái cây hái lượm, nó vẫn hưởng mức tăng giá +10% của nghề ⟦1⟧Nhà Canh Tác⟦/1⟧, nhưng mức tăng này quá nhỏ nên không tạo khác biệt trừ khi có thêm nghề Nhà Thực Vật (chất lượng Iridium) hoặc ⟦2⟧Tri Thức Loài Gấu⟦/2⟧. Ngoại lệ duy nhất là Quả Ngấy nhặt trong Hang Nông Trại sẽ không nhận thưởng Nhà Canh Tác trừ khi gộp chung một ô với Quả Ngấy hái từ bụi cây (xem ⟦3⟧trang trái cây⟦/3⟧ để biết chi tiết).",
+"vi": "Dù Quả Ngấy là trái cây hái lượm, nó vẫn hưởng mức tăng giá +10% của nghề ⟦1⟧Nhà Canh Tác⟦/1⟧, nhưng mức tăng này quá nhỏ nên không tạo khác biệt trừ khi có thêm nghề Nhà Thực Vật (chất lượng Iridium) hoặc ⟦2⟧Tri Thức Loài Gấu⟦/2⟧. Ngoại lệ duy nhất là Quả Ngấy nhặt trong Hang Nông Trại sẽ không nhận thưởng Nhà Canh Tác trừ khi gộp chung một ô với Quả Ngấy hái từ bụi cây (xem ⟦3⟧trang trái cây⟦/3⟧ để biết chi tiết).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -444,7 +444,7 @@
 },
 "b55ab04289": {
 "src": "I've heard some terrible things about the ⟦1⟧Gotoro Empire⟦/1⟧...",
-"vi": "Tớ nghe đồn nhiều chuyện đáng sợ lắm về ⟦1⟧Đế chế Gotoro⟦/1⟧...",
+"vi": "...Tớ nghe được vài chuyện rất kinh khủng về ⟦1⟧Đế Chế Gotoro⟦/1⟧...",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -545,7 +545,7 @@
 },
 "b5660e84e8": {
 "src": "I've got an unusual request. Could you keep this a secret?⟦1/⟧ I want you to deliver an amethyst to Emily. It's her favorite stone. Tell her it's from me.⟦2/⟧ -Clint",
-"vi": "Tôi có một yêu cầu hơi lạ. Cậu giữ bí mật giúp tôi được không?⟦1/⟧ Tôi muốn nhờ cậu mang một viên Thạch Anh Tím đến cho Emily. Đó là loại đá cô ấy thích nhất. Nói với cô ấy là tôi gửi nhé.⟦2/⟧ -Clint",
+"vi": "Tôi/Anh có một yêu cầu hơi bất thường. Cậu/Em có thể giữ bí mật không?⟦1/⟧ Tôi/Anh muốn cậu/em chuyển một cục thạch anh tím cho Emily. Đó là loại đá cô ấy thích. Hãy nói là tôi/anh tặng nhé.⟦2/⟧ -Clint",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -587,7 +587,7 @@
 },
 "b56a33cda1": {
 "src": "Hey, nice tan.",
-"vi": "Chào, da đẹp đấy.",
+"vi": "Chào, nước da rám nắng đẹp đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -698,7 +698,7 @@
 },
 "b5795bd3af": {
 "src": "<Player>, I'm not sure how the human message system works, so I asked Wizard to help me write this letter.⟦1/⟧⟦2/⟧I hope you are doing okay.⟦3/⟧⟦4/⟧I wanted to share this with you... it's notes on how my people build a certain item.⟦5/⟧⟦6/⟧ -Krobus",
-"vi": "[Tên người chơi], Tôi không rành về hệ thống nhắn tin của con người, nên tôi đã nhờ Ngài Phù Thủy viết giúp bức thư này.⟦1/⟧⟦2/⟧Tôi mong cậu/cô vẫn ổn.⟦3/⟧⟦4/⟧Tôi muốn chia sẻ thứ này với cậu/cô... Đó là cách người của tôi chế tạo một món đồ nhất định.⟦5/⟧⟦6/⟧ -Krobus",
+"vi": "[Tên người chơi], tôi không rành cách thức gửi thư của loài người, nên đã nhờ Ngài Phù Thủy chép hộ mấy dòng này.⟦1/⟧⟦2/⟧Tôi mong cậu/cô vẫn bình an.⟦3/⟧⟦4/⟧Tôi muốn chia sẻ thứ này với cậu/cô... đó là ghi chép về cách tộc tôi chế tác một vật phẩm đặc biệt.⟦5/⟧⟦6/⟧ -Krobus",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1049,7 +1049,7 @@
 },
 "b5b1938bc2": {
 "src": "<Player>,⟦1/⟧I'm really glad you've become part of our community! I've enclosed a 500g check from the Stardew Valley Agricultural Fund to help you continue your good work. ⟦2/⟧Maybe you can buy some more seeds with it.⟦3/⟧Sincerely, Mr. Lewis",
-"vi": "[Tên người chơi],⟦1/⟧Chú rất mừng vì cháu đã trở thành một phần của cộng đồng chúng ta! Chú gửi kèm tấm séc 500g từ Quỹ Nông Nghiệp Stardew Valley để giúp cháu tiếp tục công việc tốt đẹp này. ⟦2/⟧Có khi cháu dùng nó mua thêm ít hạt giống.⟦3/⟧Trân trọng, ông Lewis",
+"vi": "[Tên người chơi],⟦1/⟧Ta rất mừng khi cháu trở thành một phần cộng đồng của chúng ta! Ta đã đính kèm một tấm séc trị giá 500g từ Quỹ Khuyến nông Thung Lũng Stardew để giúp cháu tiếp tục công việc của mình.⟦2/⟧Có lẽ cháu có thể mua thêm một ít hạt giống với khoản tiền đó.⟦3/⟧Thân, ông Lewis",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1170,7 +1170,7 @@
 },
 "b5c8d20781": {
 "src": "⟦1/⟧ ⟦2⟧Lava Eel⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Lươn Dung Nham⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Lươn Dung Nham⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1332,7 +1332,7 @@
 },
 "b5e531c79d": {
 "src": "⟦1⟧Red Cabbage⟦/1⟧ is a ⟦2⟧vegetable⟦/2⟧ ⟦3⟧crop⟦/3⟧ that grows from ⟦4⟧Red Cabbage Seeds⟦/4⟧ after 9 days. The seeds are available at ⟦5⟧Pierre's General Store⟦/5⟧ starting in Year 2, or can be found starting in Year 1 in the ⟦6⟧Skull Cavern⟦/6⟧ or ⟦7⟧Traveling Cart⟦/7⟧.",
-"vi": "⟦1⟧Cải Bắp Đỏ⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧, lớn lên từ ⟦4⟧Hạt Cải Bắp Đỏ⟦/4⟧ sau 9 ngày. Hạt giống được bán tại ⟦5⟧Cửa Hàng Bách Hóa Pierre⟦/5⟧ từ Năm thứ 2, hoặc có thể tìm thấy ngay từ Năm thứ 1 trong ⟦6⟧Hang Đầu Lâu⟦/6⟧ hay ⟦7⟧Xe Hàng Lưu Động⟦/7⟧.",
+"vi": "⟦1⟧Cải Bắp Đỏ⟦/1⟧ là một loại ⟦3⟧cây trồng⟦/3⟧ thuộc nhóm ⟦2⟧rau củ⟦/2⟧, lớn lên từ ⟦4⟧Hạt Cải Bắp Đỏ⟦/4⟧ sau 9 ngày. Hạt giống được bán tại ⟦5⟧Tiệm Tạp Hóa Pierre⟦/5⟧ từ Năm thứ 2, hoặc có thể tìm thấy ngay từ Năm thứ 1 trong ⟦6⟧Hang Đầu Lâu⟦/6⟧ hay ⟦7⟧Xe Hàng Lưu Động⟦/7⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1476,7 +1476,7 @@
 },
 "b5fcd45555": {
 "src": "Introductions",
-"vi": "Khúc Dạo Đầu",
+"vi": "Chào Hỏi Làng Xóm",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

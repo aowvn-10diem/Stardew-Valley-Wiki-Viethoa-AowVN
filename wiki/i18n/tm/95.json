@@ -251,7 +251,7 @@
 },
 "9520740477": {
 "src": "Robin may randomly request an item at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧. The reward is 3x the item's base value and 150 ⟦3⟧Friendship⟦/3⟧ points.",
-"vi": "Robin có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
+"vi": "Robin có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -321,7 +321,7 @@
 },
 "9529a4c699": {
 "src": "\"Tell Harvey it was my fault.\"",
-"vi": "Nói với anh Harvey là lỗi của em.",
+"vi": "Nói với Harvey đó là lỗi của anh/chị.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -403,7 +403,7 @@
 },
 "9531d4676d": {
 "src": "Hi <player>,⟦1/⟧⟦2/⟧Thanks for all the bones. I've got a lot to sort through here! To think, each fragment belonged to a living, breathing body from the past. Fascinating.⟦3/⟧⟦4/⟧Please accept this unique crafting recipe as a thank-you gift!⟦5/⟧⟦6/⟧-Gunther",
-"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn vì đống xương nhé. Tôi đang lắp ghép chúng ở đây, nghĩ đến việc chúng đã từng thuộc về một sinh vật sống là khiến cả người tôi hào hứng cả lên.⟦3/⟧⟦4/⟧Thật vi diệu. Hãy nhận công thức chế tạo này như một món quà cảm ơn nhé!⟦5/⟧⟦6/⟧-Gunther",
+"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Cảm ơn cháu về đống xương nhé. Ta có cả núi thứ phải phân loại đây! Nghĩ mà xem, mảnh nào cũng từng thuộc về một cơ thể biết thở, biết sống từ thời xa xưa. Thật kỳ thú.⟦3/⟧⟦4/⟧Hãy nhận lấy công thức chế tạo độc đáo này thay lời cảm ơn của ta!⟦5/⟧⟦6/⟧-Gunther",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -838,7 +838,7 @@
 },
 "958a7db3c6": {
 "src": "⟦1/⟧ ⟦2⟧Clam⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Nghêu⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Nghêu⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1160,7 +1160,7 @@
 },
 "95bfbade8b": {
 "src": "Leaving ⟦1⟧Pierre's General Store⟦/1⟧ to go to ⟦2⟧the Stardrop Saloon⟦/2⟧.",
-"vi": "Rời ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ đến ⟦2⟧Quán Rượu Sao Sa⟦/2⟧.",
+"vi": "Rời ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ đến ⟦2⟧Quán Rượu Sao Sa⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -1190,7 +1190,7 @@
 },
 "95c44c98d8": {
 "src": "Momma-⟦1/⟧If you're reading this, it means I've passed on. I'm so sorry you had to go through this. Know that I love you both.⟦2/⟧Don't be too upset, I'm with ⟦3⟧Yoba⟦/3⟧ now.⟦4/⟧My final request: take care of ⟦5⟧Alex⟦/5⟧. He needs a family, something stable. He's a good kid.⟦6/⟧Love,⟦7/⟧Clara",
-"vi": "Mẹ ơi-⟦1/⟧Nếu mẹ đang đọc bức thư này, nghĩa là con đã đi xa rồi. Con rất xin lỗi vì đã để mẹ phải trải qua chuyện này. Mẹ hãy biết rằng con yêu cả hai người rất nhiều.⟦2/⟧Đừng quá đau lòng mẹ nhé, giờ con đã ở bên ⟦3⟧Yoba⟦/3⟧ rồi.⟦4/⟧Tâm nguyện cuối cùng của con: xin mẹ hãy chăm sóc ⟦5⟧Alex⟦/5⟧. Thằng bé cần một gia đình, một mái ấm ổn định. Nó là một đứa trẻ ngoan.⟦6/⟧Yêu mẹ,⟦7/⟧Clara",
+"vi": "Mẹ-⟦1/⟧ Nếu mẹ đang đọc những dòng này, nghĩa là con đã đi rồi. Con xin lỗi vì mẹ phải chịu đựng chuyện này. Mẹ hãy nhớ là con yêu bố mẹ nhiều lắm.⟦2/⟧ Mẹ đừng buồn quá nhé, giờ con ở bên ⟦3⟧Yoba⟦/3⟧ rồi.⟦4/⟧ Con chỉ xin mẹ một điều cuối: mẹ chăm sóc ⟦5⟧Alex⟦/5⟧ giúp con. Thằng bé cần một gia đình, một chỗ dựa. Nó ngoan lắm.⟦6/⟧ Con yêu mẹ,⟦7/⟧ Clara",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,

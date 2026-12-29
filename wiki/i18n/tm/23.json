@@ -33,7 +33,7 @@
 },
 "2303ed948d": {
 "src": "A Void Egg can hatch a ⟦1⟧Void Chicken⟦/1⟧ by placing it in a Big or Deluxe Coop's ⟦2⟧incubator⟦/2⟧.",
-"vi": "Có thể ấp Trứng Hư Không thành ⟦1⟧Gà Hư Không⟦/1⟧ bằng cách đặt vào ⟦2⟧lồng ấp⟦/2⟧ trong Chuồng Gà Lớn hoặc Chuồng Gà Cao Cấp.",
+"vi": "Có thể ấp Trứng Hư Không thành ⟦1⟧Gà Hư Không⟦/1⟧ bằng cách đặt vào ⟦2⟧lò ấp trứng⟦/2⟧ trong Chuồng Gà Lớn hoặc Chuồng Gà Cao Cấp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -93,7 +93,7 @@
 },
 "230d9809d2": {
 "src": "Got any ⟦1⟧tappers⟦/1⟧? Crafty foragers known how to build 'em. You can attach them to the wild trees that grow all over. ⟦2⟧Maple trees⟦/2⟧ yield ⟦3⟧maple syrup⟦/3⟧, ⟦4⟧oak trees⟦/4⟧ provide ⟦5⟧resin⟦/5⟧, and ⟦6⟧pine trees⟦/6⟧ produce ⟦7⟧pine tar⟦/7⟧. Syrup's the most valuable but all tree products have their uses!",
-"vi": "Đã có ⟦1⟧Thợ Cạo Mủ⟦/1⟧ chưa? Những người hái lượm lành nghề đều biết cách chế tạo chúng. Có thể gắn lên các cây dại mọc khắp nơi: ⟦2⟧cây phong⟦/2⟧ cho ⟦3⟧xi-rô phong⟦/3⟧, ⟦4⟧cây sồi⟦/4⟧ cho ⟦5⟧nhựa gỗ sồi⟦/5⟧, còn ⟦6⟧cây thông⟦/6⟧ cho ⟦7⟧nhựa thông⟦/7⟧. Xi-rô có giá trị cao nhất nhưng loại nhựa nào cũng có công dụng riêng!",
+"vi": "Bạn có ⟦1⟧chén hứng nhựa cây⟦/1⟧ không? Những người hái lượm khéo tay biết cách làm chúng. Bạn có thể gắn chúng vào những cây dại mọc ở khắp nơi. ⟦2⟧Cây phong⟦/2⟧ cho ⟦3⟧nhựa phong⟦/3⟧, ⟦4⟧cây sồi⟦/4⟧ cho ⟦5⟧nhựa sồi⟦/5⟧, còn ⟦6⟧cây thông⟦/6⟧ sinh ra ⟦7⟧nhựa thông⟦/7⟧. Nhựa phong có giá nhất nhưng mọi sản phẩm từ cây đều hữu dụng cả!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -788,7 +788,7 @@
 },
 "238ddce0a8": {
 "src": "⟦1⟧At ⟦2⟧Pierre's General Store⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧Tại ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧Tại ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -809,7 +809,7 @@
 },
 "23924b4664": {
 "src": "⟦1⟧Winter⟦/1⟧'s coming soon... and that means your farming operations will be coming to a halt. No crops grow in winter, unless you're lucky enough to have a ⟦2⟧greenhouse⟦/2⟧. But there's still plenty to do! More next time.",
-"vi": "⟦1⟧Mùa Đông⟦/1⟧ sắp đến... đồng nghĩa việc đồng áng sẽ tạm ngưng. Không cây trồng nào mọc được vào Mùa Đông, trừ khi anh/chị đủ may mắn để có một ⟦2⟧Nhà Kính⟦/2⟧. Nhưng vẫn còn rất nhiều việc để làm! Hẹn gặp ở số sau.",
+"vi": "⟦1⟧Mùa đông⟦/1⟧ đang tới... và thế nghĩa là việc canh tác của bạn sắp phải tạm ngừng lại. Không loại nông sản nào phát triển trong mùa đông, trừ khi bạn đủ may mắn để có cho riêng mình một cái ⟦2⟧nhà kính⟦/2⟧. Nhưng vẫn còn nhiều việc để làm lắm! Hẹn các bạn trong chương trình tiếp theo.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -919,7 +919,7 @@
 },
 "23a121e02f": {
 "src": "--Report Card--⟦1/⟧Name: Vincent⟦2/⟧⟦3/⟧Reading: C⟦4/⟧Spelling: D⟦5/⟧Math: C⟦6/⟧Social Studies: B-⟦7/⟧Art: B-⟦8/⟧Sports:A⟦9/⟧⟦10/⟧Note:Vince is a good boy, but he could make do with a little more studying!⟦11/⟧  -Penny",
-"vi": "--Phiếu Điểm--⟦1/⟧Tên: Vincent⟦2/⟧⟦3/⟧Đọc: C⟦4/⟧Chính tả: D⟦5/⟧Toán: C⟦6/⟧Xã hội: B-⟦7/⟧Mỹ thuật: B-⟦8/⟧Thể thao: A⟦9/⟧⟦10/⟧Nhận xét: Vince là một cậu bé ngoan, nhưng em cần chăm chỉ học tập hơn một chút!⟦11/⟧ -Penny",
+"vi": "--Bảng Điểm--⟦1/⟧Tên: Vincent⟦2/⟧⟦3/⟧Tập đọc: C⟦4/⟧Đánh vần: D⟦5/⟧Toán: C⟦6/⟧Xã hội: B-⟦7/⟧Nghệ thuật: B-⟦8/⟧Thể thao: A⟦9/⟧⟦10/⟧Ghi chú: Vince là một cậu bé ngoan, nhưng em ấy nên dành thêm thời gian cho việc học!⟦11/⟧ -Penny",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -999,7 +999,7 @@
 },
 "23ad5e72b7": {
 "src": "Beet may be randomly requested in ⟦1⟧Fall⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points. It will never be requested until unlocking ⟦6⟧The Desert⟦/6⟧.",
-"vi": "Cải Đỏ có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Thu⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Cải Đỏ sẽ không bao giờ được yêu cầu cho đến khi mở khóa ⟦6⟧Sa Mạc⟦/6⟧.",
+"vi": "Cải Đỏ có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Thu⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Cải Đỏ sẽ không bao giờ được yêu cầu cho đến khi mở khóa ⟦6⟧Sa Mạc⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

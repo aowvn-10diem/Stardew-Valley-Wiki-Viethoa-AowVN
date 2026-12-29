@@ -227,7 +227,7 @@
 },
 "bb1906453f": {
 "src": "Hey <player>,⟦1/⟧⟦2/⟧Just wanted to let you know about a new item I'm carrying... it's called a 'Wood Chipper'.⟦3/⟧⟦4/⟧You can use it to break hardwood into several pieces of regular wood!⟦5/⟧⟦6/⟧I know wood can be hard to come by in the winter, so if your supply gets low, consider picking one up.⟦7/⟧ -Robin",
-"vi": "Này [Tên người chơi],⟦1/⟧⟦2/⟧Cô chỉ muốn thông báo cho cháu rằng cô vừa nhập một mặt hàng mới...⟦3/⟧⟦4/⟧Nó gọi là 'Máy Tách Gỗ'. Cháu có thể dùng nó để tách gỗ cứng thành nhiều khối gỗ thông thường!⟦5/⟧⟦6/⟧Cô biết gỗ sẽ khó kiếm vào mùa đông, nên nếu cháu cần thì hãy cân nhắc mua nó nhé.⟦7/⟧ -Robin",
+"vi": "Chào [Tên người chơi],⟦1/⟧⟦2/⟧Cô báo cho cháu biết cửa hàng cô mới có thêm một món... gọi là 'Máy Băm Gỗ'.⟦3/⟧⟦4/⟧Cháu dùng nó để băm gỗ cứng ra thành nhiều khúc gỗ thường được đấy!⟦5/⟧⟦6/⟧Mùa đông gỗ hay khan hiếm, nên nếu sắp hết gỗ thì cháu sắm một cái nhé.⟦7/⟧ -Robin",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -278,7 +278,7 @@
 },
 "bb283de153": {
 "src": "Fisherman Wanted⟦1/⟧I need a good pufferfish specimen. I'm conducting an experiment on the toxin created by the pufferfish.⟦2/⟧Reward: 1000g⟦3/⟧ -Demetrius",
-"vi": "Cần Tìm Ngư Dân⟦1/⟧Chú cần một mẫu vật cá nóc tốt. Chú đang tiến hành thí nghiệm về độc tố mà cá nóc tạo ra.⟦2/⟧Phần thưởng: 1000g⟦3/⟧ -Demetrius",
+"vi": "Cần tìm Ngư dân⟦1/⟧Tôi cần một con cá nóc làm mẫu vật. Tôi đang làm thí nghiệm về độc tố của cá nóc.⟦2/⟧Tiền thưởng: 1.000g⟦3/⟧ -Demetrius",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -288,7 +288,7 @@
 },
 "bb2a95cfc8": {
 "src": "Midnight Carp can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing two quests. The primary output is violet Midnight Carp ⟦2⟧Roe⟦/2⟧. However, ⟦3⟧River Jelly⟦/3⟧ is also possible starting at population 7.",
-"vi": "Có thể thả Cá Chép Nửa Đêm vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành hai nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ Cá Chép Nửa Đêm màu tím hoa cà. Tuy nhiên, từ mức 7 con trở lên cũng có thể tạo ra ⟦3⟧Sứa Sông⟦/3⟧.",
+"vi": "Có thể thả Cá Chép Nửa Đêm vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành hai nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng⟦/2⟧ Cá Chép Nửa Đêm màu tím hoa cà. Tuy nhiên, từ mức 7 con trở lên cũng có thể tạo ra ⟦3⟧Sứa Sông⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -501,7 +501,7 @@
 },
 "bb53de8132": {
 "src": "Chance of obtaining a ⟦1⟧Golden Animal Cracker⟦/1⟧ from ⟦2⟧Artifact Spot⟦/2⟧s, shaking ⟦3⟧trees⟦/3⟧ with seeds, chopping trees, breaking ⟦4⟧crates and barrels⟦/4⟧ in ⟦5⟧the Mines⟦/5⟧, ⟦6⟧Skull Cavern⟦/6⟧, and ⟦7⟧Volcano Dungeon⟦/7⟧, and slaying ⟦8⟧monsters⟦/8⟧ after claiming ⟦9⟧Farming Mastery⟦/9⟧.⟦10/⟧",
-"vi": "Tỷ lệ nhận được ⟦1⟧Bánh Quy Vàng Cho Gia Súc⟦/1⟧ từ ⟦2⟧Điểm Cổ Vật⟦/2⟧, rung ⟦3⟧cây⟦/3⟧ có hạt, chặt cây, đập ⟦4⟧thùng gỗ và thùng phuy⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧, ⟦6⟧Hang Đầu Lâu⟦/6⟧ và ⟦7⟧Hầm Ngục Núi Lửa⟦/7⟧, cũng như tiêu diệt ⟦8⟧quái vật⟦/8⟧ sau khi đã nhận ⟦9⟧Tinh Thông Trồng Trọt⟦/9⟧.⟦10/⟧",
+"vi": "Tỷ lệ nhận được ⟦1⟧Bánh Quy Vàng Cho Gia Súc⟦/1⟧ từ ⟦2⟧Điểm Cổ Vật⟦/2⟧, rung ⟦3⟧cây⟦/3⟧ có hạt, chặt cây, đập ⟦4⟧hộp gỗ và thùng gỗ⟦/4⟧ trong ⟦5⟧Hầm Mỏ⟦/5⟧, ⟦6⟧Hang Đầu Lâu⟦/6⟧ và ⟦7⟧Hầm Ngục Núi Lửa⟦/7⟧, cũng như tiêu diệt ⟦8⟧quái vật⟦/8⟧ sau khi đã nhận ⟦9⟧Tinh Thông Trồng Trọt⟦/9⟧.⟦10/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -521,7 +521,7 @@
 },
 "bb5600bc4b": {
 "src": "\"I'm glad I was there to help.\"",
-"vi": "Tôi mừng vì đã có mặt để giúp bạn.",
+"vi": "May là có em ở đó để giúp anh.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -664,7 +664,7 @@
 },
 "bb77752dda": {
 "src": "⟦1⟧Fruits⟦/1⟧, ⟦2⟧vegetables⟦/2⟧, and ⟦3⟧flowers⟦/3⟧ found as forage (including ⟦4⟧Salmonberries⟦/4⟧ and ⟦5⟧Blackberries⟦/5⟧ shaken from bushes during their respective seasons)",
-"vi": "⟦1⟧Trái cây⟦/1⟧, ⟦2⟧rau củ⟦/2⟧ và ⟦3⟧hoa⟦/3⟧ thu được qua hái lượm (kể cả ⟦4⟧Mâm Xôi⟦/4⟧ và ⟦5⟧Mâm Xôi⟦/5⟧ rung từ bụi cây trong mùa của chúng)",
+"vi": "⟦1⟧Trái cây⟦/1⟧, ⟦2⟧rau củ⟦/2⟧ và ⟦3⟧hoa⟦/3⟧ thu được qua hái lượm (kể cả ⟦4⟧Quả Ngấy⟦/4⟧ và ⟦5⟧Mâm Xôi⟦/5⟧ rung từ bụi cây trong mùa của chúng)",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -794,7 +794,7 @@
 },
 "bb89a40b5a": {
 "src": "⟦1/⟧ ⟦2⟧Chub⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Bống⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Bống⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -845,7 +845,7 @@
 },
 "bb92e8e085": {
 "src": "Blessing of Fangs",
-"vi": "Phước Lành Của Răng Nanh",
+"vi": "Phúc Lành Của Răng Nanh",
 "status": "DA_DICH",
 "kind": "body",
 "n": 2,
@@ -937,7 +937,7 @@
 },
 "bba5abf5d6": {
 "src": "I'm a simple man...when my pipe is full, I'm happy. When my pipe is empty...well, then I just fill 'er up again.",
-"vi": "Lão sống đơn giản lắm... tẩu đầy thuốc là thấy đời vui. Hết thuốc rồi... thì lại nhồi thêm cối nữa thôi.",
+"vi": "Chú sống đơn giản lắm... tẩu đầy thuốc là thấy đời vui. Hết thuốc rồi... thì lại nhồi thêm cối nữa thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1168,7 +1168,7 @@
 },
 "bbc3fb5fe4": {
 "src": "Emily may randomly request an item at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧.  The reward is 3x the item's base value and 150 ⟦3⟧Friendship⟦/3⟧ points.",
-"vi": "Emily có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
+"vi": "Emily có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1320,7 +1320,7 @@
 },
 "bbde86f20d": {
 "src": "⟦1/⟧ ⟦2⟧Albacore⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Ngừ Trắng⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Ngừ Trắng⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1432,7 +1432,7 @@
 },
 "bbf42b03e5": {
 "src": "\"Honor your mother's memory by always doing your best.\"",
-"vi": "\"Cứ luôn cố gắng hết mình để tưởng nhớ mẹ cậu nhé.\"",
+"vi": "\"Em cứ luôn cố hết sức mình, thế là không phụ lòng mẹ rồi.\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,

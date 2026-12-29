@@ -121,7 +121,7 @@
 },
 "870b732ef7": {
 "src": "⟦1⟧Abigail⟦/1⟧ is a ⟦2⟧villager⟦/2⟧ who lives at ⟦3⟧Pierre's General Store⟦/3⟧ in ⟦4⟧Pelican Town⟦/4⟧. She's one of the twelve characters available to ⟦5⟧marry⟦/5⟧.",
-"vi": "⟦1⟧Abigail⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ ở ⟦4⟧Thị Trấn Pelican⟦/4⟧. Cô là một trong mười hai nhân vật có thể ⟦5⟧kết hôn⟦/5⟧.",
+"vi": "⟦1⟧Abigail⟦/1⟧ là một ⟦2⟧dân làng⟦/2⟧ sống tại ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ ở ⟦4⟧Thị Trấn Pelican⟦/4⟧. Cô là một trong mười hai nhân vật có thể ⟦5⟧kết hôn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -323,7 +323,7 @@
 },
 "872a74aca0": {
 "src": "Yes...could I refuse that soft, kind face? The touch of spring-time's sweet embrace?",
-"vi": "Tất nhiên rồi... nào ai nỡ chối từ gương mặt dịu hiền ấy? Hay vòng tay ấm áp giữa sắc xuân đong đầy?",
+"vi": "Ừ... sao em/anh chối từ ánh mắt kia hiền dịu? Trên đôi má trong gió xuân yêu kiều?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -490,7 +490,7 @@
 },
 "87383cf8db": {
 "src": "After receiving a letter from Abigail, enter ⟦1⟧Pierre's General Store⟦/1⟧ between 8pm and 10pm when she's there. (Note that, unless you have the ⟦2⟧Key To The Town⟦/2⟧, you cannot enter the store from outside after 9pm, but you can wait in ⟦3⟧Caroline⟦/3⟧'s greenhouse and trigger the event by exiting to the kitchen.)",
-"vi": "Sau khi nhận thư từ Abigail, vào ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ từ 8:00 tối đến 10:00 tối khi cô đang ở đó. (Lưu ý: trừ khi có ⟦2⟧Chìa Khóa Vạn Năng⟦/2⟧, anh/chị không thể vào cửa hàng từ bên ngoài sau 9:00 tối, nhưng có thể đợi trong nhà kính của ⟦3⟧Caroline⟦/3⟧ rồi đi ra bếp để kích hoạt sự kiện.)",
+"vi": "Sau khi nhận thư từ Abigail, vào ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ từ 8:00 tối đến 10:00 tối khi cô đang ở đó. (Lưu ý: trừ khi có ⟦2⟧Chìa Khóa Vạn Năng⟦/2⟧, anh/chị không thể vào cửa hàng từ bên ngoài sau 9:00 tối, nhưng có thể đợi trong nhà kính của ⟦3⟧Caroline⟦/3⟧ rồi đi ra bếp để kích hoạt sự kiện.)",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -885,7 +885,7 @@
 },
 "877e4033e5": {
 "src": "They can be purchased  at ⟦1⟧Pierre's General Store⟦/1⟧, at ⟦2⟧JojaMart⟦/2⟧, from the Magic Shop Boat at the ⟦3⟧Night Market⟦/3⟧ on Winter 16, and occasionally from the ⟦4⟧Traveling Cart⟦/4⟧. They can also be obtained by using the ⟦5⟧Seed Maker⟦/5⟧, as well as having a chance of being planted when using ⟦6⟧Mixed Seeds⟦/6⟧.  Five to twenty Pepper Seeds may occasionally be found in ⟦7⟧treasure rooms⟦/7⟧ in the Skull Cavern. Eight to twenty Pepper Seeds may be received from opening a ⟦8⟧Mystery Box⟦/8⟧ or ⟦9⟧Golden Mystery Box⟦/9⟧.",
-"vi": "Có thể mua hạt giống này tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể thu được bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧ hoặc có tỷ lệ mọc lên khi gieo ⟦6⟧Hạt Giống Tổng Hợp⟦/6⟧. Đôi khi có 5 đến 20 Hạt Ớt trong ⟦7⟧phòng kho báu⟦/7⟧ ở Hang Đầu Lâu, và có thể nhận 8 đến 20 Hạt Ớt khi mở ⟦8⟧Hộp Bí Ẩn⟦/8⟧ hoặc ⟦9⟧Hộp Bí Ẩn Vàng⟦/9⟧.",
+"vi": "Có thể mua hạt giống này tại ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧, ⟦2⟧Siêu Thị Joja⟦/2⟧, Thuyền Cửa Hàng Phép Thuật tại ⟦3⟧Chợ Đêm⟦/3⟧ vào ngày 16 Mùa Đông, và thỉnh thoảng tại ⟦4⟧Xe Hàng Lưu Động⟦/4⟧. Cũng có thể thu được bằng ⟦5⟧Máy Tạo Hạt Giống⟦/5⟧ hoặc có tỷ lệ mọc lên khi gieo ⟦6⟧Hạt Giống Tổng Hợp⟦/6⟧. Đôi khi có 5 đến 20 Hạt Ớt trong ⟦7⟧phòng kho báu⟦/7⟧ ở Hang Đầu Lâu, và có thể nhận 8 đến 20 Hạt Ớt khi mở ⟦8⟧Hộp Bí Ẩn⟦/8⟧ hoặc ⟦9⟧Hộp Bí Ẩn Vàng⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1056,7 +1056,7 @@
 },
 "879963f28c": {
 "src": "\"That's why we should respect our elders.\"",
-"vi": "Đó là lý do ta nên tôn trọng người lớn tuổi.",
+"vi": "Thế nên chúng ta mới phải kính trọng người già.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1076,7 +1076,7 @@
 },
 "879cfeab78": {
 "src": "Although Sea Urchins are not otherwise considered to be fish, they can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 4 days. The initial pond capacity is 10 Sea Urchins; no quests are necessary to increase the pond capacity. The only possible output is purple Sea Urchin ⟦2⟧Roe⟦/2⟧.",
-"vi": "Dù Nhím Biển không được xem là cá ở các khía cạnh khác, chúng vẫn có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sinh sản mỗi 4 ngày. Sức chứa ban đầu của ao là 10 Nhím Biển nên không cần làm nhiệm vụ để mở rộng sức chứa. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Nhím Biển màu tím.",
+"vi": "Dù Nhím Biển không được xem là cá ở các khía cạnh khác, chúng vẫn có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sinh sản mỗi 4 ngày. Sức chứa ban đầu của ao là 10 Nhím Biển nên không cần làm nhiệm vụ để mở rộng sức chứa. Sản phẩm duy nhất thu được là ⟦2⟧Trứng⟦/2⟧ Nhím Biển màu tím.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1250,7 +1250,7 @@
 },
 "87b53ba187": {
 "src": "⟦1⟧Sam⟦/1⟧ makes a lot of noise with that music of his. I hope it doesn't disturb the neighbors.",
-"vi": "⟦1⟧Sam⟦/1⟧ gây khá nhiều tiếng ồn với thứ âm nhạc của nó. Cô hy vọng nó không làm phiền đến hàng xóm.",
+"vi": "⟦1⟧Sam⟦/1⟧ gây khá nhiều tiếng ồn với thứ âm nhạc của nó. Cô hi vọng nó không làm phiền đến hàng xóm. Được cái AowVN lại thích, còn viết cả giấy khen nhét qua khe cửa nhà cô.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1290,7 +1290,7 @@
 },
 "87bd71b76e": {
 "src": "Let's talk ⟦1⟧fences⟦/1⟧. Fences are useful for keeping ⟦2⟧weeds⟦/2⟧ at bay and protecting your ⟦3⟧crops⟦/3⟧. They also let farmers contain their ⟦4⟧livestock⟦/4⟧. Fences break down after a while, but ⟦5⟧stone⟦/5⟧, ⟦6⟧iron⟦/6⟧, and ⟦7⟧hardwood⟦/7⟧ fences last a lot longer than basic ⟦8⟧wood⟦/8⟧!",
-"vi": "Cùng nói về ⟦1⟧hàng rào⟦/1⟧ nào. Hàng rào rất hữu ích để ngăn ⟦2⟧cỏ dại⟦/2⟧ và bảo vệ ⟦3⟧cây trồng⟦/3⟧, đồng thời giúp nông dân quây giữ ⟦4⟧vật nuôi⟦/4⟧. Hàng rào sẽ mục hỏng theo thời gian, nhưng hàng rào ⟦5⟧đá⟦/5⟧, ⟦6⟧sắt⟦/6⟧ và ⟦7⟧gỗ cứng⟦/7⟧ bền hơn nhiều so với ⟦8⟧gỗ⟦/8⟧ thường!",
+"vi": "Nói chuyện ⟦1⟧hàng rào⟦/1⟧ một chút nhé. Hàng rào rất hữu dụng để ngăn ⟦2⟧cỏ dại⟦/2⟧ mọc tràn lan, bảo vệ ⟦3⟧nông sản⟦/3⟧ và quây ⟦4⟧vật nuôi⟦/4⟧. Dùng một thời gian thì hàng rào sẽ hỏng, nhưng loại làm từ ⟦5⟧đá⟦/5⟧, ⟦6⟧sắt⟦/6⟧ và ⟦7⟧gỗ cứng⟦/7⟧ trụ được lâu hơn ⟦8⟧gỗ⟦/8⟧ thường nhiều!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1352,7 +1352,7 @@
 },
 "87c2a633d0": {
 "src": "<Player>,⟦1/⟧I wanted to thank you for taking care of my special order. All of the hard work you've done has been a great boost to Pelican Town's image.⟦2/⟧Here's a 'Mini-Shipping Bin' as a token of my appreciation.⟦3/⟧Place it anywhere and I'll be sure to make a stop when I make my rounds.⟦4/⟧⟦5/⟧ -Lewis",
-"vi": "[Tên người chơi],⟦1/⟧Cảm ơn cháu đã nhận những đơn hàng đặc biệt. Những nỗ lực của cháu đã góp phần to lớn trong việc thúc đẩy hình ảnh cho Thị Trấn Pelican trong mắt dân chúng.⟦2/⟧Đây là 'Thùng Bán Hàng Mini' xem như là quà cảm kích của ta.⟦3/⟧Đặt nó ở đâu đó, ta chắc chắn mình sẽ ghé qua nếu bắt gặp.⟦4/⟧⟦5/⟧ -Lewis",
+"vi": "[Tên người chơi],⟦1/⟧Ta muốn cảm ơn cháu đã lo giúp ta đơn đặt hàng đặc biệt. Cháu vất vả như thế, bộ mặt của Thị Trấn Pelican cũng đẹp lên nhiều lắm.⟦2/⟧Ta tặng cháu chiếc 'Thùng Bán Hàng Mini' này, gọi là chút lòng thành.⟦3/⟧Cháu cứ đặt ở đâu cũng được, lúc đi gom hàng ta sẽ ghé qua.⟦4/⟧⟦5/⟧ -Lewis",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1493,7 +1493,7 @@
 },
 "87ddcb8ebd": {
 "src": "To smelt Quartz, equip it and activate the ⟦1⟧furnace⟦/1⟧ while there is ⟦2⟧Coal⟦/2⟧ in inventory. One unit of Coal is required for each smelting operation, regardless of the material or duration.",
-"vi": "Để nung Thạch Anh, cầm nó trên tay và tương tác với ⟦1⟧lò nung⟦/1⟧ khi có ⟦2⟧Than Đá⟦/2⟧ trong túi đồ. Mỗi lần nung cần một đơn vị Than Đá, bất kể nguyên liệu hay thời gian nung.",
+"vi": "Để nung Thạch Anh, cầm nó trên tay và tương tác với ⟦1⟧lò lửa⟦/1⟧ khi có ⟦2⟧Than Đá⟦/2⟧ trong túi đồ. Mỗi lần nung cần một đơn vị Than Đá, bất kể nguyên liệu hay thời gian nung.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

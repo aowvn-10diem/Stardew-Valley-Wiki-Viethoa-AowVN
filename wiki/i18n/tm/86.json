@@ -61,7 +61,7 @@
 },
 "860844d28b": {
 "src": "⟦1⟧Large Egg⟦/1⟧⟦2/⟧⟦3⟧Large Brown Egg⟦/3⟧",
-"vi": "⟦1⟧Trứng Lớn⟦/1⟧⟦2/⟧⟦3⟧Trứng Lớn⟦/3⟧",
+"vi": "⟦1⟧Trứng Lớn⟦/1⟧⟦2/⟧⟦3⟧Trứng Lớn Nâu⟦/3⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -171,7 +171,7 @@
 },
 "8619eef96e": {
 "src": "Item Spotlight: ⟦1⟧Recycling Machine⟦/1⟧. Have you been catching a lot of junk while fishing? It's all too common in this day and age. Well, with a recycling machine you can turn those items into something useful. Just place your trash items into the machine and let it do its thing. Each type of trash produces different kinds of items.",
-"vi": "Tiêu điểm Vật phẩm: ⟦1⟧Máy Tái Chế⟦/1⟧. Hay câu phải cả đống rác sao? Thời buổi này chuyện đó quá phổ biến rồi. Với Máy Tái Chế, anh/chị có thể biến đống rác đó thành thứ hữu ích. Chỉ cần bỏ rác vào máy và chờ nó xử lý. Mỗi loại rác sẽ cho ra các vật phẩm khác nhau.",
+"vi": "Tiêu điểm Vật phẩm: ⟦1⟧Máy Tái Chế⟦/1⟧. Bạn vớt được quá nhiều rác trong khi câu cá? Thời buổi này thế là thường. Với một chiếc máy tái chế bạn có thể biến chúng thành những thứ hữu dụng. Chỉ cần để những vật phẩm rác vào máy và để nó tự làm việc thôi. Mỗi loại rác sản sinh ra một loại vật phẩm khác nhau.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -291,7 +291,7 @@
 },
 "86457b258c": {
 "src": "<Player>,⟦1/⟧I am pleased to announce that you've been chosen as \"Neighbor of the year\"! That comes with a 10,000g prize! Congratulations! Everyone in town wants to say 'thanks' for all you've done. ⟦2/⟧ -Mayor",
-"vi": "[Tên người chơi],⟦1/⟧Ta vui mừng thông báo cháu đã được chọn là \"Hàng Xóm Của Năm\"! Kèm theo đó là phần thưởng 10.000g! Xin chúc mừng! Mọi người trong thị trấn muốn nói 'cảm ơn' vì tất cả những gì cháu đã làm. ⟦2/⟧ -Thị trưởng",
+"vi": "[Tên người chơi],⟦1/⟧Ta rất vui mừng được công bố cháu đã được bình chọn là \"Người Hàng Xóm Của Năm\"! Danh hiệu này đi kèm với phần thưởng 10.000g! Chúc mừng cháu! Mọi người trong thị trấn đều muốn nói 'cảm ơn' vì mọi thứ cháu đã làm.⟦2/⟧ -Thị trưởng",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -668,7 +668,7 @@
 },
 "868a0202df": {
 "src": "Note: Once a ⟦1⟧Slime Hutch⟦/1⟧ has been built on ⟦2⟧The Farm⟦/2⟧, any Green, Blue, Red, Purple, or Tiger slimes encountered anywhere may drop a ⟦3⟧Slime Egg⟦/3⟧. ⟦4/⟧",
-"vi": "Lưu ý: Sau khi đã xây ⟦1⟧Chòi Nuôi Slime⟦/1⟧ trên ⟦2⟧Nông Trại⟦/2⟧, bất kỳ con slime Xanh Lá, Xanh Dương, Đỏ, Tím hoặc Vằn nào gặp ở bất kỳ đâu đều có thể rơi ra ⟦3⟧Trứng Slime⟦/3⟧. ⟦4/⟧",
+"vi": "Lưu ý: Sau khi đã xây ⟦1⟧Chòi Nuôi Slime⟦/1⟧ trên ⟦2⟧Nông Trại⟦/2⟧, bất kỳ con slime Xanh Lá, Xanh Dương, Đỏ, Tím hoặc Cọp nào gặp ở bất kỳ đâu đều có thể rơi ra ⟦3⟧Trứng Slime⟦/3⟧. ⟦4/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -841,7 +841,7 @@
 },
 "86afd4dbf2": {
 "src": "The cost of seeds, ⟦1⟧Grass Starter⟦/1⟧, ⟦2⟧Sugar⟦/2⟧, ⟦3⟧Wheat Flour⟦/3⟧, and ⟦4⟧Rice⟦/4⟧ at JojaMart are higher than at ⟦5⟧Pierre's General Store⟦/5⟧, with one exception: ⟦6⟧Sunflower Seeds⟦/6⟧ are ⟦7/⟧ at JojaMart, and ⟦8/⟧ at Pierre's. After the player purchases a Joja membership, prices are the same as at Pierre's (with the exception of Sunflower Seeds, which sell for ⟦9/⟧ at Joja).",
-"vi": "Giá hạt giống, ⟦1⟧Cỏ Giống⟦/1⟧, ⟦2⟧Đường⟦/2⟧, ⟦3⟧Bột Mỳ⟦/3⟧ và ⟦4⟧Gạo⟦/4⟧ tại Siêu Thị Joja đều cao hơn ở ⟦5⟧Cửa Hàng Bách Hóa Pierre⟦/5⟧, trừ một ngoại lệ: ⟦6⟧Hạt Hướng Dương⟦/6⟧ có giá ⟦7/⟧ tại Siêu Thị Joja và ⟦8/⟧ tại tiệm Pierre. Sau khi mua Thẻ Thành Viên Joja, giá bán sẽ ngang bằng với tiệm Pierre (ngoại trừ Hạt Hướng Dương chỉ còn ⟦9/⟧ tại Joja).",
+"vi": "Giá hạt giống, ⟦1⟧Cỏ Giống⟦/1⟧, ⟦2⟧Đường⟦/2⟧, ⟦3⟧Bột Mỳ⟦/3⟧ và ⟦4⟧Gạo⟦/4⟧ tại Siêu Thị Joja đều cao hơn ở ⟦5⟧Tiệm Tạp Hóa Pierre⟦/5⟧, trừ một ngoại lệ: ⟦6⟧Hạt Hướng Dương⟦/6⟧ có giá ⟦7/⟧ tại Siêu Thị Joja và ⟦8/⟧ tại tiệm Pierre. Sau khi mua Thẻ Thành Viên Joja, giá bán sẽ ngang bằng với tiệm Pierre (ngoại trừ Hạt Hướng Dương chỉ còn ⟦9/⟧ tại Joja).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1047,7 +1047,7 @@
 },
 "86cdc2f730": {
 "src": "Good news!⟦1/⟧⟦2/⟧The ol' boat is seaworthy once again, thanks to you!⟦3/⟧⟦4/⟧Stop by the back room whenever you want a ride.⟦5/⟧⟦6/⟧My shop is now open at 8AM every day, so you can get an early start.⟦7/⟧⟦8/⟧-Willy",
-"vi": "Tin tốt đây!⟦1/⟧⟦2/⟧Nhờ có cháu mà con thuyền cũ đã có thể ra khơi trở lại rồi!⟦3/⟧⟦4/⟧Hãy ghé qua kho nếu cháu muốn lái thử nhé.⟦5/⟧⟦6/⟧Cửa hàng của chú mở cửa lúc 8AM mỗi ngày.⟦7/⟧⟦8/⟧-Willy",
+"vi": "Tin tốt đây!⟦1/⟧⟦2/⟧Nhờ có cháu mà con thuyền già lại ra khơi được rồi!⟦3/⟧⟦4/⟧Lúc nào muốn đi thuyền thì cháu cứ ghé phòng sau nhé.⟦5/⟧⟦6/⟧Giờ ngày nào chú cũng mở cửa tiệm từ 8 giờ sáng, để cháu đi cho sớm.⟦7/⟧⟦8/⟧-Willy",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,

@@ -41,7 +41,7 @@
 },
 "4b062e525b": {
 "src": "You should come visit me at the clinic tomorrow. I work from 10 a.m.to 4 p.m.",
-"vi": "Anh/Chị mai ghé trạm xá thăm em đi. Em làm từ 10 giờ sáng tới 4 giờ chiều.",
+"vi": "Anh/Chị nên tới thăm em ở trạm xá vào ngày mai. Em làm việc từ 10 giờ sáng tới 4 giờ chiều.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -306,7 +306,7 @@
 },
 "4b31534c10": {
 "src": "It can also be obtained by completing the ⟦1/⟧ (198 ⟦2⟧wood⟦/2⟧, 99 ⟦3⟧stone⟦/3⟧, 10 ⟦4⟧hardwood⟦/4⟧), the ⟦5/⟧, or the ⟦6/⟧.",
-"vi": "Lò Than Củi cũng có thể nhận được khi hoàn thành ⟦1/⟧ (198 ⟦2⟧gỗ⟦/2⟧, 99 ⟦3⟧đá⟦/3⟧, 10 ⟦4⟧gỗ cứng⟦/4⟧), ⟦5/⟧ hoặc ⟦6/⟧.",
+"vi": "Lò Than cũng có thể nhận được khi hoàn thành ⟦1/⟧ (198 ⟦2⟧gỗ⟦/2⟧, 99 ⟦3⟧đá⟦/3⟧, 10 ⟦4⟧gỗ cứng⟦/4⟧), ⟦5/⟧ hoặc ⟦6/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -456,7 +456,7 @@
 },
 "4b505ec04b": {
 "src": "Leaves the farmhouse to walk to the bridge near the small island southwest of her cottage.",
-"vi": "Rời nhà nông trại đi bộ tới cây cầu gần hòn đảo nhỏ phía tây nam nhà cũ.",
+"vi": "Rời nhà nông trại đi bộ tới cây cầu gần hòn đảo nhỏ phía tây nam nhà nhỏ của cô ấy.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -506,7 +506,7 @@
 },
 "4b57f3c599": {
 "src": "Special Keys",
-"vi": "Chìa khóa đặc biệt",
+"vi": "Phím đặc biệt",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -576,7 +576,7 @@
 },
 "4b5d56139c": {
 "src": "⟦1/⟧ ⟦2⟧Lingcod⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Tuyết Trâu⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Tuyết Trâu⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -698,7 +698,7 @@
 },
 "4b76a80bac": {
 "src": "The building is initially in a state of disrepair, making it unusable. It can be repaired for ⟦1/⟧ ⟦2⟧Golden Walnuts⟦/2⟧. Like other ⟦3⟧Golden Walnut⟦/3⟧ purchases, the process occurs immediately upon payment. The repair includes the addition of a ⟦4⟧Shipping Bin⟦/4⟧ outside. Neither the building nor the shipping bin can be moved.",
-"vi": "Ban đầu công trình ở trong tình trạng hư hỏng nên không thể sử dụng. Có thể sửa chữa với giá ⟦1/⟧ ⟦2⟧Quả Óc Chó Vàng⟦/2⟧. Giống như các giao dịch bằng ⟦3⟧Quả Óc Chó Vàng⟦/3⟧ khác, việc sửa chữa hoàn tất ngay khi thanh toán và đi kèm một ⟦4⟧Thùng Bán Hàng⟦/4⟧ bên ngoài. Không thể di chuyển cả căn nhà lẫn thùng vận chuyển.",
+"vi": "Ban đầu công trình ở trong tình trạng hư hỏng nên không thể sử dụng. Có thể sửa chữa với giá ⟦1/⟧ ⟦2⟧Quả Óc Chó Vàng⟦/2⟧. Giống như các giao dịch bằng ⟦3⟧Quả Óc Chó Vàng⟦/3⟧ khác, việc sửa chữa hoàn tất ngay khi thanh toán và đi kèm một ⟦4⟧Thùng Bán Hàng⟦/4⟧ bên ngoài. Không thể di chuyển cả căn nhà lẫn thùng bán hàng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -931,7 +931,7 @@
 },
 "4ba296635d": {
 "src": "Clint may randomly request that you kill a certain number of ⟦1⟧Monsters⟦/1⟧ or bring him a random item at the ⟦2⟧\"Help Wanted\" board⟦/2⟧.  The reward for killing monsters is an amount of gold that varies by the type and number of monsters requested.  The reward for item delivery is 3x the item's base value and 150 ⟦3⟧Friendship⟦/3⟧ points.",
-"vi": "Clint có thể ngẫu nhiên yêu cầu tiêu diệt một số lượng nhất định ⟦1⟧Quái vật⟦/1⟧ hoặc mang cho anh một vật phẩm ngẫu nhiên trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧. Phần thưởng tiêu diệt quái vật là tiền vàng tùy theo loại và số lượng quái yêu cầu. Phần thưởng giao vật phẩm là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
+"vi": "Clint có thể ngẫu nhiên yêu cầu tiêu diệt một số lượng nhất định ⟦1⟧Quái vật⟦/1⟧ hoặc mang cho anh ấy một vật phẩm ngẫu nhiên trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧. Phần thưởng tiêu diệt quái vật là tiền vàng tùy theo loại và số lượng quái yêu cầu. Phần thưởng giao vật phẩm là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

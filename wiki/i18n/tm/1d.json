@@ -103,7 +103,7 @@
 },
 "1d0fbbfafe": {
 "src": "Secret Message: If you can reach the bottom of the mines one more time, a secret awaits you. Be careful, the mines have become more dangerous.",
-"vi": "Thông Điệp Bí Mật: Nếu cháu có thể xuống tới đáy hầm mỏ thêm một lần nữa, một bí mật đang chờ đợi cháu. Hãy cẩn thận, hầm mỏ đã trở nên nguy hiểm hơn.",
+"vi": "Thông điệp Bí ẩn: Nếu có thể xuống tận đáy khu mỏ một lần nữa, một bí mật đang chờ đón bạn. Hãy cẩn thận, hầm mỏ đã trở nên nguy hiểm hơn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -193,7 +193,7 @@
 },
 "1d1b7efa08": {
 "src": "Remember, today is the last day of the festival. We'll be back next year though.",
-"vi": "Nhớ nhé, hôm nay là ngày cuối cùng của lễ hội rồi. Nhưng chúng ta sẽ quay lại vào năm tới thôi.",
+"vi": "Nhớ nhé, hôm nay là ngày cuối của lễ hội rồi. Nhưng sang năm lại có thôi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -685,7 +685,7 @@
 },
 "1d7ca50bab": {
 "src": "It’s weird, but I really like being a father!",
-"vi": "Kỳ lạ thật, nhưng em/anh mê làm bố ghê!",
+"vi": "Lạ thật đấy, nhưng em/anh khoái làm bố lắm!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1207,7 +1207,7 @@
 },
 "1de64f8870": {
 "src": "Farmer <player>-⟦1/⟧I have a request for you. I need fresh cauliflower for a recipe I want to make. Could you bring me one?⟦2/⟧ -Jodi",
-"vi": "Nông dân [Tên người chơi]-⟦1/⟧Cô có một việc muốn nhờ cháu. Cô cần súp lơ trắng tươi cho một công thức cô muốn làm. Cháu mang cho cô một cây được không?⟦2/⟧ -Jodi",
+"vi": "Gửi nông dân [Tên người chơi]-⟦1/⟧Cô có chuyện này muốn nhờ cháu. Cô cần súp-lơ tươi cho một món ăn cô định làm. Cháu mang đến cho cô một cây được không?⟦2/⟧ -Jodi",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1269,7 +1269,7 @@
 },
 "1df45fb13a": {
 "src": "Since the Slime Incubator can be placed anywhere, Slimes can be hatched in any indoor or outdoor location. The ⟦1⟧Slime Hutch⟦/1⟧ has a limit of 20 Slimes, but there is no limit in other areas. If the Slime Hutch is at capacity, a Slime will not hatch until space is freed up by killing an existing Slime in the building.",
-"vi": "Vì có thể đặt Lò Ấp Slime ở bất kỳ đâu, anh/chị có thể ấp Slime tại mọi khu vực trong nhà lẫn ngoài trời. ⟦1⟧Chòi Nuôi Slime⟦/1⟧ giới hạn tối đa 20 Slime, nhưng các khu vực khác không có giới hạn. Nếu Nhà Nuôi Slime đã đầy, Slime sẽ không nở cho đến khi giải phóng chỗ trống bằng cách tiêu diệt bớt một con Slime hiện có trong nhà nuôi.",
+"vi": "Vì có thể đặt Lò Ấp Slime ở bất kỳ đâu, anh/chị có thể ấp Slime tại mọi khu vực trong nhà lẫn ngoài trời. ⟦1⟧Chòi Nuôi Slime⟦/1⟧ giới hạn tối đa 20 Slime, nhưng các khu vực khác không có giới hạn. Nếu Chòi Nuôi Slime đã đầy, Slime sẽ không nở cho đến khi giải phóng chỗ trống bằng cách tiêu diệt bớt một con Slime hiện có trong nhà nuôi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1343,7 +1343,7 @@
 },
 "1dfd97161f": {
 "src": "<Player>,⟦1/⟧remember to eat healthy, or you won't have enough energy to work hard! I'm including one of my favorite recipes. Make sure to use ripe tomatoes! ⟦2/⟧ -Lewis",
-"vi": "[Tên người chơi],⟦1/⟧nhớ ăn uống lành mạnh, không thì cháu sẽ không đủ sức làm việc chăm chỉ đâu! Chú gửi kèm một trong những công thức chú thích. Nhớ dùng cà chua chín nhé! ⟦2/⟧ -Lewis",
+"vi": "[Tên người chơi] này,⟦1/⟧nhớ ăn uống đầy đủ, không là cháu không có sức làm việc vất vả đâu! Ta gửi kèm trong đây công thức một trong những món ta thích. Nhớ phải dùng cà chua chín đấy!⟦2/⟧ -Lewis",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,

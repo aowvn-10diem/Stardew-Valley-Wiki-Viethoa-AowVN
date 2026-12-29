@@ -1,7 +1,7 @@
 {
 "d8033add48": {
 "src": "Hmm.. if I give the cue ball a bit of a top spin, maybe I could...",
-"vi": "Hừm... Nếu đánh bi cái xoáy lên trên, biết đâu tớ sẽ...",
+"vi": "Hừm... Nếu cho bóng cái xoáy một chút, có thể mình sẽ...",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -223,7 +223,7 @@
 },
 "d8333d3d69": {
 "src": "Donating all four Dwarf Scrolls unlocks the ⟦1⟧Dwarvish Translation Guide⟦/1⟧, allowing the ability to speak to the ⟦2⟧Dwarf⟦/2⟧ merchant in ⟦3⟧the Mines⟦/3⟧ and in the ⟦4⟧Volcano Dungeon⟦/4⟧.",
-"vi": "Quyên góp đủ cả bốn Cuộn Thư Người Lùn sẽ mở khóa ⟦1⟧Hướng Dẫn Dịch Tiếng Người Lùn⟦/1⟧, cho phép trò chuyện với thương nhân ⟦2⟧Người Lùn⟦/2⟧ trong ⟦3⟧Hầm Mỏ⟦/3⟧ và ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧.",
+"vi": "Quyên góp đủ cả bốn Cuộn Giấy Người Lùn sẽ mở khóa ⟦1⟧Hướng Dẫn Dịch Tiếng Người Lùn⟦/1⟧, cho phép trò chuyện với thương nhân ⟦2⟧Người Lùn⟦/2⟧ trong ⟦3⟧Hầm Mỏ⟦/3⟧ và ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -275,7 +275,7 @@
 },
 "d838ce03e6": {
 "src": "⟦1/⟧ ⟦2⟧Pierre's General Store⟦/2⟧ (⟦3/⟧)",
-"vi": "⟦1/⟧ ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ (⟦3/⟧)",
+"vi": "⟦1/⟧ ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧ (⟦3/⟧)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -387,7 +387,7 @@
 },
 "d84cc7d6aa": {
 "src": "⟦1/⟧ ⟦2⟧Walleye⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Mắt To⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Mắt To⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -509,7 +509,7 @@
 },
 "d8609ce909": {
 "src": "On mobile versions of the game, loading a middle-of-the-day ⟦1⟧save⟦/1⟧ file (either an Emergency Save or a Backup Save), causes all water troughs in Slime Hutches to be prematurely emptied. Therefore, Slime Balls will never spawn the following morning. To reliably produce Slime Balls on mobile versions of the game, it is best to fill water troughs at the end of the day, shortly before going to sleep.",
-"vi": "Trên phiên bản di động của trò chơi, việc tải một tệp ⟦1⟧lưu⟦/1⟧ giữa ngày (dù là Bản lưu Khẩn cấp hay Bản lưu Dự phòng) sẽ khiến toàn bộ máng nước trong Nhà Nuôi Slime bị cạn sớm. Do đó, Bóng Nhờn sẽ không bao giờ xuất hiện vào sáng hôm sau. Để sản xuất Bóng Nhờn ổn định trên bản di động, tốt nhất nên đổ đầy máng nước vào cuối ngày, ngay trước khi đi ngủ.",
+"vi": "Trên phiên bản di động của trò chơi, việc tải một tệp ⟦1⟧lưu⟦/1⟧ giữa ngày (dù là Bản lưu Khẩn cấp hay Bản lưu Dự phòng) sẽ khiến toàn bộ máng nước trong Chòi Nuôi Slime bị cạn sớm. Do đó, Bóng Nhờn sẽ không bao giờ xuất hiện vào sáng hôm sau. Để sản xuất Bóng Nhờn ổn định trên bản di động, tốt nhất nên đổ đầy máng nước vào cuối ngày, ngay trước khi đi ngủ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1169,7 +1169,7 @@
 },
 "d8e08a488b": {
 "src": "⟦1⟧Fishing Treasure Chests⟦/1⟧ • ⟦2⟧Skull Cavern⟦/2⟧ • ⟦3⟧Golden Mystery Box⟦/3⟧es • ⟦4⟧Artifact Spot⟦/4⟧s • ⟦5⟧Trees⟦/5⟧ • ⟦6⟧Crates and Barrels⟦/6⟧ • ⟦7⟧Monsters⟦/7⟧",
-"vi": "⟦1⟧Rương Báu Câu Cá⟦/1⟧ • ⟦2⟧Hang Đầu Lâu⟦/2⟧ • ⟦3⟧Hộp Bí Ẩn Vàng⟦/3⟧ • ⟦4⟧Điểm Cổ Vật⟦/4⟧ • ⟦5⟧Cây cối⟦/5⟧ • ⟦6⟧Thùng gỗ và Thùng phuy⟦/6⟧ • ⟦7⟧Quái vật⟦/7⟧",
+"vi": "⟦1⟧Rương Báu Câu Cá⟦/1⟧ • ⟦2⟧Hang Đầu Lâu⟦/2⟧ • ⟦3⟧Hộp Bí Ẩn Vàng⟦/3⟧ • ⟦4⟧Điểm Cổ Vật⟦/4⟧ • ⟦5⟧Cây cối⟦/5⟧ • ⟦6⟧Hộp gỗ và Thùng gỗ⟦/6⟧ • ⟦7⟧Quái vật⟦/7⟧",
 "status": "DA_DICH",
 "kind": "param:infobox.source",
 "n": 1,
@@ -1219,7 +1219,7 @@
 },
 "d8ea6c4076": {
 "src": "⟦1⟧Basic Fertilizer⟦/1⟧ is a ⟦2⟧Fertilizer⟦/2⟧ that helps by improving soil quality. It can be ⟦3⟧crafted⟦/3⟧ or purchased from ⟦4⟧Pierre's General Store⟦/4⟧ for ⟦5/⟧ starting on ⟦6⟧Spring⟦/6⟧ 15th of year 1. ⟦7/⟧",
-"vi": "⟦1⟧Phân Bón Thường⟦/1⟧ là một loại ⟦2⟧Phân Bón⟦/2⟧ giúp cải thiện chất lượng đất. Có thể ⟦3⟧chế tạo⟦/3⟧ hoặc mua tại ⟦4⟧Cửa Hàng Bách Hóa Pierre⟦/4⟧ với giá ⟦5/⟧ bắt đầu từ ngày 15 ⟦6⟧Mùa Xuân⟦/6⟧, Năm thứ 1. ⟦7/⟧",
+"vi": "⟦1⟧Phân Bón Thường⟦/1⟧ là một loại ⟦2⟧Phân Bón⟦/2⟧ giúp cải thiện chất lượng đất. Có thể ⟦3⟧chế tạo⟦/3⟧ hoặc mua tại ⟦4⟧Tiệm Tạp Hóa Pierre⟦/4⟧ với giá ⟦5/⟧ bắt đầu từ ngày 15 ⟦6⟧Mùa Xuân⟦/6⟧, Năm thứ 1. ⟦7/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

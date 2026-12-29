@@ -94,7 +94,7 @@
 },
 "061608ad74": {
 "src": "Snowmen are okay, I guess. But mostly I'm looking forward to the Spring.",
-"vi": "Người tuyết cũng hay, chắc vậy. Nhưng em vẫn mong chờ mùa xuân hơn.",
+"vi": "Người tuyết cũng hay, chắc vậy. Nhưng em mong mùa xuân tới hơn.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -465,7 +465,7 @@
 },
 "0654eacccb": {
 "src": "Here's an idea... start a wild ⟦1⟧tree⟦/1⟧ orchard! Put ⟦2⟧tappers⟦/2⟧ on those trees and harvest the valuable syrup. Or don't! See if I care.",
-"vi": "Một ý tưởng hay đây... hãy lập một vườn ⟦1⟧cây⟦/1⟧ dại! Gắn ⟦2⟧Thợ Cạo Mủ⟦/2⟧ lên chúng để thu hoạch loại xi-rô quý giá. Hoặc không làm cũng được! Tôi có quan tâm đâu.",
+"vi": "Một ý tưởng hay đây... hãy lập một vườn ⟦1⟧cây⟦/1⟧ dại! Gắn ⟦2⟧Chén Hứng Nhựa Cây⟦/2⟧ lên chúng để thu hoạch loại xi-rô quý giá. Hoặc không làm cũng được! Tôi có quan tâm đâu.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -485,7 +485,7 @@
 },
 "0656048ef8": {
 "src": "⟦1⟧Slimes⟦/1⟧ produce ⟦2⟧Slime Balls⟦/2⟧ in a ⟦3⟧Slime Hutch⟦/3⟧ daily, but only if there are enough slimes present and the water troughs are filled. Up to four slime balls per day are possible in one Slime Hutch, and the types of slimes present have no impact on spawning.",
-"vi": "⟦1⟧Slime⟦/1⟧ tạo ra ⟦2⟧Bóng Nhờn⟦/2⟧ mỗi ngày trong ⟦3⟧Chòi Nuôi Slime⟦/3⟧, nhưng chỉ khi có đủ slime và các máng nước đã được đổ đầy. Một Nhà Nuôi Slime có thể xuất hiện tối đa bốn Bóng Nhờn mỗi ngày, và chủng loại slime không ảnh hưởng đến việc sinh ra chúng.",
+"vi": "⟦1⟧Slime⟦/1⟧ tạo ra ⟦2⟧Bóng Nhờn⟦/2⟧ mỗi ngày trong ⟦3⟧Chòi Nuôi Slime⟦/3⟧, nhưng chỉ khi có đủ slime và các máng nước đã được đổ đầy. Một Chòi Nuôi Slime có thể xuất hiện tối đa bốn Bóng Nhờn mỗi ngày, và chủng loại slime không ảnh hưởng đến việc sinh ra chúng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1047,7 +1047,7 @@
 },
 "06cbcaf2f2": {
 "src": "Alex may randomly request an item at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧.  The reward is 3x the item's base value and 150 ⟦3⟧Friendship⟦/3⟧ points.",
-"vi": "Alex có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
+"vi": "Alex có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1117,7 +1117,7 @@
 },
 "06d689c492": {
 "src": "Blue Grass does not spontaneously spawn on any ⟦1⟧Farm Maps⟦/1⟧ except for the Meadowlands Farm.",
-"vi": "Cỏ Xanh không tự mọc ngẫu nhiên trên bất kỳ ⟦1⟧Bản Đồ Nông Trại⟦/1⟧ nào ngoại trừ Nông Trại Đồng Cỏ.",
+"vi": "Cỏ Lam không tự mọc ngẫu nhiên trên bất kỳ ⟦1⟧Bản Đồ Nông Trại⟦/1⟧ nào ngoại trừ Nông Trại Đồng Cỏ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1127,7 +1127,7 @@
 },
 "06dc33cd8a": {
 "src": "⟦1⟧Willy⟦/1⟧ requests a Lingcod by mail on the 13th of ⟦2⟧Winter⟦/2⟧ (year 2) in the ⟦3⟧\"Catch a Lingcod\" Quest⟦/3⟧.  The reward is ⟦4/⟧ and 1 ⟦5⟧Friendship⟦/5⟧ heart. Note that you can use a Lingcod caught before the quest was accepted.",
-"vi": "⟦1⟧Willy⟦/1⟧ gửi thư yêu cầu 1 Cá Tuyết Trâu vào ngày 13 ⟦2⟧Mùa Đông⟦/2⟧ (năm thứ 2) trong ⟦3⟧nhiệm vụ \"Câu Cá Tuyết Trâu\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình Bạn⟦/5⟧. Lưu ý rằng anh/chị có thể nộp Cá Tuyết Trâu đã câu từ trước khi nhận nhiệm vụ.",
+"vi": "⟦1⟧Willy⟦/1⟧ gửi thư yêu cầu 1 Cá Tuyết Trâu vào ngày 13 ⟦2⟧Mùa Đông⟦/2⟧ (năm thứ 2) trong ⟦3⟧nhiệm vụ \"Bắt Cá Tuyết Trâu\"⟦/3⟧. Phần thưởng là ⟦4/⟧ và 1 tim ⟦5⟧Tình Bạn⟦/5⟧. Lưu ý rằng anh/chị có thể nộp Cá Tuyết Trâu đã câu từ trước khi nhận nhiệm vụ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

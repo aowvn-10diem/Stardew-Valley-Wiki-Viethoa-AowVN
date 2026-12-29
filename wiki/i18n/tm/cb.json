@@ -409,7 +409,7 @@
 },
 "cb3d4eca46": {
 "src": "Dear <player>,⟦1/⟧Someone dropped your tools into the lost and found bin last night.⟦2/⟧⟦3/⟧Stop by the mayor's office to pick them up. ⟦4/⟧⟦5/⟧-Mayor Lewis",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧Có ai đó đã bỏ dụng cụ của cháu vào thùng đồ thất lạc tối qua.⟦2/⟧⟦3/⟧Ghé qua văn phòng thị trưởng để lấy lại nhé. ⟦4/⟧⟦5/⟧-Thị trưởng Lewis",
+"vi": "Gửi [Tên người chơi],⟦1/⟧tối qua có ai đó bỏ công cụ của cháu vào hòm đồ thất lạc.⟦2/⟧⟦3/⟧Hãy ghé văn phòng thị trưởng để lấy lại nhé.⟦4/⟧⟦5/⟧-Thị trưởng Lewis",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -539,7 +539,7 @@
 },
 "cb4ec7b761": {
 "src": "Repairs the old ruins on ⟦1⟧the farm⟦/1⟧, turning it into a ⟦2⟧greenhouse⟦/2⟧.",
-"vi": "Sửa phế tích cũ trên ⟦1⟧Nông Trại⟦/1⟧, biến nó thành ⟦2⟧Nhà Kính⟦/2⟧.",
+"vi": "Sửa đống đổ nát ở ⟦1⟧nông trại⟦/1⟧, biến nó thành ⟦2⟧nhà kính⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1388,7 +1388,7 @@
 },
 "cbec21d64e": {
 "src": "It can be purchased from ⟦1⟧Pierre's General Store⟦/1⟧ and occasionally from the ⟦2⟧Traveling Cart⟦/2⟧. It may occasionally be found in ⟦3⟧treasure rooms⟦/3⟧ in the Skull Cavern, or as the eighth prize from the Prize Machine in the ⟦4⟧Mayor's Manor⟦/4⟧. One Pomegranate Sapling may be received from opening a ⟦5⟧Mystery Box⟦/5⟧ or ⟦6⟧Golden Mystery Box⟦/6⟧.",
-"vi": "Có thể mua cây giống tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ và thỉnh thoảng tại ⟦2⟧Xe Hàng Lưu Động⟦/2⟧. Đôi khi có thể tìm thấy trong ⟦3⟧phòng kho báu⟦/3⟧ ở Hang Đầu Lâu, hoặc nhận làm phần thưởng thứ tám từ Máy Đổi Thưởng trong ⟦4⟧Dinh Thự Thị Trưởng⟦/4⟧. Cũng có thể nhận được một Cây Lựu Non khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧ hoặc ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧.",
+"vi": "Có thể mua cây giống tại ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ và thỉnh thoảng tại ⟦2⟧Xe Hàng Lưu Động⟦/2⟧. Đôi khi có thể tìm thấy trong ⟦3⟧phòng kho báu⟦/3⟧ ở Hang Đầu Lâu, hoặc nhận làm phần thưởng thứ tám từ Máy Đổi Thưởng trong ⟦4⟧Dinh Thự Thị Trưởng⟦/4⟧. Cũng có thể nhận được một Cây Lựu Non khi mở ⟦5⟧Hộp Bí Ẩn⟦/5⟧ hoặc ⟦6⟧Hộp Bí Ẩn Vàng⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1458,7 +1458,7 @@
 },
 "cbfafa6f35": {
 "src": "Dear <player> and spouse,⟦1/⟧Congratulations! Your adoption application has been approved.⟦2/⟧We're working hard to choose the perfect baby to match your profile.⟦3/⟧Your new family member will arrive in 2 weeks.⟦4/⟧⟦5/⟧-Ferngill Adoption Agency",
-"vi": "Kính gửi [Tên người chơi] và người bạn đời,⟦1/⟧Xin chúc mừng! Đơn xin nhận con nuôi của quý vị đã được chấp thuận.⟦2/⟧Chúng tôi đang nỗ lực lựa chọn em bé phù hợp nhất với hồ sơ của quý vị.⟦3/⟧Thành viên mới trong gia đình sẽ đến trong 2 tuần nữa.⟦4/⟧⟦5/⟧-Cơ Quan Nhận Con Nuôi Ferngill",
+"vi": "Gửi [Tên người chơi] và người bạn đời,⟦1/⟧Xin chúc mừng! Đơn xin con nuôi của hai bạn đã được chấp nhận.⟦2/⟧Chúng tôi đang cố gắng chọn ra em bé hợp nhất với hồ sơ của hai bạn.⟦3/⟧Thành viên mới của gia đình sẽ về tới nhà sau 2 tuần nữa.⟦4/⟧⟦5/⟧-Cục Quản Lý Con Nuôi Ferngill",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,

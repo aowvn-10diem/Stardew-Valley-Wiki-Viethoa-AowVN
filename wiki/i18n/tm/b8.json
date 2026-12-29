@@ -496,7 +496,7 @@
 },
 "b85580bced": {
 "src": "\"I guess so. It's a natural urge.\"",
-"vi": "Chắc là có. Đó là một nhu cầu tự nhiên mà.",
+"vi": "Chắc là có. Đó là mong muốn tự nhiên mà.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -760,7 +760,7 @@
 },
 "b87a20ef7a": {
 "src": "⟦1⟧Diamond Node⟦/1⟧s and ⟦2⟧Gem Node⟦/2⟧s in ⟦3⟧the Mines⟦/3⟧, ⟦4⟧Skull Cavern⟦/4⟧, ⟦5⟧Quarry⟦/5⟧, and ⟦6⟧Volcano Dungeon⟦/6⟧. Diamond Nodes are only found on Floors 50+ in the Mines.",
-"vi": "⟦1⟧Mỏ Kim Cương⟦/1⟧ và ⟦2⟧Mỏ Đá Quý⟦/2⟧ trong ⟦3⟧Hầm Mỏ⟦/3⟧, ⟦4⟧Hang Đầu Lâu⟦/4⟧, ⟦5⟧Bãi Đá⟦/5⟧ và ⟦6⟧Hầm Ngục Núi Lửa⟦/6⟧. Mỏ Kim Cương chỉ xuất hiện từ tầng 50 trở xuống trong Hầm Mỏ.",
+"vi": "⟦1⟧Mỏ Kim Cương⟦/1⟧ và ⟦2⟧Mỏ Đá Quý⟦/2⟧ trong ⟦3⟧Hầm Mỏ⟦/3⟧, ⟦4⟧Hang Đầu Lâu⟦/4⟧, ⟦5⟧Bãi Đá⟦/5⟧ và ⟦6⟧Hầm Ngục Núi Lửa⟦/6⟧. Mỏ Kim Cương chỉ xuất hiện từ tầng 50 trở đi trong Hầm Mỏ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -972,7 +972,7 @@
 },
 "b89a368a4a": {
 "src": "⟦1/⟧ ⟦2⟧Red Mullet⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Phèn⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Phèn⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1055,7 +1055,7 @@
 },
 "b8a36d5de7": {
 "src": "\"Yes, I heard everything.\"",
-"vi": "\"Có, tôi nghe hết rồi.\"",
+"vi": "\"Ừ, anh/chị nghe thấy hết rồi.\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1107,7 +1107,7 @@
 },
 "b8abb2d2b6": {
 "src": "The ⟦1⟧Desert Trader⟦/1⟧ is a merchant located in ⟦2⟧the Calico Desert⟦/2⟧ who sells a variety of exotic goods. The Desert Trader does not accept ⟦3⟧gold⟦/3⟧, but only barters in exchange for other items.",
-"vi": "⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ là một người buôn bán ở ⟦2⟧Sa Mạc Calico⟦/2⟧, chuyên cung cấp nhiều mặt hàng độc lạ. Thương Nhân Sa Mạc không nhận ⟦3⟧đồng⟦/3⟧ mà chỉ trao đổi bằng các vật phẩm khác.",
+"vi": "⟦1⟧Thương Nhân Sa Mạc⟦/1⟧ là một người buôn bán ở ⟦2⟧Sa Mạc Calico⟦/2⟧, chuyên cung cấp nhiều mặt hàng độc lạ. Thương Nhân Sa Mạc không nhận ⟦3⟧vàng⟦/3⟧ mà chỉ trao đổi bằng các vật phẩm khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1217,7 +1217,7 @@
 },
 "b8c14a4927": {
 "src": "The amount of money reclaimed by a Trash Can ⟦1⟧is⟦/1⟧ affected by professions that affect the sell price of items (⟦2⟧e.g.,⟦/2⟧ Fisher, Tiller, etc.).",
-"vi": "Số tiền hoàn lại từ Thùng Rác ⟦1⟧có⟦/1⟧ chịu ảnh hưởng của các nghề làm tăng giá bán vật phẩm (⟦2⟧ví dụ:⟦/2⟧ Bậc thầy Câu cá, Nhà Canh Tác, v.v.).",
+"vi": "Số tiền hoàn lại từ Thùng Rác ⟦1⟧có⟦/1⟧ chịu ảnh hưởng của các nghề làm tăng giá bán vật phẩm (⟦2⟧ví dụ:⟦/2⟧ Ngư Dân, Nhà Canh Tác, v.v.).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1469,7 +1469,7 @@
 },
 "b8eca8a27d": {
 "src": "Item Spotlight: ⟦1⟧Keg⟦/1⟧. The classic use of a keg is to make ⟦2⟧wine⟦/2⟧ out of ⟦3⟧grape⟦/3⟧s. But did you know you can make wine out of any ⟦4⟧fruit⟦/4⟧? Yep.⟦5/⟧You can also make ⟦6⟧juice⟦/6⟧ out of veggies.",
-"vi": "Tiêu điểm Vật phẩm: ⟦1⟧Thùng Chứa⟦/1⟧. Công dụng kinh điển của thùng chứa là làm ⟦2⟧rượu⟦/2⟧ từ ⟦3⟧nho⟦/3⟧. Nhưng anh/chị có biết rằng có thể ủ rượu từ bất kỳ loại ⟦4⟧trái cây⟦/4⟧ nào không? Đúng vậy đấy.⟦5/⟧Ngoài ra còn có thể làm ⟦6⟧nước ép⟦/6⟧ từ rau củ.",
+"vi": "Tiêu điểm Vật phẩm: ⟦1⟧Thùng Chứa⟦/1⟧. Công dụng quen thuộc của Thùng Chứa là làm ⟦2⟧rượu⟦/2⟧ từ ⟦3⟧nho⟦/3⟧. Nhưng bạn có biết chúng ta có thể làm rượu từ bất kỳ loại ⟦4⟧quả⟦/4⟧ nào không? Phải đấy.⟦5/⟧ Bạn cũng có thể làm ⟦6⟧nước ép⟦/6⟧ từ rau.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1531,7 +1531,7 @@
 },
 "b8fac0df57": {
 "src": "The Radish may be randomly requested in ⟦1⟧Summer⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Củ Cải có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧.",
+"vi": "Củ Cải có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

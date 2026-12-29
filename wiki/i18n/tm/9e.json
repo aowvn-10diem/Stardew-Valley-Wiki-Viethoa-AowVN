@@ -222,7 +222,7 @@
 },
 "9e2487e047": {
 "src": "⟦1/⟧ ⟦2⟧Shad⟦/2⟧ ⟦3⟧Roe⟦/3⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Trích Dày Mình⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Trích Dày Mình⟦/2⟧ ⟦4⟧⟦5/⟧]⟦/4⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -669,7 +669,7 @@
 },
 "9e7cfddd82": {
 "src": "One day you'll have to tell me about this beverage you call \"milk\"",
-"vi": "Một ngày nào đó cậu/cô phải kể cho tôi nghe về thứ đồ uống mà loài người gọi là \"sữa\".",
+"vi": "Ngày nào đó cậu/cô sẽ phải kể cho tôi về thứ đồ uống cậu/cô gọi là \"sữa\" này.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -709,7 +709,7 @@
 },
 "9e859430ff": {
 "src": "Blessing of Fangs: ⟦1/⟧",
-"vi": "Phước Lành Của Răng Nanh: ⟦1/⟧",
+"vi": "Phúc Lành Của Răng Nanh: ⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -751,7 +751,7 @@
 },
 "9e8dcbf7bc": {
 "src": "It sounds challenging",
-"vi": "Nghe có vẻ đầy thử thách đấy",
+"vi": "Nghe có vẻ thử thách đấy",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -761,7 +761,7 @@
 },
 "9e8df84823": {
 "src": "Some farmers have reported ⟦1⟧strange things⟦/1⟧ happening when large fields of ⟦2⟧cauliflower⟦/2⟧, ⟦3⟧melon⟦/3⟧, or ⟦4⟧pumpkin⟦/4⟧ reach maturity. Hmmm. I can't verify it, myself.",
-"vi": "Một số nông dân báo cáo về những ⟦1⟧hiện tượng kỳ lạ⟦/1⟧ xảy ra khi những cánh đồng lớn trồng ⟦2⟧súp-lơ⟦/2⟧, ⟦3⟧dưa hấu⟦/3⟧ hoặc ⟦4⟧bí ngô⟦/4⟧ đến kỳ thu hoạch. Hừm. Bản thân tôi thì chưa thể kiểm chứng được.",
+"vi": "Một số nông dân đã thông báo về ⟦1⟧hiện tượng lạ⟦/1⟧ xảy ra khi những cánh đồng lớn ⟦2⟧súp-lơ⟦/2⟧, ⟦3⟧dưa⟦/3⟧, hoặc ⟦4⟧bí ngô⟦/4⟧ đến độ tuổi trưởng thành. Hừmm. Tôi chưa thể tự mình kiểm chứng thông tin này được.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -825,7 +825,7 @@
 },
 "9ea500aa0c": {
 "src": "There is a small chance to receive certain hats from slaying ⟦1⟧monsters⟦/1⟧, breaking ⟦2⟧crates and barrels⟦/2⟧, chopping ⟦3⟧trees⟦/3⟧, shaking trees with seeds, digging ⟦4⟧Artifact Spot⟦/4⟧s, or ⟦5⟧panning⟦/5⟧.⟦6/⟧ These hats are indicated below in the \"How to Obtain\" column with \"Random drop during various player actions\".",
-"vi": "Có một tỷ lệ nhỏ nhận được một số loại mũ khi tiêu diệt ⟦1⟧quái vật⟦/1⟧, đập ⟦2⟧thùng gỗ và thùng phuy⟦/2⟧, chặt ⟦3⟧cây⟦/3⟧, rung cây có hạt, đào ⟦4⟧Điểm Cổ Vật⟦/4⟧ hoặc ⟦5⟧sàng quặng⟦/5⟧.⟦6/⟧ Những chiếc mũ này được ghi chú ở cột \"Cách nhận\" bên dưới là \"Rơi ngẫu nhiên khi thực hiện các hành động khác nhau\".",
+"vi": "Có một tỷ lệ nhỏ nhận được một số loại mũ khi tiêu diệt ⟦1⟧quái vật⟦/1⟧, đập ⟦2⟧hộp gỗ và thùng gỗ⟦/2⟧, chặt ⟦3⟧cây⟦/3⟧, rung cây có hạt, đào ⟦4⟧Điểm Cổ Vật⟦/4⟧ hoặc ⟦5⟧sàng quặng⟦/5⟧.⟦6/⟧ Những chiếc mũ này được ghi chú ở cột \"Cách nhận\" bên dưới là \"Rơi ngẫu nhiên khi thực hiện các hành động khác nhau\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1359,7 +1359,7 @@
 },
 "9efd80f90e": {
 "src": "Fire Quartz may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points.  Fire Quartz will never be requested until you have reached level 80+ of ⟦5⟧The Mines⟦/5⟧.",
-"vi": "Thạch Anh Lửa có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng ⟦3/⟧ và 150 điểm ⟦4⟧Tình Bạn⟦/4⟧. Thạch Anh Lửa sẽ không bao giờ xuất hiện trong yêu cầu cho đến khi anh/chị xuống tới tầng 80 trở đi của ⟦5⟧Hầm Mỏ⟦/5⟧.",
+"vi": "Thạch Anh Lửa có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧ với phần thưởng ⟦3/⟧ và 150 điểm ⟦4⟧Tình Bạn⟦/4⟧. Thạch Anh Lửa sẽ không bao giờ xuất hiện trong yêu cầu cho đến khi anh/chị xuống tới tầng 80 trở đi của ⟦5⟧Hầm Mỏ⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

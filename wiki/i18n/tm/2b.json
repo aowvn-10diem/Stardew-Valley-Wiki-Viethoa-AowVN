@@ -144,7 +144,7 @@
 },
 "2b1813cf7b": {
 "src": "A classic one. Carrot nose, top-hat, scarf.",
-"vi": "Kiểu cổ điển đi. mũi cà-rốt, mũ chóp cao, khăn quàng cổ.",
+"vi": "Kiểu cổ điển đi. Mũi cà-rốt, mũ chóp cao, khăn quàng cổ.",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,
@@ -227,7 +227,7 @@
 },
 "2b25b1cec2": {
 "src": "All crates and barrels have a very small chance to spawn one or more rare objects⟦1/⟧. Visually these crates and barrels are indistinguishable from containers containing standard loot. The mine level does not affect these drops.",
-"vi": "Mọi thùng gỗ và thùng phuy đều có xác suất rất nhỏ rơi ra một hoặc nhiều vật phẩm hiếm⟦1/⟧. Về ngoại hình, những thùng này không khác gì thùng thông thường. Số tầng mỏ không ảnh hưởng đến các vật phẩm rơi này.",
+"vi": "Mọi hộp gỗ và thùng gỗ đều có xác suất rất nhỏ rơi ra một hoặc nhiều vật phẩm hiếm⟦1/⟧. Về ngoại hình, những thùng này không khác gì thùng thông thường. Số tầng mỏ không ảnh hưởng đến các vật phẩm rơi này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -512,7 +512,7 @@
 },
 "2b4aac2d6b": {
 "src": "Stands behind the counter of the general store.",
-"vi": "Đứng sau quầy của cửa hàng bách hóa.",
+"vi": "Đứng sau quầy của tiệm tạp hóa.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 4,
@@ -622,7 +622,7 @@
 },
 "2b725c6f24": {
 "src": "Eels can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 3 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is brown Eel ⟦2⟧Roe⟦/2⟧.",
-"vi": "Lươn có thể thả vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con và có thể tăng lên 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Chình màu nâu.",
+"vi": "Lươn có thể thả vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 3 ngày. Sức chứa ban đầu của ao là 3 con và có thể tăng lên 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Lươn⟦/2⟧ màu nâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1091,7 +1091,7 @@
 },
 "2bb10e58c3": {
 "src": "Picked up this recipe overseas. Enjoy.⟦1/⟧Want to say thanks for making me feel welcome. ⟦2/⟧⟦3/⟧ -Kent",
-"vi": "Chú học được công thức này khi ở nước ngoài. Chúc ngon miệng.⟦1/⟧Chú muốn cảm ơn cháu vì đã khiến chú cảm thấy được chào đón. ⟦2/⟧⟦3/⟧ -Kent",
+"vi": "Chú học được món này hồi ở nước ngoài. Chúc cháu ngon miệng.⟦1/⟧Cảm ơn cháu đã niềm nở đón chú về.⟦2/⟧⟦3/⟧ -Kent",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1122,7 +1122,7 @@
 },
 "2bba28c9db": {
 "src": "⟦1/⟧ ⟦2⟧Sandfish⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Cát⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Cát⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1142,7 +1142,7 @@
 },
 "2bc64510d6": {
 "src": "The specimen you delivered offered great insight into the machinations of the fell beings we call 'monsters'.⟦1/⟧⟦2/⟧I've formulated a pungent tincture that these beings find intoxicating. Use it with caution...⟦3/⟧⟦4/⟧ -M. Rasmodius, Wizard",
-"vi": "Mẫu vật mà cháu cung cấp đã cho chúng ta cái nhìn sâu sắc hơn về những sinh vật sa ngã mà mọi người gọi là 'quái vật'.⟦1/⟧⟦2/⟧Ta đã pha chế một loại thuốc đưa những sinh vật đó vào cơn mê. Cẩn thận khi sử dụng nhé...⟦3/⟧⟦4/⟧ -M. Rasmodius, Wizard",
+"vi": "Mẫu vật cháu mang tới đã giúp ta hiểu thêm nhiều về mưu đồ của lũ tà vật mà ta vẫn gọi là 'quái vật'.⟦1/⟧⟦2/⟧Ta đã điều chế ra một thứ nước mùi hăng nồng khiến chúng mê mẩn. Hãy cẩn trọng khi dùng...⟦3/⟧⟦4/⟧ -M. Rasmodius, Phù Thủy",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,

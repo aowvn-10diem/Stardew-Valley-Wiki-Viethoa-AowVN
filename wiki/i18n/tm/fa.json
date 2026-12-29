@@ -61,7 +61,7 @@
 },
 "fa04e766d8": {
 "src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ or ⟦3⟧Willy⟦/3⟧ may randomly request 1-5 Carp to be caught during ⟦4⟧Spring⟦/4⟧, ⟦5⟧Summer⟦/5⟧, or ⟦6⟧Fall⟦/6⟧ at the ⟦7⟧\"Help Wanted\" board⟦/7⟧ outside ⟦8⟧Pierre's General Store⟦/8⟧ for a reward of ⟦9/⟧ per fish.  (You get to keep the fish).",
-"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể yêu cầu ngẫu nhiên câu 1–5 con Cá Chép vào ⟦4⟧Mùa Xuân⟦/4⟧, ⟦5⟧Mùa Hè⟦/5⟧ hoặc ⟦6⟧Mùa Thu⟦/6⟧ trên ⟦7⟧bảng \"Cần Giúp Đỡ\"⟦/7⟧ bên ngoài ⟦8⟧Cửa Hàng Bách Hóa Pierre⟦/8⟧ với phần thưởng ⟦9/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
+"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể yêu cầu ngẫu nhiên câu 1–5 con Cá Chép vào ⟦4⟧Mùa Xuân⟦/4⟧, ⟦5⟧Mùa Hè⟦/5⟧ hoặc ⟦6⟧Mùa Thu⟦/6⟧ trên ⟦7⟧bảng \"Cần Giúp Đỡ\"⟦/7⟧ bên ngoài ⟦8⟧Tiệm Tạp Hóa Pierre⟦/8⟧ với phần thưởng ⟦9/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -193,7 +193,7 @@
 },
 "fa1c466edc": {
 "src": "⟦1/⟧ ⟦2⟧Bullhead⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Đầu Trâu⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Đầu Trâu⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1230,7 +1230,7 @@
 },
 "fac70041bf": {
 "src": "Sardines can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is blue Sardine ⟦2⟧Roe⟦/2⟧.",
-"vi": "Có thể thả Cá Mòi vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con và có thể mở rộng lên 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất tạo ra là ⟦2⟧Trứng Cá⟦/2⟧ Trích màu xanh dương.",
+"vi": "Có thể thả Cá Mòi vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con và có thể mở rộng lên 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất tạo ra là ⟦2⟧Trứng Cá⟦/2⟧ Mòi màu xanh dương.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1270,7 +1270,7 @@
 },
 "fad690fbce": {
 "src": "\"Impress women with your strength and charm.\"",
-"vi": "\"Hãy gây ấn tượng với phụ nữ bằng sức mạnh và sự cuốn hút của anh.\"",
+"vi": "\"Hãy gây ấn tượng với phái đẹp bằng sức mạnh và sự quyến rũ\"",
 "status": "DA_DICH",
 "kind": "param:choice.1",
 "n": 1,

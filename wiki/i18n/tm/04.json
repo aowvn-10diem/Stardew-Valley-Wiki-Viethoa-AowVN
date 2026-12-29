@@ -71,7 +71,7 @@
 },
 "0407d6d49d": {
 "src": "\"I feel the same way.\"",
-"vi": "\"Tôi cũng cảm thấy như vậy.\"",
+"vi": "\"Anh/Chị cũng thế.\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -131,7 +131,7 @@
 },
 "04101b3d5e": {
 "src": "\"Why do you like frogs so much, anyway?\"",
-"vi": "Rốt cuộc sao cậu lại thích ếch đến vậy?",
+"vi": "Rốt cuộc sao em/anh lại mê ếch đến thế?",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -161,7 +161,7 @@
 },
 "0415081e3f": {
 "src": "<Player>,⟦1/⟧⟦2/⟧In the future, I'd appreciate it very much if you refrained from placing my PRIVATE belongings in town for all to see!⟦3/⟧⟦4/⟧I'm very displeased!⟦5/⟧⟦6/⟧Take this money and never speak of my 'project' to anyone.",
-"vi": "[Tên người chơi],⟦1/⟧⟦2/⟧Sau này, chú sẽ rất cảm kích nếu cháu đừng đem đồ đạc RIÊNG TƯ của chú ra bày khắp thị trấn cho ai cũng thấy như vậy nữa!⟦3/⟧⟦4/⟧Chú rất không hài lòng!⟦5/⟧⟦6/⟧Cầm lấy số tiền này và đừng bao giờ nhắc đến 'dự án' của chú với bất kỳ ai.",
+"vi": "[Tên người chơi],⟦1/⟧⟦2/⟧Lần sau, làm ơn đừng có đem đồ đạc RIÊNG TƯ của ta ra bày giữa thị trấn cho thiên hạ xem nữa!⟦3/⟧⟦4/⟧Ta bực mình lắm đấy!⟦5/⟧⟦6/⟧Cầm lấy số tiền này và cấm hé răng với ai về 'dự án' của ta.",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -191,7 +191,7 @@
 },
 "0416c776cc": {
 "src": "I'd like to talk about the famous Adventurer's Guild near Pelican Town. The guild leader, ⟦1⟧Marlon⟦/1⟧, has a nice rewards program for anyone brave enough to slay ⟦2⟧monsters⟦/2⟧ in the local caves. Adventurers will receive powerful items in exchange for slaying large quantities of monsters. There's a poster on the wall with more details. Very cool!",
-"vi": "Tôi muốn nói về Hội Thám Hiểm nổi tiếng ở gần Thị Trấn Pelican. Thủ lĩnh của hội, ⟦1⟧Marlon⟦/1⟧, có tổ chức một chương trình tặng thưởng cho những ai đủ bản lĩnh tiêu diệt đám ⟦2⟧quái vật⟦/2⟧ trong những cái hang quanh đó. Những nhà thám hiểm sẽ nhận được nhiều vật phẩm mạnh mẽ để đổi lấy việc giết một lượng lớn quái vật. Có cả một tấm áp-phích dán trên tường với đầy đủ chi tiết hơn nữa. Quá tuyệt!",
+"vi": "Tôi muốn nói về Hội Thám Hiểm nổi tiếng ở gần Thị Trấn Pelican. Thủ lĩnh của hội, ⟦1⟧Marlon⟦/1⟧, có chương trình tặng thưởng cho những ai đủ gan tiêu diệt ⟦2⟧quái vật⟦/2⟧ trong các hang quanh đó. Diệt càng nhiều quái vật thì càng nhận được nhiều món đồ lợi hại. Trên tường có dán áp-phích ghi đầy đủ chi tiết đấy. Quá tuyệt!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -211,7 +211,7 @@
 },
 "0418381fee": {
 "src": "Elliott whispers a sweet secret into your ear.",
-"vi": "Elliott thì thầm một bí mật ngọt ngào vào tai anh/chị.",
+"vi": "Elliott thì thầm một bí mật ngọt ngào vào tai bạn.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -492,7 +492,7 @@
 },
 "045075906e": {
 "src": "Blueberry may be randomly requested in ⟦1⟧Summer⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points. It will never be requested before the 8th day of the season and until unlocking ⟦6⟧The Desert⟦/6⟧.",
-"vi": "Việt Quất có thể được yêu cầu ngẫu nhiên trong ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Yêu cầu này không bao giờ xuất hiện trước ngày thứ 8 của mùa và chỉ xuất hiện sau khi đã mở khóa ⟦6⟧Sa Mạc⟦/6⟧.",
+"vi": "Việt Quất có thể được yêu cầu ngẫu nhiên trong ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Yêu cầu này không bao giờ xuất hiện trước ngày thứ 8 của mùa và chỉ xuất hiện sau khi đã mở khóa ⟦6⟧Sa Mạc⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -684,7 +684,7 @@
 },
 "0483dc62ef": {
 "src": "Topaz may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points.",
-"vi": "Hoàng Ngọc có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng ⟦3/⟧ và 150 điểm ⟦4⟧tình bạn⟦/4⟧.",
+"vi": "Hoàng Ngọc có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧ với phần thưởng ⟦3/⟧ và 150 điểm ⟦4⟧tình bạn⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -764,7 +764,7 @@
 },
 "0489f9a11d": {
 "src": "\"Stop whining and just clean it!\"",
-"vi": "\"Đừng rên rỉ nữa, dọn dẹp đi!\"",
+"vi": "\"Đừng kêu ca nữa, dọn đi!\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1055,7 +1055,7 @@
 },
 "04cb8c8ea5": {
 "src": "Colored items like jelly will appear with their default color when thrown into a pond.",
-"vi": "Các vật phẩm có màu riêng như thạch sẽ hiện theo màu mặc định khi ném xuống ao.",
+"vi": "Các vật phẩm có màu riêng như mứt sẽ hiện theo màu mặc định khi ném xuống ao.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1105,7 +1105,7 @@
 },
 "04d51df168": {
 "src": "Blue Grass",
-"vi": "Cỏ Xanh",
+"vi": "Cỏ Lam",
 "status": "DA_DICH",
 "kind": "heading",
 "n": 1,
@@ -1319,7 +1319,7 @@
 },
 "04f61ffb87": {
 "src": "Using a ⟦1⟧Warp Totem⟦/1⟧ and switching the held item to a slingshot will break the player's character model. The player will be allowed to move around freely for a short time before the warp totem takes effect and teleports the player away. If the slingshot is pulled back before the player teleports, the teleport is canceled. The player's character model and its directional position will be locked in place; however, movement is still enabled in this state. Any interactions with objects or villagers reverses the character's model to it's default state.",
-"vi": "Sử dụng ⟦1⟧Cọc Dịch Chuyển⟦/1⟧ rồi chuyển vật phẩm đang cầm sang súng cao su sẽ làm lỗi mô hình nhân vật. Người chơi có thể di chuyển tự do trong chốc lát trước khi tượng phát huy tác dụng và dịch chuyển đi. Nếu kéo dây ná trước lúc dịch chuyển, quá trình dịch chuyển sẽ bị hủy; mô hình và hướng quay của nhân vật sẽ bị khóa cứng tại chỗ dù vẫn di chuyển được. Tương tác với bất kỳ vật thể hoặc dân làng nào sẽ đưa mô hình nhân vật về trạng thái bình thường.",
+"vi": "Sử dụng ⟦1⟧Cọc Dịch Chuyển⟦/1⟧ rồi chuyển vật phẩm đang cầm sang súng cao su sẽ làm lỗi mô hình nhân vật. Người chơi có thể di chuyển tự do trong chốc lát trước khi cọc phát huy tác dụng và dịch chuyển đi. Nếu kéo dây ná trước lúc dịch chuyển, quá trình dịch chuyển sẽ bị hủy; mô hình và hướng quay của nhân vật sẽ bị khóa cứng tại chỗ dù vẫn di chuyển được. Tương tác với bất kỳ vật thể hoặc dân làng nào sẽ đưa mô hình nhân vật về trạng thái bình thường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

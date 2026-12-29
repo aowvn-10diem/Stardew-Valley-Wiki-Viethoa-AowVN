@@ -165,7 +165,7 @@
 },
 "a81e3eb431": {
 "src": "⟦1/⟧ ⟦2⟧Tiger Trout⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Hồi Hổ⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Hồi Hổ⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -573,7 +573,7 @@
 },
 "a852380a2d": {
 "src": "If a ⟦1⟧cursed mannequin⟦/1⟧ is placed in the chapel in Pierre's General Store, it will become a normal ⟦2⟧mannequin⟦/2⟧ the next day.⟦3/⟧",
-"vi": "Nếu đặt một ⟦1⟧ma-nơ-canh bị nguyền⟦/1⟧ vào nhà nguyện trong Cửa Hàng Bách Hóa Pierre, nó sẽ biến thành ⟦2⟧ma-nơ-canh⟦/2⟧ bình thường vào ngày hôm sau.⟦3/⟧",
+"vi": "Nếu đặt một ⟦1⟧ma-nơ-canh bị nguyền⟦/1⟧ vào nhà nguyện trong Tiệm Tạp Hóa Pierre, nó sẽ biến thành ⟦2⟧ma-nơ-canh⟦/2⟧ bình thường vào ngày hôm sau.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -777,7 +777,7 @@
 },
 "a876cf71ec": {
 "src": "Cauliflower may be randomly requested in ⟦1⟧Spring⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points. It will never be requested before the 8th day of the season.",
-"vi": "Súp-lơ có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Vật phẩm này sẽ không bao giờ được yêu cầu trước ngày thứ 8 của mùa.",
+"vi": "Súp-lơ có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Xuân⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với phần thưởng là ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Vật phẩm này sẽ không bao giờ được yêu cầu trước ngày thứ 8 của mùa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1081,7 +1081,7 @@
 },
 "a8bfc50940": {
 "src": "\"No, The world's crowded enough already.\"",
-"vi": "Không, thế giới này đã đủ đông đúc rồi.",
+"vi": "Không, thế giới này đã quá đông đúc rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1345,7 +1345,7 @@
 },
 "a8df171f88": {
 "src": "The ⟦1⟧Catalogue⟦/1⟧ is a piece of ⟦2⟧Furniture⟦/2⟧ that can be purchased from ⟦3⟧Pierre's General Store⟦/3⟧ for ⟦4/⟧.",
-"vi": "⟦1⟧Danh Mục Hàng Hóa⟦/1⟧ là một món ⟦2⟧Nội thất⟦/2⟧ có thể mua tại ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với giá ⟦4/⟧.",
+"vi": "⟦1⟧Danh Mục Hàng Hóa⟦/1⟧ là một món ⟦2⟧Nội thất⟦/2⟧ có thể mua tại ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với giá ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1499,7 +1499,7 @@
 },
 "a8f8a8cc1b": {
 "src": "The ⟦1⟧Basilisk Paw⟦/1⟧ is a ⟦2⟧trinket⟦/2⟧ item obtainable after claiming ⟦3⟧Combat Mastery⟦/3⟧. It can be obtained by slaying ⟦4⟧monsters⟦/4⟧ or breaking ⟦5⟧crates and barrels⟦/5⟧ in ⟦6⟧the Mines⟦/6⟧, ⟦7⟧Skull Cavern⟦/7⟧, or ⟦8⟧Quarry Mine⟦/8⟧. Drop chances from both methods are affected by ⟦9⟧daily luck⟦/9⟧ and ⟦10⟧luck buffs⟦/10⟧, among other factors. The ⟦11⟧Burglar's Ring⟦/11⟧ and ⟦12⟧Monster Compendium⟦/12⟧ do not impact the chance to obtain it from monsters.⟦13/⟧ There is also a ≈0.6% chance to obtain a Basilisk Paw from a ⟦14⟧treasure chest⟦/14⟧ in the ⟦15⟧Skull Cavern⟦/15⟧.⟦16/⟧",
-"vi": "⟦1⟧Chân Tử Xà⟦/1⟧ là một món ⟦2⟧phụ kiện⟦/2⟧ có thể nhận được sau khi mở khóa ⟦3⟧Tinh Thông Chiến Đấu⟦/3⟧. Vật phẩm có thể rơi ra khi tiêu diệt ⟦4⟧quái vật⟦/4⟧ hoặc đập vỡ ⟦5⟧thùng gỗ và thùng phuy⟦/5⟧ trong ⟦6⟧Hầm Mỏ⟦/6⟧, ⟦7⟧Hang Đầu Lâu⟦/7⟧ hoặc ⟦8⟧Mỏ Bãi Đá⟦/8⟧. Tỉ lệ rơi từ cả hai cách đều chịu ảnh hưởng bởi ⟦9⟧vận may hằng ngày⟦/9⟧ và ⟦10⟧hiệu ứng tăng may mắn⟦/10⟧, cùng một số yếu tố khác. ⟦11⟧Nhẫn Đạo Tặc⟦/11⟧ và ⟦12⟧Đại Toàn Quái Vật⟦/12⟧ không làm tăng tỉ lệ rơi vật phẩm này từ quái vật.⟦13/⟧ Ngoài ra còn có ≈0,6% cơ hội tìm thấy Chân Tử Xà trong ⟦14⟧rương báu⟦/14⟧ ở ⟦15⟧Hang Đầu Lâu⟦/15⟧.⟦16/⟧",
+"vi": "⟦1⟧Chân Tử Xà⟦/1⟧ là một món ⟦2⟧phụ kiện⟦/2⟧ có thể nhận được sau khi mở khóa ⟦3⟧Tinh Thông Chiến Đấu⟦/3⟧. Vật phẩm có thể rơi ra khi tiêu diệt ⟦4⟧quái vật⟦/4⟧ hoặc đập vỡ ⟦5⟧hộp gỗ và thùng gỗ⟦/5⟧ trong ⟦6⟧Hầm Mỏ⟦/6⟧, ⟦7⟧Hang Đầu Lâu⟦/7⟧ hoặc ⟦8⟧Mỏ Bãi Đá⟦/8⟧. Tỉ lệ rơi từ cả hai cách đều chịu ảnh hưởng bởi ⟦9⟧vận may hằng ngày⟦/9⟧ và ⟦10⟧hiệu ứng tăng may mắn⟦/10⟧, cùng một số yếu tố khác. ⟦11⟧Nhẫn Đạo Tặc⟦/11⟧ và ⟦12⟧Đại Toàn Quái Vật⟦/12⟧ không làm tăng tỉ lệ rơi vật phẩm này từ quái vật.⟦13/⟧ Ngoài ra còn có ≈0,6% cơ hội tìm thấy Chân Tử Xà trong ⟦14⟧rương báu⟦/14⟧ ở ⟦15⟧Hang Đầu Lâu⟦/15⟧.⟦16/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

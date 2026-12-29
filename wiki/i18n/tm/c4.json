@@ -205,7 +205,7 @@
 },
 "c41bcc80a7": {
 "src": "Animals eating Blue Grass gain twice as much friendship as from eating normal Grass (16 instead of 8).⟦1/⟧ If successfully cut with a Scythe, Blue Grass will produce two pieces of hay, instead of the usual one.⟦2/⟧",
-"vi": "Vật nuôi ăn Cỏ Xanh tăng độ thân thiện gấp đôi so với ăn Cỏ thường (16 thay vì 8).⟦1/⟧ Nếu cắt thành công bằng Liềm, Cỏ Xanh sẽ cho 2 bó cỏ khô thay vì 1 bó như bình thường.⟦2/⟧",
+"vi": "Vật nuôi ăn Cỏ Lam tăng độ thân thiện gấp đôi so với ăn Cỏ thường (16 thay vì 8).⟦1/⟧ Nếu cắt thành công bằng Liềm, Cỏ Lam sẽ cho 2 bó cỏ khô thay vì 1 bó như bình thường.⟦2/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -478,7 +478,7 @@
 },
 "c441f85471": {
 "src": "George may randomly request an item at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧.  The reward is 3x the item's base value and 150 ⟦3⟧Friendship⟦/3⟧ points.",
-"vi": "George có thể ngẫu nhiên đăng yêu cầu tìm vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
+"vi": "George có thể ngẫu nhiên đăng yêu cầu tìm vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -540,7 +540,7 @@
 },
 "c44bdd72e4": {
 "src": "Chance to find ⟦1⟧coal⟦/1⟧ doubled.",
-"vi": "Nhân đôi tỉ lệ tìm thấy ⟦1⟧than⟦/1⟧.",
+"vi": "Gấp đôi cơ hội tìm thấy ⟦1⟧than⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -630,7 +630,7 @@
 },
 "c460f29390": {
 "src": "⟦1⟧1 XP⟦/1⟧ per berry for shaking ⟦2⟧Blackberries⟦/2⟧ and ⟦3⟧Salmonberries⟦/3⟧ off bushes in their respective seasons.",
-"vi": "⟦1⟧1 XP⟦/1⟧ mỗi quả khi rung ⟦2⟧Mâm Xôi⟦/2⟧ và ⟦3⟧Mâm Xôi⟦/3⟧ khỏi bụi cây trong mùa tương ứng.",
+"vi": "⟦1⟧1 XP⟦/1⟧ mỗi quả khi rung ⟦2⟧Mâm Xôi⟦/2⟧ và ⟦3⟧Quả Ngấy⟦/3⟧ khỏi bụi cây trong mùa tương ứng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -720,7 +720,7 @@
 },
 "c47a852007": {
 "src": "Smallmouth Bass can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The only possible output is dark brown Smallmouth Bass ⟦2⟧Roe⟦/2⟧.",
-"vi": "Cá Vược Miệng Nhỏ có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, có thể nâng lên tối đa 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng Cá⟦/2⟧ Bass Miệng Nhỏ màu nâu sẫm.",
+"vi": "Cá Vược Miệng Nhỏ có thể thả vào ⟦1⟧Ao Cá⟦/1⟧ và sẽ sinh sản mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, có thể nâng lên tối đa 10 con sau khi hoàn thành ba nhiệm vụ. Sản phẩm duy nhất thu được là ⟦2⟧Trứng⟦/2⟧ Cá Vược Miệng Nhỏ màu nâu sẫm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -811,7 +811,7 @@
 },
 "c4856abc28": {
 "src": "Cha cha cha! We're in business.",
-"vi": "Chà chà chà! Vào việc rồi đây.",
+"vi": "Khà khà khà! Thế mới là làm ăn chứ.",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1345,7 +1345,7 @@
 },
 "c4e1e23ee4": {
 "src": "I’m gonna visit the family today, okay? I’ll be home in the evening.",
-"vi": "Hôm nay em/anh ghé về thăm nhà nhé? Tối em/anh về.",
+"vi": "Hôm nay em/anh sẽ đi thăm gia đình một chút nhé? Tối em/anh về.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1548,7 +1548,7 @@
 },
 "c4ff6f10a1": {
 "src": "Linus may randomly request an item at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧. The reward is 3x the item's base value and 150 ⟦3⟧Friendship⟦/3⟧ points.",
-"vi": "Linus có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
+"vi": "Linus có thể ngẫu nhiên yêu cầu một vật phẩm trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧. Phần thưởng là gấp 3 lần giá trị gốc của vật phẩm và 150 điểm ⟦3⟧Tình bạn⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

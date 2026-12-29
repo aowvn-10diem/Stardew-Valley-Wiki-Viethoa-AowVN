@@ -226,7 +226,7 @@
 },
 "4d29500de2": {
 "src": "\"No, but you would've been better off staying in the city.\"",
-"vi": "\"Không, nhưng cậu có khi đã tốt hơn nếu ở lại thành phố.\"",
+"vi": "\"Không, nhưng chị ở lại thành phố thì tốt hơn.\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -309,7 +309,7 @@
 },
 "4d365e3a69": {
 "src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ or ⟦3⟧Willy⟦/3⟧ may randomly request 1-4 red mullets during ⟦4⟧Summer⟦/4⟧ or ⟦5⟧Winter⟦/5⟧ at the ⟦6⟧\"Help Wanted\" board⟦/6⟧ outside ⟦7⟧Pierre's General Store⟦/7⟧ for a reward of ⟦8/⟧ per fish.  (You get to keep the fish).",
-"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể ngẫu nhiên yêu cầu câu 1-4 con cá đối đỏ vào ⟦4⟧Mùa Hè⟦/4⟧ hoặc ⟦5⟧Mùa Đông⟦/5⟧ trên ⟦6⟧bảng \"Cần Giúp Đỡ\"⟦/6⟧ bên ngoài ⟦7⟧Cửa Hàng Bách Hóa Pierre⟦/7⟧ với phần thưởng là ⟦8/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
+"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể ngẫu nhiên yêu cầu câu 1-4 con cá đối đỏ vào ⟦4⟧Mùa Hè⟦/4⟧ hoặc ⟦5⟧Mùa Đông⟦/5⟧ trên ⟦6⟧bảng \"Cần Giúp Đỡ\"⟦/6⟧ bên ngoài ⟦7⟧Tiệm Tạp Hóa Pierre⟦/7⟧ với phần thưởng là ⟦8/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -734,7 +734,7 @@
 },
 "4d877deaac": {
 "src": "Meet me in the bath house after dark. ⟦1/⟧ -Penny",
-"vi": "Gặp mình ở nhà tắm công cộng sau khi trời tối nhé. ⟦1/⟧ -Penny",
+"vi": "Gặp em ở suối nước nóng sau khi trời tối.⟦1/⟧ -Penny",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1218,7 +1218,7 @@
 },
 "4dc74163ee": {
 "src": "One furnace is the reward for completing the ⟦1/⟧ or ⟦2/⟧.",
-"vi": "Một Lò Nung là phần thưởng khi hoàn thành ⟦1/⟧ hoặc ⟦2/⟧.",
+"vi": "Một Lò Lửa là phần thưởng khi hoàn thành ⟦1/⟧ hoặc ⟦2/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1359,7 +1359,7 @@
 },
 "4de2cad853": {
 "src": "'⟦1⟧Kitemaster '95'⟦/1⟧ is a piece of ⟦2⟧furniture⟦/2⟧ that hangs on a wall.  It can rotate into stock at the ⟦3⟧Traveling Cart⟦/3⟧ for between ⟦4/⟧.",
-"vi": "'⟦1⟧Bậc Thầy Diều '95'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Nó có thể xuất hiện luân phiên tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧ với giá trong khoảng ⟦4/⟧.",
+"vi": "'⟦1⟧Bậc Thầy Thả Diều '95'⟦/1⟧ là một món ⟦2⟧nội thất⟦/2⟧ treo tường. Nó có thể xuất hiện luân phiên tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧ với giá trong khoảng ⟦4/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -144,7 +144,7 @@
 },
 "dc1f4596af": {
 "src": "Dear <player>,⟦1/⟧I'd like to surprise my husband with a gift. He's a big fan of leeks. Could you bring me one?⟦2/⟧ -Granny Evelyn",
-"vi": "[Tên người chơi] thân mến,⟦1/⟧Bà muốn tặng ông nhà một món quà bất ngờ. Ông ấy rất thích tỏi tây. Cháu mang cho bà một cây được không?⟦2/⟧ -Bà Evelyn",
+"vi": "Gửi [Tên người chơi],⟦1/⟧Bà muốn tặng ông nhà một món quà bất ngờ. Ông ấy thích tỏi tây lắm. Cháu mang đến cho bà một cây được không?⟦2/⟧ -Bà Evelyn",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -235,7 +235,7 @@
 },
 "dc3756f8b5": {
 "src": "A complete set of all six fruit tree saplings costs a total of ⟦1/⟧ if purchased from ⟦2⟧Pierre's General Store⟦/2⟧.",
-"vi": "Mua trọn bộ cả sáu loại cây ăn quả non tại ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ tốn tổng cộng ⟦1/⟧.",
+"vi": "Mua trọn bộ cả sáu loại cây ăn quả non tại ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧ tốn tổng cộng ⟦1/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -429,7 +429,7 @@
 },
 "dc5acd0f28": {
 "src": "\"You shouldn't dwell in the past.\"",
-"vi": "\"Cậu không nên mãi chìm đắm trong quá khứ.\"",
+"vi": "\"Em không nên chìm mãi trong quá khứ.\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -449,7 +449,7 @@
 },
 "dc5bd88fa0": {
 "src": "Hot Pepper may be randomly requested in ⟦1⟧Summer⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points.",
-"vi": "Ớt Hiểm có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
+"vi": "Ớt Hiểm có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Hè⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình bạn⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -599,7 +599,7 @@
 },
 "dc79d8ed9d": {
 "src": "The following ⟦1⟧Crops⟦/1⟧ can be grown in Summer. Note that the \"Seed Price\" shown is the ⟦2⟧General Store⟦/2⟧ price, unless otherwise indicated. \"Maximum Harvests per Season\" assumes no ⟦3⟧fertilizer⟦/3⟧ is used and the ⟦4⟧Agriculturist profession⟦/4⟧ is not chosen. \"Gold/Day\" assumes no fertilizer is used and the ⟦5⟧Tiller profession⟦/5⟧ is not chosen. See the ⟦6⟧Crops page⟦/6⟧ for the full calculation.",
-"vi": "Các loại ⟦1⟧cây trồng⟦/1⟧ sau đây có thể trồng vào Mùa Hè. Lưu ý rằng \"Giá Hạt Giống\" hiển thị là giá tại ⟦2⟧Cửa Hàng Bách Hóa⟦/2⟧, trừ khi có ghi chú khác. \"Số Lần Thu Hoạch Tối Đa Mỗi Mùa\" giả định không dùng ⟦3⟧phân bón⟦/3⟧ và không chọn ⟦4⟧nghề Nhà Nông Học⟦/4⟧. \"Đồng/Ngày\" giả định không dùng phân bón và không chọn ⟦5⟧nghề Nhà Canh Tác⟦/5⟧. Xem ⟦6⟧trang Cây Trồng⟦/6⟧ để biết cách tính đầy đủ.",
+"vi": "Các loại ⟦1⟧cây trồng⟦/1⟧ sau đây có thể trồng vào Mùa Hè. Lưu ý rằng \"Giá Hạt Giống\" hiển thị là giá tại ⟦2⟧Tiệm tạp hóa⟦/2⟧, trừ khi có ghi chú khác. \"Số Lần Thu Hoạch Tối Đa Mỗi Mùa\" giả định không dùng ⟦3⟧phân bón⟦/3⟧ và không chọn ⟦4⟧nghề Nhà Nông Học⟦/4⟧. \"Đồng/Ngày\" giả định không dùng phân bón và không chọn ⟦5⟧nghề Nhà Canh Tác⟦/5⟧. Xem ⟦6⟧trang Cây Trồng⟦/6⟧ để biết cách tính đầy đủ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -689,7 +689,7 @@
 },
 "dc87886ae7": {
 "src": "They can be purchased at ⟦1⟧Pierre's General Store⟦/1⟧ starting in year 2, from the Magic Shop Boat at the ⟦2⟧Night Market⟦/2⟧ on Winter 17 (starting in year 2), and occasionally from the ⟦3⟧Traveling Cart⟦/3⟧. They can also be obtained by using the ⟦4⟧Seed Maker⟦/4⟧, as well as having a chance of being planted when using ⟦5⟧Mixed Seeds⟦/5⟧.  Five to twenty Artichoke Seeds may occasionally be found in ⟦6⟧treasure rooms⟦/6⟧ in the Skull Cavern. Eight to twenty Artichoke Seeds may be received from opening a ⟦7⟧Mystery Box⟦/7⟧ or ⟦8⟧Golden Mystery Box⟦/8⟧.",
-"vi": "Có thể mua tại ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ từ Năm thứ 2 trở đi, tại Thuyền Cửa Hàng Phép Thuật ở ⟦2⟧Chợ Đêm⟦/2⟧ vào ngày 17 Mùa Đông (từ Năm thứ 2 trở đi), và thỉnh thoảng tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧. Cũng có thể thu được bằng ⟦4⟧Máy Tạo Hạt Giống⟦/4⟧ hoặc có tỉ lệ mọc ra khi gieo ⟦5⟧Hạt Giống Tổng Hợp⟦/5⟧. Đôi khi có thể tìm thấy 5 đến 20 Hạt Ác-ti-sô trong ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu, hoặc nhận được 8 đến 20 hạt khi mở ⟦7⟧Hộp Bí Ẩn⟦/7⟧ hay ⟦8⟧Hộp Bí Ẩn Vàng⟦/8⟧.",
+"vi": "Có thể mua tại ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ từ Năm thứ 2 trở đi, tại Thuyền Cửa Hàng Phép Thuật ở ⟦2⟧Chợ Đêm⟦/2⟧ vào ngày 17 Mùa Đông (từ Năm thứ 2 trở đi), và thỉnh thoảng tại ⟦3⟧Xe Hàng Lưu Động⟦/3⟧. Cũng có thể thu được bằng ⟦4⟧Máy Tạo Hạt Giống⟦/4⟧ hoặc có tỉ lệ mọc ra khi gieo ⟦5⟧Hạt Giống Tổng Hợp⟦/5⟧. Đôi khi có thể tìm thấy 5 đến 20 Hạt Ác-ti-sô trong ⟦6⟧phòng kho báu⟦/6⟧ ở Hang Đầu Lâu, hoặc nhận được 8 đến 20 hạt khi mở ⟦7⟧Hộp Bí Ẩn⟦/7⟧ hay ⟦8⟧Hộp Bí Ẩn Vàng⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1109,7 +1109,7 @@
 },
 "dcda7aa09f": {
 "src": "⟦1/⟧ \"Thanks... I appreciate that... I really do.\"",
-"vi": "⟦1/⟧ \"Cảm ơn... tôi trân trọng điều đó... thật lòng đấy.\"",
+"vi": "⟦1/⟧ Cảm ơn em... anh cảm động lắm... thật đấy.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

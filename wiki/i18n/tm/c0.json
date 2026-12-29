@@ -297,7 +297,7 @@
 },
 "c03267f2dc": {
 "src": "\"Your secret is safe with me.\"",
-"vi": "Bí mật của ông an toàn với tôi.",
+"vi": "Cháu sẽ giữ kín bí mật cho chú.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -483,7 +483,7 @@
 },
 "c04c91f6b6": {
 "src": "Scorpion Carp can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 4 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing two quests. The primary output is dark brown Scorpion Carp ⟦2⟧Roe⟦/2⟧, but ⟦3⟧Cactus Seeds⟦/3⟧ are also possible at population 10.",
-"vi": "Cá Chép Bò Cạp có thể thả vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 4 ngày. Sức chứa ban đầu của ao là 3 con và có thể tăng lên 10 con sau khi hoàn thành hai nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ Chép Bọ Cạp màu nâu sẫm, ngoài ra còn có thể thu được ⟦3⟧Hạt Xương Rồng⟦/3⟧ khi ao đạt 10 con.",
+"vi": "Cá Chép Bò Cạp có thể thả vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sinh sản mỗi 4 ngày. Sức chứa ban đầu của ao là 3 con và có thể tăng lên 10 con sau khi hoàn thành hai nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ Chép Bò Cạp màu nâu sẫm, ngoài ra còn có thể thu được ⟦3⟧Hạt Xương Rồng⟦/3⟧ khi ao đạt 10 con.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -514,7 +514,7 @@
 },
 "c04fa060a5": {
 "src": "Pierre's General Store is normally open most days at 9am, three hours after the player wakes up, and closes at 5pm. The player can enter the building until 9pm, but Pierre leaves the sales counter at 5pm every day, so the shop cannot actually be used to purchase or sell goods after 5pm. This is because the building also serves as Pierre's family home.",
-"vi": "Cửa Hàng Bách Hóa Pierre thường mở cửa lúc 9:00 sáng (ba giờ sau khi người chơi thức dậy) và đóng quầy lúc 5:00 chiều. Người chơi vẫn có thể vào trong tòa nhà cho đến 9:00 tối, nhưng Pierre rời quầy bán hàng lúc 5:00 chiều mỗi ngày nên không thể mua bán sau giờ này. Lý do là tòa nhà này cũng đồng thời là nhà ở của gia đình Pierre.",
+"vi": "Tiệm Tạp Hóa Pierre thường mở cửa lúc 9:00 sáng (ba giờ sau khi người chơi thức dậy) và đóng quầy lúc 5:00 chiều. Người chơi vẫn có thể vào trong tòa nhà cho đến 9:00 tối, nhưng Pierre rời quầy bán hàng lúc 5:00 chiều mỗi ngày nên không thể mua bán sau giờ này. Lý do là tòa nhà này cũng đồng thời là nhà ở của gia đình Pierre.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1172,7 +1172,7 @@
 },
 "c0bf8924d1": {
 "src": "Amethyst may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points.",
-"vi": "Thạch Anh Tím có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Cửa Hàng Bách Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình Bạn⟦/4⟧.",
+"vi": "Thạch Anh Tím có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình Bạn⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1182,7 +1182,7 @@
 },
 "c0c076e551": {
 "src": "\"I'm a little nervous...\"",
-"vi": "\"Em... em thấy hơi hồi hộp...\"",
+"vi": "\"Em hơi căng thẳng...\"",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 1,
@@ -1322,7 +1322,7 @@
 },
 "c0de002db1": {
 "src": "MISSING:⟦1/⟧I lost my favorite Axe! If you find it, please return ASAP. I'm having a tough time without it. There's 250g in it for whoever finds the thing.⟦2/⟧ -Robin",
-"vi": "TÌM ĐỒ THẤT LẠC:⟦1/⟧Cô bị mất chiếc rìu yêu thích rồi! Nếu cháu tìm thấy, làm ơn trả lại càng sớm càng tốt. Không có nó cô gặp khó khăn lắm. Ai tìm được sẽ nhận 250g.⟦2/⟧ -Robin",
+"vi": "MẤT TÍCH:⟦1/⟧Tôi làm mất chiếc Rìu yêu quý rồi! Ai tìm được xin mang trả tôi càng sớm càng tốt. Không có nó tôi khổ lắm. Tôi xin hậu tạ 250g cho bất cứ ai tìm được.⟦2/⟧ -Robin",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1342,7 +1342,7 @@
 },
 "c0e0412a0c": {
 "src": "Pumpkin may be randomly requested in ⟦1⟧Fall⟦/1⟧ at the ⟦2⟧\"Help Wanted\" board⟦/2⟧ outside ⟦3⟧Pierre's General Store⟦/3⟧ for a reward of ⟦4/⟧ and 150 ⟦5⟧Friendship⟦/5⟧ points. It will never be requested before the 8th day of the season.",
-"vi": "Bí Ngô có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Thu⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Cửa Hàng Bách Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Vật phẩm này sẽ không bao giờ xuất hiện trong yêu cầu trước ngày thứ 8 của mùa.",
+"vi": "Bí Ngô có thể được yêu cầu ngẫu nhiên vào ⟦1⟧Mùa Thu⟦/1⟧ trên ⟦2⟧bảng \"Cần Giúp Đỡ\"⟦/2⟧ bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧ với phần thưởng ⟦4/⟧ và 150 điểm ⟦5⟧Tình Bạn⟦/5⟧. Vật phẩm này sẽ không bao giờ xuất hiện trong yêu cầu trước ngày thứ 8 của mùa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1434,7 +1434,7 @@
 },
 "c0ecfb8de5": {
 "src": "⟦1⟧Bombs⟦/1⟧ cannot damage you.",
-"vi": "⟦1⟧Bom⟦/1⟧ không thể gây sát thương cho anh/chị.",
+"vi": "⟦1⟧Bom⟦/1⟧ không thể làm hại bạn.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

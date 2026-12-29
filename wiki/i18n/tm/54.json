@@ -248,7 +248,7 @@
 },
 "54216d0845": {
 "src": "Hello,⟦1/⟧It's blackberry season right now. The bushes are full of them. I want to pick some, but I lost my basket. Can you help?⟦2/⟧ -Linus",
-"vi": "Chào cháu,⟦1/⟧Bây giờ đang là mùa mâm xôi đen. Bụi cây đầy trái luôn. Chú muốn hái ít quả, nhưng chú làm mất cái giỏ rồi. Cháu giúp chú được không?⟦2/⟧ -Linus",
+"vi": "Xin chào,⟦1/⟧Giờ đang là mùa mâm xôi rồi. Bụi nào cũng sai trĩu quả. Chú cũng muốn đi hái nhưng lại làm mất cái giỏ rồi. Cháu giúp chú được không?⟦2/⟧ -Linus",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -521,7 +521,7 @@
 },
 "5455188c89": {
 "src": "The type of mushroom for the first harvest is determined by the season in which the tapper is placed: Common Mushroom in Spring or Summer, Red Mushroom in Fall.",
-"vi": "Loại nấm ở lần thu hoạch đầu tiên phụ thuộc vào mùa gắn Thợ Cạo Mủ: Nấm Thường vào Mùa Xuân hoặc Mùa Hè, Nấm Đỏ vào Mùa Thu.",
+"vi": "Loại nấm ở lần thu hoạch đầu tiên phụ thuộc vào mùa gắn Chén Hứng Nhựa Cây: Nấm Thường vào Mùa Xuân hoặc Mùa Hè, Nấm Đỏ vào Mùa Thu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -865,7 +865,7 @@
 },
 "54850173fe": {
 "src": "⟦1/⟧ ⟦2⟧Cockle⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Sò⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Sò⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1240,7 +1240,7 @@
 },
 "54ddca55d2": {
 "src": "Hi, honey! I'm so glad you're home. I was starting to get kind of lonely.",
-"vi": "Chào cưng. Vui quá vì anh/chị về rồi. Em đang bắt đầu thấy hơi cô đơn đấy.",
+"vi": "Anh yêu/Chị yêu về rồi à. Mừng quá đi mất. Em ở nhà một mình, bắt đầu thấy cô đơn rồi đấy.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1310,7 +1310,7 @@
 },
 "54e86b721a": {
 "src": "*Abigail is lost in her music*",
-"vi": "*Abigail đang đắm chìm trong âm nhạc*",
+"vi": "Abigail đang chìm đắm trong âm nhạc",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,

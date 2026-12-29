@@ -41,7 +41,7 @@
 },
 "a70414f0e4": {
 "src": "A random trash item is caught while ⟦1⟧fishing⟦/1⟧, after failing skill checks to get a bite (\"hit\") from every type of ⟦2⟧fish⟦/2⟧ and ⟦3⟧other catchables⟦/3⟧ currently available at a location. More types of fish currently available at a location generally results in a greater chance of a bite, which results in a decreased chance of catching trash.⟦4⟧See ⟦5⟧GameLocation::GetFishFromLocationData⟦/5⟧ and ⟦6⟧Data/Locations.xnb⟦/6⟧ in the game code.⟦/4⟧ Trash is therefore much more common when fishing in locations with few types of fish and rarer fish, such as ⟦7⟧The Mines⟦/7⟧, and trash is the only possible result when fishing in the ⟦8⟧Farm Pond⟦/8⟧ on a ⟦9⟧Standard Farm and Beach Farm⟦/9⟧.<ref>See ⟦10⟧Data/Locations.xnb⟦/10⟧ in the game code.</samp></ref>",
-"vi": "Một vật phẩm rác ngẫu nhiên sẽ bị câu lên khi ⟦1⟧câu cá⟦/1⟧ sau khi không vượt qua được lượt kiểm tra kỹ năng để cắn câu từ mọi loài ⟦2⟧cá⟦/2⟧ và ⟦3⟧vật phẩm câu được khác⟦/3⟧ hiện có tại địa điểm đó. Càng có nhiều loài cá xuất hiện tại một địa điểm thì tỷ lệ cá cắn câu nhìn chung càng cao, kéo theo tỷ lệ câu trúng rác càng giảm.⟦4⟧Xem ⟦5⟧GameLocation::GetFishFromLocationData⟦/5⟧ và ⟦6⟧Data/Locations.xnb⟦/6⟧ trong mã nguồn trò chơi.⟦/4⟧ Do đó, rác xuất hiện phổ biến hơn nhiều khi câu ở những nơi có ít loài cá hoặc nhiều cá hiếm như ⟦7⟧Hầm Mỏ⟦/7⟧, và rác là kết quả duy nhất khi câu tại ⟦8⟧Ao Nông Trại⟦/8⟧ trên ⟦9⟧Nông Trại Tiêu Chuẩn và Nông Trại Bãi Biển⟦/9⟧.<ref>Xem ⟦10⟧Data/Locations.xnb⟦/10⟧ trong mã nguồn trò chơi.</samp></ref>",
+"vi": "Một vật phẩm rác ngẫu nhiên sẽ bị câu lên khi ⟦1⟧câu cá⟦/1⟧ sau khi không vượt qua được lượt kiểm tra kỹ năng để cắn câu từ mọi loài ⟦2⟧cá⟦/2⟧ và ⟦3⟧vật phẩm câu được khác⟦/3⟧ hiện có tại địa điểm đó. Càng có nhiều loài cá xuất hiện tại một địa điểm thì tỷ lệ cá cắn câu nhìn chung càng cao, kéo theo tỷ lệ câu trúng rác càng giảm.⟦4⟧Xem ⟦5⟧GameLocation::GetFishFromLocationData⟦/5⟧ và ⟦6⟧Data/Locations.xnb⟦/6⟧ trong mã nguồn trò chơi.⟦/4⟧ Do đó, rác xuất hiện phổ biến hơn nhiều khi câu ở những nơi có ít loài cá và cá hiếm hơn như ⟦7⟧Hầm Mỏ⟦/7⟧, và rác là kết quả duy nhất khi câu tại ⟦8⟧Ao Nông Trại⟦/8⟧ trên ⟦9⟧Nông Trại Tiêu Chuẩn và Nông Trại Bãi Biển⟦/9⟧.<ref>Xem ⟦10⟧Data/Locations.xnb⟦/10⟧ trong mã nguồn trò chơi.</samp></ref>",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -111,7 +111,7 @@
 },
 "a718f4747f": {
 "src": "Every day (except the first day of the game) the bulletin board outside ⟦1⟧Pierre's General Store⟦/1⟧ may have a randomly generated Help Wanted quest that can be completed in exchange for money and sometimes increased ⟦2⟧friendship⟦/2⟧ with the quest giver. When a new quest is available, the bulletin board will have a yellow exclamation point floating above it. Rewarded money depends on the number of items/monsters involved, the player's ⟦3⟧skills⟦/3⟧, and sometimes a bit of randomness. Once the player has accepted a Help Wanted quest they will have 2 days to complete it, the current day and the next.",
-"vi": "Mỗi ngày (trừ ngày đầu tiên của trò chơi), bảng tin bên ngoài ⟦1⟧Cửa Hàng Bách Hóa Pierre⟦/1⟧ có thể xuất hiện một nhiệm vụ Cần Giúp Đỡ ngẫu nhiên, hoàn thành để nhận tiền và đôi khi tăng điểm ⟦2⟧tình bạn⟦/2⟧ với người giao nhiệm vụ. Khi có nhiệm vụ mới, phía trên bảng tin sẽ xuất hiện dấu chấm than màu vàng lơ lửng. Tiền thưởng phụ thuộc vào số lượng vật phẩm/quái vật yêu cầu, cấp ⟦3⟧kỹ năng⟦/3⟧ của người chơi và đôi khi có yếu tố ngẫu nhiên. Sau khi nhận nhiệm vụ Cần Giúp Đỡ, người chơi có 2 ngày để hoàn thành, gồm ngày hiện tại và ngày hôm sau.",
+"vi": "Mỗi ngày (trừ ngày đầu tiên của trò chơi), bảng tin bên ngoài ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ có thể xuất hiện một nhiệm vụ Cần Giúp Đỡ ngẫu nhiên, hoàn thành để nhận tiền và đôi khi tăng điểm ⟦2⟧tình bạn⟦/2⟧ với người giao nhiệm vụ. Khi có nhiệm vụ mới, phía trên bảng tin sẽ xuất hiện dấu chấm than màu vàng lơ lửng. Tiền thưởng phụ thuộc vào số lượng vật phẩm/quái vật yêu cầu, cấp ⟦3⟧kỹ năng⟦/3⟧ của người chơi và đôi khi có yếu tố ngẫu nhiên. Sau khi nhận nhiệm vụ Cần Giúp Đỡ, người chơi có 2 ngày để hoàn thành, gồm ngày hiện tại và ngày hôm sau.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -173,7 +173,7 @@
 },
 "a72a4cb2fb": {
 "src": "⟦1/⟧ ⟦2⟧Rainbow Trout⟦/2⟧ ⟦3⟧Roe⟦/3⟧",
-"vi": "⟦1/⟧ ⟦3⟧Trứng Cá⟦/3⟧ ⟦2⟧Cá Hồi Vân⟦/2⟧",
+"vi": "⟦1/⟧ ⟦3⟧Trứng⟦/3⟧ ⟦2⟧Cá Hồi Vân⟦/2⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -404,7 +404,7 @@
 },
 "a762ce14a6": {
 "src": "<Player>,⟦1/⟧I have great news... my novel is finished!! I'm giving a public reading this afternoon at the library. Hope to see you there! ⟦2/⟧ -Elliott",
-"vi": "[Tên người chơi],⟦1/⟧Anh có tin vui... tiểu thuyết của anh đã hoàn thành!! Chiều nay anh sẽ có buổi đọc sách công khai tại thư viện. Mong được gặp em ở đó! ⟦2/⟧ -Elliott",
+"vi": "[Tên người chơi],⟦1/⟧anh có tin vui đây... tiểu thuyết của anh đã hoàn thành rồi!! Anh sẽ tổ chức một buổi đọc sách vào chiều nay ở thư viện. Hi vọng sẽ gặp em ở đó!⟦2/⟧ -Elliott",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1036,7 +1036,7 @@
 },
 "a7d5ff681d": {
 "src": "Son of Crimsonfish can be placed in a ⟦1⟧Fish Pond⟦/1⟧. The pond capacity is 1 fish and this cannot be increased. The only possible output is Son of Crimsonfish ⟦2⟧Roe⟦/2⟧.",
-"vi": "Có thể thả Quý Tử Cá Phi Hồng vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng Cá⟦/2⟧ Quý Tử Cá Phi Hồng.",
+"vi": "Có thể thả Quý Tử Cá Phi Hồng vào ⟦1⟧Ao Cá⟦/1⟧. Sức chứa của ao là 1 con và không thể tăng thêm. Sản phẩm duy nhất có thể thu được là ⟦2⟧Trứng⟦/2⟧ Quý Tử Cá Phi Hồng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1221,7 +1221,7 @@
 },
 "a7f380b750": {
 "src": "What are your plans for the fall? I'm going to try and incorporate more wine into my diet.",
-"vi": "Kế hoạch mùa thu của chúng ta sẽ là gì đây, anh/em yêu? Em/Anh sẽ cố gắng kết hợp thêm rượu vang vào chế độ ăn uống của mình.",
+"vi": "Kế hoạch mùa thu của anh/em là gì đây? Em/Anh sẽ cố gắng kết hợp thêm rượu vang vào chế độ ăn uống của mình.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
