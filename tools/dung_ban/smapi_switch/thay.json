@@ -233,6 +233,10 @@
  ],
  "turbo-kit/build_turbo.sh": [
   [
+   "-Wl,--wrap=socket ",
+   "-Wl,--wrap=setenv -Wl,--wrap=socket "
+  ],
+  [
    "export SMAPINX_LLVM_PIC=1\n",
    "export SMAPINX_LLVM_PIC=1\n# AowVN: the AOT compilers need glibc 2.43 (Ubuntu 26.04). On an older Ubuntu run them with the glibc in the kit.\nKIT_GLIBC=0\nif ! \"$KIT/bin/mono-aot-cross.nollvm\" --version >/dev/null 2>&1; then\n  KIT_GLIBC=1\n  \"$KIT/glibc/ld-linux-x86-64.so.2\" --library-path \"$KIT/glibc\" \"$KIT/bin/mono-aot-cross.nollvm\" --version >/dev/null || { echo \"The AOT compiler does not start on this Linux\"; exit 1; }\n  echo \"== glibc $(ldd --version | head -1 | grep -o '[0-9.]*$') is older than 2.43: using the kit's glibc\"\nfi\naotc() { if [ \"$KIT_GLIBC\" = 1 ]; then \"$KIT/glibc/ld-linux-x86-64.so.2\" --library-path \"$KIT/glibc:$LD_LIBRARY_PATH\" \"$@\"; else \"$@\"; fi; }\n"
   ],
