@@ -37,7 +37,9 @@ namespace AowVN.MenuMod.TayCam
     /// <param name="GiuLau">Việc có lúc phải giữ nút, nên nút của nó không làm nút giữ được.</param>
     public sealed record Viec(string Ma, string Ten, Lop Lop, Nut Ao, string Phim = "", bool GiuLau = false, bool BatBuoc = false)
     {
-        public Gan MacDinh => new(this.Ao);
+        /// <summary>Nút mặc định của việc không có sẵn trên tay cầm: game không dùng nút này nên không phát ra nút Ao.</summary>
+        public Nut Rieng { get; init; }
+        public Gan MacDinh => new(this.Ao != Nut.Khong ? this.Ao : this.Rieng);
     }
 
     /// <summary>
@@ -77,6 +79,7 @@ namespace AowVN.MenuMod.TayCam
                 new("bando", "Mở bản đồ", Lop.Choi, Nut.Khong, "mapButton"),
                 new("dicham", "Đi chậm (giữ)", Lop.Choi, Nut.Khong, "runButton", GiuLau: true),
                 new("bieucam", "Bảng biểu cảm", Lop.Choi, Nut.Khong, "emoteButton"),
+                new("wiki", "Tra cứu wiki", Lop.Choi, Nut.Khong, "wiki") { Rieng = Nut.LS },
             };
             for (int i = 1; i <= 12; i++) ds.Add(new("mon" + i, "Cầm món số " + i, Lop.Choi, Nut.Khong, "inventorySlot" + i));
             for (int i = 1; i <= SoPhimMod; i++) ds.Add(new("mod" + i, "Phím của mod " + i, Lop.Choi, Nut.Khong, "mod" + i, GiuLau: true));

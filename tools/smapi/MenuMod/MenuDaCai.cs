@@ -107,6 +107,7 @@ namespace AowVN.MenuMod
         {
             this.OTim.Bo();
             if (i == 2) Mod.MoTayCam();
+            else if (i == 3) Mod.MoWiki();
             else this.MoTai();
         }
 

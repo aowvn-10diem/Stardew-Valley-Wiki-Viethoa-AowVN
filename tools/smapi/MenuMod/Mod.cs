@@ -91,6 +91,7 @@ namespace AowVN.MenuMod
             helper.Events.GameLoop.UpdateTicked += (_, _) => BaoCai.Nhip();
             helper.Events.Display.Rendered += (_, e) => BaoCai.Ve(e.SpriteBatch);
             TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);
+            Wiki.WikiTrongGame.Noi(helper, this.Monitor);
             helper.Events.GameLoop.GameLaunched += (_, _) => Gmcm = helper.ModRegistry.GetApi<IGmcm>("spacechase0.GenericModConfigMenu");
             helper.Events.Display.RenderedActiveMenu += (_, e) =>
             {
@@ -131,6 +132,7 @@ namespace AowVN.MenuMod
                     {
                         new OptionsButton("Danh sách mod", () => Game1.activeClickableMenu = this.TaoMenu()),
                         new OptionsButton("Phím tay cầm", MoTayCam),
+                        new OptionsButton("Tra cứu wiki", MoWiki),
                     });
             };
         }
@@ -248,7 +250,15 @@ namespace AowVN.MenuMod
 
         private static void Dat(IClickableMenu m) { if (Game1.activeClickableMenu is TitleMenu) TitleMenu.subMenu = m; else Game1.activeClickableMenu = m; }
 
-        internal static void MoTayCam() => Dat(new TayCam.MenuTayCam(i => { if (i == 1) Toi.MoMenuTai(); else Dat(Toi.TaoMenu()); }));
+        internal static void MoTayCam() => Dat(new TayCam.MenuTayCam(DoiThe));
+        internal static void MoWiki() => Dat(new Wiki.MenuWiki(DoiThe));
+        private static void DoiThe(int i)
+        {
+            if (i == 1) Toi.MoMenuTai();
+            else if (i == 2) MoTayCam();
+            else if (i == 3) MoWiki();
+            else Dat(Toi.TaoMenu());
+        }
 
         private MoiTruongTai Moi() => new()
         {

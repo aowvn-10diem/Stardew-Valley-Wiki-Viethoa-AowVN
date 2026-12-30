@@ -135,6 +135,30 @@ Cách làm: vá sau `InputState.UpdateStates`, chỗ duy nhất game đọc tay 
 
 Kiểm phần tính toán, không cần tệp game: `dotnet run --project tools/smapi/KiemTayCam`. Đã chạy trong game PC trên Linux bằng tay cầm ảo của SDL, ở 1280 x 720, 720 x 1280, 960 x 480, 1024 x 768. Bản iOS và Android mới biên dịch với DLL của từng máy. Chưa thử tay cầm thật, Windows, điện thoại.
 
+## Tra cứu wiki trong game
+
+Wiki Việt hóa nằm sẵn trong mod, đọc ngay trong game, không cần mạng và không cần trình duyệt (Switch không có trình duyệt). Mở bằng: nút sách cạnh đồng hồ, F3, xuống cần trái (LS) của tay cầm, thẻ "Tra cứu wiki" trong menu MOD, nút trong Tùy chọn. Trỏ vào món đồ trong túi hay cửa hàng rồi bấm F3 hoặc LS là mở thẳng trang của món đó.
+
+Khi chưa gõ gì, màn này đề xuất trang theo tình hình lúc mở: nơi đang đứng, người và vật ở gần, câu thoại vừa nghe, món đang cầm, nhiệm vụ, mùa, thời tiết, lễ hội sắp tới. Mỗi đề xuất ghi rõ lý do. Chơi năm đầu thì có thêm các trang nên đọc.
+
+| Tệp | Việc |
+|---|---|
+| `wiki_goi.py` | Đóng wiki đã dựng thành `wiki.zip` (khoảng 5 MB, 2005 trang, chỉ chữ). `--tai` để lấy bản wiki mới nhất |
+| `MenuMod/Wiki/KhoWiki.cs` | Đọc gói, tìm kiếm: có dấu, không dấu, tên tiếng Anh, gõ sai nhẹ. Nhận tên trang trong lời thoại |
+| `MenuMod/Wiki/XepTrang.cs` | Xếp chữ, hình, bảng theo bề ngang màn hình. Bảng quá rộng thì đổi thành từng thẻ |
+| `MenuMod/Wiki/GoiY.cs` | Lập đề xuất |
+| `MenuMod/Wiki/HinhWiki.cs` | Hình lấy từ ảnh của game theo tên tiếng Anh, không kèm tệp ảnh |
+| `MenuMod/Wiki/MenuWiki.cs`, `MenuWiki.Doc.cs` | Màn tìm, màn đọc, mục lục |
+| `MenuMod/Wiki/WikiTrongGame.cs` | Phím mở, nút sách, lưu cài đặt |
+
+Cần nhớ khi sửa:
+
+- `wiki.zip` không để trong repo. Lúc dựng, mod lấy từ `/mnt/project-files/nguon-chung/wiki-game/wiki.zip` (đổi bằng `-p:WikiGoi=`), thiếu thì dừng dựng. Wiki đổi thì chạy lại `wiki_goi.py` trước khi xuất bản.
+- `KhoWiki.cs` và `XepTrang.cs` không gọi game nên kiểm được riêng. `GoiY` dùng tên tiếng Anh của món và nơi, `GoiY.TenHong` liệt kê tên không còn khớp trang nào.
+- Wiki theo giấy phép CC BY-NC-SA 3.0, cuối mỗi trang có ghi nguồn, đừng bỏ.
+
+Kiểm: `dotnet run --project tools/smapi/KiemWiki` (gói mẫu), thêm đường dẫn `wiki.zip` để kiểm cả gói thật. Đã chạy trong game PC trên Linux ở 1280 x 720, 720 x 1280, 960 x 480, bằng chuột, bàn phím và tay cầm ảo. Bản iOS và Android mới biên dịch với DLL của từng máy. Chưa thử Windows, Switch và điện thoại thật.
+
 ## Tải mod trong game
 
 Nút "Tải mod" trong menu MOD (`MenuTai.cs`, phần xử lý ở `KhoMod/`): tìm mod trong [kho mod](https://sv.aow.vn/mod/), game tự tính các mod phải có trước rồi cài cả chuỗi.
