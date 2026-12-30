@@ -2,6 +2,8 @@
 
 Cloudflare Worker nhận log mà người chơi gửi từ nút "Gửi log lỗi" trong game rồi mở issue trên repo này. Khóa GitHub chỉ nằm trên Cloudflare, không có trong game hay trong repo. Chạy được trên gói miễn phí.
 
+Đang chạy ở `aowvn-nhan-loi.aowvn-system.workers.dev`. Chưa có khóa thì máy trả `"mo":false` và game chỉ mời lưu tệp.
+
 Phần gom log trong game: `tools/smapi/MenuMod/GuiLoi/`, giải thích ở `tools/smapi/README.md`.
 
 ## Đường đi của một log
@@ -46,7 +48,7 @@ Không dùng dòng lệnh thì dán khóa ở trang Cloudflare: Workers & Pages 
 
 **3. Kiểm:** mở `https://aowvn-nhan-loi.aowvn-system.workers.dev/`, phải thấy `"mo":true`.
 
-**4. Bật nút Gửi trong game:** sửa `kho-mod/gui-loi.json` thành `{"may": "https://aowvn-nhan-loi.aowvn-system.workers.dev"}` rồi gộp vào nhánh chính. Workflow `kho-mod.yml` tự đăng, không phải xuất lại game. Game chỉ gửi tới tên miền của AowVN, xem `GuiMay.DuocPhep`.
+**4. Địa chỉ trong game:** `kho-mod/gui-loi.json` đã ghi `https://aowvn-nhan-loi.aowvn-system.workers.dev`, nên dán khóa xong là nút Gửi dùng được. Đổi địa chỉ thì sửa tệp này rồi gộp vào nhánh chính. Workflow `kho-mod.yml` tự đăng, không phải xuất lại game. Game chỉ gửi tới tên miền của AowVN, xem `GuiMay.DuocPhep`.
 
 Issue do khóa của ai tạo thì đứng tên người đó, và GitHub không báo cho chính người đó. Muốn đội được báo thì đội bấm Watch repo, hoặc tạo khóa bằng một tài khoản riêng có quyền trên repo.
 
