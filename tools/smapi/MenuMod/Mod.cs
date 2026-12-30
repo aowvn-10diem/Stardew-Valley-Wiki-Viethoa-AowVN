@@ -233,6 +233,9 @@ namespace AowVN.MenuMod
             // chạm màn hình không sinh SButton ổn định, nên bắt ngay ở hàm nhận chạm của màn hình chính (SMAPI Android cũng làm vậy với nút nhật ký)
             var harmony = new HarmonyLib.Harmony(this.ModManifest.UniqueID);
             harmony.Patch(HarmonyLib.AccessTools.Method(typeof(TitleMenu), nameof(TitleMenu.receiveLeftClick)), prefix: new HarmonyLib.HarmonyMethod(typeof(Mod), nameof(TruocKhiCham)));
+            CoGian.TuCoGian.Ghi = s => this.Monitor.Log(s, LogLevel.Trace);
+            CoGian.TuCoGian.Noi(harmony);
+            helper.Events.GameLoop.UpdateTicked += (_, _) => CoGian.TuCoGian.Nhip();
 #else
             helper.Events.GameLoop.UpdateTicked += (_, _) => { if (Game1.options?.gamepadControls == true && this.OManHinhChinh()) NoiNutChoTayCam((TitleMenu)Game1.activeClickableMenu!); };
             helper.Events.Input.ButtonPressed += (_, e) =>
