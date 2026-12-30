@@ -34,6 +34,19 @@ ORIG = "https://stardewvalleywiki.com/"
 SKIP_PREFIX = ("File:", "Category:", "Special:", "Template:", "Module:", "Help:", "MediaWiki:", "User:", "Talk:")
 
 
+# Hat giong o Sieu Thi Joja: wiki goc chi ghi gia chua co the thanh vien. Co the thi ngang gia Tiem Pierre (rieng Hat Huong Duong 100g),
+# tuc la bo phan tang 25% (trang JojaMart). Gia Joja da lam tron xuong nen lam tron len khi doi nguoc.
+JOJA = re.compile(r'(w/JojaMart\.html">[^<]*</a>(?:\s|:|<[^>]*>)*)(\d[\d.]*)g(?! \(thành viên)')
+
+
+def gia_thanh_vien(title, h):
+    if title in ("Crops", "The Cave"):
+        h = h.replace("(Loved gift)", "(quà yêu thích)")
+    if title != "Crops" and not re.search(r" (Seeds|Starter|Bulb)$", title):
+        return h
+    return JOJA.sub(lambda m: "%s%sg (thành viên %dg)" % (m[1], m[2], -(-int(m[2].replace(".", "")) * 4 // 5)), h)
+
+
 def slug(title):
     s = title.replace(" ", "_")
     return re.sub(r"[^A-Za-z0-9_.\-()]", lambda m: "~%x" % ord(m.group(0)), s)
@@ -699,7 +712,7 @@ def main(xml, htmldir, i18n, sitedir, dist, enhtml=None):
         body = '<h1 class="pg-title" data-pagefind-meta="title">%s</h1>\n%s' % (h1, body)
         page = (shell.replace("{{PFATTR}}", "data-pagefind-body").replace("{{TITLE}}", html.escape(tv if tv == t else "%s (%s)" % (tv, t))).replace("{{BODY}}", body).replace("{{TOC}}", tochtml)
                 .replace("{{ORIG}}", orig).replace("{{PAGEKIND}}", "article"))
-        page = page.replace("{{ROOT}}", "../")
+        page = gia_thanh_vien(t, page.replace("{{ROOT}}", "../"))
         outpages[s + ".html"] = page
         pageids[s + ".html"] = {html.unescape(x) for x in re.findall(r'\bid="([^"]+)"', page)}
     # neo khong con (do cat lich su phien ban, hoac loi san co cua wiki goc) -> ve dau trang thay vi neo chet

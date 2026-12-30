@@ -220,11 +220,11 @@ namespace AowVN.MenuMod.Wiki
             GiaoDien.Chu(b, GiaoDien.Cat(h.Phu, rong), x, r.Y + 46, h.LaLyDo ? new Color(30, 95, 30) : GiaoDien.ChuPhu);
         }
 
-        protected override (string Ten, string Chu)? ChuThich(int i)
-        {
-            TrangWiki? t = this.Dang switch { Che.Tim => this.Ds[i].Trang, Che.Doc => this.LienTai(Game1.getMouseX(), Game1.getMouseY()) is { } l ? this.Kho!.Theo(l.Split('#')[0]) : null, _ => null };
-            return t is { Tom: not "" } ? (t.Ten, t.Tom) : null;
-        }
+        private TrangWiki? TrangTro(int i) => this.Dang switch { Che.Tim => this.Ds[i].Trang, Che.Doc => this.LienTai(Game1.getMouseX(), Game1.getMouseY()) is { } l ? this.Kho!.Theo(l.Split('#')[0]) : null, _ => null };
+
+        protected override (string Ten, string Chu)? ChuThich(int i) => this.TrangTro(i) is { Tom: not "" } t ? (t.Ten, t.Tom) : null;
+        /// <summary>Trỏ vào một cây trồng hay hạt giống thì chú thích có hình hạt và cây lúc chín.</summary>
+        protected override string[] HinhChuThich(int i) => this.TrangTro(i) is { } t && HinhWiki.HatVaCay(t.En) is { } c ? new[] { c.Hat, c.Cay } : Array.Empty<string>();
 
         // ===== Bấm, vuốt =====
 

@@ -60,6 +60,8 @@ bool Vua(XepTrang x, int rong) => x.Dong.All(d => d.Manh.All(m => m.X >= 0 && m.
     List<ManhDoc> m = x.Dong[0].Manh;
     Kiem("liên kết và hình", m.Single(k => k.Lien != null) is { Chu: "Mùa Thu", Lien: "Fall#Crops" } && m.Count(k => k.LaHinh) == 1 && Chu(x.Dong[0]).Contains(", và"));
     Kiem("dấu phẩy dính liền liên kết", m[2].X == m[1].X + m[1].Rong);
+    x = Xep(200, "pmột hai ba \u0004Pumpkin\u0005 bốnnăm sáu");
+    Kiem("hình xuống dòng cùng chữ của nó", x.Dong.Count == 2 && !x.Dong[0].Manh[^1].LaHinh && x.Dong[1].Manh[0] is { LaHinh: true, X: 0 } && Vua(x, 200));
     x = Xep(300, "1Mùa vụ\u0007Mùa_vụ\u0007Crops", "pchữ", "2Con\u0007Con", "pchữ");
     Kiem("mục lục và neo", x.Muc.Count == 2 && x.Muc[0].Ten == "Mùa vụ" && x.CuaNeo("Con") == x.Muc[1].Y && x.CuaNeo("Crops") == 0 && x.CuaNeo("không có") == 0 && x.Muc[1].Y > 0);
     string[] bang = { "t", "hTên\tGiá\tNơi bán", "rBí Ngô\t320g\tTiệm Tạp Hóa Pierre ở thị trấn", "rĐá\t2g\tHầm mỏ" };
@@ -68,6 +70,13 @@ bool Vua(XepTrang x, int rong) => x.Dong.All(d => d.Manh.All(m => m.X >= 0 && m.
     x = Xep(200, bang);
     Kiem("bảng hẹp thành thẻ có tên cột", Vua(x, 200) && x.Dong.Any(d => Chu(d) == "Giá: 320g") && x.Dong.Any(d => Chu(d) == "Bí Ngô"));
     Kiem("ô rỗng, bảng rỗng không lỗi", Vua(Xep(200, "t", "h\t", "r\t\t", "t", "pxong"), 200));
+    x = Xep(600, "kGiá\t\u0004Vàng\u0005\u0004_\u0005 5\u000b\u0004Máu\u0005\u0004_\u0005 2\u0006\u0004Vàng\u0005\u0004Bạc\u0005 117\u000b\u0004Máu\u0005\u0004Bạc\u0005 52");
+    List<DongDoc> gia = x.Dong.Where(d => d.Manh.Any(m => m.LaHinh)).ToList();
+    Kiem("bốn mức canh thẳng cột", gia.Count == 2 && Vua(x, 600) && gia.All(d => d.Manh.Count == 6) && Enumerable.Range(0, 6).All(c => gia[0].Manh[c].X == gia[1].Manh[c].X));
+    Kiem("hẹp quá thì bỏ canh cột, vẫn đủ chữ", Xep(130, "k\ta 5\u000bb 2\u0006dài dài 117\u000bdài 52") is { } hepQua && Vua(hepQua, 130) && string.Join(" ", hepQua.Dong.Select(Chu)) == "a 5 b 2 dài dài 117 dài 52");
+    x = Xep(600, "aHạt\tHạt giống\tCrop X\tKhi chín", "pchữ");
+    Kiem("hàng hình lớn", x.Dong.Count == 2 && x.Dong[0].Cao > 3 && Vua(x, 600) && x.Dong[1].Y >= x.Dong[0].Cao);
+    Kiem("hàng hình: hẹp thì xuống hàng, thiếu hình thì bỏ cả chữ", Vua(Xep(200, "aHạt\tHạt giống\tCrop X\tKhi chín", "aFarm 1\t"), 200) && Xep(600, "aLạ\tHạt giống", "pchữ").Dong.Count == 1);
     Kiem("hộp thông tin", Vua(Xep(600, "sGiá", "kMùa\tThu\u0006Đông", "k\tCơ bản"), 600) && Vua(Xep(150, "kNhãn dài dài dài dài\tgiá trị"), 150));
 }
 File.Delete(mau);

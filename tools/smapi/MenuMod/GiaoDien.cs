@@ -386,6 +386,22 @@ namespace AowVN.MenuMod
         protected virtual string Trong => "";
         /// <summary>Ô chú thích khi rê chuột vào hàng, null thì thôi.</summary>
         protected virtual (string Ten, string Chu)? ChuThich(int i) => null;
+        /// <summary>Tên các hình (HinhWiki) nằm bên trái ô chú thích, rỗng thì ô chỉ có chữ.</summary>
+        protected virtual string[] HinhChuThich(int i) => Array.Empty<string>();
+
+        private static void VeChuThichHinh(SpriteBatch b, string ten, string chu, string[] hinh, int cx, int cy)
+        {
+            int trai = 20 + hinh.Length * 60 + 8, rong = Math.Clamp(Game1.uiViewport.Width - trai - 60, 160, 480);
+            ten = GiaoDien.Cat(Game1.dialogueFont, ten, rong);
+            chu = Game1.parseText(GiaoDien.Loc(Game1.smallFont, chu), Game1.smallFont, rong);
+            Vector2 a = Game1.dialogueFont.MeasureString(ten), c = Game1.smallFont.MeasureString(chu);
+            int w = trai + (int)Math.Max(a.X, c.X) + 24, h = Math.Max(96, (int)(a.Y + c.Y)) + 36;
+            int x = Math.Max(0, Math.Min(cx + 32, Game1.uiViewport.Width - w)), y = Math.Max(0, Math.Min(cy + 32, Game1.uiViewport.Height - h));
+            drawTextureBox(b, Game1.menuTexture, new Rectangle(0, 256, 60, 60), x, y, w, h, Color.White);
+            for (int i = 0; i < hinh.Length; i++) Wiki.HinhWiki.Ve(b, hinh[i], new Rectangle(x + 20 + i * 60, y + (h - 96) / 2, 56, 96));
+            Utility.drawTextWithShadow(b, ten, Game1.dialogueFont, new Vector2(x + trai, y + 18), Game1.textColor);
+            Utility.drawTextWithShadow(b, chu, Game1.smallFont, new Vector2(x + trai, y + 18 + a.Y), Game1.textColor);
+        }
 
         protected virtual Rectangle Dong(int i) => new(this.VungDs.X, this.VungDs.Y + i * CaoDong, this.VungDs.Width, CaoDong);
         /// <summary>Phần nới thêm của mỗi nút để có chỗ cho icon. Cửa sổ hẹp thì không nới, icon tự nhỏ lại.</summary>
@@ -561,7 +577,11 @@ namespace AowVN.MenuMod
             else if (Enumerable.Range(0, TenThe.Length).FirstOrDefault(i => this.NutThe(i).Contains(cx, cy), -1) is >= 0 and var the)
                 drawHoverText(b, TenThe[the], Game1.smallFont);
             else if (this.MucTai(cx, cy) is >= 0 and var muc && this.ChuThich(muc) is { } ct)
-                drawHoverText(b, Game1.parseText(GiaoDien.Loc(Game1.smallFont, ct.Chu), Game1.smallFont, 640), Game1.smallFont, boldTitleText: GiaoDien.Cat(Game1.dialogueFont, ct.Ten, 640));
+            {
+                string[] hinh = this.HinhChuThich(muc);
+                if (hinh.Length > 0) VeChuThichHinh(b, ct.Ten, ct.Chu, hinh, cx, cy);
+                else drawHoverText(b, Game1.parseText(GiaoDien.Loc(Game1.smallFont, ct.Chu), Game1.smallFont, 640), Game1.smallFont, boldTitleText: GiaoDien.Cat(Game1.dialogueFont, ct.Ten, 640));
+            }
 #endif
             this.drawMouse(b);
         }

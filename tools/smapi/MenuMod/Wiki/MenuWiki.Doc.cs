@@ -146,6 +146,11 @@ namespace AowVN.MenuMod.Wiki
                     case 5: b.Draw(Game1.staminaRect, new Rectangle(r.X, r.Y, r.Width, 1), new Color(120, 60, 10) * 0.35f); break;
                 }
             }
+            // hình lớn cao nhiều nấc: vẽ cả khi mới lộ một phần
+            foreach (DongDoc d in bai.Dong)
+                if (d.Cao > 3 && d.Y < cuoi && d.Y + d.Cao > this.Dau)
+                    foreach (ManhDoc m in d.Manh)
+                        if (m.LaHinh) HinhWiki.Ve(b, m.Chu, new Rectangle(v.X + m.X, v.Y + (d.Y - this.Dau) * Nac, m.Rong, d.Cao * Nac), khung: new Rectangle(v.X, v.Y, v.Width, this.SoDong * Nac));
             if (this.DongSang is { } s && s.Y >= this.Dau && s.Y + s.Cao <= cuoi) b.Draw(Game1.staminaRect, new Rectangle(v.X, v.Y + (s.Y - this.Dau) * Nac, v.Width, s.Cao * Nac), Color.Yellow * 0.35f);
         }
 
@@ -163,6 +168,7 @@ namespace AowVN.MenuMod.Wiki
                 foreach (ManhDoc m in d.Manh)
                 {
                     int x = v.X + m.X;
+                    if (m.LaHinh && (d.Cao > 3 || m.Chu == XepTrang.Trong)) continue;
                     if (m.LaHinh) { HinhWiki.Ve(b, m.Chu, new Rectangle(x, y + (cao - XepTrang.CoHinh) / 2, XepTrang.CoHinh, XepTrang.CoHinh)); continue; }
                     bool tren = m.Lien != null && this.OCuaManh(d, m).Contains(chuot);
                     Color mau = m.Lien != null ? (tren ? Color.OrangeRed : MauLien) : d.Kieu == KieuDong.Phu ? GiaoDien.ChuPhu : Game1.textColor;
