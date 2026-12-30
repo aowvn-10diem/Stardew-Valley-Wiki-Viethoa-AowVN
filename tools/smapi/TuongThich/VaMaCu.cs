@@ -104,7 +104,7 @@ namespace AowVN.TuongThich
                 bool dai = false;
                 foreach (Instruction i in h.Body.Instructions.ToArray())
                 {
-                    if (i.Operand is not MemberReference r || r is TypeReference || !CuaGame(r.DeclaringType) || chiNgoaiSmapi && !NgoaiSmapi(r.DeclaringType) || !Khong(r)) continue;
+                    if (i.Operand is not MemberReference r || r is TypeReference || r.DeclaringType is ArrayType || !CuaGame(r.DeclaringType) || chiNgoaiSmapi && !NgoaiSmapi(r.DeclaringType) || !Khong(r)) continue;
                     if (TimThay(m, i, r) is { } moi)
                     {
                         if (i.OpCode == OpCodes.Ldflda || i.OpCode == OpCodes.Ldsflda) { LayDiaChi(h, i, m.ImportReference(moi.ReturnType)); dai = true; }
