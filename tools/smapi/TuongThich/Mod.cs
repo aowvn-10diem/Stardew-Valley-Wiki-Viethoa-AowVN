@@ -55,7 +55,10 @@ namespace AowVN.TuongThich
             BaoSuCo.Noi(helper, this.Monitor, d => this.thuMucDaNhan.Contains(Path.TrimEndingDirectorySeparator(d)));
             this.coModKhac = this.xnb.Count > 0 || helper.ModRegistry.GetAll().Any(m => !MoRong.Contains(m.Manifest.UniqueID));
             if (this.coModKhac)
+            {
                 helper.Events.Content.AssetRequested += this.KhiNap;
+                VeChu.Noi(s => this.Monitor.Log(s, LogLevel.Trace));
+            }
         }
 
         // ---- 1. giữ tiếng Việt ----
@@ -69,6 +72,8 @@ namespace AowVN.TuongThich
             if (this.xnb.TryGetValue(ten, out var ds))
                 foreach (TepXnb t in ds)
                     this.ChongXnb(e, ten, t);
+            if (e.DataType == typeof(Texture2D) && ten is "LooseSprites/font_bold" or "LooseSprites/font_colored")
+                e.Edit(a => this.Thu(ten, () => this.GiuPhongDam(ten, a.AsImage())), (AssetEditPriority)((int)AssetEditPriority.Late + 100000));
             // Chỉ hỏi tệp gốc với chữ và ảnh. Hỏi cả bản đồ thì Content Patcher báo lỗi đỏ ở mỗi bản đồ mod thêm vào.
             if (e.DataType != typeof(Dictionary<string, string>) && e.DataType != typeof(Dictionary<int, string>) && e.DataType != typeof(Texture2D))
                 return;
@@ -121,6 +126,20 @@ namespace AowVN.TuongThich
                 return;
             t.SetData(m);
             this.Monitor.Log($"{ten}: trả lại {n} vùng chữ Việt mod để nguyên tiếng Anh.", LogLevel.Trace);
+        }
+
+        /// <summary>Mod giao diện hay thay cả tấm phông đậm bằng tấm không có chữ Việt.</summary>
+        private void GiuPhongDam(string ten, IAssetDataForImage a)
+        {
+            using var tam = new ContentManager(Game1.content.ServiceProvider, Game1.content.RootDirectory);
+            Texture2D viet = Doc<Texture2D>(tam, ten), t = a.Data;
+            uint[] moi = viet == null ? null : ChuDam.XepLai(Diem(t), t.Width, t.Height, Diem(viet), viet.Width, viet.Height);
+            if (moi == null)
+                return;
+            var hinh = new Texture2D(Game1.graphics.GraphicsDevice, viet.Width, viet.Height);
+            hinh.SetData(moi);
+            a.ReplaceWith(hinh);
+            this.Monitor.Log($"{ten}: mod thay phông không có chữ Việt, đã ghép chữ có dấu vào phông của mod.", LogLevel.Trace);
         }
 
         // ---- bản gốc, đọc thẳng tệp game, không qua mod nào ----

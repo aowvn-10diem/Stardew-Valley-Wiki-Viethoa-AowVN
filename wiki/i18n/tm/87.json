@@ -490,7 +490,7 @@
 },
 "87383cf8db": {
 "src": "After receiving a letter from Abigail, enter ⟦1⟧Pierre's General Store⟦/1⟧ between 8pm and 10pm when she's there. (Note that, unless you have the ⟦2⟧Key To The Town⟦/2⟧, you cannot enter the store from outside after 9pm, but you can wait in ⟦3⟧Caroline⟦/3⟧'s greenhouse and trigger the event by exiting to the kitchen.)",
-"vi": "Sau khi nhận thư từ Abigail, vào ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ từ 8:00 tối đến 10:00 tối khi cô đang ở đó. (Lưu ý: trừ khi có ⟦2⟧Chìa Khóa Vạn Năng⟦/2⟧, anh/chị không thể vào cửa hàng từ bên ngoài sau 9:00 tối, nhưng có thể đợi trong nhà kính của ⟦3⟧Caroline⟦/3⟧ rồi đi ra bếp để kích hoạt sự kiện.)",
+"vi": "Sau khi nhận thư từ Abigail, vào ⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ từ 8:00 tối đến 10:00 tối khi cô đang ở đó. (Lưu ý: trừ khi có ⟦2⟧Chìa Khóa Vạn Năng⟦/2⟧, bạn không thể vào cửa hàng từ bên ngoài sau 9:00 tối, nhưng có thể đợi trong nhà kính của ⟦3⟧Caroline⟦/3⟧ rồi đi ra bếp để kích hoạt sự kiện.)",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -915,7 +915,7 @@
 },
 "87835c7b30": {
 "src": "(You hear slurping and chewing sounds on the other end...) *gulp* ... Uh.. Oh! Well, hello! Hahah... pardon me, I was just tasting today's special, '[dish of the day]'. It's delicious. Yes... Yes we're open right now. Come by if you want a taste! *click*",
-"vi": "(Anh/chị nghe thấy tiếng húp và nhai ở đầu dây bên kia...) *ực*... Ơ... Ồ! Ờ, chào! Hahaha... chú xin lỗi nhé, chú chỉ đang nếm thử món đặc biệt '[món đặc biệt trong ngày]' của hôm nay thôi. Nó ngon lắm đấy. Ừ... tiệm chú hiện đang mở cửa đấy. Ghé qua nếu cháu muốn ăn gì đó nhé! *cách*",
+"vi": "(Bạn nghe thấy tiếng húp và nhai ở đầu dây bên kia...) *ực*... Ơ... Ồ! Ờ, chào! Hahaha... chú xin lỗi nhé, chú chỉ đang nếm thử món đặc biệt '[món đặc biệt trong ngày]' của hôm nay thôi. Nó ngon lắm đấy. Ừ... tiệm chú hiện đang mở cửa đấy. Ghé qua nếu cháu muốn ăn gì đó nhé! *cách*",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -976,7 +976,7 @@
 },
 "878e94c4bc": {
 "src": "Pierre arrives and interrupts to say that Caroline wants her to come help cook dinner. Abigail gets angry, saying they only expect her to help cook because she's a girl. She walks off, calling for you to follow. You both hide in some bushes and talk. After talking she will ask you to help her untangle her hair from a bush, and the cutscene ends.",
-"vi": "Pierre bước đến cắt ngang, nói rằng Caroline bảo cô về phụ nấu bữa tối. Abigail nổi giận vì họ chỉ bắt cô phụ nấu ăn vì cô là con gái. Cô bỏ đi và gọi anh/chị đi theo. Cả hai trốn trong bụi cây và trò chuyện. Nói chuyện xong, cô nhờ anh/chị gỡ giúp mái tóc bị vướng vào cành cây, rồi cảnh phim kết thúc.",
+"vi": "Pierre bước đến cắt ngang, nói rằng Caroline bảo cô về phụ nấu bữa tối. Abigail nổi giận vì họ chỉ bắt cô phụ nấu ăn vì cô là con gái. Cô bỏ đi và gọi bạn đi theo. Cả hai trốn trong bụi cây và trò chuyện. Nói chuyện xong, cô nhờ bạn gỡ giúp mái tóc bị vướng vào cành cây, rồi cảnh phim kết thúc.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1168,7 +1168,7 @@
 },
 "87a9187073": {
 "src": "This is a list of gifts the player can receive from their secret gift-giver. The only children are ⟦1⟧Jas⟦/1⟧, ⟦2⟧Vincent⟦/2⟧, and ⟦3⟧Leo⟦/3⟧ (if he has moved into Stardew Valley); everyone else is an adult. The ⟦4⟧Dwarf⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Marlon⟦/6⟧, ⟦7⟧Sandy⟦/7⟧, and the ⟦8⟧Wizard⟦/8⟧ are never secret gift givers.",
-"vi": "Đây là danh sách các món quà anh/chị có thể nhận từ người tặng quà bí mật của mình. Các nhân vật trẻ em duy nhất là ⟦1⟧Jas⟦/1⟧, ⟦2⟧Vincent⟦/2⟧ và ⟦3⟧Leo⟦/3⟧ (nếu cậu đã chuyển đến Thung Lũng Stardew); tất cả những người còn lại đều là người lớn. ⟦4⟧Người Lùn⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Marlon⟦/6⟧, ⟦7⟧Sandy⟦/7⟧ và ⟦8⟧Phù Thủy⟦/8⟧ không bao giờ là người tặng quà bí mật.",
+"vi": "Đây là danh sách các món quà bạn có thể nhận từ người tặng quà bí mật của mình. Các nhân vật trẻ em duy nhất là ⟦1⟧Jas⟦/1⟧, ⟦2⟧Vincent⟦/2⟧ và ⟦3⟧Leo⟦/3⟧ (nếu cậu đã chuyển đến Thung Lũng Stardew); tất cả những người còn lại đều là người lớn. ⟦4⟧Người Lùn⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Marlon⟦/6⟧, ⟦7⟧Sandy⟦/7⟧ và ⟦8⟧Phù Thủy⟦/8⟧ không bao giờ là người tặng quà bí mật.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

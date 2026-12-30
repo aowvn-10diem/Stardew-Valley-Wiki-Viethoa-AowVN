@@ -27,6 +27,8 @@ SKIP_STATUS = {"GIU_NGUYEN"}
 SPLIT = re.compile(r"#\$b#|#\$e#|#")
 PORTRAIT = re.compile(r"\$(?:[hsulak]|\d+)\b")
 VN = re.compile("[àáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵ]", re.I)
+# Thoại đổi xưng hô theo tim (tools/xung_ho/theo_tim.py): wiki lấy vế dưới 6 tim, trùng số đoạn với tiếng Anh
+THEO_TIM = re.compile(r"^\$query PLAYER_HEARTS Current \w+ \d+#[^|]*\|", re.S)
 GENDER = re.compile(r"\$\{([^}^]*)\^([^}]*)\}\$")
 
 
@@ -84,6 +86,7 @@ def segments(source):
     """{câu EN: {(câu Việt, đường khóa), ...}}"""
     seg = collections.defaultdict(set)
     for path, e, v in game_pairs(source):
+        v = THEO_TIM.sub("", v)
         se, sv = SPLIT.split(e), SPLIT.split(v)
         if len(se) != len(sv):
             continue

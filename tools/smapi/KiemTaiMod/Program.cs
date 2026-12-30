@@ -486,6 +486,79 @@ await Muc("chạy thử mod cũ: văng giữa chừng thì lần sau tự chặn
     await Task.CompletedTask;
 });
 
+// ===== Bật, tắt, xóa mod =====
+
+// như Dich.BatTatMod ở đầu lần mở game: đích đã có thì bỏ qua
+static void MoLai(IEnumerable<(string Tu, string Den)> ds) { foreach (var (tu, den) in ds) if (Directory.Exists(tu) && !Directory.Exists(den)) Directory.Move(tu, den); }
+static List<MucThu> Tui(string g) => Directory.GetFiles(g + "/Mods", "manifest.json", SearchOption.AllDirectories).Where(f => !f.Contains("/.aowvn-")).Select(f =>
+{
+    DaCai m = DaCai.DocManifest(File.ReadAllText(f))!; string d = Path.GetDirectoryName(f)!;
+    return new MucThu { Ma = m.Ma, Ban = m.Ban, Can = m.Can, ThuMuc = d, MuonBat = !Path.GetFileName(d).StartsWith('.') };
+}).OrderBy(m => m.ThuMuc, StringComparer.Ordinal).ToList();
+static string Bat(string g) => string.Join(" ", Tui(g).Where(m => m.MuonBat).Select(m => m.Ma + ":" + m.Ban).OrderBy(x => x));
+static void Luu(List<MucThu> ds) => MoLai(BatTat.DoiTen(ds.Select(m => (m.ThuMuc, m.MuonBat))));
+
+await Muc("bật mod cài sẵn trên Switch: mod nền đang tắt được bật theo, qua nhiều tầng", async g =>
+{
+    Dat(g, ".ShopTileFramework", Mf("Cherry.Shop", can: "Cherry.EPU")); Dat(g, ".ExpandedPreconditionsUtility", Mf("Cherry.EPU", can: "A.Goc")); Dat(g, "Goc", Mf("A.Goc")); Dat(g, ".Khac", Mf("A.Khac"));
+    List<MucThu> ds = Tui(g);
+    var kq = BatTat.Bat(ds.Single(m => m.Ma == "Cherry.Shop"), ds);
+    Bang("Cherry.EPU", string.Join(" ", kq.Theo.Select(m => m.Ma))); Bang(0, kq.Trung.Length); Bang(0, kq.Thieu.Length);
+    Luu(ds);
+    Bang("A.Goc:1.0.0 Cherry.EPU:1.0.0 Cherry.Shop:1.0.0", Bat(g));
+    // mod đã bật nhưng mod nền của nó đang tắt; mod nền chưa cài thì báo
+    ds = Tui(g); ds.Single(m => m.Ma == "Cherry.EPU").MuonBat = false; ds.Single(m => m.Ma == "A.Khac").Can = new[] { new CanMod("cherry.shop", ""), new CanMod("X.Thieu", "") };
+    kq = BatTat.Bat(ds.Single(m => m.Ma == "A.Khac"), ds);
+    Bang("Cherry.EPU", string.Join(" ", kq.Theo.Select(m => m.Ma))); Bang("X.Thieu", string.Join(" ", kq.Thieu));
+    await Task.CompletedTask;
+});
+
+await Muc("bật mod khi đã có thư mục cùng tên: bản kia nhường chỗ, không kẹt mãi", async g =>
+{
+    Dat(g, ".GMCM", Mf("A.G", "2.0.0")); Dat(g, "GMCM", Mf("A.G", "1.0.0"));
+    Bang(2, CaiDat.TatCa(g + "/Mods").Count); Bang("1.0.0", CaiDat.Quet(g + "/Mods")["a.g"].Ban, "lấy bản đang bật");
+    List<MucThu> ds = Tui(g);
+    Bang(1, BatTat.Bat(ds.Single(m => m.Ban == "2.0.0"), ds).Trung.Length);
+    Luu(ds); Bang("A.G:2.0.0", Bat(g)); Bang(2, Tui(g).Count);
+    // cùng tên thư mục mà là mod khác: thêm số
+    Dat(g, ".Ten", Mf("A.Mot")); Dat(g, "Ten", Mf("A.Hai"));
+    ds = Tui(g); BatTat.Bat(ds.Single(m => m.Ma == "A.Mot"), ds); Luu(ds);
+    Bang("A.G:2.0.0 A.Hai:1.0.0 A.Mot:1.0.0", Bat(g));
+    await Task.CompletedTask;
+});
+
+await Muc("mod nền cài trùng thì bật bản mới nhất", async g =>
+{
+    Dat(g, ".Cu", Mf("A.Nen", "1.9.0")); Dat(g, ".Moi", Mf("A.Nen", "1.10.0")); Dat(g, ".Con", Mf("A.Con", can: "A.Nen"));
+    List<MucThu> ds = Tui(g); BatTat.Bat(ds.Single(m => m.Ma == "A.Con"), ds); Luu(ds);
+    Bang("A.Con:1.0.0 A.Nen:1.10.0", Bat(g));
+    await Task.CompletedTask;
+});
+
+await Muc("xóa mod: chỉ xóa đúng thư mục đó, dọn gói trống, không ra ngoài Mods", async g =>
+{
+    Dat(g, "Goi/A", Mf("A.A"), "{}"); Dat(g, "Goi/B", Mf("A.B")); Dat(g, "A", Mf("A.A", "2.0.0"));
+    File.SetAttributes(g + "/Mods/Goi/A/config.json", FileAttributes.ReadOnly);
+    List<MucThu> ds = Tui(g);
+    Bang(0, BatTat.DangCan(ds.First(m => m.Ma == "A.A"), ds).Length);
+    BatTat.Xoa(g + "/Mods/Goi/A", g + "/Mods"); Bang("A.A:2.0.0 A.B:1.0.0", Bat(g)); Bang(0, Directory.GetFileSystemEntries(g + "/Mods/" + BatTat.ThuMucXoa).Length);
+    BatTat.Xoa(g + "/Mods/Goi/B", g + "/Mods"); Bang(false, Directory.Exists(g + "/Mods/Goi"), "gói trống");
+    foreach (string d in new[] { g + "/Mods", g + "/Tai", g + "/Mods/../Tai", g + "/ModsKhac" }) await Nem<InvalidOperationException>(() => { BatTat.Xoa(d, g + "/Mods"); return Task.CompletedTask; });
+    Bang(true, Directory.Exists(g + "/Tai"));
+});
+
+await Muc("xóa mod đang chạy: chờ lần mở sau, mod chờ xóa không còn tính là đã cài", async g =>
+{
+    Dat(g, "A", Mf("A.A")); Dat(g, "B", Mf("A.B", can: "a.a"));
+    List<MucThu> ds = Tui(g); Bang("A.B", string.Join(" ", BatTat.DangCan(ds[0], ds).Select(m => m.Ma)));
+    var hen = (g + "/Mods/A", BatTat.ChoXoa(g + "/Mods"));
+    Dat(g, "C", Mf("A.C")); BatTat.Xoa(g + "/Mods/C", g + "/Mods");      // xóa ngay mod khác sau khi đã hẹn
+    MoLai(new[] { hen });
+    Bang("A.B", string.Join(" ", CaiDat.Quet(g + "/Mods").Keys));
+    BatTat.DonXoa(g + "/Mods"); Bang("B", string.Join(" ", Directory.GetDirectories(g + "/Mods").Select(Path.GetFileName)));
+    await Task.CompletedTask;
+});
+
 Directory.Delete(goc, true);
 Console.WriteLine(hong == 0 ? "Tất cả đạt." : hong + " mục hỏng.");
 return hong;
@@ -556,4 +629,13 @@ internal sealed class KhoGia : HttpMessageHandler
             return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(o.ToString()) });
         return Task.FromResult(new HttpResponseMessage(HttpStatusCode.NotFound));
     }
+}
+
+internal sealed class MucThu : IMuc
+{
+    public string Ma { get; set; } = "";
+    public string ThuMuc { get; set; } = "";
+    public string Ban { get; set; } = "";
+    public bool MuonBat { get; set; }
+    public CanMod[] Can { get; set; } = Array.Empty<CanMod>();
 }

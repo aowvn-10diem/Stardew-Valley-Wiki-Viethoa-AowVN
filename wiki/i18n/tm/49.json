@@ -1,7 +1,7 @@
 {
 "4901f7073e": {
 "src": "You’ve inherited your grandfather’s old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life.",
-"vi": "Anh/chị vừa được thừa kế mảnh đất nông trại cũ của ông nội tại Thung Lũng Stardew. Với bộ nông cụ cũ kỹ và vài đồng xu ít ỏi, anh/chị bắt đầu cuộc sống mới của mình.",
+"vi": "Bạn vừa được thừa kế mảnh đất nông trại cũ của ông nội tại Thung Lũng Stardew. Với bộ nông cụ cũ kỹ và vài đồng xu ít ỏi, bạn bắt đầu cuộc sống mới của mình.",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -316,7 +316,7 @@
 },
 "4938d51653": {
 "src": "You receive a letter from Penny. After receiving the letter, enter the pool area of the ⟦1⟧spa⟦/1⟧ between 7pm and midnight.",
-"vi": "Anh/chị nhận được thư từ Penny. Sau khi nhận thư, đi vào khu hồ bơi của ⟦1⟧Suối Nước Nóng⟦/1⟧ từ 7:00 tối đến nửa đêm.",
+"vi": "Bạn nhận được thư từ Penny. Sau khi nhận thư, đi vào khu hồ bơi của ⟦1⟧Suối Nước Nóng⟦/1⟧ từ 7:00 tối đến nửa đêm.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -531,7 +531,7 @@
 },
 "496499e9c1": {
 "src": "⟦1⟧After catching the player digging through a garbage can⟦/1⟧",
-"vi": "⟦1⟧Khi bắt gặp anh/chị lục thùng rác⟦/1⟧",
+"vi": "⟦1⟧Khi bắt gặp bạn lục thùng rác⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -928,7 +928,7 @@
 },
 "499ddc03a6": {
 "src": "Maru is startled by your entry and drops a glass beaker she's holding. Worried about Harvey's response, she asks what she should do.",
-"vi": "Maru giật mình khi anh/chị bước vào và làm rơi chiếc cốc thủy tinh đang cầm trên tay. Lo lắng trước phản ứng của Harvey, cô hỏi anh/chị xem mình nên làm gì.",
+"vi": "Maru giật mình khi bạn bước vào và làm rơi chiếc cốc thủy tinh đang cầm trên tay. Lo lắng trước phản ứng của Harvey, cô hỏi bạn xem mình nên làm gì.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1319,7 +1319,7 @@
 },
 "49e0523ff4": {
 "src": "⟦1/⟧  Maru asks Demetrius what you're talking about. Demetrius tells the truth and apologizes for his behavior.",
-"vi": "⟦1/⟧ Maru hỏi Demetrius xem anh/chị đang nói chuyện gì. Demetrius nói ra sự thật và xin lỗi vì cách cư xử của mình.",
+"vi": "⟦1/⟧ Maru hỏi Demetrius xem bạn đang nói chuyện gì. Demetrius nói ra sự thật và xin lỗi vì cách cư xử của mình.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1389,7 +1389,7 @@
 },
 "49eba6d47e": {
 "src": "Note:  All buildings and homes in Stardew Valley are \"locked\" on all ⟦1⟧festival⟦/1⟧ days where the festival begins before 7pm (⟦2⟧i.e.,⟦/2⟧ all festivals other than ⟦3⟧Dance of the Moonlight Jellies⟦/3⟧ and ⟦4⟧Spirit's Eve⟦/4⟧). ⟦5⟧The Sewers⟦/5⟧, ⟦6⟧Community Center⟦/6⟧, ⟦7⟧Movie Theater⟦/7⟧, and the ⟦8⟧Spa⟦/8⟧ will remain open. Shops and homes remain locked all day, even if the player does not attend the festival.",
-"vi": "Lưu ý: Tất cả công trình và nhà dân ở Thung Lũng Stardew đều bị \"khóa\" vào các ngày ⟦1⟧lễ hội⟦/1⟧ bắt đầu trước 7:00 tối (⟦2⟧tức là⟦/2⟧ mọi lễ hội ngoại trừ ⟦3⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/3⟧ và ⟦4⟧Đêm Hội Linh Hồn⟦/4⟧). ⟦5⟧Cống Ngầm⟦/5⟧, ⟦6⟧Nhà Văn Hóa⟦/6⟧, ⟦7⟧Rạp Chiếu Phim⟦/7⟧ và ⟦8⟧Suối Nước Nóng⟦/8⟧ vẫn mở cửa. Các cửa hàng và nhà dân sẽ khóa suốt cả ngày, ngay cả khi anh/chị không tham dự lễ hội.",
+"vi": "Lưu ý: Tất cả công trình và nhà dân ở Thung Lũng Stardew đều bị \"khóa\" vào các ngày ⟦1⟧lễ hội⟦/1⟧ bắt đầu trước 7:00 tối (⟦2⟧tức là⟦/2⟧ mọi lễ hội ngoại trừ ⟦3⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/3⟧ và ⟦4⟧Đêm Hội Linh Hồn⟦/4⟧). ⟦5⟧Cống Ngầm⟦/5⟧, ⟦6⟧Nhà Văn Hóa⟦/6⟧, ⟦7⟧Rạp Chiếu Phim⟦/7⟧ và ⟦8⟧Suối Nước Nóng⟦/8⟧ vẫn mở cửa. Các cửa hàng và nhà dân sẽ khóa suốt cả ngày, ngay cả khi bạn không tham dự lễ hội.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

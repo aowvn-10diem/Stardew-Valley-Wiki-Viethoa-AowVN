@@ -31,7 +31,7 @@
 },
 "7304a02589": {
 "src": "Mr. Qi will either congratulate the player for reaching floor 100 while using 10 or fewer ⟦1⟧Staircase⟦/1⟧s or say the player is \"clever\" but not \"honorable\" for using more than 10. In either case, he will award the player with Iridium Snake Milk, which permanently increases the player's max ⟦2⟧health⟦/2⟧ by 25 points. ⟦3⟧Note that drinking the Milk costs the player 5 ⟦4⟧Energy⟦/4⟧.⟦/3⟧",
-"vi": "Kỳ Tiên Sinh sẽ chúc mừng nếu anh/chị đến tầng 100 mà chỉ dùng từ 10 ⟦1⟧Cầu Thang⟦/1⟧ trở xuống, hoặc nhận xét là \"khôn khéo\" nhưng chưa \"đáng nể\" nếu dùng nhiều hơn 10 chiếc. Dù thế nào, ông cũng thưởng cho Sữa Rắn Iridium, giúp tăng vĩnh viễn 25 điểm ⟦2⟧máu⟦/2⟧ tối đa. ⟦3⟧Lưu ý rằng uống bình Sữa này tốn 5 ⟦4⟧Năng lượng⟦/4⟧.⟦/3⟧",
+"vi": "Kỳ Tiên Sinh sẽ chúc mừng nếu bạn đến tầng 100 mà chỉ dùng từ 10 ⟦1⟧Cầu Thang⟦/1⟧ trở xuống, hoặc nhận xét là \"khôn khéo\" nhưng chưa \"đáng nể\" nếu dùng nhiều hơn 10 chiếc. Dù thế nào, ông cũng thưởng cho Sữa Rắn Iridium, giúp tăng vĩnh viễn 25 điểm ⟦2⟧máu⟦/2⟧ tối đa. ⟦3⟧Lưu ý rằng uống bình Sữa này tốn 5 ⟦4⟧Năng lượng⟦/4⟧.⟦/3⟧",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -371,7 +371,7 @@
 },
 "7335f85f53": {
 "src": "At any ⟦1⟧friendship⟦/1⟧ level greater than zero friendship points, you may receive a gift in the mail from Gus. The chance of receiving a gift in the mail increases as your friendship with Gus increases.",
-"vi": "Ở bất kỳ mức ⟦1⟧tình bạn⟦/1⟧ nào lớn hơn 0 điểm tình bạn, anh/chị có thể nhận được quà qua thư từ Gus. Tỷ lệ nhận được quà qua thư tăng lên khi mức tình bạn với Gus tăng.",
+"vi": "Ở bất kỳ mức ⟦1⟧tình bạn⟦/1⟧ nào lớn hơn 0 điểm tình bạn, bạn có thể nhận được quà qua thư từ Gus. Tỷ lệ nhận được quà qua thư tăng lên khi mức tình bạn với Gus tăng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -486,7 +486,7 @@
 },
 "7346df4c86": {
 "src": "Dear <player>,⟦1/⟧ Your angling skills surpass even my ol' Pappy's... I'm impressed. ⟦2/⟧ This stardrop's been passed down from Willy Sr. to Willy Jr. for... oh, heck. Prob'ly a thousand years.⟦3/⟧Seein' as I don't have any kids... I want you to have it.⟦4/⟧⟦5/⟧ -Willy ⟦6/⟧",
-"vi": "Gửi [Tên người chơi],⟦1/⟧ Tài câu cá của cháu vượt cả ông già chú rồi... Chú phục thật đấy.⟦2/⟧ Quả Sao Sa này đã được truyền từ đời Willy này đến đời Willy khác trong... ôi, trời ạ. Có khi cả ngàn năm rồi.⟦3/⟧Vì chú không có con... chú muốn để nó lại cho cháu.⟦4/⟧⟦5/⟧ -Willy⟦6/⟧",
+"vi": "Gửi [Tên người chơi],⟦1/⟧ Tài câu cá của cháu vượt cả ông già bác rồi... Bác phục thật đấy.⟦2/⟧ Quả Sao Sa này đã được truyền từ đời Willy này đến đời Willy khác trong... ôi, trời ạ. Có khi cả ngàn năm rồi.⟦3/⟧Vì bác không có con... bác muốn để nó lại cho cháu.⟦4/⟧⟦5/⟧ -Willy⟦6/⟧",
 "status": "DA_LAY_TU_GAME",
 "kind": "cell",
 "n": 1,
@@ -1083,7 +1083,7 @@
 },
 "73b435d738": {
 "src": "By the stem o' me pipe...  a cup o' Stardrop Tea! And here I thought it was only the stuff of mermaid legend. Thank you kindly.",
-"vi": "Thề có cái tẩu của chú... một tách Trà Sao Sa! Thế mà chú cứ tưởng thứ này chỉ có trong truyền thuyết tiên cá. Cảm ơn cháu nhiều lắm.",
+"vi": "Thề có cái tẩu của bác... một tách Trà Sao Sa! Thế mà bác cứ tưởng thứ này chỉ có trong truyền thuyết tiên cá. Cảm ơn cháu nhiều lắm.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1093,7 +1093,7 @@
 },
 "73b841abe1": {
 "src": "⟦1⟧Giving you dinner⟦/1⟧",
-"vi": "⟦1⟧Tặng bữa tối cho anh/chị⟦/1⟧",
+"vi": "⟦1⟧Tặng bữa tối cho bạn⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1114,7 +1114,7 @@
 },
 "73ba11ae53": {
 "src": "If you refuse, Elliott says \"I see\" and the event ends.",
-"vi": "Nếu anh/chị từ chối, Elliott chỉ nói \"Anh hiểu rồi\" và sự kiện kết thúc.",
+"vi": "Nếu bạn từ chối, Elliott chỉ nói \"Anh hiểu rồi\" và sự kiện kết thúc.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1207,7 +1207,7 @@
 },
 "73c628a7db": {
 "src": "If you suggested the art show, Kel says \"I came all the way from ⟦1⟧Zuzu City⟦/1⟧ to see your sculptures. ...And to get you to come back with me.\" Kel claims to want their relationship to be the way it was before. Leah refuses, saying Kel was never interested in her art until she became successful.",
-"vi": "Nếu anh/chị gợi ý tổ chức triển lãm, Kel nói: \"Tôi đã lặn lội từ tận ⟦1⟧Thành Phố Zuzu⟦/1⟧ tới đây để xem tượng của em. ...Và để đưa em quay về cùng tôi.\" Kel đòi mối quan hệ của họ trở lại như xưa. Leah từ chối, khẳng định Kel chưa từng quan tâm đến nghệ thuật của cô cho đến khi cô thành công.",
+"vi": "Nếu bạn gợi ý tổ chức triển lãm, Kel nói: \"Tôi đã lặn lội từ tận ⟦1⟧Thành Phố Zuzu⟦/1⟧ tới đây để xem tượng của em. ...Và để đưa em quay về cùng tôi.\" Kel đòi mối quan hệ của họ trở lại như xưa. Leah từ chối, khẳng định Kel chưa từng quan tâm đến nghệ thuật của cô cho đến khi cô thành công.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1227,7 +1227,7 @@
 },
 "73cbe8a1c9": {
 "src": "The player cannot refill their ⟦1⟧watering can⟦/1⟧ from the fountain.",
-"vi": "Anh/chị không thể lấy nước vào ⟦1⟧Bình Tưới⟦/1⟧ từ đài phun nước.",
+"vi": "Bạn không thể lấy nước vào ⟦1⟧Bình Tưới⟦/1⟧ từ đài phun nước.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1409,7 +1409,7 @@
 },
 "73e823dd13": {
 "src": "After reading ⟦1⟧Secret Note #23⟦/1⟧ the ⟦2⟧\"Strange Note\"⟦/2⟧ quest will activate. Entering the Secret Woods with ⟦3⟧Maple Syrup⟦/3⟧ in ⟦4⟧inventory⟦/4⟧ between 6am and 7pm with this quest active while its sunny will result in a cutscene where the player encounters a grizzly bear who takes the maple syrup and thanks the player by sharing his special knowledge of berries. As a result, ⟦5⟧Bear's Knowledge⟦/5⟧ is obtained, which permanently increases the sell price of ⟦6⟧blackberries⟦/6⟧ and ⟦7⟧salmonberries⟦/7⟧ by 3x.",
-"vi": "Sau khi đọc ⟦1⟧Mật Thư #23⟦/1⟧, nhiệm vụ ⟦2⟧\"Mẩu Giấy Kỳ Lạ\"⟦/2⟧ sẽ được kích hoạt. Khi mang theo ⟦3⟧Nhựa Phong⟦/3⟧ trong ⟦4⟧túi đồ⟦/4⟧ và bước vào Khu Rừng Bí Mật từ 6:00 sáng đến 7:00 tối vào ngày nắng lúc nhiệm vụ đang hoạt động, một đoạn cắt cảnh sẽ diễn ra: một chú gấu xám xuất hiện, nhận Nhựa Phong và cảm ơn bằng cách chia sẻ bí quyết đặc biệt về quả mọng. Nhờ đó, anh/chị nhận được ⟦5⟧Tri Thức Loài Gấu⟦/5⟧, giúp tăng vĩnh viễn giá bán của ⟦6⟧Mâm Xôi⟦/6⟧ và ⟦7⟧Quả Ngấy⟦/7⟧ lên gấp 3 lần.",
+"vi": "Sau khi đọc ⟦1⟧Mật Thư #23⟦/1⟧, nhiệm vụ ⟦2⟧\"Mẩu Giấy Kỳ Lạ\"⟦/2⟧ sẽ được kích hoạt. Khi mang theo ⟦3⟧Nhựa Phong⟦/3⟧ trong ⟦4⟧túi đồ⟦/4⟧ và bước vào Khu Rừng Bí Mật từ 6:00 sáng đến 7:00 tối vào ngày nắng lúc nhiệm vụ đang hoạt động, một đoạn cắt cảnh sẽ diễn ra: một chú gấu xám xuất hiện, nhận Nhựa Phong và cảm ơn bằng cách chia sẻ bí quyết đặc biệt về quả mọng. Nhờ đó, bạn nhận được ⟦5⟧Tri Thức Loài Gấu⟦/5⟧, giúp tăng vĩnh viễn giá bán của ⟦6⟧Mâm Xôi⟦/6⟧ và ⟦7⟧Quả Ngấy⟦/7⟧ lên gấp 3 lần.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

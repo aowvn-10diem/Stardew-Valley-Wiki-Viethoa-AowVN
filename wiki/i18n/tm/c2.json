@@ -131,7 +131,7 @@
 },
 "c220da008a": {
 "src": "\"I'm a simple man [Player]... I'm thankful for a solid roof over me head, and a hot can o' beans in the mornin'!",
-"vi": "Chú là người đơn giản thôi, [Tên người chơi]... Có mái nhà vững chãi trên đầu, sáng ra có lon đậu nóng hổi là chú biết ơn lắm rồi!",
+"vi": "Bác là người đơn giản thôi, [Tên người chơi]... Có mái nhà vững chãi trên đầu, sáng ra có lon đậu nóng hổi là bác biết ơn lắm rồi!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -213,7 +213,7 @@
 },
 "c233b72a54": {
 "src": "⟦1/⟧ ⟦2⟧Warp Totem: Mountains⟦/2⟧ warps you directly to ⟦3⟧The Mountain⟦/3⟧. It is consumed on use.",
-"vi": "⟦1/⟧ ⟦2⟧Cọc Dịch Chuyển: Núi⟦/2⟧ đưa anh/chị thẳng đến ⟦3⟧Dãy Núi⟦/3⟧. Vật phẩm bị tiêu hao sau khi dùng.",
+"vi": "⟦1/⟧ ⟦2⟧Cọc Dịch Chuyển: Núi⟦/2⟧ đưa bạn thẳng đến ⟦3⟧Dãy Núi⟦/3⟧. Vật phẩm bị tiêu hao sau khi dùng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -325,7 +325,7 @@
 },
 "c24307ac27": {
 "src": "On rainy mornings and mornings when Elliott stays inside the farmhouse all day, he may offer you ⟦1⟧Coffee⟦/1⟧.  On rainy nights, he may offer you dinner:  ⟦2⟧Baked Fish⟦/2⟧, ⟦3⟧Fried Calamari⟦/3⟧, ⟦4⟧Chowder⟦/4⟧, or ⟦5⟧Fish Stew⟦/5⟧.  On New Year's Eve (Winter 28), he'll give you a bottle of ⟦6⟧Wine⟦/6⟧.",
-"vi": "Vào những buổi sáng mưa và những buổi sáng Elliott ở trong nhà nông trại cả ngày, anh có thể mời anh/chị ⟦1⟧Cà-phê⟦/1⟧. Vào những tối mưa, anh có thể mời bữa tối gồm: ⟦2⟧Cá Nướng⟦/2⟧, ⟦3⟧Mực Ống Chiên Giòn⟦/3⟧, ⟦4⟧Súp Nghêu⟦/4⟧ hoặc ⟦5⟧Hải Sản Hầm⟦/5⟧. Vào đêm giao thừa (Ngày 28 Mùa Đông), anh sẽ tặng một chai ⟦6⟧Rượu⟦/6⟧.",
+"vi": "Vào những buổi sáng mưa và những buổi sáng Elliott ở trong nhà nông trại cả ngày, anh có thể mời bạn ⟦1⟧Cà-phê⟦/1⟧. Vào những tối mưa, anh có thể mời bữa tối gồm: ⟦2⟧Cá Nướng⟦/2⟧, ⟦3⟧Mực Ống Chiên Giòn⟦/3⟧, ⟦4⟧Súp Nghêu⟦/4⟧ hoặc ⟦5⟧Hải Sản Hầm⟦/5⟧. Vào đêm giao thừa (Ngày 28 Mùa Đông), anh sẽ tặng một chai ⟦6⟧Rượu⟦/6⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -842,7 +842,7 @@
 },
 "c2a669c63e": {
 "src": "⟦1/⟧Note: Will not trigger until the player has seen the follow-up visit from Shane after his 6-heart event.",
-"vi": "⟦1/⟧Lưu ý: Sẽ không kích hoạt cho đến khi anh/chị đã xem cảnh Shane ghé thăm nông trại sau sự kiện 6 tim của anh.",
+"vi": "⟦1/⟧Lưu ý: Sẽ không kích hoạt cho đến khi bạn đã xem cảnh Shane ghé thăm nông trại sau sự kiện 6 tim của anh.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -1048,7 +1048,7 @@
 },
 "c2caaeb5f7": {
 "src": "You found another note written by 'Mr. Qi'. The request is even more unusual this time.",
-"vi": "Anh/chị tìm thấy một mẩu giấy khác do 'Kỳ Tiên Sinh' viết. Yêu cầu lần này còn kỳ quặc hơn nữa.",
+"vi": "Bạn tìm thấy một mẩu giấy khác do 'Kỳ Tiên Sinh' viết. Yêu cầu lần này còn kỳ quặc hơn nữa.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1321,7 +1321,7 @@
 },
 "c2f7608adf": {
 "src": "The ⟦1⟧Ice Cream Stand⟦/1⟧ is located directly to the east of the bridge leading towards the ⟦2⟧Blacksmith⟦/2⟧ shop and the ⟦3⟧Museum⟦/3⟧. It is only open during ⟦4⟧Summer⟦/4⟧ on non-rainy days, when it is not Wednesday, and when ⟦5⟧Alex⟦/5⟧ is behind the counter from 1pm to 5pm. When it is open, ⟦6⟧Ice Cream⟦/6⟧ can be purchased, and ⟦7⟧Haley⟦/7⟧ can often be found next to the stand, making it a good place to look for her during the summer.",
-"vi": "⟦1⟧Quầy Kem⟦/1⟧ nằm ngay phía đông cây cầu dẫn sang ⟦2⟧Tiệm Rèn⟦/2⟧ và ⟦3⟧Bảo Tàng⟦/3⟧. Quầy chỉ mở cửa vào ⟦4⟧Mùa Hè⟦/4⟧ trong những ngày không mưa, không phải Thứ Tư, và khi ⟦5⟧Alex⟦/5⟧ đứng sau quầy từ 1 giờ chiều đến 5 giờ chiều. Khi quầy mở cửa, anh/chị có thể mua ⟦6⟧Kem⟦/6⟧, và ⟦7⟧Haley⟦/7⟧ cũng thường đứng cạnh quầy nên đây là nơi thuận tiện để tìm cô ấy vào Mùa Hè.",
+"vi": "⟦1⟧Quầy Kem⟦/1⟧ nằm ngay phía đông cây cầu dẫn sang ⟦2⟧Tiệm Rèn⟦/2⟧ và ⟦3⟧Bảo Tàng⟦/3⟧. Quầy chỉ mở cửa vào ⟦4⟧Mùa Hè⟦/4⟧ trong những ngày không mưa, không phải Thứ Tư, và khi ⟦5⟧Alex⟦/5⟧ đứng sau quầy từ 1 giờ chiều đến 5 giờ chiều. Khi quầy mở cửa, bạn có thể mua ⟦6⟧Kem⟦/6⟧, và ⟦7⟧Haley⟦/7⟧ cũng thường đứng cạnh quầy nên đây là nơi thuận tiện để tìm cô ấy vào Mùa Hè.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

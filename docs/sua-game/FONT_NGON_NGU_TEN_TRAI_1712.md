@@ -15,6 +15,9 @@ Giải mã bằng ilspycmd 8.2. Không đưa DLL hay mã giải mã vào repo.
 - Lỗi trong TTF gốc: chữ Ệ (hoa) vẽ y hệt Ẹ, thiếu dấu mũ. Công cụ tự ghép Ệ từ Ê và Ẹ (bảng `GHEP`). Đã quét toàn bộ 234 ký tự, không còn chữ nào thiếu dấu.
 - Công cụ: `tools/apk_font/ttf_font.py <ttf> <xnb_nen> <2|3> <xnb_ra> [a|w] [preview.png]`.
 - Chưa đổi: `tinyFont`, `font_bold`, `font_colored` (kiểu chữ khác TTF này), giữ bản v4.
+- 31/12/2026: thêm `＝ ＜ ＞ ≤ ≥ → –` (bảng `VE_THEM`). Trong phông game `= < >` là ngôi sao, tim, mũi tên, nên
+  menu MOD và wiki trong game đổi sang ba mã rộng này khi vẽ. Ô ENGLISH (`Fonts/*.ru-RU`) dùng luôn phông Việt,
+  vì menu MOD vẫn hiện tiếng Việt ở đó (trước đây "cầm" thành "c☆m").
 - Wiki dùng chung font: thread wiki cần sinh lại webfont từ cùng TTF.
 
 ## 2 và 3. Tiếng Việt mặc định, English xuống vị trí 3

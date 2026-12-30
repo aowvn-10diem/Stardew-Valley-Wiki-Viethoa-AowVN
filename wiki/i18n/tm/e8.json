@@ -174,7 +174,7 @@
 },
 "e83013139d": {
 "src": "Mini-Jukeboxes can be placed and used anywhere on the farm including inside the farmhouse, the cellar, the farm cave, the greenhouse, and any barn or coop, as well as the Ginger Island farm, farmhouse, and The Gourmand's Cave. When interacting with one outside of these locations, it will display the message: \"The Mini-Jukebox can only be played on your farm!\"",
-"vi": "Có thể đặt và sử dụng Máy Hát Mini ở bất cứ đâu trong nông trại, bao gồm bên trong nhà nông trại, hầm ủ rượu, hang nông trại, nhà kính, mọi chuồng gia súc hoặc chuồng gà, cũng như nông trại Đảo Gừng, nhà nông trại trên đảo và Hang Ếch Sành Ăn. Khi tương tác ở ngoài các khu vực này, thông báo sẽ hiện lên: \"Chỉ có thể phát Máy Hát Mini trên nông trại của anh/chị!\"",
+"vi": "Có thể đặt và sử dụng Máy Hát Mini ở bất cứ đâu trong nông trại, bao gồm bên trong nhà nông trại, hầm ủ rượu, hang nông trại, nhà kính, mọi chuồng gia súc hoặc chuồng gà, cũng như nông trại Đảo Gừng, nhà nông trại trên đảo và Hang Ếch Sành Ăn. Khi tương tác ở ngoài các khu vực này, thông báo sẽ hiện lên: \"Chỉ có thể phát Máy Hát Mini trên nông trại của bạn!\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -294,7 +294,7 @@
 },
 "e8467e92c2": {
 "src": "Sebastian is near the lake when he notices you. He's relieved at your arrival and requests your help to save an injured frog hiding in the bushes. You walk to a bush on his left and shake it, causing the frog to run in Sebastian's direction. He catches it successfully, then examines the frog worriedly; his leg is too injured. You can respond with the following:",
-"vi": "Sebastian đang ở gần hồ thì trông thấy anh/chị. Anh thở phào nhẹ nhõm khi anh/chị đến và nhờ giúp cứu một chú ếch bị thương đang trốn trong bụi cây. Anh/chị đi tới bụi cây bên trái anh và rung nó, khiến chú ếch chạy về phía Sebastian. Anh bắt được nó rồi lo lắng kiểm tra; chân nó bị thương quá nặng. Anh/chị có thể trả lời như sau:",
+"vi": "Sebastian đang ở gần hồ thì trông thấy bạn. Anh thở phào nhẹ nhõm khi bạn đến và nhờ giúp cứu một chú ếch bị thương đang trốn trong bụi cây. Bạn đi tới bụi cây bên trái anh và rung nó, khiến chú ếch chạy về phía Sebastian. Anh bắt được nó rồi lo lắng kiểm tra; chân nó bị thương quá nặng. Bạn có thể trả lời như sau:",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -741,7 +741,7 @@
 },
 "e88bd61a44": {
 "src": "You found an ancient-looking object. Could it be some kind of artifact from long ago? Perhaps Gunther, curator of the local museum, has the answer.",
-"vi": "Anh/chị tìm thấy một món đồ trông rất cổ. Phải chăng đó là cổ vật từ thời xa xưa? Có lẽ Gunther, người phụ trách bảo tàng, sẽ có câu trả lời.",
+"vi": "Bạn tìm thấy một món đồ trông rất cổ. Phải chăng đó là cổ vật từ thời xa xưa? Có lẽ Gunther, người phụ trách bảo tàng, sẽ có câu trả lời.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:quote.1",
 "n": 1,
@@ -1083,7 +1083,7 @@
 },
 "e8bf1cfa3d": {
 "src": "It's the big day! I've got all me equipment tuned to catch Trout... Good luck out there!",
-"vi": "Hôm nay là ngày hội lớn rồi! Đồ nghề chú căn chỉnh sẵn cả rồi, chỉ chờ săn Cá Hồi Vân... Chúc cháu ra sông gặp may nhé!",
+"vi": "Hôm nay là ngày hội lớn rồi! Đồ nghề bác căn chỉnh sẵn cả rồi, chỉ chờ săn Cá Hồi Vân... Chúc cháu ra sông gặp may nhé!",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -1165,7 +1165,7 @@
 },
 "e8ced6ac80": {
 "src": "If the animal is able to enter a building with a heater without being trapped outside, they will gain 10 mood every 10 in-game minutes past 6PM, up to the maximum value of 255, or until the Farmer goes to sleep.",
-"vi": "Nếu vật nuôi vào được chuồng có Lò Sưởi mà không bị kẹt ngoài trời, chúng sẽ tăng 10 điểm tâm trạng sau mỗi 10 phút trong game kể từ sau 6 giờ tối, cho đến khi đạt mức tối đa 255 hoặc cho đến khi anh/chị đi ngủ.",
+"vi": "Nếu vật nuôi vào được chuồng có Lò Sưởi mà không bị kẹt ngoài trời, chúng sẽ tăng 10 điểm tâm trạng sau mỗi 10 phút trong game kể từ sau 6 giờ tối, cho đến khi đạt mức tối đa 255 hoặc cho đến khi bạn đi ngủ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

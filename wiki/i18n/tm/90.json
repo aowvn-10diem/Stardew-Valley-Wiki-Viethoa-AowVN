@@ -152,7 +152,7 @@
 },
 "9023f4bedf": {
 "src": "⟦1⟧\"Fragments of the past\"⟦/1⟧: ⟦2⟧Gunther⟦/2⟧ may make a request on the ⟦3⟧Special Orders board⟦/3⟧ for 100 Bone Fragments or other bone items that must be gathered while the quest is active. You have 7 days to complete the quest. The reward is ⟦4/⟧ and the ⟦5⟧Bone Mill⟦/5⟧ recipe.",
-"vi": "⟦1⟧\"Mảnh Vỡ Quá Khứ\"⟦/1⟧: ⟦2⟧Gunther⟦/2⟧ có thể đăng yêu cầu trên ⟦3⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/3⟧ thu thập 100 Mảnh Xương hoặc các vật phẩm xương khác trong thời gian nhiệm vụ đang kích hoạt. Anh/chị có 7 ngày để hoàn thành. Phần thưởng là ⟦4/⟧ và công thức chế tạo ⟦5⟧Cối Xay Xương⟦/5⟧.",
+"vi": "⟦1⟧\"Mảnh Vỡ Quá Khứ\"⟦/1⟧: ⟦2⟧Gunther⟦/2⟧ có thể đăng yêu cầu trên ⟦3⟧bảng \"Đơn Đặt Hàng Đặc Biệt\"⟦/3⟧ thu thập 100 Mảnh Xương hoặc các vật phẩm xương khác trong thời gian nhiệm vụ đang kích hoạt. Bạn có 7 ngày để hoàn thành. Phần thưởng là ⟦4/⟧ và công thức chế tạo ⟦5⟧Cối Xay Xương⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -234,7 +234,7 @@
 },
 "9034467340": {
 "src": "The ⟦1⟧Spirit's Eve⟦/1⟧ ⟦2⟧festival⟦/2⟧ takes place on the 27th of ⟦3⟧Fall⟦/3⟧ every year. The player enters the festival by entering ⟦4⟧Pelican Town⟦/4⟧ between 10:00 pm and 11:50 pm (note that at 11:50 pm it is too late to enter), and upon leaving the festival, the player is returned to ⟦5⟧The Farm⟦/5⟧ at 12:00 am.",
-"vi": "⟦1⟧Đêm Hội Linh Hồn⟦/1⟧ là một ⟦2⟧lễ hội⟦/2⟧ diễn ra vào ngày 27 ⟦3⟧Mùa Thu⟦/3⟧ hằng năm. Anh/chị tham gia bằng cách vào ⟦4⟧Thị Trấn Pelican⟦/4⟧ trong khoảng từ 10:00 tối đến 11:50 tối (lưu ý rằng lúc 11:50 tối đã quá muộn để vào), và khi rời lễ hội, anh/chị sẽ được đưa về ⟦5⟧Nông Trại⟦/5⟧ lúc 12:00 đêm.",
+"vi": "⟦1⟧Đêm Hội Linh Hồn⟦/1⟧ là một ⟦2⟧lễ hội⟦/2⟧ diễn ra vào ngày 27 ⟦3⟧Mùa Thu⟦/3⟧ hằng năm. Bạn tham gia bằng cách vào ⟦4⟧Thị Trấn Pelican⟦/4⟧ trong khoảng từ 10:00 tối đến 11:50 tối (lưu ý rằng lúc 11:50 tối đã quá muộn để vào), và khi rời lễ hội, bạn sẽ được đưa về ⟦5⟧Nông Trại⟦/5⟧ lúc 12:00 đêm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -617,7 +617,7 @@
 },
 "907b452c65": {
 "src": "When this blessing is active, the player receives a +1 ⟦1/⟧ buff. This stacks with all other Luck buffs.",
-"vi": "Khi phước lành này đang kích hoạt, anh/chị nhận hiệu ứng +1 ⟦1/⟧. Hiệu ứng này cộng dồn với tất cả các hiệu ứng May Mắn khác.",
+"vi": "Khi phước lành này đang kích hoạt, bạn nhận hiệu ứng +1 ⟦1/⟧. Hiệu ứng này cộng dồn với tất cả các hiệu ứng May Mắn khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -799,7 +799,7 @@
 },
 "90997f92a5": {
 "src": "⟦1⟧After the player is ⟦2⟧married⟦/2⟧⟦/1⟧",
-"vi": "⟦1⟧Sau khi anh/chị ⟦2⟧kết hôn⟦/2⟧⟦/1⟧",
+"vi": "⟦1⟧Sau khi bạn ⟦2⟧kết hôn⟦/2⟧⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -900,7 +900,7 @@
 },
 "90b703102a": {
 "src": "(Shane has a glazed look in his eye. He won't speak to you.)",
-"vi": "(Ánh mắt Shane đờ đẫn vô hồn. Anh không chịu nói chuyện với anh/chị.)",
+"vi": "(Ánh mắt Shane đờ đẫn vô hồn. Anh không chịu nói chuyện với bạn.)",
 "status": "DA_DICH",
 "kind": "param:squote.1",
 "n": 1,
@@ -1063,7 +1063,7 @@
 },
 "90d5ac9308": {
 "src": "Stuffing is not used in any ⟦1⟧quests⟦/1⟧.",
-"vi": "Món Nhồi không được sử dụng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
+"vi": "Nhân Nhồi Bánh Mì không được sử dụng trong bất kỳ ⟦1⟧nhiệm vụ⟦/1⟧ nào.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

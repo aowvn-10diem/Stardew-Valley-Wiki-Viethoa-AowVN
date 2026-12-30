@@ -203,7 +203,7 @@
 },
 "0d259c20e7": {
 "src": "If you leave your ⟦1⟧horse⟦/1⟧ by the bus stop, when you return from the Desert a message will appear on-screen saying \"Your loyal horse waits patiently for your return.\" or \"[Horse's name] is wondering where you have been.\"",
-"vi": "Nếu anh/chị để ⟦1⟧ngựa⟦/1⟧ lại gần Bến Xe, khi trở về từ Sa mạc sẽ có thông báo hiện trên màn hình: \"Chú ngựa trung thành của anh/chị đang kiên nhẫn chờ anh/chị trở về.\" hoặc \"[Tên ngựa] đang thắc mắc anh/chị đã đi đâu.\"",
+"vi": "Nếu bạn để ⟦1⟧ngựa⟦/1⟧ lại gần Bến Xe, khi trở về từ Sa mạc sẽ có thông báo hiện trên màn hình: \"Chú ngựa trung thành của bạn đang kiên nhẫn chờ bạn trở về.\" hoặc \"[Tên ngựa] đang thắc mắc bạn đã đi đâu.\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -223,7 +223,7 @@
 },
 "0d2eb0b0fe": {
 "src": "Note that it is not necessary to actually follow the path shown in the clue; the player can obtain the charm by going directly to the truck and interacting with the driver.",
-"vi": "Lưu ý rằng không nhất thiết phải đi đúng lộ trình trong manh mối; anh/chị có thể đến thẳng chiếc xe tải và nói chuyện với tài xế để lấy bùa.",
+"vi": "Lưu ý rằng không nhất thiết phải đi đúng lộ trình trong manh mối; bạn có thể đến thẳng chiếc xe tải và nói chuyện với tài xế để lấy bùa.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -265,7 +265,7 @@
 },
 "0d3a4dd5fc": {
 "src": "The next morning, Haley will write you a letter that says:",
-"vi": "Sáng hôm sau, Haley sẽ gửi cho anh/chị một bức thư viết rằng:",
+"vi": "Sáng hôm sau, Haley sẽ gửi cho bạn một bức thư viết rằng:",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -397,7 +397,7 @@
 },
 "0d55da179b": {
 "src": "You know, I used to want to be a farmer myself. Well, more like a rancher. I always loved movies about the wild west when I was a girl.",
-"vi": "Cháu biết không, hồi trước cô từng muốn làm nông dân đấy. Đúng hơn là làm chủ trại chăn bò. Từ bé cô đã mê mấy bộ phim cao bồi viễn tây rồi.",
+"vi": "Con biết không, hồi trước cô từng muốn làm nông dân đấy. Đúng hơn là làm chủ trại chăn bò. Từ bé cô đã mê mấy bộ phim cao bồi viễn tây rồi.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -507,7 +507,7 @@
 },
 "0d6a512b24": {
 "src": "If you suggested the art website, Kel says \"I found your online art store... weren't you wondering about the 'Mr. K' who kept buying all your sculptures?\" Leah is disappointed, because she thought it was \"just a rich guy\" who truly loved her art. Kel says she was \"half right\", implying that Kel doesn't care about her art. Kel says \"I want you back. I miss you.\" Leah refuses, saying Kel was never interested in her art until she became successful.",
-"vi": "Nếu anh/chị gợi ý mở trang web bán hàng, Kel nói: \"Tôi đã tìm thấy cửa hàng nghệ thuật trực tuyến của em... chẳng phải em đang thắc mắc vị 'Ngài K' nào cứ mua hết tượng của em sao?\" Leah thất vọng vì cứ tưởng đó là \"một đại gia\" thực lòng yêu nghệ thuật của mình. Kel nói cô \"đúng được một nửa\", ngụ ý rằng Kel chẳng hề quan tâm đến nghệ thuật của cô. Kel nói: \"Tôi muốn em quay lại. Tôi nhớ em.\" Leah từ chối, nói rằng Kel chưa bao giờ để tâm đến nghệ thuật của cô cho đến khi cô thành công.",
+"vi": "Nếu bạn gợi ý mở trang web bán hàng, Kel nói: \"Tôi đã tìm thấy cửa hàng nghệ thuật trực tuyến của em... chẳng phải em đang thắc mắc vị 'Ngài K' nào cứ mua hết tượng của em sao?\" Leah thất vọng vì cứ tưởng đó là \"một đại gia\" thực lòng yêu nghệ thuật của mình. Kel nói cô \"đúng được một nửa\", ngụ ý rằng Kel chẳng hề quan tâm đến nghệ thuật của cô. Kel nói: \"Tôi muốn em quay lại. Tôi nhớ em.\" Leah từ chối, nói rằng Kel chưa bao giờ để tâm đến nghệ thuật của cô cho đến khi cô thành công.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1104,7 +1104,7 @@
 },
 "0dd152a796": {
 "src": "Eh, I got a fish hook stuck in my thumb... the Doctor's gonna cut it out.",
-"vi": "Ờ, chú bị lưỡi câu mắc vào ngón cái... Bác sĩ sắp rạch lấy nó ra đây.",
+"vi": "Ờ, bác bị lưỡi câu mắc vào ngón cái... Bác sĩ sắp rạch lấy nó ra đây.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

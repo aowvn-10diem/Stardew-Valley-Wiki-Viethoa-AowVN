@@ -129,4 +129,4 @@ Golem Iridium: dữ liệu gốc của game mượn chuỗi tên "Wilderness Gol
 
 ## 152 câu phần 3 trên wiki
 
-Đã thay 152 câu Nhiệm vụ và Ghi chú bí mật trên wiki bằng bản game (theo `dong_bo_wiki_phan_3.md`). Wiki vẫn giữ "anh/chị" ở chỗ game dùng "bạn" khi nói với người chơi, và giữ nguyên các liên kết trang. Tên trong các câu này cũng theo bảng chốt ở trên.
+Đã thay 152 câu Nhiệm vụ và Ghi chú bí mật trên wiki bằng bản game (theo `dong_bo_wiki_phan_3.md`). Từ 30/12/2026 wiki gọi người chơi là "bạn" như game (trước đó giữ "anh/chị"), chỉ lời thoại của nhân vật xưng "em" còn "anh/chị". Các liên kết trang giữ nguyên. Tên trong các câu này cũng theo bảng chốt ở trên.

@@ -767,7 +767,7 @@
 },
 "a17556aa4d": {
 "src": "Since the average profit when breaking open an Omni Geode is ⟦1/⟧, and it takes five Omni Geodes to trade for one Artifact Trove (⟦2⟧i.e.,⟦/2⟧ ⟦3/⟧) at the ⟦4⟧Desert Trader⟦/4⟧, you will typically lose ⟦5/⟧ every time you trade for one (if you have not yet read the ⟦6⟧Treasure Appraisal Guide⟦/6⟧). After having read it however, you will typically earn ⟦7/⟧ per trade. This assumes you sell the contents.",
-"vi": "Do lợi nhuận trung bình khi đập một Hốc Tinh Toàn Năng là ⟦1/⟧ và cần 5 Hốc Tinh Toàn Năng để đổi lấy một Kho Báu Cổ Vật (⟦2⟧tức là⟦/2⟧ ⟦3/⟧) tại ⟦4⟧Thương Nhân Sa Mạc⟦/4⟧, anh/chị thường sẽ lỗ ⟦5/⟧ mỗi lần đổi (nếu chưa đọc ⟦6⟧Cẩm Nang Định Giá Cổ Vật⟦/6⟧). Tuy nhiên, sau khi đã đọc sách, anh/chị thường sẽ lãi ⟦7/⟧ mỗi lượt đổi, giả định rằng toàn bộ vật phẩm bên trong đều được bán đi.",
+"vi": "Do lợi nhuận trung bình khi đập một Hốc Tinh Toàn Năng là ⟦1/⟧ và cần 5 Hốc Tinh Toàn Năng để đổi lấy một Kho Báu Cổ Vật (⟦2⟧tức là⟦/2⟧ ⟦3/⟧) tại ⟦4⟧Thương Nhân Sa Mạc⟦/4⟧, bạn thường sẽ lỗ ⟦5/⟧ mỗi lần đổi (nếu chưa đọc ⟦6⟧Cẩm Nang Định Giá Cổ Vật⟦/6⟧). Tuy nhiên, sau khi đã đọc sách, bạn thường sẽ lãi ⟦7/⟧ mỗi lượt đổi, giả định rằng toàn bộ vật phẩm bên trong đều được bán đi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -818,7 +818,7 @@
 },
 "a1789958ee": {
 "src": "⟦1/⟧ Sam questions your thoughts, but then agrees that kids have to learn about the world one way or another.",
-"vi": "⟦1/⟧ Sam có chút băn khoăn trước suy nghĩ của anh/chị, nhưng rồi cũng đồng ý rằng trẻ con rồi cũng phải hiểu về thế giới này theo cách này hay cách khác.",
+"vi": "⟦1/⟧ Sam có chút băn khoăn trước suy nghĩ của bạn, nhưng rồi cũng đồng ý rằng trẻ con rồi cũng phải hiểu về thế giới này theo cách này hay cách khác.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -901,7 +901,7 @@
 },
 "a181692d3a": {
 "src": "If the player has a ⟦1⟧Phoenix Ring⟦/1⟧ equipped, they will not pass out and will regain half of their maximum health after reaching zero health. This can only happen once per day.",
-"vi": "Khi đeo ⟦1⟧Nhẫn Phượng Hoàng⟦/1⟧, anh/chị sẽ không bị ngất mà hồi lại một nửa lượng máu tối đa ngay khi máu giảm về 0. Hiệu ứng này chỉ kích hoạt một lần mỗi ngày.",
+"vi": "Khi đeo ⟦1⟧Nhẫn Phượng Hoàng⟦/1⟧, bạn sẽ không bị ngất mà hồi lại một nửa lượng máu tối đa ngay khi máu giảm về 0. Hiệu ứng này chỉ kích hoạt một lần mỗi ngày.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -961,7 +961,7 @@
 },
 "a18df07e71": {
 "src": "If the player's spouse is sitting on the right side of the bench, they will first greet the player and talk about how beautiful (or great) it is up at the summit. They will then say how they were thinking about the last # of years (the # of in-game years the player has played so far, including the current one), and how they and the player have been through a lot together during that time but have come so far. There will then be unique dialogue depending on the spouse. This part of the cutscene ends with the player and their spouse kissing.",
-"vi": "Nếu bạn đời của anh/chị ngồi ở bên phải ghế dài, họ sẽ chào hỏi trước và khen cảnh trên đỉnh núi thật đẹp (hoặc tuyệt vời). Sau đó họ sẽ nói rằng mình đang nghĩ về # năm vừa qua (# là số năm trong game anh/chị đã chơi tính đến hiện tại, bao gồm cả năm hiện tại), và rằng hai người đã cùng nhau trải qua rất nhiều chuyện nhưng đã đi được một chặng đường thật xa. Tiếp theo sẽ là lời thoại riêng tùy theo từng bạn đời. Phần này của đoạn cắt cảnh kết thúc bằng cảnh anh/chị và bạn đời hôn nhau.",
+"vi": "Nếu bạn đời của bạn ngồi ở bên phải ghế dài, họ sẽ chào hỏi trước và khen cảnh trên đỉnh núi thật đẹp (hoặc tuyệt vời). Sau đó họ sẽ nói rằng mình đang nghĩ về # năm vừa qua (# là số năm trong game bạn đã chơi tính đến hiện tại, bao gồm cả năm hiện tại), và rằng hai người đã cùng nhau trải qua rất nhiều chuyện nhưng đã đi được một chặng đường thật xa. Tiếp theo sẽ là lời thoại riêng tùy theo từng bạn đời. Phần này của đoạn cắt cảnh kết thúc bằng cảnh bạn và bạn đời hôn nhau.",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -1001,7 +1001,7 @@
 },
 "a1949f5d93": {
 "src": "Plum Pudding! Little Jack Horner is chomping at the bit for this ooey-gooey delight. And who can blame him? The ⟦1⟧plums⟦/1⟧ are floral and sweet, with just the right amount of tartness to fully activate every last one of your eager taste buds. You'll just have to try it and see for yourself...",
-"vi": "Bánh Mận! Cậu bé Jack Horner hẳn đang nóng lòng chờ thưởng thức món bánh mềm dẻo này lắm đây. Mà ai trách được chứ? Những quả ⟦1⟧mận⟦/1⟧ thơm ngát, ngọt ngào hòa cùng độ chua vừa đủ sẽ đánh thức mọi gai vị giác của anh/chị. Cứ thử làm xem rồi sẽ thấy...",
+"vi": "Bánh Mận! Cậu bé Jack Horner hẳn đang nóng lòng chờ thưởng thức món bánh mềm dẻo này lắm đây. Mà ai trách được chứ? Những quả ⟦1⟧mận⟦/1⟧ thơm ngát, ngọt ngào hòa cùng độ chua vừa đủ sẽ đánh thức mọi gai vị giác của bạn. Cứ thử làm xem rồi sẽ thấy...",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1348,7 +1348,7 @@
 },
 "a1d91b5a21": {
 "src": "⟦1⟧Gunther⟦/1⟧ asked if you'd consider donating any new artifacts or minerals you find to the museum. He says he'll compensate you by way of occasional rare goods.",
-"vi": "⟦1⟧Gunther⟦/1⟧ ngỏ ý mong anh/chị hiến tặng những cổ vật hoặc khoáng vật mới tìm được cho bảo tàng. Đổi lại, thỉnh thoảng ông sẽ tặng anh/chị những món đồ quý hiếm.",
+"vi": "⟦1⟧Gunther⟦/1⟧ ngỏ ý mong bạn hiến tặng những cổ vật hoặc khoáng vật mới tìm được cho bảo tàng. Đổi lại, thỉnh thoảng ông sẽ tặng bạn những món đồ quý hiếm.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

@@ -175,7 +175,7 @@
 },
 "aa2b40c7ec": {
 "src": "The Prismatic Butterfly cannot spawn after 3pm (or 5pm in Winter)⟦1/⟧. This means that if it has reached 5pm, the player has not found the butterfly yet, and they are not on the map where the butterfly is, they will be unable to find it. The Prismatic Butterfly disappears at the end of the day if it is not found.",
-"vi": "Bướm Ngũ Sắc không thể xuất hiện sau 3 giờ chiều (hoặc 5 giờ chiều vào Mùa Đông)⟦1/⟧. Điều này có nghĩa là nếu đã tới 5 giờ chiều, anh/chị vẫn chưa tìm thấy bướm và không đang ở trên bản đồ có con bướm đó, anh/chị sẽ không thể tìm thấy nó nữa. Bướm Ngũ Sắc sẽ biến mất vào cuối ngày nếu không được tìm thấy.",
+"vi": "Bướm Ngũ Sắc không thể xuất hiện sau 3 giờ chiều (hoặc 5 giờ chiều vào Mùa Đông)⟦1/⟧. Điều này có nghĩa là nếu đã tới 5 giờ chiều, bạn vẫn chưa tìm thấy bướm và không đang ở trên bản đồ có con bướm đó, bạn sẽ không thể tìm thấy nó nữa. Bướm Ngũ Sắc sẽ biến mất vào cuối ngày nếu không được tìm thấy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1099,7 +1099,7 @@
 },
 "aabbec86aa": {
 "src": "The ⟦1⟧wizard⟦/1⟧ wants you to descend into ⟦2⟧the mines⟦/2⟧ and fetch him a ⟦3⟧Void Essence⟦/3⟧. He needs it for some kind of dark magic.",
-"vi": "⟦1⟧Phù Thủy⟦/1⟧ muốn anh/chị xuống ⟦2⟧hầm mỏ⟦/2⟧ kiếm cho ông ta một ⟦3⟧Tinh Chất Hư Không⟦/3⟧. Ông ta cần nó cho thứ ma thuật hắc ám nào đó.",
+"vi": "⟦1⟧Phù Thủy⟦/1⟧ muốn bạn xuống ⟦2⟧hầm mỏ⟦/2⟧ kiếm cho ông ta một ⟦3⟧Tinh Chất Hư Không⟦/3⟧. Ông ta cần nó cho thứ ma thuật hắc ám nào đó.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1309,7 +1309,7 @@
 },
 "aaddcbca51": {
 "src": "The player can lose items if they collapse due to low health in ⟦1⟧the Mines⟦/1⟧, ⟦2⟧Quarry Mine⟦/2⟧, ⟦3⟧Skull Cavern⟦/3⟧ or ⟦4⟧Volcano Dungeon⟦/4⟧. In that case they can speak to ⟦5⟧Marlon⟦/5⟧ in the Adventurer's Guild to use the \"Item Recovery Service\", which will recover one of the lost items for a fee. The fee is equivalent to the sell price of the item or stack - recovering a non-saleable item is free. The item will be mailed to the player overnight. Only one item (or one stack) can be recovered; the rest are lost permanently after it's selected. The player can make their choice anytime until their next collapse due to low health, which will reset it to the new lost items.",
-"vi": "Anh/chị có thể bị mất vật phẩm nếu ngất xỉu do cạn máu trong ⟦1⟧Hầm Mỏ⟦/1⟧, ⟦2⟧Mỏ Bãi Đá⟦/2⟧, ⟦3⟧Hang Đầu Lâu⟦/3⟧ hoặc ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧. Khi đó, có thể nói chuyện với ⟦5⟧Marlon⟦/5⟧ tại Hội Thám Hiểm để sử dụng \"Dịch Vụ Lấy Lại Vật Phẩm\", giúp lấy lại một vật phẩm đã mất với một khoản phí. Mức phí tương đương giá bán của vật phẩm hoặc chồng vật phẩm đó — thu hồi vật phẩm không bán được sẽ miễn phí. Vật phẩm sẽ được gửi qua thư vào sáng hôm sau. Chỉ có thể thu hồi một vật phẩm (hoặc một chồng vật phẩm); những món còn lại sẽ mất vĩnh viễn sau khi đã chọn. Có thể chọn bất kỳ lúc nào cho đến lần ngất xỉu do cạn máu tiếp theo, lúc đó danh sách sẽ được đặt lại theo các vật phẩm mới bị mất.",
+"vi": "Bạn có thể bị mất vật phẩm nếu ngất xỉu do cạn máu trong ⟦1⟧Hầm Mỏ⟦/1⟧, ⟦2⟧Mỏ Bãi Đá⟦/2⟧, ⟦3⟧Hang Đầu Lâu⟦/3⟧ hoặc ⟦4⟧Hầm Ngục Núi Lửa⟦/4⟧. Khi đó, có thể nói chuyện với ⟦5⟧Marlon⟦/5⟧ tại Hội Thám Hiểm để sử dụng \"Dịch Vụ Lấy Lại Vật Phẩm\", giúp lấy lại một vật phẩm đã mất với một khoản phí. Mức phí tương đương giá bán của vật phẩm hoặc chồng vật phẩm đó — thu hồi vật phẩm không bán được sẽ miễn phí. Vật phẩm sẽ được gửi qua thư vào sáng hôm sau. Chỉ có thể thu hồi một vật phẩm (hoặc một chồng vật phẩm); những món còn lại sẽ mất vĩnh viễn sau khi đã chọn. Có thể chọn bất kỳ lúc nào cho đến lần ngất xỉu do cạn máu tiếp theo, lúc đó danh sách sẽ được đặt lại theo các vật phẩm mới bị mất.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1399,7 +1399,7 @@
 },
 "aaec0466d2": {
 "src": "On rainy mornings, Penny may offer you ⟦1⟧Large Milk⟦/1⟧, ⟦2⟧Egg⟦/2⟧, ⟦3⟧Mixed Seeds⟦/3⟧, or a ⟦4⟧Geode⟦/4⟧.  On mornings when Penny stays inside all day, she may offer you ⟦5⟧Omelet⟦/5⟧, ⟦6⟧Hashbrowns⟦/6⟧, or ⟦7⟧Pancakes⟦/7⟧ for breakfast. On rainy nights she may offer you dinner:  ⟦8⟧Salmon Dinner⟦/8⟧, ⟦9⟧Crispy Bass⟦/9⟧, ⟦10⟧Fried Eel⟦/10⟧, ⟦11⟧Carp Surprise⟦/11⟧, or ⟦12⟧Vegetable Medley⟦/12⟧.",
-"vi": "Vào những buổi sáng mưa, Penny có thể tặng anh/chị ⟦1⟧Sữa Lớn⟦/1⟧, ⟦2⟧Trứng⟦/2⟧, ⟦3⟧Hạt Giống Tổng Hợp⟦/3⟧ hoặc một ⟦4⟧Hốc Tinh⟦/4⟧. Vào những buổi sáng Penny ở trong nhà cả ngày, cô có thể làm ⟦5⟧Trứng Ốp-lết⟦/5⟧, ⟦6⟧Khoai Tây Bào Chiên⟦/6⟧ hoặc ⟦7⟧Bánh Kếp⟦/7⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối gồm: ⟦8⟧Bữa Tối Cá Hồi⟦/8⟧, ⟦9⟧Cá Vược Chiên Giòn⟦/9⟧, ⟦10⟧Lươn Chiên Giòn⟦/10⟧, ⟦11⟧Cá Chép Bất Ngờ⟦/11⟧ hoặc ⟦12⟧Rau Hầm⟦/12⟧.",
+"vi": "Vào những buổi sáng mưa, Penny có thể tặng bạn ⟦1⟧Sữa Lớn⟦/1⟧, ⟦2⟧Trứng⟦/2⟧, ⟦3⟧Hạt Giống Tổng Hợp⟦/3⟧ hoặc một ⟦4⟧Hốc Tinh⟦/4⟧. Vào những buổi sáng Penny ở trong nhà cả ngày, cô có thể làm ⟦5⟧Trứng Ốp-lết⟦/5⟧, ⟦6⟧Khoai Tây Bào Chiên⟦/6⟧ hoặc ⟦7⟧Bánh Kếp⟦/7⟧ cho bữa sáng. Vào những tối mưa, cô có thể mời bữa tối gồm: ⟦8⟧Bữa Tối Cá Hồi⟦/8⟧, ⟦9⟧Cá Vược Chiên Giòn⟦/9⟧, ⟦10⟧Lươn Chiên Giòn⟦/10⟧, ⟦11⟧Cá Chép Bất Ngờ⟦/11⟧ hoặc ⟦12⟧Rau Hầm⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

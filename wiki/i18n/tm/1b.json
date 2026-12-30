@@ -41,7 +41,7 @@
 },
 "1b084a1ec5": {
 "src": "A ⟦1⟧Tea Bush⟦/1⟧ is a type of bush that grows from a ⟦2⟧Tea Sapling⟦/2⟧.  It takes 20 days to grow to maturity, after which it will produce one ⟦3⟧Tea Leaf⟦/3⟧ each day during the last week (22nd-28th) of ⟦4⟧Spring⟦/4⟧, ⟦5⟧Summer⟦/5⟧, and ⟦6⟧Fall⟦/6⟧ (and ⟦7⟧Winter⟦/7⟧ if indoors). One Tea Bush exists inside of ⟦8⟧Caroline⟦/8⟧'s sunroom, and can also be harvested at the same time as other Tea Bushes (the last week of each season).",
-"vi": "⟦1⟧Bụi Trà⟦/1⟧ là một loại cây bụi mọc từ ⟦2⟧Cây Trà Non⟦/2⟧. Cây mất 20 ngày để trưởng thành, sau đó sẽ cho ra một ⟦3⟧Lá Trà⟦/3⟧ mỗi ngày trong tuần cuối cùng (từ ngày 22 đến 28) của ⟦4⟧Mùa Xuân⟦/4⟧, ⟦5⟧Mùa Hè⟦/5⟧ và ⟦6⟧Mùa Thu⟦/6⟧ (và cả ⟦7⟧Mùa Đông⟦/7⟧ nếu trồng trong nhà). Có sẵn một Bụi Trà trong phòng nắng nhà ⟦8⟧Caroline⟦/8⟧ và anh/chị có thể thu hoạch vào cùng thời điểm với các Bụi Trà khác (tuần cuối của mỗi mùa).",
+"vi": "⟦1⟧Bụi Trà⟦/1⟧ là một loại cây bụi mọc từ ⟦2⟧Cây Trà Non⟦/2⟧. Cây mất 20 ngày để trưởng thành, sau đó sẽ cho ra một ⟦3⟧Lá Trà⟦/3⟧ mỗi ngày trong tuần cuối cùng (từ ngày 22 đến 28) của ⟦4⟧Mùa Xuân⟦/4⟧, ⟦5⟧Mùa Hè⟦/5⟧ và ⟦6⟧Mùa Thu⟦/6⟧ (và cả ⟦7⟧Mùa Đông⟦/7⟧ nếu trồng trong nhà). Có sẵn một Bụi Trà trong phòng nắng nhà ⟦8⟧Caroline⟦/8⟧ và bạn có thể thu hoạch vào cùng thời điểm với các Bụi Trà khác (tuần cuối của mỗi mùa).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -173,7 +173,7 @@
 },
 "1b1ace28f6": {
 "src": "Shane is laying face down at the edge of the cliffs, again surrounded by empty beer cans. He tells you that he's miserable and asks you why he shouldn't just roll off the cliff. You can respond in four different ways:",
-"vi": "Shane đang nằm úp mặt bên mép vách đá, xung quanh lại ngổn ngang vỏ lon bia rỗng. Anh bảo anh/chị rằng mình thật khốn khổ và hỏi tại sao anh lại không nên lăn luôn xuống vực. Anh/chị có thể trả lời theo bốn cách khác nhau:",
+"vi": "Shane đang nằm úp mặt bên mép vách đá, xung quanh lại ngổn ngang vỏ lon bia rỗng. Anh bảo bạn rằng mình thật khốn khổ và hỏi tại sao anh lại không nên lăn luôn xuống vực. Bạn có thể trả lời theo bốn cách khác nhau:",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -213,7 +213,7 @@
 },
 "1b24d49a81": {
 "src": "Yes... but I'll keep it a secret.",
-"vi": "Vâng... nhưng cháu sẽ giữ bí mật.",
+"vi": "Vâng... nhưng con sẽ giữ bí mật.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:choice.1",
 "n": 2,
@@ -304,7 +304,7 @@
 },
 "1b38052769": {
 "src": "The ⟦1⟧Island Obelisk⟦/1⟧ is a type of ⟦2⟧farm building⟦/2⟧ purchasable from the ⟦3⟧Wizard⟦/3⟧ at the ⟦4⟧Wizard's Tower⟦/4⟧ after finishing the ⟦5⟧Goblin Problem quest⟦/5⟧ and unlocking ⟦6⟧Ginger Island⟦/6⟧. Its companion buildings, the ⟦7⟧Earth Obelisk⟦/7⟧, ⟦8⟧Water Obelisk⟦/8⟧, and ⟦9⟧Desert Obelisk⟦/9⟧ can also be purchased from the Wizard. Interacting with the obelisk transports the player to the warp totem location on ⟦10⟧Ginger Island⟦/10⟧, similar to the craftable ⟦11⟧Warp Totem: Island⟦/11⟧. It cannot be interacted with while riding a horse.",
-"vi": "⟦1⟧Trụ Đảo⟦/1⟧ là một loại ⟦2⟧công trình nông trại⟦/2⟧ có thể mua từ ⟦3⟧Phù Thủy⟦/3⟧ tại ⟦4⟧Tháp Phù Thủy⟦/4⟧ sau khi hoàn thành nhiệm vụ ⟦5⟧Vấn Đề Yêu Tinh⟦/5⟧ và mở khóa ⟦6⟧Đảo Gừng⟦/6⟧. Các công trình cùng nhóm là ⟦7⟧Trụ Đất⟦/7⟧, ⟦8⟧Trụ Nước⟦/8⟧ và ⟦9⟧Trụ Sa Mạc⟦/9⟧ cũng được mua từ Phù Thủy. Tương tác với trụ đá sẽ dịch chuyển anh/chị đến điểm cọc dịch chuyển trên ⟦10⟧Đảo Gừng⟦/10⟧, tương tự vật phẩm chế tạo ⟦11⟧Cọc Dịch Chuyển: Đảo⟦/11⟧. Không thể tương tác với công trình này khi đang cưỡi ngựa.",
+"vi": "⟦1⟧Trụ Đảo⟦/1⟧ là một loại ⟦2⟧công trình nông trại⟦/2⟧ có thể mua từ ⟦3⟧Phù Thủy⟦/3⟧ tại ⟦4⟧Tháp Phù Thủy⟦/4⟧ sau khi hoàn thành nhiệm vụ ⟦5⟧Vấn Đề Yêu Tinh⟦/5⟧ và mở khóa ⟦6⟧Đảo Gừng⟦/6⟧. Các công trình cùng nhóm là ⟦7⟧Trụ Đất⟦/7⟧, ⟦8⟧Trụ Nước⟦/8⟧ và ⟦9⟧Trụ Sa Mạc⟦/9⟧ cũng được mua từ Phù Thủy. Tương tác với trụ đá sẽ dịch chuyển bạn đến điểm cọc dịch chuyển trên ⟦10⟧Đảo Gừng⟦/10⟧, tương tự vật phẩm chế tạo ⟦11⟧Cọc Dịch Chuyển: Đảo⟦/11⟧. Không thể tương tác với công trình này khi đang cưỡi ngựa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -324,7 +324,7 @@
 },
 "1b3baed2b5": {
 "src": "*sigh*... Sometimes I dream about life on my own... without a family to look after. Is that horrible? Don't tell anyone.",
-"vi": "*thở dài*... Đôi khi cô mơ được sống một mình... không phải chăm lo cho ai cả. Nghĩ thế có tệ quá không cháu? Đừng nói với ai nhé.",
+"vi": "*thở dài*... Đôi khi cô mơ được sống một mình... không phải chăm lo cho ai cả. Nghĩ thế có tệ quá không con? Đừng nói với ai nhé.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,
@@ -608,7 +608,7 @@
 },
 "1b6c10d2d7": {
 "src": "In parallel with his work as mayor, he is also involved in the Stardew Valley Agricultural Fund. He may send the player a letter that includes money from the fund \"to help you continue your good work\", such as using it to buy seeds.",
-"vi": "Song song với công việc thị trưởng, ông còn tham gia Quỹ Nông nghiệp Thung Lũng Stardew. Ông có thể gửi thư kèm tiền từ quỹ \"để giúp anh/chị tiếp tục công việc tốt đẹp\", chẳng hạn như dùng để mua hạt giống.",
+"vi": "Song song với công việc thị trưởng, ông còn tham gia Quỹ Nông nghiệp Thung Lũng Stardew. Ông có thể gửi thư kèm tiền từ quỹ \"để giúp bạn tiếp tục công việc tốt đẹp\", chẳng hạn như dùng để mua hạt giống.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1375,7 +1375,7 @@
 },
 "1bedf09261": {
 "src": "Sometimes I'll hide an egg too well and no one finds it... Well, until summer rolls around. Then the hot air starts to bring out the rotten smell... Hehe.",
-"vi": "Đôi khi chú giấu trứng kỹ quá nên chẳng ai tìm ra... Ừ thì, cho tới khi hè sang. Trời nóng lên là mùi trứng thối bốc khắp nơi... Hehe.",
+"vi": "Đôi khi bác giấu trứng kỹ quá nên chẳng ai tìm ra... Ừ thì, cho tới khi hè sang. Trời nóng lên là mùi trứng thối bốc khắp nơi... Hehe.",
 "status": "DA_LAY_TU_GAME",
 "kind": "param:squote.1",
 "n": 1,

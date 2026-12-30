@@ -56,15 +56,10 @@ namespace AowVN.MenuMod
 
         public static void Luu(List<MucMod> ds)
         {
-            foreach (MucMod m in ds)
+            foreach ((string tu, string den) in KhoMod.BatTat.DoiTen(ds.Select(m => (m.ThuMuc, m.MuonBat))))
             {
-                string ten = Path.GetFileName(m.ThuMuc);
-                if (m.MuonBat != ten.StartsWith('.'))
-                    continue;
-                string moi = Path.Combine(Path.GetDirectoryName(m.ThuMuc)!, (m.MuonBat ? "" : ".") + ten.TrimStart('.'));
-                if (Directory.Exists(moi)) { m.MuonBat = !m.MuonBat; continue; }
-                Directory.Move(m.ThuMuc, moi);
-                m.ThuMuc = moi;
+                Directory.Move(tu, den);
+                ds.First(m => m.ThuMuc == tu).ThuMuc = den;
             }
         }
     }

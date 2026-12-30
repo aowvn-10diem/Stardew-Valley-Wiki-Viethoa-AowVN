@@ -61,7 +61,7 @@
 },
 "b40d8fbd0e": {
 "src": "⟦1⟧Iridium Crab⟦/1⟧s in the ⟦2⟧Skull Cavern⟦/2⟧ may drop Crab Cakes when slain (50% chance).  ⟦3⟧Gus⟦/3⟧ will also sell an unlimited number of Crab Cakes at ⟦4⟧The Stardrop Saloon⟦/4⟧ for ⟦5/⟧ each for approximately 4 days after viewing ⟦6⟧Willy⟦/6⟧'s 6-heart cutscene. It is also sold by the ⟦7⟧Calico Egg Merchant⟦/7⟧ in the ⟦8⟧Desert Festival⟦/8⟧ for ⟦9/⟧ ⟦10⟧Calico Egg⟦/10⟧s. 5 Crab Cakes can be obtained as a prize from the ⟦11⟧Prize Machine⟦/11⟧. One Crab Cakes may be received from opening a ⟦12⟧Mystery Box⟦/12⟧.",
-"vi": "⟦1⟧Cua Iridium⟦/1⟧ trong ⟦2⟧Hang Đầu Lâu⟦/2⟧ có thể rơi ra Bánh Cua khi bị tiêu diệt (tỉ lệ 50%). ⟦3⟧Gus⟦/3⟧ cũng sẽ bán không giới hạn số lượng Bánh Cua tại ⟦4⟧Quán Rượu Sao Sa⟦/4⟧ với giá ⟦5/⟧ mỗi phần trong khoảng 4 ngày sau khi anh/chị xem đoạn cắt cảnh 6 tim của ⟦6⟧Willy⟦/6⟧. Món này cũng được ⟦7⟧Thương Nhân Trứng Calico⟦/7⟧ bán tại ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧ với giá ⟦9/⟧ ⟦10⟧Trứng Calico⟦/10⟧. Có thể nhận 5 phần Bánh Cua làm phần thưởng từ ⟦11⟧Máy Đổi Thưởng⟦/11⟧, hoặc nhận được một phần Bánh Cua khi mở ⟦12⟧Hộp Bí Ẩn⟦/12⟧.",
+"vi": "⟦1⟧Cua Iridium⟦/1⟧ trong ⟦2⟧Hang Đầu Lâu⟦/2⟧ có thể rơi ra Bánh Cua khi bị tiêu diệt (tỉ lệ 50%). ⟦3⟧Gus⟦/3⟧ cũng sẽ bán không giới hạn số lượng Bánh Cua tại ⟦4⟧Quán Rượu Sao Sa⟦/4⟧ với giá ⟦5/⟧ mỗi phần trong khoảng 4 ngày sau khi bạn xem đoạn cắt cảnh 6 tim của ⟦6⟧Willy⟦/6⟧. Món này cũng được ⟦7⟧Thương Nhân Trứng Calico⟦/7⟧ bán tại ⟦8⟧Lễ Hội Sa Mạc⟦/8⟧ với giá ⟦9/⟧ ⟦10⟧Trứng Calico⟦/10⟧. Có thể nhận 5 phần Bánh Cua làm phần thưởng từ ⟦11⟧Máy Đổi Thưởng⟦/11⟧, hoặc nhận được một phần Bánh Cua khi mở ⟦12⟧Hộp Bí Ẩn⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -141,7 +141,7 @@
 },
 "b41b60e977": {
 "src": "The ⟦1/⟧ Crafting tab displays the crafting recipes the player has learned. Players can also craft items from this tab.",
-"vi": "Thẻ ⟦1/⟧ Chế tạo hiển thị các công thức chế tạo đã học. Anh/chị cũng có thể chế tạo vật phẩm trực tiếp từ thẻ này.",
+"vi": "Thẻ ⟦1/⟧ Chế tạo hiển thị các công thức chế tạo đã học. Bạn cũng có thể chế tạo vật phẩm trực tiếp từ thẻ này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -181,7 +181,7 @@
 },
 "b421b8b691": {
 "src": "Leah takes you to find a more secluded spot and admits the picnic didn't quite pan out like she'd wanted it to.",
-"vi": "Leah kéo anh/chị đi tìm một góc kín đáo hơn và thừa nhận buổi dã ngoại đã không diễn ra suôn sẻ như cô mong muốn.",
+"vi": "Leah kéo bạn đi tìm một góc kín đáo hơn và thừa nhận buổi dã ngoại đã không diễn ra suôn sẻ như cô mong muốn.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -315,7 +315,7 @@
 },
 "b44101a428": {
 "src": "Demetrius sends you a recipe in the mail.",
-"vi": "Demetrius gửi cho anh/chị một công thức qua thư.",
+"vi": "Demetrius gửi cho bạn một công thức qua thư.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 2,
@@ -355,7 +355,7 @@
 },
 "b44a10a77b": {
 "src": "During the Summer, Demetrius will send you a letter informing you about the ⟦1⟧Dance of the Moonlight Jellies⟦/1⟧.",
-"vi": "Vào Mùa Hè, Demetrius sẽ gửi thư thông báo cho anh/chị về ⟦1⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/1⟧.",
+"vi": "Vào Mùa Hè, Demetrius sẽ gửi thư thông báo cho bạn về ⟦1⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1092,7 +1092,7 @@
 },
 "b4c78dc403": {
 "src": "You see her arguing with her ex-partner on the phone, who is asking her to come back to the city she left. After the call, she tells you her story and asks if it was selfish to move out of the city to be an artist.",
-"vi": "Anh/Chị bắt gặp cô ấy đang cãi nhau qua điện thoại với người yêu cũ — kẻ đang đòi cô quay về thành phố mà cô từng rời bỏ. Sau cuộc gọi, cô kể cho anh/chị nghe câu chuyện của mình và hỏi liệu việc rời thành phố để theo đuổi nghệ thuật có phải là ích kỷ không.",
+"vi": "Bạn bắt gặp cô ấy đang cãi nhau qua điện thoại với người yêu cũ — kẻ đang đòi cô quay về thành phố mà cô từng rời bỏ. Sau cuộc gọi, cô kể cho bạn nghe câu chuyện của mình và hỏi liệu việc rời thành phố để theo đuổi nghệ thuật có phải là ích kỷ không.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

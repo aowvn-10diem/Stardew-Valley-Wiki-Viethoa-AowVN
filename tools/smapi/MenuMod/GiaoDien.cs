@@ -113,7 +113,7 @@ namespace AowVN.MenuMod
             int x = c.Center.X - (int)co.X / 2;
             if (icon is { } hinh)
             {
-                int to = Math.Min(3, (c.Height - 16) / hinh.O.Height);
+                int to = Math.Min(3, (c.Height - (chu == "" ? 8 : 16)) / hinh.O.Height);
                 while (to > 1 && hinh.O.Width * to + 8 + (int)co.X > c.Width - 12) to--;
                 if (to > 1)
                 {
@@ -210,6 +210,7 @@ namespace AowVN.MenuMod
             Dan = new(new(274, 284, 16, 16)),
             Chay = new(new(175, 379, 16, 15)),
             Thoi = new(new(269, 471, 14, 14)),
+            Xoa = new(new(564, 102, 18, 26)),       // thùng rác trong túi đồ
             ChinhSua = new(new(48, 208, 16, 16), true),
             QuayLai = new(new(67, 243, 9, 10), true);
     }

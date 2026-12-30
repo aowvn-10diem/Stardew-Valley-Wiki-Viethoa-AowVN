@@ -102,7 +102,7 @@
 },
 "1514b2e727": {
 "src": "Penny joins you in the pool. She asks if you know why she invited you here.",
-"vi": "Penny xuống hồ bơi cùng anh/chị. Cô hỏi anh/chị có biết vì sao cô mời anh/chị đến đây không.",
+"vi": "Penny xuống hồ bơi cùng bạn. Cô hỏi bạn có biết vì sao cô mời bạn đến đây không.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -254,7 +254,7 @@
 },
 "152ce7a05f": {
 "src": "After the ⟦1⟧wedding ceremony⟦/1⟧, your partner will move in with you. Remember to treat your spouse well...",
-"vi": "Sau ⟦1⟧lễ cưới⟦/1⟧, bạn đời sẽ dọn về sống cùng anh/chị. Hãy nhớ đối xử thật tốt với người ấy...",
+"vi": "Sau ⟦1⟧lễ cưới⟦/1⟧, bạn đời sẽ dọn về sống cùng bạn. Hãy nhớ đối xử thật tốt với người ấy...",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -474,7 +474,7 @@
 },
 "1554c17e22": {
 "src": "The maze layout alternates between years: A fairly simple maze wherein players can earn a ⟦1⟧Golden Pumpkin⟦/1⟧ appears in odd years, while a more complex and larger maze with the reward of a ⟦2⟧Prize Ticket⟦/2⟧ appears in even years. Players can quickly exit the maze after reaching the treasure chest by using a \"secret shortcut\" mine cart, exiting to the entrance of the maze next to Pierre's booth.",
-"vi": "Bố cục mê cung thay đổi luân phiên theo từng năm: một mê cung khá đơn giản có thưởng ⟦1⟧Bí Ngô Vàng⟦/1⟧ xuất hiện vào các năm lẻ, trong khi mê cung lớn và phức tạp hơn có thưởng ⟦2⟧Vé Đổi Thưởng⟦/2⟧ xuất hiện vào các năm chẵn. Sau khi đến được Rương Báu, anh/chị có thể thoát nhanh khỏi mê cung bằng xe goòng \"lối tắt bí mật\", đưa thẳng ra lối vào mê cung ngay cạnh gian hàng của Pierre.",
+"vi": "Bố cục mê cung thay đổi luân phiên theo từng năm: một mê cung khá đơn giản có thưởng ⟦1⟧Bí Ngô Vàng⟦/1⟧ xuất hiện vào các năm lẻ, trong khi mê cung lớn và phức tạp hơn có thưởng ⟦2⟧Vé Đổi Thưởng⟦/2⟧ xuất hiện vào các năm chẵn. Sau khi đến được Rương Báu, bạn có thể thoát nhanh khỏi mê cung bằng xe goòng \"lối tắt bí mật\", đưa thẳng ra lối vào mê cung ngay cạnh gian hàng của Pierre.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -636,7 +636,7 @@
 },
 "1577796108": {
 "src": "Abigail sends you a letter (signed \"Abby\") inviting you to visit her in her room. When you arrive, Abigail shows you her spirit board. It reveals a message that indicates she's starting to develop feelings for you. She gets embarrassed and rushes you out of her room. Regardless of how you entered the store, you will end up outside. The next day she visits you in the morning and apologizes.",
-"vi": "Abigail gửi cho anh/chị một bức thư (ký tên \"Abby\") mời ghé thăm phòng cô. Khi đến nơi, Abigail cho anh/chị xem bàn cầu cơ của mình. Bàn cầu cơ hiện lên thông điệp cho thấy cô đang bắt đầu có tình cảm với anh/chị. Cô ngượng ngùng vội vàng đẩy anh/chị ra khỏi phòng. Dù anh/chị vào cửa hàng bằng cách nào, sau đó anh/chị cũng sẽ ở bên ngoài. Sáng hôm sau cô ghé qua gặp anh/chị để xin lỗi.",
+"vi": "Abigail gửi cho bạn một bức thư (ký tên \"Abby\") mời ghé thăm phòng cô. Khi đến nơi, Abigail cho bạn xem bàn cầu cơ của mình. Bàn cầu cơ hiện lên thông điệp cho thấy cô đang bắt đầu có tình cảm với bạn. Cô ngượng ngùng vội vàng đẩy bạn ra khỏi phòng. Dù bạn vào cửa hàng bằng cách nào, sau đó bạn cũng sẽ ở bên ngoài. Sáng hôm sau cô ghé qua gặp bạn để xin lỗi.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1112,7 +1112,7 @@
 },
 "15dbe30b35": {
 "src": "On rainy mornings, Emily may offer you ⟦1⟧Cloth⟦/1⟧, ⟦2⟧Wool⟦/2⟧, ⟦3⟧Duck Feather⟦/3⟧, ⟦4⟧Refined Quartz⟦/4⟧, or ⟦5⟧Bean Hotpot⟦/5⟧.  On rainy nights, she may offer you dessert that is \"raw\", \"gluten-free\", and \"sweetened only with cactus syrup\":  ⟦6⟧Rice Pudding⟦/6⟧, ⟦7⟧Blueberry Tart⟦/7⟧, ⟦8⟧Cookie⟦/8⟧, or ⟦9⟧Chocolate Cake⟦/9⟧.  On days when Emily stays inside the farmhouse all day, she may offer you ⟦10⟧Cloth⟦/10⟧, ⟦11⟧Wool⟦/11⟧, ⟦12⟧Duck Feather⟦/12⟧, ⟦13⟧Refined Quartz⟦/13⟧, ⟦14⟧Bean Hotpot⟦/14⟧, ⟦15⟧Coffee⟦/15⟧, or an ⟦16⟧Omni Geode⟦/16⟧.",
-"vi": "Vào những buổi sáng mưa, Emily có thể tặng anh/chị ⟦1⟧Vải⟦/1⟧, ⟦2⟧Len⟦/2⟧, ⟦3⟧Lông Vịt⟦/3⟧, ⟦4⟧Thạch Anh Tinh Luyện⟦/4⟧ hoặc ⟦5⟧Lẩu Đậu⟦/5⟧. Vào những tối mưa, cô có thể mời món tráng miệng \"tươi sống\", \"không gluten\" và \"chỉ tạo ngọt bằng xi-rô xương rồng\": ⟦6⟧Chè Gạo⟦/6⟧, ⟦7⟧Bánh Tạc Nhân Việt Quất⟦/7⟧, ⟦8⟧Bánh Quy⟦/8⟧ hoặc ⟦9⟧Bánh Sô-cô-la⟦/9⟧. Vào những ngày Emily ở trong nhà nông trại cả ngày, cô có thể tặng ⟦10⟧Vải⟦/10⟧, ⟦11⟧Len⟦/11⟧, ⟦12⟧Lông Vịt⟦/12⟧, ⟦13⟧Thạch Anh Tinh Luyện⟦/13⟧, ⟦14⟧Lẩu Đậu⟦/14⟧, ⟦15⟧Cà-phê⟦/15⟧ hoặc một ⟦16⟧Hốc Tinh Toàn Năng⟦/16⟧.",
+"vi": "Vào những buổi sáng mưa, Emily có thể tặng bạn ⟦1⟧Vải⟦/1⟧, ⟦2⟧Len⟦/2⟧, ⟦3⟧Lông Vịt⟦/3⟧, ⟦4⟧Thạch Anh Tinh Luyện⟦/4⟧ hoặc ⟦5⟧Lẩu Đậu⟦/5⟧. Vào những tối mưa, cô có thể mời món tráng miệng \"tươi sống\", \"không gluten\" và \"chỉ tạo ngọt bằng xi-rô xương rồng\": ⟦6⟧Chè Gạo⟦/6⟧, ⟦7⟧Bánh Tart Việt Quất⟦/7⟧, ⟦8⟧Bánh Quy⟦/8⟧ hoặc ⟦9⟧Bánh Sô-cô-la⟦/9⟧. Vào những ngày Emily ở trong nhà nông trại cả ngày, cô có thể tặng ⟦10⟧Vải⟦/10⟧, ⟦11⟧Len⟦/11⟧, ⟦12⟧Lông Vịt⟦/12⟧, ⟦13⟧Thạch Anh Tinh Luyện⟦/13⟧, ⟦14⟧Lẩu Đậu⟦/14⟧, ⟦15⟧Cà-phê⟦/15⟧ hoặc một ⟦16⟧Hốc Tinh Toàn Năng⟦/16⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
