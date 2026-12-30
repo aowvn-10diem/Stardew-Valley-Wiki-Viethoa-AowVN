@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -7,6 +8,7 @@ using Microsoft.Xna.Framework.Graphics;
 using StardewModdingAPI;
 using StardewModdingAPI.Events;
 using StardewValley;
+using xTile;
 
 namespace AowVN.TuongThich
 {
@@ -15,6 +17,8 @@ namespace AowVN.TuongThich
     /// 1. Bản Việt hóa thay vào ngôn ngữ mặc định, nên mod nào nạp lại cả tệp hoặc cả tấm ảnh gốc là chữ quay về tiếng Anh.
     ///    Ở đây so với bản tiếng Anh gốc: chỗ mod không đổi thì trả lại tiếng Việt, chỗ mod đổi thì giữ của mod.
     /// 2. Mod kiểu cũ thay tệp .xnb: SMAPI từ chối nạp. Ở đây lấy riêng phần mod đã đổi rồi chồng lên bản Việt hóa, không đụng thư mục Content.
+    /// 3. Mod lỗi thì khoanh lại cho game chạy tiếp (ChongVang), bù hình và tiếng bị thiếu (BuHinhTieng), chỉ cho người chơi cách sửa (MenuSuCo),
+    ///    gói lỗi thành tệp để gửi cho AI (GoiAi).
     /// Bản tiếng Anh gốc có sẵn trong bản Việt hóa (tệp *.ru-RU.xnb, ô ngôn ngữ ENGLISH). Lỗi ở đây chỉ ghi nhật ký, không làm hỏng mod khác.
     /// </summary>
     public sealed class Mod : StardewModdingAPI.Mod
@@ -35,9 +39,20 @@ namespace AowVN.TuongThich
         private readonly Dictionary<string, bool> coAnh = new(StringComparer.OrdinalIgnoreCase);
         private readonly Dictionary<string, List<TepXnb>> xnb = new(StringComparer.OrdinalIgnoreCase);
 
+        private readonly HashSet<string> thuMucDaNhan = new(StringComparer.OrdinalIgnoreCase);
+        private BuHinhTieng bu;
+
+        public Mod() => ChongVang.Dung();
+
         public override void Entry(IModHelper helper)
         {
+            DanhSachMod.So = helper.ModRegistry;
+            DanhSachMod.ThuMucMods = Path.GetDirectoryName(helper.DirectoryPath);
+            ChongVang.CoNhatKy(this.Monitor);
+            SuKienCu.Phat.Noi(helper, this.Monitor);
+            this.bu = new BuHinhTieng(helper, this.Monitor, this.Doc<Texture2D>);
             this.TimModXnb();
+            BaoSuCo.Noi(helper, this.Monitor, d => this.thuMucDaNhan.Contains(Path.TrimEndingDirectorySeparator(d)));
             this.coModKhac = this.xnb.Count > 0 || helper.ModRegistry.GetAll().Any(m => !MoRong.Contains(m.Manifest.UniqueID));
             if (this.coModKhac)
                 helper.Events.Content.AssetRequested += this.KhiNap;
@@ -181,8 +196,12 @@ namespace AowVN.TuongThich
                 return;
             if (Directory.EnumerateFiles(d, "manifest.json", SearchOption.AllDirectories).Any())
                 return;
-            string[] tep = Directory.GetFiles(d, "*.xnb", SearchOption.AllDirectories);
-            if (tep.Length == 0)
+            string[] moiTep = Directory.GetFiles(d, "*", SearchOption.AllDirectories);
+            string[] Duoi(params string[] duoi) => moiTep.Where(f => duoi.Contains(Path.GetExtension(f), StringComparer.OrdinalIgnoreCase)).ToArray();
+            // mod phát hành sau này hay kèm cả .png đã giải từ .xnb: có .xnb cùng tên rồi thì bỏ .png
+            string[] tep = Duoi(".xnb", ".png", ".tmx", ".tbin").GroupBy(f => Path.ChangeExtension(f, null), StringComparer.OrdinalIgnoreCase).Select(g => g.OrderByDescending(f => f.EndsWith(".xnb", StringComparison.OrdinalIgnoreCase)).First()).ToArray();
+            string[] tieng = Duoi(".wav", ".ogg"), kho = Duoi(".xwb");
+            if (tep.Length + tieng.Length + kho.Length == 0)
                 return;
             IContentPack goi = this.Helper.ContentPacks.CreateTemporary(d, "AowVN.TuongThich.xnb." + tenThuMuc, tenThuMuc, "Mod XNB: " + tenThuMuc, "?", new SemanticVersion(1, 0, 0));
             int duoc = 0;
@@ -193,7 +212,8 @@ namespace AowVN.TuongThich
                 string asset = this.TimTen(tenThuMuc + "/" + r);
                 if (asset == null)
                 {
-                    bo.Add(r);
+                    if (!r.EndsWith(".png", StringComparison.OrdinalIgnoreCase)) // ảnh lẻ thường là ảnh xem trước
+                        bo.Add(r);
                     continue;
                 }
                 if (!this.xnb.TryGetValue(asset, out var ds))
@@ -201,8 +221,22 @@ namespace AowVN.TuongThich
                 ds.Add(new TepXnb { Tep = r, Goi = goi });
                 duoc++;
             }
-            if (duoc > 0)
-                this.Monitor.Log($"Mod kiểu cũ \"{tenThuMuc}\": dùng {duoc}/{tep.Length} tệp XNB, chồng lên bản Việt hóa. SMAPI vẫn báo không nạp được thư mục này, cứ bỏ qua.", LogLevel.Info);
+            int coTieng = this.bu.NhanTieng(tenThuMuc, tieng, bo);
+            foreach (string f in kho)
+                try
+                {
+                    int n = this.bu.NhanWaveBank(f);
+                    coTieng += n;
+                    this.Monitor.Log($"Mod kiểu cũ \"{tenThuMuc}\": thay {n} tiếng từ {Path.GetFileName(f)}.", LogLevel.Info);
+                }
+                catch (Exception ex) { bo.Add(Path.GetFileName(f)); this.Monitor.Log($"Không đọc được {f}: {ex}", LogLevel.Trace); }
+            if (duoc + coTieng > 0)
+            {
+                this.thuMucDaNhan.Add(Path.TrimEndingDirectorySeparator(d));
+                this.Monitor.Log($"Mod kiểu cũ \"{tenThuMuc}\": dùng {duoc} tệp hình, chữ, bản đồ và {coTieng} tiếng, chồng lên bản Việt hóa. SMAPI vẫn báo không nạp được thư mục này, cứ bỏ qua.", LogLevel.Info);
+            }
+            if (bo.Count > 0 && duoc + coTieng > 0)
+                Kho.Ghi(new SuCo { MaMod = "AowVN.TuongThich.xnb." + tenThuMuc, TenMod = tenThuMuc, Loai = Loai.BoSot, Loi = "Replacement files which don't match any game asset in this version.", KyThuat = string.Join("\n", bo), Can = bo.Take(60).ToList(), DaDo = $"Các tệp còn lại của mod ({duoc + coTieng}) vẫn dùng được." });
             if (bo.Count > 0)
                 this.Monitor.Log($"Mod kiểu cũ \"{tenThuMuc}\": không biết đặt vào đâu {bo.Count} tệp: {string.Join(", ", bo.Take(5))}. Giữ đúng cây thư mục như trong Content (ví dụ Characters/Abigail.xnb) thì mới nhận ra.", LogLevel.Warn);
         }
@@ -224,6 +258,10 @@ namespace AowVN.TuongThich
                 e.Edit(a => this.ThuXnb(ten, t, () => this.ChongAnhXnb(ten, a.AsImage(), t)), AssetEditPriority.Early);
             else if (e.DataType == typeof(Dictionary<string, string>))
                 e.Edit(a => this.ThuXnb(ten, t, () => this.ChongChuXnb(ten, a.AsDictionary<string, string>().Data, t)), AssetEditPriority.Early);
+            else if (e.DataType == typeof(Map))
+                e.Edit(a => this.ThuXnb(ten, t, () => this.ThayBanDo(a, t)), AssetEditPriority.Early);
+            else if (e.DataType.IsGenericType && e.DataType.GetGenericTypeDefinition() == typeof(Dictionary<,>))
+                e.Edit(a => this.ThuXnb(ten, t, () => this.ChongBang(ten, e.DataType, (IDictionary)a.Data, t)), AssetEditPriority.Early);
             else
                 this.BaoXnb(ten, t, "loại dữ liệu này không chồng được, vì mod viết cho bản game cũ sẽ làm thiếu phần mới của game");
         }
@@ -241,7 +279,10 @@ namespace AowVN.TuongThich
         private void BaoXnb(string ten, TepXnb t, string vi)
         {
             if (!t.DaBao)
+            {
                 this.Monitor.Log($"Bỏ qua {t.Tep} của mod \"{t.Goi.Manifest.Name}\" ({ten}): {vi}.", LogLevel.Warn);
+                Kho.Ghi(new SuCo { MaMod = t.Goi.Manifest.UniqueID, TenMod = t.Goi.Manifest.Name, Loai = Loai.BoSot, Loi = "Replacement file has an old or unsupported data format.", KyThuat = $"{t.Tep} -> {ten}: {vi}", Can = { t.Tep }, DaDo = "Các tệp khác của mod vẫn dùng được." });
+            }
             t.DaBao = true;
         }
 
@@ -254,6 +295,28 @@ namespace AowVN.TuongThich
             int n = SoSanh.ChongAnh(d, a.Data.Width, a.Data.Height, Diem(mod), mod.Width, mod.Height, Diem(anh), anh.Width, anh.Height);
             if (n > 0)
                 a.Data.SetData(d);
+        }
+
+        /// <summary>Bản đồ thì dùng trọn của mod. Bản đồ cũ thiếu các mục mới của game nên giữ lại mục nào mod không có.</summary>
+        private void ThayBanDo(IAssetData a, TepXnb t)
+        {
+            var goc = a.AsMap().Data;
+            Map moi = t.Goi.ModContent.Load<Map>(t.Tep);
+            foreach (var p in goc.Properties)
+                if (!moi.Properties.ContainsKey(p.Key))
+                    moi.Properties[p.Key] = p.Value;
+            a.ReplaceWith(moi);
+        }
+
+        /// <summary>Bảng dữ liệu của bản 1.6 không phải chữ thuần: lấy các mục mod thêm hoặc đổi so với bản gốc.</summary>
+        private void ChongBang(string ten, Type kieu, IDictionary d, TepXnb t)
+        {
+            var moi = (IDictionary)typeof(IModContentHelper).GetMethod(nameof(IModContentHelper.Load)).MakeGenericMethod(kieu).Invoke(t.Goi.ModContent, new object[] { t.Tep });
+            this.tho ??= new ContentManager(Game1.content.ServiceProvider, Game1.content.RootDirectory);
+            var goc = (IDictionary)typeof(ContentManager).GetMethods().First(m => m.Name == "Load" && m.IsGenericMethod).MakeGenericMethod(kieu).Invoke(this.tho, new object[] { ten });
+            foreach (DictionaryEntry p in moi)
+                if (!goc.Contains(p.Key) || Newtonsoft.Json.JsonConvert.SerializeObject(goc[p.Key]) != Newtonsoft.Json.JsonConvert.SerializeObject(p.Value))
+                    d[p.Key] = p.Value;
         }
 
         private void ChongChuXnb(string ten, IDictionary<string, string> d, TepXnb t)

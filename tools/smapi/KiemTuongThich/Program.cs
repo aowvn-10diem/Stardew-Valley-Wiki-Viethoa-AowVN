@@ -38,5 +38,36 @@ Kiem("tên tệp trong Content", SoSanh.TenUngVien("Mod A/Content/Characters/Dia
 Kiem("tên tệp không có Content", SoSanh.TenUngVien("Mod A\\v1\\Portraits\\Abigail.xnb").Contains("Portraits/Abigail"));
 Kiem("thư mục tên có chữ content", SoSanh.TenUngVien("MyContent/Portraits/Abigail.XNB").Contains("Portraits/Abigail"));
 
+// đọc lỗi của SMAPI
+Kiem("thiếu mod", DocLoi.TuSmapi("MissingDependencies", "it requires mods which aren't installed (Content Patcher).") == Loai.ThieuMod);
+Kiem("mod kèm quá cũ", DocLoi.TuSmapi("MissingDependencies", "it needs newer versions of some mods: SpaceCore (needs 1.2 or later).") == Loai.ModCanCu);
+Kiem("mã cũ", DocLoi.TuSmapi("Incompatible", "it's no longer compatible.") == Loai.MaCu && DocLoi.TuSmapi("Incompatible", "it needs SMAPI 5.0.0 or later.") == Loai.CanSmapiMoi);
+var thieu = DocLoi.TenThieu("it requires mods which aren't installed (Content Patcher: https://www.nexusmods.com/stardewvalley/mods/1915, SpaceCore).");
+Kiem("tách tên mod thiếu và địa chỉ", thieu.Length == 2 && thieu[0] == ("Content Patcher", "https://www.nexusmods.com/stardewvalley/mods/1915") && thieu[1] == ("SpaceCore", ""));
+Kiem("câu khác thì không bịa mod thiếu", DocLoi.TenThieu("it's obsolete").Length == 0);
+Kiem("lỗi lúc khởi động", DocLoi.TuNhatKy("X", "Mod crashed on entry and might not work correctly. Technical details:\nException") == Loai.LoiKhoiDong);
+foreach (Loai l in Enum.GetValues<Loai>())
+    Kiem("loại nào cũng có lời giải thích và cách sửa: " + l, DocLoi.ChuyenGi(new SuCo { Loai = l }) != "" && DocLoi.CachSua(new SuCo { Loai = l }).All(c => c.Trim() != ""));
+
+// che thông tin riêng trước khi gửi cho AI
+string che = DocLoi.Che(@"C:\Users\Nguyen Van A\Mods\x.dll /home/nguoia/Mods 10.0.0.5:24642 a.b@mail.com D:\Game\SDV\Mods", (@"D:\Game\SDV", "<thu-muc-game>"));
+Kiem("che tên máy, mạng, email", !che.Contains("Nguyen") && !che.Contains("nguoia") && !che.Contains("10.0.0.5") && !che.Contains("mail.com") && che.Contains(@"<thu-muc-game>\Mods") && che.Contains("x.dll"));
+Kiem("che cả đường dẫn đã thoát trong JSON", !DocLoi.Che(@"C:\\Users\\Lan\\a").Contains("Lan"));
+
+// lỗi lặp thì gộp
+for (int i = 0; i < 3; i++) Kho.Ghi(new SuCo { MaMod = "a.b", TenMod = "B", Loai = Loai.LoiLucChay, Loi = "Lỗi ở ô " + i });
+Kho.Ghi(new SuCo { MaMod = "c.d", TenMod = "D", Loai = Loai.ThieuMod, Nang = true, Loi = "x" });
+var gop = Kho.TheoMod();
+Kiem("gộp lỗi lặp, mod nặng đứng trước", gop.Length == 2 && gop[0].Ma == "c.d" && gop[1].Ds.Length == 1 && gop[1].Ds[0].Lan == 3 && Kho.Dot == 2);
+
+// lời gọi hỏng: SMAPI ghi hai kiểu
+Kiem("tham chiếu kiểu đầy đủ", ChiDan.TachThamChieu("- reference to Netcode.NetInt StardewValley.Crop::regrowAfterHarvest (no such field);") is { Lop: "StardewValley.Crop", Ten: "regrowAfterHarvest", LyDo: "no such field" });
+Kiem("tham chiếu kiểu gọn", ChiDan.TachThamChieu("reference to StardewValley.Crop.regrowAfterHarvest (no such field)") is { Lop: "StardewValley.Crop", Ten: "regrowAfterHarvest" });
+Kiem("hàm tạo của lớp lồng nhau", ChiDan.TachThamChieu("reference to StardewValley.PathFindController/endBehavior..ctor (no such constructor).") is { Lop: "StardewValley.PathFindController+endBehavior", Ten: ".ctor" });
+MaHong.Ghi("Broken code in A.dll: reference to StardewValley.Crop.x (no such field), reference to StardewValley.Farmer.y (field returns A, not B).");
+MaHong.Ghi("Broken code in B.dll: \n - reference to System.Int32 StardewValley.Crop::x (no such field);\n - reference to System.Void StardewValley.Farmer::y(System.Int32,System.Int32) (no such method).");
+Kiem("tách danh sách lời gọi hỏng", MaHong.TheoDll["A.dll"].Count == 2 && MaHong.TheoDll["B.dll"].Count == 2);
+Kiem("có gợi ý thay cho hàm hay gặp", ChiDan.GoiY("Crop", "regrowAfterHarvest") != null && ChiDan.GoiY("SaveEvents", "AfterLoad") != null && ChiDan.GoiY("Crop", "khongco") == null);
+
 Console.WriteLine($"{so - loi}/{so} đạt");
 return loi == 0 ? 0 : 1;

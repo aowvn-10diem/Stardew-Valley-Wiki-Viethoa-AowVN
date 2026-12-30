@@ -90,6 +90,16 @@ MOD_KEM = {  # mod AowVN đi kèm SMAPI: thư mục mã nguồn = tên sau "AowV
 }
 
 
+def nap_som(d):
+    """config.json của SMAPI: nạp lớp tương thích trước mọi mod khác, để nó kịp đỡ mã cũ trong DLL của các mod sau."""
+    if re.search(rb'"ModsToLoadEarly"\s*:\s*\[[^\]]*AowVN\.TuongThich', d):
+        return d
+    d, so = re.subn(rb'("ModsToLoadEarly"\s*:\s*\[)\s*\]', rb'\1 "AowVN.TuongThich" ]', d)
+    if so != 1:
+        sys.exit("LỖI: config.json của SMAPI không có ModsToLoadEarly như mong đợi.")
+    return d
+
+
 class May:
     def __init__(self, tam):
         self.tam = tam
@@ -149,6 +159,7 @@ class May:
                     d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', rb'\1' + b"".join(b',\n        "AowVN.%s"' % k.encode() for k in MOD_KEM) + rb'\2', d)
                     if so != 1:
                         sys.exit("LỖI: config.json của SMAPI đã đổi cấu trúc.")
+                    d = nap_som(d)
                 elif them and goc in them:
                     d = them[goc]
                 o.writestr(n, d)

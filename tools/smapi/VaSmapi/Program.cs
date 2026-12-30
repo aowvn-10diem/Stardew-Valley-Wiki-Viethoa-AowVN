@@ -273,6 +273,51 @@ static bool ChayThu(ModuleDefMD m)
     (goi[0].OpCode, goi[0].Operand) = (dau.OpCode, dau.Operand);
     g.Insert(cho + 1, OpCodes.Call.ToInstruction(ham));
     g.Insert(cho + 2, load);
+    return BoDanhSachHong(m, lay, Lop);
+}
+
+// Mod nằm trong danh sách "đã hỏng" của SMAPI bị loại từ trước bước nạp. Người chơi đã bấm Chạy thử thì coi như danh sách không nhắc tới nó.
+// Thêm vào ModResolver hàm dưới đây rồi cho ValidateManifests hỏi hàm này thay vì hỏi thẳng mod.DataRecord:
+//   static ModDataRecordVersionedFields AowVnDuLieu(IModMetadata mod) {
+//     var r = mod.DataRecord;
+//     if (r == null || r.Status != ModStatus.AssumeBroken) return r;
+//     if (File.Exists(Path.Combine(mod.DirectoryPath, "aowvn-chay-thu"))) return null;
+//     AppDomain.CurrentDomain.SetData("AowVN.DaNap:" + mod.DirectoryPath, "1");      // để menu MOD hiện nút Chạy thử
+//     return r; }
+static bool BoDanhSachHong(ModuleDefMD m, MethodDef lay, Func<string, string, ITypeDefOrRef> Lop)
+{
+    var lop = m.Find("StardewModdingAPI.Framework.ModLoading.ModResolver", false);
+    var xet = lop?.Methods.FirstOrDefault(x => x.Name == "ValidateManifests" && x.HasBody)?.Body.Instructions;
+    var hoi = xet?.FirstOrDefault(i => i.Operand is IMethod { Name: var t } && t == "get_DataRecord");
+    var trangThai = xet?.FirstOrDefault(i => i.Operand is IMethod { Name: var t } r && t == "get_Status" && r.DeclaringType.Name == "ModDataRecordVersionedFields")?.Operand as IMethod;
+    if (hoi?.Operand is not IMethod { MethodSig: var kieu } goc || trangThai is null)
+    {
+        Console.Error.WriteLine("ModResolver.ValidateManifests của SMAPI đã đổi cấu trúc, không nối được phần chạy thử mod trong danh sách hỏng.");
+        return false;
+    }
+    var c = m.CorLibTypes;
+    MemberRefUser Tinh(ITypeDefOrRef l, string ten, TypeSig ra, params TypeSig[] vao) => new(m, ten, MethodSig.CreateStatic(ra, vao), l);
+    ITypeDefOrRef mien = Lop("System", "AppDomain");
+    var ham = new MethodDefUser("AowVnDuLieu", MethodSig.CreateStatic(kieu.RetType, goc.DeclaringType.ToTypeSig()), dnlib.DotNet.MethodImplAttributes.IL | dnlib.DotNet.MethodImplAttributes.Managed, dnlib.DotNet.MethodAttributes.Private | dnlib.DotNet.MethodAttributes.Static | dnlib.DotNet.MethodAttributes.HideBySig);
+    lop!.Methods.Add(ham);
+    var than = ham.Body = new CilBody { InitLocals = true };
+    var r = than.Variables.Add(new Local(kieu.RetType));
+    var het = OpCodes.Ldloc.ToInstruction(r);
+    var chan = OpCodes.Call.ToInstruction(Tinh(mien, "get_CurrentDomain", mien.ToTypeSig()));
+    foreach (var i in new[]
+    {
+        OpCodes.Ldarg_0.ToInstruction(), OpCodes.Callvirt.ToInstruction(goc), OpCodes.Stloc.ToInstruction(r),
+        OpCodes.Ldloc.ToInstruction(r), OpCodes.Brfalse.ToInstruction(het),
+        OpCodes.Ldloc.ToInstruction(r), OpCodes.Callvirt.ToInstruction(trangThai), OpCodes.Ldc_I4_2.ToInstruction(), OpCodes.Bne_Un.ToInstruction(het),
+        OpCodes.Ldarg_0.ToInstruction(), OpCodes.Callvirt.ToInstruction(lay), OpCodes.Ldstr.ToInstruction("aowvn-chay-thu"),
+        OpCodes.Call.ToInstruction(Tinh(Lop("System.IO", "Path"), "Combine", c.String, c.String, c.String)), OpCodes.Call.ToInstruction(Tinh(Lop("System.IO", "File"), "Exists", c.Boolean, c.String)),
+        OpCodes.Brfalse.ToInstruction(chan), OpCodes.Ldnull.ToInstruction(), OpCodes.Ret.ToInstruction(),
+        chan, OpCodes.Ldstr.ToInstruction("AowVN.DaNap:"), OpCodes.Ldarg_0.ToInstruction(), OpCodes.Callvirt.ToInstruction(lay),
+        OpCodes.Call.ToInstruction(Tinh(c.String.TypeDefOrRef, "Concat", c.String, c.String, c.String)), OpCodes.Ldstr.ToInstruction("1"),
+        OpCodes.Callvirt.ToInstruction(new MemberRefUser(m, "SetData", MethodSig.CreateInstance(c.Void, c.String, c.Object), mien)),
+        het, OpCodes.Ret.ToInstruction(),
+    }) than.Instructions.Add(i);
+    (hoi.OpCode, hoi.Operand) = (OpCodes.Call, ham);
     return true;
 }
 

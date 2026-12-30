@@ -104,6 +104,16 @@ MOD_KEM = {  # như va_smapi.py
     "TuongThich": ("AowVN.TuongThich.dll", "manifest.json"),
 }
 KHOI_BAO = rb'\1' + b"".join(b',\n        "AowVN.%s"' % k.encode() for k in MOD_KEM) + rb'\2'  # mod đi kèm thì khỏi báo thiếu khóa cập nhật
+
+
+def nap_som(d):
+    """Như va_smapi.py. config.json của SMAPI: nạp lớp tương thích trước mọi mod khác, để nó kịp đỡ mã cũ trong DLL của các mod sau."""
+    if re.search(rb'"ModsToLoadEarly"\s*:\s*\[[^\]]*AowVN\.TuongThich', d):
+        return d
+    d, so = re.subn(rb'("ModsToLoadEarly"\s*:\s*\[)\s*\]', rb'\1 "AowVN.TuongThich" ]', d)
+    if so != 1:
+        sys.exit("LỖI: config.json của SMAPI không có ModsToLoadEarly như mong đợi.")
+    return d
 MONO = "9.0.14"  # libmonosgen sửa sẵn của launcher chỉ khớp đúng bản này, lệch là app văng lúc mở
 
 
@@ -244,6 +254,7 @@ def android(a):
     muc[cfg], so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', KHOI_BAO, muc[cfg])  # khỏi báo thiếu khóa cập nhật
     if so != 1:
         sys.exit("LỖI: config.json của SMAPI Android đã đổi cấu trúc.")
+    muc[cfg] = nap_som(muc[cfg])
     zip_moi(v("smapi.zip"), muc)
     zip_moi(v("mods.zip"), mod_kem)
     zip_moi(v("game.zip"), {t: doc_byte(dll, t) for t in os.listdir(dll)})
@@ -386,6 +397,7 @@ def ios(a):
                     d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', KHOI_BAO, d)
                     if so != 1:
                         sys.exit("LỖI: config.json của SMAPI iOS đã đổi cấu trúc.")
+                    d = nap_som(d)
                 n = zipfile.ZipInfo(i.filename, i.date_time)
                 n.external_attr, n.create_system, n.compress_type = i.external_attr, i.create_system, i.compress_type
                 o.writestr(n, d)

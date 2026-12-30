@@ -129,8 +129,9 @@ namespace AowVN.TuongThich
         public static IEnumerable<string> TenUngVien(string duongDan)
         {
             string s = duongDan.Replace('\\', '/').Trim('/');
-            if (s.EndsWith(".xnb", StringComparison.OrdinalIgnoreCase))
-                s = s.Substring(0, s.Length - 4);
+            foreach (string duoi in new[] { ".xnb", ".png", ".tmx", ".tbin" })
+                if (s.EndsWith(duoi, StringComparison.OrdinalIgnoreCase))
+                    s = s.Substring(0, s.Length - duoi.Length);
             int c = s.LastIndexOf("Content/", StringComparison.OrdinalIgnoreCase);
             if (c == 0 || (c > 0 && s[c - 1] == '/'))
                 s = s.Substring(c + 8);
