@@ -8,6 +8,7 @@ import json, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import credit_them
 import kiem_ma_lenh
 
 repo = Path(__file__).resolve().parent.parent
@@ -18,7 +19,14 @@ out.mkdir(parents=True, exist_ok=True)
 with tempfile.TemporaryDirectory() as tmp:
     qa = Path(tmp) / "qa"
     shutil.copytree(repo / "qa", qa)
-    subprocess.run([sys.executable, "-I", str(qa / "validate.py"), str(repo / "source"), str(rc1)],
+    # validate.py so credits.json từng vị trí với bản nền: bỏ các dòng ghi công đã khai rồi mới so
+    src = repo / "source"
+    if credit_them.DONG_THEM:
+        src = Path(tmp) / "source"
+        shutil.copytree(repo / "source", src)
+        t = src / (credit_them.REL + ".json")
+        t.write_text(json.dumps(credit_them.bo_dong_them(json.loads(t.read_text(encoding="utf-8-sig"))), ensure_ascii=False, indent=2), encoding="utf-8")
+    subprocess.run([sys.executable, "-I", str(qa / "validate.py"), str(src), str(rc1)],
                    check=True, stdout=subprocess.DEVNULL)
     shutil.copy(qa / "validation.json", out / "validation.json")
 

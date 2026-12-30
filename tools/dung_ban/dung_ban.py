@@ -14,6 +14,7 @@ DAY = os.path.dirname(os.path.abspath(__file__))
 GOC = os.path.dirname(DAY)
 sys.path[:0] = [GOC, os.path.join(GOC, 'ghep_anh'), os.path.join(DAY, 'bo_cai_switch')]
 import build_apk_vi as B
+import credit_them
 import ghep_anh as A
 import nro
 
@@ -54,7 +55,7 @@ def dich_chuoi(src, z):
             if en not in co: bc['khong_co_trong_game'].append(rel); continue
             pr = B.parse(B.xnb_load(z.read(en))[1])
             with open(os.path.join(dp, f), encoding='utf8') as h: j = json.load(h)
-            if pr is None or (pr[1] == 'list' and len(j) != len(pr[3])):
+            if pr is None or (pr[1] == 'list' and len(j) != len(pr[3]) and not credit_them.noi_cho_du(rel, pr[3], j)):
                 bc['kieu_rieng_giu_nguyen'].append(rel); continue
             dau, kieu, sidx, ent = pr
             sj = dict(enumerate(j)) if kieu == 'list' else {str(k): v for k, v in j.items()}
