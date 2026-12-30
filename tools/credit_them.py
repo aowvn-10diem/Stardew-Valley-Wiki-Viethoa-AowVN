@@ -5,7 +5,9 @@ nên thêm dòng phải khai ở DONG_THEM. Chỉ đúng các dòng khai ở đ�
 Thêm dòng: chép nguyên văn vào credits.json, đúng chỗ muốn hiện, rồi khai ở đây.
 """
 REL = 'Strings/credits'
-DONG_THEM = ()
+DONG_THEM = (
+    'VH bởi Star Sapphire Society, bổ sung bởi AowVN.org',   # nguyên văn bản cũ SVani31, khóa About_Credit; cuối mục Dịch thuật
+)
 
 
 def bo_dong_them(j, them=None):
