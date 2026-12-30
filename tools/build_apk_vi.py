@@ -6,6 +6,8 @@ Khong ghi de APK goc. Chua ky: chay zipalign + apksigner sau (xem docs/apk/QUY_T
 Neu key khong khop: giu nguyen chuoi EN cua APK va liet ke vao bao cao."""
 import sys, os, re, json, struct, zipfile, collections
 import lz4.block
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # python3 -I không tự thêm
+import credit_them
 
 LOC = re.compile(r'\.[a-z]{2}-[A-Z]{2}\.')
 SR = 'Microsoft.Xna.Framework.Content.StringReader'
@@ -101,7 +103,7 @@ def main(src, apk_in, apk_out, report_path=None, extra_dir=None):
             r = {'apk_keys': len(ent), 'src_keys': len(j), 'replaced': 0, 'unchanged_same_as_en': 0,
                  'apk_only_keys_kept_en': [], 'src_only_keys_dropped': []}
             if kind == 'list':
-                if len(j) != len(ent): rep['skipped_complex'].append(rel + ' (list lech do dai)'); continue
+                if len(j) != len(ent) and not credit_them.noi_cho_du(rel, ent, j): rep['skipped_complex'].append(rel + ' (list lech do dai)'); continue
                 for i, v in enumerate(j):
                     if v == ent[i][1]: r['unchanged_same_as_en'] += 1
                     else: ent[i][1] = v; r['replaced'] += 1
