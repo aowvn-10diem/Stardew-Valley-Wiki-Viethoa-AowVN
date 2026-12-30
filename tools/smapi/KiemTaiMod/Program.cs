@@ -282,6 +282,20 @@ await Muc("mở được tệp .7z", async g =>
     await Nem<LoiCai>(() => Task.FromResult(CaiDat.Cai(g + "/mau.7z", g + "/Mods", "4.5.2", true)));
 });
 
+await Muc("nhãn Android", async _ =>
+{
+    NhanAndroid.Nap("""{"mod":{"a.chay":["chay","1.2.0","nexus-1"],"a.hong":["khong","1.0.0","nexus-2"],"a.phan":["mot_phan","2.0.0"]}}""");
+    Bang("chay", NhanAndroid.Cua("A.Chay", "1.2.0", true, false)); Bang("chay", NhanAndroid.Cua("a.chay", "1.3.0", true, false));
+    Bang("", NhanAndroid.Cua("a.chay", "1.1.0", true, false), "bản cũ hơn bản đã kiểm");
+    Bang("khong", NhanAndroid.Cua("a.hong", "1.0.0", true, false)); Bang("", NhanAndroid.Cua("a.hong", "1.0.1", true, false), "bản mới có thể đã sửa");
+    Bang("mot_phan", NhanAndroid.Cua("a.phan", "2.0.0", true, true), "đang chạy vẫn báo phần có thể lỗi");
+    Bang("chay", NhanAndroid.Cua("la", "1.0", false, false), "gói nội dung"); Bang("", NhanAndroid.Cua("la", "1.0", true, false)); Bang("chay", NhanAndroid.Cua("la", "1.0", true, true), "SMAPI đã nạp");
+    var ds = Kho.DocMucLuc("""{"cot":["k","ten","tac_gia","loai","danh_muc","ngay","duoc_can","pc","android","so_ban_dich","ten_vi","mo_ta_vi"],"mod":[["nexus-1","A","P","smapi",0,"2026",5,"","can_thu",0,"",""],["nexus-2","B","P","smapi",0,"2026",0,"","can_thu",0,"",""],["nexus-3","C","P","smapi",0,"2026",9,"","can_thu",0,"",""]]}""");
+    NhanAndroid.GhiDe(ds);
+    Bang("chay|chua_duoc|can_thu", string.Join("|", ds.Select(m => m.Android))); Bang(true, ds[1].Xau(true), "mod không chạy thì xuống cuối");
+    Bang("Chưa chắc trên Android. ", NhanAndroid.ChuTim(ds[2])); Bang(true, NhanAndroid.Tot(ds[0]));
+});
+
 await Muc("nhận link dán vào", async _ =>
 {
     foreach (var (chu, khoa) in new (string, string?)[]
@@ -332,6 +346,43 @@ await Muc("tìm không dấu", async _ =>
     string caiDat = Kho.BoDau("Máy Cày Kéo Pathoschild Pathoschild.TractorMod");
     Bang(true, Kho.Khop(Kho.BoDau(""), caiDat), "chưa gõ thì hiện hết"); Bang(true, Kho.Khop(Kho.BoDau("KEO may "), caiDat), "không dấu, không cần đúng thứ tự");
     Bang(true, Kho.Khop(Kho.BoDau("pathoschild.tractor"), caiDat), "tìm theo mã mod"); Bang(false, Kho.Khop(Kho.BoDau("máy bay"), caiDat), "thiếu một từ là không khớp");
+    await Task.CompletedTask;
+});
+
+await Muc("sao lưu ván: đủ tệp, khôi phục đúng, giữ ván mới, bản vừa thay cũng được lưu", async g =>
+{
+    string sv = g + "/Saves", kho = g + "/kho"; var luc = new DateTime(2026, 12, 25, 19, 0, 0);
+    Bang(SaoLuu.Tao(sv, kho, luc), null, "chưa có ván");
+    Directory.CreateDirectory(sv + "/A_1"); File.WriteAllText(sv + "/A_1/A_1", "cũ"); File.WriteAllText(sv + "/A_1/SaveGameInfo", "x");
+    string zip = SaoLuu.Tao(sv, kho, luc)!;
+    File.WriteAllText(sv + "/A_1/A_1", "hỏng"); Directory.CreateDirectory(sv + "/B_2"); File.WriteAllText(sv + "/B_2/B_2", "mới");
+    Bang(SaoLuu.KhoiPhuc(zip, sv, kho, luc.AddHours(1)), 1);
+    Bang(File.ReadAllText(sv + "/A_1/A_1"), "cũ"); Bang(File.ReadAllText(sv + "/B_2/B_2"), "mới");
+    using var z = ZipFile.OpenRead(SaoLuu.MoiNhat(kho)!);
+    using var r = new StreamReader(z.GetEntry("A_1/A_1")!.Open()); Bang(r.ReadToEnd(), "hỏng", "bản vừa thay");
+    for (int i = 0; i < 15; i++) SaoLuu.Tao(sv, kho, luc.AddDays(1));
+    Bang(Directory.GetFileSystemEntries(kho).Length, 10, "giữ 10 bản, không sót tệp tạm");
+});
+
+await Muc("sao lưu ván: tệp đang bị khóa thì báo lỗi, không để lại bản dở", async g =>
+{
+    Directory.CreateDirectory(g + "/Saves/A"); File.WriteAllText(g + "/Saves/A/A", "x");
+    using (new FileStream(g + "/Saves/A/A", FileMode.Open, FileAccess.ReadWrite, FileShare.None))
+        await Nem<IOException>(async () => { await Task.Yield(); SaoLuu.Tao(g + "/Saves", g + "/kho", DateTime.Now); });
+    Bang(Directory.GetFileSystemEntries(g + "/kho").Length, 0);
+});
+
+await Muc("chạy thử mod cũ: văng giữa chừng thì lần sau tự chặn", async g =>
+{
+    string a = g + "/Mods/A", b = g + "/Mods/B"; Directory.CreateDirectory(a); Directory.CreateDirectory(b);
+    void Mo(string d, bool thu) => AppDomain.CurrentDomain.SetData(ChayThu.DaNap + d, thu ? "2" : "1"); // SMAPI đã vá làm việc này
+    ChayThu.Dat(a, true); Bang(ChayThu.CoPhep(a), true);
+    File.Move(a + "/" + ChayThu.Phep, a + "/" + ChayThu.DangMo); Mo(a, true); Mo(b, false);
+    ChayThu.QuaDoanKho(new[] { a, b }, true); Bang(ChayThu.CoPhep(a), true, "qua màn hình chính"); Bang(ChayThu.CoPhep(b), false);
+    ChayThu.QuaDoanKho(new[] { a, b }, false); Bang(ChayThu.CoPhep(a), false, "đang vào ván");
+    Mo(a, false); Bang(ChayThu.TungVang(a), true, "lần mở sau khi văng");
+    ChayThu.QuaDoanKho(new[] { a }, true); Bang(ChayThu.CoPhep(a), false, "không tự bật lại");
+    ChayThu.Dat(a, true); Bang(ChayThu.TungVang(a), false); ChayThu.Dat(a, false); Bang(Directory.GetFiles(a).Length, 0);
     await Task.CompletedTask;
 });
 
