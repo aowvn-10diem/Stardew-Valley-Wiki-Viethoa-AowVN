@@ -345,6 +345,21 @@ Mod mà danh sách của SMAPI ghi rõ là hỏng cũng có nút này (`BoDanhSa
 
 Kiểm thử phần tính toán, không cần tệp game: `cd tools/smapi/KiemTuongThich && dotnet run`.
 
+### Gom log khi văng, nút "Gửi log lỗi"
+
+`MenuMod/GuiLoi/`, chạy trên PC, Android, iOS và Switch. Mở lại game là SMAPI xóa nhật ký cũ, nên menu MOD ghi thêm một bản nhật ký riêng cho từng lần chơi.
+
+| Lúc | Việc |
+|---|---|
+| Đang chơi | `GhiPhien.cs` ghi song song nhật ký SMAPI. Lỗi không ai bắt và lỗi làm SMAPI dừng cũng vào đây |
+| Thoát bình thường | Xóa bản ghi, không để lại gì |
+| Lần mở sau khi văng, treo hoặc bị hệ thống tắt | `GomLoi.cs` gom thành một tệp `AowVN-loi-<mã>.txt`: máy và bản game, lỗi chính, nhật ký, danh sách mod, và nhật ký riêng của từng hệ máy (Switch: `smapi-nx-boot.txt`, `native-log.txt`, báo cáo của Atmosphère; Android 11 trở lên: lý do hệ thống tắt game). Giữ 5 tệp mới nhất |
+| Còn log chưa gửi | Hiện nút "Gửi log lỗi" ở Tùy chọn trong ván và ở menu MOD ngoài màn hình chính. Hết log thì nút tự ẩn |
+
+Tệp gom nằm ở `AowVN-log-loi` trong thư mục dữ liệu của game (iOS: Documents, Switch: `switch/smapi-nx/log-loi`). Tên máy, tên tài khoản, tên ván, đường dẫn riêng, IP, email, khóa được che trước khi ghi (`CheLog.cs`). Người chơi xem đúng nội dung sẽ gửi, và được báo là log sẽ công khai, rồi mới bấm Gửi. Máy nhận và cách bật: `tools/nhan-loi/README.md`.
+
+Kiểm thử, không cần tệp game: `dotnet run --project tools/smapi/KiemGuiLoi`. Đã thử thêm với DLL thật của SMAPI trên Linux: văng, bị tắt ngang, lỗi ở luồng nền, thoát bình thường. Chưa thử trên Windows, Android, iPhone, Switch thật. iOS không cho app đọc báo cáo văng của hệ thống, nên văng ở phần mã gốc thì chỉ có nhật ký tới lúc văng.
+
 ## Giới hạn
 
 - Màn Tải mod đã chạy trong bản PC gắn thẳng qua Wine (tải mod nền từ máy phát, cài, mở lại, vào ván). Chưa thử trên Windows thật. Bản Android mới dựng APK và kiểm lời gọi giữa các DLL, chưa chạy trên máy.

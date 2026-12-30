@@ -553,6 +553,7 @@ def dung(a):
     if gh:
         ghi(os.path.join(api, "github.json"), tep_gh)      # lần chạy sau dùng lại, khỏi tải lại tệp đã kiểm
     ghi(os.path.join(api, "viet-hoa.json"), viet_hoa)
+    ghi(os.path.join(api, "gui-loi.json"), doc(os.path.join(a.kho, "gui-loi.json"), {"may": ""}))      # địa chỉ máy nhận log lỗi của game (tools/nhan-loi)
     ngay_nguon = doc_ngay_nguon(a.du_lieu, tatca)
     ghi(os.path.join(api, "muc-luc.json"), {"cot": ["k", "ten", "tac_gia", "loai", "danh_muc", "ngay", "duoc_can", "pc", "android", "so_ban_dich", "ten_vi", "mo_ta_vi", "aowvn"],
                                             "danh_muc": danh_muc, "mod": muc})

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Kiểm phần gom log, che thông tin riêng và gửi log lỗi. Không cần tệp game, không gọi ra mạng: dotnet run
+       Thêm địa chỉ máy nhận đang chạy thử trên máy này (xem tools/nhan-loi/README.md) để thử trọn luồng. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../MenuMod/GuiLoi/CheLog.cs;../MenuMod/GuiLoi/GhiPhien.cs;../MenuMod/GuiLoi/DocNhatKy.cs;../MenuMod/GuiLoi/GomLoi.cs;../MenuMod/GuiLoi/GuiMay.cs;../TuongThich/SuCo.cs" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+</Project>
