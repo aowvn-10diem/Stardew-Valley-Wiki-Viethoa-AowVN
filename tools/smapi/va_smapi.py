@@ -84,6 +84,9 @@ def ten_muc(z):
     return {i.replace("\\", "/"): i for i in z.namelist()}
 
 
+TEP_MENU = ("AowVN.MenuMod.dll", "manifest.json", "SharpCompress.dll", "SharpCompress-LICENSE.txt")
+
+
 class May:
     def __init__(self, tam):
         self.tam = tam
@@ -91,7 +94,7 @@ class May:
         self.menu = None  # tệp của menu MOD, chỉ có ở gói PC
         self.i18n = open(os.path.join(CHU, "vi.json"), "rb").read()
 
-    def dung_menu(self, vao, game):
+    def dung_menu(self, vao, game, khoa=None):
         """Dựng menu MOD dựa trên DLL game và DLL SMAPI trong chính bộ cài."""
         if not os.path.exists(os.path.join(game, "Stardew Valley.dll")):
             sys.exit("LỖI: không thấy Stardew Valley.dll ở %s. Chỉ đường bằng --game, hoặc bỏ menu bằng --khong-menu." % game)
@@ -102,8 +105,8 @@ class May:
                 y.extractall(sm)
         shutil.copytree(os.path.join(HERE, "MenuMod"), ma, ignore=shutil.ignore_patterns("bin", "obj"))
         ra = os.path.join(self.tam, "menu")
-        chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:Game=" + game, "-p:Smapi=" + sm, "-o", ra)
-        self.menu = {t: open(p, "rb").read() for t, p in (("AowVN.MenuMod.dll", os.path.join(ra, "AowVN.MenuMod.dll")), ("manifest.json", os.path.join(ma, "manifest.json")))}
+        chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:Game=" + game, "-p:Smapi=" + sm, "-o", ra, *(["-p:KhoaBan=" + os.path.abspath(khoa)] if khoa else []))
+        self.menu = {t: open(os.path.join(ra, t), "rb").read() for t in TEP_MENU}
 
     def noi(self, data):
         a, b = os.path.join(self.tam, "vao.dll"), os.path.join(self.tam, "ra.dll")
@@ -192,7 +195,7 @@ def xuat(a):
                 sys.exit("LỖI: %s chưa có link tải tự động. %s" % (he, muc["ghi_chu"]))
             m.menu = None
             if he == "pc" and not a.khong_menu:
-                m.dung_menu(vao, a.game)
+                m.dung_menu(vao, a.game, a.khoa_ban)
             ra = os.path.join(a.ra, muc["ten_ra"])
             print("%s: %s" % (he, os.path.basename(vao)))
             dem = m.vao_zip(vao, ra, bo_cai if he == "pc" else None, muc["console"])
@@ -259,6 +262,7 @@ def main():
     x.add_argument("he", nargs="+", choices=["pc", "android", "ios", "switch"])
     x.add_argument("--vao", help="dùng tệp SMAPI có sẵn thay cho bản tải tự động (chỉ khi xuất một hệ máy)")
     x.add_argument("--game", default=GAME, help="thư mục game PC có Stardew Valley.dll, để dựng menu MOD (mặc định %(default)s)")
+    x.add_argument("--khoa-ban", help="tệp 'tên bản:64 số hex' để menu MOD lấy được mod nền ở máy phát (xem kho-mod/may-phat)")
     x.add_argument("--khong-menu", action="store_true", help="gói PC không kèm menu MOD trong game")
     x.add_argument("--ra", default="_smapi_viet")
     a = ap.parse_args()
