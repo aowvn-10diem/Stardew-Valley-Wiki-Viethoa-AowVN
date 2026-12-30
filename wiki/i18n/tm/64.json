@@ -456,7 +456,7 @@
 },
 "646f40926a": {
 "src": "Fixed new-game data corruption issue, where viewing the load screen before creating a new save in rare cases would incorrectly copy data from one of the load slots into the new save.",
-"vi": "Sửa lỗi hỏng dữ liệu khi tạo trò chơi mới: trong trường hợp hiếm gặp, việc mở màn hình tải lưu trước khi tạo tệp lưu mới bị sao chép nhầm dữ liệu từ một ô lưu sẵn sang tệp lưu mới.",
+"vi": "Sửa lỗi hỏng dữ liệu khi tạo trò chơi mới: trong trường hợp hiếm gặp, việc mở màn hình tải lưu trước khi tạo tệp lưu mới khiến game chép nhầm dữ liệu từ một ô lưu sẵn sang tệp lưu mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

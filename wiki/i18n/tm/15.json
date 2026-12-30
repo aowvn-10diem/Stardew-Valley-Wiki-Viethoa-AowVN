@@ -384,7 +384,7 @@
 },
 "15408a77a8": {
 "src": "Increases ⟦1⟧Slime⟦/1⟧ Dropped from ⟦2⟧Slimes⟦/2⟧ by ⟦3⟧1 + random(0, sqrt(slime's max health / 3))⟦/3⟧. Also triggers when killing Big Slimes. The amount of slime dropped is not affected by any loot-modifying buffs.",
-"vi": "Tăng lượng ⟦1⟧Slime⟦/1⟧ rơi ra từ ⟦2⟧Slime⟦/2⟧ thêm ⟦3⟧1 + random(0, sqrt(máu tối đa của slime / 3))⟦/3⟧. Cũng kích hoạt khi hạ Slime Lớn. Lượng Chất Nhờn rơi ra không bị ảnh hưởng bởi các hiệu ứng tăng vật phẩm rơi.",
+"vi": "Tăng lượng ⟦1⟧Chất Nhờn⟦/1⟧ rơi ra từ ⟦2⟧Slime⟦/2⟧ thêm ⟦3⟧1 + random(0, sqrt(máu tối đa của slime / 3))⟦/3⟧. Cũng kích hoạt khi hạ Slime Lớn. Lượng Chất Nhờn rơi ra không bị ảnh hưởng bởi các hiệu ứng tăng vật phẩm rơi.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
