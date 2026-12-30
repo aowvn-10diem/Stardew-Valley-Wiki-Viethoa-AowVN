@@ -52,6 +52,8 @@ IPA là [Garden Launcher](https://github.com/hanprm9-dot/Garden-Launcher-iOS) c�
 - Game phải nằm trong `StardewValley/`, không đặt thẳng ở gốc: trình khởi chạy dời tệp lẻ khỏi gốc Documents, lần sau lại chép trùng.
 - `Mods/` chỉ để menu MOD. Mod khác đặt ở đó thì người chơi tắt đi cũng bị chép lại.
 
+Ảnh XNB trong bản PC phải ghi rộng, cao thành số thường (2048), không ghi kiểu Android gộp hai số 16 bit (0x08000800): MonoGame của iOS không hiểu nên chữ thành ô đen. `tich_hop.py pc` và `ios` tự kiểm, gặp là dừng.
+
 Công cụ bỏ thư viện .NET, MonoGame, Lidgren của bản PC vì trình khởi chạy có bản riêng cho iOS. IPA dùng mã `com.aowvn.stardewvalley`, chưa ký; người cài tự ký bằng Sideloadly, SideStore, TrollStore.
 
 `va_launcher_ios.py` tắt việc tự kiểm tra và báo cập nhật của trình khởi chạy, vì bản cập nhật gốc không có game và chữ Việt. `tich_hop.py ios` tự gọi; nút Kiểm tra cập nhật còn đó nhưng chỉ hiện câu "Bản AowVN không dùng cập nhật này". Phần vá ghim theo Garden Launcher 3.0.15, đổi bản khác thì công cụ dừng để dò lại địa chỉ. Xem một IPA đã tắt chưa: `python3 -I tools/smapi/va_launcher_ios.py --kiem <tệp .ipa>`.
@@ -141,11 +143,33 @@ Nút "Tải mod" trong menu MOD (`MenuTai.cs`, phần xử lý ở `KhoMod/`): t
 |---|---|
 | Tác giả phát hành trên GitHub | Tự tải, so mã SHA-256, cài |
 | Mod nền giấy phép mở AowVN lưu sẵn | Lấy vé ở máy phát (`kho-mod/may-phat`), tự tải, so mã, cài |
-| Chỉ có ở Nexus, ModDrop, CurseForge (các trang này cấm app tải tự động) | Mở đúng trang tệp; người chơi bấm tải, game thấy tệp trong Tải về thì tự cài. Trên Android người chơi đưa tệp vào bằng nút Thêm mod |
+| Chỉ có ở Nexus, ModDrop, CurseForge (các trang này cấm app tải tự động) | Mở đúng trang tệp; người chơi bấm tải, game thấy tệp trong Tải về thì tự giải nén và cài (xem "Tự nhận tệp tải ở ngoài") |
 | Mod có tiếng Việt | Luôn xếp trước mod chưa có, bản AowVN việt hóa trước nhất, giống trang kho mod. Mod hỏng, quá cũ hoặc không chạy trên máy đang chơi thì xuống cuối |
 | Mod có bản việt hóa của AowVN | Có dòng "AowVN việt hóa"; tự ghép vào `i18n` lúc cài. Mod đã cài thì chỉ ghép thêm bản dịch, có bản dịch mới thì thay |
 
 Ô tìm nhận cả link: bấm "Dán link" (lấy từ bộ nhớ tạm) hoặc Ctrl+V. Hiểu link Nexus (kể cả `nxm://`), CurseForge, ModDrop, GitHub và `sv.aow.vn/mod/#...`. Link trúng một mod thì mở luôn danh sách cài (mod hỏng hoặc quá cũ thì dừng lại cho thấy cảnh báo trước), repo GitHub có nhiều mod thì cho chọn. Chỉ mod có trong kho mới tải được. Game tra link trong mục lục trước, không có thì tra `api/v1/link.json` của kho mod (`KhoMod/LienKet.cs`).
+
+### Tự nhận tệp tải ở ngoài
+
+`KhoMod/TrinhNhan.cs` giữ các bộ mod còn chờ tệp và xem thư mục Tải về mỗi giây, kể cả khi đã đóng menu. Danh sách chờ nằm ở `kho/dang-cho.json` của mod, nên tắt game mở lại vẫn nhận, trong 7 ngày. Chỉ tệp có `manifest.json` của đúng mod đang chờ mới được cài; tệp của người chơi không bị xóa hay di chuyển.
+
+| Máy | Game xem ở đâu |
+|---|---|
+| Windows, macOS, Linux | Thư mục Tải về của tài khoản |
+| Bản PC chạy trên điện thoại Android (trình khởi chạy khác) | `/storage/emulated/0/Download` và thư mục con một cấp. Trang mod mở qua Android hoặc SDL, không được thì chép link (`MoTrinhDuyet.cs`) |
+| APK Android của AowVN | Như trên, sau khi người chơi bật quyền truy cập tệp; game mở sẵn trang bật quyền ở lần đầu (`QuyenAndroid.cs`). Không bật thì vẫn dùng nút Thêm mod |
+| iPhone, iPad | Thư mục của game trong app Tệp. iOS không cho đọc thư mục Tải về chung |
+
+### Quét mod trên máy
+
+Nút "Quét mod trên máy" ở màn Tải mod (`MenuQuet.cs`, `KhoMod/QuetMay.cs`) tìm mod nằm ngoài thư mục Mods của game rồi cho chọn để chép vào. Chỉ đọc, bản ở chỗ cũ giữ nguyên, cấu hình cũ đi theo mod. Mod game đã có đủ bản thì ẩn, mỗi mod chỉ hiện bản mới nhất. Nhập xong còn thiếu mod nền thì có nút tải luôn. Chỗ có tên gợi tới Stardew, Steam, GOG, mod, Download được xem trước; quét tối đa 2 phút.
+
+| Máy | Quét được tới đâu |
+|---|---|
+| Windows, macOS, Linux | Mọi ổ đĩa, trừ thư mục hệ thống |
+| Android (APK AowVN, hoặc bản PC trên điện thoại) | Bộ nhớ chung và thẻ nhớ, cần quyền truy cập tệp. Từ Android 11, máy không cho đọc `Android/data` của app khác, nên mod nằm trong đó phải chép ra ngoài trước |
+| iPhone, iPad | Chỉ thư mục của game trong app Tệp |
+| Switch | Thẻ nhớ, trừ thư mục hệ thống. Nhận ra bản Switch nhờ lớp `MangSwitch` |
 
 Nâng cấp mod giữ `config.json`, bản cũ nằm ở `Mods/.aowvn-cu`. Tệp tiếng Anh gốc của mod được giữ trong thư mục `aowvn-viet-hoa` của mod đó. Mở `.rar`, `.7z` bằng [SharpCompress](https://github.com/adamhathcock/sharpcompress) (MIT).
 

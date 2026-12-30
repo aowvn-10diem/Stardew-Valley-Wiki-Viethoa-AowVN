@@ -43,6 +43,7 @@ namespace AowVN.MenuMod
 
         private static Mod Toi = null!;
         private Kho Kho = null!;
+        private TrinhNhan Trinh = null!;
         private string ThuMucMods => Path.GetDirectoryName(this.Helper.DirectoryPath)!;
         /// <summary>Thư mục mod đã có lúc mở game. Mod không nằm trong này là mới cài, chờ mở lại game.</summary>
         internal static readonly HashSet<string> LucMo = new(StringComparer.OrdinalIgnoreCase);
@@ -84,6 +85,11 @@ namespace AowVN.MenuMod
             }
             catch (Exception e) { this.Monitor.Log("Không dọn được thư mục tạm: " + e.Message, LogLevel.Trace); }
             this.TheoDoiChayThu(helper);
+            this.Trinh = new TrinhNhan(Path.Combine(helper.DirectoryPath, "kho", "dang-cho.json"),
+                () => new KeHoach(this.Kho.Tra, this.QuetDaCai, Constants.ApiVersion.ToString()), this.TaoTho, this.GhiNhatKy) { DaCaiXong = BaoCai.Dat };
+            helper.Events.GameLoop.GameLaunched += (_, _) => System.Threading.Tasks.Task.Run(() => this.Trinh.NapLai());
+            helper.Events.GameLoop.UpdateTicked += (_, _) => BaoCai.Nhip();
+            helper.Events.Display.Rendered += (_, e) => BaoCai.Ve(e.SpriteBatch);
             TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);
             helper.Events.GameLoop.GameLaunched += (_, _) => Gmcm = helper.ModRegistry.GetApi<IGmcm>("spacechase0.GenericModConfigMenu");
             helper.Events.Display.RenderedActiveMenu += (_, e) =>
@@ -244,21 +250,50 @@ namespace AowVN.MenuMod
 
         internal static void MoTayCam() => Dat(new TayCam.MenuTayCam(i => { if (i == 1) Toi.MoMenuTai(); else Dat(Toi.TaoMenu()); }));
 
-        private void MoMenuTai()
+        private MoiTruongTai Moi() => new()
         {
-            Dat(new MenuTai(new MoiTruongTai
+            Kho = this.Kho, Trinh = this.Trinh, Mods = this.ThuMucMods, Smapi = Constants.ApiVersion.ToString(), Quet = this.QuetDaCai, NhatKy = this.GhiNhatKy,
+            Cai = (nguon, viet) =>
             {
-                Kho = this.Kho, Mods = this.ThuMucMods, Tam = Path.Combine(this.Helper.DirectoryPath, "kho", "tam"), Smapi = Constants.ApiVersion.ToString(),
-                Quet = () => { List<MucMod> ds = this.TimMod(); return CaiDat.Quet(this.ThuMucMods, m => ds.Any(x => x.ThuMuc == m.ThuMuc && !x.MuonBat)); },
+                KetQuaCai kq = CaiDat.Cai(nguon, this.ThuMucMods, Constants.ApiVersion.ToString(), DoiNgay, GoiNenKhac.Mo, viet);
+                if (kq.Cho.Length > 0) GhiCho(kq.Cho);
+                return kq;
+            },
+        };
+
+        private MenuTai TaoMenuTai() => new(this.Moi(), () => Dat(this.TaoMenu()));
+        private void MoMenuTai() => Dat(this.TaoMenuTai());
+        internal static void MoTui() => Dat(Toi.TaoMenu());
+        internal static void MoQuet() => Dat(new MenuQuet(Toi.Moi(), Toi.MoMenuTai, (ma, bo) => Dat(Toi.TaoMenuTai().MoBo(ma, bo))));
+
+        private void GhiNhatKy(string s) => this.Monitor.Log(s, LogLevel.Trace);
+
+        private Dictionary<string, DaCai> QuetDaCai()
+        {
+            List<MucMod> ds = this.TimMod();
+            return CaiDat.Quet(this.ThuMucMods, m => ds.Any(x => x.ThuMuc == m.ThuMuc && !x.MuonBat));
+        }
+
+#if ANDROID || IOS
+        private const bool DoiNgay = true;
+#else
+        private const bool DoiNgay = false;     // Windows khóa DLL đang chạy, thay bản cũ phải chờ mở lại game
+#endif
+        private static void GhiCho((string Tu, string Den)[] cho) => File.AppendAllLines(TepCho, cho.Select(x => x.Tu + "\t" + x.Den));
+
+        private ThoTai TaoTho(KeHoach k, DateTime tuLuc)
+        {
+            return new ThoTai(this.Kho, k, this.ThuMucMods, Path.Combine(this.Helper.DirectoryPath, "kho", "tam"), ThuMucTai.Tim, Constants.ApiVersion.ToString(), DoiNgay, GoiNenKhac.Mo, tuLuc)
+            {
+                Quet = this.QuetDaCai, NhatKy = this.GhiNhatKy,
                 BatLai = m =>
                 {
                     List<MucMod> ds = this.TimMod();
                     foreach (MucMod x in ds.Where(x => x.ThuMuc == m.ThuMuc)) x.MuonBat = true;
                     this.LuuThayDoi(ds);
                 },
-                GhiCho = cho => File.AppendAllLines(TepCho, cho.Select(x => x.Tu + "\t" + x.Den)),
-                NhatKy = s => this.Monitor.Log(s, LogLevel.Trace),
-            }, () => Dat(this.TaoMenu())));
+                GhiCho = GhiCho,
+            };
         }
 
         private List<MucMod> TimMod()
