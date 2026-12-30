@@ -1,8 +1,8 @@
-# Kiểm phần tính toán của mod Tương thích, phần đổi phím tay cầm, phần tra cứu wiki, phần cài đặt cảm ứng iOS, phần co giãn theo màn hình và mã vá SMAPI. Không cần tệp game.
+# Kiểm phần tính toán của mod Tương thích, phần đổi phím tay cầm, phần tra cứu wiki, phần cài đặt cảm ứng iOS, phần co giãn theo màn hình, phần gom và gửi log lỗi và mã vá SMAPI. Không cần tệp game.
 name: Kiem tuong thich mod
 on:
   pull_request:
-    paths: ["tools/smapi/TuongThich/**", "tools/smapi/KiemTuongThich/**", "tools/smapi/VaSmapi/**", "tools/smapi/MenuMod/TayCam/BoDoiPhim.cs", "tools/smapi/KiemTayCam/**", "tools/smapi/MenuMod/Wiki/**", "tools/smapi/KiemWiki/**", "tools/smapi/MenuMod/CamUng/**", "tools/smapi/KiemCamUng/**", "tools/smapi/MenuMod/SoatTep.cs", "tools/smapi/KiemSoatTep/**", "tools/smapi/MenuMod/CoGian/**", "tools/smapi/KiemCoGian/**", ".github/workflows/tuong-thich-mod.yml"]
+    paths: ["tools/smapi/TuongThich/**", "tools/smapi/KiemTuongThich/**", "tools/smapi/VaSmapi/**", "tools/smapi/MenuMod/TayCam/BoDoiPhim.cs", "tools/smapi/KiemTayCam/**", "tools/smapi/MenuMod/Wiki/**", "tools/smapi/KiemWiki/**", "tools/smapi/MenuMod/CamUng/**", "tools/smapi/KiemCamUng/**", "tools/smapi/MenuMod/SoatTep.cs", "tools/smapi/KiemSoatTep/**", "tools/smapi/MenuMod/CoGian/**", "tools/smapi/KiemCoGian/**", "tools/smapi/MenuMod/GuiLoi/**", "tools/smapi/KiemGuiLoi/**", "tools/nhan-loi/**", ".github/workflows/tuong-thich-mod.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,6 +27,10 @@ jobs:
         run: dotnet run --project tools/smapi/KiemSoatTep
       - name: Kiem phan co gian theo man hinh
         run: dotnet run --project tools/smapi/KiemCoGian
+      - name: Kiem phan gom va gui log loi
+        run: dotnet run --project tools/smapi/KiemGuiLoi
+      - name: Kiem may nhan log loi (GitHub gia)
+        run: node --test tools/nhan-loi/nhan-loi.test.mjs
       - name: Va thu DLL SMAPI chinh thuc
         run: |
           python3 - <<'PY'

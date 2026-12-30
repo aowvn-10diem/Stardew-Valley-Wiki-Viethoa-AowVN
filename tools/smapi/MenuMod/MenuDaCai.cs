@@ -29,6 +29,7 @@ namespace AowVN.MenuMod
         private List<MucMod> Loc;       // các mod khớp ô tìm
         private readonly OTimMod OTim;
         private string DaTim = "";
+        private bool CoLoi = GuiLoi.BaoLoi.Co;
         private int Chon;               // vị trí trong Loc của ô đang chọn
         private readonly Action<List<MucMod>> Luu;
         private readonly Action MoTai;
@@ -52,8 +53,11 @@ namespace AowVN.MenuMod
         {
             base.XepCho();
             if (this.OTim == null) return;      // lớp cha gọi lần đầu khi ô tìm chưa có
-            (this.OTim.X, this.OTim.Y, this.OTim.Width) = (this.xPositionOnScreen + 28, this.yPositionOnScreen + 26, this.width - 56 - 200);
+            (this.OTim.X, this.OTim.Y, this.OTim.Width) = (this.xPositionOnScreen + 28, this.yPositionOnScreen + 26, this.width - 56 - 200 - (this.NutLoi.Width > 0 ? this.NutLoi.Width + 16 : 0));
         }
+
+        /// <summary>Nút Gửi log lỗi, chỉ có khi máy còn log lỗi chưa gửi. Màn hẹp thì chỉ còn dấu chấm than.</summary>
+        private Rectangle NutLoi => !GuiLoi.BaoLoi.Co ? Rectangle.Empty : this.width >= 900 ? new(this.xPositionOnScreen + this.width - 240 - 210, this.yPositionOnScreen + 22, 210, 60) : new(this.xPositionOnScreen + this.width - 240 - 64, this.yPositionOnScreen + 22, 64, 60);
 
         // ===== Túi và bảng chi tiết =====
 
@@ -118,6 +122,7 @@ namespace AowVN.MenuMod
         {
             foreach (Rectangle r in base.Diem()) yield return r;
             yield return this.OTim.Khung;
+            yield return this.NutLoi;
             yield return this.NutTai;
             if (this.ChonVan || (this.DangChon is { } m && (ChinhDuoc(m) || ThuDuoc(m)))) yield return this.NutChinh;
             if (this.DangChon != null) yield return this.HangTich;
@@ -134,6 +139,7 @@ namespace AowVN.MenuMod
         protected override void Bam(int x, int y)
         {
             if (this.NutTai.Contains(x, y)) { Game1.playSound("bigSelect"); this.MoThe(1); return; }
+            if (this.NutLoi.Contains(x, y)) { Game1.playSound("bigSelect"); this.OTim.Bo(); Mod.MoGuiLoi(); return; }
             if (this.OTim.Khung.Contains(x, y)) { this.OTim.Cham(); return; }
 #if ANDROID
             if (OManChinh && this.NutThem.Contains(x, y)) { Game1.playSound("bigSelect"); if (!CauAndroid.Goi("MoQuanLy")) this.Nhac = "Không mở được. Hãy giữ biểu tượng game, chọn Quản lý mod."; return; }
@@ -212,6 +218,7 @@ namespace AowVN.MenuMod
         public override void update(GameTime time)
         {
             base.update(time);
+            if (this.CoLoi != GuiLoi.BaoLoi.Co) { this.CoLoi = GuiLoi.BaoLoi.Co; this.XepCho(); }     // vừa quét xong log cũ: ô tìm phải nhường chỗ cho nút
             if (this.OTim.Text == this.DaTim) return;
             this.DaTim = this.OTim.Text;
             this.Dau = this.Chon = 0;
@@ -234,6 +241,11 @@ namespace AowVN.MenuMod
         protected override void VeTren(SpriteBatch b)
         {
             this.OTim.Draw(b, false);
+            if (this.NutLoi is { Width: > 0 } n)
+            {
+                GiaoDien.Nut(b, n, n.Width > 100 ? "Gửi log lỗi" : "");
+                if (n.Width < 100) GiaoDien.ChamThan(b, n.Center.X - 8, n.Center.Y - 20);
+            }
             string dem = $"Bật {this.Ds.Count(m => m.MuonBat)}/{this.Ds.Count}";
             GiaoDien.Chu(b, dem, this.xPositionOnScreen + this.width - 40 - (int)Game1.smallFont.MeasureString(dem).X, this.yPositionOnScreen + 38);
             if (this.SoMuc == 0) return;        // để trống cho câu báo không có mod nào
@@ -331,7 +343,7 @@ namespace AowVN.MenuMod
         protected override (string, Color, int) VeDuoi(SpriteBatch b)
         {
             bool doi = this.Doi;
-            string nhac = this.Nhac != "" ? this.Nhac : doi ? "Đã ghi nhận. Đóng rồi mở lại game để áp dụng." : ChiDan;
+            string nhac = this.Nhac != "" ? this.Nhac : doi ? "Đã ghi nhận. Đóng rồi mở lại game để áp dụng." : GuiLoi.BaoLoi.Co ? "Còn log lỗi chưa gửi: bấm nút Gửi log lỗi ở trên." : ChiDan;
 #if ANDROID
             if (OManChinh)
             {

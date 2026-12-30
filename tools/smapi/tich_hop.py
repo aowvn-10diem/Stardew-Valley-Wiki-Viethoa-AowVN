@@ -345,9 +345,10 @@ def android(a):
     bin_ = os.path.join(src, "SMAPI", "bin", "ARM64", "Android")
     ban, muc = dong_smapi(bin_, src)
     mod_kem = {}
-    for ten, tep in MOD_KEM.items():
+    for ten in MOD_KEM:  # chép đủ trước rồi mới dựng: MenuMod dùng chung tệp với TuongThich
         shutil.rmtree(v(ten), ignore_errors=True)
         shutil.copytree(os.path.join(HERE, ten), v(ten), ignore=shutil.ignore_patterns("bin", "obj"))
+    for ten, tep in MOD_KEM.items():
         chay(dotnet, "build", v(ten), *opt, "-p:MayAndroid=1", "-p:Game=" + dll, "-p:Smapi=" + bin_, "-p:Harmony=" + v("launcher", "SharedLibs"), "-o", v(ten, "ra"), env=env)
         mod_kem.update({"AowVN.%s/%s" % (ten, t): doc_byte(v(ten, "ra", t)) for t in tep})
     shutil.copytree(os.path.join(HERE, "VaSmapi"), v("VaSmapi"), dirs_exist_ok=True, ignore=shutil.ignore_patterns("bin", "obj"))
@@ -492,9 +493,10 @@ def ios(a):
             with zipfile.ZipFile(io.BytesIO(z.read(dat))) as y:
                 y.extractall(os.path.join(tam, "smapi"))
         mod_kem = {}
+        for ten in MOD_KEM:
+            shutil.copytree(os.path.join(HERE, ten), os.path.join(tam, ten), ignore=shutil.ignore_patterns("bin", "obj"))
         for ten, tep in MOD_KEM.items():
             ma, ra = os.path.join(tam, ten), os.path.join(tam, "ra-" + ten)
-            shutil.copytree(os.path.join(HERE, ten), ma, ignore=shutil.ignore_patterns("bin", "obj"))
             chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:MayIos=1", "-p:Game=" + os.path.abspath(a.game), "-p:Smapi=" + os.path.join(tam, "smapi"),
                  "-o", ra, *(["-p:KhoaBan=" + os.path.abspath(a.khoa_ban)] if a.khoa_ban else []))
             mod_kem.update({"AowVN.%s/%s" % (ten, t): doc_byte(ra, t) for t in tep})
