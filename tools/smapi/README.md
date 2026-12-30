@@ -79,7 +79,7 @@ Trình cài SMAPI mang theo .NET đã cắt gọn, nên DLL dịch chỉ đượ
 
 `MenuMod/` là mod SMAPI thêm nút MOD ở màn hình chính và nút "Danh sách mod" đầu trang Tùy chọn: xem mod nào đang chạy hay lỗi, tìm theo tên, tác giả hoặc mã mod (không cần dấu), bật, tắt, và mở phần cấu hình nếu có [Generic Mod Config Menu](https://github.com/spacechase0/StardewValleyMods) (MIT). Bật tắt có hiệu lực khi mở lại game: menu ghi lựa chọn vào `smapi-internal/aowvn-bat-tat-mod.txt`, SMAPI Việt hóa đổi tên thư mục mod (thêm hoặc bỏ dấu chấm) ngay đầu lần chạy sau.
 
-`xuat pc` tự dựng và kèm menu này trong bộ cài. Khi dựng cần DLL game (`--game <thư mục>`, mặc định bản PC trong thư mục dự án) nên không chạy trên CI; gói xuất ra không chứa tệp game. Thêm `--khong-menu` nếu không muốn kèm. Đã chạy trên Linux với bản PC. Nút Cấu hình mới thử với mod giả lập API của Generic Mod Config Menu. Chưa thử tay cầm, Windows, Android. Bản Android của menu dựng từ cùng mã (`#if ANDROID`, `CauAndroid.cs`), đi kèm `tich_hop.py android`.
+`xuat pc` tự dựng và kèm menu này trong bộ cài. Khi dựng cần DLL game (`--game <thư mục>`, mặc định bản PC trong thư mục dự án) nên không chạy trên CI; gói xuất ra không chứa tệp game. Thêm `--khong-menu` nếu không muốn kèm. Đã chạy trên Linux với bản PC. Nút Cấu hình mới thử với mod giả lập API của Generic Mod Config Menu. Chưa thử Windows, Android. Bản Android của menu dựng từ cùng mã (`#if ANDROID`, `CauAndroid.cs`), đi kèm `tich_hop.py android`.
 
 ### Giao diện giống game
 
@@ -108,6 +108,28 @@ Khi sửa cần nhớ: bảng chữ to của game (`SpriteText`) không có ch�
 | Ván chơi trên Android | Vẫn chỉ nằm ngang (xoay trái hoặc phải đều được), vì game gốc tự đổi màn dọc thành ngang trong `Game1.SetWindowSize`. Đừng mở khóa hướng của `SMAPIActivity` |
 
 Trình quản lý mod Android đã chạy trên máy ảo Android 9 (bản dựng x64, không kèm game), đủ điện thoại và máy tính bảng, dọc và ngang. Đổi cỡ máy ảo bằng `adb shell wm size`, `wm density` và `settings put system user_rotation`. Ở phông pixel, đừng in đậm giả: nét dày lên làm mất dấu mũ. Sửa vỏ app xong thì tạo lại `launcher.patch` bằng `git add -N` các tệp mới rồi `git diff --binary HEAD` trong bản gốc ghim commit, trước khi thay chữ Việt.
+
+## Phím tay cầm
+
+Thẻ "Phím tay cầm" trong menu MOD (cũng có nút trong Tùy chọn) cho người chơi tự gán nút: việc của game khi đang chơi, phím thêm mà tay cầm vốn không có (bản đồ, đi chậm, biểu cảm, cầm món 1 tới 12, 4 phím bàn phím cho mod khác), và nút trong menu. Ghép hai nút được, ví dụ giữ LB rồi bấm A. Có sẵn kiểu Nintendo, bỏ qua cần bị trôi, đổi hai cần, hình nút Xbox, PlayStation, Switch.
+
+| Tệp | Việc |
+|---|---|
+| `MenuMod/TayCam/BoDoiPhim.cs` | Toàn bộ phần tính toán: bảng việc, ghép nút, tráo nút khi trùng. Không gọi game nên kiểm được riêng |
+| `MenuMod/TayCam/TayCam.cs` | Nối vào game bằng Harmony, đọc và lưu cài đặt |
+| `MenuMod/TayCam/MenuTayCam.cs` | Màn gán nút, hình nút lấy từ `ControllerMaps` của game |
+| `MenuMod/DieuHuong.cs` | Đi trong mọi màn của menu MOD bằng tay cầm. Màn mới chỉ cần kể các nút trong `Diem()` |
+
+Cách làm: vá sau `InputState.UpdateStates`, chỗ duy nhất game đọc tay cầm, nên game, SMAPI và mọi mod cùng thấy nút đã đổi. Việc nào tay cầm không có thì phát ra phím bàn phím đang gán cho việc đó trong Tùy chọn. Cần nhớ khi sửa:
+
+- Game thấy phím bàn phím là chuyển sang kiểu chuột và bàn phím, và nó giữ trạng thái phím thêm một khung hình sau khi thả. `SauKhiXetKieu` giữ lại kiểu tay cầm, đừng bỏ khoảng 150 ms ở `PhimToi`.
+- Thanh câu cá là menu nhưng phải dùng bảng "Khi chơi". Trong menu, "Chọn" và "Quay lại" luôn phải có nút.
+- Nút giữ để ghép (LB, RB, LT, RT, LS, RS, Back) chỉ làm việc riêng của nó lúc thả ra.
+- Lỡ gán hỏng thì giữ Back và Start 3 giây là về mặc định, ở đâu cũng được.
+- Android báo nút Quay lại của máy bằng một tay cầm chưa nối, phải để nguyên.
+- Cài đặt nằm trong dữ liệu chung của SMAPI (`mod-data/aowvn.menumod/tay-cam.json`), cập nhật mod không mất.
+
+Kiểm phần tính toán, không cần tệp game: `dotnet run --project tools/smapi/KiemTayCam`. Đã chạy trong game PC trên Linux bằng tay cầm ảo của SDL, ở 1280 x 720, 720 x 1280, 960 x 480, 1024 x 768. Bản iOS và Android mới biên dịch với DLL của từng máy. Chưa thử tay cầm thật, Windows, điện thoại.
 
 ## Tải mod trong game
 

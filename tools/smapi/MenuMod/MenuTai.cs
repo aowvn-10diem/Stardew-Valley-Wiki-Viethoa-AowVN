@@ -58,6 +58,8 @@ namespace AowVN.MenuMod
             this.Chon();
 #if ANDROID
             this.Update();
+#else
+            if (Game1.options.gamepadControls && !Game1.lastCursorMotionWasMouse) Game1.showTextEntry(this);     // bàn phím trên màn hình của game
 #endif
         }
 
@@ -139,7 +141,7 @@ namespace AowVN.MenuMod
             this.XepCho();
             this.Nhac = "Đang tải danh sách mod...";
 #if !ANDROID && !IOS
-            this.OTim.Chon();
+            if (!Game1.options.gamepadControls) this.OTim.Chon();
 #endif
             Task.Run(async () =>
             {
@@ -167,7 +169,21 @@ namespace AowVN.MenuMod
         protected override int The => 1;
         protected override int SoMuc => this.KhBo?.Buoc.Length ?? this.KetQua.Count;
         protected override string Trong => this.KhBo != null ? "" : this.Nhac != "" ? this.Nhac : this.TatCa == null ? "" : "Không có mod nào khớp.";
-        protected override void MoThe(int i) { this.Bo(); this.QuayLai(); }
+        protected override void MoThe(int i)
+        {
+            this.Bo();
+            if (i == 2) Mod.MoTayCam();
+            else this.QuayLai();
+        }
+
+        protected override IEnumerable<Rectangle> Diem()
+        {
+            foreach (Rectangle r in base.Diem()) yield return r;
+            if (this.KhBo is not { } bo) { yield return this.OTim.Khung; yield return this.NutDan; yield break; }
+            yield return this.NutLui;
+            if (this.ChuNutChinh(bo) != null) yield return this.NutChinh;
+        }
+        protected override Rectangle DiemMuc(int i) => NutDong(this.Dong(i), this.KhBo == null ? 112 : 148);
 
         public override void update(GameTime time)
         {

@@ -33,7 +33,7 @@
   <ItemGroup Condition="'$(MayAndroid)' == ''">
     <Reference Include="Stardew Valley;StardewModdingAPI;MonoGame.Framework;xTile;StardewValley.GameData" Private="false" />
     <Reference Include="$(Smapi)/smapi-internal/SMAPI.Toolkit.CoreInterfaces.dll" Private="false" />
-    <Reference Include="$(Smapi)/smapi-internal/Newtonsoft.Json.dll" Private="false" />
+    <Reference Include="$(Smapi)/smapi-internal/Newtonsoft.Json.dll;$(Smapi)/smapi-internal/0Harmony.dll" Private="false" />
   </ItemGroup>
   <ItemGroup Condition="'$(MayAndroid)' != ''">
     <Reference Include="$(Game)/StardewValley.dll;$(Game)/StardewValley.GameData.dll;$(Game)/MonoGame.Framework.dll;$(Game)/xTile.dll" Private="false" />
