@@ -32,7 +32,8 @@ AowVN là một nhân vật bí ẩn, thoắt ẩn thoắt hiện trong thị tr
 | Shane | tôi | cậu/cô | thân: anh ↔ em; cưới: em/anh ↔ anh/em |
 | Clint | tôi (nam), anh (nữ) | cậu (nam), em (nữ) | |
 | Robin, Jodi, Caroline, Pam | cô | cháu | Pam hay gọi "nhóc" |
-| Pierre, Gus, Willy, Linus, Demetrius, Kent | chú | cháu | Linus đôi lúc xưng "ông" |
+| Pierre, Gus, Linus, Demetrius, Kent | chú | cháu | Linus đôi lúc xưng "ông" |
+| Willy | bác | cháu | sếp chốt 31/12 |
 | Marnie | bác | cháu | |
 | Lewis | ta | cháu | trước đám đông: tôi ↔ mọi người |
 | George | ta, ông | cậu/cô, thân thì cháu | cộc cằn |
@@ -51,6 +52,8 @@ AowVN là một nhân vật bí ẩn, thoắt ẩn thoắt hiện trong thị tr
 | Giáo Sư Ốc Sên, Fizz | tôi | cậu/cô, bạn | |
 | Thương nhân, TV | tôi, chúng tôi | bạn | |
 | Giao diện, mô tả vật phẩm | | bạn | |
+
+**Theo mức tim (sếp chốt 31/12/2026):** Robin, Jodi, Caroline, Pam, Pierre, Gus, Willy, Linus, Demetrius, Kent, Marnie, Lewis, Evelyn, Phù Thủy gọi người chơi "cháu", từ 6 tim gọi "con"; cách xưng giữ nguyên. Khóa thoại từ 6 tim và sự kiện đòi từ 6 tim viết thẳng "con"; thoại dùng chung viết `$query PLAYER_HEARTS Current <Tên> 6#<câu gọi con>|<câu gọi cháu>` (chạy `tools/xung_ho/theo_tim.py --ghi` để tự bọc). Thư và nhiệm vụ không đọc được lệnh này nên giữ "cháu".
 
 Người chơi có thể là nam hoặc nữ và cưới được ai cũng được, nên câu phụ thuộc giới tính viết `${nam^nữ}$`, vế đầu cho người chơi nam:
 - vợ (Abigail, Emily, Haley, Leah, Maru, Penny): xưng "em", gọi `${anh^chị}$`, thân mật `${anh yêu^chị yêu}$`.
