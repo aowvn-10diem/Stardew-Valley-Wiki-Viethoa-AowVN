@@ -111,7 +111,7 @@
 },
 "051d103d3d": {
 "src": "You find Pam praying before a ⟦1⟧Sign of the Vessel⟦/1⟧ statue. She confesses that she loves the new house, but hasn't been able to cut back on her drinking.  She says she thought the new house would change everything, but it didn't, so she ordered the statue. She then turns to the player for a response.",
-"vi": "Anh/chị bắt gặp Pam đang cầu nguyện trước bức tượng ⟦1⟧Dấu Hiệu Của Sứ Giả⟦/1⟧. Bà thú nhận mình rất thích ngôi nhà mới nhưng vẫn chưa bỏ được thói quen uống rượu. Bà từng nghĩ căn nhà mới sẽ thay đổi mọi thứ nhưng không phải vậy, nên bà đã đặt mua bức tượng. Sau đó bà quay sang hỏi ý kiến người chơi.",
+"vi": "Bạn bắt gặp Pam đang cầu nguyện trước bức tượng ⟦1⟧Dấu Hiệu Của Sứ Giả⟦/1⟧. Bà thú nhận mình rất thích ngôi nhà mới nhưng vẫn chưa bỏ được thói quen uống rượu. Bà từng nghĩ căn nhà mới sẽ thay đổi mọi thứ nhưng không phải vậy, nên bà đã đặt mua bức tượng. Sau đó bà quay sang hỏi ý kiến người chơi.",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -415,7 +415,7 @@
 },
 "055243e54c": {
 "src": "\"It's strange, but the taste reminds you of [Favorite Thing].\"",
-"vi": "\"Thật kỳ lạ, nhưng hương vị này gợi cho anh/chị nhớ đến [Thứ yêu thích].\"",
+"vi": "\"Thật kỳ lạ, nhưng hương vị này gợi cho bạn nhớ đến [Thứ yêu thích].\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -814,7 +814,7 @@
 },
 "0596125c59": {
 "src": "Note that on the day of the ⟦1⟧Luau⟦/1⟧ and ⟦2⟧Dance of the Moonlight Jellies⟦/2⟧, the ⟦3⟧Warp Totem: Beach⟦/3⟧ will be consumed upon use, but will not transport the player to ⟦4⟧the Beach⟦/4⟧ outside of festival time. During festival time, the totem will be consumed, and will transport the player to the festival, as if they had entered the beach via the bridge from ⟦5⟧Pelican Town⟦/5⟧.",
-"vi": "Lưu ý rằng vào ngày diễn ra ⟦1⟧Tiệc Bãi Biển⟦/1⟧ và ⟦2⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/2⟧, ⟦3⟧Cọc Dịch Chuyển: Biển⟦/3⟧ vẫn bị tiêu hao khi sử dụng nhưng sẽ không đưa anh/chị đến ⟦4⟧Bãi Biển⟦/4⟧ ngoài khung giờ lễ hội. Trong khung giờ lễ hội, cọc vẫn bị tiêu hao và đưa anh/chị trực tiếp vào lễ hội, giống như khi đi qua cầu từ ⟦5⟧Thị Trấn Pelican⟦/5⟧.",
+"vi": "Lưu ý rằng vào ngày diễn ra ⟦1⟧Tiệc Bãi Biển⟦/1⟧ và ⟦2⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/2⟧, ⟦3⟧Cọc Dịch Chuyển: Biển⟦/3⟧ vẫn bị tiêu hao khi sử dụng nhưng sẽ không đưa bạn đến ⟦4⟧Bãi Biển⟦/4⟧ ngoài khung giờ lễ hội. Trong khung giờ lễ hội, cọc vẫn bị tiêu hao và đưa bạn trực tiếp vào lễ hội, giống như khi đi qua cầu từ ⟦5⟧Thị Trấn Pelican⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -927,7 +927,7 @@
 },
 "05a4f505e8": {
 "src": "⟦1⟧Mayor Lewis⟦/1⟧ wants truffle oil. He won't explain what it's for. Maybe it's none of your business.",
-"vi": "⟦1⟧Thị trưởng Lewis⟦/1⟧ cần Dầu Nấm. Ông không chịu nói sẽ dùng nó làm gì. Có lẽ đó không phải việc của anh/chị.",
+"vi": "⟦1⟧Thị trưởng Lewis⟦/1⟧ cần Dầu Nấm. Ông không chịu nói sẽ dùng nó làm gì. Có lẽ đó không phải việc của bạn.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1203,7 +1203,7 @@
 },
 "05d8bb9ae5": {
 "src": "Caroline is excited to show you her new \"private\" sunroom. She asks what you think of it.",
-"vi": "Caroline hào hứng cho anh/chị xem căn phòng tắm nắng \"riêng tư\" mới của cô. Cô hỏi anh/chị thấy nơi này thế nào.",
+"vi": "Caroline hào hứng cho bạn xem căn phòng tắm nắng \"riêng tư\" mới của cô. Cô hỏi bạn thấy nơi này thế nào.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1447,7 +1447,7 @@
 },
 "05fc526bb1": {
 "src": "⟦1/⟧ (Marnie will not display this message when you look through her trash can beside the coop or the door that ⟦2⟧Jas⟦/2⟧ shows you in ⟦3⟧Shane⟦/3⟧'s 8 heart event.)",
-"vi": "⟦1/⟧ (Marnie sẽ không nói câu này khi anh/chị lục thùng rác cạnh chuồng gà hoặc cánh cửa mà ⟦2⟧Jas⟦/2⟧ chỉ trong sự kiện 8 tim của ⟦3⟧Shane⟦/3⟧.)",
+"vi": "⟦1/⟧ (Marnie sẽ không nói câu này khi bạn lục thùng rác cạnh chuồng gà hoặc cánh cửa mà ⟦2⟧Jas⟦/2⟧ chỉ trong sự kiện 8 tim của ⟦3⟧Shane⟦/3⟧.)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

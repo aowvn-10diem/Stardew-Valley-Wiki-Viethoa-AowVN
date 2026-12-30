@@ -111,7 +111,7 @@
 },
 "66173576f7": {
 "src": "⟦1⟧Urgh... You're too sick to eat anything⟦/1⟧⟦2/⟧Also applies to drinks. This can be cured by eating ⟦3⟧Ginger⟦/3⟧ or drinking ⟦4⟧Ginger Ale⟦/4⟧.",
-"vi": "⟦1⟧Ọe... Anh/chị quá mệt để ăn bất cứ thứ gì⟦/1⟧⟦2/⟧Áp dụng cho cả đồ uống. Có thể chữa khỏi bằng cách ăn ⟦3⟧Gừng⟦/3⟧ hoặc uống ⟦4⟧Bia Gừng⟦/4⟧.",
+"vi": "⟦1⟧Ọe... Bạn quá mệt để ăn bất cứ thứ gì⟦/1⟧⟦2/⟧Áp dụng cho cả đồ uống. Có thể chữa khỏi bằng cách ăn ⟦3⟧Gừng⟦/3⟧ hoặc uống ⟦4⟧Bia Gừng⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -372,7 +372,7 @@
 },
 "6650897f7e": {
 "src": "⟦1⟧Qi Seasoning⟦/1⟧, which can be purchased from ⟦2⟧Qi's Walnut Room⟦/2⟧ for ⟦3/⟧ for a stack of ten, makes cooked food Gold quality, increasing its health and energy values by 80% and its sell price by 50%. It will also increase the buffs given (excluding ⟦4⟧Speed⟦/4⟧ buffs) by one level. For example, ⟦5⟧Seafoam Pudding⟦/5⟧ would give +5 fishing rather than +4 if cooked with Qi Seasoning. It will be used automatically if it is in inventory, the refrigerator, or a ⟦6⟧Mini-Fridge⟦/6⟧ when cooking. Running out of Qi Seasoning will result in a message saying: \"You've used up all of your Qi Seasoning.\"",
-"vi": "⟦1⟧Gia Vị Của Kỳ⟦/1⟧, có thể mua tại ⟦2⟧Phòng Óc Chó Của Kỳ⟦/2⟧ với giá ⟦3/⟧ cho mỗi xấp 10 gói, giúp món ăn nấu ra đạt phẩm chất Vàng, tăng 80% giá trị máu và năng lượng hồi phục cùng 50% giá bán. Nó cũng tăng thêm một cấp cho các hiệu ứng của món ăn (trừ hiệu ứng ⟦4⟧Tốc Độ⟦/4⟧). Ví dụ, ⟦5⟧Bánh Pudding Bọt Biển⟦/5⟧ sẽ cộng +5 Câu Cá thay vì +4 nếu nấu cùng Gia Vị Của Kỳ. Vật phẩm này tự động được sử dụng khi nấu ăn nếu nằm trong túi đồ, tủ lạnh hoặc ⟦6⟧Tủ Lạnh Mini⟦/6⟧. Khi dùng hết Gia Vị Của Kỳ, game sẽ hiển thị thông báo: \"Anh/chị đã dùng hết Gia Vị Của Kỳ rồi.\"",
+"vi": "⟦1⟧Gia Vị Của Kỳ⟦/1⟧, có thể mua tại ⟦2⟧Phòng Óc Chó Của Kỳ⟦/2⟧ với giá ⟦3/⟧ cho mỗi xấp 10 gói, giúp món ăn nấu ra đạt phẩm chất Vàng, tăng 80% giá trị máu và năng lượng hồi phục cùng 50% giá bán. Nó cũng tăng thêm một cấp cho các hiệu ứng của món ăn (trừ hiệu ứng ⟦4⟧Tốc Độ⟦/4⟧). Ví dụ, ⟦5⟧Bánh Pudding Bọt Biển⟦/5⟧ sẽ cộng +5 Câu Cá thay vì +4 nếu nấu cùng Gia Vị Của Kỳ. Vật phẩm này tự động được sử dụng khi nấu ăn nếu nằm trong túi đồ, tủ lạnh hoặc ⟦6⟧Tủ Lạnh Mini⟦/6⟧. Khi dùng hết Gia Vị Của Kỳ, game sẽ hiển thị thông báo: \"Bạn đã dùng hết Gia Vị Của Kỳ rồi.\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1018,7 +1018,7 @@
 },
 "66c7ef7705": {
 "src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ or ⟦3⟧Willy⟦/3⟧ may randomly request 1-5 sunfish during ⟦4⟧Spring⟦/4⟧ or ⟦5⟧Summer⟦/5⟧ at the ⟦6⟧\"Help Wanted\" board⟦/6⟧ outside ⟦7⟧Pierre's General Store⟦/7⟧ for a reward of ⟦8/⟧ per fish.  (You get to keep the fish).",
-"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể ngẫu nhiên yêu cầu câu 1-5 con Cá Thái Dương vào ⟦4⟧Mùa Xuân⟦/4⟧ hoặc ⟦5⟧Mùa Hè⟦/5⟧ trên ⟦6⟧bảng \"Cần Giúp Đỡ\"⟦/6⟧ bên ngoài ⟦7⟧Tiệm Tạp Hóa Pierre⟦/7⟧ với phần thưởng là ⟦8/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
+"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể ngẫu nhiên yêu cầu câu 1-5 con Cá Thái Dương vào ⟦4⟧Mùa Xuân⟦/4⟧ hoặc ⟦5⟧Mùa Hè⟦/5⟧ trên ⟦6⟧bảng \"Cần Giúp Đỡ\"⟦/6⟧ bên ngoài ⟦7⟧Tiệm Tạp Hóa Pierre⟦/7⟧ với phần thưởng là ⟦8/⟧ mỗi con. (Bạn vẫn được giữ lại cá).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1118,7 +1118,7 @@
 },
 "66da13320b": {
 "src": "Text appears the morning after Perfection is achieved, saying ⟦1⟧\"You feel it in your heart: somewhere, somehow... Grandpa is beaming with pride. The legacy of (Farm's name) Farm is eternal.\"⟦/1⟧",
-"vi": "Sáng hôm sau khi đạt Hoàn Hảo, một dòng thông báo sẽ xuất hiện: ⟦1⟧\"Anh/chị cảm nhận được trong tim: ở một nơi nào đó... Ông Nội đang mỉm cười đầy tự hào. Di sản của Nông Trại [tên nông trại] sẽ trường tồn mãi mãi.\"⟦/1⟧",
+"vi": "Sáng hôm sau khi đạt Hoàn Hảo, một dòng thông báo sẽ xuất hiện: ⟦1⟧\"Bạn cảm nhận được trong tim: ở một nơi nào đó... Ông Nội đang mỉm cười đầy tự hào. Di sản của Nông Trại [tên nông trại] sẽ trường tồn mãi mãi.\"⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1253,7 +1253,7 @@
 },
 "66f221ab48": {
 "src": "At any ⟦1⟧friendship⟦/1⟧ level greater than zero friendship points, you may receive a gift in the mail. The chance of receiving a gift in the mail increases as your friendship increases.",
-"vi": "Ở bất kỳ mức ⟦1⟧tình bạn⟦/1⟧ nào lớn hơn 0 điểm, anh/chị đều có thể nhận được quà qua đường bưu điện. Tỷ lệ nhận quà qua thư tăng dần theo mức độ tình bạn.",
+"vi": "Ở bất kỳ mức ⟦1⟧tình bạn⟦/1⟧ nào lớn hơn 0 điểm, bạn đều có thể nhận được quà qua đường bưu điện. Tỷ lệ nhận quà qua thư tăng dần theo mức độ tình bạn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

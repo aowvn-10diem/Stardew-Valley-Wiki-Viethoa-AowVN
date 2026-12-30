@@ -61,7 +61,7 @@
 },
 "d209dfb018": {
 "src": "⟦1⟧\"Dark Talisman\"⟦/1⟧: After completing the ⟦2⟧Community Center⟦/2⟧ ⟦3⟧Bundles⟦/3⟧ or the ⟦4⟧Joja Community Development Form⟦/4⟧, trigger a cutscene at the ⟦5⟧Railroad⟦/5⟧, where the Wizard will request that you find a ⟦6⟧Dark Talisman⟦/6⟧.  Speak to ⟦7⟧Krobus⟦/7⟧ in ⟦8⟧The Sewers⟦/8⟧, who will remove the force-field blocking the entrance to the ⟦9⟧Mutant Bug Lair⟦/9⟧.  Obtain the ⟦10⟧Dark Talisman⟦/10⟧ from a chest in the Mutant Bug Lair, then bring it back to the Railroad area and place it on the artifact blocking the cave. Inside the cave is a teleportation rune which leads to the ⟦11⟧Witch's Swamp⟦/11⟧.  This unlocks ⟦12⟧The \"Goblin Problem\" Quest⟦/12⟧.",
-"vi": "⟦1⟧\"Bùa Bóng Tối\"⟦/1⟧: Sau khi hoàn thành các ⟦3⟧Gói vật phẩm⟦/3⟧ của ⟦2⟧Nhà Văn Hóa⟦/2⟧ hoặc ⟦4⟧Đơn Phát Triển Cộng Đồng Joja⟦/4⟧, hãy kích hoạt đoạn cắt cảnh tại ⟦5⟧Đường Tàu⟦/5⟧, nơi Phù Thủy nhờ anh/chị tìm một ⟦6⟧Bùa Bóng Tối⟦/6⟧. Nói chuyện với ⟦7⟧Krobus⟦/7⟧ trong ⟦8⟧Cống Ngầm⟦/8⟧ để cậu gỡ bỏ kết giới chắn lối vào ⟦9⟧Hang Bọ Đột Biến⟦/9⟧. Lấy ⟦10⟧Bùa Bóng Tối⟦/10⟧ từ chiếc rương trong Hang Bọ Đột Biến, sau đó mang về khu vực Đường Tàu và đặt lên cổ vật đang chặn cửa hang. Bên trong hang có cổ ngữ dịch chuyển dẫn tới ⟦11⟧Đầm Lầy Mụ Phù Thủy⟦/11⟧. Điều này mở khóa ⟦12⟧nhiệm vụ \"Vấn Đề Yêu Tinh\"⟦/12⟧.",
+"vi": "⟦1⟧\"Bùa Bóng Tối\"⟦/1⟧: Sau khi hoàn thành các ⟦3⟧Gói vật phẩm⟦/3⟧ của ⟦2⟧Nhà Văn Hóa⟦/2⟧ hoặc ⟦4⟧Đơn Phát Triển Cộng Đồng Joja⟦/4⟧, hãy kích hoạt đoạn cắt cảnh tại ⟦5⟧Đường Tàu⟦/5⟧, nơi Phù Thủy nhờ bạn tìm một ⟦6⟧Bùa Bóng Tối⟦/6⟧. Nói chuyện với ⟦7⟧Krobus⟦/7⟧ trong ⟦8⟧Cống Ngầm⟦/8⟧ để cậu gỡ bỏ kết giới chắn lối vào ⟦9⟧Hang Bọ Đột Biến⟦/9⟧. Lấy ⟦10⟧Bùa Bóng Tối⟦/10⟧ từ chiếc rương trong Hang Bọ Đột Biến, sau đó mang về khu vực Đường Tàu và đặt lên cổ vật đang chặn cửa hang. Bên trong hang có cổ ngữ dịch chuyển dẫn tới ⟦11⟧Đầm Lầy Mụ Phù Thủy⟦/11⟧. Điều này mở khóa ⟦12⟧nhiệm vụ \"Vấn Đề Yêu Tinh\"⟦/12⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -81,7 +81,7 @@
 },
 "d20be866a9": {
 "src": "Sam shows up at your doorstep between 6am and 8am. Only triggers if you've seen his two-heart event.",
-"vi": "Sam xuất hiện trước cửa nhà anh/chị trong khoảng từ 6 giờ sáng đến 8 giờ sáng. Chỉ kích hoạt nếu anh/chị đã xem sự kiện 2 Tim của cậu.",
+"vi": "Sam xuất hiện trước cửa nhà bạn trong khoảng từ 6 giờ sáng đến 8 giờ sáng. Chỉ kích hoạt nếu bạn đã xem sự kiện 2 Tim của cậu.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -235,7 +235,7 @@
 },
 "d223917a7d": {
 "src": "Hitting an NPC with a slingshot reduces ⟦1⟧friendship⟦/1⟧ with them by 30 points, and results in them saying either \"Ow! I can't believe you would do that to me!\" or \"That hurt! What's your problem?\" if you talk to them.",
-"vi": "Bắn trúng một NPC bằng súng cao su sẽ giảm 30 điểm ⟦1⟧tình bạn⟦/1⟧ với họ, đồng thời khiến họ nói \"Ái! Không ngờ anh/chị lại làm thế với tôi!\" hoặc \"Đau đấy! Anh/chị bị sao vậy?\" khi anh/chị nói chuyện với họ.",
+"vi": "Bắn trúng một NPC bằng súng cao su sẽ giảm 30 điểm ⟦1⟧tình bạn⟦/1⟧ với họ, đồng thời khiến họ nói \"Ái! Không ngờ bạn lại làm thế với tôi!\" hoặc \"Đau đấy! Bạn bị sao vậy?\" khi bạn nói chuyện với họ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

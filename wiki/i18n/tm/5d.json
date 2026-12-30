@@ -288,7 +288,7 @@
 },
 "5d3a03cc56": {
 "src": "If the game moves into the background, and then resumed, if the app hasn’t been unloaded by the phone/tablet, it will continue where it left off. If the game has been unloaded, however, the game will be reloaded, and will then need to load a save in order to carry on where it left off. To allow this, the game does an ‘emergency save’ when it goes into the background (for example, when you press the home button on an iPhone). Because of the complexity of Stardew Valley, this save takes a few seconds. If you ‘kill’ the app before this save is completed (by swiping it away from the list of background apps), the game will not complete its emergency save.",
-"vi": "Nếu game chuyển sang chạy nền rồi được mở lại mà chưa bị hệ thống đóng, trò chơi sẽ tiếp tục ngay tại điểm đang chơi. Tuy nhiên, nếu ứng dụng đã bị đóng, game sẽ phải khởi động lại và cần tải một bản lưu để tiếp tục. Để hỗ trợ việc này, game sẽ tạo một ‘bản lưu khẩn cấp’ khi bị đưa xuống nền (ví dụ khi nhấn nút Home trên iPhone). Do độ phức tạp của Stardew Valley, quá trình lưu này mất vài giây. Nếu anh/chị đóng hẳn ứng dụng trước khi lưu xong (vuốt tắt khỏi danh sách ứng dụng chạy nền), game sẽ không kịp hoàn tất bản lưu khẩn cấp.",
+"vi": "Nếu game chuyển sang chạy nền rồi được mở lại mà chưa bị hệ thống đóng, trò chơi sẽ tiếp tục ngay tại điểm đang chơi. Tuy nhiên, nếu ứng dụng đã bị đóng, game sẽ phải khởi động lại và cần tải một bản lưu để tiếp tục. Để hỗ trợ việc này, game sẽ tạo một ‘bản lưu khẩn cấp’ khi bị đưa xuống nền (ví dụ khi nhấn nút Home trên iPhone). Do độ phức tạp của Stardew Valley, quá trình lưu này mất vài giây. Nếu bạn đóng hẳn ứng dụng trước khi lưu xong (vuốt tắt khỏi danh sách ứng dụng chạy nền), game sẽ không kịp hoàn tất bản lưu khẩn cấp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -875,7 +875,7 @@
 },
 "5db397d0c7": {
 "src": "It is received only upon completing the ⟦1⟧Joja Community Development Form⟦/1⟧. If the player instead decides to build the ⟦2⟧Community Center⟦/2⟧ and complete the ⟦3⟧bundles⟦/3⟧, this item cannot be obtained.",
-"vi": "Vật phẩm này chỉ nhận được khi hoàn thành ⟦1⟧Đơn Phát Triển Cộng Đồng Joja⟦/1⟧. Nếu chọn khôi phục ⟦2⟧Nhà Văn Hóa⟦/2⟧ và hoàn thành các ⟦3⟧gói vật phẩm⟦/3⟧, anh/chị sẽ không thể sở hữu vật phẩm này.",
+"vi": "Vật phẩm này chỉ nhận được khi hoàn thành ⟦1⟧Đơn Phát Triển Cộng Đồng Joja⟦/1⟧. Nếu chọn khôi phục ⟦2⟧Nhà Văn Hóa⟦/2⟧ và hoàn thành các ⟦3⟧gói vật phẩm⟦/3⟧, bạn sẽ không thể sở hữu vật phẩm này.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -956,7 +956,7 @@
 },
 "5dc10bea60": {
 "src": "⟦1⟧Note that you may click on a column header to sort the table by that column, then Shift+Click on a second column to perform a secondary sort.⟦/1⟧",
-"vi": "⟦1⟧Lưu ý rằng anh/chị có thể nhấp vào tiêu đề cột để sắp xếp bảng theo cột đó, sau đó nhấn Shift+Nhấp vào một cột thứ hai để sắp xếp phụ.⟦/1⟧",
+"vi": "⟦1⟧Lưu ý rằng bạn có thể nhấp vào tiêu đề cột để sắp xếp bảng theo cột đó, sau đó nhấn Shift+Nhấp vào một cột thứ hai để sắp xếp phụ.⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 7,

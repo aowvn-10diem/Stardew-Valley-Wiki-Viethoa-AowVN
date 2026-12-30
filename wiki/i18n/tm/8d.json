@@ -265,7 +265,7 @@
 },
 "8d29805c74": {
 "src": "Teleports the player to a random spot on-screen and causes enemies to stand still with question-marks above their head. Enemies will continue to spawn, building up inside the spawn zones.  Lasts about 4 seconds.",
-"vi": "Dịch chuyển anh/chị tới một vị trí ngẫu nhiên trên màn hình và khiến kẻ địch đứng yên với dấu chấm hỏi trên đầu. Kẻ địch vẫn tiếp tục xuất hiện và dồn lại trong vùng sinh quái. Kéo dài khoảng 4 giây.",
+"vi": "Dịch chuyển bạn tới một vị trí ngẫu nhiên trên màn hình và khiến kẻ địch đứng yên với dấu chấm hỏi trên đầu. Kẻ địch vẫn tiếp tục xuất hiện và dồn lại trong vùng sinh quái. Kéo dài khoảng 4 giây.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -389,7 +389,7 @@
 },
 "8d3f33ff99": {
 "src": "When this blessing is active, players cannot lose energy by any means. If the player receives this blessing when their energy is not full, their energy will remain at that level and will not decrease.",
-"vi": "Khi phước lành này đang kích hoạt, anh/chị không thể bị mất năng lượng bằng bất kỳ cách nào. Nếu nhận phước lành khi năng lượng chưa đầy, thanh năng lượng sẽ giữ nguyên ở mức đó và không bị giảm.",
+"vi": "Khi phước lành này đang kích hoạt, bạn không thể bị mất năng lượng bằng bất kỳ cách nào. Nếu nhận phước lành khi năng lượng chưa đầy, thanh năng lượng sẽ giữ nguyên ở mức đó và không bị giảm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -571,7 +571,7 @@
 },
 "8d66b06184": {
 "src": "A ⟦1⟧Copper Bar⟦/1⟧ is created by smelting 5 ⟦2⟧Copper Ore⟦/2⟧ in a ⟦3⟧furnace⟦/3⟧ with 1 ⟦4⟧coal⟦/4⟧ for fuel. Smelting the copper in a furnace takes 30 in-game minutes. Copper Bar may occasionally be found in ⟦5⟧Garbage Can⟦/5⟧s after receiving the ⟦6⟧Furnace⟦/6⟧ blueprints from ⟦7⟧Clint⟦/7⟧. ⟦8⟧Shadow Brute⟦/8⟧s and ⟦9⟧Shadow Shaman⟦/9⟧ may also drop a Copper Bar when slain (4% chance).",
-"vi": "⟦1⟧Thỏi Đồng⟦/1⟧ được tạo ra bằng cách nung 5 ⟦2⟧Quặng Đồng⟦/2⟧ trong ⟦3⟧Lò Lửa⟦/3⟧ với 1 ⟦4⟧Than Đá⟦/4⟧ làm nhiên liệu. Quá trình nung đồng trong lò mất 30 phút trong game. Thỏi Đồng đôi khi xuất hiện trong ⟦5⟧Thùng Rác⟦/5⟧ sau khi anh/chị nhận được bản thiết kế ⟦6⟧Lò Lửa⟦/6⟧ từ ⟦7⟧Clint⟦/7⟧. ⟦8⟧Du Côn Bóng Tối⟦/8⟧ và ⟦9⟧Pháp Sư Bóng Tối⟦/9⟧ cũng có thể rơi ra Thỏi Đồng khi bị tiêu diệt (tỉ lệ 4%).",
+"vi": "⟦1⟧Thỏi Đồng⟦/1⟧ được tạo ra bằng cách nung 5 ⟦2⟧Quặng Đồng⟦/2⟧ trong ⟦3⟧Lò Lửa⟦/3⟧ với 1 ⟦4⟧Than Đá⟦/4⟧ làm nhiên liệu. Quá trình nung đồng trong lò mất 30 phút trong game. Thỏi Đồng đôi khi xuất hiện trong ⟦5⟧Thùng Rác⟦/5⟧ sau khi bạn nhận được bản thiết kế ⟦6⟧Lò Lửa⟦/6⟧ từ ⟦7⟧Clint⟦/7⟧. ⟦8⟧Du Côn Bóng Tối⟦/8⟧ và ⟦9⟧Pháp Sư Bóng Tối⟦/9⟧ cũng có thể rơi ra Thỏi Đồng khi bị tiêu diệt (tỉ lệ 4%).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -805,7 +805,7 @@
 },
 "8d8ae81694": {
 "src": "Linus will invite you over to his camp site. He will apologize for not trusting you when you first met, and thanks you for being a good friend. He invites you into his tent, where he shows you how to craft ⟦1⟧Wild Bait⟦/1⟧ for use in fishing.",
-"vi": "Linus mời anh/chị tới khu cắm trại của ông. Ông xin lỗi vì đã không tin tưởng lúc mới gặp và cảm ơn vì đã trở thành một người bạn tốt. Ông mời anh/chị vào lều và chỉ cách chế tạo ⟦1⟧Mồi Vạn Năng⟦/1⟧ để câu cá.",
+"vi": "Linus mời bạn tới khu cắm trại của ông. Ông xin lỗi vì đã không tin tưởng lúc mới gặp và cảm ơn vì đã trở thành một người bạn tốt. Ông mời bạn vào lều và chỉ cách chế tạo ⟦1⟧Mồi Vạn Năng⟦/1⟧ để câu cá.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1165,7 +1165,7 @@
 },
 "8dcff31c5b": {
 "src": "⟦1⟧Jodi⟦/1⟧ swung by the farm to ask you to dinner at 7:00 PM. Her only request was that you bring a ⟦2⟧Largemouth Bass⟦/2⟧ for her fish casserole.",
-"vi": "Cô ⟦1⟧Jodi⟦/1⟧ tạt qua nông trại để mời anh/chị tới ăn tối lúc 7:00 tối. Yêu cầu duy nhất của cô là anh/chị mang theo một con ⟦2⟧Cá Vược Miệng Rộng⟦/2⟧ để nấu món cá hầm.",
+"vi": "Cô ⟦1⟧Jodi⟦/1⟧ tạt qua nông trại để mời bạn tới ăn tối lúc 7:00 tối. Yêu cầu duy nhất của cô là bạn mang theo một con ⟦2⟧Cá Vược Miệng Rộng⟦/2⟧ để nấu món cá hầm.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1295,7 +1295,7 @@
 },
 "8de8f8f14c": {
 "src": "Afterwards, Shane will say that you and Marnie must have been confused to see him in front of the arcade machine.",
-"vi": "Sau đó, Shane sẽ nói rằng hẳn anh/chị và Marnie đã rất bối rối khi thấy anh đứng trước máy chơi game thùng.",
+"vi": "Sau đó, Shane sẽ nói rằng hẳn bạn và Marnie đã rất bối rối khi thấy anh đứng trước máy chơi game thùng.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

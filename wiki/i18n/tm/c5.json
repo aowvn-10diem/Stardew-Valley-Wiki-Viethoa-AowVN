@@ -71,7 +71,7 @@
 },
 "c5159d073d": {
 "src": "He decides that if he works hard, he can accomplish anything. He suggests that you and he can have dinner and discuss philosophy.",
-"vi": "Cậu quyết định rằng chỉ cần chăm chỉ nỗ lực, cậu có thể làm được bất cứ điều gì. Cậu rủ anh/chị hôm nào cùng ăn tối và bàn luận về triết học.",
+"vi": "Cậu quyết định rằng chỉ cần chăm chỉ nỗ lực, cậu có thể làm được bất cứ điều gì. Cậu rủ bạn hôm nào cùng ăn tối và bàn luận về triết học.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -645,7 +645,7 @@
 },
 "c573669766": {
 "src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Willy⟦/2⟧ may randomly request 1-4 Pufferfish to be caught during ⟦3⟧Summer⟦/3⟧ at the ⟦4⟧\"Help Wanted\" board⟦/4⟧ outside ⟦5⟧Pierre's General Store⟦/5⟧ for a reward of ⟦6/⟧ per fish.  (You get to keep the fish).",
-"vi": "⟦1⟧Câu cá:⟦/1⟧ ⟦2⟧Willy⟦/2⟧ có thể yêu cầu ngẫu nhiên câu 1-4 Cá Nóc vào ⟦3⟧Mùa Hè⟦/3⟧ trên ⟦4⟧bảng \"Cần Giúp Đỡ\"⟦/4⟧ bên ngoài ⟦5⟧Tiệm Tạp Hóa Pierre⟦/5⟧ với phần thưởng là ⟦6/⟧ mỗi con. (Anh/chị được giữ lại số cá đã câu).",
+"vi": "⟦1⟧Câu cá:⟦/1⟧ ⟦2⟧Willy⟦/2⟧ có thể yêu cầu ngẫu nhiên câu 1-4 Cá Nóc vào ⟦3⟧Mùa Hè⟦/3⟧ trên ⟦4⟧bảng \"Cần Giúp Đỡ\"⟦/4⟧ bên ngoài ⟦5⟧Tiệm Tạp Hóa Pierre⟦/5⟧ với phần thưởng là ⟦6/⟧ mỗi con. (Bạn được giữ lại số cá đã câu).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -745,7 +745,7 @@
 },
 "c582ad4c84": {
 "src": "The cave where he was trapped becomes a mushroom cave, where mushrooms can be foraged by the player.",
-"vi": "Hang động nơi ông từng bị mắc kẹt trở thành hang nấm, nơi anh/chị có thể hái lượm nấm.",
+"vi": "Hang động nơi ông từng bị mắc kẹt trở thành hang nấm, nơi bạn có thể hái lượm nấm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -975,7 +975,7 @@
 },
 "c5aa01de67": {
 "src": "If you suggested an art show in her two-heart event, Leah is at your farmhouse door between 6 AM and 8 AM (except in winter) to invite you to her art show. Enter ⟦1⟧Pelican Town⟦/1⟧ between 3 PM and 5 PM (not necessarily the same day).",
-"vi": "Nếu anh/chị đã gợi ý tổ chức triển lãm nghệ thuật ở sự kiện 2 Tim, Leah sẽ đến trước cửa nhà nông trại từ 6:00 sáng đến 8:00 sáng (trừ Mùa Đông) để mời anh/chị tới dự buổi triển lãm của cô. Đi tới ⟦1⟧Thị Trấn Pelican⟦/1⟧ từ 3:00 chiều đến 5:00 chiều (không nhất thiết phải cùng ngày).",
+"vi": "Nếu bạn đã gợi ý tổ chức triển lãm nghệ thuật ở sự kiện 2 Tim, Leah sẽ đến trước cửa nhà nông trại từ 6:00 sáng đến 8:00 sáng (trừ Mùa Đông) để mời bạn tới dự buổi triển lãm của cô. Đi tới ⟦1⟧Thị Trấn Pelican⟦/1⟧ từ 3:00 chiều đến 5:00 chiều (không nhất thiết phải cùng ngày).",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -1045,7 +1045,7 @@
 },
 "c5b7c3e518": {
 "src": "Leo thinks about your words for a bit before asking if there are any kids in Pelican Town",
-"vi": "Leo suy nghĩ một lát về lời của anh/chị rồi hỏi xem ở Thị Trấn Pelican có đứa trẻ nào không.",
+"vi": "Leo suy nghĩ một lát về lời của bạn rồi hỏi xem ở Thị Trấn Pelican có đứa trẻ nào không.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1155,7 +1155,7 @@
 },
 "c5c7ce569e": {
 "src": "Be aware that scarecrows have limited range, so you'll need multiple if your farm is large.",
-"vi": "Hãy lưu ý rằng bù nhìn có phạm vi bảo vệ giới hạn, nên anh/chị sẽ cần nhiều chiếc nếu nông trại rộng.",
+"vi": "Hãy lưu ý rằng bù nhìn có phạm vi bảo vệ giới hạn, nên bạn sẽ cần nhiều chiếc nếu nông trại rộng.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

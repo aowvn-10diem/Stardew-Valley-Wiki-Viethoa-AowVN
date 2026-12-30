@@ -243,7 +243,7 @@
 },
 "a6234592a5": {
 "src": "At any time (other than during certain festivals, cutscenes and other events), players can manually save the game with the ‘Save Backup’ button on the options page. This saves progress as a backup file, using the same format as an emergency save, except associated with a specific game ID. The game time in a backup save is always the start of the next ten-minute interval.",
-"vi": "Bất kỳ lúc nào (ngoại trừ trong một số lễ hội, đoạn cắt cảnh và sự kiện khác), anh/chị có thể lưu thủ công bằng nút ‘Sao Lưu’ trên trang Tùy chọn. Thao tác này lưu tiến trình thành tệp dự phòng có định dạng giống bản lưu khẩn cấp nhưng gắn với một mã lưu cụ thể. Thời gian trong bản lưu dự phòng luôn được làm tròn sang mốc 10 phút tiếp theo.",
+"vi": "Bất kỳ lúc nào (ngoại trừ trong một số lễ hội, đoạn cắt cảnh và sự kiện khác), bạn có thể lưu thủ công bằng nút ‘Sao Lưu’ trên trang Tùy chọn. Thao tác này lưu tiến trình thành tệp dự phòng có định dạng giống bản lưu khẩn cấp nhưng gắn với một mã lưu cụ thể. Thời gian trong bản lưu dự phòng luôn được làm tròn sang mốc 10 phút tiếp theo.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1062,7 +1062,7 @@
 },
 "a6af685a1a": {
 "src": "After choosing an answer, Haley reveals that the bracelet belonged to her great grandmother. The bracelet is located to the right of Elliott's cabin behind a shrub. After returning the bracelet, Haley hugs you and says she won't forget what you've done.",
-"vi": "Sau khi chọn câu trả lời, Haley tiết lộ chiếc vòng tay đó là kỷ vật của cụ ngoại cô ấy. Chiếc vòng nằm ở bên phải Nhà Gỗ Của Elliott, sau một bụi cây. Khi anh/chị trả lại vòng, Haley ôm lấy anh/chị và nói sẽ không bao giờ quên việc anh/chị đã làm.",
+"vi": "Sau khi chọn câu trả lời, Haley tiết lộ chiếc vòng tay đó là kỷ vật của cụ ngoại cô ấy. Chiếc vòng nằm ở bên phải Nhà Gỗ Của Elliott, sau một bụi cây. Khi bạn trả lại vòng, Haley ôm lấy bạn và nói sẽ không bao giờ quên việc bạn đã làm.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1232,7 +1232,7 @@
 },
 "a6cbf0f79a": {
 "src": "After reaching 3 hearts with Pierre, he will send you a recipe in the mail.",
-"vi": "Sau khi đạt 3 tim với Pierre, ông sẽ gửi cho anh/chị một công thức qua thư.",
+"vi": "Sau khi đạt 3 tim với Pierre, ông sẽ gửi cho bạn một công thức qua thư.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

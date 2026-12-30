@@ -99,7 +99,7 @@ Dòng nào mất/thừa mã sẽ **bị công cụ nhập từ chối** (không 
 | Vấn đề | Quy ước |
 | --- | --- |
 | **Cách viết ngày** | Chuẩn chung game + wiki (sếp chốt 15/12/2026, giống game): `Spring 15, Year 1` → **`Ngày 15 Mùa Xuân, Năm thứ 1`**; `Spring 15` → **`Ngày 15 Mùa Xuân`** (giữa câu viết thường: "vào ngày 15 Mùa Xuân"); `Year 2` → `Năm thứ 2`. Tên mùa theo game: Mùa Xuân, Mùa Hè, Mùa Thu, Mùa Đông. Khoảng/nhiều ngày: `Spring 15–17` → `Ngày 15–17 Mùa Xuân`, `Fall 9 and 23` → `Ngày 9 và 23 Mùa Thu`. Bỏ cách cũ "Mùa Xuân thứ 15". |
-| **Xưng hô với người chơi** | **`anh/chị`**, giống game (game viết `${anh^chị}$`, trên wiki viết `anh/chị`). Câu hướng dẫn nên bỏ chủ ngữ khi tự nhiên, cần thì dùng `anh/chị` |
+| **Xưng hô với người chơi** | Lời dẫn của wiki, giao diện, thông báo, mô tả vật phẩm, TV, thư không của nhân vật thân: **`bạn`** (sếp chốt 30/12/2026, thay `anh/chị`). Câu hướng dẫn nên bỏ chủ ngữ khi tự nhiên. Chỉ giữ `anh/chị` trong lời thoại, thư của nhân vật xưng "em" (Abigail, Haley, Maru, Alex, Emily, Leah, Penny, Jas, Leo) và câu người chơi tự xưng khi đáp họ, đúng bảng xưng hô ở `docs/chuan_van_phong/CHUAN_SVANI31.md` |
 | **Lịch sử phiên bản** | Chỉ dịch **phiên bản mới nhất**, các phiên bản trước đã bị xóa khỏi bản wiki tiếng Việt (nên không có trong gói). Ghi chú lịch sử nhỏ trong từng trang (khung `history`) cũng không đưa vào gói |
 
 ## 7. Lời thoại nhân vật (sheet N3)

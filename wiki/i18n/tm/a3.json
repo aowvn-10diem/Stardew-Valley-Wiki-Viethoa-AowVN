@@ -465,7 +465,7 @@
 },
 "a361466584": {
 "src": "You find Haley grieving after losing her bracelet.",
-"vi": "Anh/chị bắt gặp Haley đang buồn rầu vì làm mất chiếc vòng tay.",
+"vi": "Bạn bắt gặp Haley đang buồn rầu vì làm mất chiếc vòng tay.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -496,7 +496,7 @@
 },
 "a36970cbb3": {
 "src": "The milled goods will be ready the morning after the produce is placed in the mill, and they can be found in the little box on the right side of the mill. It acts like a chest (with 36 storage slots), accumulating milled goods until they are retrieved. You can leave current contents there while you process more produce, and the results are added in the next day. The box also signals that it has milled goods in the first slot, like a piece of manufacturing equipment.",
-"vi": "Thành phẩm xay sẽ sẵn sàng vào sáng hôm sau kể từ khi cho nông sản vào Cối Xay và nằm trong chiếc hộp nhỏ bên phải Cối Xay. Chiếc hộp hoạt động như một chiếc rương (có 36 ô chứa), tích lũy thành phẩm cho đến khi anh/chị lấy ra. Có thể để nguyên đồ hiện có trong hộp trong lúc tiếp tục xay thêm nông sản, và thành phẩm mới sẽ được cộng dồn vào ngày hôm sau. Chiếc hộp cũng hiển thị biểu tượng báo hiệu khi có thành phẩm xay ở ô đầu tiên, giống như một thiết bị chế biến.",
+"vi": "Thành phẩm xay sẽ sẵn sàng vào sáng hôm sau kể từ khi cho nông sản vào Cối Xay và nằm trong chiếc hộp nhỏ bên phải Cối Xay. Chiếc hộp hoạt động như một chiếc rương (có 36 ô chứa), tích lũy thành phẩm cho đến khi bạn lấy ra. Có thể để nguyên đồ hiện có trong hộp trong lúc tiếp tục xay thêm nông sản, và thành phẩm mới sẽ được cộng dồn vào ngày hôm sau. Chiếc hộp cũng hiển thị biểu tượng báo hiệu khi có thành phẩm xay ở ô đầu tiên, giống như một thiết bị chế biến.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1150,7 +1150,7 @@
 },
 "a3ebf3f049": {
 "src": "⟦1⟧If the player is dating Maru⟦/1⟧",
-"vi": "⟦1⟧Nếu anh/chị đang hẹn hò với Maru⟦/1⟧",
+"vi": "⟦1⟧Nếu bạn đang hẹn hò với Maru⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

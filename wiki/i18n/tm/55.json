@@ -223,7 +223,7 @@
 },
 "551c6635cd": {
 "src": "When the game loads up, it checks to see if there’s a file called EMERGENCY_SAVE present. If there is, it looks in that file to find the location of the most recent emergency save. If it finds one, the player is asked \"Would you like to restore from where you previously left off?\" when the main menu loads, allowing the player to load the emergency save.",
-"vi": "Khi khởi động, game kiểm tra xem có tệp tên EMERGENCY_SAVE hay không. Nếu có, game sẽ đọc tệp này để tìm vị trí bản lưu khẩn cấp gần nhất và hỏi \"Anh/chị có muốn khôi phục từ nơi đã dừng trước đó không?\" khi mở menu chính, cho phép anh/chị tải bản lưu khẩn cấp.",
+"vi": "Khi khởi động, game kiểm tra xem có tệp tên EMERGENCY_SAVE hay không. Nếu có, game sẽ đọc tệp này để tìm vị trí bản lưu khẩn cấp gần nhất và hỏi \"Bạn có muốn khôi phục từ nơi đã dừng trước đó không?\" khi mở menu chính, cho phép bạn tải bản lưu khẩn cấp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -335,7 +335,7 @@
 },
 "55415fc6da": {
 "src": "Although the blessing the player will receive on a given day is random, it is pre-determined at the start of the day. Therefore there is no benefit to crafting multiple statues or restarting the day as the player will just receive the same blessing.",
-"vi": "Mặc dù phước lành nhận được mỗi ngày là ngẫu nhiên, nó đã được định sẵn ngay từ đầu ngày. Vì vậy, việc chế tạo nhiều tượng hoặc khởi động lại ngày không mang lại lợi ích gì vì anh/chị vẫn sẽ nhận đúng phước lành đó.",
+"vi": "Mặc dù phước lành nhận được mỗi ngày là ngẫu nhiên, nó đã được định sẵn ngay từ đầu ngày. Vì vậy, việc chế tạo nhiều tượng hoặc khởi động lại ngày không mang lại lợi ích gì vì bạn vẫn sẽ nhận đúng phước lành đó.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1052,7 +1052,7 @@
 },
 "55d47f8697": {
 "src": "Elliott lives alone in a cabin on the beach. He is a writer who dreams of one day writing a magnificent novel. He is a sentimental “romantic” with a tendency to go off onto flowery, poetic tangents. When he can afford it, he enjoys a strong beverage at ⟦1⟧the Stardrop Saloon⟦/1⟧. Could a humble farmer such as yourself be the inspiration Elliott is looking for? There’s only one way to find out…",
-"vi": "Elliott sống một mình trong căn nhà gỗ nhỏ trên bãi biển. Anh là một nhà văn ôm mộng một ngày nào đó viết nên một cuốn tiểu thuyết tuyệt tác. Anh thuộc tuýp người đa cảm, “lãng mạn” và hay lan man theo những câu chữ hoa mỹ, bay bổng. Khi rủng rỉnh tiền, anh thích nhâm nhi một ly đồ uống nặng tại ⟦1⟧Quán Rượu Sao Sa⟦/1⟧. Liệu một người nông dân khiêm nhường như anh/chị có thể trở thành nguồn cảm hứng mà Elliott đang tìm kiếm? Chỉ có một cách để biết thôi…",
+"vi": "Elliott sống một mình trong căn nhà gỗ nhỏ trên bãi biển. Anh là một nhà văn ôm mộng một ngày nào đó viết nên một cuốn tiểu thuyết tuyệt tác. Anh thuộc tuýp người đa cảm, “lãng mạn” và hay lan man theo những câu chữ hoa mỹ, bay bổng. Khi rủng rỉnh tiền, anh thích nhâm nhi một ly đồ uống nặng tại ⟦1⟧Quán Rượu Sao Sa⟦/1⟧. Liệu một người nông dân khiêm nhường như bạn có thể trở thành nguồn cảm hứng mà Elliott đang tìm kiếm? Chỉ có một cách để biết thôi…",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -1082,7 +1082,7 @@
 },
 "55db543b39": {
 "src": "It is possible to trigger Alex's eight-heart event in any season after repairing ⟦1⟧Willy's Boat⟦/1⟧ if you follow him on his way to ⟦2⟧Ginger Island⟦/2⟧.",
-"vi": "Có thể kích hoạt sự kiện 8 tim của Alex vào bất kỳ mùa nào sau khi sửa ⟦1⟧Thuyền Của Willy⟦/1⟧ nếu anh/chị đi theo anh trên đường anh ra ⟦2⟧Đảo Gừng⟦/2⟧.",
+"vi": "Có thể kích hoạt sự kiện 8 tim của Alex vào bất kỳ mùa nào sau khi sửa ⟦1⟧Thuyền Của Willy⟦/1⟧ nếu bạn đi theo anh trên đường anh ra ⟦2⟧Đảo Gừng⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -189,7 +189,7 @@
 },
 "dd1d423b50": {
 "src": "This makes the effective ⟦1⟧minDamage⟦/1⟧ and ⟦2⟧maxDamage⟦/2⟧ formula ⟦3/⟧, where ⟦4⟧ringBonusPercent⟦/4⟧ is the sum of all equipped ring effects which increase Attack by a percentage. If a player equipped two combined rings of ⟦5⟧Iridium Band⟦/5⟧ and ⟦6⟧Ruby Ring⟦/6⟧, ⟦7⟧ringBonusPercent⟦/7⟧ would be ⟦8⟧10% (Ruby Ring) + 10% (Iridium Band) + 10% (Ruby Ring) + 10% (Iridium Band) = 40%⟦/8⟧.",
-"vi": "Nhờ đó, công thức ⟦1⟧minDamage⟦/1⟧ và ⟦2⟧maxDamage⟦/2⟧ thực tế là ⟦3/⟧, trong đó ⟦4⟧ringBonusPercent⟦/4⟧ là tổng các hiệu ứng nhẫn đang đeo giúp tăng Tấn Công theo phần trăm. Nếu anh/chị đeo hai chiếc nhẫn ghép từ ⟦5⟧Vòng Iridium⟦/5⟧ và ⟦6⟧Nhẫn Hồng Ngọc⟦/6⟧, ⟦7⟧ringBonusPercent⟦/7⟧ sẽ là ⟦8⟧10% (Nhẫn Hồng Ngọc) + 10% (Vòng Iridium) + 10% (Nhẫn Hồng Ngọc) + 10% (Vòng Iridium) = 40%⟦/8⟧.",
+"vi": "Nhờ đó, công thức ⟦1⟧minDamage⟦/1⟧ và ⟦2⟧maxDamage⟦/2⟧ thực tế là ⟦3/⟧, trong đó ⟦4⟧ringBonusPercent⟦/4⟧ là tổng các hiệu ứng nhẫn đang đeo giúp tăng Tấn Công theo phần trăm. Nếu bạn đeo hai chiếc nhẫn ghép từ ⟦5⟧Vòng Iridium⟦/5⟧ và ⟦6⟧Nhẫn Hồng Ngọc⟦/6⟧, ⟦7⟧ringBonusPercent⟦/7⟧ sẽ là ⟦8⟧10% (Nhẫn Hồng Ngọc) + 10% (Vòng Iridium) + 10% (Nhẫn Hồng Ngọc) + 10% (Vòng Iridium) = 40%⟦/8⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -369,7 +369,7 @@
 },
 "dd39f1539e": {
 "src": "Alternatively, players can avoid using any explosives to kill Mummies if they upgrade a weapon with the ⟦1⟧Crusader enchantment⟦/1⟧.",
-"vi": "Ngoài ra, anh/chị có thể tiêu diệt Xác Ướp mà không cần dùng chất nổ nếu nâng cấp vũ khí với ⟦1⟧phù phép Thập Tự Chinh⟦/1⟧.",
+"vi": "Ngoài ra, bạn có thể tiêu diệt Xác Ướp mà không cần dùng chất nổ nếu nâng cấp vũ khí với ⟦1⟧phù phép Thập Tự Chinh⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -481,7 +481,7 @@
 },
 "dd5762e03c": {
 "src": "⟦1/⟧ Haley is upset that you implied she's being childish. Emily cleans the cushions.",
-"vi": "⟦1/⟧ Haley bực mình vì anh/chị ám chỉ cô ấy trẻ con. Emily tự dọn mấy tấm đệm.",
+"vi": "⟦1/⟧ Haley bực mình vì bạn ám chỉ cô ấy trẻ con. Emily tự dọn mấy tấm đệm.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -930,7 +930,7 @@
 },
 "ddade9cf99": {
 "src": "You deserve it!.",
-"vi": "Anh/chị hoàn toàn xứng đáng với điều đó!",
+"vi": "Bạn hoàn toàn xứng đáng với điều đó!",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -1140,7 +1140,7 @@
 },
 "ddcca0a4d6": {
 "src": "You can place a series of drum blocks and ⟦1⟧flute blocks⟦/1⟧ to create music as you walk along them.",
-"vi": "Anh/chị có thể đặt một dãy Gạch Trống cùng ⟦1⟧Gạch Sáo⟦/1⟧ để tạo thành bản nhạc khi đi dọc qua chúng.",
+"vi": "Bạn có thể đặt một dãy Gạch Trống cùng ⟦1⟧Gạch Sáo⟦/1⟧ để tạo thành bản nhạc khi đi dọc qua chúng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1260,7 +1260,7 @@
 },
 "dde8a086d8": {
 "src": "Dear Mr./Ms. <player>,⟦1/⟧Last night, a Joja team member found you incapacitated. A medical team was dispatched to bring you home safely.⟦2/⟧We're glad you're okay!⟦3/⟧⟦4/⟧Since you have no money, we were obligated by law to provide this service free of charge.⟦5/⟧⟦6/⟧-Morris⟦7/⟧Joja Customer Satisfaction Representative",
-"vi": "Kính gửi Ông/Bà [Tên người chơi],⟦1/⟧Đêm qua, một nhân viên Joja đã phát hiện anh/chị bất tỉnh. Một đội y tế đã được điều động để đưa anh/chị về nhà an toàn.⟦2/⟧Chúng tôi rất mừng vì anh/chị đã bình an!⟦3/⟧⟦4/⟧Vì anh/chị không có tiền nên theo luật chúng tôi có nghĩa vụ cung cấp dịch vụ này miễn phí.⟦5/⟧⟦6/⟧-Morris⟦7/⟧Đại Diện Chăm Sóc Khách Hàng Joja",
+"vi": "Kính gửi Ông/Bà [Tên người chơi],⟦1/⟧Đêm qua, một nhân viên Joja đã phát hiện bạn bất tỉnh. Một đội y tế đã được điều động để đưa bạn về nhà an toàn.⟦2/⟧Chúng tôi rất mừng vì bạn đã bình an!⟦3/⟧⟦4/⟧Vì bạn không có tiền nên theo luật chúng tôi có nghĩa vụ cung cấp dịch vụ này miễn phí.⟦5/⟧⟦6/⟧-Morris⟦7/⟧Đại Diện Chăm Sóc Khách Hàng Joja",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

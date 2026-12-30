@@ -334,7 +334,7 @@
 },
 "504677902a": {
 "src": "Stand at a distance such that when they swim forward, they stop before touching you, within your weapon's swing range. Then, after you hit them, stand your ground, since they can quickly swim back to where they were knocked back from. It's best to avoid dealing with more than 2 at once, especially if they're coming from all angles. Effective trinkets include the ⟦1⟧Ice Rod⟦/1⟧ and the ⟦2⟧Frog Egg⟦/2⟧, which can help reduce getting overwhelmed by a swarm.",
-"vi": "Hãy đứng ở khoảng cách sao cho khi chúng bơi tới, chúng dừng lại ngay trong tầm vung vũ khí trước khi chạm vào anh/chị. Sau khi đánh trúng, hãy giữ nguyên vị trí vì chúng có thể nhanh chóng bơi ngược lại chỗ cũ sau khi bị đẩy lùi. Tốt nhất nên tránh đối đầu quá 2 con cùng lúc, đặc biệt khi chúng lao tới từ nhiều hướng. Các phụ kiện hiệu quả gồm ⟦1⟧Gậy Băng⟦/1⟧ và ⟦2⟧Trứng Ếch⟦/2⟧, giúp giảm nguy cơ bị bầy đàn áp đảo.",
+"vi": "Hãy đứng ở khoảng cách sao cho khi chúng bơi tới, chúng dừng lại ngay trong tầm vung vũ khí trước khi chạm vào bạn. Sau khi đánh trúng, hãy giữ nguyên vị trí vì chúng có thể nhanh chóng bơi ngược lại chỗ cũ sau khi bị đẩy lùi. Tốt nhất nên tránh đối đầu quá 2 con cùng lúc, đặc biệt khi chúng lao tới từ nhiều hướng. Các phụ kiện hiệu quả gồm ⟦1⟧Gậy Băng⟦/1⟧ và ⟦2⟧Trứng Ếch⟦/2⟧, giúp giảm nguy cơ bị bầy đàn áp đảo.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -606,7 +606,7 @@
 },
 "507775d9dd": {
 "src": "Assuming the player reads all the dialogue at the beginning of the cutscene and plays through it entirely, the entire cutscene lasts for approximately five minutes.",
-"vi": "Giả sử anh/chị đọc hết toàn bộ lời thoại ở đầu cắt cảnh và xem trọn vẹn, toàn bộ đoạn cắt cảnh kéo dài khoảng năm phút.",
+"vi": "Giả sử bạn đọc hết toàn bộ lời thoại ở đầu cắt cảnh và xem trọn vẹn, toàn bộ đoạn cắt cảnh kéo dài khoảng năm phút.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -786,7 +786,7 @@
 },
 "5095c61f52": {
 "src": "You will need a ⟦1⟧Steel Axe⟦/1⟧ in order to break the ⟦2⟧Large Log⟦/2⟧ blocking the entrance to the Secret Woods. If you do not have a Steel Axe, do not worry, as the heart event will trigger whenever you next go into the Secret Woods after 10 pm and when it is not raining or a festival day.",
-"vi": "Anh/Chị sẽ cần một chiếc ⟦1⟧Rìu Thép⟦/1⟧ để chặt ⟦2⟧Khúc Gỗ Lớn⟦/2⟧ chắn lối vào Khu Rừng Bí Mật. Nếu chưa có Rìu Thép, đừng lo lắng, vì sự kiện tâm tình này vẫn sẽ kích hoạt vào lần kế tiếp anh/chị đi vào Khu Rừng Bí Mật sau 10:00 tối vào một ngày không mưa và không phải ngày lễ hội.",
+"vi": "Bạn sẽ cần một chiếc ⟦1⟧Rìu Thép⟦/1⟧ để chặt ⟦2⟧Khúc Gỗ Lớn⟦/2⟧ chắn lối vào Khu Rừng Bí Mật. Nếu chưa có Rìu Thép, đừng lo lắng, vì sự kiện tâm tình này vẫn sẽ kích hoạt vào lần kế tiếp bạn đi vào Khu Rừng Bí Mật sau 10:00 tối vào một ngày không mưa và không phải ngày lễ hội.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -1094,7 +1094,7 @@
 },
 "50cf9b2fe0": {
 "src": "You'll enter Emily's room.  She tells you that she is excited to show you her secret hobby that she has been working on for a long time.  She'll then proceed to turn on her stereo and begin dancing for you.  After the lights and music end it will ask you what you thought of the performance. You have three choices:",
-"vi": "Anh/chị bước vào phòng Emily. Cô hào hứng kể rằng muốn cho anh/chị xem sở thích bí mật mà cô đã ấp ủ bấy lâu. Sau đó, cô bật dàn nhạc và bắt đầu nhảy múa cho anh/chị xem. Khi ánh đèn và âm nhạc kết thúc, cô sẽ hỏi cảm nhận của anh/chị về màn trình diễn. Có ba lựa chọn:",
+"vi": "Bạn bước vào phòng Emily. Cô hào hứng kể rằng muốn cho bạn xem sở thích bí mật mà cô đã ấp ủ bấy lâu. Sau đó, cô bật dàn nhạc và bắt đầu nhảy múa cho bạn xem. Khi ánh đèn và âm nhạc kết thúc, cô sẽ hỏi cảm nhận của bạn về màn trình diễn. Có ba lựa chọn:",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1144,7 +1144,7 @@
 },
 "50d267e3df": {
 "src": "⟦1/⟧ Penny thanks you, but is unhappy that George was upset.",
-"vi": "⟦1/⟧ Penny cảm ơn anh/chị, nhưng vẫn buồn vì George đã nổi giận.",
+"vi": "⟦1/⟧ Penny cảm ơn bạn, nhưng vẫn buồn vì George đã nổi giận.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

@@ -131,7 +131,7 @@
 },
 "f91be0b43d": {
 "src": "Abigail turns towards the door where you're hiding, and asks if someone is there. You run away, and Abigail swears the house is haunted. Abigail comes out, and says \"Urgghh... Sorry... I was fighting with my Mom earlier.\"",
-"vi": "Abigail quay về phía cánh cửa nơi anh/chị đang nấp và hỏi xem có ai ở đó không. Anh/chị chạy đi, còn Abigail thì quả quyết rằng ngôi nhà này bị ma ám. Abigail bước ra ngoài và nói: \"Hừm... Xin lỗi nhé... Nãy em vừa cãi nhau với mẹ.\"",
+"vi": "Abigail quay về phía cánh cửa nơi bạn đang nấp và hỏi xem có ai ở đó không. Bạn chạy đi, còn Abigail thì quả quyết rằng ngôi nhà này bị ma ám. Abigail bước ra ngoài và nói: \"Hừm... Xin lỗi nhé... Nãy em vừa cãi nhau với mẹ.\"",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -415,7 +415,7 @@
 },
 "f95507eb30": {
 "src": "While selecting a coop for a Chicken purchased from Marnie's Ranch, a message is shown stating \"Choose a Coop for your new White/Brown/Blue Chicken\". Cancelling the purchase returns the player to the purchase window, where they can try again for the desired color.",
-"vi": "Khi chọn Chuồng Gà cho con gà vừa mua tại Trang Trại Của Marnie, màn hình sẽ hiện thông báo \"Chọn Chuồng Gà cho Gà Trắng/Gà Nâu/Gà Xanh mới của anh/chị\". Nếu hủy giao dịch ở bước này, anh/chị sẽ quay lại cửa sổ mua hàng và có thể thử lại cho đến khi ra màu mong muốn.",
+"vi": "Khi chọn Chuồng Gà cho con gà vừa mua tại Trang Trại Của Marnie, màn hình sẽ hiện thông báo \"Chọn Chuồng Gà cho Gà Trắng/Gà Nâu/Gà Xanh mới của bạn\". Nếu hủy giao dịch ở bước này, bạn sẽ quay lại cửa sổ mua hàng và có thể thử lại cho đến khi ra màu mong muốn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -771,7 +771,7 @@
 },
 "f99ffc8f86": {
 "src": "Leah proudly tells you she bought a laptop and set up an online art shop like you suggested. Her computer plays a coin sound, and she excitedly says that means someone just bought something. She pauses and says there's a \"Mr K\" who keeps buying all her sculptures. She figures it must be \"some rich guy\" who loves her art. She thanks you for the idea and says it's been really successful so far, and is confident she'll have enough money to work on her art full-time now. She goes back to work on her store, tweaking the CSS sheets.",
-"vi": "Leah tự hào khoe rằng cô đã mua một chiếc máy tính xách tay và mở cửa hàng nghệ thuật trực tuyến đúng như anh/chị gợi ý. Máy tính vang lên tiếng xu rơi, và cô hào hứng giải thích đó là tín hiệu vừa có người mua hàng. Cô khựng lại rồi kể có một vị \"Ngài K\" cứ liên tục mua sạch mọi bức tượng của cô. Cô đoán chắc đó là \"một anh chàng giàu có nào đó\" mê mẩn nghệ thuật của mình. Cô cảm ơn anh/chị vì ý tưởng này, bảo mọi thứ đang rất suôn sẻ và tin rằng giờ mình sẽ có đủ tiền để toàn tâm theo đuổi nghệ thuật. Sau đó cô quay lại chăm chút cửa hàng, chỉnh sửa các bảng mã CSS.",
+"vi": "Leah tự hào khoe rằng cô đã mua một chiếc máy tính xách tay và mở cửa hàng nghệ thuật trực tuyến đúng như bạn gợi ý. Máy tính vang lên tiếng xu rơi, và cô hào hứng giải thích đó là tín hiệu vừa có người mua hàng. Cô khựng lại rồi kể có một vị \"Ngài K\" cứ liên tục mua sạch mọi bức tượng của cô. Cô đoán chắc đó là \"một anh chàng giàu có nào đó\" mê mẩn nghệ thuật của mình. Cô cảm ơn bạn vì ý tưởng này, bảo mọi thứ đang rất suôn sẻ và tin rằng giờ mình sẽ có đủ tiền để toàn tâm theo đuổi nghệ thuật. Sau đó cô quay lại chăm chút cửa hàng, chỉnh sửa các bảng mã CSS.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1140,7 +1140,7 @@
 },
 "f9e7c549e5": {
 "src": "Clint is ecstatic and nervous. He thanks you for forcing him to finally ask her out.",
-"vi": "Clint vừa mừng rỡ tột độ vừa hồi hộp. Anh ta cảm ơn anh/chị vì đã ép mình cuối cùng cũng chịu mở lời mời cô đi chơi.",
+"vi": "Clint vừa mừng rỡ tột độ vừa hồi hộp. Anh ta cảm ơn bạn vì đã ép mình cuối cùng cũng chịu mở lời mời cô đi chơi.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

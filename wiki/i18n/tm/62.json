@@ -283,7 +283,7 @@
 },
 "62454a711f": {
 "src": "⟦1⟧\"Meet the Wizard\"⟦/1⟧: The morning after examining the golden scroll in the ⟦2⟧Crafts Room⟦/2⟧ of the ⟦3⟧Community Center⟦/3⟧, the Wizard will send you a letter saying he has information for you.  Visit the ⟦4⟧Wizard's Tower⟦/4⟧ and he will give you a potion that allows you to read the language of the ⟦5⟧Junimos⟦/5⟧.",
-"vi": "⟦1⟧\"Gặp Gỡ Phù Thủy\"⟦/1⟧: Sáng hôm sau khi kiểm tra cuộn giấy vàng trong ⟦2⟧Phòng Thủ Công⟦/2⟧ của ⟦3⟧Nhà Văn Hóa⟦/3⟧, Phù Thủy sẽ gửi thư báo rằng ông có thông tin cho anh/chị. Hãy ghé thăm ⟦4⟧Tháp Phù Thủy⟦/4⟧ và ông sẽ cho anh/chị uống loại thuốc giúp đọc hiểu ngôn ngữ của các ⟦5⟧Junimo⟦/5⟧.",
+"vi": "⟦1⟧\"Gặp Gỡ Phù Thủy\"⟦/1⟧: Sáng hôm sau khi kiểm tra cuộn giấy vàng trong ⟦2⟧Phòng Thủ Công⟦/2⟧ của ⟦3⟧Nhà Văn Hóa⟦/3⟧, Phù Thủy sẽ gửi thư báo rằng ông có thông tin cho bạn. Hãy ghé thăm ⟦4⟧Tháp Phù Thủy⟦/4⟧ và ông sẽ cho bạn uống loại thuốc giúp đọc hiểu ngôn ngữ của các ⟦5⟧Junimo⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -303,7 +303,7 @@
 },
 "6250b1810f": {
 "src": "Breaking the gate with a ⟦1⟧pickaxe⟦/1⟧ does not destroy it, so you can break it and immediately replace it the day before it degrades.",
-"vi": "Đập cổng bằng ⟦1⟧Cuốc Chim⟦/1⟧ không làm hỏng cổng, nên anh/chị có thể tháo ra và đặt lại ngay trước ngày cổng xuống cấp.",
+"vi": "Đập cổng bằng ⟦1⟧Cuốc Chim⟦/1⟧ không làm hỏng cổng, nên bạn có thể tháo ra và đặt lại ngay trước ngày cổng xuống cấp.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -426,7 +426,7 @@
 },
 "62654f22ab": {
 "src": "⟦1⟧\"Clint's Attempt\"⟦/1⟧: Clint will send you a letter on the 6th of ⟦2⟧Winter⟦/2⟧ asking that you give ⟦3⟧Emily⟦/3⟧ an ⟦4⟧Amethyst⟦/4⟧ and tell her it's from him.  The reward is 1 ⟦5⟧Friendship⟦/5⟧ heart with Emily.",
-"vi": "⟦1⟧\"Nỗ Lực Của Clint\"⟦/1⟧: Clint sẽ gửi thư vào ngày 6 ⟦2⟧Mùa Đông⟦/2⟧ nhờ anh/chị tặng ⟦3⟧Emily⟦/3⟧ một viên ⟦4⟧Thạch Anh Tím⟦/4⟧ và nói là do anh gửi. Phần thưởng là 1 tim ⟦5⟧Tình bạn⟦/5⟧ với Emily.",
+"vi": "⟦1⟧\"Nỗ Lực Của Clint\"⟦/1⟧: Clint sẽ gửi thư vào ngày 6 ⟦2⟧Mùa Đông⟦/2⟧ nhờ bạn tặng ⟦3⟧Emily⟦/3⟧ một viên ⟦4⟧Thạch Anh Tím⟦/4⟧ và nói là do anh gửi. Phần thưởng là 1 tim ⟦5⟧Tình bạn⟦/5⟧ với Emily.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -772,7 +772,7 @@
 },
 "62a9265702": {
 "src": "Sam tells you the band's coming together, and Sebastian really wanted Abigail to be the drummer.",
-"vi": "Sam kể với anh/chị rằng ban nhạc đang dần thành hình, và Sebastian rất muốn mời Abigail làm tay trống.",
+"vi": "Sam kể với bạn rằng ban nhạc đang dần thành hình, và Sebastian rất muốn mời Abigail làm tay trống.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -956,7 +956,7 @@
 },
 "62c86fbca8": {
 "src": "While holding an item, right-click on the table to display it. For large tables you need to stand near the center of the table to display an item on it, otherwise you will pick up the table instead.",
-"vi": "Khi đang cầm vật phẩm trên tay, nhấp chuột phải vào bàn để đặt trưng bày. Với các loại bàn lớn, cần đứng gần giữa bàn để đặt vật phẩm lên trên, nếu không anh/chị sẽ nhặt luôn chiếc bàn.",
+"vi": "Khi đang cầm vật phẩm trên tay, nhấp chuột phải vào bàn để đặt trưng bày. Với các loại bàn lớn, cần đứng gần giữa bàn để đặt vật phẩm lên trên, nếu không bạn sẽ nhặt luôn chiếc bàn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

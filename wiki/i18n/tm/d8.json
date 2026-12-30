@@ -619,7 +619,7 @@
 },
 "d871263320": {
 "src": "As you enter the store, you hear Caroline and Abigail having an argument in the kitchen.",
-"vi": "Khi anh/chị bước vào cửa hàng, anh/chị nghe thấy Caroline và Abigail đang cãi nhau trong bếp.",
+"vi": "Khi bạn bước vào cửa hàng, bạn nghe thấy Caroline và Abigail đang cãi nhau trong bếp.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -699,7 +699,7 @@
 },
 "d8853cc6ea": {
 "src": "On ⟦1⟧Ginger Island⟦/1⟧, after reaching 100 ⟦2⟧Golden Walnut⟦/2⟧s, is ⟦3⟧Mr. Qi's room⟦/3⟧. Inside, he provides a ⟦4⟧special order board⟦/4⟧ similar to the one in ⟦5⟧town⟦/5⟧, which refreshes with two new quests to choose from every Monday. Quests will repeat over time, regardless of whether they have been successfully fulfilled in the past.",
-"vi": "Trên ⟦1⟧Đảo Gừng⟦/1⟧, sau khi thu thập đủ 100 ⟦2⟧Quả Óc Chó Vàng⟦/2⟧, anh/chị có thể vào ⟦3⟧Phòng Óc Chó Của Kỳ⟦/3⟧. Bên trong có một ⟦4⟧bảng Đơn Đặt Hàng Đặc Biệt⟦/4⟧ tương tự bảng trong ⟦5⟧thị trấn⟦/5⟧, làm mới hai nhiệm vụ để chọn vào mỗi Thứ Hai. Các nhiệm vụ sẽ lặp lại theo thời gian, bất kể trước đó đã hoàn thành hay chưa.",
+"vi": "Trên ⟦1⟧Đảo Gừng⟦/1⟧, sau khi thu thập đủ 100 ⟦2⟧Quả Óc Chó Vàng⟦/2⟧, bạn có thể vào ⟦3⟧Phòng Óc Chó Của Kỳ⟦/3⟧. Bên trong có một ⟦4⟧bảng Đơn Đặt Hàng Đặc Biệt⟦/4⟧ tương tự bảng trong ⟦5⟧thị trấn⟦/5⟧, làm mới hai nhiệm vụ để chọn vào mỗi Thứ Hai. Các nhiệm vụ sẽ lặp lại theo thời gian, bất kể trước đó đã hoàn thành hay chưa.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1229,7 +1229,7 @@
 },
 "d8eb1e33f8": {
 "src": "A few warning signs exist to notify the player before imminent exhaustion. If energy is less than 20, any energy-consuming activity makes the energy bar shake and emit beads of sweat. When energy first falls below 15, a notice appears stating \"You're starting to feel exhausted.\" These are warnings, not indicators of true exhaustion, and have no effect on player activities or overnight energy restoration.",
-"vi": "Có một vài dấu hiệu cảnh báo trước khi sắp kiệt sức. Khi năng lượng dưới 20, mọi hành động tốn năng lượng sẽ làm thanh năng lượng rung lên và bắn ra giọt mồ hôi. Khi năng lượng lần đầu tụt xuống dưới 15, thông báo \"Anh/chị bắt đầu cảm thấy kiệt sức.\" sẽ hiện lên. Đây chỉ là cảnh báo chứ chưa phải kiệt sức thật sự, nên không ảnh hưởng đến hoạt động hay lượng năng lượng hồi qua đêm.",
+"vi": "Có một vài dấu hiệu cảnh báo trước khi sắp kiệt sức. Khi năng lượng dưới 20, mọi hành động tốn năng lượng sẽ làm thanh năng lượng rung lên và bắn ra giọt mồ hôi. Khi năng lượng lần đầu tụt xuống dưới 15, thông báo \"Bạn bắt đầu cảm thấy kiệt sức.\" sẽ hiện lên. Đây chỉ là cảnh báo chứ chưa phải kiệt sức thật sự, nên không ảnh hưởng đến hoạt động hay lượng năng lượng hồi qua đêm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

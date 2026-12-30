@@ -141,7 +141,7 @@
 },
 "601f8fd865": {
 "src": "Fruit spawned in the cave always remains there until the player collects it (the cave contents are never automatically reset, even at the end of the day, week, or season). Uncollected fruit reduces the space available for new fruit to spawn. For example, ten uncollected fruit increases the chances of no new fruit from 48% to 54%.  Placing equipment or ⟦1⟧craftable flooring⟦/1⟧ in the cave also reduces the space available for fruit.",
-"vi": "Trái cây xuất hiện trong hang luôn nằm nguyên đó cho đến khi anh/chị thu nhặt (vật phẩm trong hang không bao giờ tự động bị xóa, kể cả khi hết ngày, hết tuần hay hết mùa). Trái cây chưa nhặt sẽ làm giảm không gian trống để quả mới xuất hiện. Ví dụ, mười quả chưa nhặt làm tăng tỷ lệ không có quả mới từ 48% lên 54%. Đặt máy móc hoặc ⟦1⟧sàn lát chế tạo⟦/1⟧ trong hang cũng làm giảm không gian xuất hiện của trái cây.",
+"vi": "Trái cây xuất hiện trong hang luôn nằm nguyên đó cho đến khi bạn thu nhặt (vật phẩm trong hang không bao giờ tự động bị xóa, kể cả khi hết ngày, hết tuần hay hết mùa). Trái cây chưa nhặt sẽ làm giảm không gian trống để quả mới xuất hiện. Ví dụ, mười quả chưa nhặt làm tăng tỷ lệ không có quả mới từ 48% lên 54%. Đặt máy móc hoặc ⟦1⟧sàn lát chế tạo⟦/1⟧ trong hang cũng làm giảm không gian xuất hiện của trái cây.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -211,7 +211,7 @@
 },
 "602c25b644": {
 "src": "After reaching three hearts with Gus, he will send you a recipe in the mail.",
-"vi": "Sau khi đạt 3 tim với Gus, ông sẽ gửi cho anh/chị một công thức qua thư.",
+"vi": "Sau khi đạt 3 tim với Gus, ông sẽ gửi cho bạn một công thức qua thư.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -920,7 +920,7 @@
 },
 "60c3ea5470": {
 "src": "The Junimo message in the community center translates to \"We, the Junimo, are happy to aid you. In return, we ask for gifts of the valley. If you are one with the forest then you will see the true nature of this scroll.\"",
-"vi": "Thông điệp của Junimo trong Nhà Văn Hóa dịch ra là: \"Chúng tôi, những Junimo, rất vui được giúp đỡ anh/chị. Đổi lại, chúng tôi xin những món quà của thung lũng. Nếu anh/chị hòa làm một với khu rừng, anh/chị sẽ thấy được bản chất thực sự của cuộn giấy này.\"",
+"vi": "Thông điệp của Junimo trong Nhà Văn Hóa dịch ra là: \"Chúng tôi, những Junimo, rất vui được giúp đỡ bạn. Đổi lại, chúng tôi xin những món quà của thung lũng. Nếu bạn hòa làm một với khu rừng, bạn sẽ thấy được bản chất thực sự của cuộn giấy này.\"",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -950,7 +950,7 @@
 },
 "60c82a19fe": {
 "src": "The ⟦1⟧Pet Bowl⟦/1⟧ is a ⟦2⟧farm building⟦/2⟧ purchasable from ⟦3⟧Robin⟦/3⟧ at the ⟦4⟧Carpenter's Shop⟦/4⟧. One free Pet Bowl is provided to the player at the start of their file for their free ⟦5⟧pet⟦/5⟧. This free Pet Bowl remains on the farm, even if the player declines to adopt the pet.",
-"vi": "⟦1⟧Bát Thú Cưng⟦/1⟧ là một ⟦2⟧công trình nông trại⟦/2⟧ có thể mua từ ⟦3⟧Robin⟦/3⟧ tại ⟦4⟧Cửa Hàng Mộc⟦/4⟧. Khi bắt đầu tệp lưu, anh/chị được cấp miễn phí một Bát Thú Cưng cho ⟦5⟧thú cưng⟦/5⟧ miễn phí đầu tiên. Chiếc bát này vẫn ở lại trên nông trại ngay cả khi anh/chị từ chối nhận nuôi thú cưng.",
+"vi": "⟦1⟧Bát Thú Cưng⟦/1⟧ là một ⟦2⟧công trình nông trại⟦/2⟧ có thể mua từ ⟦3⟧Robin⟦/3⟧ tại ⟦4⟧Cửa Hàng Mộc⟦/4⟧. Khi bắt đầu tệp lưu, bạn được cấp miễn phí một Bát Thú Cưng cho ⟦5⟧thú cưng⟦/5⟧ miễn phí đầu tiên. Chiếc bát này vẫn ở lại trên nông trại ngay cả khi bạn từ chối nhận nuôi thú cưng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -248,7 +248,7 @@
 },
 "8b2900ec86": {
 "src": "⟦1⟧The Player⟦/1⟧ can complete ⟦2⟧Bundles⟦/2⟧ for the Junimos by collecting and offering various items found in the Valley. When a bundle is completed, a Junimo will come and collect it, then stash it away in the hut in the main room of the Community Center. Completing a bundle will reward the player with an item.  Completing all bundles in a room will reward the player with an improvement to the valley, and a star toward Community Center completion.  After placing a star, a Junimo will follow the player around until the player leaves the Community Center.  After all stars have been placed, the Community Center will be repaired, and the Junimos will return to the forest.",
-"vi": "⟦1⟧Người chơi⟦/1⟧ có thể hoàn thành các ⟦2⟧Gói vật phẩm⟦/2⟧ cho Junimo bằng cách thu thập và dâng nhiều loại vật phẩm tìm thấy trong Thung lũng. Khi một gói được hoàn thành, một Junimo sẽ đến lấy và cất vào túp lều ở phòng chính của Nhà Văn Hóa. Hoàn thành mỗi gói sẽ thưởng cho người chơi một vật phẩm. Hoàn thành tất cả các gói trong một phòng sẽ mang lại một cải tạo cho thung lũng cùng một ngôi sao tiến độ hoàn thiện Nhà Văn Hóa. Sau khi đặt sao, một Junimo sẽ đi theo anh/chị cho đến khi rời khỏi Nhà Văn Hóa. Khi tất cả các ngôi sao được đặt xong, Nhà Văn Hóa sẽ được sửa chữa hoàn toàn và các Junimo sẽ trở về khu rừng.",
+"vi": "⟦1⟧Người chơi⟦/1⟧ có thể hoàn thành các ⟦2⟧Gói vật phẩm⟦/2⟧ cho Junimo bằng cách thu thập và dâng nhiều loại vật phẩm tìm thấy trong Thung lũng. Khi một gói được hoàn thành, một Junimo sẽ đến lấy và cất vào túp lều ở phòng chính của Nhà Văn Hóa. Hoàn thành mỗi gói sẽ thưởng cho người chơi một vật phẩm. Hoàn thành tất cả các gói trong một phòng sẽ mang lại một cải tạo cho thung lũng cùng một ngôi sao tiến độ hoàn thiện Nhà Văn Hóa. Sau khi đặt sao, một Junimo sẽ đi theo bạn cho đến khi rời khỏi Nhà Văn Hóa. Khi tất cả các ngôi sao được đặt xong, Nhà Văn Hóa sẽ được sửa chữa hoàn toàn và các Junimo sẽ trở về khu rừng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -300,7 +300,7 @@
 },
 "8b32a584dc": {
 "src": "Entering the Summit for the first time causes a special cutscene to play. The player will sit on the left side of the bench at the top of the summit, and the player's ⟦1⟧spouse⟦/1⟧ will occupy the right side. If the player is not married, the spot will be occupied by ⟦2⟧Lewis⟦/2⟧ if the ⟦3⟧Community Center⟦/3⟧ was restored or ⟦4⟧Morris⟦/4⟧ if the ⟦5⟧Joja Warehouse⟦/5⟧ was built. (Having ⟦6⟧Krobus⟦/6⟧ as a roommate will not count as being married.) The player will then chat with them.",
-"vi": "Lần đầu tiên bước vào Đỉnh Núi sẽ kích hoạt một đoạn cắt cảnh đặc biệt. Anh/chị sẽ ngồi ở bên trái chiếc ghế dài trên đỉnh, còn ⟦1⟧bạn đời⟦/1⟧ của anh/chị sẽ ngồi ở bên phải. Nếu chưa kết hôn, vị trí đó sẽ do ⟦2⟧Lewis⟦/2⟧ ngồi nếu ⟦3⟧Nhà Văn Hóa⟦/3⟧ đã được khôi phục, hoặc ⟦4⟧Morris⟦/4⟧ nếu ⟦5⟧Kho Hàng Joja⟦/5⟧ đã được xây. (Sống chung với ⟦6⟧Krobus⟦/6⟧ như bạn cùng phòng không được tính là kết hôn.) Sau đó, anh/chị sẽ trò chuyện cùng họ.",
+"vi": "Lần đầu tiên bước vào Đỉnh Núi sẽ kích hoạt một đoạn cắt cảnh đặc biệt. Bạn sẽ ngồi ở bên trái chiếc ghế dài trên đỉnh, còn ⟦1⟧bạn đời⟦/1⟧ của bạn sẽ ngồi ở bên phải. Nếu chưa kết hôn, vị trí đó sẽ do ⟦2⟧Lewis⟦/2⟧ ngồi nếu ⟦3⟧Nhà Văn Hóa⟦/3⟧ đã được khôi phục, hoặc ⟦4⟧Morris⟦/4⟧ nếu ⟦5⟧Kho Hàng Joja⟦/5⟧ đã được xây. (Sống chung với ⟦6⟧Krobus⟦/6⟧ như bạn cùng phòng không được tính là kết hôn.) Sau đó, bạn sẽ trò chuyện cùng họ.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -532,7 +532,7 @@
 },
 "8b53055fae": {
 "src": "The main event of the Feast of the Winter Star is secret gift-giving. A random ⟦1⟧villager⟦/1⟧ will be selected to give the player a gift, and the player is assigned a random villager to give a gift to. A week beforehand, on the 18th, ⟦2⟧Mayor Lewis⟦/2⟧ will send a letter telling the player who their gift recipient is. The player finds out who is giving them a gift at the festival.",
-"vi": "Hoạt động chính của Lễ Hội Ngôi Sao Mùa Đông là tặng quà bí mật. Một ⟦1⟧dân làng⟦/1⟧ ngẫu nhiên sẽ được chọn để tặng quà cho anh/chị, và anh/chị cũng được chỉ định một dân làng ngẫu nhiên để tặng quà. Một tuần trước đó, vào ngày 18, ⟦2⟧Thị trưởng Lewis⟦/2⟧ sẽ gửi thư báo cho anh/chị biết người nhận quà của mình là ai. Anh/chị sẽ biết ai là người tặng quà cho mình tại lễ hội.",
+"vi": "Hoạt động chính của Lễ Hội Ngôi Sao Mùa Đông là tặng quà bí mật. Một ⟦1⟧dân làng⟦/1⟧ ngẫu nhiên sẽ được chọn để tặng quà cho bạn, và bạn cũng được chỉ định một dân làng ngẫu nhiên để tặng quà. Một tuần trước đó, vào ngày 18, ⟦2⟧Thị trưởng Lewis⟦/2⟧ sẽ gửi thư báo cho bạn biết người nhận quà của mình là ai. Bạn sẽ biết ai là người tặng quà cho mình tại lễ hội.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -592,7 +592,7 @@
 },
 "8b580062b8": {
 "src": "During this festival, the player can dance with one of the ⟦1⟧bachelors or bachelorettes⟦/1⟧. The player must talk to them until the \"Ask <name> to be your dance partner?\" dialogue pops up (normally 2x), but they will refuse unless the player has at least four hearts of ⟦2⟧friendship⟦/2⟧ with them. The player can talk to the other villagers and they will have event-related dialogue.",
-"vi": "Trong lễ hội này, người chơi có thể khiêu vũ cùng một trong các ⟦1⟧nhân vật độc thân⟦/1⟧. Cần nói chuyện với họ cho đến khi hộp thoại \"Mời <tên> làm bạn nhảy của anh/chị?\" hiện ra (thường là 2 lần), nhưng họ sẽ từ chối trừ khi người chơi đạt ít nhất bốn tim ⟦2⟧tình bạn⟦/2⟧ với họ. Cũng có thể trò chuyện với các dân làng khác để nghe lời thoại riêng của sự kiện.",
+"vi": "Trong lễ hội này, người chơi có thể khiêu vũ cùng một trong các ⟦1⟧nhân vật độc thân⟦/1⟧. Cần nói chuyện với họ cho đến khi hộp thoại \"Mời <tên> làm bạn nhảy của bạn?\" hiện ra (thường là 2 lần), nhưng họ sẽ từ chối trừ khi người chơi đạt ít nhất bốn tim ⟦2⟧tình bạn⟦/2⟧ với họ. Cũng có thể trò chuyện với các dân làng khác để nghe lời thoại riêng của sự kiện.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -753,7 +753,7 @@
 },
 "8b6c32493d": {
 "src": "You display your painting as well, which is less than flattering.",
-"vi": "Anh/Chị cũng trưng bức tranh của mình ra, nhưng trông nó chẳng mấy nịnh mắt cho lắm.",
+"vi": "Bạn cũng trưng bức tranh của mình ra, nhưng trông nó chẳng mấy nịnh mắt cho lắm.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
