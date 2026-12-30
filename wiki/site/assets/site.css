@@ -1,0 +1,251 @@
+:root{--ink:#3a2418;--muted:#6a4c3a;--wood:#5a3b32;--wood-d:#38231c;--cream:#ffe9b2;--cream2:#fff6d4;--cream3:#f6d98f;--gold:#f6c335;--grass:#3f9b2b;--grass-d:#27701b;--link:#8f3b12;--link-h:#5e2208;--line:#d8b66a;--hd:'Stardew Valley VN','Stardew Pixel','Nunito',system-ui,sans-serif}
+/* [17/12] font chu moi StardewValley-Regular (du dau Viet, dung chung voi game). O pixel = 1/16 em: net sac o co 16/32/48px, co 24px sac tren man hinh DPR>=2.
+   SpriteFont1 giu lam du phong cho ky tu font moi thieu (vd gach ngang dai -). */
+@font-face{font-family:'Stardew Valley VN';src:url(fonts/StardewValley-Regular.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Stardew Pixel';src:url(fonts/SpriteFont1.woff2) format('woff2');font-display:swap}
+*{box-sizing:border-box}
+html{scroll-padding-top:84px}
+body{margin:0;font-family:'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:#1d5a3a;line-height:1.65;font-size:16.5px}
+/* [GD 15/12] lien ket mau nau gach thay xanh duong (xanh lan voi nen bau troi); gach chan mo, re chuot thi to nen vang */
+a{color:var(--link);text-decoration-color:rgba(143,59,18,.4);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--link-h);text-decoration-color:currentColor}
+.content a:hover{background:rgba(246,195,53,.28)}
+.content a.new{color:#a8541e}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
+h1,h2,h3,h4{font-family:var(--hd);font-weight:400;font-synthesis:none;line-height:1.3;color:var(--ink)}
+.bar{background:var(--wood);color:var(--cream);box-shadow:0 4px 0 0 var(--wood-d);display:flex;align-items:center;gap:18px;padding:10px 24px;position:sticky;top:0;z-index:10}
+.logo{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font-family:var(--hd);font-size:24px;white-space:nowrap;line-height:1.2}
+.logo em{font-style:normal;color:var(--gold)}
+.chk{width:32px;height:32px;flex:none;image-rendering:pixelated;filter:drop-shadow(2px 2px 0 var(--wood-d))}
+/* [17/12] font moi khoang chu hep: bo lam dam bang bong lech 1px (dinh chu); chi giu bong do nhe cho logo */
+.logo span{text-shadow:0 2px 0 rgba(0,0,0,.25)}
+.logo em{text-shadow:0 2px 0 rgba(0,0,0,.25)}
+.upd{display:flex;flex-direction:column;align-items:flex-end;line-height:1.15;font-size:12.5px;color:#e9cf9a;white-space:nowrap;font-weight:700}
+.upd b{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--gold);font-weight:800}
+.upd time{font-variant-numeric:tabular-nums}
+/* nen bau troi trong game: lop co dinh phia sau, khong cuon theo (muot tren dien thoai) */
+body::before{content:'';position:fixed;inset:0;z-index:-1;background:#1d5a3a url(game/sky.png) center bottom/cover no-repeat;image-rendering:pixelated}
+.gi{display:block;width:48px;height:48px;flex:none;background:url(game/icons.png) 0 0/100% 800% no-repeat;image-rendering:pixelated}
+.g0{background-position:0 0}.g1{background-position:0 14.2857%}.g2{background-position:0 28.5714%}.g3{background-position:0 42.8571%}.g4{background-position:0 57.1429%}.g5{background-position:0 71.4286%}.g6{background-position:0 85.7143%}.g7{background-position:0 100%}
+.search{display:flex;align-items:center;gap:0;background:#fffdf0;flex:1;max-width:560px;margin:0 auto 0 8px;height:46px;box-shadow:0 0 0 4px var(--wood-d),inset 4px 4px 0 0 #d9bd7c}
+.search input{flex:1;border:0;background:transparent;font:inherit;font-size:16px;font-weight:600;color:var(--ink);min-width:0;outline:0;height:44px;padding:0 14px}
+.search button{border:0;background:var(--gold);color:var(--ink);font:inherit;font-weight:800;height:100%;padding:0 18px;cursor:pointer}
+.search.big{max-width:720px;height:56px;margin:18px 0}
+.nav{display:flex;gap:6px;align-items:center}
+.nav a{color:var(--cream);text-decoration:none;font-weight:800;padding:8px 12px;white-space:nowrap}
+.nav a:hover{background:var(--wood-d);color:var(--gold)}
+.nav .dl-btn{background:var(--grass);color:#fff;box-shadow:0 0 0 3px var(--grass-d)}
+.wrap{max-width:1180px;margin:26px auto 40px;padding:0 16px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:22px;align-items:start}
+.wrap.k-home,.wrap.k-page,.wrap.k-search{grid-template-columns:minmax(0,1fr);max-width:980px}
+.k-home .side,.k-page .side,.k-search .side{display:none}
+/* [sua GD 12/2026 #4] cot trai phai cao bang ca bai thi .toc sticky moi dinh khi cuon (truoc: align-items:start lam cot chi cao bang muc luc) */
+.side{align-self:stretch}
+.content{background:var(--cream2);padding:26px 30px 34px;box-shadow:0 0 0 4px var(--wood),inset 0 0 0 4px var(--cream3);min-width:0;overflow-wrap:anywhere}
+.pg-title{font-size:48px;margin:0 0 14px;padding-bottom:10px;border-bottom:4px solid var(--wood)}
+.k-home .pg-title{border:0;font-size:64px}.k-home .pg-title span{color:var(--grass-d);font-size:.667em}
+.pg-title strong{font-weight:400;text-shadow:.0625em 0 0 currentColor}
+.lead{font-weight:600;color:var(--muted);font-size:17.5px}
+.content h2{font-size:32px;margin:30px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--line)}
+.content h3{font-size:24px;margin:22px 0 8px}
+.content h4{font-size:20px;margin:16px 0 6px}
+.content img{max-width:100%;height:auto}
+.content img.spr{image-rendering:pixelated;vertical-align:middle}
+.content img.gone{display:none}
+.content ul,.content ol{padding-left:24px}
+.content blockquote{margin:12px 0;padding:6px 14px;border-left:5px solid var(--gold);background:var(--cream);font-style:italic}
+.content table{border-collapse:collapse;max-width:100%}
+/* [sua GD 12/2026 #1] .content dung overflow-wrap:anywhere (cho link dai trong doan van) nhung trong bang no cho phep bat chu
+   o MOI ky tu -> trinh duyet bop bang den muc 'H/ì/n/h'. Trong bang chi xuong dong o khoang trang; bang rong thi .tbl-wrap cuon ngang. */
+.content table{overflow-wrap:break-word;word-break:normal}
+.content .wikitable,.content table.wikitable{background:#fffdf0;font-size:15px}
+.content .wikitable th,.content .wikitable td{border:2px solid var(--line);padding:7px 10px;vertical-align:top}
+.content .wikitable th{background:var(--wood);color:var(--cream);text-align:left;font-weight:800}
+.content .wikitable tr:nth-child(even) td{background:var(--cream)}
+.tbl-wrap{overflow-x:auto;margin:12px 0;max-width:100%}
+/* [sua GD 12/2026 #1] .tbl-wrap (overflow) dat canh hop thong tin tha noi bi co bang phan con trong (~400px) va giu nguyen do hep
+   ca khi da qua hop -> bang du lieu cap 1 xuong duoi hop thong tin, dung du be ngang. */
+.mw-parser-output>.tbl-wrap:has(>table.wikitable){clear:both}
+td#infoboxsection{background:var(--wood);color:var(--cream);font-weight:800;text-align:center}
+td#infoboxdetail{background:#fffdf0}
+#infoboxborder{float:right;clear:right;margin:0 0 15px 18px;min-width:300px;max-width:100%;background:#fffdf0;box-shadow:0 0 0 4px var(--wood);padding:6px}
+#infoboxtable{max-width:350px;width:100%}
+/* [sua GD 12/2026 #6] ban do vi tri co dinh 400x244px (ghim dat theo px) rong hon khung 350px: cho khung vua ban do tren PC,
+   tren dien thoai hep thu nho ca ban do bang zoom (ghim van dung cho) */
+#infoboxtable:has(.mapcontainer){max-width:412px}
+td#infoboxheader{text-align:center;font-family:var(--hd);font-size:24px;padding:5px;background:var(--cream3)}
+td#infoboxsection{vertical-align:top;padding:4px 8px 4px 12px;width:105px}
+td#infoboxdetail{vertical-align:top;padding:3px 8px 3px 6px}
+#infoboxdetail p{margin:0}#infoboxdetail ul{margin:0;padding-left:1em}
+#navbox{margin:15px auto 0;width:92%;border:3px solid var(--line);padding:6px;clear:both}
+.alert{border:3px solid var(--wood);margin:0 auto 15px;padding:5px;font-size:14px;max-width:700px}
+.skillsubheader{text-align:center;font-size:12px}
+
+.pixels{image-rendering:pixelated}
+#stub{border-color:green}#construction{border-color:#97a50c}
+.content pre,.content code{background:var(--cream);padding:1px 5px;font-size:14px}
+.nomobile{display:block}
+.toc{position:sticky;top:84px;background:var(--cream2);box-shadow:0 0 0 4px var(--wood);font-size:14.5px;max-height:calc(100vh - 110px);display:flex;flex-direction:column}
+/* [GD 15/12] muc luc kieu wiki: thanh tieu de go + nut an/hien, danh so 1 / 1.1, duong ke cap con, muc dang doc to sang */
+.toc-h{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--wood);color:var(--cream);padding:6px 10px 6px 14px;flex:none}
+.toc .toc-t{display:block;font-family:var(--hd);font-weight:400;font-size:24px;line-height:1.2}
+.toc-tg{border:0;background:var(--wood-d);color:var(--gold);font:inherit;font-size:12.5px;font-weight:800;padding:3px 9px;cursor:pointer}
+.toc-tg:hover{background:var(--gold);color:var(--wood-d)}
+.toc>ol{list-style:none;margin:0;padding:8px 6px 10px;overflow:auto;flex:1;min-height:0}
+.toc.shut>ol{display:none}
+.toc ol ol{list-style:none;margin:1px 0 4px 18px;padding:0 0 0 6px;border-left:2px solid var(--line)}
+.toc li{margin:0;line-height:1.35}
+.toc a{display:flex;gap:7px;align-items:baseline;text-decoration:none;padding:4px 8px;color:var(--ink);font-weight:700;border-left:3px solid transparent}
+.toc li.l3>a{font-weight:600;font-size:13.5px;padding:3px 8px}
+.toc .tn{flex:none;min-width:1.4em;color:var(--muted);font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums}
+.toc .tt{min-width:0}
+.toc a:hover{background:var(--cream3);color:var(--ink)}
+.toc a.on{background:var(--cream);border-left-color:var(--grass);color:var(--grass-d)}
+.toc a.on .tn{color:var(--grass-d)}
+/* [sua GD 12/2026 #8] dem duoi 90px chi can tren dien thoai (chua cho thanh tab co dinh), xem @media 700px */
+.foot{background:var(--wood);color:#f3dfb4;padding:22px 24px;font-size:14px;font-weight:600;box-shadow:0 -4px 0 0 var(--wood-d)}
+.foot p{margin:4px auto;max-width:1100px}.foot a{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--grass);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 0 0 4px var(--grass-d),inset 4px 4px 0 0 #6fd052,inset -4px -4px 0 0 var(--grass-d)}
+.btn:hover{color:#fff;filter:brightness(1.08)}
+.btn[aria-disabled=true]{background:#9a8a6a;box-shadow:0 0 0 4px #6e6046;pointer-events:none;color:#fff8e0}
+.dlbox{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:var(--cream);padding:16px 20px;margin:18px 0;box-shadow:0 0 0 4px var(--wood),inset 4px 4px 0 0 var(--cream2)}
+.dlbox h2{margin:0 0 4px;font-size:24px;border:0;padding:0}.dlbox p{margin:0}
+.sec{font-size:24px;margin:26px 0 12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.tile{display:flex;align-items:center;gap:14px;padding:14px 16px;text-decoration:none;color:var(--ink);background:var(--cream);box-shadow:0 0 0 4px var(--wood),inset -4px -4px 0 0 var(--cream3);min-height:84px}
+.tile:hover{background:#fff;box-shadow:0 0 0 4px var(--gold),inset -4px -4px 0 0 var(--cream3)}
+.tile div{min-width:0}.tile b{display:block;font-family:var(--hd);font-weight:400;font-size:24px;line-height:1.3}
+.tile span{color:var(--muted);font-size:14px;font-weight:600}
+.azbar{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.azbar a{background:var(--cream3);padding:4px 11px;font-weight:800;text-decoration:none;color:var(--ink)}
+.azlist{columns:3 220px;list-style:none;padding:0}.azlist li{break-inside:avoid;padding:2px 0}
+.res{display:block;padding:12px 14px;margin:10px 0;background:var(--cream);text-decoration:none;color:var(--ink);box-shadow:0 0 0 3px var(--wood)}
+.res:hover{background:#fff}.res b{font-family:var(--hd);font-weight:400;font-size:24px;display:block}.res span{color:var(--muted);font-size:14.5px}
+.res mark{background:var(--gold);padding:0 1px}
+.sg{font-family:var(--hd);font-size:20px;margin:22px 0 4px}
+.tabs-m{display:none}
+details.acc{margin:10px 0;background:var(--cream);box-shadow:0 0 0 3px var(--wood)}
+details.acc>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:52px;padding:6px 14px;font-family:var(--hd);font-size:24px;line-height:1.3}
+details.acc>summary::-webkit-details-marker{display:none}
+details.acc>summary::after{content:'▾';transition:transform .15s}
+details.acc[open]>summary{background:var(--wood);color:var(--cream)}details.acc[open]>summary::after{transform:rotate(180deg)}
+details.acc>.acc-body{padding:12px 14px 16px;overflow-x:auto}
+.sheet{position:fixed;inset:0;background:rgba(40,24,16,.55);z-index:30;display:none}
+.sheet.on{display:block}
+.sheet .box{position:absolute;left:0;right:0;bottom:0;max-height:78vh;overflow:auto;background:var(--cream2);padding:14px 16px 24px;box-shadow:0 -4px 0 0 var(--wood)}
+.sheet .toc{position:static;box-shadow:none;max-height:none;font-size:16px}
+.sheet .toc>ol{overflow:visible}
+.sheet .toc a{padding:10px 8px}
+.sheet .toc-tg{display:none}
+.sheet .toc.shut>ol{display:block}
+body.k-home .bar .search{display:none}
+@media(max-width:900px){
+ .wrap{grid-template-columns:minmax(0,1fr)}.side{display:none}
+ .nav a:not(.dl-btn){display:none}
+}
+@media(max-width:1100px){.upd b{display:none}}
+@media(max-width:700px){
+ body{font-size:16px}
+ .bar{flex-wrap:wrap;gap:8px;padding:8px 12px}.logo{font-size:21px}
+ .search{order:3;flex:1 1 100%;max-width:none;margin:0;height:46px}
+ .upd{margin-left:auto;font-size:11.5px}.upd b{display:block;font-size:10px}
+ .chk{width:28px;height:28px}
+ .nav{display:none}
+ .wrap{margin:14px auto 20px;padding:0 10px}
+ .content{padding:16px 14px 24px}
+ .pg-title{font-size:32px}.k-home .pg-title{font-size:48px}
+ #infoboxborder{float:none;margin:0 0 14px;min-width:0}
+ .tabs-m{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--wood);box-shadow:0 -4px 0 0 var(--wood-d)}
+ .tabs-m a,.tabs-m button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;min-height:58px;color:var(--cream);text-decoration:none;font:inherit;font-size:11.5px;font-weight:800;background:none;border:0;cursor:pointer;padding:0}
+ .tabs-m b{font-size:20px;line-height:1.1}
+ .tabs-m a:hover,.tabs-m button:hover{color:var(--gold)}
+ /* [sua GD 12/2026 #2] chi ap dang the cho o cua CHINH bang (>), khong lan vao bang con long ben trong (truoc dung bo chon hau due) */
+ .tbl-wrap.cards>table,.tbl-wrap.cards>table>tbody,.tbl-wrap.cards>table>tbody>tr,.tbl-wrap.cards>table>tbody>tr>td{display:block;width:100%}
+ .tbl-wrap.cards>table>thead,.tbl-wrap.cards>table>tbody>tr:has(>th){display:none}
+ .tbl-wrap.cards>table>tbody>tr{margin:0 0 12px;background:#fffdf0;box-shadow:0 0 0 3px var(--wood)}
+ .tbl-wrap.cards>table>tbody>tr>td{border:0;border-top:2px solid var(--line);padding:7px 12px;display:grid;grid-template-columns:38% minmax(0,1fr);gap:8px}
+ .tbl-wrap.cards>table>tbody>tr>td:first-child{border-top:0;background:var(--cream3);font-weight:800}
+ .tbl-wrap.cards>table>tbody>tr>td::before{content:attr(data-label);font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;align-self:center}
+ .tbl-wrap.cards>table>tbody>tr>td:first-child::before{color:var(--ink)}
+ .tbl-wrap.cards>table>tbody>tr>td:not([data-label])::before,.tbl-wrap.cards>table>tbody>tr>td[data-label='']::before{display:none}
+ .tbl-wrap.cards>table>tbody>tr>td:not([data-label]){display:block}
+ /* [sua GD 12/2026 #2] bang bo cuc (vd Lich kham benh: 4 mua canh nhau) -> xep doc tung mua, bo o dem rong 18px */
+ .tbl-wrap.layout>table,.tbl-wrap.layout>table>tbody,.tbl-wrap.layout>table>tbody>tr,.tbl-wrap.layout>table>tbody>tr>td{display:block;width:100%!important}
+ .tbl-wrap.layout>table>tbody>tr>td:empty{display:none}
+ /* [sua GD 12/2026 #5] khung dieu huong cuoi trang: o nhom nho gon hon de chua cho cot lien ket */
+ #navbox th{padding:5px 6px;font-size:13.5px}
+ /* [sua GD 12/2026 #8] cho thanh tab co dinh o day man hinh */
+ .foot{padding-bottom:90px}
+ .azlist{columns:2 140px}
+}
+/* [sua GD 12/2026 #6] ban do 400px tren dien thoai hep (360-414px): thu nho ca khung, ghim van dung cho */
+@media(max-width:470px){.mapcontainer{zoom:.75}}
+@media print{.bar,.tabs-m,.side,.foot{display:none}body{background:#fff}.content{box-shadow:none}}
+
+.content img:not([src]){visibility:hidden}
+
+/* tieu de Viet + ten goc tieng Anh (titles.json) */
+.pg-title .pg-en{display:block;font-size:.5em;font-weight:400;opacity:.7;margin-top:.15em}
+.azlist small{opacity:.65;margin-left:.35em}
+
+.more{margin:18px 2px 0;font-weight:700}
+
+/* [sua GD 12/2026 #3] Thu vien anh (gallery): truoc chua co CSS nao -> hien nhu danh sach thuong (co dau cham dau dong). */
+.content ul.gallery{list-style:none;padding:0;margin:12px 0;display:flex;flex-wrap:wrap;gap:12px}
+.content ul.gallery .gallerybox{margin:0;padding:6px;background:#fffdf0;box-shadow:0 0 0 3px var(--line);text-align:center;max-width:100%}
+.content ul.gallery .thumb{display:flex;align-items:center;justify-content:center}
+.content ul.gallery .gallerytext{font-size:14px;margin-top:4px}
+/* anh van loi (khong co tren may chu anh) thi an ca o, khong de khung trong */
+.content ul.gallery .gallerybox:has(img.gone){display:none}
+
+/* [sua GD 12/2026 #7] anh can giua (mw-halign-center) chua co CSS -> bi lech trai; doan <p> rong sau hop thong tin tao khoang trang */
+.content figure{margin:0}
+.content figure.mw-halign-center{display:table;margin:0 auto}
+.content figure.mw-halign-right{float:right;margin:0 0 10px 14px}
+.content figure.mw-halign-left{float:left;margin:0 14px 10px 0}
+.content p:empty{display:none}
+
+
+/* [GD 15/12] thanh cuon theo phong cach go/giay cua wiki (Firefox: scrollbar-color; Chrome/Edge/Safari: ::-webkit-scrollbar) */
+html{scrollbar-color:var(--gold) var(--wood-d)}
+.toc>ol,.sheet .box,.tbl-wrap,.acc-body,.ac{scrollbar-width:thin;scrollbar-color:var(--wood) var(--cream3)}
+::-webkit-scrollbar{width:14px;height:14px}
+::-webkit-scrollbar-track{background:var(--wood-d);box-shadow:inset 3px 0 0 #2a1912}
+::-webkit-scrollbar-thumb{background:var(--gold);border:3px solid var(--wood-d);box-shadow:inset -3px -3px 0 #c9952a,inset 3px 3px 0 #ffe27a}
+::-webkit-scrollbar-thumb:hover{background:#ffd24f}
+::-webkit-scrollbar-corner{background:var(--wood-d)}
+.toc>ol::-webkit-scrollbar,.sheet .box::-webkit-scrollbar,.tbl-wrap::-webkit-scrollbar,.acc-body::-webkit-scrollbar,.ac::-webkit-scrollbar{width:10px;height:10px}
+.toc>ol::-webkit-scrollbar-track,.sheet .box::-webkit-scrollbar-track,.tbl-wrap::-webkit-scrollbar-track,.acc-body::-webkit-scrollbar-track,.ac::-webkit-scrollbar-track{background:var(--cream3);box-shadow:none}
+.toc>ol::-webkit-scrollbar-thumb,.sheet .box::-webkit-scrollbar-thumb,.tbl-wrap::-webkit-scrollbar-thumb,.acc-body::-webkit-scrollbar-thumb,.ac::-webkit-scrollbar-thumb{background:var(--wood);border:2px solid var(--cream3);box-shadow:none}
+
+/* [GD 15/12] goi y khi go trong o tim kiem */
+.search{position:relative}
+.ac{position:absolute;left:-4px;right:-4px;top:calc(100% + 4px);z-index:40;background:#fffdf0;box-shadow:0 0 0 4px var(--wood-d),0 10px 24px rgba(30,15,8,.35);max-height:min(70vh,460px);overflow:auto;display:none}
+.ac.on{display:block}
+.ac a{display:flex;flex-direction:column;padding:8px 14px;text-decoration:none;color:var(--ink);border-top:2px solid var(--cream3)}
+.ac a:first-child{border-top:0}
+.ac a b{font-weight:800}.ac a small{color:var(--muted);font-weight:600;font-size:13px}
+.ac a mark{background:rgba(246,195,53,.55);color:inherit;padding:0}
+.ac a.sel,.ac a:hover{background:var(--cream3);color:var(--ink)}
+.ac .ac-h{padding:6px 14px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--cream)}
+.ac .ac-all{font-weight:800;color:var(--link);background:var(--cream)}
+.dym{font-weight:700;margin:6px 0 0}.dym a{font-weight:800}
+
+/* [GD 15/12] Thu vien anh: MediaWiki ghi cung style="width:112px" cho o va kich thuoc anh sai (1800x165) -> anh 128px bi bop
+   ngang thanh 100px (gian doc). Bo kich thuoc cung, anh giu ti le that (object-fit), o tu co theo anh. */
+.content ul.gallery .gallerybox{width:auto!important}
+.content ul.gallery .thumb{height:auto!important;width:auto!important}
+.content ul.gallery img{width:auto;height:auto;max-width:100%;object-fit:contain}
+/* chan dung dan lang: luoi the deu nhau, anh vuong 112px (thu nho muot, du 6 nguoi/hang tren PC), ten ben duoi khong gach chan */
+.content ul.villagergallery,.content ul.portraitgallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:12px}
+.content ul.villagergallery .gallerybox,.content ul.portraitgallery .gallerybox{display:flex;flex-direction:column;align-items:center;padding:8px 6px 6px;background:#fffdf0;box-shadow:0 0 0 3px var(--line);transition:transform .12s,box-shadow .12s}
+.content ul.villagergallery .gallerybox:hover,.content ul.portraitgallery .gallerybox:hover{transform:translateY(-2px);box-shadow:0 0 0 3px var(--gold),0 4px 0 0 var(--wood)}
+.content ul.villagergallery img,.content ul.portraitgallery img{width:112px;height:112px;max-width:100%;image-rendering:auto;background:var(--cream);box-shadow:inset 0 0 0 2px var(--cream3)}
+.content ul.villagergallery .gallerytext,.content ul.portraitgallery .gallerytext{margin-top:6px;font-weight:800;font-size:15px;line-height:1.25}
+.content ul.villagergallery .gallerytext a,.content ul.portraitgallery .gallerytext a{text-decoration:none}
+@media(max-width:700px){
+ .content ul.villagergallery,.content ul.portraitgallery{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+ .content ul.villagergallery img,.content ul.portraitgallery img{width:96px;height:96px}
+}
+/* [GD 15/12] tieu de muc gap tren dien thoai co lien ket ben trong (vd "Ung vien <a>ket hon</a>"): flex tach chu ra hai dau -> doi sang block, mui ten dat tuyet doi */
+details.acc>summary{display:block;position:relative;padding:12px 44px 12px 14px}
+details.acc>summary::after{position:absolute;right:14px;top:50%;margin-top:-.65em}
+details.acc[open]>summary a{color:var(--gold)}

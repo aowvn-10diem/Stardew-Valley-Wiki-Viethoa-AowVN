@@ -1,0 +1,57 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- va_smapi.py và tich_hop.py dựng. Chỉ tham chiếu DLL game khi dựng, không chép vào mod.
+       PC: Game = thư mục game, Smapi = thư mục có StardewModdingAPI.dll.
+       iOS: như PC, thêm MayIos=1 (vỏ iOS chạy DLL của bản PC).
+       Android: thêm MayAndroid=1, Game = thư mục DLL tách từ APK, Smapi = thư mục dựng SMAPI Android, Harmony = thư mục có 0Harmony.dll. -->
+  <PropertyGroup>
+    <TargetFramework Condition="'$(MayAndroid)' == ''">net6.0</TargetFramework>
+    <TargetFramework Condition="'$(MayAndroid)' != ''">net9.0-android35.0</TargetFramework>
+    <DefineConstants Condition="'$(MayAndroid)' != ''">$(DefineConstants);ANDROID</DefineConstants>
+    <DefineConstants Condition="'$(MayIos)' != ''">$(DefineConstants);IOS</DefineConstants>
+    <AssemblyName>AowVN.MenuMod</AssemblyName>
+    <RootNamespace>AowVN.MenuMod</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>$(NoWarn);CS1705;MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- mở tệp .rar, .7z (khoảng 1/10 số mod); đi kèm mod. Không tham chiếu và để trong thu-vien/, nếu không SMAPI soát cả thư viện ở mỗi lần mở game: KhoMod/GoiNenKhac.cs -->
+    <PackageReference Include="SharpCompress" Version="0.50.12" GeneratePathProperty="true" ExcludeAssets="all" />
+    <None Update="manifest.json;SharpCompress-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(PkgSharpCompress)/lib/net6.0/SharpCompress.dll" Link="thu-vien/SharpCompress.dll" Condition="'$(MayAndroid)' == ''" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+    <None Include="$(PkgSharpCompress)/lib/net8.0/SharpCompress.dll" Link="thu-vien/SharpCompress.dll" Condition="'$(MayAndroid)' != ''" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+  <!-- phần đọc và che lỗi dùng chung với mod Tương thích (GuiLoi/); nơi dựng phải chép cả hai thư mục cạnh nhau -->
+  <ItemGroup><Compile Include="../TuongThich/SuCo.cs" Link="GuiLoi/SuCo.cs" /></ItemGroup>
+  <!-- gói wiki đọc trong game, do ../wiki_goi.py đóng; không để trong repo -->
+  <PropertyGroup><WikiGoi Condition="'$(WikiGoi)' == ''">/mnt/project-files/nguon-chung/wiki-game/wiki.zip</WikiGoi></PropertyGroup>
+  <ItemGroup>
+    <None Include="$(WikiGoi)" Link="wiki.zip" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+  <Target Name="CanWiki" BeforeTargets="BeforeBuild">
+    <Error Condition="!Exists('$(WikiGoi)')" Text="Thiếu gói wiki $(WikiGoi). Tạo bằng: python3 tools/smapi/wiki_goi.py --tai" />
+  </Target>
+  <!-- khóa của bản phát hành PC, "tên bản:64 số hex"; tich_hop.py/va_smapi.py đưa vào, không để trong repo -->
+  <ItemGroup Condition="'$(KhoaBan)' != ''">
+    <EmbeddedResource Include="$(KhoaBan)" LogicalName="khoa-ban" Visible="false" />
+  </ItemGroup>
+  <!-- hình pixel của nút cảm ứng -->
+  <ItemGroup Condition="'$(MayIos)' != ''">
+    <EmbeddedResource Include="CamUng/nut-cam-ung.txt" LogicalName="nut-cam-ung" />
+  </ItemGroup>
+  <!-- nhãn chạy được trên Android hay chưa, do ../kiem_android.py ghi -->
+  <ItemGroup Condition="'$(MayAndroid)' != ''">
+    <EmbeddedResource Include="android-mod.json" LogicalName="android-mod" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(MayAndroid)' == ''">
+    <Reference Include="Stardew Valley;StardewModdingAPI;MonoGame.Framework;xTile;StardewValley.GameData" Private="false" />
+    <Reference Include="$(Smapi)/smapi-internal/SMAPI.Toolkit.CoreInterfaces.dll" Private="false" />
+    <Reference Include="$(Smapi)/smapi-internal/Newtonsoft.Json.dll;$(Smapi)/smapi-internal/0Harmony.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(MayAndroid)' != ''">
+    <Reference Include="$(Game)/StardewValley.dll;$(Game)/StardewValley.GameData.dll;$(Game)/MonoGame.Framework.dll;$(Game)/xTile.dll" Private="false" />
+    <Reference Include="$(Smapi)/StardewModdingAPI.dll;$(Smapi)/SMAPI.Toolkit.CoreInterfaces.dll;$(Smapi)/Newtonsoft.Json.dll;$(Harmony)/0Harmony.dll" Private="false" />
+  </ItemGroup>
+  <PropertyGroup><AssemblySearchPaths>$(AssemblySearchPaths);$(Game);$(Smapi)</AssemblySearchPaths></PropertyGroup>
+</Project>

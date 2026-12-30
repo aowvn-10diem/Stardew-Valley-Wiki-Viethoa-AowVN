@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Thư viện nhỏ chép vào smapi-internal/, dịch chữ SMAPI ngay trước khi ghi ra console. netstandard2.0 để chạy được trên PC, Android, iOS, Switch. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssemblyName>AowVN.SmapiViet</AssemblyName>
+    <RootNamespace>AowVN.SmapiViet</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- console.tsv do va_smapi.py sinh từ mods/smapi/console.vi.json -->
+    <EmbeddedResource Include="$(ConsoleTsv)" LogicalName="console.tsv" />
+  </ItemGroup>
+</Project>

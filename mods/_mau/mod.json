@@ -1,0 +1,20 @@
+{
+ "ten": "Tên mod (như trên trang mod)",
+ "unique_id": "Tác giả.TênMod (UniqueID trong manifest.json của mod)",
+ "tac_gia": "",
+ "trang_mod": "https://www.nexusmods.com/stardewvalley/mods/<id> (cần điền)",
+ "nguon": {
+  "nexus_id": null,
+  "github": null,
+  "nhanh": "main",
+  "duong_dan_i18n": "đường dẫn tới i18n/default.json trong repo GitHub của mod, nếu có (cần điền)"
+ },
+ "phien_ban_goc": "",
+ "quyen": {
+  "trang_thai": "chua_xin",
+  "luu_goc_trong_repo": false,
+  "ghi_chu": "chua_xin | da_xin | duoc_phep | khong_cho_phep. Ghi lại ngày, kênh liên hệ, điều kiện tác giả đặt ra.",
+  "lien_ket": ""
+ },
+ "dong_goi": {"ten_tep": "default.json"}
+}

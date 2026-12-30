@@ -1,0 +1,199 @@
+diff --git a/src/SMAPI/Android/Loading/ContentLoadCoordinator.cs b/src/SMAPI/Android/Loading/ContentLoadCoordinator.cs
+index cdc5729..ae008ed 100644
+--- a/src/SMAPI/Android/Loading/ContentLoadCoordinator.cs
++++ b/src/SMAPI/Android/Loading/ContentLoadCoordinator.cs
+@@ -1,4 +1,5 @@
+ using System;
++using System.Diagnostics;
+ using HarmonyLib;
+ using StardewModdingAPI.Android.Audio;
+ using StardewModdingAPI.Framework;
+@@ -17,6 +18,9 @@ internal static class ContentLoadCoordinator
+         Loaded
+     }
+ 
++    /// <summary>How long to keep loading before letting the loading screen redraw.</summary>
++    internal const int FrameBudgetMs = 50;
++
+     private static int tickCount;
+ 
+     /// <summary>The current content load state.</summary>
+@@ -56,7 +60,11 @@ internal static class ContentLoadCoordinator
+         if (tickCount == 1)
+             BeginLoading();
+ 
+-        bool finished = SGame.LoadContentEnumerator!.MoveNext() is false;
++        // AowVN: run as many steps as fit in the frame budget instead of one per frame, so short steps don't each wait for a screen refresh
++        var timer = Stopwatch.StartNew();
++        bool finished = false;
++        while (!finished && !ContentLoaded && timer.ElapsedMilliseconds < FrameBudgetMs)
++            finished = SGame.LoadContentEnumerator!.MoveNext() is false;
+         if (finished)
+         {
+             ContentLoaded = true;
+diff --git a/src/SMAPI/Android/Loading/ModLoadCoordinator.cs b/src/SMAPI/Android/Loading/ModLoadCoordinator.cs
+index cf2c813..a89c528 100644
+--- a/src/SMAPI/Android/Loading/ModLoadCoordinator.cs
++++ b/src/SMAPI/Android/Loading/ModLoadCoordinator.cs
+@@ -1,5 +1,6 @@
+ using System;
+ using System.Collections.Generic;
++using System.Diagnostics;
+ using System.Threading;
+ using System.Threading.Tasks;
+ using StardewModdingAPI.Android.ModFixes;
+@@ -68,21 +69,33 @@ internal static class ModLoadCoordinator
+         if (!ContentLoadCoordinator.SoundsInitialized || !ContentLoadCoordinator.SerializersInitialized)
+             return;
+ 
+-        Task? pending;
+-        lock (pendingEntriesLock)
+-            pendingModEntries.TryDequeue(out pending);
++        // AowVN: keep going while the loader thread hands over the next mod quickly, instead of one mod per frame
++        var timer = Stopwatch.StartNew();
++        do
++        {
++            Task? pending;
++            lock (pendingEntriesLock)
++                pendingModEntries.TryDequeue(out pending);
+ 
+-        if (pending is null)
+-            return;
++            if (pending is null)
++                return;
+ 
+-        try
+-        {
+-            pending.RunSynchronously();
+-        }
+-        catch (Exception ex)
+-        {
+-            Console.WriteLine("exception on task: " + ex);
++            try
++            {
++                pending.RunSynchronously();
++            }
++            catch (Exception ex)
++            {
++                Console.WriteLine("exception on task: " + ex);
++            }
+         }
++        while (timer.ElapsedMilliseconds < ContentLoadCoordinator.FrameBudgetMs && SpinWait.SpinUntil(HasPendingEntry, 5));
++    }
++
++    private static bool HasPendingEntry()
++    {
++        lock (pendingEntriesLock)
++            return pendingModEntries.Count > 0;
+     }
+ 
+     /// <summary>Queue a mod's entry method to run on the main thread, and wait for it.</summary>
+diff --git a/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs b/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs
+index 7bf2a23..60d7554 100644
+--- a/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs
++++ b/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs
+@@ -373,6 +373,13 @@ internal static class LoadingOverlayRenderer
+     {
+         MouseState mouse = Game1.input.GetMouseState();
+         bool hovered = bounds.Contains(mouse.X, mouse.Y);
++        if (Game1.mouseCursors is { IsDisposed: false } cursors)
++        {
++            // AowVN: the game's own close button
++            spriteBatch.Draw(cursors, bounds, new Rectangle(337, 494, 12, 12), (hovered ? Color.Wheat : Color.White) * alpha);
++            return;
++        }
++
+         Color fill = hovered
+             ? Color.Lerp(CardFill, Error, 0.42f)
+             : Color.Lerp(CardFill, TextSecondary, 0.16f);
+diff --git a/src/SMAPI/Android/UI/TitleMenuLogButton.cs b/src/SMAPI/Android/UI/TitleMenuLogButton.cs
+index 0b46882..13f207d 100644
+--- a/src/SMAPI/Android/UI/TitleMenuLogButton.cs
++++ b/src/SMAPI/Android/UI/TitleMenuLogButton.cs
+@@ -40,7 +40,18 @@ internal static class TitleMenuLogButton
+ 
+         Rectangle bounds = GetButtonBounds(menu);
+         bool hovered = bounds.Contains(Game1.getMouseX(), Game1.getMouseY());
+-        LoadingOverlayRenderer.DrawTitleLogButton(spriteBatch, bounds, hovered);
++        if (menu.titleButtonsTexture is not { IsDisposed: false } sheet || Game1.objectSpriteSheet is not { IsDisposed: false } objects)
++        {
++            LoadingOverlayRenderer.DrawTitleLogButton(spriteBatch, bounds, hovered);
++            return;
++        }
++
++        // AowVN: the game's own wooden sign with its book item on top, like the other title buttons
++        int offset = hovered ? 27 : 0;
++        float scale = bounds.Width / 27f;
++        spriteBatch.Draw(sheet, bounds, new Rectangle(52 + offset, 458, 27, 25), Color.White);
++        spriteBatch.Draw(sheet, new Rectangle(bounds.X + (int)(6 * scale), bounds.Y + (int)(6 * scale), (int)(14 * scale), (int)(14 * scale)), new Rectangle(60 + offset, 464, 1, 1), Color.White);
++        spriteBatch.Draw(objects, new Vector2(bounds.X + 5.5f * scale, bounds.Y + 5 * scale), Game1.getSourceRectForStandardTileSheet(objects, 102, 16, 16), Color.White, 0f, Vector2.Zero, scale, SpriteEffects.None, 0f);
+     }
+ 
+     /// <summary>Open the log viewer when the button is clicked, or swallow clicks while it's open.</summary>
+diff --git a/src/SMAPI/Android/UI/VersionOverlay.cs b/src/SMAPI/Android/UI/VersionOverlay.cs
+index acd2c9a..cfdad3d 100644
+--- a/src/SMAPI/Android/UI/VersionOverlay.cs
++++ b/src/SMAPI/Android/UI/VersionOverlay.cs
+@@ -14,17 +14,12 @@ namespace StardewModdingAPI.Android.UI;
+ /// <summary>Draws SMAPI build information on the title screen.</summary>
+ internal static class VersionOverlay
+ {
+-    private static readonly Color ShadowColor = Color.Black;
+-
+     /// <summary>A gap between title renders longer than this means the game thread stalled (e.g. mod content parsing).</summary>
+     private const long TitleRenderStallMs = 250;
+ 
+     /// <summary>How long the title intro must render smoothly before the loading overlay is hidden.</summary>
+     private const long TitleIntroSmoothMs = 750;
+ 
+-    private static SpriteFont? font;
+-    private static List<string>? lines;
+-    private static float lineHeight;
+     private static bool skipIntro;
+     private static TitleMenu? lastLoggedReadyTitleMenu;
+     private static TitleMenu? trackedTitleMenu;
+@@ -120,43 +115,7 @@ internal static class VersionOverlay
+         if (titleMenu.logoFadeTimer > 0)
+             return;
+ 
+-        font ??= Game1.smallFont;
+-        if (font == null)
+-            return;
+-
+-        if (lines == null)
+-        {
+-            lines = new List<string>();
+-            lineHeight = font.MeasureString("AAA").Y;
+-
+-            lines.Add($"SMAPI: v{Constants.ApiVersionForAndroid}-{AndroidBuildInfo.CommitLabel}");
+-            lines.Add($"Game: v{Constants.GameVersion}");
+-            lines.Add("Discord: SMAPI Thailand & Global");
+-            lines.Add("Github: NRTnarathip");
+-        }
+-
+-        // the menu step draws in UI mode, where the drawing area is the UI viewport (differs from
+-        // the world viewport on tablets when zoomLevel != uiScale) — Android: bind to uiViewport
+-        var uiViewport = Game1.uiViewport;
+-        int height = uiViewport.Width > 0 && uiViewport.Height > 0
+-            ? uiViewport.Height
+-            : Game1.viewport.Height;
+-        for (int index = 0; index < lines.Count; index++)
+-        {
+-            string text = lines[lines.Count - index - 1];
+-            var position = new Vector2(
+-                50,
+-                height - (20 + lineHeight + (lineHeight * index))
+-            );
+-
+-            // draw a four-way shadow, then the text
+-            spriteBatch.DrawString(font, text, position + new Vector2(-2, 2), ShadowColor);
+-            spriteBatch.DrawString(font, text, position + new Vector2(2, 2), ShadowColor);
+-            spriteBatch.DrawString(font, text, position + new Vector2(-2, -2), ShadowColor);
+-            spriteBatch.DrawString(font, text, position + new Vector2(2, -2), ShadowColor);
+-            spriteBatch.DrawString(font, text, position, Color.White);
+-        }
+-
++        // AowVN: the four build info lines covered the New Game button; AowVN.MenuMod draws a shorter credit line, and the log still records the version
+         TitleMenuLogButton.Draw(spriteBatch, titleMenu);
+     }
+ }

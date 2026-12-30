@@ -7,7 +7,7 @@
 Chỉ chạy lại khi SMAPI-NX, menu MOD hoặc chữ SMAPI đổi. Chữ và ảnh của game do `dung_ban.py xuat switch` tự bỏ vào mỗi lần xuất.
 Kết quả không có tệp nào của game: game lấy từ bản PC trên máy người dùng lúc họ bấm Dựng.
 """
-import hashlib, importlib.util, json, os, subprocess, sys, tempfile, urllib.request, zipfile
+import hashlib, importlib.util, json, os, struct, subprocess, sys, tempfile, urllib.request, zipfile
 
 DAY = os.path.dirname(os.path.abspath(__file__)); GOC = os.path.dirname(os.path.dirname(os.path.dirname(DAY)))
 KHO_VIET = 'https://sv.aow.vn/mod/api/v1/viet-hoa.json'
@@ -65,6 +65,7 @@ def them_mang(menu, goc_tin):
     """Bộ chạy .NET của SMAPI-NX không có OpenSSL: đưa HTTPS và mã băm của mbedTLS vào menu MOD (mang/CongSwitch.cs)."""
     ghi(menu + '/KhoMod/CongSwitch.cs', doc(DAY + '/mang/CongSwitch.cs')); ghi(menu + '/chung-chi-goc.pem', doc(goc_tin))
     for tep, cu, moi in (('Mod.cs', 'android, bai: bai);', 'android, new CongSwitch(), bai);'),
+                         ('GuiLoi/BaoLoi.cs', 'May = new GuiMay();', 'May = new GuiMay(new AowVN.KhoMod.CongSwitch());'),
                          # Switch không có trình duyệt: mod phải bấm tải ở Nexus thì tải bằng máy khác rồi chép vào thư mục tai-ve cạnh game
                          ('BaoCai.cs', 'NoiTaiVe.Tim(CuaMay.Value, NoiTaiVe.LaDienThoai ? NoiTaiVe.BoNhoAndroid : null)', 'NoiTaiVe.Tim(MangSwitch.ThuMucTaiVe(StardewModdingAPI.Constants.GamePath), null)'),
                          ('MenuTai.cs', 'if (!MoTrinhDuyet.Mo(u.AbsoluteUri, this.Mt.NhatKy))', 'b.Loi = MangSwitch.CachTaiTay(u.Host);\n                if (false)'),
@@ -77,7 +78,7 @@ def them_mang(menu, goc_tin):
 
 
 def them_va(menu):
-    """Phần chỉ Switch cần (va/): sửa văng khi zoom, đi trong màn cấu hình mod bằng tay cầm, mô tả tiếng Việt cho mod đã cài."""
+    """Phần chỉ Switch cần (va/): sửa văng khi zoom, đỡ tốn bộ nhớ khi có mod mở rộng lớn, đi trong màn cấu hình mod bằng tay cầm, mô tả tiếng Việt cho mod đã cài."""
     for tep in os.listdir(DAY + '/va'):
         if tep.endswith('.cs'): ghi(f'{menu}/{tep}', doc(f'{DAY}/va/{tep}'))
     # chữ sửa ở kho-mod/tieng-viet.json, trang kho mod đã ghép sẵn theo mã mod
@@ -85,7 +86,7 @@ def them_va(menu):
     mo_ta = {ma: m['mo_ta_vi'] for ma, m in kho.items() if m.get('mo_ta_vi')}
     if len(mo_ta) < 50: sys.exit(f'LỖI: {KHO_VIET} chỉ có {len(mo_ta)} mô tả')
     ghi(menu + '/mo-ta-viet.json', json.dumps(json.loads(doc(DAY + '/va/mo-ta-them.json')) | mo_ta, ensure_ascii=False, sort_keys=True).encode())
-    for tep, cu, moi in (('Mod.cs', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);\n            VaZoom.Noi(this.ModManifest.UniqueID);\n            DieuKhienGmcm.Noi(helper, this.Monitor);'),
+    for tep, cu, moi in (('Mod.cs', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);\n            VaZoom.Noi(this.ModManifest.UniqueID);\n            VaBoNho.Noi(this.ModManifest.UniqueID, this.Monitor);\n            DieuKhienGmcm.Noi(helper, this.Monitor);'),
                          ('Mod.cs', 'm.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);', 'm.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);\n                m.MoTa = MoTaViet.Cua(m.MaMod, m.MoTa);'),
                          # .NET của SMAPI-NX không có OpenSSL, MD5.Create() báo lỗi
                          ('SoatTep.cs', 'using var h = MD5.Create();', ''), ('SoatTep.cs', 'h.ComputeHash(s)', 'Md5Switch.Bam(s)'),
@@ -98,6 +99,17 @@ def them_va(menu):
         d = doc(f'{menu}/{tep}').decode()
         if d.count(cu) != 1: sys.exit(f'LỖI: {tep} của menu MOD đã đổi, không còn đúng một chỗ: {cu}')
         ghi(f'{menu}/{tep}', d.replace(cu, moi).encode())
+
+
+def chia_bo_nho(d):
+    """Lúc mở, SMAPI-NX chia bộ nhớ của Switch thành hai phần cố định: 60% cho hình, tiếng, trình điều khiển và 40% (1280 MB) cho mã .NET. Từ khi VaBoNho.cs
+    chỉ nạp hình của nơi đang đứng, phần đầu dùng chưa tới 1200 trong 1984 MB, còn phần .NET thì Stardew Valley Expanded làm đầy sau vài ngày chơi. Chia lại 50/50.
+    Trong tệp .o là hai lệnh ARM64 tính x*16-x (rồi nhân 4 ra 60), thay bằng x*số khác."""
+    cu = struct.pack('<II', 0xD37CEC40, 0xCB020000) + struct.pack('<I', 0xB24063E2) + struct.pack('<I', 0x8B020062) + struct.pack('<I', 0x8B000840)
+    # mov w0, #50 ; mul x0, x2, x0 ; (hai lệnh giữa giữ nguyên) ; add x0, x2, x0
+    moi = struct.pack('<II', 0x52800640, 0x9B007C40) + cu[8:16] + struct.pack('<I', 0x8B000040)
+    if d.count(cu) != 1: sys.exit('LỖI: base.o của SMAPI-NX đã đổi chỗ chia bộ nhớ')
+    return d.replace(cu, moi)
 
 
 def main():
@@ -117,10 +129,13 @@ def main():
         dll = f'{bo}/{G}/StardewModdingAPI.dll'
         m.va('--tuong-thich', dll, t + '/1.dll'); chay('dotnet', t + '/noi/NoiBatTat.dll', t + '/1.dll', t + '/2.dll', m.dll)
         ghi(dll, doc(t + '/2.dll')); ghi(f'{bo}/{G}/smapi-internal/{va.DLL_DICH}', doc(m.dll))
+        # lớp tương thích phải nạp trước mọi mod khác thì mới đỡ được mã cũ trong mod
+        ghi(f'{bo}/{G}/smapi-internal/config.json', va.nap_som(doc(f'{bo}/{G}/smapi-internal/config.json')))
         for f in ('default', 'vi'): ghi(f'{bo}/{G}/smapi-internal/i18n/{f}.json', m.i18n)
         thay(bo, json.loads(doc(DAY + '/thay.json')))
         ghi(bo + '/builder/SoatTep.ps1', b'\xef\xbb\xbf' + doc(DAY + '/va/SoatTep.ps1').replace(b'\n', b'\r\n'))
         glibc(t, bo)
+        ghi(bo + '/turbo-kit/base.o', chia_bo_nho(doc(bo + '/turbo-kit/base.o')))
         ghi(bo + '/turbo-kit/aowvn_mang.o', doc(s['mang_o'])); ghi(bo + '/LICENSES/mbedtls-Apache-2.0.txt', doc(DAY + '/mang/mbedtls-LICENSE.txt'))
         os.rename(bo + '/SMAPI-NX Builder.cmd', bo + '/DUNG-SMAPI-SWITCH.cmd')
         ghi(bo + '/LICENSES/SMAPI-NX-MIT.txt', doc(DAY + '/SMAPI-NX-LICENSE.txt'))

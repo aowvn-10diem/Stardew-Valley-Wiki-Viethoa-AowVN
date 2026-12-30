@@ -3,7 +3,7 @@
 Dung: python3 -I build_catalog.py <source_dir> <en_dump_dir> <out_dir>"""
 import json, os, re, sys, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from notion_ref import XUNG_HO, GIONG, THUAT_NGU, SAI, NOTION_SKIP
+from notion_ref import XUNG_HO, GIONG, THUAT_NGU, SAI, NOTION_SKIP, BIEN_THE_HOP_LE
 SRC, EN, OUT = sys.argv[1:4]
 def L(p):
     try: return json.load(open(p, encoding='utf-8-sig'))
@@ -95,6 +95,7 @@ for loai, sub, e, v, src, iid in G:
     if not v or v == e:
         st = 'GIU_NGUYEN_HOAC_CHUA_DICH' if v == e else 'THIEU_VI'
     if len(byen[k]) > 1: st = 'NHIEU_BIEN_THE'; notes.append('Các bản VI đang dùng: ' + ' | '.join(sorted(byen[k])))
+    if len(byen[k]) > 1 and k in BIEN_THE_HOP_LE: notes.append(BIEN_THE_HOP_LE[k])
     nv = ''
     if k in NOTION_SKIP:
         notes.append('Đã chốt: ' + NOTION_SKIP[k])
@@ -107,7 +108,10 @@ for loai, sub, e, v, src, iid in G:
     out.append({'loai': loai, 'nhom_con': sub, 'en': e, 'vi_trong_game': v, 'vi_notion': nv, 'trang_thai': st, 'ghi_chu': '; '.join(notes), 'nguon': src, 'id_game': iid})
 seen = {o['en'].strip().lower() for o in out}
 for e, v, cat, note in THUAT_NGU:
-    out.append({'loai': 'Notion: ' + cat, 'nhom_con': '', 'en': e, 'vi_trong_game': '', 'vi_notion': v, 'trang_thai': 'DA_CHOT_NOTION', 'ghi_chu': note, 'nguon': 'Notion trang 5/12', 'id_game': ''})
+    gv = sorted({o['vi_trong_game'] for o in out if o['en'].strip().lower() == e.strip().lower() and o['vi_trong_game']})
+    if gv and v not in gv:
+        note = '; '.join(x for x in [note, ('Game dùng: ' + ' | '.join(gv) + (' (chỉ khác hoa/thường: theo game, quy ước viết hoa mọi tiếng 14/12/2026)' if any(g.lower() == v.lower() for g in gv) else ' (theo game)'))] if x)
+    out.append({'loai': 'Notion: ' + cat, 'nhom_con': '', 'en': e, 'vi_trong_game': ' | '.join(gv), 'vi_notion': v, 'trang_thai': 'DA_CHOT_NOTION', 'ghi_chu': note, 'nguon': 'Notion trang 5/12', 'id_game': ''})
 # nhan vat
 CH, NN, NNv = en('Data/Characters'), en('Strings/NPCNames'), vi('Strings/NPCNames')
 XH = {x[0]: x for x in XUNG_HO}

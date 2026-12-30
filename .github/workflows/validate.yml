@@ -30,6 +30,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Kiem dong ghi cong them vao Credits
+        run: pip install -q lz4 pillow numpy && python3 -m unittest discover -s tools -p 'test_*.py'
+
       - name: Chay validator
         run: python3 tools/ci_validate.py "$RUNNER_TEMP/rc1" ci-report
 
