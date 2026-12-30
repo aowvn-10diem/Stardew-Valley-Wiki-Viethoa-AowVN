@@ -38,6 +38,29 @@ Kiem("tên tệp trong Content", SoSanh.TenUngVien("Mod A/Content/Characters/Dia
 Kiem("tên tệp không có Content", SoSanh.TenUngVien("Mod A\\v1\\Portraits\\Abigail.xnb").Contains("Portraits/Abigail"));
 Kiem("thư mục tên có chữ content", SoSanh.TenUngVien("MyContent/Portraits/Abigail.XNB").Contains("Portraits/Abigail"));
 
+// phông đậm: tấm Việt rộng 2048, chữ có dấu ở xa; mod thay bằng tấm cỡ gốc rộng 128
+const uint nau = 0xFF102030, hong = 0xFF8080FF;
+int Dat(uint[] t, int rongTam, int o, int hang, uint m) { int p = (o * 8 / rongTam * 16 + hang * 16) * rongTam + o * 8 % rongTam; t[p + 1] = m; return p + 1; }
+var tamViet = new uint[2048 * 512];
+int oA = 'a' - 32, oDd = 'Đ' - 32, oAhoi = 'ả' - 32;
+for (int i = 1; i < 224; i++) { Dat(tamViet, 2048, i, 0, nau); Dat(tamViet, 2048, i, 14, nau); }
+int pDd = Dat(tamViet, 2048, oDd, 0, nau), pAhoi = Dat(tamViet, 2048, oAhoi, 0, nau), pA = Dat(tamViet, 2048, oA, 0, nau);
+Kiem("phông Việt còn nguyên thì không đụng", ChuDam.XepLai((uint[])tamViet.Clone(), 2048, 512, tamViet, 2048, 512) == null);
+var tamMod = new uint[128 * 224];
+for (int i = 1; i < 224; i++) Dat(tamMod, 128, i, 0, hong);
+var xep = ChuDam.XepLai(tamMod, 128, 224, tamViet, 2048, 512);
+Kiem("phông mod cỡ gốc: chữ mod về đúng ô, chữ có dấu còn và theo màu mod", xep != null && xep.Length == tamViet.Length && xep[pA] == hong && xep[pDd] == hong && xep[pAhoi] == hong);
+var tamDe = (uint[])tamViet.Clone();
+for (int y = 0; y < 224; y++) Array.Copy(tamMod, y * 128, tamDe, y * 2048, 128);
+xep = ChuDam.XepLai(tamDe, 2048, 512, tamViet, 2048, 512);
+Kiem("mod đè tấm cỡ gốc vào góc tấm Việt cũng xếp lại đúng", xep != null && xep[pA] == hong && xep[pDd] == hong && xep[pAhoi] == hong && xep[3 * 16 * 2048 + 1] == 0);
+
+// chữ có dấu tách rời
+string roi = "Này cháu, tiếp thêm năng lượng ở trang trại. ỄẶỢỮ Đặt".Normalize(System.Text.NormalizationForm.FormD);
+Kiem("ghép dấu rời", roi.Length > 60 && ChuDam.GhepDau(roi) == roi.Normalize(System.Text.NormalizationForm.FormC));
+Kiem("dấu gõ ngược thứ tự vẫn ghép", ChuDam.GhepDau("ti\u00e9\u0302p g\u1ea1\u0306p \u0301") == "tiếp gặp \u0301");
+string thuong = "Bác đã gặp may"; Kiem("câu bình thường giữ nguyên, không tạo chuỗi mới", ReferenceEquals(ChuDam.GhepDau(thuong), thuong) && ChuDam.GhepDau(null) == null);
+
 // đọc lỗi của SMAPI
 Kiem("thiếu mod", DocLoi.TuSmapi("MissingDependencies", "it requires mods which aren't installed (Content Patcher).") == Loai.ThieuMod);
 Kiem("mod kèm quá cũ", DocLoi.TuSmapi("MissingDependencies", "it needs newer versions of some mods: SpaceCore (needs 1.2 or later).") == Loai.ModCanCu);

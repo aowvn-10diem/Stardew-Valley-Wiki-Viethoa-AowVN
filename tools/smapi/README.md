@@ -301,6 +301,7 @@ Bản vá `vi.json` có ở cả PC, Android, iOS (`VaSmapi --tuong-thich`). Tr�
 | `ChongVang.cs` | Bắt lỗi của mod ở các vòng vẽ, cập nhật, menu, và khi Harmony cài bản vá; ghi lại mod nào lỗi rồi cho game chạy tiếp |
 | `BuHinhTieng.cs` | Ảnh hoặc tiếng của mod bị thiếu thì dùng bản tạm để mod không dừng. Chỉ áp dụng cho tài nguyên của mod, không che lỗi tệp game |
 | `MenuSuCo.cs`, `DanhSachMod.cs` | Báo ở màn hình chính và trong ván, nói lỗi gì và người chơi làm gì tiếp (cài mod còn thiếu, cập nhật, chạy thử, tắt) |
+| `ChuDam.cs`, `VeChu.cs` | Mod thay phông đậm (`font_bold`, `font_colored`) bằng tấm không có chữ Việt: xếp lại và ghép chữ có dấu, tô theo màu của mod. Bản dịch lưu dấu tách rời ("a" + dấu huyền): ghép lại trước khi game đo và vẽ |
 | `GoiAi.cs`, `ChiDan.cs` | Nút "Gói cho AI" ghi tệp JSON |
 
 Muốn đỡ thêm hàm cũ: thêm hàm tĩnh vào `MaCu.cs` trong lớp có `[Cu(...)]`.
