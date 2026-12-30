@@ -23,6 +23,8 @@ namespace AowVN.MenuMod.Wiki
     public sealed class XepTrang
     {
         public const int CoHinh = 32;
+        /// <summary>Tên hình rỗng, chỉ chừa chỗ để các dòng thẳng hàng.</summary>
+        public const string Trong = "_";
         private const int Cach = 10, LeO = 10;
         public readonly List<DongDoc> Dong = new();
         public readonly List<NenDoc> Nen = new();
@@ -52,6 +54,7 @@ namespace AowVN.MenuMod.Wiki
                         this.Chay(s, LeO, this.Rong - 2 * LeO, KieuDong.Nhan);
                         break;
                     case 'k': this.HaiCot(s.Split('\t', 2)); break;
+                    case 'a': this.HangHinh(s.Split('\t')); break;
                     case 't':
                         int cuoi = i + 1;
                         while (cuoi < bai.Length && bai[cuoi][0] is 'h' or 'r') cuoi++;
@@ -78,7 +81,7 @@ namespace AowVN.MenuMod.Wiki
                 }
                 // danh sách, hộp thông tin: chỉ chừa khoảng trống khi sang loại khác
                 char ke = i + 1 < bai.Length ? bai[i + 1][0] : ' ';
-                if (d[0] is '-' or 'k' && ke is not ('-' or 'k' or 's') || d[0] == 't') this.Cao++;
+                if (d[0] is '-' or 'k' && ke is not ('-' or 'k' or 's') || d[0] == '-' && ke == 'k' || d[0] == 't') this.Cao++;
             }
         }
 
@@ -116,10 +119,10 @@ namespace AowVN.MenuMod.Wiki
                         if (k < 0) break;
                         string ten = s[(i + 1)..k];
                         i = k;
-                        if (this.CoHinhNay(ten)) { b.Append(ten); Day(hinh: true); }
+                        if (ten == Trong || this.CoHinhNay(ten)) { b.Append(ten); Day(hinh: true); }
                         break;
                     case '\x06': Day(); xuong = true; break;
-                    case ' ' or '\t': Day(); cach = true; break;
+                    case ' ' or '\t' or '\x0b': Day(); cach = true; break;
                     default: b.Append(s[i]); break;
                 }
             Day();
@@ -133,8 +136,19 @@ namespace AowVN.MenuMod.Wiki
         }
         private int RongTu(KieuDong k, Tu t) => t.LaHinh ? CoHinh : (int)Math.Ceiling(this.RongCua(k, t.Chu));
 
-        /// <summary>Chia chữ thành các dòng vừa bề ngang.</summary>
+        /// <summary>Chia chữ thành các dòng vừa bề ngang. Có mốc cột thì canh thẳng các dòng ở mốc, không đủ chỗ thì coi mốc như dấu cách.</summary>
         private List<List<ManhDoc>> Gay(string s, int rong, KieuDong kieu)
+        {
+            if (!s.Contains('\x0b')) return this.GayThuong(s, rong, kieu);
+            List<List<List<ManhDoc>>[]> dong = s.Split('\x06').Select(d => d.Split('\x0b').Select(o => this.GayThuong(o, int.MaxValue / 2, kieu)).ToArray()).ToList();
+            var bat = new int[dong.Max(d => d.Length) + 1];
+            for (int c = 0; c + 1 < bat.Length; c++)
+                bat[c + 1] = bat[c] + 2 * Cach + dong.Where(d => c < d.Length && d[c].Count > 0).Select(d => d[c][0][^1].X + d[c][0][^1].Rong).DefaultIfEmpty(0).Max();
+            if (bat[^1] - 2 * Cach > rong) return this.GayThuong(s, rong, kieu);
+            return dong.Select(d => d.SelectMany((o, c) => o.Count == 0 ? Enumerable.Empty<ManhDoc>() : o[0].Select(m => m with { X = m.X + bat[c] })).ToList()).Where(d => d.Count > 0).ToList();
+        }
+
+        private List<List<ManhDoc>> GayThuong(string s, int rong, KieuDong kieu)
         {
             var ra = new List<List<ManhDoc>>();
             var nay = new List<ManhDoc>();
@@ -145,7 +159,19 @@ namespace AowVN.MenuMod.Wiki
                 Tu t = goc;
                 if (t.XuongDong) Xong();
                 int r = this.RongTu(kieu, t), cach = nay.Count == 0 ? 0 : t.CachTruoc ? trang : nay[^1].LaHinh || t.LaHinh ? 3 : 0;
-                if (x + cach + r > rong && nay.Count > 0) { Xong(); cach = 0; }
+                if (x + cach + r > rong && nay.Count > 0)
+                {
+                    // hình đứng trước chữ của nó: chữ xuống dòng thì hình xuống theo
+                    int tu = nay.Count;
+                    while (!t.LaHinh && tu > 0 && nay[tu - 1].LaHinh) tu--;
+                    List<ManhDoc> theo = tu > 0 ? nay.GetRange(tu, nay.Count - tu) : new();
+                    int het = theo.Count == 0 ? 0 : theo[^1].X + theo[^1].Rong - theo[0].X;
+                    if (het + cach + r > rong) theo.Clear();
+                    nay.RemoveRange(nay.Count - theo.Count, theo.Count);
+                    Xong();
+                    if (theo.Count == 0) cach = 0;
+                    else { nay.AddRange(theo.Select(m => m with { X = m.X - theo[0].X })); x = het; }
+                }
                 while (r > rong && !t.LaHinh && t.Chu.Length > 1)       // một từ dài hơn cả dòng
                 {
                     int n = t.Chu.Length - 1;
@@ -192,6 +218,32 @@ namespace AowVN.MenuMod.Wiki
             this.Chay(o[0], 0, this.Rong, bac == 1 ? KieuDong.Tieu1 : KieuDong.Tieu2);
             if (bac == 1) this.Nen.Add(new(this.Cao, 1, 0, this.Rong, 2));
             this.Cao += bac == 1 ? 1 : 0;
+        }
+
+        /// <summary>Bề ngang (điểm ảnh) và chiều cao (nấc) dành cho hình lớn: bản đồ nông trại, cây cao 32 điểm, hạt giống.</summary>
+        private static (int Rong, int Cao) KhungLon(string ten) => ten.StartsWith("Farm ", StringComparison.Ordinal) ? (262, 8) : (56, 6);
+
+        /// <summary>Hàng hình lớn, chữ nằm giữa bên phải hình. Hình không có thì bỏ luôn chữ của nó.</summary>
+        private void HangHinh(string[] o)
+        {
+            var nay = new List<ManhDoc>();
+            int x = LeO, cao = 0;
+            void Xong() { if (nay.Count > 0) { this.Dong.Add(new(this.Cao, cao, KieuDong.Thuong, nay)); this.Cao += cao; } (nay, x, cao) = (new(), LeO, 0); }
+            for (int i = 0; i + 1 < o.Length; i += 2)
+            {
+                if (!this.CoHinhNay(o[i])) continue;
+                var (r, c) = KhungLon(o[i]);
+                r = Math.Min(r, this.Rong - 2 * LeO);
+                int chu = o[i + 1] == "" ? 0 : (int)Math.Ceiling(this.RongCua(KieuDong.Thuong, o[i + 1]));
+                bool vua = r + Cach + chu <= this.Rong - 2 * LeO;
+                int het = r + (chu > 0 && vua ? Cach + chu : 0);
+                if (x + het > this.Rong - LeO) Xong();
+                nay.Add(new(o[i], true, x, r, null));
+                if (chu > 0 && vua) nay.Add(new(o[i + 1], false, x + r + Cach, chu, null));
+                x += het + 3 * Cach;
+                cao = Math.Max(cao, c);
+            }
+            Xong();
         }
 
         private int SoHang;
@@ -322,7 +374,7 @@ namespace AowVN.MenuMod.Wiki
                     case '\x01': i = Math.Max(i, s.IndexOf('\x02', i)); break;
                     case '\x04': i = Math.Max(i, s.IndexOf('\x05', i)); break;
                     case '\x03': break;
-                    case '\x06' or '\t': b.Append(' '); break;
+                    case '\x06' or '\t' or '\x0b': b.Append(' '); break;
                     case '\x07': return b.ToString().Trim();
                     default: b.Append(s[i]); break;
                 }

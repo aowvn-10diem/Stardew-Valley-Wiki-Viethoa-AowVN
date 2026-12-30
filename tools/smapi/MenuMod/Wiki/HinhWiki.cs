@@ -66,7 +66,7 @@ namespace AowVN.MenuMod.Wiki
         }
 
         /// <summary>Đổi ván, đổi mod nội dung: hình có thể khác.</summary>
-        public static void Quen() { Mon = null; Nho.Clear(); }
+        public static void Quen() { Mon = null; Nho.Clear(); MauCay.Clear(); }
 
         public static bool Co(string ten) => Tim(ten) != null;
 
@@ -78,8 +78,42 @@ namespace AowVN.MenuMod.Wiki
             return Nho[ten] = ra;
         }
 
+        /// <summary>Hình các loại nông trại trên bản đồ thế giới, theo số loại nông trại của game (Data/WorldMap). Đồng Cỏ có tệp riêng.</summary>
+        private static readonly Rectangle[] NongTrai = { new(0, 43, 131, 61), new(0, 180, 131, 61), new(131, 180, 131, 61), new(0, 241, 131, 61), new(131, 241, 131, 61), new(0, 302, 131, 61), new(131, 302, 131, 61) };
+
+        /// <summary>Cánh hoa của cây có nhiều màu: game vẽ chồng lên thân, tô một màu trong dữ liệu.</summary>
+        private static readonly Dictionary<string, (Rectangle O, Color Mau)> MauCay = new();
+
+        /// <summary>Tên hạt giống và nông sản của trang này nếu là trang của một cây trồng hay hạt giống, null nếu không phải.</summary>
+        public static (string Hat, string Cay)? HatVaCay(string en)
+        {
+            try { return Cay(en) is { } c ? (c.Hat.InternalName, "Crop " + c.Qua.InternalName) : null; }
+            catch { return null; }
+        }
+
+        private static (StardewValley.GameData.Crops.CropData Cay, ParsedItemData Hat, ParsedItemData Qua)? Cay(string en)
+        {
+            if (Game1.cropData == null || !CacMon().TryGetValue(Gon(en), out ParsedItemData? mon) || mon.ItemType.Identifier != "(O)") return null;
+            foreach (var (hat, c) in Game1.cropData)
+                if (c.HarvestItemId != null && ItemRegistry.GetData(c.HarvestItemId) is { } q && (hat == mon.ItemId || q.QualifiedItemId == mon.QualifiedItemId) && ItemRegistry.GetData("(O)" + hat) is { } h)
+                    return (c, h, q);
+            return null;
+        }
+
+        private static Lay? CayChin(string ten)
+        {
+            if (Cay(ten[5..]) is not { Cay: { DaysInPhase: { Count: > 0 } pha } c }) return null;
+            // mỗi cây một dải 128 điểm: hai hình hạt, các giai đoạn, lúc chín, rồi cánh hoa nếu có
+            Rectangle O(int cot) => new(Math.Min(240, cot * 16 + c.SpriteIndex % 2 * 128), c.SpriteIndex / 2 * 32, 16, 32);
+            if (c.TintColors is { Count: > 0 } mau && Utility.StringToColor(mau[0]) is { } m) MauCay[ten] = (O(pha.Count + 2), m);
+            return Tam(c.GetCustomTextureName("TileSheets\\crops") ?? "TileSheets\\crops", O(pha.Count + 1));
+        }
+
         private static Lay? TimMoi(string ten)
         {
+            if (ten.StartsWith("Crop ", StringComparison.Ordinal)) return CayChin(ten);
+            if (ten.StartsWith("Farm ", StringComparison.Ordinal) && int.TryParse(ten[5..], out int loai))
+                return loai < NongTrai.Length ? Tam("LooseSprites\\map", NongTrai[loai]) : Tam("LooseSprites\\Farm_ranching_map", new(0, 0, 131, 61));
             if (GiaoDienGame.TryGetValue(ten, out Rectangle g)) return () => (Game1.mouseCursors, g);
             if (ten.EndsWith(" Icon", StringComparison.Ordinal))
             {
@@ -107,7 +141,8 @@ namespace AowVN.MenuMod.Wiki
             en == "Leo" ? "ParrotBoy" : en is "Marlon" or "Gil" or "Gunther" or "Morris" or "Bouncer" or "Governor" or "Birdie" ? en : en == "Mr. Qi" ? "MrQi" : Game1.characterData?.ContainsKey(en) == true ? en : null;
 
         /// <summary>Vẽ hình nằm giữa ô, phóng to số nguyên lần nếu được. Trả về false nếu không có hình.</summary>
-        public static bool Ve(SpriteBatch b, string ten, Rectangle cho, float mo = 1f)
+        /// <param name="khung">Chỉ vẽ phần nằm trong khung này, để hình lớn cuộn qua mép không bị mất cả hình.</param>
+        public static bool Ve(SpriteBatch b, string ten, Rectangle cho, float mo = 1f, Rectangle? khung = null)
         {
             if (Tim(ten) is not { } lay) return false;
             try
@@ -116,7 +151,18 @@ namespace AowVN.MenuMod.Wiki
                 if (o.Width <= 0 || o.Height <= 0) return false;
                 float to = Math.Min(cho.Width / (float)o.Width, cho.Height / (float)o.Height);
                 if (to > 1) to = MathF.Floor(to);
-                b.Draw(t, new Vector2(cho.X + (cho.Width - (int)(o.Width * to)) / 2, cho.Y + (cho.Height - (int)(o.Height * to)) / 2), o, Color.White * mo, 0f, Vector2.Zero, to, SpriteEffects.None, 1f);
+                var cho0 = new Vector2(cho.X + (cho.Width - (int)(o.Width * to)) / 2, cho.Y + (cho.Height - (int)(o.Height * to)) / 2);
+                int tren = 0, cao = o.Height;
+                if (khung is { } k)
+                {
+                    tren = Math.Clamp((int)MathF.Ceiling((k.Top - cho0.Y) / to), 0, o.Height);
+                    cao = Math.Clamp((int)MathF.Floor((k.Bottom - cho0.Y) / to), tren, o.Height) - tren;
+                    if (cao == 0) return true;
+                    cho0.Y += tren * to;
+                }
+                void VeO(Rectangle r, Color mau) => b.Draw(t, cho0, new Rectangle(r.X, r.Y + tren, r.Width, cao), mau * mo, 0f, Vector2.Zero, to, SpriteEffects.None, 1f);
+                VeO(o, Color.White);
+                if (MauCay.TryGetValue(ten, out var hoa)) VeO(hoa.O, hoa.Mau);
                 return true;
             }
             catch { Nho[ten] = null; return false; }

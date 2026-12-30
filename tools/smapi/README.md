@@ -232,6 +232,8 @@ Khi chưa gõ gì, màn này đề xuất trang theo tình hình lúc mở: nơi
 Cần nhớ khi sửa:
 
 - `wiki.zip` không để trong repo. Lúc dựng, mod lấy từ `/mnt/project-files/nguon-chung/wiki-game/wiki.zip` (đổi bằng `-p:WikiGoi=`), thiếu thì dừng dựng. Wiki đổi thì chạy lại `wiki_goi.py` trước khi xuất bản.
+- `wiki_goi.py` viết lại vài bảng khó đọc trên màn hẹp: bảng cây trồng (`cay`), bảng loại nông trại (`trai`), giá và năng lượng theo 4 mức (`canh`), công thức món ở "Dùng trong" (`cong_thuc`). Gói và mã phải đi cùng nhau: mã cũ không hiểu dòng `a` (hàng hình lớn) của gói mới.
+- Giá hạt giống ở Siêu Thị Joja kèm giá thành viên là do `wiki/tools/site/build_site.py` (`gia_thanh_vien`) thêm, nên web và game giống nhau.
 - `KhoWiki.cs` và `XepTrang.cs` không gọi game nên kiểm được riêng. `GoiY` dùng tên tiếng Anh của món và nơi, `GoiY.TenHong` liệt kê tên không còn khớp trang nào.
 - Wiki theo giấy phép CC BY-NC-SA 3.0, cuối mỗi trang có ghi nguồn, đừng bỏ.
 
