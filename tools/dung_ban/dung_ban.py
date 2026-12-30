@@ -119,7 +119,10 @@ def dung(ch, ra, ban):
     shutil.rmtree(tam)
     for b in ban:
         for t, p in cay(os.path.join(ch['font'], 'mobile' if b in MOBILE else 'pc'), '.xnb'):
-            d = doc(p); ghi(b, t, khong_nen(d) if b == 'switch' else d)
+            d = doc(p); d = khong_nen(d) if b == 'switch' else d
+            ghi(b, t, d)
+            if t.startswith('Fonts/'):   # ô ENGLISH cũng cần chữ có dấu: menu MOD và mod dịch vẫn hiện tiếng Việt
+                ghi(b, f'{t}.{MA_ENGLISH}', d)
     bc.update(so_tep_chuoi=len(chuoi), so_tep_english=n_en, so_anh=len(anh))
     bc['tep'] = {b: {t: hashlib.sha256(doc(p)).hexdigest() for t, p in cay(f'{ra}/{b}/{BAN[b]}', '.xnb')} for b in ban}
     return bc

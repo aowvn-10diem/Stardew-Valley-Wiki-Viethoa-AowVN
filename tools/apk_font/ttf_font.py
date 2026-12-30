@@ -30,6 +30,18 @@ GIU_GOC = set('$*+<=@` ')   # biểu tượng game + dấu cách: giữ glyph n�
 # Lỗi trong TTF gốc: Ệ vẽ y hệt Ẹ (thiếu dấu mũ). Ghép lại từ Ê (dấu mũ) và Ẹ (dấu nặng).
 GHEP = {'Ệ': ('Ê', 'Ẹ')}
 
+# Trong phông của game, = < > là hình (ngôi sao, tim, mũi tên). Dấu toán thật đặt ở mã khác để menu MOD, wiki trong game dùng.
+# (các hàng điểm, đỉnh chữ tính từ chân chữ)
+VE_THEM = {
+    '＝': (['####', '....', '####'], 6),
+    '＜': (['...#', '..#.', '.#..', '#...', '.#..', '..#.', '...#'], 8),
+    '＞': (['#...', '.#..', '..#.', '...#', '..#.', '.#..', '#...'], 8),
+    '≤': (['...#', '.##.', '#...', '.##.', '...#', '....', '####'], 8),
+    '≥': (['#...', '.##.', '...#', '.##.', '#...', '....', '####'], 8),
+    '→': (['...#..', '....#.', '######', '....#.', '...#..'], 7),
+    '–': (['#####'], 5),
+}
+
 
 class Glyph:
     __slots__ = ('img', 'cx', 'cy', 'cw', 'chh', 'kern')
@@ -73,6 +85,16 @@ def raster_ghep(tt, parts):
     return out, left, top, max(r[3] for r in rs)
 
 
+def raster_ve(ch):
+    hang, top = VE_THEM[ch]
+    im = Image.new('L', (len(hang[0]), len(hang)), 0)
+    for y, h in enumerate(hang):
+        for x, d in enumerate(h):
+            if d == '#':
+                im.putpixel((x, y), 255)
+    return im, 0, top, im.width + 1
+
+
 def load_base(path):
     pl, ver, fl, body = xnb.load(path)
     f = F.parse_font(body)
@@ -92,11 +114,10 @@ def build(ttf, base, scale):
     tt = TTFont(ttf)
     chh = G['A'].chh
     da_thay = []
-    for code in sorted(tt.getBestCmap()):
-        c = chr(code)
+    for c in sorted({chr(code) for code in tt.getBestCmap()} | set(VE_THEM)):
         if c in GIU_GOC:
             continue
-        r = raster_ghep(tt, GHEP[c]) if c in GHEP else raster_ttf(tt, c)
+        r = raster_ve(c) if c in VE_THEM else raster_ghep(tt, GHEP[c]) if c in GHEP else raster_ttf(tt, c)
         if r is None:
             continue
         im1, x0, top, adv = r
