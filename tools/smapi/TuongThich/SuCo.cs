@@ -102,7 +102,7 @@ namespace AowVN.TuongThich
                 Loai.CanGameMoi => new[] { "Cài bản mod dành cho game 1.6.15, thường nằm ở mục tệp cũ (Old files) trên trang mod." },
                 Loai.ThieuDll => new[] { "Giải nén thiếu tệp, hoặc phần mềm diệt virus đã xóa. Tải lại rồi giải nén đủ cả thư mục.", "Nếu tải từ GitHub, hãy lấy ở mục Releases, đừng lấy Source code." },
                 Loai.ManifestHong => new[] { "Tải lại mod rồi cài đè.", GoiAi },
-                Loai.TrungMod => new[] { "Vào thư mục Mods, giữ bản mới nhất và xóa các thư mục trùng.", "Mở lại game." },
+                Loai.TrungMod => new[] { "Mở Túi mod, tìm tên mod này, giữ bản mới nhất và bấm thùng rác để xóa bản thừa.", "Mở lại game." },
                 Loai.KhongPhaiMod => new[] { "Mở thư mục ra xem: nếu bên trong còn một thư mục mod nữa thì đưa nó ra ngoài.", "Nếu trống thì xóa đi." },
                 Loai.DocHai => new[] { "Xóa mod này ngay, quét virus, rồi đổi mật khẩu quan trọng." },
                 Loai.BiChan => new[] { "Xóa mod này. Tính năng của nó đã có sẵn trong game hoặc trong mod khác." },

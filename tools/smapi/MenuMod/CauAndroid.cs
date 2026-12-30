@@ -39,9 +39,10 @@ namespace AowVN.MenuMod
         public static void Luu(List<MucMod> ds)
         {
             MethodInfo dat = CaiDat?.GetMethod("SetModDisabled") ?? throw new InvalidOperationException("SMAPI Android đã đổi cách tắt mod.");
-            var nay = new HashSet<string>(DangTat(), StringComparer.OrdinalIgnoreCase);
-            foreach (MucMod m in ds)
+            // bật trước: bỏ mã mod khỏi danh sách tắt là mọi bản cùng mã đều bật, bản trùng phải tắt lại sau, bằng đường dẫn
+            foreach (MucMod m in ds.OrderByDescending(m => m.MuonBat))
             {
+                var nay = new HashSet<string>(DangTat(), StringComparer.OrdinalIgnoreCase);
                 string[] k = Khoa(m).Where(nay.Contains).ToArray();
                 if (m.MuonBat)
                 {
@@ -50,16 +51,26 @@ namespace AowVN.MenuMod
                     if (Path.GetFileName(m.ThuMuc).StartsWith('.')) // mod bị tắt kiểu cũ, bằng dấu chấm ở tên thư mục
                     {
                         string moi = Path.Combine(Path.GetDirectoryName(m.ThuMuc)!, Path.GetFileName(m.ThuMuc).TrimStart('.'));
-                        if (!Directory.Exists(moi))
-                        {
-                            Directory.Move(m.ThuMuc, moi);
-                            m.ThuMuc = moi;
-                        }
+                        string goc = moi;
+                        for (int i = 2; Directory.Exists(moi); i++) moi = $"{goc} ({i})";
+                        Directory.Move(m.ThuMuc, moi);
+                        m.DuongDan = m.DuongDan[..^Path.GetFileName(m.ThuMuc).Length] + Path.GetFileName(moi);
+                        m.ThuMuc = moi;
                     }
                 }
                 else if (k.Length == 0 && !Path.GetFileName(m.ThuMuc).StartsWith('.'))
-                    dat.Invoke(null, [m.MaMod != "" ? m.MaMod : Path.GetFileName(m.ThuMuc), true]);
+                    dat.Invoke(null, [ds.Any(x => x != m && x.MaMod.Equals(m.MaMod, StringComparison.OrdinalIgnoreCase)) ? m.DuongDan : m.MaMod != "" ? m.MaMod : Path.GetFileName(m.ThuMuc), true]);
             }
+        }
+
+        /// <summary>Mod đã xóa thì bỏ khỏi danh sách tắt, không thì cài lại sẽ bị tắt sẵn. Khóa nào còn mod khác dùng thì giữ.</summary>
+        public static void Quen(MucMod m, List<MucMod> con)
+        {
+            MethodInfo? dat = CaiDat?.GetMethod("SetModDisabled");
+            var giu = new HashSet<string>(con.SelectMany(Khoa), StringComparer.OrdinalIgnoreCase);
+            var nay = new HashSet<string>(DangTat(), StringComparer.OrdinalIgnoreCase);
+            foreach (string k in Khoa(m).Where(k => nay.Contains(k) && !giu.Contains(k)))
+                dat?.Invoke(null, [k, false]);
         }
 
         /// <summary>Gọi vỏ app AowVN (Launcher.AowVN). Trả về false nếu đang chạy bằng trình khởi động khác.</summary>

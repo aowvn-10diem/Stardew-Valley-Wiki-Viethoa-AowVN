@@ -32,15 +32,17 @@ namespace AowVN.MenuMod
         private bool CoLoi = GuiLoi.BaoLoi.Co;
         private int Chon;               // vị trí trong Loc của ô đang chọn
         private readonly Action<List<MucMod>> Luu;
+        private readonly Func<MucMod, (bool Xong, string Chu)> Xoa;
         private readonly Action MoTai;
         /// <summary>Hàng khôi phục ván ở cuối danh sách, chỉ có ở màn hình chính để không đè lên ván đang chơi.</summary>
         private string? BanSao = TimBanSao();
         private static string? TimBanSao() => Game1.activeClickableMenu is TitleMenu ? Mod.BanSaoLuu() : null;
 
-        public MenuMod(List<MucMod> ds, Action<List<MucMod>> luu, Action moTai)
+        public MenuMod(List<MucMod> ds, Action<List<MucMod>> luu, Func<MucMod, (bool Xong, string Chu)> xoa, Action moTai)
         {
             this.Ds = this.Loc = ds;
             this.Luu = luu;
+            this.Xoa = xoa;
             this.MoTai = moTai;
             this.OTim = new OTimMod($"Tìm trong {ds.Count} mod đã cài");
             this.XepCho();
@@ -93,7 +95,10 @@ namespace AowVN.MenuMod
 
         private MucMod? DangChon => this.Chon < this.Loc.Count ? this.Loc[this.Chon] : null;
         private bool ChonVan => this.CoHangVan && this.Chon == this.Loc.Count;
-        private Rectangle HangTich => new(this.ChiTiet.X + 16, this.NutChinh.Y, this.NutChinh.X - this.ChiTiet.X - 24, 60);
+        private Rectangle HangTich => new(this.ChiTiet.X + 16, this.NutChinh.Y, this.NutXoa.X - this.ChiTiet.X - 24, 60);
+        private Rectangle NutXoa => new((this.DangChon is { } m && (ChinhDuoc(m) || ThuDuoc(m)) ? this.NutChinh.X - 8 : this.NutChinh.Right) - 60, this.NutChinh.Y, 60, 60);
+        /// <summary>Hai mod của bản Việt hóa thì không cho xóa, trừ khi là bản trùng.</summary>
+        private bool XoaDuoc(MucMod m) => !m.Khoa && (!m.MaMod.StartsWith("AowVN.", StringComparison.Ordinal) || this.Ds.Any(x => x != m && x.MaMod == m.MaMod));
         private Rectangle NutChinh => new(this.ChiTiet.Right - 24 - this.RongChinh, this.ChiTiet.Bottom - 24 - 60, this.RongChinh, 60);
         private int RongChinh => this.ChiTiet.Width < 440 ? 164 : 190;
 
@@ -102,7 +107,7 @@ namespace AowVN.MenuMod
         protected override int SoMuc => this.Loc.Count + (this.CoHangVan ? 1 : 0);
         protected override string Trong => "Không có mod nào khớp.";
         private bool CoHangVan => this.BanSao != null && this.DaTim == "";
-        private bool Doi => this.Ds.Any(m => m.MuonBat != m.DangBat || m.Thu != m.DangThu);
+        private bool Doi => this.DaXoa || this.Ds.Any(m => m.MuonBat != m.DangBat || m.Thu != m.DangThu);
 
         private static bool ThuDuoc(MucMod m) => (m.ModCu || m.Thu || m.DangThu) && m.MuonBat;
         private static bool ChinhDuoc(MucMod m) => Mod.Gmcm != null && m.DaTai != null && !ThuDuoc(m);
@@ -125,6 +130,7 @@ namespace AowVN.MenuMod
             yield return this.NutLoi;
             yield return this.NutTai;
             if (this.ChonVan || (this.DangChon is { } m && (ChinhDuoc(m) || ThuDuoc(m)))) yield return this.NutChinh;
+            if (this.DangChon is { } c && this.XoaDuoc(c)) yield return this.NutXoa;
             if (this.DangChon != null) yield return this.HangTich;
 #if ANDROID
             if (OManChinh) { yield return this.NutThem; yield return this.NutMoLai; }
@@ -161,6 +167,7 @@ namespace AowVN.MenuMod
             }
             if (this.DangChon is not { } m) return;
             if (this.HangTich.Contains(x, y)) this.BatTat(m);
+            else if (this.XoaDuoc(m) && this.NutXoa.Contains(x, y)) this.HoiXoa(m);
             else if (this.NutChinh.Contains(x, y)) this.BamNut(m);
         }
 
@@ -198,10 +205,43 @@ namespace AowVN.MenuMod
         {
             if (m.Khoa) { Game1.playSound("cancel"); this.Nhac = "Mod này phải luôn bật."; return; }
             this.Nhac = "";
-            m.MuonBat = !m.MuonBat;
+            if (m.MuonBat) m.MuonBat = false;
+            else
+            {
+                (MucMod[] theo, MucMod[] trung, string[] thieu) = KhoMod.BatTat.Bat(m, this.Ds);
+                this.Nhac = string.Join(" ", new[]
+                {
+                    thieu.Length > 0 ? "Còn thiếu mod nền " + string.Join(", ", thieu) + ", hãy tìm ở Tải mod." : "",
+                    theo.Length > 0 ? "Đã bật kèm mod nền " + string.Join(", ", theo.Select(x => x.Ten)) + "." : "",
+                    trung.Length > 0 ? "Đã tắt bản trùng." : "",
+                    "Mở lại game để áp dụng.",
+                }.Where(s => s != "").DefaultIfEmpty()!);
+                if (thieu.Length + theo.Length + trung.Length == 0) this.Nhac = "";      // câu mặc định đã đủ
+            }
             this.Luu(this.Ds);
             Game1.playSound("drumkit6");
         }
+
+        private void HoiXoa(MucMod m)
+        {
+            Game1.playSound("bigSelect");
+            this.OTim.Bo();
+            MucMod[] can = KhoMod.BatTat.DangCan(m, this.Ds);
+            string them = can.Length == 0 ? "" : can.Length == 1 ? $" {can[0].Ten} cần mod này để chạy." : $" {can[0].Ten} và {can.Length - 1} mod nữa cần mod này để chạy.";
+            this.Hoi = new HopHoi($"Xóa hẳn {m.Ten} {m.BanSo}? Cấu hình của mod cũng mất, không lấy lại được.{them}", () =>
+            {
+                (bool xong, this.Nhac) = this.Xoa(m);
+                if (!xong) return;
+                Game1.playSound("trashcan");
+                this.DaXoa |= m.DangBat && m.DaTai != null;
+                this.Ds.Remove(m);
+                this.Loc.Remove(m);
+                this.Chon = Math.Clamp(this.Chon, 0, Math.Max(0, this.Loc.Count - 1));
+                foreach (MucMod x in this.Ds.Where(x => x.Trung > 1 && x.MaMod.Equals(m.MaMod, StringComparison.OrdinalIgnoreCase)))
+                    if (--x.Trung == 1 && x.DaTai == null) { x.MoiCai = true; Mod.LucMo.Remove(x.ThuMuc); }     // hết trùng: lần mở sau chạy được
+            });
+        }
+        private bool DaXoa;     // đã xóa mod đang chạy, phải mở lại game
 
 #if ANDROID
         /// <summary>Hai nút thoát game chỉ hiện ở màn hình chính, để không làm mất phần chơi chưa lưu trong ngày.</summary>
@@ -315,7 +355,8 @@ namespace AowVN.MenuMod
 
             Rectangle t = this.HangTich;
             GiaoDien.Tich(b, t.X + 8, t.Y + 12, m.MuonBat, m.Khoa ? 0.4f : 1f);
-            GiaoDien.Chu(b, m.Khoa ? "Luôn bật" : t.Width < 130 ? "" : t.Width < 210 ? "Bật" : "Bật mod này", t.X + 56, t.Y + 14);
+            GiaoDien.Chu(b, m.Khoa ? "Luôn bật" : t.Width < 100 ? "" : t.Width < 210 ? "Bật" : "Bật mod này", t.X + 56, t.Y + 14);
+            if (this.XoaDuoc(m)) GiaoDien.Nut(b, this.NutXoa, "", IconNut.Xoa);
             if (ChinhDuoc(m) || ThuDuoc(m)) GiaoDien.Nut(b, this.NutChinh, ChinhDuoc(m) ? "Cấu hình" : m.Thu ? "Thôi thử" : "Chạy thử", ChinhDuoc(m) ? IconNut.ChinhSua : m.Thu ? IconNut.Thoi : IconNut.Chay);
         }
 
@@ -331,12 +372,14 @@ namespace AowVN.MenuMod
         private static string TrangThai(MucMod m) =>
             m.MuonBat != m.DangBat ? (m.MuonBat ? "Sẽ bật khi mở lại game" : "Sẽ tắt khi mở lại game")
             : !m.DangBat ? "Đang tắt"
-            : m.MoiCai ? "Mới cài, mở lại game để dùng"
+            : m.MoiCai ? (m.Trung == 1 ? "Hết trùng, mở lại game để dùng" : "Mới cài, mở lại game để dùng")
             : m.DangThu && !m.Thu ? "Sẽ thôi chạy thử khi mở lại game"
             : m.DangThu ? (m.DaTai == null ? "Đã chạy thử nhưng vẫn không tải được" : "Đang chạy thử, mod cũ nên có thể lỗi")
             : m.Thu ? "Sẽ chạy thử khi mở lại game"
             : m.TungVang ? "Tự tắt: lần chạy thử trước làm game văng"
             : m.ModCu ? "Không chạy được, thường vì viết cho bản game cũ"
+            : m.DaTai == null && m.Trung > 1 ? $"Cài trùng {m.Trung} bản nên không bản nào chạy. Hãy xóa bản thừa"
+            : m.DaTai == null && m.LyDo != "" ? m.LyDo
             : m.DaTai == null ? XemLoi
             : (m.MaMod == "AowVN.MenuMod" ? $"Đang chạy trên SMAPI {Constants.ApiVersion}" : "Đang chạy");
 

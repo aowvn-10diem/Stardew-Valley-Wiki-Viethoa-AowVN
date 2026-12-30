@@ -58,15 +58,25 @@ namespace AowVN.KhoMod
         private const long ToiDaTong = 4L << 30;
         private const int ToiDaMuc = 60000;
 
-        /// <summary>Đọc mọi mod trong thư mục Mods, kể cả mod đang tắt (thư mục có dấu chấm ở đầu).</summary>
+        /// <summary>Đọc mọi mod trong thư mục Mods, kể cả mod đang tắt (thư mục có dấu chấm ở đầu). Cài trùng thì lấy một bản, ưu tiên bản đang bật.</summary>
         public static Dictionary<string, DaCai> Quet(string mods, Func<DaCai, bool>? dangTat = null)
         {
             var ra = new Dictionary<string, DaCai>(StringComparer.OrdinalIgnoreCase);
+            foreach (DaCai m in TatCa(mods, dangTat))
+                if (!ra.TryGetValue(m.Ma, out DaCai? cu) || (m.Bat && !cu.Bat))
+                    ra[m.Ma] = m;
+            return ra;
+        }
+
+        /// <summary>Như Quet nhưng giữ đủ các bản cài trùng.</summary>
+        public static List<DaCai> TatCa(string mods, Func<DaCai, bool>? dangTat = null)
+        {
+            var ra = new List<DaCai>();
             void Vao(DirectoryInfo t, bool bat, int sau)
             {
                 foreach (DirectoryInfo d in t.EnumerateDirectories())
                 {
-                    if (d.Name is ThuMucMoi or ThuMucCu)
+                    if (d.Name is ThuMucMoi or ThuMucCu or BatTat.ThuMucXoa)
                         continue;
                     bool b = bat && !d.Name.StartsWith('.');
                     string tep = Path.Combine(d.FullName, "manifest.json");
@@ -83,8 +93,7 @@ namespace AowVN.KhoMod
                         string dau = Path.Combine(d.FullName, ThuMucViet, "ban.txt");
                         if (File.Exists(dau)) m.VietHoa = File.ReadAllText(dau).Trim();
                         m.Bat = b && dangTat?.Invoke(m) != true;
-                        if (!ra.TryGetValue(m.Ma, out DaCai? cu) || (m.Bat && !cu.Bat))
-                            ra[m.Ma] = m;
+                        ra.Add(m);
                     }
                     catch { /* manifest hỏng: SMAPI cũng bỏ qua mod này */ }
                 }
