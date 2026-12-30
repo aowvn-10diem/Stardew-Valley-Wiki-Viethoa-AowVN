@@ -65,7 +65,7 @@ namespace AowVN.GuiLoi
         private static string TenDoiMay()
         {
 #if ANDROID
-            return $"{global::Android.OS.Build.Manufacturer} {global::Android.OS.Build.Model}, Android {global::Android.OS.Build.VERSION.Release}";
+            return $"{(global::Android.OS.Build.Manufacturer)} {(global::Android.OS.Build.Model)}, Android {(global::Android.OS.Build.VERSION.Release)}";     // thiếu ngoặc thì C# hiểu dấu :: là định dạng
 #else
             return $"{System.Runtime.InteropServices.RuntimeInformation.OSDescription}, {System.Runtime.InteropServices.RuntimeInformation.OSArchitecture}";
 #endif
