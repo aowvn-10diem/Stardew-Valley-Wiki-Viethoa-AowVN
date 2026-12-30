@@ -69,6 +69,9 @@ namespace AowVN.TuongThich
             if (this.xnb.TryGetValue(ten, out var ds))
                 foreach (TepXnb t in ds)
                     this.ChongXnb(e, ten, t);
+            // Chỉ hỏi tệp gốc với chữ và ảnh. Hỏi cả bản đồ thì Content Patcher báo lỗi đỏ ở mỗi bản đồ mod thêm vào.
+            if (e.DataType != typeof(Dictionary<string, string>) && e.DataType != typeof(Dictionary<int, string>) && e.DataType != typeof(Texture2D))
+                return;
             if (!VungXet.Any(v => ten.StartsWith(v, StringComparison.OrdinalIgnoreCase)) || !this.CoBanAnh(ten))
                 return;
             var cuoi = (AssetEditPriority)((int)AssetEditPriority.Late + 100000);

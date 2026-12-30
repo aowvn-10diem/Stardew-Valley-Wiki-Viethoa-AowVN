@@ -25,6 +25,7 @@ namespace AowVN.KhoMod
         public MucTai? Muc;
         public TepTai? Tep;         // tệp game tự tải hoặc tệp người chơi phải bấm
         public DaCai? CoSan;
+        public string GhiChu = "";     // lời nhắn thay cho dòng hướng dẫn thường, không phải lỗi
         public volatile TrangThai TrangThai;
         public double TienDo;
 
@@ -136,6 +137,14 @@ namespace AowVN.KhoMod
                     hang.Enqueue((c, b.Ten));
             }
             this.Buoc = this.Ds.AsEnumerable().Reverse().ToArray();
+        }
+
+        /// <summary>Các mod này vừa cài xong: bước nào cần chúng, đủ bản, thì coi như xong.</summary>
+        public void DanhDau(DaCai[] mod)
+        {
+            foreach (BuocTai x in this.Buoc)
+                if (mod.Any(m => x.Nhan(m.Ma) && SoBan.So(m.Ban, x.ToiThieu) >= 0))
+                    (x.TrangThai, x.Loi) = (TrangThai.Xong, "");
         }
 
         /// <summary>Không tải tự động được nữa (mất mạng, tệp đổi): chuyển sang cách tự bấm nếu có.</summary>

@@ -101,6 +101,10 @@ namespace AowVN.KhoMod
             return muc.Where(LaManifest).Select(Doc).OfType<DaCai>().ToArray();
         }
 
+        /// <summary>Bỏ các manifest nằm bên trong một mod khác, đó là dữ liệu của mod kia.</summary>
+        public static DaCai[] ModNgoaiCung(DaCai[] trong) =>
+            trong.Where(m => !trong.Any(x => x != m && (x.ThuMuc == "" || m.ThuMuc.StartsWith(x.ThuMuc + "/", StringComparison.Ordinal)))).ToArray();
+
         private static bool LaManifest((string Ten, long Co, Func<Stream> Mo) m) => m.Co < 1 << 20 && m.Ten.Split('/')[^1].Equals("manifest.json", StringComparison.OrdinalIgnoreCase);
 
         private static DaCai? Doc((string Ten, long Co, Func<Stream> Mo) m)
@@ -120,7 +124,12 @@ namespace AowVN.KhoMod
         {
             IDisposable z;
             IEnumerable<(string Ten, long Co, Func<Stream> Mo)> ds;
-            if (Path.GetExtension(tep).Equals(".zip", StringComparison.OrdinalIgnoreCase))
+            if (Directory.Exists(tep))      // nhập từ thư mục mod có sẵn trên máy
+            {
+                z = new MemoryStream();
+                ds = new DirectoryInfo(tep).EnumerateFiles("*", SearchOption.AllDirectories).Select(f => (Path.GetRelativePath(tep, f.FullName), f.Length, (Func<Stream>)f.OpenRead));
+            }
+            else if (Path.GetExtension(tep).Equals(".zip", StringComparison.OrdinalIgnoreCase))
             {
                 ZipArchive a = ZipFile.OpenRead(tep);
                 z = a;
@@ -135,7 +144,7 @@ namespace AowVN.KhoMod
         }
 
         /// <summary>
-        /// Cài mọi mod trong tệp nén vào Mods. Mod chưa có thì vào thẳng. Mod đã có thì bản mới nằm ở thư mục tạm,
+        /// Cài mọi mod trong tệp nén, hoặc chép một thư mục mod, vào Mods. Mod chưa có thì vào thẳng. Mod đã có thì bản mới nằm ở thư mục tạm,
         /// bản cũ được giữ trong .aowvn-cu; <paramref name="doiNgay"/> = false thì việc đổi chỗ chờ tới lúc mở lại game (Windows khóa DLL đang chạy).
         /// </summary>
         public static KetQuaCai Cai(string tep, string mods, string smapi, bool doiNgay, MoTepNen? khac = null,
@@ -146,7 +155,8 @@ namespace AowVN.KhoMod
                 throw new LoiCai("Tệp nén lớn bất thường, game không cài.");
             // chỉ lấy thư mục mod ngoài cùng: manifest.json nằm sâu bên trong một mod khác là dữ liệu của mod đó
             DaCai[] trong = muc.Where(LaManifest).Select(Doc).OfType<DaCai>().ToArray();
-            DaCai[] ds = trong.Where(m => !trong.Any(x => x != m && (x.ThuMuc == "" || m.ThuMuc.StartsWith(x.ThuMuc + "/", StringComparison.Ordinal)))).ToArray();
+            DaCai[] ds = ModNgoaiCung(trong);
+            bool laThuMuc = Directory.Exists(tep);
             if (ds.Length == 0)
                 throw new LoiCai("Trong tệp không có mod SMAPI nào.");
             if (ds.GroupBy(m => m.Ma, StringComparer.OrdinalIgnoreCase).FirstOrDefault(g => g.Count() > 1) is { } trung)
@@ -163,7 +173,7 @@ namespace AowVN.KhoMod
                 string goiChung = ds.Length > 1 ? TenSach(ds[0].ThuMuc.Contains('/') ? ds[0].ThuMuc.Split('/')[0] : Path.GetFileNameWithoutExtension(tep)) : "";
                 foreach (DaCai m in ds)
                 {
-                    string ten = TenSach(m.ThuMuc == "" ? m.Ten : m.ThuMuc.Split('/')[^1]);
+                    string ten = TenSach(m.ThuMuc == "" ? laThuMuc ? Path.GetFileName(Path.TrimEndingDirectorySeparator(tep)) : m.Ten : m.ThuMuc.Split('/')[^1]);
                     string dich = Path.Combine(tam, TenSach(m.Ma));
                     GiaiNen(muc.Where(x => m.ThuMuc == "" || x.Ten.StartsWith(m.ThuMuc + "/", StringComparison.Ordinal)), m.ThuMuc == "" ? 0 : m.ThuMuc.Length + 1, dich);
                     if (viet != null && viet.TryGetValue(m.Ma, out var v))
@@ -172,8 +182,8 @@ namespace AowVN.KhoMod
                     {
                         // giữ cấu hình người chơi đã chỉnh
                         string c = Path.Combine(cu.ThuMuc, "config.json");
-                        if (File.Exists(c) && !File.Exists(Path.Combine(dich, "config.json")))
-                            File.Copy(c, Path.Combine(dich, "config.json"));
+                        if (File.Exists(c) && (laThuMuc || !File.Exists(Path.Combine(dich, "config.json"))))
+                            File.Copy(c, Path.Combine(dich, "config.json"), true);
                         string giu = Path.Combine(mods, ThuMucCu);
                         Directory.CreateDirectory(giu);
                         cho.Add((cu.ThuMuc, ChuaCo(Path.Combine(giu, $"{TenSach(m.Ma)}-{TenSach(cu.Ban)}"))));
