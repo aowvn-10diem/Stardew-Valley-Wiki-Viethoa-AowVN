@@ -69,11 +69,17 @@ namespace AowVN.MenuMod.Wiki
             ['–'] = "-", ['—'] = "-", ['−'] = "-", ['‑'] = "-", ['“'] = "\"", ['”'] = "\"", ['„'] = "\"", ['‘'] = "'", ['’'] = "'", ['…'] = "...", ['≈'] = "~", ['≥'] = ">=", ['≤'] = "<=", ['×'] = "x", ['÷'] = "/", ['•'] = "-", ['→'] = ">", ['½'] = "1/2", ['¼'] = "1/4", ['¾'] = "3/4", ['✓'] = "có", ['✔'] = "có", ['✗'] = "không", ['✘'] = "không", ['°'] = " độ", ['\u00a0'] = " ",
         };
 
+        /// <summary>Trong phông của game ba dấu này là hình ngôi sao, tim, mũi tên; dấu thật nằm ở mã khác (tools/apk_font/ttf_font.py). Mod thay phông thì có thể không có.</summary>
+        private static readonly (char Hinh, char Dau)[] DauToan = { ('=', '＝'), ('<', '＜'), ('>', '＞') };
+
         /// <summary>Đổi các ký tự phông của game không có sang chữ gần nghĩa, còn lại thì bỏ. Mã điều khiển của gói wiki giữ nguyên.</summary>
         private static string DocDuoc(string s)
         {
             bool Co(char c) => c < ' ' || Game1.smallFont.Characters.Contains(c) && Game1.dialogueFont.Characters.Contains(c);
-            return s.All(Co) ? s : string.Concat(s.Select(c => Co(c) ? c.ToString() : Thay.TryGetValue(c, out string? t) && t.All(Co) ? t : ""));
+            if (!s.All(Co)) s = string.Concat(s.Select(c => Co(c) ? c.ToString() : Thay.TryGetValue(c, out string? t) && t.All(Co) ? t : ""));
+            foreach (var (hinh, dau) in DauToan)
+                if (Co(dau)) s = s.Replace(hinh, dau);
+            return s;
         }
 
         private static SpriteFont Phong(KieuDong k) => k == KieuDong.Tieu1 ? Game1.dialogueFont : Game1.smallFont;
