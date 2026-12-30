@@ -147,7 +147,9 @@ class May:
                 elif self.menu and ten.endswith("smapi-internal/config.json"):
                     # mod đi kèm SMAPI, không cần báo thiếu khóa cập nhật
                     d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', rb'\1' + b"".join(b',\n        "AowVN.%s"' % k.encode() for k in MOD_KEM) + rb'\2', d)
-                    if so != 1:
+                    # menu MOD soát tệp game thay (MenuMod/SoatTep.cs), SMAPI khỏi đọc cả game mỗi lần mở
+                    d, so2 = re.subn(rb'("CheckContentIntegrity":\s*)true', rb'\1false', d)
+                    if (so, so2) != (1, 1):
                         sys.exit("LỖI: config.json của SMAPI đã đổi cấu trúc.")
                 elif them and goc in them:
                     d = them[goc]

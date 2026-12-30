@@ -5,6 +5,7 @@
   python3 -I tools/smapi/tich_hop.py android --apk <APK đã việt hóa> --lam <thư mục làm việc> --ra <tệp .apk mới>
   python3 -I tools/smapi/tich_hop.py ios --game <thư mục game PC đã việt hóa> --smapi <zip của xuat pc> --ipa <IPA của `va_smapi.py xuat ios`> --ra <tệp .ipa mới>
 
+PC và iOS cần .NET SDK để dựng.
 PC và Android dùng hai SMAPI khác nhau: PC là bản chính thức, Android là nhánh của NRTnarathip dựng từ mã nguồn.
 iOS chạy dữ liệu bản PC trong Garden Launcher (đã có SMAPI cho iOS), người cài tự ký IPA bằng Sideloadly, SideStore, TrollStore.
 Android cần: .NET SDK 9.0.312 + workload android có gói chạy Mono 9.0.14 (đúng số này), Android SDK 35, JDK 17;
@@ -104,6 +105,50 @@ def kiem_co_anh(content):
         sys.exit("LỖI: ảnh ghi cỡ kiểu Android, trên iPhone sẽ thành ô đen: %s. Ghi lại rộng, cao thành số thường trong nguon-chung." % ", ".join(sorted(hong)))
 
 
+def tat_soat_md5(d):
+    """Bỏ bước SMAPI đọc và tính MD5 cả thư mục Content ở mỗi lần mở; menu MOD soát thay, chỉ đọc tệp có thay đổi (SoatTep.cs)."""
+    d, so = re.subn(rb'("CheckContentIntegrity":\s*)(true|false)', rb'\1false', d)
+    if so != 1:
+        sys.exit("LỖI: config.json của SMAPI đã đổi cấu trúc.")
+    return d
+
+
+def khai_dll(deps, dll):
+    """.NET chỉ nạp DLL có tên trong .deps.json."""
+    with open(deps, encoding="utf-8-sig") as f:
+        d = json.load(f)
+    khoi = [m["runtime"] for t in d["targets"].values() for ten, m in t.items() if ten.startswith("Stardew Valley/")]
+    if len(khoi) != 1:
+        sys.exit("LỖI: %s đã đổi cấu trúc." % deps)
+    khoi[0][dll] = {}
+    with open(deps, "w", encoding="utf-8") as f:
+        json.dump(d, f, indent=2)
+
+
+def dung_va(tam):
+    va = os.path.join(tam, "VaSmapi")
+    shutil.copytree(os.path.join(HERE, "VaSmapi"), va, ignore=shutil.ignore_patterns("bin", "obj"))
+    chay("dotnet", "build", va, "-c", "Release", "-v", "q", "-o", os.path.join(va, "ra"))
+    return os.path.join(va, "ra", "VaSmapi.dll")
+
+
+def soat_tep(content, menu):
+    """Cho máy tính và Switch: bảng để menu MOD tìm tệp hỏng, và bản dự phòng để tự sửa (MenuMod/SoatTep.cs).
+    Tệp nhạc trên 30 MB không đưa vào bản dự phòng (nặng gần 500 MB), hỏng thì menu MOD lấy từ gói game người chơi đã tải."""
+    with open(os.path.join(menu, "tep-game.txt"), "wb") as f:
+        f.write(bang_tep(content))
+    p, bo = os.path.join(menu, "du-phong.zip"), []
+    with zipfile.ZipFile(p, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+        for goc, _, tep in sorted(os.walk(content)):
+            for t in sorted(tep):
+                q = os.path.join(goc, t)
+                if os.path.getsize(q) > 30 << 20:
+                    bo.append(t)
+                else:
+                    z.write(q, "Content/" + os.path.relpath(q, content).replace(os.sep, "/"))
+    print("Bản dự phòng: %.0f MB, không gồm %s" % (os.path.getsize(p) / 1e6, ", ".join(bo)))
+
+
 def pc(a):
     if os.path.exists(a.ra):
         sys.exit("LỖI: %s đã có, hãy chọn thư mục mới." % a.ra)
@@ -118,12 +163,22 @@ def pc(a):
                 sys.exit("LỖI: gói SMAPI không kèm menu MOD.")
             y.extractall(a.ra)
     v = lambda *t: os.path.join(a.ra, *t)
+    with tempfile.TemporaryDirectory() as tam:
+        for t, d in ma_save(tam, dung_va(tam), a.game).items():
+            with open(v(t), "wb") as f:
+                f.write(d)
+    khai_dll(v("Stardew Valley.deps.json"), "AowVN.MaSave.dll")
     shutil.copy2(v("Stardew Valley.deps.json"), v("StardewModdingAPI.deps.json"))  # trình cài SMAPI cũng làm vậy
+    with open(v("smapi-internal", "config.json"), "rb") as f:
+        cfg = tat_soat_md5(f.read())
+    with open(v("smapi-internal", "config.json"), "wb") as f:
+        f.write(cfg)
     os.rename(v(EXE), v(EXE_GOC))
     with open(v(EXE_GOC), "rb") as f, open(v(EXE), "wb") as g:
         g.write(doi_exe(f.read()))
     open(v("smapi-internal", "aowvn-tich-hop"), "w").close()  # Dich.cs thấy tệp này thì thu nhỏ cửa sổ console
     print("Đã tính lại %d mục trong ContentHashes.json" % tinh_lai_hash(v("Content")))
+    soat_tep(v("Content"), v("Mods", "AowVN.MenuMod"))
     with open(v("DOC_TRUOC.txt"), "w", encoding="utf-8-sig", newline="\r\n") as f:
         f.write(DOC_PC)
     print("->", a.ra)
@@ -137,6 +192,7 @@ Tải mod: bấm nút MOD, chọn "Tải mod", rồi mở lại game. Mod phải
 Cài mod tay: chép thư mục mod vào thư mục Mods, mở lại game.
 Mod viết cho bản game cũ: trong nút MOD, bấm "Chạy thử" ở mod đó. Game sao lưu ván trước rồi mới bật; mod làm văng game thì lần sau tự tắt.
 Cửa sổ đen của SMAPI tự thu xuống thanh tác vụ. Đừng đóng nó, đóng là game tắt theo.
+Game tự tìm và sửa tệp dữ liệu hỏng. Giữ lại tệp zip này trong thư mục Tải về: hai tệp nhạc lớn chỉ sửa được từ đó.
 Game không lên: bấm cửa sổ đen ở thanh tác vụ để đọc lỗi.
 Chơi không mod: chạy "Stardew Valley - khong mod.exe".
 File lưu dùng chung với bản game khác trên máy (%AppData%\\StardewValley), nên sao lưu thư mục đó trước khi thử.
@@ -296,6 +352,9 @@ def android(a):
     if so != 1:
         sys.exit("LỖI: config.json của SMAPI Android đã đổi cấu trúc.")
     zip_moi(v("smapi.zip"), muc)
+    with tempfile.TemporaryDirectory() as t, zipfile.ZipFile(a.apk) as z:  # bảng để menu MOD tìm tệp hỏng, bản gốc lấy ngay trong APK
+        z.extractall(t, [i for i in z.namelist() if i.startswith("assets/Content/")])
+        mod_kem["AowVN.MenuMod/tep-game.txt"] = bang_tep(os.path.join(t, "assets", "Content"))
     zip_moi(v("mods.zip"), mod_kem)
     zip_moi(v("game.zip"), {t: doc_byte(dll, t) for t in os.listdir(dll)})
 
@@ -428,10 +487,8 @@ def ios(a):
             chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:MayIos=1", "-p:Game=" + os.path.abspath(a.game), "-p:Smapi=" + os.path.join(tam, "smapi"),
                  "-o", ra, *(["-p:KhoaBan=" + os.path.abspath(a.khoa_ban)] if a.khoa_ban else []))
             mod_kem.update({"AowVN.%s/%s" % (ten, t): doc_byte(ra, t) for t in tep})
-        va = os.path.join(tam, "VaSmapi")
-        shutil.copytree(os.path.join(HERE, "VaSmapi"), va, ignore=shutil.ignore_patterns("bin", "obj"))
-        chay("dotnet", "build", va, "-c", "Release", "-v", "q", "-o", os.path.join(va, "ra"))
-        game_va = ma_save(tam, os.path.join(va, "ra", "VaSmapi.dll"), a.game)
+        va = dung_va(tam)
+        game_va = ma_save(tam, va, a.game)
         content = os.path.join(tam, "Content")
         shutil.copytree(os.path.join(a.game, "Content"), content)
         print("Đã tính lại %d mục trong ContentHashes.json" % tinh_lai_hash(content))
@@ -459,7 +516,7 @@ def ios(a):
                     a1, a2 = os.path.join(tam, "smapi-goc.dll"), os.path.join(tam, "smapi-va.dll")
                     with open(a1, "wb") as f:
                         f.write(d)
-                    print("StardewModdingAPI.dll: " + chay("dotnet", os.path.join(va, "ra", "VaSmapi.dll"), "--tuong-thich", a1, a2).strip())
+                    print("StardewModdingAPI.dll: " + chay("dotnet", va, "--tuong-thich", a1, a2).strip())
                     d = doc_byte(a2)
                     # trình khởi chạy kiểm hai điều này lúc mở, sai là nó thay bằng SMAPI khác
                     if b"set_InputEncoding" in d or b"set_OutputEncoding" in d or b"ConsoleColorSchemes" not in d:
@@ -468,16 +525,15 @@ def ios(a):
                     a1, a2 = os.path.join(tam, "cam-ung-goc.dll"), os.path.join(tam, "cam-ung-va.dll")
                     with open(a1, "wb") as f:
                         f.write(d)
-                    print("SDVMobileControls.dll: " + chay("dotnet", os.path.join(va, "ra", "VaSmapi.dll"), "--cam-ung", a1, a2).strip())
+                    print("SDVMobileControls.dll: " + chay("dotnet", va, "--cam-ung", a1, a2).strip())
                     d = doc_byte(a2)
                 elif i.filename == va_launcher_ios.TEP:
                     d = va_launcher_ios.tat_cap_nhat(d)
                     print("Đã tắt cập nhật của trình khởi chạy")
                 elif i.filename.endswith("BundledSMAPI/smapi-internal/config.json"):
                     d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', KHOI_BAO, d)
-                    # bỏ bước đọc và tính MD5 cả 560 MB dữ liệu ở mỗi lần mở; menu MOD soát thay, chỉ đọc tệp có thay đổi (SoatTep.cs)
-                    d, so2 = re.subn(rb'("CheckContentIntegrity":\s*)true', rb'\1false', d)
-                    if (so, so2) != (1, 1):
+                    d = tat_soat_md5(d)
+                    if so != 1:
                         sys.exit("LỖI: config.json của SMAPI iOS đã đổi cấu trúc.")
                 n = zipfile.ZipInfo(i.filename, i.date_time)
                 n.external_attr, n.create_system, n.compress_type = i.external_attr, i.create_system, i.compress_type
@@ -505,6 +561,9 @@ def main():
     p.add_argument("--game", required=True)
     p.add_argument("--smapi", required=True)
     p.add_argument("--ra", required=True)
+    p = s.add_parser("soat-tep", help="chỉ làm tep-game.txt và du-phong.zip vào thư mục AowVN.MenuMod (bộ dựng Switch dùng)")
+    p.add_argument("--content", required=True, help="thư mục Content đúng như sẽ nằm trên máy người chơi")
+    p.add_argument("--menu", required=True, help="thư mục Mods/AowVN.MenuMod của gói")
     p = s.add_parser("android")
     p.add_argument("--apk", required=True, help="APK việt hóa 1.6.15.3 một tệp")
     p.add_argument("--lam", required=True, help="thư mục làm việc, khoảng 3 GB")
@@ -518,6 +577,8 @@ def main():
     p.add_argument("--ra", required=True)
     p.add_argument("--khoa-ban", help="như va_smapi.py: khóa để menu MOD lấy được mod nền ở máy phát")
     a = ap.parse_args()
+    if a.viec == "soat-tep":
+        return soat_tep(a.content, a.menu)
     {"pc": pc, "android": android, "ios": ios}[a.viec](a)
 
 

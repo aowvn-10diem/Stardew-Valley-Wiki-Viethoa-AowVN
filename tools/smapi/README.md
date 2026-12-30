@@ -72,19 +72,44 @@ Trình khởi chạy có sẵn cần ảo, chạm để đi và chụm hai ngón
 
 Kiểm: `dotnet run --project tools/smapi/KiemCamUng`, thêm đường dẫn `SDVMobileControls.dll` đã vá và các thư mục DLL của game để kiểm cả mức thu phóng. Đã chạy trong game PC trên Linux với hai mod cảm ứng của trình khởi chạy (bỏ lời gọi riêng của iOS), ngón tay giả lập, 1280 x 720. Chưa thử trên iPhone, iPad thật.
 
-### Tốc độ tải
+## Tốc độ tải
 
 iPhone không cho game biên dịch mã lúc chạy, nên hầu hết mã .NET chạy qua trình thông dịch, chậm hơn PC nhiều lần. Ba việc chiếm phần lớn thời gian chờ, và cách bỏ:
 
-- **Mã đọc, ghi file lưu.** Lúc mở, game tạo năm `XmlSerializer`, mỗi cái .NET phải dò hàng nghìn trường rồi sinh mã. `SinhMaSave` sinh sẵn mã đó bằng đúng bộ sinh mã của .NET, `MaSave` dựng thành `AowVN.MaSave.dll`, `VaSmapi --ma-save <vào> <ra>` nối `Stardew Valley.dll` vào. `tich_hop.py ios` tự làm cả ba; game đổi cấu trúc thì công cụ dừng. Kiểu nào không có mã làm sẵn (mod thêm) thì .NET tự sinh như cũ. File lưu không đổi.
+- **Mã đọc, ghi file lưu.** Lúc mở, game tạo năm `XmlSerializer`, mỗi cái .NET phải dò hàng nghìn trường rồi sinh mã. `SinhMaSave` sinh sẵn mã đó bằng đúng bộ sinh mã của .NET, `MaSave` dựng thành `AowVN.MaSave.dll`, `VaSmapi --ma-save <vào> <ra>` nối `Stardew Valley.dll` vào. `tich_hop.py ios` và `pc` tự làm cả ba; game đổi cấu trúc thì công cụ dừng. Kiểu nào không có mã làm sẵn (mod thêm) thì .NET tự sinh như cũ. File lưu không đổi.
 - **SharpCompress.** SMAPI soát mọi DLL mà mod tham chiếu và nằm cạnh mod. Thư viện mở .rar, .7z này lớn nên giờ nằm ở `AowVN.MenuMod/thu-vien/` và chỉ nạp khi mở tệp nén (`KhoMod/GoiNenKhac.cs`). Áp dụng cho mọi hệ máy, đừng tham chiếu thẳng nó trong `MenuMod.csproj`.
-- **Soát toàn vẹn dữ liệu.** SMAPI tính MD5 cả thư mục `Content` ở mỗi lần mở. Bản iOS đặt `CheckContentIntegrity` thành `false` và để menu MOD soát thay (`MenuMod/SoatTep.cs`):
-  - Mỗi lần mở chỉ xem danh sách tệp, so cỡ với bảng `tep-game.txt` do `tich_hop.py ios` làm. Tệp thiếu hoặc chép dở lộ ra ngay. Trình khởi chạy không tự sửa được tệp chép dở, vì giờ sửa của nó mới hơn bản trong app.
-  - Nội dung chỉ đọc với tệp chưa soát hoặc đã đổi cỡ, đổi giờ sửa: tối đa khoảng 24 MB mỗi lần mở, chạy nền sau 30 giây (riêng tệp nhạc 460 MB phải đọc trọn trong một lần). Khoảng ba, bốn lần mở là soát hết, sau đó không đọc nữa.
-  - Tệp hỏng được chép lại từ bản gốc trong app, người chơi thấy lời báo. Tệp người chơi tự thay thì giữ nguyên, chỉ ghi vào nhật ký.
-  - Kiểm: `dotnet run --project tools/smapi/KiemSoatTep`. Phần này chỉ soát `Content`, không soát DLL.
+- **Soát toàn vẹn dữ liệu.** SMAPI tính MD5 cả thư mục `Content` ở mỗi lần mở. Mọi bản AowVN làm đều đặt `CheckContentIntegrity` thành `false`, menu MOD soát thay (mục dưới).
 
-Đo trên Linux x64 bằng Mono 8 chế độ thông dịch (`MONO_ENV_OPTIONS=--interpreter`), DLL lấy từ IPA trước và sau, trung vị ba lần: tới màn hình chính 20,7 giây còn 4,6 giây; từ lúc chọn file lưu tới khi vào ván 8,4 giây còn 7,1 giây. Chế độ JIT (gần Switch hơn): phần nạp mod 1,2 giây còn 0,37 giây. Đây là số để so trước và sau, không phải số của iPhone hay Switch; chưa thử trên máy thật.
+Hai việc đầu áp dụng cho cả bản PC (`tich_hop.py pc` cũng làm sẵn mã file lưu và khai DLL đó vào `.deps.json`). Riêng Android:
+
+- Game Android đã có sẵn mã đọc, ghi file lưu, SMAPI Android đã có bộ nhớ đệm mod và không tính MD5, nên hai chỗ đó không phải sửa.
+- Vỏ app chép 3.556 tệp (360 MB) từ APK ra bộ nhớ ở lần mở đầu và **lại chép đủ sau mỗi lần cập nhật app**. Giờ chép 4 tệp một lúc, và khi cập nhật chỉ chép tệp có thay đổi (`GameAssetManager.VerifyAssets`, sổ `Stardew Assets/aowvn-da-chep.txt`; tệp chép xong mang giờ ghi trong APK).
+- SMAPI Android nạp dữ liệu và mod mỗi khung hình một bước, bước ngắn cũng phải chờ màn hình vẽ lại. Giờ làm liền tới 50 mili giây rồi mới vẽ (`ContentLoadCoordinator`, `ModLoadCoordinator`).
+
+### Tìm và tự sửa tệp game hỏng
+
+`MenuMod/SoatTep.cs`, mọi hệ máy, không quét cả game:
+
+- Mỗi lần mở chỉ xem danh sách tệp, so cỡ với bảng `tep-game.txt` làm lúc đóng gói. Tệp thiếu hoặc chép dở lộ ra ngay và được sửa trước khi game tải tiếp. Tệp lành thì game không chờ quá 0,3 giây.
+- Nội dung chỉ đọc với tệp chưa soát hoặc đã đổi cỡ, đổi giờ sửa: khoảng 24 MB mỗi lần mở, chạy nền sau 30 giây (riêng tệp nhạc lớn phải đọc trọn trong một lần). Soát hết rồi thì không đọc nữa.
+- Tệp người chơi tự thay thì giữ nguyên, chỉ ghi vào nhật ký. Chỉ soát `Content`, không soát DLL.
+
+Bản gốc để sửa lấy ở đâu (`MenuMod/NguonGoc.cs`), luôn so MD5 trước khi thay:
+
+| Bản | Nguồn | Không tự sửa được khi |
+|---|---|---|
+| iOS | `Content` nằm trong app | app hỏng |
+| Android | chính tệp APK đang cài | APK hỏng |
+| PC đóng gói sẵn, Switch | `AowVN.MenuMod/du-phong.zip` (60 MB, mọi tệp trừ hai tệp nhạc trên 30 MB); nhạc thì lấy từ tệp .zip gói game còn trong Tải về hoặc cạnh thư mục game | hỏng nhạc mà không còn gói game: menu MOD nhắc để tệp zip vào Tải về rồi mở lại |
+| SMAPI cài vào game mua ở Steam, GOG | không có; dùng bảng MD5 `ContentHashes.json` của game để phát hiện | luôn luôn: menu MOD nhắc dùng Steam, GOG kiểm tra tệp |
+
+`tich_hop.py pc`, `ios`, `android` tự làm bảng và bản dự phòng. Bộ dựng Switch gọi `tich_hop.py soat-tep --content <Content> --menu <Mods/AowVN.MenuMod>` ở bước cuối, sau khi `Content` không đổi nữa. Kiểm: `dotnet run --project tools/smapi/KiemSoatTep`.
+
+### Số đo
+
+PC, .NET 6 trên Linux, ba lần: tới màn hình chính 7,0 giây còn 3,1 giây; từ lúc chọn file lưu tới khi vào ván 3,0 giây còn 2,7 giây. Android chưa có số, vì không có máy thật; mới đo phần chép tệp trên Linux.
+
+iPhone: đo trên Linux x64 bằng Mono 8 chế độ thông dịch (`MONO_ENV_OPTIONS=--interpreter`), DLL lấy từ IPA trước và sau, trung vị ba lần: tới màn hình chính 20,7 giây còn 4,6 giây; từ lúc chọn file lưu tới khi vào ván 8,4 giây còn 7,1 giây. Chế độ JIT (gần Switch hơn): phần nạp mod 1,2 giây còn 0,37 giây. Đây là số để so trước và sau, không phải số của iPhone hay Switch; chưa thử trên máy thật.
 
 Kiểm mã file lưu: `dotnet run --project tools/smapi/KiemMaSave -p:Game=<thư mục game> -- <thư mục game>`, thư mục đó có sẵn `AowVN.MaSave.dll`. Bài kiểm mở game, nhét mọi vật phẩm, quái, cây, nhiệm vụ vào nông trại rồi so từng byte với mã .NET tự sinh.
 

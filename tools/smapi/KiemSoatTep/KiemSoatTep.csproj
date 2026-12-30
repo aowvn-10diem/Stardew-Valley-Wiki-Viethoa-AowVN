@@ -5,5 +5,5 @@
     <TargetFramework>net8.0</TargetFramework>
     <LangVersion>latest</LangVersion>
   </PropertyGroup>
-  <ItemGroup><Compile Include="../MenuMod/SoatTep.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="../MenuMod/SoatTep.cs" /><Compile Include="../MenuMod/NguonGoc.cs" /></ItemGroup>
 </Project>

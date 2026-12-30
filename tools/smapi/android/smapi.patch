@@ -1,3 +1,93 @@
+diff --git a/src/SMAPI/Android/Loading/ContentLoadCoordinator.cs b/src/SMAPI/Android/Loading/ContentLoadCoordinator.cs
+index cdc5729..ae008ed 100644
+--- a/src/SMAPI/Android/Loading/ContentLoadCoordinator.cs
++++ b/src/SMAPI/Android/Loading/ContentLoadCoordinator.cs
+@@ -1,4 +1,5 @@
+ using System;
++using System.Diagnostics;
+ using HarmonyLib;
+ using StardewModdingAPI.Android.Audio;
+ using StardewModdingAPI.Framework;
+@@ -17,6 +18,9 @@ internal static class ContentLoadCoordinator
+         Loaded
+     }
+ 
++    /// <summary>How long to keep loading before letting the loading screen redraw.</summary>
++    internal const int FrameBudgetMs = 50;
++
+     private static int tickCount;
+ 
+     /// <summary>The current content load state.</summary>
+@@ -56,7 +60,11 @@ internal static class ContentLoadCoordinator
+         if (tickCount == 1)
+             BeginLoading();
+ 
+-        bool finished = SGame.LoadContentEnumerator!.MoveNext() is false;
++        // AowVN: run as many steps as fit in the frame budget instead of one per frame, so short steps don't each wait for a screen refresh
++        var timer = Stopwatch.StartNew();
++        bool finished = false;
++        while (!finished && !ContentLoaded && timer.ElapsedMilliseconds < FrameBudgetMs)
++            finished = SGame.LoadContentEnumerator!.MoveNext() is false;
+         if (finished)
+         {
+             ContentLoaded = true;
+diff --git a/src/SMAPI/Android/Loading/ModLoadCoordinator.cs b/src/SMAPI/Android/Loading/ModLoadCoordinator.cs
+index cf2c813..a89c528 100644
+--- a/src/SMAPI/Android/Loading/ModLoadCoordinator.cs
++++ b/src/SMAPI/Android/Loading/ModLoadCoordinator.cs
+@@ -1,5 +1,6 @@
+ using System;
+ using System.Collections.Generic;
++using System.Diagnostics;
+ using System.Threading;
+ using System.Threading.Tasks;
+ using StardewModdingAPI.Android.ModFixes;
+@@ -68,21 +69,33 @@ internal static class ModLoadCoordinator
+         if (!ContentLoadCoordinator.SoundsInitialized || !ContentLoadCoordinator.SerializersInitialized)
+             return;
+ 
+-        Task? pending;
+-        lock (pendingEntriesLock)
+-            pendingModEntries.TryDequeue(out pending);
++        // AowVN: keep going while the loader thread hands over the next mod quickly, instead of one mod per frame
++        var timer = Stopwatch.StartNew();
++        do
++        {
++            Task? pending;
++            lock (pendingEntriesLock)
++                pendingModEntries.TryDequeue(out pending);
+ 
+-        if (pending is null)
+-            return;
++            if (pending is null)
++                return;
+ 
+-        try
+-        {
+-            pending.RunSynchronously();
+-        }
+-        catch (Exception ex)
+-        {
+-            Console.WriteLine("exception on task: " + ex);
++            try
++            {
++                pending.RunSynchronously();
++            }
++            catch (Exception ex)
++            {
++                Console.WriteLine("exception on task: " + ex);
++            }
+         }
++        while (timer.ElapsedMilliseconds < ContentLoadCoordinator.FrameBudgetMs && SpinWait.SpinUntil(HasPendingEntry, 5));
++    }
++
++    private static bool HasPendingEntry()
++    {
++        lock (pendingEntriesLock)
++            return pendingModEntries.Count > 0;
+     }
+ 
+     /// <summary>Queue a mod's entry method to run on the main thread, and wait for it.</summary>
 diff --git a/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs b/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs
 index 7bf2a23..60d7554 100644
 --- a/src/SMAPI/Android/UI/LoadingOverlayRenderer.cs
