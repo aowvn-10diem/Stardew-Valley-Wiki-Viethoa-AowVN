@@ -128,7 +128,12 @@ namespace AowVN.TuongThich
         private T Doc<T>(string ten) where T : class
         {
             this.tho ??= new ContentManager(Game1.content.ServiceProvider, Game1.content.RootDirectory);
-            try { return this.tho.Load<T>(ten); }
+            return Doc<T>(this.tho, ten);
+        }
+
+        private static T Doc<T>(ContentManager kho, string ten) where T : class
+        {
+            try { return kho.Load<T>(ten); }
             catch (ContentLoadException) { return null; }
         }
 
@@ -163,7 +168,9 @@ namespace AowVN.TuongThich
         {
             if (!this.nho.TryGetValue(ten, out object o))
             {
-                Texture2D anh = this.Doc<Texture2D>(ten + DuoiAnh), viet = anh == null ? null : this.Doc<Texture2D>(ten);
+                // chỉ cần điểm ảnh, đọc xong hủy hình ngay: giữ lại là tốn thêm hai bản của mỗi tấm trong bộ nhớ hình
+                using var tam = new ContentManager(Game1.content.ServiceProvider, Game1.content.RootDirectory);
+                Texture2D anh = Doc<Texture2D>(tam, ten + DuoiAnh), viet = anh == null ? null : Doc<Texture2D>(tam, ten);
                 AnhGoc g = null;
                 if (viet != null && anh.Width == viet.Width && anh.Height == viet.Height)
                 {

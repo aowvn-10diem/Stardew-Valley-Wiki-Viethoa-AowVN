@@ -18,8 +18,8 @@ jobs:
       - name: Lay ma menu MOD o nhanh ghi trong cau_hinh.json
         run: |
           n=$(python3 -c "import json; print(json.load(open('tools/dung_ban/cau_hinh.json'))['smapi_switch']['nhanh_smapi'].removeprefix('origin/'))")
-          git fetch --depth 1 origin "$n"
-          mkdir -p "$RUNNER_TEMP/ma" && git archive FETCH_HEAD tools/smapi/MenuMod | tar x -C "$RUNNER_TEMP/ma"
+          if [ "$n" != HEAD ]; then git fetch --depth 1 origin "$n"; n=FETCH_HEAD; fi
+          mkdir -p "$RUNNER_TEMP/ma" && git archive "$n" tools/smapi/MenuMod | tar x -C "$RUNNER_TEMP/ma"
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: "8.0.x"
