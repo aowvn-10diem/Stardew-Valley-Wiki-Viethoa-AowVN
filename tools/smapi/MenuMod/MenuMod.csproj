@@ -22,6 +22,14 @@
     <None Include="$(PkgSharpCompress)/lib/net6.0/SharpCompress.dll" Condition="'$(MayAndroid)' == ''" CopyToOutputDirectory="PreserveNewest" Visible="false" />
     <None Include="$(PkgSharpCompress)/lib/net8.0/SharpCompress.dll" Condition="'$(MayAndroid)' != ''" CopyToOutputDirectory="PreserveNewest" Visible="false" />
   </ItemGroup>
+  <!-- gói wiki đọc trong game, do ../wiki_goi.py đóng; không để trong repo -->
+  <PropertyGroup><WikiGoi Condition="'$(WikiGoi)' == ''">/mnt/project-files/nguon-chung/wiki-game/wiki.zip</WikiGoi></PropertyGroup>
+  <ItemGroup>
+    <None Include="$(WikiGoi)" Link="wiki.zip" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+  <Target Name="CanWiki" BeforeTargets="BeforeBuild">
+    <Error Condition="!Exists('$(WikiGoi)')" Text="Thiếu gói wiki $(WikiGoi). Tạo bằng: python3 tools/smapi/wiki_goi.py --tai" />
+  </Target>
   <!-- khóa của bản phát hành PC, "tên bản:64 số hex"; tich_hop.py/va_smapi.py đưa vào, không để trong repo -->
   <ItemGroup Condition="'$(KhoaBan)' != ''">
     <EmbeddedResource Include="$(KhoaBan)" LogicalName="khoa-ban" Visible="false" />

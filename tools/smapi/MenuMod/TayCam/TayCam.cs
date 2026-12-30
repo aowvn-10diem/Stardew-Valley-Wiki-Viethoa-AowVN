@@ -50,6 +50,8 @@ namespace AowVN.MenuMod.TayCam
         /// <summary>Nút thật đang giữ và tay cầm có đang nối không, chưa qua đổi phím.</summary>
         public static Nut That { get; private set; }
         public static bool CoTayCam { get; private set; }
+        /// <summary>Tay cầm đang chạy thẳng như game gốc, không qua bộ đổi phím, nên phím của việc thêm không được phát ra.</summary>
+        public static bool DiThang { get; private set; } = true;
 
         public static void Noi(IModHelper helper, IMonitor nhatKy, string ma)
         {
@@ -132,6 +134,7 @@ namespace AowVN.MenuMod.TayCam
                 if (Context.IsWorldReady) Game1.addHUDMessage(new HUDMessage("Đã đưa nút tay cầm về mặc định", HUDMessage.newQuest_type));
                 NhatKy.Log("Người chơi giữ Back và Start: đưa nút tay cầm về mặc định.", LogLevel.Info);
             }
+            if (nguoiDau) DiThang = nguoi.Bo.NhuGoc && !nguoi.Bo.DangCho && CaiDat.VungChet <= 0 && !CaiDat.DoiCan;
             if (nguoi.Bo.NhuGoc && !nguoi.Bo.DangCho && CaiDat.VungChet <= 0 && !CaiDat.DoiCan) return;
 
             var (nut, phim) = nguoi.Bo.Buoc(that, LopHienTai(), luc);
@@ -153,7 +156,8 @@ namespace AowVN.MenuMod.TayCam
 
         /// <summary>Phím mà game hoặc mod đang chờ cho việc này. Lấy theo cài đặt bàn phím của người chơi.</summary>
         private static Keys PhimThat(string ten) =>
-            ten.StartsWith("mod", StringComparison.Ordinal) ? CaiDat.PhimMod[ten[3] - '1']
+            ten == "wiki" ? Wiki.WikiTrongGame.Phim
+            : ten.StartsWith("mod", StringComparison.Ordinal) ? CaiDat.PhimMod[ten[3] - '1']
             : AccessTools.Field(typeof(Options), ten)?.GetValue(Game1.options) is InputButton[] o ? Game1.options.getFirstKeyboardKeyFromInputButtonList(o) : Keys.None;
 
         // Game thấy có phím bàn phím là chuyển sang kiểu chuột và bàn phím. Phím do tay cầm phát ra thì phải tính là đang dùng tay cầm.
