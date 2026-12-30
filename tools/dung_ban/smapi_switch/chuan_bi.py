@@ -7,7 +7,7 @@
 Chỉ chạy lại khi SMAPI-NX, menu MOD hoặc chữ SMAPI đổi. Chữ và ảnh của game do `dung_ban.py xuat switch` tự bỏ vào mỗi lần xuất.
 Kết quả không có tệp nào của game: game lấy từ bản PC trên máy người dùng lúc họ bấm Dựng.
 """
-import hashlib, importlib.util, json, os, subprocess, sys, tempfile, urllib.request, zipfile
+import hashlib, importlib.util, json, os, struct, subprocess, sys, tempfile, urllib.request, zipfile
 
 DAY = os.path.dirname(os.path.abspath(__file__)); GOC = os.path.dirname(os.path.dirname(os.path.dirname(DAY)))
 KHO_VIET = 'https://sv.aow.vn/mod/api/v1/viet-hoa.json'
@@ -101,6 +101,17 @@ def them_va(menu):
         ghi(f'{menu}/{tep}', d.replace(cu, moi).encode())
 
 
+def chia_bo_nho(d):
+    """Lúc mở, SMAPI-NX chia bộ nhớ của Switch thành hai phần cố định: 60% cho hình, tiếng, trình điều khiển và 40% (1280 MB) cho mã .NET. Từ khi VaBoNho.cs
+    chỉ nạp hình của nơi đang đứng, phần đầu dùng chưa tới 1200 trong 1984 MB, còn phần .NET thì Stardew Valley Expanded làm đầy sau vài ngày chơi. Chia lại 50/50.
+    Trong tệp .o là hai lệnh ARM64 tính x*16-x (rồi nhân 4 ra 60), thay bằng x*số khác."""
+    cu = struct.pack('<II', 0xD37CEC40, 0xCB020000) + struct.pack('<I', 0xB24063E2) + struct.pack('<I', 0x8B020062) + struct.pack('<I', 0x8B000840)
+    # mov w0, #50 ; mul x0, x2, x0 ; (hai lệnh giữa giữ nguyên) ; add x0, x2, x0
+    moi = struct.pack('<II', 0x52800640, 0x9B007C40) + cu[8:16] + struct.pack('<I', 0x8B000040)
+    if d.count(cu) != 1: sys.exit('LỖI: base.o của SMAPI-NX đã đổi chỗ chia bộ nhớ')
+    return d.replace(cu, moi)
+
+
 def main():
     ra = sys.argv[1] if len(sys.argv) > 1 else None; goc_tin = sys.argv[2] if len(sys.argv) > 2 else DAY + '/mang/chung-chi-goc.pem'
     c = json.loads(doc(os.path.join(os.path.dirname(DAY), 'cau_hinh.json'))); s = c['smapi_switch']
@@ -124,6 +135,7 @@ def main():
         thay(bo, json.loads(doc(DAY + '/thay.json')))
         ghi(bo + '/builder/SoatTep.ps1', b'\xef\xbb\xbf' + doc(DAY + '/va/SoatTep.ps1').replace(b'\n', b'\r\n'))
         glibc(t, bo)
+        ghi(bo + '/turbo-kit/base.o', chia_bo_nho(doc(bo + '/turbo-kit/base.o')))
         ghi(bo + '/turbo-kit/aowvn_mang.o', doc(s['mang_o'])); ghi(bo + '/LICENSES/mbedtls-Apache-2.0.txt', doc(DAY + '/mang/mbedtls-LICENSE.txt'))
         os.rename(bo + '/SMAPI-NX Builder.cmd', bo + '/DUNG-SMAPI-SWITCH.cmd')
         ghi(bo + '/LICENSES/SMAPI-NX-MIT.txt', doc(DAY + '/SMAPI-NX-LICENSE.txt'))

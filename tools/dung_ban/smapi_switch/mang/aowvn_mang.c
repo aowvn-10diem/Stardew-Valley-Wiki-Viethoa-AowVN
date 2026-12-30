@@ -16,6 +16,15 @@ static mbedtls_x509_crt goc_tin;
 #ifdef __SWITCH__
 /* Của bộ khởi chạy SMAPI-NX: mở dịch vụ mạng ở lần đầu, gọi lại nhiều lần không sao. Nó chỉ tự gọi khi .NET mở socket, còn ở đây mbedTLS mở thẳng. */
 extern void socket_esnure_init_thread_safe(void);
+
+/* Bộ gom rác của .NET cho bộ nhớ phình thêm một phần ba rồi mới dọn lần lớn, không để ý vùng nhớ của Switch có hạn. Chơi lâu với mod mở rộng lớn thì
+   hết chỗ trước khi kịp dọn, game văng. Mốc mềm bắt nó dọn sớm khi gần đầy. Đi kèm chỗ chia lại bộ nhớ trong chuan_bi.py (chia_bo_nho). */
+extern int __real_setenv(const char *ten, const char *gia_tri, int de);
+int __wrap_setenv(const char *ten, const char *gia_tri, int de)
+{
+    if (!strcmp(ten, "MONO_GC_PARAMS") && !strcmp(gia_tri, "nursery-size=32m")) gia_tri = "nursery-size=32m,soft-heap-limit=1300m";
+    return __real_setenv(ten, gia_tri, de);
+}
 #else
 static void socket_esnure_init_thread_safe(void) { }
 #endif
