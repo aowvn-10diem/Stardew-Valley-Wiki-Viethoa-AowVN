@@ -1,7 +1,7 @@
 {
 "f00061099c": {
 "src": "Sebastian is outside his house. He says he was about to go for a ride on his motorcycle. You join him for a ride, and he brings you to a place he often goes by himself to think about his life while enjoying a view of the city.",
-"vi": "Sebastian đang đứng ngoài nhà mình. Anh nói mình chuẩn bị chạy xe mô-tô dạo một vòng. Anh/chị lên xe đi cùng, và anh chở anh/chị đến một nơi anh thường một mình ghé qua để suy nghĩ về cuộc đời trong lúc ngắm nhìn thành phố.",
+"vi": "Sebastian đang đứng ngoài nhà mình. Anh nói mình chuẩn bị chạy xe mô-tô dạo một vòng. Bạn lên xe đi cùng, và anh chở bạn đến một nơi anh thường một mình ghé qua để suy nghĩ về cuộc đời trong lúc ngắm nhìn thành phố.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -157,7 +157,7 @@
 },
 "f01a8be6ac": {
 "src": "If you glitch to ⟦1⟧The Summit⟦/1⟧ it will trigger a cutscene where Mr. Qi will scold you for your cheating and push you off the summit, resulting in your waking up in ⟦2⟧Harvey's Clinic⟦/2⟧.",
-"vi": "Nếu dùng lỗi game để lẻn lên ⟦1⟧Đỉnh Núi⟦/1⟧, một đoạn cắt cảnh sẽ kích hoạt trong đó Kỳ Tiên Sinh mắng anh/chị vì gian lận rồi đẩy xuống khỏi đỉnh núi, khiến nhân vật tỉnh dậy ở ⟦2⟧Trạm Xá Của Harvey⟦/2⟧.",
+"vi": "Nếu dùng lỗi game để lẻn lên ⟦1⟧Đỉnh Núi⟦/1⟧, một đoạn cắt cảnh sẽ kích hoạt trong đó Kỳ Tiên Sinh mắng bạn vì gian lận rồi đẩy xuống khỏi đỉnh núi, khiến nhân vật tỉnh dậy ở ⟦2⟧Trạm Xá Của Harvey⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -207,7 +207,7 @@
 },
 "f01dbc4868": {
 "src": "Mastery points are used to unlock a series of masteries. Each mastery is associated with one skill, and each is represented on a pillar on the cave's back wall. At any time, the player can view the special items and benefits associated with a mastery by visiting its pillar.",
-"vi": "Điểm Tinh thông được dùng để mở khóa các nhánh Tinh thông. Mỗi nhánh Tinh thông gắn với một kỹ năng và được đại diện bởi một trụ đá ở vách sau hang. Anh/chị có thể xem các vật phẩm đặc biệt và lợi ích của từng nhánh bất kỳ lúc nào bằng cách kiểm tra trụ đá tương ứng.",
+"vi": "Điểm Tinh thông được dùng để mở khóa các nhánh Tinh thông. Mỗi nhánh Tinh thông gắn với một kỹ năng và được đại diện bởi một trụ đá ở vách sau hang. Bạn có thể xem các vật phẩm đặc biệt và lợi ích của từng nhánh bất kỳ lúc nào bằng cách kiểm tra trụ đá tương ứng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -311,7 +311,7 @@
 },
 "f030756cf2": {
 "src": "The hut houses ⟦1⟧Junimos⟦/1⟧, who live on the player's farm and harvest fully-grown ⟦2⟧crops⟦/2⟧ that are within the hut's vicinity.",
-"vi": "Ngôi lều là nơi ở của các ⟦1⟧Junimo⟦/1⟧ sống trên nông trại của anh/chị và thu hoạch các ⟦2⟧cây trồng⟦/2⟧ đã chín trong phạm vi xung quanh lều.",
+"vi": "Ngôi lều là nơi ở của các ⟦1⟧Junimo⟦/1⟧ sống trên nông trại của bạn và thu hoạch các ⟦2⟧cây trồng⟦/2⟧ đã chín trong phạm vi xung quanh lều.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -371,7 +371,7 @@
 },
 "f037b95264": {
 "src": "Giving the bouquet unfreezes the friendship level with that bachelor or bachelorette, allowing friendship to advance. Upon accepting the bouquet, their Social tab status also changes to \"boyfriend\" or \"girlfriend\". The bouquet can be given to multiple candidates, without regard to gender. There is no ⟦1⟧friendship⟦/1⟧ penalty for giving bouquets to dating rivals, though there is a ⟦2⟧Group Heart event⟦/2⟧ that occurs if you are dating all 6 candidates of either gender, which may cause all girl/boyfriends to give you the \"cold shoulder\" for a week.",
-"vi": "Tặng Bó Hoa sẽ mở khóa giới hạn tình bạn với ứng viên đó, cho phép mức tình bạn tiếp tục tăng. Khi họ chấp nhận Bó Hoa, trạng thái trong thẻ Xã hội cũng đổi thành \"bạn trai\" hoặc \"bạn gái\". Có thể tặng Bó Hoa cho nhiều ứng viên mà không phân biệt giới tính. Không có hình phạt ⟦1⟧tình bạn⟦/1⟧ khi tặng Bó Hoa cho nhiều đối tượng cùng lúc, nhưng sẽ có một ⟦2⟧sự kiện tâm tình nhóm⟦/2⟧ xảy ra nếu anh/chị hẹn hò với cả 6 ứng viên cùng giới tính, có thể khiến toàn bộ bạn trai/bạn gái \"lạnh nhạt\" với anh/chị trong một tuần.",
+"vi": "Tặng Bó Hoa sẽ mở khóa giới hạn tình bạn với ứng viên đó, cho phép mức tình bạn tiếp tục tăng. Khi họ chấp nhận Bó Hoa, trạng thái trong thẻ Xã hội cũng đổi thành \"bạn trai\" hoặc \"bạn gái\". Có thể tặng Bó Hoa cho nhiều ứng viên mà không phân biệt giới tính. Không có hình phạt ⟦1⟧tình bạn⟦/1⟧ khi tặng Bó Hoa cho nhiều đối tượng cùng lúc, nhưng sẽ có một ⟦2⟧sự kiện tâm tình nhóm⟦/2⟧ xảy ra nếu bạn hẹn hò với cả 6 ứng viên cùng giới tính, có thể khiến toàn bộ bạn trai/bạn gái \"lạnh nhạt\" với bạn trong một tuần.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -730,7 +730,7 @@
 },
 "f0680ee2ff": {
 "src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ or ⟦3⟧Willy⟦/3⟧ may randomly request 1-4 perch during ⟦4⟧Winter⟦/4⟧ at the ⟦5⟧\"Help Wanted\" board⟦/5⟧ outside ⟦6⟧Pierre's General Store⟦/6⟧ for a reward of ⟦7/⟧ per fish.  (You get to keep the fish).",
-"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể yêu cầu ngẫu nhiên câu 1–4 con Cá Rô trong ⟦4⟧Mùa Đông⟦/4⟧ trên ⟦5⟧bảng \"Cần Giúp Đỡ\"⟦/5⟧ bên ngoài ⟦6⟧Tiệm Tạp Hóa Pierre⟦/6⟧ với phần thưởng ⟦7/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
+"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể yêu cầu ngẫu nhiên câu 1–4 con Cá Rô trong ⟦4⟧Mùa Đông⟦/4⟧ trên ⟦5⟧bảng \"Cần Giúp Đỡ\"⟦/5⟧ bên ngoài ⟦6⟧Tiệm Tạp Hóa Pierre⟦/6⟧ với phần thưởng ⟦7/⟧ mỗi con. (Bạn vẫn được giữ lại cá).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -900,7 +900,7 @@
 },
 "f0807cf172": {
 "src": "The player becomes exhausted upon reaching 0 energy, indicated by an X dialogue bubble above the player's head and the notification \"You feel sluggish from over-exertion.\" The player's movement speed is significantly reduced, weapons and tools take longer to use, and ⟦1⟧Fishing Poles⟦/1⟧ can no longer be cast. Other energy-consuming tools can be used, but the player's energy level becomes negative. At -15 energy, the player passes out, ending the day. If the player passes out anywhere outside the house, the player will lose 10% of their money, up to ⟦2/⟧.",
-"vi": "Người chơi rơi vào trạng thái kiệt sức khi năng lượng về 0, biểu thị bằng bong bóng thoại chữ X trên đầu và thông báo \"Anh/chị cảm thấy uể oải vì làm việc quá sức.\" Tốc độ di chuyển giảm đáng kể, vũ khí và công cụ mất nhiều thời gian sử dụng hơn, và không thể quăng ⟦1⟧Cần Câu⟦/1⟧. Vẫn có thể dùng các công cụ tiêu tốn năng lượng khác, nhưng năng lượng sẽ tụt xuống mức âm. Ở mức -15 năng lượng, người chơi sẽ ngất xỉu và kết thúc ngày. Nếu ngất ở bất kỳ đâu bên ngoài nhà, người chơi sẽ mất 10% số tiền hiện có, tối đa ⟦2/⟧.",
+"vi": "Người chơi rơi vào trạng thái kiệt sức khi năng lượng về 0, biểu thị bằng bong bóng thoại chữ X trên đầu và thông báo \"Bạn cảm thấy uể oải vì làm việc quá sức.\" Tốc độ di chuyển giảm đáng kể, vũ khí và công cụ mất nhiều thời gian sử dụng hơn, và không thể quăng ⟦1⟧Cần Câu⟦/1⟧. Vẫn có thể dùng các công cụ tiêu tốn năng lượng khác, nhưng năng lượng sẽ tụt xuống mức âm. Ở mức -15 năng lượng, người chơi sẽ ngất xỉu và kết thúc ngày. Nếu ngất ở bất kỳ đâu bên ngoài nhà, người chơi sẽ mất 10% số tiền hiện có, tối đa ⟦2/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1144,7 +1144,7 @@
 },
 "f0b8e464ec": {
 "src": "They fly at you (including through walls) at high speeds, damaging you on contact. Then they loop around for another pass.",
-"vi": "Chúng bay lao thẳng vào anh/chị (kể cả xuyên tường) với tốc độ cao, gây sát thương khi va chạm, rồi vòng lại để lao tới lượt tiếp theo.",
+"vi": "Chúng bay lao thẳng vào bạn (kể cả xuyên tường) với tốc độ cao, gây sát thương khi va chạm, rồi vòng lại để lao tới lượt tiếp theo.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1255,7 +1255,7 @@
 },
 "f0cbe84f23": {
 "src": "Alex expresses doubt about being able to go pro as a gridball player. He apologizes to you for acting rude and arrogant and appreciates how you stuck with him despite all that. You provide some encouragement (no choices necessary), and Alex will return to his strength workout with renewed vigor.",
-"vi": "Alex bày tỏ sự nghi ngờ về khả năng trở thành cầu thủ gridball chuyên nghiệp. Cậu xin lỗi anh/chị vì trước đây từng cư xử thô lỗ và kiêu ngạo, đồng thời trân trọng việc anh/chị vẫn luôn ở bên cậu bất chấp tất cả. Anh/chị động viên cậu đôi lời (không có lựa chọn hội thoại), và Alex quay lại bài tập thể lực với tinh thần hăng hái hơn hẳn.",
+"vi": "Alex bày tỏ sự nghi ngờ về khả năng trở thành cầu thủ gridball chuyên nghiệp. Cậu xin lỗi bạn vì trước đây từng cư xử thô lỗ và kiêu ngạo, đồng thời trân trọng việc bạn vẫn luôn ở bên cậu bất chấp tất cả. Bạn động viên cậu đôi lời (không có lựa chọn hội thoại), và Alex quay lại bài tập thể lực với tinh thần hăng hái hơn hẳn.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

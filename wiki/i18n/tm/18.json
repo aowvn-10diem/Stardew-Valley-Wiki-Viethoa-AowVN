@@ -285,7 +285,7 @@
 },
 "1829ed6fc6": {
 "src": "⟦1/⟧ Maru responds: \"That's horrible! What's gotten into you, <your name>? I'm just going to forget about this conversation... you aren't acting yourself.\" She thanks you for coming by and leaves.",
-"vi": "⟦1/⟧ Maru đáp: \"Kinh khủng quá! Anh/Chị bị sao vậy, [Tên người chơi]? Em sẽ coi như chưa từng có cuộc nói chuyện này... hôm nay anh/chị chẳng giống chính mình chút nào.\" Cô ấy cảm ơn anh/chị đã ghé qua rồi rời đi.",
+"vi": "⟦1/⟧ Maru đáp: \"Kinh khủng quá! Anh/Chị bị sao vậy, [Tên người chơi]? Em sẽ coi như chưa từng có cuộc nói chuyện này... hôm nay anh/chị chẳng giống chính mình chút nào.\" Cô ấy cảm ơn bạn đã ghé qua rồi rời đi.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -428,7 +428,7 @@
 },
 "18463f9769": {
 "src": "Emily leaves her house on a sunny day. Three parrots fly by, and she waves and refers to them as her \"friends\". After a moment, she continues walking but quickly stops, confused. A fourth parrot flies in too low and smacks against the window of her house. The parrot is injured. Emily rushes over and cradles the poor thing, promising that she will take care of it. Emily will now have a parrot in her room. The parrot hops around and will squawk if you go up to it and press the \"check\" button.",
-"vi": "Emily rời nhà vào một ngày nắng đẹp. Ba chú vẹt bay ngang qua, cô vẫy tay và gọi chúng là \"bạn\" của mình. Một lúc sau, cô tiếp tục bước đi nhưng nhanh chóng dừng lại đầy bối rối. Chú vẹt thứ tư bay quá thấp và đâm sầm vào cửa sổ nhà cô. Chú vẹt bị thương. Emily vội chạy tới ôm lấy chú chim tội nghiệp và hứa sẽ chăm sóc nó. Từ lúc này, trong phòng Emily sẽ có một chú vẹt. Nó nhảy nhót xung quanh và sẽ kêu lên nếu anh/chị lại gần bấm nút \"kiểm tra\".",
+"vi": "Emily rời nhà vào một ngày nắng đẹp. Ba chú vẹt bay ngang qua, cô vẫy tay và gọi chúng là \"bạn\" của mình. Một lúc sau, cô tiếp tục bước đi nhưng nhanh chóng dừng lại đầy bối rối. Chú vẹt thứ tư bay quá thấp và đâm sầm vào cửa sổ nhà cô. Chú vẹt bị thương. Emily vội chạy tới ôm lấy chú chim tội nghiệp và hứa sẽ chăm sóc nó. Từ lúc này, trong phòng Emily sẽ có một chú vẹt. Nó nhảy nhót xung quanh và sẽ kêu lên nếu bạn lại gần bấm nút \"kiểm tra\".",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -511,7 +511,7 @@
 },
 "184e426d19": {
 "src": "An Iron Bar may be randomly requested during any season at the ⟦1⟧\"Help Wanted\" Board⟦/1⟧ outside ⟦2⟧Pierre's General Store⟦/2⟧ for a reward of ⟦3/⟧ and 150 ⟦4⟧Friendship⟦/4⟧ points.  An Iron Bar will never be requested until you have the ⟦5⟧Furnace⟦/5⟧ blueprints.",
-"vi": "Thỏi Sắt có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình Bạn⟦/4⟧. Thỏi Sắt sẽ không bao giờ được yêu cầu cho đến khi anh/chị có bản vẽ ⟦5⟧Lò Lửa⟦/5⟧.",
+"vi": "Thỏi Sắt có thể được yêu cầu ngẫu nhiên vào bất kỳ mùa nào trên ⟦1⟧bảng \"Cần Giúp Đỡ\"⟦/1⟧ bên ngoài ⟦2⟧Tiệm Tạp Hóa Pierre⟦/2⟧ với phần thưởng là ⟦3/⟧ và 150 điểm ⟦4⟧Tình Bạn⟦/4⟧. Thỏi Sắt sẽ không bao giờ được yêu cầu cho đến khi bạn có bản vẽ ⟦5⟧Lò Lửa⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -674,7 +674,7 @@
 },
 "186eda49d3": {
 "src": "Leah has asked you to paint a portrait of ⟦1⟧Marnie⟦/1⟧ with her.",
-"vi": "Leah rủ anh/chị cùng vẽ chân dung cho ⟦1⟧Marnie⟦/1⟧.",
+"vi": "Leah rủ bạn cùng vẽ chân dung cho ⟦1⟧Marnie⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -950,7 +950,7 @@
 },
 "18a25584f4": {
 "src": "If the player manages to access the Summit before achieving Perfection via the ⟦1⟧sword swing glitch⟦/1⟧, the normal summit background will be replaced with a blank screen full of glitched sprites and a cutscene with ⟦2⟧Mr. Qi⟦/2⟧ will play instead.",
-"vi": "Nếu anh/chị tìm cách vào Đỉnh Núi trước khi đạt Hoàn Hảo thông qua ⟦1⟧lỗi vung kiếm⟦/1⟧, phông nền đỉnh núi bình thường sẽ bị thay bằng một màn hình trống đầy hình ảnh bị lỗi và một đoạn cắt cảnh với ⟦2⟧Kỳ Tiên Sinh⟦/2⟧ sẽ phát thay thế.",
+"vi": "Nếu bạn tìm cách vào Đỉnh Núi trước khi đạt Hoàn Hảo thông qua ⟦1⟧lỗi vung kiếm⟦/1⟧, phông nền đỉnh núi bình thường sẽ bị thay bằng một màn hình trống đầy hình ảnh bị lỗi và một đoạn cắt cảnh với ⟦2⟧Kỳ Tiên Sinh⟦/2⟧ sẽ phát thay thế.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1220,7 +1220,7 @@
 },
 "18d9713b2d": {
 "src": "While holding an item, right-click on the long table to display it. For long tables you need to stand near the center of the table to display an item on it, otherwise you will pick up the table instead.",
-"vi": "Khi đang cầm vật phẩm trên tay, nhấp chuột phải vào bàn dài để đặt trưng bày. Với bàn dài, cần đứng gần giữa bàn để đặt vật phẩm lên trên, nếu không anh/chị sẽ nhặt luôn chiếc bàn.",
+"vi": "Khi đang cầm vật phẩm trên tay, nhấp chuột phải vào bàn dài để đặt trưng bày. Với bàn dài, cần đứng gần giữa bàn để đặt vật phẩm lên trên, nếu không bạn sẽ nhặt luôn chiếc bàn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1241,7 +1241,7 @@
 },
 "18daebb81c": {
 "src": "The game does ⟦1⟧not⟦/1⟧ autosave if you die during a boss fight. You can exploit this to retry the boss fight until you beat it without losing any lives. You can also abuse the save system further by going to sleep after completing each level and restarting the current day whenever you die, so that you can continue from the save before you died. Both of these techniques can allow players to get the Fector's Challenge ⟦2⟧achievement⟦/2⟧ more easily.",
-"vi": "Trò chơi ⟦1⟧không⟦/1⟧ tự động lưu nếu anh/chị chết trong trận đấu trùm. Anh/chị có thể tận dụng điều này để thử lại trận đấu trùm cho đến khi thắng mà không mất mạng nào. Ngoài ra còn có thể tận dụng hệ thống lưu sâu hơn bằng cách đi ngủ sau mỗi màn hoàn thành và khởi động lại ngày hiện tại mỗi khi chết để chơi tiếp từ bản lưu trước lúc chết. Cả hai cách này đều giúp người chơi đạt ⟦2⟧thành tựu⟦/2⟧ Thử Thách Của Fector dễ dàng hơn.",
+"vi": "Trò chơi ⟦1⟧không⟦/1⟧ tự động lưu nếu bạn chết trong trận đấu trùm. Bạn có thể tận dụng điều này để thử lại trận đấu trùm cho đến khi thắng mà không mất mạng nào. Ngoài ra còn có thể tận dụng hệ thống lưu sâu hơn bằng cách đi ngủ sau mỗi màn hoàn thành và khởi động lại ngày hiện tại mỗi khi chết để chơi tiếp từ bản lưu trước lúc chết. Cả hai cách này đều giúp người chơi đạt ⟦2⟧thành tựu⟦/2⟧ Thử Thách Của Fector dễ dàng hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1321,7 +1321,7 @@
 },
 "18e5b8b26c": {
 "src": "She says \"I think we've become good enough friends that I can trust you with my carpentry secrets!\" and gives you two blueprints — the ⟦1⟧Drum Block⟦/1⟧ and the ⟦2⟧Flute Block⟦/2⟧.  She says it feels good to decorate your house with things you've made yourself.",
-"vi": "Cô ấy nói: \"Cô nghĩ chúng ta đã đủ thân thiết để cô có thể tin tưởng chia sẻ bí quyết nghề mộc cho cháu rồi đấy!\" rồi tặng anh/chị hai bản thiết kế — ⟦1⟧Gạch Trống⟦/1⟧ và ⟦2⟧Gạch Sáo⟦/2⟧. Cô ấy nói tự tay làm đồ trang trí cho ngôi nhà của mình mang lại cảm giác rất tuyệt.",
+"vi": "Cô ấy nói: \"Cô nghĩ chúng ta đã đủ thân thiết để cô có thể tin tưởng chia sẻ bí quyết nghề mộc cho cháu rồi đấy!\" rồi tặng bạn hai bản thiết kế — ⟦1⟧Gạch Trống⟦/1⟧ và ⟦2⟧Gạch Sáo⟦/2⟧. Cô ấy nói tự tay làm đồ trang trí cho ngôi nhà của mình mang lại cảm giác rất tuyệt.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1341,7 +1341,7 @@
 },
 "18e7906217": {
 "src": "You are presented with the option to:",
-"vi": "Anh/chị sẽ nhận được các lựa chọn:",
+"vi": "Bạn sẽ nhận được các lựa chọn:",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

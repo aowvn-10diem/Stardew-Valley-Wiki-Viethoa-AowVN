@@ -233,7 +233,7 @@
 },
 "b224f5f0fb": {
 "src": "⟦1⟧Defense⟦/1⟧ ⟦2/⟧ is a statistic that affects how much damage the player takes. Defense can be increased by food and equipment, or decreased by ⟦3⟧debuffs⟦/3⟧.",
-"vi": "⟦1⟧Phòng Thủ⟦/1⟧ ⟦2/⟧ là chỉ số ảnh hưởng đến lượng sát thương anh/chị phải nhận. Phòng Thủ có thể tăng lên nhờ thức ăn và trang bị, hoặc bị giảm bởi các ⟦3⟧hiệu ứng bất lợi⟦/3⟧.",
+"vi": "⟦1⟧Phòng Thủ⟦/1⟧ ⟦2/⟧ là chỉ số ảnh hưởng đến lượng sát thương bạn phải nhận. Phòng Thủ có thể tăng lên nhờ thức ăn và trang bị, hoặc bị giảm bởi các ⟦3⟧hiệu ứng bất lợi⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -681,7 +681,7 @@
 },
 "b2627fd36d": {
 "src": "Alex is sitting on the beach crying. You approach him and sit down next to him. He says today is the day that his mother died 12 years ago. He regrets not being able to thank her for taking care of him when he was a kid. The only keepsake he has left is his mother's music box. Alex opens it and plays it for the both of you. As the music plays, you see a vision of Alex's mother happily cradling baby Alex in her arms. As the music fades, he asks what you're thinking.",
-"vi": "Alex đang ngồi khóc trên bãi biển. Anh/chị bước tới ngồi xuống bên cạnh cậu. Cậu kể hôm nay là ngày giỗ mẹ cậu, tròn 12 năm kể từ khi bà qua đời. Cậu hối tiếc vì đã không thể nói lời cảm ơn bà vì đã chăm sóc mình lúc nhỏ. Kỷ vật duy nhất cậu còn giữ được là chiếc hộp nhạc của mẹ. Alex mở hộp và bật nhạc cho cả hai cùng nghe. Khi giai điệu vang lên, anh/chị thấy hình ảnh mẹ Alex đang hạnh phúc ôm bé Alex trong vòng tay. Khi tiếng nhạc tắt dần, cậu hỏi anh/chị đang nghĩ gì.",
+"vi": "Alex đang ngồi khóc trên bãi biển. Bạn bước tới ngồi xuống bên cạnh cậu. Cậu kể hôm nay là ngày giỗ mẹ cậu, tròn 12 năm kể từ khi bà qua đời. Cậu hối tiếc vì đã không thể nói lời cảm ơn bà vì đã chăm sóc mình lúc nhỏ. Kỷ vật duy nhất cậu còn giữ được là chiếc hộp nhạc của mẹ. Alex mở hộp và bật nhạc cho cả hai cùng nghe. Khi giai điệu vang lên, bạn thấy hình ảnh mẹ Alex đang hạnh phúc ôm bé Alex trong vòng tay. Khi tiếng nhạc tắt dần, cậu hỏi bạn đang nghĩ gì.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -701,7 +701,7 @@
 },
 "b266708620": {
 "src": "⟦1⟧Clint⟦/1⟧ may ask you to collect various numbers of Copper Ore in random ⟦2⟧Gathering Quests⟦/2⟧ at the \"Help Wanted\" board outside ⟦3⟧Pierre's General Store⟦/3⟧.",
-"vi": "⟦1⟧Clint⟦/1⟧ có thể yêu cầu anh/chị thu thập một số lượng Quặng Đồng nhất định trong các ⟦2⟧Nhiệm Vụ Thu Thập⟦/2⟧ ngẫu nhiên trên bảng \"Cần Giúp Đỡ\" bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧.",
+"vi": "⟦1⟧Clint⟦/1⟧ có thể yêu cầu bạn thu thập một số lượng Quặng Đồng nhất định trong các ⟦2⟧Nhiệm Vụ Thu Thập⟦/2⟧ ngẫu nhiên trên bảng \"Cần Giúp Đỡ\" bên ngoài ⟦3⟧Tiệm Tạp Hóa Pierre⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1536,7 +1536,7 @@
 },
 "b2f999a8cf": {
 "src": "If you suggested an art website in her two-heart event, enter ⟦1⟧Leah's Cottage⟦/1⟧ when she's there.",
-"vi": "Nếu anh/chị đã gợi ý mở trang web bán tranh ở sự kiện 2 Tim, hãy bước vào ⟦1⟧Nhà Leah⟦/1⟧ khi cô ấy đang ở đó.",
+"vi": "Nếu bạn đã gợi ý mở trang web bán tranh ở sự kiện 2 Tim, hãy bước vào ⟦1⟧Nhà Leah⟦/1⟧ khi cô ấy đang ở đó.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,

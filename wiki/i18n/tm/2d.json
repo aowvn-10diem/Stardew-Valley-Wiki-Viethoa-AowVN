@@ -272,7 +272,7 @@
 },
 "2d2e9e5612": {
 "src": "⟦1/⟧ ⟦2⟧Warp Totem: Desert⟦/2⟧ warps you directly to ⟦3⟧The Desert⟦/3⟧. It is consumed on use.",
-"vi": "⟦1/⟧ ⟦2⟧Cọc Dịch Chuyển: Sa Mạc⟦/2⟧ đưa anh/chị thẳng đến ⟦3⟧Sa Mạc⟦/3⟧. Vật phẩm bị tiêu hao sau khi dùng.",
+"vi": "⟦1/⟧ ⟦2⟧Cọc Dịch Chuyển: Sa Mạc⟦/2⟧ đưa bạn thẳng đến ⟦3⟧Sa Mạc⟦/3⟧. Vật phẩm bị tiêu hao sau khi dùng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1136,7 +1136,7 @@
 },
 "2dd42ff04f": {
 "src": "Part 2 can be triggered by entering the ⟦1⟧Saloon⟦/1⟧ the following Sunday. Alex, ⟦2⟧Kent⟦/2⟧, ⟦3⟧Shane⟦/3⟧, ⟦4⟧George⟦/4⟧, and ⟦5⟧Gus⟦/5⟧ can be seen watching a gridball game in the backroom, half of which has been decorated with gridball memorabilia and a TV. The other half still has barrels, and storage. The player walks in, and Alex tells the player that although his dream of going pro may not have been realised (though he assures the farmer that he's happy with his life now), this is a small way of realising it. Kent adds that it takes his mind off things, and Shane agrees. Gus tells the player that watching the game is good for business, too. The cutscene ends with the player saying that the guys have a new tradition now and that the ⟦6/⟧ was well spent.",
-"vi": "Phần 2 có thể được kích hoạt bằng cách vào ⟦1⟧Quán rượu⟦/1⟧ vào Chủ Nhật kế tiếp. Alex, ⟦2⟧Kent⟦/2⟧, ⟦3⟧Shane⟦/3⟧, ⟦4⟧George⟦/4⟧ và ⟦5⟧Gus⟦/5⟧ đang xem một trận đấu gridball trong phòng sau, nơi một nửa căn phòng đã được trang trí bằng các kỷ vật gridball và một chiếc TV, còn nửa kia vẫn để thùng gỗ và đồ dự trữ. Anh/chị bước vào, và Alex tâm sự rằng dù ước mơ thi đấu chuyên nghiệp của cậu có thể không thành hiện thực (cậu khẳng định mình đang rất hạnh phúc với cuộc sống hiện tại), đây là một cách nhỏ để cậu thực hiện hóa niềm đam mê đó. Kent nói thêm rằng việc này giúp ông khuây khỏa đầu óc, và Shane cũng đồng tình. Gus bảo với anh/chị rằng mở trận đấu xem cũng giúp quán làm ăn khấm khá hơn. Hoạt cảnh khép lại khi anh/chị nhận xét rằng cánh đàn ông giờ đã có một truyền thống mới và số tiền ⟦6/⟧ hoàn toàn xứng đáng.",
+"vi": "Phần 2 có thể được kích hoạt bằng cách vào ⟦1⟧Quán rượu⟦/1⟧ vào Chủ Nhật kế tiếp. Alex, ⟦2⟧Kent⟦/2⟧, ⟦3⟧Shane⟦/3⟧, ⟦4⟧George⟦/4⟧ và ⟦5⟧Gus⟦/5⟧ đang xem một trận đấu gridball trong phòng sau, nơi một nửa căn phòng đã được trang trí bằng các kỷ vật gridball và một chiếc TV, còn nửa kia vẫn để thùng gỗ và đồ dự trữ. Bạn bước vào, và Alex tâm sự rằng dù ước mơ thi đấu chuyên nghiệp của cậu có thể không thành hiện thực (cậu khẳng định mình đang rất hạnh phúc với cuộc sống hiện tại), đây là một cách nhỏ để cậu thực hiện hóa niềm đam mê đó. Kent nói thêm rằng việc này giúp ông khuây khỏa đầu óc, và Shane cũng đồng tình. Gus bảo với bạn rằng mở trận đấu xem cũng giúp quán làm ăn khấm khá hơn. Hoạt cảnh khép lại khi bạn nhận xét rằng cánh đàn ông giờ đã có một truyền thống mới và số tiền ⟦6/⟧ hoàn toàn xứng đáng.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1236,7 +1236,7 @@
 },
 "2de99159bd": {
 "src": "Three ⟦1⟧Junimos⟦/1⟧ emerge from each Junimo Hut first thing in the morning, each harvesting mature crops within range of the hut by picking them one at a time. They stop gathering at 7:10pm (as dark approaches), which is normally enough time to cover the entire area of the hut in a single day. However, Junimos are inefficient harvesters, and obstacles can lower their efficiency enough to prevent complete harvesting in one day. If the entrance to the hut is obstructed, the Junimos may be unable to gather crops at all. Junimos also cease activity if the player ends the game day earlier, or when the player attends a festival.",
-"vi": "Ba con ⟦1⟧Junimo⟦/1⟧ sẽ bước ra từ mỗi Lều Junimo vào sáng sớm, mỗi con lần lượt hái từng cây trồng đã chín trong phạm vi của lều. Chúng ngừng thu hoạch lúc 7:10 tối (khi trời bắt đầu tối), thường là đủ thời gian để thu hết toàn bộ khu vực của lều trong một ngày. Tuy nhiên, tốc độ thu hoạch của Junimo không quá nhanh, và các chướng ngại vật có thể làm giảm hiệu suất khiến chúng không thu hoạch kịp trong một ngày. Nếu lối vào lều bị chắn, Junimo có thể hoàn toàn không thu hoạch được. Junimo cũng ngừng hoạt động nếu anh/chị kết thúc ngày sớm hoặc khi anh/chị tham dự lễ hội.",
+"vi": "Ba con ⟦1⟧Junimo⟦/1⟧ sẽ bước ra từ mỗi Lều Junimo vào sáng sớm, mỗi con lần lượt hái từng cây trồng đã chín trong phạm vi của lều. Chúng ngừng thu hoạch lúc 7:10 tối (khi trời bắt đầu tối), thường là đủ thời gian để thu hết toàn bộ khu vực của lều trong một ngày. Tuy nhiên, tốc độ thu hoạch của Junimo không quá nhanh, và các chướng ngại vật có thể làm giảm hiệu suất khiến chúng không thu hoạch kịp trong một ngày. Nếu lối vào lều bị chắn, Junimo có thể hoàn toàn không thu hoạch được. Junimo cũng ngừng hoạt động nếu bạn kết thúc ngày sớm hoặc khi bạn tham dự lễ hội.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

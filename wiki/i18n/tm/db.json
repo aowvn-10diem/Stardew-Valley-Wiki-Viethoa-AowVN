@@ -527,7 +527,7 @@
 },
 "db685bf4a7": {
 "src": "Leah says she has a gift for you, and you receive the ⟦1⟧sculpture⟦/1⟧ she's been working on. It's called ⟦2⟧How I Feel About <your name>⟦/2⟧.",
-"vi": "Leah nói cô ấy có một món quà dành cho anh/chị, và anh/chị nhận được ⟦1⟧tác phẩm điêu khắc⟦/1⟧ mà cô đã dày công thực hiện. Nó có tên là ⟦2⟧Cảm Xúc Của Em Về [Tên người chơi]⟦/2⟧.",
+"vi": "Leah nói cô ấy có một món quà dành cho bạn, và bạn nhận được ⟦1⟧tác phẩm điêu khắc⟦/1⟧ mà cô đã dày công thực hiện. Nó có tên là ⟦2⟧Cảm Xúc Của Em Về [Tên người chơi]⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -537,7 +537,7 @@
 },
 "db6863eb1e": {
 "src": "⟦1⟧If the player divorces Emily⟦/1⟧",
-"vi": "⟦1⟧Nếu anh/chị ly hôn với Emily⟦/1⟧",
+"vi": "⟦1⟧Nếu bạn ly hôn với Emily⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -769,7 +769,7 @@
 },
 "db9d2ad5b3": {
 "src": "You go camping with Emily in the ⟦1⟧Secret Woods⟦/1⟧. There is strange grunting coming from the forest. She says it's cold and snuggles up close to you by the fire. A bear comes out of the woods and approaches your campsite. It grunts loudly and you both jump and dive into the tent. The bear sniffs around and leaves. Emily says that one of the sleeping bags is still out there, and she's not willing to go out and get it... so you have to share a bag. You hear movement in the tent, the screen fades and the day ends.",
-"vi": "Anh/Chị đi cắm trại cùng Emily trong ⟦1⟧Khu Rừng Bí Mật⟦/1⟧. Có tiếng gầm gừ kỳ lạ vang lên từ phía cánh rừng. Cô ấy kêu lạnh rồi nép sát vào anh/chị bên đống lửa. Một con gấu từ trong rừng bước ra tiến về phía khu trại. Nó gầm lên một tiếng lớn khiến cả hai giật mình chui tọt vào trong lều. Con gấu đánh hơi quanh quẩn một hồi rồi bỏ đi. Emily bảo một trong hai túi ngủ vẫn còn để bên ngoài, và cô ấy không dám ra lấy... nên hai người đành phải dùng chung một túi ngủ. Có tiếng động khe khẽ trong lều, màn hình mờ dần và ngày hôm đó kết thúc.",
+"vi": "Bạn đi cắm trại cùng Emily trong ⟦1⟧Khu Rừng Bí Mật⟦/1⟧. Có tiếng gầm gừ kỳ lạ vang lên từ phía cánh rừng. Cô ấy kêu lạnh rồi nép sát vào bạn bên đống lửa. Một con gấu từ trong rừng bước ra tiến về phía khu trại. Nó gầm lên một tiếng lớn khiến cả hai giật mình chui tọt vào trong lều. Con gấu đánh hơi quanh quẩn một hồi rồi bỏ đi. Emily bảo một trong hai túi ngủ vẫn còn để bên ngoài, và cô ấy không dám ra lấy... nên hai người đành phải dùng chung một túi ngủ. Có tiếng động khe khẽ trong lều, màn hình mờ dần và ngày hôm đó kết thúc.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -882,7 +882,7 @@
 },
 "dbb6275a2e": {
 "src": "On the second day, Shane comes out and you confront him. Shane gets upset at the suggestion that he's been drinking, and runs home.",
-"vi": "Vào ngày thứ hai, Shane bước ra và anh/chị chất vấn anh. Shane bực bội khi bị nghi ngờ rằng mình lại uống rượu, liền chạy thẳng về nhà.",
+"vi": "Vào ngày thứ hai, Shane bước ra và bạn chất vấn anh. Shane bực bội khi bị nghi ngờ rằng mình lại uống rượu, liền chạy thẳng về nhà.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1116,7 +1116,7 @@
 },
 "dbd7bb839b": {
 "src": "Emily walks over to take Clint's order. Clint panics: \"Yes! ⟦1⟧(pause)⟦/1⟧ Er.. I mean, I'll have the Big n' Cheesy. With extra sauce, please. ⟦2⟧(pause)⟦/2⟧\" Emily greets you, and Clint continues: \"Er... *ahem* Th...Thanks, Emily. For... taking my order. Um, Emily? I was...*gulp*... I was wondering... ⟦3⟧(pause)⟦/3⟧\" Emily prompts him, but Clint gives up and says nevermind. Emily pauses as sad music plays, then moves away to take Shane's order. Emily and Shane chat easily, and Clint is crestfallen: \"*sigh* I'm doomed...\"",
-"vi": "Emily bước tới để ghi món cho Clint. Clint hoảng hốt: \"Vâng! ⟦1⟧(ngừng một lát)⟦/1⟧ Ờ... ý tôi là, cho tôi một phần Big n' Cheesy. Làm ơn cho thêm nhiều sốt nhé. ⟦2⟧(ngừng một lát)⟦/2⟧\" Emily chào anh/chị, còn Clint tiếp tục lắp bắp: \"Ờ... *hắng giọng* Cả... Cảm ơn, Emily. Vì... đã ghi món cho tôi. Ừm, Emily này? Tôi... *nuốt nước bọt*... tôi định hỏi... ⟦3⟧(ngừng một lát)⟦/3⟧\" Emily gợi lời, nhưng Clint bỏ cuộc và bảo thôi không có gì. Emily khựng lại trong tiếng nhạc buồn, rồi quay đi ghi món cho Shane. Emily và Shane trò chuyện vô cùng tự nhiên, còn Clint thì ỉu xìu: \"*thở dài* Tôi hết thuốc chữa rồi...\"",
+"vi": "Emily bước tới để ghi món cho Clint. Clint hoảng hốt: \"Vâng! ⟦1⟧(ngừng một lát)⟦/1⟧ Ờ... ý tôi là, cho tôi một phần Big n' Cheesy. Làm ơn cho thêm nhiều sốt nhé. ⟦2⟧(ngừng một lát)⟦/2⟧\" Emily chào bạn, còn Clint tiếp tục lắp bắp: \"Ờ... *hắng giọng* Cả... Cảm ơn, Emily. Vì... đã ghi món cho tôi. Ừm, Emily này? Tôi... *nuốt nước bọt*... tôi định hỏi... ⟦3⟧(ngừng một lát)⟦/3⟧\" Emily gợi lời, nhưng Clint bỏ cuộc và bảo thôi không có gì. Emily khựng lại trong tiếng nhạc buồn, rồi quay đi ghi món cho Shane. Emily và Shane trò chuyện vô cùng tự nhiên, còn Clint thì ỉu xìu: \"*thở dài* Tôi hết thuốc chữa rồi...\"",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

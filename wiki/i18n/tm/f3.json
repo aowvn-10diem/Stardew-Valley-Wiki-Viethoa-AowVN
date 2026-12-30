@@ -11,7 +11,7 @@
 },
 "f30243a106": {
 "src": "Follow the path depicted in the note.  Start at the circle in the center of ⟦1⟧Pelican Town⟦/1⟧, and follow each directional arrow until the character hits a permanent obstacle. This path will bring them around town, up across the bridge to ⟦2⟧JojaMart⟦/2⟧, and ultimately to a truck parked beside JojaMart. Interacting with the truck will allow the player to speak to a truck driver who requests a ⟦3⟧Rabbit's Foot⟦/3⟧. If the player has one in their inventory, they can trade it for the Special Charm. (The charm can still be obtained if JojaMart has been abandoned or turned into a ⟦4⟧Movie Theater⟦/4⟧.)",
-"vi": "Đi theo lộ trình vẽ trong ghi chú. Bắt đầu từ vòng tròn ở trung tâm ⟦1⟧Thị Trấn Pelican⟦/1⟧, đi theo từng mũi tên chỉ hướng cho đến khi nhân vật chạm phải vật cản cố định. Lộ trình này sẽ đưa người chơi đi vòng quanh thị trấn, băng qua cây cầu lên phía ⟦2⟧Siêu Thị Joja⟦/2⟧ và cuối cùng dừng ở chiếc xe tải đỗ cạnh Siêu Thị Joja. Tương tác với xe tải để trò chuyện với tài xế, người sẽ yêu cầu một chiếc ⟦3⟧Chân Thỏ⟦/3⟧. Nếu có sẵn trong túi đồ, anh/chị có thể đổi nó lấy Bùa Đặc Biệt. (Vẫn có thể nhận bùa ngay cả khi Siêu Thị Joja đã bị bỏ hoang hoặc biến thành ⟦4⟧Rạp Chiếu Phim⟦/4⟧.)",
+"vi": "Đi theo lộ trình vẽ trong ghi chú. Bắt đầu từ vòng tròn ở trung tâm ⟦1⟧Thị Trấn Pelican⟦/1⟧, đi theo từng mũi tên chỉ hướng cho đến khi nhân vật chạm phải vật cản cố định. Lộ trình này sẽ đưa người chơi đi vòng quanh thị trấn, băng qua cây cầu lên phía ⟦2⟧Siêu Thị Joja⟦/2⟧ và cuối cùng dừng ở chiếc xe tải đỗ cạnh Siêu Thị Joja. Tương tác với xe tải để trò chuyện với tài xế, người sẽ yêu cầu một chiếc ⟦3⟧Chân Thỏ⟦/3⟧. Nếu có sẵn trong túi đồ, bạn có thể đổi nó lấy Bùa Đặc Biệt. (Vẫn có thể nhận bùa ngay cả khi Siêu Thị Joja đã bị bỏ hoang hoặc biến thành ⟦4⟧Rạp Chiếu Phim⟦/4⟧.)",
 "status": "DA_DICH",
 "kind": "param:collapse.content",
 "n": 1,
@@ -673,7 +673,7 @@
 },
 "f369c5171e": {
 "src": "Despite hating ⟦1⟧Joja Cola⟦/1⟧ as a gift, a ⟦2⟧Movie Theater⟦/2⟧ Joja Cola will be a loved snack if you purchase it for Shane.",
-"vi": "Dù ghét nhận ⟦1⟧Joja Cola⟦/1⟧ làm quà, một lon Joja Cola mua tại ⟦2⟧Rạp Chiếu Phim⟦/2⟧ lại là đồ ăn vặt yêu thích nếu anh/chị mua cho Shane.",
+"vi": "Dù ghét nhận ⟦1⟧Joja Cola⟦/1⟧ làm quà, một lon Joja Cola mua tại ⟦2⟧Rạp Chiếu Phim⟦/2⟧ lại là đồ ăn vặt yêu thích nếu bạn mua cho Shane.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -775,7 +775,7 @@
 },
 "f383d37f59": {
 "src": "He pulls on his cigarette a few times, and then asks what you think of the city. You have four options, one of which is telling him to quit smoking. Choosing this one causes Sebastian to be briefly annoyed; he says you sound like his mom, then admits that it's a bad habit and he'll try to stop.",
-"vi": "Anh rít vài hơi thuốc rồi hỏi anh/chị nghĩ gì về thành phố. Có bốn lựa chọn, trong đó có việc khuyên anh bỏ thuốc. Chọn phương án này khiến Sebastian hơi bực bội trong giây lát; anh bảo anh/chị nói giống hệt mẹ mình, nhưng rồi cũng thừa nhận đó là thói quen xấu và sẽ cố gắng bỏ.",
+"vi": "Anh rít vài hơi thuốc rồi hỏi bạn nghĩ gì về thành phố. Có bốn lựa chọn, trong đó có việc khuyên anh bỏ thuốc. Chọn phương án này khiến Sebastian hơi bực bội trong giây lát; anh bảo bạn nói giống hệt mẹ mình, nhưng rồi cũng thừa nhận đó là thói quen xấu và sẽ cố gắng bỏ.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -845,7 +845,7 @@
 },
 "f392f8758b": {
 "src": "⟦1⟧If player has seen Haley's 4 Heart Event:⟦/1⟧",
-"vi": "⟦1⟧Nếu anh/chị đã xem sự kiện 4 tim của Haley:⟦/1⟧",
+"vi": "⟦1⟧Nếu bạn đã xem sự kiện 4 tim của Haley:⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

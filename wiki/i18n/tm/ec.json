@@ -73,7 +73,7 @@
 },
 "ec1453a5b2": {
 "src": "Attempting to give your spouse a Wilted Bouquet will bring up a text box that says, \"It wouldn't make sense to give this to <spouse name>.\".",
-"vi": "Nếu thử tặng Bó Hoa Héo cho vợ/chồng của anh/chị, một hộp thoại sẽ hiện lên với dòng chữ: \"Sẽ thật vô nghĩa khi tặng thứ này cho <tên vợ/chồng>.\".",
+"vi": "Nếu thử tặng Bó Hoa Héo cho vợ/chồng của bạn, một hộp thoại sẽ hiện lên với dòng chữ: \"Sẽ thật vô nghĩa khi tặng thứ này cho <tên vợ/chồng>.\".",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -378,7 +378,7 @@
 },
 "ec53349f3d": {
 "src": "When selecting a game to load, if a backup file exists the player is asked \"Would you like to restore from where you previously left off?\".  Selecting \"Yes\" causes the backup file to be loaded; selecting \"No\" loads the standard 6am save.",
-"vi": "Khi chọn một bản lưu để tải, nếu có tệp dự phòng, game sẽ hỏi \"Anh/chị có muốn khôi phục từ nơi đã dừng trước đó không?\". Chọn \"Có\" sẽ tải bản lưu dự phòng; chọn \"Không\" sẽ tải bản lưu tiêu chuẩn lúc 6:00 sáng.",
+"vi": "Khi chọn một bản lưu để tải, nếu có tệp dự phòng, game sẽ hỏi \"Bạn có muốn khôi phục từ nơi đã dừng trước đó không?\". Chọn \"Có\" sẽ tải bản lưu dự phòng; chọn \"Không\" sẽ tải bản lưu tiêu chuẩn lúc 6:00 sáng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1174,7 +1174,7 @@
 },
 "ece6f3ebeb": {
 "src": "⟦1⟧Clint⟦/1⟧ wants you to give ⟦2⟧Emily⟦/2⟧ an ⟦3⟧amethyst⟦/3⟧. He wants you to tell her it's from him.",
-"vi": "⟦1⟧Clint⟦/1⟧ nhờ anh/chị đưa cho ⟦2⟧Emily⟦/2⟧ một viên ⟦3⟧Thạch Anh Tím⟦/3⟧ và nhắn với cô rằng đó là quà của anh ấy.",
+"vi": "⟦1⟧Clint⟦/1⟧ nhờ bạn đưa cho ⟦2⟧Emily⟦/2⟧ một viên ⟦3⟧Thạch Anh Tím⟦/3⟧ và nhắn với cô rằng đó là quà của anh ấy.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1297,7 +1297,7 @@
 },
 "ecfd2fa672": {
 "src": "The next day, Shane will arrive at your farm to tell you that he intends to go to counselling. He also apologizes for the incident at the cliffs, to which you can respond in three different ways:",
-"vi": "Ngày hôm sau, Shane sẽ ghé qua nông trại của anh/chị để báo rằng anh dự định sẽ đi trị liệu tâm lý. Anh cũng xin lỗi vì sự việc bên vách đá, và anh/chị có thể đáp lại theo ba cách khác nhau:",
+"vi": "Ngày hôm sau, Shane sẽ ghé qua nông trại của bạn để báo rằng anh dự định sẽ đi trị liệu tâm lý. Anh cũng xin lỗi vì sự việc bên vách đá, và bạn có thể đáp lại theo ba cách khác nhau:",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

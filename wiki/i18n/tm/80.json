@@ -61,7 +61,7 @@
 },
 "8005c3e8df": {
 "src": "After reaching 7 hearts, Marnie sends you a recipe in the mail.",
-"vi": "Sau khi đạt 7 tim, Marnie sẽ gửi cho anh/chị một công thức nấu ăn qua thư.",
+"vi": "Sau khi đạt 7 tim, Marnie sẽ gửi cho bạn một công thức nấu ăn qua thư.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -374,7 +374,7 @@
 },
 "8032925fdc": {
 "src": "At any ⟦1⟧friendship⟦/1⟧ level greater than zero friendship points, you may receive a gift in the mail from Shane.  The chance of receiving a gift in the mail increases as your friendship with Shane increases.",
-"vi": "Ở bất kỳ mức ⟦1⟧tình bạn⟦/1⟧ nào lớn hơn 0 điểm, anh/chị đều có thể nhận được quà qua thư từ Shane. Tỷ lệ nhận quà qua thư tăng dần theo mức độ tình bạn với Shane.",
+"vi": "Ở bất kỳ mức ⟦1⟧tình bạn⟦/1⟧ nào lớn hơn 0 điểm, bạn đều có thể nhận được quà qua thư từ Shane. Tỷ lệ nhận quà qua thư tăng dần theo mức độ tình bạn với Shane.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1047,7 +1047,7 @@
 },
 "80b62cbb34": {
 "src": "If you want to become a farmer, you have to start with the basics. Use your hoe to till the soil, then use a seed packet on the tilled soil to sow a crop. Water every day until the crop is ready for harvest.",
-"vi": "Nếu muốn trở thành nông dân, anh/chị phải bắt đầu từ những việc cơ bản. Dùng cuốc để xới đất, sau đó gieo gói hạt giống lên ô đất đã xới. Tưới nước mỗi ngày cho tới khi cây sẵn sàng thu hoạch.",
+"vi": "Nếu muốn trở thành nông dân, bạn phải bắt đầu từ những việc cơ bản. Dùng cuốc để xới đất, sau đó gieo gói hạt giống lên ô đất đã xới. Tưới nước mỗi ngày cho tới khi cây sẵn sàng thu hoạch.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1129,7 +1129,7 @@
 },
 "80c0a41eab": {
 "src": "The Dwarf finds Krobus in the Sewers and blames the Shadow People for the death of their family. Krobus retorts by saying that he only resorted to violence after the dwarves drove them from their ancestral homeland. Krobus gives an apology for what happened to the Dwarf's family but the Dwarf doesn't accept it. They both start fighting. The player descends into the Sewers and gets between them. The Dwarf yells out, \"Let me at him! He's despicable.\" Krobus retorts, \"Come and get it, shrimpy.\" Suddenly, the ⟦1⟧Wizard⟦/1⟧ appears and stops the fight. He reminds them that \"The Elemental Wars have long been finished.\" and tells them to make peace for the sake of the humans that live around them. The Dwarf consents to this and promises to stay away from the Sewers. Krobus once again apologizes for the past and states that he has no personal gripe with the Dwarf. The Wizard casts a 'Seal of Promise' to finalize the agreement.",
-"vi": "Người Lùn tìm thấy Krobus trong Cống Ngầm và đổ lỗi cho tộc Người Bóng về cái chết của gia đình mình. Krobus phản bác rằng họ chỉ dùng đến bạo lực sau khi tộc Người Lùn đuổi họ khỏi quê hương tổ tiên. Krobus xin lỗi về chuyện đã xảy ra với gia đình Người Lùn nhưng Người Lùn không chấp nhận. Cả hai bắt đầu lao vào đánh nhau. Anh/chị bước xuống Cống Ngầm và đứng ra can ngăn. Người Lùn gào lên: \"Để tôi xử hắn! Hắn thật đê tiện.\" Krobus đáp trả: \"Nhào vô đi, đồ nấm lùn.\" Đột nhiên, ⟦1⟧Phù Thủy⟦/1⟧ xuất hiện và ngăn cuộc ẩu đả lại. Ông nhắc nhở cả hai rằng \"Cuộc Chiến Nguyên Tố đã kết thúc từ lâu rồi\" và bảo họ hãy giảng hòa vì sự bình yên của con người sống xung quanh. Người Lùn đồng ý và hứa sẽ tránh xa Cống Ngầm. Krobus một lần nữa xin lỗi về quá khứ và khẳng định mình không có tư thù gì với Người Lùn. Phù Thủy niệm một 'Ấn Lời Hứa' để hoàn tất thỏa thuận.",
+"vi": "Người Lùn tìm thấy Krobus trong Cống Ngầm và đổ lỗi cho tộc Người Bóng về cái chết của gia đình mình. Krobus phản bác rằng họ chỉ dùng đến bạo lực sau khi tộc Người Lùn đuổi họ khỏi quê hương tổ tiên. Krobus xin lỗi về chuyện đã xảy ra với gia đình Người Lùn nhưng Người Lùn không chấp nhận. Cả hai bắt đầu lao vào đánh nhau. Bạn bước xuống Cống Ngầm và đứng ra can ngăn. Người Lùn gào lên: \"Để tôi xử hắn! Hắn thật đê tiện.\" Krobus đáp trả: \"Nhào vô đi, đồ nấm lùn.\" Đột nhiên, ⟦1⟧Phù Thủy⟦/1⟧ xuất hiện và ngăn cuộc ẩu đả lại. Ông nhắc nhở cả hai rằng \"Cuộc Chiến Nguyên Tố đã kết thúc từ lâu rồi\" và bảo họ hãy giảng hòa vì sự bình yên của con người sống xung quanh. Người Lùn đồng ý và hứa sẽ tránh xa Cống Ngầm. Krobus một lần nữa xin lỗi về quá khứ và khẳng định mình không có tư thù gì với Người Lùn. Phù Thủy niệm một 'Ấn Lời Hứa' để hoàn tất thỏa thuận.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

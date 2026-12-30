@@ -103,7 +103,7 @@
 },
 "441b372fe0": {
 "src": "A list of how many of certain types of ⟦1⟧monsters⟦/1⟧ killed is stored on the wall to the right of Marlon's desk. When the allotted amount has been slain, Gil will give the player a reward. Previously earned rewards can be purchased from Marlon. If the player has a full inventory and cannot take the reward(s) from ⟦2⟧Gil⟦/2⟧, when they close the inventory they will be unable to retrieve the reward from him. If the inventory is full they can select the item in the dialog and drop it on the floor. It will remain on the floor while they sort out space in their inventory. Otherwise the player will have to purchase the item from ⟦3⟧Marlon⟦/3⟧.",
-"vi": "Danh sách số lượng từng loại ⟦1⟧quái vật⟦/1⟧ đã tiêu diệt được treo trên tường bên phải bàn của Marlon. Khi tiêu diệt đủ số lượng quy định, Gil sẽ trao phần thưởng cho anh/chị. Các phần thưởng đã từng nhận có thể mua lại từ Marlon. Nếu túi đồ bị đầy và không thể nhận thưởng từ ⟦2⟧Gil⟦/2⟧, khi đóng giao diện túi đồ lại sẽ không thể lấy lại phần thưởng từ ông ấy. Nếu túi đồ đầy, anh/chị có thể chọn vật phẩm trong hộp thoại và thả xuống sàn; nó sẽ nằm trên sàn trong lúc anh/chị dọn chỗ trống trong túi đồ. Nếu không, anh/chị sẽ phải mua lại vật phẩm đó từ ⟦3⟧Marlon⟦/3⟧.",
+"vi": "Danh sách số lượng từng loại ⟦1⟧quái vật⟦/1⟧ đã tiêu diệt được treo trên tường bên phải bàn của Marlon. Khi tiêu diệt đủ số lượng quy định, Gil sẽ trao phần thưởng cho bạn. Các phần thưởng đã từng nhận có thể mua lại từ Marlon. Nếu túi đồ bị đầy và không thể nhận thưởng từ ⟦2⟧Gil⟦/2⟧, khi đóng giao diện túi đồ lại sẽ không thể lấy lại phần thưởng từ ông ấy. Nếu túi đồ đầy, bạn có thể chọn vật phẩm trong hộp thoại và thả xuống sàn; nó sẽ nằm trên sàn trong lúc bạn dọn chỗ trống trong túi đồ. Nếu không, bạn sẽ phải mua lại vật phẩm đó từ ⟦3⟧Marlon⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -133,7 +133,7 @@
 },
 "44252efb61": {
 "src": "After reaching 3 hearts, Marnie sends you a recipe in the mail.",
-"vi": "Sau khi đạt 3 tim, Marnie sẽ gửi cho anh/chị một công thức nấu ăn qua thư.",
+"vi": "Sau khi đạt 3 tim, Marnie sẽ gửi cho bạn một công thức nấu ăn qua thư.",
 "status": "DA_DICH",
 "kind": "param:heart event.trigger",
 "n": 1,
@@ -449,7 +449,7 @@
 },
 "4454033442": {
 "src": "On the 15th of ⟦1⟧Spring⟦/1⟧ Evelyn will send you a letter in the mail.  (Note: this letter will arrive whether or not you have actually met Evelyn.)",
-"vi": "Vào ngày 15 ⟦1⟧Mùa Xuân⟦/1⟧, Evelyn sẽ gửi thư cho anh/chị. (Lưu ý: bức thư này vẫn đến bất kể anh/chị đã gặp Evelyn hay chưa.)",
+"vi": "Vào ngày 15 ⟦1⟧Mùa Xuân⟦/1⟧, Evelyn sẽ gửi thư cho bạn. (Lưu ý: bức thư này vẫn đến bất kể bạn đã gặp Evelyn hay chưa.)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

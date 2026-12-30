@@ -313,7 +313,7 @@
 },
 "1f30a63a79": {
 "src": "⟦1/⟧ Sam crawls into bed with you, kisses you, and says \"I knew there was something special between us.\"",
-"vi": "⟦1/⟧ Sam trèo lên giường cùng anh/chị, hôn anh/chị và nói \"Tớ biết giữa hai đứa mình có điều gì đó đặc biệt mà.\"",
+"vi": "⟦1/⟧ Sam trèo lên giường cùng bạn, hôn bạn và nói \"Tớ biết giữa hai đứa mình có điều gì đó đặc biệt mà.\"",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -363,7 +363,7 @@
 },
 "1f3772d28b": {
 "src": "If the player attempts to enter before reaching level 10 in all skills, a message will display: ⟦1⟧Only a master of the five ways may enter (X/5)⟦/1⟧, where X is the number of skills in which the player has already reached level 10.",
-"vi": "Nếu cố vào hang trước khi đạt cấp 10 ở tất cả các kỹ năng, thông báo sẽ hiện lên: ⟦1⟧Chỉ bậc thầy của cả năm con đường mới có thể bước vào (X/5)⟦/1⟧, trong đó X là số kỹ năng anh/chị đã đạt cấp 10.",
+"vi": "Nếu cố vào hang trước khi đạt cấp 10 ở tất cả các kỹ năng, thông báo sẽ hiện lên: ⟦1⟧Chỉ bậc thầy của cả năm con đường mới có thể bước vào (X/5)⟦/1⟧, trong đó X là số kỹ năng bạn đã đạt cấp 10.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -476,7 +476,7 @@
 },
 "1f47a9c682": {
 "src": "When using targeted bait, the Locational Chance⟦1/⟧ and Spawn Rate for the targeted fish are both multiplied by 1.66, after applying any relevant modifiers.⟦2/⟧ These chances are capped at 1, so in most cases the Locational Chance adjustment will have no effect as most fish have a Locational Chance of 1. However, the Spawn Rate normally has a cap of 0.9, so this adjustment can guarantee a fish passing that check, assuming that a different item is not hooked first. In addition, when choosing from the list of possible catches for the area, the game will look at the first three items to pass both the Spawn Rate and Location-based checks. If the targeted fish is among them, the player will hook the targeted fish. Otherwise, the player will hook the third item, whatever it may be. If the game reaches the end of the list of possible catches before three items have passed both checks, it will loop back to the beginning of the list and check each item a second time.⟦3/⟧ If it reaches the end of the list a second time, the player will hook ⟦4⟧trash⟦/4⟧.⟦5/⟧",
-"vi": "Khi dùng mồi chuyên dụng, cả Tỷ lệ theo Vị trí⟦1/⟧ và Tỷ lệ Xuất hiện của loài cá mục tiêu đều được nhân với 1,66 sau khi đã áp dụng các hệ số điều chỉnh liên quan.⟦2/⟧ Các tỷ lệ này bị giới hạn tối đa là 1, nên trong hầu hết trường hợp việc nhân Tỷ lệ theo Vị trí không có tác dụng vì đa số các loài cá đều có Tỷ lệ theo Vị trí bằng 1. Tuy nhiên, Tỷ lệ Xuất hiện thông thường bị giới hạn ở 0,9, nên hệ số này có thể giúp cá chắc chắn vượt qua lượt kiểm tra đó, miễn là không có vật phẩm khác cắn câu trước. Ngoài ra, khi chọn từ danh sách các vật có thể câu được tại khu vực, trò chơi sẽ xét ba vật phẩm đầu tiên vượt qua cả hai lượt kiểm tra Tỷ lệ Xuất hiện và Vị trí. Nếu cá mục tiêu nằm trong số đó, anh/chị sẽ câu trúng cá mục tiêu. Nếu không, anh/chị sẽ câu trúng vật phẩm thứ ba, bất kể đó là gì. Nếu trò chơi duyệt hết danh sách mà chưa đủ ba vật phẩm vượt qua cả hai lượt kiểm tra, nó sẽ quay lại đầu danh sách và kiểm tra lại từng vật phẩm lần thứ hai.⟦3/⟧ Nếu duyệt hết danh sách lần thứ hai mà vẫn chưa đủ, anh/chị sẽ câu phải ⟦4⟧rác⟦/4⟧.⟦5/⟧",
+"vi": "Khi dùng mồi chuyên dụng, cả Tỷ lệ theo Vị trí⟦1/⟧ và Tỷ lệ Xuất hiện của loài cá mục tiêu đều được nhân với 1,66 sau khi đã áp dụng các hệ số điều chỉnh liên quan.⟦2/⟧ Các tỷ lệ này bị giới hạn tối đa là 1, nên trong hầu hết trường hợp việc nhân Tỷ lệ theo Vị trí không có tác dụng vì đa số các loài cá đều có Tỷ lệ theo Vị trí bằng 1. Tuy nhiên, Tỷ lệ Xuất hiện thông thường bị giới hạn ở 0,9, nên hệ số này có thể giúp cá chắc chắn vượt qua lượt kiểm tra đó, miễn là không có vật phẩm khác cắn câu trước. Ngoài ra, khi chọn từ danh sách các vật có thể câu được tại khu vực, trò chơi sẽ xét ba vật phẩm đầu tiên vượt qua cả hai lượt kiểm tra Tỷ lệ Xuất hiện và Vị trí. Nếu cá mục tiêu nằm trong số đó, bạn sẽ câu trúng cá mục tiêu. Nếu không, bạn sẽ câu trúng vật phẩm thứ ba, bất kể đó là gì. Nếu trò chơi duyệt hết danh sách mà chưa đủ ba vật phẩm vượt qua cả hai lượt kiểm tra, nó sẽ quay lại đầu danh sách và kiểm tra lại từng vật phẩm lần thứ hai.⟦3/⟧ Nếu duyệt hết danh sách lần thứ hai mà vẫn chưa đủ, bạn sẽ câu phải ⟦4⟧rác⟦/4⟧.⟦5/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -779,7 +779,7 @@
 },
 "1f850cb424": {
 "src": "Alex is next to the dog pen near his home. He's talking to the dog, whose name is revealed as ⟦1⟧Dusty⟦/1⟧. He comments that both he and the dog have been through a lot and that he feels misunderstood. You come out from behind the ⟦2⟧Saloon⟦/2⟧, and Alex asks if you heard any of that.",
-"vi": "Alex đang đứng cạnh chuồng chó gần nhà và trò chuyện với chú chó, tên của nó được tiết lộ là ⟦1⟧Dusty⟦/1⟧. Cậu tâm sự rằng cả cậu lẫn chú chó đều đã trải qua nhiều chuyện và cậu cảm thấy chẳng ai hiểu mình. Anh/chị bước ra từ phía sau ⟦2⟧quán rượu⟦/2⟧, và Alex hỏi liệu anh/chị có nghe thấy gì không.",
+"vi": "Alex đang đứng cạnh chuồng chó gần nhà và trò chuyện với chú chó, tên của nó được tiết lộ là ⟦1⟧Dusty⟦/1⟧. Cậu tâm sự rằng cả cậu lẫn chú chó đều đã trải qua nhiều chuyện và cậu cảm thấy chẳng ai hiểu mình. Bạn bước ra từ phía sau ⟦2⟧quán rượu⟦/2⟧, và Alex hỏi liệu bạn có nghe thấy gì không.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1190,7 +1190,7 @@
 },
 "1fd7cd61d1": {
 "src": "When the player enters Jodi and Kent's house, a cutscene begins and player walks into the kitchen and Jodi says, \"Hi, (Player)! I'm just making some popcorn.\" Kent screams and runs into the kitchen exclaiming \"That sound... You should've known that sound would remind me of the war!\" Jodi stops the popcorn, and Kent goes on to lament the loss of his friends. Jodi says, \"But, dear... popcorn was always your favorite before you left.\" Kent responds with, \"...Things have changed.\" Jodi then quietly asks the player's character if they can say something to Kent. There are three choices:",
-"vi": "Khi anh/chị bước vào nhà Jodi và Kent, một đoạn cắt cảnh bắt đầu; anh/chị đi vào bếp và Jodi nói: \"Chào cháu, [Tên người chơi]! Cô đang làm ít bỏng ngô đây.\" Kent hét lên rồi chạy vào bếp và thốt lên: \"Tiếng động đó... Em đáng lẽ phải biết tiếng đó làm anh nhớ lại chiến tranh chứ!\" Jodi dừng làm bỏng ngô, còn Kent tiếp tục đau buồn thương tiếc những người đồng đội đã hy sinh. Jodi nói: \"Nhưng anh ơi... trước khi đi, bỏng ngô luôn là món anh thích nhất mà.\" Kent đáp: \"...Mọi thứ đã thay đổi rồi.\" Sau đó Jodi khẽ hỏi anh/chị có thể nói điều gì đó với Kent không. Có ba lựa chọn:",
+"vi": "Khi bạn bước vào nhà Jodi và Kent, một đoạn cắt cảnh bắt đầu; bạn đi vào bếp và Jodi nói: \"Chào cháu, [Tên người chơi]! Cô đang làm ít bỏng ngô đây.\" Kent hét lên rồi chạy vào bếp và thốt lên: \"Tiếng động đó... Em đáng lẽ phải biết tiếng đó làm anh nhớ lại chiến tranh chứ!\" Jodi dừng làm bỏng ngô, còn Kent tiếp tục đau buồn thương tiếc những người đồng đội đã hy sinh. Jodi nói: \"Nhưng anh ơi... trước khi đi, bỏng ngô luôn là món anh thích nhất mà.\" Kent đáp: \"...Mọi thứ đã thay đổi rồi.\" Sau đó Jodi khẽ hỏi bạn có thể nói điều gì đó với Kent không. Có ba lựa chọn:",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

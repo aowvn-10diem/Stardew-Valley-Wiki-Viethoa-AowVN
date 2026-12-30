@@ -399,7 +399,7 @@
 },
 "a83b1bc42f": {
 "src": "Haley asks what you want to do now.",
-"vi": "Haley hỏi anh/chị muốn làm gì tiếp theo.",
+"vi": "Haley hỏi bạn muốn làm gì tiếp theo.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -593,7 +593,7 @@
 },
 "a8568b3006": {
 "src": "Either way, an argument ensues. You can choose to \"Punch Kel in the face\" or \"Try reasoning with Kel\". If you don't punch Kel, Leah does instead. If you do punch Kel, Leah says that Kel is fine but \"That was pretty violent, (Name).\"",
-"vi": "Dù theo nhánh nào, một cuộc tranh cãi cũng nổ ra. Anh/Chị có thể chọn \"Đấm thẳng mặt Kel\" hoặc \"Cố gắng giảng hòa với Kel\". Nếu anh/chị không đấm Kel, Leah sẽ tự tay làm thay. Còn nếu anh/chị đấm Kel, Leah nói Kel không sao đâu nhưng \"Như vậy hơi bạo lực đấy, [Tên người chơi].\"",
+"vi": "Dù theo nhánh nào, một cuộc tranh cãi cũng nổ ra. Bạn có thể chọn \"Đấm thẳng mặt Kel\" hoặc \"Cố gắng giảng hòa với Kel\". Nếu bạn không đấm Kel, Leah sẽ tự tay làm thay. Còn nếu bạn đấm Kel, Leah nói Kel không sao đâu nhưng \"Như vậy hơi bạo lực đấy, [Tên người chơi].\"",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -613,7 +613,7 @@
 },
 "a85c4f5ec8": {
 "src": "During seasonal shifts, your farm will also experience minor disrepair: the fallowing of tilled land, and the appearance of random ⟦1⟧debris⟦/1⟧ that also must be cleared before planting can begin again. Land that is still planted when the season changes does not undergo disrepair. During the shift from Winter to Spring (next year), your farm experiences a major disrepair where more debris appears.",
-"vi": "Khi chuyển mùa, nông trại của anh/chị cũng sẽ xuống cấp nhẹ: đất đã cuốc bị bỏ hoang trở lại và xuất hiện ngẫu nhiên ⟦1⟧rác và mảnh vụn⟦/1⟧ cần dọn sạch trước khi gieo trồng tiếp. Những ô đất vẫn còn cây trồng khi sang mùa sẽ không bị ảnh hưởng. Khi chuyển từ Mùa Đông sang Mùa Xuân (năm mới), nông trại sẽ xuống cấp nặng hơn với nhiều mảnh vụn xuất hiện hơn.",
+"vi": "Khi chuyển mùa, nông trại của bạn cũng sẽ xuống cấp nhẹ: đất đã cuốc bị bỏ hoang trở lại và xuất hiện ngẫu nhiên ⟦1⟧rác và mảnh vụn⟦/1⟧ cần dọn sạch trước khi gieo trồng tiếp. Những ô đất vẫn còn cây trồng khi sang mùa sẽ không bị ảnh hưởng. Khi chuyển từ Mùa Đông sang Mùa Xuân (năm mới), nông trại sẽ xuống cấp nặng hơn với nhiều mảnh vụn xuất hiện hơn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -918,7 +918,7 @@
 },
 "a8a1f7a744": {
 "src": "After completing the Raccoon's first request, his wife may be interacted with to access her shop. Her shop does not use ⟦1⟧Gold⟦/1⟧, but rather barters for other items.",
-"vi": "Sau khi hoàn thành yêu cầu đầu tiên của Gấu Mèo, anh/chị có thể tương tác với vợ của chú để mở cửa hàng của cô ấy. Cửa hàng này không dùng ⟦1⟧Vàng⟦/1⟧ mà đổi chác bằng các vật phẩm khác.",
+"vi": "Sau khi hoàn thành yêu cầu đầu tiên của Gấu Mèo, bạn có thể tương tác với vợ của chú để mở cửa hàng của cô ấy. Cửa hàng này không dùng ⟦1⟧Vàng⟦/1⟧ mà đổi chác bằng các vật phẩm khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

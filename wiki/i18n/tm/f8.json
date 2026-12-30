@@ -143,7 +143,7 @@
 },
 "f819ef716d": {
 "src": "Bruschetta! It's a wonderfully simple appetizer that really showcases the quality of the ingredients. You'll need ⟦1⟧bread⟦/1⟧, ⟦2⟧tomato⟦/2⟧, and ⟦3⟧oil⟦/3⟧. First, you'll need to grill the bread. Slice the tomato and place onto the grilled bread. Then drizzle with oil and serve. I told you it was simple!",
-"vi": "Bánh Mỳ Nướng Cà Chua! Một món khai vị đơn giản tuyệt vời, tôn lên trọn vẹn chất lượng của nguyên liệu. Anh/chị sẽ cần ⟦1⟧bánh mỳ⟦/1⟧, ⟦2⟧cà chua⟦/2⟧ và ⟦3⟧dầu ăn⟦/3⟧. Đầu tiên, nướng giòn bánh mỳ. Thái lát cà chua rồi xếp lên mặt bánh đã nướng. Cuối cùng rưới dầu lên và thưởng thức. Tôi đã bảo là đơn giản lắm mà!",
+"vi": "Bánh Mỳ Nướng Cà Chua! Một món khai vị đơn giản tuyệt vời, tôn lên trọn vẹn chất lượng của nguyên liệu. Bạn sẽ cần ⟦1⟧bánh mỳ⟦/1⟧, ⟦2⟧cà chua⟦/2⟧ và ⟦3⟧dầu ăn⟦/3⟧. Đầu tiên, nướng giòn bánh mỳ. Thái lát cà chua rồi xếp lên mặt bánh đã nướng. Cuối cùng rưới dầu lên và thưởng thức. Tôi đã bảo là đơn giản lắm mà!",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -333,7 +333,7 @@
 },
 "f8406a3822": {
 "src": "Note: The beer consumed during the heart event will heal up to 50 ⟦1⟧Energy⟦/1⟧ and 22 ⟦2⟧Health⟦/2⟧, and leave the player with the \"⟦3⟧Tipsy⟦/3⟧\" buff.",
-"vi": "Lưu ý: Cốc bia uống trong sự kiện tâm tình này sẽ hồi tối đa 50 ⟦1⟧Năng lượng⟦/1⟧ và 22 ⟦2⟧Máu⟦/2⟧, đồng thời khiến anh/chị nhận hiệu ứng \"⟦3⟧Ngà Ngà Say⟦/3⟧\".",
+"vi": "Lưu ý: Cốc bia uống trong sự kiện tâm tình này sẽ hồi tối đa 50 ⟦1⟧Năng lượng⟦/1⟧ và 22 ⟦2⟧Máu⟦/2⟧, đồng thời khiến bạn nhận hiệu ứng \"⟦3⟧Ngà Ngà Say⟦/3⟧\".",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -373,7 +373,7 @@
 },
 "f845a27358": {
 "src": "Note 2: 'Innate Enchantments', (meaning those powers that sometimes appear on weapons when you first acquire them), can also be added or re-discovered using a ⟦1⟧Dragon Tooth⟦/1⟧. It's theorized that this cannot be done to weapons above a certain caliber.",
-"vi": "Ghi chú 2: 'Phù Phép Bẩm Sinh' (những thuộc tính đôi khi có sẵn khi anh/chị nhận vũ khí) cũng có thể thêm mới hoặc đổi lại bằng ⟦1⟧Răng Rồng⟦/1⟧. Người ta cho rằng cách này không áp dụng được cho vũ khí vượt quá một đẳng cấp nhất định.",
+"vi": "Ghi chú 2: 'Phù Phép Bẩm Sinh' (những thuộc tính đôi khi có sẵn khi bạn nhận vũ khí) cũng có thể thêm mới hoặc đổi lại bằng ⟦1⟧Răng Rồng⟦/1⟧. Người ta cho rằng cách này không áp dụng được cho vũ khí vượt quá một đẳng cấp nhất định.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -877,7 +877,7 @@
 },
 "f88d538117": {
 "src": "If a player has read the ⟦1⟧Dwarvish Safety Manual⟦/1⟧, they will take 25% less damage from a Bomb.",
-"vi": "Nếu đã đọc ⟦1⟧Sổ Tay An Toàn Của Người Lùn⟦/1⟧, anh/chị sẽ giảm 25% sát thương nhận từ Bom.",
+"vi": "Nếu đã đọc ⟦1⟧Sổ Tay An Toàn Của Người Lùn⟦/1⟧, bạn sẽ giảm 25% sát thương nhận từ Bom.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -957,7 +957,7 @@
 },
 "f893fb27d1": {
 "src": "Haley shows you her dark room for developing photos.",
-"vi": "Haley dẫn anh/chị xem phòng tối dùng để rửa ảnh của cô ấy.",
+"vi": "Haley dẫn bạn xem phòng tối dùng để rửa ảnh của cô ấy.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,

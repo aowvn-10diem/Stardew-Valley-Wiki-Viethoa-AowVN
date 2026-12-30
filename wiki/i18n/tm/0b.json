@@ -1,7 +1,7 @@
 {
 "0b01506bc8": {
 "src": "When you meet him there, he says he's glad you came and that something should be happening very soon. A man in a hot air balloon, Marcello, lands nearby, says the balloon is yours for the next two hours, and heads into town for ⟦1⟧the Stardrop Saloon⟦/1⟧. Harvey tells you that he saw the hot air balloon rental advertised in the newspaper and thought it was a perfect thing to do together. Before hopping in, you can either immediately get to it or ask him why he did this since you know about his incredible fear of heights. If you opt to ask him, he bashfully explains that while his fear is still a major factor, he admires you and your courage and says that it should be more than enough for the both of you.",
-"vi": "Khi gặp anh ở đó, Harvey nói anh rất vui vì anh/chị đã đến và sắp có điều thú vị diễn ra. Một người đàn ông đi khinh khí cầu tên là Marcello hạ cánh gần đó, nói chiếc khinh khí cầu sẽ thuộc về hai người trong hai giờ tới rồi đi bộ vào thị trấn hướng về ⟦1⟧Quán Rượu Sao Sa⟦/1⟧. Harvey kể rằng anh thấy quảng cáo cho thuê khinh khí cầu trên báo và nghĩ đây là hoạt động tuyệt vời để cả hai cùng trải nghiệm. Trước khi bước lên, anh/chị có thể lên luôn hoặc hỏi vì sao anh lại làm vậy khi anh sợ độ cao đến thế. Nếu chọn hỏi, anh ngại ngùng giải thích rằng dù nỗi sợ vẫn là trở ngại lớn, anh rất ngưỡng mộ anh/chị và lòng dũng cảm của anh/chị, và điều đó chắc chắn đủ cho cả hai người.",
+"vi": "Khi gặp anh ở đó, Harvey nói anh rất vui vì bạn đã đến và sắp có điều thú vị diễn ra. Một người đàn ông đi khinh khí cầu tên là Marcello hạ cánh gần đó, nói chiếc khinh khí cầu sẽ thuộc về hai người trong hai giờ tới rồi đi bộ vào thị trấn hướng về ⟦1⟧Quán Rượu Sao Sa⟦/1⟧. Harvey kể rằng anh thấy quảng cáo cho thuê khinh khí cầu trên báo và nghĩ đây là hoạt động tuyệt vời để cả hai cùng trải nghiệm. Trước khi bước lên, bạn có thể lên luôn hoặc hỏi vì sao anh lại làm vậy khi anh sợ độ cao đến thế. Nếu chọn hỏi, anh ngại ngùng giải thích rằng dù nỗi sợ vẫn là trở ngại lớn, anh rất ngưỡng mộ bạn và lòng dũng cảm của bạn, và điều đó chắc chắn đủ cho cả hai người.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -222,7 +222,7 @@
 },
 "0b2aef361d": {
 "src": "You enter Pierre's bedroom. After looking around, you find Pierre's 'secret stash' behind the bookshelf. Pierre catches you, asks that you tell no one.",
-"vi": "Anh/chị bước vào phòng ngủ của Pierre. Sau khi nhìn quanh, anh/chị phát hiện ra \"kho bí mật\" của Pierre phía sau kệ sách. Pierre bắt gặp và đề nghị anh/chị đừng kể với ai.",
+"vi": "Bạn bước vào phòng ngủ của Pierre. Sau khi nhìn quanh, bạn phát hiện ra \"kho bí mật\" của Pierre phía sau kệ sách. Pierre bắt gặp và đề nghị bạn đừng kể với ai.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -393,7 +393,7 @@
 },
 "0b40b98226": {
 "src": "You've found yet another strange note within the Mayor's fridge. This time, the instructions are more cryptic.",
-"vi": "Anh/chị lại tìm thấy một mẩu giấy kỳ lạ trong tủ lạnh nhà Thị trưởng. Lần này, lời chỉ dẫn còn khó hiểu hơn.",
+"vi": "Bạn lại tìm thấy một mẩu giấy kỳ lạ trong tủ lạnh nhà Thị trưởng. Lần này, lời chỉ dẫn còn khó hiểu hơn.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -486,7 +486,7 @@
 },
 "0b50111d3a": {
 "src": "Monsters to be slain are determined by player's current lowest Mines level reached.⟦1/⟧",
-"vi": "Loại quái vật cần tiêu diệt được xác định dựa trên tầng sâu nhất anh/chị đã đạt tới trong Hầm Mỏ.⟦1/⟧",
+"vi": "Loại quái vật cần tiêu diệt được xác định dựa trên tầng sâu nhất bạn đã đạt tới trong Hầm Mỏ.⟦1/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -978,7 +978,7 @@
 },
 "0b8cc25d98": {
 "src": "⟦1/⟧ sets your total gold to ⟦2/⟧.",
-"vi": "⟦1/⟧ đặt tổng số tiền của anh/chị thành ⟦2/⟧.",
+"vi": "⟦1/⟧ đặt tổng số tiền của bạn thành ⟦2/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1500,7 +1500,7 @@
 },
 "0bfc938314": {
 "src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ or ⟦3⟧Willy⟦/3⟧ may randomly request 1-4 Catfish to be caught in ⟦4⟧Spring⟦/4⟧ or ⟦5⟧Fall⟦/5⟧ at the ⟦6⟧\"Help Wanted\" board⟦/6⟧ outside ⟦7⟧Pierre's General Store⟦/7⟧ for a reward of ⟦8/⟧ per fish.  (You get to keep the fish).",
-"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể ngẫu nhiên yêu cầu câu 1-4 con Cá Trê vào ⟦4⟧Mùa Xuân⟦/4⟧ hoặc ⟦5⟧Mùa Thu⟦/5⟧ trên ⟦6⟧bảng \"Cần Giúp Đỡ\"⟦/6⟧ bên ngoài ⟦7⟧Tiệm Tạp Hóa Pierre⟦/7⟧ với phần thưởng là ⟦8/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
+"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Demetrius⟦/2⟧ hoặc ⟦3⟧Willy⟦/3⟧ có thể ngẫu nhiên yêu cầu câu 1-4 con Cá Trê vào ⟦4⟧Mùa Xuân⟦/4⟧ hoặc ⟦5⟧Mùa Thu⟦/5⟧ trên ⟦6⟧bảng \"Cần Giúp Đỡ\"⟦/6⟧ bên ngoài ⟦7⟧Tiệm Tạp Hóa Pierre⟦/7⟧ với phần thưởng là ⟦8/⟧ mỗi con. (Bạn vẫn được giữ lại cá).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

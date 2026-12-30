@@ -504,7 +504,7 @@
 },
 "454905d816": {
 "src": "Level 15 in the Mines has tillable soil near the entrance to the floor. The player can repeatedly revisit Floor 15 via the elevator to till the soil and farm for Dwarf Scrolls I and II.",
-"vi": "Tầng 15 của Hầm Mỏ có bãi đất cuốc được ngay gần lối vào. Anh/chị có thể đi thang máy quay lại Tầng 15 nhiều lần để cuốc đất và tìm Cuộn Giấy Người Lùn I và II.",
+"vi": "Tầng 15 của Hầm Mỏ có bãi đất cuốc được ngay gần lối vào. Bạn có thể đi thang máy quay lại Tầng 15 nhiều lần để cuốc đất và tìm Cuộn Giấy Người Lùn I và II.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1133,7 +1133,7 @@
 },
 "45af52dd4c": {
 "src": "Maru says that by the time any of these stars are visited, you'll both be long gone. \"I guess that's the trouble with being human, huh?\" She begins to tell you something, then changes her mind and shows you a binary star system instead. The cutscene ends as your character thinks, \"What a beautiful night! Maru showed me something new...\"",
-"vi": "Maru nói rằng đến khi con người đặt chân được tới bất kỳ ngôi sao nào trong số đó, cả hai người đều đã chẳng còn trên đời nữa rồi. \"Chắc đó là nỗi khổ khi làm con người nhỉ?\" Cô định nói với anh/chị điều gì đó, nhưng rồi lại đổi ý và chỉ cho anh/chị xem một hệ sao đôi. Đoạn cắt cảnh kết thúc khi nhân vật của anh/chị thầm nghĩ: \"Thật là một đêm tuyệt đẹp! Maru đã cho mình thấy một điều mới mẻ...\"",
+"vi": "Maru nói rằng đến khi con người đặt chân được tới bất kỳ ngôi sao nào trong số đó, cả hai người đều đã chẳng còn trên đời nữa rồi. \"Chắc đó là nỗi khổ khi làm con người nhỉ?\" Cô định nói với bạn điều gì đó, nhưng rồi lại đổi ý và chỉ cho bạn xem một hệ sao đôi. Đoạn cắt cảnh kết thúc khi nhân vật của bạn thầm nghĩ: \"Thật là một đêm tuyệt đẹp! Maru đã cho mình thấy một điều mới mẻ...\"",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -1205,7 +1205,7 @@
 },
 "45bacba127": {
 "src": "Duggies can be found within dirt patches in the cave floor, attempting to pop up and attack the player. Duggies can move and sense the player for up to two tiles.",
-"vi": "Sâu Đất ẩn trong các mảng đất mềm trên sàn hang, chờ trồi lên tấn công anh/chị. Chúng có thể di chuyển và cảm nhận vị trí của anh/chị trong phạm vi tối đa hai ô.",
+"vi": "Sâu Đất ẩn trong các mảng đất mềm trên sàn hang, chờ trồi lên tấn công bạn. Chúng có thể di chuyển và cảm nhận vị trí của bạn trong phạm vi tối đa hai ô.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1400,7 +1400,7 @@
 },
 "45da00ca31": {
 "src": "Note that picking up foraged minerals normally does not award Foraging XP, but a ⟦1⟧bug⟦/1⟧ results in 7 Foraging XP awarded only for a duplicate mineral created by the Gatherer profession.",
-"vi": "Lưu ý rằng nhặt khoáng sản trên mặt đất bình thường không cho điểm kinh nghiệm Hái Lượm, nhưng một ⟦1⟧lỗi game⟦/1⟧ khiến anh/chị vẫn nhận được 7 điểm kinh nghiệm Hái Lượm chỉ riêng cho khoáng sản nhân đôi tạo ra từ nghề Người Hái Lượm.",
+"vi": "Lưu ý rằng nhặt khoáng sản trên mặt đất bình thường không cho điểm kinh nghiệm Hái Lượm, nhưng một ⟦1⟧lỗi game⟦/1⟧ khiến bạn vẫn nhận được 7 điểm kinh nghiệm Hái Lượm chỉ riêng cho khoáng sản nhân đôi tạo ra từ nghề Người Hái Lượm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1554,7 +1554,7 @@
 },
 "45ef6c8172": {
 "src": "The ⟦1⟧villagers⟦/1⟧ will refer to you matching the case you put your name in - for example, if you put all lowercase, the first letter will not be corrected to uppercase. {confirmed on mobile iOS and Nintendo Switch}",
-"vi": "Các ⟦1⟧dân làng⟦/1⟧ sẽ gọi tên anh/chị theo đúng định dạng chữ hoa/thường đã nhập — ví dụ, nếu nhập toàn chữ thường, chữ cái đầu sẽ không tự động viết hoa. {đã xác nhận trên di động iOS và Nintendo Switch}",
+"vi": "Các ⟦1⟧dân làng⟦/1⟧ sẽ gọi tên bạn theo đúng định dạng chữ hoa/thường đã nhập — ví dụ, nếu nhập toàn chữ thường, chữ cái đầu sẽ không tự động viết hoa. {đã xác nhận trên di động iOS và Nintendo Switch}",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

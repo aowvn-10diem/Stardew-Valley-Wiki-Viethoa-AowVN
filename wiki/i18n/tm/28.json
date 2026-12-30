@@ -433,7 +433,7 @@
 },
 "2846b99de7": {
 "src": "⟦1⟧\"Saying 'Hello'\"⟦/1⟧: A rare quest that appears on the \"Help Wanted\" board after completing the ⟦2⟧\"Introductions\"⟦/2⟧ quest. Emily will ask you to say 'Hi' to everyone in town. (This excludes the ⟦3⟧Dwarf⟦/3⟧, ⟦4⟧Kent⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Leo⟦/6⟧, ⟦7⟧Sandy⟦/7⟧, and the ⟦8⟧Wizard⟦/8⟧.) The reward is 100 ⟦9⟧friendship⟦/9⟧ points with everyone.",
-"vi": "⟦1⟧\"Nói 'Xin chào'\"⟦/1⟧: Một nhiệm vụ hiếm xuất hiện trên bảng \"Cần Giúp Đỡ\" sau khi hoàn thành nhiệm vụ ⟦2⟧\"Chào Hỏi Làng Xóm\"⟦/2⟧. Emily sẽ nhờ anh/chị chào hỏi tất cả mọi người trong thị trấn (trừ ⟦3⟧Người Lùn⟦/3⟧, ⟦4⟧Kent⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Leo⟦/6⟧, ⟦7⟧Sandy⟦/7⟧ và ⟦8⟧Phù Thủy⟦/8⟧). Phần thưởng là 100 điểm ⟦9⟧tình bạn⟦/9⟧ với mọi người.",
+"vi": "⟦1⟧\"Nói 'Xin chào'\"⟦/1⟧: Một nhiệm vụ hiếm xuất hiện trên bảng \"Cần Giúp Đỡ\" sau khi hoàn thành nhiệm vụ ⟦2⟧\"Chào Hỏi Làng Xóm\"⟦/2⟧. Emily sẽ nhờ bạn chào hỏi tất cả mọi người trong thị trấn (trừ ⟦3⟧Người Lùn⟦/3⟧, ⟦4⟧Kent⟦/4⟧, ⟦5⟧Krobus⟦/5⟧, ⟦6⟧Leo⟦/6⟧, ⟦7⟧Sandy⟦/7⟧ và ⟦8⟧Phù Thủy⟦/8⟧). Phần thưởng là 100 điểm ⟦9⟧tình bạn⟦/9⟧ với mọi người.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -463,7 +463,7 @@
 },
 "28488155ee": {
 "src": "⟦1⟧If the player marries Emily⟦/1⟧",
-"vi": "⟦1⟧Nếu anh/chị kết hôn với Emily⟦/1⟧",
+"vi": "⟦1⟧Nếu bạn kết hôn với Emily⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -839,7 +839,7 @@
 },
 "2874888116": {
 "src": "At any ⟦1⟧friendship⟦/1⟧ level greater than zero friendship points, you may receive a gift in the mail from Kent.  The chance of receiving a gift in the mail increases as your friendship with Kent increases.",
-"vi": "Ở bất kỳ mức ⟦1⟧tình bạn⟦/1⟧ nào lớn hơn 0 điểm, anh/chị có thể nhận được quà qua thư từ Kent. Tỷ lệ nhận quà qua thư tăng lên khi mức tình bạn với Kent tăng.",
+"vi": "Ở bất kỳ mức ⟦1⟧tình bạn⟦/1⟧ nào lớn hơn 0 điểm, bạn có thể nhận được quà qua thư từ Kent. Tỷ lệ nhận quà qua thư tăng lên khi mức tình bạn với Kent tăng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1085,7 +1085,7 @@
 },
 "289a338a41": {
 "src": "While you cannot typically place tea bushes outside the farm, you can place ⟦1⟧Garden Pot⟦/1⟧s and then place tea bushes into them. They will grow and bear leaves as usual, and of course don't need watering.",
-"vi": "Dù thông thường không thể trồng bụi trà bên ngoài nông trại, anh/chị vẫn có thể đặt ⟦1⟧Chậu Cây⟦/1⟧ rồi trồng bụi trà vào đó. Chúng sẽ phát triển và cho lá như bình thường, và tất nhiên cũng không cần tưới nước.",
+"vi": "Dù thông thường không thể trồng bụi trà bên ngoài nông trại, bạn vẫn có thể đặt ⟦1⟧Chậu Cây⟦/1⟧ rồi trồng bụi trà vào đó. Chúng sẽ phát triển và cho lá như bình thường, và tất nhiên cũng không cần tưới nước.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1166,7 +1166,7 @@
 },
 "28ae0a2b29": {
 "src": "Wilderness Golems can also spawn on other farm layouts provided the player has given a ⟦1⟧Strange Bun⟦/1⟧ to the Dark Shrine of Night Terrors in the ⟦2⟧Witch's Hut⟦/2⟧, or chosen the ⟦3⟧Advanced Option⟦/3⟧ \"Spawn monsters on the farm\" at new game creation.",
-"vi": "Golem Hoang Dã cũng có thể xuất hiện trên các bản đồ nông trại khác nếu anh/chị dâng ⟦1⟧Bánh Bao Kỳ Lạ⟦/1⟧ cho Điện Thờ Bóng Tối của Nỗi Kinh Hoàng Ban Đêm trong ⟦2⟧Lều Mụ Phù Thủy⟦/2⟧, hoặc bật ⟦3⟧Tùy Chọn Nâng Cao⟦/3⟧ \"Tạo quái vật trên nông trại\" khi tạo tệp lưu mới.",
+"vi": "Golem Hoang Dã cũng có thể xuất hiện trên các bản đồ nông trại khác nếu bạn dâng ⟦1⟧Bánh Bao Kỳ Lạ⟦/1⟧ cho Điện Thờ Bóng Tối của Nỗi Kinh Hoàng Ban Đêm trong ⟦2⟧Lều Mụ Phù Thủy⟦/2⟧, hoặc bật ⟦3⟧Tùy Chọn Nâng Cao⟦/3⟧ \"Tạo quái vật trên nông trại\" khi tạo tệp lưu mới.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

@@ -101,7 +101,7 @@
 },
 "e01584bb10": {
 "src": "⟦1⟧Fishing:⟦/1⟧ ⟦2⟧Willy⟦/2⟧ may randomly request 1-4 albacore in ⟦3⟧Fall⟦/3⟧ or ⟦4⟧Winter⟦/4⟧ at the ⟦5⟧\"Help Wanted\" board⟦/5⟧ outside ⟦6⟧Pierre's General Store⟦/6⟧ for a reward of ⟦7/⟧ per fish.  (You get to keep the fish).",
-"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Willy⟦/2⟧ có thể yêu cầu ngẫu nhiên 1–4 con Cá Ngừ Trắng vào ⟦3⟧Mùa Thu⟦/3⟧ hoặc ⟦4⟧Mùa Đông⟦/4⟧ trên ⟦5⟧bảng \"Cần Giúp Đỡ\"⟦/5⟧ bên ngoài ⟦6⟧Tiệm Tạp Hóa Pierre⟦/6⟧ với phần thưởng ⟦7/⟧ mỗi con. (Anh/chị vẫn được giữ lại cá).",
+"vi": "⟦1⟧Câu Cá:⟦/1⟧ ⟦2⟧Willy⟦/2⟧ có thể yêu cầu ngẫu nhiên 1–4 con Cá Ngừ Trắng vào ⟦3⟧Mùa Thu⟦/3⟧ hoặc ⟦4⟧Mùa Đông⟦/4⟧ trên ⟦5⟧bảng \"Cần Giúp Đỡ\"⟦/5⟧ bên ngoài ⟦6⟧Tiệm Tạp Hóa Pierre⟦/6⟧ với phần thưởng ⟦7/⟧ mỗi con. (Bạn vẫn được giữ lại cá).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -586,7 +586,7 @@
 },
 "e06081946c": {
 "src": "Penny confesses her feelings for you.",
-"vi": "Penny thổ lộ tình cảm với anh/chị.",
+"vi": "Penny thổ lộ tình cảm với bạn.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -829,7 +829,7 @@
 },
 "e088aef24d": {
 "src": "⟦1/⟧ warps you directly to the ⟦2⟧The Desert⟦/2⟧. It's a placeable building on the farm, and is not consumed on use.",
-"vi": "⟦1/⟧ đưa anh/chị thẳng đến ⟦2⟧Sa Mạc⟦/2⟧. Đây là công trình có thể đặt trên nông trại và không bị tiêu hao khi dùng.",
+"vi": "⟦1/⟧ đưa bạn thẳng đến ⟦2⟧Sa Mạc⟦/2⟧. Đây là công trình có thể đặt trên nông trại và không bị tiêu hao khi dùng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1102,7 +1102,7 @@
 },
 "e0b437eb0f": {
 "src": "⟦1⟧Pierre's General Store⟦/1⟧ is closed on Wednesdays, and the building cannot be entered. Once the ⟦2⟧Community Center⟦/2⟧ is restored or ⟦3⟧the Player⟦/3⟧ has obtained the ⟦4⟧Key To The Town⟦/4⟧, the store stays open all week.",
-"vi": "⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ đóng cửa vào các ngày Thứ Tư và không thể vào trong. Sau khi ⟦2⟧Nhà Văn Hóa⟦/2⟧ được khôi phục hoặc ⟦3⟧anh/chị⟦/3⟧ có được ⟦4⟧Chìa Khóa Vạn Năng⟦/4⟧, cửa hàng sẽ mở cửa cả tuần.",
+"vi": "⟦1⟧Tiệm Tạp Hóa Pierre⟦/1⟧ đóng cửa vào các ngày Thứ Tư và không thể vào trong. Sau khi ⟦2⟧Nhà Văn Hóa⟦/2⟧ được khôi phục hoặc ⟦3⟧bạn⟦/3⟧ có được ⟦4⟧Chìa Khóa Vạn Năng⟦/4⟧, cửa hàng sẽ mở cửa cả tuần.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

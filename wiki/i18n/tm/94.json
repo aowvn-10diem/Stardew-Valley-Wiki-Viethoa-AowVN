@@ -95,7 +95,7 @@
 },
 "940f609e9a": {
 "src": "⟦1⟧If you are to examine Marnie's trash can whilst she is in the same room, she asks⟦/1⟧",
-"vi": "⟦1⟧Nếu anh/chị lục thùng rác của Marnie khi bà đang ở cùng phòng, bà sẽ hỏi⟦/1⟧",
+"vi": "⟦1⟧Nếu bạn lục thùng rác của Marnie khi bà đang ở cùng phòng, bà sẽ hỏi⟦/1⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -561,7 +561,7 @@
 },
 "9467b8cfa7": {
 "src": "He confesses his true feelings for you, and you embrace under the full moon.",
-"vi": "Anh thổ lộ tình cảm thật của mình với anh/chị, và hai người ôm nhau dưới ánh trăng tròn.",
+"vi": "Anh thổ lộ tình cảm thật của mình với bạn, và hai người ôm nhau dưới ánh trăng tròn.",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
@@ -713,7 +713,7 @@
 },
 "947445d719": {
 "src": "Although you can enter the Clinic most days between 9am and 3pm, you cannot purchase medical supplies unless ⟦1⟧Maru⟦/1⟧ or ⟦2⟧Harvey⟦/2⟧ is behind the supplies counter.",
-"vi": "Dù có thể vào Trạm Xá hầu hết các ngày từ 9:00 sáng đến 3:00 chiều, anh/chị không thể mua vật tư y tế trừ khi ⟦1⟧Maru⟦/1⟧ hoặc ⟦2⟧Harvey⟦/2⟧ đang đứng sau quầy.",
+"vi": "Dù có thể vào Trạm Xá hầu hết các ngày từ 9:00 sáng đến 3:00 chiều, bạn không thể mua vật tư y tế trừ khi ⟦1⟧Maru⟦/1⟧ hoặc ⟦2⟧Harvey⟦/2⟧ đang đứng sau quầy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -886,7 +886,7 @@
 },
 "9495884c11": {
 "src": "The Hoe may be upgraded at the ⟦1⟧Blacksmith⟦/1⟧.  The cost and resource requirements for each upgrade are shown in the table below.  To till more than one tile at a time, hold left-click to \"power-up\" an upgraded Hoe, then release it to till an area. While charging an upgraded Hoe, the tool hit area can be adjusted by moving the character, who will continue to face in the same direction.",
-"vi": "Cuốc có thể nâng cấp tại ⟦1⟧Tiệm Rèn⟦/1⟧. Chi phí và nguyên liệu cho từng bậc nâng cấp được liệt kê trong bảng bên dưới. Để cuốc nhiều ô đất cùng lúc, giữ chuột trái để \"tụ lực\" cho chiếc Cuốc đã nâng cấp rồi thả ra để xới cả một vùng. Trong lúc đang tụ lực, anh/chị có thể điều chỉnh vùng tác động của công cụ bằng cách di chuyển nhân vật, trong khi nhân vật vẫn giữ nguyên hướng mặt.",
+"vi": "Cuốc có thể nâng cấp tại ⟦1⟧Tiệm Rèn⟦/1⟧. Chi phí và nguyên liệu cho từng bậc nâng cấp được liệt kê trong bảng bên dưới. Để cuốc nhiều ô đất cùng lúc, giữ chuột trái để \"tụ lực\" cho chiếc Cuốc đã nâng cấp rồi thả ra để xới cả một vùng. Trong lúc đang tụ lực, bạn có thể điều chỉnh vùng tác động của công cụ bằng cách di chuyển nhân vật, trong khi nhân vật vẫn giữ nguyên hướng mặt.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1199,7 +1199,7 @@
 },
 "94ca38d2b0": {
 "src": "Sebastian has replaced his Solarion Chronicles table with a terrarium in his spouse room. He explains that he made the terrarium for the frog, since it couldn't survive in the wild anymore. He's pleased that the frog is in better health, but wonders if it will be lonely. You can respond to him here:",
-"vi": "Sebastian đã thay chiếc bàn chơi Biên Niên Sử Solarion bằng một bể nuôi cạn trong phòng vợ/chồng của anh. Anh giải thích mình làm bể này cho chú ếch vì nó không thể tự sống ngoài tự nhiên được nữa. Anh vui vì chú ếch đã khỏe hơn, nhưng băn khoăn không biết nó có cô đơn không. Anh/chị có thể trả lời:",
+"vi": "Sebastian đã thay chiếc bàn chơi Biên Niên Sử Solarion bằng một bể nuôi cạn trong phòng vợ/chồng của anh. Anh giải thích mình làm bể này cho chú ếch vì nó không thể tự sống ngoài tự nhiên được nữa. Anh vui vì chú ếch đã khỏe hơn, nhưng băn khoăn không biết nó có cô đơn không. Bạn có thể trả lời:",
 "status": "DA_DICH",
 "kind": "param:heart event.details",
 "n": 1,
