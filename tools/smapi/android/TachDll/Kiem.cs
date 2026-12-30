@@ -28,24 +28,27 @@ static class Kiem
             }
         }
 
-        // launcher đổi mọi chỗ game dùng MainActivity sang SMAPIActivity ngay trên máy; thiếu hàm nào là lần mở đầu tiên báo lỗi
-        var game = ModuleDefinition.ReadModule(Path.Combine(dir, "StardewValley.dll"), new ReaderParameters { AssemblyResolver = r });
-        var chu = ModuleDefinition.ReadModule(Path.Combine(dir, "SMAPIGameLoader.dll"), new ReaderParameters { AssemblyResolver = r }).GetType("Launcher.SMAPIActivity");
-        const string Main = "StardewValley.MainActivity";
         int doi = 0;
-        foreach (var i in game.GetTypes().Where(t => t.FullName != Main && !t.FullName.StartsWith(Main + "/")).SelectMany(t => t.Methods).Where(h => h.HasBody).SelectMany(h => h.Body.Instructions))
+        if (File.Exists(Path.Combine(dir, "SMAPIGameLoader.dll")))   // bản iOS không có vỏ này
         {
-            if (i.Operand is not MemberReference { DeclaringType.FullName: Main } c || (c is FieldReference && c.Name == "instance"))
-                continue;
-            doi++;
-            string ten = c.FullName.Replace(Main + "::", "::");
-            bool co = false;
-            for (TypeDefinition? t = chu; t != null && !co; t = t.BaseType?.Resolve())
-                co = c is FieldReference
-                    ? t.Fields.Any(f => f.IsPublic && f.FullName.Replace(t.FullName + "::", "::") == ten)
-                    : t.Methods.Any(f => f.IsPublic && f.FullName.Replace(t.FullName + "::", "::") == ten);
-            if (!co)
-                loi.Add("SMAPIActivity thiếu " + c.FullName);
+            // launcher đổi mọi chỗ game dùng MainActivity sang SMAPIActivity ngay trên máy; thiếu hàm nào là lần mở đầu tiên báo lỗi
+            var game = ModuleDefinition.ReadModule(Path.Combine(dir, "StardewValley.dll"), new ReaderParameters { AssemblyResolver = r });
+            var chu = ModuleDefinition.ReadModule(Path.Combine(dir, "SMAPIGameLoader.dll"), new ReaderParameters { AssemblyResolver = r }).GetType("Launcher.SMAPIActivity");
+            const string Main = "StardewValley.MainActivity";
+            foreach (var i in game.GetTypes().Where(t => t.FullName != Main && !t.FullName.StartsWith(Main + "/")).SelectMany(t => t.Methods).Where(h => h.HasBody).SelectMany(h => h.Body.Instructions))
+            {
+                if (i.Operand is not MemberReference { DeclaringType.FullName: Main } c || (c is FieldReference && c.Name == "instance"))
+                    continue;
+                doi++;
+                string ten = c.FullName.Replace(Main + "::", "::");
+                bool co = false;
+                for (TypeDefinition? t = chu; t != null && !co; t = t.BaseType?.Resolve())
+                    co = c is FieldReference
+                        ? t.Fields.Any(f => f.IsPublic && f.FullName.Replace(t.FullName + "::", "::") == ten)
+                        : t.Methods.Any(f => f.IsPublic && f.FullName.Replace(t.FullName + "::", "::") == ten);
+                if (!co)
+                    loi.Add("SMAPIActivity thiếu " + c.FullName);
+            }
         }
         Console.WriteLine($"{n} lời gọi giữa các DLL, {doi} chỗ game gọi MainActivity, {loi.Count} lỗi");
         foreach (string x in loi)
