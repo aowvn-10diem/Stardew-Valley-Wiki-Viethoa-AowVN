@@ -48,7 +48,7 @@ namespace AowVN.TuongThich
                 ["mod_khong_chay"] = new JArray(DanhSachMod.CacBiBo.Where(b => !chon.Contains(b.Manifest?.UniqueID ?? "")).Take(100).Select(b => $"{b.Manifest?.UniqueID ?? b.Ten}: {b.Loi}")),
                 ["nhat_ky"] = NhatKy(nhom.Select(g => g.Ten).ToArray()),
             };
-            return Che(goc.ToString(Formatting.Indented));
+            return Che(goc.ToString());     // mặc định đã xuống dòng; vỏ app Android kèm Newtonsoft.Json cũ, không có ToString(Formatting)
         }
 
         private static JObject MoiTruong() => new()
