@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Kiểm phần tìm và sửa tệp game hỏng. Không cần tệp game: dotnet run -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="../MenuMod/SoatTep.cs" /><Compile Include="../MenuMod/NguonGoc.cs" /></ItemGroup>
+</Project>

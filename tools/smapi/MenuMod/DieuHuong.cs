@@ -68,7 +68,12 @@ namespace AowVN.MenuMod
             }
             Rectangle[] ds = this.DiemHienTai;
             Rectangle nay = ds.Where(r => r.Contains(cho)).OrderBy(r => r.Width * r.Height).FirstOrDefault(new Rectangle(cho.X, cho.Y, 1, 1));
-            if (Gan(ds, nay, h) is { } toi)
+            Rectangle? gan = Gan(ds, nay, h);
+            // danh sách dài thì đẩy xuống chỉ cuộn, có khi mấy trăm hàng mới tới nút ở dưới: đẩy sang phải để nhảy thẳng tới đó
+            if (h.X > 0 && !this.CoHop && this.SoCot == 1 && this.SoMuc > this.SoDong && this.MucTai(cho.X, cho.Y) >= 0 && !(gan is { } g && g.Center.Y >= nay.Top && g.Center.Y <= nay.Bottom)
+                && ds.Where(r => r.Top >= this.YDuoi).OrderByDescending(r => r.Right).ToArray() is { Length: > 0 } duoi)
+                gan = duoi[0];
+            if (gan is { } toi)
             {
                 this.ToiDiem(toi);
                 Game1.playSound("shiny4");

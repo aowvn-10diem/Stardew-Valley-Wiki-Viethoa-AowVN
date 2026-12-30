@@ -20,6 +20,14 @@ namespace AowVN.MenuMod
         /// <summary>Thư mục của app, người chơi thấy trong Tệp, mục Trên iPhone.</summary>
         public static string TaiLieu => Environment.GetFolderPath(Environment.SpecialFolder.Personal);
 
+        /// <summary>Bản gốc của dữ liệu game, nằm trong app nên người chơi không sửa được.</summary>
+        public static string ContentGoc()
+        {
+            Type t = Lop("Foundation.NSBundle");
+            object? app = t.GetProperty("MainBundle")!.GetValue(null);
+            return Path.Combine((string)t.GetProperty("BundlePath")!.GetValue(app)!, "BundledGame", "StardewValley", "Content");
+        }
+
         public static string? BoNhoTam()
         {
             Type t = Lop("UIKit.UIPasteboard");

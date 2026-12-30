@@ -25,6 +25,9 @@ namespace AowVN.MenuMod
             lock (Khoa) Moi = $"Đã cài {ten}. Mở lại game để dùng.";
         }
 
+        /// <summary>Gọi được từ luồng nền.</summary>
+        public static void Dat(string loi) { lock (Khoa) Moi = loi; }
+
         /// <summary>Gọi mỗi nhịp game: đang chơi thì hiện ở góc màn hình như lời báo của game.</summary>
         public static void Nhip()
         {
