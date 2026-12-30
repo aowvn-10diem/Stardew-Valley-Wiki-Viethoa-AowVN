@@ -1,5 +1,6 @@
 // VaSmapi <vào.dll> <ra.dll> <AowVN.SmapiViet.dll>   : nối bản dịch vào DLL SMAPI, in số chỗ đã nối
 // VaSmapi --tuong-thich <vào.dll> <ra.dll>             : chỉ nối phần đọc i18n/vi.json và chạy thử mod cũ (SMAPI Android dựng từ mã nguồn, không qua bước nối console)
+// VaSmapi --cam-ung <vào.dll> <ra.dll>                 : Việt hóa nút và thông báo của mod cảm ứng iOS (SDVMobileControls.dll) theo cam-ung-vi.json, nới mức thu phóng như bản Android
 // VaSmapi --chu <tệp.dll>...                          : in mọi chuỗi chữ trong DLL (JSON), để đối chiếu bản dịch với bản SMAPI mới
 // VaSmapi --thu <AowVN.SmapiViet.dll>                 : đọc JSON mảng câu tiếng Anh ở stdin, in JSON mảng câu đã dịch
 using System.Reflection;
@@ -59,6 +60,16 @@ if (args is ["--tuong-thich", var vaoTt, var raTt])
         return 6;
     tt.Write(raTt, new dnlib.DotNet.Writer.ModuleWriterOptions(tt));
     Console.WriteLine("đã nối phần đọc i18n/vi.json và chạy thử mod cũ");
+    return 0;
+}
+
+if (args is ["--cam-ung", var vaoCu, var raCu])
+{
+    using var cu = ModuleDefMD.Load(File.ReadAllBytes(vaoCu));
+    if (!NoiThuPhong(cu) || !VietHoaCamUng(cu) || !NoiVeNut(cu))
+        return 7;
+    cu.Write(raCu, new dnlib.DotNet.Writer.ModuleWriterOptions(cu));
+    Console.WriteLine("đã nới mức thu phóng bằng hai ngón, Việt hóa nút và thông báo, mở chỗ vẽ nút pixel");
     return 0;
 }
 
@@ -340,4 +351,290 @@ static bool BoChoPhim(ModuleDefMD m)
     if (so == 0)
         Console.Error.WriteLine("Không thấy chỗ SMAPI chờ bấm phím sau khi game văng.");
     return so > 0;
+}
+
+// Mod cảm ứng iOS chỉ cho thu phóng từ 0,75 tới 2 lần. Bản Android (StardewValley.Mobile.PinchZoom): nhỏ nhất là cạnh dài màn hình / 4096, lớn nhất 4 lần.
+// Ở đây chặn thêm mức 0,5: máy màn hình nhỏ mà nhìn xa hơn nữa thì vẽ quá nhiều ô. Trong HandlePinchZoom:
+//   Math.Clamp(x, 0.75f, 2f)  thành  Math.Clamp(x, Math.Max(0.5f, Math.Max(_rawW, _rawH) / 4096f), 4f)
+//   và điều kiện lưu mức cuối cùng khi nhấc tay (>= 0.7f) thành >= 0.3f, không thì mức nhỏ hơn 0,7 không được lưu.
+static bool NoiThuPhong(ModuleDefMD m)
+{
+    var lop = m.Find("SDVMobileControls.MobileControlsEngine", false);
+    var ham = lop?.Methods.Where(x => x.Name == "HandlePinchZoom" && x.HasBody).ToList();
+    FieldDef? rong = lop?.FindField("_rawW"), cao = lop?.FindField("_rawH");
+    var l = ham is { Count: 1 } ? ham[0].Body.Instructions : null;
+    List<Instruction> So(float v) => l!.Where(i => i.OpCode == OpCodes.Ldc_R4 && (float)i.Operand == v).ToList();
+    if (l is null || rong is null || cao is null || So(0.75f) is not [var nho] || So(2f) is not [var lon] || So(0.7f) is not [var luu]
+        || l.IndexOf(lon) != l.IndexOf(nho) + 1 || l[l.IndexOf(lon) + 1].Operand is not IMethod { Name: var kep } || kep != "Clamp")
+    {
+        Console.Error.WriteLine("Mod cảm ứng iOS đã đổi cấu trúc (hoặc đã nới rồi), không nới được mức thu phóng.");
+        return false;
+    }
+    lon.Operand = 4f;
+    luu.Operand = 0.3f;
+    var toan = ((IMethod)l[l.IndexOf(lon) + 1].Operand).DeclaringType;
+    var c = m.CorLibTypes;
+    var lonHonI = new MemberRefUser(m, "Max", MethodSig.CreateStatic(c.Int32, c.Int32, c.Int32), toan);
+    var lonHonF = new MemberRefUser(m, "Max", MethodSig.CreateStatic(c.Single, c.Single, c.Single), toan);
+    nho.Operand = 0.5f;
+    int cho = l.IndexOf(nho);
+    foreach (var i in new[]
+    {
+        OpCodes.Ldarg_0.ToInstruction(), OpCodes.Ldfld.ToInstruction(rong), OpCodes.Ldarg_0.ToInstruction(), OpCodes.Ldfld.ToInstruction(cao),
+        OpCodes.Call.ToInstruction(lonHonI), OpCodes.Conv_R4.ToInstruction(), OpCodes.Ldc_R4.ToInstruction(4096f), OpCodes.Div.ToInstruction(),
+        OpCodes.Call.ToInstruction(lonHonF)
+    })
+        l.Insert(++cho, i);
+    return true;
+}
+
+// Nút của mod cảm ứng viết cứng tiếng Anh, thông báo tiếng Việt có sẵn thì không dấu vì phông 5x7 của nó chỉ có chữ không dấu.
+// Thay chữ theo cam-ung-vi.json, chữ có dấu thì vẽ bằng Game1.smallFont.
+static bool VietHoaCamUng(ModuleDefMD m)
+{
+    bool Hong(string s) { Console.Error.WriteLine("Mod cảm ứng iOS đã đổi cấu trúc, không Việt hóa được: " + s); return false; }
+    var bang = JsonSerializer.Deserialize<Dictionary<string, Dictionary<string, string>>>(Assembly.GetExecutingAssembly().GetManifestResourceStream("cam-ung-vi.json")!)!;
+    // "ve" chỉ thay trong hàm vẽ: những chữ như KEY, ESC, MAP còn là tên phím người chơi tự đặt.
+    // "luu" chỉ thay trong dòng tả bản lưu nhanh.
+    var chua = bang.SelectMany(x => x.Value.Keys.Select(k => x.Key + " " + k)).ToHashSet();
+    foreach (var h in m.GetTypes().SelectMany(t => t.Methods).Where(h => h.HasBody))
+        foreach (var i in h.Body.Instructions.Where(i => i.OpCode == OpCodes.Ldstr))
+        {
+            string s = (string)i.Operand;
+            if (bang["chung"].TryGetValue(s, out var v)) chua.Remove("chung " + s);
+            else if (h.DeclaringType.Name == "SaveSlotInfo" && bang["luu"].TryGetValue(s, out v)) chua.Remove("luu " + s);
+            else if (h.Name.StartsWith("Draw") && bang["ve"].TryGetValue(s, out v)) chua.Remove("ve " + s);
+            else continue;
+            i.Operand = v;
+        }
+    if (chua.Count > 0)
+        return Hong("không thấy chữ " + string.Join(", ", chua));
+
+    // Luôn dùng tiếng Việt, không phụ thuộc cài đặt ngôn ngữ của trình khởi chạy.
+    var laViet = m.Find("SDVMobileControls.GardenLang", false)?.FindMethod("get_IsVi");
+    var cau = m.Find("SDVMobileControls.PadBridge", false);
+    var ve = cau?.Methods.SingleOrDefault(x => x.Name == "DrawCenteredString" && x.MethodSig.Params.Count == 6);
+    if (laViet is null || ve is null)
+        return Hong("GardenLang.IsVi, PadBridge.DrawCenteredString");
+    laViet.Body = new CilBody();
+    laViet.Body.Instructions.Add(OpCodes.Ldc_I4_1.ToInstruction());
+    laViet.Body.Instructions.Add(OpCodes.Ret.ToInstruction());
+
+    // Ô chữ nhỏ ở màn kéo thả nút tự bỏ dấu trước khi vẽ.
+    int bo = 0;
+    foreach (var h in m.Find("SDVMobileControls.MobileControlsEngine", false).Methods.Where(h => h.HasBody))
+        for (int k = 1; k < h.Body.Instructions.Count; k++)
+            if (h.Body.Instructions[k].Operand is IMethod { Name: var t } && t == "ToAsciiSafe" && h.Body.Instructions[k - 1].Operand is IField { Name: var f } && f == "_editLiveBadgeText")
+            {
+                h.Body.Instructions[k].OpCode = OpCodes.Nop;
+                h.Body.Instructions[k].Operand = null;
+                bo++;
+            }
+    if (bo != 1)
+        return Hong("_editLiveBadgeText");
+
+    var goi = m.GetMemberRefs().ToList();
+    MemberRef? Lay(string kieu, string ten, int so = -1) => goi.FirstOrDefault(r => r.DeclaringType?.Name == kieu && r.Name == ten && (so < 0 || r.MethodSig?.Params.Count == so));
+    var c = m.CorLibTypes;
+    MemberRef? phong = Lay("Game1", "smallFont"), doChu = Lay("SpriteFont", "MeasureString", 1), vx = Lay("Vector2", "X"), vy = Lay("Vector2", "Y"), taoV = Lay("Vector2", ".ctor", 2), khong = Lay("Vector2", "get_Zero", 0),
+        rx = Lay("Rectangle", "X"), ry = Lay("Rectangle", "Y"), rw = Lay("Rectangle", "Width"), rh = Lay("Rectangle", "Height"),
+        veChu = goi.FirstOrDefault(r => r.DeclaringType?.Name == "SpriteBatch" && r.Name == "DrawString" && r.MethodSig is { Params: { Count: 9 } p } && p[0].TypeName == "SpriteFont" && p[1].ElementType == ElementType.String && p[6].ElementType == ElementType.R4);
+    var toan = m.GetTypeRefs().FirstOrDefault(t => t.FullName == "System.Math");
+    if (phong is null || doChu is null || vx is null || vy is null || taoV is null || khong is null || rx is null || ry is null || rw is null || rh is null || veChu is null || toan is null)
+        return Hong("hàm vẽ chữ của game");
+    var nho = new MemberRefUser(m, "Min", MethodSig.CreateStatic(c.Single, c.Single, c.Single), toan);
+    var o = ve.MethodSig.Params;
+
+    // static bool AowVNVeCoDau(SpriteBatch sb, string text, Rectangle rect, Color color, int scale)
+    var ham = new MethodDefUser("AowVNVeCoDau", MethodSig.CreateStatic(c.Boolean, o[0], o[2], o[3], o[4], o[5]), dnlib.DotNet.MethodImplAttributes.IL, dnlib.DotNet.MethodAttributes.Assembly | dnlib.DotNet.MethodAttributes.Static | dnlib.DotNet.MethodAttributes.HideBySig);
+    cau!.Methods.Add(ham);
+    ham.Parameters.UpdateParameterTypes();
+    var b = ham.Body = new CilBody { InitLocals = true };
+    Local so = b.Variables.Add(new Local(c.Int32)), co = b.Variables.Add(new Local(doChu.MethodSig.RetType)), tyLe = b.Variables.Add(new Local(c.Single)), xong = b.Variables.Add(new Local(c.Boolean));
+    var l = b.Instructions;
+    Parameter sb = ham.Parameters[0], chu = ham.Parameters[1], khung = ham.Parameters[2], mau = ham.Parameters[3], cap = ham.Parameters[4];
+    void T(Instruction i) => l.Add(i);
+    void Khung(MemberRef r) { T(OpCodes.Ldarga.ToInstruction(khung)); T(OpCodes.Ldfld.ToInstruction(r)); T(OpCodes.Conv_R4.ToInstruction()); }
+    void Co(MemberRef r) { T(OpCodes.Ldloca.ToInstruction(co)); T(OpCodes.Ldfld.ToInstruction(r)); }
+    Instruction khongVe = OpCodes.Ldc_I4_0.ToInstruction(), dau = OpCodes.Ldloc.ToInstruction(so), batDau = OpCodes.Ldsfld.ToInstruction(phong), tra = OpCodes.Ldloc.ToInstruction(xong), thu = OpCodes.Ldsfld.ToInstruction(phong);
+    var tang = OpCodes.Ldloc.ToInstruction(so);
+    T(OpCodes.Ldarg.ToInstruction(chu)); T(OpCodes.Brfalse.ToInstruction(khongVe));
+    // chữ không dấu thì để phông gốc vẽ
+    T(dau); T(OpCodes.Ldarg.ToInstruction(chu)); T(OpCodes.Callvirt.ToInstruction(new MemberRefUser(m, "get_Length", MethodSig.CreateInstance(c.Int32), c.String.TypeDefOrRef))); T(OpCodes.Bge.ToInstruction(khongVe));
+    T(OpCodes.Ldarg.ToInstruction(chu)); T(OpCodes.Ldloc.ToInstruction(so)); T(OpCodes.Callvirt.ToInstruction(new MemberRefUser(m, "get_Chars", MethodSig.CreateInstance(c.Char, c.Int32), c.String.TypeDefOrRef)));
+    T(OpCodes.Ldc_I4.ToInstruction(127)); T(OpCodes.Bgt.ToInstruction(batDau));
+    T(tang); T(OpCodes.Ldc_I4_1.ToInstruction()); T(OpCodes.Add.ToInstruction()); T(OpCodes.Stloc.ToInstruction(so)); T(OpCodes.Br.ToInstruction(dau));
+    T(batDau); T(OpCodes.Brfalse.ToInstruction(khongVe));
+    T(thu); T(OpCodes.Ldarg.ToInstruction(chu)); T(OpCodes.Callvirt.ToInstruction(doChu)); T(OpCodes.Stloc.ToInstruction(co));
+    // phông gốc cao 7 điểm nhân cap; dòng của smallFont cao gần gấp đôi chữ hoa
+    T(OpCodes.Ldarg.ToInstruction(cap)); T(OpCodes.Conv_R4.ToInstruction()); T(OpCodes.Ldc_R4.ToInstruction(14f)); T(OpCodes.Mul.ToInstruction());
+    Khung(rh); T(OpCodes.Ldc_R4.ToInstruction(0.9f)); T(OpCodes.Mul.ToInstruction()); T(OpCodes.Call.ToInstruction(nho)); Co(vy); T(OpCodes.Div.ToInstruction());
+    Khung(rw); T(OpCodes.Ldc_R4.ToInstruction(0.9f)); T(OpCodes.Mul.ToInstruction()); Co(vx); T(OpCodes.Div.ToInstruction()); T(OpCodes.Call.ToInstruction(nho)); T(OpCodes.Stloc.ToInstruction(tyLe));
+    void Giua(MemberRef goc, MemberRef dai, MemberRef cChu)
+    {
+        Khung(goc); Khung(dai); Co(cChu); T(OpCodes.Ldloc.ToInstruction(tyLe)); T(OpCodes.Mul.ToInstruction()); T(OpCodes.Sub.ToInstruction());
+        T(OpCodes.Ldc_R4.ToInstruction(0.5f)); T(OpCodes.Mul.ToInstruction()); T(OpCodes.Add.ToInstruction());
+    }
+    T(OpCodes.Ldarg.ToInstruction(sb)); T(OpCodes.Ldsfld.ToInstruction(phong)); T(OpCodes.Ldarg.ToInstruction(chu));
+    Giua(rx, rw, vx); Giua(ry, rh, vy); T(OpCodes.Newobj.ToInstruction(taoV));
+    T(OpCodes.Ldarg.ToInstruction(mau)); T(OpCodes.Ldc_R4.ToInstruction(0f)); T(OpCodes.Call.ToInstruction(khong)); T(OpCodes.Ldloc.ToInstruction(tyLe)); T(OpCodes.Ldc_I4_0.ToInstruction()); T(OpCodes.Ldc_R4.ToInstruction(0f));
+    T(OpCodes.Callvirt.ToInstruction(veChu)); T(OpCodes.Ldc_I4_1.ToInstruction()); T(OpCodes.Stloc.ToInstruction(xong)); T(OpCodes.Leave.ToInstruction(tra));
+    var bat = OpCodes.Pop.ToInstruction(); // chữ có ký tự lạ (tên nông trại): để phông gốc vẽ
+    T(bat); T(OpCodes.Leave.ToInstruction(tra));
+    T(tra); T(OpCodes.Ret.ToInstruction());
+    T(khongVe); T(OpCodes.Ret.ToInstruction());
+    b.ExceptionHandlers.Add(new ExceptionHandler(ExceptionHandlerType.Catch) { TryStart = thu, TryEnd = bat, HandlerStart = bat, HandlerEnd = tra, CatchType = c.Object.TypeDefOrRef });
+
+    // Dòng tả bản lưu: "SPR 5 Y1 6:00AM - FARM" thành "Ngày 5 Mùa Xuân, Năm thứ 1, 6:00 sa - Nông trại"
+    var luu = m.Find("SDVMobileControls.SaveSlotInfo", false);
+    var tenBan = luu?.FindMethod("FormatHeaderLine");
+    MethodDef? L(string ten) => luu?.FindMethod(ten);
+    if (tenBan is null || L("get_IsAutoSave") is not { } tuLuu || L("get_DayOfMonth") is not { } ngay || L("get_Year") is not { } nam || L("get_Season") is not { } mua || L("get_LocationName") is not { } noi || L("get_MineLevel") is not { } tang2 || L("FormatGameTime") is not { } gio)
+        return Hong("SaveSlotInfo");
+    var tienIch = new TypeRefUser(m, "StardewValley", "Utility", phong.DeclaringType.Scope as IResolutionScope ?? ((TypeRef)phong.DeclaringType).ResolutionScope);
+    // tên nơi lưu cũng bị bỏ dấu trước khi ghi
+    var boDau = m.Find("SDVMobileControls.MobileSaveSlotManager", false)?.FindMethod("StripNonAsciiForOverlay");
+    if (boDau is not { IsStatic: true, MethodSig.Params.Count: 1 })
+        return Hong("StripNonAsciiForOverlay");
+    boDau.Body = new CilBody();
+    boDau.Body.Instructions.Add(OpCodes.Ldarg_0.ToInstruction());
+    boDau.Body.Instructions.Add(OpCodes.Ret.ToInstruction());
+    var bn = tenBan.Body = new CilBody { InitLocals = true };
+    var nn = bn.Instructions;
+    void N(Instruction i) => nn.Add(i);
+    void Tu(IMethod h) { N(OpCodes.Ldarg_0.ToInstruction()); N(OpCodes.Call.ToInstruction(h)); }
+    var gop = new MemberRefUser(m, "Concat", MethodSig.CreateStatic(c.String, new SZArraySig(c.Object)), c.String.TypeDefOrRef);
+    int thuTu = 0;
+    void Phan(Action a) { N(OpCodes.Dup.ToInstruction()); N(OpCodes.Ldc_I4.ToInstruction(thuTu++)); a(); N(OpCodes.Stelem_Ref.ToInstruction()); }
+    void Cau(string s) => Phan(() => N(OpCodes.Ldstr.ToInstruction(s)));
+    void SoNguyen(IMethod h) { Tu(h); N(OpCodes.Box.ToInstruction(c.Int32.TypeDefOrRef)); }
+    N(OpCodes.Ldc_I4.ToInstruction(11)); N(OpCodes.Newarr.ToInstruction(c.Object.TypeDefOrRef));
+    Phan(() =>
+    {
+        Instruction thuong = OpCodes.Ldstr.ToInstruction(""), het = OpCodes.Nop.ToInstruction();
+        Tu(tuLuu); N(OpCodes.Brfalse.ToInstruction(thuong)); N(OpCodes.Ldstr.ToInstruction("[Tự lưu] ")); N(OpCodes.Br.ToInstruction(het)); N(thuong); N(het);
+    });
+    Cau("Ngày "); Phan(() => SoNguyen(ngay)); Cau(" ");
+    Phan(() =>
+    {
+        var co2 = OpCodes.Nop.ToInstruction();
+        Tu(mua); N(OpCodes.Dup.ToInstruction()); N(OpCodes.Brtrue.ToInstruction(co2)); N(OpCodes.Pop.ToInstruction()); N(OpCodes.Ldstr.ToInstruction("spring")); N(co2);
+        N(OpCodes.Call.ToInstruction(new MemberRefUser(m, "getSeasonNumber", MethodSig.CreateStatic(c.Int32, c.String), tienIch)));
+        N(OpCodes.Call.ToInstruction(new MemberRefUser(m, "getSeasonNameFromNumber", MethodSig.CreateStatic(c.String, c.Int32), tienIch)));
+    });
+    Cau(", Năm thứ "); Phan(() => SoNguyen(nam)); Cau(", "); Phan(() => Tu(gio)); Cau(" - ");
+    Phan(() =>
+    {
+        Instruction thuong = OpCodes.Nop.ToInstruction(), het = OpCodes.Nop.ToInstruction();
+        Tu(tang2); N(OpCodes.Ldc_I4_0.ToInstruction()); N(OpCodes.Ble.ToInstruction(thuong));
+        N(OpCodes.Ldstr.ToInstruction("Hầm mỏ tầng ")); SoNguyen(tang2); N(OpCodes.Call.ToInstruction(new MemberRefUser(m, "Concat", MethodSig.CreateStatic(c.String, c.Object, c.Object), c.String.TypeDefOrRef))); N(OpCodes.Br.ToInstruction(het));
+        N(thuong); Tu(noi); N(het);
+    });
+    N(OpCodes.Call.ToInstruction(gop)); N(OpCodes.Ret.ToInstruction());
+
+    var g = ve.Body.Instructions;
+    var goc0 = g[0];
+    var p2 = ve.Parameters; // [0] là this
+    foreach (var i in new[] { OpCodes.Ldarg.ToInstruction(p2[1]), OpCodes.Ldarg.ToInstruction(p2[3]), OpCodes.Ldarg.ToInstruction(p2[4]), OpCodes.Ldarg.ToInstruction(p2[5]), OpCodes.Ldarg.ToInstruction(p2[6]),
+                 OpCodes.Call.ToInstruction(ham), OpCodes.Brfalse.ToInstruction(goc0), OpCodes.Ret.ToInstruction() }.Reverse())
+        g.Insert(0, i);
+    return true;
+}
+
+// Cho menu MOD vẽ nút và cần (MenuMod/CamUng/VeNut.cs). Đầu ba hàm vẽ của PixelUi thêm:
+//   if (AowVNNut != null && AowVNNut(sb, r, label, role, pressed, độ rõ, tròn)) return;
+// Không có menu MOD thì hai trường này là null và mọi thứ vẽ như cũ. Thanh nút trên cũng cao lên: mức gốc 5,6% màn hình là khoảng 22 pt trên iPhone,
+// bằng nửa cỡ nút tối thiểu 44 pt Apple khuyên, và không đủ chỗ cho cả hình lẫn chữ.
+static bool NoiVeNut(ModuleDefMD m)
+{
+    bool Hong(string s) { Console.Error.WriteLine("Mod cảm ứng iOS đã đổi cấu trúc, không nối được phần vẽ nút: " + s); return false; }
+    var ui = m.Find("SDVMobileControls.PixelUi", false);
+    MethodDef? H(string ten, int so) => ui?.Methods.SingleOrDefault(x => x.Name == ten && x.HasBody && x.MethodSig.Params.Count == so);
+    if (H("DrawPixelPill", 10) is not { } vuong || H("DrawPixelMedallion", 8) is not { } tron || H("DrawPixelSmileyButton", 6) is not { } cuoi || H("DrawPixelJoystick", 7) is not { } can || H("DrawCustomKeyButton", 10) is not { } phim || ui!.FindMethod("get_PcKeyOpacity") is not { } roPhim
+        || ui.FindMethod("get_HudOpacity") is not { } roNut || ui.FindMethod("get_GlobalOpacity") is not { } roTron)
+        return Hong("PixelUi");
+    var c = m.CorLibTypes;
+    TypeSig sb = vuong.MethodSig.Params[0], khung = vuong.MethodSig.Params[3], v2 = can.MethodSig.Params[1];
+    (FieldDef Truong, MemberRef Goi) Mo(string ten, params TypeSig[] kieu)
+    {
+        var func = new ClassSig(new TypeRefUser(m, "System", "Func`" + (kieu.Length + 1), c.AssemblyRef));
+        var day = new GenericInstSig(func, kieu.Append(c.Boolean).ToList());
+        var f = new FieldDefUser(ten, new FieldSig(day), dnlib.DotNet.FieldAttributes.Public | dnlib.DotNet.FieldAttributes.Static);
+        ui.Fields.Add(f);
+        return (f, new MemberRefUser(m, "Invoke", MethodSig.CreateInstance(new GenericVar(kieu.Length), Enumerable.Range(0, kieu.Length).Select(i => (TypeSig)new GenericVar(i)).ToArray()), new TypeSpecUser(day)));
+    }
+    var nut = Mo("AowVNNut", sb, khung, c.String, c.Int32, c.Boolean, c.Single, c.Boolean);
+    var canMoi = Mo("AowVNCan", sb, v2, c.Single, v2, c.Boolean, c.Single);
+    void Chen(MethodDef h, (FieldDef Truong, MemberRef Goi) cho, params object[] doi)
+    {
+        var l = h.Body.Instructions;
+        Instruction dau = l[0];
+        int k = 0;
+        void T(Instruction i) => l.Insert(k++, i);
+        T(OpCodes.Ldsfld.ToInstruction(cho.Truong)); T(OpCodes.Brfalse.ToInstruction(dau));
+        T(OpCodes.Ldarg_0.ToInstruction()); T(OpCodes.Brfalse.ToInstruction(dau));
+        T(OpCodes.Ldsfld.ToInstruction(cho.Truong));
+        foreach (object o in doi)
+            T(o switch
+            {
+                string ten => OpCodes.Ldarg.ToInstruction(h.Parameters.Single(p => p.Name == ten)),
+                bool dung => OpCodes.Ldc_I4.ToInstruction(dung ? 1 : 0),
+                int so => OpCodes.Ldc_I4.ToInstruction(so),
+                char chu => OpCodes.Ldstr.ToInstruction("Cảm xúc"),
+                MethodDef lay => OpCodes.Call.ToInstruction(lay),
+                OpCode ma => ma.ToInstruction(),
+                _ => throw new InvalidOperationException()
+            });
+        T(OpCodes.Callvirt.ToInstruction(cho.Goi)); T(OpCodes.Brfalse.ToInstruction(dau)); T(OpCodes.Ret.ToInstruction());
+        h.Body.SimplifyBranches();
+        h.Body.OptimizeBranches();
+    }
+    Chen(vuong, nut, "sb", "r", "label", "role", "pressed", "alphaScale", roNut, OpCodes.Mul, false);
+    Chen(cuoi, nut, "sb", "r", '☺', 0, "pressed", "alphaScale", roNut, OpCodes.Mul, false);
+    Chen(tron, nut, "sb", "r", "label", "role", "pressed", roTron, true);
+    // phím người chơi tự thêm: vai là 100 + dáng nút (2 là tròn)
+    Chen(phim, nut, "sb", "r", "label", "shape", 100, OpCodes.Add, "pressed", "alphaScale", roPhim, OpCodes.Mul, false);
+    Chen(can, canMoi, "sb", "center", "radius", "knob", "active", "opacityScale", roTron, OpCodes.Mul);
+
+    // Cỡ thanh nút trên: cao 9,2% màn hình (trần 15%), nút gần vuông thay cho dẹt
+    var cao = m.Find("SDVMobileControls.MobileControlsEngine", false)?.FindMethod("ComputeLayout")?.Body.Instructions;
+    if (cao is null) return Hong("ComputeLayout");
+    var so2 = cao.Where(i => i.OpCode == OpCodes.Ldc_R4).ToList();
+    // đoạn tính thanh nút: từ "0,056 x cạnh màn hình, ít nhất 22" tới hệ số 1,18 của nút Xoay
+    int tu = Enumerable.Range(0, so2.Count - 2).FirstOrDefault(i => (float)so2[i].Operand == 0.056f && (float)so2[i + 1].Operand == 22f && (float)so2[i + 2].Operand == 0.115f, -1);
+    int toi = tu < 0 ? -1 : so2.FindIndex(tu, i => (float)i.Operand == 1.18f);
+    if (toi < 0) return Hong("cỡ thanh nút");
+    Instruction goc = so2[tu], tran = so2[tu + 2], caoPhu = so2[toi], lePhu = so2[toi + 1];
+    if ((float)lePhu.Operand != 0.025f) return Hong("chỗ của nút Xoay, Đặc biệt");
+    so2 = so2.GetRange(tu, toi - tu);
+    foreach (var (cu, moi, lan) in new[] { (1.85f, 1.25f, 6), (2.15f, 1.25f, 6), (1.1f, 0.85f, 2) })
+    {
+        var ds = so2.Where(i => (float)i.Operand == cu).ToList();
+        if (ds.Count != lan) return Hong($"cỡ thanh nút, {cu} có {ds.Count} chỗ");
+        ds.ForEach(i => i.Operand = moi);
+    }
+    goc.Operand = 0.092f;
+    tran.Operand = 0.15f;
+    // Xoay, Đặt, Đặc biệt vốn nằm đè lên sổ nhiệm vụ: dời sang trái một nút
+    caoPhu.Operand = 1f;
+    lePhu.Operand = 0.12f;
+
+    // Nút trong túi đồ và rương: xếp dọc ở lề trái, vì nút cao lên mà vẫn nằm ngang thì che mất các thẻ của menu.
+    // Đổi mọi "x += rộng + kẽ" thành "y += cao + kẽ"; hàm này dùng chung cho cả vẽ lẫn nhận chạm.
+    var hamXep = m.Find("SDVMobileControls.MobileControlsEngine", false).FindMethod("GetMobileInvCtxRects");
+    if (hamXep?.Body is not { } xep || xep.Variables.Count < 6 || xep.Variables.Take(6).Any(v => v.Type.ElementType != ElementType.I4)) return Hong("GetMobileInvCtxRects");
+    xep.SimplifyMacros(hamXep.Parameters);
+    var lx = xep.Instructions;
+    Local ngang = xep.Variables[0], doc = xep.Variables[1], caoNut = xep.Variables[3];
+    int doi2 = 0;
+    for (int i = 5; i < lx.Count; i++)
+        if (lx[i].OpCode == OpCodes.Stloc && lx[i].Operand == ngang && lx[i - 1].OpCode == OpCodes.Add && lx[i - 2].OpCode == OpCodes.Add && lx[i - 5].OpCode == OpCodes.Ldloc && lx[i - 5].Operand == ngang)
+        {
+            lx[i].Operand = lx[i - 5].Operand = doc;
+            lx[i - 4].Operand = caoNut;
+            doi2++;
+        }
+    if (doi2 != 7) return Hong($"GetMobileInvCtxRects có {doi2} chỗ xếp nút");
+    xep.OptimizeMacros();
+    return true;
 }

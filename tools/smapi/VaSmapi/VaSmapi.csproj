@@ -11,5 +11,6 @@
   <ItemGroup>
     <!-- dnlib thay vì Mono.Cecil: ghi lại DLL mà không cần có MonoGame/Stardew Valley.dll bên cạnh -->
     <PackageReference Include="dnlib" Version="4.5.0" />
+    <EmbeddedResource Include="cam-ung-vi.json" LogicalName="cam-ung-vi.json" />
   </ItemGroup>
 </Project>

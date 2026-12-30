@@ -34,6 +34,10 @@
   <ItemGroup Condition="'$(KhoaBan)' != ''">
     <EmbeddedResource Include="$(KhoaBan)" LogicalName="khoa-ban" Visible="false" />
   </ItemGroup>
+  <!-- hình pixel của nút cảm ứng -->
+  <ItemGroup Condition="'$(MayIos)' != ''">
+    <EmbeddedResource Include="CamUng/nut-cam-ung.txt" LogicalName="nut-cam-ung" />
+  </ItemGroup>
   <!-- nhãn chạy được trên Android hay chưa, do ../kiem_android.py ghi -->
   <ItemGroup Condition="'$(MayAndroid)' != ''">
     <EmbeddedResource Include="android-mod.json" LogicalName="android-mod" />
