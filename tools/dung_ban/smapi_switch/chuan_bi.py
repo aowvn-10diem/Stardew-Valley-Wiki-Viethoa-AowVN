@@ -78,7 +78,7 @@ def them_mang(menu, goc_tin):
 
 
 def them_va(menu):
-    """Phần chỉ Switch cần (va/): sửa văng khi zoom, đi trong màn cấu hình mod bằng tay cầm, mô tả tiếng Việt cho mod đã cài."""
+    """Phần chỉ Switch cần (va/): sửa văng khi zoom, đỡ tốn bộ nhớ khi có mod mở rộng lớn, đi trong màn cấu hình mod bằng tay cầm, mô tả tiếng Việt cho mod đã cài."""
     for tep in os.listdir(DAY + '/va'):
         if tep.endswith('.cs'): ghi(f'{menu}/{tep}', doc(f'{DAY}/va/{tep}'))
     # chữ sửa ở kho-mod/tieng-viet.json, trang kho mod đã ghép sẵn theo mã mod
@@ -86,7 +86,7 @@ def them_va(menu):
     mo_ta = {ma: m['mo_ta_vi'] for ma, m in kho.items() if m.get('mo_ta_vi')}
     if len(mo_ta) < 50: sys.exit(f'LỖI: {KHO_VIET} chỉ có {len(mo_ta)} mô tả')
     ghi(menu + '/mo-ta-viet.json', json.dumps(json.loads(doc(DAY + '/va/mo-ta-them.json')) | mo_ta, ensure_ascii=False, sort_keys=True).encode())
-    for tep, cu, moi in (('Mod.cs', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);\n            VaZoom.Noi(this.ModManifest.UniqueID);\n            DieuKhienGmcm.Noi(helper, this.Monitor);'),
+    for tep, cu, moi in (('Mod.cs', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);\n            VaZoom.Noi(this.ModManifest.UniqueID);\n            VaBoNho.Noi(this.ModManifest.UniqueID, this.Monitor);\n            DieuKhienGmcm.Noi(helper, this.Monitor);'),
                          ('Mod.cs', 'm.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);', 'm.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);\n                m.MoTa = MoTaViet.Cua(m.MaMod, m.MoTa);'),
                          # .NET của SMAPI-NX không có OpenSSL, MD5.Create() báo lỗi
                          ('SoatTep.cs', 'using var h = MD5.Create();', ''), ('SoatTep.cs', 'h.ComputeHash(s)', 'Md5Switch.Bam(s)'),
@@ -118,6 +118,8 @@ def main():
         dll = f'{bo}/{G}/StardewModdingAPI.dll'
         m.va('--tuong-thich', dll, t + '/1.dll'); chay('dotnet', t + '/noi/NoiBatTat.dll', t + '/1.dll', t + '/2.dll', m.dll)
         ghi(dll, doc(t + '/2.dll')); ghi(f'{bo}/{G}/smapi-internal/{va.DLL_DICH}', doc(m.dll))
+        # lớp tương thích phải nạp trước mọi mod khác thì mới đỡ được mã cũ trong mod
+        ghi(f'{bo}/{G}/smapi-internal/config.json', va.nap_som(doc(f'{bo}/{G}/smapi-internal/config.json')))
         for f in ('default', 'vi'): ghi(f'{bo}/{G}/smapi-internal/i18n/{f}.json', m.i18n)
         thay(bo, json.loads(doc(DAY + '/thay.json')))
         ghi(bo + '/builder/SoatTep.ps1', b'\xef\xbb\xbf' + doc(DAY + '/va/SoatTep.ps1').replace(b'\n', b'\r\n'))

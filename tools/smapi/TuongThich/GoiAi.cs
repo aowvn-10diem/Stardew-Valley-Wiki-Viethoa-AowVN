@@ -128,6 +128,13 @@ namespace AowVN.TuongThich
 
         // ---- DLL ----
 
+        /// <summary>Bộ chạy .NET trên Switch không có OpenSSL nên không tính được mã băm: thiếu mã băm vẫn hơn mất cả gói.</summary>
+        private static string Sha(byte[] b)
+        {
+            try { return Convert.ToHexString(SHA256.HashData(b)).ToLowerInvariant(); }
+            catch { return ""; }
+        }
+
         private static JObject? Dll(string f, string ngan, string loi, string maMod)
         {
             byte[] b = File.ReadAllBytes(f);
@@ -137,7 +144,7 @@ namespace AowVN.TuongThich
             lock (MaHong.TheoDll) hong = MaHong.TheoDll.TryGetValue(Path.GetFileName(f), out var l) ? l.ToArray() : Array.Empty<string>();
             var o = new JObject
             {
-                ["tep"] = ngan, ["byte"] = b.Length, ["sha256"] = Convert.ToHexString(SHA256.HashData(b)).ToLowerInvariant(), ["ten"] = a.FullName,
+                ["tep"] = ngan, ["byte"] = b.Length, ["sha256"] = Sha(b), ["ten"] = a.FullName,
                 ["dung_thu_vien"] = new JArray(a.MainModule.AssemblyReferences.Where(r => !r.Name.StartsWith("System", StringComparison.Ordinal)).Select(r => $"{r.Name} {r.Version}")),
             };
             MethodDefinition[] ham = a.MainModule.GetTypes().SelectMany(t => t.Methods).Where(m => m.HasBody).ToArray();

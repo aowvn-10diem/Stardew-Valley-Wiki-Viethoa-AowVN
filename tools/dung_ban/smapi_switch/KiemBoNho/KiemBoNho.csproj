@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Đo bộ nhớ hình khi nạp mod mở rộng lớn, bằng DLL thật của game và SMAPI (không có trong repo nên không chạy trên Actions). Cách chạy ở đầu Program.cs. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- net6 như game: Harmony của SMAPI không chạy trên net8 -->
+    <TargetFramework>net6.0</TargetFramework>
+    <RuntimeIdentifier>linux-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);CS1701;CS1702;CS1705;MSB3277;CS0436</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../va/VaBoNho.cs" />
+    <PackageReference Include="Krafs.Publicizer" Version="2.2.1" PrivateAssets="all" />
+    <Publicize Include="StardewModdingAPI;SMAPI.Toolkit" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="2.80.3" />
+    <Reference Include="$(Game)/*.dll;$(Smapi)/StardewModdingAPI.dll;$(Smapi)/smapi-internal/*.dll" />
+    <None Include="/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0;/usr/lib/x86_64-linux-gnu/libopenal.so.1" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+</Project>
