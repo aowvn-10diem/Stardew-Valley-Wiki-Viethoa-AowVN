@@ -71,7 +71,7 @@
 },
 "c80ab88509": {
 "src": "⟦1⟧Amethyst Ring⟦/1⟧s and ⟦2⟧innate enchantments⟦/2⟧ affect the weight multiplicatively: the multiplier starts out as 1.0. Each Amethyst Ring adds 0.1 to the multiplier, while a \"-X Weight\" innate enchantment will subtract X/10 from the multiplier. The actual weight value is then the weapon's weight times this multiplier.⟦3/⟧",
-"vi": "⟦1⟧Nhẫn Thạch Anh Tím⟦/1⟧ và ⟦2⟧phù phép nội tại⟦/2⟧ tác động lên trọng lượng theo hệ số nhân: hệ số khởi điểm là 1.0. Mỗi chiếc Nhẫn Thạch Anh Tím cộng thêm 0.1 vào hệ số, trong khi phù phép nội tại \"-X Trọng Lượng\" sẽ trừ X/10 khỏi hệ số. Giá trị trọng lượng thực tế bằng trọng lượng của vũ khí nhân với hệ số này.⟦3/⟧",
+"vi": "⟦1⟧Nhẫn Thạch Anh Tím⟦/1⟧ và ⟦2⟧phù phép nội tại⟦/2⟧ tác động lên trọng lượng theo hệ số nhân: hệ số khởi điểm là 1.0. Mỗi chiếc Nhẫn Thạch Anh Tím cộng thêm 0,1 vào hệ số, trong khi phù phép nội tại \"-X Trọng Lượng\" sẽ trừ X/10 khỏi hệ số. Giá trị trọng lượng thực tế bằng trọng lượng của vũ khí nhân với hệ số này.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -830,7 +830,7 @@
 },
 "c87bd12f7f": {
 "src": "The odds of drawing a card is not uniform. When the player is hitting with a total of 16 or greater, they have an increased chance to receive a card which would give them a total of 20 or 21. For example, if the player hits with a total of 15, they would have an 11.1% chance of receiving each card. But if the player hits with a total of 16, the player has an 18.8% chance of receiving a 4 or 5, and an 8.8% chance of receiving the other possible cards.",
-"vi": "Xác suất rút bài không đồng đều. Khi người chơi rút thêm ở mức tổng từ 16 trở lên, tỷ lệ nhận được lá bài giúp đạt tổng 20 hoặc 21 sẽ cao hơn. Ví dụ, nếu người chơi rút bài khi đang có tổng 15, xác suất nhận mỗi lá bài là 11.1%. Nhưng nếu rút bài khi đang có tổng 16, xác suất nhận lá 4 hoặc 5 là 18.8%, còn xác suất nhận mỗi lá còn lại là 8.8%.",
+"vi": "Xác suất rút bài không đồng đều. Khi người chơi rút thêm ở mức tổng từ 16 trở lên, tỷ lệ nhận được lá bài giúp đạt tổng 20 hoặc 21 sẽ cao hơn. Ví dụ, nếu người chơi rút bài khi đang có tổng 15, xác suất nhận mỗi lá bài là 11,1%. Nhưng nếu rút bài khi đang có tổng 16, xác suất nhận lá 4 hoặc 5 là 18,8%, còn xác suất nhận mỗi lá còn lại là 8,8%.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1558,7 +1558,7 @@
 },
 "c8f51e2488": {
 "src": "The ⟦1⟧Magma Geode⟦/1⟧ is a ⟦2⟧Mineral⟦/2⟧ deposit that contains ⟦3⟧minerals⟦/3⟧, ⟦4⟧artifacts⟦/4⟧, ores, or basic ⟦5/⟧. It can be found on levels 81 to 119 of ⟦6⟧the Mines⟦/6⟧ or in ⟦7⟧Fishing Treasure Chests⟦/7⟧. It can also be received as a gift at the ⟦8⟧Feast of the Winter Star⟦/8⟧. It may be additionally be found by breaking boxes and barrels in the ⟦9⟧Skull Cavern⟦/9⟧. Five Magma Geodes may be produced by ⟦10⟧Lava Eel⟦/10⟧ in a ⟦11⟧Fish Pond⟦/11⟧ containing at least 9 fish, and 10 Magma Geodes may be produced in a pond containing 10 fish. Magma Geodes can also be obtained by pickaxing ⟦12⟧Magma Geode Nodes⟦/12⟧. These are found in the small quarry on the ⟦13⟧Hill-top Farm⟦/13⟧ and ⟦14⟧Four Corners Farm⟦/14⟧. Magma Geodes may also drop from a ⟦15⟧train⟦/15⟧.",
-"vi": "⟦1⟧Hốc Tinh Lửa⟦/1⟧ là một khối ⟦2⟧Khoáng sản⟦/2⟧ chứa các loại ⟦3⟧khoáng sản⟦/3⟧, ⟦4⟧cổ vật⟦/4⟧, quặng hoặc ⟦5/⟧ cơ bản. Có thể tìm thấy chúng ở các tầng 81 đến 119 của ⟦6⟧Hầm Mỏ⟦/6⟧ hoặc trong ⟦7⟧Rương Báu Câu Cá⟦/7⟧, cũng như nhận làm quà tại ⟦8⟧Lễ Hội Ngôi Sao Mùa Đông⟦/8⟧ hay đập hộp gỗ và thùng gỗ trong ⟦9⟧Hang Đầu Lâu⟦/9⟧. ⟦10⟧Lươn Dung Nham⟦/10⟧ trong ⟦11⟧Ao Cá⟦/11⟧ có thể tạo ra 5 Hốc Tinh Lửa khi ao có ít nhất 9 con, và 10 Hốc Tinh Lửa khi ao đạt 10 con. Ngoài ra, có thể khai thác Hốc Tinh Lửa bằng cuốc chim từ các ⟦12⟧Mỏ Hốc Tinh Lửa⟦/12⟧ ở khu bãi đá nhỏ trên ⟦13⟧Nông Trại Đỉnh Đồi⟦/13⟧ và ⟦14⟧Nông Trại Bốn Góc⟦/14⟧, hoặc nhặt rơi từ ⟦15⟧tàu hỏa⟦/15⟧.",
+"vi": "⟦1⟧Hốc Tinh Lửa⟦/1⟧ là một khối ⟦2⟧Khoáng sản⟦/2⟧ chứa các loại ⟦3⟧khoáng sản⟦/3⟧, ⟦4⟧cổ vật⟦/4⟧, quặng hoặc ⟦5/⟧ cơ bản. Có thể tìm thấy chúng ở các tầng 81 đến 119 của ⟦6⟧Hầm Mỏ⟦/6⟧ hoặc trong ⟦7⟧Rương Báu Câu Cá⟦/7⟧, cũng như nhận làm quà tại ⟦8⟧Lễ Hội Ngôi Sao Mùa Đông⟦/8⟧ hay đập hộp gỗ và thùng gỗ trong ⟦9⟧Hang Đầu Lâu⟦/9⟧. ⟦10⟧Lươn Dung Nham⟦/10⟧ trong ⟦11⟧Ao Cá⟦/11⟧ có thể tạo ra 5 Hốc Tinh Lửa khi ao có ít nhất 9 con, và 10 Hốc Tinh Lửa khi ao đạt 10 con. Ngoài ra, có thể khai thác Hốc Tinh Lửa bằng cuốc chim từ các ⟦12⟧Mỏ Hốc Tinh Lửa⟦/12⟧ ở khu bãi đá nhỏ trên ⟦13⟧Nông Trại Đồi Dốc⟦/13⟧ và ⟦14⟧Nông Trại Bốn Góc⟦/14⟧, hoặc nhặt rơi từ ⟦15⟧tàu hỏa⟦/15⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

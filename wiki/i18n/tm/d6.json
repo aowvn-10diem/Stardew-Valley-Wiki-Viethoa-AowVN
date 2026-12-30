@@ -61,7 +61,7 @@
 },
 "d6067e30a7": {
 "src": "The ⟦1⟧Anchovy⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the ocean at ⟦3⟧The Beach⟦/3⟧ or on the ⟦4⟧Beach Farm⟦/4⟧ during ⟦5⟧Spring⟦/5⟧ and ⟦6⟧Fall⟦/6⟧.  At higher ⟦7⟧fishing levels⟦/7⟧, casting less than the maximum distance may increase the chances of hooking an Anchovy.",
-"vi": "⟦1⟧Cá Cơm⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ hoặc trên ⟦4⟧Nông Trại Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Xuân⟦/5⟧ và ⟦6⟧Mùa Thu⟦/6⟧. Ở các ⟦7⟧cấp Câu Cá⟦/7⟧ cao hơn, quăng cần ngắn hơn tầm tối đa có thể làm tăng tỷ lệ cắn câu Cá Cơm.",
+"vi": "⟦1⟧Cá Cơm⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ hoặc trên ⟦4⟧Nông Trại Biển⟦/4⟧ vào ⟦5⟧Mùa Xuân⟦/5⟧ và ⟦6⟧Mùa Thu⟦/6⟧. Ở các ⟦7⟧cấp Câu Cá⟦/7⟧ cao hơn, quăng cần ngắn hơn tầm tối đa có thể làm tăng tỷ lệ cắn câu Cá Cơm.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -91,7 +91,7 @@
 },
 "d608f765c7": {
 "src": "0.2% chance from ⟦1⟧Shadow Shaman⟦/1⟧ and ⟦2⟧Shadow Brute⟦/2⟧s.",
-"vi": "0.2% cơ hội từ ⟦1⟧Pháp Sư Bóng Tối⟦/1⟧ và ⟦2⟧Du Côn Bóng Tối⟦/2⟧.",
+"vi": "0,2% cơ hội từ ⟦1⟧Pháp Sư Bóng Tối⟦/1⟧ và ⟦2⟧Du Côn Bóng Tối⟦/2⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -539,7 +539,7 @@
 },
 "d64f56f956": {
 "src": "Any slimes have a 49% chance to be male and will retain its original properties such as being special. Male slimes have a pom-pom like antenna dangling above their \"heads\", 25% more health over the base HP, and 1 more damage. When it is passive and is attacked, male slimes have a 2.5% chance to increase its damage by 50% and do a shaking animation.",
-"vi": "Mọi con slime đều có 49% tỷ lệ là con đực và vẫn giữ nguyên các đặc tính gốc như trạng thái đặc biệt. Slime đực có một chiếc ăng-ten hình quả bông đung đưa trên \"đầu\", nhiều hơn 25% máu so với HP cơ bản và tăng thêm 1 sát thương. Khi đang ở trạng thái thụ động mà bị tấn công, slime đực có 2.5% cơ hội tăng 50% sát thương và thực hiện hoạt ảnh rung lắc.",
+"vi": "Mọi con slime đều có 49% tỷ lệ là con đực và vẫn giữ nguyên các đặc tính gốc như trạng thái đặc biệt. Slime đực có một chiếc ăng-ten hình quả bông đung đưa trên \"đầu\", nhiều hơn 25% máu so với HP cơ bản và tăng thêm 1 sát thương. Khi đang ở trạng thái thụ động mà bị tấn công, slime đực có 2,5% cơ hội tăng 50% sát thương và thực hiện hoạt ảnh rung lắc.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -854,7 +854,7 @@
 },
 "d68719ddf8": {
 "src": "The Fish Tank appears after completing one bundle. Completing all Fish Tank bundles will remove the Glittering Boulder to the left of ⟦1⟧The Mines⟦/1⟧ entrance. ⟦2⟧Willy⟦/2⟧ will also give the player a ⟦3⟧Copper Pan⟦/3⟧ that can be used to collect metal ores and other items from bodies of water. Upon completion, the broken fish tank will turn into a working ⟦4⟧Fish Tank⟦/4⟧, containing 1 ⟦5⟧Catfish⟦/5⟧, 1 ⟦6⟧Sunfish⟦/6⟧, and 1 ⟦7⟧Snail⟦/7⟧. Players can then add fish and decorations to the tank, as with any other fish tank.",
-"vi": "Bể Cá xuất hiện sau khi hoàn thành một gói. Hoàn thành toàn bộ gói trong Bể Cá sẽ dọn bỏ Đá Tảng Lấp Lánh ở bên trái lối vào ⟦1⟧Hầm Mỏ⟦/1⟧. ⟦2⟧Willy⟦/2⟧ cũng sẽ tặng người chơi một chiếc ⟦3⟧Sàng Đồng⟦/3⟧ dùng để đãi quặng kim loại và các vật phẩm khác từ mặt nước. Sau khi hoàn thành, chiếc bể cá vỡ sẽ trở thành một ⟦4⟧Bể Cá⟦/4⟧ hoạt động bình thường với 1 con ⟦5⟧Cá Trê⟦/5⟧, 1 con ⟦6⟧Cá Thái Dương⟦/6⟧ và 1 con ⟦7⟧Ốc Sên⟦/7⟧. Người chơi có thể thả thêm cá và trang trí vào bể như mọi bể cá khác.",
+"vi": "Bể Cá xuất hiện sau khi hoàn thành một gói. Hoàn thành toàn bộ gói trong Bể Cá sẽ dọn bỏ Tảng Đá Lấp Lánh ở bên trái lối vào ⟦1⟧Hầm Mỏ⟦/1⟧. ⟦2⟧Willy⟦/2⟧ cũng sẽ tặng người chơi một chiếc ⟦3⟧Sàng Đồng⟦/3⟧ dùng để đãi quặng kim loại và các vật phẩm khác từ mặt nước. Sau khi hoàn thành, chiếc bể cá vỡ sẽ trở thành một ⟦4⟧Bể Cá⟦/4⟧ hoạt động bình thường với 1 con ⟦5⟧Cá Trê⟦/5⟧, 1 con ⟦6⟧Cá Thái Dương⟦/6⟧ và 1 con ⟦7⟧Ốc Sên⟦/7⟧. Người chơi có thể thả thêm cá và trang trí vào bể như mọi bể cá khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1292,7 +1292,7 @@
 },
 "d6dd00404d": {
 "src": "The Junimos offer their services for harvesting mature crops. Crops include most plants grown on the farm, including flowers and tea leaves, plants that require a ⟦1⟧scythe⟦/1⟧ to harvest, including fiber, and crops that grow on ⟦2⟧trellises⟦/2⟧. Unlike the player, Junimos are able to pass through tiles that contain a trellis or bush, so Junimo harvesting enables trellis plants to be densely planted where a player would be blocked.",
-"vi": "Các Junimo đảm nhận việc thu hoạch cây trồng đã trưởng thành. Cây trồng bao gồm hầu hết thực vật trồng trên nông trại, kể cả hoa và Lá Trà, các cây cần ⟦1⟧lưỡi hái⟦/1⟧ để thu hoạch bao gồm sợi, và các cây leo ⟦2⟧giàn⟦/2⟧. Khác với người chơi, Junimo có thể đi xuyên qua các ô có giàn leo hoặc bụi cây, nên việc thu hoạch bằng Junimo cho phép trồng dày các cây leo giàn ở những chỗ người chơi sẽ bị chắn đường.",
+"vi": "Các Junimo đảm nhận việc thu hoạch cây trồng đã trưởng thành. Cây trồng bao gồm hầu hết thực vật trồng trên nông trại, kể cả hoa và Lá Trà, các cây cần ⟦1⟧liềm⟦/1⟧ để thu hoạch bao gồm sợi, và các cây leo ⟦2⟧giàn⟦/2⟧. Khác với người chơi, Junimo có thể đi xuyên qua các ô có giàn leo hoặc bụi cây, nên việc thu hoạch bằng Junimo cho phép trồng dày các cây leo giàn ở những chỗ người chơi sẽ bị chắn đường.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

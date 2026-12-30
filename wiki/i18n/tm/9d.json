@@ -597,7 +597,7 @@
 },
 "9d5df0bbbe": {
 "src": "⟦1⟧Ghost⟦/1⟧ drop (0.5%)",
-"vi": "⟦1⟧Ma⟦/1⟧ rơi ra (0.5%)",
+"vi": "⟦1⟧Ma⟦/1⟧ rơi ra (0,5%)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1418,7 +1418,7 @@
 },
 "9de108180a": {
 "src": "Each day the farm attempts to spawn several nodes. The first node has a 100% chance to spawn, and each subsequent node has 75% the chance of the last. Once one node fails that chance to spawn, no more spawn attempts are made that day. In a cleared quarry, an average of 2.4 nodes will spawn per day. For each attempt, if there is something already on the selected tile, nothing spawns. Otherwise:⟦1/⟧",
-"vi": "Mỗi ngày nông trại sẽ thử tạo ra vài mỏ đá/quặng. Mỏ đầu tiên có 100% tỷ lệ xuất hiện, mỗi mỏ tiếp theo có tỷ lệ bằng 75% mỏ trước đó. Một khi có mỏ tạo thất bại, sẽ không có lượt tạo nào nữa trong ngày hôm đó. Ở bãi đá đã dọn sạch, trung bình có 2.4 mỏ xuất hiện mỗi ngày. Với mỗi lượt thử, nếu ô được chọn đã có vật thể thì sẽ không có gì xuất hiện. Ngược lại:⟦1/⟧",
+"vi": "Mỗi ngày nông trại sẽ thử tạo ra vài mỏ đá/quặng. Mỏ đầu tiên có 100% tỷ lệ xuất hiện, mỗi mỏ tiếp theo có tỷ lệ bằng 75% mỏ trước đó. Một khi có mỏ tạo thất bại, sẽ không có lượt tạo nào nữa trong ngày hôm đó. Ở bãi đá đã dọn sạch, trung bình có 2,4 mỏ xuất hiện mỗi ngày. Với mỗi lượt thử, nếu ô được chọn đã có vật thể thì sẽ không có gì xuất hiện. Ngược lại:⟦1/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

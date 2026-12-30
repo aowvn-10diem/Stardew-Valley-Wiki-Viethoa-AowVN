@@ -203,7 +203,7 @@
 },
 "b530780c93": {
 "src": "The ⟦1⟧Albacore⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the ocean at ⟦3⟧The Beach⟦/3⟧ or on the ⟦4⟧Beach Farm⟦/4⟧ during ⟦5⟧Fall⟦/5⟧ and ⟦6⟧Winter⟦/6⟧ in the early morning and at night. It may also randomly appear in ⟦7⟧Krobus⟦/7⟧' shop on ⟦8⟧Wednesdays⟦/8⟧ for ⟦9/⟧, or at the ⟦10⟧Traveling Cart⟦/10⟧ for ⟦11/⟧.",
-"vi": "⟦1⟧Cá Ngừ Trắng⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ hoặc trên ⟦4⟧Nông Trại Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Thu⟦/5⟧ và ⟦6⟧Mùa Đông⟦/6⟧ lúc sáng sớm và ban đêm. Loài cá này cũng có thể xuất hiện ngẫu nhiên trong cửa hàng của ⟦7⟧Krobus⟦/7⟧ vào ⟦8⟧Thứ Tư⟦/8⟧ với giá ⟦9/⟧, hoặc tại ⟦10⟧Xe Hàng Lưu Động⟦/10⟧ với giá ⟦11/⟧.",
+"vi": "⟦1⟧Cá Ngừ Trắng⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ hoặc trên ⟦4⟧Nông Trại Biển⟦/4⟧ vào ⟦5⟧Mùa Thu⟦/5⟧ và ⟦6⟧Mùa Đông⟦/6⟧ lúc sáng sớm và ban đêm. Loài cá này cũng có thể xuất hiện ngẫu nhiên trong cửa hàng của ⟦7⟧Krobus⟦/7⟧ vào ⟦8⟧Thứ Tư⟦/8⟧ với giá ⟦9/⟧, hoặc tại ⟦10⟧Xe Hàng Lưu Động⟦/10⟧ với giá ⟦11/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -989,7 +989,7 @@
 },
 "b5aae4d33d": {
 "src": "The chance of receiving the buff is increased by low health and by ⟦1⟧Luck⟦/1⟧ buffs, but not daily Luck. It can activate once the player's health drops below 90. After that, it increases linearly until 15 health, below which an additive 20% bonus to the activation chance applies. This is calculated⟦2/⟧ as ⟦3/⟧ where ⟦4/⟧ is 0.2 if health is 15 or less. For 0 ⟦5⟧Luck⟦/5⟧ and 100 max health, this means 50-45% activation chance between 0 HP and 15 HP and 25%-0% activation chance between 16 HP and 90 HP.",
-"vi": "Tỉ lệ kích hoạt hiệu ứng tăng lên khi lượng máu thấp và khi có hiệu ứng ⟦1⟧May Mắn⟦/1⟧, nhưng không chịu ảnh hưởng bởi vận may hằng ngày. Hiệu ứng có thể kích hoạt khi máu xuống dưới 90, sau đó tăng tuyến tính cho đến mức 15 máu, và từ 15 máu trở xuống được cộng thêm 20% tỉ lệ kích hoạt. Công thức tính⟦2/⟧ là ⟦3/⟧ trong đó ⟦4/⟧ bằng 0.2 nếu máu từ 15 trở xuống. Với 0 ⟦5⟧May Mắn⟦/5⟧ và 100 máu tối đa, tỉ lệ kích hoạt nằm trong khoảng 50-45% từ 0 đến 15 máu và 25%-0% từ 16 đến 90 máu.",
+"vi": "Tỉ lệ kích hoạt hiệu ứng tăng lên khi lượng máu thấp và khi có hiệu ứng ⟦1⟧May Mắn⟦/1⟧, nhưng không chịu ảnh hưởng bởi vận may hằng ngày. Hiệu ứng có thể kích hoạt khi máu xuống dưới 90, sau đó tăng tuyến tính cho đến mức 15 máu, và từ 15 máu trở xuống được cộng thêm 20% tỉ lệ kích hoạt. Công thức tính⟦2/⟧ là ⟦3/⟧ trong đó ⟦4/⟧ bằng 0,2 nếu máu từ 15 trở xuống. Với 0 ⟦5⟧May Mắn⟦/5⟧ và 100 máu tối đa, tỉ lệ kích hoạt nằm trong khoảng 50-45% từ 0 đến 15 máu và 25%-0% từ 16 đến 90 máu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
