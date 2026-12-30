@@ -54,6 +54,8 @@ namespace AowVN.SmapiViet
             {
                 string thuMuc = Path.GetDirectoryName(typeof(Dich).Assembly.Location);
                 try { ThuNhoConsole(thuMuc); } catch { /* chỉ để cho gọn */ }
+                // Sau khi game văng, SMAPI đứng chờ bấm phím ở cửa sổ console. Cửa sổ đó đang thu nhỏ nên người chơi tưởng game không mở được.
+                try { if (File.Exists(Path.Combine(thuMuc, "aowvn-tich-hop"))) File.Delete(Path.Combine(thuMuc, "StardewModdingAPI.crash.marker")); } catch { }
                 string tep = Path.Combine(thuMuc, "aowvn-bat-tat-mod.txt");
                 if (!File.Exists(tep))
                     return;

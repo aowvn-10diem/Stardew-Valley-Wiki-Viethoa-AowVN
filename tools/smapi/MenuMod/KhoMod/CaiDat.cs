@@ -37,7 +37,7 @@ namespace AowVN.KhoMod
             };
         }
 
-        private static readonly HashSet<string> CoSan = new(StringComparer.OrdinalIgnoreCase) { "SMAPI", "SMAPI.ConsoleCommands", "SMAPI.SaveBackup", "AowVN.MenuMod" };
+        private static readonly HashSet<string> CoSan = new(StringComparer.OrdinalIgnoreCase) { "SMAPI", "SMAPI.ConsoleCommands", "SMAPI.SaveBackup", "AowVN.MenuMod", "AowVN.TuongThich" };
     }
 
     /// <summary>Kết quả cài một tệp: các mod trong tệp, và những lần đổi tên phải chờ tới lúc mở lại game.</summary>

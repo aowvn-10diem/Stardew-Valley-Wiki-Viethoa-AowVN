@@ -37,7 +37,7 @@ Hai máy dùng hai SMAPI khác nhau, mod cũng vậy: mod chỉ có dữ liệu 
 
 | | PC | Android |
 |---|---|---|
-| SMAPI | Bản chính thức 4.5.2 | [Nhánh NRTnarathip](https://github.com/NRTnarathip/SMAPI-Android-1.6) 4.5.2.5, dựng từ mã nguồn |
+| SMAPI | Bản chính thức 4.5.2 | [Nhánh NRTnarathip](https://github.com/NRTnarathip/SMAPI-Android) 4.5.2.5, dựng từ mã nguồn |
 | Cách gắn | `Stardew Valley.exe` gọi SMAPI thay cho game; tính lại `ContentHashes.json` nên hết cảnh báo tệp bị sửa | Vỏ app dựng từ [launcher NRTnarathip](https://github.com/NRTnarathip/SMAPILoader) với phần sửa `android/launcher.patch`: game, SMAPI, menu nằm trong một APK, bấm biểu tượng là vào game |
 | Chơi không mod | `Stardew Valley - khong mod.exe` | Tắt mod trong menu MOD |
 | Bật tắt mod | Đổi tên thư mục ở lần mở sau | Danh sách `DisabledMods` có sẵn của SMAPI Android |
@@ -61,7 +61,7 @@ Menu MOD bản iOS dựng từ cùng mã với `-p:MayIos=1` (`#if IOS`, `CauIos
 | Hệ máy | SMAPI dùng | Dữ liệu game cần | Phần được Việt hóa |
 |---|---|---|---|
 | PC | [SMAPI chính thức 4.5.2](https://github.com/Pathoschild/SMAPI) | Bản PC Việt hóa | Menu, console, trình cài |
-| Android | [SMAPI Android](https://github.com/NRTnarathip/SMAPI-Android-1.6), chạy trong trình khởi chạy riêng. Bản [birdmandareal](https://github.com/birdmandareal/SMAPI-Android-Launcher) cho chọn APK | APK 1.6.15.3 trở lên | Menu, console. Tệp SMAPI phải tự tải ở Nexus (mod 44436, cần đăng nhập) |
+| Android | [SMAPI Android](https://github.com/NRTnarathip/SMAPI-Android), chạy trong trình khởi chạy riêng. Bản [birdmandareal](https://github.com/birdmandareal/SMAPI-Android-Launcher) cho chọn APK | APK 1.6.15.3 trở lên | Menu, console. Tệp SMAPI phải tự tải ở Nexus (mod 44436, cần đăng nhập) |
 | iOS | [Garden Launcher](https://github.com/hanprm9-dot/Garden-Launcher-iOS) 3.0.15, phải sideload | Bản **PC** Việt hóa, không phải IPA | Menu. Giao diện trình khởi chạy đã có sẵn tiếng Việt |
 | Switch | [SMAPI-NX](https://github.com/BlackDes1/SAMPI-NX) 1.0 (thử nghiệm), máy phải có Atmosphère | Bản **PC** Việt hóa | Menu |
 
@@ -105,6 +105,76 @@ Kiểm thử, không cần tệp game: `cd tools/smapi/KiemTaiMod && dotnet run`
 - Android: `tich_hop.py android --khoa-ky <keystore của AowVN>`, rồi chép mã chứng thư mà công cụ in ra vào `CHUNG_THU` của máy phát.
 
 Không để hai khóa này trong repo. Thiếu khóa thì game vẫn tải mod được, chỉ là mod nền phải bấm tay ở Nexus.
+
+## Tương thích mod
+
+Mod `TuongThich/` đi kèm mọi bản PC, Android, iOS, tự chạy khi người chơi có cài mod khác. SMAPI đã tự sửa lời gọi hàm cũ trong DLL của mod, nên phần này chỉ lo những chỗ bản Việt hóa va với mod.
+
+| Va chạm | Cách xử lý |
+|---|---|
+| Mod thay cả tệp chữ, kéo theo câu tiếng Anh gốc | So với bản tiếng Anh gốc (`*.ru-RU`): câu mod để nguyên thì trả tiếng Việt, câu mod viết mới thì giữ. Tệp `Data/` gộp nhiều ô bằng dấu `/` thì so từng ô, không đụng ô tên nội bộ |
+| Mod thay cả tấm ảnh có chữ (`Cursors`, `springobjects`...) | So từng vùng chữ: vùng còn y bản Anh thì trả vùng tiếng Việt, vùng mod đã vẽ lại thì giữ |
+| Mod có sẵn `i18n/vi.json` | Vá SMAPI để đọc `vi-VN.json`, `vi.json`, rồi mới tới `default.json`. Người chọn ENGLISH thì mod nói tiếng Anh, không còn ra tiếng Nga |
+| Mod XNB kiểu cũ (thư mục không có `manifest.json`) | Bỏ thẳng vào `Mods`: chỉ chồng những chỗ khác bản Anh gốc lên bản Việt hóa, không ghi đè tệp game. Nhận ảnh và tệp chữ, bỏ qua bản đồ và loại khác |
+
+Không làm được: mod gọi hàm game đã bỏ mà bảng thay thế (mục "Đỡ mã cũ") chưa có, mod PC gọi thư viện Windows khi chạy trên Android, mod thiếu mod phụ thuộc. Lời thoại sự kiện, lễ hội, thư: chỉ trả tiếng Việt khi mod để nguyên cả câu.
+
+Bản vá `vi.json` có ở cả PC, Android, iOS (`VaSmapi --tuong-thich`). Trên iOS, `tich_hop.py ios` vá DLL trong `BundledSMAPI/`; trình khởi chạy kiểm DLL đó lúc mở (không được có `set_InputEncoding`, `set_OutputEncoding`, phải có `ConsoleColorSchemes`) rồi tự vá tiếp.
+
+### Đỡ mã cũ, chống văng, bù hình và tiếng
+
+`tich_hop.py` và `va_smapi.py` ghi `ModsToLoadEarly: ["AowVN.TuongThich"]` vào `config.json` của SMAPI, để lớp này nạp trước mọi mod khác và sửa được mã của chúng trong bộ nhớ. Tệp của mod không bị đổi.
+
+| Tệp | Việc |
+|---|---|
+| `VaMaCu.cs` | Trước khi SMAPI kiểm mod, đổi lời gọi hàm, trường, kiểu đã bị bỏ sang bảng thay thế. Thay đủ hết thì SMAPI tự nạp mod. Còn thiếu thì mod vẫn bị chặn; người chơi bấm Chạy thử thì chỗ thiếu chỉ báo lỗi khi chạy tới đúng câu lệnh đó, không làm game văng lúc dịch mã. Kiểu trước là struct nay là class (`ItemStockInformation`) và trường thiếu trong `StardewValley.GameData` thì SMAPI không xét tới nên luôn được sửa |
+| `MaCu.cs`, `SuKienCu.cs` | Bảng thay thế: hàm và trường của game 1.5 trở về trước, sự kiện tĩnh của SMAPI 2 |
+| `ChongVang.cs` | Bắt lỗi của mod ở các vòng vẽ, cập nhật, menu, và khi Harmony cài bản vá; ghi lại mod nào lỗi rồi cho game chạy tiếp |
+| `BuHinhTieng.cs` | Ảnh hoặc tiếng của mod bị thiếu thì dùng bản tạm để mod không dừng. Chỉ áp dụng cho tài nguyên của mod, không che lỗi tệp game |
+| `MenuSuCo.cs`, `DanhSachMod.cs` | Báo ở màn hình chính và trong ván, nói lỗi gì và người chơi làm gì tiếp (cài mod còn thiếu, cập nhật, chạy thử, tắt) |
+| `GoiAi.cs`, `ChiDan.cs` | Nút "Gói cho AI" ghi tệp JSON |
+
+Muốn đỡ thêm hàm cũ: thêm hàm tĩnh vào `MaCu.cs` trong lớp có `[Cu(...)]`.
+
+Tệp JSON tự giải thích, dán cho AI nào cũng được: phần đầu là chỉ dẫn (việc cần làm, quy tắc, cách trả lời), tiếp theo là máy và phiên bản, danh sách mod, từng lỗi kèm nhật ký, lời gọi hỏng và hàm mới tương ứng, tệp văn bản liên quan của mod. Tên người dùng trong đường dẫn được che.
+
+### Mod PC trên Android
+
+Bản Android của game thiếu nhiều hàm menu so với bản PC, nên SMAPI Android chặn mod nào gọi tới các hàm đó. Khi dựng APK, `tich_hop.py` ghép thêm phần AowVN làm vào mã nguồn SMAPI Android:
+
+| Phần | Việc |
+|---|---|
+| `android/smapi-mod-pc/PcMembers.cs`, `ShopMenuTabs.cs` | Viết lại các hàm chỉ có trên PC bằng hàm có thật của bản Android: menu thợ mộc, chuồng thú, hòm đồ, cửa hàng có thẻ lọc, trang chế tạo, âm thanh, file lưu |
+| `android/smapi-mod-pc/ModPcRewriter.cs` | Lúc nạp mod, đổi lời gọi hàm PC sang các hàm trên. Khớp đủ chữ ký nên không đụng tới mod không cần |
+| `android/smapi-mod-pc/HarmonyPc.cs` | Mod sửa vào hàm mà Android không có thì chỉ bỏ đúng chỗ sửa đó, ghi vào nhật ký, phần còn lại của mod vẫn chạy. Hàm Android có thêm tham số tùy chọn thì tự khớp lại (SpaceCore cần cái này). Trước đây một chỗ như vậy làm hỏng cả mod lúc khởi động |
+| `android/smapi-mod-pc.patch` | Chỗ nối vào SMAPI, và sửa lỗi của bản gốc: hai lớp thay thế giữ biến riêng trong đối tượng của game nên ghi nhầm vùng nhớ, vài lớp để nội bộ nên mod gọi vào có thể bị lỗi quyền |
+
+Muốn thêm hàm: viết hàm tĩnh trong lớp có `[PcMembersOf(typeof(X))]`. Không giữ trạng thái bằng biến của lớp thay thế, dùng `ExtraState<T>`.
+
+`kiem_android.py thu` chạy thật một phần các hàm này trên DLL game Android (máy tính, không màn hình). `kiem_android.py quet` cho bộ nạp của SMAPI viết lại từng mod rồi tìm lời gọi còn thiếu, sau đó ghi `MenuMod/android-mod.json`. Menu MOD lấy nhãn từ bảng này (`KhoMod/NhanAndroid.cs`):
+
+| Nhãn | Khi nào |
+|---|---|
+| Chạy được trên Android | Kiểm mã không thiếu gì, hoặc gói nội dung không có mã, hoặc tác giả ghi rõ có hỗ trợ |
+| Chưa chắc | Nạp được nhưng thiếu chỗ phụ, hoặc mod chưa được quét |
+| Không chạy | Thiếu hàm game mà chưa có phần thay |
+
+Quét lại mỗi khi đổi bản SMAPI hoặc sửa phần thay thế. Kết quả ngày 28/12/2026 với 413 DLL của 398 mod, bỏ 26 DLL hỏng cả trên PC: số bị chặn giảm từ 37 xuống 6. Đây là kiểm mã, chưa phải chơi thử trên điện thoại.
+
+SMAPI Android không có thư viện mod tối ưu riêng. Bản gốc chỉ sửa sẵn khoảng 10 mod trong `src/SMAPI/Android/ModFixes` (SpaceCore, Farm Type Manager, Fashion Sense, Generic Mod Config Menu...), bản này giữ nguyên.
+
+### Chạy thử mod cũ
+
+SMAPI chặn mod gọi hàm không còn trong game. Menu MOD có nút "Chạy thử" ở các mod đó, mặc định tắt.
+
+1. Bấm nút: game nén toàn bộ `Saves` vào `aowvn-sao-luu-van/` cạnh `Saves` và đọc lại để kiểm. Sao lưu lỗi thì không bật. Giữ 10 bản mới nhất.
+2. Lần mở sau, SMAPI đã vá cho nạp mod có tệp `aowvn-chay-thu`, và đổi tên tệp thành `aowvn-chay-thu-dang-mo` ngay trước khi nạp. Qua màn hình chính 2 giây thì menu đổi lại. Lúc vào ván cũng làm vậy.
+3. Game văng giữa chừng thì tệp vẫn là `-dang-mo`, nên lần sau các mod chạy thử tự bị chặn và game mở lại được.
+4. Hàng "Ván đã sao lưu" ở cuối danh sách, chỉ có ở màn hình chính, đưa ván về lúc sao lưu. Ván đang có được sao lưu trước khi thay.
+
+Mod mà danh sách của SMAPI ghi rõ là hỏng cũng có nút này (`BoDanhSachHong` trong `VaSmapi/Program.cs`). Mod thiếu mod phải có trước thì không.
+
+Kiểm thử phần tính toán, không cần tệp game: `cd tools/smapi/KiemTuongThich && dotnet run`.
 
 ## Giới hạn
 
