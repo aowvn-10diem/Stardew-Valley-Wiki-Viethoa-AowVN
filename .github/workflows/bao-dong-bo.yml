@@ -1,0 +1,22 @@
+# Khi text game (source/) trên nhánh này đổi, gọi luồng kiểm đồng bộ tên game ↔ wiki ở nhánh wiki.
+# Luồng kia (dong-bo-game-wiki.yml) tự lan tên mới sang wiki bằng PR nháp và mở issue cho chỗ lệch.
+name: Bao dong bo wiki
+on:
+  push:
+    branches: ["claude/project-thread-rdbzhu"]   # chỉ nhánh text game chuẩn, không gọi từ nhánh nháp
+    paths: ["source/**"]
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+jobs:
+  goi:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      NHANH_WIKI: ${{ vars.WIKI_BRANCH || 'claude/project-thread-xi5cml' }}
+    steps:
+      - name: Goi luong dong bo o nhanh wiki
+        run: |
+          gh workflow run dong-bo-game-wiki.yml -R "$GITHUB_REPOSITORY" --ref "$NHANH_WIKI" -f game_ref="$GITHUB_SHA"
+          echo "Đã gọi dong-bo-game-wiki.yml trên $NHANH_WIKI với game_ref=$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"

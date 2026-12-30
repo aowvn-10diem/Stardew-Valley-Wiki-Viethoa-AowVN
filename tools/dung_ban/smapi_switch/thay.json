@@ -1,0 +1,262 @@
+{
+ "builder/Builder.ps1": [
+  [
+   "$f.Text = 'SMAPI-NX Builder'",
+   "$f.Text = 'Dựng SMAPI cho Switch - AowVN'"
+  ],
+  [
+   "$title.Text = 'SMAPI-NX Builder'",
+   "$title.Text = 'Stardew Valley Việt hóa + SMAPI'"
+  ],
+  [
+   "Stardew Valley (PC) + SMAPI + mods for the Switch – from your own game files",
+   "Dựng bản chạy trên Switch từ game PC của bạn. Dựa trên SMAPI-NX Builder."
+  ],
+  [
+   "\"Unexpected error: ",
+   "\"Lỗi bất ngờ: "
+  ],
+  [
+   "'Browse…'",
+   "'Chọn…'"
+  ],
+  [
+   "'1. Stardew Valley (PC version 1.6.15)'",
+   "'1. Game Stardew Valley bản PC 1.6.15'"
+  ],
+  [
+   "Folder that contains \"Stardew Valley.dll\" (Steam or GOG).",
+   "Thư mục có tệp \"Stardew Valley.dll\" (Steam, GOG hoặc bản PC của nhóm)."
+  ],
+  [
+   "'2. Mods (optional)'",
+   "'2. Mod muốn thêm (không bắt buộc)'"
+  ],
+  [
+   "Your PC Mods folder; found automatically in the game folder. Clear it to build without mods.",
+   "Thư mục Mods trên máy tính, mod phải giải nén sẵn. Menu MOD của AowVN luôn được kèm."
+  ],
+  [
+   "'3. Target: SD card or folder'",
+   "'3. Thẻ nhớ hoặc thư mục đích'"
+  ],
+  [
+   "e.g. E:\\ – SMAPI-NX goes to \\switch\\smapi-nx. Existing saves are kept.",
+   "Ví dụ E:\\. Bản dựng nằm ở \\switch\\smapi-nx, file lưu có sẵn được giữ nguyên."
+  ],
+  [
+   "'SD card'",
+   "'Thẻ nhớ'"
+  ],
+  [
+   "'4. Options'",
+   "'4. Tùy chọn'"
+  ],
+  [
+   "'Use the game icon from your game files'",
+   "'Lấy biểu tượng từ game'"
+  ],
+  [
+   "'Build: turbo in JIT mode (fastest), takes 10–20 minutes'",
+   "'Mỗi lần dựng mất khoảng 10–20 phút, đừng rút thẻ nhớ'"
+  ],
+  [
+   "'5. Tools for turbo (WSL + devkitPro)'",
+   "'5. Công cụ dựng (WSL + devkitPro)'"
+  ],
+  [
+   "'checking…'",
+   "'đang kiểm tra…'"
+  ],
+  [
+   "'Install tools'",
+   "'Cài công cụ'"
+  ],
+  [
+   "$btn.Text = 'Build'",
+   "$btn.Text = 'Dựng'"
+  ],
+  [
+   "'SMAPI-NX contains no game files. Do not share the built smapi_nx.nro – it contains code compiled from the game.'",
+   "'Đừng chia sẻ smapi_nx.nro và thư mục game đã dựng: trong đó có mã và dữ liệu của game.'"
+  ],
+  [
+   "\"Found: version $v\"",
+   "\"Đã thấy game, bản $v\""
+  ],
+  [
+   "' – only 1.6.15 is tested!'",
+   "' (chỉ thử với 1.6.15!)'"
+  ],
+  [
+   "'FEHLER/ERROR: '",
+   "'LỖI: '"
+  ],
+  [
+   "'Check again'",
+   "'Kiểm tra lại'"
+  ],
+  [
+   "'Missing (required, press Install tools): '",
+   "'Còn thiếu, hãy bấm Cài công cụ: '"
+  ],
+  [
+   "\"The builder will now install:`n`n• WSL with Ubuntu (Microsoft, needs administrator rights, maybe a restart)`n• the devkitPro Switch toolchain (devkitA64, libnx) inside Ubuntu`n`nAbout 1 GB download. Continue?\"",
+   "\"Sẽ cài các công cụ sau:`n`n• WSL kèm Ubuntu của Microsoft (cần quyền quản trị, có thể phải khởi động lại máy)`n• bộ công cụ Switch của devkitPro, nằm trong Ubuntu`n`nTải khoảng 1 GB. Tiếp tục?\""
+  ],
+  [
+   "'Please choose the folder of the PC version of Stardew Valley.'",
+   "'Hãy chọn thư mục game Stardew Valley bản PC.'"
+  ],
+  [
+   "'Please choose a target (SD card or folder).'",
+   "'Hãy chọn thẻ nhớ hoặc thư mục đích.'"
+  ],
+  [
+   "'Done! Put the SD card in the Switch, hold R, start any game, choose \"smapi_nx\".'",
+   "'Xong! Lắp thẻ vào Switch, giữ R và mở một game bất kỳ, rồi chọn \"smapi_nx\".'"
+  ],
+  [
+   "'SMAPI-NX Builder'",
+   "'Dựng SMAPI cho Switch'"
+  ],
+  [
+   "  if ($sb.Length) { $log.AppendText(",
+   "  if ($sb.Length) { try { [IO.File]::AppendAllText((Join-Path (Split-Path -Parent $Here) 'nhat-ky-dung.txt'), $sb.ToString(), (New-Object Text.UTF8Encoding $true)) } catch { }; $log.AppendText("
+  ]
+ ],
+ "builder/Build-Core.ps1": [
+  [
+   "'WSL/Ubuntu: not installed'",
+   "'WSL/Ubuntu: chưa cài'"
+  ],
+  [
+   "'Installing WSL + Ubuntu (needs administrator rights) ...'",
+   "'Đang cài WSL và Ubuntu (cần quyền quản trị) ...'"
+  ],
+  [
+   "'WSL was set up. Restart the PC, then press \"Install tools\" again.'",
+   "'Đã cài WSL. Hãy khởi động lại máy tính rồi bấm Cài công cụ lần nữa.'"
+  ],
+  [
+   "'devkitPro (Switch toolchain, ~400 MB download)'",
+   "'devkitPro (công cụ cho Switch, tải khoảng 400 MB)'"
+  ],
+  [
+   "'The tools could not be installed (see the log).'",
+   "'Chưa cài được công cụ, xem chi tiết trong khung nhật ký.'"
+  ],
+  [
+   "'PC game not found: choose the folder that contains \"Stardew Valley.dll\".'",
+   "'Không thấy game PC: hãy chọn thư mục có tệp \"Stardew Valley.dll\".'"
+  ],
+  [
+   "\"Target not found: $Target\"",
+   "\"Không thấy thẻ nhớ hoặc thư mục đích: $Target\""
+  ],
+  [
+   "\"The builder is incomplete (missing $Payload). Unzip the whole package again.\"",
+   "\"Bộ dựng bị thiếu tệp ($Payload). Hãy giải nén lại toàn bộ gói.\""
+  ],
+  [
+   "\"The tools are missing ($($t.text)). Press \"\"Install tools\"\" first.\"",
+   "\"Còn thiếu công cụ ($($t.text)). Hãy bấm Cài công cụ trước.\""
+  ],
+  [
+   "\"WARNING: SMAPI-NX is tested with 1.6.15, found $ver\"",
+   "\"CẢNH BÁO: chỉ thử với game 1.6.15, máy này là $ver\""
+  ],
+  [
+   "'2/5 Game files'",
+   "'2/5 Chép game và bản Việt hóa'"
+  ],
+  [
+   "'  Content (~600 MB) ...'",
+   "'  Dữ liệu game, khoảng 600 MB ...'"
+  ],
+  [
+   "robocopy (Join-Path $GamePath 'Content') \"$G\\Content\" /E /NFL /NDL /NJH /NJS /NP | Out-Null\n",
+   "robocopy (Join-Path $GamePath 'Content') \"$G\\Content\" /E /NFL /NDL /NJH /NJS /NP | Out-Null\nif ($LASTEXITCODE -ge 8) { Fail 'Không chép đủ dữ liệu game. Thẻ nhớ có thể đã đầy hoặc bị lỗi.' }\n# AowVN: chép gói Việt hóa đè lên. /IS /IT: đè cả tệp trùng cỡ và ngày\n$Viet = Join-Path $Root 'viet-hoa\\Content'\n$soViet = @(Get-ChildItem $Viet -Recurse -Filter *.xnb).Count\nif ($soViet -lt 1) { Fail 'Gói thiếu tệp Việt hóa (viet-hoa\\Content). Hãy giải nén lại toàn bộ gói.' }\nrobocopy $Viet \"$G\\Content\" *.xnb /E /IS /IT /NFL /NDL /NJH /NJS /NP | Out-Null\nif ($LASTEXITCODE -ge 8) { Fail 'Không chép được tệp Việt hóa lên thẻ nhớ.' }\nInfo \"  Việt hóa: $soViet tệp\"\n"
+  ],
+  [
+   "\"Mods folder not found: $Mods\"",
+   "\"Không thấy thư mục mod: $Mods\""
+  ],
+  [
+   "/XD ConsoleCommands SaveBackup /NFL",
+   "/XD ConsoleCommands SaveBackup AowVN.MenuMod AowVN.TuongThich /NFL"
+  ],
+  [
+   "  Info \"  $((Get-ChildItem \"$G\\Mods\" -Directory).Count) mod folders\"\n} else { Info '  (none)' }\n",
+   "}\n# AowVN: menu MOD và bộ tương thích, bản dựng riêng cho gói này\nrobocopy (Join-Path $Root 'mod-kem') \"$G\\Mods\" /E /IS /IT /NFL /NDL /NJH /NJS /NP | Out-Null\nif ($LASTEXITCODE -ge 8) { Fail 'Không chép được mod lên thẻ nhớ.' }\n# bảng và bản dự phòng để menu MOD tự tìm, tự sửa tệp game hỏng\nInfo '  Làm bản dự phòng của dữ liệu game ...'\n& (Join-Path $Here 'SoatTep.ps1') -Game (Join-Path $GamePath 'Content') -Viet $Viet -Menu \"$G\\Mods\\AowVN.MenuMod\" | % { Info $_ }\nInfo \"  $(@(Get-ChildItem \"$G\\Mods\" -Directory).Count) thư mục mod\"\n"
+  ],
+  [
+   "'  Save code ...'",
+   "'  Chuẩn bị phần đọc và ghi file lưu ...'"
+  ],
+  [
+   "'  Save code: not complete, the console makes the rest (loading and saving are slower)'",
+   "'  Phần đọc và ghi file lưu chưa đủ, Switch sẽ tự làm nốt (mở và lưu chậm hơn)'"
+  ],
+  [
+   "'4/5 Icon'",
+   "'4/5 Biểu tượng'"
+  ],
+  [
+   "'  Icon taken from your game'",
+   "'  Đã lấy biểu tượng từ game'"
+  ],
+  [
+   "'  No icon found, the default icon is kept'",
+   "'  Không thấy biểu tượng, dùng biểu tượng mặc định'"
+  ],
+  [
+   "'5/5 Turbo'",
+   "'5/5 Biên dịch cho Switch (10-20 phút)'"
+  ],
+  [
+   "\"  Mode: JIT (fastest), LLVM for the framework: $(if ($llvm) { 'on' } else { 'off (less than 7 GB RAM for WSL, ~20 % slower)' }) (10-20 min)\"",
+   "\"  Tối ưu LLVM: $(if ($llvm) { 'bật' } else { 'tắt vì WSL có dưới 7 GB RAM, game chậm hơn khoảng 20 %' })\""
+  ],
+  [
+   "'Turbo build failed (see the log above). Restart the PC (WSL) and build again.'",
+   "'Biên dịch lỗi, xem nhật ký phía trên. Hãy khởi động lại máy tính rồi dựng lại.'"
+  ],
+  [
+   "\"Done: $A\"",
+   "\"Xong: $A\""
+  ],
+  [
+   "'On the Switch: hold R while starting any game, then pick \"smapi_nx\" in the Homebrew Menu.'",
+   "'Trên Switch: giữ R khi mở một game bất kỳ, rồi chọn \"smapi_nx\" trong Homebrew Menu.'"
+  ]
+ ],
+ "turbo-kit/build_turbo.sh": [
+  [
+   "export SMAPINX_LLVM_PIC=1\n",
+   "export SMAPINX_LLVM_PIC=1\n# AowVN: the AOT compilers need glibc 2.43 (Ubuntu 26.04). On an older Ubuntu run them with the glibc in the kit.\nKIT_GLIBC=0\nif ! \"$KIT/bin/mono-aot-cross.nollvm\" --version >/dev/null 2>&1; then\n  KIT_GLIBC=1\n  \"$KIT/glibc/ld-linux-x86-64.so.2\" --library-path \"$KIT/glibc\" \"$KIT/bin/mono-aot-cross.nollvm\" --version >/dev/null || { echo \"The AOT compiler does not start on this Linux\"; exit 1; }\n  echo \"== glibc $(ldd --version | head -1 | grep -o '[0-9.]*$') is older than 2.43: using the kit's glibc\"\nfi\naotc() { if [ \"$KIT_GLIBC\" = 1 ]; then \"$KIT/glibc/ld-linux-x86-64.so.2\" --library-path \"$KIT/glibc:$LD_LIBRARY_PATH\" \"$@\"; else \"$@\"; fi; }\n"
+  ],
+  [
+   "  if \"$AOTC\" --aot=",
+   "  if aotc \"$AOTC\" --aot="
+  ],
+  [
+   "export -f compile; export W KIT ",
+   "export -f compile aotc; export W KIT KIT_GLIBC "
+  ],
+  [
+   "echo \"== linking\"\n",
+   "for n in System.Private.CoreLib Stardew_Valley StardewModdingAPI MonoGame.Framework; do [ -f \"$W/obj/$n.o\" ] || { echo \"Missing native code: $n\"; exit 1; }; done\necho \"== linking\"\n"
+  ],
+  [
+   "\"$W/aot_register.o\" \\\n",
+   "\"$W/aot_register.o\" \"$KIT/aowvn_mang.o\" \\\n"
+  ]
+ ],
+ "turbo-kit/gen_aot_register.sh": [
+  [
+   "  echo '{'\n",
+   "  echo '{'\n  # AowVN: HTTPS and hashes for the MOD menu (aowvn_mang.o)\n  echo '    extern void aowvn_mang_dang_ky(void); aowvn_mang_dang_ky();'\n"
+  ]
+ ]
+}
