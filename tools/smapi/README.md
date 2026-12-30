@@ -162,9 +162,25 @@ Khi sửa cần nhớ: bảng chữ to của game (`SpriteText`) không có ch�
 |---|---|
 | Menu MOD | `TrangMod.XepCho` tính lại mọi chỗ mỗi khi màn hình đổi cỡ, giữ nguyên chữ đang tìm, mod đang tải và hộp đang hỏi. Màn hẹp thì bảng dời sang trái chừa thanh cuộn, câu báo dài thì xuống dòng. Lớp con có ô riêng thì ghi đè `XepCho`, đừng đặt chỗ trong hàm dựng. Đã thử trên PC từ 720 x 1280 (dọc) tới 1706 x 768 |
 | Trình quản lý mod Android | `Launcher/UI/CoMan.cs` quyết định theo dp: điện thoại dọc thì thẻ nằm trên cửa sổ, bảng chi tiết mod nằm dưới túi; nằm ngang hoặc rộng từ 600dp thì thẻ sang trái, bảng chi tiết sang phải, file lưu xếp 2 tới 3 cột. Giao diện Tối và Giáng sinh giữ thanh chuyển trang ở dưới hoặc bên trái. `LauncherActivity` tự nhận đổi cỡ nên xoay máy không dựng lại trang: tệp JSON đang sửa, hộp thoại và việc cài mod đang chạy còn nguyên. View cần xếp lại thì cài `IDoiCo` |
-| Ván chơi trên Android | Vẫn chỉ nằm ngang (xoay trái hoặc phải đều được), vì game gốc tự đổi màn dọc thành ngang trong `Game1.SetWindowSize`. Đừng mở khóa hướng của `SMAPIActivity` |
+| Ván chơi trên Android | Tự co giãn theo mọi tỉ lệ, xem mục dưới. `SMAPIActivity` vẫn khóa nằm ngang; khung dọc chỉ gặp khi chia đôi màn hình hoặc trên máy gập gần vuông |
 
 Trình quản lý mod Android đã chạy trên máy ảo Android 9 (bản dựng x64, không kèm game), đủ điện thoại và máy tính bảng, dọc và ngang. Đổi cỡ máy ảo bằng `adb shell wm size`, `wm density` và `settings put system user_rotation`. Ở phông pixel, đừng in đậm giả: nét dày lên làm mất dấu mũ. Sửa vỏ app xong thì tạo lại `launcher.patch` bằng `git add -N` các tệp mới rồi `git diff --binary HEAD` trong bản gốc ghim commit, trước khi thay chữ Việt.
+
+### Co giãn theo tỉ lệ màn hình (Android)
+
+Game gốc chỉ đo màn hình một lần lúc mở và chọn cỡ theo inch, nên màn 1:1 thì menu tràn ra ngoài, gập hoặc mở máy thì giữ cỡ cũ. `MenuMod/CoGian/` lo phần này:
+
+| Tệp | Việc |
+|---|---|
+| `TinhTiLe.cs` | Phép tính thuần: cỡ gốc như game, thu vừa đủ để khung giao diện còn ít nhất 1024 x 540 điểm (màn rộng: 960 x 540), dời nút cảm ứng. Không bao giờ phóng to hơn cỡ gốc, nên 16:9 và 21:9 thông thường giữ y như cũ |
+| `TuCoGian.cs` | Mỗi nhịp so cỡ khung vẽ, mật độ và menu đang mở; có đổi thì đặt lại `MobileDisplay.MenuButtonScale` (mọi cỡ giao diện của game lấy từ đây) rồi dựng lại khung. Vá các chỗ chỉ đúng với màn ngang: đổi chỗ rộng cao trong `SetWindowSize`, logo, bàn may, chậu nhuộm, chữ tràn nút |
+| `ManAndroid.cs` | Đọc cỡ, mật độ, khuyết màn hình từ hệ điều hành |
+
+- Menu cần nhiều chỗ hơn mức chung thì khai trong `CanCho` (sổ tay 1200 hoặc 1280, bảng đơn hàng 1400 x 800, xây nhà 1200): giao diện thu nhỏ lúc menu đó mở, đóng thì trả lại.
+- Menu biết tự xếp lại khi đổi cỡ thì nằm trong `TuXep`. Menu khác, kể cả của mod, được giữ nguyên khung lúc mở và thu cả khung cho vừa màn hình mới tới khi đóng, vì hàm đổi cỡ chung của game chỉ dời nền mà bỏ quên các nút.
+- Cần và nút cảm ứng giữ khoảng cách tới mép gần nhất, gập rồi mở ra thì về chỗ cũ.
+
+Kiểm: `dotnet run --project tools/smapi/KiemCoGian`. Đã chạy DLL game Android trên Linux (máy thử ở `/mnt/project-files/smapi-viet-hoa/co-gian/may-thu/`): khoảng 50 màn ở 720 x 720, 1440 x 1440, 1280 x 720, 1920 x 1080, 2520 x 1080, 2048 x 1536, 2160 x 1856, và gập, mở, chia đôi giữa chừng. Chưa thử trên điện thoại thật.
 
 ## Phím tay cầm
 
