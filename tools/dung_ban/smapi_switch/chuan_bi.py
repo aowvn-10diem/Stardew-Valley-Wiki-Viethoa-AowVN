@@ -65,6 +65,7 @@ def them_mang(menu, goc_tin):
     """Bộ chạy .NET của SMAPI-NX không có OpenSSL: đưa HTTPS và mã băm của mbedTLS vào menu MOD (mang/CongSwitch.cs)."""
     ghi(menu + '/KhoMod/CongSwitch.cs', doc(DAY + '/mang/CongSwitch.cs')); ghi(menu + '/chung-chi-goc.pem', doc(goc_tin))
     for tep, cu, moi in (('Mod.cs', 'android, bai: bai);', 'android, new CongSwitch(), bai);'),
+                         ('GuiLoi/BaoLoi.cs', 'May = new GuiMay();', 'May = new GuiMay(new AowVN.KhoMod.CongSwitch());'),
                          # Switch không có trình duyệt: mod phải bấm tải ở Nexus thì tải bằng máy khác rồi chép vào thư mục tai-ve cạnh game
                          ('BaoCai.cs', 'NoiTaiVe.Tim(CuaMay.Value, NoiTaiVe.LaDienThoai ? NoiTaiVe.BoNhoAndroid : null)', 'NoiTaiVe.Tim(MangSwitch.ThuMucTaiVe(StardewModdingAPI.Constants.GamePath), null)'),
                          ('MenuTai.cs', 'if (!MoTrinhDuyet.Mo(u.AbsoluteUri, this.Mt.NhatKy))', 'b.Loi = MangSwitch.CachTaiTay(u.Host);\n                if (false)'),

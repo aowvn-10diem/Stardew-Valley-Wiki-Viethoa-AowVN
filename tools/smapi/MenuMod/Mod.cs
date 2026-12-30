@@ -171,9 +171,16 @@ namespace AowVN.MenuMod
             }
         }
 
+        protected override void Dispose(bool disposing)
+        {
+            GuiLoi.BaoLoi.Thoat();
+            base.Dispose(disposing);
+        }
+
         public override void Entry(IModHelper helper)
         {
             Toi = this;
+            GuiLoi.BaoLoi.Noi(helper, this.Monitor, this.ModManifest.Version.ToString());     // trước mọi việc khác, để việc sau có lỗi thì nhật ký đã được chép
             GoiNenKhac.ThuMucMod = helper.DirectoryPath;
 #if ANDROID
             const bool android = true;
@@ -259,7 +266,7 @@ namespace AowVN.MenuMod
 #endif
                         new OptionsButton("Phím tay cầm", MoTayCam),
                         new OptionsButton("Tra cứu wiki", MoWiki),
-                    });
+                    }.Concat(GuiLoi.BaoLoi.Co ? new OptionsElement[] { new OptionsButton("Gửi log lỗi", MoGuiLoi) } : Array.Empty<OptionsElement>()));
             };
         }
 
@@ -382,6 +389,7 @@ namespace AowVN.MenuMod
         internal static void MoCamUng() => Dat(new CamUng.MenuCamUng(CamUngCua, DoiThe));
 #endif
         internal static void MoWiki() => Dat(new Wiki.MenuWiki(DoiThe));
+        internal static void MoGuiLoi() => Dat(new GuiLoi.MenuGuiLoi(MoTui, DoiThe));
         private static void DoiThe(int i)
         {
             if (i == 1) Toi.MoMenuTai();

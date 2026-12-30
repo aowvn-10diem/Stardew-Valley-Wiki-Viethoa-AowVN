@@ -117,9 +117,10 @@ class May:
             with zipfile.ZipFile(io.BytesIO(z.read(dat))) as y:
                 y.extractall(sm)
         self.menu = {}
+        for ten in MOD_KEM:  # chép đủ trước rồi mới dựng: MenuMod dùng chung tệp với TuongThich
+            shutil.copytree(os.path.join(HERE, ten), os.path.join(self.tam, ten), ignore=shutil.ignore_patterns("bin", "obj"))
         for ten, tep in MOD_KEM.items():
             ma, ra = os.path.join(self.tam, ten), os.path.join(self.tam, "ra-" + ten)
-            shutil.copytree(os.path.join(HERE, ten), ma, ignore=shutil.ignore_patterns("bin", "obj"))
             chay("dotnet", "build", ma, "-c", "Release", "-v", "q", "-p:Game=" + game, "-p:Smapi=" + sm, "-o", ra, *(["-p:KhoaBan=" + os.path.abspath(khoa)] if khoa else []))
             self.menu.update({"AowVN.%s/%s" % (ten, t): open(os.path.join(ra, t), "rb").read() for t in tep})
 

@@ -22,6 +22,8 @@
     <None Include="$(PkgSharpCompress)/lib/net6.0/SharpCompress.dll" Link="thu-vien/SharpCompress.dll" Condition="'$(MayAndroid)' == ''" CopyToOutputDirectory="PreserveNewest" Visible="false" />
     <None Include="$(PkgSharpCompress)/lib/net8.0/SharpCompress.dll" Link="thu-vien/SharpCompress.dll" Condition="'$(MayAndroid)' != ''" CopyToOutputDirectory="PreserveNewest" Visible="false" />
   </ItemGroup>
+  <!-- phần đọc và che lỗi dùng chung với mod Tương thích (GuiLoi/); nơi dựng phải chép cả hai thư mục cạnh nhau -->
+  <ItemGroup><Compile Include="../TuongThich/SuCo.cs" Link="GuiLoi/SuCo.cs" /></ItemGroup>
   <!-- gói wiki đọc trong game, do ../wiki_goi.py đóng; không để trong repo -->
   <PropertyGroup><WikiGoi Condition="'$(WikiGoi)' == ''">/mnt/project-files/nguon-chung/wiki-game/wiki.zip</WikiGoi></PropertyGroup>
   <ItemGroup>

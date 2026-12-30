@@ -1,0 +1,14 @@
+{
+  "name": "aowvn-nhan-loi",
+  "main": "nhan-loi.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "durable_objects": { "bindings": [{ "name": "SO_LOI", "class_name": "SoLoi" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["SoLoi"] }],
+  "ratelimits": [{ "name": "NHIP", "namespace_id": "1002", "simple": { "limit": 20, "period": 60 } }],
+  // KHO: nơi mở issue. Đổi sang kho riêng tư thì chỉ sửa dòng này rồi deploy lại, không phải xuất lại game.
+  // TAM_DUNG: "1" là ngừng nhận, game tự chuyển sang mời người chơi lưu tệp.
+  // Bí mật duy nhất, đặt bằng "wrangler secret put GITHUB_TOKEN". Đừng ghi vào đây.
+  "vars": { "KHO": "aowvn-10diem/Stardew-Valley-Wiki-Viethoa-AowVN", "TAM_DUNG": "0", "MOI_NGUOI_MOT_NGAY": "10", "LOG_MOT_NGAY": "300", "ISSUE_MOT_NGAY": "30" }
+}
