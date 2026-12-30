@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Mã đọc, ghi file lưu làm sẵn, đi cạnh "Stardew Valley.dll". SinhMaSave sinh ra các tệp trong $(Ma), VaSmapi nối game vào Kho.Tao.
+       Game = thư mục DLL của game, Ma = thư mục mã đã sinh. Kết quả lấy từ mã của game nên không đưa lên GitHub. -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>AowVN.MaSave</AssemblyName>
+    <RootNamespace>AowVN.MaSave</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <NoWarn>$(NoWarn);CS1705;MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Ma)/*.cs" />
+    <Reference Include="Stardew Valley;StardewValley.GameData;xTile;MonoGame.Framework;Lidgren.Network" Private="false" />
+  </ItemGroup>
+  <PropertyGroup><AssemblySearchPaths>$(AssemblySearchPaths);$(Game)</AssemblySearchPaths></PropertyGroup>
+</Project>

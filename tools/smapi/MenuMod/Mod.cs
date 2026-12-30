@@ -66,9 +66,115 @@ namespace AowVN.MenuMod
         }
 #endif
 
+        /// <summary>
+        /// Soát thay phần soát của SMAPI (đọc cả game mỗi lần mở). Bản đóng gói sẵn có bảng tep-game.txt và nơi lấy bản gốc;
+        /// SMAPI cài vào game mua ở Steam, GOG thì dùng bảng MD5 của chính game, hỏng thì chỉ báo được.
+        /// </summary>
+        private void SoatTepGame()
+        {
+            try
+            {
+                string content = Constants.ContentPath, bang = Path.Combine(this.Helper.DirectoryPath, "tep-game.txt"), bangGame;
+                var goc = new List<NguonGoc>();
+                Func<IEnumerable<NguonGoc>>? gocXa = null;
+#if ANDROID
+                content = Path.Combine(Path.GetDirectoryName(Constants.GamePath)!, "Stardew Assets", "Content");    // vỏ app để dữ liệu ở đây
+                goc.Add(new NguonGoc.Zip(global::Android.App.Application.Context.ApplicationInfo!.PublicSourceDir!));
+#elif IOS
+                try { goc.Add(new NguonGoc.ThuMuc(CauIos.ContentGoc())); }
+                catch (Exception e) { this.Monitor.Log("Không thấy bản gốc của dữ liệu game: " + e.Message, LogLevel.Warn); }
+#else
+                goc.Add(new NguonGoc.Zip(Path.Combine(this.Helper.DirectoryPath, "du-phong.zip")));
+                gocXa = GoiGame;
+#endif
+                bangGame = Path.Combine(content, "ContentHashes.json");
+                bool coBang = File.Exists(bang);
+                IEnumerable<SoatTep.Muc> muc;
+                if (coBang)
+                    muc = SoatTep.DocBang(bang);
+                else if (File.Exists(bangGame))
+                    muc = Newtonsoft.Json.JsonConvert.DeserializeObject<Dictionary<string, string>>(File.ReadAllText(bangGame))!
+                        .Select(p => new SoatTep.Muc(p.Key.Replace('\\', '/'), -1, p.Value.ToUpperInvariant()));
+                else
+                    return;
+                var s = new SoatTep(content, muc, Path.Combine(this.Helper.DirectoryPath, "kho", "tep-da-soat.txt"), goc, gocXa);
+                var luong = new System.Threading.Thread(() => this.SoatNen(s, coBang)) { IsBackground = true };
+                luong.Start();
+                // có tệp hỏng thì sửa xong mới cho game tải tiếp; lành thì máy có thẻ nhớ chậm cũng không phải chờ quá 0,3 giây
+                for (int i = 0; !this.XemXong.Wait(i == 0 ? 300 : 100) && s.DangSua; i++) { }
+            }
+            catch (Exception e) { this.Monitor.Log("Không soát được tệp game: " + e, LogLevel.Warn); }
+        }
+
+        private readonly System.Threading.ManualResetEventSlim XemXong = new();
+
+        private void SoatNen(SoatTep s, bool coBang)
+        {
+            try
+            {
+                var dongHo = System.Diagnostics.Stopwatch.StartNew();
+                s.XemDanhSach();
+                this.Monitor.Log($"Soát tệp game: {dongHo.ElapsedMilliseconds} ms, còn {s.ConLai} tệp chờ đọc nội dung.", LogLevel.Trace);
+                this.BaoTepHong(s, 0, 0, 0, coBang);
+                this.XemXong.Set();
+                if (s.ConLai == 0)
+                    return;
+                System.Threading.Thread.CurrentThread.Priority = System.Threading.ThreadPriority.Lowest;
+                System.Threading.Thread.Sleep(30_000);  // nhường lúc game đang tải
+                var (sua, hong, doi) = (s.DaSua.Count, s.Hong.Count, s.BiDoi.Count);
+                s.DocNoiDung(24L << 20);
+                this.BaoTepHong(s, sua, hong, doi, coBang);
+            }
+            catch (Exception e) { this.Monitor.Log("Không soát được tệp game: " + e, LogLevel.Warn); }
+            finally
+            {
+                this.XemXong.Set();
+                s.Dispose();
+            }
+        }
+
+#if !ANDROID && !IOS
+        /// <summary>Gói game người chơi đã tải, còn nằm trong Tải về hoặc cạnh thư mục game. Hai tệp nhạc (498 MB) không có trong bản dự phòng nên lấy từ đây.</summary>
+        private static IEnumerable<NguonGoc> GoiGame()
+        {
+            var ra = new List<NguonGoc>();
+            foreach (string d in ThuMucTai.Tim().Append(Constants.GamePath).Append(Path.GetDirectoryName(Constants.GamePath) ?? "").Where(Directory.Exists).Distinct())
+                try
+                {
+                    ra.AddRange(new DirectoryInfo(d).EnumerateFiles("*.zip").Where(f => f.Length > 200L << 20).OrderByDescending(f => f.LastWriteTimeUtc).Take(10).Select(f => new NguonGoc.Zip(f.FullName)));
+                }
+                catch (Exception e) when (e is IOException or UnauthorizedAccessException) { }
+            return ra;
+        }
+#endif
+
+        private void BaoTepHong(SoatTep s, int sua, int hong, int doi, bool coBang)
+        {
+            static string Ke(IEnumerable<string> ds) => string.Join(", ", ds.Take(20)) + (ds.Count() > 20 ? "..." : "");
+            if (s.BiDoi.Count > doi)
+                this.Monitor.Log("Tệp game khác bản gốc (có người thay), giữ nguyên: " + Ke(s.BiDoi.Skip(doi)), coBang ? LogLevel.Info : LogLevel.Trace);     // bộ cài Việt hóa thay nhiều tệp, không cần kể
+            if (s.DaSua.Count > sua)
+            {
+                this.Monitor.Log("Đã chép lại tệp game bị hỏng hoặc thiếu: " + Ke(s.DaSua.Skip(sua)), LogLevel.Warn);
+                BaoCai.Dat($"Đã tự sửa {s.DaSua.Count - sua} tệp game bị hỏng." + (s.DaSua.Skip(sua).Any(t => t.StartsWith("XACT/")) ? " Mở lại game để có âm thanh." : ""));
+            }
+            if (s.Hong.Count > hong)
+            {
+                this.Monitor.Log("Tệp game bị hỏng hoặc thiếu, không tự sửa được: " + Ke(s.Hong.Skip(hong)), LogLevel.Error);
+                #if ANDROID || IOS
+                const string cach = "Hãy dọn bớt bộ nhớ máy rồi mở lại game.";
+#else
+                string cach = coBang ? "Hãy để tệp zip của gói game vào thư mục Tải về rồi mở lại game, game sẽ tự sửa."
+                    : "Hãy dùng Steam hoặc GOG kiểm tra lại tệp game.";
+#endif
+                BaoCai.Dat($"{s.Hong.Count - hong} tệp game bị hỏng. {cach}");
+            }
+        }
+
         public override void Entry(IModHelper helper)
         {
             Toi = this;
+            GoiNenKhac.ThuMucMod = helper.DirectoryPath;
 #if ANDROID
             const bool android = true;
             LamBai? bai = ChungThucAndroid.Lam;
@@ -84,6 +190,7 @@ namespace AowVN.MenuMod
                 if (Directory.Exists(tam) && !File.Exists(TepCho)) Directory.Delete(tam, true);
             }
             catch (Exception e) { this.Monitor.Log("Không dọn được thư mục tạm: " + e.Message, LogLevel.Trace); }
+            this.SoatTepGame();
             this.TheoDoiChayThu(helper);
 #if IOS
             try { if (CamUngCua.DoiMacDinh()) this.Monitor.Log("Đã bật chạm để đi kèm cần điều khiển và nút bấm.", LogLevel.Info); }

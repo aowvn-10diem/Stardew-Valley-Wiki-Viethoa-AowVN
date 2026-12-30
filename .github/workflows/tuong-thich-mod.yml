@@ -2,7 +2,7 @@
 name: Kiem tuong thich mod
 on:
   pull_request:
-    paths: ["tools/smapi/TuongThich/**", "tools/smapi/KiemTuongThich/**", "tools/smapi/VaSmapi/**", "tools/smapi/MenuMod/TayCam/BoDoiPhim.cs", "tools/smapi/KiemTayCam/**", "tools/smapi/MenuMod/Wiki/**", "tools/smapi/KiemWiki/**", "tools/smapi/MenuMod/CamUng/**", "tools/smapi/KiemCamUng/**", ".github/workflows/tuong-thich-mod.yml"]
+    paths: ["tools/smapi/TuongThich/**", "tools/smapi/KiemTuongThich/**", "tools/smapi/VaSmapi/**", "tools/smapi/MenuMod/TayCam/BoDoiPhim.cs", "tools/smapi/KiemTayCam/**", "tools/smapi/MenuMod/Wiki/**", "tools/smapi/KiemWiki/**", "tools/smapi/MenuMod/CamUng/**", "tools/smapi/KiemCamUng/**", "tools/smapi/MenuMod/SoatTep.cs", "tools/smapi/KiemSoatTep/**", ".github/workflows/tuong-thich-mod.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,6 +23,8 @@ jobs:
         run: dotnet run --project tools/smapi/KiemWiki
       - name: Kiem phan cai dat cam ung iOS
         run: dotnet run --project tools/smapi/KiemCamUng
+      - name: Kiem phan tim va sua tep game hong
+        run: dotnet run --project tools/smapi/KiemSoatTep
       - name: Va thu DLL SMAPI chinh thuc
         run: |
           python3 - <<'PY'

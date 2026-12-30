@@ -192,41 +192,107 @@ index 837a3f7..4d6f6bc 100644
          }
  
 diff --git a/Launcher/Game/GameAssetManager.cs b/Launcher/Game/GameAssetManager.cs
-index 9d33aa9..ef8efed 100644
+index 9d33aa9..75d53b0 100644
 --- a/Launcher/Game/GameAssetManager.cs
 +++ b/Launcher/Game/GameAssetManager.cs
-@@ -1,4 +1,4 @@
+@@ -1,10 +1,14 @@
 -﻿
 +
  using Microsoft.Xna.Framework;
  using Microsoft.Xna.Framework.Content;
  using StardewValley;
-@@ -65,11 +65,25 @@ static class GameAssetManager
+ using System;
++using System.Collections.Concurrent;
++using System.Collections.Generic;
+ using System.IO;
+ using System.IO.Compression;
++using System.Threading;
++using System.Threading.Tasks;
+ using HarmonyLib;
+ 
+ namespace Launcher;
+@@ -65,26 +69,69 @@ static class GameAssetManager
          using (ZipArchive apkArchive = new ZipArchive(apkFileStream, ZipArchiveMode.Read))
          {
              var externalAssetsDir = Path.Combine(FileTool.ExternalFilesDir, StardewAssetFolderName);
 +            Directory.CreateDirectory(externalAssetsDir);
 +            long total = 0, done = 0;
-+            foreach (ZipArchiveEntry entry in apkArchive.Entries)
+             foreach (ZipArchiveEntry entry in apkArchive.Entries)
 +                if (entry.FullName.StartsWith("assets/Content"))
 +                    total += entry.Length;
 +            // bản AowVN: lần đầu cần chỗ trống bằng cỡ dữ liệu game, thiếu thì báo ngay thay vì hỏng giữa chừng
 +            long free = new Android.OS.StatFs(externalAssetsDir).AvailableBytes;
 +            if (free < total && Directory.Exists(Path.Combine(externalAssetsDir, "Content", "Data")) is false)
 +                throw new IOException($"Máy thiếu chỗ trống: cần {total / 1048576} MB, còn {free / 1048576} MB.");
-+            int shown = -1;
-             foreach (ZipArchiveEntry entry in apkArchive.Entries)
++            // bản AowVN: cập nhật app thì chỉ chép tệp có thay đổi. Tệp chép xong mang giờ ghi trong APK, nên biết được tệp chép dở hay đã bị sửa.
++            var record = Path.Combine(externalAssetsDir, "aowvn-da-chep.txt");
++            var copied = new HashSet<string>(File.Exists(record) ? File.ReadAllLines(record) : Array.Empty<string>());
++            var jobs = new ConcurrentQueue<int>();
++            var lines = new List<string>();
++            for (int i = 0; i < apkArchive.Entries.Count; i++)
              {
-                 if (entry.FullName.StartsWith("assets/Content") == false)
+-                if (entry.FullName.StartsWith("assets/Content") == false)
++                var entry = apkArchive.Entries[i];
++                if (entry.FullName.StartsWith("assets/Content") == false || entry.Name == "")
                      continue;
- 
-+                done += entry.Length;
-+                if (done * 100 / Math.Max(1, total) is var percent && percent != shown)
-+                    TaskTool.SetProgress(shown = (int)percent);
+-
+-                //Console.WriteLine($"- {entry.FullName} ({entry.Length} bytes), date: {entry.LastWriteTime}");
+-
+-                var destFilePath = Path.Combine(externalAssetsDir, entry.FullName.Replace("assets/", ""));
+-                var destFolderFullPath = Path.GetDirectoryName(destFilePath);
+-                if (Directory.Exists(destFolderFullPath) == false)
++                string line = entry.Crc32.ToString("x8") + "\t" + entry.FullName;
++                lines.Add(line);
++                var dest = new FileInfo(DestPath(externalAssetsDir, entry));
++                if (copied.Contains(line) && dest.Exists && dest.Length == entry.Length && dest.LastWriteTimeUtc == TimeOf(entry))
+                 {
+-                    Directory.CreateDirectory(destFolderFullPath);
++                    done += entry.Length;
++                    continue;
+                 }
+-                using var entryStream = entry.Open();
+-                using var destFileStream = new FileStream(destFilePath, FileMode.Create, FileAccess.ReadWrite);
+-                entryStream.CopyTo(destFileStream);
++                Directory.CreateDirectory(dest.DirectoryName);
++                jobs.Enqueue(i);
+             }
++            Console.WriteLine($"copy {jobs.Count}/{lines.Count} assets");
 +
-                 //Console.WriteLine($"- {entry.FullName} ({entry.Length} bytes), date: {entry.LastWriteTime}");
++            // hàng nghìn tệp nhỏ: chép 4 tệp một lúc, mỗi luồng mở APK riêng vì ZipArchive không dùng chung được
++            int shown = -1;
++            try
++            {
++                Parallel.For(0, Math.Min(4, jobs.Count), new ParallelOptions { MaxDegreeOfParallelism = 4 }, _ =>
++                {
++                    using var stream = new FileStream(baseContentApk, FileMode.Open, FileAccess.Read, FileShare.Read);
++                    using var archive = new ZipArchive(stream, ZipArchiveMode.Read);
++                    while (jobs.TryDequeue(out int i))
++                    {
++                        var entry = archive.Entries[i];
++                        string dest = DestPath(externalAssetsDir, entry);
++                        using (var from = entry.Open())
++                        using (var to = new FileStream(dest, FileMode.Create, FileAccess.Write))
++                            from.CopyTo(to, 1 << 20);
++                        try { File.SetLastWriteTimeUtc(dest, TimeOf(entry)); }
++                        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { } // máy không cho đặt giờ thì lần cập nhật sau chép lại
++                        int percent = (int)(Interlocked.Add(ref done, entry.Length) * 100 / Math.Max(1, total));
++                        if (Interlocked.Exchange(ref shown, percent) != percent)
++                            TaskTool.SetProgress(percent);
++                    }
++                });
++            }
++            catch (AggregateException ex) { throw ex.InnerException; } // để người chơi đọc được lỗi thật, như hết chỗ trống
++            File.WriteAllLines(record, lines);
+         }
  
-                 var destFilePath = Path.Combine(externalAssetsDir, entry.FullName.Replace("assets/", ""));
+         Console.WriteLine("successfully verify & clone assets");
+     }
+-}
+ 
++    static string DestPath(string dir, ZipArchiveEntry entry) => Path.Combine(dir, entry.FullName.Substring("assets/".Length));
++
++    static DateTime TimeOf(ZipArchiveEntry entry) => DateTime.SpecifyKind(entry.LastWriteTime.DateTime, DateTimeKind.Utc);
++}
 diff --git a/Launcher/Game/SMAPIActivity.cs b/Launcher/Game/SMAPIActivity.cs
 index c46eab4..fae0794 100644
 --- a/Launcher/Game/SMAPIActivity.cs
