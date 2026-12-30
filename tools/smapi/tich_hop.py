@@ -94,7 +94,7 @@ File lưu dùng chung với bản game khác trên máy (%AppData%\\StardewValle
 
 # ---------------------------------------------------------------- Android
 
-NGUON = {  # mã nguồn gốc, ghim đúng commit; phần AowVN sửa nằm ở android/launcher.patch (GPL-3.0 như bản gốc)
+NGUON = {  # mã nguồn gốc, ghim đúng commit; phần AowVN sửa nằm ở android/<tên>.patch, giấy phép như bản gốc
     "launcher": ("https://github.com/NRTnarathip/SMAPILoader", "09ba36e90948c79bd43a2030c28a9016a13438e4"),
     "smapi": ("https://github.com/NRTnarathip/SMAPI-Android", "e1efc3e968a491de12e831f8b98a992597361d74"),
 }
@@ -133,7 +133,7 @@ def lay_nguon(lam, tu):
             chay("git", "-C", d, "fetch", "-q", "--depth", "1", os.path.join(tu, ten) if tu else url, commit)
         chay("git", "-C", d, "checkout", "-q", "-f", commit)
         chay("git", "-C", d, "clean", "-q", "-fd")
-    chay("git", "-C", os.path.join(lam, "launcher"), "apply", "--binary", os.path.join(HERE, "android", "launcher.patch"))
+        chay("git", "-C", d, "apply", "--binary", os.path.join(HERE, "android", ten + ".patch"))
 
 
 def ghep_mod_pc(smapi):

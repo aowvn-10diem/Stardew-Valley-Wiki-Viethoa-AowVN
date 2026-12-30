@@ -81,6 +81,34 @@ Trình cài SMAPI mang theo .NET đã cắt gọn, nên DLL dịch chỉ đượ
 
 `xuat pc` tự dựng và kèm menu này trong bộ cài. Khi dựng cần DLL game (`--game <thư mục>`, mặc định bản PC trong thư mục dự án) nên không chạy trên CI; gói xuất ra không chứa tệp game. Thêm `--khong-menu` nếu không muốn kèm. Đã chạy trên Linux với bản PC. Nút Cấu hình mới thử với mod giả lập API của Generic Mod Config Menu. Chưa thử tay cầm, Windows, Android. Bản Android của menu dựng từ cùng mã (`#if ANDROID`, `CauAndroid.cs`), đi kèm `tich_hop.py android`.
 
+### Giao diện giống game
+
+Mọi màn SMAPI dựng theo menu của Stardew Valley, bằng ảnh thật của game lấy lúc chạy. Không ảnh nào của game nằm trong repo.
+
+| Phần | Mã | Cách vẽ |
+|---|---|---|
+| Menu MOD, Tải mod, hộp hỏi, nút MOD (PC, Android, iOS) | `MenuMod/GiaoDien.cs` (thành phần và khung chung `TrangMod`), `MenuDaCai.cs`, `MenuTai.cs` | Lấy ảnh có sẵn của game lúc chạy: khung, thẻ, hàng cửa hàng, thanh cuộn, ô tích, cuộn giấy, biển gỗ màn hình chính. Mod nào đổi ảnh menu của game thì menu MOD đổi theo. Danh sách mod là túi đồ: chế độ nhiều cột của `TrangMod` (`SoCot`, `CaoO`, `VungDs`) và bảng chi tiết trong `MenuDaCai.cs` |
+| Trình quản lý mod Android | `Launcher/UI/` trong `android/launcher.patch`: `AnhGame.cs` (đọc ảnh), `KhungGo.cs` (khung), `CanhNen.cs`, `BienGo.cs`, `TheMenu.cs`, `ModViewHolder.cs`, `BangChiTiet.cs` | `AnhGame` đọc thẳng `assets/Content/*.xnb` của game trong cùng APK (XNB nén LZ4). Không đọc được thì vẽ bằng mã, vẫn dùng được đủ. Trang chủ dựng như màn hình chính của game, các trang khác là cửa sổ gỗ có thẻ nhô ra, nút X và nút Quay lại của máy đưa về Trang chủ. Là giao diện mặc định "Stardew Valley"; Tối và Giáng sinh vẫn chọn được trong Cài đặt. Phông chữ là phông của trang wiki (`wiki/site/assets/fonts/NGUON_FONT.md`, chỉ dùng phi lợi nhuận) |
+| Trình khởi chạy iOS | không đổi được | Garden Launcher là IPA dựng sẵn, chỉ menu trong game đổi theo |
+
+**Dòng ghi công ở màn hình chính.** `GiaoDien.GhiCong`: Android ghi "SMAPI bởi NRTnarathip" và "Tối ưu độc quyền AowVN", PC và iOS chỉ ghi "SMAPI tối ưu độc quyền AowVN". Bốn dòng gốc của SMAPI Android bỏ bằng `android/smapi.patch`, số bản vẫn có trong nhật ký. Trang ghi công của game trên Android có thêm mục SMAPI Android (`Mod.ThemGhiCong`).
+
+**Icon trên nút.** Mọi nút dùng icon có sẵn của game, khai tọa độ ở một chỗ: `IconNut` trong `MenuMod/GiaoDien.cs` cho menu trong game, `IconGame.cs` trong `android/launcher.patch` cho trình quản lý Android. Thêm nút mới thì chọn icon ở đó, đừng thêm tệp ảnh. Giao diện Tối, Giáng sinh hoặc APK không kèm ảnh game thì trình quản lý giữ icon cũ. Nút nhật ký và nút đóng của SMAPI Android đổi bằng `android/smapi.patch`.
+
+**Món đồ của mỗi mod.** Mỗi mod là một món đồ của game, chọn theo từ khóa trong tên, mã và mô tả. Mod tắt chỉ còn bóng đen, như món chưa tìm thấy ở trang Sưu tập. Bảng từ khóa có hai bản giống nhau: `MenuMod/MonCuaMod.cs` và `Launcher/UI/MonCuaMod.cs`, sửa thì sửa cả hai để một mod có cùng hình ở hai nơi. Bật tắt nhanh: giữ ô (trình quản lý Android), bấm chuột phải (PC).
+
+Khi sửa cần nhớ: bảng chữ to của game (`SpriteText`) không có chữ Việt có dấu, nên tên màn vẽ bằng `dialogueFont` trên nền cuộn giấy. Chú thích khi rê chuột không có trên Android và iOS.
+
+**Xoay máy và máy tính bảng.** Mỗi phần tự xếp lại theo cỡ màn hình, không giữ số đo cố định:
+
+| Phần | Cách làm |
+|---|---|
+| Menu MOD | `TrangMod.XepCho` tính lại mọi chỗ mỗi khi màn hình đổi cỡ, giữ nguyên chữ đang tìm, mod đang tải và hộp đang hỏi. Màn hẹp thì bảng dời sang trái chừa thanh cuộn, câu báo dài thì xuống dòng. Lớp con có ô riêng thì ghi đè `XepCho`, đừng đặt chỗ trong hàm dựng. Đã thử trên PC từ 720 x 1280 (dọc) tới 1706 x 768 |
+| Trình quản lý mod Android | `Launcher/UI/CoMan.cs` quyết định theo dp: điện thoại dọc thì thẻ nằm trên cửa sổ, bảng chi tiết mod nằm dưới túi; nằm ngang hoặc rộng từ 600dp thì thẻ sang trái, bảng chi tiết sang phải, file lưu xếp 2 tới 3 cột. Giao diện Tối và Giáng sinh giữ thanh chuyển trang ở dưới hoặc bên trái. `LauncherActivity` tự nhận đổi cỡ nên xoay máy không dựng lại trang: tệp JSON đang sửa, hộp thoại và việc cài mod đang chạy còn nguyên. View cần xếp lại thì cài `IDoiCo` |
+| Ván chơi trên Android | Vẫn chỉ nằm ngang (xoay trái hoặc phải đều được), vì game gốc tự đổi màn dọc thành ngang trong `Game1.SetWindowSize`. Đừng mở khóa hướng của `SMAPIActivity` |
+
+Trình quản lý mod Android đã chạy trên máy ảo Android 9 (bản dựng x64, không kèm game), đủ điện thoại và máy tính bảng, dọc và ngang. Đổi cỡ máy ảo bằng `adb shell wm size`, `wm density` và `settings put system user_rotation`. Ở phông pixel, đừng in đậm giả: nét dày lên làm mất dấu mũ. Sửa vỏ app xong thì tạo lại `launcher.patch` bằng `git add -N` các tệp mới rồi `git diff --binary HEAD` trong bản gốc ghim commit, trước khi thay chữ Việt.
+
 ## Tải mod trong game
 
 Nút "Tải mod" trong menu MOD (`MenuTai.cs`, phần xử lý ở `KhoMod/`): tìm mod trong [kho mod](https://sv.aow.vn/mod/), game tự tính các mod phải có trước rồi cài cả chuỗi.
@@ -187,4 +215,4 @@ Kiểm thử phần tính toán, không cần tệp game: `cd tools/smapi/KiemTu
 
 ## Giấy phép
 
-Vỏ app Android theo GPL-3.0: mã gốc ghim commit trong `tich_hop.py`, phần sửa là `android/launcher.patch` và `mods/smapi/android.vi.json`. SMAPI theo LGPL-3.0: được sửa và phát lại, phải ghi rõ là bản đã sửa, giữ giấy phép và cung cấp mã nguồn phần sửa (chính là thư mục này). Garden Launcher và SMAPI-NX theo MIT.
+Vỏ app Android theo GPL-3.0: mã gốc ghim commit trong `tich_hop.py`, phần sửa là `android/launcher.patch` và `mods/smapi/android.vi.json`. SMAPI (phần sửa cho Android là `android/smapi.patch`) theo LGPL-3.0: được sửa và phát lại, phải ghi rõ là bản đã sửa, giữ giấy phép và cung cấp mã nguồn phần sửa (chính là thư mục này). Garden Launcher và SMAPI-NX theo MIT.
