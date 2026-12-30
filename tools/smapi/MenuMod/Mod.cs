@@ -84,6 +84,7 @@ namespace AowVN.MenuMod
             }
             catch (Exception e) { this.Monitor.Log("Không dọn được thư mục tạm: " + e.Message, LogLevel.Trace); }
             this.TheoDoiChayThu(helper);
+            TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);
             helper.Events.GameLoop.GameLaunched += (_, _) => Gmcm = helper.ModRegistry.GetApi<IGmcm>("spacechase0.GenericModConfigMenu");
             helper.Events.Display.RenderedActiveMenu += (_, e) =>
             {
@@ -106,6 +107,7 @@ namespace AowVN.MenuMod
             var harmony = new HarmonyLib.Harmony(this.ModManifest.UniqueID);
             harmony.Patch(HarmonyLib.AccessTools.Method(typeof(TitleMenu), nameof(TitleMenu.receiveLeftClick)), prefix: new HarmonyLib.HarmonyMethod(typeof(Mod), nameof(TruocKhiCham)));
 #else
+            helper.Events.GameLoop.UpdateTicked += (_, _) => { if (Game1.options?.gamepadControls == true && this.OManHinhChinh()) NoiNutChoTayCam((TitleMenu)Game1.activeClickableMenu!); };
             helper.Events.Input.ButtonPressed += (_, e) =>
             {
                 if (e.Button is SButton.MouseLeft or SButton.ControllerA && this.OManHinhChinh() && Nut.Contains(Game1.getMouseX(true), Game1.getMouseY(true)))
@@ -119,9 +121,26 @@ namespace AowVN.MenuMod
             helper.Events.Display.MenuChanged += (_, e) =>
             {
                 if (e.NewMenu is GameMenu g && g.pages.OfType<OptionsPage>().FirstOrDefault() is { } trang)
-                    helper.Reflection.GetField<List<OptionsElement>>(trang, "options").GetValue().Insert(0, new OptionsButton("Danh sách mod", () => Game1.activeClickableMenu = this.TaoMenu()));
+                    helper.Reflection.GetField<List<OptionsElement>>(trang, "options").GetValue().InsertRange(0, new OptionsElement[]
+                    {
+                        new OptionsButton("Danh sách mod", () => Game1.activeClickableMenu = this.TaoMenu()),
+                        new OptionsButton("Phím tay cầm", MoTayCam),
+                    });
             };
         }
+
+#if !ANDROID
+        /// <summary>Cho nút hướng của tay cầm đi tới được biển MOD: nằm giữa nút cửa sổ ở trên và nút ngôn ngữ ở dưới. Game lập lại danh sách khi đổi cỡ nên phải thêm lại.</summary>
+        private static void NoiNutChoTayCam(TitleMenu t)
+        {
+            const int ma = 81190;
+            if (t.allClickableComponents is not { } ds || t.languageButton is not { } ngonNgu) return;
+            ClickableComponent? c = ds.Find(x => x.myID == ma);
+            if (c == null) ds.Add(c = new ClickableComponent(Nut, "AowVN.Mod") { myID = ma, upNeighborID = TitleMenu.region_windowedButton, downNeighborID = ngonNgu.myID, leftNeighborID = ngonNgu.leftNeighborID });
+            c.bounds = Nut;
+            ngonNgu.upNeighborID = ma;
+        }
+#endif
 
         /// <summary>Thêm dự án SMAPI Android vào trang ghi công của game, ngay trên phần liên kết. Bản PC và iOS dùng SMAPI chính thức nên không có mục này.</summary>
         internal static List<string> ThemGhiCong(List<string> goc)
@@ -221,9 +240,12 @@ namespace AowVN.MenuMod
 
         private MenuMod TaoMenu() => new(this.TimMod(), this.LuuThayDoi, this.MoMenuTai);
 
+        private static void Dat(IClickableMenu m) { if (Game1.activeClickableMenu is TitleMenu) TitleMenu.subMenu = m; else Game1.activeClickableMenu = m; }
+
+        internal static void MoTayCam() => Dat(new TayCam.MenuTayCam(i => { if (i == 1) Toi.MoMenuTai(); else Dat(Toi.TaoMenu()); }));
+
         private void MoMenuTai()
         {
-            void Dat(IClickableMenu m) { if (Game1.activeClickableMenu is TitleMenu) TitleMenu.subMenu = m; else Game1.activeClickableMenu = m; }
             Dat(new MenuTai(new MoiTruongTai
             {
                 Kho = this.Kho, Mods = this.ThuMucMods, Tam = Path.Combine(this.Helper.DirectoryPath, "kho", "tam"), Smapi = Constants.ApiVersion.ToString(),

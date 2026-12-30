@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Kiểm bộ đổi phím tay cầm, không cần tệp game: dotnet run -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="../MenuMod/TayCam/BoDoiPhim.cs" /></ItemGroup>
+</Project>
