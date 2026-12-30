@@ -1,0 +1,13457 @@
+[
+[
+"Data/EngagementDialogue",
+"Maru0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/EngagementDialogue",
+"Penny1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/EngagementDialogue",
+"Emily0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Events/BathHouse_Pool",
+"38/f Penny 2500/t 1900 2400/n pennySpa",
+"tok",
+{},
+{
+"^": 12
+}
+],
+[
+"Data/Events/FarmHouse",
+"3917601/f Emily 3500/O Emily/n emilyFiber/A emilyFiber/t 2000 2400/p Emily",
+"tok",
+{},
+{
+"^": 7
+}
+],
+[
+"Data/Events/FarmHouse",
+"3917666/f Maru 3500/O Maru/t 610 1700/p Maru/d Sun/z winter",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Events/FarmHouse",
+"4325434/f Penny 3500/O Penny/t 1500 1900/p Penny",
+"tok",
+{},
+{
+"^": 25
+}
+],
+[
+"Data/Events/FarmHouse",
+"4324303/e 4325434/O Penny/A pennyRedecorating/l noQuilt/B",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Data/Events/FarmHouse",
+"8675611/e 6184643/O Haley/A haleyCakewalk1/t 620 1700/p Haley",
+"tok",
+{},
+{
+"^": 7
+}
+],
+[
+"Data/Events/Forest",
+"choseAnimals",
+"tok",
+{
+"^": 1
+},
+{}
+],
+[
+"Data/Events/Mine",
+"901756/f Abigail 2500/t 1700 2400/o Abigail",
+"tok",
+{},
+{
+"^": 6
+}
+],
+[
+"Data/Events/Mountain",
+"5183338/e 3917666/O Maru/w sunny/t 2200 2500",
+"tok",
+{},
+{
+"^": 6
+}
+],
+[
+"Data/Events/Saloon",
+"wewereworried",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Data/Events/Town",
+"choseToBeKnown_pennySpouse",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/Events/Trailer",
+"35/f Penny 1000/p Penny",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/Events/Trailer",
+"36/f Penny 1500/p Penny",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Data/ExtraDialogue",
+"Spouse_MonstersInHouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"Wizard_Hatch",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"Clint_NoInventorySpace",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"Clint_StillWorking",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/ExtraDialogue",
+"Sandy_PlayerClubMember",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"Mines_PlayerKilled_Maru_Spouse",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/ExtraDialogue",
+"Mines_PlayerKilled_Maru_NotSpouse",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/ExtraDialogue",
+"Morris_Greeting",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/ExtraDialogue",
+"Morris_WeekendGreeting",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"Morris_FirstGreeting",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"Morris_FirstGreeting_CommunityCenterComplete",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/ExtraDialogue",
+"Morris_WeekendGreeting_CommunityCenterComplete",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/ExtraDialogue",
+"Morris_WeekendGreeting_SecondPlayer",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/ExtraDialogue",
+"Morris_FirstGreeting_SecondPlayer",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/ExtraDialogue",
+"Morris_StillProcessingOrder",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"PurchasedItem_2_QualityHigh",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"PurchasedItem_2_QualityLow",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"PurchasedItem_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"PurchasedItem_Abigail_QualityLow",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"PurchasedItem_Abigail_QualityHigh",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"PurchasedItem_1_QualityHigh_Willy",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/ExtraDialogue",
+"PurchasedItem_2_QualityHigh_Willy",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/ExtraDialogue",
+"PurchasedItem_2_QualityHigh_Jodi_Willy",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/ExtraDialogue",
+"PurchasedItem_2_QualityLow_Willy",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/ExtraDialogue",
+"Town_DumpsterDiveComment_Child",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"Town_DumpsterDiveComment_Teen",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"Island_leo_rescue",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Data/ExtraDialogue",
+"SummitEvent_Dialogue1_Morris",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"SummitEvent_Outro_Morris",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/ExtraDialogue",
+"SummitEvent_Dialogue1B_Spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"SummitEvent_Dialogue3_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"SummitEvent_Dialogue3_Emily",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/ExtraDialogue",
+"SummitEvent_Dialogue3_Leah",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/ExtraDialogue",
+"SummitEvent_Dialogue3_Maru",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Festivals/fall16",
+"Leah_spouse",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Festivals/fall16",
+"Haley_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall16",
+"Alex_spouse",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Festivals/fall16",
+"Clint",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/Festivals/fall16",
+"Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall16",
+"Dwarf",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall16",
+"Abigail_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall16",
+"Leah_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall16",
+"Maru_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall16",
+"Penny_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Abigail_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Leah_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Maru_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Penny_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Clint",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Dwarf",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Leo",
+"tok",
+{
+"%Leo": 1
+},
+{}
+],
+[
+"Data/Festivals/fall27",
+"Abigail_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Leah_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Maru_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Emily_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Haley_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Abigail_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Emily_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Penny_y2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Festivals/fall27",
+"Haley_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/fall27",
+"Krobus_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring13",
+"Leah_spouse",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/Festivals/spring13",
+"Maru_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring13",
+"Alex_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring13",
+"Dwarf",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring13",
+"Maru_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring13",
+"Emily_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring24",
+"Dwarf",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring24",
+"Abigail_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring24",
+"Emily_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring24",
+"Maru_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring24",
+"Penny_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring24",
+"Emily_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring24",
+"Haley_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring24",
+"Dwarf_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring24",
+"Jas_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/spring24",
+"Leo_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Abigail_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Leah_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Alex_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Emily",
+"tok",
+{
+"%She": 1
+},
+{
+"%C": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Clint",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Dwarf",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Abigail_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Penny_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Leah_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Haley_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Maru_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Emily_spouse_y2",
+"tok",
+{
+"#$e": 1
+},
+{
+"$e": 1,
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Abigail_y2",
+"tok",
+{
+"#$e": 1
+},
+{
+"$e": 1,
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Maru_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Alex_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer11",
+"Dwarf_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer28",
+"Leah_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer28",
+"Clint",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer28",
+"Dwarf",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer28",
+"Maru_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer28",
+"Emily_spouse_y2",
+"tok",
+{
+"#$e": 1
+},
+{
+"$e": 1,
+"^": 1
+}
+],
+[
+"Data/Festivals/summer28",
+"Maru_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer28",
+"Sebastian_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer28",
+"Haley_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer28",
+"Leah_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/summer28",
+"Dwarf_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Leah_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Maru_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Penny_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Haley_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Alex_spouse",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/Festivals/winter25",
+"Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Leah_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Maru_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Emily_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Shane_y2",
+"tok",
+{
+"#$e": 1
+},
+{
+"$e": 1,
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Sebastian_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter25",
+"Penny_y2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Festivals/winter25",
+"Marlon_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Abigail_spouse",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Festivals/winter8",
+"Penny_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Alex_spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Leo",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Abigail_spouse_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Leah_spouse_y2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Festivals/winter8",
+"Maru_spouse_y2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Festivals/winter8",
+"Haley_spouse_y2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Festivals/winter8",
+"Emily_spouse_y2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Festivals/winter8",
+"Abigail_y2",
+"tok",
+{
+"#$e": 1
+},
+{
+"$e": 1,
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Emily_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Haley_y2",
+"tok",
+{
+"#$e": 1
+},
+{
+"$e": 1,
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Jas_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Vincent_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Festivals/winter8",
+"Leo_y2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/NPCGiftTastes",
+"Maru",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/NPCGiftTastes",
+"Abigail",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Data/NPCGiftTastes",
+"Alex",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/NPCGiftTastes",
+"Clint",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/NPCGiftTastes",
+"Haley",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/NPCGiftTastes",
+"Jas",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/NPCGiftTastes",
+"Vincent",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/NPCGiftTastes",
+"Dwarf",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Data/NPCGiftTastes",
+"Krobus",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/NPCGiftTastes",
+"Leo",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Data/Quests",
+"111",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Quests",
+"116",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Quests",
+"121",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/Quests",
+"123",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/Quests",
+"126",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/mail",
+"Emily",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/mail",
+"EmilyCooking",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/mail",
+"passedOut4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/mail",
+"MarlonRecovery",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Data/mail",
+"RarecrowSociety",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/mail",
+"KrobusCrafting",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Data/mail",
+"ClintReward",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Data/mail",
+"ClintReward2",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Data/mail",
+"passedOutIsland_Leo",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Data/mail",
+"LeoCooking",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"AcceptBirthdayGift_Positive",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"AcceptBirthdayGift_Negative",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"AcceptGift_(O)StardropTea",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"AcceptGift_(O)Book_Void",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"AcceptGift_(O)109",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"AcceptGift_(O)66",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"GreenRain_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"AcceptGift_(O)279",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"mineArea_10_oneday",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"eventSeen_733330_memory_oneday",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"eventSeen_1_memory_oneweek",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"wonEggHunt_memory_oneyear",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"dating_Abigail_memory_oneday",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"dating_Sebastian_memory_oneday",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"dating_Sam",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Abigail",
+"married_Sebastian",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"movieTheater",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Resort_Shore_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Resort_Umbrella_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"FlowerDance_Accept_Spouse",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"divorced",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"secondChance_Girls",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"breakUp",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Mon2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Tue",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Wed",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Sun2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Sun_old",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Sun_nothing",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Wed2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Tue4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"Sat6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"Mon8",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Abigail",
+"Thu10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Event_VideoGame_Yes",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Event_Grave1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Event_Rain_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Event_Cave2_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Event_Cave2_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"summer_Wed",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"summer_6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"summer_Sun",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Abigail",
+"summer_Sun_old",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"summer_Wed2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"summer_Tue4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"summer_Thu10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"summer_Fri10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"fall_Sat",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"fall_Sun",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"Sun_28",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Sun_WildColor",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"fall_Wed2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"fall_Tue4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"fall_Sat6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"fall_Mon8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"fall_Thu10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"fall_Fri10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"winter_Wed",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"spring_12",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"fall_26",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"summer_27",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"winter_Fri",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"winter_Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"winter_Sun_old",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"Sun_30",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"Sun_Bad",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"winter_Wed2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"winter_Sat6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"winter_Thu10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"winter_Wed6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Abigail",
+"winter_Fri10",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Abigail",
+"Wed4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"AcceptBirthdayGift_Negative",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"AcceptGift_(TR)ParrotEgg",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"cc_Bridge",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"fishCaught_159",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Alex",
+"purchasedAnimal_Chicken_memory_oneday",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"eventSeen_288847_memory_oneweek",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"fishCaught_139",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Alex",
+"firstVisit_BathHouse_MensLocker_memory_oneday",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Alex",
+"married_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"FlowerDance_Decline",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"dumped_Guys",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"secondChance_Guys",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Alex",
+"breakUp",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Alex",
+"Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"Tue",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"Wed_01_01",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"Sun2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"Fri4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"Mon8",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Alex",
+"Event_beach1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"Event_beach2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"Event_books1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"Event_books2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"Event_books3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"event_box1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"event_box2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"event_box3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Alex",
+"Event_parents3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"summer_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"summer_Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"summer_Wed",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"summer_Wed_01_old",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Alex",
+"summer_Wed_01_01",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"summer_Thu",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Alex",
+"summer_Fri",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"summer_Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"summer_Sun4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"summer_Thu4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"summer_Wed8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"fall_Wed_01_02",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"fall_Thu",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"fall_Fri",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"fall_Sat",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"winter_Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"winter_Tue",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"winter_Fri",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"winter_Fri4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Alex",
+"winter_Sat6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"winter_Tue4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"winter_Tue4_inlaw_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"winter_Wed8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Alex",
+"winter_Thu10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Clint",
+"Resort_Shore_2",
+"tok",
+{
+"%Clint": 1
+},
+{
+"%C": 1
+}
+],
+[
+"Dialogue/Dwarf",
+"Introduction",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Dwarf",
+"firstVisit_IslandNorth",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Dwarf",
+"mineArea_121",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Dwarf",
+"fishCaught_158",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Dwarf",
+"fishCaught_161",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Dwarf",
+"fishCaught_162",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Dwarf",
+"firstVisit_Caldera",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Emily",
+"FlowerDance_Accept_Spouse",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/George",
+"Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/George",
+"Wed",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/George",
+"Fri",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/George",
+"Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"AcceptBirthdayGift_Loved",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"AcceptBirthdayGift_Liked",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"AcceptBirthdayGift_Negative",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Haley",
+"eventSeen_11_memory_twoweeks",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"dating_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"divorced_Emily",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Haley",
+"dating_Haley_memory_oneyear",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"married_Emily_memory_oneweek",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"Resort_Chair",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"divorced",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Haley",
+"dumped_Girls",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"secondChance_Girls",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"Thu",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"Fri2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Haley",
+"Sat8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"Event_jar1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"Event_jar2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"Event_darkroom2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"Event_darkroom5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Tue",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Wed",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Thu",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Fri",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Sat",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Sat_old",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Sat_13",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Tue2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Tue4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Sun6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Tue8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"summer_Fri10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"fall_Tue",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"fall_Wed",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"fall_Fri",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"fall_Sat",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"fall_Tue2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"fall_Fri4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"fall_Mon6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"fall_Sun6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"fall_Tue8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"fall_Mon10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"winter_Tue",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"winter_9",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"winter_Wed",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"winter_Fri",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"winter_Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"winter_Tue2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"winter_Sun6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"winter_Fri8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Haley",
+"winter_Sat8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Jas",
+"eventSeen_3910974",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Jas",
+"Tue6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Jas",
+"Fri",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Jas",
+"Fri2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Jas",
+"Sat",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Jas",
+"Sat8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Jas",
+"Sun10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Krobus",
+"SpouseStardrop",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Krobus",
+"4_*",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/Krobus",
+"AcceptBirthdayGift_Positive",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Krobus",
+"AcceptBirthdayGift_Negative",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Krobus",
+"AcceptGift_(O)StardropTea",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Krobus",
+"AcceptGift_(O)879",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Krobus",
+"15_*",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Krobus",
+"Wed6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Krobus",
+"Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Krobus",
+"Sat8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Krobus",
+"Sun4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Krobus",
+"Sun8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"Introduction",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Leah",
+"AcceptBirthdayGift_Positive",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"FlowerDance_Accept",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Leah",
+"dating_Leah",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"married_Elliott",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"AcceptGift_(O)169",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"AcceptGift_(O)430",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Leah",
+"AcceptGift_(O)196",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Leah",
+"dating_Leah_memory_oneday",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Leah",
+"Resort_Wander_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"Resort_Bar",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"FlowerDance_Accept_Spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"FlowerDance_Decline",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"dumped_Girls",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"secondChance_Girls",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"Mon_old",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"Tue4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Leah",
+"Wed8",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Leah",
+"Thu",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"Thu6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"Fri4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Leah",
+"Fri8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"Sun8",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Leah",
+"event_parents1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"event_parents4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"event_parents5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"summer_Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"summer_Thu6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"summer_Fri",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"summer_Fri2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"summer_Fri4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"summer_Fri6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Leah",
+"summer_Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"fall_Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"fall_Tue4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"fall_Thu6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"fall_Fri",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Leah",
+"fall_Fri6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"fall_Sun4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"winter_Thu6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"winter_Fri6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"winter_Sat",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"winter_Sat2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"winter_Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Leah",
+"winter_Sun4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Day_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Day_Leah",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Day_Sebastian",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Day_Alex",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Day_Emily",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_5",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_Leah",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_Sebastian",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_Alex",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_Sam",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Rainy_Night_Emily",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Day_Sebastian",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Day_Alex",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Day_Elliott",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Day_Sam",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Night_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Night_Haley",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Night_Sebastian",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Night_Sam",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Night_Emily",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_Sebastian",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_Harvey",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_Elliott",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_Alex",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_Sam",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_Shane",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_Emily",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"jobReturn_Harvey",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"jobReturn_Penny",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"jobReturn_Maru",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"OneKid_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"TwoKids_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"TwoKids_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"TwoKids_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Good_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Good_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Good_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Good_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Good_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Good_5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Good_6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Good_7",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Good_8",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Good_9",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Neutral_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Neutral_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Neutral_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Neutral_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Neutral_7",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Bad_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Bad_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Bad_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Bad_5",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Bad_7",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Bad_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Bad_9",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spring_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"summer_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"summer_15",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"fall_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"winter_28",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spring_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spring_Sebastian",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spring_Sam",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spring_Shane",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"summer_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"summer_Leah",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"summer_Penny",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"summer_Sebastian",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"summer_Elliott",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"summer_Alex",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"summer_Sam",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"summer_Shane",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"fall_Leah",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"fall_Sebastian",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"fall_Harvey",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"fall_Elliott",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"fall_Alex",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"fall_Emily",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"fall_Shane",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"winter_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"winter_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"winter_Sebastian",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"winter_Harvey",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"winter_Elliott",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"winter_Alex",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"winter_Sam",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"winter_Emily",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"winter_Shane",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Maru",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Leah",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Penny",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Sebastian",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Harvey",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Elliott",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Alex",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Sam",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Emily",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"spouseRoom_Shane",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Day_Krobus",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Indoor_Night_Krobus",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"Outdoor_Krobus",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"NoBed_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"NoBed_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogue",
+"NoBed_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 6
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Rainy_Day_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Day_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Night_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Night_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Indoor_Night_Abigail",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Outdoor_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Outdoor_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"funLeave_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"funReturn_Abigail",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"OneKid_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"TwoKids_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"TwoKids_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Good_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Good_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Good_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Good_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Good_5",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Good_6",
+"tok",
+{},
+{
+"^": 6
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Good_7",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Neutral_0",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Neutral_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Neutral_6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Neutral_7",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Neutral_9",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Bad_7",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Bad_8",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"Bad_9",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"spring_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"spring_12",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"spring_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"summer_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"summer_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"summer_15",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"fall_6",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"fall_20",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"winter_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"spring_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"summer_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"fall_Abigail",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"winter_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAbigail",
+"spouseRoom_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Indoor_Night_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Indoor_Night_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Outdoor_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"OneKid_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"TwoKids_3",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Good_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"Good_6",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"funLeave_Alex",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"funReturn_Alex",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"spring_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"spring_6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"spring_12",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"spring_23",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"summer_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"summer_10",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"summer_27",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"fall_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"fall_15",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"fall_26",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"winter_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"winter_7",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueAlex",
+"winter_28",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"patio_Elliott",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 6
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Indoor_Night_2",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"OneKid_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"OneKid_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"TwoKids_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"TwoKids_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"TwoKids_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"TwoKids_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Good_0",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Good_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Good_2",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Good_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Good_5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"Good_6",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"funLeave_Elliott",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"funReturn_Elliott",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"spring_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"spring_12",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"spring_23",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"summer_10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"fall_15",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"fall_26",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"winter_7",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueElliott",
+"winter_28",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 6
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"patio_Emily",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Rainy_Night_5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Indoor_Night_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Outdoor_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"OneKid_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"OneKid_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"OneKid_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"TwoKids_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"TwoKids_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"TwoKids_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Good_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Good_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Good_3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Good_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Good_5",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Good_6",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Neutral_0",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"Neutral_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"funLeave_Emily",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"spring_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"spring_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"spring_22",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"summer_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"fall_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"winter_15",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"winter_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"spring_Emily",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"fall_Emily",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"winter_Emily",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueEmily",
+"spouseRoom_Emily",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Day_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Night_5",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Rainy_Night_Haley",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 6
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Indoor_Day_Haley",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Indoor_Night_Haley",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"Outdoor_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"funLeave_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"funReturn_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"OneKid_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"TwoKids_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"spring_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"summer_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"fall_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"fall_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"winter_14",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"winter_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"spring_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"summer_Haley",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"fall_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHaley",
+"winter_Haley",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Indoor_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Indoor_Night_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Outdoor_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"OneKid_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"OneKid_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"TwoKids_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"TwoKids_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"TwoKids_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"TwoKids_3",
+"tok",
+{},
+{
+"^": 10
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Good_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Good_1",
+"tok",
+{},
+{
+"^": 6
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Good_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"Good_6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"funLeave_Harvey",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"funReturn_Harvey",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"spring_23",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"summer_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"summer_10",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"summer_27",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"fall_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"fall_26",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"winter_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"winter_7",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueHarvey",
+"winter_28",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Day_Krobus",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Indoor_Night_Krobus",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Good_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Neutral_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Neutral_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Neutral_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Neutral_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Neutral_6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Neutral_7",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Bad_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Bad_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Bad_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Bad_5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Bad_6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"Bad_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"spring_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"spring_23",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"summer_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"fall_15",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"spouseRoom_Krobus",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"summer_Krobus",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueKrobus",
+"fall_Krobus",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"patio_Leah",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Rainy_Night_Leah",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 6
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Indoor_Night_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Outdoor_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"funLeave_Leah",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"funReturn_Leah",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"OneKid_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"TwoKids_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Good_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Good_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Good_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Good_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Good_5",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Good_6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Good_7",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Good_8",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Good_9",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Neutral_0",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Neutral_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Neutral_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Neutral_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Neutral_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Neutral_7",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Neutral_9",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Bad_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Bad_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Bad_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Bad_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Bad_5",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Bad_7",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Bad_8",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"Bad_9",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"spring_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"summer_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"summer_9",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"summer_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"fall_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"fall_20",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"fall_2",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"winter_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"winter_7",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueLeah",
+"winter_28",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Rainy_Night_5",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Indoor_Night_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Indoor_Night_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"OneKid_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"OneKid_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"OneKid_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Good_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Good_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Good_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Good_5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Good_6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Neutral_0",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"Neutral_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"funLeave_Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"funReturn_Maru",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"spring_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"spring_22",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"summer_20",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"summer_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"fall_25",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"fall_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"winter_5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"winter_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"spring_Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"fall_Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"winter_Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueMaru",
+"spouseRoom_Maru",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"patio_Penny",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Indoor_Night_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Indoor_Night_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Outdoor_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"OneKid_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"OneKid_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"TwoKids_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"TwoKids_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"TwoKids_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Good_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Good_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Good_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Good_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"Good_6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"funLeave_Penny",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"funReturn_Penny",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"spring_8",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"spring_15",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"summer_16",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"summer_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"fall_5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"fall_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"fall_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"winter_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"winter_6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialoguePenny",
+"winter_3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"patio_Sam",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Indoor_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Indoor_Night_2",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Outdoor_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"OneKid_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"OneKid_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"OneKid_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"TwoKids_0",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"TwoKids_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"TwoKids_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"TwoKids_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Good_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Good_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Good_6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Good_4",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"Good_5",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"funLeave_Sam",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"funReturn_Sam",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"spring_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"spring_12",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"spring_23",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"summer_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"summer_10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"summer_27",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"fall_15",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSam",
+"winter_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"patio_Sebastian",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Indoor_Day_3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Indoor_Night_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Indoor_Night_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Outdoor_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"OneKid_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"OneKid_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"OneKid_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"TwoKids_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"TwoKids_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"TwoKids_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"TwoKids_3",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Good_0",
+"tok",
+{},
+{
+"^": 6
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Good_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Good_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Good_3",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Good_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Good_5",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Good_6",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Good_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Good_9",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Neutral_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Neutral_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Neutral_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Neutral_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Neutral_5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Neutral_6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Bad_5",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Bad_6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"Bad_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"funLeave_Sebastian",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"funReturn_Sebastian",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"spring_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"spring_12",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"spring_23",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"summer_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"summer_10",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"summer_27",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"fall_15",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"fall_26",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"winter_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"winter_7",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueSebastian",
+"winter_28",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Rainy_Day_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Rainy_Day_1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Rainy_Day_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Rainy_Day_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Rainy_Day_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Rainy_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Rainy_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Rainy_Night_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Rainy_Night_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Rainy_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Indoor_Day_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Indoor_Day_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Indoor_Day_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Indoor_Day_4",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Indoor_Night_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Indoor_Night_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Indoor_Night_3",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Indoor_Night_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Outdoor_0",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Outdoor_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Outdoor_2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Outdoor_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Outdoor_4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"OneKid_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"TwoKids_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"TwoKids_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"TwoKids_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"TwoKids_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Good_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Good_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Good_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Good_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Good_5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Good_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Good_9",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Neutral_0",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Neutral_2",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Neutral_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Neutral_4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Neutral_5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Neutral_6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Bad_5",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Bad_6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Bad_7",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"Bad_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"funLeave_Shane",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"funReturn_Shane",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"spring_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"spring_12",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"spring_23",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"summer_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"summer_10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"summer_27",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"fall_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"fall_15",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"fall_17",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"winter_1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/MarriageDialogueShane",
+"winter_28",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Introduction",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Maru",
+"AcceptBirthdayGift_Positive",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"AcceptBirthdayGift_Negative",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"AcceptGift_(O)787",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"AcceptGift_(O)910",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"dating_Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"eventSeen_9",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"eventSeen_9_memory_oneweek",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"married_Penny",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Maru",
+"married_Harvey",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Resort_Entering",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Maru",
+"Resort_Towel",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Resort_Towel_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Resort_Shore",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"dumped_Girls",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"secondChance_Girls",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Maru",
+"Tue",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Sat",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Sat8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Sun_01_old",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Sun_01_02",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Tue2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Mon6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Thu10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Event_Hospital_2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Event_Hospital_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Event_Space2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Event_Cut1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"event_robot1",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Maru",
+"event_robot2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"event_robot_explain1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"event_robot_explain3",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Maru",
+"summer_Mon6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"summer_Tue",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"summer_Wed",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Thu_01_old",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Thu_0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Thu_01_01",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"Thu_01_02",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"summer_Sat",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"summer_Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"summer_Sun6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"summer_Tue8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"summer_Thu10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"fall_Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"fall_Tue2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"fall_Wed4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Maru",
+"fall_Mon8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"fall_Thu10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"winter_Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"winter_Thu",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"winter_Sat",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"winter_Sat2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"winter_Tue4",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Maru",
+"winter_Fri6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Maru",
+"winter_Mon8",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Maru",
+"winter_Thu10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"AcceptBirthdayGift_Loved",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"AcceptBirthdayGift_Positive",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"AcceptBirthdayGift_Negative",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"FlowerDance_Accept",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"eventSeen_35_memory_oneweek",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Dialogue/Penny",
+"AcceptGift_Positive_ancient_item",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"AcceptGift_Positive_book_item",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"eventSeen_36_memory_oneweek",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"dating_Penny_memory_oneday",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"dating_Penny_memory_oneweek",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"married_Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"married_Sam",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"FlowerDance_Accept_Spouse",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"pamHouseUpgrade",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"dumped_Girls",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"secondChance_Girls",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"Mon_8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"Mon8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"Wed2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"GreenRain",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"Wed4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_speaker_kids1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_speaker_kids2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_speaker_kids4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_speaker_kids6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_speaker_no",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_mail1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_mail2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_old1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_old2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_old3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_cook1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_pool2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"event_pool4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"summer_Mon4",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Dialogue/Penny",
+"summer_Fri",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Penny",
+"summer_Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"fall_Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"fall_Tue4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"fall_Fri6",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Penny",
+"fall_Sun10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"fall_Sat8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"winter_Fri2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"winter_Tue4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Penny",
+"winter_Thu",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Pierre",
+"Thu2",
+"tok",
+{
+"@": 1,
+"^": 1
+},
+{}
+],
+[
+"Dialogue/Shane",
+"Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"AcceptBirthdayGift_Loved",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"AcceptBirthdayGift_Liked",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"AcceptGift_(O)203",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"eventSeen_611944_memory_oneweek",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"dating_Shane",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"eventSeen_3910975",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"pamHouseUpgrade",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"breakUp",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"secondChance_Guys",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Mon2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Mon6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Mon10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Tue",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Tue2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Wed",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Thu",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Thu4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Thu8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Fri",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Fri8",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Sat",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Sat2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Sat10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Sun",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Shane",
+"Sun2",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Shane",
+"Sun10",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Vincent",
+"Introduction",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Vincent",
+"AcceptBirthdayGift_Positive",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Vincent",
+"AcceptBirthdayGift_Negative",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Vincent",
+"Resort",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Dialogue/Vincent",
+"Mon",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Vincent",
+"Thu2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Willy",
+"fishCaught_682",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Willy",
+"summer_21",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/Willy",
+"winter_12",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/rainy",
+"Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/rainy",
+"Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Dialogue/rainy",
+"Clint",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Abigail",
+"tok",
+{
+"#$e": 1
+},
+{
+"$e": 1,
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Abigail_marriage",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Alex_marriage",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Sam_marriage",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Sebastian_marriage",
+"tok",
+{},
+{
+"^": 4
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Shane_marriage",
+"tok",
+{
+"#$e": 1
+},
+{
+"$e": 1,
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Emily_marriage",
+"tok",
+{},
+{
+"^": 5
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Emily2_marriage",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Haley_marriage",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Haley2_marriage",
+"tok",
+{
+"%Your": 1
+},
+{
+"%V": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Penny_marriage",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Maru_marriage",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Alex",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"DesertFestival_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"CactusMan_Question",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"CactusMan_No",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"CactusMan_Yes_Full",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Emily_AlreadyStyled",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Emily_InventoryFull",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Emily_1",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Emily_Reaction1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Emily_Reaction2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Emily_Reaction5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Emily_3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Emily_5",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Emily_Done",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Sandy_6",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"MakeOver_Sandy_Done",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Strings/1_6_Strings",
+"Shop_Abigail",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"Shop_Maru",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"Shop_Haley",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"Shop_Leo",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"Shop_Vincent",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"Jas_IceCream",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/1_6_Strings",
+"Fizz_Intro_1",
+"tok",
+{},
+{
+"^": 8
+}
+],
+[
+"Strings/1_6_Strings",
+"Raccoon_interim_4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"Spouse_Goodnight1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/1_6_Strings",
+"Spouse_Goodnight0",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"WipedMemory",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Strings/Characters",
+"AbigailInMineFirst",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"AbigailInMine1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"AbigailInMine2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"AbigailInMine3",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"AbigailInMine4",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"KrobusDarkTalisman",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Strings/Characters",
+"Divorced_bouquet",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"Divorced_gift",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"KrobusDarkTalisman_elsewhere",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/Characters",
+"MovieInvite_Invited_Dwarf",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"MovieInvite_Spouse_Abigail",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"MovieInvite_Spouse_Penny",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Strings/Characters",
+"MovieInvite_Spouse_Emily",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/Characters",
+"MovieInvite_Spouse_Leah",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"MovieInvite_Spouse_Maru",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/Characters",
+"MovieInvite_Spouse_Alex",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/Characters",
+"MovieInvite_Spouse_Shane",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/Characters",
+"Phone_Clint_Open",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"Phone_Clint_Working_OneDay",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/Characters",
+"Phone_Clint_Working",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/Characters",
+"Phone_Ring_Vincent",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Characters",
+"Leo_Memory",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Events",
+"Maru_comet5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Locations",
+"Club_Bouncer_PlayerClubMember",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/Locations",
+"Club_CalicoJack_NotEnoughCoins",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Penny_like_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Penny_dislike_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Krobus_fall_movie_0_BeforeMovie",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/MovieReactions",
+"Krobus_*_BeforeMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Alex_love_BeforeMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Alex_like_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Abigail_spring_movie_1_BeforeMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Abigail_like_BeforeMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Abigail_dislike_DuringMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Abigail_dislike_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Sam_summer_movie_1_BeforeMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Sam_summer_movie_1_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Sam_horror_BeforeMovie",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/MovieReactions",
+"Sam_horror_AfterMovie",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Strings/MovieReactions",
+"Sam_like_BeforeMovie",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/MovieReactions",
+"Sam_like_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Emily_spring_movie_1_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Emily_love_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Emily_like_BeforeMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Maru_spring_movie_1_BeforeMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Maru_like_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Sebastian_like_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Shane_summer_movie_0_BeforeMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Shane_summer_movie_0_AfterMovie",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/MovieReactions",
+"Shane_love_AfterMovie",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/MovieReactions",
+"Shane_like_BeforeMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Shane_like_AfterMovie",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/MovieReactions",
+"Shane_dislike_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Jas_love_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Jas_like_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Leah_spring_movie_1_BeforeMovie",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/MovieReactions",
+"Leah_spring_movie_1_AfterMovie",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/MovieReactions",
+"Leah_love_BeforeMovie",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/MovieReactions",
+"Leah_love_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Leah_like_BeforeMovie",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/MovieReactions",
+"Leah_like_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Leah_dislike_BeforeMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Leah_dislike_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/MovieReactions",
+"Leo_love_AfterMovie",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/SpeechBubbles",
+"Hospital_Maru_Greeting1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/SpeechBubbles",
+"Hospital_Maru_Greeting2",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/SpeechBubbles",
+"Hospital_Maru_Greeting5",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/SpeechBubbles",
+"SandyHouse_Sandy_Greeting1",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/SpeechBubbles",
+"ArchaeologyHouse_Gunther_RareGreeting",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/SpeechBubbles",
+"SeedShop_Pierre_RareGreeting",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"Event.cs.1691",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"Event.cs.1694",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"Event.cs.1695",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"Event.cs.1736",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"Game1.cs.2898",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"Game1.cs.2899",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"NPC.cs.3985",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"NPC.cs.4474",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"NPC.cs.4481",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"ShopMenu.cs.11525",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"FishingQuest.cs.13248",
+"tok",
+{
+"^": 1
+},
+{}
+],
+[
+"Strings/StringsFromCSFiles",
+"ItemDeliveryQuest.cs.13577",
+"tok",
+{},
+{
+"@": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"ItemDeliveryQuest.cs.13597",
+"tok",
+{},
+{
+"@": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"ResourceCollectionQuest.cs.13655",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"ResourceCollectionQuest.cs.13659",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"ResourceCollectionQuest.cs.13662",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"ResourceCollectionQuest.cs.13672",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"ResourceCollectionQuest.cs.13673",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/StringsFromCSFiles",
+"Tool.cs.14317",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/UI",
+"Chat_ErrorMessageFormat",
+"tok",
+{
+"[Error]": 1
+},
+{
+"[Lỗi]": 1
+}
+],
+[
+"Strings/UI",
+"ChatCommands_Ban_Help",
+"tok",
+{
+"[farmer name/user id]": 1
+},
+{
+"[tên nông dân/user id]": 1
+}
+],
+[
+"Strings/UI",
+"ChatCommands_Color_Help",
+"tok",
+{
+"[color]": 1
+},
+{
+"[màu]": 1
+}
+],
+[
+"Strings/UI",
+"ChatCommands_Kick_Help",
+"tok",
+{
+"[farmer name/user id]": 1
+},
+{
+"[tên nông dân/user id]": 1
+}
+],
+[
+"Strings/UI",
+"ChatCommands_Message_Help",
+"tok",
+{
+"[farmer name]": 1
+},
+{
+"[tên nông dân]": 1
+}
+],
+[
+"Strings/UI",
+"ChatCommands_Unban_Help",
+"tok",
+{
+"[farmer name/user id]": 1
+},
+{
+"[tên nông dân/user id]": 1
+}
+],
+[
+"Strings/UI",
+"ChatCommands_UnlinkPlayer_Help",
+"tok",
+{
+"[farmer name/user id]": 1
+},
+{
+"[tên nông dân/user id]": 1
+}
+],
+[
+"Strings/schedules/Alex",
+"winter_17.000",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Alex",
+"marriage_Mon.000",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Alex",
+"Sun.000_married",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Clint",
+"winter_15.000",
+"tok",
+{},
+{
+"^": 3
+}
+],
+[
+"Strings/schedules/Clint",
+"winter_16.001",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Emily",
+"marriage_Mon.002",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Emily",
+"marriage_Fri.001",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Emily",
+"marriage_Mon.001",
+"tok",
+{},
+{
+"^": 2
+}
+],
+[
+"Strings/schedules/Emily",
+"marriage_Fri.000",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Emily",
+"marriage_Mon.000",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Emily",
+"marriage_Fri.002",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Haley",
+"marriage_Mon.000",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Leo",
+"dinner",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Maru",
+"marriageJob.000",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Maru",
+"marriageJob.001",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Penny",
+"marriageJob.000",
+"tok",
+{},
+{
+"^": 1
+}
+],
+[
+"Strings/schedules/Penny",
+"marriage_Mon.000",
+"tok",
+{},
+{
+"^": 1
+}
+]
+]

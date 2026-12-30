@@ -1,0 +1,23 @@
+// Danh sách vá cho Stardew Valley (PC 1.6.x). Mọi mục "da_xac_minh": false là DỰ KIẾN:
+// tên lớp/hàm phải đối chiếu lại khi có Stardew Valley.dll thật, rồi đổi thành true và "bat_buoc": true.
+// Chạy "kiem" trước: công cụ chỉ in mục nào khớp, không ghi gì.
+[
+  {
+    "ma": "deutsch-thanh-english",
+    "mo_ta": "Chép bản tiếng Anh gốc của chính máy này sang các tệp *.de-DE.xnb, để nút Deutsch mở tiếng Anh. Phải chạy trên bản game sạch, trước khi chép bản Việt hóa đè lên tệp gốc.",
+    "loai": "chep_ngon_ngu",
+    "den": "de-DE",
+    "da_xac_minh": false,
+    "bat_buoc": false
+  },
+  {
+    "ma": "coop-hien-mac-dinh",
+    "mo_ta": "DỰ KIẾN. Ép hàm quyết định có hiện nút Co-op ở màn hình chính trả về true. Tên hàm là giả định, chờ DLL thật.",
+    "loai": "tra_ve_bool",
+    "lop": "StardewValley.Menus.TitleMenu",
+    "ham": "ShouldShowCoopButton",
+    "gia_tri": true,
+    "da_xac_minh": false,
+    "bat_buoc": false
+  }
+]
