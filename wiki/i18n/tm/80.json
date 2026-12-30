@@ -997,7 +997,7 @@
 },
 "80a98e371f": {
 "src": "When harvested, each Rice Shoot has a 50/50 chance of giving either one or two Unmilled Rice at farming level 0, or one or three Unmilled Rice at farming level 10 or higher, plus an additional 10% chance of one or more extra rice (1.61 rice on average, or 2.11 at farming level 10+).⟦1⟧The game randomly selects with equal odds either the minimum harvest value of 1, or the maximum harvest value (which is also 1) + 1 + Farming Level / 10. This is the base number of Unmilled Rice to spawn. It can only be an integer and decimals are ignored, so only farming levels of 10 and above make a difference and add one. After that, the game generates a random number between 0 and 1, and if it is less than 0.1, then yet another Unmilled Rice will spawn. This repeats until the random number generated is greater than or equal to 0.1, at which point the chance for an extra Unmilled Rice ends. This, on average, will give 0.11 extra Unmilled Rice on top of the initial 50/50 chance for one or two extra Unmilled Rice to be produced. Keep in mind that ⟦2⟧Luck⟦/2⟧ can also double the total amount of extra Unmilled Rice spawned by the above formula.⟦/1⟧",
-"vi": "Khi thu hoạch, mỗi cây Mạ Lúa có tỷ lệ 50/50 cho 1 hoặc 2 Thóc ở cấp Trồng Trọt 0, hoặc 1 hoặc 3 Thóc ở cấp Trồng Trọt 10 trở lên, cộng thêm 10% cơ hội rơi thêm một hoặc nhiều Thóc nữa (trung bình 1.61 Thóc, hoặc 2.11 ở cấp Trồng Trọt 10+).⟦1⟧Trò chơi chọn ngẫu nhiên với xác suất ngang nhau giữa giá trị thu hoạch tối thiểu là 1, hoặc giá trị tối đa (cũng là 1) + 1 + Cấp Trồng Trọt / 10. Đây là số Thóc cơ bản được sinh ra. Giá trị chỉ lấy phần nguyên và bỏ phần thập phân, nên chỉ từ cấp Trồng Trọt 10 trở lên mới tạo khác biệt và cộng thêm một. Sau đó, trò chơi tạo một số ngẫu nhiên từ 0 đến 1; nếu nhỏ hơn 0.1 thì sinh thêm một Thóc nữa. Quá trình lặp lại cho đến khi số ngẫu nhiên lớn hơn hoặc bằng 0.1 thì dừng cơ hội nhận thêm. Trung bình, bước này cho thêm 0.11 Thóc ngoài tỷ lệ 50/50 ban đầu cho một hoặc hai Thóc thêm. Lưu ý rằng ⟦2⟧May Mắn⟦/2⟧ cũng có thể nhân đôi tổng lượng Thóc thưởng thêm từ công thức trên.⟦/1⟧",
+"vi": "Khi thu hoạch, mỗi cây Mạ Lúa có tỷ lệ 50/50 cho 1 hoặc 2 Thóc ở cấp Trồng Trọt 0, hoặc 1 hoặc 3 Thóc ở cấp Trồng Trọt 10 trở lên, cộng thêm 10% cơ hội rơi thêm một hoặc nhiều Thóc nữa (trung bình 1,61 Thóc, hoặc 2,11 ở cấp Trồng Trọt 10+).⟦1⟧Trò chơi chọn ngẫu nhiên với xác suất ngang nhau giữa giá trị thu hoạch tối thiểu là 1, hoặc giá trị tối đa (cũng là 1) + 1 + Cấp Trồng Trọt / 10. Đây là số Thóc cơ bản được sinh ra. Giá trị chỉ lấy phần nguyên và bỏ phần thập phân, nên chỉ từ cấp Trồng Trọt 10 trở lên mới tạo khác biệt và cộng thêm một. Sau đó, trò chơi tạo một số ngẫu nhiên từ 0 đến 1; nếu nhỏ hơn 0,1 thì sinh thêm một Thóc nữa. Quá trình lặp lại cho đến khi số ngẫu nhiên lớn hơn hoặc bằng 0,1 thì dừng cơ hội nhận thêm. Trung bình, bước này cho thêm 0,11 Thóc ngoài tỷ lệ 50/50 ban đầu cho một hoặc hai Thóc thêm. Lưu ý rằng ⟦2⟧May Mắn⟦/2⟧ cũng có thể nhân đôi tổng lượng Thóc thưởng thêm từ công thức trên.⟦/1⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1293,7 +1293,7 @@
 },
 "80e1edf665": {
 "src": "1/26 (≈3.8%) chance from a ⟦1⟧treasure room⟦/1⟧ in the Skull Cavern.",
-"vi": "1/26 (≈3.8%) cơ hội từ một ⟦1⟧phòng kho báu⟦/1⟧ trong Hang Đầu Lâu.",
+"vi": "1/26 (≈3,8%) cơ hội từ một ⟦1⟧phòng kho báu⟦/1⟧ trong Hang Đầu Lâu.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

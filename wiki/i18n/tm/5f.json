@@ -41,7 +41,7 @@
 },
 "5f0a2b908f": {
 "src": "On the ⟦1⟧Standard Farm Map⟦/1⟧, moving the Greenhouse causes the decorative grass beneath it to disappear permanently, making it impossible to undo the action or restore the grass.",
-"vi": "Trên ⟦1⟧Bản đồ Nông Trại Tiêu Chuẩn⟦/1⟧, việc di chuyển Nhà Kính sẽ khiến thảm cỏ trang trí bên dưới biến mất vĩnh viễn, không thể hoàn tác hay khôi phục lại.",
+"vi": "Trên ⟦1⟧Bản đồ Nông Trại Thường⟦/1⟧, việc di chuyển Nhà Kính sẽ khiến thảm cỏ trang trí bên dưới biến mất vĩnh viễn, không thể hoàn tác hay khôi phục lại.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -113,7 +113,7 @@
 },
 "5f1aa1fc61": {
 "src": "Children of this stage will attend ⟦1⟧festival⟦/1⟧s, generally standing and running around the player's spouse. Children will not attend festivals in which time continues to pass (⟦2⟧i.e.⟦/2⟧, ⟦3⟧Desert Festival⟦/3⟧, ⟦4⟧Trout Derby⟦/4⟧, ⟦5⟧SquidFest⟦/5⟧, and ⟦6⟧Night Market⟦/6⟧).",
-"vi": "Trẻ ở giai đoạn này sẽ tham dự các ⟦1⟧lễ hội⟦/1⟧, thường đứng và chạy quanh bạn đời của người chơi. Trẻ sẽ không tham dự các lễ hội mà thời gian vẫn tiếp tục trôi (⟦2⟧tức là⟦/2⟧ ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧, ⟦4⟧Lễ Hội Đua Cá Hồi⟦/4⟧, ⟦5⟧Lễ Hội Mực⟦/5⟧ và ⟦6⟧Chợ Đêm⟦/6⟧).",
+"vi": "Trẻ ở giai đoạn này sẽ tham dự các ⟦1⟧lễ hội⟦/1⟧, thường đứng và chạy quanh bạn đời của người chơi. Trẻ sẽ không tham dự các lễ hội mà thời gian vẫn tiếp tục trôi (⟦2⟧tức là⟦/2⟧ ⟦3⟧Lễ Hội Sa Mạc⟦/3⟧, ⟦4⟧Hội Thi Câu Cá Hồi⟦/4⟧, ⟦5⟧Lễ Hội Mực⟦/5⟧ và ⟦6⟧Chợ Đêm⟦/6⟧).",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -305,7 +305,7 @@
 },
 "5f31ddf455": {
 "src": "Nodes can spawn in the ⟦1⟧Quarry⟦/1⟧, the ⟦2⟧Quarry Mine⟦/2⟧, or in the quarry on the ⟦3⟧Hill-top⟦/3⟧ and ⟦4⟧Four Corners⟦/4⟧ Farm Maps.",
-"vi": "Các mỏ quặng có thể xuất hiện tại ⟦1⟧Bãi Đá⟦/1⟧, ⟦2⟧Mỏ Bãi Đá⟦/2⟧ hoặc khu Bãi Đá trên Bản đồ Nông Trại ⟦3⟧Đỉnh Đồi⟦/3⟧ và ⟦4⟧Bốn Góc⟦/4⟧.",
+"vi": "Các mỏ quặng có thể xuất hiện tại ⟦1⟧Bãi Đá⟦/1⟧, ⟦2⟧Mỏ Bãi Đá⟦/2⟧ hoặc khu Bãi Đá trên Bản đồ Nông Trại ⟦3⟧Đồi Dốc⟦/3⟧ và ⟦4⟧Bốn Góc⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1338,7 +1338,7 @@
 },
 "5fd9cc9434": {
 "src": "0.01% chance of dropping from ⟦1⟧Wilderness Golem⟦/1⟧s.",
-"vi": "Tỉ lệ 0.01% rơi ra từ ⟦1⟧Golem Hoang Dã⟦/1⟧.",
+"vi": "Tỉ lệ 0,01% rơi ra từ ⟦1⟧Golem Hoang Dã⟦/1⟧.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,

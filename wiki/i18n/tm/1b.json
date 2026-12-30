@@ -496,7 +496,7 @@
 },
 "1b59b29d3a": {
 "src": "⟦1⟧Foraging⟦/1⟧ in ⟦2⟧The Mines⟦/2⟧, ⟦3⟧Summer⟦/3⟧ or ⟦4⟧Fall⟦/4⟧ ⟦5⟧Foraging⟦/5⟧ in the ⟦6⟧Secret Woods⟦/6⟧, ⟦7⟧The Farm Cave⟦/7⟧ (mushroom option), ⟦8⟧Tapping⟦/8⟧ a ⟦9⟧Mushroom Tree⟦/9⟧, ⟦10⟧Forest Farm Map⟦/10⟧ in ⟦11⟧Fall⟦/11⟧, ⟦12⟧Mushroom Log⟦/12⟧",
-"vi": "⟦1⟧Hái Lượm⟦/1⟧ trong ⟦2⟧Hầm Mỏ⟦/2⟧, ⟦5⟧Hái Lượm⟦/5⟧ vào ⟦3⟧Mùa Hè⟦/3⟧ hoặc ⟦4⟧Mùa Thu⟦/4⟧ tại ⟦6⟧Khu Rừng Bí Mật⟦/6⟧, ⟦7⟧Hang Nông Trại⟦/7⟧ (nhánh nấm), dùng ⟦8⟧Thợ Cạo Mủ⟦/8⟧ lên ⟦9⟧Cây Nấm⟦/9⟧, ⟦10⟧Bản Đồ Nông Trại Rừng⟦/10⟧ vào ⟦11⟧Mùa Thu⟦/11⟧, ⟦12⟧Khúc Gỗ Nấm⟦/12⟧",
+"vi": "⟦1⟧Hái Lượm⟦/1⟧ trong ⟦2⟧Hầm Mỏ⟦/2⟧, ⟦5⟧Hái Lượm⟦/5⟧ vào ⟦3⟧Mùa Hè⟦/3⟧ hoặc ⟦4⟧Mùa Thu⟦/4⟧ tại ⟦6⟧Khu Rừng Bí Mật⟦/6⟧, ⟦7⟧Hang Nông Trại⟦/7⟧ (nhánh nấm), dùng ⟦8⟧Thợ Cạo Mủ⟦/8⟧ lên ⟦9⟧Cây Nấm⟦/9⟧, ⟦10⟧Bản Đồ Lâm Trường⟦/10⟧ vào ⟦11⟧Mùa Thu⟦/11⟧, ⟦12⟧Khúc Gỗ Nấm⟦/12⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -668,7 +668,7 @@
 },
 "1b788575b3": {
 "src": "⟦1⟧Bats⟦/1⟧ drop (except Iridium Bat) (0.1%)",
-"vi": "Rơi từ ⟦1⟧Dơi⟦/1⟧ (trừ Dơi Iridium) (0.1%)",
+"vi": "Rơi từ ⟦1⟧Dơi⟦/1⟧ (trừ Dơi Iridium) (0,1%)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1182,7 +1182,7 @@
 },
 "1bda71590e": {
 "src": "The chances of hooking an ⟦1⟧Octopus⟦/1⟧ do not increase when using a Curiosity Lure in the submarine ride at the ⟦2⟧Night Market⟦/2⟧, even though it's the fish with the lowest bite rate. With a Curiosity Lure equipped, the chance of hooking it decreases from 2.2% to 1.6%.⟦3/⟧",
-"vi": "Tỷ lệ câu trúng ⟦1⟧Bạch Tuộc⟦/1⟧ không tăng khi dùng Mồi Nhử Kỳ Lạ trong chuyến tàu ngầm ở ⟦2⟧Chợ Đêm⟦/2⟧, dù đây là loài cá có tỷ lệ cắn câu thấp nhất. Khi gắn Mồi Nhử Kỳ Lạ, tỷ lệ câu trúng nó giảm từ 2.2% xuống 1.6%.⟦3/⟧",
+"vi": "Tỷ lệ câu trúng ⟦1⟧Bạch Tuộc⟦/1⟧ không tăng khi dùng Mồi Nhử Kỳ Lạ trong chuyến tàu ngầm ở ⟦2⟧Chợ Đêm⟦/2⟧, dù đây là loài cá có tỷ lệ cắn câu thấp nhất. Khi gắn Mồi Nhử Kỳ Lạ, tỷ lệ câu trúng nó giảm từ 2,2% xuống 1,6%.⟦3/⟧",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1305,7 +1305,7 @@
 },
 "1be97e17f1": {
 "src": "Town (0.07%)",
-"vi": "Thị trấn (0.07%)",
+"vi": "Thị trấn (0,07%)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,

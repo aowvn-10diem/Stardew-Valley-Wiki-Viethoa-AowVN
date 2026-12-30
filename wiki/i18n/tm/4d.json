@@ -121,7 +121,7 @@
 },
 "4d1b8882d7": {
 "src": "The ⟦1⟧Herring⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the ocean at ⟦3⟧The Beach⟦/3⟧ or on the ⟦4⟧Beach Farm⟦/4⟧ during ⟦5⟧Spring⟦/5⟧ and ⟦6⟧Winter⟦/6⟧. It can also be found randomly at the ⟦7⟧Traveling Cart⟦/7⟧ for ⟦8/⟧ or in ⟦9⟧Garbage Can⟦/9⟧s during Spring or Winter.",
-"vi": "⟦1⟧Cá Trích⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ hoặc trên ⟦4⟧Nông Trại Bãi Biển⟦/4⟧ vào ⟦5⟧Mùa Xuân⟦/5⟧ và ⟦6⟧Mùa Đông⟦/6⟧. Loài cá này cũng có thể tìm thấy ngẫu nhiên tại ⟦7⟧Xe Hàng Lưu Động⟦/7⟧ với giá ⟦8/⟧ hoặc trong các ⟦9⟧Thùng Rác⟦/9⟧ vào Mùa Xuân hoặc Mùa Đông.",
+"vi": "⟦1⟧Cá Trích⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ngoài biển tại ⟦3⟧Bãi Biển⟦/3⟧ hoặc trên ⟦4⟧Nông Trại Biển⟦/4⟧ vào ⟦5⟧Mùa Xuân⟦/5⟧ và ⟦6⟧Mùa Đông⟦/6⟧. Loài cá này cũng có thể tìm thấy ngẫu nhiên tại ⟦7⟧Xe Hàng Lưu Động⟦/7⟧ với giá ⟦8/⟧ hoặc trong các ⟦9⟧Thùng Rác⟦/9⟧ vào Mùa Xuân hoặc Mùa Đông.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1026,7 +1026,7 @@
 },
 "4db39025dd": {
 "src": "0.2% chance to find while checking ⟦1⟧Garbage Can⟦/1⟧s in ⟦2⟧Town⟦/2⟧, only after checking 20 cans.",
-"vi": "Tỉ lệ 0.2% tìm thấy khi lục ⟦1⟧Thùng Rác⟦/1⟧ trong ⟦2⟧Thị trấn⟦/2⟧, chỉ sau khi đã lục ít nhất 20 thùng.",
+"vi": "Tỉ lệ 0,2% tìm thấy khi lục ⟦1⟧Thùng Rác⟦/1⟧ trong ⟦2⟧Thị trấn⟦/2⟧, chỉ sau khi đã lục ít nhất 20 thùng.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1308,7 +1308,7 @@
 },
 "4dd4a005fe": {
 "src": "Trout Derby",
-"vi": "Lễ Hội Đua Cá Hồi",
+"vi": "Hội Thi Câu Cá Hồi",
 "status": "DA_DICH",
 "kind": "param:infobox mousehat.source",
 "n": 2,

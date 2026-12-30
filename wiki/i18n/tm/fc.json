@@ -122,7 +122,7 @@
 },
 "fc1ce5072b": {
 "src": "When this blessing is active, the player receives a +0.5 ⟦1/⟧ buff. This stacks with all other Speed buffs.",
-"vi": "Khi phước lành này đang kích hoạt, anh/chị nhận hiệu ứng +0.5 ⟦1/⟧. Hiệu ứng này cộng dồn với tất cả các hiệu ứng Tốc Độ khác.",
+"vi": "Khi phước lành này đang kích hoạt, anh/chị nhận hiệu ứng +0,5 ⟦1/⟧. Hiệu ứng này cộng dồn với tất cả các hiệu ứng Tốc Độ khác.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -182,7 +182,7 @@
 },
 "fc22de2587": {
 "src": "27.17% of the time, players will catch trash.",
-"vi": "27.17% thời gian, người chơi sẽ câu được rác.",
+"vi": "27,17% thời gian, người chơi sẽ câu được rác.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -484,7 +484,7 @@
 },
 "fc61fed1ff": {
 "src": "Items gathered via foraging or from monster drops will not count towards the ⟦1⟧Fish collection⟦/1⟧ nor assigned a catch length. They must be caught using a ⟦2⟧Crab Pot⟦/2⟧ to count. ⟦3⟧Cockle⟦/3⟧s, ⟦4⟧Mussel⟦/4⟧s, and ⟦5⟧Oyster⟦/5⟧s caught using a ⟦6⟧fishing pole⟦/6⟧ on the ⟦7⟧Beach Farm⟦/7⟧ will also count towards the collection.",
-"vi": "Vật phẩm thu thập qua hái lượm hoặc rơi từ quái vật sẽ không được tính vào ⟦1⟧bộ sưu tập Cá⟦/1⟧ và không có chiều dài kỷ lục. Chúng phải được bắt bằng ⟦2⟧Bẫy Cua⟦/2⟧ mới được tính. ⟦3⟧Sò⟦/3⟧, ⟦4⟧Trai⟦/4⟧ và ⟦5⟧Hàu⟦/5⟧ câu được bằng ⟦6⟧cần câu⟦/6⟧ tại ⟦7⟧Nông Trại Bãi Biển⟦/7⟧ cũng sẽ được tính vào bộ sưu tập.",
+"vi": "Vật phẩm thu thập qua hái lượm hoặc rơi từ quái vật sẽ không được tính vào ⟦1⟧bộ sưu tập Cá⟦/1⟧ và không có chiều dài kỷ lục. Chúng phải được bắt bằng ⟦2⟧Bẫy Cua⟦/2⟧ mới được tính. ⟦3⟧Sò⟦/3⟧, ⟦4⟧Trai⟦/4⟧ và ⟦5⟧Hàu⟦/5⟧ câu được bằng ⟦6⟧cần câu⟦/6⟧ tại ⟦7⟧Nông Trại Biển⟦/7⟧ cũng sẽ được tính vào bộ sưu tập.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1055,7 +1055,7 @@
 },
 "fcd2f3f144": {
 "src": "The Clinic is closed on all festival days, with exception of ⟦1⟧Desert Festival⟦/1⟧, ⟦2⟧Trout Derby⟦/2⟧, ⟦3⟧SquidFest⟦/3⟧ and ⟦4⟧Night Market⟦/4⟧, as well as ⟦5⟧Dance of the Moonlight Jellies⟦/5⟧.",
-"vi": "Trạm Xá đóng cửa vào tất cả các ngày lễ hội, ngoại trừ ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Lễ Hội Đua Cá Hồi⟦/2⟧, ⟦3⟧Lễ Hội Mực⟦/3⟧, ⟦4⟧Chợ Đêm⟦/4⟧ và ⟦5⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/5⟧.",
+"vi": "Trạm Xá đóng cửa vào tất cả các ngày lễ hội, ngoại trừ ⟦1⟧Lễ Hội Sa Mạc⟦/1⟧, ⟦2⟧Hội Thi Câu Cá Hồi⟦/2⟧, ⟦3⟧Lễ Hội Mực⟦/3⟧, ⟦4⟧Chợ Đêm⟦/4⟧ và ⟦5⟧Vũ Điệu Của Đàn Sứa Ánh Trăng⟦/5⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

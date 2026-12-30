@@ -254,7 +254,7 @@
 },
 "912b00e9b2": {
 "src": "Reduces maximum delay before a nibble by 7.5 seconds.",
-"vi": "Giảm thời gian chờ tối đa trước khi cá cắn câu đi 7.5 giây.",
+"vi": "Giảm thời gian chờ tối đa trước khi cá cắn câu đi 7,5 giây.",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -505,7 +505,7 @@
 },
 "915cf13dd9": {
 "src": "Tilling in Mines/Skull Cavern (any floor) (0.16%)",
-"vi": "Cuốc đất trong Hầm Mỏ/Hang Đầu Lâu (mọi tầng) (0.16%)",
+"vi": "Cuốc đất trong Hầm Mỏ/Hang Đầu Lâu (mọi tầng) (0,16%)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 3,
@@ -535,7 +535,7 @@
 },
 "91639e9065": {
 "src": "Rainbow Trout can be placed in a ⟦1⟧Fish Pond⟦/1⟧, where they will reproduce every 2 days. The initial pond capacity is 3 fish, but the capacity can be increased to 10 by completing three quests. The primary output is orange Rainbow Trout ⟦2⟧Roe⟦/2⟧. However, more valuable items are possible starting at population 9, including a 0.09% daily chance of producing a ⟦3⟧Prismatic Shard⟦/3⟧.",
-"vi": "Có thể thả Cá Hồi Vân vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sẽ sinh sản sau mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ Hồi Vân màu cam. Tuy nhiên, từ mốc 9 con trở lên, ao có thể tạo ra các vật phẩm giá trị hơn, bao gồm 0.09% cơ hội mỗi ngày tạo ra một ⟦3⟧Mảnh Ngũ Sắc⟦/3⟧.",
+"vi": "Có thể thả Cá Hồi Vân vào ⟦1⟧Ao Cá⟦/1⟧, nơi chúng sẽ sinh sản sau mỗi 2 ngày. Sức chứa ban đầu của ao là 3 con, nhưng có thể tăng lên 10 con bằng cách hoàn thành ba nhiệm vụ. Sản phẩm chính là ⟦2⟧Trứng Cá⟦/2⟧ Hồi Vân màu cam. Tuy nhiên, từ mốc 9 con trở lên, ao có thể tạo ra các vật phẩm giá trị hơn, bao gồm 0,09% cơ hội mỗi ngày tạo ra một ⟦3⟧Mảnh Ngũ Sắc⟦/3⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1178,7 +1178,7 @@
 },
 "91cf3bc82a": {
 "src": "⟦1⟧Beach Farmhouse⟦/1⟧",
-"vi": "⟦1⟧Nhà Nông Trại Bãi Biển⟦/1⟧",
+"vi": "⟦1⟧Nhà Nông Trại Biển⟦/1⟧",
 "status": "DA_DICH",
 "kind": "param:infobox furniture.os",
 "n": 1,

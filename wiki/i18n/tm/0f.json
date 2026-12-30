@@ -508,7 +508,7 @@
 },
 "0f5e171620": {
 "src": "The ⟦1⟧Legendary Fish⟦/1⟧ and ⟦2⟧Extended Family⟦/2⟧ have earlier Precedence⟦3/⟧ than all other items in their locations, and so are always attempted on the first loop, regardless of Targeted Bait. This significantly reduces the impact of the extra hook attempts, as the second attempt only occurs under the highly unlikely circumstance that less than 3 items pass their random checks on the first loop (including Trash, which is guaranteed to pass). Thus, the chance of hooking a specific Legendary Fish or Legendary Fish II is multiplied by at least 1.66 with Targeted Bait.",
-"vi": "⟦1⟧Cá Huyền Thoại⟦/1⟧ và ⟦2⟧Mở Rộng Gia Đình⟦/2⟧ có Độ ưu tiên cao hơn⟦3/⟧ tất cả các vật phẩm khác tại vị trí của chúng, nên luôn được kiểm tra ở vòng đầu tiên bất kể có dùng Mồi Chuyên Dụng hay không. Điều này làm giảm đáng kể tác động của các lượt thử câu thêm, vì lượt thử thứ hai chỉ xảy ra trong trường hợp rất hiếm gặp là có ít hơn 3 vật phẩm vượt qua kiểm tra ngẫu nhiên ở vòng đầu tiên (bao gồm cả Rác, vốn chắc chắn vượt qua). Do đó, tỷ lệ câu trúng một con Cá Huyền Thoại hoặc Cá Huyền Thoại II cụ thể được nhân lên ít nhất 1.66 lần khi dùng Mồi Chuyên Dụng.",
+"vi": "⟦1⟧Cá Huyền Thoại⟦/1⟧ và ⟦2⟧Mở Rộng Gia Đình⟦/2⟧ có Độ ưu tiên cao hơn⟦3/⟧ tất cả các vật phẩm khác tại vị trí của chúng, nên luôn được kiểm tra ở vòng đầu tiên bất kể có dùng Mồi Chuyên Dụng hay không. Điều này làm giảm đáng kể tác động của các lượt thử câu thêm, vì lượt thử thứ hai chỉ xảy ra trong trường hợp rất hiếm gặp là có ít hơn 3 vật phẩm vượt qua kiểm tra ngẫu nhiên ở vòng đầu tiên (bao gồm cả Rác, vốn chắc chắn vượt qua). Do đó, tỷ lệ câu trúng một con Cá Huyền Thoại hoặc Cá Huyền Thoại II cụ thể được nhân lên ít nhất 1,66 lần khi dùng Mồi Chuyên Dụng.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -588,7 +588,7 @@
 },
 "0f664fda28": {
 "src": "⟦1⟧Quarry⟦/1⟧⟦2/⟧⟦3⟧Skull Cavern⟦/3⟧⟦4/⟧⟦5⟧Quarry Mine⟦/5⟧⟦6/⟧⟦7⟧Hill-top⟦/7⟧ and ⟦8⟧Four Corners⟦/8⟧ farm maps after Mining Skill level 4⟦9/⟧⟦10⟧Volcano Dungeon⟦/10⟧",
-"vi": "⟦1⟧Bãi Đá⟦/1⟧⟦2/⟧⟦3⟧Hang Đầu Lâu⟦/3⟧⟦4/⟧⟦5⟧Mỏ Bãi Đá⟦/5⟧⟦6/⟧Bản đồ nông trại ⟦7⟧Đỉnh Đồi⟦/7⟧ và ⟦8⟧Bốn Góc⟦/8⟧ sau khi đạt Khai Khoáng cấp 4⟦9/⟧⟦10⟧Hầm Ngục Núi Lửa⟦/10⟧",
+"vi": "⟦1⟧Bãi Đá⟦/1⟧⟦2/⟧⟦3⟧Hang Đầu Lâu⟦/3⟧⟦4/⟧⟦5⟧Mỏ Bãi Đá⟦/5⟧⟦6/⟧Bản đồ nông trại ⟦7⟧Đồi Dốc⟦/7⟧ và ⟦8⟧Bốn Góc⟦/8⟧ sau khi đạt Khai Khoáng cấp 4⟦9/⟧⟦10⟧Hầm Ngục Núi Lửa⟦/10⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -719,7 +719,7 @@
 },
 "0f8635aa2e": {
 "src": "Bottom right: Hill-top Farm. This quadrant contains a small quarry that spawns Rocks and ⟦1⟧Ore and Geode nodes⟦/1⟧ depending on the player's Mining level.⟦2/⟧",
-"vi": "Góc dưới bên phải: Nông Trại Đỉnh Đồi. Khu này có một bãi đá nhỏ xuất hiện Đá và ⟦1⟧mỏ Quặng cùng Hốc Tinh⟦/1⟧ tùy theo cấp Khai Khoáng của người chơi.⟦2/⟧",
+"vi": "Góc dưới bên phải: Nông Trại Đồi Dốc. Khu này có một bãi đá nhỏ xuất hiện Đá và ⟦1⟧mỏ Quặng cùng Hốc Tinh⟦/1⟧ tùy theo cấp Khai Khoáng của người chơi.⟦2/⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -799,7 +799,7 @@
 },
 "0f95371693": {
 "src": "Hilltop & Four Corners Farm Quarry Spawn Rates",
-"vi": "Tỷ lệ xuất hiện tại Bãi Đá Nông Trại Đỉnh Đồi & Bốn Góc",
+"vi": "Tỷ lệ xuất hiện tại Bãi Đá Nông Trại Đồi Dốc & Bốn Góc",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -1041,7 +1041,7 @@
 },
 "0fbc0b60c0": {
 "src": "Players who select the ⟦1⟧standard farm map⟦/1⟧ during character creation will have this TV inside their house when the game begins.",
-"vi": "Những người chơi chọn ⟦1⟧bản đồ nông trại tiêu chuẩn⟦/1⟧ khi tạo nhân vật sẽ có sẵn chiếc TV này trong nhà khi bắt đầu trò chơi.",
+"vi": "Những người chơi chọn ⟦1⟧bản đồ nông trại Thường⟦/1⟧ khi tạo nhân vật sẽ có sẵn chiếc TV này trong nhà khi bắt đầu trò chơi.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1303,7 +1303,7 @@
 },
 "0ff042c748": {
 "src": "The ⟦1⟧Survival Burger⟦/1⟧ is a ⟦2⟧cooked dish⟦/2⟧. It is prepared using either the kitchen inside an upgraded ⟦3⟧farmhouse⟦/3⟧ or a ⟦4⟧Cookout Kit⟦/4⟧. It is also cooked by ⟦5⟧Gus⟦/5⟧ during the ⟦6⟧Stardew Valley Fair⟦/6⟧ and can be eaten for free. 1-2 Survival Burger may occasionally be found in ⟦7⟧Supply Crate⟦/7⟧s on the ⟦8⟧Beach Farm⟦/8⟧ if the player has not upgraded the ⟦9⟧Farmhouse⟦/9⟧ yet.",
-"vi": "⟦1⟧Bánh Kẹp Sinh Tồn⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến trong bếp của ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Nó cũng do ⟦5⟧Gus⟦/5⟧ chế biến tại ⟦6⟧Hội Chợ Thung Lũng Stardew⟦/6⟧ và có thể ăn miễn phí. 1–2 chiếc Bánh Kẹp Sinh Tồn đôi khi xuất hiện trong các ⟦7⟧Thùng Tiếp Tế⟦/7⟧ trên ⟦8⟧Nông Trại Bãi Biển⟦/8⟧ nếu người chơi chưa nâng cấp ⟦9⟧Nhà Nông Trại⟦/9⟧.",
+"vi": "⟦1⟧Bánh Kẹp Sinh Tồn⟦/1⟧ là một ⟦2⟧món ăn nấu chín⟦/2⟧. Món này được chế biến trong bếp của ⟦3⟧nhà nông trại⟦/3⟧ đã nâng cấp hoặc bằng ⟦4⟧Bộ Dã Ngoại⟦/4⟧. Nó cũng do ⟦5⟧Gus⟦/5⟧ chế biến tại ⟦6⟧Hội Chợ Thung Lũng Stardew⟦/6⟧ và có thể ăn miễn phí. 1–2 chiếc Bánh Kẹp Sinh Tồn đôi khi xuất hiện trong các ⟦7⟧Thùng Tiếp Tế⟦/7⟧ trên ⟦8⟧Nông Trại Biển⟦/8⟧ nếu người chơi chưa nâng cấp ⟦9⟧Nhà Nông Trại⟦/9⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

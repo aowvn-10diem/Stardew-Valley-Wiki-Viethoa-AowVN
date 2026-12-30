@@ -600,7 +600,7 @@
 },
 "cf55e3de8a": {
 "src": "The ⟦1⟧Tiger Trout⟦/1⟧ is a ⟦2⟧fish⟦/2⟧ that can be caught in the river (in ⟦3⟧Pelican Town⟦/3⟧ or ⟦4⟧Cindersap Forest⟦/4⟧) and the ⟦5⟧Riverlands Farm⟦/5⟧, ⟦6⟧Forest Farm⟦/6⟧, ⟦7⟧Meadowlands Farm⟦/7⟧, or ⟦8⟧Hill-Top Farm⟦/8⟧ during ⟦9⟧Fall⟦/9⟧ and ⟦10⟧Winter⟦/10⟧. It can also be gifted by a ⟦11⟧pet⟦/11⟧ cat with max ⟦12⟧friendship⟦/12⟧. It may also randomly appear in ⟦13⟧Krobus⟦/13⟧' shop on ⟦14⟧Wednesdays⟦/14⟧ for ⟦15/⟧, or at the ⟦16⟧Traveling Cart⟦/16⟧ for ⟦17/⟧.",
-"vi": "⟦1⟧Cá Hồi Hổ⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ở sông (tại ⟦3⟧Thị Trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧) và trên ⟦5⟧Nông Trại Sông Nước⟦/5⟧, ⟦6⟧Nông Trại Rừng⟦/6⟧, ⟦7⟧Nông Trại Đồng Cỏ⟦/7⟧ hoặc ⟦8⟧Nông Trại Đỉnh Đồi⟦/8⟧ trong ⟦9⟧Mùa Thu⟦/9⟧ và ⟦10⟧Mùa Đông⟦/10⟧. Loài cá này cũng có thể được mèo ⟦11⟧thú cưng⟦/11⟧ đạt tối đa ⟦12⟧độ thân thiện⟦/12⟧ tặng, hoặc xuất hiện ngẫu nhiên tại cửa hàng của ⟦13⟧Krobus⟦/13⟧ vào các ngày ⟦14⟧Thứ Tư⟦/14⟧ với giá ⟦15/⟧ hay tại ⟦16⟧Xe Hàng Lưu Động⟦/16⟧ với giá ⟦17/⟧.",
+"vi": "⟦1⟧Cá Hồi Hổ⟦/1⟧ là một loài ⟦2⟧cá⟦/2⟧ có thể câu được ở sông (tại ⟦3⟧Thị Trấn Pelican⟦/3⟧ hoặc ⟦4⟧Rừng Cindersap⟦/4⟧) và trên ⟦5⟧Vùng Châu Thổ⟦/5⟧, ⟦6⟧Lâm Trường⟦/6⟧, ⟦7⟧Nông Trại Đồng Cỏ⟦/7⟧ hoặc ⟦8⟧Nông Trại Đồi Dốc⟦/8⟧ trong ⟦9⟧Mùa Thu⟦/9⟧ và ⟦10⟧Mùa Đông⟦/10⟧. Loài cá này cũng có thể được mèo ⟦11⟧thú cưng⟦/11⟧ đạt tối đa ⟦12⟧độ thân thiện⟦/12⟧ tặng, hoặc xuất hiện ngẫu nhiên tại cửa hàng của ⟦13⟧Krobus⟦/13⟧ vào các ngày ⟦14⟧Thứ Tư⟦/14⟧ với giá ⟦15/⟧ hay tại ⟦16⟧Xe Hàng Lưu Động⟦/16⟧ với giá ⟦17/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -660,7 +660,7 @@
 },
 "cf62ea0923": {
 "src": "0% (⟦1⟧Fishing⟦/1⟧ Level < 6)⟦2/⟧0.16% (Fishing Level ≥ 6)",
-"vi": "0% (Cấp ⟦1⟧Câu Cá⟦/1⟧ < 6)⟦2/⟧0.16% (Cấp Câu Cá ≥ 6)",
+"vi": "0% (Cấp ⟦1⟧Câu Cá⟦/1⟧ < 6)⟦2/⟧0,16% (Cấp Câu Cá ≥ 6)",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 2,
@@ -782,7 +782,7 @@
 },
 "cf7bd9a91f": {
 "src": "Each map will change how the farm appears on the game map slightly. Most simply change how the farm area appears, but some change areas outside the farm on the map - the Forest farm extends the forest to the west toward the farm and the Riverland map connects to a river which flows south of the desert. These changes are only reflected on the world map; no changes are made to the actual game world outside the player's farm based on map selection.",
-"vi": "Mỗi bản đồ sẽ thay đổi nhẹ cách nông trại hiển thị trên bản đồ thế giới. Phần lớn chỉ đổi hình dáng khu vực nông trại, nhưng một số bản đồ thay đổi cả vùng lân cận trên bản đồ — nông trại Rừng mở rộng khu rừng về phía tây hướng vào nông trại, còn bản đồ Sông Nước nối liền với con sông chảy về phía nam sa mạc. Những thay đổi này chỉ hiển thị trên bản đồ thế giới; thế giới thực tế bên ngoài nông trại không thay đổi theo bản đồ đã chọn.",
+"vi": "Mỗi bản đồ sẽ thay đổi nhẹ cách nông trại hiển thị trên bản đồ thế giới. Phần lớn chỉ đổi hình dáng khu vực nông trại, nhưng một số bản đồ thay đổi cả vùng lân cận trên bản đồ — nông trại Lâm Trường mở rộng khu rừng về phía tây hướng vào nông trại, còn bản đồ Châu Thổ nối liền với con sông chảy về phía nam sa mạc. Những thay đổi này chỉ hiển thị trên bản đồ thế giới; thế giới thực tế bên ngoài nông trại không thay đổi theo bản đồ đã chọn.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,

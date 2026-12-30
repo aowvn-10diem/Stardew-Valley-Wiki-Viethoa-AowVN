@@ -142,7 +142,7 @@
 "The contents of an Artifact Spot are determined by": "Vật phẩm tại Điểm Cổ Vật được xác định bởi",
 ", using data from": ", dùng dữ liệu từ",
 "(for artifacts) and": "(cho cổ vật) và",
-"(for extra items). The random number generator is seeded by the save game ID, the days played, the location and the number of treasure totems used. However, the number of treasure totems used is not used for the seed to check for Calico Eggs and the first round on Ginger Island. Each item is checked sequentially to see whether a random number is less than the item's specified chance; the first item that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given item is smaller than the value in the input file, because it can only be found if all previous artifacts failed their tests. Extra items are affected the most strongly, because they are checked last, and therefore they are less likely in winter (by 50%) and in spring (by 6.25%).": "(cho vật phẩm phụ). Bộ sinh số ngẫu nhiên được khởi tạo (seed) theo ID tệp lưu, số ngày đã chơi, địa điểm và số Cọc Kho Báu đã dùng. Tuy nhiên, số Cọc Kho Báu đã dùng không được tính vào seed khi kiểm tra Trứng Calico và lượt đầu tiên trên Đảo Gừng. Từng vật phẩm được kiểm tra lần lượt xem một số ngẫu nhiên có nhỏ hơn tỷ lệ quy định của vật phẩm đó hay không; vật phẩm đầu tiên đạt sẽ là vật phẩm tìm được. Hệ quả của thuật toán này là tỷ lệ thực tế tìm được một vật phẩm nhỏ hơn giá trị trong tệp đầu vào, vì vật phẩm đó chỉ có thể xuất hiện khi mọi cổ vật đứng trước đều không đạt. Vật phẩm phụ bị ảnh hưởng nhiều nhất vì được kiểm tra sau cùng, do đó chúng ít xuất hiện hơn vào Mùa Đông (giảm 50%) và Mùa Xuân (giảm 6.25%)."
+"(for extra items). The random number generator is seeded by the save game ID, the days played, the location and the number of treasure totems used. However, the number of treasure totems used is not used for the seed to check for Calico Eggs and the first round on Ginger Island. Each item is checked sequentially to see whether a random number is less than the item's specified chance; the first item that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given item is smaller than the value in the input file, because it can only be found if all previous artifacts failed their tests. Extra items are affected the most strongly, because they are checked last, and therefore they are less likely in winter (by 50%) and in spring (by 6.25%).": "(cho vật phẩm phụ). Bộ sinh số ngẫu nhiên được khởi tạo (seed) theo ID tệp lưu, số ngày đã chơi, địa điểm và số Cọc Kho Báu đã dùng. Tuy nhiên, số Cọc Kho Báu đã dùng không được tính vào seed khi kiểm tra Trứng Calico và lượt đầu tiên trên Đảo Gừng. Từng vật phẩm được kiểm tra lần lượt xem một số ngẫu nhiên có nhỏ hơn tỷ lệ quy định của vật phẩm đó hay không; vật phẩm đầu tiên đạt sẽ là vật phẩm tìm được. Hệ quả của thuật toán này là tỷ lệ thực tế tìm được một vật phẩm nhỏ hơn giá trị trong tệp đầu vào, vì vật phẩm đó chỉ có thể xuất hiện khi mọi cổ vật đứng trước đều không đạt. Vật phẩm phụ bị ảnh hưởng nhiều nhất vì được kiểm tra sau cùng, do đó chúng ít xuất hiện hơn vào Mùa Đông (giảm 50%) và Mùa Xuân (giảm 6,25%)."
 },
 "Once the player has a|, they have the chance to dig up an unseen|. If the player has seen all possible secret notes, or doesn't have the magnifying glass, or the random check to produce a note fails, they will instead receive a|. The chance for the random check succeeding and providing a secret note ranges from 12% to 80% depending upon how many notes have been seen, giving a 1.32 to 8.8% chance for this step to give a secret note. See|in the game code, and|in the game files.": {
 "Once the player has a": "Khi người chơi đã có",
@@ -150,7 +150,7 @@
 ", they have the chance to dig up an unseen": ", sẽ có cơ hội đào được một tờ chưa từng thấy trong số các",
 "Secret Note": "Mật Thư",
 ". If the player has seen all possible secret notes, or doesn't have the magnifying glass, or the random check to produce a note fails, they will instead receive a": ". Nếu người chơi đã xem hết mọi ghi chú bí mật có thể có, chưa có kính lúp, hoặc lượt kiểm tra ngẫu nhiên để tạo ghi chú thất bại, người chơi sẽ nhận được",
-". The chance for the random check succeeding and providing a secret note ranges from 12% to 80% depending upon how many notes have been seen, giving a 1.32 to 8.8% chance for this step to give a secret note. See": ". Tỷ lệ lượt kiểm tra ngẫu nhiên thành công và cho ra ghi chú bí mật dao động từ 12% đến 80% tùy theo số ghi chú đã thấy, tức bước này có 1.32 đến 8.8% cơ hội cho ra ghi chú bí mật. Xem",
+". The chance for the random check succeeding and providing a secret note ranges from 12% to 80% depending upon how many notes have been seen, giving a 1.32 to 8.8% chance for this step to give a secret note. See": ". Tỷ lệ lượt kiểm tra ngẫu nhiên thành công và cho ra ghi chú bí mật dao động từ 12% đến 80% tùy theo số ghi chú đã thấy, tức bước này có 1,32 đến 8,8% cơ hội cho ra ghi chú bí mật. Xem",
 "in the game code, and": "trong mã nguồn game, và",
 "in the game files.": "trong tệp game."
 },
@@ -224,7 +224,7 @@
 "in the game files. The value of|is 0.45 for the Beach Farm pond while it is 0.2 everywhere else.": {
 "See": "Xem",
 "in the game files. The value of": "trong tệp game. Giá trị của",
-"is 0.45 for the Beach Farm pond while it is 0.2 everywhere else.": "là 0.45 với ao của Nông Trại Bãi Biển, còn ở mọi nơi khác là 0.2."
+"is 0.45 for the Beach Farm pond while it is 0.2 everywhere else.": "là 0,45 với ao của Nông Trại Biển, còn ở mọi nơi khác là 0,2."
 },
 "for corresponding items.": {
 "See": "Xem",
@@ -545,10 +545,10 @@
 "with Linus.)": "với Linus.)"
 },
 "(> +0.07 and < 0.1 (or 0.125 with Special Charm))": {
-"(> +0.07 and < 0.1 (or 0.125 with Special Charm))": "(> +0.07 và < 0.1 (hoặc 0.125 nếu có Bùa Đặc Biệt))"
+"(> +0.07 and < 0.1 (or 0.125 with Special Charm))": "(> +0,07 và < 0,1 (hoặc 0,125 nếu có Bùa Đặc Biệt))"
 },
 "(> -0.1 (or -0.075 with Special Charm) and < -0.07)": {
-"(> -0.1 (or -0.075 with Special Charm) and < -0.07)": "(> -0.1 (hoặc -0.075 nếu có Bùa Đặc Biệt) và < -0.07)"
+"(> -0.1 (or -0.075 with Special Charm) and < -0.07)": "(> -0,1 (hoặc -0,075 nếu có Bùa Đặc Biệt) và < -0,07)"
 },
 "The special charm adds|), which is actually 0.02500000037252903. Those trailing digits are never cancelled out as the TV code checks whether the daily luck is exactly zero as a double.": {
 "The special charm adds": "Bùa Đặc Biệt cộng thêm",
@@ -756,7 +756,7 @@
 },
 "Similarly to|, the game generates a random number between 0 and 1, and if it is less than 0.33, then a Petrified Slime will spawn. This repeats until the random number is greater than or equal to 0.33, at which point the chance for an extra Petrified Slime ends. See game code in": {
 "Similarly to": "Tương tự",
-", the game generates a random number between 0 and 1, and if it is less than 0.33, then a Petrified Slime will spawn. This repeats until the random number is greater than or equal to 0.33, at which point the chance for an extra Petrified Slime ends. See game code in": ", game tạo một số ngẫu nhiên từ 0 đến 1, nếu số này nhỏ hơn 0.33 thì sẽ có thêm một Slime Bị Hóa Đá. Quá trình lặp lại cho đến khi số ngẫu nhiên lớn hơn hoặc bằng 0.33, khi đó cơ hội nhận thêm Slime Bị Hóa Đá kết thúc. Xem mã nguồn game tại"
+", the game generates a random number between 0 and 1, and if it is less than 0.33, then a Petrified Slime will spawn. This repeats until the random number is greater than or equal to 0.33, at which point the chance for an extra Petrified Slime ends. See game code in": ", game tạo một số ngẫu nhiên từ 0 đến 1, nếu số này nhỏ hơn 0,33 thì sẽ có thêm một Slime Bị Hóa Đá. Quá trình lặp lại cho đến khi số ngẫu nhiên lớn hơn hoặc bằng 0,33, khi đó cơ hội nhận thêm Slime Bị Hóa Đá kết thúc. Xem mã nguồn game tại"
 },
 "(1%, only if a|has been built)": {
 "Red Slime Egg": "Trứng Slime Đỏ",
@@ -815,9 +815,9 @@
 },
 "Monsters, crates, artifact spots and trees use|to drop cosmetic items, with fixed odds ranging from 0.066% to 0.4% depending on activity. Panning instead calls|directly, with odds controlled by|, ranging from 0% to 13.4% depending on pan upgrades, luck, and daily luck.": {
 "Monsters, crates, artifact spots and trees use": "Quái vật, thùng gỗ, Điểm Cổ Vật và cây cối dùng",
-"to drop cosmetic items, with fixed odds ranging from 0.066% to 0.4% depending on activity. Panning instead calls": "để rơi vật phẩm trang phục, với tỷ lệ cố định từ 0.066% đến 0.4% tùy hoạt động. Còn khi đãi cát, game gọi",
+"to drop cosmetic items, with fixed odds ranging from 0.066% to 0.4% depending on activity. Panning instead calls": "để rơi vật phẩm trang phục, với tỷ lệ cố định từ 0,066% đến 0,4% tùy hoạt động. Còn khi đãi cát, game gọi",
 "directly, with odds controlled by": "trực tiếp, với tỷ lệ được quyết định bởi",
-", ranging from 0% to 13.4% depending on pan upgrades, luck, and daily luck.": ", từ 0% đến 13.4% tùy cấp nâng cấp sàng, may mắn và may mắn hằng ngày."
+", ranging from 0% to 13.4% depending on pan upgrades, luck, and daily luck.": ", từ 0% đến 13,4% tùy cấp nâng cấp sàng, may mắn và may mắn hằng ngày."
 },
 "One of Emily's makeover outfits (see|) for male farmers gives a minor variant of Basic Pullover (M) with the ID|. This is dyable like the regular Basic Pullover (M) but its sprite differs by 2 pixels, and it has a unique, non-numerical ID, and so cannot be obtained from random cosmetic drops.": {
 "One of Emily's makeover outfits (see": "Một trong các bộ trang phục trang điểm của Emily (xem",
@@ -898,7 +898,7 @@
 },
 "in the game code, where the Leaper object refers to spiders. At difficulty level 1, when a spider is spawned, each of its four cardinally adjacent tiles has a 60% chance to spawn a \"partner\" spider. (These are identical to other spiders, but do not trigger additional partner spawns.) At difficulty level 2, the chance is changed to 90%. These chances are independent, meaning that it is possible for a spider to have up to four partners, one for each of its cardinally adjacent tiles. Assuming the tiles are clear, there are on average 2.4 partners spawned at difficulty level 1, and 3.6 for difficulty level 2.": {
 "See": "Xem",
-"in the game code, where the Leaper object refers to spiders. At difficulty level 1, when a spider is spawned, each of its four cardinally adjacent tiles has a 60% chance to spawn a \"partner\" spider. (These are identical to other spiders, but do not trigger additional partner spawns.) At difficulty level 2, the chance is changed to 90%. These chances are independent, meaning that it is possible for a spider to have up to four partners, one for each of its cardinally adjacent tiles. Assuming the tiles are clear, there are on average 2.4 partners spawned at difficulty level 1, and 3.6 for difficulty level 2.": "trong mã nguồn game, trong đó đối tượng Leaper chỉ nhện. Ở độ khó 1, khi một con nhện xuất hiện, mỗi ô liền kề theo bốn hướng chính của nó có 60% cơ hội sinh ra một con nhện \"bạn đồng hành\". (Những con này giống hệt các con nhện khác nhưng không kích hoạt thêm lượt sinh bạn đồng hành.) Ở độ khó 2, tỷ lệ đổi thành 90%. Các tỷ lệ này độc lập với nhau, nghĩa là một con nhện có thể có tới bốn bạn đồng hành, mỗi con ở một ô liền kề. Giả sử các ô đều trống, trung bình có 2.4 bạn đồng hành ở độ khó 1 và 3.6 ở độ khó 2."
+"in the game code, where the Leaper object refers to spiders. At difficulty level 1, when a spider is spawned, each of its four cardinally adjacent tiles has a 60% chance to spawn a \"partner\" spider. (These are identical to other spiders, but do not trigger additional partner spawns.) At difficulty level 2, the chance is changed to 90%. These chances are independent, meaning that it is possible for a spider to have up to four partners, one for each of its cardinally adjacent tiles. Assuming the tiles are clear, there are on average 2.4 partners spawned at difficulty level 1, and 3.6 for difficulty level 2.": "trong mã nguồn game, trong đó đối tượng Leaper chỉ nhện. Ở độ khó 1, khi một con nhện xuất hiện, mỗi ô liền kề theo bốn hướng chính của nó có 60% cơ hội sinh ra một con nhện \"bạn đồng hành\". (Những con này giống hệt các con nhện khác nhưng không kích hoạt thêm lượt sinh bạn đồng hành.) Ở độ khó 2, tỷ lệ đổi thành 90%. Các tỷ lệ này độc lập với nhau, nghĩa là một con nhện có thể có tới bốn bạn đồng hành, mỗi con ở một ô liền kề. Giả sử các ô đều trống, trung bình có 2,4 bạn đồng hành ở độ khó 1 và 3,6 ở độ khó 2."
 },
 "Locations at the Mountain where forageable items can spawn.": {
 "Locations at the Mountain where forageable items can spawn.": "Các vị trí trên Dãy Núi có thể xuất hiện vật phẩm hái lượm."
@@ -1035,7 +1035,7 @@
 },
 "The edibility of a crab pot fish that is normally inedible is calculated as|in the game code.": {
 "The edibility of a crab pot fish that is normally inedible is calculated as": "Độ ăn được của một loài cá Bẫy Cua vốn không ăn được sẽ được tính bằng",
-"Sell Price × 0.3": "Giá bán × 0.3",
+"Sell Price × 0.3": "Giá bán × 0,3",
 ". See": ". Xem",
 "in the game code.": "trong mã nguồn game."
 },
@@ -1172,12 +1172,12 @@
 },
 "in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20.2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": {
 "See": "Xem",
-"in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20.2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": "trong mã nguồn game. Tỉ lệ ra đồ phế thải ban đầu với Mồi Cao Cấp, Mồi Vạn Năng và mồi câu theo loài cá là 10%, nếu không trúng tỉ lệ này, mã sẽ chuyển sang rác, cộng thêm 20.2% tỉ lệ ra rác. Tỉ lệ này thấp hơn nếu dùng mồi câu theo loài cá dành cho cá Bẫy Cua."
+"in the game code. The initial chance of junk for Deluxe Bait, Wild Bait, and Targeted Bait is 10% and if this chance does not occur, the code falls back to trash, adding 20.2% more chance of trash. This chance is lower if Crab Pot Fish Targeted Bait is used.": "trong mã nguồn game. Tỉ lệ ra đồ phế thải ban đầu với Mồi Cao Cấp, Mồi Vạn Năng và mồi câu theo loài cá là 10%, nếu không trúng tỉ lệ này, mã sẽ chuyển sang rác, cộng thêm 20,2% tỉ lệ ra rác. Tỉ lệ này thấp hơn nếu dùng mồi câu theo loài cá dành cho cá Bẫy Cua."
 },
 "in the game code. Each creature is checked in the same way as normal, but the chance specified in|is increased for the targeted fish. Specifically, it is quadrupled if the value is less than 0.1, tripled if the value is less than 0.2, and doubled otherwise. This code is skipped if the player has the Mariner profession.": {
 "See": "Xem",
 "in the game code. Each creature is checked in the same way as normal, but the chance specified in": "trong mã nguồn game. Mỗi sinh vật được kiểm tra như bình thường, nhưng tỉ lệ ghi trong",
-"is increased for the targeted fish. Specifically, it is quadrupled if the value is less than 0.1, tripled if the value is less than 0.2, and doubled otherwise. This code is skipped if the player has the Mariner profession.": "được tăng lên đối với loài cá được nhắm tới. Cụ thể, tỉ lệ được nhân bốn nếu giá trị nhỏ hơn 0.1, nhân ba nếu nhỏ hơn 0.2, và nhân đôi trong các trường hợp còn lại. Đoạn mã này bị bỏ qua nếu người chơi có nghề Thợ Lặn."
+"is increased for the targeted fish. Specifically, it is quadrupled if the value is less than 0.1, tripled if the value is less than 0.2, and doubled otherwise. This code is skipped if the player has the Mariner profession.": "được tăng lên đối với loài cá được nhắm tới. Cụ thể, tỉ lệ được nhân bốn nếu giá trị nhỏ hơn 0,1, nhân ba nếu nhỏ hơn 0,2, và nhân đôi trong các trường hợp còn lại. Đoạn mã này bị bỏ qua nếu người chơi có nghề Thợ Lặn."
 },
 "in the game code. The objects that count as chests are": {
 "See": "Xem",
@@ -1291,7 +1291,7 @@
 },
 "The fish that can be caught on each of the farm maps are determined by|in the game code, as well as the standard farm map code in|and data file": {
 "The fish that can be caught on each of the farm maps are determined by": "Cá có thể câu được trên mỗi bản đồ nông trại được xác định bởi",
-"in the game code, as well as the standard farm map code in": "trong mã nguồn game, cùng với mã bản đồ nông trại tiêu chuẩn trong",
+"in the game code, as well as the standard farm map code in": "trong mã nguồn game, cùng với mã bản đồ nông trại Thường trong",
 "and data file": "và tệp dữ liệu"
 },
 "ConcernedApe comment on reddit": {
@@ -1340,7 +1340,7 @@
 "The chance of a special item appearing in a treasure chest is adjusted by|, which is set to|. This means that distance from land is the most important factor, as special items are 5x more likely to be found when caught 5 tiles from land instead of 1. Special items are only 1.25x more likely to be found with maximum daily luck (0.125) instead of minimum (-0.1). For example, the chance of finding a Broken Trident varies from 0.075% (DailyLuck=-0.1, DistanceFromLand=1) to 0.469% (DailyLuck=0.125, DistanceFromLand=5). The page lists the chance of finding special items with neutral luck and DistanceFromLand=5.": {
 "The chance of a special item appearing in a treasure chest is adjusted by": "Tỉ lệ vật phẩm đặc biệt xuất hiện trong Rương Báu được điều chỉnh bởi",
 ", which is set to": ", có giá trị là",
-". This means that distance from land is the most important factor, as special items are 5x more likely to be found when caught 5 tiles from land instead of 1. Special items are only 1.25x more likely to be found with maximum daily luck (0.125) instead of minimum (-0.1). For example, the chance of finding a Broken Trident varies from 0.075% (DailyLuck=-0.1, DistanceFromLand=1) to 0.469% (DailyLuck=0.125, DistanceFromLand=5). The page lists the chance of finding special items with neutral luck and DistanceFromLand=5.": ". Điều này có nghĩa là khoảng cách tới bờ là yếu tố quan trọng nhất, vì vật phẩm đặc biệt có khả năng xuất hiện cao gấp 5 lần khi câu ở cách bờ 5 ô thay vì 1 ô. Vật phẩm đặc biệt chỉ có khả năng xuất hiện cao gấp 1.25 lần khi may mắn hằng ngày ở mức tối đa (0.125) so với mức tối thiểu (-0.1). Ví dụ, tỉ lệ tìm thấy Đinh Ba Gãy dao động từ 0.075% (DailyLuck=-0.1, DistanceFromLand=1) đến 0.469% (DailyLuck=0.125, DistanceFromLand=5). Trang này ghi tỉ lệ tìm thấy vật phẩm đặc biệt với may mắn trung tính và DistanceFromLand=5."
+". This means that distance from land is the most important factor, as special items are 5x more likely to be found when caught 5 tiles from land instead of 1. Special items are only 1.25x more likely to be found with maximum daily luck (0.125) instead of minimum (-0.1). For example, the chance of finding a Broken Trident varies from 0.075% (DailyLuck=-0.1, DistanceFromLand=1) to 0.469% (DailyLuck=0.125, DistanceFromLand=5). The page lists the chance of finding special items with neutral luck and DistanceFromLand=5.": ". Điều này có nghĩa là khoảng cách tới bờ là yếu tố quan trọng nhất, vì vật phẩm đặc biệt có khả năng xuất hiện cao gấp 5 lần khi câu ở cách bờ 5 ô thay vì 1 ô. Vật phẩm đặc biệt chỉ có khả năng xuất hiện cao gấp 1,25 lần khi may mắn hằng ngày ở mức tối đa (0,125) so với mức tối thiểu (-0,1). Ví dụ, tỉ lệ tìm thấy Đinh Ba Gãy dao động từ 0,075% (DailyLuck=-0.1, DistanceFromLand=1) đến 0,469% (DailyLuck=0.125, DistanceFromLand=5). Trang này ghi tỉ lệ tìm thấy vật phẩm đặc biệt với may mắn trung tính và DistanceFromLand=5."
 },
 "The submarine ride at the": {
 "The submarine ride at the": "Chuyến tàu ngầm ở"
@@ -1494,13 +1494,13 @@
 "For loved or liked gifts, Linus responds": "Với quà yêu thích hoặc quà thích, Linus đáp lại"
 },
 "(+0.1 or +0.125 with Special Charm)": {
-"(+0.1 or +0.125 with Special Charm)": "(+0.1 hoặc +0.125 nếu có Bùa Đặc Biệt)"
+"(+0.1 or +0.125 with Special Charm)": "(+0,1 hoặc +0,125 nếu có Bùa Đặc Biệt)"
 },
 "(≥ -0.02 and ≤ +0.02, but not 0)": {
-"(≥ -0.02 and ≤ +0.02, but not 0)": "(≥ -0.02 và ≤ +0.02, nhưng khác 0)"
+"(≥ -0.02 and ≤ +0.02, but not 0)": "(≥ -0,02 và ≤ +0,02, nhưng khác 0)"
 },
 "(-0.1 or -0.075 with Special Charm)": {
-"(-0.1 or -0.075 with Special Charm)": "(-0.1 hoặc -0.075 nếu có Bùa Đặc Biệt)"
+"(-0.1 or -0.075 with Special Charm)": "(-0,1 hoặc -0,075 nếu có Bùa Đặc Biệt)"
 },
 "Area for Night Market fish": {
 "Area for Night Market fish": "Khu vực câu cá Chợ Đêm"
@@ -1521,7 +1521,7 @@
 "There are 2 different code sections to assign coal to a rock outside the Mines. One is|, a chance of 5% * (1 + DailyLuck/2 + 0.005*MiningSkill) for a rock giving coal which does give the +5 bonus. The other is|, a 3.5% chance for a coal that doesn't give bonus XP. From a player's view, the game will randomly give 6 XP sometimes for coal-dropping rocks, and sometimes just 1 randomly. Prospector causes|to roll twice for the coal drop (but the extra roll grants no XP), while doubling the chances for": {
 "There are 2 different code sections to assign coal to a rock outside the Mines. One is": "Có 2 đoạn mã khác nhau gán than cho đá bên ngoài Hầm Mỏ. Một là",
 ", a chance of 5% * (1 + DailyLuck/2 + 0.005*MiningSkill) for a rock giving coal which does give the +5 bonus. The other is": ", với tỉ lệ 5% * (1 + DailyLuck/2 + 0.005*MiningSkill) để đá cho than, có cộng thêm +5 XP thưởng. Đoạn còn lại là",
-", a 3.5% chance for a coal that doesn't give bonus XP. From a player's view, the game will randomly give 6 XP sometimes for coal-dropping rocks, and sometimes just 1 randomly. Prospector causes": ", với tỉ lệ 3.5% ra than nhưng không cho XP thưởng. Từ góc nhìn người chơi, đá rơi than đôi khi cho 6 XP, đôi khi chỉ cho 1 XP một cách ngẫu nhiên. Nghề Người Tìm Khoáng khiến",
+", a 3.5% chance for a coal that doesn't give bonus XP. From a player's view, the game will randomly give 6 XP sometimes for coal-dropping rocks, and sometimes just 1 randomly. Prospector causes": ", với tỉ lệ 3,5% ra than nhưng không cho XP thưởng. Từ góc nhìn người chơi, đá rơi than đôi khi cho 6 XP, đôi khi chỉ cho 1 XP một cách ngẫu nhiên. Nghề Người Tìm Khoáng khiến",
 "to roll twice for the coal drop (but the extra roll grants no XP), while doubling the chances for": "tung hai lần cho lượt rơi than (nhưng lần tung thêm không cho XP), đồng thời nhân đôi tỉ lệ của",
 "to 7%.": "lên 7%."
 },
@@ -1563,10 +1563,10 @@
 "For loved or liked gifts, Pam responds": "Với quà yêu thích hoặc quà thích, Pam đáp lại"
 },
 "(1.5%, ±7.5% with daily luck, +0.37% for each Pan upgrade)": {
-"(1.5%, ±7.5% with daily luck, +0.37% for each Pan upgrade)": "(1.5%, ±7.5% theo may mắn hằng ngày, +0.37% mỗi lần nâng cấp Sàng)"
+"(1.5%, ±7.5% with daily luck, +0.37% for each Pan upgrade)": "(1,5%, ±7,5% theo may mắn hằng ngày, +0,37% mỗi lần nâng cấp Sàng)"
 },
 "(0% with neutral daily luck, up to 3.3% with perfect daily luck, +0.06% per Luck level)": {
-"(0% with neutral daily luck, up to 3.3% with perfect daily luck, +0.06% per Luck level)": "(0% với may mắn hằng ngày trung tính, tối đa 3.3% với may mắn hằng ngày hoàn hảo, +0.06% mỗi cấp May Mắn)"
+"(0% with neutral daily luck, up to 3.3% with perfect daily luck, +0.06% per Luck level)": "(0% với may mắn hằng ngày trung tính, tối đa 3,3% với may mắn hằng ngày hoàn hảo, +0,06% mỗi cấp May Mắn)"
 },
 "Locations in Pelican Town where forageable items can spawn.": {
 "Locations in Pelican Town where forageable items can spawn.": "Các vị trí ở Thị Trấn Pelican nơi vật phẩm hái lượm có thể xuất hiện."
@@ -1708,7 +1708,7 @@
 },
 ", there is a 0.001% chance per frame that the UFO will appear and cross the screen.": {
 "In": "Trong",
-", there is a 0.001% chance per frame that the UFO will appear and cross the screen.": ", có 0.001% tỉ lệ mỗi khung hình để UFO xuất hiện và bay ngang màn hình."
+", there is a 0.001% chance per frame that the UFO will appear and cross the screen.": ", có 0,001% tỉ lệ mỗi khung hình để UFO xuất hiện và bay ngang màn hình."
 },
 "You can give Shane up to two gifts per week (plus one on his birthday), which will raise or lower his|with you. Gifts on his birthday (|) will have 8× effect and show a unique dialogue.|For loved gifts, Shane responds": {
 "friendship": "tình bạn",
@@ -1735,7 +1735,7 @@
 "Purple Slime Egg": "Trứng Slime Tím",
 "(1%, only if a": "(1%, chỉ khi",
 "has been built)": "đã được xây)",
-"(0.125%, first generation only)": "(0.125%, chỉ thế hệ đầu)"
+"(0.125%, first generation only)": "(0,125%, chỉ thế hệ đầu)"
 },
 "Most slime drops are specified in the data file|. The chance for a Purple Slime to drop Iridium Ore/Bars is set in the constructor for|in the game code. The chance for Copper/Iron Slimes to drop ore is set in": {
 "Most slime drops are specified in the data file": "Phần lớn vật phẩm rơi của slime được quy định trong tệp dữ liệu",
@@ -1806,7 +1806,7 @@
 },
 "in the game code. The 1.66x multiplier is applied after distance from land, fishing level, and curiosity lure modifiers, and the 0.9 cap.": {
 "See": "Xem",
-"in the game code. The 1.66x multiplier is applied after distance from land, fishing level, and curiosity lure modifiers, and the 0.9 cap.": "trong mã nguồn game. Hệ số nhân 1.66x được áp dụng sau các hệ số khoảng cách tới bờ, cấp câu cá và Mồi Nhử Kỳ Lạ, cùng mức trần 0.9."
+"in the game code. The 1.66x multiplier is applied after distance from land, fishing level, and curiosity lure modifiers, and the 0.9 cap.": "trong mã nguồn game. Hệ số nhân 1,66x được áp dụng sau các hệ số khoảng cách tới bờ, cấp câu cá và Mồi Nhử Kỳ Lạ, cùng mức trần 0.9."
 },
 "in the game files for Precedence values.": {
 "See": "Xem",
@@ -1831,7 +1831,7 @@
 },
 "The game code spawning tide pool items is in|. Coral and Sea Urchins are created within a loop that starts with a base 100% chance, then repeats indefinitely, multiplying the chance by 0.5 each time, until one of the tests fail. The actual spawn rate is reduced slightly by valid locations: the code randomly selects any of 300 tiles, but only 212 of the tiles are valid spawning tiles. Seaweed is created within a second loop, where the chance of the first seaweed is 0.025 (0.25*0.1), but multiple loops are also possible. Location selection does not alter the spawning chance, because all 17 possible seaweed tiles are valid spawning tiles.": {
 "The game code spawning tide pool items is in": "Mã tạo vật phẩm ở các vũng thủy triều nằm trong",
-". Coral and Sea Urchins are created within a loop that starts with a base 100% chance, then repeats indefinitely, multiplying the chance by 0.5 each time, until one of the tests fail. The actual spawn rate is reduced slightly by valid locations: the code randomly selects any of 300 tiles, but only 212 of the tiles are valid spawning tiles. Seaweed is created within a second loop, where the chance of the first seaweed is 0.025 (0.25*0.1), but multiple loops are also possible. Location selection does not alter the spawning chance, because all 17 possible seaweed tiles are valid spawning tiles.": ". San Hô và Nhím Biển được tạo trong một vòng lặp bắt đầu với tỉ lệ cơ bản 100%, sau đó lặp lại vô hạn, mỗi lần nhân tỉ lệ với 0.5, cho đến khi một lần kiểm tra thất bại. Tỉ lệ xuất hiện thực tế giảm nhẹ do giới hạn vị trí hợp lệ: mã chọn ngẫu nhiên một trong 300 ô, nhưng chỉ 212 ô trong số đó có thể xuất hiện vật phẩm. Rong Biển được tạo trong vòng lặp thứ hai, trong đó tỉ lệ cho cây rong biển đầu tiên là 0.025 (0.25*0.1), nhưng cũng có thể lặp nhiều lần. Việc chọn vị trí không làm thay đổi tỉ lệ xuất hiện, vì cả 17 ô rong biển khả dĩ đều có thể xuất hiện vật phẩm."
+". Coral and Sea Urchins are created within a loop that starts with a base 100% chance, then repeats indefinitely, multiplying the chance by 0.5 each time, until one of the tests fail. The actual spawn rate is reduced slightly by valid locations: the code randomly selects any of 300 tiles, but only 212 of the tiles are valid spawning tiles. Seaweed is created within a second loop, where the chance of the first seaweed is 0.025 (0.25*0.1), but multiple loops are also possible. Location selection does not alter the spawning chance, because all 17 possible seaweed tiles are valid spawning tiles.": ". San Hô và Nhím Biển được tạo trong một vòng lặp bắt đầu với tỉ lệ cơ bản 100%, sau đó lặp lại vô hạn, mỗi lần nhân tỉ lệ với 0,5, cho đến khi một lần kiểm tra thất bại. Tỉ lệ xuất hiện thực tế giảm nhẹ do giới hạn vị trí hợp lệ: mã chọn ngẫu nhiên một trong 300 ô, nhưng chỉ 212 ô trong số đó có thể xuất hiện vật phẩm. Rong Biển được tạo trong vòng lặp thứ hai, trong đó tỉ lệ cho cây rong biển đầu tiên là 0,025 (0.25*0.1), nhưng cũng có thể lặp nhiều lần. Việc chọn vị trí không làm thay đổi tỉ lệ xuất hiện, vì cả 17 ô rong biển khả dĩ đều có thể xuất hiện vật phẩm."
 },
 "changes the water color, adding a green overlay, only on Summer 12-14.": {
 "changes the water color, adding a green overlay, only on Summer 12-14.": "đổi màu nước, thêm lớp phủ màu xanh lá, chỉ vào ngày 12-14 Mùa Hè."
@@ -1954,8 +1954,8 @@
 "in the game code. The exact chance is equal to|meaning there is no chance of hooking a Woodskip if daily luck is at or below -0.05. Maximum chance occurs with a natural daily luck of 0.1 and having the": {
 "See": "Xem",
 "in the game code. The exact chance is equal to": "trong mã nguồn game. Tỉ lệ chính xác bằng",
-"0.05 + Daily": "0.05 + chỉ số",
-"meaning there is no chance of hooking a Woodskip if daily luck is at or below -0.05. Maximum chance occurs with a natural daily luck of 0.1 and having the": "hằng ngày, nghĩa là không thể câu được Cá Nhảy nếu may mắn hằng ngày bằng hoặc thấp hơn -0.05. Tỉ lệ tối đa đạt được khi may mắn hằng ngày tự nhiên là 0.1 và có",
+"0.05 + Daily": "0,05 + chỉ số",
+"meaning there is no chance of hooking a Woodskip if daily luck is at or below -0.05. Maximum chance occurs with a natural daily luck of 0.1 and having the": "hằng ngày, nghĩa là không thể câu được Cá Nhảy nếu may mắn hằng ngày bằng hoặc thấp hơn -0.05. Tỉ lệ tối đa đạt được khi may mắn hằng ngày tự nhiên là 0,1 và có",
 "Special Charm": "Bùa Đặc Biệt"
 },
 "The contents of an Artifact Spot are determined by|, using data from|(for artifacts) and|(for extra items). The random number generator is seeded by the save game ID, the days played, the location and the number of treasure totems used. However, the number of treasure totems used is not used for the seed to check for Calico Eggs and the first round on Ginger Island. Each item is checked sequentially to see whether a random number is less than the item's specified chance; the first item that succeeds is the one found. One result of this algorithm is that the actual chance of finding a given item is smaller than the value in the input file, because it can only be found if all previous artifacts failed their tests. Extra items are affected the most strongly, because they are checked last, and therefore they are less likely in winter (by 50%) and in spring (by 6,25%).": {

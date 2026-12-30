@@ -31,7 +31,7 @@
 },
 "9b0b8998a3": {
 "src": "⟦1⟧Foraging⟦/1⟧ in the ⟦2⟧Secret Woods⟦/2⟧ or ⟦3⟧Forest Farm Map⟦/3⟧ in ⟦4⟧Spring⟦/4⟧, ⟦5⟧The Farm Cave⟦/5⟧ (mushroom option), ⟦6⟧Mushroom Log⟦/6⟧",
-"vi": "⟦1⟧Hái Lượm⟦/1⟧ tại ⟦2⟧Khu Rừng Bí Mật⟦/2⟧ hoặc ⟦3⟧Bản Đồ Nông Trại Rừng⟦/3⟧ vào ⟦4⟧Mùa Xuân⟦/4⟧, ⟦5⟧Hang Nông Trại⟦/5⟧ (nhánh nấm), ⟦6⟧Khúc Gỗ Nấm⟦/6⟧",
+"vi": "⟦1⟧Hái Lượm⟦/1⟧ tại ⟦2⟧Khu Rừng Bí Mật⟦/2⟧ hoặc ⟦3⟧Bản Đồ Lâm Trường⟦/3⟧ vào ⟦4⟧Mùa Xuân⟦/4⟧, ⟦5⟧Hang Nông Trại⟦/5⟧ (nhánh nấm), ⟦6⟧Khúc Gỗ Nấm⟦/6⟧",
 "status": "DA_DICH",
 "kind": "cell",
 "n": 1,
@@ -283,7 +283,7 @@
 },
 "9b45db93db": {
 "src": "⟦1⟧Willy⟦/1⟧ is present at the Trout Derby, making his shop unavailable for the duration of the event. He can still be given gifts, however.",
-"vi": "⟦1⟧Willy⟦/1⟧ có mặt tại Lễ Hội Đua Cá Hồi nên cửa hàng của chú sẽ tạm đóng trong suốt thời gian diễn ra sự kiện. Tuy nhiên, vẫn có thể tặng quà cho Willy.",
+"vi": "⟦1⟧Willy⟦/1⟧ có mặt tại Hội Thi Câu Cá Hồi nên cửa hàng của chú sẽ tạm đóng trong suốt thời gian diễn ra sự kiện. Tuy nhiên, vẫn có thể tặng quà cho Willy.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -811,7 +811,7 @@
 },
 "9bbf951ae0": {
 "src": "Players who choose to complete the ⟦1⟧Joja Warehouse⟦/1⟧ instead of the ⟦2⟧Community Center⟦/2⟧ will be rewarded with a ⟦3⟧Soda Machine⟦/3⟧ that produces one Joja Cola per day.",
-"vi": "Người chơi chọn hoàn thành ⟦1⟧Nhà Kho Joja⟦/1⟧ thay vì ⟦2⟧Nhà Văn Hóa⟦/2⟧ sẽ được thưởng một ⟦3⟧Máy Làm Soda⟦/3⟧ tạo ra một lon Joja Cola mỗi ngày.",
+"vi": "Người chơi chọn hoàn thành ⟦1⟧Kho Hàng Joja⟦/1⟧ thay vì ⟦2⟧Nhà Văn Hóa⟦/2⟧ sẽ được thưởng một ⟦3⟧Máy Làm Soda⟦/3⟧ tạo ra một lon Joja Cola mỗi ngày.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -882,7 +882,7 @@
 },
 "9bcacb90f1": {
 "src": "-----Trout Derby-----⟦1/⟧ This weekend, Summer 20th through 21st:⟦2/⟧ Come prove your freshwater skills and win prizes!⟦3/⟧ (Note: Any personal items found near this sign will be sent to the lost and found)",
-"vi": "-----Lễ Hội Đua Cá Hồi-----⟦1/⟧ Cuối tuần này, Ngày 20 đến 21 Mùa Hè:⟦2/⟧ Hãy đến thể hiện kỹ năng câu cá nước ngọt và giành giải thưởng!⟦3/⟧ (Lưu ý: Mọi vật phẩm cá nhân để gần tấm biển này sẽ được chuyển tới hộp đồ thất lạc)",
+"vi": "-----Hội Thi Câu Cá Hồi-----⟦1/⟧ Cuối tuần này, Ngày 20 đến 21 Mùa Hè:⟦2/⟧ Hãy đến thể hiện kỹ năng câu cá nước ngọt và giành giải thưởng!⟦3/⟧ (Lưu ý: Mọi vật phẩm cá nhân để gần tấm biển này sẽ được chuyển tới hộp đồ thất lạc)",
 "status": "DA_DICH",
 "kind": "param:quote.1",
 "n": 1,
@@ -1004,7 +1004,7 @@
 },
 "9be28b1d45": {
 "src": "The ⟦1⟧Rainbow Shell⟦/1⟧ is found via ⟦2⟧foraging⟦/2⟧ at ⟦3⟧The Beach⟦/3⟧ in the Summer. It may also spawn on the ⟦4⟧Beach Farm⟦/4⟧ during any season or in ⟦5⟧The Mines⟦/5⟧ after activating the ⟦6⟧Shrine of Challenge⟦/6⟧ or during the ⟦7⟧Danger In The Deep⟦/7⟧ quest. It may also be sent in the mail as a gift from ⟦8⟧Demetrius⟦/8⟧ or received as a gift from ⟦9⟧Jas⟦/9⟧, ⟦10⟧Vincent⟦/10⟧ or ⟦11⟧Leo⟦/11⟧ at the ⟦12⟧Feast of the Winter Star⟦/12⟧. A ⟦13⟧Rainbow Trout⟦/13⟧ ⟦14⟧Fish Pond⟦/14⟧ has a 2% chance to produce 1 Rainbow Shell daily when the population of the pond reaches 9. It can also be gifted by a ⟦15⟧pet⟦/15⟧ turtle with max ⟦16⟧friendship⟦/16⟧. It may also randomly appear at the ⟦17⟧Traveling Cart⟦/17⟧ for ⟦18/⟧.",
-"vi": "⟦1⟧Vỏ Ốc Bảy Màu⟦/1⟧ có thể nhặt khi ⟦2⟧hái lượm⟦/2⟧ tại ⟦3⟧Bãi Biển⟦/3⟧ vào Mùa Hè. Nó cũng có thể xuất hiện trên ⟦4⟧Nông Trại Bãi Biển⟦/4⟧ vào bất kỳ mùa nào hoặc trong ⟦5⟧Hầm Mỏ⟦/5⟧ sau khi kích hoạt ⟦6⟧Đền Thờ Thử Thách⟦/6⟧ hay trong nhiệm vụ ⟦7⟧Nguy Hiểm Trong Vực Sâu⟦/7⟧. Ngoài ra, nó có thể được ⟦8⟧Demetrius⟦/8⟧ gửi tặng qua thư hoặc do ⟦9⟧Jas⟦/9⟧, ⟦10⟧Vincent⟦/10⟧ hay ⟦11⟧Leo⟦/11⟧ tặng tại ⟦12⟧Lễ Hội Ngôi Sao Mùa Đông⟦/12⟧. Một ⟦14⟧Ao Cá⟦/14⟧ nuôi ⟦13⟧Cá Hồi Vân⟦/13⟧ có 2% cơ hội tạo ra 1 Vỏ Ốc Bảy Màu mỗi ngày khi số lượng đạt 9 con. ⟦15⟧Thú cưng⟦/15⟧ là rùa đạt tối đa ⟦16⟧độ thân thiện⟦/16⟧ cũng có thể tặng vật phẩm này. Nó còn có thể xuất hiện ngẫu nhiên tại ⟦17⟧Xe Hàng Lưu Động⟦/17⟧ với giá ⟦18/⟧.",
+"vi": "⟦1⟧Vỏ Ốc Bảy Màu⟦/1⟧ có thể nhặt khi ⟦2⟧hái lượm⟦/2⟧ tại ⟦3⟧Bãi Biển⟦/3⟧ vào Mùa Hè. Nó cũng có thể xuất hiện trên ⟦4⟧Nông Trại Biển⟦/4⟧ vào bất kỳ mùa nào hoặc trong ⟦5⟧Hầm Mỏ⟦/5⟧ sau khi kích hoạt ⟦6⟧Đền Thờ Thử Thách⟦/6⟧ hay trong nhiệm vụ ⟦7⟧Nguy Hiểm Trong Vực Sâu⟦/7⟧. Ngoài ra, nó có thể được ⟦8⟧Demetrius⟦/8⟧ gửi tặng qua thư hoặc do ⟦9⟧Jas⟦/9⟧, ⟦10⟧Vincent⟦/10⟧ hay ⟦11⟧Leo⟦/11⟧ tặng tại ⟦12⟧Lễ Hội Ngôi Sao Mùa Đông⟦/12⟧. Một ⟦14⟧Ao Cá⟦/14⟧ nuôi ⟦13⟧Cá Hồi Vân⟦/13⟧ có 2% cơ hội tạo ra 1 Vỏ Ốc Bảy Màu mỗi ngày khi số lượng đạt 9 con. ⟦15⟧Thú cưng⟦/15⟧ là rùa đạt tối đa ⟦16⟧độ thân thiện⟦/16⟧ cũng có thể tặng vật phẩm này. Nó còn có thể xuất hiện ngẫu nhiên tại ⟦17⟧Xe Hàng Lưu Động⟦/17⟧ với giá ⟦18/⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
@@ -1148,7 +1148,7 @@
 },
 "9bf7e39034": {
 "src": "Prior to 1.5.5, the ⟦1⟧Livin' Off The Land⟦/1⟧ ⟦2⟧television⟦/2⟧ channel stated that the Super Cucumber comes out during ⟦3⟧Winter⟦/3⟧. It does not come out during that season, with the exception of the submarine ride at the ⟦4⟧Night Market⟦/4⟧.",
-"vi": "Trước phiên bản 1.5.5, kênh ⟦2⟧truyền hình⟦/2⟧ ⟦1⟧Sống Nhờ Đất Mẹ⟦/1⟧ cho biết Siêu Hải Sâm xuất hiện vào ⟦3⟧Mùa Đông⟦/3⟧. Thực tế nó không xuất hiện vào mùa đó, ngoại trừ trong chuyến tàu ngầm tại ⟦4⟧Chợ Đêm⟦/4⟧.",
+"vi": "Trước phiên bản 1.5.5, kênh ⟦2⟧truyền hình⟦/2⟧ ⟦1⟧Sống Nhờ Vào Đất⟦/1⟧ cho biết Siêu Hải Sâm xuất hiện vào ⟦3⟧Mùa Đông⟦/3⟧. Thực tế nó không xuất hiện vào mùa đó, ngoại trừ trong chuyến tàu ngầm tại ⟦4⟧Chợ Đêm⟦/4⟧.",
 "status": "DA_DICH",
 "kind": "body",
 "n": 1,
