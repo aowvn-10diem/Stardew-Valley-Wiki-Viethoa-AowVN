@@ -1,0 +1,20 @@
+{
+ "ten": "SMAPI (Stardew Modding API)",
+ "unique_id": "Pathoschild.SMAPI",
+ "tac_gia": "Pathoschild",
+ "trang_mod": "https://smapi.io",
+ "nguon": {
+  "nexus_id": null,
+  "github": "Pathoschild/SMAPI",
+  "nhanh": "develop",
+  "duong_dan_i18n": "src/SMAPI/i18n/default.json"
+ },
+ "phien_ban_goc": "4.5.2",
+ "quyen": {
+  "trang_thai": "duoc_phep",
+  "luu_goc_trong_repo": false,
+  "ghi_chu": "Giấy phép LGPL-3.0 cho phép sửa và phát hành lại, điều kiện: giữ giấy phép, ghi rõ đã sửa, cho người nhận lấy được mã nguồn phần sửa. Mã nguồn phần sửa là tools/smapi/ và mods/smapi/ trong repo này.",
+  "lien_ket": "https://github.com/Pathoschild/SMAPI/blob/develop/LICENSE.txt"
+ },
+ "dong_goi": {"ten_tep": "default.json"}
+}

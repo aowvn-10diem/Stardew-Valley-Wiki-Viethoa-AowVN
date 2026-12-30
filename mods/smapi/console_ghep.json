@@ -1,0 +1,122 @@
+{
+ "Your graphics card ({0}) isn't compatible with Stardew Valley. {1*}": [
+  "Your graphics card",
+  "isn't compatible with Stardew Valley."
+ ],
+ "Your graphics card isn't compatible with Stardew Valley. {0*}": [
+  "Your graphics card",
+  "isn't compatible with Stardew Valley."
+ ],
+ "The '{0}' mod wants to provide the '{1}' asset multiple times. An asset can't be loaded multiple times, so SMAPI will use the default asset instead. Uninstall one of the mods to fix this. {2}": [
+  "mod wants to provide the",
+  "asset multiple times",
+  "An asset can't be loaded multiple times"
+ ],
+ "{0*}. Please check for a newer version at {1}": [
+  "Please check for a",
+  "newer version"
+ ],
+ "{0*}. Please check for a version newer than {1} at {2}": [
+  "Please check for a",
+  "version newer than"
+ ],
+ "its manifest sets both {0} and {1}, which are mutually exclusive.": [
+  "manifest sets both",
+  "and",
+  ", which are mutually exclusive."
+ ],
+ "its manifest has no {0} or {1} field; must specify one.": [
+  "manifest has no",
+  "field; must specify one."
+ ],
+ "its manifest has invalid filename '{0}' for the {1} field.": [
+  "manifest has invalid filename '",
+  "' for the",
+  "field."
+ ],
+ "its manifest declares {0} without its required {1} field.": [
+  "manifest declares",
+  "without its required",
+  "field."
+ ],
+ "its manifest is missing required fields ({0}).": [
+  "manifest is missing required fields ("
+ ],
+ "its manifest specifies an invalid ID (IDs must only contain letters, numbers, underscores, periods, or hyphens).": [
+  "manifest specifies an invalid ID (IDs must only contain letters, numbers, underscores, periods, or hyphens)."
+ ],
+ "its manifest has a null entry under {0}.": [
+  "manifest has a null entry under"
+ ],
+ "its manifest has a {0} entry with no {1} field.": [
+  "manifest has a",
+  "entry with no",
+  "field."
+ ],
+ "its manifest has a {0} entry with an invalid {1} field (IDs must only contain letters, numbers, underscores, periods, or hyphens).": [
+  "manifest has a",
+  "entry with an invalid",
+  "field (IDs must only contain letters, numbers, underscores, periods, or hyphens)."
+ ],
+ "Mod crashed when loading asset '{0}'. SMAPI will use the default asset instead. Error details:": [
+  "Mod crashed when loading asset",
+  "SMAPI will use the default asset instead. Error details:"
+ ],
+ "Mod crashed when editing asset '{0}', which may cause errors in-game. Error details:": [
+  "Mod crashed when editing asset",
+  "which may cause errors in-game. Error details:"
+ ],
+ "Mod incorrectly set asset '{0}' to a null value; ignoring override.": [
+  "Mod incorrectly set asset",
+  "to a null value; ignoring override."
+ ],
+ "Mod incorrectly set asset '{0}' to incompatible type '{1}', expected '{2}'; ignoring override.": [
+  "Mod incorrectly set asset",
+  "to incompatible type",
+  "ignoring override."
+ ],
+ "OK, time is now frozen.": [
+  "OK, time is now",
+  "frozen"
+ ],
+ "OK, time is now resumed.": [
+  "OK, time is now",
+  "resumed"
+ ],
+ "Enabled verbose logging for mod '{0}'.": [
+  "Enabled",
+  "verbose logging for mod"
+ ],
+ "Enabled verbose logging for mods '{0}'.": [
+  "Enabled",
+  "verbose logging for mod"
+ ],
+ "Disabled verbose logging for mod '{0}'.": [
+  "Disabled",
+  "verbose logging for mod"
+ ],
+ "Disabled verbose logging for mods '{0}'.": [
+  "Disabled",
+  "verbose logging for mod"
+ ],
+ "No mod found with ID '{0}'.": [
+  "No mod",
+  "found with ID"
+ ],
+ "No mods found with IDs '{0}'.": [
+  "No mod",
+  "found with ID"
+ ],
+ "That's all I need! I'll install SMAPI now.": [
+  "That's all I need! I'll",
+  "SMAPI now."
+ ],
+ "That's all I need! I'll uninstall SMAPI now.": [
+  "That's all I need! I'll",
+  "SMAPI now."
+ ],
+ "You specified --game-path \"{0}\", but that folder doesn't exist.": [
+  "You specified --game-path",
+  "that folder doesn't exist."
+ ]
+}

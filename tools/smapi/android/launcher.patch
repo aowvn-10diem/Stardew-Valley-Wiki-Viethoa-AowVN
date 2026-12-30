@@ -1,0 +1,1141 @@
+diff --git a/Launcher/AndroidManifest.xml b/Launcher/AndroidManifest.xml
+index 9b93d92..a256f63 100644
+--- a/Launcher/AndroidManifest.xml
++++ b/Launcher/AndroidManifest.xml
+@@ -1,5 +1,5 @@
+-﻿<?xml version="1.0" encoding="utf-8"?>
+-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="abc.smapi.gameloader">
++<?xml version="1.0" encoding="utf-8"?>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ 	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+ 	<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+ 	<uses-permission android:name="android.permission.INTERNET" />
+@@ -8,9 +8,5 @@
+ 	<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+ 
+ 	<uses-feature android:glEsVersion="0x00020000" android:required="true" />
+-	<application android:label="@string/app_name"></application>
+-	<queries>
+-		<package android:name="com.chucklefish.stardewvalley" />
+-		<package android:name="com.chucklefish.stardewvalleysamsung" />
+-	</queries>
++	<application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round"></application>
+ </manifest>
+\ No newline at end of file
+diff --git a/Launcher/AowVN.cs b/Launcher/AowVN.cs
+new file mode 100644
+index 0000000..55b1b0f
+--- /dev/null
++++ b/Launcher/AowVN.cs
+@@ -0,0 +1,132 @@
++using Android.App;
++using Android.Content;
++using Android.Content.PM;
++using Android.OS;
++using Launcher.Game;
++using Launcher.UI;
++using LauncherActivity = Launcher.UI.LauncherActivity;
++using System;
++using System.IO;
++using System.IO.Compression;
++using System.Linq;
++
++namespace Launcher;
++
++/// <summary>Bản AowVN: game Việt hóa, SMAPI và menu MOD nằm sẵn trong chính APK này (thư mục assets/aowvn và assets/Content).</summary>
++public static class AowVN
++{
++    /// <summary>Bản game nằm trong APK. Công cụ đóng gói kiểm số này với APK Việt hóa đưa vào.</summary>
++    public const string BanGame = "1.6.15.3";
++    const string MoQuanLyExtra = "aowvn.mo_quan_ly";
++
++    static Stream MoAsset(string ten)
++    {
++        // đọc thẳng từ APK vì AssetManager trả về luồng không tua được, ZipArchive thì cần tua
++        var apk = ZipFile.OpenRead(Application.Context.ApplicationInfo.PublicSourceDir);
++        var muc = apk.GetEntry("assets/aowvn/" + ten) ?? throw new FileNotFoundException("APK thiếu " + ten);
++        var nho = new MemoryStream((int)muc.Length);
++        using (apk)
++        using (var s = muc.Open())
++            s.CopyTo(nho);
++        nho.Position = 0;
++        return nho;
++    }
++
++    /// <summary>Bung DLL của game (thay cho bước tách từ APK Play Store của bản gốc).</summary>
++    internal static void BungDllGame(string thuMuc) => Bung("game.zip", thuMuc);
++
++    /// <summary>Cài SMAPI và menu MOD kèm trong APK. Chỉ chạy khi cài mới hoặc sau khi cập nhật APK.</summary>
++    internal static void CaiSmapi()
++    {
++        string tam = Path.Combine(Application.Context.CacheDir.AbsolutePath, "smapi.zip");
++        using (var s = MoAsset("smapi.zip"))
++        using (var f = File.Create(tam))
++            s.CopyTo(f);
++        try { SMAPIInstaller.InstallSMAPIFromZipFile(tam); }
++        finally { File.Delete(tam); }
++        Bung("mods.zip", ModTool.ModsDir); // chỉ có mod AowVN.MenuMod, không đụng mod khác của người chơi
++    }
++
++    static void Bung(string ten, string thuMuc)
++    {
++        using var z = new ZipArchive(MoAsset(ten), ZipArchiveMode.Read);
++        foreach (var m in z.Entries.Where(FileTool.IsEntryFile))
++            ZipFileTool.Extract(m, FileTool.SafeJoin(thuMuc, m.FullName));
++    }
++
++    // ---- vào thẳng game ----
++
++    /// <summary>Người chơi bấm biểu tượng thì vào thẳng game; mở bằng lối "Quản lý mod" thì ở lại trình quản lý.</summary>
++    internal static bool VaoThangGame(Intent y) =>
++        y is not null && y.Action == Intent.ActionMain && !y.GetBooleanExtra(MoQuanLyExtra, false);
++
++    /// <summary>Game đang chạy ngầm mà bấm biểu tượng: quay lại đúng ván đang chơi. Trả về false nếu cần khởi động lại.</summary>
++    internal static bool QuayLaiGame(Activity a)
++    {
++        if (!VaoThangGame(a.Intent) || SMAPIActivity.Instance is not { IsFinishing: false, IsDestroyed: false })
++            return false;
++        a.StartActivity(new Intent(a, typeof(SMAPIActivity)).AddFlags(ActivityFlags.NewTask));
++        a.Finish();
++        return true;
++    }
++
++    /// <summary>Lối tắt khi giữ biểu tượng game: cần khi mod làm hỏng game, không vào được menu bên trong.</summary>
++    internal static void DatLoiTat(Context c)
++    {
++        try
++        {
++            var y = new Intent(Intent.ActionMain, null, c, typeof(LauncherActivity)).PutExtra(MoQuanLyExtra, true);
++            var l = new ShortcutInfo.Builder(c, "quan-ly-mod")
++                .SetShortLabel("Quản lý mod")
++                .SetLongLabel("Quản lý mod và file lưu")
++                .SetIcon(Android.Graphics.Drawables.Icon.CreateWithResource(c, Resource.Drawable.ic_shortcut))
++                .SetIntent(y)
++                .Build();
++            ((ShortcutManager)c.GetSystemService(Context.ShortcutService)).SetDynamicShortcuts([l]);
++        }
++        catch (Exception e) { Console.WriteLine("shortcut: " + e.Message); }
++    }
++
++    // ---- menu MOD trong game gọi vào đây (bằng reflection) ----
++
++    /// <summary>Đóng game và mở trình quản lý để thêm mod, nhập file lưu.</summary>
++    public static void MoQuanLy() => KhoiDongLai(true);
++
++    /// <summary>Đóng hẳn rồi mở lại game để áp dụng việc bật tắt mod.</summary>
++    public static void MoLaiGame() => KhoiDongLai(false);
++
++    /// <remarks>SMAPI không khởi động được hai lần trong một tiến trình, nên phải mở lại app từ một tiến trình khác.</remarks>
++    internal static void KhoiDongLai(bool quanLy)
++    {
++        var c = Application.Context;
++        c.StartActivity(new Intent(c, typeof(KhoiDongLaiActivity))
++            .PutExtra(MoQuanLyExtra, quanLy)
++            .PutExtra("pid", Process.MyPid())
++            .AddFlags(ActivityFlags.NewTask | ActivityFlags.ClearTask));
++    }
++
++    internal static bool LaQuanLy(Intent y) => y?.GetBooleanExtra(MoQuanLyExtra, false) == true;
++
++    internal static Intent YMo(Context c, bool quanLy) =>
++        new Intent(Intent.ActionMain, null, c, typeof(LauncherActivity))
++            .AddCategory(Intent.CategoryLauncher)
++            .PutExtra(MoQuanLyExtra, quanLy)
++            .AddFlags(ActivityFlags.NewTask | ActivityFlags.ClearTask);
++}
++
++/// <summary>Chạy ở tiến trình riêng: tắt tiến trình game cũ rồi mở lại app.</summary>
++[Activity(Process = ":mo_lai", Exported = false, NoHistory = true, ExcludeFromRecents = true, TaskAffinity = "",
++    Theme = "@android:style/Theme.Translucent.NoTitleBar")]
++public class KhoiDongLaiActivity : Activity
++{
++    protected override void OnCreate(Bundle b)
++    {
++        base.OnCreate(b);
++        int pid = Intent.GetIntExtra("pid", 0);
++        if (pid > 0 && pid != Process.MyPid())
++            Process.KillProcess(pid);
++        StartActivity(AowVN.YMo(this, AowVN.LaQuanLy(Intent)));
++        Finish();
++        Java.Lang.JavaSystem.Exit(0);
++    }
++}
+diff --git a/Launcher/Game/GameAssemblyManager.cs b/Launcher/Game/GameAssemblyManager.cs
+index 837a3f7..4d6f6bc 100644
+--- a/Launcher/Game/GameAssemblyManager.cs
++++ b/Launcher/Game/GameAssemblyManager.cs
+@@ -1,4 +1,4 @@
+-﻿using Android.App;
++using Android.App;
+ using MonoGame.Framework.Utilities;
+ using Launcher.Game;
+ using Launcher.UI;
+@@ -26,17 +26,7 @@ internal class GameAssemblyManager
+ 
+         {
+             Console.WriteLine("try clone stardew assemblies");
+-            //clone dlls Stardew Valley - try base APK first, then arm64 split APK for .NET 9+
+-            var store = new AssemblyStoreExplorer(GameApkTool.BaseApkPath, keepStoreInMemory: true);
+-            if (store.Assemblies.Count == 0 && GameApkTool.Arm64ApkPath != null)
+-            {
+-                Console.WriteLine("No assemblies in base APK, trying arm64 split APK");
+-                store = new AssemblyStoreExplorer(GameApkTool.Arm64ApkPath, keepStoreInMemory: true);
+-            }
+-            foreach (var asm in store.Assemblies)
+-            {
+-                asm.ExtractImage(assembliesOutputDirPath);
+-            }
++            AowVN.BungDllGame(assembliesOutputDirPath);
+             Console.WriteLine("done clone stardew assemblies");
+         }
+ 
+diff --git a/Launcher/Game/GameAssetManager.cs b/Launcher/Game/GameAssetManager.cs
+index 9d33aa9..ef8efed 100644
+--- a/Launcher/Game/GameAssetManager.cs
++++ b/Launcher/Game/GameAssetManager.cs
+@@ -1,4 +1,4 @@
+-﻿
++
+ using Microsoft.Xna.Framework;
+ using Microsoft.Xna.Framework.Content;
+ using StardewValley;
+@@ -65,11 +65,25 @@ static class GameAssetManager
+         using (ZipArchive apkArchive = new ZipArchive(apkFileStream, ZipArchiveMode.Read))
+         {
+             var externalAssetsDir = Path.Combine(FileTool.ExternalFilesDir, StardewAssetFolderName);
++            Directory.CreateDirectory(externalAssetsDir);
++            long total = 0, done = 0;
++            foreach (ZipArchiveEntry entry in apkArchive.Entries)
++                if (entry.FullName.StartsWith("assets/Content"))
++                    total += entry.Length;
++            // bản AowVN: lần đầu cần chỗ trống bằng cỡ dữ liệu game, thiếu thì báo ngay thay vì hỏng giữa chừng
++            long free = new Android.OS.StatFs(externalAssetsDir).AvailableBytes;
++            if (free < total && Directory.Exists(Path.Combine(externalAssetsDir, "Content", "Data")) is false)
++                throw new IOException($"Máy thiếu chỗ trống: cần {total / 1048576} MB, còn {free / 1048576} MB.");
++            int shown = -1;
+             foreach (ZipArchiveEntry entry in apkArchive.Entries)
+             {
+                 if (entry.FullName.StartsWith("assets/Content") == false)
+                     continue;
+ 
++                done += entry.Length;
++                if (done * 100 / Math.Max(1, total) is var percent && percent != shown)
++                    TaskTool.SetProgress(shown = (int)percent);
++
+                 //Console.WriteLine($"- {entry.FullName} ({entry.Length} bytes), date: {entry.LastWriteTime}");
+ 
+                 var destFilePath = Path.Combine(externalAssetsDir, entry.FullName.Replace("assets/", ""));
+diff --git a/Launcher/Game/SMAPIActivity.cs b/Launcher/Game/SMAPIActivity.cs
+index c46eab4..8eb7f7d 100644
+--- a/Launcher/Game/SMAPIActivity.cs
++++ b/Launcher/Game/SMAPIActivity.cs
+@@ -1,4 +1,4 @@
+-﻿using Android.App;
++using Android.App;
+ using Android.Content;
+ using Android.Content.PM;
+ using Android.OS;
+@@ -21,7 +21,6 @@ namespace Launcher;
+ 
+ [Activity(
+     Label = "@string/app_name",
+-    Icon = "@drawable/smapi_icon",
+     Theme = "@style/Theme.Splash",
+     AlwaysRetainTaskState = true,
+     LaunchMode = LaunchMode.SingleInstance,
+diff --git a/Launcher/Launcher.csproj b/Launcher/Launcher.csproj
+index 152fe6b..7ea311d 100644
+--- a/Launcher/Launcher.csproj
++++ b/Launcher/Launcher.csproj
+@@ -1,4 +1,4 @@
+-﻿<Project Sdk="Microsoft.NET.Sdk">
++<Project Sdk="Microsoft.NET.Sdk">
+ 	<PropertyGroup>
+ 		<Configurations>Dev;Release</Configurations>
+ 		<TargetFramework>net9.0-android</TargetFramework>
+@@ -6,7 +6,7 @@
+ 		<!-- ชื่อ assembly ต้องคงเป็น SMAPIGameLoader: เปลี่ยนเป็นชื่ออื่น (เช่น Launcher) แล้วแอป abort ตอน start
+ 		     ด้วย "Encountered infinite recursion while looking up resource 'IO_FileName_Name' in System.Private.CoreLib" -->
+ 		<AssemblyName>SMAPIGameLoader</AssemblyName>
+-		<ApplicationId>com.companyname.SMAPIGameLoader</ApplicationId>
++		<ApplicationId>com.aowvn.stardewvalley</ApplicationId>
+ 		<SupportedOSPlatformVersion>28.0</SupportedOSPlatformVersion>
+ 		<!-- arm64 only (ข้อกำหนดโปรเจกต์): ไม่มี x86_64 ใน Release APK -->
+ 		<RuntimeIdentifiers>android-arm64</RuntimeIdentifiers>
+diff --git a/Launcher/Resources/Values/Strings.xml b/Launcher/Resources/Values/Strings.xml
+index a67095f..b0c3211 100644
+--- a/Launcher/Resources/Values/Strings.xml
++++ b/Launcher/Resources/Values/Strings.xml
+@@ -1,4 +1,4 @@
+ <?xml version="1.0" encoding="utf-8"?>
+ <resources>
+-  <string name="app_name">SMAPI Launcher</string>
++  <string name="app_name">Stardew Valley AowVN</string>
+ </resources>
+diff --git a/Launcher/Tool/GameApkTool.cs b/Launcher/Tool/GameApkTool.cs
+index fb81cda..5886bdb 100644
+--- a/Launcher/Tool/GameApkTool.cs
++++ b/Launcher/Tool/GameApkTool.cs
+@@ -1,133 +1,16 @@
+-﻿using Android.App;
++using Android.App;
+ using Android.Content.PM;
+ using System;
+-using System.Linq;
+ 
+ namespace Launcher;
+ 
++/// <summary>Bản AowVN: game nằm trong chính APK này, không tìm game cài từ cửa hàng.</summary>
+ internal static class GameApkTool
+ {
+-    public const string GamePlayStorePackageName = "com.chucklefish.stardewvalley";
+-    public const string GameGalaxyStorePackageName = "com.chucklefish.stardewvalleysamsung";
+-    static bool IsGameFromPlayStore = false;
+-    static bool IsGameFromGalaxyStore = false;
+-    static PackageInfo _currentPackageInfo;
+-    public static string GameInstalledFromStoreName => IsGameFromPlayStore ? "Play Store" : IsGameFromGalaxyStore ? "Galaxy Store" : "Unknown";
+-
+-    //init at first SDK
+-    static GameApkTool()
+-    {
+-        Console.WriteLine("Initialize Stardew Apk Tool");
+-        var playStore = ApkTool.GetPackageInfo(GamePlayStorePackageName);
+-        var samsung = ApkTool.GetPackageInfo(GameGalaxyStorePackageName);
+-
+-        //select samsung first, better for debug, test app
+-        if (samsung != null)
+-        {
+-            _currentPackageInfo = samsung;
+-            IsGameFromGalaxyStore = true;
+-            Console.WriteLine("Game Install From Galaxy Store");
+-        }
+-        else if (playStore != null)
+-        {
+-            _currentPackageInfo = playStore;
+-            IsGameFromPlayStore = true;
+-            Console.WriteLine("Game Install From Play Store");
+-        }
+-    }
+-
+-    public static PackageInfo CurrentPackageInfo => _currentPackageInfo;
+-
+-    public static bool IsInstalled
+-    {
+-        get
+-        {
+-            if (CurrentPackageInfo == null)
+-                return false;
+-
+-            //play store
+-            if (IsGameFromPlayStore)
+-            {
+-                var version = CurrentPackageInfo.VersionName;
+-                var splitApks = CurrentPackageInfo.ApplicationInfo?.SplitSourceDirs;
+-                return splitApks?.Count == 2;
+-            }
+-
+-            //samsung
+-            return true;
+-        }
+-    }
+-
+-    public static Android.Content.Context GetContext => Application.Context;
+-    public static string? BaseApkPath => CurrentPackageInfo?.ApplicationInfo?.PublicSourceDir;
+-    public static string? Arm64ApkPath
+-    {
+-        get
+-        {
+-            try
+-            {
+-                if (CurrentPackageInfo == null)
+-                    return null;
+-
+-                if (IsGameFromPlayStore)
+-                    return CurrentPackageInfo.ApplicationInfo.SplitSourceDirs?.FirstOrDefault(path => path.Contains("split_config.arm64"));
+-
+-                // Samsung: assemblies are in the base APK
+-                return BaseApkPath;
+-            }
+-            catch (Exception ex)
+-            {
+-                ErrorDialogTool.Show(ex, "Error try to get Arm64ApkPath");
+-                return null;
+-            }
+-        }
+-    }
+-
+-    public static string? ContentApkPath
+-    {
+-        get
+-        {
+-            try
+-            {
+-                if (CurrentPackageInfo == null)
+-                    return null;
+-
+-                //play store
+-                if (IsGameFromPlayStore)
+-                    return CurrentPackageInfo.ApplicationInfo.SplitSourceDirs?.First(path => path.Contains("split_content"));
+-
+-                //samsung
+-                return BaseApkPath;
+-            }
+-            catch (Exception ex)
+-            {
+-                ErrorDialogTool.Show(ex, "Error try to get ContentApkPath");
+-                return null;
+-            }
+-        }
+-    }
+-
+-    public static Version SupportMinimumGameVersion
+-    {
+-        get
+-        {
+-            return new(1, 6, 15, 3);
+-        }
+-    }
+-
+-    public static Version CurrentGameVersion
+-    {
+-        get
+-        {
+-            // เกมยังไม่ติดตั้ง = ไม่มี version ให้อ่าน คืน 0.0.0.0 เงียบ ๆ
+-            // (เดิมอ่าน CurrentPackageInfo.VersionName แล้ว NRE หลุดเป็น toast ตอนเปิดแอปครั้งแรก)
+-            if (CurrentPackageInfo is null)
+-                return new Version(0, 0, 0, 0);
+-
+-            return Version.TryParse(CurrentPackageInfo.VersionName, out var version)
+-                ? version
+-                : new Version(0, 0, 0, 0);
+-        }
+-    }
++    public static PackageInfo CurrentPackageInfo => ApkTool.GetPackageInfo(Application.Context.PackageName);
++    public static bool IsInstalled => true;
++    public static string ContentApkPath => Application.Context.ApplicationInfo.PublicSourceDir;
++    public static Version SupportMinimumGameVersion => new(1, 6, 15, 3);
++    public static Version CurrentGameVersion => new(AowVN.BanGame);
+     public static bool IsGameVersionSupport => CurrentGameVersion >= SupportMinimumGameVersion;
+ }
+diff --git a/Launcher/UI/AowvnInfoCard.cs b/Launcher/UI/AowvnInfoCard.cs
+new file mode 100644
+index 0000000..fde9281
+--- /dev/null
++++ b/Launcher/UI/AowvnInfoCard.cs
+@@ -0,0 +1,18 @@
++using Android.Content;
++using Xamarin.Essentials;
++
++namespace Launcher.UI;
++
++/// <summary>Thẻ phiên bản ở Trang chủ. Game và SMAPI đi kèm APK nên không có nút cài, gỡ hay cập nhật riêng.</summary>
++public class AowvnInfoCard : InfoCard
++{
++    public AowvnInfoCard(Context context) : base(context)
++    {
++        AddHeader("Stardew Valley Việt hóa");
++        AddDivider();
++        AddRow("Game", GameApkTool.CurrentGameVersion.ToString());
++        AddRow("SMAPI", SMAPIInstaller.IsInstalled ? SMAPIInstaller.GetCurrentVersionDisplay() : "Cài ở lần chơi đầu");
++        AddRow("Bản đóng gói", AppInfo.VersionString + " (" + AppInfo.BuildString + ")");
++        AddTextLine("Bấm biểu tượng game là vào thẳng game. Giữ biểu tượng rồi chọn Quản lý mod để quay lại đây.");
++    }
++}
+diff --git a/Launcher/UI/GameInfoCard.cs b/Launcher/UI/GameInfoCard.cs
+deleted file mode 100644
+index 03ddcb6..0000000
+--- a/Launcher/UI/GameInfoCard.cs
++++ /dev/null
+@@ -1,214 +0,0 @@
+-using Android.Content;
+-using Android.Graphics.Drawables;
+-using Android.Util;
+-using Android.Views;
+-using Android.Widget;
+-using Octokit;
+-using System;
+-using Xamarin.Essentials;
+-
+-namespace Launcher.UI;
+-
+-public class GameInfoCard : InfoCard
+-{
+-    const string Owner = "NRTnarathip";
+-    const string Repo = "SMAPI-Android-Launcher";
+-    const string ReleasesUrl = "https://github.com/" + Owner + "/" + Repo + "/releases/latest";
+-
+-    enum UpdateState { Idle, Checking, CanUpdate, Latest }
+-
+-    readonly TextView _newVersionBadge;
+-    readonly TextView _latestVersion;
+-    readonly ViewGroup _actions;
+-    readonly Button _checkButton;
+-    UpdateState _state;
+-
+-    public GameInfoCard(Context context) : base(context)
+-    {
+-        var installed = GameApkTool.IsInstalled;
+-
+-        var status = AddHeader("Launcher & Game");
+-        SetStatus(status, installed, "Installed", "Missing");
+-        _newVersionBadge = AddHeaderBadge(status);
+-        _newVersionBadge.Text = "New Version";
+-        _newVersionBadge.SetTextColor(LauncherTheme.Parse(LauncherTheme.TextOnPrimaryHex));
+-        if (_newVersionBadge.Background is GradientDrawable badgeBg)
+-            badgeBg.SetColor(LauncherTheme.Parse(LauncherTheme.UpdateButtonHex));
+-        _newVersionBadge.Visibility = ViewStates.Gone;
+-
+-        AddDivider();
+-
+-        AddRow("Launcher Version", GetLauncherVersionLabel());
+-        _latestVersion = AddRow("Launcher Latest Version");
+-        AddRow("Launcher Commit", GetLauncherCommitLabel());
+-        AddRow("Launcher Build Code", AppInfo.BuildString);
+-        AddRow("Launcher Build Date", GetLauncherBuildDateText());
+-        AddRow("Game Version", GameApkTool.CurrentGameVersion.ToString());
+-        AddRow("Minimum Requirements Version", GameApkTool.SupportMinimumGameVersion.ToString());
+-        AddRow("Verify", GetVerifyText(installed));
+-
+-        _actions = new ActionFlowRow(Context) { CenterChildren = true };
+-        _actions.SetPadding(0, UI.Dp(Context, 8), 0, 0);
+-        _checkButton = CreateActionButton("Check Update", OnClickCheck, primary: false);
+-        _actions.AddView(_checkButton, new ViewGroup.MarginLayoutParams(
+-            ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent)
+-        {
+-            TopMargin = UI.Dp(Context, 8)
+-        });
+-        Content.AddView(_actions);
+-
+-        SetState(UpdateState.Idle);
+-
+-        // ไม่มีเน็ต (wifi/mobile ปิด) = ไม่ต้องแสดงปุ่มเลย
+-        UpdateCheckVisibility();
+-        if (Connectivity.NetworkAccess == NetworkAccess.Internet)
+-            OnClickCheck(null, null); // refresh check every time
+-    }
+-
+-    protected override void OnAttachedToWindow()
+-    {
+-        base.OnAttachedToWindow();
+-        // ไม่ใช้ Connectivity.ConnectivityChanged: Essentials 1.7.7 ลงทะเบียน receiver
+-        // แบบไม่มี flags แล้ว Android 14+ (targetSdk 34+) โยน SecurityException ตอน start
+-        UpdateCheckVisibility();
+-    }
+-
+-    void UpdateCheckVisibility()
+-    {
+-        bool online = Connectivity.NetworkAccess == NetworkAccess.Internet;
+-        _actions.Visibility = online ? ViewStates.Visible : ViewStates.Gone;
+-
+-        if (!online)
+-        {
+-            _latestVersion.Text = "-";
+-            SetState(UpdateState.Idle);
+-        }
+-    }
+-
+-    static Version CurrentVersion =>
+-        Version.TryParse(AppInfo.VersionString, out var version) ? version : new Version(0, 0, 0);
+-
+-    async void OnClickCheck(object sender, EventArgs e)
+-    {
+-        if (_state == UpdateState.CanUpdate)
+-        {
+-            OpenReleasePage();
+-            return;
+-        }
+-
+-        if (_state != UpdateState.Idle)
+-            return;
+-
+-        SetState(UpdateState.Checking);
+-        try
+-        {
+-            var github = new GitHubClient(new ProductHeaderValue("SMAPI-Android-Launcher"));
+-            var release = await github.Repository.Release.GetLatest(Owner, Repo);
+-            var latest = SMAPIInstaller.ParseVersion(release.TagName);
+-            if (latest == null)
+-            {
+-                SetState(UpdateState.Idle);
+-                Toast.MakeText(Context, "Failed to check update", ToastLength.Short)?.Show();
+-                return;
+-            }
+-
+-            _latestVersion.Text = latest.ToString();
+-            SetState(latest > CurrentVersion ? UpdateState.CanUpdate : UpdateState.Latest);
+-        }
+-        catch (Exception ex)
+-        {
+-            Console.WriteLine("Check launcher update failed: " + ex);
+-            SetState(UpdateState.Idle);
+-            Toast.MakeText(Context, "Failed to check update", ToastLength.Short)?.Show();
+-        }
+-    }
+-
+-    void OpenReleasePage()
+-    {
+-        try
+-        {
+-            Context.StartActivity(new Intent(Intent.ActionView, Android.Net.Uri.Parse(ReleasesUrl)));
+-        }
+-        catch (Exception)
+-        {
+-            Toast.MakeText(Context, "No app can open this link", ToastLength.Short)?.Show();
+-        }
+-    }
+-
+-    void SetState(UpdateState state)
+-    {
+-        _state = state;
+-
+-        string text, backgroundHex, textHex;
+-        bool enabled = true;
+-        switch (state)
+-        {
+-            case UpdateState.Checking:
+-                text = "Checking…";
+-                backgroundHex = LauncherTheme.SurfaceVariantHex;
+-                textHex = LauncherTheme.TextSecondaryHex;
+-                enabled = false;
+-                break;
+-            case UpdateState.CanUpdate:
+-                text = "Download";
+-                backgroundHex = LauncherTheme.UpdateButtonHex;
+-                textHex = LauncherTheme.TextOnPrimaryHex;
+-                break;
+-            case UpdateState.Latest:
+-                text = "Latest";
+-                backgroundHex = LauncherTheme.SurfaceVariantHex;
+-                textHex = LauncherTheme.TextSecondaryHex;
+-                enabled = false;
+-                break;
+-            default:
+-                text = "Check Update";
+-                backgroundHex = LauncherTheme.SurfaceVariantHex;
+-                textHex = LauncherTheme.TextPrimaryHex;
+-                break;
+-        }
+-
+-        _newVersionBadge.Visibility =
+-            state == UpdateState.CanUpdate ? ViewStates.Visible : ViewStates.Gone;
+-
+-        _checkButton.Text = text;
+-        _checkButton.Enabled = enabled;
+-        _checkButton.Alpha = enabled ? 1f : 0.6f;
+-        _checkButton.SetTextColor(LauncherTheme.Parse(textHex));
+-        _checkButton.Background = UI.CreateRippleDrawable(
+-            Context, backgroundHex, LauncherTheme.ChipRadiusDp);
+-    }
+-
+-    static string GetVerifyText(bool installed)
+-    {
+-        if (installed)
+-            return "Installed From " + GameApkTool.GameInstalledFromStoreName;
+-
+-        if (GameApkTool.CurrentPackageInfo != null)
+-            return string.Format("Please Download Game Official From {0}", GameApkTool.GameInstalledFromStoreName);
+-
+-        return "Please Download Game Official From Play Store Or Galaxy Store";
+-    }
+-    static string GetLauncherVersionLabel()
+-    {
+-        string version = AppInfo.VersionString;
+-        if (ApkTool.IsDebugMode)
+-            version += "-Debug";
+-        return version;
+-    }
+-
+-    static string GetLauncherCommitLabel()
+-    {
+-        string commitHash = LauncherBuildInfo.CommitHash;
+-        if (string.IsNullOrEmpty(commitHash) || commitHash == "nogit")
+-            return "-";
+-        return LauncherBuildInfo.IsDirty ? $"{commitHash}-dirty" : commitHash;
+-    }
+-
+-    static string GetLauncherBuildDateText()
+-    {
+-        var buildTime = DateTimeOffset
+-            .FromUnixTimeSeconds(long.Parse(AppInfo.BuildString))
+-            .ToLocalTime();
+-        return $"{buildTime:HH:mm:ss dd/MM/yyyy} (d/m/y)";
+-    }
+-}
+diff --git a/Launcher/UI/LauncherActivity.cs b/Launcher/UI/LauncherActivity.cs
+index c6ff2a7..a18b1da 100644
+--- a/Launcher/UI/LauncherActivity.cs
++++ b/Launcher/UI/LauncherActivity.cs
+@@ -1,4 +1,4 @@
+-﻿using _Microsoft.Android.Resource.Designer;
++using _Microsoft.Android.Resource.Designer;
+ using Android.App;
+ using Android.Content;
+ using Android.Content.PM;
+@@ -46,7 +46,12 @@ public class LauncherActivity : AppCompatActivity
+         // ไปแล้วต้อง restart process: SMAPI/Stardew init ซ้ำใน process เดิมไม่ได้ (ItemRegistry duplicate)
+         if (GameSession.HasStarted)
+         {
+-            RestartAppProcess();
++            // bản AowVN: game còn chạy ngầm thì quay lại ván đang chơi, không thì mở lại app từ tiến trình khác
++            if (!AowVN.QuayLaiGame(this))
++            {
++                Finish();
++                AowVN.KhoiDongLai(AowVN.LaQuanLy(Intent));
++            }
+             return;
+         }
+ 
+@@ -64,6 +69,9 @@ public class LauncherActivity : AppCompatActivity
+ 
+         //run utils scripts
+         ProcessAdbExtras();
++        AowVN.DatLoiTat(this);
++        if (savedInstanceState is null && !TaskTool.IsBusy && AowVN.VaoThangGame(Intent))
++            OnClickStartGame();
+ 
+ #if DEBUG
+         RegisterMcpReceiver();
+@@ -160,16 +168,15 @@ public class LauncherActivity : AppCompatActivity
+     protected override void OnNewIntent(Intent? intent)
+     {
+         base.OnNewIntent(intent);
+-        if (intent is not null && AdbExtraTool.ConsumeIsClickStartGame(intent))
++        if (intent is null)
++            return;
++        Intent = intent;
++        if (AdbExtraTool.ConsumeIsClickStartGame(intent))
+             OnClickStartGame();
+     }
+ 
+     // เปิดจากไอคอน = session ใหม่: ถ้า process นี้เคยรันเกมมาแล้ว (กด Home/recents ไม่ผ่าน OnCreate)
+     // ต้องฆ่า process ทิ้งให้ระบบเปิด launcher ใหม่ เพราะ SMAPI/Stardew static state init ซ้ำใน process เดิมไม่ได้
+-    static void RestartAppProcess()
+-    {
+-        Android.OS.Process.KillProcess(Android.OS.Process.MyPid());
+-    }
+ 
+     private static bool AssetGameVerify()
+     {
+@@ -586,7 +593,12 @@ public class LauncherActivity : AppCompatActivity
+                 return;
+             }
+ 
+-            TaskTool.NewLine("Checking SMAPI installation");
++            if (GameCloner.IsCloneRequired() || SMAPIInstaller.IsSupportedVersion is false)
++            {
++                TaskTool.NewLine("Installing SMAPI");
++                AowVN.CaiSmapi();
++            }
++
+             if (SMAPIInstaller.IsInstalled is false)
+             {
+                 TaskTool.Fail("SMAPI is not installed. Install SMAPI from the SMAPI card first.");
+diff --git a/Launcher/UI/ModInstallResultDialog.cs b/Launcher/UI/ModInstallResultDialog.cs
+index f04165a..0b6eaa3 100644
+--- a/Launcher/UI/ModInstallResultDialog.cs
++++ b/Launcher/UI/ModInstallResultDialog.cs
+@@ -195,7 +195,7 @@ internal sealed class ModInstallResultDialog : Dialog
+         { TopMargin = topMargin };
+     }
+ 
+-    static string Count(int count, string noun) => count == 1 ? $"1 {noun}" : $"{count} {noun}s";
++    static string Count(int count, string noun) => count == 1 ? $"1 {noun}" : $"{count} {noun}";
+ 
+     public override void Show()
+     {
+diff --git a/Launcher/UI/Pages/HomePage.cs b/Launcher/UI/Pages/HomePage.cs
+index ff1cb35..3e68314 100644
+--- a/Launcher/UI/Pages/HomePage.cs
++++ b/Launcher/UI/Pages/HomePage.cs
+@@ -9,13 +9,6 @@ namespace Launcher.UI.Pages;
+ 
+ public class HomePage : LinearLayout
+ {
+-    enum PlayGameState
+-    {
+-        GameNotInstalled,
+-        GameInstalled,
+-        GameInstalledButNotSupport,
+-    }
+-
+     readonly PrimaryActionButton _playGameButton;
+ 
+     public HomePage(Context context) : base(context)
+@@ -47,38 +40,13 @@ public class HomePage : LinearLayout
+             BottomMargin = UI.Dp(context, 12)
+         };
+ 
+-        body.AddView(new GameInfoCard(context), cardLayoutParams);
+-        body.AddView(new SMAPIInfoCard(context), cardLayoutParams);
++        body.AddView(new AowvnInfoCard(context), cardLayoutParams);
+ 
+-        _playGameButton = CreatePrimaryButton(context, GetPlayGameButtonText());
++        _playGameButton = CreatePrimaryButton(context, "Play Game");
+         _playGameButton.Click += OnPlayButtonClick;
+         body.AddView(_playGameButton);
+     }
+ 
+-    PlayGameState GetPlayGameState()
+-    {
+-        if (GameApkTool.IsInstalled is false)
+-            return PlayGameState.GameNotInstalled;
+-        if (GameApkTool.IsGameVersionSupport is false)
+-            return PlayGameState.GameInstalledButNotSupport;
+-        return PlayGameState.GameInstalled;
+-    }
+-
+-    string GetPlayGameButtonText()
+-    {
+-        switch (GetPlayGameState())
+-        {
+-            case PlayGameState.GameNotInstalled:
+-                return "Download Game From Store";
+-            case PlayGameState.GameInstalledButNotSupport:
+-                return "Please Update Game";
+-            case PlayGameState.GameInstalled:
+-                return "Play Game";
+-            default:
+-                throw new ArgumentOutOfRangeException();
+-        }
+-    }
+-
+     static LinearLayout CreateBody(Context context)
+     {
+         var body = new LinearLayout(context) { Orientation = Orientation.Vertical };
+@@ -101,31 +69,5 @@ public class HomePage : LinearLayout
+         return button;
+     }
+ 
+-    void OnPlayButtonClick(object sender, EventArgs e)
+-    {
+-        switch (GetPlayGameState())
+-        {
+-            case PlayGameState.GameNotInstalled:
+-            case PlayGameState.GameInstalledButNotSupport:
+-                OpenPlayStore(Context, GameApkTool.GamePlayStorePackageName);
+-                return;
+-        }
+-
+-        LauncherActivity.Instance.OnClickStartGame();
+-    }
+-
+-    public static void OpenPlayStore(Context context, string packageName)
+-    {
+-        var uri = Android.Net.Uri.Parse($"https://play.google.com/store/apps/details?id={packageName}");
+-        var intent = new Intent(Intent.ActionView, uri);
+-        intent.AddFlags(ActivityFlags.NewTask);
+-        try
+-        {
+-            context.StartActivity(intent);
+-        }
+-        catch (ActivityNotFoundException e)
+-        {
+-            ErrorDialogTool.Show(e);
+-        }
+-    }
++    void OnPlayButtonClick(object sender, EventArgs e) => LauncherActivity.Instance.OnClickStartGame();
+ }
+diff --git a/Launcher/UI/Pages/ModManagerPage.cs b/Launcher/UI/Pages/ModManagerPage.cs
+index d7007e7..dd14043 100644
+--- a/Launcher/UI/Pages/ModManagerPage.cs
++++ b/Launcher/UI/Pages/ModManagerPage.cs
+@@ -1,4 +1,4 @@
+-﻿using Android.App;
++using Android.App;
+ using Android.Content;
+ using Android.Graphics;
+ using Android.Graphics.Drawables;
+@@ -443,7 +443,9 @@ internal sealed class ModManagerPage : LinearLayout
+     static bool DefaultDescending(SortMode mode) => mode != SortMode.Name;
+ 
+     string SortMenuTitle(SortMode mode) =>
+-        mode == _sortMode ? $"{mode} {(_sortDescending ? "↓" : "↑")}" : mode.ToString();
++        mode == _sortMode ? $"{TenKieu(mode)} {(_sortDescending ? "↓" : "↑")}" : TenKieu(mode);
++
++    static string TenKieu(SortMode mode) => mode switch { SortMode.Name => "Tên", SortMode.Size => "Dung lượng", _ => "Ngày cài" };
+ 
+     static SortMode LoadSortMode()
+     {
+@@ -533,7 +535,7 @@ internal sealed class ModManagerPage : LinearLayout
+         };
+ 
+         _visibleMods.Sort((a, b) => _sortDescending ? ascending(b, a) : ascending(a, b));
+-        _sortButton.Text = $"Sort: {_sortMode} {(_sortDescending ? "↓" : "↑")}";
++        _sortButton.Text = $"Sort: {TenKieu(_sortMode)} {(_sortDescending ? "↓" : "↑")}";
+     }
+ 
+     // ===== Paging =====
+diff --git a/Launcher/UI/SMAPIInfoCard.cs b/Launcher/UI/SMAPIInfoCard.cs
+deleted file mode 100644
+index d3bf090..0000000
+--- a/Launcher/UI/SMAPIInfoCard.cs
++++ /dev/null
+@@ -1,255 +0,0 @@
+-﻿using Android.Content;
+-using Android.Graphics;
+-using Android.Graphics.Drawables;
+-using Android.Util;
+-using Android.Views;
+-using Android.Widget;
+-using Octokit;
+-using System;
+-using System.Text.RegularExpressions;
+-using System.Threading.Tasks;
+-using Xamarin.Essentials;
+-
+-namespace Launcher.UI;
+-
+-public class SMAPIInfoCard : InfoCard
+-{
+-    const string NexusUrl = "https://www.nexusmods.com/stardewvalley/mods/44436";
+-
+-    enum UpdateState { Idle, Checking, CanUpdate, Latest }
+-
+-    readonly TextView _currentVersion;
+-    readonly TextView _gitLatestVersion;
+-    readonly TextView _commitLabel;
+-    readonly TextView _buildDate;
+-    readonly TextView _buildCode;
+-    readonly TextView _status;
+-    readonly TextView _newVersionBadge;
+-    readonly Button _installButton;
+-    readonly Button _uninstallButton;
+-    readonly Button _updateButton;
+-    UpdateState _updateState;
+-    int _refreshToken;
+-
+-    public SMAPIInfoCard(Context context) : base(context)
+-    {
+-        _status = AddHeader("SMAPI");
+-
+-        _newVersionBadge = AddHeaderBadge(_status);
+-        _newVersionBadge.Text = "New Version";
+-        _newVersionBadge.SetTextColor(LauncherTheme.Parse(LauncherTheme.TextOnPrimaryHex));
+-        if (_newVersionBadge.Background is GradientDrawable badgeBg)
+-            badgeBg.SetColor(LauncherTheme.Parse(LauncherTheme.UpdateButtonHex));
+-        _newVersionBadge.Visibility = ViewStates.Gone;
+-
+-        AddDivider();
+-
+-        _currentVersion = AddRow("Installed Version");
+-        _gitLatestVersion = AddRow("Download Latest Version");
+-        _commitLabel = AddRow("Commit");
+-        _buildCode = AddRow("Build Code");
+-        _buildDate = AddRow("Build Date");
+-
+-        // ปุ่มอาจยาวขึ้นตามภาษา (เช่น ญี่ปุ่น): ใช้ ActionFlowRow ให้ตัดบรรทัดเองแทน LinearLayout
+-        var actions = new ActionFlowRow(Context) { CenterChildren = true };
+-        actions.SetPadding(0, UI.Dp(Context, 8), 0, 0);
+-
+-        _uninstallButton = CreateActionButton("Uninstall", OnClickUninstall, primary: false);
+-        actions.AddView(_uninstallButton, ActionParams());
+-
+-        _installButton = CreateActionButton("Install", OnClickInstall, primary: true);
+-        actions.AddView(_installButton, ActionParams());
+-
+-        _updateButton = CreateActionButton("Check Update", OnClickCheckUpdate, primary: false);
+-        actions.AddView(_updateButton, ActionParams());
+-
+-        Content.AddView(actions, new LinearLayout.LayoutParams(
+-            ViewGroup.LayoutParams.MatchParent, ViewGroup.LayoutParams.WrapContent));
+-
+-        Refresh();
+-    }
+-
+-    ViewGroup.LayoutParams ActionParams()
+-    {
+-        return new ViewGroup.MarginLayoutParams(
+-            ViewGroup.LayoutParams.WrapContent, ViewGroup.LayoutParams.WrapContent)
+-        {
+-            TopMargin = UI.Dp(Context, 8),
+-            RightMargin = UI.Dp(Context, 8)
+-        };
+-    }
+-
+-    public void Refresh()
+-    {
+-        int token = ++_refreshToken;
+-        bool installed = SMAPIInstaller.IsInstalled;
+-
+-        _currentVersion.Text = "…";
+-        _gitLatestVersion.Text = "-";
+-        _commitLabel.Text = "…";
+-        _buildDate.Text = "…";
+-        _buildCode.Text = "…";
+-        SetStatus(_status, installed, "Installed", "Missing");
+-
+-        _installButton.Text = installed ? "Reinstall" : "Install";
+-        _uninstallButton.Enabled = installed;
+-        _uninstallButton.Alpha = installed ? 1f : 0.4f;
+-
+-        // ข้อมูล release เก่าอาจไม่ตรงกับเวอร์ชันที่เพิ่งติดตั้ง ให้เช็คใหม่ก่อนเสมอ
+-        SetUpdateState(UpdateState.Idle);
+-        UpdateCheckVisibility();
+-
+-        // อ่าน metadata SMAPI (Mono.Cecil) นอก UI thread แล้วค่อยอัปเดตการ์ด
+-        Task.Run(() =>
+-        {
+-            string display = SMAPIInstaller.GetCurrentVersionDisplay();
+-            string commitLabel = SMAPIInstaller.GetCommitLabel();
+-            long buildTimestamp = SMAPIInstaller.GetBuildTimestamp();
+-
+-            MainThread.BeginInvokeOnMainThread(() =>
+-            {
+-                if (token != _refreshToken)
+-                    return;
+-
+-                _currentVersion.Text = display;
+-                _commitLabel.Text = string.IsNullOrEmpty(commitLabel) ? "-" : commitLabel;
+-                _buildDate.Text = FormatBuildDate(buildTimestamp);
+-                _buildCode.Text = $"{buildTimestamp}";
+-                SetUpdateState(UpdateState.Idle);
+-                UpdateCheckVisibility();
+-                if (Connectivity.NetworkAccess == NetworkAccess.Internet)
+-                    OnClickCheckUpdate(null, null);
+-            });
+-        });
+-    }
+-
+-    protected override void OnAttachedToWindow()
+-    {
+-        base.OnAttachedToWindow();
+-        // ไม่ใช้ Connectivity.ConnectivityChanged: Essentials 1.7.7 ลงทะเบียน receiver
+-        // แบบไม่มี flags แล้ว Android 14+ (targetSdk 34+) โยน SecurityException ตอน start
+-        UpdateCheckVisibility();
+-    }
+-
+-    /// <summary>ไม่มีเน็ต (wifi/mobile ปิด) = ไม่ต้องแสดงปุ่ม Check Update</summary>
+-    void UpdateCheckVisibility()
+-    {
+-        bool online = Connectivity.NetworkAccess == NetworkAccess.Internet;
+-        _updateButton.Visibility = online ? ViewStates.Visible : ViewStates.Gone;
+-
+-        if (!online)
+-        {
+-            _gitLatestVersion.Text = "-";
+-            SetUpdateState(UpdateState.Idle);
+-        }
+-    }
+-
+-    async void OnClickCheckUpdate(object sender, EventArgs e)
+-    {
+-        if (_updateState == UpdateState.CanUpdate)
+-        {
+-            OpenUpdateLink();
+-            return;
+-        }
+-
+-        if (_updateState != UpdateState.Idle)
+-            return;
+-
+-        SetUpdateState(UpdateState.Checking);
+-        try
+-        {
+-            var latestVersion = await SMAPIInstaller.AsyncGetGitLatestVersion();
+-            if (latestVersion == null)
+-            {
+-                SetUpdateState(UpdateState.Idle);
+-                return;
+-            }
+-            _gitLatestVersion.Text = latestVersion.ToString();
+-            SetUpdateState(latestVersion > SMAPIInstaller.GetCurrentVersion()
+-                ? UpdateState.CanUpdate
+-                : UpdateState.Latest);
+-        }
+-        catch (Exception ex)
+-        {
+-            Console.WriteLine("Check SMAPI update failed: " + ex);
+-            SetUpdateState(UpdateState.Idle);
+-            Toast.MakeText(Context, "Failed to check update", ToastLength.Short)?.Show();
+-        }
+-    }
+-
+-    void SetUpdateState(UpdateState state)
+-    {
+-        _updateState = state;
+-
+-        string text, backgroundHex, textHex;
+-        bool enabled = true;
+-        switch (state)
+-        {
+-            case UpdateState.Checking:
+-                text = "Checking…";
+-                backgroundHex = LauncherTheme.SurfaceVariantHex;
+-                textHex = LauncherTheme.TextSecondaryHex;
+-                enabled = false;
+-                break;
+-            case UpdateState.CanUpdate:
+-                text = "Download";
+-                backgroundHex = LauncherTheme.UpdateButtonHex;
+-                textHex = LauncherTheme.TextOnPrimaryHex;
+-                break;
+-            case UpdateState.Latest:
+-                text = "Latest";
+-                backgroundHex = LauncherTheme.SurfaceVariantHex;
+-                textHex = LauncherTheme.TextSecondaryHex;
+-                enabled = false;
+-                break;
+-            default:
+-                text = "Check Update";
+-                backgroundHex = LauncherTheme.SurfaceVariantHex;
+-                textHex = LauncherTheme.TextPrimaryHex;
+-                break;
+-        }
+-
+-        _newVersionBadge.Visibility =
+-            state == UpdateState.CanUpdate ? ViewStates.Visible : ViewStates.Gone;
+-
+-        _updateButton.Text = text;
+-        _updateButton.Enabled = enabled;
+-        _updateButton.Alpha = enabled ? 1f : 0.6f;
+-        _updateButton.SetTextColor(LauncherTheme.Parse(textHex));
+-        _updateButton.Background = UI.CreateRippleDrawable(
+-            Context, backgroundHex, LauncherTheme.ChipRadiusDp);
+-    }
+-
+-    void OpenUpdateLink()
+-    {
+-        try
+-        {
+-            Context.StartActivity(new Intent(
+-                Intent.ActionView, Android.Net.Uri.Parse(NexusUrl)));
+-        }
+-        catch (Exception)
+-        {
+-            Toast.MakeText(Context, "No app can open this link", ToastLength.Short)?.Show();
+-        }
+-    }
+-
+-    void OnClickUninstall(object sender, EventArgs e)
+-    {
+-        SMAPIInstaller.UninstallSMAPI();
+-        Refresh();
+-    }
+-
+-    void OnClickInstall(object sender, EventArgs e)
+-    {
+-        SMAPIInstaller.OnInstalledSMAPI = Refresh;
+-        SMAPIInstaller.OnClickInstallSMAPIZip(sender, e);
+-    }
+-
+-    static string FormatBuildDate(long buildTimestamp)
+-    {
+-        if (buildTimestamp <= 0)
+-            return "-";
+-        var localTime = DateTimeOffset.FromUnixTimeSeconds(buildTimestamp).ToLocalTime();
+-        return $"{localTime:HH:mm:ss dd/MM/yyyy} (d/m/y)";
+-    }
+-}
+diff --git a/Launcher/UI/SMAPIInstaller.cs b/Launcher/UI/SMAPIInstaller.cs
+index 60e83ef..df5f150 100644
+--- a/Launcher/UI/SMAPIInstaller.cs
++++ b/Launcher/UI/SMAPIInstaller.cs
+@@ -326,7 +326,7 @@ internal static class SMAPIInstaller
+             Console.WriteLine(ex);
+         }
+     }
+-    static void InstallSMAPIFromZipFile(string smapiZipFilePath)
++    internal static void InstallSMAPIFromZipFile(string smapiZipFilePath)
+     {
+         using (var zip = ZipFile.OpenRead(smapiZipFilePath))
+         {
