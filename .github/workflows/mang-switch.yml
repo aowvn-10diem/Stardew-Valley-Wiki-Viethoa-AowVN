@@ -1,0 +1,40 @@
+name: Mang Switch
+
+# Kiem phan HTTPS cua menu MOD ban Switch voi may that: kho mod, GitHub, va cac chung chi phai bi chan.
+on:
+  push:
+    paths: ["tools/dung_ban/smapi_switch/mang/**", "tools/dung_ban/smapi_switch/KiemMang/**", ".github/workflows/mang-switch.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kiem:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lay ma menu MOD o nhanh ghi trong cau_hinh.json
+        run: |
+          n=$(python3 -c "import json; print(json.load(open('tools/dung_ban/cau_hinh.json'))['smapi_switch']['nhanh_smapi'].removeprefix('origin/'))")
+          git fetch --depth 1 origin "$n"
+          mkdir -p "$RUNNER_TEMP/ma" && git archive FETCH_HEAD tools/smapi/MenuMod | tar x -C "$RUNNER_TEMP/ma"
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q libmbedtls-dev
+      - name: Kiem
+        run: |
+          cd tools/dung_ban/smapi_switch
+          dotnet build KiemMang -c Release -o "$RUNNER_TEMP/km" -p:MenuMod="$RUNNER_TEMP/ma/tools/smapi/MenuMod" -p:Goc="$PWD/mang/chung-chi-goc.pem"
+          gcc -Wall -Wextra -Werror -O2 -shared -fPIC -o "$RUNNER_TEMP/km/libaowvn_mang.so" mang/aowvn_mang.c -lmbedtls -lmbedx509 -lmbedcrypto
+          dotnet "$RUNNER_TEMP/km/KiemMang.dll"
+
+  dung:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    container: devkitpro/devkita64:latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: tools/dung_ban/smapi_switch/mang/dung.sh aowvn_mang.o

@@ -1,5 +1,15 @@
+ci-report/
+
+# Đầu ra nhận bản game mới (chứa văn bản gốc của game, không commit)
+ban_moi_ra/
+_ban_game/
+*.xnb
+*.apk
+*.xapk
+*.ipa
+__pycache__/
+
 # tools/smapi
 tools/smapi/**/bin/
 tools/smapi/**/obj/
 _smapi_viet/
-__pycache__/
