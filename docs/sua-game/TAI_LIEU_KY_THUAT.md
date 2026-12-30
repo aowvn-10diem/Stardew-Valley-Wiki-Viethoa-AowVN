@@ -6,6 +6,8 @@ Phiên bản tài liệu: 16/12/2026. Người dùng: đội test nội bộ Aow
 > - **[ĐÃ LÀM]**: đã có mã hoặc thay đổi trong repo, đã chạy kiểm tra.
 > - **[DỰ KIẾN]**: cách làm đã thiết kế nhưng **chưa đối chiếu với file game thật**. Tên lớp, hàm, trường ghi ở đây là giả định dựa trên hiểu biết chung về Stardew Valley 1.6, có thể sai. Mọi mục [DỰ KIẾN] phải kiểm lại khi có `Stardew Valley.dll` và bản build Android.
 
+> **Cập nhật 17/12:** đã có `Stardew Valley.dll` PC 1.6.15 (thư mục dự án `pc-game/game/`) và DLL Android tách từ APK. Điểm 2, 3, 7 (font, nút ngôn ngữ, màn đặt tên trại) làm theo mã thật: xem `FONT_NGON_NGU_TEN_TRAI_1712.md`. Tên lớp thật: `LanguageSelectionMenu` (PC), `MobileCustomizer` (màn tạo nhân vật Android).
+
 ---
 
 ## 1. Tóm tắt trạng thái

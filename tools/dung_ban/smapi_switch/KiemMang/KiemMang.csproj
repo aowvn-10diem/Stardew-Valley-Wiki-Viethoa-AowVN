@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Kiểm phần mạng của bản Switch trên Linux: cùng mã C và C#, chỉ khác là mbedTLS của Ubuntu. Cần libaowvn_mang.so, xem README.
+       MenuMod = thư mục tools/smapi/MenuMod ở nhánh menu MOD, Goc = tệp chứng chỉ gốc PEM -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net6.0</TargetFramework><RollForward>Major</RollForward><LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AllowUnsafeBlocks>true</AllowUnsafeBlocks><CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(MenuMod)/KhoMod/*.cs;../mang/CongSwitch.cs" />
+    <EmbeddedResource Include="$(Goc)" LogicalName="chung-chi-goc" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="SharpCompress" Version="0.50.12" />
+  </ItemGroup>
+</Project>
