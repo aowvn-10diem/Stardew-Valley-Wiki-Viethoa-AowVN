@@ -15,6 +15,8 @@ Kết quả có chứa game nên chỉ để thử nội bộ, không đưa lên
 import argparse, glob, hashlib, io, json, os, plistlib, re, shutil, subprocess, sys, tempfile, time, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)  # python3 -I không tự thêm
+import va_launcher_ios
 CHU = os.path.join(os.path.dirname(os.path.dirname(HERE)), "mods", "smapi")
 EXE = "Stardew Valley.exe"
 EXE_GOC = "Stardew Valley - khong mod.exe"
@@ -373,6 +375,8 @@ def ios(a):
             ten = z.namelist()
             if app + "SDViOS.dll" not in ten or any(i.startswith(app + "BundledGame/") for i in ten):
                 sys.exit("LỖI: %s không phải IPA của `va_smapi.py xuat ios`." % a.ipa)
+            if va_launcher_ios.TEP not in ten:
+                sys.exit("LỖI: không thấy %s, chưa tắt được cập nhật của trình khởi chạy." % va_launcher_ios.TEP)
             khoa = {json.loads(z.read(i).decode("utf-8-sig")).get("UniqueID") for i in ten if i.endswith("/manifest.json")}
             if not khoa >= set(TOUCH):
                 sys.exit("LỖI: mã mod cảm ứng của trình khởi chạy đã đổi, sửa cả trong MenuMod/Mod.cs: %s" % khoa)
@@ -393,6 +397,9 @@ def ios(a):
                     # trình khởi chạy kiểm hai điều này lúc mở, sai là nó thay bằng SMAPI khác
                     if b"set_InputEncoding" in d or b"set_OutputEncoding" in d or b"ConsoleColorSchemes" not in d:
                         sys.exit("LỖI: DLL SMAPI đã vá không qua được phần kiểm của trình khởi chạy iOS.")
+                elif i.filename == va_launcher_ios.TEP:
+                    d = va_launcher_ios.tat_cap_nhat(d)
+                    print("Đã tắt cập nhật của trình khởi chạy")
                 elif i.filename.endswith("BundledSMAPI/smapi-internal/config.json"):
                     d, so = re.subn(rb'("SMAPI\.SaveBackup")(\s*\])', KHOI_BAO, d)
                     if so != 1:
