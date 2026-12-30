@@ -1,5 +1,6 @@
 // Doc XNB ban PC (LZX) bang ContentManager cua MonoGame + DLL game, xuat JSON (System.Text.Json, gom field).
-// Dung: XnbDump <game_dir> <danh_sach_asset.txt> <out_dir>
+// Dung: XnbDump <game_dir> <danh_sach_asset.txt> <out_dir> [thu_muc_Content]
+// thu_muc_Content (tuy chon): doc XNB tu thu muc khac (vd Content trich tu APK/IPA/Switch) bang DLL cua ban PC.
 using System; using System.IO; using System.Reflection; using System.Text.Json; using System.Text.Json.Serialization;
 using System.Text.Encodings.Web; using System.Text.Unicode;
 using Microsoft.Xna.Framework.Content; using Microsoft.Xna.Framework.Graphics;
@@ -19,7 +20,7 @@ class P {
   [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
   static int Run(string[] a, string game) {
     Assembly.LoadFrom(Path.Combine(game, "Stardew Valley.dll"));
-    var cm = new ContentManager(new Svc(), Path.Combine(game, "Content"));
+    var cm = new ContentManager(new Svc(), a.Length > 3 ? a[3] : Path.Combine(game, "Content"));
     var opt = new JsonSerializerOptions { IncludeFields = true, WriteIndented = true,
       Encoder = JavaScriptEncoder.Create(UnicodeRanges.All), DefaultIgnoreCondition = JsonIgnoreCondition.Never,
       NumberHandling = JsonNumberHandling.AllowNamedFloatingPointLiterals };

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>AowVN-Viet-hoa-Stardew</AssemblyName>
+    <RootNamespace>BoCaiPc</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon Condition="Exists('$(BieuTuong)')">$(BieuTuong)</ApplicationIcon>
+    <Product>Stardew Valley Việt hóa AowVN</Product>
+    <Company>AowVN</Company>
+    <AssemblyTitle>Bộ cài Việt hóa Stardew Valley (AowVN)</AssemblyTitle>
+    <Version>1.6.15</Version>
+    <InformationalVersion>$(Ban)</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="TimGame.cs;CaiDat.cs;CuaSo.cs;Program.cs" />
+    <EmbeddedResource Include="$(Goi)" LogicalName="goi.zip" Condition="'$(Goi)' != ''" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

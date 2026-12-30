@@ -3,7 +3,7 @@ import re
 SPECIFIC = {
  'Data/Achievements': ('Thành tựu', 'Tên + mô tả thành tựu (menu Thành tựu). Bản ghi ngăn bằng "^": trường 0 = tên, 1 = mô tả.', 'Tên ngắn, Title Case như bảng Danh hiệu.'),
  'Data/Boots': ('Giày', 'Bản ghi "/": trường 1 = mô tả (tooltip), trường cuối = tên hiển thị. Trường 0 là tên nội bộ, KHÔNG dịch.', 'Tên vừa ô tooltip.'),
- 'Data/Bundles': ('Gói Nhà Văn Hóa', 'Bản ghi "/": trường cuối = tên gói hiển thị trong menu gói.', 'Tên gói có tiền tố "Gói".'),
+ 'Data/Bundles': ('Gói Nhà Văn Hóa', 'Bản ghi "/": trường cuối = tên gói hiển thị trong menu gói.', 'Tên gói không kèm chữ "Gói" (game tự ghép "Gói {0}").'),
  'Data/CookingRecipes': ('Công thức nấu ăn', 'Trường cuối = tên công thức hiển thị (EN để trống: game tự lấy tên món).', 'Nếu điền phải trùng tên món ở Strings/Objects.'),
  'Data/CraftingRecipes': ('Công thức chế tạo', 'Như CookingRecipes.', 'Trùng tên vật phẩm.'),
  'Data/EngagementDialogue': ('Thoại đính hôn', 'NPC nói sau khi người chơi cầu hôn, trước đám cưới. Key = <NPC><0|1>.', 'Xưng hô giai đoạn hẹn hò → cưới (anh/em).'),
@@ -19,7 +19,7 @@ SPECIFIC = {
  'Strings/1_6_Strings': ('Chuỗi bản 1.6', 'Nội dung mới của bản 1.6: Lễ Hội Sa Mạc, Tinh thông, sách, đảo, thoại mới... lẫn UI.', 'Đọc key để biết kênh.'),
  'Strings/BigCraftables': ('Máy & đồ lớn', '<Tên>_Name = tên, <Tên>_Description = mô tả tooltip.', 'Tên ngắn.'),
  'Strings/Buildings': ('Công trình', 'Tên + mô tả công trình ở menu Robin/Wizard.', 'Khớp bảng Công trình (Notion).'),
- 'Strings/BundleNames': ('Tên gói', 'Tên gói ở Nhà Văn Hóa.', 'Tiền tố "Gói".'),
+ 'Strings/BundleNames': ('Tên gói', 'Tên gói ở Nhà Văn Hóa.', 'Không thêm tiền tố "Gói": game tự ghép "Gói {0}".'),
  'Strings/Characters': ('Chuỗi nhân vật', 'Quan hệ (Relative_Mom...), điện thoại, chuỗi liên quan NPC.', ''),
  'Strings/EnchantmentNames': ('Phù phép', 'Tên phù phép công cụ/vũ khí.', 'Ngắn.'),
  'Strings/Events': ('Chuỗi sự kiện', 'Chuỗi dùng trong sự kiện/lễ hội gọi từ code.', ''),
