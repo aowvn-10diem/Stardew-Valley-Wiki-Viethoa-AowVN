@@ -86,7 +86,7 @@ namespace AowVN.KhoMod
     /// <summary>Một dòng trong danh sách tìm kiếm.</summary>
     public sealed class MucTim
     {
-        public string K = "", Ten = "", TenVi = "", MoTaVi = "", TacGia = "", Loai = "", Pc = "", Android = "", Ngay = "";
+        public string K = "", Ten = "", TenVi = "", MoTaVi = "", TacGia = "", Loai = "", DanhMuc = "", Pc = "", Android = "", Ngay = "";
         public int DuocCan, BanDich;
         public bool AowVN;      // có bản việt hóa của AowVN
         internal string Tim = "";
@@ -203,6 +203,7 @@ namespace AowVN.KhoMod
         {
             var o = JObject.Parse(s);
             var cot = o["cot"]!.Select((x, i) => ((string)x!, i)).ToDictionary(x => x.Item1, x => x.i);
+            string[] danhMuc = o["danh_muc"]?.Select(x => (string?)x ?? "").ToArray() ?? Array.Empty<string>();
             var ra = new List<MucTim>();
             foreach (JToken m in o["mod"]!)
             {
@@ -213,6 +214,7 @@ namespace AowVN.KhoMod
                     Android = Chu("android"), Ngay = Chu("ngay"), DuocCan = (int)m[cot["duoc_can"]]!, BanDich = (int)m[cot["so_ban_dich"]]!,
                     AowVN = cot.TryGetValue("aowvn", out int c) && (int)m[c]! == 1,
                 };
+                if (cot.TryGetValue("danh_muc", out int dm) && (int?)m[dm] is int so && so >= 0 && so < danhMuc.Length) t.DanhMuc = danhMuc[so];
                 t.Tim = BoDau(t.Ten + " " + t.TenVi + " " + t.TacGia);
                 if (t.Loai is "smapi" or "goi")
                     ra.Add(t);
