@@ -413,7 +413,11 @@ namespace AowVN.MenuMod
         }
 
         private Rectangle NutThe(int i) => this.CoThe ? new(this.xPositionOnScreen + 24 + i * 68, this.yPositionOnScreen - 60 + (this.The == i ? 8 : 0), 64, 64) : Rectangle.Empty;
+#if IOS
+        private static readonly string[] TenThe = { "Mod đã cài", "Tải mod", "Phím tay cầm", "Tra cứu wiki", "Điều khiển cảm ứng" };
+#else
         private static readonly string[] TenThe = { "Mod đã cài", "Tải mod", "Phím tay cầm", "Tra cứu wiki" };
+#endif
 
         protected int CuoiCung => Math.Max(0, (this.SoMuc + this.SoCot - 1) / this.SoCot - this.SoDong) * this.SoCot;
         private Rectangle NutKeo => new(this.Ranh.X, this.Ranh.Y + (this.CuoiCung == 0 ? 0 : (this.Ranh.Height - 40) * Math.Min(this.Dau, this.CuoiCung) / this.CuoiCung), 24, 40);
@@ -507,8 +511,9 @@ namespace AowVN.MenuMod
             for (int i = 0; i < TenThe.Length && this.CoThe; i++)
             {
                 Rectangle t = this.NutThe(i);
-                b.Draw(Game1.mouseCursors, new Vector2(t.X, t.Y), new Rectangle(i == 0 ? 0 : i is 1 or 3 ? 16 : 96, 368, 16, 16), Color.White, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
+                b.Draw(Game1.mouseCursors, new Vector2(t.X, t.Y), new Rectangle(i == 0 ? 0 : i is 1 or 3 or 4 ? 16 : 96, 368, 16, 16), Color.White, 0f, Vector2.Zero, 4f, SpriteEffects.None, 1f);
                 if (i == 1) b.Draw(Game1.mouseCursors, new Vector2(t.X + 16, t.Y + 18), new Rectangle(421, 472, 11, 12), Color.White, 0f, Vector2.Zero, 3f, SpriteEffects.None, 1f);
+                if (i == 4) b.Draw(Game1.mouseCursors, new Vector2(t.X + 14, t.Y + 16), new Rectangle(0, 16, 16, 16), Color.White, 0f, Vector2.Zero, 2.5f, SpriteEffects.None, 1f);      // bàn tay
                 if (i == 3) GiaoDien.Do(b, Wiki.MenuWiki.SachWiki, t.X + 8, t.Y + 14, to: 3f);
             }
             this.VeBang(b, new Rectangle(this.xPositionOnScreen, this.yPositionOnScreen, this.width, this.height));
