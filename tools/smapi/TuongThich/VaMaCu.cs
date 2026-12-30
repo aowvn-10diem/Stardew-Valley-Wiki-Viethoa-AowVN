@@ -57,10 +57,9 @@ namespace AowVN.TuongThich
             __result |= __state;
             // tới đây SMAPI đã trỏ thành viên của lớp này sang chỗ mới, còn sót tên lớp ở lệnh ép kiểu
             foreach (TypeReference t in assembly.MainModule.GetTypeReferences().Where(t => t.FullName == "StardewValley.Locations.BuildableGameLocation" && Khong(t)).ToArray()) __result |= ThanhKieu(assembly.MainModule, t, typeof(StardewValley.GameLocation));
-            if (!Ep) return;
             // SMAPI đã thay xong phần của nó, còn sót gì thì đó là chỗ không ai đỡ được
             string ma = (mod as IModInfo)?.Manifest?.UniqueID ?? "?";
-            try { __result |= Va(assembly.MainModule, ma, true); }
+            try { __result |= Va(assembly.MainModule, ma, true, !Ep); }
             catch (Exception e) { Log($"Không khoanh được chỗ hỏng trong {assembly.Name.Name} ({ma}): {e}"); }
         }
 
@@ -84,24 +83,28 @@ namespace AowVN.TuongThich
             catch (AssemblyResolutionException) { return false; }     // DLL chưa nạp, không phải mã game
         }
 
+        /// <summary>SMAPI chỉ xét lời gọi vào StardewModdingAPI, Stardew Valley và Netcode.</summary>
+        private static bool NgoaiSmapi(TypeReference t) => t.GetElementType() is var g && g.Scope is AssemblyNameReference { Name: not ("StardewModdingAPI" or "Stardew Valley" or "StardewValley" or "Netcode") } a && a.Name != typeof(VaMaCu).Assembly.GetName().Name;
+
         private static bool CuaGame(TypeReference? t) => t != null && (t.FullName.StartsWith("StardewValley.", StringComparison.Ordinal) || t.FullName.StartsWith("Netcode.", StringComparison.Ordinal)
             || t.FullName.StartsWith("StardewModdingAPI.", StringComparison.Ordinal) || t.FullName.StartsWith("Microsoft.Xna.Framework.", StringComparison.Ordinal) || t.FullName.StartsWith("xTile.", StringComparison.Ordinal)
             || t.FullName.StartsWith("AowVN.TuongThich.LopDaMat", StringComparison.Ordinal) || t.FullName == "AowVN.TuongThich.KieuDaMat");
 
         /// <param name="khoanh">Có khoanh những chỗ không có gì thay hay không.</param>
+        /// <param name="chiNgoaiSmapi">Chỉ khoanh lời gọi vào DLL mà SMAPI không xét (StardewValley.GameData, MonoGame). SMAPI vẫn nạp mod loại này rồi game văng, nên phải khoanh cả khi chưa bấm Chạy thử.</param>
         /// <returns>true nếu có đổi.</returns>
-        internal static bool Va(ModuleDefinition m, string ma, bool khoanh)
+        internal static bool Va(ModuleDefinition m, string ma, bool khoanh, bool chiNgoaiSmapi = false)
         {
             Bang ??= LapBang();
             bool doi = false;
-            doi = khoanh ? LapKieu(m) : DoiKieu(m);
+            doi = khoanh ? LapKieu(m, chiNgoaiSmapi) : DoiKieu(m) | StructThanhLop(m, ma);
             List<string> thay = new(), trong = new();
             foreach (MethodDefinition h in m.GetTypes().SelectMany(t => t.Methods).Where(x => x.HasBody).ToArray())
             {
                 bool dai = false;
                 foreach (Instruction i in h.Body.Instructions.ToArray())
                 {
-                    if (i.Operand is not MemberReference r || r is TypeReference || !CuaGame(r.DeclaringType) || !Khong(r)) continue;
+                    if (i.Operand is not MemberReference r || r is TypeReference || !CuaGame(r.DeclaringType) || chiNgoaiSmapi && !NgoaiSmapi(r.DeclaringType) || !Khong(r)) continue;
                     if (TimThay(m, i, r) is { } moi)
                     {
                         if (i.OpCode == OpCodes.Ldflda || i.OpCode == OpCodes.Ldsflda) { LayDiaChi(h, i, m.ImportReference(moi.ReturnType)); dai = true; }
@@ -111,6 +114,13 @@ namespace AowVN.TuongThich
                         doi = true;
                     }
                     else if (r is FieldReference f && QuaNet(m, h, i, f)) { thay.Add(Ngan(r)); doi = dai = true; }
+                    else if (r is FieldReference g && i.OpCode == OpCodes.Stfld && NgoaiSmapi(g.DeclaringType) && g.DeclaringType.Namespace.StartsWith("StardewValley.GameData", StringComparison.Ordinal))
+                    {
+                        // khai thêm một mục mà bản game này chưa có: game cũng không đọc nó, bỏ qua là đủ, phần còn lại của dữ liệu vẫn dùng được
+                        (i.OpCode, i.Operand) = (OpCodes.Pop, null);
+                        h.Body.GetILProcessor().InsertAfter(i, Instruction.Create(OpCodes.Pop));
+                        thay.Add(Ngan(r) + " (bỏ qua)"); doi = dai = true;
+                    }
                     else if (khoanh && ChoTrong(m, h, i, r)) { trong.Add(Ngan(r)); doi = dai = true; }
                 }
                 if (dai) NoiRong(h.Body);
@@ -165,13 +175,108 @@ namespace AowVN.TuongThich
             return doi;
         }
 
+        /// <summary>
+        /// Kiểu trước là struct, nay là class (như ItemStockInformation). Mod dịch theo loại cũ mà để nguyên thì .NET sập cả game khi dịch hàm, không bắt được lỗi.
+        /// Đổi khai báo sang class và sửa các chỗ lấy địa chỉ của biến struct.
+        /// </summary>
+        private static bool StructThanhLop(ModuleDefinition m, string ma)
+        {
+            MethodDefinition[] ham = m.GetTypes().SelectMany(t => t.Methods).Where(h => h.HasBody).ToArray();
+            foreach (MethodDefinition h in ham) _ = h.Body.Instructions.Count;     // Cecil chỉ biết là struct sau khi đọc chữ ký trong thân hàm
+            var doi = new HashSet<TypeReference>();
+            foreach (TypeReference t in m.GetTypeReferences())
+                try { if (t.IsValueType && CuaGame(t) && t.Resolve() is { IsValueType: false }) doi.Add(t); } catch (AssemblyResolutionException) { }
+            if (doi.Count == 0) return false;
+            foreach (TypeReference t in doi) t.IsValueType = false;
+            bool La(TypeReference? t) => t != null && doi.Contains(t);
+            foreach (MethodDefinition h in ham)
+            {
+                ILProcessor il = h.Body.GetILProcessor();
+                bool dai = false;
+                foreach (Instruction i in h.Body.Instructions.ToArray())
+                {
+                    var bien = i.Operand as VariableDefinition;
+                    var ts = i.Operand as ParameterDefinition;
+                    bool diaChiBien = (i.OpCode.Code is Code.Ldloca or Code.Ldloca_S) && La(bien?.VariableType) || (i.OpCode.Code is Code.Ldarga or Code.Ldarga_S) && La(ts?.ParameterType);
+                    bool quaRef = ThamSo(h, i) is { ParameterType: ByReferenceType br } && La(br.ElementType);
+                    bool diaChiKhac = (i.OpCode == OpCodes.Ldflda || i.OpCode == OpCodes.Ldsflda) && La((i.Operand as FieldReference)?.FieldType) || i.OpCode == OpCodes.Ldelema && La(i.Operand as TypeReference);
+                    if (!diaChiBien && !quaRef && !diaChiKhac) continue;
+                    Instruction? dung = NoiDung(i);
+                    if (dung?.Previous?.OpCode == OpCodes.Constrained) continue;     // địa chỉ của biến class cũng hợp lệ ở đây
+                    bool tao = dung?.OpCode == OpCodes.Call && dung.Operand is MethodReference { Name: ".ctor" }, rong = dung?.OpCode == OpCodes.Initobj;
+                    bool thanhVien = dung == null || dung.OpCode == OpCodes.Ldfld || dung.OpCode == OpCodes.Ldflda || dung.OpCode == OpCodes.Stfld
+                        || !tao && (dung.OpCode == OpCodes.Call || dung.OpCode == OpCodes.Callvirt) && dung.Operand is MethodReference { HasThis: true } g && La(g.DeclaringType);
+                    dai = true;
+                    if (thanhVien)
+                    {
+                        if (diaChiBien) i.OpCode = bien != null ? OpCodes.Ldloc : OpCodes.Ldarg;
+                        else if (quaRef) il.InsertAfter(i, il.Create(OpCodes.Ldind_Ref));
+                        else if (i.OpCode == OpCodes.Ldelema) (i.OpCode, i.Operand) = (OpCodes.Ldelem_Ref, null);
+                        else i.OpCode = i.OpCode == OpCodes.Ldflda ? OpCodes.Ldfld : OpCodes.Ldsfld;
+                    }
+                    else if ((tao || rong) && diaChiBien)
+                    {
+                        Instruction cat = bien != null ? il.Create(OpCodes.Stloc, bien) : il.Create(OpCodes.Starg, ts);
+                        TypeReference kieu = bien?.VariableType ?? ts!.ParameterType;
+                        (i.OpCode, i.Operand) = (OpCodes.Nop, null);
+                        if (tao) dung!.OpCode = OpCodes.Newobj;
+                        else if (kieu.Resolve().Methods.FirstOrDefault(x => x.IsConstructor && !x.IsStatic && x.IsPublic && x.Parameters.Count == 0) is { } c) (dung!.OpCode, dung.Operand) = (OpCodes.Newobj, m.ImportReference(c));
+                        else (dung!.OpCode, dung.Operand) = (OpCodes.Ldnull, null);
+                        il.InsertAfter(dung, cat);
+                    }
+                }
+                if (dai) NoiRong(h.Body);
+            }
+            string[] ten = doi.Select(t => t.FullName.Split('.').Last() + " (struct thành class)").ToArray();
+            lock (DaSua)
+            {
+                if (!DaSua.TryGetValue(ma, out var co)) DaSua[ma] = co = (new(), new());
+                co.DaThay.AddRange(ten.Where(x => !co.DaThay.Contains(x)));
+            }
+            Log($"Đỡ mã cũ trong {m.Name} ({ma}): {string.Join(", ", ten)}");
+            return true;
+        }
+
+        private static ParameterDefinition? ThamSo(MethodDefinition h, Instruction i)
+        {
+            if (i.OpCode.Code is Code.Ldarg or Code.Ldarg_S) return i.Operand as ParameterDefinition;
+            int n = i.OpCode.Code switch { Code.Ldarg_0 => 0, Code.Ldarg_1 => 1, Code.Ldarg_2 => 2, Code.Ldarg_3 => 3, _ => -1 };
+            if (h.HasThis) n--;
+            return n >= 0 && n < h.Parameters.Count ? h.Parameters[n] : null;
+        }
+
+        /// <summary>Câu lệnh lấy giá trị mà i vừa đặt lên ngăn xếp. Gặp chỗ rẽ nhánh thì thôi, trả null.</summary>
+        private static Instruction? NoiDung(Instruction i)
+        {
+            int cao = 1;
+            for (Instruction? x = i.Next; x != null; x = x.Next)
+            {
+                if (x.OpCode.FlowControl is FlowControl.Branch or FlowControl.Cond_Branch or FlowControl.Return or FlowControl.Throw) return null;
+                var g = x.Operand as MethodReference;
+                bool goi = x.OpCode.FlowControl == FlowControl.Call && g != null;
+                int lay = goi ? g!.Parameters.Count + (g.HasThis && x.OpCode != OpCodes.Newobj ? 1 : 0) : x.OpCode.StackBehaviourPop switch
+                {
+                    StackBehaviour.Pop0 => 0,
+                    StackBehaviour.Pop1 or StackBehaviour.Popi or StackBehaviour.Popref => 1,
+                    StackBehaviour.Pop1_pop1 or StackBehaviour.Popi_pop1 or StackBehaviour.Popi_popi or StackBehaviour.Popi_popi8 or StackBehaviour.Popi_popr4 or StackBehaviour.Popi_popr8 or StackBehaviour.Popref_pop1 or StackBehaviour.Popref_popi => 2,
+                    StackBehaviour.Popi_popi_popi or StackBehaviour.Popref_popi_popi or StackBehaviour.Popref_popi_popi8 or StackBehaviour.Popref_popi_popr4 or StackBehaviour.Popref_popi_popr8 or StackBehaviour.Popref_popi_popref => 3,
+                    _ => -1,
+                };
+                if (lay < 0) return null;
+                if (lay >= cao) return x;
+                int dat = goi ? x.OpCode == OpCodes.Newobj || g!.ReturnType.FullName != "System.Void" ? 1 : 0 : x.OpCode.StackBehaviourPush switch { StackBehaviour.Push0 => 0, StackBehaviour.Push1_push1 => 2, _ => 1 };
+                cao += dat - lay;
+            }
+            return null;
+        }
+
         /// <summary>Lớp không còn mà để nguyên thì cả hàm nhắc tới nó không dịch được, có khi sập luôn .NET. Cho lớp rỗng đứng thế, lời gọi tới thành viên của nó thì ChoTrong lo.</summary>
-        private static bool LapKieu(ModuleDefinition m)
+        private static bool LapKieu(ModuleDefinition m, bool chiNgoaiSmapi)
         {
             bool doi = false;
             foreach (TypeReference t in m.GetTypeReferences().ToArray())
             {
-                if (!CuaGame(t) || !Khong(t)) continue;
+                if (!CuaGame(t) || chiNgoaiSmapi && !NgoaiSmapi(t) || !Khong(t)) continue;
                 int so = t.Name.Split('`') is { Length: 2 } p && int.TryParse(p[1], out int n) ? n : 0;
                 if (so > 2) continue;
                 string cu = t.FullName;

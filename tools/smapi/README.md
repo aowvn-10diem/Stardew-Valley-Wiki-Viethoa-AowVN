@@ -117,9 +117,26 @@ Mod `TuongThich/` đi kèm mọi bản PC, Android, iOS, tự chạy khi ngườ
 | Mod có sẵn `i18n/vi.json` | Vá SMAPI để đọc `vi-VN.json`, `vi.json`, rồi mới tới `default.json`. Người chọn ENGLISH thì mod nói tiếng Anh, không còn ra tiếng Nga |
 | Mod XNB kiểu cũ (thư mục không có `manifest.json`) | Bỏ thẳng vào `Mods`: chỉ chồng những chỗ khác bản Anh gốc lên bản Việt hóa, không ghi đè tệp game. Nhận ảnh và tệp chữ, bỏ qua bản đồ và loại khác |
 
-Không làm được: mod DLL hỏng do game đổi mã mà tác giả chưa cập nhật, mod PC gọi thư viện Windows khi chạy trên Android, mod thiếu mod phụ thuộc. Lời thoại sự kiện, lễ hội, thư: chỉ trả tiếng Việt khi mod để nguyên cả câu.
+Không làm được: mod gọi hàm game đã bỏ mà bảng thay thế (mục "Đỡ mã cũ") chưa có, mod PC gọi thư viện Windows khi chạy trên Android, mod thiếu mod phụ thuộc. Lời thoại sự kiện, lễ hội, thư: chỉ trả tiếng Việt khi mod để nguyên cả câu.
 
 Bản vá `vi.json` có ở cả PC, Android, iOS (`VaSmapi --tuong-thich`). Trên iOS, `tich_hop.py ios` vá DLL trong `BundledSMAPI/`; trình khởi chạy kiểm DLL đó lúc mở (không được có `set_InputEncoding`, `set_OutputEncoding`, phải có `ConsoleColorSchemes`) rồi tự vá tiếp.
+
+### Đỡ mã cũ, chống văng, bù hình và tiếng
+
+`tich_hop.py` và `va_smapi.py` ghi `ModsToLoadEarly: ["AowVN.TuongThich"]` vào `config.json` của SMAPI, để lớp này nạp trước mọi mod khác và sửa được mã của chúng trong bộ nhớ. Tệp của mod không bị đổi.
+
+| Tệp | Việc |
+|---|---|
+| `VaMaCu.cs` | Trước khi SMAPI kiểm mod, đổi lời gọi hàm, trường, kiểu đã bị bỏ sang bảng thay thế. Thay đủ hết thì SMAPI tự nạp mod. Còn thiếu thì mod vẫn bị chặn; người chơi bấm Chạy thử thì chỗ thiếu chỉ báo lỗi khi chạy tới đúng câu lệnh đó, không làm game văng lúc dịch mã. Kiểu trước là struct nay là class (`ItemStockInformation`) và trường thiếu trong `StardewValley.GameData` thì SMAPI không xét tới nên luôn được sửa |
+| `MaCu.cs`, `SuKienCu.cs` | Bảng thay thế: hàm và trường của game 1.5 trở về trước, sự kiện tĩnh của SMAPI 2 |
+| `ChongVang.cs` | Bắt lỗi của mod ở các vòng vẽ, cập nhật, menu, và khi Harmony cài bản vá; ghi lại mod nào lỗi rồi cho game chạy tiếp |
+| `BuHinhTieng.cs` | Ảnh hoặc tiếng của mod bị thiếu thì dùng bản tạm để mod không dừng. Chỉ áp dụng cho tài nguyên của mod, không che lỗi tệp game |
+| `MenuSuCo.cs`, `DanhSachMod.cs` | Báo ở màn hình chính và trong ván, nói lỗi gì và người chơi làm gì tiếp (cài mod còn thiếu, cập nhật, chạy thử, tắt) |
+| `GoiAi.cs`, `ChiDan.cs` | Nút "Gói cho AI" ghi tệp JSON |
+
+Muốn đỡ thêm hàm cũ: thêm hàm tĩnh vào `MaCu.cs` trong lớp có `[Cu(...)]`.
+
+Tệp JSON tự giải thích, dán cho AI nào cũng được: phần đầu là chỉ dẫn (việc cần làm, quy tắc, cách trả lời), tiếp theo là máy và phiên bản, danh sách mod, từng lỗi kèm nhật ký, lời gọi hỏng và hàm mới tương ứng, tệp văn bản liên quan của mod. Tên người dùng trong đường dẫn được che.
 
 ### Mod PC trên Android
 
@@ -155,7 +172,7 @@ SMAPI chặn mod gọi hàm không còn trong game. Menu MOD có nút "Chạy th
 3. Game văng giữa chừng thì tệp vẫn là `-dang-mo`, nên lần sau các mod chạy thử tự bị chặn và game mở lại được.
 4. Hàng "Ván đã sao lưu" ở cuối danh sách, chỉ có ở màn hình chính, đưa ván về lúc sao lưu. Ván đang có được sao lưu trước khi thay.
 
-Mod mà danh sách của SMAPI ghi rõ là hỏng, hoặc thiếu mod phải có trước, thì không có nút này.
+Mod mà danh sách của SMAPI ghi rõ là hỏng cũng có nút này (`BoDanhSachHong` trong `VaSmapi/Program.cs`). Mod thiếu mod phải có trước thì không.
 
 Kiểm thử phần tính toán, không cần tệp game: `cd tools/smapi/KiemTuongThich && dotnet run`.
 
