@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- va_smapi.py và tich_hop.py dựng. Chỉ tham chiếu DLL game khi dựng, không chép vào mod.
+       PC: Game = thư mục game, Smapi = thư mục có StardewModdingAPI.dll.
+       Android: thêm MayAndroid=1, Game = thư mục DLL tách từ APK, Smapi = thư mục dựng SMAPI Android, Harmony = thư mục có 0Harmony.dll. -->
+  <PropertyGroup>
+    <TargetFramework Condition="'$(MayAndroid)' == ''">net6.0</TargetFramework>
+    <TargetFramework Condition="'$(MayAndroid)' != ''">net9.0-android35.0</TargetFramework>
+    <DefineConstants Condition="'$(MayAndroid)' != ''">$(DefineConstants);ANDROID</DefineConstants>
+    <AssemblyName>AowVN.MenuMod</AssemblyName>
+    <RootNamespace>AowVN.MenuMod</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>$(NoWarn);CS1705;MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(MayAndroid)' == ''">
+    <Reference Include="Stardew Valley;StardewModdingAPI;MonoGame.Framework;xTile;StardewValley.GameData" Private="false" />
+    <Reference Include="$(Smapi)/smapi-internal/SMAPI.Toolkit.CoreInterfaces.dll" Private="false" />
+    <Reference Include="$(Smapi)/smapi-internal/Newtonsoft.Json.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(MayAndroid)' != ''">
+    <Reference Include="$(Game)/StardewValley.dll;$(Game)/StardewValley.GameData.dll;$(Game)/MonoGame.Framework.dll;$(Game)/xTile.dll" Private="false" />
+    <Reference Include="$(Smapi)/StardewModdingAPI.dll;$(Smapi)/SMAPI.Toolkit.CoreInterfaces.dll;$(Smapi)/Newtonsoft.Json.dll;$(Harmony)/0Harmony.dll" Private="false" />
+  </ItemGroup>
+  <PropertyGroup><AssemblySearchPaths>$(AssemblySearchPaths);$(Game);$(Smapi)</AssemblySearchPaths></PropertyGroup>
+</Project>
