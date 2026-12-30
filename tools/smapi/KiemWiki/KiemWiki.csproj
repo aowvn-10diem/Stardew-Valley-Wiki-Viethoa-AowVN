@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Kiểm phần tìm kiếm và xếp chữ của wiki trong game, không cần tệp game: dotnet run
+       Thêm đường dẫn wiki.zip vào sau lệnh để kiểm cả gói thật. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../MenuMod/Wiki/KhoWiki.cs;../MenuMod/Wiki/XepTrang.cs;../MenuMod/KhoMod/*.cs" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="SharpCompress" Version="0.50.12" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,28 @@
+{
+  "ve": {
+    "USE": "Dùng", "ACT": "Tương tác", "JOY": "Cần", "JOYSTICK": "Cần điều khiển",
+    "BAG": "Túi đồ", "MAP": "Bản đồ", "QST": "Nhiệm vụ", "SAVE": "Lưu", "SAVE!": "Lưu!", "KEY": "Phím", "HIDE": "Ẩn", "EDIT": "Sửa", "CTL": "Kiểu", "CHAT": "Trò chuyện",
+    "HUD": "Thanh nút", "BAR": "Thanh đồ",
+    "ROW": "Đổi hàng", "ROT": "Xoay", "SPEC": "Đặc biệt", "SKIP": "Bỏ qua", "DROP": "Vứt", "XFER": "Chuyển", "GOP": "Gộp", "XEP": "Xếp", "ESC": "Thoát",
+    "PAUSE": "Dừng", "JUMP": "Nhảy", "ITEM": "Dùng đồ", "GRAB": "Gắp", "CAST": "Quăng", "Reset": "Đặt lại"
+  },
+  "luu": { "AM": " sa", "PM": " ch", "G | HP ": "G | Máu ", " | EN ": " | NL " },
+  "chung": {
+    "2 NUT": "2 nút bấm", "CHAM DI": "Chạm để di chuyển", "KET HOP": "Chạm và cần", "VO HINH": "Cần ẩn",
+    "KHOP": "Khớp", "DAT": "Đặt", "TRAI": "Trái", "PHAI": "Phải", "CN": "Chữ nhật",
+    "DIEU KHIEN: ": "Điều khiển: ", "CHE DO CU": "Về kiểu cũ", "RA NGOAI: CHE DO CU": "Ra ngoài: về kiểu cũ", "VAO MO: TU DONG JOYSTICK": "Vào mỏ: tự bật cần điều khiển",
+    "TAY CAM NGOAI (FULL)": "Tay cầm rời (đủ nút)", "BAN PHIM / CHUOT NGOAI": "Bàn phím / chuột rời",
+    "DA AN GUI - CHAM 2 LAN DE HIEN LAI": "Đã ẩn nút, chạm 2 lần để hiện lại", "DA HIEN LAI GUI": "Đã hiện lại nút",
+    "CHAM LAN NUA DE BO VAO GOI": "Chạm lần nữa để bỏ vào gói", "CHAM LAN NUA DE CHON CAU TRA LOI": "Chạm lần nữa để chọn câu trả lời", "CHAM LAN NUA DE XAC NHAN VI TRI": "Chạm lần nữa để xác nhận vị trí",
+    "Khong du cho them phim": "Không đủ chỗ thêm phím", "Chua co Wi-Fi": "Chưa có Wi-Fi",
+    "DA LUU: ": "Đã lưu: ", "DA LUU NHANH!": "Đã lưu nhanh!", "DANG LUU BAN MOI...": "Đang lưu bản mới...", "DA XOA BAN LUU": "Đã xóa bản lưu", "CHON 1 BAN LUU DE TAI": "Chọn 1 bản lưu để tải",
+    "CO BAN LUU NHANH": "Có bản lưu nhanh", "CHUA CO QUICK SAVE": "Chưa có bản lưu nhanh", "DANG TAI QUICK SAVE...": "Đang tải bản lưu nhanh...",
+    "KHONG THE LUU LUC NAY": "Không thể lưu lúc này", "KHONG THE LUU TRONG SU KIEN / LE HOI": "Không thể lưu trong sự kiện, lễ hội", "KHONG THE TAI BAN LUU": "Không thể tải bản lưu",
+    "QUICKSAVE LOI": "Lưu nhanh bị lỗi", "QUICKSAVE CHUA SAN SANG": "Chưa sẵn sàng lưu nhanh", "LUU THAT BAI": "Lưu thất bại", "TAI THAT BAI": "Tải thất bại", "LOI LUU: ": "Lỗi lưu: ", "LOI TAI: ": "Lỗi tải: ",
+    "BAN LUU BI HONG": "Bản lưu bị hỏng", "THIEU FILE BAN LUU": "Thiếu tệp bản lưu", "THIEU TRANG THAI LUU NHANH": "Thiếu dữ liệu lưu nhanh", "DANG XU LY LUU / TAI": "Đang lưu hoặc tải",
+    "CHI CHU PHONG MOI TAI DUOC": "Chỉ chủ phòng mới tải được", "THOAT RA MAN HINH CHINH TRUOC KHI TAI NHANH CO-OP": "Về màn hình chính trước khi tải nhanh khi chơi chung",
+    "AUTO-SAVE...": "Đang tự lưu...", "LAN HOST IP: ": "IP phòng LAN: ", "Quick Load: ": "Tải nhanh: ", " · LOADING": " · đang tải",
+    "BAN BE NHAP IP NAY DE VAO (24642)": "Bạn bè nhập IP này để vào (24642)", "DA CHEP!": "Đã chép!", "GAN DAY:": "Gần đây:", "QUET": "Quét", "VAO": "Vào",
+    "DANG KET NOI ": "Đang kết nối ", "DANG QUET WIFI TIM PHONG LAN": "Đang quét Wi-Fi tìm phòng LAN", "TU DONG QUET LAN (24642)": "Tự quét phòng LAN (24642)"
+  }
+}

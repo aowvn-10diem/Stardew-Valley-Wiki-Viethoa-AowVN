@@ -8,3 +8,8 @@ _ban_game/
 *.xapk
 *.ipa
 __pycache__/
+
+# tools/smapi
+tools/smapi/**/bin/
+tools/smapi/**/obj/
+_smapi_viet/
