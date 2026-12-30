@@ -54,6 +54,8 @@ IPA là [Garden Launcher](https://github.com/hanprm9-dot/Garden-Launcher-iOS) c�
 
 Công cụ bỏ thư viện .NET, MonoGame, Lidgren của bản PC vì trình khởi chạy có bản riêng cho iOS. IPA dùng mã `com.aowvn.stardewvalley`, chưa ký; người cài tự ký bằng Sideloadly, SideStore, TrollStore.
 
+`va_launcher_ios.py` tắt việc tự kiểm tra và báo cập nhật của trình khởi chạy, vì bản cập nhật gốc không có game và chữ Việt. `tich_hop.py ios` tự gọi; nút Kiểm tra cập nhật còn đó nhưng chỉ hiện câu "Bản AowVN không dùng cập nhật này". Phần vá ghim theo Garden Launcher 3.0.15, đổi bản khác thì công cụ dừng để dò lại địa chỉ. Xem một IPA đã tắt chưa: `python3 -I tools/smapi/va_launcher_ios.py --kiem <tệp .ipa>`.
+
 Menu MOD bản iOS dựng từ cùng mã với `-p:MayIos=1` (`#if IOS`, `CauIos.cs`): bật tắt đổi tên thư mục ngay như trình khởi chạy, khóa không cho tắt hai mod cảm ứng, bộ nhớ tạm và mở trang web gọi thẳng UIKit. Kiểm lời gọi giữa các DLL bằng `android/TachDll --kiem <thư mục DLL> <dll...>`.
 
 ## Từng hệ máy (cài SMAPI riêng)
