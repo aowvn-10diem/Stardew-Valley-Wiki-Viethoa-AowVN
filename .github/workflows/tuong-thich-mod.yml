@@ -2,7 +2,7 @@
 name: Kiem tuong thich mod
 on:
   pull_request:
-    paths: ["tools/smapi/TuongThich/**", "tools/smapi/KiemTuongThich/**", "tools/smapi/VaSmapi/**", "tools/smapi/MenuMod/TayCam/BoDoiPhim.cs", "tools/smapi/KiemTayCam/**", "tools/smapi/MenuMod/Wiki/**", "tools/smapi/KiemWiki/**", "tools/smapi/MenuMod/CamUng/**", "tools/smapi/KiemCamUng/**", "tools/smapi/MenuMod/SoatTep.cs", "tools/smapi/KiemSoatTep/**", "tools/smapi/MenuMod/CoGian/**", "tools/smapi/KiemCoGian/**", "tools/smapi/MenuMod/GuiLoi/**", "tools/smapi/KiemGuiLoi/**", "tools/nhan-loi/**", ".github/workflows/tuong-thich-mod.yml"]
+    paths: ["tools/smapi/TuongThich/**", "tools/smapi/KiemTuongThich/**", "tools/smapi/VaSmapi/**", "tools/smapi/MenuMod/TayCam/BoDoiPhim.cs", "tools/smapi/KiemTayCam/**", "tools/smapi/MenuMod/Wiki/**", "tools/smapi/KiemWiki/**", "tools/smapi/MenuMod/CamUng/**", "tools/smapi/KiemCamUng/**", "tools/smapi/MenuMod/SoatTep.cs", "tools/smapi/KiemSoatTep/**", "tools/smapi/MenuMod/CoGian/**", "tools/smapi/KiemCoGian/**", "tools/smapi/MenuMod/GuiLoi/**", "tools/smapi/MenuMod/KhoMod/**", "tools/smapi/KiemTaiMod/**", "tools/smapi/KiemGuiLoi/**", "tools/nhan-loi/**", ".github/workflows/tuong-thich-mod.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,6 +17,8 @@ jobs:
           dotnet-version: "8.0.x"
       - name: Kiem phan so sanh
         run: dotnet run --project tools/smapi/KiemTuongThich
+      - name: Kiem phan tai, bat tat, xoa mod
+        run: dotnet run --project tools/smapi/KiemTaiMod
       - name: Kiem phan doi phim tay cam
         run: dotnet run --project tools/smapi/KiemTayCam
       - name: Kiem phan tra cuu wiki

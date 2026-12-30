@@ -15,14 +15,19 @@ namespace AowVN.MenuMod
     /// <summary>Phần API của Generic Mod Config Menu mà mod này dùng (nếu người chơi có cài).</summary>
     public interface IGmcm { void OpenModMenu(IManifest mod); }
 
-    internal sealed class MucMod
+    internal sealed class MucMod : IMuc
     {
         public string Ten = "", TacGia = "", BanSo = "", MaMod = "";
         public string MoTa = "";
         public int Mon = MonCuaMod.MacDinh;     // món đồ đại diện trong túi
-        public string ThuMuc = "";      // đường dẫn thật hiện tại
+        public string ThuMuc { get; set; } = "";      // đường dẫn thật hiện tại
         public bool DangBat;            // theo tên thư mục hiện tại
-        public bool MuonBat;            // sau khi người chơi bấm
+        public bool MuonBat { get; set; }            // sau khi người chơi bấm
+        public CanMod[] Can { get; set; } = Array.Empty<CanMod>();     // các mod nền bắt buộc
+        public int Trung;               // số bản cùng mã đang bật, từ 2 là SMAPI không nạp bản nào
+        public string LyDo = "";        // vì sao không chạy, nếu là do mod nền
+        string IMuc.Ma => this.MaMod;
+        string IMuc.Ban => this.BanSo;
         public IModInfo? DaTai;
         public string DuongDan = "";    // tính từ thư mục Mods, chỉ dùng trên Android
         public bool CoDll;              // mod có mã riêng, không phải gói nội dung
@@ -192,7 +197,8 @@ namespace AowVN.MenuMod
             this.Kho = new Kho(Path.Combine(helper.DirectoryPath, "kho"), android, bai: bai);
             try
             {
-                LucMo.UnionWith(CaiDat.Quet(this.ThuMucMods).Values.Select(m => m.ThuMuc));
+                if (!File.Exists(TepCho)) BatTat.DonXoa(this.ThuMucMods);
+                LucMo.UnionWith(CaiDat.TatCa(this.ThuMucMods).Select(m => m.ThuMuc));
                 string tam = Path.Combine(this.ThuMucMods, CaiDat.ThuMucMoi);   // bản mới đã vào chỗ thì chỉ còn thư mục rỗng
                 if (Directory.Exists(tam) && !File.Exists(TepCho)) Directory.Delete(tam, true);
             }
@@ -379,7 +385,7 @@ namespace AowVN.MenuMod
 
         internal static MenuMod MenuMoi() => Toi.TaoMenu();
 
-        private MenuMod TaoMenu() => new(this.TimMod(), this.LuuThayDoi, this.MoMenuTai);
+        private MenuMod TaoMenu() => new(this.TimMod(), this.LuuThayDoi, this.XoaMod, this.MoMenuTai);
 
         private static void Dat(IClickableMenu m) { if (Game1.activeClickableMenu is TitleMenu) TitleMenu.subMenu = m; else Game1.activeClickableMenu = m; }
 
@@ -452,19 +458,76 @@ namespace AowVN.MenuMod
             var ds = new List<MucMod>();
             // đường dẫn đích -> trạng thái đang chờ
             var cho = new Dictionary<string, bool>(StringComparer.OrdinalIgnoreCase);
+            var xoa = new HashSet<string>(StringComparer.OrdinalIgnoreCase);     // chờ xóa ở lần mở sau, coi như không còn
             if (File.Exists(TepCho))
                 foreach (string d in File.ReadAllLines(TepCho))
                     if (d.Split('\t') is [var tu, var den])
-                        cho[tu] = !Path.GetFileName(den).StartsWith('.');
+                    {
+                        if (den.Contains(BatTat.ThuMucXoa)) xoa.Add(tu);
+                        else cho[tu] = !Path.GetFileName(den).StartsWith('.');
+                    }
             this.Quet(new DirectoryInfo(Path.GetDirectoryName(this.Helper.DirectoryPath)!), ds, cho, 0);
+            ds.RemoveAll(m => xoa.Contains(m.ThuMuc));
+            foreach (var g in ds.Where(m => m.DangBat && !m.MoiCai && m.MaMod != "").GroupBy(m => m.MaMod, StringComparer.OrdinalIgnoreCase))
+                foreach (MucMod m in g) m.Trung = g.Count();
+            foreach (MucMod m in ds.Where(m => m.DangBat && m.DaTai == null)) m.LyDo = ThieuNen(m, ds);
             return ds.OrderBy(m => m.Ten, StringComparer.CurrentCultureIgnoreCase).ToList();
         }
+
+        /// <summary>Mod nền làm mod này không chạy. Máy không có cửa sổ SMAPI (Switch, điện thoại) thì chỉ còn chỗ này cho người chơi biết.</summary>
+        private static string ThieuNen(MucMod m, List<MucMod> ds)
+        {
+            foreach (CanMod c in m.Can)
+            {
+                MucMod[] nen = ds.Where(x => x.MaMod.Equals(c.Ma, StringComparison.OrdinalIgnoreCase)).ToArray();
+                if (nen.Any(x => x.DaTai != null)) continue;
+                return nen.Length == 0 ? "Chưa có mod nền " + c.Ma : (nen.Any(x => x.DangBat) ? "Mod nền không chạy được: " : "Mod nền đang tắt: ") + nen[0].Ten;
+            }
+            return "";
+        }
+
+        /// <summary>Xóa hẳn một mod. Mod đang chạy trên máy tính, Switch thì chờ lần mở sau vì tệp đang bị khóa. Trả về câu báo; Xong = false là chưa xóa.</summary>
+        private (bool Xong, string Chu) XoaMod(MucMod m)
+        {
+            try
+            {
+                BatTat.KiemTrong(m.ThuMuc, this.ThuMucMods);
+                bool dangChay = m.DangBat && m.DaTai != null;
+#if ANDROID || IOS
+                if (dangChay && Context.IsWorldReady) return (false, "Mod này đang chạy. Hãy ra màn hình chính rồi xóa.");
+                BatTat.Xoa(m.ThuMuc, this.ThuMucMods);
+#if ANDROID
+                CauAndroid.Quen(m, this.TimMod());
+#endif
+#else
+                if (dangChay) return this.HenXoa(m);
+                try { BatTat.Xoa(m.ThuMuc, this.ThuMucMods); }
+                catch (Exception e) when (e is IOException or UnauthorizedAccessException) { return this.HenXoa(m); }
+#endif
+                this.Monitor.Log("Đã xóa mod " + m.ThuMuc, LogLevel.Info);
+                return (true, $"Đã xóa {m.Ten}." + (dangChay ? " Mở lại game để áp dụng." : ""));
+            }
+            catch (Exception e)
+            {
+                this.Monitor.Log($"Không xóa được {m.ThuMuc}: {e}", LogLevel.Warn);
+                return (false, "Không xóa được, xem nhật ký SMAPI.");
+            }
+        }
+
+#if !ANDROID && !IOS
+        private (bool, string) HenXoa(MucMod m)
+        {
+            GhiCho(new[] { (m.ThuMuc, BatTat.ChoXoa(this.ThuMucMods)) });
+            this.Monitor.Log("Sẽ xóa mod ở lần mở sau: " + m.ThuMuc, LogLevel.Info);
+            return (true, $"{m.Ten} sẽ được xóa khi mở lại game.");
+        }
+#endif
 
         private void Quet(DirectoryInfo thuMuc, List<MucMod> ds, Dictionary<string, bool> cho, int sau)
         {
             foreach (DirectoryInfo d in thuMuc.EnumerateDirectories())
             {
-                if (d.Name is CaiDat.ThuMucMoi or CaiDat.ThuMucCu)
+                if (d.Name is CaiDat.ThuMucMoi or CaiDat.ThuMucCu or BatTat.ThuMucXoa)
                     continue;
                 string tep = Path.Combine(d.FullName, "manifest.json");
                 if (!File.Exists(tep))
@@ -476,12 +539,14 @@ namespace AowVN.MenuMod
                 var m = new MucMod { ThuMuc = d.FullName, Ten = d.Name.TrimStart('.'), DangBat = !d.Name.StartsWith('.') };
                 try
                 {
-                    var k = Newtonsoft.Json.Linq.JObject.Parse(File.ReadAllText(tep));
+                    string noiDung = File.ReadAllText(tep);
+                    var k = Newtonsoft.Json.Linq.JObject.Parse(noiDung);
                     string Lay(string ten) => k.GetValue(ten, StringComparison.OrdinalIgnoreCase)?.ToString() ?? "";
                     if (Lay("Name") != "") m.Ten = Lay("Name");
                     m.TacGia = Lay("Author"); m.BanSo = Lay("Version"); m.MaMod = Lay("UniqueID");
                     m.MoTa = Lay("Description");
                     m.CoDll = Lay("EntryDll") != "";
+                    m.Can = DaCai.DocManifest(noiDung)?.Can ?? m.Can;
                 }
                 catch (Exception e)
                 {
@@ -523,10 +588,9 @@ namespace AowVN.MenuMod
 #elif IOS
             CauIos.Luu(ds);
 #else
-            string[] dong = ds.Where(m => m.MuonBat != m.DangBat)
-                .Select(m => m.ThuMuc + "\t" + Path.Combine(Path.GetDirectoryName(m.ThuMuc)!, (m.MuonBat ? "" : ".") + Path.GetFileName(m.ThuMuc).TrimStart('.')))
-                // giữ các dòng thay bản mới do màn Tải mod ghi
-                .Concat(File.Exists(TepCho) ? File.ReadAllLines(TepCho).Where(d => d.Contains(CaiDat.ThuMucMoi) || d.Contains(CaiDat.ThuMucCu)) : Array.Empty<string>())
+            string[] dong = BatTat.DoiTen(ds.Select(m => (m.ThuMuc, m.MuonBat))).Select(x => x.Tu + "\t" + x.Den)
+                // giữ các dòng thay bản mới do màn Tải mod ghi, và các mod chờ xóa
+                .Concat(File.Exists(TepCho) ? File.ReadAllLines(TepCho).Where(d => d.Contains(CaiDat.ThuMucMoi) || d.Contains(CaiDat.ThuMucCu) || d.Contains(BatTat.ThuMucXoa)) : Array.Empty<string>())
                 .ToArray();
             if (dong.Length > 0)
                 File.WriteAllLines(TepCho, dong);

@@ -136,6 +136,15 @@ Trình cài SMAPI mang theo .NET đã cắt gọn, nên DLL dịch chỉ đượ
 
 `MenuMod/` là mod SMAPI thêm nút MOD ở màn hình chính và nút "Danh sách mod" đầu trang Tùy chọn: xem mod nào đang chạy hay lỗi, tìm theo tên, tác giả hoặc mã mod (không cần dấu), bật, tắt, và mở phần cấu hình nếu có [Generic Mod Config Menu](https://github.com/spacechase0/StardewValleyMods) (MIT). Bật tắt có hiệu lực khi mở lại game: menu ghi lựa chọn vào `smapi-internal/aowvn-bat-tat-mod.txt`, SMAPI Việt hóa đổi tên thư mục mod (thêm hoặc bỏ dấu chấm) ngay đầu lần chạy sau.
 
+**Luật bật, tắt, xóa** (`MenuMod/KhoMod/BatTat.cs`, kiểm bằng `dotnet run --project KiemTaiMod`):
+
+| Việc | Cách làm |
+|---|---|
+| Bật một mod | Bật luôn các mod nền bắt buộc đang tắt, báo mod nền chưa cài. Thiếu mod nền thì SMAPI bỏ qua mod, người chơi tưởng nút bật hỏng |
+| Cài trùng | SMAPI không nạp bản nào khi hai thư mục cùng `UniqueID` cùng bật, mod dựa vào nó cũng hỏng theo. Bật một bản thì tắt các bản kia; Túi mod ghi rõ "Cài trùng" |
+| Tên thư mục đích đã có | Thêm số vào tên. Trước đây việc đổi tên bị bỏ qua lặng lẽ nên mod không bao giờ bật được |
+| Xóa hẳn (nút thùng rác) | Hỏi lại trước. Mod không chạy thì xóa ngay. Mod đang chạy: PC, Switch chuyển vào `Mods/.aowvn-xoa` ở đầu lần mở sau rồi xóa; Android, iOS xóa ngay nhưng chỉ ở màn hình chính. Không xóa được hai mod AowVN |
+
 `xuat pc` tự dựng và kèm menu này trong bộ cài. Khi dựng cần DLL game (`--game <thư mục>`, mặc định bản PC trong thư mục dự án) nên không chạy trên CI; gói xuất ra không chứa tệp game. Thêm `--khong-menu` nếu không muốn kèm. Đã chạy trên Linux với bản PC. Nút Cấu hình mới thử với mod giả lập API của Generic Mod Config Menu. Chưa thử Windows, Android. Bản Android của menu dựng từ cùng mã (`#if ANDROID`, `CauAndroid.cs`), đi kèm `tich_hop.py android`.
 
 ### Giao diện giống game
