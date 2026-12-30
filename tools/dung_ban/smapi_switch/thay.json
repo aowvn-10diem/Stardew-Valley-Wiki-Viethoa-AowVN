@@ -188,7 +188,7 @@
   ],
   [
    "  Info \"  $((Get-ChildItem \"$G\\Mods\" -Directory).Count) mod folders\"\n} else { Info '  (none)' }\n",
-   "}\n# AowVN: menu MOD và bộ tương thích, bản dựng riêng cho gói này\nrobocopy (Join-Path $Root 'mod-kem') \"$G\\Mods\" /E /IS /IT /NFL /NDL /NJH /NJS /NP | Out-Null\nif ($LASTEXITCODE -ge 8) { Fail 'Không chép được mod lên thẻ nhớ.' }\nInfo \"  $(@(Get-ChildItem \"$G\\Mods\" -Directory).Count) thư mục mod\"\n"
+   "}\n# AowVN: menu MOD và bộ tương thích, bản dựng riêng cho gói này\nrobocopy (Join-Path $Root 'mod-kem') \"$G\\Mods\" /E /IS /IT /NFL /NDL /NJH /NJS /NP | Out-Null\nif ($LASTEXITCODE -ge 8) { Fail 'Không chép được mod lên thẻ nhớ.' }\n# bảng và bản dự phòng để menu MOD tự tìm, tự sửa tệp game hỏng\nInfo '  Làm bản dự phòng của dữ liệu game ...'\n& (Join-Path $Here 'SoatTep.ps1') -Game (Join-Path $GamePath 'Content') -Viet $Viet -Menu \"$G\\Mods\\AowVN.MenuMod\" | % { Info $_ }\nInfo \"  $(@(Get-ChildItem \"$G\\Mods\" -Directory).Count) thư mục mod\"\n"
   ],
   [
    "'  Save code ...'",

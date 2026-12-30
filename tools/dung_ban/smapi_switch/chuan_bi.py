@@ -87,6 +87,10 @@ def them_va(menu):
     ghi(menu + '/mo-ta-viet.json', json.dumps(json.loads(doc(DAY + '/va/mo-ta-them.json')) | mo_ta, ensure_ascii=False, sort_keys=True).encode())
     for tep, cu, moi in (('Mod.cs', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);', 'TayCam.TayCam.Noi(helper, this.Monitor, this.ModManifest.UniqueID);\n            VaZoom.Noi(this.ModManifest.UniqueID);\n            DieuKhienGmcm.Noi(helper, this.Monitor);'),
                          ('Mod.cs', 'm.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);', 'm.Mon = MonCuaMod.Chon(m.Ten, m.MaMod, m.MoTa);\n                m.MoTa = MoTaViet.Cua(m.MaMod, m.MoTa);'),
+                         # .NET của SMAPI-NX không có OpenSSL, MD5.Create() báo lỗi
+                         ('SoatTep.cs', 'using var h = MD5.Create();', ''), ('SoatTep.cs', 'h.ComputeHash(s)', 'Md5Switch.Bam(s)'),
+                         # gói Switch là .7z, menu MOD không lấy lại tệp nhạc từ đó được
+                         ('Mod.cs', 'Hãy để tệp zip của gói game vào thư mục Tải về rồi mở lại game, game sẽ tự sửa.', 'Hãy chép lại gói Switch vào thẻ nhớ.'),
                          # vừa nạp ván thì game chưa kịp nhận ra tay cầm, câu chỉ dẫn lại nói tới phím F3
                          ('Wiki/WikiTrongGame.cs', 'Game1.options.gamepadControls ? NutMo is', 'Game1.options != null ? NutMo is'),
                          ('Wiki/WikiTrongGame.cs', '"Tra cứu wiki (F3)"', '"Tra cứu wiki"'),
@@ -115,6 +119,7 @@ def main():
         ghi(dll, doc(t + '/2.dll')); ghi(f'{bo}/{G}/smapi-internal/{va.DLL_DICH}', doc(m.dll))
         for f in ('default', 'vi'): ghi(f'{bo}/{G}/smapi-internal/i18n/{f}.json', m.i18n)
         thay(bo, json.loads(doc(DAY + '/thay.json')))
+        ghi(bo + '/builder/SoatTep.ps1', b'\xef\xbb\xbf' + doc(DAY + '/va/SoatTep.ps1').replace(b'\n', b'\r\n'))
         glibc(t, bo)
         ghi(bo + '/turbo-kit/aowvn_mang.o', doc(s['mang_o'])); ghi(bo + '/LICENSES/mbedtls-Apache-2.0.txt', doc(DAY + '/mang/mbedtls-LICENSE.txt'))
         os.rename(bo + '/SMAPI-NX Builder.cmd', bo + '/DUNG-SMAPI-SWITCH.cmd')
