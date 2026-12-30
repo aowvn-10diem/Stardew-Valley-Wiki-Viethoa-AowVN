@@ -6,7 +6,7 @@ Thêm dòng: chép nguyên văn vào credits.json, đúng chỗ muốn hiện, r
 """
 REL = 'Strings/credits'
 DONG_THEM = (
-    'VH bởi Star Sapphire Society, bổ sung bởi AowVN.org',   # nguyên văn bản cũ SVani31, khóa About_Credit; cuối mục Dịch thuật
+    'Việt hóa học hỏi nhiều từ Star Sapphire Society, bổ sung bởi AowVN.org',   # câu sếp chốt 30/12 (bản cũ SVani31, khóa About_Credit, ghi "VH bởi Star Sapphire Society"); cuối mục Dịch thuật
 )
 
 
